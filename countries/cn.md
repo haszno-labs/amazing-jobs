@@ -1,8 +1,13 @@
 # China – Kína
 
-11 open jobs · 10 companies · Haszno Score 73/100
+11 open jobs · 10 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – Traveloka – China · **65** · 🆕
+- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – Z1 Tech – China · **70** · 🆕
 
 ## Binance (1)
 
@@ -50,7 +55,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **65**/100
 
-- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65**
+- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65** · 🆕
 
 ## Welo Global (2)
 
@@ -63,4 +68,4 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **70**
+- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **70** · 🆕

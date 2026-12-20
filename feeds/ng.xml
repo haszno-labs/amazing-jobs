@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Nigeria</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ng.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ng.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-10T16:42:52.000Z</updated>
+  <entry>
+    <title>Marketing Intern – prospa</title>
+    <id>https://haszno.com/hu/allasok/kulso/376969</id>
+    <link href="https://haszno.com/hu/allasok/kulso/376969"/>
+    <updated>2026-12-10T16:42:52.000Z</updated>
+    <summary>Nigeria · Haszno Score 65/100</summary>
+  </entry>
+</feed>

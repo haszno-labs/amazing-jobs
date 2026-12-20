@@ -1,8 +1,14 @@
 # Japan – Japán
 
-19 open jobs · 13 companies · Haszno Score 76/100
+19 open jobs · 13 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – GitLab – Japan · remote · **83** · 🆕
+- [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Filigran – Japan · remote · **80** · 🆕
+- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Precision Medicine Group – Japan · remote · **83** · 🆕
 
 ## Canonical (2)
 
@@ -15,13 +21,13 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Japan · remote · **80**
+- [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Japan · remote · **80** · 🆕
 
 ## GitLab (3)
 
 Haszno Score: **80**/100
 
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83**
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83** · 🆕
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **83**
 - [Director, Regional Sales](https://haszno.com/hu/allasok/kulso/367784) – Japan · remote · **74**
 
@@ -53,7 +59,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83**
+- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83** · 🆕
 
 ## Sayari (1)
 

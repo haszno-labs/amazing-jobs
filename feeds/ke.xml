@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Kenya</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ke.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ke.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-10T23:43:22.000Z</updated>
+  <entry>
+    <title>Language Lead - Kalenjin (Kenya) – Perle</title>
+    <id>https://haszno.com/hu/allasok/kulso/381098</id>
+    <link href="https://haszno.com/hu/allasok/kulso/381098"/>
+    <updated>2026-12-10T23:43:22.000Z</updated>
+    <summary>Kenya · Haszno Score 70/100</summary>
+  </entry>
+</feed>

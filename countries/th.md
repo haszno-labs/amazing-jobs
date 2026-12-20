@@ -1,8 +1,13 @@
 # Thailand – Thaiföld
 
-8 open jobs · 6 companies · Haszno Score 75/100
+8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Rippling – Thailand · **75** · 🆕
+- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Datadog – Thailand · **77** · 🆕
 
 ## Cloudbeds (2)
 
@@ -15,7 +20,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **77**
+- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **77** · 🆕
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **82**
 
 ## Halter (1)
@@ -34,7 +39,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **75**
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **75** · 🆕
 
 ## Welo Global (1)
 

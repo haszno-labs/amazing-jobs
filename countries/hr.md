@@ -1,8 +1,13 @@
 # Croatia – Horvátország
 
-5 open jobs · 5 companies · Haszno Score 76/100
+5 open jobs · 5 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Newfire Global Partners – Croatia · **70** · 🆕
+- [Croatian Language Project Contributor](https://haszno.com/hu/allasok/kulso/533900) – Productive Playhouse – Croatia · **75** · 🆕
 
 ## EverAI (1)
 
@@ -14,13 +19,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **70**
+- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **70** · 🆕
 
 ## Productive Playhouse (1)
 
 Haszno Score: **75**/100
 
-- [Croatian Language Project Contributor](https://haszno.com/hu/allasok/kulso/533900) – Croatia · **75**
+- [Croatian Language Project Contributor](https://haszno.com/hu/allasok/kulso/533900) – Croatia · **75** · 🆕
 
 ## Welo Global (1)
 

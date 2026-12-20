@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Israel</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/il.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/il.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-20T12:12:09.000Z</updated>
+  <entry>
+    <title>Hebrew Language Project Contributor – Productive Playhouse</title>
+    <id>https://haszno.com/hu/allasok/kulso/538074</id>
+    <link href="https://haszno.com/hu/allasok/kulso/538074"/>
+    <updated>2026-12-20T12:12:09.000Z</updated>
+    <summary>Israel · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Ads Quality Rater - Hebrew (Israel) – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/500351</id>
+    <link href="https://haszno.com/hu/allasok/kulso/500351"/>
+    <updated>2026-12-18T02:29:04.000Z</updated>
+    <summary>remote · Haszno Score 59/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Engineering Manager, CV Platform – Instacart</title>
+    <id>https://haszno.com/hu/allasok/kulso/491982</id>
+    <link href="https://haszno.com/hu/allasok/kulso/491982"/>
+    <updated>2026-12-17T11:00:43.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Solutions Architect - ISR – GitLab</title>
+    <id>https://haszno.com/hu/allasok/kulso/427159</id>
+    <link href="https://haszno.com/hu/allasok/kulso/427159"/>
+    <updated>2026-12-13T12:11:34.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+</feed>

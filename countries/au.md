@@ -1,8 +1,19 @@
 # Australia – Ausztrália
 
-41 open jobs · 29 companies · Haszno Score 75/100
+41 open jobs · 29 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – EXL – Australia · **75** · 🆕
+- [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Axon – Australia · remote · **82** · 🆕
+- [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – GitLab – Australia · remote · **83** · 🆕
+- [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – GitLab – Australia · remote · **81** · 🆕
+- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Deccan AI – Australia · remote · **72** · 🆕
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Collibra – Australia · **77** · 🆕
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Scale-X Solutions – Australia · **75** · 🆕
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Scale-X Solutions – Australia · **75** · 🆕
 
 ## Actian (1)
 
@@ -14,7 +25,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **82**
+- [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **82** · 🆕
 
 ## Bugcrowd (1)
 
@@ -38,7 +49,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **77**
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **77** · 🆕
 - [Senior Customer Support Engineer](https://haszno.com/hu/allasok/kulso/435415) – Australia · remote · **75**
 
 ## Cresta (2)
@@ -52,7 +63,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
+- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72** · 🆕
 
 ## Elevenlabs (1)
 
@@ -64,7 +75,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **75**
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **75** · 🆕
 
 ## ExtraHop (1)
 
@@ -88,8 +99,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **81**
-- [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **83**
+- [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **81** · 🆕
+- [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **83** · 🆕
 - [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/439103) – Australia · remote · **78**
 
 ## Halter (2)
@@ -131,8 +142,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **75**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **75**
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **75** · 🆕
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **75** · 🆕
 
 ## Socket (1)
 

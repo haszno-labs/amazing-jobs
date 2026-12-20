@@ -1,8 +1,37 @@
 # Italy – Olaszország
 
-875 open jobs · 313 companies · Haszno Score 67/100
+875 open jobs · 313 companies · Haszno Score 67/100 · 🆕 26 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+
+- [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – ShopFully – Italy · remote · **80** · 🆕
+- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – ISS International SpA – Italy · **70** · 🆕
+- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Magna Financial – Italy · **70** · 🆕
+- [SERRAMENTISTA](https://haszno.com/hu/allasok/kulso/542029) – Gi Group SpA Filiale di Palazzolo sull'Oglio – provincia di Brescia · **59** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542028) – Sentra Energia S.p.A. – Salerno · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542027) – Sentra Energia S.p.A. – Sassari · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542026) – Sentra Energia S.p.A. – Savona · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542025) – Sentra Energia S.p.A. – Siena · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542024) – Sentra Energia S.p.A. – Siracusa · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542023) – Sentra Energia S.p.A. – Sondrio · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542022) – Sentra Energia S.p.A. – Taranto · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542021) – Sentra Energia S.p.A. – Teramo · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542020) – Sentra Energia S.p.A. – Terni · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542019) – Sentra Energia S.p.A. – Torino · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542018) – Sentra Energia S.p.A. – Trapani · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542017) – Sentra Energia S.p.A. – Treviso · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542016) – Sentra Energia S.p.A. – Udine · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542015) – Sentra Energia S.p.A. – Varese · **66** · 🆕
+- [DISTRICT MANAGER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542014) – Sentra Energia S.p.A. – Venezia · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542013) – Sentra Energia S.p.A. – Vercelli · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542012) – Sentra Energia S.p.A. – Verona · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542011) – Sentra Energia S.p.A. – Vicenza · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542010) – Sentra Energia S.p.A. – Viterbo · **66** · 🆕
+- [Addetto/a Pulizie](https://haszno.com/hu/allasok/kulso/542009) – Staff S.p.A. Filiale di Roma Eur – Palmanova (UD) · **69** · 🆕
+- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – LeTueLezioni – Italy · **77** · 🆕
+- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – LeTueLezioni – Italy · **77** · 🆕
 
 ## AB Lavoro (3)
 
@@ -908,7 +937,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **59**/100
 
-- [SERRAMENTISTA](https://haszno.com/hu/allasok/kulso/542029) – provincia di Brescia · **59**
+- [SERRAMENTISTA](https://haszno.com/hu/allasok/kulso/542029) – provincia di Brescia · **59** · 🆕
 
 ## Gi Group SpA Filiale di Pontedera (1)
 
@@ -1117,7 +1146,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70**
+- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70** · 🆕
 
 ## Iziwork SpA (26)
 
@@ -1234,8 +1263,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **77**
-- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **77**
+- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **77** · 🆕
+- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **77** · 🆕
 
 ## Lexroom (5)
 
@@ -1257,7 +1286,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **70**
+- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **70** · 🆕
 
 ## Manpower - Core (2)
 
@@ -2092,31 +2121,31 @@ Haszno Score: **66**/100
 - [KEY ACCOUNT MANAGER UTILITIES LUCE E GAS](https://haszno.com/hu/allasok/kulso/542032) – Rimini · **66**
 - [KEY ACCOUNT MANAGER UTILITIES LUCE E GAS](https://haszno.com/hu/allasok/kulso/542031) – Roma · **66**
 - [KEY ACCOUNT MANAGER UTILITIES LUCE E GAS](https://haszno.com/hu/allasok/kulso/542030) – Rovigo · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542028) – Salerno · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542027) – Sassari · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542026) – Savona · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542025) – Siena · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542024) – Siracusa · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542023) – Sondrio · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542022) – Taranto · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542021) – Teramo · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542020) – Terni · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542019) – Torino · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542018) – Trapani · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542017) – Treviso · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542016) – Udine · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542015) – Varese · **66**
-- [DISTRICT MANAGER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542014) – Venezia · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542013) – Vercelli · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542012) – Verona · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542011) – Vicenza · **66**
-- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542010) – Viterbo · **66**
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542028) – Salerno · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542027) – Sassari · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542026) – Savona · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542025) – Siena · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542024) – Siracusa · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542023) – Sondrio · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542022) – Taranto · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542021) – Teramo · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542020) – Terni · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542019) – Torino · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542018) – Trapani · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542017) – Treviso · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542016) – Udine · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542015) – Varese · **66** · 🆕
+- [DISTRICT MANAGER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542014) – Venezia · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542013) – Vercelli · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542012) – Verona · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542011) – Vicenza · **66** · 🆕
+- [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542010) – Viterbo · **66** · 🆕
 
 ## ShopFully (1)
 
 Haszno Score: **80**/100
 
-- [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – Italy · remote · **80**
+- [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – Italy · remote · **80** · 🆕
 
 ## Sicuritalia (2)
 
@@ -2183,7 +2212,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Addetto/a Pulizie](https://haszno.com/hu/allasok/kulso/542009) – Palmanova (UD) · **69**
+- [Addetto/a Pulizie](https://haszno.com/hu/allasok/kulso/542009) – Palmanova (UD) · **69** · 🆕
 
 ## Staff S.p.A. Filiale di Torino (1)
 

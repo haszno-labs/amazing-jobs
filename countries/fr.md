@@ -1,8 +1,34 @@
 # France – Franciaország
 
-162 open jobs · 42 companies · Haszno Score 78/100
+162 open jobs · 42 companies · Haszno Score 78/100 · 🆕 23 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – Harmattan AI – France · **65** · 🆕
+- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – Filigran – France · remote · **78** · 🆕
+- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – Filigran – France · remote · **78** · 🆕
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – Dougs – France · **75** · 🆕
+- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – SproClub – France · **70** · 🆕
+- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Skillbourg – Franta · remote · **72** · 🆕
+- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Skillbourg – Franta · **74** · 🆕
+- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Skillbourg – Franta · remote · **72** · 🆕
+- [Assistant administratif Junior (H/F)](https://haszno.com/hu/allasok/kulso/543362) – Skillbourg – Franta · remote · **72** · 🆕
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543363) – Skillbourg – Franta · remote · **72** · 🆕
+- [Assistant administratif confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543364) – Skillbourg – Franta · remote · **72** · 🆕
+- [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Orange S.A. France – Franta · **74** · 🆕
+- [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Skillbourg – Franta · remote · **72** · 🆕
+- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Skillbourg – Franta · **74** · 🆕
+- [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Orange S.A. France – Franta · **74** · 🆕
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Skillbourg – Franta · remote · **72** · 🆕
+- [Berluti Stage - Assistant(e) pôle architecture et…](https://haszno.com/hu/allasok/kulso/544016) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
+- [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 
 ## 360Learning (2)
 
@@ -82,7 +108,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **75**
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **75** · 🆕
 
 ## Dust (14)
 
@@ -120,8 +146,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
-- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
+- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78** · 🆕
+- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78** · 🆕
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
 
 ## GitLab (2)
@@ -141,7 +167,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **65**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – France · **65**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – France · **65** · 🆕
 
 ## Horizon3.ai (1)
 
@@ -232,12 +258,12 @@ Haszno Score: **83**/100
 - [CDI CENTRAL SUPPLY CHAIN PROJECT MANAGER (F/H)](https://haszno.com/hu/allasok/kulso/546084) – Franta · **84**
 - [Chef de Marque – La Collection Privée (Marketing…](https://haszno.com/hu/allasok/kulso/546081) – Franta · **82**
 - [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **82**
-- [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – Franta · **84**
-- [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – Franta · **82**
-- [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84**
-- [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**
-- [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **84**
-- [Berluti Stage - Assistant(e) pôle architecture et…](https://haszno.com/hu/allasok/kulso/544016) – Franta · **84**
+- [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – Franta · **84** · 🆕
+- [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – Franta · **82** · 🆕
+- [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84** · 🆕
+- [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84** · 🆕
+- [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **84** · 🆕
+- [Berluti Stage - Assistant(e) pôle architecture et…](https://haszno.com/hu/allasok/kulso/544016) – Franta · **84** · 🆕
 
 ## marcus evans (1)
 
@@ -283,9 +309,9 @@ Haszno Score: **74**/100
 - [Stage - Chargé de recrutement et de projets RH F/H](https://haszno.com/hu/allasok/kulso/544733) – Franta · **76**
 - [Stage - Chargé de projets Marketing Digital &amp; IA Générative…](https://haszno.com/hu/allasok/kulso/544732) – Franta · **74**
 - [Stage 4/6 mois - Chargé de projet Automatisation et DevOps…](https://haszno.com/hu/allasok/kulso/544731) – Franta · **74**
-- [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Franta · **74**
-- [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **74**
-- [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74**
+- [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Franta · **74** · 🆕
+- [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **74** · 🆕
+- [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74** · 🆕
 
 ## Palo Alto Networks (2)
 
@@ -319,21 +345,21 @@ Haszno Score: **78**/100
 
 Haszno Score: **72**/100
 
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **72**
-- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **74**
-- [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **72**
-- [Assistant administratif confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543364) – Franta · remote · **72**
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543363) – Franta · remote · **72**
-- [Assistant administratif Junior (H/F)](https://haszno.com/hu/allasok/kulso/543362) – Franta · remote · **72**
-- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Franta · remote · **72**
-- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **74**
-- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72**
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **72** · 🆕
+- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **74** · 🆕
+- [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **72** · 🆕
+- [Assistant administratif confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543364) – Franta · remote · **72** · 🆕
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543363) – Franta · remote · **72** · 🆕
+- [Assistant administratif Junior (H/F)](https://haszno.com/hu/allasok/kulso/543362) – Franta · remote · **72** · 🆕
+- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Franta · remote · **72** · 🆕
+- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **74** · 🆕
+- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72** · 🆕
 
 ## SproClub (1)
 
 Haszno Score: **70**/100
 
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **70**
+- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **70** · 🆕
 
 ## Testlio (1)
 

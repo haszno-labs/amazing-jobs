@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Ukraine</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ua.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ua.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-17T10:16:49.000Z</updated>
+  <entry>
+    <title>Customer Service Representative ( Ukrainian &amp; English) – Binance</title>
+    <id>https://haszno.com/hu/allasok/kulso/491750</id>
+    <link href="https://haszno.com/hu/allasok/kulso/491750"/>
+    <updated>2026-12-17T10:16:49.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
+  </entry>
+  <entry>
+    <title>Affiliate Manager (Remote - Ukraine) – EverAI</title>
+    <id>https://haszno.com/hu/allasok/kulso/476543</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476543"/>
+    <updated>2026-12-16T10:47:39.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>General Manager, Ukraine – Binance</title>
+    <id>https://haszno.com/hu/allasok/kulso/443154</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443154"/>
+    <updated>2026-12-14T11:59:37.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Junior Business Operations Manager – Solidgate</title>
+    <id>https://haszno.com/hu/allasok/kulso/426975</id>
+    <link href="https://haszno.com/hu/allasok/kulso/426975"/>
+    <updated>2026-12-13T10:38:17.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Customer Support Representative (Night Shift) – Nextiva</title>
+    <id>https://haszno.com/hu/allasok/kulso/422671</id>
+    <link href="https://haszno.com/hu/allasok/kulso/422671"/>
+    <updated>2026-12-13T03:28:49.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+</feed>

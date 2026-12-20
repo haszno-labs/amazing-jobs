@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Cyprus</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cy.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cy.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-19T22:12:18.000Z</updated>
+  <entry>
+    <title>Senior Backend Developer – Sumsub</title>
+    <id>https://haszno.com/hu/allasok/kulso/529779</id>
+    <link href="https://haszno.com/hu/allasok/kulso/529779"/>
+    <updated>2026-12-19T22:12:18.000Z</updated>
+    <summary>Cyprus · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Community Сoordinator – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/476563</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476563"/>
+    <updated>2026-12-16T09:38:14.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior VFX Artist – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/476572</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476572"/>
+    <updated>2026-12-16T09:36:17.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Affiliate Manager (Remote - Cyprus) – EverAI</title>
+    <id>https://haszno.com/hu/allasok/kulso/455578</id>
+    <link href="https://haszno.com/hu/allasok/kulso/455578"/>
+    <updated>2026-12-15T07:38:43.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Live Ops Game Designer – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/405804</id>
+    <link href="https://haszno.com/hu/allasok/kulso/405804"/>
+    <updated>2026-12-12T03:47:54.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Support Agent – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/388943</id>
+    <link href="https://haszno.com/hu/allasok/kulso/388943"/>
+    <updated>2026-12-11T03:24:15.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>3D Environment &amp; Prop Artist – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/388950</id>
+    <link href="https://haszno.com/hu/allasok/kulso/388950"/>
+    <updated>2026-12-11T03:23:51.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>3D Artist (weapon skins) – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/367589</id>
+    <link href="https://haszno.com/hu/allasok/kulso/367589"/>
+    <updated>2026-12-10T03:12:11.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Unity Developer – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/367590</id>
+    <link href="https://haszno.com/hu/allasok/kulso/367590"/>
+    <updated>2026-12-10T03:12:09.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Senior 3D Animator – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/367592</id>
+    <link href="https://haszno.com/hu/allasok/kulso/367592"/>
+    <updated>2026-12-10T03:12:06.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Unity Developer (Anti Cheat) – HyperHug</title>
+    <id>https://haszno.com/hu/allasok/kulso/367596</id>
+    <link href="https://haszno.com/hu/allasok/kulso/367596"/>
+    <updated>2026-12-10T03:11:59.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
+  </entry>
+</feed>

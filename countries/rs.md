@@ -1,8 +1,12 @@
 # Serbia – Szerbia
 
-877 open jobs · 585 companies · Haszno Score 62/100
+877 open jobs · 585 companies · Haszno Score 62/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Precision Medicine Group – Serbia · **80** · 🆕
 
 ## 3M STR (1)
 
@@ -2699,7 +2703,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **81**/100
 
-- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **80**
+- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **80** · 🆕
 - [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **81**
 
 ## Predškolska ustanova Dvorištance (2)
@@ -3068,7 +3072,7 @@ Haszno Score: **59**/100
 
 - [Vozač (Paraćin)](https://haszno.com/hu/allasok/kulso/545018) – Paraćin · **59**
 
-## Silver Bell Group d.o.o. (1)
+## Silver Bell Group (1)
 
 Haszno Score: **59**/100
 
@@ -3276,7 +3280,7 @@ Haszno Score: **62**/100
 
 - [Stomatološka sestra - tehničar](https://haszno.com/hu/allasok/kulso/549597) – Beograd · **62**
 
-## Strada d.o.o. (1)
+## Strada (1)
 
 Haszno Score: **59**/100
 

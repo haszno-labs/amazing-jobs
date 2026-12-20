@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Latvia</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-20T12:21:03.000Z</updated>
+  <entry>
+    <title>Latvian Language Project Contributor – Productive Playhouse</title>
+    <id>https://haszno.com/hu/allasok/kulso/538056</id>
+    <link href="https://haszno.com/hu/allasok/kulso/538056"/>
+    <updated>2026-12-20T12:21:03.000Z</updated>
+    <summary>Latvia · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Entry-Level AI Data Rater - Swedish (Latvia) – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/333649</id>
+    <link href="https://haszno.com/hu/allasok/kulso/333649"/>
+    <updated>2026-12-08T03:07:46.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+</feed>

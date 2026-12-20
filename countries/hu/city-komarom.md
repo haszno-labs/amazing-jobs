@@ -1,0 +1,79 @@
+# Komárom · Hungary – Magyarország
+
+19 open jobs · 10 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Menton Jobs Kft. – Komárom · **85** · 🆕
+- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Civil Zrt. – Komárom · **83** · 🆕
+
+## Civil Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83** · 🆕
+
+## Cloud Network Technology Kft. (10)
+
+Haszno Score: **82**/100
+
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **86**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **86**
+- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **86**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **86**
+- [Rendszer technikus](https://haszno.com/hu/allasok/kulso/383859) – Komárom · **81**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **86**
+- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **78**
+- [Global Security Analyst](https://haszno.com/hu/allasok/kulso/143212) – Komárom · **78**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **83**
+- [EHS Mérnök](https://haszno.com/hu/allasok/kulso/58739) – Komárom · **74**
+
+## Grafton Recruitment (1)
+
+Haszno Score: **75**/100
+
+- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **75**
+
+## Jwh Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Általános irodai ügyintéző (angolul beszélő)](https://haszno.com/hu/allasok/kulso/129129) – Komárom · **70**
+
+## Kfc (1)
+
+Haszno Score: **72**/100
+
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/442373) – Komárom · **72**
+
+## Mav Palyamukodtetesi Zrt. (1)
+
+Haszno Score: **75**/100
+
+- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/292392) – Komárom · **75**
+
+## Mcdonald S (1)
+
+Haszno Score: **55**/100
+
+- [VENDÉGÉLMÉNY MANAGER KOMÁROM](https://haszno.com/hu/allasok/kulso/248624) – Komárom · **55**
+
+## Menton Jobs Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **85** · 🆕
+
+## Pannon Work Iskolaszövetkezet (1)
+
+Haszno Score: **80**/100
+
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **80**
+
+## Vg Komarom Kft. (1)
+
+Haszno Score: **70**/100
+
+- [EHS Koordinátor](https://haszno.com/hu/allasok/kulso/129127) – Komárom · **70**

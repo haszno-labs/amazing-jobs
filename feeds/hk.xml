@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Hong Kong SAR China</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hk.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hk.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-19T02:50:21.000Z</updated>
+  <entry>
+    <title>Account Executive - Majors – Zscaler</title>
+    <id>https://haszno.com/hu/allasok/kulso/520843</id>
+    <link href="https://haszno.com/hu/allasok/kulso/520843"/>
+    <updated>2026-12-19T02:50:21.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Data Platform &amp; Product Analytics Engineer – Animoca Brands Limited</title>
+    <id>https://haszno.com/hu/allasok/kulso/476834</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476834"/>
+    <updated>2026-12-16T09:38:59.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Macro Research Analyst – Binance</title>
+    <id>https://haszno.com/hu/allasok/kulso/443391</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443391"/>
+    <updated>2026-12-14T12:00:36.000Z</updated>
+    <summary>remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Product Manager - Community Strategy – Binance</title>
+    <id>https://haszno.com/hu/allasok/kulso/443393</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443393"/>
+    <updated>2026-12-14T12:00:26.000Z</updated>
+    <summary>remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Global Product Marketing Lead – Binance</title>
+    <id>https://haszno.com/hu/allasok/kulso/443395</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443395"/>
+    <updated>2026-12-14T11:59:39.000Z</updated>
+    <summary>remote · Haszno Score 75/100</summary>
+  </entry>
+</feed>

@@ -1,8 +1,18 @@
 # Singapore – Szingapúr
 
-33 open jobs · 26 companies · Haszno Score 75/100
+33 open jobs · 26 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – EY – Singapore · **74** · 🆕
+- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Nethermind – Singapore · remote · **73** · 🆕
+- [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Filigran – Singapore · remote · **80** · 🆕
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Market Leaders – Singapore · **70** · 🆕
+- [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Twilio – Singapore · remote · **78** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Twilio – Singapore · remote · **80** · 🆕
+- [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – GitLab – Singapore · remote · **81** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -52,19 +62,19 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **74**
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **74** · 🆕
 
 ## Filigran (1)
 
 Haszno Score: **80**/100
 
-- [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **80**
+- [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **80** · 🆕
 
 ## GitLab (1)
 
 Haszno Score: **81**/100
 
-- [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **81**
+- [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **81** · 🆕
 
 ## Grafana Labs (1)
 
@@ -100,7 +110,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **70**
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **70** · 🆕
 
 ## Motional (2)
 
@@ -113,7 +123,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **73**
+- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **73** · 🆕
 
 ## Pacific Environment (1)
 
@@ -163,6 +173,6 @@ Haszno Score: **80**/100
 
 Haszno Score: **79**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **80**
-- [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **78**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **80** · 🆕
+- [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **78** · 🆕
 - [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **78**

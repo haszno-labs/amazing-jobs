@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – New Zealand</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nz.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nz.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-17T00:00:00.000Z</updated>
+  <entry>
+    <title>Senior Developer .NET C# – Datacom</title>
+    <id>https://haszno.com/hu/allasok/kulso/524058</id>
+    <link href="https://haszno.com/hu/allasok/kulso/524058"/>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 66/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer | Datapay – Datacom</title>
+    <id>https://haszno.com/hu/allasok/kulso/524057</id>
+    <link href="https://haszno.com/hu/allasok/kulso/524057"/>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer | Datapay – Datacom</title>
+    <id>https://haszno.com/hu/allasok/kulso/524055</id>
+    <link href="https://haszno.com/hu/allasok/kulso/524055"/>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer | Datapay – Datacom</title>
+    <id>https://haszno.com/hu/allasok/kulso/524054</id>
+    <link href="https://haszno.com/hu/allasok/kulso/524054"/>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Territory Manager (Matamata-Taupō) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/439175</id>
+    <link href="https://haszno.com/hu/allasok/kulso/439175"/>
+    <updated>2026-12-14T03:21:45.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Territory Manager (Manawatu-Whanganui) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/439182</id>
+    <link href="https://haszno.com/hu/allasok/kulso/439182"/>
+    <updated>2026-12-14T03:21:31.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Business Development Executive (Coastal Taranaki) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/435413</id>
+    <link href="https://haszno.com/hu/allasok/kulso/435413"/>
+    <updated>2026-12-14T03:19:38.000Z</updated>
+    <summary>remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Business Development Executive (Waikato) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/389198</id>
+    <link href="https://haszno.com/hu/allasok/kulso/389198"/>
+    <updated>2026-12-11T03:24:44.000Z</updated>
+    <summary>remote · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Reliability Engineer – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/389202</id>
+    <link href="https://haszno.com/hu/allasok/kulso/389202"/>
+    <updated>2026-12-11T03:24:38.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Regional Sales Manager (Upper South Island, NZ) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/389236</id>
+    <link href="https://haszno.com/hu/allasok/kulso/389236"/>
+    <updated>2026-12-11T03:22:56.000Z</updated>
+    <summary>remote · Haszno Score 69/100</summary>
+  </entry>
+</feed>

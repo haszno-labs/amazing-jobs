@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Türkiye</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/tr.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/tr.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-18T12:42:53.000Z</updated>
+  <entry>
+    <title>Bellatrix: English &gt; Turkish Lyric Translation Reviewer – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/508681</id>
+    <link href="https://haszno.com/hu/allasok/kulso/508681"/>
+    <updated>2026-12-18T12:42:53.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Affiliate Manager (Remote - Turkey) – EverAI</title>
+    <id>https://haszno.com/hu/allasok/kulso/476763</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476763"/>
+    <updated>2026-12-16T10:47:30.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Language Lead - Kurmanji Kurdish (Turkey) – Perle</title>
+    <id>https://haszno.com/hu/allasok/kulso/381079</id>
+    <link href="https://haszno.com/hu/allasok/kulso/381079"/>
+    <updated>2026-12-10T23:54:55.000Z</updated>
+    <summary>Turkey · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Freelance Transcriptionist - Kurmanji Kurdish (Turkey) – Perle</title>
+    <id>https://haszno.com/hu/allasok/kulso/381129</id>
+    <link href="https://haszno.com/hu/allasok/kulso/381129"/>
+    <updated>2026-12-10T23:22:45.000Z</updated>
+    <summary>Turkey · Haszno Score 70/100</summary>
+  </entry>
+</feed>

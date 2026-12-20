@@ -1,0 +1,134 @@
+# AI – MI · Hungary – Magyarország
+
+25 open jobs · 20 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Deloitte – Hungary · **74** · 🆕
+
+## Bamboo Works (1)
+
+Haszno Score: **71**/100
+
+- [Senior AI Automation Engineer (n8n, Make, Python/JavaScript)](https://haszno.com/hu/allasok/kulso/2730) – Hungary · remote · **71**
+
+## Betsson (1)
+
+Haszno Score: **92**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **92**
+
+## Bosch Group (2)
+
+Haszno Score: **69**/100
+
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **71**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **66**
+
+## Cloudbeds (1)
+
+Haszno Score: **76**/100
+
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **76**
+
+## Deloitte (1)
+
+Haszno Score: **74**/100
+
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74** · 🆕
+
+## Diligent Governance Hungary Kft. (1)
+
+Haszno Score: **65**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
+
+## Humanfield Kft. (1)
+
+Haszno Score: **75**/100
+
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **75**
+
+## ICF Tech Hungary Kft. (1)
+
+Haszno Score: **77**/100
+
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/37) – Hungary · remote · **77**
+
+## Lifelancer (1)
+
+Haszno Score: **76**/100
+
+- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
+
+## Science Consulting Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Mesterséges intelligencia tanácsadó](https://haszno.com/hu/allasok/kulso/115427) – Budapest · **70**
+
+## SEON (1)
+
+Haszno Score: **85**/100
+
+- [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **85**
+
+## SerlinoLab (1)
+
+Haszno Score: **70**/100
+
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **70**
+
+## SnapSoft (1)
+
+Haszno Score: **79**/100
+
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/44101) – Budapest, Budapest, Hungary · **79**
+
+## Snapsoft Informatikai és Szolgáltató Kft. (3)
+
+Haszno Score: **72**/100
+
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **77**
+- [Senior Product Owner (AI &amp; Agentic Automation)](https://haszno.com/hu/allasok/kulso/315999) – Hungary · **70**
+- [Medior/Senior AI Engineer](https://haszno.com/hu/allasok/kulso/315994) – Hungary · **70**
+
+## Sogelink Group (1)
+
+Haszno Score: **71**/100
+
+- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Hungary · remote · **71**
+
+## Ujhaz (1)
+
+Haszno Score: **65**/100
+
+- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **65**
+
+## Vat Vakuumventile AG (3)
+
+Haszno Score: **71**/100
+
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/450702) – Hungary · **72**
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/434444) – Hungary · **72**
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/383906) – Hungary · **70**
+
+## Veeva Systems (1)
+
+Haszno Score: **83**/100
+
+- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/324209) – Hungary · remote · **83**
+
+## Welo Global (1)
+
+Haszno Score: **83**/100
+
+- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **83**
+
+## WorldQuant (1)
+
+Haszno Score: **79**/100
+
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/44049) – Budapest · **79**

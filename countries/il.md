@@ -1,8 +1,12 @@
 # Israel – Izrael
 
-4 open jobs · 4 companies · Haszno Score 72/100
+4 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Productive Playhouse – Israel · **75** · 🆕
 
 ## GitLab (1)
 
@@ -20,7 +24,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **75**
+- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **75** · 🆕
 
 ## Welo Global (1)
 

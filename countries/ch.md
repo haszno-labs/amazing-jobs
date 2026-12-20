@@ -1,8 +1,18 @@
 # Switzerland – Svájc
 
-69 open jobs · 17 companies · Haszno Score 75/100
+69 open jobs · 17 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+
+- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – CXC – Switzerland · **61** · 🆕
+- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – adesso Schweiz AG – Switzerland · **76** · 🆕
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Cloudflare – Switzerland · **75** · 🆕
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Nestlé – Elvetia · **74** · 🆕
+- [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – UBS – Elvetia · **74** · 🆕
+- [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – UBS – Elvetia · **74** · 🆕
+- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – UBS – Elvetia · **74** · 🆕
 
 ## ABB (6)
 
@@ -19,7 +29,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76**
+- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76** · 🆕
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/523522) – Switzerland · **76**
 
 ## autocentrum gmbh (1)
@@ -32,13 +42,13 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **75**
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **75** · 🆕
 
 ## CXC (1)
 
 Haszno Score: **61**/100
 
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **61**
+- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **61** · 🆕
 
 ## Daheim bleiben AG (1)
 
@@ -71,7 +81,7 @@ Haszno Score: **75**/100
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **74**
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **74** · 🆕
 
 ## Roche (18)
 
@@ -134,9 +144,9 @@ Haszno Score: **75**/100
 - [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **76**
 - [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **78**
 - [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **76**
-- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74**
-- [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74**
-- [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – Elvetia · **74**
+- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74** · 🆕
+- [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74** · 🆕
+- [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – Elvetia · **74** · 🆕
 
 ## Veeam Software (1)
 

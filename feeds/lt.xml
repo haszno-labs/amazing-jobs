@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Lithuania</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lt.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lt.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <updated>2026-12-16T10:46:08.000Z</updated>
+  <entry>
+    <title>Affiliate Manager (Remote - Lithuania) – EverAI</title>
+    <id>https://haszno.com/hu/allasok/kulso/476548</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476548"/>
+    <updated>2026-12-16T10:46:08.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+</feed>
