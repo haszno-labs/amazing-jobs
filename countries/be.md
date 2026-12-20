@@ -46,7 +46,7 @@
 - [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543996) – Skillbourg – Belgia · remote · **72** · 🆕
 - [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543998) – Skillbourg – Belgia · remote · **72** · 🆕
 - [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/544000) – Skillbourg – Belgia · **74** · 🆕
-- … 6 more, marked 🆕 below
+- … 6 more, marked 🆕 in the company list (all parts)
 
 ## AB InBev (3)
 

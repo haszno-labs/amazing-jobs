@@ -1166,13 +1166,13 @@ Haszno Score: **78**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/375345) – Budapest · **78**
 
-## Unique (3)
+## Unique People (3)
 
 Haszno Score: **73**/100
 
-- [Customer Service Specialist (On-site / Office-based)](https://haszno.com/hu/allasok/kulso/499410) – People · **73**
-- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – People · **73**
-- [Tréner és Minőségbiztosítási Specialista - új CCIG iroda \| Budapest](https://haszno.com/hu/allasok/kulso/499365) – People · **73**
+- [Customer Service Specialist (On-site / Office-based)](https://haszno.com/hu/allasok/kulso/499410) – Hungary · **73**
+- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – Budapest · **73**
+- [Tréner és Minőségbiztosítási Specialista - új CCIG iroda \| Budapest](https://haszno.com/hu/allasok/kulso/499365) – Budapest · **73**
 
 ## Unisys (3)
 

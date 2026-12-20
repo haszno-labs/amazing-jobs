@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-819 open jobs · 434 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+860 open jobs · 435 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1920,11 +1920,17 @@ Haszno Score: **72**/100
 - [Üzemeltetési főmunkatárs](https://haszno.com/hu/allasok/kulso/72666) – Budapest · **72**
 - [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **72**
 
-## Mind Diak Szövetkezet (1)
+## Mind Diak Szövetkezet (7)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **86**
+- [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Budapest XIII. kerület · **88**
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **88**
+- [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/405084) – Budapest XIII. kerület · **86**
+- [Adatelemző gyakornok](https://haszno.com/hu/allasok/kulso/405083) – Budapest VIII. kerület · **88**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **88**
+- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/405081) – Budapest II. kerület · **86**
 
 ## Mkk Zrt. (1)
 
@@ -2001,9 +2007,9 @@ Haszno Score: **73**/100
 
 - [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/459086) – Budapest · **73**
 
-## MŰISZ Iskolaszövetkezet (12)
+## MŰISZ Iskolaszövetkezet (45)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
 - [Diákmunka - AI tesztelési gyakornok (Test Automation &amp; AI Support)](https://haszno.com/hu/allasok/kulso/524166) – Budapest · **85**
 - [Diákmunka - Quality Intern](https://haszno.com/hu/allasok/kulso/524083) – Budapest · **85**
@@ -2013,10 +2019,43 @@ Haszno Score: **83**/100
 - [Diákmunka - Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/507699) – Budapest · **85**
 - [Diákmunka - Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/507690) – Budapest · **85**
 - [Diákmunka - Office Leasing asszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/507607) – Budapest · **85**
+- [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **92**
+- [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – Budapest XI. kerület · **92**
+- [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **90**
 - [Diákmunka - MŰISZ Toborzó/ HR adminisztrátor](https://haszno.com/hu/allasok/kulso/459181) – Budapest · **80**
 - [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **80**
+- [Irodai adminisztráció](https://haszno.com/hu/allasok/kulso/405080) – Budapest 11. ker. · **79**
+- [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **84**
+- [Konténer pakolás 12.14. Hétfő 09\:00-13\:00](https://haszno.com/hu/allasok/kulso/371031) – Budapest IX. kerület · **79**
+- [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **86**
+- [Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/371029) – Budapest 2. ker. · **90**
+- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/371028) – Budapest 2. ker. · **86**
+- [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **86**
+- [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/371025) – Budapest 2. ker. · **90**
+- [Procurement Intern](https://haszno.com/hu/allasok/kulso/365598) – Budapest XIII. kerület · **87**
+- [HR gyakornok – Toborzási terület (francia nyelvtudással)](https://haszno.com/hu/allasok/kulso/362439) – Budapest 9. ker. · **87**
+- [Titkársági feladatok](https://haszno.com/hu/allasok/kulso/362438) – Budapest 5. ker. · **81**
+- [Recepciós (december 3., 8., és az ünnepek között)](https://haszno.com/hu/allasok/kulso/362437) – Budapest XI. kerület · **81**
+- [Projektmenedzsment épületvillamossági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/362436) – Budapest 11. ker. · **87**
 - [Call center, sales gyakornok](https://haszno.com/hu/allasok/kulso/362434) – Budapest · **81**
+- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/360409) – Budapest IX. kerület · **83**
+- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/360408) – Budapest IX. kerület · **81**
 - [French-Speaking Technical Support Analyst Student](https://haszno.com/hu/allasok/kulso/360405) – Budapest · **80**
+- [HR intern in the Learning and Development team](https://haszno.com/hu/allasok/kulso/360404) – Budapest XI. kerület · **87**
+- [Mérnök Értékesítő Gyakornok](https://haszno.com/hu/allasok/kulso/360403) – Budapest 9. ker. · **81**
+- [MŰISZ Toborzó/ HR adminisztrátor](https://haszno.com/hu/allasok/kulso/357064) – Budapest 8. ker. · **81**
+- [Rendezvény alkalmi hostess, vendég regisztrálás (december 8-10 között 1-1 napra is)](https://haszno.com/hu/allasok/kulso/357063) – Budapest 7. ker. · **79**
+- [HR adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/357061) – Budapest 13. ker. · **88**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – Budapest X. kerület · **88**
+- [Business Finance Analyst Intern](https://haszno.com/hu/allasok/kulso/357058) – Budapest XIII. kerület · **87**
+- [Quality Intern](https://haszno.com/hu/allasok/kulso/353874) – Budapest 13. ker. · **85**
+- [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
+- [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – Budapest X. kerület · **87**
+- [Office Leasing asszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/353871) – Budapest 5. ker. · **81**
+- [Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/353869) – Budapest X. kerület · **87**
+- [Logistics Intern](https://haszno.com/hu/allasok/kulso/353868) – Budapest XIII. kerület · **90**
+- [Front office adminisztrátor](https://haszno.com/hu/allasok/kulso/311902) – Budapest 5. ker. · **81**
+- [Beszállítás fejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/311901) – Budapest 10. ker. · **85**
 
 ## Mvm Egi Zrt. (1)
 
@@ -2845,6 +2884,13 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/375345) – Budapest · **78**
+
+## Unique People (2)
+
+Haszno Score: **73**/100
+
+- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – Budapest · **73**
+- [Tréner és Minőségbiztosítási Specialista - új CCIG iroda \| Budapest](https://haszno.com/hu/allasok/kulso/499365) – Budapest · **73**
 
 ## Unix Auto Kft. (3)
 

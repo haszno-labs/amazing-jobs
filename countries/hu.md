@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-3,618 open jobs · 1,652 companies · Haszno Score 75/100 · 🆕 120 new in 24 h
+3,618 open jobs · 1,651 companies · Haszno Score 75/100 · 🆕 120 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 819 | 4 |
+| [Budapest](hu/city-budapest.md) | 860 | 4 |
 | [Debrecen](hu/city-debrecen.md) | 88 | 4 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 62 | 7 |
 | [Győr](hu/city-gyor.md) | 54 | 3 |
@@ -36,14 +36,14 @@
 | [Sajobabony](hu/city-sajobabony.md) | 15 |  |
 | [Salgótarján](hu/city-salgotarjan.md) | 15 |  |
 | [Sopron](hu/city-sopron.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 792 | 39 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,239 | 31 |
+| [Other places – Többi település](hu/city-other.md) | 761 | 39 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,229 | 31 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 306 |  |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 316 |  |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 400 | 18 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 345 | 15 |
 | [IT](hu/sector-it.md) | 292 | 9 |
@@ -105,7 +105,7 @@
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Pannonjob Kft. – Székesfehérvár · **88** · 🆕
 - [Univerzális tanácsadó - Kisbér](https://haszno.com/hu/allasok/kulso/546222) – Mbh Bank Nyrt. – Kisber · **88** · 🆕
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Menton Jobs Kft. – Komárom · **85** · 🆕
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság – Szolnok · **78** · 🆕
+- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag – Szolnok · **78** · 🆕
 - [Villamos üzemmérnök](https://haszno.com/hu/allasok/kulso/546314) – Msb Met Kft. – Balatonfüred · **78** · 🆕
 - [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Emerson Automation Fcp Kft. – Eger · **78** · 🆕
 - … 80 more, marked 🆕 in [the company list](hu/companies.md)

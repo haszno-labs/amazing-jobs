@@ -377,11 +377,11 @@ Haszno Score: **78**/100
 
 - [Ékszerbolti Értékesítő](https://haszno.com/hu/allasok/kulso/507764) – Budapest · **78**
 
-## Elanco Hungary Korlátolt Felelősségű (1)
+## Elanco Hungary Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **69**/100
 
-- [Junior key account manager](https://haszno.com/hu/allasok/kulso/79855) – Tarsasag · **69**
+- [Junior key account manager](https://haszno.com/hu/allasok/kulso/79855) – Hungary · **69**
 
 ## Emerson (1)
 

@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-792 open jobs
+761 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,43 +192,6 @@
 - [Kovácsológép-kezelő](https://haszno.com/hu/allasok/kulso/450757) – Timar Vaskereskedelmi Kft. – Budakeszi · **73**
 - [Beszerzési asszisztens](https://haszno.com/hu/allasok/kulso/358206) – Codex Zrt. – Budakeszi · **73**
 - [Ingatlan hasznosító ügyintéző](https://haszno.com/hu/allasok/kulso/171057) – Budavidek Zrt. – Budakeszi · **75**
-
-## Budapest II. kerület (2)
-
-- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Mind Diak Szövetkezet – Budapest II. kerület · **88**
-- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/405081) – Mind Diak Szövetkezet – Budapest II. kerület · **86**
-
-## Budapest IX. kerület (4)
-
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Mind Diak Szövetkezet – Budapest IX. kerület · **86**
-- [Konténer pakolás 12.14. Hétfő 09\:00-13\:00](https://haszno.com/hu/allasok/kulso/371031) – MŰISZ Iskolaszövetkezet – Budapest IX. kerület · **79**
-- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/360409) – MŰISZ Iskolaszövetkezet – Budapest IX. kerület · **83**
-- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/360408) – MŰISZ Iskolaszövetkezet – Budapest IX. kerület · **81**
-
-## Budapest VIII. kerület (1)
-
-- [Adatelemző gyakornok](https://haszno.com/hu/allasok/kulso/405083) – Mind Diak Szövetkezet – Budapest VIII. kerület · **88**
-
-## Budapest X. kerület (3)
-
-- [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – MŰISZ Iskolaszövetkezet – Budapest X. kerület · **88**
-- [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – MŰISZ Iskolaszövetkezet – Budapest X. kerület · **87**
-- [Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/353869) – MŰISZ Iskolaszövetkezet – Budapest X. kerület · **87**
-
-## Budapest XI. kerület (3)
-
-- [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – MŰISZ Iskolaszövetkezet – Budapest XI. kerület · **92**
-- [HR intern in the Learning and Development team](https://haszno.com/hu/allasok/kulso/360404) – MŰISZ Iskolaszövetkezet – Budapest XI. kerület · **87**
-- [Recepciós (december 3., 8., és az ünnepek között)](https://haszno.com/hu/allasok/kulso/362437) – MŰISZ Iskolaszövetkezet – Budapest XI. kerület · **81**
-
-## Budapest XIII. kerület (6)
-
-- [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – MŰISZ Iskolaszövetkezet – Budapest XIII. kerület · **92**
-- [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Mind Diak Szövetkezet – Budapest XIII. kerület · **88**
-- [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/405084) – Mind Diak Szövetkezet – Budapest XIII. kerület · **86**
-- [Logistics Intern](https://haszno.com/hu/allasok/kulso/353868) – MŰISZ Iskolaszövetkezet – Budapest XIII. kerület · **90**
-- [Business Finance Analyst Intern](https://haszno.com/hu/allasok/kulso/357058) – MŰISZ Iskolaszövetkezet – Budapest XIII. kerület · **87**
-- [Procurement Intern](https://haszno.com/hu/allasok/kulso/365598) – MŰISZ Iskolaszövetkezet – Budapest XIII. kerület · **87**
 
 ## Bugac (1)
 
@@ -1181,12 +1144,6 @@
 - [EHS szakértő](https://haszno.com/hu/allasok/kulso/484125) – Pannonpharma Kft. – Pecsvarad · **83**
 - [Műszeres Laborvezető](https://haszno.com/hu/allasok/kulso/307933) – Pannonpharma Kft. – Pecsvarad · **78**
 
-## People (3)
-
-- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – Unique – People · **73**
-- [Customer Service Specialist (On-site / Office-based)](https://haszno.com/hu/allasok/kulso/499410) – Unique – People · **73**
-- [Tréner és Minőségbiztosítási Specialista - új CCIG iroda \| Budapest](https://haszno.com/hu/allasok/kulso/499365) – Unique – People · **73**
-
 ## Perbal (2)
 
 - [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Tovabb Elni Egyesulet – Perbal · **81**
@@ -1446,18 +1403,6 @@
 ## Tapolca (1)
 
 - [Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/366692) – Rockwool Hungary Kft. – Tapolca · **78**
-
-## Tarsasag (9)
-
-- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Accenture Korlátolt Felelősségű – Tarsasag · **85**
-- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Accenture Korlátolt Felelősségű – Tarsasag · **85**
-- [Épületgépész szerelő (hőszivattyú, fűtés-hűtés)](https://haszno.com/hu/allasok/kulso/442369) – Max Tech Solar Korlátolt Felelősségű – Tarsasag · **73**
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Accenture Korlátolt Felelősségű – Tarsasag · **80**
-- [Industrial Automation Engineer Intern](https://haszno.com/hu/allasok/kulso/417667) – Accenture Korlátolt Felelősségű – Tarsasag · **78**
-- [German Speaking - Geospatial Consultant \| Esri ArcGIS, QGIS, FME](https://haszno.com/hu/allasok/kulso/400892) – Accenture Korlátolt Felelősségű – Tarsasag · **78**
-- [Bányászati igazgató](https://haszno.com/hu/allasok/kulso/212985) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű – Tarsasag · **76**
-- [Junior key account manager](https://haszno.com/hu/allasok/kulso/79855) – Elanco Hungary Korlátolt Felelősségű – Tarsasag · **69**
-- [Gazdasági vezető/CFO - Vác vonzáskörzete (gyártás)](https://haszno.com/hu/allasok/kulso/44453) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű – Tarsasag · **72**
 
 ## Tata (7)
 
