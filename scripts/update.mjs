@@ -53,10 +53,16 @@ for (const j of jobs) {
 const sorted = [...companies.values()].sort((a, b) => hu.compare(a.name, b.name) || (a.name < b.name ? -1 : 1))
 const ranked = [...sorted].sort((a, b) => b.jobs.length - a.jobs.length)
 
+// Haszno Trust Score, 0–100: how many checkable signs say a posting is real and still open (worked out on haszno.com).
+// A company's score is the mean of its open jobs.
+const hasScore = (j) => Number.isFinite(j.score)
+const score = (c) => { const list = c.jobs.filter(hasScore); return list.length ? Math.round(list.reduce((sum, j) => sum + j.score, 0) / list.length) : null }
+const scored = jobs.some(hasScore)
+
 const where = (j) => [clean(j.location) || (j.countries.length > 0 && j.countries.length <= 3 ? j.countries.map((code) => countryName(code)).join(', ') : ''), j.remote && !/remote|távmunka/i.test(j.location ?? '') ? 'remote' : '']
   .filter(Boolean).map(md).join(' · ')
-const section = (c) => `## ${md(c.name)} (${num(c.jobs.length)})\n\n` + c.jobs.sort((a, b) => b.id - a.id)
-  .map((j) => `- [${md(j.title)}](${SITE}/hu/allasok/kulso/${j.id})${where(j) ? ` – ${where(j)}` : ''}`).join('\n') + '\n\n'
+const section = (c) => `## ${md(c.name)} (${num(c.jobs.length)})\n\n${score(c) === null ? '' : `Haszno Score: **${score(c)}**/100\n\n`}` + c.jobs.sort((a, b) => b.id - a.id)
+  .map((j) => `- [${md(j.title)}](${SITE}/hu/allasok/kulso/${j.id})${where(j) ? ` – ${where(j)}` : ''}${hasScore(j) ? ` · **${j.score}**` : ''}`).join('\n') + '\n\n'
 
 // One file per first letter, cut into parts where a letter is too long.
 const letterOf = (name) => {
@@ -94,27 +100,29 @@ const tally = (keysOf) => {
   return [...m].sort((a, b) => b[1] - a[1])
 }
 // A job open to dozens of countries would inflate each of them, so only jobs tied to one country count here.
-const places = tally((j) => (!j.worldwide && !j.remote && j.countries.length === 1 ? j.countries : [])).slice(0, 10)
+const places = tally((j) => (!j.worldwide && !j.remote && j.countries.length === 1 ? j.countries : [])).slice(0, 30)
 const remote = jobs.filter((j) => j.remote).length
 const TEXT = {
   en: {
     intro: 'Every open job on [Haszno](https://haszno.com), grouped by company. Updated automatically every hour.',
     other: '[Magyarul](README.hu.md)', search: 'Search all jobs on Haszno',
     totals: (f) => `${f(jobs.length)} open jobs · ${f(companies.size)} companies · ${f(remote)} remote`,
-    changed: 'Last change', top: 'Companies with the most open jobs', company: 'Company', open: 'Open jobs',
+    changed: 'Last change', top: 'Companies with the most open jobs', company: 'Company', open: 'Open jobs', score: 'Haszno Score',
+    scoreText: 'Haszno Score (0–100): how many checkable signs say that a job posting is real and still open: its source, age, level of detail, an identifiable employer. A company gets the average of its open jobs. It is an automatic estimate from public data, not a verdict on the employer.',
     all: 'All companies and jobs', byCountry: 'Jobs by country', country: 'Country',
     countryNote: 'On-site jobs advertised in a single country only.',
-    data: 'Data', dataText: 'one job per line as JSON (title, company, location, countries, remote, sector, source, posting date, link).',
+    data: 'Data', dataText: 'one job per line as JSON (title, company, location, countries, remote, sector, source, posting date, Haszno Score, link).',
     note: 'The postings belong to the employers and the original job boards. Links open the job on Haszno (in Hungarian), from where you can continue to the original posting and apply.',
   },
   hu: {
     intro: 'A [Hasznón](https://haszno.com) nyitva lévő összes állás, cégek szerint. Óránként magától frissül.',
     other: '[English](README.md)', search: 'Keresés az összes állás között a Hasznón',
     totals: (f) => `${f(jobs.length)} nyitott állás · ${f(companies.size)} cég · ${f(remote)} távmunka`,
-    changed: 'Utolsó változás', top: 'Cégek a legtöbb nyitott állással', company: 'Cég', open: 'Nyitott állás',
+    changed: 'Utolsó változás', top: 'Cégek a legtöbb nyitott állással', company: 'Cég', open: 'Nyitott állás', score: 'Haszno-pontszám',
+    scoreText: 'Haszno-pontszám (0–100): mennyi ellenőrizhető jel szól amellett, hogy a hirdetés valódi és még nyitva van: a forrása, a kora, a részletessége, az azonosítható munkáltató. A cég a nyitott állásai átlagát kapja. Automatikus becslés nyilvános adatokból, nem ítélet a munkáltatóról.',
     all: 'Az összes cég és állás', byCountry: 'Állások országonként', country: 'Ország',
     countryNote: 'Csak a helyhez kötött, egyetlen országban meghirdetett állások.',
-    data: 'Adatfájl', dataText: 'soronként egy állás JSON-ban (cím, cég, hely, országok, távmunka, szakterület, forrás, feladás ideje, link).',
+    data: 'Adatfájl', dataText: 'soronként egy állás JSON-ban (cím, cég, hely, országok, távmunka, szakterület, forrás, feladás ideje, Haszno-pontszám, link).',
     note: 'A hirdetések a munkáltatókéi és az eredeti állásoldalakéi. A linkek a Haszno állásoldalára visznek, onnan lehet továbbmenni az eredeti hirdetésre és jelentkezni.',
   },
 }
@@ -132,10 +140,10 @@ ${t.intro}
 ${t.changed}: ${now} (Budapest)
 
 ## ${t.top}
-
-| # | ${t.company} | ${t.open} |
-|--:|---|--:|
-${ranked.slice(0, TOP).map((c, i) => `| ${i + 1} | [${md(c.name)}](${c.file}) | ${f(c.jobs.length)} |`).join('\n')}
+${scored ? `\n${t.scoreText}\n` : ''}
+| # | ${t.company} | ${t.open} |${scored ? ` ${t.score} |` : ''}
+|--:|---|--:|${scored ? '--:|' : ''}
+${ranked.slice(0, TOP).map((c, i) => `| ${i + 1} | [${md(c.name)}](${c.file}) | ${f(c.jobs.length)} |${scored ? ` ${score(c) ?? '–'} |` : ''}`).join('\n')}
 
 ## ${t.all}
 
