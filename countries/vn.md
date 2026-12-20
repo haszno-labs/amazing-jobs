@@ -1,8 +1,12 @@
 # Vietnam – Vietnám
 
-2 open jobs · 2 companies · Haszno Score 70/100
+3 open jobs · 3 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/551684) – Wego Pte Ltd – Vietnam · **81** · 🆕
 
 ## CertiK (1)
 
@@ -12,6 +16,12 @@ Haszno Score: **78**/100
 
 ## Sava Meta (1)
 
-Haszno Score: **61**/100
+Haszno Score: **69**/100
 
-- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Vietnam · **61**
+- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **69**
+
+## Wego Pte Ltd (1)
+
+Haszno Score: **81**/100
+
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/551684) – Vietnam · **81** · 🆕

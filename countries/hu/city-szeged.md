@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 77/100
+44 open jobs · 32 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,10 +108,12 @@ Haszno Score: **73**/100
 
 - [Darusegéd](https://haszno.com/hu/allasok/kulso/383978) – Szeged · **73**
 
-## Mind Diak Szövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **77**
+- [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **78**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **85**
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
@@ -152,10 +154,16 @@ Haszno Score: **70**/100
 
 ## Rheinmetall (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **72**
-- [Minőségügyi technikus (CMM tapasztalattal)](https://haszno.com/hu/allasok/kulso/300231) – Szeged · **67**
+- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **75**
+- [Minőségügyi technikus (CMM tapasztalattal)](https://haszno.com/hu/allasok/kulso/300231) – Szeged · **70**
+
+## Securitas (1)
+
+Haszno Score: **92**/100
+
+- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **92**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 

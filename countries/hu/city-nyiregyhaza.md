@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+42 open jobs · 32 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,6 +141,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **70** · 🆕
+
+## Mind-Diák Iskolaszövetkezet (1)
+
+Haszno Score: **77**/100
+
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **77**
 
 ## MVM Csoport (1)
 

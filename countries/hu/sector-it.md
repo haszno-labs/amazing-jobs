@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-292 open jobs · 179 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+301 open jobs · 185 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Mito – Hungary · remote · **71** · 🆕
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Menton Jobs Kft. – Komárom · **85** · 🆕
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Bosch Group – Hungary · **77** · 🆕
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/546200) – Bosch Group – Hungary · **77** · 🆕
@@ -14,7 +15,6 @@
 - [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Greehill Europe Kft. – Hungary · **75** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/532497) – Instructure Hungary Kft. – Hungary · **75** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Msci Kft. – Hungary · **73** · 🆕
-- [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Fusion Consulting – Hungary · remote · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -313,6 +313,12 @@ Haszno Score: **78**/100
 
 - [Senior Szolgáltatásmenedzser](https://haszno.com/hu/allasok/kulso/532432) – Budapest · **78**
 
+## DATAPAO (1)
+
+Haszno Score: **87**/100
+
+- [Senior Data Engineer (Databricks)](https://haszno.com/hu/allasok/kulso/563753) – Budapest · **87**
+
 ## Deloitte AG (1)
 
 Haszno Score: **75**/100
@@ -346,16 +352,22 @@ Haszno Score: **75**/100
 
 ## ecosio (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
 - [(Senior) Java Test Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/537812) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
-- [Solutions Engineer - EDI/e-invoicing (f/m/d)](https://haszno.com/hu/allasok/kulso/477275) – Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **80**
+- [Solutions Engineer - EDI/e-invoicing (f/m/d)](https://haszno.com/hu/allasok/kulso/477275) – Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **75**
 
 ## Elevenlabs (1)
 
 Haszno Score: **77**/100
 
 - [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/464379) – Hungary · remote · **77**
+
+## EPTA GROUP (1)
+
+Haszno Score: **77**/100
+
+- [Hűtéstechnikai szerelőket keresünk - Jelentkezz adatbázisunkba!](https://haszno.com/hu/allasok/kulso/558373) – Budapest · **77**
 
 ## Erste Bank Hungary Zrt. (1)
 
@@ -438,7 +450,7 @@ Haszno Score: **93**/100
 
 Haszno Score: **79**/100
 
-- [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **85** · 🆕
+- [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **85**
 - [IT/OT Infrastructure Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/479974) – Hungary · remote · **81**
 - [Senior SAP Logistics Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/1742) – Hungary · remote · **71**
 
@@ -478,6 +490,12 @@ Haszno Score: **75**/100
 Haszno Score: **81**/100
 
 - [Forrás Konzulens](https://haszno.com/hu/allasok/kulso/409252) – Budapest · **81**
+
+## Groupama (1)
+
+Haszno Score: **69**/100
+
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Hungary · **69**
 
 ## Groupama Biztosito Zrt. (1)
 
@@ -765,10 +783,12 @@ Haszno Score: **65**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/383856) – Hungary · **65**
 
-## Mind Diak Szövetkezet (3)
+## Mind-Diák Iskolaszövetkezet (5)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Szoftverfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/565000) – Budapest IV. · **81**
+- [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Budapest XIII. · **82**
 - [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **72**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Budapest XIII. kerület · **88**
 - [Adatelemző gyakornok](https://haszno.com/hu/allasok/kulso/405083) – Budapest VIII. kerület · **88**
@@ -784,6 +804,12 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Senior Solution Architect](https://haszno.com/hu/allasok/kulso/214186) – Hungary · remote · **72**
+
+## Mito (1)
+
+Haszno Score: **71**/100
+
+- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71** · 🆕
 
 ## Mol It Digital Gbs Kft. (1)
 
@@ -928,6 +954,12 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Radar Systems Engineer / Radar Data Scientist](https://haszno.com/hu/allasok/kulso/450704) – Hungary · **65**
+
+## SaaS (1)
+
+Haszno Score: **67**/100
+
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/551269) – Hungary · **67**
 
 ## Saltech Consulting (1)
 
@@ -1081,10 +1113,11 @@ Haszno Score: **71**/100
 
 - [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **71**
 
-## Tether Operations Limited (1)
+## Tether Operations Limited (2)
 
 Haszno Score: **91**/100
 
+- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **91**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **91**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (1)
@@ -1099,6 +1132,12 @@ Haszno Score: **72**/100
 
 - [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/434389) – Hungary · **72**
 - [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/434385) – Hungary · **72**
+
+## Tuxera (1)
+
+Haszno Score: **71**/100
+
+- [Junior File System &amp; Flash Translation Layer Developer](https://haszno.com/hu/allasok/kulso/558372) – Budapest · **71**
 
 ## Uniqa Insurance Group AG Magyarországi Fióktelepe (1)
 

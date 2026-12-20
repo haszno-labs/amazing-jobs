@@ -59,14 +59,14 @@ Haszno Score: **75**/100
 
 - [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **75**
 
+## myAlfred (1)
+
+Haszno Score: **73**/100
+
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/552211) – Dubai, United Arab Emirates · **73**
+
 ## Sayari (1)
 
 Haszno Score: **71**/100
 
 - [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **71**
-
-## SEO Sherpa (1)
-
-Haszno Score: **65**/100
-
-- [Search Engine Optimization (SEO) Internship](https://haszno.com/hu/allasok/kulso/376893) – United Arab Emirates · **65**

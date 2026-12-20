@@ -1,6 +1,6 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-6 open jobs · 5 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+12 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,11 +14,41 @@ Haszno Score: **84**/100
 
 - [Aplikačný technik/lektor so znalosťami v strojárstve (m/ž)](https://haszno.com/hu/allasok/kulso/548949) – Žilina · **84**
 
+## Duálna akadémia,z.z.p.o. (1)
+
+Haszno Score: **71**/100
+
+- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **71**
+
 ## Inštitút bankového vzdelávania NBS, n. o. (1)
 
 Haszno Score: **77**/100
 
 - [Manažér/ka lektorských aktivít finančného vzdelávania programu 5PEŇAZÍ Národnej banky Slovenska](https://haszno.com/hu/allasok/kulso/547333) – Bratislava · **77**
+
+## International House Bratislava, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **80**
+
+## IT - svet mladých, o.z. (1)
+
+Haszno Score: **71**/100
+
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **71**
+
+## Jazyková škola LUKRA (1)
+
+Haszno Score: **69**/100
+
+- [Lektor/ka jazykovej školy](https://haszno.com/hu/allasok/kulso/555191) – Vajnory, Bratislava · **69**
+
+## Krúžky v škole o.z. (1)
+
+Haszno Score: **71**/100
+
+- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **71**
 
 ## Mindrift (1)
 
@@ -31,6 +61,12 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **80** · 🆕
+
+## Veselá veda Slovensko o.z. (1)
+
+Haszno Score: **71**/100
+
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **71**
 
 ## Welo Global (2)
 

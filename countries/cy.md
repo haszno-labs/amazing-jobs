@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-11 open jobs · 3 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+16 open jobs · 4 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,16 @@ Haszno Score: **74**/100
 - [Senior 3D Animator](https://haszno.com/hu/allasok/kulso/367592) – Cyprus · remote · **71**
 - [Senior Unity Developer](https://haszno.com/hu/allasok/kulso/367590) – Cyprus · remote · **71**
 - [3D Artist (weapon skins)](https://haszno.com/hu/allasok/kulso/367589) – Cyprus · remote · **73**
+
+## SATUR TRAVEL a.s. (5)
+
+Haszno Score: **84**/100
+
+- [Speváčka / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/556325) – Cyprus, Grécko, Turecko · **84**
+- [Plavecký tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554346) – Cyprus, Grécko, Turecko · **84**
+- [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **84**
+- [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **84**
+- [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **84**
 
 ## Sumsub (1)
 

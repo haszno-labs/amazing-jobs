@@ -1,8 +1,20 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-4 open jobs · 3 companies · Haszno Score 70/100
+7 open jobs · 5 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## ARVAL COMPETENCE CENTER (1)
+
+Haszno Score: **60**/100
+
+- [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **60**
+
+## HENKEL SLOVENSKO, spol. s r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **78**
 
 ## Manuvia, a. s. (2)
 
@@ -17,8 +29,9 @@ Haszno Score: **66**/100
 
 - [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **66**
 
-## SLOVNAFT, a.s. (1)
+## SLOVNAFT, a.s. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
+- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **72**
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **68**

@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-32 open jobs · 27 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+38 open jobs · 29 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -122,6 +122,12 @@ Haszno Score: **62**/100
 
 - [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **62**
 
+## Mind-Diák Iskolaszövetkezet (1)
+
+Haszno Score: **76**/100
+
+- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **76**
+
 ## Nemzeti Sportugynokseg Nonprofit Zrt. (1)
 
 Haszno Score: **76**/100
@@ -153,6 +159,16 @@ Haszno Score: **79**/100
 Haszno Score: **81**/100
 
 - [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **81**
+
+## Securitas (5)
+
+Haszno Score: **89**/100
+
+- [Személy- és vagyonőr (Rácalmás)](https://haszno.com/hu/allasok/kulso/563903) – Rácalmás · **88**
+- [Személy- és vagyonőr (Tata)](https://haszno.com/hu/allasok/kulso/563902) – Tata · **88**
+- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
+- [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **90**
+- [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **90**
 
 ## Sun Palace Fitness Kft. (1)
 

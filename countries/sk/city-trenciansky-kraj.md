@@ -1,14 +1,39 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-38 open jobs · 5 companies · Haszno Score 71/100
+43 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 3zone s. r. o. (1)
+
+Haszno Score: **73**/100
+
+- [Personalista/personalistka – koordinátor/koordinátorka (aj bez praxe)](https://haszno.com/hu/allasok/kulso/552413) – Trenčiansky kraj · **73**
 
 ## ANTES GM, spol. s r.o. (1)
 
 Haszno Score: **69**/100
 
 - [Servisný technik/ servisná technička protipožiarnych, bezpečnostných a komunikačných systémov z Trenčianskeho kraja](https://haszno.com/hu/allasok/kulso/548099) – Trenčiansky kraj · **69**
+
+## AZ OKNÁ s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Montážnik okien a dverí](https://haszno.com/hu/allasok/kulso/556585) – Trenčiansky kraj · **77**
+
+## BK, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Servisný technik v Žiline (m/ž)](https://haszno.com/hu/allasok/kulso/556492) – Žilinský kraj, Trenčiansky kraj · **77**
+
+## FOKUS očná optika, a.s. (2)
+
+Haszno Score: **82**/100
+
+- [Cestujúci/a asistent/asistentka predaja\: Trenčín, NM, Stará Turá, Púchov](https://haszno.com/hu/allasok/kulso/557842) – Trenčiansky kraj · **79**
+- [Cestujúci/a asistent/asistentka predaja\: Trenčín, NM, Stará Turá, Púchov](https://haszno.com/hu/allasok/kulso/556716) – Trenčiansky kraj · **84**
 
 ## Greg Hamm, s. r. o. (1)
 

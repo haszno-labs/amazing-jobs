@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-41 open jobs · 29 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+41 open jobs · 29 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Kinsta – Australia · **73** · 🆕
 - [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – EXL – Australia · **75** · 🆕
 - [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Axon – Australia · remote · **82** · 🆕
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – GitLab – Australia · remote · **83** · 🆕
@@ -125,6 +126,12 @@ Haszno Score: **74**/100
 
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **74**
 
+## Kinsta (1)
+
+Haszno Score: **73**/100
+
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **73** · 🆕
+
 ## Matillion (1)
 
 Haszno Score: **65**/100
@@ -188,12 +195,6 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **83**
-
-## Worldwide Clinical Trials (1)
-
-Haszno Score: **70**/100
-
-- [Project Manager](https://haszno.com/hu/allasok/kulso/376836) – Australia · **70**
 
 ## Zscaler (1)
 

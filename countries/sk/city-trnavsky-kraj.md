@@ -1,12 +1,12 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-15 open jobs · 10 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+16 open jobs · 11 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Farmaceut/ka (Lietač/ka) - Trnavský kraj](https://haszno.com/hu/allasok/kulso/544603) – Lekárne Dr.Max – Trnavský kraj · **74** · 🆕
+- [Farmaceut/ka (Lietač/ka) - Trnavský kraj](https://haszno.com/hu/allasok/kulso/544603) – Lekárne Dr.Max – Trnavský kraj · **76** · 🆕
 - [Špeditér/Špeditérka](https://haszno.com/hu/allasok/kulso/541441) – Lugera &amp; Maklér spol.s r.o. – Trnavský kraj · **74** · 🆕
 
 ## Greg Hamm, s. r. o. (1)
@@ -27,11 +27,17 @@ Haszno Score: **68**/100
 
 - [International Qualification and Lab Manager](https://haszno.com/hu/allasok/kulso/549331) – Trnavský kraj · **68**
 
+## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (1)
+
+Haszno Score: **82**/100
+
+- [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **82**
+
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Farmaceut/ka (Lietač/ka) - Trnavský kraj](https://haszno.com/hu/allasok/kulso/544603) – Trnavský kraj · **74** · 🆕
+- [Farmaceut/ka (Lietač/ka) - Trnavský kraj](https://haszno.com/hu/allasok/kulso/544603) – Trnavský kraj · **76** · 🆕
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 

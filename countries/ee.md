@@ -1,11 +1,12 @@
 # Estonia – Észtország
 
-5 open jobs · 4 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Productive Playhouse – Estonia · **75** · 🆕
 - [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/537334) – Twilio – Estonia · remote · **82** · 🆕
 
 ## EverAI (1)
@@ -16,9 +17,15 @@ Haszno Score: **82**/100
 
 ## OÜ Loorent (1)
 
-Haszno Score: **70**/100
+Haszno Score: **60**/100
 
-- [Structural Steel Fitter / Assembler – Work in Estonia \| Relocation Assistance &amp; Accommodation](https://haszno.com/hu/allasok/kulso/543619) – Estonia · **70**
+- [Structural Steel Fitter / Assembler – Work in Estonia \| Relocation Assistance &amp; Accommodation](https://haszno.com/hu/allasok/kulso/543619) – Estonia · **60**
+
+## Productive Playhouse (1)
+
+Haszno Score: **75**/100
+
+- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **75** · 🆕
 
 ## Twilio (1)
 

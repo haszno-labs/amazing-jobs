@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-25 open jobs · 20 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+28 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,6 +33,12 @@ Haszno Score: **76**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **76**
 
+## DATAPAO (1)
+
+Haszno Score: **84**/100
+
+- [(Senior) Data Scientist - GenAI](https://haszno.com/hu/allasok/kulso/563754) – Budapest · **84**
+
 ## Deloitte AG (1)
 
 Haszno Score: **74**/100
@@ -44,6 +50,12 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
+
+## Hawk-Eye Innovations (1)
+
+Haszno Score: **82**/100
+
+- [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **82**
 
 ## Humanfield Kft. (1)
 
@@ -62,6 +74,12 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
+
+## Mind-Diák Iskolaszövetkezet (1)
+
+Haszno Score: **78**/100
+
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **78**
 
 ## Science Consulting Kft. (1)
 
@@ -99,7 +117,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Hungary · remote · **71**
+- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **71**
 
 ## Ujhaz (1)
 

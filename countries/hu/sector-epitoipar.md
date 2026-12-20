@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-284 open jobs · 209 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
+289 open jobs · 210 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -539,6 +539,15 @@ Haszno Score: **70**/100
 
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/483986) – Hungary · **70**
 
+## Humán Centrum Kft. (4)
+
+Haszno Score: **81**/100
+
+- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **84**
+- [Szerkezetlakatos](https://haszno.com/hu/allasok/kulso/560001) – Nyírbátor · **79**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/560000) – Esztergom · **81**
+- [Elektromos szerelő](https://haszno.com/hu/allasok/kulso/559991) – Nyírbátor · **79**
+
 ## Humanfield Kft. (1)
 
 Haszno Score: **75**/100
@@ -837,10 +846,11 @@ Haszno Score: **70**/100
 
 - [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **70** · 🆕
 
-## Mind Diak Szövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
+- [Építésvezető gyakornok](https://haszno.com/hu/allasok/kulso/562065) – Budapest és vonzáskörzete · **82**
 - [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **72**
 
 ## Mohu Budapest Zrt. (1)

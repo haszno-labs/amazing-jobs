@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-63 open jobs · 49 companies · Haszno Score 73/100
+64 open jobs · 50 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,6 +86,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **73**
+
+## DATAPAO (1)
+
+Haszno Score: **91**/100
+
+- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **91**
 
 ## Debreceni Nemzetkozi Iskola (1)
 

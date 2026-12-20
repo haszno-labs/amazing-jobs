@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-33 open jobs · 26 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+34 open jobs · 27 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – IO Tech Solutions Limited – Singapore · **78** · 🆕
 - [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – EY – Singapore · **74** · 🆕
 - [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Nethermind – Singapore · remote · **73** · 🆕
 - [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Filigran – Singapore · remote · **80** · 🆕
@@ -99,6 +100,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **77**
+
+## IO Tech Solutions Limited (1)
+
+Haszno Score: **78**/100
+
+- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **78** · 🆕
 
 ## JumpCloud (1)
 

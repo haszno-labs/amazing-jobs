@@ -1,14 +1,26 @@
 # Topolčany · Slovakia – Szlovákia
 
-15 open jobs · 4 companies · Haszno Score 74/100
+21 open jobs · 8 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Člen koncernu AGROFERT (1)
+
+Haszno Score: **74**/100
+
+- [Mechanik / Mechanička osobných a nákladných vozidiel, Topoľčany](https://haszno.com/hu/allasok/kulso/556031) – Topoľčany · **74**
 
 ## DP World (1)
 
 Haszno Score: **78**/100
 
 - [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topolčany · **78**
+
+## FOKUS očná optika, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Asistent/ Asistentka predaja - FOKUS očná optika, Topoľčany](https://haszno.com/hu/allasok/kulso/556707) – Topoľčany · **84**
 
 ## Lugera &amp; Maklér spol.s r.o. (12)
 
@@ -38,3 +50,17 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Farmaceutický laborant / laborantka – Lekáreň SALVE, Topoľčany](https://haszno.com/hu/allasok/kulso/545794) – Lekáreň SALVE, Pavla Országha Hviezdoslava, Topoľčany · **71**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
+
+Haszno Score: **79**/100
+
+- [Poradca/Poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555321) – Topoľčany · **78**
+- [Osobný poradca/poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555320) – Topoľčany · **80**
+
+## Welding, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [CNC obrábač kovov - horizontkár (m/ž), náborový príspevok 1500 €](https://haszno.com/hu/allasok/kulso/554645) – Pod Kalváriou 1278, Topoľčany · **82**
+- [CNC obrábač kovov - karusel, sústružník väčších priemerov, náborový príspevok 1500,- €](https://haszno.com/hu/allasok/kulso/554643) – Pod Kalváriou 8, Topoľčany · **82**

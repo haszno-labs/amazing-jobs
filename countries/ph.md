@@ -1,11 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-64 open jobs · 38 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
+67 open jobs · 38 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Satellite Office – Philippines · **77** · 🆕
+- [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – STAFFVIRTUAL – Philippines · **73** · 🆕
+- [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – PLACE – Philippines · **73** · 🆕
 - [Senior Quality Evaluator](https://haszno.com/hu/allasok/kulso/538028) – Concentrix – Philippines · **77** · 🆕
 - [Solutions Specialist I](https://haszno.com/hu/allasok/kulso/538029) – Motorola Solutions – Philippines · **77** · 🆕
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Satellite Office – Philippines · **77** · 🆕
@@ -19,17 +22,11 @@
 - [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/533448) – LevelUp – Philippines · remote · **82** · 🆕
 - [Video Editor](https://haszno.com/hu/allasok/kulso/533453) – LevelUp – Philippines · remote · **82** · 🆕
 - [Certified Public Accountant (Work from Home)](https://haszno.com/hu/allasok/kulso/533963) – Key Media – Philippines · **70** · 🆕
-- [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – STAFFVIRTUAL – Philippines · **70** · 🆕
+- [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – STAFFVIRTUAL – Philippines · **73** · 🆕
 - [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – PLACE – Philippines · **73** · 🆕
 - [SEO Manager (Part-Time \| Remote)](https://haszno.com/hu/allasok/kulso/529605) – Intelus Agency – Philippines · **70** · 🆕
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Who Gives A Crap – Philippines · **77** · 🆕
 - [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Nagarro – Philippines · **80** · 🆕
-
-## 3Cloud (1)
-
-Haszno Score: **65**/100
-
-- [Senior Power Platform Developer](https://haszno.com/hu/allasok/kulso/377022) – Philippines · **65**
 
 ## 5C Company LLC (1)
 
@@ -200,10 +197,11 @@ Haszno Score: **68**/100
 
 - [Customer and Fraud Support \| Philippines](https://haszno.com/hu/allasok/kulso/381093) – Philippines · **68**
 
-## PLACE (1)
+## PLACE (2)
 
 Haszno Score: **73**/100
 
+- [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – Philippines · **73** · 🆕
 - [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – Philippines · **73** · 🆕
 
 ## Pontoon Solutions (1)
@@ -227,10 +225,11 @@ Haszno Score: **47**/100
 
 - [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **47** · 🆕
 
-## Satellite Office (1)
+## Satellite Office (2)
 
 Haszno Score: **77**/100
 
+- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **77** · 🆕
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **77** · 🆕
 
 ## Sleek (1)
@@ -239,11 +238,18 @@ Haszno Score: **71**/100
 
 - [Customer Success - Australia Clients](https://haszno.com/hu/allasok/kulso/367836) – Philippines · remote · **71**
 
-## STAFFVIRTUAL (1)
+## St Trinity Property Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **76**/100
 
-- [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **70** · 🆕
+- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **76**
+
+## STAFFVIRTUAL (2)
+
+Haszno Score: **73**/100
+
+- [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **73** · 🆕
+- [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **73** · 🆕
 
 ## The Flex (1)
 

@@ -1,16 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-6,338 open jobs · 1,836 companies · Haszno Score 73/100 · 🆕 130 new in 24 h
+6,336 open jobs · 1,837 companies · Haszno Score 73/100 · 🆕 129 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · [2](international-2.md) · **3**
-
-## YOCTO (1)
-
-Haszno Score: **63**/100
-
-- [Open job application](https://haszno.com/hu/allasok/kulso/1623) – remote · **63**
 
 ## Yodo1 (8)
 
@@ -27,9 +21,9 @@ Haszno Score: **74**/100
 
 ## Yoga Outside (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Kurzzeitige Unterstützung einer Marketingmanager\:in gesucht!](https://haszno.com/hu/allasok/kulso/472798) – Berlin, Remote · **67**
+- [Kurzzeitige Unterstützung einer Marketingmanager\:in gesucht!](https://haszno.com/hu/allasok/kulso/472798) – Berlin, Remote · **62**
 
 ## Yopeso (2)
 
@@ -132,7 +126,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **76** · 🆕
+- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **76**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/261089) – remote · **66**
 
 ## Zendrop (1)
@@ -178,6 +172,12 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Account Executive, Commercial, KSA](https://haszno.com/hu/allasok/kulso/470066) – EMEA · remote · **73**
+
+## ZTS TEES VOS,a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/565017) – Nemecko, Rakúsko, Francúzsko · **77**
 
 ## Zscaler (1)
 

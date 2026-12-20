@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+7 open jobs · 5 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,12 +28,6 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **78**
-
-## JBHired (1)
-
-Haszno Score: **65**/100
-
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/376970) – Thailand · **65**
 
 ## Rippling (1)
 

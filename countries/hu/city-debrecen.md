@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-88 open jobs · 57 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+91 open jobs · 58 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,6 +57,12 @@ Haszno Score: **84**/100
 Haszno Score: **75**/100
 
 - [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **75**
+
+## CATL Debrecen (1)
+
+Haszno Score: **73**/100
+
+- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **73**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (4)
 
@@ -241,10 +247,12 @@ Haszno Score: **78**/100
 
 - [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/426084) – Debrecen · **78**
 
-## Mind Diak Szövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
+- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **76**
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **78**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **85**
 
 ## MŰISZ Iskolaszövetkezet (5)

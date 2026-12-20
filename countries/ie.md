@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-27 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+25 open jobs · 14 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,18 +88,6 @@ Haszno Score: **74**/100
 
 - [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **74**
 - [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **74**
-
-## Sedgwick (1)
-
-Haszno Score: **70**/100
-
-- [Motor Claims Handler](https://haszno.com/hu/allasok/kulso/376945) – Ireland · **70**
-
-## TEKenable (1)
-
-Haszno Score: **65**/100
-
-- [Microsoft AI Business Solutions Practice Lead](https://haszno.com/hu/allasok/kulso/376933) – Ireland · **65**
 
 ## Teleport (1)
 

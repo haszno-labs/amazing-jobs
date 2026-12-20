@@ -73,9 +73,9 @@ Haszno Score: **76**/100
 
 ## Harman (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **63**
+- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **65**
 
 ## Harman Becker Kft. (1)
 

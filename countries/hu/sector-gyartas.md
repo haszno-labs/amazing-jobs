@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-252 open jobs · 187 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+272 open jobs · 188 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,7 +8,7 @@
 
 - [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Dana Hungary Gyártó Kft. Pt – Győr · **78** · 🆕
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/546312) – E S T M Kft. – Monostorapati · **83** · 🆕
-- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – SCHAEFFLER – Hungary · **72** · 🆕
+- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Schaeffler – Hungary · **72** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Pannonjob Kft. – Székesfehérvár · **88** · 🆕
 - [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag – Szolnok · **78** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Schaeffler Savaria Kft. – Szombathely · **81** · 🆕
@@ -531,6 +531,21 @@ Haszno Score: **70**/100
 
 - [Product Industrialization &amp; Supplier Quality Manager High Volume High Speed](https://haszno.com/hu/allasok/kulso/499301) – Indust · **70**
 
+## Humán Centrum Kft. (10)
+
+Haszno Score: **79**/100
+
+- [Nyugdíjas betanított munkatárs](https://haszno.com/hu/allasok/kulso/560339) – Budapest IV. · **77**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/560336) – Maklár · **77**
+- [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Marcali · **75**
+- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/560002) – Böhönye · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/559996) – Újhartyán · **81**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/559980) – Nyírbátor · **80**
+- [Forgácsoló gépkezelő](https://haszno.com/hu/allasok/kulso/559977) – Nyírbátor · **80**
+- [Plazmaszóró gépkezelő](https://haszno.com/hu/allasok/kulso/559971) – Veresegyház · **80**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/559967) – Szada · **82**
+- [Betanított tartálybevonó munkatárs](https://haszno.com/hu/allasok/kulso/559961) – Budapest 9.kerület · **78**
+
 ## Humanfield Kft. (1)
 
 Haszno Score: **70**/100
@@ -728,10 +743,19 @@ Haszno Score: **78**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **78**
 
-## Mind Diak Szövetkezet (2)
+## Mind-Diák Iskolaszövetkezet (11)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/565141) – Budapest X. · **78**
+- [Minőségbiztosítási gyakornok](https://haszno.com/hu/allasok/kulso/564998) – Dorog · **75**
+- [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564993) – Füzesgyarmat · **77**
+- [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **75**
+- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **75**
+- [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Budapest XXII. · **82**
+- [Ajándékcsomag-összeállító és csomagoló munkatárs](https://haszno.com/hu/allasok/kulso/564007) – Budapest XXII. · **76**
+- [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **78**
+- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Budapest X. · **78**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **72**
 - [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **80**
 
@@ -808,10 +832,11 @@ Haszno Score: **83**/100
 
 - [Lapszabász - Nyíregyháza](https://haszno.com/hu/allasok/kulso/491008) – Nyíregyháza · **83**
 
-## Opus Cégcsoport (1)
+## Opus Cégcsoport (2)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **80**
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **72**
 
 ## Opus Titasz Zrt. (2)
@@ -911,9 +936,9 @@ Haszno Score: **81**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Minőségügyi technikus (CMM tapasztalattal)](https://haszno.com/hu/allasok/kulso/300231) – Szeged · **67**
+- [Minőségügyi technikus (CMM tapasztalattal)](https://haszno.com/hu/allasok/kulso/300231) – Szeged · **70**
 
 ## Richter Gedeon Nyrt. (2)
 
@@ -954,7 +979,7 @@ Haszno Score: **73**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/383838) – Veszprém · **73**
 
-## SCHAEFFLER (1)
+## Schaeffler (1)
 
 Haszno Score: **72**/100
 

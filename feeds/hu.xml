@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-20T21:09:22.828Z</updated>
+  <updated>2026-12-20T21:54:24.819Z</updated>
+  <entry>
+    <title>Procurement Manager - Indirect &amp; Operations (REMOTE, Other/Not Applicable, HU) – Leggett &amp; Platt</title>
+    <id>https://haszno.com/hu/allasok/kulso/551503</id>
+    <link href="https://haszno.com/hu/allasok/kulso/551503"/>
+    <published>2026-12-20T18:54:48.000Z</published>
+    <updated>2026-12-20T18:54:48.000Z</updated>
+    <summary>Hungary · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>Facilities Manager – Flex</title>
     <id>https://haszno.com/hu/allasok/kulso/550189</id>
@@ -85,6 +93,14 @@
     <published>2026-12-20T15:40:08.000Z</published>
     <updated>2026-12-20T15:40:08.000Z</updated>
     <summary>Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Digital Analyst Freelancer – Mito</title>
+    <id>https://haszno.com/hu/allasok/kulso/551699</id>
+    <link href="https://haszno.com/hu/allasok/kulso/551699"/>
+    <published>2026-12-20T15:32:06.000Z</published>
+    <updated>2026-12-20T15:32:06.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Göngyöleg raktári munkatárs (Üllő) – Spar Magyarország Kft.</title>
@@ -263,11 +279,11 @@
     <summary>Monostorapati · Haszno Score 83/100</summary>
   </entry>
   <entry>
-    <title>Forgácsoló – SCHAEFFLER</title>
+    <title>Forgácsoló – Schaeffler</title>
     <id>https://haszno.com/hu/allasok/kulso/537769</id>
     <link href="https://haszno.com/hu/allasok/kulso/537769"/>
     <published>2026-12-20T12:23:22.079Z</published>
-    <updated>2026-12-20T12:23:22.079Z</updated>
+    <updated>2026-12-20T21:54:24.819Z</updated>
     <summary>Haszno Score 72/100</summary>
   </entry>
   <entry>
@@ -389,21 +405,5 @@
     <published>2026-12-20T10:20:10.000Z</published>
     <updated>2026-12-20T10:20:10.000Z</updated>
     <summary>Celldomolk · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Integration &amp; Application Support Specialist – Bosch Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/546200</id>
-    <link href="https://haszno.com/hu/allasok/kulso/546200"/>
-    <published>2026-12-20T10:15:13.000Z</published>
-    <updated>2026-12-20T10:15:13.000Z</updated>
-    <summary>Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Manufacturing IT &amp; MES Engineer – Bosch Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/546201</id>
-    <link href="https://haszno.com/hu/allasok/kulso/546201"/>
-    <published>2026-12-20T10:15:12.000Z</published>
-    <updated>2026-12-20T10:15:12.000Z</updated>
-    <summary>Haszno Score 77/100</summary>
   </entry>
 </feed>

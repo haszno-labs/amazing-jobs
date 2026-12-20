@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 16 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+29 open jobs · 16 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,14 +76,14 @@ Haszno Score: **81**/100
 
 ## Rheinmetall (6)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **77**
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/392456) – Zalaegerszeg · **70**
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **75**
-- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **75**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **72**
-- [IMS Manager](https://haszno.com/hu/allasok/kulso/87669) – Zalaegerszeg · **63**
+- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **80**
+- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/392456) – Zalaegerszeg · **73**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **78**
+- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **75**
+- [IMS Manager](https://haszno.com/hu/allasok/kulso/87669) – Zalaegerszeg · **66**
 
 ## Spiller Kft. (2)
 

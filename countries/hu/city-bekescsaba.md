@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 78/100
+19 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,10 +73,11 @@ Haszno Score: **85**/100
 - [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **83**
 - [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **83**
 
-## Mind Diak Szövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (2)
 
 Haszno Score: **78**/100
 
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/565131) – Békéscsaba · **77**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/358134) – Békéscsaba · **78**
 
 ## Mvm Demasz Aramhalozati Kft. (1)

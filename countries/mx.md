@@ -1,11 +1,13 @@
 # Mexico – Mexikó
 
-73 open jobs · 39 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+75 open jobs · 40 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – SupportYourApp – Mexico · **77** · 🆕
+- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Motive – Mexico · **77** · 🆕
 - [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Strada – Mexico · **80** · 🆕
 - [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Elevenlabs – Mexico · remote · **82** · 🆕
 - [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – AlertMedia – Mexico · remote · **78** · 🆕
@@ -165,10 +167,11 @@ Haszno Score: **73**/100
 - [BI Frontend Developer](https://haszno.com/hu/allasok/kulso/359269) – Mexico · remote · **75**
 - [Data Engineer GCP Mexico](https://haszno.com/hu/allasok/kulso/359268) – Mexico · remote · **71**
 
-## Motive (2)
+## Motive (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **77** · 🆕
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **80**
 - [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **78**
 
@@ -264,6 +267,12 @@ Haszno Score: **77**/100
 
 - [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Mexico · **80** · 🆕
 - [Consultor/a SAP HCM PY](https://haszno.com/hu/allasok/kulso/381011) – Mexico · **73**
+
+## SupportYourApp (1)
+
+Haszno Score: **77**/100
+
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **77** · 🆕
 
 ## Truelogic (4)
 

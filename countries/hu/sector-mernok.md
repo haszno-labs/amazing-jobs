@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-175 open jobs · 120 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+183 open jobs · 121 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -152,7 +152,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **69**/100
 
-- [Projekt Mérnök (Nyírbátor)](https://haszno.com/hu/allasok/kulso/485202) – Nyirbator · **69**
+- [Projekt Mérnök (Nyírbátor)](https://haszno.com/hu/allasok/kulso/485202) – Nyírbátor · **69**
 
 ## Dr Oetker Kft. (1)
 
@@ -444,10 +444,16 @@ Haszno Score: **70**/100
 - [Üzemmérnök - Kameratechnika, akkumulátorösszeszerelő üzemben](https://haszno.com/hu/allasok/kulso/443604) – Hungary · **72**
 - [Méréstechnikus](https://haszno.com/hu/allasok/kulso/373716) – Hungary · **67**
 
-## Mind Diak Szövetkezet (4)
+## Mind-Diák Iskolaszövetkezet (10)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
+- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **80**
+- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **80**
+- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **82**
+- [Üzemi műszaki gyakornok](https://haszno.com/hu/allasok/kulso/559957) – Budapest · **75**
+- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **78**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **82**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Veresegyhaz · **85**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/434376) – Taksony · **80**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/409226) – Veresegyhaz · **78**
@@ -546,9 +552,9 @@ Haszno Score: **68**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **72**/100
+Haszno Score: **80**/100
 
-- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Hungary · **72**
+- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **80**
 
 ## Reform Robotics Kft. (1)
 
@@ -558,9 +564,9 @@ Haszno Score: **73**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Helyszíni szerviztechnikus](https://haszno.com/hu/allasok/kulso/383979) – Hódmezővásárhely · **70**
+- [Helyszíni szerviztechnikus](https://haszno.com/hu/allasok/kulso/383979) – Hódmezővásárhely · **73**
 
 ## Richter Gedeon Nyrt. (2)
 
@@ -575,10 +581,11 @@ Haszno Score: **73**/100
 
 - [Ehs mérnök](https://haszno.com/hu/allasok/kulso/442320) – Sopron · **73**
 
-## Sanofi (1)
+## Sanofi (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [R&amp;D Business Process Specialist](https://haszno.com/hu/allasok/kulso/551283) – Hungary · **72**
 - [Domain Engineer](https://haszno.com/hu/allasok/kulso/537762) – Hungary · **74**
 
 ## Schott Hungary Kft. (1)
@@ -631,6 +638,12 @@ Haszno Score: **70**/100
 
 - [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **70** · 🆕
 
+## STÍN KOVO s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zaměřovací technik a montér stínicí techniky pro maďarský trh (m/ž)](https://haszno.com/hu/allasok/kulso/552567) – Budapešť, Maďarsko · **77**
+
 ## Swietelsky Magyarország Kft. (1)
 
 Haszno Score: **78**/100
@@ -645,9 +658,9 @@ Haszno Score: **65**/100
 
 ## thyssenkrupp (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **69**
+- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **72**
 
 ## Tipographic Kft. (1)
 

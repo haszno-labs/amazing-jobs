@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-170 open jobs · 79 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+176 open jobs · 79 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -379,7 +379,7 @@ Haszno Score: **63**/100
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/387672) – Hungary · **61**
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/387656) – Hungary · **61**
 
-## Mcdonald S (3)
+## McDonald's (3)
 
 Haszno Score: **68**/100
 
@@ -405,10 +405,16 @@ Haszno Score: **75**/100
 
 - [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **75**
 
-## Mind Diak Szövetkezet (2)
+## Mind-Diák Iskolaszövetkezet (8)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **78**
+- [Pultos](https://haszno.com/hu/allasok/kulso/565132) – Malom Központ · **73**
+- [Recepciós és iroda koordinátor](https://haszno.com/hu/allasok/kulso/564985) – Budapest XI. · **79**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **82**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Budapest VI. · **80**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/559939) – Budapest VI. · **80**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515928) – Hungary · **77**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **77**
 

@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-96 open jobs · 35 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+97 open jobs · 35 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -150,6 +150,12 @@ Haszno Score: **66**/100
 
 - [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **66**
 
+## Job Partners s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Práca Holandsko sklady? Motivujúci zárobok + Bonusy za zodpovednosť. Viac info v popise.](https://haszno.com/hu/allasok/kulso/552248) – Holandsko · **71**
+
 ## Joxfy s. r. o. (9)
 
 Haszno Score: **67**/100
@@ -177,12 +183,6 @@ Haszno Score: **71**/100
 
 - [Terminal Driver (Category C or Tractor Licence Required)](https://haszno.com/hu/allasok/kulso/548405) – Barendrecht, Netherlands · **75**
 - [Pracovník v sklade – kompletizácia objednávok](https://haszno.com/hu/allasok/kulso/548395) – Barendrecht, Holandsko · **67**
-
-## Matching-IT (1)
-
-Haszno Score: **65**/100
-
-- [Python / Django developer](https://haszno.com/hu/allasok/kulso/376961) – Netherlands · **65**
 
 ## Mozilla (2)
 
@@ -261,10 +261,11 @@ Haszno Score: **79**/100
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77** · 🆕
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **80**
 
-## VM Recruitment s.r.o. (3)
+## VM Recruitment s.r.o. (4)
 
 Haszno Score: **77**/100
 
+- [Práca v dovolenkových rezortoch \| Holandsko \| od 2 774 € brutto, mesačne \| samostatná izba \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/560024) – Holandsko · **77**
 - [Remeselné práce \| Holandsko \| živnosť od 30€ do 35 € na hodinu \| samostatné izby \| nástup počas celého roka](https://haszno.com/hu/allasok/kulso/547658) – Holandsko · **77**
 - [Práca v skladoch, produkcii \| Holandsko \| mzda od 16.51€ brutto do 26.21€ \| možnosť samostatnej izby \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547506) – Holandsko · **77**
 - [Práca v dovolenkových rezortoch \| Holandsko \| od 2 774 € brutto, mesačne \| samostatná izba \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547496) – Holandsko · **77**

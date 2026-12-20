@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-38 open jobs · 28 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+37 open jobs · 27 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -130,12 +130,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **78** · 🆕
-
-## RWA Magyarország Kft. (1)
-
-Haszno Score: **77**/100
-
-- [Területi képviselő - Jász-Nagykun-Szolnok megye](https://haszno.com/hu/allasok/kulso/347980) – Szolnok · **77**
 
 ## Ryde Hungary Kft. (2)
 

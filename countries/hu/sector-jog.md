@@ -1,13 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-59 open jobs · 53 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+60 open jobs · 54 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Vodafone – Hungary · **68** · 🆕
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Dynata – Hungary · remote · **80** · 🆕
 
 ## ABBYY (1)
 
@@ -74,7 +73,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **80** · 🆕
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **80**
 
 ## Egis Gyogyszergyar Zrt. (1)
 
@@ -222,6 +221,12 @@ Haszno Score: **90**/100
 
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **90**
 
+## Nestlé USA (1)
+
+Haszno Score: **78**/100
+
+- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **78**
+
 ## Pannonjob Kft. (2)
 
 Haszno Score: **86**/100
@@ -249,9 +254,9 @@ Haszno Score: **75**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **75**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **78**
 
 ## SEON (1)
 

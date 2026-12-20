@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-157 open jobs · 86 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+158 open jobs · 87 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -216,6 +216,12 @@ Haszno Score: **79**/100
 - [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/409352) – Pécs · **76**
 - [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **81**
 
+## Humán Centrum Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Gyógyszergyártó-csomagoló](https://haszno.com/hu/allasok/kulso/559994) – Miskolc · **81**
+
 ## Humanfield Kft. (1)
 
 Haszno Score: **75**/100
@@ -355,6 +361,12 @@ Haszno Score: **65**/100
 
 - [Director, Medical Operations, Training &amp; Medical Excellence](https://haszno.com/hu/allasok/kulso/450655) – Hungary · **65**
 
+## Mind-Diák Iskolaszövetkezet (1)
+
+Haszno Score: **73**/100
+
+- [Medical Operations Trainee](https://haszno.com/hu/allasok/kulso/564989) – Budapest · **73**
+
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
 Haszno Score: **78**/100
@@ -482,12 +494,6 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [adminisztratív munkatárs-Fogorvostudományi Kar](https://haszno.com/hu/allasok/kulso/387678) – Hungary · **67**
-
-## Skin + Me (1)
-
-Haszno Score: **72**/100
-
-- [German-Speaking Lead / Founding Doctor - Hungary based](https://haszno.com/hu/allasok/kulso/442842) – Hungary · remote · **72**
 
 ## Sobi (1)
 

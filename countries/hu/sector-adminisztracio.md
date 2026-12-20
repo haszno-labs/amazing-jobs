@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-288 open jobs · 206 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+310 open jobs · 207 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,9 @@ Haszno Score: **78**/100
 
 ## ArrivaBus Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **83**/100
 
-- [Adminisztrátor Gyakornok](https://haszno.com/hu/allasok/kulso/522446) – Hungary · **75**
+- [Adminisztrátor Gyakornok](https://haszno.com/hu/allasok/kulso/522446) – Budapest · **83**
 
 ## Artisjus Magyar Szerzoi Jogvedo Iroda Egyesulet (1)
 
@@ -253,6 +253,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/358132) – Csobanka · **78**
+
+## Delivery Hero (1)
+
+Haszno Score: **90**/100
+
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/563896) – Budapest · **90**
 
 ## Devop.One (1)
 
@@ -475,11 +481,12 @@ Haszno Score: **78**/100
 
 - [Administrative Specialist - Chinese Speaking](https://haszno.com/hu/allasok/kulso/400804) – Budapest · **78**
 
-## Humán Centrum Kft. (1)
+## Humán Centrum Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
-- [HR Gyakornok (Eger)](https://haszno.com/hu/allasok/kulso/405078) – Eger · **85**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/559973) – Eger · **82**
+- [HR Gyakornok (Eger)](https://haszno.com/hu/allasok/kulso/405078) – Eger · **90**
 
 ## Humanco Nonprofit Kft. (1)
 
@@ -783,10 +790,30 @@ Haszno Score: **62**/100
 
 - [Toborzó munkatárs](https://haszno.com/hu/allasok/kulso/471147) – Hungary · **62**
 
-## Mind Diak Szövetkezet (10)
+## Mind-Diák Iskolaszövetkezet (30)
 
 Haszno Score: **80**/100
 
+- [French speaking HR Trainee](https://haszno.com/hu/allasok/kulso/565137) – Budapest XIV. · **82**
+- [French Speaking HR Learning Solutions Trainee](https://haszno.com/hu/allasok/kulso/565135) – Budapest XIV. · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/565133) – Budapest XII. kerület · **82**
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/565131) – Békéscsaba · **77**
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **77**
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/564026) – Budapest · **77**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/564025) – Budapest XI. · **77**
+- [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
+- [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Budapest XIII. · **72**
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **78**
+- [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/562058) – Budapest XIII. · **78**
+- [Adatrögzítő](https://haszno.com/hu/allasok/kulso/562054) – Budapest XIII. · **77**
+- [Recruitment Intern](https://haszno.com/hu/allasok/kulso/562052) – Budapest XI. · **84**
+- [Műszaki adminisztrátor](https://haszno.com/hu/allasok/kulso/562045) – Budapest · **84**
+- [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559960) – Budapest VII. · **84**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **77**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **82**
+- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **82**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **85**
 - [HR Advisor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507790) – Hungary · **77**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507785) – Hungary · **77**
@@ -940,9 +967,9 @@ Haszno Score: **86**/100
 
 ## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
 
-Haszno Score: **67**/100
+Haszno Score: **75**/100
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Hungary · **67**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **75**
 
 ## Petite Geneve Petrovic Kft. (1)
 
@@ -1162,9 +1189,9 @@ Haszno Score: **83**/100
 
 ## Tessero (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/540864) – Hungary · **68**
+- [Personal Assistant](https://haszno.com/hu/allasok/kulso/540864) – Hungary · **70**
 
 ## Tether Operations Limited (1)
 
@@ -1325,7 +1352,7 @@ Haszno Score: **76**/100
 
 ## Zocks (2)
 
-Haszno Score: **93**/100
+Haszno Score: **90**/100
 
-- [Receptionist / Office Assistant Intern (fixed-term)](https://haszno.com/hu/allasok/kulso/381760) – Budapest · **96**
+- [Receptionist / Office Assistant Intern (fixed-term)](https://haszno.com/hu/allasok/kulso/381760) – Budapest · **91**
 - [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **89**

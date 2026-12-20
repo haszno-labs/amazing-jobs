@@ -1,11 +1,15 @@
 # Argentina – Argentína
 
-35 open jobs · 21 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+39 open jobs · 24 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Mindrift – Argentina · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Mindrift – Argentina · **77** · 🆕
+- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Anyone AI – Argentina · **77** · 🆕
+- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Avenga – Argentina · **75** · 🆕
 - [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Youtooz – Argentina · **73** · 🆕
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – CookUnity – Argentina · remote · **82** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – R/GA – Argentina · remote · **73** · 🆕
@@ -23,6 +27,18 @@ Haszno Score: **75**/100
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/406063) – Argentina · remote · **75**
 - [Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/406062) – Argentina · remote · **75**
 - [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/406058) – Argentina · remote · **75**
+
+## Anyone AI (1)
+
+Haszno Score: **77**/100
+
+- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **77** · 🆕
+
+## Avenga (1)
+
+Haszno Score: **75**/100
+
+- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **75** · 🆕
 
 ## Baufest (1)
 
@@ -78,6 +94,13 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73** · 🆕
+
+## Mindrift (2)
+
+Haszno Score: **77**/100
+
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **77** · 🆕
 
 ## Mural (1)
 

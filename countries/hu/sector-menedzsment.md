@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-345 open jobs · 239 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+371 open jobs · 246 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -162,6 +162,12 @@ Haszno Score: **79**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/70922) – Budapest, Budapest, Magyarország · **79**
 
+## BlackRock (1)
+
+Haszno Score: **73**/100
+
+- [Know Your Client &amp; Client Onboarding - Analyst](https://haszno.com/hu/allasok/kulso/551265) – Hungary · remote · **73**
+
 ## Blackrock Hungary Kft. (1)
 
 Haszno Score: **75**/100
@@ -275,16 +281,27 @@ Haszno Score: **73**/100
 - [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/434344) – Hungary · **72**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/417677) – Hungary · **70**
 
+## DATAPAO (2)
+
+Haszno Score: **92**/100
+
+- [Training Operations Coordinator](https://haszno.com/hu/allasok/kulso/563756) – Budapest · **89**
+- [Project Assistant](https://haszno.com/hu/allasok/kulso/563752) – Budapest · **95**
+
 ## Debreceni Vizmu Zrt. (1)
 
 Haszno Score: **73**/100
 
 - [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **73**
 
-## Delivery Hero (1)
+## Delivery Hero (5)
 
-Haszno Score: **64**/100
+Haszno Score: **84**/100
 
+- [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/563893) – Budapest · **88**
+- [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/563883) – Budapest · **93**
+- [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/563861) – Budapest · **84**
+- [Senior POS Integration Specialist](https://haszno.com/hu/allasok/kulso/563859) – Budapest · **92**
 - [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/386053) – Budapest, , Hungary · **64**
 
 ## Deloitte AG (7)
@@ -369,15 +386,21 @@ Haszno Score: **76**/100
 
 ## Emerson (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Certifications Operations Specialist](https://haszno.com/hu/allasok/kulso/379069) – Hungary · **66**
+- [Certifications Operations Specialist](https://haszno.com/hu/allasok/kulso/379069) – Hungary · **68**
 
 ## Emerson Process Management Mo Kft. (1)
 
 Haszno Score: **83**/100
 
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **83**
+
+## EPAM Systems (1)
+
+Haszno Score: **67**/100
+
+- [Manager, Client Partner](https://haszno.com/hu/allasok/kulso/551272) – Hungary · **67**
 
 ## Erste Bank Hungary Zrt. (1)
 
@@ -574,9 +597,9 @@ Haszno Score: **73**/100
 
 ## Harman (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **63**
+- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **65**
 
 ## Helloparks Partnership C V Magyarországi (1)
 
@@ -932,7 +955,7 @@ Haszno Score: **80**/100
 - [Mikro- és kisvállalati specialista - Kecskemét (Katona fiók)](https://haszno.com/hu/allasok/kulso/72674) – Kecskemét · **74**
 - [Univerzális tanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/58848) – Szombathely · **74**
 
-## Mcdonald S (1)
+## McDonald's (1)
 
 Haszno Score: **55**/100
 
@@ -971,10 +994,18 @@ Haszno Score: **67**/100
 - [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Hungary · **76**
 - [PLC / AUTOMATIZÁLÁSI SPECIALISTA](https://haszno.com/hu/allasok/kulso/402090) – Hungary · **57**
 
-## Mind Diak Szövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (9)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/565142) – Budapest XIII. · **82**
+- [Junior Business Analyst gyakornok](https://haszno.com/hu/allasok/kulso/565134) – Budapest · **78**
+- [Vezetői és projektasszisztens](https://haszno.com/hu/allasok/kulso/564018) – Budapest VI. · **77**
+- [Projektadminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/564015) – Budapest XXII. · **80**
+- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Budapest XIII. · **79**
+- [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/564009) – Taksony · **80**
+- [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/562055) – Budapest XIII. · **84**
+- [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Budapest XI. · **82**
 - [Üzemeltetési koordinátor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507712) – Hungary · **77**
 
 ## Mint Consulting Kft. (1)
@@ -1101,6 +1132,12 @@ Haszno Score: **65**/100
 
 - [Onboarding Project Manager , Private Pension &amp; Savings](https://haszno.com/hu/allasok/kulso/475793) – Hungary · **65**
 
+## NTU International A/S (1)
+
+Haszno Score: **76**/100
+
+- [Project Identification and Development Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558374) – Budapest · **76**
+
 ## Nyir Lift Kft. (1)
 
 Haszno Score: **78**/100
@@ -1125,6 +1162,12 @@ Haszno Score: **76**/100
 Haszno Score: **66**/100
 
 - [Assistant VIP Relationship Manager](https://haszno.com/hu/allasok/kulso/379074) – Hungary · remote · **66**
+
+## Omterra (1)
+
+Haszno Score: **63**/100
+
+- [Management Support Specialist - Competence Center](https://haszno.com/hu/allasok/kulso/551274) – Hungary · **63**
 
 ## Otp Bank Nyrt. (2)
 
@@ -1239,12 +1282,13 @@ Haszno Score: **78**/100
 
 - [Intézményvezető-helyettes](https://haszno.com/hu/allasok/kulso/392404) – Balatonmariafurdo · **78**
 
-## Rheinmetall (2)
+## Rheinmetall (3)
 
-Haszno Score: **69**/100
+Haszno Score: **76**/100
 
-- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **75**
-- [IMS Manager](https://haszno.com/hu/allasok/kulso/87669) – Zalaegerszeg · **63**
+- [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/558376) – Várpalota · **83**
+- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **78**
+- [IMS Manager](https://haszno.com/hu/allasok/kulso/87669) – Zalaegerszeg · **66**
 
 ## Rossmann Magyarország Kft. (1)
 
@@ -1258,11 +1302,12 @@ Haszno Score: **70**/100
 
 - [Vállalati projektmenedzser](https://haszno.com/hu/allasok/kulso/122144) – Budapest · **70**
 
-## RTL (1)
+## RTL (2)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
-- [RTL+ Product Coordinator](https://haszno.com/hu/allasok/kulso/462742) – Hungary · **67**
+- [Integrated Campaign Team Leader](https://haszno.com/hu/allasok/kulso/551263) – Hungary · **66**
+- [RTL+ Product Coordinator](https://haszno.com/hu/allasok/kulso/462742) – Hungary · **70**
 
 ## RTL Magyarország (1)
 
@@ -1282,10 +1327,13 @@ Haszno Score: **78**/100
 
 - [Maintenance manager](https://haszno.com/hu/allasok/kulso/129116) – Jászberény · **78**
 
-## Sanofi (1)
+## Sanofi (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Senior CMC Material &amp; Documentation Flow Manager](https://haszno.com/hu/allasok/kulso/551285) – Hungary · **72**
+- [Trial Disclosure Manager](https://haszno.com/hu/allasok/kulso/551284) – Hungary · **74**
+- [Customer Contact Management Team Lead (German Speaking)](https://haszno.com/hu/allasok/kulso/551279) – Hungary · **72**
 - [Regional Quality Documentation Manager](https://haszno.com/hu/allasok/kulso/450610) – Budapest · **72**
 
 ## Sarreti Mezogazdasagi Kft. (1)
@@ -1299,6 +1347,12 @@ Haszno Score: **65**/100
 Haszno Score: **83**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **83**
+
+## Securitas (1)
+
+Haszno Score: **92**/100
+
+- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **92**
 
 ## Sensirion AG (1)
 
@@ -1336,6 +1390,12 @@ Haszno Score: **83**/100
 Haszno Score: **73**/100
 
 - [Junior Operational Risk Manager for a Private Bank - Permanent Position](https://haszno.com/hu/allasok/kulso/475713) – Hungary · **73**
+
+## Sportserve (1)
+
+Haszno Score: **73**/100
+
+- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **73**
 
 ## SRM Digital Limited (1)
 
@@ -1409,11 +1469,12 @@ Haszno Score: **75**/100
 
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Hungary · remote · **75**
 
-## Tessero (1)
+## Tessero (2)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **68**
+- [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **76**
+- [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **70**
 
 ## Thermo Fisher Scientific (2)
 

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Armenia</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/am.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/am.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T21:54:24.819Z</updated>
+  <entry>
+    <title>Armenian Interpreter – ContactLink Solutions</title>
+    <id>https://haszno.com/hu/allasok/kulso/551683</id>
+    <link href="https://haszno.com/hu/allasok/kulso/551683"/>
+    <published>2026-12-20T16:44:36.000Z</published>
+    <updated>2026-12-20T16:44:36.000Z</updated>
+    <summary>Armenia · Haszno Score 77/100</summary>
+  </entry>
+</feed>
