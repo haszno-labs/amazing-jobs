@@ -4,9 +4,9 @@ A [Hasznón](https://haszno.com) nyitva lévő összes állás, cégek szerint. 
 
 **[Keresés az összes állás között a Hasznón →](https://haszno.com/hu/allasok)** · [English](README.md)
 
-**22 178 nyitott állás · 8081 cég · 8980 távmunka**
+**22 183 nyitott állás · 8085 cég · 8979 távmunka**
 
-Utolsó változás: 2026. december 20. 15:40 (Budapest)
+Utolsó változás: 2026. december 20. 16:18 (Budapest)
 
 ## Cégek a legtöbb nyitott állással
 
@@ -90,13 +90,13 @@ Utolsó változás: 2026. december 20. 15:40 (Budapest)
 | 76 | [Capgemini Technology Services](companies/c.md) | 25 |
 | 77 | [Enpal](companies/e.md) | 25 |
 | 78 | [Monzo](companies/m.md) | 25 |
-| 79 | [Palo Alto Networks](companies/p.md) | 25 |
-| 80 | [Shell Hungary Kereskedelmi Zrt.](companies/s.md) | 25 |
-| 81 | [Culture Vitale](companies/c.md) | 24 |
-| 82 | [EUROPEAN DYNAMICS](companies/e.md) | 24 |
-| 83 | [Flex](companies/f.md) | 24 |
-| 84 | [Getaway Travel Agency](companies/g.md) | 24 |
-| 85 | [Headway.co](companies/h.md) | 24 |
+| 79 | [Shell Hungary Kereskedelmi Zrt.](companies/s.md) | 25 |
+| 80 | [Culture Vitale](companies/c.md) | 24 |
+| 81 | [EUROPEAN DYNAMICS](companies/e.md) | 24 |
+| 82 | [Flex](companies/f.md) | 24 |
+| 83 | [Getaway Travel Agency](companies/g.md) | 24 |
+| 84 | [Headway.co](companies/h.md) | 24 |
+| 85 | [Palo Alto Networks](companies/p.md) | 24 |
 | 86 | [Powerprozesse](companies/p.md) | 24 |
 | 87 | [Roadsurfer](companies/r.md) | 24 |
 | 88 | [WIRE IT](companies/w.md) | 24 |
@@ -123,7 +123,7 @@ Csak a helyhez kötött, egyetlen országban meghirdetett állások.
 
 | Ország | Nyitott állás |
 |---|--:|
-| Magyarország | 3304 |
+| Magyarország | 3307 |
 | Egyesült Államok | 727 |
 | Németország | 451 |
 | Egyesült Királyság | 61 |
@@ -131,11 +131,31 @@ Csak a helyhez kötött, egyetlen országban meghirdetett állások.
 | India | 46 |
 | Franciaország | 37 |
 | Brazília | 34 |
-| Kanada | 31 |
+| Kanada | 32 |
 | Spanyolország | 23 |
+| Fülöp-szigetek | 17 |
+| Pakisztán | 17 |
+| Mexikó | 11 |
+| Lengyelország | 10 |
+| Peru | 9 |
+| Kolumbia | 8 |
+| Argentína | 7 |
+| Hollandia | 7 |
+| Ausztrália | 7 |
+| Kína | 6 |
+| Románia | 5 |
+| Dél-Korea | 5 |
+| Svédország | 5 |
+| Olaszország | 5 |
+| Svájc | 4 |
+| Portugália | 4 |
+| Belgium | 4 |
+| Dánia | 4 |
+| Új-Zéland | 4 |
+| Egyesült Arab Emírségek | 3 |
 
 ## Adatfájl
 
-[`data/jobs.jsonl`](data/jobs.jsonl): soronként egy állás JSON-ban (cím, cég, hely, országok, távmunka, szakterület, forrás, feladás ideje, link).
+[`data/jobs.jsonl`](data/jobs.jsonl): soronként egy állás JSON-ban (cím, cég, hely, országok, távmunka, szakterület, forrás, feladás ideje, Haszno-pontszám, link).
 
 A hirdetések a munkáltatókéi és az eredeti állásoldalakéi. A linkek a Haszno állásoldalára visznek, onnan lehet továbbmenni az eredeti hirdetésre és jelentkezni.

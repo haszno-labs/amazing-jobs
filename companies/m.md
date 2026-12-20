@@ -789,8 +789,9 @@
 - [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/500497) – Hungary
 - [Áruszállító B kategóriás jogosítvánnyal - Győr](https://haszno.com/hu/allasok/kulso/359475) – Hungary
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (8)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (9)
 
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary
 - [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Hungary
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary

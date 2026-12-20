@@ -45,6 +45,10 @@
 - [Organic Growth Strategist (B2B SaaS, Remote - EU/UK)](https://haszno.com/hu/allasok/kulso/307768) – remote
 - [Content Writer (B2B SaaS, Remote - EU/UK)](https://haszno.com/hu/allasok/kulso/307765) – remote
 
+## Sadie (1)
+
+- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Canada
+
 ## Safe Security (2)
 
 - [Solution Architect (North America)](https://haszno.com/hu/allasok/kulso/533455) – Canada, United States · remote
@@ -163,6 +167,10 @@
 ## SalesViewer GmbH (1)
 
 - [Customer Success Manager (B2B SaaS)](https://haszno.com/hu/allasok/kulso/488993) – Bochum
+
+## Salfa Rent (1)
+
+- [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile
 
 ## Salgo és Fia Kft. (1)
 

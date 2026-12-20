@@ -115,7 +115,7 @@
 - [Business Development Manager – Collectibles Category](https://haszno.com/hu/allasok/kulso/485049) – United States · remote
 - [Business Development Manager – U.S. Market (Remote, Mexico)](https://haszno.com/hu/allasok/kulso/406055) – Mexico · remote
 
-## Palo Alto Networks (25)
+## Palo Alto Networks (24)
 
 - [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France
 - [Solutions Consultant - Major Accounts - Consumer](https://haszno.com/hu/allasok/kulso/525739) – United Kingdom
@@ -140,7 +140,6 @@
 - [Chief Security Officer - Central Eastern Europe](https://haszno.com/hu/allasok/kulso/67249) – remote
 - [Channel Business Manager](https://haszno.com/hu/allasok/kulso/53239) – remote
 - [SASE Partner Development Manager Benelux &amp; Nordics](https://haszno.com/hu/allasok/kulso/53217) – remote
-- [Senior Technical Support Engineer (EU Citizenship Required)](https://haszno.com/hu/allasok/kulso/3204) – remote
 - [Regional Sales Manager - Hungary](https://haszno.com/hu/allasok/kulso/73) – Hungary · remote
 
 ## PALU (2)

@@ -25,6 +25,10 @@
 
 - [Analista Devops Sênior](https://haszno.com/hu/allasok/kulso/533927) – Brazil
 
+## Váci Tankerületi Központ (1)
+
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Hungary
+
 ## Vaci Varosfejleszto Kft. (1)
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/254404) – Vác

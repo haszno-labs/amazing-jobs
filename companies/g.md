@@ -1553,6 +1553,10 @@
 
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/424544) – Hungary
 
+## Győri Tankerületi Központ (1)
+
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Hungary
+
 ## GYSEV Zrt. (1)
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/524249) – Hungary

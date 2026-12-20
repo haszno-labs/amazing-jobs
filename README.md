@@ -4,9 +4,9 @@ Every open job on [Haszno](https://haszno.com), grouped by company. Updated auto
 
 **[Search all jobs on Haszno →](https://haszno.com/hu/allasok)** · [Magyarul](README.hu.md)
 
-**22,178 open jobs · 8,081 companies · 8,980 remote**
+**22,183 open jobs · 8,085 companies · 8,979 remote**
 
-Last change: 20 December 2026 at 15:40 (Budapest)
+Last change: 20 December 2026 at 16:18 (Budapest)
 
 ## Companies with the most open jobs
 
@@ -90,13 +90,13 @@ Last change: 20 December 2026 at 15:40 (Budapest)
 | 76 | [Capgemini Technology Services](companies/c.md) | 25 |
 | 77 | [Enpal](companies/e.md) | 25 |
 | 78 | [Monzo](companies/m.md) | 25 |
-| 79 | [Palo Alto Networks](companies/p.md) | 25 |
-| 80 | [Shell Hungary Kereskedelmi Zrt.](companies/s.md) | 25 |
-| 81 | [Culture Vitale](companies/c.md) | 24 |
-| 82 | [EUROPEAN DYNAMICS](companies/e.md) | 24 |
-| 83 | [Flex](companies/f.md) | 24 |
-| 84 | [Getaway Travel Agency](companies/g.md) | 24 |
-| 85 | [Headway.co](companies/h.md) | 24 |
+| 79 | [Shell Hungary Kereskedelmi Zrt.](companies/s.md) | 25 |
+| 80 | [Culture Vitale](companies/c.md) | 24 |
+| 81 | [EUROPEAN DYNAMICS](companies/e.md) | 24 |
+| 82 | [Flex](companies/f.md) | 24 |
+| 83 | [Getaway Travel Agency](companies/g.md) | 24 |
+| 84 | [Headway.co](companies/h.md) | 24 |
+| 85 | [Palo Alto Networks](companies/p.md) | 24 |
 | 86 | [Powerprozesse](companies/p.md) | 24 |
 | 87 | [Roadsurfer](companies/r.md) | 24 |
 | 88 | [WIRE IT](companies/w.md) | 24 |
@@ -123,7 +123,7 @@ On-site jobs advertised in a single country only.
 
 | Country | Open jobs |
 |---|--:|
-| Hungary | 3,304 |
+| Hungary | 3,307 |
 | United States | 727 |
 | Germany | 451 |
 | United Kingdom | 61 |
@@ -131,11 +131,31 @@ On-site jobs advertised in a single country only.
 | India | 46 |
 | France | 37 |
 | Brazil | 34 |
-| Canada | 31 |
+| Canada | 32 |
 | Spain | 23 |
+| Philippines | 17 |
+| Pakistan | 17 |
+| Mexico | 11 |
+| Poland | 10 |
+| Peru | 9 |
+| Colombia | 8 |
+| Argentina | 7 |
+| Netherlands | 7 |
+| Australia | 7 |
+| China | 6 |
+| Romania | 5 |
+| South Korea | 5 |
+| Sweden | 5 |
+| Italy | 5 |
+| Switzerland | 4 |
+| Portugal | 4 |
+| Belgium | 4 |
+| Denmark | 4 |
+| New Zealand | 4 |
+| United Arab Emirates | 3 |
 
 ## Data
 
-[`data/jobs.jsonl`](data/jobs.jsonl): one job per line as JSON (title, company, location, countries, remote, sector, source, posting date, link).
+[`data/jobs.jsonl`](data/jobs.jsonl): one job per line as JSON (title, company, location, countries, remote, sector, source, posting date, Haszno Score, link).
 
 The postings belong to the employers and the original job boards. Links open the job on Haszno (in Hungarian), from where you can continue to the original posting and apply.
