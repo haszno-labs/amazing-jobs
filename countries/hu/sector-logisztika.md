@@ -30,7 +30,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **95**/100
 
-- [Manager, Procurement](https://haszno.com/hu/allasok/kulso/253235) – Budapest, Hungary · **95**
+- [Manager, Procurement](https://haszno.com/hu/allasok/kulso/253235) – Budapest, Hungary (Hybrid) · **95**
 
 ## Acps Automotive Kft. (1)
 
@@ -358,10 +358,10 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Étel- és Csomagfutár (Zalaegerszeg, Veszprém, Pápa, Nagykanizsa,)](https://haszno.com/hu/allasok/kulso/442473) – Zalaegerszeg · **70**
-- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Mosonmagyaróvár · **70**
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Szeged · **70**
+- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Győr · **70**
+- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Pécs · **70**
 - [Étel- és Csomagfutár (Nyíregyháza, Debrecen)](https://haszno.com/hu/allasok/kulso/442424) – Nyíregyháza · **70**
-- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Miskolc · **70**
+- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Eger · **70**
 
 ## Futureal Sport (1)
 

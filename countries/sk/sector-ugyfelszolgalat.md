@@ -33,7 +33,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Slovakia · **71**
+- [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **71**
 
 ## Manuvia, a. s. (1)
 

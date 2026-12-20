@@ -545,7 +545,7 @@ Haszno Score: **77**/100
 
 - [Pomocný Kuchár Konn Food Bar Pezinok](https://haszno.com/hu/allasok/kulso/544600) – Pezinok · **77** · 🆕
 
-## Kronospan (1)
+## KRONOSPAN, s.r.o. (1)
 
 Haszno Score: **66**/100
 
@@ -1219,7 +1219,7 @@ Haszno Score: **79**/100
 Haszno Score: **66**/100
 
 - [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **66**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **66**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Slovakia · **66**
 
 ## TextilEco a. s., organizačná zložka (1)
 

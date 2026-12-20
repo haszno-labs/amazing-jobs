@@ -15,19 +15,19 @@
 
 Haszno Score: **94**/100
 
-- [VP, Corporate Controller](https://haszno.com/hu/allasok/kulso/253248) – Budapest, Hungary · **91**
-- [Sr. Manager, Treasury](https://haszno.com/hu/allasok/kulso/253247) – Budapest, Hungary · **95**
-- [Sr. Manager, Payable Operations](https://haszno.com/hu/allasok/kulso/253245) – Budapest, Hungary · **95**
-- [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/253244) – Budapest, Hungary · **95**
-- [Sr. Manager, Finance Business Partner](https://haszno.com/hu/allasok/kulso/253243) – Budapest, Hungary · **95**
-- [Sr. Manager, Entity Operations](https://haszno.com/hu/allasok/kulso/253242) – Budapest, Hungary · **95**
-- [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/253241) – Budapest, Hungary · **95**
-- [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/253238) – Budapest, Hungary · **91**
-- [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/253234) – Budapest, Hungary · **95**
-- [Manager, Close Cycle](https://haszno.com/hu/allasok/kulso/253232) – Budapest, Hungary · **95**
-- [Manager, Billings](https://haszno.com/hu/allasok/kulso/253230) – Budapest, Hungary · **91**
-- [Director, Planning &amp; Forecasting](https://haszno.com/hu/allasok/kulso/253229) – Budapest, Hungary · **95**
-- [Director, Decision Intelligence](https://haszno.com/hu/allasok/kulso/253228) – Budapest, Hungary · **95**
+- [VP, Corporate Controller](https://haszno.com/hu/allasok/kulso/253248) – Budapest, Hungary (Hybrid) · **91**
+- [Sr. Manager, Treasury](https://haszno.com/hu/allasok/kulso/253247) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, Payable Operations](https://haszno.com/hu/allasok/kulso/253245) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/253244) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, Finance Business Partner](https://haszno.com/hu/allasok/kulso/253243) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, Entity Operations](https://haszno.com/hu/allasok/kulso/253242) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/253241) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/253238) – Budapest, Hungary (Hybrid) · **91**
+- [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/253234) – Budapest, Hungary (Hybrid) · **95**
+- [Manager, Close Cycle](https://haszno.com/hu/allasok/kulso/253232) – Budapest, Hungary (Hybrid) · **95**
+- [Manager, Billings](https://haszno.com/hu/allasok/kulso/253230) – Budapest, Hungary (Hybrid) · **91**
+- [Director, Planning &amp; Forecasting](https://haszno.com/hu/allasok/kulso/253229) – Budapest, Hungary (Hybrid) · **95**
+- [Director, Decision Intelligence](https://haszno.com/hu/allasok/kulso/253228) – Budapest, Hungary (Hybrid) · **95**
 
 ## Adecco Kft. (1)
 
@@ -264,7 +264,7 @@ Haszno Score: **71**/100
 
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/517791) – Budapest, , Hungary · **71**
 
-## Deloitte (5)
+## Deloitte AG (5)
 
 Haszno Score: **75**/100
 

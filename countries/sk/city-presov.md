@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-21 open jobs · 10 companies · Haszno Score 75/100
+22 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,11 +10,12 @@ Haszno Score: **82**/100
 
 - [Vedúci predajne (ž/m) Trainee - Prešov](https://haszno.com/hu/allasok/kulso/546377) – Prešov · **82**
 
-## Člen koncernu AGROFERT (1)
+## Člen koncernu AGROFERT (2)
 
 Haszno Score: **74**/100
 
 - [Referent/ Referentka personalistiky a miezd - Šarišské pekárne a cukrárne](https://haszno.com/hu/allasok/kulso/548592) – Budovateľská 61, Prešov · **74**
+- [Zástupca/Zástupkyňa vedúceho/vedúcej v malooobchodnej predajni - PENAM SLOVAKIA, a.s. - 32,5 hod/týždenný pracovný čas](https://haszno.com/hu/allasok/kulso/547684) – Šarišské pekárne a cukrárne, akciová spoločnosť, Budovateľská, Prešov · **74**
 
 ## Cushman &amp; Wakefield Slovensko s.r.o. (2)
 

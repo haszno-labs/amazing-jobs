@@ -38,9 +38,9 @@ Haszno Score: **67**/100
 
 Haszno Score: **92**/100
 
-- [Manager, Data Assurance](https://haszno.com/hu/allasok/kulso/253233) – Budapest, Hungary · **91**
-- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/253231) – Budapest, Hungary · **95**
-- [Product Owner](https://haszno.com/hu/allasok/kulso/155316) – Budapest, Hungary · **91**
+- [Manager, Data Assurance](https://haszno.com/hu/allasok/kulso/253233) – Budapest, Hungary (Hybrid) · **91**
+- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/253231) – Budapest, Hungary (Hybrid) · **95**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/155316) – Budapest, Hungary (Hybrid) · **91**
 
 ## Accelleron (1)
 
@@ -178,7 +178,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Recruitment Consultant (part-time, fixed term)](https://haszno.com/hu/allasok/kulso/507788) – Recruitment · **75**
+- [Recruitment Consultant (part-time, fixed term)](https://haszno.com/hu/allasok/kulso/507788) – Hungary · **75**
 
 ## Bosch Group (6)
 
@@ -287,7 +287,7 @@ Haszno Score: **64**/100
 
 - [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/386053) – Budapest, , Hungary · **64**
 
-## Deloitte (7)
+## Deloitte AG (7)
 
 Haszno Score: **75**/100
 
@@ -558,7 +558,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **68**/100
 
-- [Head of People](https://haszno.com/hu/allasok/kulso/400871) – People · **68**
+- [Head of People](https://haszno.com/hu/allasok/kulso/400871) – Hungary · **68**
 
 ## Groupama Biztosito Zrt. (1)
 

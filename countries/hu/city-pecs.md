@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-41 open jobs · 34 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+42 open jobs · 35 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,6 +52,12 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/383938) – Pécs · **73**
+
+## Futar Hr Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Pécs · **70**
 
 ## H Penta Kft. (1)
 

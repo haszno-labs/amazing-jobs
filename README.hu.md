@@ -4,9 +4,9 @@ A [Hasznón](https://haszno.com) nyitva lévő összes állás, országonként k
 
 **[Keresés az összes állás között a Hasznón →](https://haszno.com/hu/allasok)** · [English](README.md)
 
-**31 316 nyitott állás · 10 998 cég · 9179 távmunka · 🆕 1447 új az elmúlt 24 órában**
+**31 316 nyitott állás · 11 004 cég · 9179 távmunka · 🆕 1446 új az elmúlt 24 órában**
 
-Utolsó változás: 2026. december 20. 21:57 (Budapest)
+Utolsó változás: 2026. december 20. 22:01 (Budapest)
 
 **Magyarország:** [áttekintés](countries/hu.md) · [települések](countries/hu.md#by-city--települések-szerint) · [diákmunka](countries/hu/student.md) · [innen is végezhető távmunka](countries/hu/remote.md) (4252)  
 **Szlovákia:** [áttekintés](countries/sk.md) · [települések](countries/sk.md#by-city--települések-szerint) · [diákmunka](countries/sk/student.md) · [innen is végezhető távmunka](countries/sk/remote.md) (4006)
@@ -19,7 +19,7 @@ Az egyetlen országban meghirdetett állás annak az országnak az oldalán van,
 |---|--:|--:|--:|---|
 | [Magyarország](countries/hu.md) | 3618 | 120 | 1652 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml) |
 | [Szlovákia](countries/sk.md) | 1052 | 24 | 438 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml) |
-| [Svédország](countries/se.md) | 2003 | 182 | 773 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml) |
+| [Svédország](countries/se.md) | 2003 | 181 | 773 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml) |
 | [Egyesült Államok](countries/us.md) | 1873 | 466 | 816 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml) |
 | [Egyesült Királyság](countries/gb.md) | 1171 | 27 | 260 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml) |
 | [Csehország](countries/cz.md) | 948 | 7 | 212 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml) |
@@ -85,7 +85,7 @@ Az egyetlen országban meghirdetett állás annak az országnak az oldalán van,
 | [Szaúd-Arábia](countries/sa.md) | 1 |  | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sa.xml) |
 | [Nemzetközi, több országban vagy világszerte](countries/international.md) ([1](countries/international.md) · [2](countries/international-2.md) · [3](countries/international-3.md)) | 6338 | 130 | 1836 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml) |
 | [Ország nincs megadva](countries/no-country.md) ([1](countries/no-country.md) · [2](countries/no-country-2.md) · [3](countries/no-country-3.md)) | 8316 | 63 | 4201 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml) |
-| **Összesen** | **31 316** | **1447** | **10 998** | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml) |
+| **Összesen** | **31 316** | **1446** | **11 004** | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml) |
 
 ## Cégek a legtöbb nyitott állással
 

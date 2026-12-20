@@ -260,7 +260,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Slovakia · **71**
+- [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **71**
 
 ## KONE (1)
 
@@ -274,7 +274,7 @@ Haszno Score: **69**/100
 
 - [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **69**
 
-## Kronospan (1)
+## KRONOSPAN, s.r.o. (1)
 
 Haszno Score: **66**/100
 
@@ -310,7 +310,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **79**/100
 
-- [Test automation engineer / QA Automation Engineer s nemeckým jazykom (m/f)](https://haszno.com/hu/allasok/kulso/548241) – Slovakia · **79**
+- [Test automation engineer / QA Automation Engineer s nemeckým jazykom (m/f)](https://haszno.com/hu/allasok/kulso/548241) – Remote work · **79**
 
 ## Mindrift (2)
 
@@ -336,6 +336,12 @@ Haszno Score: **57**/100
 Haszno Score: **59**/100
 
 - [Key Account Executive](https://haszno.com/hu/allasok/kulso/548601) – Slovakia · **59**
+
+## Newport Group, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Slovakia · **82**
 
 ## Nova Tissue s.r.o. (1)
 
@@ -401,7 +407,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Slovakia · **70**
+- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **70**
 
 ## RETAILORS (1)
 
@@ -426,6 +432,13 @@ Haszno Score: **65**/100
 Haszno Score: **66**/100
 
 - [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **66**
+
+## Siemens Healthcare s. r. o. (2)
+
+Haszno Score: **65**/100
+
+- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **66**
+- [Test Automation Engineer (m/f/d) - Hybrid - Košice](https://haszno.com/hu/allasok/kulso/544822) – Remote work · **64**
 
 ## Slovak Chamber of Architects (1)
 
@@ -458,11 +471,12 @@ Haszno Score: **68**/100
 
 - [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **68**
 
-## TESCO STORES SR, a. s. (1)
+## TESCO STORES SR, a. s. (2)
 
 Haszno Score: **66**/100
 
 - [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **66**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Slovakia · **66**
 
 ## Torsus (1)
 

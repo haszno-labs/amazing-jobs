@@ -2012,7 +2012,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **68**/100
 
-- [Director, Pipeline Development](https://haszno.com/hu/allasok/kulso/402125) – Frankfurt · remote · **68**
+- [Director, Pipeline Development](https://haszno.com/hu/allasok/kulso/402125) – Frankfurt (Remote) · **68**
 
 ## OnTheGoSystems (2)
 
@@ -5846,7 +5846,7 @@ Haszno Score: **76**/100
 
 - [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **76**
 
-## Tulip Interfaces Kft. (3)
+## Tulip Interfaces (3)
 
 Haszno Score: **78**/100
 
@@ -7061,7 +7061,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **75**/100
 
-- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/485252) – Germany · remote · **75**
+- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/485252) – Germany (Remote) · **75**
 
 ## Xentral ERP Software (5)
 

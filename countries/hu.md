@@ -12,15 +12,15 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [Budapest](hu/city-budapest.md) | 819 | 4 |
-| [Debrecen](hu/city-debrecen.md) | 87 | 4 |
+| [Debrecen](hu/city-debrecen.md) | 88 | 4 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 62 | 7 |
-| [Győr](hu/city-gyor.md) | 52 | 3 |
+| [Győr](hu/city-gyor.md) | 54 | 3 |
 | [Kecskemét](hu/city-kecskemet.md) | 47 | 2 |
 | [Miskolc](hu/city-miskolc.md) | 44 | 1 |
 | [Budaörs](hu/city-budaors.md) | 42 |  |
-| [Nyíregyháza](hu/city-nyiregyhaza.md) | 42 | 3 |
-| [Szeged](hu/city-szeged.md) | 42 |  |
-| [Pécs](hu/city-pecs.md) | 41 | 2 |
+| [Pécs](hu/city-pecs.md) | 42 | 2 |
+| [Nyíregyháza](hu/city-nyiregyhaza.md) | 41 | 3 |
+| [Szeged](hu/city-szeged.md) | 41 |  |
 | [Szolnok](hu/city-szolnok.md) | 38 | 4 |
 | [Veszprém](hu/city-veszprem.md) | 30 | 6 |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 29 | 4 |
@@ -36,14 +36,14 @@
 | [Sajobabony](hu/city-sajobabony.md) | 15 |  |
 | [Salgótarján](hu/city-salgotarjan.md) | 15 |  |
 | [Sopron](hu/city-sopron.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 808 | 39 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,225 | 31 |
+| [Other places – Többi település](hu/city-other.md) | 792 | 39 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,239 | 31 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 305 |  |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 306 |  |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 400 | 18 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 345 | 15 |
 | [IT](hu/sector-it.md) | 292 | 9 |
@@ -52,8 +52,8 @@
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 276 | 13 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 274 | 4 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 252 | 10 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 179 | 2 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 175 | 9 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 173 | 2 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 170 | 4 |
 | [Marketing](hu/sector-marketing.md) | 161 |  |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 157 | 4 |
@@ -64,6 +64,7 @@
 | [Translation – Fordítás](hu/sector-forditas.md) | 28 |  |
 | [AI – MI](hu/sector-ai.md) | 25 | 1 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 21 |  |
+| [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (120)
 
@@ -71,7 +72,7 @@
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Vodafone – Hungary · **68** · 🆕
 - [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/540869) – Amgen – Hungary · **72** · 🆕
 - [Associate Administrative Coordinator](https://haszno.com/hu/allasok/kulso/540868) – Amgen – Hungary · **72** · 🆕
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Deloitte – Hungary · **74** · 🆕
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Deloitte AG – Hungary · **74** · 🆕
 - [Eladó-pénztáros (Pilisvörösvár)](https://haszno.com/hu/allasok/kulso/546246) – Pepco Hungary Kft. – Pilisvörösvár · **85** · 🆕
 - [ELADÓ-PÉNZTÁROS (ALBERTIRSA)](https://haszno.com/hu/allasok/kulso/546247) – Penny Market Kft. – Albertirsa · **88** · 🆕
 - [ELADÓ-PÉNZTÁROS (GÖD)](https://haszno.com/hu/allasok/kulso/546248) – Penny Market Kft. – Göd · **88** · 🆕

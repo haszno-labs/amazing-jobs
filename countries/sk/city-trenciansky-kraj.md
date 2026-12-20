@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-37 open jobs · 5 companies · Haszno Score 71/100
+41 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,7 +16,7 @@ Haszno Score: **76**/100
 
 - [Sales Promotér/ Hostesska \| Baví ťa šoférovanie a komunikácia s ľudmi? (Región Trenčín - Prievidza a okolie)](https://haszno.com/hu/allasok/kulso/548096) – Trenčiansky kraj · **76**
 
-## Lugera &amp; Maklér spol.s r.o. (33)
+## Lugera &amp; Maklér spol.s r.o. (34)
 
 Haszno Score: **71**/100
 
@@ -40,6 +40,7 @@ Haszno Score: **71**/100
 - [Senior/Seniorka konštrukcie](https://haszno.com/hu/allasok/kulso/543543) – Trenčiansky kraj · **72**
 - [Personálny špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/543537) – Trenčiansky kraj · **74**
 - [Vedúci údržby / Vedúca údržby](https://haszno.com/hu/allasok/kulso/543317) – Trenčiansky kraj · **70**
+- [Obchodný manažér/obchodná manažérka](https://haszno.com/hu/allasok/kulso/543315) – Bratislavský kraj, Trnavský kraj, Trenčiansky kraj · **70**
 - [Inžinier/ka testovacích zariadení](https://haszno.com/hu/allasok/kulso/543311) – Trenčiansky kraj · **72**
 - [Inžinier/ka vývoja a dizajnu elektroniky](https://haszno.com/hu/allasok/kulso/543310) – Trenčiansky kraj · **72**
 - [Vedúci/vedúca technických oddelení a projektového riadenia](https://haszno.com/hu/allasok/kulso/543308) – Trenčiansky kraj · **70**
@@ -54,11 +55,29 @@ Haszno Score: **71**/100
 - [Špecialista/ Špecialistka kvality](https://haszno.com/hu/allasok/kulso/542886) – Trenčiansky kraj · **74**
 - [Elektrokonštruktér/ Elektrokonštruktérka](https://haszno.com/hu/allasok/kulso/541454) – Trenčiansky kraj · **74**
 
+## Manuvia, a. s. (1)
+
+Haszno Score: **71**/100
+
+- [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
+
+## PERSONALITY, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodno-technický zástupca – západné Slovensko](https://haszno.com/hu/allasok/kulso/545989) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
+
 ## PRO Business Solutions s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **77**
+
+## Railtrans International, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Hľadáme rušňovodiča/ku s vášňou pre železnice! 1 900 - 2200 EUR + ďaľšie odmeny](https://haszno.com/hu/allasok/kulso/548759) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
 
 ## ST. NICOLAUS Group a.s. (1)
 

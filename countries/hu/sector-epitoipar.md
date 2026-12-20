@@ -371,7 +371,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **62**/100
 
-- [Villanyszerelő - Műszaki Biztonsági és Hajózási Szolgálat (Miskolc)](https://haszno.com/hu/allasok/kulso/382279) – Szolgalat · **62**
+- [Villanyszerelő - Műszaki Biztonsági és Hajózási Szolgálat (Miskolc)](https://haszno.com/hu/allasok/kulso/382279) – Miskolc · **62**
 
 ## Eve Power Hungary Kft. (2)
 

@@ -747,7 +747,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/15286) · **75**
+- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/15286) – Worldwide · **75**
 
 ## Flybaby GmbH (1)
 
@@ -3340,7 +3340,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **59**/100
 
-- [Freelance Writer](https://haszno.com/hu/allasok/kulso/15283) · **59**
+- [Freelance Writer](https://haszno.com/hu/allasok/kulso/15283) – Worldwide · **59**
 
 ## Icaro Tech (1)
 

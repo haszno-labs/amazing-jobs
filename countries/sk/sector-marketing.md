@@ -116,7 +116,7 @@ Haszno Score: **69**/100
 
 - [Performance marketing špecialista/ka](https://haszno.com/hu/allasok/kulso/546540) – Nitra · **69**
 
-## Kronospan (1)
+## KRONOSPAN, s.r.o. (1)
 
 Haszno Score: **80**/100
 

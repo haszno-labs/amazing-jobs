@@ -1303,7 +1303,7 @@ Haszno Score: **73**/100
 
 - [Care Team Leader](https://haszno.com/hu/allasok/kulso/544675) – Hamilton · **73**
 
-## Liftoff LLC (1)
+## Liftoff (1)
 
 Haszno Score: **80**/100
 

@@ -7454,7 +7454,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **63**/100
 
-- [Tier III Service Desk Engineer](https://haszno.com/hu/allasok/kulso/15281) · **63**
+- [Tier III Service Desk Engineer](https://haszno.com/hu/allasok/kulso/15281) – Worldwide · **63**
 
 ## UniSoma (1)
 

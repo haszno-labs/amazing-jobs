@@ -153,7 +153,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Test automation engineer / QA Automation Engineer s nemeckým jazykom (m/f)](https://haszno.com/hu/allasok/kulso/548241) – Slovakia · **79**
+- [Test automation engineer / QA Automation Engineer s nemeckým jazykom (m/f)](https://haszno.com/hu/allasok/kulso/548241) – Remote work · **79**
 
 ## Offer experts s. r. o. (1)
 
@@ -196,7 +196,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Slovakia · **70**
+- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **70**
 
 ## Slovenské elektrárne, a.s. (1)
 

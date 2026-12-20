@@ -1106,7 +1106,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Senior Launch Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/529394) – Germany · **73**
+- [Senior Launch Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/529394) – Germany (Hybrid) · **73**
 
 ## Levaris Capital (3)
 

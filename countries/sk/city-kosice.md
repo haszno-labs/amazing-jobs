@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-52 open jobs · 26 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+54 open jobs · 27 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,7 +110,7 @@ Haszno Score: **72**/100
 - [Obchodný/á zástupca/kyňa s ukrajinským jazykom](https://haszno.com/hu/allasok/kulso/544409) – Košice · **73**
 - [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/543936) – Košice · **71**
 
-## Manuvia, a. s. (9)
+## Manuvia, a. s. (10)
 
 Haszno Score: **72**/100
 
@@ -122,6 +122,7 @@ Haszno Score: **72**/100
 - [Elektroúdržbár m,ž – údržba a opravy zariadení až po 2000 Eur](https://haszno.com/hu/allasok/kulso/545384) – Košice · **71**
 - [Legal Counsel - Košice (m/f)](https://haszno.com/hu/allasok/kulso/545222) – Košice · **71**
 - [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545215) – Košice · **74**
+- [Analytik PCB dosiek (m/ž)](https://haszno.com/hu/allasok/kulso/545207) – Kechnec, Košice · **74**
 - [Testovanie kontrola finálnych produktov (m,ž)](https://haszno.com/hu/allasok/kulso/545067) – Košice · **74**
 
 ## MinebeaMitsumi Europe (1)
@@ -142,6 +143,12 @@ Haszno Score: **77**/100
 
 - [Stavebný prípravár / stavebný rozpočtár](https://haszno.com/hu/allasok/kulso/548247) – Košice · **77**
 
+## Newport Group, a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Suplujúci Lektor pre kurz Operátor výroby - Trebišov, Košice, Nové Zámky, Topoľčany, Nitra, Čadca, Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/548939) – Košice · **72**
+
 ## OBI Slovakia s.r.o. (1)
 
 Haszno Score: **67**/100
@@ -160,11 +167,11 @@ Haszno Score: **82**/100
 
 - [Montážny technik/čka – tieniaca technika (súkromné aj veľké projekty) KE](https://haszno.com/hu/allasok/kulso/548426) – Košice · **82**
 
-## Siemens Healthcare s. r. o. (1)
+## Proveon Slovakia s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **79**/100
 
-- [Test Automation Engineer (m/f/d) - Hybrid - Košice](https://haszno.com/hu/allasok/kulso/544822) – Košice · **64**
+- [Operátor/ka zákaznickej linky Vodafone - predaj a starostlivosť](https://haszno.com/hu/allasok/kulso/547120) – Štúrova, Košice · **79**
 
 ## STAPRO SLOVENSKO s.r.o. (1)
 

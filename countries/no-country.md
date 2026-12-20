@@ -3643,9 +3643,9 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/70921) – remote · **76**
-- [BI Developer/Data Engineer](https://haszno.com/hu/allasok/kulso/70920) – remote · **76**
-- [Java Software Developer](https://haszno.com/hu/allasok/kulso/44103) – remote · **81**
+- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/70921) – Távmunka · **76**
+- [BI Developer/Data Engineer](https://haszno.com/hu/allasok/kulso/70920) – Távmunka · **76**
+- [Java Software Developer](https://haszno.com/hu/allasok/kulso/44103) – Távmunka · **81**
 
 ## BlackCloak (1)
 
@@ -5774,8 +5774,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **68**/100
 
-- [Freelance Copywriter](https://haszno.com/hu/allasok/kulso/15285) · **66**
-- [Remote Office Assistant](https://haszno.com/hu/allasok/kulso/15276) · **70**
+- [Freelance Copywriter](https://haszno.com/hu/allasok/kulso/15285) – Worldwide · **66**
+- [Remote Office Assistant](https://haszno.com/hu/allasok/kulso/15276) – Worldwide · **70**
 
 ## Cobalt (1)
 
@@ -6748,7 +6748,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Inside Sales Contractor](https://haszno.com/hu/allasok/kulso/15280) · **71**
+- [Inside Sales Contractor](https://haszno.com/hu/allasok/kulso/15280) – Worldwide · **71**
 
 ## Cremanski &amp; Company (1)
 
@@ -7961,7 +7961,7 @@ Haszno Score: **65**/100
 
 - [Consulting Nurse](https://haszno.com/hu/allasok/kulso/452098) – New Zealand · **65**
 
-## Distribusion Technologies (2)
+## Distribusion Technologies GmbH (2)
 
 Haszno Score: **77**/100
 
@@ -8820,13 +8820,13 @@ Haszno Score: **71**/100
 
 Haszno Score: **88**/100
 
-- [Android Engineer - Creative App](https://haszno.com/hu/allasok/kulso/518873) – remote · **86**
-- [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/518872) – remote · **86**
-- [Full-Stack Engineer - ElevenCreative Enterprise](https://haszno.com/hu/allasok/kulso/518871) – remote · **86**
-- [Full-Stack Engineer - Ads Engine](https://haszno.com/hu/allasok/kulso/518870) – remote · **86**
-- [Direct Tax Lead](https://haszno.com/hu/allasok/kulso/518869) – remote · **90**
-- [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://haszno.com/hu/allasok/kulso/518868) – remote · **95**
-- [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://haszno.com/hu/allasok/kulso/518867) – remote · **95**
+- [Android Engineer - Creative App](https://haszno.com/hu/allasok/kulso/518873) – Remote · **86**
+- [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/518872) – Remote · **86**
+- [Full-Stack Engineer - ElevenCreative Enterprise](https://haszno.com/hu/allasok/kulso/518871) – Remote · **86**
+- [Full-Stack Engineer - Ads Engine](https://haszno.com/hu/allasok/kulso/518870) – Remote · **86**
+- [Direct Tax Lead](https://haszno.com/hu/allasok/kulso/518869) – Remote · **90**
+- [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://haszno.com/hu/allasok/kulso/518868) – Remote · **95**
+- [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://haszno.com/hu/allasok/kulso/518867) – Remote · **95**
 - [Strategic Account Executive - Germany](https://haszno.com/hu/allasok/kulso/504663) – Germany · **82**
 
 ## Eli Lilly and Company (1)

@@ -239,7 +239,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **64**/100
 
-- [Test Automation Engineer (m/f/d) - Hybrid - Košice](https://haszno.com/hu/allasok/kulso/544822) – Košice · **64**
+- [Test Automation Engineer (m/f/d) - Hybrid - Košice](https://haszno.com/hu/allasok/kulso/544822) – Remote work · **64**
 
 ## Siemens Slovensko (1)
 

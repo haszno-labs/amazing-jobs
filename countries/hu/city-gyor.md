@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-52 open jobs · 41 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+54 open jobs · 43 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,6 +72,12 @@ Haszno Score: **78**/100
 
 - [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **78**
 
+## Futar Hr Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Győr · **70**
+
 ## Grantool Kft. (1)
 
 Haszno Score: **78**/100
@@ -97,6 +103,12 @@ Haszno Score: **81**/100
 - [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **81**
 - [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **81**
 - [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **81**
+
+## Hilti Group (1)
+
+Haszno Score: **65**/100
+
+- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **65**
 
 ## Hire-One Kft (1)
 

@@ -1,8 +1,14 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-26 open jobs · 5 companies · Haszno Score 72/100
+30 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Galleko SK s. r. o. (1)
+
+Haszno Score: **61**/100
+
+- [Regionálny manažér a špecialista na biostimuláciu](https://haszno.com/hu/allasok/kulso/544611) – Banskobystrický kraj, Nitriansky kraj · **61**
 
 ## Geis SK s.r.o. (1)
 
@@ -15,6 +21,12 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [IQOS Sales Expert/ka (Šaľa) + aj nová pozícia v novom roku- Nové Zámky](https://haszno.com/hu/allasok/kulso/548779) – Nitriansky kraj · **76**
+
+## Lindström, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [High Value Sales Representative s AJ pre západné a stredné Slovensko - Miluješ obchod a vyhľadávanie nových príležitostí?](https://haszno.com/hu/allasok/kulso/550026) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (17)
 
@@ -54,3 +66,15 @@ Haszno Score: **72**/100
 - [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **71**
 - [Elektromechanik (m/ž), Zlaté Moravce](https://haszno.com/hu/allasok/kulso/545062) – Nitriansky kraj · **74**
 - [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/544837) – Nitriansky kraj · **74**
+
+## ST. NICOLAUS Group a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodný zástupca - HORECA - M/Ž (Trnavský kraj, Nitriansky kraj)](https://haszno.com/hu/allasok/kulso/548237) – Trnavský kraj, Nitriansky kraj · **82**
+
+## TECHNICKÁ INŠPEKCIA (1)
+
+Haszno Score: **71**/100
+
+- [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **71**

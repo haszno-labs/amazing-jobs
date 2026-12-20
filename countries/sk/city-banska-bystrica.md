@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-15 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+17 open jobs · 13 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,11 +54,23 @@ Haszno Score: **61**/100
 
 - [Manažér](https://haszno.com/hu/allasok/kulso/544602) – Bakossova 8, Banská Bystrica · **61** · 🆕
 
+## Mueller Drogérie Slovensko s. r. o. (1)
+
+Haszno Score: **72**/100
+
+- [Müller Drogérie - Vedúci/Vedúca oddelenia Drogéria/Parfüméria/Hračky a Papiernictvo](https://haszno.com/hu/allasok/kulso/547517) – Europa Shopping Center, Na Troskách, Banská Bystrica · **72**
+
 ## Orange Slovensko, a.s. (1)
 
 Haszno Score: **72**/100
 
 - [Regionálny Business Developer (m/ž) pre ICT &amp; Cyber Security služby](https://haszno.com/hu/allasok/kulso/545973) – Banská Bystrica · **72**
+
+## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (1)
+
+Haszno Score: **73**/100
+
+- [Projektová/ý manažér/ka pre samosprávy](https://haszno.com/hu/allasok/kulso/548087) – ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n.o., Námestie SNP, Banská Bystrica, Slove · **73**
 
 ## STAVIVO IBV, s.r.o. (1)
 

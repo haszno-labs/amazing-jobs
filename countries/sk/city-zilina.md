@@ -1,8 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-22 open jobs · 16 companies · Haszno Score 74/100
+24 open jobs · 18 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vedúci/vedúca účtovného oddelenia – senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/541439) – SproEkon s.r.o. – Dolné Rudiny, Žilina · **79** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -87,6 +91,18 @@ Haszno Score: **64**/100
 
 - [Hardvérový inžinier - Retrofit (ž/m)](https://haszno.com/hu/allasok/kulso/549869) – Žilina · **65**
 - [Senior Configuration &amp; Change Manager – English required (f/m)](https://haszno.com/hu/allasok/kulso/549527) – Žilina · **62**
+
+## Správa ciest ŽSK (1)
+
+Haszno Score: **72**/100
+
+- [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/548091) – Správa ciest Žilinského samosprávneho kraja, Martina Rázusa, Žilina · **72**
+
+## SproEkon s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Vedúci/vedúca účtovného oddelenia – senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/541439) – Dolné Rudiny, Žilina · **79** · 🆕
 
 ## STAPEN SK, s. r. o. (1)
 

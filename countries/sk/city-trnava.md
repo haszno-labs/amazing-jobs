@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-27 open jobs · 19 companies · Haszno Score 75/100
+31 open jobs · 22 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **69**/100
 
 - [Pomocný/á kuchár/ ka](https://haszno.com/hu/allasok/kulso/550039) – Rybníková 16, Trnava · **69**
+
+## CALZEDONIA SLOVAK s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [CALZEDONIA \| Sales asistent/ka - City Arena Trnava \| Skrátený úväzok 20 hod.týždenne!](https://haszno.com/hu/allasok/kulso/547701) – City Aréna, Kollárova, Trnava · **79**
 
 ## DUPOS INVEST, a.s. (1)
 
@@ -28,10 +34,11 @@ Haszno Score: **77**/100
 
 - [Skladník/ Skladníčka inštalačných materiálov, vykurovacích zdrojov a iných náhradných dielov](https://haszno.com/hu/allasok/kulso/547324) – Trnava · **77**
 
-## HKS Forge, s.r.o. (1)
+## HKS Forge, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Údržbár strojných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/549532) – Coburgova, Trnava · **80**
 - [Účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/548254) – Trnava · **82**
 
 ## IKEA Industry Slovakia s. r. o. (1)
@@ -81,6 +88,12 @@ Haszno Score: **80**/100
 
 - [Hlavný sklad - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/550092) – Trnava · **80**
 
+## Newport Group, a.s. (1)
+
+Haszno Score: **80**/100
+
+- [Asistent/ka vedenia školy - Súkromná stredná odborná škola DSA Trnava](https://haszno.com/hu/allasok/kulso/546376) – Koniarekova, Trnava · **80**
+
 ## Prvý domov s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -118,6 +131,12 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Špecialista pre projektovanie a návrh technologických systémov – záložného elektrického na](https://haszno.com/hu/allasok/kulso/549351) – Hviezdoslavova 225/4, Trnava · **67**
+
+## Univerzita sv. Cyrila a Metoda v Trnave (1)
+
+Haszno Score: **71**/100
+
+- [Referent/ka finančnej učtárne - hlavný/á účtovník, účtovníčka](https://haszno.com/hu/allasok/kulso/546909) – Bučianska, Trnava · **71**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 

@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-42 open jobs · 31 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+41 open jobs · 31 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -118,11 +118,10 @@ Haszno Score: **88**/100
 
 - [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **88**
 
-## Medicare Zrt. (2)
+## Medicare Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Nyíregyháza · **75**
 - [Ügyfélmenedzser - Nyíregyháza](https://haszno.com/hu/allasok/kulso/45296) – Nyíregyháza · **74**
 
 ## Mf Credit Kft. (1)

@@ -11,25 +11,26 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 205 | 2 |
-| [Košice](sk/city-kosice.md) | 52 | 1 |
-| [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 37 |  |
-| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 27 | 1 |
-| [Trnava](sk/city-trnava.md) | 27 |  |
-| [Nitra](sk/city-nitra.md) | 26 |  |
-| [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 26 |  |
-| [Žilina](sk/city-zilina.md) | 22 |  |
-| [Prešov](sk/city-presov.md) | 21 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 15 | 1 |
-| [Trenčín](sk/city-trencin.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 474 | 15 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 105 | 4 |
+| [Bratislava](sk/city-bratislava.md) | 223 | 2 |
+| [Košice](sk/city-kosice.md) | 54 | 1 |
+| [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 41 |  |
+| [Nitra](sk/city-nitra.md) | 33 |  |
+| [Trnava](sk/city-trnava.md) | 31 |  |
+| [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 30 |  |
+| [Žilina](sk/city-zilina.md) | 24 | 1 |
+| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 23 | 1 |
+| [Prešov](sk/city-presov.md) | 22 |  |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 17 | 1 |
+| [Trenčín](sk/city-trencin.md) | 16 |  |
+| [Topolčany](sk/city-topolcany.md) | 15 |  |
+| [Other places – Többi település](sk/city-other.md) | 414 | 14 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 109 | 4 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 30 | 1 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 37 | 1 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 413 | 15 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 151 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 96 | 1 |

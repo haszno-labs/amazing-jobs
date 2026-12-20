@@ -26,7 +26,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **79**/100
 
-- [Senior Software Engineer - C++](https://haszno.com/hu/allasok/kulso/44024) – Budapest, Hungary · **79**
+- [Senior Software Engineer - C++](https://haszno.com/hu/allasok/kulso/44024) – Budapest, Hungary (Hybrid) · **79**
 
 ## Accenture Korlátolt Felelősségű (1)
 
@@ -313,7 +313,7 @@ Haszno Score: **78**/100
 
 - [Senior Szolgáltatásmenedzser](https://haszno.com/hu/allasok/kulso/532432) – Budapest · **78**
 
-## Deloitte (1)
+## Deloitte AG (1)
 
 Haszno Score: **75**/100
 
@@ -745,7 +745,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Frontend fejlesztő](https://haszno.com/hu/allasok/kulso/276604) – Hungary · **70**
-- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Nyíregyháza · **75**
+- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **75**
 
 ## Melecs Ews GmbH Magyarországi Fioktelepe (1)
 
@@ -970,7 +970,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [DevOps Engineer (Azure) – Mid-Level / Senior](https://haszno.com/hu/allasok/kulso/484029) – Level · **70**
+- [DevOps Engineer (Azure) – Mid-Level / Senior](https://haszno.com/hu/allasok/kulso/484029) – Hungary · **70**
 
 ## Shapr3D (1)
 

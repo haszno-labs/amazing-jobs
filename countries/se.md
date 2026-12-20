@@ -1,10 +1,10 @@
 # Sweden – Svédország
 
-2,003 open jobs · 773 companies · Haszno Score 76/100 · 🆕 182 new in 24 h
+2,003 open jobs · 773 companies · Haszno Score 76/100 · 🆕 181 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (182)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (181)
 
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – EMAJSI AB – Halmstad · **82** · 🆕
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – EMAJSI AB – Falkenberg · **82** · 🆕
@@ -46,7 +46,7 @@
 - [Mölndal\: CNC-Operatör/CNC-Programmering](https://haszno.com/hu/allasok/kulso/540921) – Jobbakuten Väst AB – Mölndal · **82** · 🆕
 - [Bengtsfors\: Erfaren CNC-operatör](https://haszno.com/hu/allasok/kulso/540922) – Jobbakuten Väst AB – Bengtsfors · **80** · 🆕
 - [Grums\: Erfaren Bilmekaniker](https://haszno.com/hu/allasok/kulso/540923) – Jobbakuten Väst AB – Grums · **82** · 🆕
-- … 142 more, marked 🆕 below
+- … 141 more, marked 🆕 below
 
 ## 2Complete AB (2)
 
@@ -301,7 +301,7 @@ Haszno Score: **82**/100
 - [Är du läkare/underläkare och nyfiken på ASIH? Sök till oss på Aleris](https://haszno.com/hu/allasok/kulso/542438) – Stockholm · **82**
 - [Specialistläkare infektionssjukdomar, Aleris Vaccination och Resemedicin](https://haszno.com/hu/allasok/kulso/541683) – Stockholm · **82**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541062) – Solna · **82**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541061) – Täby · **82** · 🆕
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541061) – Täby · **82**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541059) – Sollentuna · **82** · 🆕
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541057) – Stockholm · **82** · 🆕
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541055) – Stockholm · **82** · 🆕

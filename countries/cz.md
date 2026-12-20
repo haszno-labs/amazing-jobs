@@ -92,7 +92,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Online English Teacher for kids All Right](https://haszno.com/hu/allasok/kulso/548208) – Czechia · **77**
+- [Online English Teacher for kids All Right](https://haszno.com/hu/allasok/kulso/548208) – Remote work · **77**
 
 ## AMPOWER (1)
 
@@ -1040,7 +1040,7 @@ Haszno Score: **80**/100
 - [Výpomoc ve skladu - 190 Kč/hod.](https://haszno.com/hu/allasok/kulso/545031) – Středočeský kraj · **75**
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/545030) – Olomoucký kraj · **77**
 - [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **77**
-- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Czechia · **79**
+- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **79**
 - [EHS Specialista](https://haszno.com/hu/allasok/kulso/545027) – Kraj Vysočina · **79**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **77**
 - [Operátor výroby \| okres Benešov](https://haszno.com/hu/allasok/kulso/545025) – Středočeský kraj · **79**
@@ -1880,7 +1880,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **71**/100
 
-- [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/547679) – Czechia · **71**
+- [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/547679) – Remote work · **71**
 
 ## Trezor (2)
 

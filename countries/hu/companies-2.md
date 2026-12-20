@@ -714,7 +714,7 @@ Haszno Score: **71**/100
 Haszno Score: **89**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **91**
-- [HRIS &amp; People Technology Operations Specialist](https://haszno.com/hu/allasok/kulso/95233) – People · remote · **86**
+- [HRIS &amp; People Technology Operations Specialist](https://haszno.com/hu/allasok/kulso/95233) – Hungary · remote · **86**
 
 ## Textron (1)
 
@@ -966,7 +966,7 @@ Haszno Score: **71**/100
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/475772) – Tiszakecske · **77**
 - [Csoportvezető](https://haszno.com/hu/allasok/kulso/459089) – Jaszarokszallas · **72**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **72**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450686) – Recruitment · **64**
+- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450686) – Hungary · **64**
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/442334) – Debrecen · **72**
 - [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/434472) – Pécs · **70**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/434464) – Pécs · **72**
@@ -1799,7 +1799,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/484060) – People · **77**
+- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/484060) – Hungary · **77**
 - [Senior Backend Engineer - Case Lifecycle Platform](https://haszno.com/hu/allasok/kulso/467389) – Hungary · **72**
 - [Backend Engineer - Account Capabilities Team](https://haszno.com/hu/allasok/kulso/450710) – Hungary · **72**
 - [BAAM Control Specialist](https://haszno.com/hu/allasok/kulso/366683) – Hungary · **75**

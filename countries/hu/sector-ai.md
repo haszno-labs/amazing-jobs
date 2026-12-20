@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Deloitte – Hungary · **74** · 🆕
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Deloitte AG – Hungary · **74** · 🆕
 
 ## Bamboo Works (1)
 
@@ -33,7 +33,7 @@ Haszno Score: **76**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **76**
 
-## Deloitte (1)
+## Deloitte AG (1)
 
 Haszno Score: **74**/100
 

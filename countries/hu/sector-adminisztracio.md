@@ -516,7 +516,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Analyst, People Operations (French Speaker)](https://haszno.com/hu/allasok/kulso/527311) – People · remote · **73**
+- [Analyst, People Operations (French Speaker)](https://haszno.com/hu/allasok/kulso/527311) – Hungary · remote · **73**
 
 ## IMI (1)
 
@@ -609,7 +609,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **64**/100
 
-- [Szabadság Sugárúti Általános Iskola \_ Gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/396116) – Iskola · **64**
+- [Szabadság Sugárúti Általános Iskola \_ Gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/396116) – Hungary · **64**
 
 ## Kifli Hu Shop Kft. (1)
 
@@ -1170,7 +1170,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **86**/100
 
-- [HRIS &amp; People Technology Operations Specialist](https://haszno.com/hu/allasok/kulso/95233) – People · remote · **86**
+- [HRIS &amp; People Technology Operations Specialist](https://haszno.com/hu/allasok/kulso/95233) – Hungary · remote · **86**
 
 ## the LEGO Group (1)
 
@@ -1205,7 +1205,7 @@ Haszno Score: **73**/100
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **77**
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/490958) – Rétság · **77**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **72**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450686) – Recruitment · **64**
+- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450686) – Hungary · **64**
 
 ## TSIT Hungary Kft. (1)
 
@@ -1290,7 +1290,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/484060) – People · **77**
+- [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/484060) – Hungary · **77**
 
 ## Wolt (1)
 

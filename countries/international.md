@@ -2966,7 +2966,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Group Accountant (French speaking) (f/m/d)](https://haszno.com/hu/allasok/kulso/500531) – Germany · remote · **75**
+- [Senior Group Accountant (French speaking) (f/m/d)](https://haszno.com/hu/allasok/kulso/500531) – Germany (Remote) · **75**
 
 ## Coconut (4)
 
@@ -3126,9 +3126,9 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Senior TypeScript Engineer\: Customer Data Integrations](https://haszno.com/hu/allasok/kulso/488939) – remote · **82**
-- [Technical Project Manager (AMER)](https://haszno.com/hu/allasok/kulso/402098) – remote · **71**
-- [Technical Project Manager (EMEA)](https://haszno.com/hu/allasok/kulso/402097) – remote · **71**
+- [Senior TypeScript Engineer\: Customer Data Integrations](https://haszno.com/hu/allasok/kulso/488939) – Remote · **82**
+- [Technical Project Manager (AMER)](https://haszno.com/hu/allasok/kulso/402098) – Remote · **71**
+- [Technical Project Manager (EMEA)](https://haszno.com/hu/allasok/kulso/402097) – Remote · **71**
 
 ## Consult Group (2)
 
@@ -4026,9 +4026,9 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Licensing Coordinator (Contractor)](https://haszno.com/hu/allasok/kulso/531869) – remote · **82** · 🆕
-- [Licensing Coordinator (Contractor)](https://haszno.com/hu/allasok/kulso/518295) – remote · **80**
+- [Licensing Coordinator (Contractor)](https://haszno.com/hu/allasok/kulso/518295) – Worldwide · remote · **80**
 - [Telugu Localization Translator (Localization)](https://haszno.com/hu/allasok/kulso/372650) – remote · **75**
-- [Telugu Localization Translator (Localization)](https://haszno.com/hu/allasok/kulso/369412) – remote · **75**
+- [Telugu Localization Translator (Localization)](https://haszno.com/hu/allasok/kulso/369412) – Worldwide · remote · **75**
 - [Russian Pedagogy Expert (Pedagogy)](https://haszno.com/hu/allasok/kulso/228904) – remote · **75**
 
 ## Dust (1)
@@ -4239,7 +4239,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Director, Customer Services](https://haszno.com/hu/allasok/kulso/403536) – remote · **78**
+- [Director, Customer Services](https://haszno.com/hu/allasok/kulso/403536) – Worldwide · remote · **78**
 
 ## Elavate (6)
 
@@ -7764,7 +7764,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/500527) – Germany · remote · **71**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/500527) – Germany (Remote) · **71**
 
 ## livom möbel ag (1)
 

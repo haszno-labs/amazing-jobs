@@ -13,7 +13,7 @@
 
 Haszno Score: **95**/100
 
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary · **95**
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
 
 ## Allamadossag Kezelo Központ Zrt. (1)
 

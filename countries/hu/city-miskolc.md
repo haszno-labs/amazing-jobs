@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-44 open jobs · 30 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+44 open jobs · 30 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,17 +57,17 @@ Haszno Score: **73**/100
 
 - [Betanított munkára munkavállaló](https://haszno.com/hu/allasok/kulso/366674) – Miskolc · **73**
 
+## Észak-magyarországi Vízügyi Igazgatóság (1)
+
+Haszno Score: **62**/100
+
+- [Villanyszerelő - Műszaki Biztonsági és Hajózási Szolgálat (Miskolc)](https://haszno.com/hu/allasok/kulso/382279) – Miskolc · **62**
+
 ## Finance Sales Hungary Kft. (1)
 
 Haszno Score: **72**/100
 
 - [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **72**
-
-## Futar Hr Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Miskolc · **70**
 
 ## Guardians (1)
 

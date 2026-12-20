@@ -2254,7 +2254,7 @@ Haszno Score: **76**/100
 
 - [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **76**
 
-## Tulip Interfaces Kft. (3)
+## Tulip Interfaces (3)
 
 Haszno Score: **78**/100
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-179 open jobs · 132 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+173 open jobs · 127 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,12 +82,6 @@ Haszno Score: **70**/100
 
 - [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **70**
 
-## Club Tihany Zrt. (1)
-
-Haszno Score: **78**/100
-
-- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **78**
-
 ## Commsignia (1)
 
 Haszno Score: **68**/100
@@ -112,7 +106,7 @@ Haszno Score: **78**/100
 
 - [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **78**
 
-## Deloitte (1)
+## Deloitte AG (1)
 
 Haszno Score: **69**/100
 
@@ -142,12 +136,6 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **65**
-
-## Dorothea Hotel Zrt. (1)
-
-Haszno Score: **78**/100
-
-- [Spa Recepciós](https://haszno.com/hu/allasok/kulso/284201) – Budapest · **78**
 
 ## Ebury (1)
 
@@ -191,12 +179,6 @@ Haszno Score: **59**/100
 
 - [ADDETTO / A RICERCA E SVILUPPO IN STAGE](https://haszno.com/hu/allasok/kulso/544515) – Zola Predosa (BO) · **59**
 
-## EUTALENTS (1)
-
-Haszno Score: **58**/100
-
-- [Borbélyok a skandináv országokba](https://haszno.com/hu/allasok/kulso/464365) – Hungary · **58**
-
 ## Faerch Group (1)
 
 Haszno Score: **72**/100
@@ -230,12 +212,11 @@ Haszno Score: **88**/100
 - [Technical Support Specialist - German speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44040) – Budapest, Hungary · **87**
 - [Technical Support Specialist - French speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44038) – Budapest, Hungary · **87**
 
-## Four Seasons (2)
+## Four Seasons (1)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
 - [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Hungary · **74**
-- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **64**
 
 ## Gamma Zrt. (1)
 
@@ -301,12 +282,6 @@ Haszno Score: **62**/100
 Haszno Score: **76**/100
 
 - [Napelemes kiserőmű és akkumulátoros energiatároló rendszer üzemeltető / monitoring szakember](https://haszno.com/hu/allasok/kulso/417815) – Szeged · **76**
-
-## Ihi Magyarország Zrt. (1)
-
-Haszno Score: **80**/100
-
-- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **80**
 
 ## IKEA (1)
 
@@ -408,7 +383,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **69**/100
 
-- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolgalat · **69**
+- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Hungary · **69**
 
 ## Magyar Muszaki és Kozlekedesi Muzeum (3)
 
@@ -602,12 +577,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/442358) – Szolnok · **73**
-
-## Pancsiezs Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Baby Spa instruktor](https://haszno.com/hu/allasok/kulso/65504) – Budapest · **69**
 
 ## Penta Unio Zrt. (1)
 

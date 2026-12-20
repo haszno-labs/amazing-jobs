@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 77/100
+41 open jobs · 31 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **73**/100
 Haszno Score: **85**/100
 
 - [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **85**
-
-## Futar Hr Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Szeged · **70**
 
 ## Griffsoft Zrt. (1)
 

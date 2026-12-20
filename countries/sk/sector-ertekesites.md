@@ -108,7 +108,7 @@ Haszno Score: **77**/100
 
 - [Regionálny obchodný zástupca/zástupkyňa pre Bratislavu pre nové predajné miesto v Twin City](https://haszno.com/hu/allasok/kulso/547133) – Bratislava · **77**
 
-## Kronospan (1)
+## KRONOSPAN, s.r.o. (1)
 
 Haszno Score: **82**/100
 
