@@ -18,7 +18,7 @@
 - [Treasury- A2](https://haszno.com/hu/allasok/kulso/538164) – EXL – India · **75** · 🆕
 - [Manager - Account Management](https://haszno.com/hu/allasok/kulso/538187) – EXL – India · **75** · 🆕
 - [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Morgan Stanley – India · remote · **76** · 🆕
-- [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – Infosys Limited – India · **59** · 🆕
+- [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – Infosys – India · **59** · 🆕
 - [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – Give – India · **70** · 🆕
 - [Freelance Recruiter](https://haszno.com/hu/allasok/kulso/533858) – Truckinzy Infotech Private Ltd – India · **78** · 🆕
 - [SR PROJECT MGMT CONSULTANT II-INDIA (HOME, IN, 560094)](https://haszno.com/hu/allasok/kulso/533974) – CenturyLink – India · **67** · 🆕
@@ -116,7 +116,7 @@ Haszno Score: **73**/100
 
 - [Gen. AI Developer (Python+AI)](https://haszno.com/hu/allasok/kulso/509789) – India · **73**
 
-## Infosys Limited (1)
+## Infosys (1)
 
 Haszno Score: **59**/100
 

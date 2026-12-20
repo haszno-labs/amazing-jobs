@@ -4602,7 +4602,7 @@ Haszno Score: **78**/100
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
 - [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **78**
 
-## HP (1)
+## Hp Kft. (1)
 
 Haszno Score: **73**/100
 
@@ -5733,7 +5733,7 @@ Haszno Score: **76**/100
 
 - [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **76**
 
-## Kong Inc. (2)
+## Kong (2)
 
 Haszno Score: **76**/100
 

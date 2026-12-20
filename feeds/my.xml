@@ -4,11 +4,13 @@
   <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/my.xml</id>
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/my.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
-  <updated>2026-12-20T05:15:42.000Z</updated>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
   <entry>
     <title>Malay Language Project Contributor – Productive Playhouse</title>
     <id>https://haszno.com/hu/allasok/kulso/533838</id>
     <link href="https://haszno.com/hu/allasok/kulso/533838"/>
+    <published>2026-12-20T05:15:42.000Z</published>
     <updated>2026-12-20T05:15:42.000Z</updated>
     <summary>Malaysia · Haszno Score 75/100</summary>
   </entry>
@@ -16,6 +18,7 @@
     <title>Wallet and Custody Expert – Bybit</title>
     <id>https://haszno.com/hu/allasok/kulso/452797</id>
     <link href="https://haszno.com/hu/allasok/kulso/452797"/>
+    <published>2026-12-14T06:45:42.000Z</published>
     <updated>2026-12-14T06:45:42.000Z</updated>
     <summary>Abu Dhabi, UAE; APAC - Remote; Europe - Remote; Kuala Lumpur, Malaysia · remote · Haszno Score 69/100</summary>
   </entry>
@@ -23,6 +26,7 @@
     <title>Senior Sales Associate, API (L3) – CoinGecko</title>
     <id>https://haszno.com/hu/allasok/kulso/439147</id>
     <link href="https://haszno.com/hu/allasok/kulso/439147"/>
+    <published>2026-12-14T03:23:01.000Z</published>
     <updated>2026-12-14T03:23:01.000Z</updated>
     <summary>remote · Haszno Score 66/100</summary>
   </entry>

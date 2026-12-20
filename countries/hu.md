@@ -36,14 +36,14 @@
 | [Sajobabony](hu/city-sajobabony.md) | 15 |  |
 | [Salgótarján](hu/city-salgotarjan.md) | 15 |  |
 | [Sopron](hu/city-sopron.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 762 | 37 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,271 | 33 |
+| [Other places – Többi település](hu/city-other.md) | 808 | 39 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,225 | 31 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 293 |  |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 305 |  |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 400 | 18 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 345 | 15 |
 | [IT](hu/sector-it.md) | 292 | 9 |
@@ -107,4 +107,4 @@
 - [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság – Szolnok · **78** · 🆕
 - [Villamos üzemmérnök](https://haszno.com/hu/allasok/kulso/546314) – Msb Met Kft. – Balatonfüred · **78** · 🆕
 - [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Emerson Automation Fcp Kft. – Eger · **78** · 🆕
-- … 80 more, marked 🆕 below
+- … 80 more, marked 🆕 in [the company list](hu/companies.md)

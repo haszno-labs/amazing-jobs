@@ -1010,7 +1010,7 @@ Haszno Score: **77**/100
 - [Director Procurement - Technology Tower Lead (Remote, Texas, US)](https://haszno.com/hu/allasok/kulso/460538) – United States · **75**
 - [Senior Sales Development Representative (Remote, Any Location, IN)](https://haszno.com/hu/allasok/kulso/410901) – India · **73**
 
-## FourEnergy GmbH (1)
+## FourEnergy (1)
 
 Haszno Score: **65**/100
 
@@ -4544,7 +4544,7 @@ Haszno Score: **65**/100
 
 - [Lead Data Architect](https://haszno.com/hu/allasok/kulso/406494) – United States · **65**
 
-## Jade Biosciences (1)
+## Jade Biosciences, Inc. (1)
 
 Haszno Score: **73**/100
 
@@ -5327,7 +5327,7 @@ Haszno Score: **65**/100
 - [Business Product Analyst](https://haszno.com/hu/allasok/kulso/547276) · **64**
 - [Employee Operational Assignment PS](https://haszno.com/hu/allasok/kulso/547275) · **64**
 
-## KnowBe4, Inc. (1)
+## knowbe4 (1)
 
 Haszno Score: **75**/100
 
@@ -5437,7 +5437,7 @@ Haszno Score: **70**/100
 - [Asesor comercial Teletrabajo en casa TE damos PC !!! /Turno de 1 a 10 / capa 5 d](https://haszno.com/hu/allasok/kulso/406475) – Peru · **60**
 - [Trabajo 100 por ciento en Casa Asesor comercial Entel Tu eliges 8 a 5 o 1 a 10 /](https://haszno.com/hu/allasok/kulso/398151) – Peru · **70**
 
-## Kong Inc. (4)
+## Kong (4)
 
 Haszno Score: **78**/100
 
@@ -6946,7 +6946,7 @@ Haszno Score: **71**/100
 - [Senior Data Informatics Business Partner](https://haszno.com/hu/allasok/kulso/472998) – United States · **70**
 - [Manager, Revenue Cycle Business Intel - Remote](https://haszno.com/hu/allasok/kulso/406528) – United States · **68**
 
-## Maze (1)
+## maze GmbH (1)
 
 Haszno Score: **77**/100
 

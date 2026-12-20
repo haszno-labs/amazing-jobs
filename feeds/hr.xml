@@ -4,11 +4,13 @@
   <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hr.xml</id>
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
-  <updated>2026-12-20T12:22:44.000Z</updated>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
   <entry>
     <title>Senior AQA Engineer – Newfire Global Partners</title>
     <id>https://haszno.com/hu/allasok/kulso/538053</id>
     <link href="https://haszno.com/hu/allasok/kulso/538053"/>
+    <published>2026-12-20T12:22:44.000Z</published>
     <updated>2026-12-20T12:22:44.000Z</updated>
     <summary>Croatia · Haszno Score 70/100</summary>
   </entry>
@@ -16,6 +18,7 @@
     <title>Croatian Language Project Contributor – Productive Playhouse</title>
     <id>https://haszno.com/hu/allasok/kulso/533900</id>
     <link href="https://haszno.com/hu/allasok/kulso/533900"/>
+    <published>2026-12-20T04:27:38.000Z</published>
     <updated>2026-12-20T04:27:38.000Z</updated>
     <summary>Croatia · Haszno Score 75/100</summary>
   </entry>
@@ -23,6 +26,7 @@
     <title>Mid/Senior Talent Acquisition Specialist (Remote - Croatia) – EverAI</title>
     <id>https://haszno.com/hu/allasok/kulso/500078</id>
     <link href="https://haszno.com/hu/allasok/kulso/500078"/>
+    <published>2026-12-18T02:29:45.000Z</published>
     <updated>2026-12-18T02:29:45.000Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
   </entry>
@@ -30,6 +34,7 @@
     <title>Senior Technical Writer – Zscaler</title>
     <id>https://haszno.com/hu/allasok/kulso/491718</id>
     <link href="https://haszno.com/hu/allasok/kulso/491718"/>
+    <published>2026-12-17T13:54:24.000Z</published>
     <updated>2026-12-17T13:54:24.000Z</updated>
     <summary>remote · Haszno Score 80/100</summary>
   </entry>
@@ -37,6 +42,7 @@
     <title>Language Content Reviewer – Croatian (Croatia) – Welo Global</title>
     <id>https://haszno.com/hu/allasok/kulso/354668</id>
     <link href="https://haszno.com/hu/allasok/kulso/354668"/>
+    <published>2026-12-09T03:25:18.000Z</published>
     <updated>2026-12-09T03:25:18.000Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
   </entry>

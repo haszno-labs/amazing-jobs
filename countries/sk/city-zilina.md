@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-21 open jobs · 15 companies · Haszno Score 74/100
+22 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,12 @@ Haszno Score: **74**/100
 
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/547118) – Žilina · **74**
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/545066) – Žilina · **74**
+
+## Dentoma, spol. s r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zubný lekár, zubná lekárka](https://haszno.com/hu/allasok/kulso/547117) – Vojtecha Spanyola 1757/1, Žilina · **69**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 

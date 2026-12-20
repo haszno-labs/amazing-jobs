@@ -4,11 +4,13 @@
   <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/eg.xml</id>
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/eg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
-  <updated>2026-12-19T22:48:31.000Z</updated>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
   <entry>
     <title>Business Development Manager - CTS (Egypt Home Office, EG, NA) – Dentsply Sirona</title>
     <id>https://haszno.com/hu/allasok/kulso/529631</id>
     <link href="https://haszno.com/hu/allasok/kulso/529631"/>
+    <published>2026-12-19T22:48:31.000Z</published>
     <updated>2026-12-19T22:48:31.000Z</updated>
     <summary>Egypt · Haszno Score 73/100</summary>
   </entry>
@@ -16,6 +18,7 @@
     <title>Service Delivery Leader – Palo Alto Networks</title>
     <id>https://haszno.com/hu/allasok/kulso/525652</id>
     <link href="https://haszno.com/hu/allasok/kulso/525652"/>
+    <published>2026-12-19T18:45:51.000Z</published>
     <updated>2026-12-19T18:45:51.000Z</updated>
     <summary>Egypt · Haszno Score 80/100</summary>
   </entry>
@@ -23,6 +26,7 @@
     <title>Tech Lead- MSD (Microsoft Dynamics) – BlackStone eIT</title>
     <id>https://haszno.com/hu/allasok/kulso/376937</id>
     <link href="https://haszno.com/hu/allasok/kulso/376937"/>
+    <published>2026-12-10T16:42:56.000Z</published>
     <updated>2026-12-10T16:42:56.000Z</updated>
     <summary>Egypt · Haszno Score 68/100</summary>
   </entry>

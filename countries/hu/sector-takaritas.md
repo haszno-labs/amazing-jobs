@@ -85,7 +85,7 @@ Haszno Score: **53**/100
 
 - [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
 
-## HP (1)
+## Hp Kft. (1)
 
 Haszno Score: **73**/100
 

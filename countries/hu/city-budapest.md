@@ -1229,7 +1229,7 @@ Haszno Score: **73**/100
 
 - [Üzemvezető](https://haszno.com/hu/allasok/kulso/459172) – Budapest · **73**
 
-## HP (1)
+## Hp Kft. (1)
 
 Haszno Score: **73**/100
 

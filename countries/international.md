@@ -3385,7 +3385,7 @@ Haszno Score: **71**/100
 
 - [MarCom Lead](https://haszno.com/hu/allasok/kulso/80437) – remote · **71**
 
-## Cushman Wakefield Kft. (1)
+## Cushman &amp; Wakefield (1)
 
 Haszno Score: **82**/100
 
@@ -6099,7 +6099,7 @@ Haszno Score: **65**/100
 
 - [Freelance Scrum Master](https://haszno.com/hu/allasok/kulso/122733) – remote · **65**
 
-## HUMAN POWER BG LTD (2)
+## Human Power BG (2)
 
 Haszno Score: **67**/100
 

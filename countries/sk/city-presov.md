@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-19 open jobs · 8 companies · Haszno Score 75/100
+21 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **82**/100
 
 - [Vedúci predajne (ž/m) Trainee - Prešov](https://haszno.com/hu/allasok/kulso/546377) – Prešov · **82**
+
+## Člen koncernu AGROFERT (1)
+
+Haszno Score: **74**/100
+
+- [Referent/ Referentka personalistiky a miezd - Šarišské pekárne a cukrárne](https://haszno.com/hu/allasok/kulso/548592) – Budovateľská 61, Prešov · **74**
 
 ## Cushman &amp; Wakefield Slovensko s.r.o. (2)
 
@@ -56,6 +62,12 @@ Haszno Score: **80**/100
 Haszno Score: **84**/100
 
 - [Osobný bankár - Prešov (M/Ž)](https://haszno.com/hu/allasok/kulso/549864) – Prešov · **84**
+
+## QuadraPharm s.r.o., organizačná zložka (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme farmaceuta so skúsenosťami na odbornú pozíciu v novootvorenej lekárni](https://haszno.com/hu/allasok/kulso/544612) – Mukačevská 29A, Prešov · **79**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

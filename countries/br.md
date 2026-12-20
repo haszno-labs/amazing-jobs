@@ -115,7 +115,7 @@ Haszno Score: **75**/100
 
 - [Enterprise Sales Engineer - LATAM](https://haszno.com/hu/allasok/kulso/389209) – Brazil · remote · **75**
 
-## Codex Zrt. (1)
+## Codex (1)
 
 Haszno Score: **61**/100
 

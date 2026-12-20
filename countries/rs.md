@@ -3072,7 +3072,7 @@ Haszno Score: **59**/100
 
 - [Vozač (Paraćin)](https://haszno.com/hu/allasok/kulso/545018) – Paraćin · **59**
 
-## Silver Bell Group (1)
+## Silver Bell Group d.o.o. (1)
 
 Haszno Score: **59**/100
 
@@ -3280,7 +3280,7 @@ Haszno Score: **62**/100
 
 - [Stomatološka sestra - tehničar](https://haszno.com/hu/allasok/kulso/549597) – Beograd · **62**
 
-## Strada (1)
+## Strada d.o.o. (1)
 
 Haszno Score: **59**/100
 

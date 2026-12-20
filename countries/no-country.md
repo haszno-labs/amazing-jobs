@@ -1235,7 +1235,7 @@ Haszno Score: **70**/100
 
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/489304) – United States · **70**
 
-## AllRide GmbH (1)
+## AllRide (1)
 
 Haszno Score: **65**/100
 
@@ -1736,7 +1736,7 @@ Haszno Score: **55**/100
 
 - [ESPECIALISTA DE GOVERNANCA ESTRATEGICA](https://haszno.com/hu/allasok/kulso/398113) – Brazil · **55**
 
-## Animoca Brands Limited (1)
+## Animoca Brands (1)
 
 Haszno Score: **70**/100
 
@@ -2727,7 +2727,7 @@ Haszno Score: **72**/100
 - [Claims Supervisor](https://haszno.com/hu/allasok/kulso/485440) – United States · **75**
 - [Manager, Plan Configuration](https://haszno.com/hu/allasok/kulso/406617) – United States · **68**
 
-## Avetta, LLC (1)
+## Avetta (1)
 
 Haszno Score: **65**/100
 
@@ -6581,7 +6581,7 @@ Haszno Score: **72**/100
 - [Founding Marketing Lead (m/f/x)](https://haszno.com/hu/allasok/kulso/472817) – Berlin · **73**
 - [Founders Associate (Talent) (m/f/x)](https://haszno.com/hu/allasok/kulso/472816) – Berlin · **71**
 
-## Cortex, a.s. (1)
+## Cortex (1)
 
 Haszno Score: **70**/100
 
@@ -6974,7 +6974,7 @@ Haszno Score: **71**/100
 - [Werkstudent Sales- und Produktmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/443688) – Leverkusen, Nordrhein-Westfalen, Deutschland · **69**
 - [Physical Security Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/414664) – Leverkusen, Nordrhein-Westfalen, Deutschland · **69**
 
-## Cushman Wakefield Kft. (2)
+## Cushman &amp; Wakefield (2)
 
 Haszno Score: **73**/100
 

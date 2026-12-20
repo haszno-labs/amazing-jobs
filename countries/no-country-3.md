@@ -2191,7 +2191,7 @@ Haszno Score: **68**/100
 - [Outbound Leader](https://haszno.com/hu/allasok/kulso/460574) – United States · **68**
 - [VP New Business](https://haszno.com/hu/allasok/kulso/443915) – United States · **68**
 
-## Recorded Future, Inc. (1)
+## Recorded Future (1)
 
 Haszno Score: **63**/100
 
@@ -3700,7 +3700,7 @@ Haszno Score: **72**/100
 - [Assistant Manager, AI &amp; Digital Shopping](https://haszno.com/hu/allasok/kulso/415007) – United States · **70**
 - [Senior Engineer, Loyalty (Remote, Remote, US, USA\_519736)](https://haszno.com/hu/allasok/kulso/393879) – United States · **70**
 
-## Sereact (4)
+## Sereact GmbH (4)
 
 Haszno Score: **83**/100
 

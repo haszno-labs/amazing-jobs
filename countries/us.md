@@ -1301,7 +1301,7 @@ Haszno Score: **70**/100
 
 - [Senior Web Developer &amp; Technical SEO Lead](https://haszno.com/hu/allasok/kulso/533956) – United States · **70** · 🆕
 
-## Cloudflare (1)
+## Cloudflare, Inc. (1)
 
 Haszno Score: **79**/100
 
@@ -1532,7 +1532,7 @@ Haszno Score: **71**/100
 
 - [Director of Cybersecurity Architecture and Standards](https://haszno.com/hu/allasok/kulso/381065) – United States · **71**
 
-## Cushman Wakefield Kft. (1)
+## Cushman &amp; Wakefield (1)
 
 Haszno Score: **68**/100
 

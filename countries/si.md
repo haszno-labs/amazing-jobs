@@ -593,7 +593,7 @@ Haszno Score: **60**/100
 - [Posluževalec CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/548992) – Ptuj · **60**
 - [Operater CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/548989) – Ptuj · **60**
 
-## LPP (1)
+## LPP d.o.o. (1)
 
 Haszno Score: **57**/100
 

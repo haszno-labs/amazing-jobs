@@ -604,7 +604,7 @@ Haszno Score: **70**/100
 
 - [Rendszergazda](https://haszno.com/hu/allasok/kulso/100798) – Budapest · **70**
 
-## Kong Inc. (2)
+## Kong (2)
 
 Haszno Score: **76**/100
 

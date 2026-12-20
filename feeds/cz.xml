@@ -4,11 +4,13 @@
   <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml</id>
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
-  <updated>2026-12-20T17:46:38.667Z</updated>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
   <entry>
     <title>Vedoucí telesales týmu – gastro tech, Praha – Choice QR s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545722</id>
     <link href="https://haszno.com/hu/allasok/kulso/545722"/>
+    <published>2026-12-20T17:46:38.667Z</published>
     <updated>2026-12-20T17:46:38.667Z</updated>
     <summary>Praha · Haszno Score 77/100</summary>
   </entry>
@@ -16,6 +18,7 @@
     <title>Specialista prodeje bankovních služeb s certifikací ČNB – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541564</id>
     <link href="https://haszno.com/hu/allasok/kulso/541564"/>
+    <published>2026-12-20T00:00:00.000Z</published>
     <updated>2026-12-20T00:00:00.000Z</updated>
     <summary>Haszno Score 78/100</summary>
   </entry>
@@ -23,6 +26,7 @@
     <title>Technik oživení PLC – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541563</id>
     <link href="https://haszno.com/hu/allasok/kulso/541563"/>
+    <published>2026-12-20T00:00:00.000Z</published>
     <updated>2026-12-20T00:00:00.000Z</updated>
     <summary>Pardubický kraj · Haszno Score 84/100</summary>
   </entry>
@@ -30,6 +34,7 @@
     <title>Technik kvality | Tuchoměřice | Menší výrobní firma – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541562</id>
     <link href="https://haszno.com/hu/allasok/kulso/541562"/>
+    <published>2026-12-20T00:00:00.000Z</published>
     <updated>2026-12-20T00:00:00.000Z</updated>
     <summary>Praha · Haszno Score 84/100</summary>
   </entry>
@@ -37,6 +42,7 @@
     <title>Elektromontér - i pro absolventy – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541561</id>
     <link href="https://haszno.com/hu/allasok/kulso/541561"/>
+    <published>2026-12-20T00:00:00.000Z</published>
     <updated>2026-12-20T00:00:00.000Z</updated>
     <summary>Pardubický kraj · Haszno Score 82/100</summary>
   </entry>
@@ -44,6 +50,7 @@
     <title>Strojník | 13. mzda – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541560</id>
     <link href="https://haszno.com/hu/allasok/kulso/541560"/>
+    <published>2026-12-20T00:00:00.000Z</published>
     <updated>2026-12-20T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -51,6 +58,7 @@
     <title>Operátorka třídění | 13. mzda – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541559</id>
     <link href="https://haszno.com/hu/allasok/kulso/541559"/>
+    <published>2026-12-20T00:00:00.000Z</published>
     <updated>2026-12-20T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -58,6 +66,7 @@
     <title>Solutions Engineer (Mid-level/Senior) – Apify</title>
     <id>https://haszno.com/hu/allasok/kulso/540872</id>
     <link href="https://haszno.com/hu/allasok/kulso/540872"/>
+    <published>2026-12-19T14:42:04.000Z</published>
     <updated>2026-12-19T14:42:04.000Z</updated>
     <summary>Praha · remote · Haszno Score 76/100</summary>
   </entry>
@@ -65,6 +74,7 @@
     <title>Senior Art Director – Saatchi&amp;Saatchi</title>
     <id>https://haszno.com/hu/allasok/kulso/540871</id>
     <link href="https://haszno.com/hu/allasok/kulso/540871"/>
+    <published>2026-12-19T14:41:41.000Z</published>
     <updated>2026-12-19T14:41:41.000Z</updated>
     <summary>Praha · Haszno Score 69/100</summary>
   </entry>
@@ -72,6 +82,7 @@
     <title>PR executive – MSL Czech Republic</title>
     <id>https://haszno.com/hu/allasok/kulso/540870</id>
     <link href="https://haszno.com/hu/allasok/kulso/540870"/>
+    <published>2026-12-19T14:41:27.000Z</published>
     <updated>2026-12-19T14:41:27.000Z</updated>
     <summary>Praha · Haszno Score 69/100</summary>
   </entry>
@@ -79,6 +90,7 @@
     <title>Finanční controller (ž/m) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545369</id>
     <link href="https://haszno.com/hu/allasok/kulso/545369"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Tachov, Okres Tachov · Haszno Score 84/100</summary>
   </entry>
@@ -86,6 +98,7 @@
     <title>Seřizovač CNC (ž/m) - 40.000 - 50.000 Kč/měs. – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545368</id>
     <link href="https://haszno.com/hu/allasok/kulso/545368"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Tachov, Okres Tachov · Haszno Score 82/100</summary>
   </entry>
@@ -93,6 +106,7 @@
     <title>Přípravář pozemních staveb (ž/m) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545367</id>
     <link href="https://haszno.com/hu/allasok/kulso/545367"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Brno · Haszno Score 84/100</summary>
   </entry>
@@ -100,6 +114,7 @@
     <title>Stavbyvedoucí (ž/m), 50.000 - 90.000 Kč - služební vůz – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545366</id>
     <link href="https://haszno.com/hu/allasok/kulso/545366"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Brno, Jihomoravský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -107,6 +122,7 @@
     <title>Hlavní stavbyvedoucí (ž/m) , 70.000 - 100.000 Kč - služební vůz – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545365</id>
     <link href="https://haszno.com/hu/allasok/kulso/545365"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Brno, Jihomoravský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -114,6 +130,7 @@
     <title>Seřizovač vstřikovacích lisů (m/ž) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545364</id>
     <link href="https://haszno.com/hu/allasok/kulso/545364"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Tachov, Okres Tachov · Haszno Score 82/100</summary>
   </entry>
@@ -121,6 +138,7 @@
     <title>Kvalitář - Technik kvality (ž/m) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545363</id>
     <link href="https://haszno.com/hu/allasok/kulso/545363"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Tachov, Okres Tachov · Haszno Score 84/100</summary>
   </entry>
@@ -128,6 +146,7 @@
     <title>Projektový nákupčí (ž/m) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545362</id>
     <link href="https://haszno.com/hu/allasok/kulso/545362"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -135,6 +154,7 @@
     <title>Údržbář výrobních strojů (mechanik/seřizovač) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545361</id>
     <link href="https://haszno.com/hu/allasok/kulso/545361"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Cheb · Haszno Score 84/100</summary>
   </entry>
@@ -142,6 +162,7 @@
     <title>Elektromontér s cestováním (celý svět) – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541570</id>
     <link href="https://haszno.com/hu/allasok/kulso/541570"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -149,6 +170,7 @@
     <title>Stavbyvedoucí | volné pátky | auto k soukromým účelům – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541569</id>
     <link href="https://haszno.com/hu/allasok/kulso/541569"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -156,6 +178,7 @@
     <title>CNC obráběč | mzda až 60 000 Kč – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541568</id>
     <link href="https://haszno.com/hu/allasok/kulso/541568"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -163,6 +186,7 @@
     <title>Senior nákupčí – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541567</id>
     <link href="https://haszno.com/hu/allasok/kulso/541567"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 86/100</summary>
   </entry>
@@ -170,6 +194,7 @@
     <title>Předák směny | svařovna – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541566</id>
     <link href="https://haszno.com/hu/allasok/kulso/541566"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -177,6 +202,7 @@
     <title>Skladník/Expedient – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541565</id>
     <link href="https://haszno.com/hu/allasok/kulso/541565"/>
+    <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Olomoucký kraj · Haszno Score 82/100</summary>
   </entry>
@@ -184,6 +210,7 @@
     <title>Customer Success Lead pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀 – Edmund</title>
     <id>https://haszno.com/hu/allasok/kulso/540873</id>
     <link href="https://haszno.com/hu/allasok/kulso/540873"/>
+    <published>2026-12-18T15:12:48.000Z</published>
     <updated>2026-12-18T15:12:48.000Z</updated>
     <summary>Praha · Haszno Score 72/100</summary>
   </entry>
@@ -191,6 +218,7 @@
     <title>Senior AI Solutions Engineer – Qest technologies s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/540874</id>
     <link href="https://haszno.com/hu/allasok/kulso/540874"/>
+    <published>2026-12-18T14:13:22.000Z</published>
     <updated>2026-12-18T14:13:22.000Z</updated>
     <summary>Praha · Haszno Score 80/100</summary>
   </entry>
@@ -198,6 +226,7 @@
     <title>Data Engineer | Azure &amp; Databricks | Medior / Senior – Publicis Groupe</title>
     <id>https://haszno.com/hu/allasok/kulso/540875</id>
     <link href="https://haszno.com/hu/allasok/kulso/540875"/>
+    <published>2026-12-18T12:32:10.000Z</published>
     <updated>2026-12-18T12:32:10.000Z</updated>
     <summary>Praha · Haszno Score 74/100</summary>
   </entry>
@@ -205,6 +234,7 @@
     <title>Senior Media Strategist – Publicis Groupe</title>
     <id>https://haszno.com/hu/allasok/kulso/540876</id>
     <link href="https://haszno.com/hu/allasok/kulso/540876"/>
+    <published>2026-12-18T11:55:10.000Z</published>
     <updated>2026-12-18T11:55:10.000Z</updated>
     <summary>Praha · Haszno Score 74/100</summary>
   </entry>
@@ -212,6 +242,7 @@
     <title>Support Officer pro AppBlock (part-time) – Uživatelé. Reálný dopad. 🚀 – AppBlock</title>
     <id>https://haszno.com/hu/allasok/kulso/540877</id>
     <link href="https://haszno.com/hu/allasok/kulso/540877"/>
+    <published>2026-12-18T10:42:14.000Z</published>
     <updated>2026-12-18T10:42:14.000Z</updated>
     <summary>Hradec Králové · Haszno Score 69/100</summary>
   </entry>
@@ -219,6 +250,7 @@
     <title>Telefonický konzultant, špecialista na telemarketing v oblasti zdravotného turizmu pre Slovensko a Česko s dobrou znalosťou anglického jazyka. – Albamedica Sp. z o.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/547291</id>
     <link href="https://haszno.com/hu/allasok/kulso/547291"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>remote · Haszno Score 80/100</summary>
   </entry>
@@ -226,6 +258,7 @@
     <title>Farmaceut/farmaceutka - 6 týždňov dovolenky – APO Lékárna s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/547286</id>
     <link href="https://haszno.com/hu/allasok/kulso/547286"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
   </entry>
@@ -233,6 +266,7 @@
     <title>Servisní technik (elektro) technologií stravování pro jižní Moravu – PŘEDVÝBĚR.CZ a.s.</title>
     <id>https://haszno.com/hu/allasok/kulso/547284</id>
     <link href="https://haszno.com/hu/allasok/kulso/547284"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Brno - město · Haszno Score 82/100</summary>
   </entry>
@@ -240,6 +274,7 @@
     <title>Cybersecurity Lead Engineer – FEI Czech Republic s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/546383</id>
     <link href="https://haszno.com/hu/allasok/kulso/546383"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Vlastimila Pecha 1282, Brno-Černovice, Czechia · Haszno Score 81/100</summary>
   </entry>
@@ -247,6 +282,7 @@
     <title>HR Generalist (m/w) – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545371</id>
     <link href="https://haszno.com/hu/allasok/kulso/545371"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Blatná · Haszno Score 84/100</summary>
   </entry>
@@ -254,6 +290,7 @@
     <title>Pracovník / pracovnice výroby - ranní směna – HOFMANN WIZARD s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/545370</id>
     <link href="https://haszno.com/hu/allasok/kulso/545370"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Rakovník · Haszno Score 82/100</summary>
   </entry>
@@ -261,6 +298,7 @@
     <title>Finanční controller – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541578</id>
     <link href="https://haszno.com/hu/allasok/kulso/541578"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Ústecký kraj · Haszno Score 84/100</summary>
   </entry>
@@ -268,6 +306,7 @@
     <title>Kalič | Plzeň | až 60 000 Kč/měs. – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541577</id>
     <link href="https://haszno.com/hu/allasok/kulso/541577"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 82/100</summary>
   </entry>
@@ -275,6 +314,7 @@
     <title>Manažer externí výroby – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541576</id>
     <link href="https://haszno.com/hu/allasok/kulso/541576"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Plzeňský kraj · Haszno Score 86/100</summary>
   </entry>
@@ -282,6 +322,7 @@
     <title>Produktový inženýr junior | Zlín – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541575</id>
     <link href="https://haszno.com/hu/allasok/kulso/541575"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Zlínský kraj · Haszno Score 82/100</summary>
   </entry>
@@ -289,6 +330,7 @@
     <title>Projektový manažer pro technologické projekty – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541574</id>
     <link href="https://haszno.com/hu/allasok/kulso/541574"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Moravskoslezský kraj · Haszno Score 82/100</summary>
   </entry>
@@ -296,6 +338,7 @@
     <title>Seřizovač CNC | Stabilní práce a skvělé benefity – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541573</id>
     <link href="https://haszno.com/hu/allasok/kulso/541573"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Královéhradecký kraj · Haszno Score 82/100</summary>
   </entry>
@@ -303,6 +346,7 @@
     <title>Mistr výroby | Práce na 2 směny (R/O)! – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541572</id>
     <link href="https://haszno.com/hu/allasok/kulso/541572"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Jihomoravský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -310,6 +354,7 @@
     <title>Plánovač výroby do stabilní mezinárodní společnosti! – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/541571</id>
     <link href="https://haszno.com/hu/allasok/kulso/541571"/>
+    <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-18T00:00:00.000Z</updated>
     <summary>Jihomoravský kraj · Haszno Score 84/100</summary>
   </entry>
@@ -317,6 +362,7 @@
     <title>Data Engineer (m/f) – Trigema a.s.</title>
     <id>https://haszno.com/hu/allasok/kulso/540878</id>
     <link href="https://haszno.com/hu/allasok/kulso/540878"/>
+    <published>2026-12-17T12:49:22.000Z</published>
     <updated>2026-12-17T12:49:22.000Z</updated>
     <summary>Praha · Haszno Score 79/100</summary>
   </entry>
@@ -324,6 +370,7 @@
     <title>Promo Manager – Mancala Gaming s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/540879</id>
     <link href="https://haszno.com/hu/allasok/kulso/540879"/>
+    <published>2026-12-17T12:22:53.000Z</published>
     <updated>2026-12-17T12:22:53.000Z</updated>
     <summary>Praha · Haszno Score 84/100</summary>
   </entry>
@@ -331,6 +378,7 @@
     <title>Sales Consultant uLékaře.cz – uLékaře.cz s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/540881</id>
     <link href="https://haszno.com/hu/allasok/kulso/540881"/>
+    <published>2026-12-17T08:20:53.000Z</published>
     <updated>2026-12-17T08:20:53.000Z</updated>
     <summary>Praha · Haszno Score 80/100</summary>
   </entry>
@@ -338,6 +386,7 @@
     <title>🤖 AI Engineer pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀 – Edmund</title>
     <id>https://haszno.com/hu/allasok/kulso/540880</id>
     <link href="https://haszno.com/hu/allasok/kulso/540880"/>
+    <published>2026-12-17T08:09:58.000Z</published>
     <updated>2026-12-17T08:09:58.000Z</updated>
     <summary>Praha · Haszno Score 72/100</summary>
   </entry>
@@ -345,6 +394,7 @@
     <title>Senior Solutions Consultant – Bloomreach</title>
     <id>https://haszno.com/hu/allasok/kulso/484800</id>
     <link href="https://haszno.com/hu/allasok/kulso/484800"/>
+    <published>2026-12-17T02:41:21.000Z</published>
     <updated>2026-12-17T02:41:21.000Z</updated>
     <summary>remote · Haszno Score 80/100</summary>
   </entry>
@@ -352,6 +402,7 @@
     <title>Office Manager Portugal/Slovakia (for CEO office of premium brand company) – Sky Group Slovakia, s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/547488</id>
     <link href="https://haszno.com/hu/allasok/kulso/547488"/>
+    <published>2026-12-17T00:00:00.000Z</published>
     <updated>2026-12-17T00:00:00.000Z</updated>
     <summary>Cascais, Portugalsko · Haszno Score 82/100</summary>
   </entry>

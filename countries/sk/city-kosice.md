@@ -1,8 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-49 open jobs · 23 companies · Haszno Score 76/100
+52 open jobs · 26 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodno-technický/á referent/ka odbytu](https://haszno.com/hu/allasok/kulso/544416) – KONEX ELEKTRO s.r.o. – Dopravná 1, Košice · **77** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -15,6 +19,12 @@ Haszno Score: **82**/100
 Haszno Score: **71**/100
 
 - [Project Process Engineer Senior\_global team ( M/W)](https://haszno.com/hu/allasok/kulso/548767) – Košice · **71**
+
+## BIS audio, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Predaj Hi-Fi v Košiciach](https://haszno.com/hu/allasok/kulso/544820) – Požiarnická 4A, Košice · **79**
 
 ## ČSOB Finančná skupina (3)
 
@@ -79,6 +89,12 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Predajca / predajkyňa jazdených vozidiel](https://haszno.com/hu/allasok/kulso/547689) – Košice · **71**
+
+## KONEX ELEKTRO s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodno-technický/á referent/ka odbytu](https://haszno.com/hu/allasok/kulso/544416) – Dopravná 1, Košice · **77** · 🆕
 
 ## localhost s.r.o. (2)
 
@@ -155,6 +171,12 @@ Haszno Score: **64**/100
 Haszno Score: **77**/100
 
 - [Aplikačný špecialista / Aplikačná špecialistka – implementácia nemocničných informačných systémov](https://haszno.com/hu/allasok/kulso/548595) – Košice · **77**
+
+## TPA Slovensko (1)
+
+Haszno Score: **67**/100
+
+- [Účtovník/čka - naštartuj kariéru u nás!](https://haszno.com/hu/allasok/kulso/549148) – Štúrova 27, Košice · **67**
 
 ## WAGON SLOVAKIA Košice, a.s. (1)
 

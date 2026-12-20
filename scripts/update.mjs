@@ -1,6 +1,6 @@
 // Builds README.md (English), README.hu.md, countries/** (one page per country), feeds/*.xml (Atom, newest jobs)
 // and data/jobs.jsonl from the open postings on haszno.com.
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
 
 const SITE = 'https://haszno.com'
@@ -58,47 +58,6 @@ const posted = (j) => { const t = Date.parse(j.postedAt); return Number.isFinite
 const isNew = (j) => { const t = posted(j); return t > 0 && t <= NOW + 3_600_000 && NOW - t < 86_400_000 }
 const newest = (a, b) => posted(b) - posted(a) || b.id - a.id
 
-// ---------- Company names: one entry for the spellings of the same company ----------
-// Legal forms are stripped only to compare names; two different legal forms (Aman Kft. / Aman d.o.o.) stay apart.
-const LEGAL = /[\s,.]+(kft|zrt|nyrt|bt|kkt|spol\.? ?s ?r\.? ?o|s\.? ?r\.? ?o|a\.? ?s|inc|ltd|llc|gmbh|ag|plc|d\.? ?o\.? ?o|sp\.? ?z ?o\.? ?o|corp|corporation|limited|b\.? ?v|s\.? ?p\.? ?a|iskolaszovetkezet|szovetkezet)\.?$/
-const splitName = (name) => {
-  let rest = ` ${fold(name)}`
-  let suffix = ''
-  for (let m; (m = rest.match(LEGAL));) { suffix ||= m[1].replace(/[^a-z]/g, '').replace(/^iskolaszovetkezet$/, 'szovetkezet'); rest = rest.slice(0, m.index) }
-  return { base: rest.replace(/&/g, '').replace(/[^\p{L}\p{N}]+/gu, '') || fold(name), suffix }
-}
-// Some boards split the company name and put its last word in the location ("Mads Marton Aron" + "Iskolaszovetkezet").
-const ORG_WORD = /^(iskolasz[oö]vetkezet|sz[oö]vetkezet|services|group)$/i
-const companyText = (j) => { const loc = clean(j.location); return (clean(j.company) || 'No company name') + (ORG_WORD.test(loc) ? ` ${loc.replace(/^iskolaszovetkezet$/i, 'Iskolaszövetkezet').replace(/^szovetkezet$/i, 'Szövetkezet')}` : '') }
-const spellings = new Map() // base → Map(suffix → Map(name → jobs))
-for (const j of jobs) {
-  const name = companyText(j)
-  const { base, suffix } = splitName(name)
-  const bySuffix = spellings.get(base) ?? new Map()
-  const names = bySuffix.get(suffix) ?? new Map()
-  names.set(name, (names.get(name) ?? 0) + 1)
-  bySuffix.set(suffix, names)
-  spellings.set(base, bySuffix)
-}
-const nicer = ([a, n], [b, m]) => m - n || (splitName(b).suffix ? 1 : 0) - (splitName(a).suffix ? 1 : 0) ||
-  (fold(b) !== b.toLowerCase()) - (fold(a) !== a.toLowerCase()) || (b !== b.toLowerCase()) - (a !== a.toLowerCase()) || b.length - a.length || byName(a, b)
-const companyOf = new Map() // spelling → { key, name }
-for (const [base, bySuffix] of spellings) {
-  const legal = [...bySuffix.keys()].filter(Boolean)
-  const classes = new Map()
-  for (const [suffix, names] of bySuffix) {
-    const cls = suffix || (legal.length === 1 ? legal[0] : '')
-    const all = classes.get(cls) ?? new Map()
-    for (const [name, n] of names) all.set(name, (all.get(name) ?? 0) + n)
-    classes.set(cls, all)
-  }
-  for (const [cls, names] of classes) {
-    const display = [...names].sort(nicer)[0][0]
-    for (const name of names.keys()) companyOf.set(name, { key: `${base}|${cls}`, name: display })
-  }
-}
-const company = (j) => companyOf.get(companyText(j))
-
 // ---------- Countries ----------
 const INTL = 'international'
 const NONE = 'no-country'
@@ -116,6 +75,55 @@ const countryOf = (j) => {
 const label = (code, lang) => code === INTL ? (lang === 'hu' ? 'Nemzetközi, több országban vagy világszerte' : 'International, several countries or worldwide')
   : code === NONE ? (lang === 'hu' ? 'Ország nincs megadva' : 'Country not given') : countryName(code, lang)
 
+// ---------- Company names: one entry for the spellings of the same company ----------
+// Legal forms are stripped only to compare names; two different legal forms (Aman Kft. / Aman d.o.o.) stay apart.
+const LEGAL = /[\s,.]+(kft|zrt|nyrt|bt|kkt|spol\.? ?s ?r\.? ?o|s\.? ?r\.? ?o|a\.? ?s|inc|ltd|llc|gmbh|ag|plc|d\.? ?o\.? ?o|sp\.? ?z ?o\.? ?o|corp|corporation|limited|b\.? ?v|s\.? ?p\.? ?a|iskolaszovetkezet|szovetkezet)\.?$/
+const splitName = (name) => {
+  let rest = ` ${fold(name)}`
+  let suffix = ''
+  for (let m; (m = rest.match(LEGAL));) { suffix ||= m[1].replace(/[^a-z]/g, '').replace(/^iskolaszovetkezet$/, 'szovetkezet'); rest = rest.slice(0, m.index) }
+  return { base: rest.replace(/&/g, '').replace(/[^\p{L}\p{N}]+/gu, '') || fold(name), suffix }
+}
+// Some boards split the company name and put its last word in the location ("Mads Marton Aron" + "Iskolaszovetkezet").
+const ORG_WORD = /^(iskolasz[oö]vetkezet|sz[oö]vetkezet|services|group)$/i
+const companyText = (j) => { const loc = clean(j.location); return (clean(j.company) || 'No company name') + (ORG_WORD.test(loc) ? ` ${loc.replace(/^iskolaszovetkezet$/i, 'Iskolaszövetkezet').replace(/^szovetkezet$/i, 'Szövetkezet')}` : '') }
+const spellings = new Map() // base → Map(suffix → Map(name → { n, places }))
+for (const j of jobs) {
+  const name = companyText(j)
+  const { base, suffix } = splitName(name)
+  const bySuffix = spellings.get(base) ?? new Map()
+  const names = bySuffix.get(suffix) ?? new Map()
+  const entry = names.get(name) ?? { n: 0, places: new Set() }
+  entry.n++
+  entry.places.add(countryOf(j))
+  names.set(name, entry)
+  bySuffix.set(suffix, names)
+  spellings.set(base, bySuffix)
+}
+const nicer = ([a, n], [b, m]) => m - n || (splitName(b).suffix ? 1 : 0) - (splitName(a).suffix ? 1 : 0) ||
+  (fold(b) !== b.toLowerCase()) - (fold(a) !== a.toLowerCase()) || (b !== b.toLowerCase()) - (a !== a.toLowerCase()) || b.length - a.length || byName(a, b)
+const companyOf = new Map() // spelling → { key, name }
+for (const [base, bySuffix] of spellings) {
+  const legal = [...bySuffix.keys()].filter(Boolean)
+  // A name without a legal form joins the only legal entity of that name, but only when they share a country page:
+  // "Codex" in Brazil is not "Codex Zrt." in Hungary.
+  const legalPlaces = new Set(legal.length === 1 ? [...bySuffix.get(legal[0]).values()].flatMap((e) => [...e.places]) : [])
+  const classes = new Map()
+  for (const [suffix, names] of bySuffix) {
+    for (const [name, e] of names) {
+      const cls = suffix || ([...e.places].some((p) => legalPlaces.has(p)) ? legal[0] : '')
+      const all = classes.get(cls) ?? new Map()
+      all.set(name, (all.get(name) ?? 0) + e.n)
+      classes.set(cls, all)
+    }
+  }
+  for (const [cls, names] of classes) {
+    const display = [...names].sort(nicer)[0][0]
+    for (const name of names.keys()) companyOf.set(name, { key: `${base}|${cls}`, name: display })
+  }
+}
+const company = (j) => companyOf.get(companyText(j))
+
 // ---------- Places: drop locations that are really part of the company name, find the city in the title ----------
 const placeOf = new Map()
 for (const j of jobs) {
@@ -125,23 +133,26 @@ for (const j of jobs) {
   placeOf.set(j.id, loc)
 }
 const NOT_CITY = new Set(['europe', 'global', 'emea', 'cee', ...[...new Set(jobs.flatMap(codes))].filter(isCountry).flatMap((c) => [fold(countryName(c, 'en')), fold(countryName(c, 'hu'))])])
+// The first part of a location that reads as a place name: "Dopravná 1, Košice" → Košice, "821 09 Bratislava" → Bratislava.
+const cityPart = (loc) => loc.split(',').map((part) => part.trim().replace(/^[\d\s-]+/, '').trim())
+  .find((part) => part && !/\d/.test(part) && !NOT_CITY.has(fold(part))) ?? ''
 const cityOf = new Map() // id → city name, for the detailed countries
 for (const code of DETAILED) {
   const list = jobs.filter((j) => countryOf(j) === code)
   const spelled = new Map() // folded city → Map(spelling → n)
   for (const j of list) {
-    const city = placeOf.get(j.id).split(',')[0].trim()
-    if (!city || /\d/.test(city) || NOT_CITY.has(fold(city))) continue
+    const city = cityPart(placeOf.get(j.id))
+    if (!city) continue
     const m = spelled.get(fold(city)) ?? new Map()
     m.set(city, (m.get(city) ?? 0) + 1)
     spelled.set(fold(city), m)
   }
-  const cities = new Map([...spelled].filter(([key]) => key.replace(/[^a-z]/g, '').length >= 4)
-    .map(([key, m]) => [key, [...m].sort(nicer)[0][0]]))
-  const inTitle = [...cities.keys()].sort((a, b) => b.length - a.length)
+  const cities = new Map([...spelled].map(([key, m]) => [key, [...m].sort(nicer)[0][0]]))
+  // Short names (Érd, Vác) are fine as a location but too ambiguous to look for in a title.
+  const inTitle = [...cities.keys()].filter((key) => key.replace(/[^a-z]/g, '').length >= 4).sort((a, b) => b.length - a.length)
     .map((key) => [key, new RegExp(`(^|[^\\p{L}])${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'u')])
   for (const j of list) {
-    const own = fold(placeOf.get(j.id).split(',')[0].trim())
+    const own = fold(cityPart(placeOf.get(j.id)))
     let city = cities.get(own)
     if (!city && !own) { const hit = inTitle.find(([, re]) => re.test(fold(j.title))); if (hit) city = cities.get(hit[0]) }
     if (city) cityOf.set(j.id, city)
@@ -178,10 +189,10 @@ const initial = (name) => {
   return /[A-Z]/.test(ch) ? ch : '#'
 }
 const totalsLine = (list, companies) => `${num(list.length)} open jobs · ${num(companies)} companies${score(list) === null ? '' : ` · Haszno Score ${score(list)}/100`}${list.some(isNew) ? ` · 🆕 ${num(list.filter(isNew).length)} new in 24 h` : ''}`
-const newSection = (list) => {
+const newSection = (list, more = 'marked 🆕 below') => {
   const fresh = list.filter(isNew).sort(newest)
   if (!fresh.length) return ''
-  return `## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (${num(fresh.length)})\n\n${fresh.slice(0, NEW_LIST).map((j) => line(j, true)).join('\n')}${fresh.length > NEW_LIST ? `\n- … ${num(fresh.length - NEW_LIST)} more, marked 🆕 below` : ''}\n\n`
+  return `## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (${num(fresh.length)})\n\n${fresh.slice(0, NEW_LIST).map((j) => line(j, true)).join('\n')}${fresh.length > NEW_LIST ? `\n- … ${num(fresh.length - NEW_LIST)} more, ${more}` : ''}\n\n`
 }
 
 // ---------- Writing ----------
@@ -231,11 +242,13 @@ const SECTORS = {
   takaritas: ['Cleaning', 'Takarítás'], ugyfelszolgalat: ['Customer service', 'Ügyfélszolgálat'], vendeglatas: ['Hospitality', 'Vendéglátás'],
 }
 const sectorName = (code) => both(...(SECTORS[code] ?? [code || 'Other', code || 'Egyéb']))
-const isStudent = (j) => j.employment === 'alkalmi' || /di[aá]kmunka|student job|brigáda|brigada|iskolasz[oö]vetkezet/i.test(`${j.title} ${j.company}`)
+const isStudent = (j) => j.employment === 'alkalmi' || /di[aá]kmunka|student job|brigáda|brigada|iskolasz[oö]vetkezet/i.test(`${j.title} ${companyText(j)}`)
 
 // ---------- Pages ----------
 await rm('companies', { recursive: true, force: true })
 await rm('countries', { recursive: true, force: true })
+const oldFeeds = new Map()
+for (const f of await readdir('feeds').catch(() => [])) if (f.endsWith('.xml')) oldFeeds.set(f.slice(0, -4), await readFile(`feeds/${f}`, 'utf8'))
 await rm('feeds', { recursive: true, force: true })
 await mkdir('data', { recursive: true })
 
@@ -300,9 +313,11 @@ for (const country of countries) {
     sectorRows.push({ name: sectorName(sector), n: list.length, fresh: list.filter(isNew).length, file: files[0].file })
   }
   const students = country.jobs.filter(isStudent)
+  country.links = { city: true }
   if (students.length) {
     const files = await companyBook(`${dir}/student`, `${both('Student and casual work', 'Diákmunka, alkalmi munka')} · ${title}`, `${totalsLine(students, groupByCompany(students).length)}\n\n`, students, null, newSection(students))
     sectorRows.unshift({ name: `**${both('Student and casual work', 'Diákmunka, alkalmi munka')}**`, n: students.length, fresh: students.filter(isNew).length, file: files[0].file })
+    country.links.student = files[0].file
   }
   const remote = jobs.filter((j) => countryOf(j) === INTL && j.remote && !j.worldwide && codes(j).includes(code))
   let remoteFile = null
@@ -310,6 +325,7 @@ for (const country of countries) {
     const files = await companyBook(`${dir}/remote`, `${both('Remote work open from here', 'Innen is végezhető távmunka')} · ${title}`,
       `${totalsLine(remote, groupByCompany(remote).length)}\n\n${both('Remote jobs advertised in several countries, this one included.', 'Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel.')} ${both('Worldwide remote jobs are on the international page.', 'A világszerte végezhetők a nemzetközi oldalon vannak.')}\n\n`, remote, null, newSection(remote))
     remoteFile = files[0].file
+    country.links.remote = remoteFile
   }
   country.remote = remote.length
 
@@ -331,32 +347,38 @@ ${table(cityRows)}
 
 ${table(sectorRows)}
 
-${newSection(country.jobs).trimEnd()}
+${newSection(country.jobs, `marked 🆕 in [the company list](${rel(companyFiles[0].file)})`).trimEnd()}
 `
   await put(`countries/${slug}.md`, overview)
   country.files = [{ file: `countries/${slug}.md`, range: '' }]
 }
 
 // ---------- Feeds: the newest jobs, one Atom file per country and one for everything ----------
+// A feed's <updated> moves only when its entries change, so readers see a real revision and quiet hours make no commit.
+const UPDATED = /<updated>[^<]*<\/updated>/
 const feed = async (name, title, list) => {
   const items = [...list].sort(newest).slice(0, FEED_SIZE)
-  const updated = new Date(posted(items[0] ?? {}) || 0).toISOString()
-  await put(`feeds/${name}.xml`, `<?xml version="1.0" encoding="utf-8"?>
+  const body = (updated) => `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>${xml(`Amazing Jobs – ${title}`)}</title>
   <id>${RAW}/feeds/${name}.xml</id>
   <link rel="self" href="${RAW}/feeds/${name}.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>${SITE}</uri></author>
   <updated>${updated}</updated>
 ${items.map((j) => `  <entry>
     <title>${xml(`${j.title} – ${company(j).name}`)}</title>
     <id>${SITE}/hu/allasok/kulso/${j.id}</id>
     <link href="${SITE}/hu/allasok/kulso/${j.id}"/>
+    <published>${new Date(posted(j) || 0).toISOString()}</published>
     <updated>${new Date(posted(j) || 0).toISOString()}</updated>
     <summary>${xml([placeOf.get(j.id), j.remote ? 'remote' : '', hasScore(j) ? `Haszno Score ${j.score}/100` : ''].filter(Boolean).join(' · '))}</summary>
   </entry>`).join('\n')}
 </feed>
-`)
+`
+  const old = oldFeeds.get(name)
+  const same = old && old.replace(UPDATED, '') === body('').replace(UPDATED, '')
+  await put(`feeds/${name}.xml`, same ? old : body(new Date(NOW).toISOString()))
 }
 await feed('all', 'all countries', jobs)
 for (const c of countries) await feed(c.code.toLowerCase(), label(c.code, 'en'), c.jobs)
@@ -379,7 +401,7 @@ const TEXT = {
     intro: 'Every open job on [Haszno](https://haszno.com), one page per country, grouped by company. Updated automatically every hour.',
     other: '[Magyarul](README.hu.md)', search: 'Search all jobs on Haszno',
     totals: (f) => `${f(jobs.length)} open jobs · ${f(allCompanies.length)} companies · ${f(remoteCount)} remote · 🆕 ${f(freshCount)} new in 24 h`,
-    quick: (hu, sk) => `**Hungary:** [overview](countries/hu.md) · [by city](countries/hu.md#by-city--települések-szerint) · [student work](countries/hu/student.md) · [remote from Hungary](countries/hu/remote.md) (${hu})  \n**Slovakia:** [overview](countries/sk.md) · [by city](countries/sk.md#by-city--települések-szerint) · [student work](countries/sk/student.md) · [remote from Slovakia](countries/sk/remote.md) (${sk})`,
+    quick: { overview: 'overview', city: 'by city', student: 'student work', remote: 'remote work open from here' },
     changed: 'Last change', top: 'Companies with the most open jobs', company: 'Company', open: 'Open jobs', score: 'Haszno Score', fresh: '🆕 24 h', feed: 'Feed',
     scoreText: 'Haszno Score (0–100): how many checkable signs say that a job posting is real and still open: its source, age, level of detail, an identifiable employer. A company gets the average of its open jobs. It is an automatic estimate from public data, not a verdict on the employer.',
     byCountry: 'Jobs by country', country: 'Country', companies: 'Companies',
@@ -391,7 +413,7 @@ const TEXT = {
     intro: 'A [Hasznón](https://haszno.com) nyitva lévő összes állás, országonként külön oldalon, cégek szerint. Óránként magától frissül.',
     other: '[English](README.md)', search: 'Keresés az összes állás között a Hasznón',
     totals: (f) => `${f(jobs.length)} nyitott állás · ${f(allCompanies.length)} cég · ${f(remoteCount)} távmunka · 🆕 ${f(freshCount)} új az elmúlt 24 órában`,
-    quick: (hu, sk) => `**Magyarország:** [áttekintés](countries/hu.md) · [települések](countries/hu.md#by-city--települések-szerint) · [diákmunka](countries/hu/student.md) · [innen is végezhető távmunka](countries/hu/remote.md) (${hu})  \n**Szlovákia:** [áttekintés](countries/sk.md) · [települések](countries/sk.md#by-city--települések-szerint) · [diákmunka](countries/sk/student.md) · [innen is végezhető távmunka](countries/sk/remote.md) (${sk})`,
+    quick: { overview: 'áttekintés', city: 'települések', student: 'diákmunka', remote: 'innen is végezhető távmunka' },
     changed: 'Utolsó változás', top: 'Cégek a legtöbb nyitott állással', company: 'Cég', open: 'Nyitott állás', score: 'Haszno-pontszám', fresh: '🆕 24 óra', feed: 'Hírcsatorna',
     scoreText: 'Haszno-pontszám (0–100): mennyi ellenőrizhető jel szól amellett, hogy a hirdetés valódi és még nyitva van: a forrása, a kora, a részletessége, az azonosítható munkáltató. A cég a nyitott állásai átlagát kapja. Automatikus becslés nyilvános adatokból, nem ítélet a munkáltatóról.',
     byCountry: 'Állások országonként', country: 'Ország', companies: 'Cég',
@@ -400,11 +422,16 @@ const TEXT = {
     note: 'A hirdetések a munkáltatókéi és az eredeti állásoldalakéi. A linkek a Haszno állásoldalára visznek, onnan lehet továbbmenni az eredeti hirdetésre és jelentkezni. Egy cégnév különböző írásmódjai egy cégként jelennek meg.',
   },
 }
-const remoteOf = (code, lang) => num(countries.find((c) => c.code === code)?.remote ?? 0, lang)
+// Shortcuts to the detailed country pages, only to the pages this run wrote.
+const quick = (t, lang) => countries.filter((c) => c.links).map((c) => `**${md(countryName(c.code, lang))}:** ${[
+  `[${t.quick.overview}](countries/${c.code.toLowerCase()}.md)`,
+  `[${t.quick.city}](countries/${c.code.toLowerCase()}.md#by-city--települések-szerint)`,
+  c.links.student && `[${t.quick.student}](${c.links.student})`,
+  c.links.remote && `[${t.quick.remote}](${c.links.remote}) (${num(c.remote, lang)})`,
+].filter(Boolean).join(' · ')}`).join('  \n')
 for (const [lang, t] of Object.entries(TEXT)) {
   const f = (n) => num(n, lang)
   const now = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'hu-HU', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Budapest' }).format(new Date(NOW))
-  const hasDetail = DETAILED.every((code) => countries.some((c) => c.code === code && c.remote !== undefined))
   await writeFile(lang === 'en' ? 'README.md' : 'README.hu.md', `# Amazing Jobs
 
 ${t.intro}
@@ -414,7 +441,7 @@ ${t.intro}
 **${t.totals(f)}**
 
 ${t.changed}: ${now} (Budapest)
-${hasDetail ? `\n${t.quick(remoteOf('HU', lang), remoteOf('SK', lang))}\n` : ''}
+${quick(t, lang) ? `\n${quick(t, lang)}\n` : ''}
 ## ${t.byCountry}
 
 ${t.countryNote}

@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-186 open jobs · 72 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+205 open jobs · 85 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,6 +54,18 @@ Haszno Score: **82**/100
 - [Špecialista oddelenia (ž/m) - Bratislava, Karadžičova ul.](https://haszno.com/hu/allasok/kulso/546928) – Bratislava · **82**
 - [Špecialista oddelenia (ž/m) - Bratislava, Petržalka](https://haszno.com/hu/allasok/kulso/546926) – Bratislava · **82**
 
+## Bratislavské centrum služieb (1)
+
+Haszno Score: **69**/100
+
+- [IT špecialista\*ka/ školiteľ\*ka pre mestské organizácie](https://haszno.com/hu/allasok/kulso/548605) – Miletičova 21, Bratislava · **69**
+
+## Casa Slovensko n.o. (1)
+
+Haszno Score: **71**/100
+
+- [Opatrovateľ/ka bez kurzu / s kurzom 12 hod. zmeny](https://haszno.com/hu/allasok/kulso/549721) – Heydukova 14, Bratislava · **71**
+
 ## Čerpacie stanice OMV Slovensko (1)
 
 Haszno Score: **62**/100
@@ -65,6 +77,12 @@ Haszno Score: **62**/100
 Haszno Score: **74**/100
 
 - [Sr. Gameplay CAPTURE Artist with Unity](https://haszno.com/hu/allasok/kulso/543815) – Bratislava · **74**
+
+## Colette Boutique s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Kuchár/ Kuchárka - COLETTE francúzska reštaurácia v Bratislave](https://haszno.com/hu/allasok/kulso/547883) – Krížna 8, Bratislava · **69**
 
 ## COMPEL INDUSTRIES s. r. o. (1)
 
@@ -207,6 +225,12 @@ Haszno Score: **78**/100
 Haszno Score: **82**/100
 
 - [Špecialista audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/548101) – Bratislava · **82**
+
+## Ing. Milan Singhofer s.r.o. - Broker Consulting, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Finance &amp; Back Office Asistent pre regionálneho riaditeľa v Bratislave](https://haszno.com/hu/allasok/kulso/547528) – Trnavská cesta 3, Bratislava · **79**
 
 ## Inštitút bankového vzdelávania NBS, n. o. (1)
 
@@ -396,6 +420,12 @@ Haszno Score: **69**/100
 
 - [Office Star\: Hľadá sa komunikatívny/a recepčný/á na plný úväzok](https://haszno.com/hu/allasok/kulso/548777) – Bratislava · **69**
 
+## Philip Morris Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Sr Business Planning Manager](https://haszno.com/hu/allasok/kulso/549856) – Galvaniho 19, Bratislava · **79**
+
 ## Pôdohospodárska Platobná Agentúra (1)
 
 Haszno Score: **71**/100
@@ -445,6 +475,25 @@ Haszno Score: **70**/100
 
 - [Marketing Segment Manager - TV Squad (f/m)](https://haszno.com/hu/allasok/kulso/546359) – Bratislava · **70**
 
+## Slovenská Humanitná Rada (2)
+
+Haszno Score: **72**/100
+
+- [Sociálny/a pracovník/čka v integrácii osôb s medzinárodnou ochranou](https://haszno.com/hu/allasok/kulso/548943) – Budyšínska 1, Bratislava · **70**
+- [Marketingový a komunikačný pracovník](https://haszno.com/hu/allasok/kulso/546374) – Budyšínska 1, Bratislava · **74**
+
+## Slovenská legálna metrológia (1)
+
+Haszno Score: **73**/100
+
+- [Skúšobný technik/Skúšobná technička](https://haszno.com/hu/allasok/kulso/548775) – Geologická 1, Bratislava · **73**
+
+## Slovenská technická univerzita (1)
+
+Haszno Score: **71**/100
+
+- [Špecialista / Špecialistka odmeňovania a benefitov (ekonomika práce)](https://haszno.com/hu/allasok/kulso/546375) – Vazovova 5, Bratislava · **71**
+
 ## Slovenské elektrárne, a.s. (1)
 
 Haszno Score: **82**/100
@@ -463,6 +512,12 @@ Haszno Score: **70**/100
 
 - [Group Optimization Analyst](https://haszno.com/hu/allasok/kulso/549719) – Bratislava · **70**
 - [Credit Management – Global Process Owner](https://haszno.com/hu/allasok/kulso/547707) – Bratislava · **70**
+
+## Smartility s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Dispečer/ka - Brigáda vhodná aj pre dôchodcov](https://haszno.com/hu/allasok/kulso/548597) – Dunajská 32, Bratislava · **75**
 
 ## Smollan s. r. o. (1)
 
@@ -507,6 +562,19 @@ Haszno Score: **71**/100
 
 - [Koordinátorka/koordinátor EURAXESS centra UK](https://haszno.com/hu/allasok/kulso/547892) – Bratislava · **71**
 
+## Váš Lekár, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Lekár/lekárka v špecializácii endokrinológia, Poliklinika Váš Lekár v Bratislave](https://haszno.com/hu/allasok/kulso/550028) – Pribinova 40, Bratislava · **79**
+
+## VIAGEM a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Odhadca nehnuteľností pre slovenský trh](https://haszno.com/hu/allasok/kulso/545218) – Gorkého 205/3, Bratislava · **78**
+- [Office manager/ka](https://haszno.com/hu/allasok/kulso/544610) – Gorkého 205/3, Bratislava · **80**
+
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
 Haszno Score: **78**/100
@@ -521,6 +589,22 @@ Haszno Score: **74**/100
 - [Lekár/lekárka](https://haszno.com/hu/allasok/kulso/550029) – Bratislava · **74**
 - [Biznis analytik/analytička pre elektronické služby a reporting](https://haszno.com/hu/allasok/kulso/548103) – Bratislava · **72**
 - [IT analytik/analytička](https://haszno.com/hu/allasok/kulso/548100) – Bratislava · **74**
+
+## Wood &amp; Company, a.s. (5)
+
+Haszno Score: **82**/100
+
+- [Real Estate Investment Analyst - Bratislava, Slovensko](https://haszno.com/hu/allasok/kulso/549130) – Gorkého 4, Bratislava · **80**
+- [Investment Analyst - Bratislava, Slovensko](https://haszno.com/hu/allasok/kulso/546913) – Gorkého 4, Bratislava · **82**
+- [Finance Analyst – pozícia pre študenta/ študentku - Bratislava, Slovensko](https://haszno.com/hu/allasok/kulso/546912) – Gorkého 4, Bratislava · **82**
+- [Senior Associate - Bratislava, Slovensko](https://haszno.com/hu/allasok/kulso/546749) – Gorkého 4, Bratislava · **84**
+- [Investment Associate - Bratislava, Slovensko](https://haszno.com/hu/allasok/kulso/546748) – Gorkého 4, Bratislava · **82**
+
+## WOODCOTE GROUP a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Marketingový asistent / Marketingová asistentka (dlhodobá brigáda pre študenta VŠ)](https://haszno.com/hu/allasok/kulso/547695) – Vajnorská 135, Bratislava · **79**
 
 ## XXXLutz (2)
 

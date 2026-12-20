@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-24 open jobs · 13 companies · Haszno Score 73/100
+26 open jobs · 14 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,13 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Operations Manažér/Manažérka](https://haszno.com/hu/allasok/kulso/547696) – Nitra · **74**
+
+## DIECÉZNA CHARITA NITRA (2)
+
+Haszno Score: **73**/100
+
+- [Charitatívno-sociálny pracovník / charitatívno-sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/544605) – Štúrova 57, Nitra · **72**
+- [technický pracovník - správca budovy](https://haszno.com/hu/allasok/kulso/544604) – Štúrova 57, Nitra · **74**
 
 ## FireBrama Technologies, s. r. o. (1)
 

@@ -322,7 +322,7 @@ Haszno Score: **75**/100
 - [Project Manager – Fit-Out](https://haszno.com/hu/allasok/kulso/547643) – București · **78**
 - [Inginer Coordonator / Sef de Echipa Santier](https://haszno.com/hu/allasok/kulso/547639) – București · **74**
 
-## ICON (1)
+## ICON plc (1)
 
 Haszno Score: **73**/100
 
@@ -398,7 +398,7 @@ Haszno Score: **71**/100
 
 - [Commodity Buyer](https://haszno.com/hu/allasok/kulso/546874) – Timișoara · **71**
 
-## Manpower Kft. (1)
+## Manpower (1)
 
 Haszno Score: **69**/100
 

@@ -1,8 +1,14 @@
 # Trnava · Slovakia – Szlovákia
 
-20 open jobs · 13 companies · Haszno Score 75/100
+27 open jobs · 19 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Aqua Wellness Trnava, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Pomocný/á kuchár/ ka](https://haszno.com/hu/allasok/kulso/550039) – Rybníková 16, Trnava · **69**
 
 ## DUPOS INVEST, a.s. (1)
 
@@ -75,12 +81,43 @@ Haszno Score: **80**/100
 
 - [Hlavný sklad - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/550092) – Trnava · **80**
 
+## Prvý domov s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Fix 2 000 € brutto na TPP \| Telefonická obchodníčka – obchodník](https://haszno.com/hu/allasok/kulso/544824) – Zelený kríčok 2, Trnava · **71**
+
+## Radaflex s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Operátor/ka tlače - obsluha flexografického stroja](https://haszno.com/hu/allasok/kulso/547526) – Coburgova 84, Trnava · **82**
+- [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/547513) – Ulica Coburgova 84, Trnava · **82**
+
+## Revol TT Consulting s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [CNC sustružník/čka](https://haszno.com/hu/allasok/kulso/547129) – Vlárska 28, Trnava · **79**
+
+## Rodinný detský domov n.o. (1)
+
+Haszno Score: **71**/100
+
+- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/545978) – Bratislavská 8, Trnava · **71**
+
 ## TRANSFER \| Personálna agentúra (2)
 
 Haszno Score: **72**/100
 
 - [Voľné pozície pre operátorov/operátorky výroby v Seredi na 3 zmeny, doprava TT GA SA ! !](https://haszno.com/hu/allasok/kulso/547319) – Trnava · **72**
 - [Hľadáme pomocného pracovníka na január a február do Cífera\|+ Benefity](https://haszno.com/hu/allasok/kulso/547314) – Trnava · **72**
+
+## ÚJV Řež, a. s. (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista pre projektovanie a návrh technologických systémov – záložného elektrického na](https://haszno.com/hu/allasok/kulso/549351) – Hviezdoslavova 225/4, Trnava · **67**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 

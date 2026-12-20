@@ -2386,7 +2386,7 @@ Haszno Score: **71**/100
 
 - [MarCom Lead](https://haszno.com/hu/allasok/kulso/80437) – remote · **71**
 
-## Cushman Wakefield Kft. (1)
+## Cushman &amp; Wakefield (1)
 
 Haszno Score: **82**/100
 
