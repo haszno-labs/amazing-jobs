@@ -1,0 +1,145 @@
+# Argentina – Argentína
+
+35 open jobs · 21 companies · Haszno Score 75/100
+
+[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+
+## 3Y Health (5)
+
+Haszno Score: **75**/100
+
+- [AI Product Engineer](https://haszno.com/hu/allasok/kulso/406067) – Argentina · remote · **75**
+- [Founding Engineer](https://haszno.com/hu/allasok/kulso/406065) – Argentina · remote · **75**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/406063) – Argentina · remote · **75**
+- [Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/406062) – Argentina · remote · **75**
+- [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/406058) – Argentina · remote · **75**
+
+## Baufest (1)
+
+Haszno Score: **70**/100
+
+- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
+
+## Binance (1)
+
+Haszno Score: **77**/100
+
+- [Customer Service Representative ( Spanish / English)](https://haszno.com/hu/allasok/kulso/389244) – Argentina · remote · **77**
+
+## CookUnity (2)
+
+Haszno Score: **78**/100
+
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **82**
+- [Control Tower Supervisor](https://haszno.com/hu/allasok/kulso/376424) – Argentina · remote · **73**
+
+## CRAFTSMAN+ (1)
+
+Haszno Score: **66**/100
+
+- [Rich Media Designer](https://haszno.com/hu/allasok/kulso/389252) – Argentina · remote · **66**
+
+## DHNN (1)
+
+Haszno Score: **70**/100
+
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **70**
+
+## Elevenlabs (1)
+
+Haszno Score: **82**/100
+
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82**
+
+## Genius Sports (1)
+
+Haszno Score: **71**/100
+
+- [Lead Officiating Manager – Argentina (SAOT)](https://haszno.com/hu/allasok/kulso/389167) – Argentina · remote · **71**
+
+## Hopper (1)
+
+Haszno Score: **73**/100
+
+- [Account Executive, HTS](https://haszno.com/hu/allasok/kulso/372035) – Argentina · remote · **73**
+
+## Kenny Habetz Injury Law (1)
+
+Haszno Score: **73**/100
+
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73**
+
+## Mural (1)
+
+Haszno Score: **75**/100
+
+- [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **75**
+
+## Newsweek (6)
+
+Haszno Score: **76**/100
+
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **80**
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **78**
+- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/443379) – Argentina · remote · **75**
+- [Magazine Designer](https://haszno.com/hu/allasok/kulso/443377) – Argentina · remote · **77**
+- [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **73**
+- [Director of Technology, Ad Tech](https://haszno.com/hu/allasok/kulso/410328) – Argentina · remote · **71**
+
+## On City (1)
+
+Haszno Score: **75**/100
+
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75**
+
+## Particle41 (2)
+
+Haszno Score: **73**/100
+
+- [Devops Engineer (AWS)](https://haszno.com/hu/allasok/kulso/406066) – Argentina · remote · **73**
+- [Data Engineer (Tableau)](https://haszno.com/hu/allasok/kulso/406057) – Argentina · remote · **73**
+
+## R/GA (1)
+
+Haszno Score: **73**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73**
+
+## Silver.dev (2)
+
+Haszno Score: **79**/100
+
+- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **80**
+- [Stardex - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/443383) – Argentina · remote · **77**
+
+## Software Mind (1)
+
+Haszno Score: **70**/100
+
+- [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **70**
+
+## Unilever (1)
+
+Haszno Score: **70**/100
+
+- [Field Sales Supervisor\_Modern Trade](https://haszno.com/hu/allasok/kulso/381156) – Argentina · **70**
+
+## Welo Global (3)
+
+Haszno Score: **82**/100
+
+- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **85**
+- [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **81**
+- [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **81**
+
+## Welocalize (1)
+
+Haszno Score: **56**/100
+
+- [Ads Quality Rater - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/79671) – Argentina · remote · **56**
+
+## Youtooz (1)
+
+Haszno Score: **73**/100
+
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **73**

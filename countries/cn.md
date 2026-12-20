@@ -1,0 +1,66 @@
+# China – Kína
+
+11 open jobs · 10 companies · Haszno Score 73/100
+
+[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+
+## Binance (1)
+
+Haszno Score: **79**/100
+
+- [Binance Accelerator Program - Affiliate BD (Greater China)](https://haszno.com/hu/allasok/kulso/435408) – China · remote · **79**
+
+## Danaher (1)
+
+Haszno Score: **77**/100
+
+- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **77**
+
+## HSBC (1)
+
+Haszno Score: **65**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **65**
+
+## Hudl (1)
+
+Haszno Score: **73**/100
+
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/491946) – China · remote · **73**
+
+## Orange Connex (1)
+
+Haszno Score: **61**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **61**
+
+## Palmstreet (1)
+
+Haszno Score: **80**/100
+
+- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **80**
+
+## Repligen (1)
+
+Haszno Score: **68**/100
+
+- [Bioprocessing Account Manager](https://haszno.com/hu/allasok/kulso/368373) – China · **68**
+
+## Traveloka (1)
+
+Haszno Score: **65**/100
+
+- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65**
+
+## Welo Global (2)
+
+Haszno Score: **81**/100
+
+- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **81**
+- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **81**
+
+## Z1 Tech (1)
+
+Haszno Score: **70**/100
+
+- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **70**
