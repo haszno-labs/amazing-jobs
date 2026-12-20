@@ -268,7 +268,7 @@ const SECTORS = {
 }
 const sectorName = (code) => both(...(SECTORS[code] ?? [code || 'Other', code || 'Egyéb']))
 const isStudent = (j) => j.employment === 'alkalmi' || (/diakmunka|werkstudent|iskolaszovetkezet|diak\W*szovetkezet|(^|[^\p{L}])brigad(a|y|nik|nici)?($|[^\p{L}])/iu.test(fold(`${j.title} ${companyText(j)}`)) ||
-  /študent/i.test(j.title) ||
+  /študent/i.test(`${j.title} ${companyText(j)}`) ||
   /\bstudent\b(?!\s+(success|affairs|services|experience|support|engagement|loans?|recruit\w*|enrol\w*|admissions?)\b)/i.test(j.title))
 
 // ---------- Pages ----------

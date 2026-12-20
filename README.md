@@ -6,7 +6,7 @@ Every open job on [Haszno](https://haszno.com), one page per country, grouped by
 
 **31,316 open jobs · 11,004 companies · 9,179 remote · 🆕 1,441 new in 24 h**
 
-Last change: 20 December 2026 at 22:09 (Budapest)
+Last change: 20 December 2026 at 22:12 (Budapest)
 
 **Hungary:** [overview](countries/hu.md) · [by city](countries/hu.md#by-city--települések-szerint) · [student work](countries/hu/student.md) · [remote work open from here](countries/hu/remote.md) (4,252)  
 **Slovakia:** [overview](countries/sk.md) · [by city](countries/sk.md#by-city--települések-szerint) · [student work](countries/sk/student.md) · [remote work open from here](countries/sk/remote.md) (4,006)

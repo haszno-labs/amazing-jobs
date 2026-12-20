@@ -6,7 +6,7 @@ A [Hasznón](https://haszno.com) nyitva lévő összes állás, országonként k
 
 **31 316 nyitott állás · 11 004 cég · 9179 távmunka · 🆕 1441 új az elmúlt 24 órában**
 
-Utolsó változás: 2026. december 20. 22:09 (Budapest)
+Utolsó változás: 2026. december 20. 22:12 (Budapest)
 
 **Magyarország:** [áttekintés](countries/hu.md) · [települések](countries/hu.md#by-city--települések-szerint) · [diákmunka](countries/hu/student.md) · [innen is végezhető távmunka](countries/hu/remote.md) (4252)  
 **Szlovákia:** [áttekintés](countries/sk.md) · [települések](countries/sk.md#by-city--települések-szerint) · [diákmunka](countries/sk/student.md) · [innen is végezhető távmunka](countries/sk/remote.md) (4006)
