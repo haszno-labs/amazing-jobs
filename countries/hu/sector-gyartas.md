@@ -10,7 +10,7 @@
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/546312) – E S T M Kft. – Monostorapati · **83** · 🆕
 - [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – SCHAEFFLER – Hungary · **72** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Pannonjob Kft. – Székesfehérvár · **88** · 🆕
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság – Szolnok · **78** · 🆕
+- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag – Szolnok · **78** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Schaeffler Savaria Kft. – Szombathely · **81** · 🆕
 - [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Mertcontrol Metric Kft. – Hungary · **70** · 🆕
 - [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Kaiser Food Kft. – Szolnok · **78** · 🆕
@@ -897,7 +897,7 @@ Haszno Score: **78**/100
 
 - [Minőségbiztosítási mérnök (Quality Engineer)](https://haszno.com/hu/allasok/kulso/241887) – Kistelek · **78**
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
+## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **78**/100
 
@@ -1124,11 +1124,11 @@ Haszno Score: **78**/100
 
 - [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/532502) – Akaszto · **78** · 🆕
 
-## Unique (1)
+## Unique People (1)
 
 Haszno Score: **73**/100
 
-- [Tréner és Minőségbiztosítási Specialista - új CCIG iroda \| Budapest](https://haszno.com/hu/allasok/kulso/499365) – People · **73**
+- [Tréner és Minőségbiztosítási Specialista - új CCIG iroda \| Budapest](https://haszno.com/hu/allasok/kulso/499365) – Budapest · **73**
 
 ## Valeo (2)
 

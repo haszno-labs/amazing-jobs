@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 223 | 2 |
 | [Košice](sk/city-kosice.md) | 54 | 1 |
-| [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 39 |  |
+| [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 38 |  |
 | [Nitra](sk/city-nitra.md) | 33 |  |
 | [Trnava](sk/city-trnava.md) | 31 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 30 |  |
@@ -21,7 +21,7 @@
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 22 | 1 |
 | [Prešov](sk/city-presov.md) | 22 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 17 | 1 |
-| [Trenčín](sk/city-trencin.md) | 16 |  |
+| [Trenčín](sk/city-trencin.md) | 17 |  |
 | [Topolčany](sk/city-topolcany.md) | 15 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 15 | 2 |
 | [Other places – Többi település](sk/city-other.md) | 402 | 12 |

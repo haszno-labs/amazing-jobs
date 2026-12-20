@@ -22,11 +22,11 @@ Haszno Score: **60**/100
 
 - [R&amp;D Engineer - Materials](https://haszno.com/hu/allasok/kulso/459175) – Hungary · **60**
 
-## Accenture Korlátolt Felelősségű (1)
+## Accenture Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **78**/100
 
-- [Industrial Automation Engineer Intern](https://haszno.com/hu/allasok/kulso/417667) – Tarsasag · **78**
+- [Industrial Automation Engineer Intern](https://haszno.com/hu/allasok/kulso/417667) – Hungary · **78**
 
 ## Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság (1)
 

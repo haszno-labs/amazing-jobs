@@ -7,7 +7,7 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Stadler Magyarország Kft. – Szolnok · **83** · 🆕
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság – Szolnok · **78** · 🆕
+- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag – Szolnok · **78** · 🆕
 - [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Stadler Magyarország Kft. – Szolnok · **83** · 🆕
 - [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Kaiser Food Kft. – Szolnok · **78** · 🆕
 
@@ -125,7 +125,7 @@ Haszno Score: **70**/100
 
 - [Képzésmenedzser és vizsgaszervező](https://haszno.com/hu/allasok/kulso/157207) – Szolnok · **70**
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
+## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **78**/100
 

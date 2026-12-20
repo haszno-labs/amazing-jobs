@@ -48,7 +48,7 @@
 - [Outbound SDR](https://haszno.com/hu/allasok/kulso/534029) – DNC Facility Services – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **70** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/543026) – Akzo Nobel N.V. · **64** · 🆕
 - [Systems &amp; Markets Policy Advisor Transparency](https://haszno.com/hu/allasok/kulso/543772) – TenneT · **66** · 🆕
-- … 23 more, marked 🆕 below
+- … 23 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 

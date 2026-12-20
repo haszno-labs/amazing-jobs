@@ -28,11 +28,11 @@ Haszno Score: **79**/100
 
 - [Senior Software Engineer - C++](https://haszno.com/hu/allasok/kulso/44024) – Budapest, Hungary (Hybrid) · **79**
 
-## Accenture Korlátolt Felelősségű (1)
+## Accenture Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **85**/100
 
-- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Tarsasag · **85**
+- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Hungary · **85**
 
 ## Acpm It Tanacsado Zrt. (1)
 

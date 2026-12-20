@@ -46,7 +46,7 @@
 - [Senior Director, Revenue Enablement](https://haszno.com/hu/allasok/kulso/538048) – Affirm – United States · **77** · 🆕
 - [Senior Accountant ( REMOTE/CONTRACT)](https://haszno.com/hu/allasok/kulso/538050) – Symbiotic Services – United States · **70** · 🆕
 - [Creative Account Manager](https://haszno.com/hu/allasok/kulso/538051) – Brilliant – United States · **73** · 🆕
-- … 426 more, marked 🆕 below
+- … 426 more, marked 🆕 in the company list (all parts)
 
 ## 1mind (2)
 

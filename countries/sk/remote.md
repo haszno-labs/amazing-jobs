@@ -50,7 +50,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Senior Security Engineer — AI Platform](https://haszno.com/hu/allasok/kulso/535063) – SynMax – remote · **73** · 🆕
 - [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – World Organization of the Scout Movement – remote · **73** · 🆕
 - [Backend Staff Engineer](https://haszno.com/hu/allasok/kulso/534514) – Koinly – remote · **73** · 🆕
-- … 30 more, marked 🆕 below
+- … 30 more, marked 🆕 in the company list (all parts)
 
 ## 2trde (1)
 

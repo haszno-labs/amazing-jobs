@@ -48,7 +48,7 @@
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/535415) – Birda – remote · **73** · 🆕
 - [Organic Growth Marketer (Video / YouTube)](https://haszno.com/hu/allasok/kulso/535541) – Leap – remote · **75** · 🆕
 - [Solution Engineer - SEMEA](https://haszno.com/hu/allasok/kulso/537347) – Filigran – Italy, Spain · remote · **80** · 🆕
-- … 90 more, marked 🆕 below
+- … 90 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (2)
 

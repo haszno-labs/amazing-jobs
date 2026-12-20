@@ -801,11 +801,11 @@ Haszno Score: **77**/100
 - [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **78**
 - [Autóvillamossági szerelő (Szolnok)](https://haszno.com/hu/allasok/kulso/392347) – Szolnok · **76**
 
-## Max Tech Solar Korlátolt Felelősségű (1)
+## Max Tech Solar Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **73**/100
 
-- [Épületgépész szerelő (hőszivattyú, fűtés-hűtés)](https://haszno.com/hu/allasok/kulso/442369) – Tarsasag · **73**
+- [Épületgépész szerelő (hőszivattyú, fűtés-hűtés)](https://haszno.com/hu/allasok/kulso/442369) – Hungary · **73**
 
 ## Mediso Kft. (1)
 

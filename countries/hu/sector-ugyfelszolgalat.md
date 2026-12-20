@@ -601,12 +601,12 @@ Haszno Score: **83**/100
 
 - [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/515971) – Budapest · **83**
 
-## Unique (2)
+## Unique People (2)
 
 Haszno Score: **73**/100
 
-- [Customer Service Specialist (On-site / Office-based)](https://haszno.com/hu/allasok/kulso/499410) – People · **73**
-- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – People · **73**
+- [Customer Service Specialist (On-site / Office-based)](https://haszno.com/hu/allasok/kulso/499410) – Hungary · **73**
+- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – Budapest · **73**
 
 ## Unisys (2)
 

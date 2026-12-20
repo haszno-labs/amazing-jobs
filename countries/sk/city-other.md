@@ -95,10 +95,11 @@
 
 - [Obchodný zástupca pre predaj mäsa a mäsových výrobkov (m/ž)](https://haszno.com/hu/allasok/kulso/548938) – RAVEN a. s. – Tŕstie, Dolný Lieskov · **76**
 
-## Dubnica nad Váhom (2)
+## Dubnica nad Váhom (3)
 
 - [Predajca/kyňa bezpečnostných technológií](https://haszno.com/hu/allasok/kulso/549715) – TSS Group a. s. – Továrenská 4201/50, Dubnica nad Váhom · **71**
 - [Hľadáme šikovného lakovníka – Dubnica nad Váhom/HPP/IČO/3 zmeny !](https://haszno.com/hu/allasok/kulso/549539) – P&amp;P Construction s.r.o. – Dubnica nad Váhom · **78**
+- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/545776) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **69**
 
 ## Dubovce (1)
 
@@ -198,10 +199,13 @@
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Odyssey44 a.s. – Karlova Ves · **82**
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Odyssey44 a.s. – Karlova Ves · **82**
 
-## Kechnec (2)
+## Kechnec (5)
 
 - [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Magna – Kechnec · **74**
 - [Brigáda pre študenta/ku - HR oddelenie](https://haszno.com/hu/allasok/kulso/547316) – Magna – Kechnec · **74**
+- [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Manuvia, a. s. – Kechnec, okres Košice - okolie · **76**
+- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Manuvia, a. s. – Kechnec, okres Košice - okolie · **76**
+- [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Manuvia, a. s. – Kechnec, okres Košice - okolie · **71**
 
 ## Kežmarok (3)
 
@@ -226,13 +230,17 @@
 
 - [Špecialista oddelenia (ž/m) - Komjatice](https://haszno.com/hu/allasok/kulso/546743) – BILLA s.r.o. – Komjatice · **82**
 
+## Košice - Kechnec (1)
+
+- [Údržbár - Elektro (m,ž) -Ranné zmeny - preventívna údržba](https://haszno.com/hu/allasok/kulso/545224) – Manuvia, a. s. – Košice - Kechnec, okres Košice - okolie · **71**
+
 ## Košice - mestská časť Západ (3)
 
 - [Asistent/ka administratívy, prevádzky a prípravy stavieb](https://haszno.com/hu/allasok/kulso/547132) – STAVEX Košice s.r.o. – Popradská 56D, Košice - mestská časť Západ · **79**
 - [Voňavá a chutná brigáda\: asistent/ka predaja (vhodná aj pre dôchodcov a študentov VŠ)](https://haszno.com/hu/allasok/kulso/546536) – Piolte s. r. o. – Optima, Moldavská cesta, Košice - mestská časť Západ · **71**
 - [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/545983) – NX Cargo-Partner Slovakia, s.r.o. – Košice Hotel, Moldavská cesta, Košice - mestská časť Západ · **79**
 
-## Košický kraj (9)
+## Košický kraj (8)
 
 - [Firemný bankár pre Košický región (M/Ž)](https://haszno.com/hu/allasok/kulso/549713) – Prima banka Slovensko, a.s. – Košický kraj · **84**
 - [Správca stávkových terminálov - SPORTBOXY DOXXbet (m/ž) \| Michalovce, Humenné a okolie! \| živnosť](https://haszno.com/hu/allasok/kulso/547531) – DOXXbet, s. r. o. – Košický kraj · **71**
@@ -242,7 +250,6 @@
 - [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Manuvia, a. s. – Košický kraj · **71**
 - [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Manuvia, a. s. – Košický kraj · **71**
 - [Manažér/ka predaja](https://haszno.com/hu/allasok/kulso/543937) – Lugera &amp; Maklér spol.s r.o. – Prešovský kraj, Košický kraj · **71**
-- [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Manuvia, a. s. – Krompachy, Košický kraj · **71**
 
 ## Košťany nad Turcom (1)
 
@@ -266,6 +273,10 @@
 ## Krivá (1)
 
 - [Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/546552) – MTS, spol. s r.o. – Krivá · **71**
+
+## Krompachy (1)
+
+- [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Manuvia, a. s. – Krompachy, Košický kraj · **71**
 
 ## Kysucké Nové Mesto (8)
 
@@ -408,26 +419,13 @@
 - [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – NEW YORKER Slovakia, s.r.o. – Nové Zámky · **75**
 - [Fakturant/ka, Asistent/ka](https://haszno.com/hu/allasok/kulso/546738) – Motory International, s.r.o. – Nové Zámky · **77**
 
-## Okres Ilava (2)
+## Okres Ilava (1)
 
 - [Technická podpora – „To sa pokazilo samo. Samozrejme. (m/ž)](https://haszno.com/hu/allasok/kulso/549146) – W&amp;K Industrietechnik s.r.o. – Okres Ilava · **77**
-- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/545776) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **69**
-
-## okres Košice - okolie (4)
-
-- [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Manuvia, a. s. – Kechnec, okres Košice - okolie · **76**
-- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Manuvia, a. s. – Kechnec, okres Košice - okolie · **76**
-- [Údržbár - Elektro (m,ž) -Ranné zmeny - preventívna údržba](https://haszno.com/hu/allasok/kulso/545224) – Manuvia, a. s. – Košice - Kechnec, okres Košice - okolie · **71**
-- [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Manuvia, a. s. – Kechnec, okres Košice - okolie · **71**
 
 ## Okres Piešťany (1)
 
 - [HR asistent (m/ž)](https://haszno.com/hu/allasok/kulso/547698) – Personal service, s.r.o. – Okres Piešťany · **79**
-
-## Okres Teplice (2)
-
-- [Elektromechanik (m/ž) – technika, která má opravdu rozměry](https://haszno.com/hu/allasok/kulso/545558) – HOFMANN WIZARD s.r.o. – Teplice, Okres Teplice · **84**
-- [Manažer logistiky s němčinou (m/ž)](https://haszno.com/hu/allasok/kulso/545555) – HOFMANN WIZARD s.r.o. – Teplice, Okres Teplice · **84**
 
 ## Opava (1)
 
@@ -704,8 +702,10 @@
 
 - [Samostatný referent / referentka referátu finančného a účtovníctva](https://haszno.com/hu/allasok/kulso/546921) – Mesto Svit – Mestský úrad Svit, Hviezdoslavova, Svit · **71**
 
-## Teplice (1)
+## Teplice (3)
 
+- [Elektromechanik (m/ž) – technika, která má opravdu rozměry](https://haszno.com/hu/allasok/kulso/545558) – HOFMANN WIZARD s.r.o. – Teplice, Okres Teplice · **84**
+- [Manažer logistiky s němčinou (m/ž)](https://haszno.com/hu/allasok/kulso/545555) – HOFMANN WIZARD s.r.o. – Teplice, Okres Teplice · **84**
 - [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – RockFast – Teplice · **66**
 
 ## Teren (1)

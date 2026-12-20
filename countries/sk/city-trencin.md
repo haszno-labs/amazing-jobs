@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-16 open jobs · 9 companies · Haszno Score 75/100
+17 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,6 +38,12 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Hľadáme spoľahlivého pracovníka na triedenie a kontrolu dielov m/ž](https://haszno.com/hu/allasok/kulso/547686) – Trenčín · **71**
+
+## Manuvia, a. s. (1)
+
+Haszno Score: **71**/100
+
+- [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
