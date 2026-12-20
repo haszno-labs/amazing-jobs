@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-8,316 open jobs · 4,201 companies · Haszno Score 72/100 · 🆕 63 new in 24 h
+8,316 open jobs · 4,202 companies · Haszno Score 72/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-8,316 open jobs · 4,201 companies · Haszno Score 72/100 · 🆕 63 new in 24 h
+8,316 open jobs · 4,202 companies · Haszno Score 72/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5849,14 +5849,19 @@ Haszno Score: **68**/100
 
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/485212) · **68**
 
-## Cognition (5)
+## Cognition (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Account Director, Majors - Germany South &amp; Austria (DACH)](https://haszno.com/hu/allasok/kulso/489007) – Munich · **76**
 - [Account Director, Enterprise (DACH)](https://haszno.com/hu/allasok/kulso/489006) – Munich · **76**
-- [Bilingual Account Manager (English &amp; Spanish)](https://haszno.com/hu/allasok/kulso/464637) – Canada · **70**
 - [Commercial Counsel - Europe (Germany)](https://haszno.com/hu/allasok/kulso/460350) – Munich · **71**
+
+## Cognition+ (2)
+
+Haszno Score: **69**/100
+
+- [Bilingual Account Manager (English &amp; Spanish)](https://haszno.com/hu/allasok/kulso/464637) – Canada · **70**
 - [Actuarial Analyst, P&amp;C Actuarial Services](https://haszno.com/hu/allasok/kulso/406594) – Canada · **68**
 
 ## Cognixia (1)

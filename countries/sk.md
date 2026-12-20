@@ -13,24 +13,25 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 223 | 2 |
 | [Košice](sk/city-kosice.md) | 54 | 1 |
-| [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 41 |  |
+| [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 39 |  |
 | [Nitra](sk/city-nitra.md) | 33 |  |
 | [Trnava](sk/city-trnava.md) | 31 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 30 |  |
 | [Žilina](sk/city-zilina.md) | 24 | 1 |
-| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 23 | 1 |
+| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 22 | 1 |
 | [Prešov](sk/city-presov.md) | 22 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 17 | 1 |
 | [Trenčín](sk/city-trencin.md) | 16 |  |
 | [Topolčany](sk/city-topolcany.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 414 | 14 |
+| [Trnavský kraj](sk/city-trnavsky-kraj.md) | 15 | 2 |
+| [Other places – Többi település](sk/city-other.md) | 402 | 12 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 109 | 4 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 37 | 1 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 38 | 1 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 413 | 15 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 151 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 96 | 1 |

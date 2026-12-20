@@ -558,12 +558,6 @@ Haszno Score: **77**/100
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **70**
 - [Raktári szemléző - Diákmunka](https://haszno.com/hu/allasok/kulso/475861) – Maglod · **73**
 
-## Prohuman Zrt. (1)
-
-Haszno Score: **85**/100
-
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **85**
-
 ## Rácalmás Város Önkormányzat (1)
 
 Haszno Score: **70**/100
@@ -624,6 +618,12 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Ipar-kereskedelmi ügyintéző és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/443598) – Hungary · **70**
+
+## Tata Consultancy Services Limited Magyarországi Fioktelepe (1)
+
+Haszno Score: **72**/100
+
+- [Talent Sourcer Student](https://haszno.com/hu/allasok/kulso/72733) – Budapest · **72**
 
 ## Tatabányai Tankerületi Központ (2)
 

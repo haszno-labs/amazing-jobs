@@ -182,10 +182,6 @@
 
 - [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Orienta Filiale di Roma Labicana – Bosa (OR) · **68**
 
-## Bratislava (1)
-
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Wolt – Bratislava, Slovakia; Budapest, Hungary · **91**
-
 ## Bremse (2)
 
 - [Szerelő munkatárs](https://haszno.com/hu/allasok/kulso/426222) – Knorr – Bremse · **71**
@@ -273,6 +269,12 @@
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Trenkwalder – Celldomolk · **77**
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Rossmann HU – Celldomolk · **74**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Wewalka Kft. – Celldomolk · **75**
+
+## Croatia - Remote (3)
+
+- [(Senior) Java Test Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/537812) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
+- [Test Automation Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/504613) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85**
+- [Test Automation Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/410520) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **78**
 
 ## Csengele (1)
 
@@ -504,6 +506,10 @@
 ## Foundation (1)
 
 - [Project Coordinator Event Specialist &amp; Regional Research](https://haszno.com/hu/allasok/kulso/450728) – Ao – Foundation · **65**
+
+## France - Remote (1)
+
+- [Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish](https://haszno.com/hu/allasok/kulso/472771) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote · **85**
 
 ## Fuzesabony (3)
 
@@ -1326,6 +1332,10 @@
 - [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Kvv Zrt. – Siófok · **81**
 - [Távközlési hálózatépítő](https://haszno.com/hu/allasok/kulso/45283) – Kvv Zrt. – Siófok · **72**
 
+## Slovakia; Budapest (1)
+
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Wolt – Bratislava, Slovakia; Budapest, Hungary · **91**
+
 ## Solymar (3)
 
 - [Gyorséttermi munkatárs - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467485) – Mads Marton Aron Iskolaszövetkezet – Solymar · **80**
@@ -1549,13 +1559,6 @@
 ## Ujszasz (1)
 
 - [Univerzális tanácsadó - Újszász (Erkel Fiók)](https://haszno.com/hu/allasok/kulso/143164) – Mbh Bank Nyrt. – Ujszasz · **78**
-
-## UK (4)
-
-- [(Senior) Java Test Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/537812) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
-- [Test Automation Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/504613) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85**
-- [Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish](https://haszno.com/hu/allasok/kulso/472771) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote · **85**
-- [Test Automation Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/410520) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **78**
 
 ## Uri (1)
 

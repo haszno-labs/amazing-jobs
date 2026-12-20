@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-37 open jobs · 27 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+38 open jobs · 28 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,6 +25,12 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [IT špecialista\*ka/ školiteľ\*ka pre mestské organizácie](https://haszno.com/hu/allasok/kulso/548605) – Miletičova 21, Bratislava · **69**
+
+## Čerpacie stanice OMV Slovensko (1)
+
+Haszno Score: **62**/100
+
+- [Student Internship - Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/549528) – Bratislava · **62**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (3)
 

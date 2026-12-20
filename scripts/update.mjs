@@ -82,7 +82,7 @@ const splitName = (name) => {
   let rest = ` ${fold(name)}`
   let suffix = ''
   for (let m; (m = rest.match(LEGAL));) { suffix ||= m[1].replace(/[^a-z]/g, '').replace(/^iskolaszovetkezet$/, 'szovetkezet'); rest = rest.slice(0, m.index) }
-  return { base: rest.replace(/&/g, '').replace(/[^\p{L}\p{N}]+/gu, '') || fold(name), suffix }
+  return { base: rest.replace(/&/g, '').replace(/[^\p{L}\p{N}+]+/gu, '') || fold(name), suffix } // "Cognition+" is not "Cognition"
 }
 // Some boards split the company name and put its last word in the location ("Mads Marton Aron" + "Iskolaszovetkezet").
 const ORG_WORD = /^(iskolasz[oö]vetkezet|sz[oö]vetkezet|services|group)$/i
@@ -105,15 +105,15 @@ const nicer = ([a, n], [b, m]) => m - n || (splitName(b).suffix ? 1 : 0) - (spli
   (fold(b) !== b.toLowerCase()) - (fold(a) !== a.toLowerCase()) || (b !== b.toLowerCase()) - (a !== a.toLowerCase()) || b.length - a.length || byName(a, b)
 const companyOf = new Map() // spelling → { key, name }
 for (const [base, bySuffix] of spellings) {
-  const legal = [...bySuffix.keys()].filter(Boolean)
-  // A name without a legal form joins the only legal entity of that name on the country pages where that entity posts.
-  const legalPlaces = new Set(legal.length === 1 ? [...bySuffix.get(legal[0]).values()].flatMap((e) => [...e.places.keys()]) : [])
+  // A name without a legal form joins a legal entity of that name on a country page where it is the only one posting.
+  const legalIn = new Map() // country page → legal forms posting there
+  for (const [suffix, names] of bySuffix) if (suffix) for (const e of names.values()) for (const place of e.places.keys()) legalIn.set(place, new Set([...(legalIn.get(place) ?? []), suffix]))
   const classes = new Map()
   const members = new Map() // class → [{ name, place }]
   for (const [suffix, names] of bySuffix) {
     for (const [name, e] of names) {
       for (const [place, n] of e.places) {
-        const cls = suffix || (legalPlaces.has(place) ? legal[0] : '')
+        const cls = suffix || (legalIn.get(place)?.size === 1 ? [...legalIn.get(place)][0] : '')
         const all = classes.get(cls) ?? new Map()
         all.set(name, (all.get(name) ?? 0) + n)
         classes.set(cls, all)
@@ -135,8 +135,10 @@ for (const j of jobs) placeOf.set(j.id, ORG_WORD.test(clean(j.location)) ? '' : 
 const NOT_CITY = new Set(['europe', 'global', 'emea', 'cee', 'remote', 'remote work', 'tavmunka', 'hybrid', 'anywhere', 'worldwide',
   ...[...new Set(jobs.flatMap(codes))].filter(isCountry).flatMap((c) => [fold(countryName(c, 'en')), fold(countryName(c, 'hu'))])])
 // The parts of a location that can be a place name: "Dopravná 1, Košice" → Košice, "821 09 Bratislava" → Bratislava.
-const placeParts = (loc) => loc.replace(/\s*\((hybrid|remote|on-?site)\)\s*$/i, '').split(',')
-  .map((part) => part.trim().replace(/^[\d\s-]+/, '').trim()).filter((part) => part && !/\d/.test(part) && !NOT_CITY.has(fold(part)))
+const placeParts = (loc, j) => loc.replace(/\s*\((hybrid|remote|on-?site)\)\s*$/i, '').split(',')
+  .map((part) => part.trim().replace(/^[\d\s-]+/, '').trim())
+  .filter((part) => part && !/\d/.test(part) && !NOT_CITY.has(fold(part)) &&
+    !LEGAL.test(` x ${fold(part)}`) && splitName(part).base !== splitName(companyText(j)).base) // "s.r.o.", "DATALOGIC SLOVAKIA"
 const companyWords = new Map()
 for (const j of jobs) for (const w of new Set(fold(companyText(j)).split(/[^\p{L}\p{N}]+/u))) if (w) companyWords.set(w, (companyWords.get(w) ?? 0) + 1)
 const cityOf = new Map() // id → city name, for the detailed countries
@@ -146,7 +148,7 @@ for (const code of DETAILED) {
   const list = jobs.filter((j) => countryOf(j) === code)
   const spelled = new Map() // slug → Map(spelling → n); one slug is one page, so "Bratislava - Petržalka" and "Bratislava Petržalka" are one city
   for (const j of list) {
-    for (const part of placeParts(placeOf.get(j.id))) {
+    for (const part of placeParts(placeOf.get(j.id), j)) {
       const m = spelled.get(citySlug(part)) ?? new Map()
       m.set(part, (m.get(part) ?? 0) + 1)
       spelled.set(citySlug(part), m)
@@ -154,8 +156,14 @@ for (const code of DETAILED) {
   }
   const count = (key) => [...(spelled.get(key)?.values() ?? [])].reduce((a, b) => a + b, 0)
   const cities = new Map([...spelled].map(([key, m]) => [key, [...m].sort(nicer)[0][0]]))
-  // Of several parts, the one most often named as a location is the city: "Twin City B, Mlynské nivy, Bratislava" → Bratislava.
-  const own = (j) => placeParts(placeOf.get(j.id)).map(citySlug).sort((a, b) => count(b) - count(a))[0] ?? ''
+  // The locality is usually the last part ("Fučíkova, Rajec"); an earlier part wins only when it is a far more common place
+  // ("Bratislava, Ružinov").
+  const own = (j) => {
+    const parts = placeParts(placeOf.get(j.id), j).map(citySlug)
+    const last = parts.at(-1) ?? ''
+    const best = [...parts].sort((a, b) => count(b) - count(a))[0] ?? ''
+    return best && count(best) >= 5 && count(best) >= 3 * count(last) ? best : last
+  }
   // A title is searched only for well-established places (3+ postings, 4+ letters) that are not mostly words of company names
   // ("People", "Szolgálat"); a title naming no such place stays without a city.
   const inTitle = [...cities.keys()].filter((key) => key.replace(/[^a-z]/g, '').length >= 4 && count(key) >= 3 &&
@@ -256,7 +264,8 @@ const SECTORS = {
   szepsegipar: ['Beauty', 'Szépségipar'], takaritas: ['Cleaning', 'Takarítás'], ugyfelszolgalat: ['Customer service', 'Ügyfélszolgálat'], vendeglatas: ['Hospitality', 'Vendéglátás'],
 }
 const sectorName = (code) => both(...(SECTORS[code] ?? [code || 'Other', code || 'Egyéb']))
-const isStudent = (j) => j.employment === 'alkalmi' || /di[aá]kmunka|student job|student position|working student|werkstudent|študent|brig[aá]d|iskolasz[oö]vetkezet/i.test(`${j.title} ${companyText(j)}`)
+const isStudent = (j) => j.employment === 'alkalmi' || (/di[aá]kmunka|werkstudent|študent|iskolasz[oö]vetkezet|(^|[^\p{L}])brig[aá]d(a|y|nik|ník|nici|níci)?($|[^\p{L}])/iu.test(`${j.title} ${companyText(j)}`) ||
+  /\bstudent\b(?!\s+(success|affairs|services|experience|support|engagement|loans?|recruit\w*|enrol\w*|admissions?)\b)/i.test(j.title))
 
 // ---------- Pages ----------
 await rm('companies', { recursive: true, force: true })

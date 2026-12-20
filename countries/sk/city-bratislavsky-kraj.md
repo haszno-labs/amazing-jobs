@@ -1,6 +1,6 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-23 open jobs · 10 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+22 open jobs · 9 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,12 +25,6 @@ Haszno Score: **69**/100
 Haszno Score: **80**/100
 
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **80**
-
-## GTH catering s.r.o. (1)
-
-Haszno Score: **77**/100
-
-- [Manažér/ka hygieny a kvality stravovacích prevádzok](https://haszno.com/hu/allasok/kulso/546534) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (9)
 
