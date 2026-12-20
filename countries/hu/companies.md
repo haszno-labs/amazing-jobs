@@ -78,15 +78,15 @@ Haszno Score: **63**/100
 - [Senior Manager Indirect Taxes](https://haszno.com/hu/allasok/kulso/507674) – Hungary · **65**
 - [R&amp;D Engineer - Materials](https://haszno.com/hu/allasok/kulso/459175) – Hungary · **60**
 
-## Accenture Korlátolt Felelősségű (5)
+## Accenture Korlátolt Felelősségű Tarsasag (5)
 
 Haszno Score: **81**/100
 
-- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Tarsasag · **85**
-- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Tarsasag · **85**
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Tarsasag · **80**
-- [Industrial Automation Engineer Intern](https://haszno.com/hu/allasok/kulso/417667) – Tarsasag · **78**
-- [German Speaking - Geospatial Consultant \| Esri ArcGIS, QGIS, FME](https://haszno.com/hu/allasok/kulso/400892) – Tarsasag · **78**
+- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Hungary · **85**
+- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Hungary · **85**
+- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **80**
+- [Industrial Automation Engineer Intern](https://haszno.com/hu/allasok/kulso/417667) – Hungary · **78**
+- [German Speaking - Geospatial Consultant \| Esri ArcGIS, QGIS, FME](https://haszno.com/hu/allasok/kulso/400892) – Hungary · **78**
 
 ## Acpm It Tanacsado Zrt. (1)
 
@@ -2803,11 +2803,11 @@ Haszno Score: **78**/100
 
 - [Ékszerbolti Értékesítő](https://haszno.com/hu/allasok/kulso/507764) – Budapest · **78**
 
-## Elanco Hungary Korlátolt Felelősségű (1)
+## Elanco Hungary Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **69**/100
 
-- [Junior key account manager](https://haszno.com/hu/allasok/kulso/79855) – Tarsasag · **69**
+- [Junior key account manager](https://haszno.com/hu/allasok/kulso/79855) – Hungary · **69**
 
 ## Electraplan Termelo Kft. (1)
 
@@ -6763,11 +6763,11 @@ Haszno Score: **80**/100
 - [Projektmenedzser gyakornok](https://haszno.com/hu/allasok/kulso/471663) – Budapest · **84**
 - [Microsoft technológiai munkatárs](https://haszno.com/hu/allasok/kulso/324372) – Budapest · **73**
 
-## Max Tech Solar Korlátolt Felelősségű (1)
+## Max Tech Solar Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **73**/100
 
-- [Épületgépész szerelő (hőszivattyú, fűtés-hűtés)](https://haszno.com/hu/allasok/kulso/442369) – Tarsasag · **73**
+- [Épületgépész szerelő (hőszivattyú, fűtés-hűtés)](https://haszno.com/hu/allasok/kulso/442369) – Hungary · **73**
 
 ## Mbh Bank Nyrt. (33)
 
@@ -8850,18 +8850,13 @@ Haszno Score: **70**/100
 - [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **68**
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **72**
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű (2)
+## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag (3)
 
-Haszno Score: **74**/100
-
-- [Bányászati igazgató](https://haszno.com/hu/allasok/kulso/212985) – Tarsasag · **76**
-- [Gazdasági vezető/CFO - Vác vonzáskörzete (gyártás)](https://haszno.com/hu/allasok/kulso/44453) – Tarsasag · **72**
-
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **78** · 🆕
+- [Bányászati igazgató](https://haszno.com/hu/allasok/kulso/212985) – Hungary · **76**
+- [Gazdasági vezető/CFO - Vác vonzáskörzete (gyártás)](https://haszno.com/hu/allasok/kulso/44453) – Hungary · **72**
 
 ## Puppetworks Budapest Produkcios Kft. (15)
 

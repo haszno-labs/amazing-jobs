@@ -867,11 +867,11 @@ Haszno Score: **75**/100
 
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **75**
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű (1)
+## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **72**/100
 
-- [Gazdasági vezető/CFO - Vác vonzáskörzete (gyártás)](https://haszno.com/hu/allasok/kulso/44453) – Tarsasag · **72**
+- [Gazdasági vezető/CFO - Vác vonzáskörzete (gyártás)](https://haszno.com/hu/allasok/kulso/44453) – Hungary · **72**
 
 ## Pwc (1)
 

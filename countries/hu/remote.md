@@ -50,7 +50,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Senior Full -stack Engineer (Vue.js TypeScript, Web3)](https://haszno.com/hu/allasok/kulso/540033) – MateHR – remote · **77** · 🆕
 - [Remoto – Project Design Manager – Data Centres](https://haszno.com/hu/allasok/kulso/540032) – Spanish Engineers – remote · **69** · 🆕
 - [Senior Security Engineer — AI Platform](https://haszno.com/hu/allasok/kulso/535063) – SynMax – remote · **73** · 🆕
-- … 35 more, marked 🆕 below
+- … 35 more, marked 🆕 in the company list (all parts)
 
 ## 2trde (1)
 

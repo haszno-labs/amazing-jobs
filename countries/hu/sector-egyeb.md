@@ -9,11 +9,11 @@
 - [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Sanofi – Hungary · **74** · 🆕
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Shell Hungary Kereskedelmi Zrt. – Kiskunfélegyháza · **83** · 🆕
 
-## Accenture Korlátolt Felelősségű (1)
+## Accenture Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **80**/100
 
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Tarsasag · **80**
+- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **80**
 
 ## Adecco Kft. (1)
 

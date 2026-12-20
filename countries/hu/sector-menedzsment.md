@@ -48,12 +48,12 @@ Haszno Score: **65**/100
 
 - [Senior Manager Indirect Taxes](https://haszno.com/hu/allasok/kulso/507674) – Hungary · **65**
 
-## Accenture Korlátolt Felelősségű (2)
+## Accenture Korlátolt Felelősségű Tarsasag (2)
 
 Haszno Score: **82**/100
 
-- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Tarsasag · **85**
-- [German Speaking - Geospatial Consultant \| Esri ArcGIS, QGIS, FME](https://haszno.com/hu/allasok/kulso/400892) – Tarsasag · **78**
+- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Hungary · **85**
+- [German Speaking - Geospatial Consultant \| Esri ArcGIS, QGIS, FME](https://haszno.com/hu/allasok/kulso/400892) – Hungary · **78**
 
 ## Adecco Kft. (1)
 
@@ -1191,11 +1191,11 @@ Haszno Score: **78**/100
 
 - [Managing Director / General Manager](https://haszno.com/hu/allasok/kulso/546300) – Tormasliget · **78** · 🆕
 
-## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű (1)
+## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag (1)
 
 Haszno Score: **76**/100
 
-- [Bányászati igazgató](https://haszno.com/hu/allasok/kulso/212985) – Tarsasag · **76**
+- [Bányászati igazgató](https://haszno.com/hu/allasok/kulso/212985) – Hungary · **76**
 
 ## Raiffeisen Bank Polska S.A. (1)
 

@@ -85,7 +85,7 @@ const splitName = (name) => {
   return { base: rest.replace(/&/g, '').replace(/[^\p{L}\p{N}+]+/gu, '') || fold(name), suffix } // "Cognition+" is not "Cognition"
 }
 // Some boards split the company name and put its last word in the location ("Mads Marton Aron" + "Iskolaszovetkezet").
-const ORG_WORD = /^(iskolasz[oö]vetkezet|sz[oö]vetkezet|services|group)$/i
+const ORG_WORD = /^(iskolasz[oö]vetkezet|sz[oö]vetkezet|t[aá]rsas[aá]g|services|group|people|solutions|consulting|holding|partners)$/i
 const companyText = (j) => { const loc = clean(j.location); return (clean(j.company) || 'No company name') + (ORG_WORD.test(loc) ? ` ${loc.replace(/^iskolaszovetkezet$/i, 'Iskolaszövetkezet').replace(/^szovetkezet$/i, 'Szövetkezet')}` : '') }
 const spellings = new Map() // base → Map(suffix → Map(name → { n, places }))
 // Merging happens per spelling and country page: "Codex" in Brazil is not "Codex Zrt." in Hungary.
@@ -136,7 +136,8 @@ const NOT_CITY = new Set(['europe', 'global', 'emea', 'cee', 'remote', 'remote w
   ...[...new Set(jobs.flatMap(codes))].filter(isCountry).flatMap((c) => [fold(countryName(c, 'en')), fold(countryName(c, 'hu'))])])
 // The parts of a location that can be a place name: "Dopravná 1, Košice" → Košice, "821 09 Bratislava" → Bratislava.
 const placeParts = (loc, j) => loc.replace(/\s*\((hybrid|remote|on-?site)\)\s*$/i, '').split(',')
-  .map((part) => part.trim().replace(/^[\d\s-]+/, '').trim())
+  .map((part) => part.trim().replace(/^[\d\s-]+/, '')
+    .replace(/(^|\s)([ivxlc]+|\d{1,2})\.?\s*(ker\.?|ker[uü]let|district)(\s.*)?$/i, '').trim()) // "Budapest XIII. kerület" → Budapest
   .filter((part) => part && !/\d/.test(part) && !NOT_CITY.has(fold(part)) &&
     !LEGAL.test(` x ${fold(part)}`) && splitName(part).base !== splitName(companyText(j)).base) // "s.r.o.", "DATALOGIC SLOVAKIA"
 const companyWords = new Map()
@@ -159,7 +160,9 @@ for (const code of DETAILED) {
   // The locality is usually the last part ("Fučíkova, Rajec"); an earlier part wins only when it is a far more common place
   // ("Bratislava, Ružinov").
   const own = (j) => {
-    const parts = placeParts(placeOf.get(j.id), j).map(citySlug)
+    const all = placeParts(placeOf.get(j.id), j)
+    const towns = all.filter((part) => !/(^|\s)(kraj|okres|megye|v[aá]rmegye|county|region)(\s|$)/i.test(part)) // "Trenčín, Trenčiansky kraj"
+    const parts = (towns.length ? towns : all).map(citySlug)
     const last = parts.at(-1) ?? ''
     const best = [...parts].sort((a, b) => count(b) - count(a))[0] ?? ''
     return best && count(best) >= 5 && count(best) >= 3 * count(last) ? best : last
@@ -211,7 +214,7 @@ const initial = (name) => {
   return /[A-Z]/.test(ch) ? ch : '#'
 }
 const totalsLine = (list, companies) => `${num(list.length)} open jobs · ${num(companies)} companies${score(list) === null ? '' : ` · Haszno Score ${score(list)}/100`}${list.some(isNew) ? ` · 🆕 ${num(list.filter(isNew).length)} new in 24 h` : ''}`
-const newSection = (list, more = 'marked 🆕 below') => {
+const newSection = (list, more = 'marked 🆕 in the company list (all parts)') => {
   const fresh = list.filter(isNew).sort(newest)
   if (!fresh.length) return ''
   return `## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (${num(fresh.length)})\n\n${fresh.slice(0, NEW_LIST).map((j) => line(j, true)).join('\n')}${fresh.length > NEW_LIST ? `\n- … ${num(fresh.length - NEW_LIST)} more, ${more}` : ''}\n\n`
@@ -264,7 +267,8 @@ const SECTORS = {
   szepsegipar: ['Beauty', 'Szépségipar'], takaritas: ['Cleaning', 'Takarítás'], ugyfelszolgalat: ['Customer service', 'Ügyfélszolgálat'], vendeglatas: ['Hospitality', 'Vendéglátás'],
 }
 const sectorName = (code) => both(...(SECTORS[code] ?? [code || 'Other', code || 'Egyéb']))
-const isStudent = (j) => j.employment === 'alkalmi' || (/di[aá]kmunka|werkstudent|študent|iskolasz[oö]vetkezet|(^|[^\p{L}])brig[aá]d(a|y|nik|ník|nici|níci)?($|[^\p{L}])/iu.test(`${j.title} ${companyText(j)}`) ||
+const isStudent = (j) => j.employment === 'alkalmi' || (/diakmunka|werkstudent|iskolaszovetkezet|diak\W*szovetkezet|(^|[^\p{L}])brigad(a|y|nik|nici)?($|[^\p{L}])/iu.test(fold(`${j.title} ${companyText(j)}`)) ||
+  /študent/i.test(j.title) ||
   /\bstudent\b(?!\s+(success|affairs|services|experience|support|engagement|loans?|recruit\w*|enrol\w*|admissions?)\b)/i.test(j.title))
 
 // ---------- Pages ----------

@@ -1,10 +1,10 @@
 # Sweden – Svédország
 
-2,003 open jobs · 773 companies · Haszno Score 76/100 · 🆕 179 new in 24 h
+2,003 open jobs · 773 companies · Haszno Score 76/100 · 🆕 176 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (179)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (176)
 
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – EMAJSI AB – Halmstad · **82** · 🆕
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – EMAJSI AB – Falkenberg · **82** · 🆕
@@ -46,7 +46,7 @@
 - [Mölndal\: CNC-Operatör/CNC-Programmering](https://haszno.com/hu/allasok/kulso/540921) – Jobbakuten Väst AB – Mölndal · **82** · 🆕
 - [Bengtsfors\: Erfaren CNC-operatör](https://haszno.com/hu/allasok/kulso/540922) – Jobbakuten Väst AB – Bengtsfors · **80** · 🆕
 - [Grums\: Erfaren Bilmekaniker](https://haszno.com/hu/allasok/kulso/540923) – Jobbakuten Väst AB – Grums · **82** · 🆕
-- … 139 more, marked 🆕 below
+- … 136 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (2)
 
@@ -303,7 +303,7 @@ Haszno Score: **82**/100
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541062) – Solna · **82**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541061) – Täby · **82**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541059) – Sollentuna · **82**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541057) – Stockholm · **82** · 🆕
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541057) – Stockholm · **82**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541055) – Stockholm · **82** · 🆕
 
 ## Alert Senior i Västerås AB (4)
@@ -1975,7 +1975,7 @@ Haszno Score: **82**/100
 - [Herrfrisörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541584) – Jönköping · **82**
 - [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541555) – Jönköping · **82**
 - [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541546) – Jönköping · **82**
-- [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541056) – Jönköping · **82** · 🆕
+- [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541056) – Jönköping · **82**
 - [Betongarbetare - Jönköping](https://haszno.com/hu/allasok/kulso/541053) – Jönköping · **82** · 🆕
 - [Betongarbetare - Nässjö](https://haszno.com/hu/allasok/kulso/541049) – Nässjö · **82** · 🆕
 - [Betongarbetare - Habo](https://haszno.com/hu/allasok/kulso/541047) – Habo · **82** · 🆕
@@ -4656,7 +4656,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Waynes Coffee pkhuset](https://haszno.com/hu/allasok/kulso/541058) – Stockholm · **70** · 🆕
+- [Waynes Coffee pkhuset](https://haszno.com/hu/allasok/kulso/541058) – Stockholm · **70**
 
 ## SM på vägen AB (1)
 

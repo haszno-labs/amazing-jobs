@@ -46,7 +46,7 @@
 - [CRM Content Assistant – Working Student](https://haszno.com/hu/allasok/kulso/533639) – Wolt – Berlin · **78** · 🆕
 - [Technical Recruiter](https://haszno.com/hu/allasok/kulso/533638) – intercom – Berlin · **78** · 🆕
 - [Product Owner – Trust Services (eIDAS2, EUDI Wallet &amp; Trust Platform) (f/m/d)](https://haszno.com/hu/allasok/kulso/533645) – idnow – Berlin, Berlin; München, Bavaria · **76** · 🆕
-- … 37 more, marked 🆕 below
+- … 37 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (2)
 
