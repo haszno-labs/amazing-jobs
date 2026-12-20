@@ -64,11 +64,14 @@ const companies = groupByCompany(jobs)
 // Each job goes to exactly one country page: a job tied to a single country lands there (remote or not),
 // everything else (several countries, worldwide, unknown) lands on the international page.
 const INTL = 'international'
+const known = new Intl.DisplayNames(['en'], { type: 'region', fallback: 'none' })
+// Real country codes only: unknown ones (NY) and groupings (EU, UN, ZZ) go to the international page.
+const isCountry = (code) => { try { return /^[A-Z]{2}$/.test(code) && !['EU', 'EZ', 'UN', 'ZZ', 'QO', 'XA', 'XB'].includes(code) && known.of(code) !== undefined } catch { return false } }
 const countryOf = (j) => {
   const list = Array.isArray(j.countries) ? j.countries : []
   const raw = String(list[0] ?? '').toUpperCase()
   const code = { UK: 'GB', EL: 'GR' }[raw] ?? raw // sources use the EU spellings too
-  return !j.worldwide && list.length === 1 && /^[A-Z]{2}$/.test(code) ? code : INTL
+  return !j.worldwide && list.length === 1 && isCountry(code) ? code : INTL
 }
 const label = (code, lang) => (code === INTL ? (lang === 'hu' ? 'Nemzetközi és több országos' : 'International and multi-country') : countryName(code, lang))
 const slug = (code) => code.toLowerCase()

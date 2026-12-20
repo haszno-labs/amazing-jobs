@@ -6,7 +6,7 @@ A [Hasznón](https://haszno.com) nyitva lévő összes állás, országonként k
 
 **31 316 nyitott állás · 11 076 cég · 9179 távmunka**
 
-Utolsó változás: 2026. december 20. 21:28 (Budapest)
+Utolsó változás: 2026. december 20. 21:31 (Budapest)
 
 ## Cégek a legtöbb nyitott állással
 

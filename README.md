@@ -6,7 +6,7 @@ Every open job on [Haszno](https://haszno.com), one page per country, grouped by
 
 **31,316 open jobs · 11,076 companies · 9,179 remote**
 
-Last change: 20 December 2026 at 21:28 (Budapest)
+Last change: 20 December 2026 at 21:31 (Budapest)
 
 ## Companies with the most open jobs
 
