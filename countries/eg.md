@@ -1,8 +1,12 @@
 # Egypt – Egyiptom
 
-3 open jobs · 3 companies · Haszno Score 74/100
+3 open jobs · 3 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Dentsply Sirona – Egypt · **73** · 🆕
 
 ## BlackStone eIT (1)
 
@@ -14,7 +18,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **73**
+- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **73** · 🆕
 
 ## Palo Alto Networks (1)
 

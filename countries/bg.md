@@ -2,7 +2,7 @@
 
 887 open jobs · 374 companies · Haszno Score 67/100
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 21 Средно училище Христо Ботев (1)
 

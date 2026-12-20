@@ -1,8 +1,13 @@
 # Portugal – Portugália
 
-18 open jobs · 16 companies · Haszno Score 74/100
+18 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – HAVI – Portugal · remote · **73** · 🆕
+- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – FARFETCH – Portugal · remote · **71** · 🆕
 
 ## Alimentiv (1)
 
@@ -10,7 +15,7 @@ Haszno Score: **76**/100
 
 - [Sr Clinical Research Associate (Portugal)](https://haszno.com/hu/allasok/kulso/422674) – Portugal · remote · **76**
 
-## BJAK (1)
+## Bjak (1)
 
 Haszno Score: **74**/100
 
@@ -46,7 +51,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
+- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71** · 🆕
 
 ## Five9 (1)
 
@@ -58,7 +63,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73** · 🆕
 
 ## Mindera (1)
 

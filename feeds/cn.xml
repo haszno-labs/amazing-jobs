@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – China</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Senior Algorithm Engineer – Traveloka</title>
+    <id>https://haszno.com/hu/allasok/kulso/536145</id>
+    <link href="https://haszno.com/hu/allasok/kulso/536145"/>
+    <published>2026-12-20T10:41:31.525Z</published>
+    <updated>2026-12-20T10:41:31.525Z</updated>
+    <summary>Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>Account Manager - Programmatic Advertising (China) – Z1 Tech</title>
+    <id>https://haszno.com/hu/allasok/kulso/533862</id>
+    <link href="https://haszno.com/hu/allasok/kulso/533862"/>
+    <published>2026-12-20T05:01:06.000Z</published>
+    <updated>2026-12-20T05:01:06.000Z</updated>
+    <summary>China · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Field Service Engineer(Northeast, Shandong) – Danaher</title>
+    <id>https://haszno.com/hu/allasok/kulso/525714</id>
+    <link href="https://haszno.com/hu/allasok/kulso/525714"/>
+    <published>2026-12-19T18:41:52.000Z</published>
+    <updated>2026-12-19T18:41:52.000Z</updated>
+    <summary>China · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Bellatrix: Japanese &gt; Simplified Chinese Lyric Translation Reviewer – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/508679</id>
+    <link href="https://haszno.com/hu/allasok/kulso/508679"/>
+    <published>2026-12-18T12:43:51.000Z</published>
+    <updated>2026-12-18T12:43:51.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Bellatrix: Japanese &gt; Korean Lyric Translation Reviewer – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/508680</id>
+    <link href="https://haszno.com/hu/allasok/kulso/508680"/>
+    <published>2026-12-18T12:42:56.000Z</published>
+    <updated>2026-12-18T12:42:56.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Implementation Consultant – Hudl</title>
+    <id>https://haszno.com/hu/allasok/kulso/491946</id>
+    <link href="https://haszno.com/hu/allasok/kulso/491946"/>
+    <published>2026-12-17T13:53:07.000Z</published>
+    <updated>2026-12-17T13:53:07.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Senior+ Backend Software Engineer - Asia – Palmstreet</title>
+    <id>https://haszno.com/hu/allasok/kulso/485058</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485058"/>
+    <published>2026-12-17T02:41:12.000Z</published>
+    <updated>2026-12-17T02:41:12.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Product Manager – Orange Connex</title>
+    <id>https://haszno.com/hu/allasok/kulso/524056</id>
+    <link href="https://haszno.com/hu/allasok/kulso/524056"/>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 61/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer – HSBC</title>
+    <id>https://haszno.com/hu/allasok/kulso/509785</id>
+    <link href="https://haszno.com/hu/allasok/kulso/509785"/>
+    <published>2026-12-16T00:00:00.000Z</published>
+    <updated>2026-12-16T00:00:00.000Z</updated>
+    <summary>Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>Binance Accelerator Program - Affiliate BD (Greater China) – Binance</title>
+    <id>https://haszno.com/hu/allasok/kulso/435408</id>
+    <link href="https://haszno.com/hu/allasok/kulso/435408"/>
+    <published>2026-12-14T03:19:51.000Z</published>
+    <updated>2026-12-14T03:19:51.000Z</updated>
+    <summary>remote · Haszno Score 79/100</summary>
+  </entry>
+  <entry>
+    <title>Bioprocessing Account Manager – Repligen</title>
+    <id>https://haszno.com/hu/allasok/kulso/368373</id>
+    <link href="https://haszno.com/hu/allasok/kulso/368373"/>
+    <published>2026-12-10T05:30:24.000Z</published>
+    <updated>2026-12-10T05:30:24.000Z</updated>
+    <summary>China · Haszno Score 68/100</summary>
+  </entry>
+</feed>

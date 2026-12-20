@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Saudi Arabia</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sa.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sa.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Business Development Executive – Jadeer</title>
+    <id>https://haszno.com/hu/allasok/kulso/376839</id>
+    <link href="https://haszno.com/hu/allasok/kulso/376839"/>
+    <published>2026-12-10T16:59:33.000Z</published>
+    <updated>2026-12-10T16:59:33.000Z</updated>
+    <summary>Saudi Arabia · Haszno Score 65/100</summary>
+  </entry>
+</feed>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Norway</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Ads Quality Rater - Norwegian (Norway) – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/516733</id>
+    <link href="https://haszno.com/hu/allasok/kulso/516733"/>
+    <published>2026-12-19T02:47:30.000Z</published>
+    <updated>2026-12-19T02:47:30.000Z</updated>
+    <summary>remote · Haszno Score 63/100</summary>
+  </entry>
+  <entry>
+    <title>Lead Officiating Manager – Norway (SAOT) – Genius Sports</title>
+    <id>https://haszno.com/hu/allasok/kulso/476576</id>
+    <link href="https://haszno.com/hu/allasok/kulso/476576"/>
+    <published>2026-12-16T09:35:22.000Z</published>
+    <updated>2026-12-16T09:35:22.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Commercial Account Executive – Zscaler</title>
+    <id>https://haszno.com/hu/allasok/kulso/468221</id>
+    <link href="https://haszno.com/hu/allasok/kulso/468221"/>
+    <published>2026-12-16T02:59:24.000Z</published>
+    <updated>2026-12-16T02:59:24.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Business Development Director – Supply Chain Center of Excellence (CoE) – Cognite</title>
+    <id>https://haszno.com/hu/allasok/kulso/422658</id>
+    <link href="https://haszno.com/hu/allasok/kulso/422658"/>
+    <published>2026-12-13T03:30:37.000Z</published>
+    <updated>2026-12-13T03:30:37.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Norwegian Linguist Reviewer – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/354669</id>
+    <link href="https://haszno.com/hu/allasok/kulso/354669"/>
+    <published>2026-12-09T03:25:14.000Z</published>
+    <updated>2026-12-09T03:25:14.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Práca v Nórsku | Spracovanie lososov | Ideálne pre ženy, mužov a páry | Vlastné auto podmienkou | UC – Universal Consulting s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/548576</id>
+    <link href="https://haszno.com/hu/allasok/kulso/548576"/>
+    <published>2026-12-01T00:00:00.000Z</published>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <summary>Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Nórsko | Spracovanie lososov | Ideálne pre ženy, mužov a páry | Vlastné auto podmienkou | UC – Universal Consulting s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/549171</id>
+    <link href="https://haszno.com/hu/allasok/kulso/549171"/>
+    <published>2026-11-25T00:00:00.000Z</published>
+    <updated>2026-11-25T00:00:00.000Z</updated>
+    <summary>Haszno Score 71/100</summary>
+  </entry>
+</feed>

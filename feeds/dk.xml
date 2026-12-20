@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Denmark</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/dk.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/dk.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Technical Sales Manager Nordics (m/f/d) – niederwieser</title>
+    <id>https://haszno.com/hu/allasok/kulso/533864</id>
+    <link href="https://haszno.com/hu/allasok/kulso/533864"/>
+    <published>2026-12-20T05:00:17.000Z</published>
+    <updated>2026-12-20T05:00:17.000Z</updated>
+    <summary>Denmark · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Field Service Engineer - Remote from Copenhagen area – Danaher</title>
+    <id>https://haszno.com/hu/allasok/kulso/525570</id>
+    <link href="https://haszno.com/hu/allasok/kulso/525570"/>
+    <published>2026-12-19T18:52:19.000Z</published>
+    <updated>2026-12-19T18:52:19.000Z</updated>
+    <summary>Denmark · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Solutions Consultant 2 – Palo Alto Networks</title>
+    <id>https://haszno.com/hu/allasok/kulso/525608</id>
+    <link href="https://haszno.com/hu/allasok/kulso/525608"/>
+    <published>2026-12-19T18:49:28.000Z</published>
+    <updated>2026-12-19T18:49:28.000Z</updated>
+    <summary>Denmark · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI Engineer - Center of Excellence – Columbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/507586</id>
+    <link href="https://haszno.com/hu/allasok/kulso/507586"/>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 66/100</summary>
+  </entry>
+  <entry>
+    <title>Strategic Account Executive - Denmark – Zip</title>
+    <id>https://haszno.com/hu/allasok/kulso/438912</id>
+    <link href="https://haszno.com/hu/allasok/kulso/438912"/>
+    <published>2026-12-14T03:21:07.000Z</published>
+    <updated>2026-12-14T03:21:07.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Solutions Architect – databricks</title>
+    <id>https://haszno.com/hu/allasok/kulso/405795</id>
+    <link href="https://haszno.com/hu/allasok/kulso/405795"/>
+    <published>2026-12-12T05:41:18.000Z</published>
+    <updated>2026-12-12T05:41:18.000Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Language Content Reviewer – Danish – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/354677</id>
+    <link href="https://haszno.com/hu/allasok/kulso/354677"/>
+    <published>2026-12-09T03:25:01.000Z</published>
+    <updated>2026-12-09T03:25:01.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+</feed>

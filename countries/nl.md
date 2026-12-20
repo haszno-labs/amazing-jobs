@@ -1,16 +1,30 @@
 # Netherlands – Hollandia
 
-96 open jobs · 35 companies · Haszno Score 76/100
+96 open jobs · 35 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Deloitte – Netherlands · remote · **80** · 🆕
+- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Chainguard – Netherlands · **77** · 🆕
+- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Mozilla – Netherlands · remote · **80** · 🆕
+- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – GitLab – Netherlands · remote · **81** · 🆕
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Veeam Software – Netherlands · **77** · 🆕
+- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Bjak – Netherlands · remote · **76** · 🆕
+- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Reddit – Netherlands · remote · **78** · 🆕
+- [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/545360) – Akodomus B.V. – Utrecht, Holandsko · **72** · 🆕
+- [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/544599) – Akodomus B.V. – Utrecht, Holandsko · **72** · 🆕
+- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – werken bij Careyn – Netherlands · **70** · 🆕
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Mozilla – Netherlands · **77** · 🆕
 
 ## Akodomus B.V. (3)
 
 Haszno Score: **72**/100
 
 - [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/547864) – Montfoort, Holandsko · **72**
-- [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/545360) – Utrecht, Holandsko · **72**
-- [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/544599) – Utrecht, Holandsko · **72**
+- [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/545360) – Utrecht, Holandsko · **72** · 🆕
+- [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/544599) – Utrecht, Holandsko · **72** · 🆕
 
 ## Axon (2)
 
@@ -26,11 +40,11 @@ Haszno Score: **71**/100
 - [GZ-psycholoog](https://haszno.com/hu/allasok/kulso/367615) – Netherlands · remote · **71**
 - [Integratief Counselor](https://haszno.com/hu/allasok/kulso/367614) – Netherlands · remote · **71**
 
-## BJAK (2)
+## Bjak (2)
 
 Haszno Score: **75**/100
 
-- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
+- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76** · 🆕
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **74**
 
 ## Brafton (1)
@@ -43,7 +57,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **77**
+- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **77** · 🆕
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **80**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **82**
 
@@ -69,7 +83,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **80**
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **80** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/523523) – Netherlands · remote · **80**
 
 ## Duijndam Works (1)
@@ -105,7 +119,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **81**/100
 
-- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
+- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81** · 🆕
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **83**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **81**
@@ -174,8 +188,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **77**
+- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80** · 🆕
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **77** · 🆕
 
 ## OKX (2)
 
@@ -208,7 +222,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78**
+- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78** · 🆕
 
 ## T.W.S Tig Welding Support B.V. (1)
 
@@ -244,7 +258,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77**
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77** · 🆕
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **80**
 
 ## VM Recruitment s.r.o. (3)
@@ -266,7 +280,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **70**
+- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **70** · 🆕
 
 ## Zscaler (2)
 

@@ -1,0 +1,76 @@
+# Bratislavský kraj · Slovakia – Szlovákia
+
+22 open jobs · 9 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Projektant/-tka / Statik/-čka pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/541440) – Lugera &amp; Maklér spol.s r.o. – Bratislavský kraj · **76** · 🆕
+
+## AV COM, spol. s r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Technik slaboprúdových systémov EPS/HSP/PSN](https://haszno.com/hu/allasok/kulso/547527) – Bratislavský kraj · **67**
+
+## BUSINESS ESSENTIALS spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Projektový manažér – elektrotechnika/bezpečnostné systémy](https://haszno.com/hu/allasok/kulso/547887) – Bratislavský kraj · **69**
+
+## Deutsche Telekom Services Europe Slovakia s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **80**
+
+## Lugera &amp; Maklér spol.s r.o. (9)
+
+Haszno Score: **72**/100
+
+- [Stavbyvedúci/-ca - inžinierske stavby](https://haszno.com/hu/allasok/kulso/544596) – Bratislavský kraj · **69**
+- [Obchodný zástupca pre priemysel – Senior](https://haszno.com/hu/allasok/kulso/544396) – Bratislavský kraj · **71**
+- [Mechanik/-čka stavebných strojov (Junior/Senior) \| BA, ZA](https://haszno.com/hu/allasok/kulso/544179) – Bratislavský kraj · **71**
+- [Autoelektrikár/ka - automechanik/-čka BA a PO kraj](https://haszno.com/hu/allasok/kulso/544178) – Bratislavský kraj · **69**
+- [Hlavný/á stavbyvedúci/-ca / Senior Project Manager](https://haszno.com/hu/allasok/kulso/543928) – Bratislavský kraj · **71**
+- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **71**
+- [Projektový manažér/manažérka stavebných projektov.](https://haszno.com/hu/allasok/kulso/543720) – Bratislavský kraj · **74**
+- [Vedúci/Vedúca obchodnej skupiny CZ/SK](https://haszno.com/hu/allasok/kulso/542895) – Bratislavský kraj · **76**
+- [Senior Projektant/-tka / Statik/-čka pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/541440) – Bratislavský kraj · **76** · 🆕
+
+## Magistrát hlavného mesta SR Bratislavy (1)
+
+Haszno Score: **69**/100
+
+- [Špecialista/-tka bezbariérovosti](https://haszno.com/hu/allasok/kulso/547703) – Bratislavský kraj · **69**
+
+## ManpowerGroup Slovensko s.r.o. (2)
+
+Haszno Score: **84**/100
+
+- [Obchodný zástupca/kyňa s maďarčinou (Bratislavský kraj)](https://haszno.com/hu/allasok/kulso/547122) – Bratislavský kraj · **82**
+- [Prípravár/prípravárka stavebných projektov](https://haszno.com/hu/allasok/kulso/546372) – Bratislavský kraj · **86**
+
+## Manuvia, a. s. (5)
+
+Haszno Score: **72**/100
+
+- [Obchodný manažér (m/ž) - logistika/doprava](https://haszno.com/hu/allasok/kulso/545621) – Trnavský kraj, Bratislavský kraj · **69**
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **73**
+- [Špecialista/ka platobného styku \| SEPA/SWIFT](https://haszno.com/hu/allasok/kulso/545229) – Bratislavský kraj · **71**
+- [Senior špecialista/ka platobných služieb \| SEPA/SWIFT](https://haszno.com/hu/allasok/kulso/545213) – Bratislavský kraj · **72**
+- [Environment Specialist (m/f) - Stabilný AUTOMOTIVE závod](https://haszno.com/hu/allasok/kulso/544826) – Bratislavský kraj · **76**
+
+## OMEGA Lekáreň (1)
+
+Haszno Score: **71**/100
+
+- [Lietajúci farmaceut, 2.200-2.400 € (po-pia, 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/547906) – Bratislavský kraj · **71**
+
+## Talent Solutions, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Máš vodičák skupiny C ? U nás končíš o 15\:00 hod a víkendy máš pre seba! Pre Bratislavu a okolie](https://haszno.com/hu/allasok/kulso/547700) – Bratislavský kraj · **79**

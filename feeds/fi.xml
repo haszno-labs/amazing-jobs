@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Finland</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fi.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fi.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Senior Software Engineer, OS Integration – Mozilla</title>
+    <id>https://haszno.com/hu/allasok/kulso/529756</id>
+    <link href="https://haszno.com/hu/allasok/kulso/529756"/>
+    <published>2026-12-19T22:19:19.000Z</published>
+    <updated>2026-12-19T22:19:19.000Z</updated>
+    <summary>Finland · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Language Content Reviewer – Finnish – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/354676</id>
+    <link href="https://haszno.com/hu/allasok/kulso/354676"/>
+    <published>2026-12-09T03:25:03.000Z</published>
+    <updated>2026-12-09T03:25:03.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+</feed>

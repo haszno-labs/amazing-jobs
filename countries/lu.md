@@ -1,8 +1,12 @@
 # Luxembourg – Luxemburg
 
-49 open jobs · 7 companies · Haszno Score 77/100
+49 open jobs · 7 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – CACEIS Bank – Luxemburg · **81** · 🆕
 
 ## Amazon (11)
 
@@ -24,7 +28,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **81**
+- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **81** · 🆕
 
 ## Cactus (6)
 

@@ -1,14 +1,31 @@
 # Austria – Ausztria
 
-109 open jobs · 20 companies · Haszno Score 75/100
+109 open jobs · 20 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+
+- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Bjak – Austria · remote · **74** · 🆕
+- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Bjak – Austria · remote · **76** · 🆕
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Bjak – Austria · remote · **74** · 🆕
+- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Bjak – Austria · remote · **74** · 🆕
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – ÖBB – Austria · **74** · 🆕
+- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – ÖBB – Austria · **74** · 🆕
+- [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Erste Group – Austria · **74** · 🆕
+- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – A1 Telekom Austria – Austria · **69** · 🆕
+- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Red Bull GmbH – Austria · **84** · 🆕
+- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – ÖBB – Austria · **74** · 🆕
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – ÖBB – Austria · **74** · 🆕
+- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – ÖBB – Austria · **74** · 🆕
+- [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Erste Group – Austria · **76** · 🆕
+- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – ecosio – Austria · **80** · 🆕
 
 ## A1 Telekom Austria (1)
 
 Haszno Score: **69**/100
 
-- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **69**
+- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **69** · 🆕
 
 ## AMEOS (1)
 
@@ -24,20 +41,20 @@ Haszno Score: **73**/100
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **74**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **72**
 
-## BJAK (4)
+## Bjak (4)
 
 Haszno Score: **75**/100
 
-- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74**
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
-- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
-- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
+- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74** · 🆕
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74** · 🆕
+- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76** · 🆕
+- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74** · 🆕
 
 ## ecosio (2)
 
 Haszno Score: **83**/100
 
-- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **80**
+- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **80** · 🆕
 - [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **85**
 
 ## Erste Group (13)
@@ -55,8 +72,8 @@ Haszno Score: **75**/100
 - [Senior-Privatkundenbetreuer\:in](https://haszno.com/hu/allasok/kulso/544540) – Austria · **74**
 - [Reporting Engineer](https://haszno.com/hu/allasok/kulso/544539) – Austria · **74**
 - [Vorstandsassistenz Privatstiftung Kärntner Sparkasse](https://haszno.com/hu/allasok/kulso/544538) – Austria · **74**
-- [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Austria · **76**
-- [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Austria · **74**
+- [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Austria · **76** · 🆕
+- [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Austria · **74** · 🆕
 
 ## EverAI (1)
 
@@ -98,11 +115,11 @@ Haszno Score: **74**/100
 
 - [Erfahrene\:r Liegenschafts- und Objektmanager\:in](https://haszno.com/hu/allasok/kulso/545893) – Austria · **74**
 - [Ausbilder\:in für den Lehrberuf Beruf Elektrotechnik -…](https://haszno.com/hu/allasok/kulso/545892) – Austria · **74**
-- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74**
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **74**
-- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **74**
-- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74**
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74**
+- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74** · 🆕
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **74** · 🆕
+- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **74** · 🆕
+- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74** · 🆕
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74** · 🆕
 
 ## Red Bull GmbH (3)
 
@@ -110,7 +127,7 @@ Haszno Score: **82**/100
 
 - [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **80**
 - [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **82**
-- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **84**
+- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **84** · 🆕
 
 ## SPAR Österreich (51)
 

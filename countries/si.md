@@ -2,7 +2,7 @@
 
 747 open jobs · 121 companies · Haszno Score 66/100
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adria Mobil, d.o.o. (2)
 

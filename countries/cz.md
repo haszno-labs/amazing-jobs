@@ -1,8 +1,18 @@
 # Czechia – Csehország
 
-948 open jobs · 212 companies · Haszno Score 77/100
+948 open jobs · 212 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+
+- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Choice QR s.r.o. – Praha · **77** · 🆕
+- [Specialista prodeje bankovních služeb s certifikací ČNB](https://haszno.com/hu/allasok/kulso/541564) – ManpowerGroup s.r.o. – Czechia · **78** · 🆕
+- [Technik oživení PLC](https://haszno.com/hu/allasok/kulso/541563) – ManpowerGroup s.r.o. – Pardubický kraj · **84** · 🆕
+- [Technik kvality \| Tuchoměřice \| Menší výrobní firma](https://haszno.com/hu/allasok/kulso/541562) – ManpowerGroup s.r.o. – Praha · **84** · 🆕
+- [Elektromontér - i pro absolventy](https://haszno.com/hu/allasok/kulso/541561) – ManpowerGroup s.r.o. – Pardubický kraj · **82** · 🆕
+- [Strojník \| 13. mzda](https://haszno.com/hu/allasok/kulso/541560) – ManpowerGroup s.r.o. – Plzeňský kraj · **84** · 🆕
+- [Operátorka třídění \| 13. mzda](https://haszno.com/hu/allasok/kulso/541559) – ManpowerGroup s.r.o. – Plzeňský kraj · **84** · 🆕
 
 ## 2Bminer.com (1)
 
@@ -229,7 +239,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Praha · **77**
+- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Praha · **77** · 🆕
 
 ## Chronicles studio (1)
 
@@ -1283,12 +1293,12 @@ Haszno Score: **80**/100
 - [Senior nákupčí](https://haszno.com/hu/allasok/kulso/541567) – Plzeňský kraj · **86**
 - [Předák směny \| svařovna](https://haszno.com/hu/allasok/kulso/541566) – Plzeňský kraj · **84**
 - [Skladník/Expedient](https://haszno.com/hu/allasok/kulso/541565) – Olomoucký kraj · **82**
-- [Specialista prodeje bankovních služeb s certifikací ČNB](https://haszno.com/hu/allasok/kulso/541564) – Czechia · **78**
-- [Technik oživení PLC](https://haszno.com/hu/allasok/kulso/541563) – Pardubický kraj · **84**
-- [Technik kvality \| Tuchoměřice \| Menší výrobní firma](https://haszno.com/hu/allasok/kulso/541562) – Praha · **84**
-- [Elektromontér - i pro absolventy](https://haszno.com/hu/allasok/kulso/541561) – Pardubický kraj · **82**
-- [Strojník \| 13. mzda](https://haszno.com/hu/allasok/kulso/541560) – Plzeňský kraj · **84**
-- [Operátorka třídění \| 13. mzda](https://haszno.com/hu/allasok/kulso/541559) – Plzeňský kraj · **84**
+- [Specialista prodeje bankovních služeb s certifikací ČNB](https://haszno.com/hu/allasok/kulso/541564) – Czechia · **78** · 🆕
+- [Technik oživení PLC](https://haszno.com/hu/allasok/kulso/541563) – Pardubický kraj · **84** · 🆕
+- [Technik kvality \| Tuchoměřice \| Menší výrobní firma](https://haszno.com/hu/allasok/kulso/541562) – Praha · **84** · 🆕
+- [Elektromontér - i pro absolventy](https://haszno.com/hu/allasok/kulso/541561) – Pardubický kraj · **82** · 🆕
+- [Strojník \| 13. mzda](https://haszno.com/hu/allasok/kulso/541560) – Plzeňský kraj · **84** · 🆕
+- [Operátorka třídění \| 13. mzda](https://haszno.com/hu/allasok/kulso/541559) – Plzeňský kraj · **84** · 🆕
 
 ## Marketing Miner (1)
 

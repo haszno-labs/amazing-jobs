@@ -1,8 +1,19 @@
 # Mexico – Mexikó
 
-73 open jobs · 39 companies · Haszno Score 75/100
+73 open jobs · 39 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Strada – Mexico · **80** · 🆕
+- [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Elevenlabs – Mexico · remote · **82** · 🆕
+- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – AlertMedia – Mexico · remote · **78** · 🆕
+- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Palmstreet – Mexico · remote · **80** · 🆕
+- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Onebeat – Mexico · **70** · 🆕
+- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Kenny Habetz Injury Law – Mexico · **73** · 🆕
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Nixtla – Mexico · **75** · 🆕
+- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Prointegrate – Mexico · **75** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -14,7 +25,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **78**
+- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **78** · 🆕
 - [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **74**
 
 ## AMBOSS (1)
@@ -104,7 +115,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **82**/100
 
-- [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Mexico · remote · **82**
+- [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Mexico · remote · **82** · 🆕
 
 ## Harvey (1)
 
@@ -137,7 +148,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **73**
+- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **73** · 🆕
 
 ## Kinsta (1)
 
@@ -171,7 +182,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **75**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **75** · 🆕
 
 ## Okendo (1)
 
@@ -189,7 +200,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **70**
+- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **70** · 🆕
 
 ## Ottimate (1)
 
@@ -201,7 +212,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **80**
+- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **80** · 🆕
 - [Business Development Manager – U.S. Market (Remote, Mexico)](https://haszno.com/hu/allasok/kulso/406055) – Mexico · remote · **73**
 
 ## Particle41 (1)
@@ -220,7 +231,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **75**/100
 
-- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **75**
+- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **75** · 🆕
 
 ## Proper AI (5)
 
@@ -251,7 +262,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Mexico · **80**
+- [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Mexico · **80** · 🆕
 - [Consultor/a SAP HCM PY](https://haszno.com/hu/allasok/kulso/381011) – Mexico · **73**
 
 ## Truelogic (4)

@@ -1,8 +1,18 @@
 # Argentina – Argentína
 
-35 open jobs · 21 companies · Haszno Score 75/100
+35 open jobs · 21 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Youtooz – Argentina · **73** · 🆕
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – CookUnity – Argentina · remote · **82** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – R/GA – Argentina · remote · **73** · 🆕
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Elevenlabs – Argentina · remote · **82** · 🆕
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – DHNN – Argentina · **70** · 🆕
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Kenny Habetz Injury Law – Argentina · **73** · 🆕
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – On City – Argentina · **75** · 🆕
 
 ## 3Y Health (5)
 
@@ -30,7 +40,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **82**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **82** · 🆕
 - [Control Tower Supervisor](https://haszno.com/hu/allasok/kulso/376424) – Argentina · remote · **73**
 
 ## CRAFTSMAN+ (1)
@@ -43,13 +53,13 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **70**
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **70** · 🆕
 
 ## Elevenlabs (1)
 
 Haszno Score: **82**/100
 
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82**
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82** · 🆕
 
 ## Genius Sports (1)
 
@@ -67,7 +77,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73**
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73** · 🆕
 
 ## Mural (1)
 
@@ -90,7 +100,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75**
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75** · 🆕
 
 ## Particle41 (2)
 
@@ -103,7 +113,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73** · 🆕
 
 ## Silver.dev (2)
 
@@ -142,4 +152,4 @@ Haszno Score: **56**/100
 
 Haszno Score: **73**/100
 
-- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **73**
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **73** · 🆕

@@ -1,8 +1,27 @@
 # Romania – Románia
 
-241 open jobs · 89 companies · Haszno Score 75/100
+241 open jobs · 89 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+
+- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – VITAFARM SRL – Ocna Mureș · **77** · 🆕
+- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – ARCA ROMANIA S.R.L. – Blăgești (Bacău) · **69** · 🆕
+- [Cloud Full- Stack Java Developer](https://haszno.com/hu/allasok/kulso/533854) – Data Edge – Romania · **73** · 🆕
+- [montatori experimentați](https://haszno.com/hu/allasok/kulso/544222) – EDISTAR SMART HOME SRL – București · **76** · 🆕
+- [Medic ginecolog – Junior Fellow în colposcopie](https://haszno.com/hu/allasok/kulso/544223) – CHI MEDICAL S.R.L. – București · **69** · 🆕
+- [Tehnician Montator](https://haszno.com/hu/allasok/kulso/544224) – ALPIN SUN SRL – Brașov · **75** · 🆕
+- [Web Developer for Simulation (SBD 02)](https://haszno.com/hu/allasok/kulso/544225) – APOLLO EDTECH S.R.L. – Cluj-Napoca · **70** · 🆕
+- [Manager de Proiect](https://haszno.com/hu/allasok/kulso/544226) – ALPIN SUN SRL – Brașov · **75** · 🆕
+- [personal](https://haszno.com/hu/allasok/kulso/544227) – AVEX ONLINE SRL – Romania · **73** · 🆕
+- [Business Developer (SBD 03)](https://haszno.com/hu/allasok/kulso/544228) – APOLLO EDTECH S.R.L. – Romania · **68** · 🆕
+- [Mecanic de Utilaje](https://haszno.com/hu/allasok/kulso/544229) – ALPIN SUN SRL – Brașov · **80** · 🆕
+- [Marketing Manager (SBD 05)](https://haszno.com/hu/allasok/kulso/544230) – APOLLO EDTECH S.R.L. – Cluj-Napoca · **70** · 🆕
+- [Customer Success Officer (SBD 06)](https://haszno.com/hu/allasok/kulso/544231) – APOLLO EDTECH S.R.L. – Cluj-Napoca · **65** · 🆕
+- [ajutor montatori](https://haszno.com/hu/allasok/kulso/544232) – EDISTAR SMART HOME SRL – București · **76** · 🆕
+- [Muncitor necalificat](https://haszno.com/hu/allasok/kulso/544233) – ALPIN SUN SRL – Brașov · **78** · 🆕
+- [Electrician de Joasă Tensiune](https://haszno.com/hu/allasok/kulso/544234) – ALPIN SUN SRL – Brașov · **75** · 🆕
 
 ## ADECCO RESURSE UMANE SRL (1)
 
@@ -53,11 +72,11 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Electrician de Joasă Tensiune](https://haszno.com/hu/allasok/kulso/544234) – Brașov · **75**
-- [Muncitor necalificat](https://haszno.com/hu/allasok/kulso/544233) – Brașov · **78**
-- [Mecanic de Utilaje](https://haszno.com/hu/allasok/kulso/544229) – Brașov · **80**
-- [Manager de Proiect](https://haszno.com/hu/allasok/kulso/544226) – Brașov · **75**
-- [Tehnician Montator](https://haszno.com/hu/allasok/kulso/544224) – Brașov · **75**
+- [Electrician de Joasă Tensiune](https://haszno.com/hu/allasok/kulso/544234) – Brașov · **75** · 🆕
+- [Muncitor necalificat](https://haszno.com/hu/allasok/kulso/544233) – Brașov · **78** · 🆕
+- [Mecanic de Utilaje](https://haszno.com/hu/allasok/kulso/544229) – Brașov · **80** · 🆕
+- [Manager de Proiect](https://haszno.com/hu/allasok/kulso/544226) – Brașov · **75** · 🆕
+- [Tehnician Montator](https://haszno.com/hu/allasok/kulso/544224) – Brașov · **75** · 🆕
 
 ## Alstom (6)
 
@@ -80,16 +99,16 @@ Haszno Score: **79**/100
 
 Haszno Score: **68**/100
 
-- [Customer Success Officer (SBD 06)](https://haszno.com/hu/allasok/kulso/544231) – Cluj-Napoca · **65**
-- [Marketing Manager (SBD 05)](https://haszno.com/hu/allasok/kulso/544230) – Cluj-Napoca · **70**
-- [Business Developer (SBD 03)](https://haszno.com/hu/allasok/kulso/544228) – Romania · **68**
-- [Web Developer for Simulation (SBD 02)](https://haszno.com/hu/allasok/kulso/544225) – Cluj-Napoca · **70**
+- [Customer Success Officer (SBD 06)](https://haszno.com/hu/allasok/kulso/544231) – Cluj-Napoca · **65** · 🆕
+- [Marketing Manager (SBD 05)](https://haszno.com/hu/allasok/kulso/544230) – Cluj-Napoca · **70** · 🆕
+- [Business Developer (SBD 03)](https://haszno.com/hu/allasok/kulso/544228) – Romania · **68** · 🆕
+- [Web Developer for Simulation (SBD 02)](https://haszno.com/hu/allasok/kulso/544225) – Cluj-Napoca · **70** · 🆕
 
 ## ARCA ROMANIA S.R.L. (1)
 
 Haszno Score: **69**/100
 
-- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – Blăgești (Bacău) · **69**
+- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – Blăgești (Bacău) · **69** · 🆕
 
 ## Atos (1)
 
@@ -107,7 +126,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [personal](https://haszno.com/hu/allasok/kulso/544227) – Romania · **73**
+- [personal](https://haszno.com/hu/allasok/kulso/544227) – Romania · **73** · 🆕
 
 ## BS RECYCLING SRL (1)
 
@@ -143,7 +162,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **69**/100
 
-- [Medic ginecolog – Junior Fellow în colposcopie](https://haszno.com/hu/allasok/kulso/544223) – București · **69**
+- [Medic ginecolog – Junior Fellow în colposcopie](https://haszno.com/hu/allasok/kulso/544223) – București · **69** · 🆕
 
 ## DALA DSC HR S.R.L. (5)
 
@@ -165,7 +184,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Cloud Full- Stack Java Developer](https://haszno.com/hu/allasok/kulso/533854) – Romania · **73**
+- [Cloud Full- Stack Java Developer](https://haszno.com/hu/allasok/kulso/533854) – Romania · **73** · 🆕
 
 ## DESIGN LUXURY SOLUTIONS S.R.L. (2)
 
@@ -218,8 +237,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **76**/100
 
-- [ajutor montatori](https://haszno.com/hu/allasok/kulso/544232) – București · **76**
-- [montatori experimentați](https://haszno.com/hu/allasok/kulso/544222) – București · **76**
+- [ajutor montatori](https://haszno.com/hu/allasok/kulso/544232) – București · **76** · 🆕
+- [montatori experimentați](https://haszno.com/hu/allasok/kulso/544222) – București · **76** · 🆕
 
 ## EverAI (2)
 
@@ -504,7 +523,7 @@ Haszno Score: **71**/100
 - [SPECIALIST MANAGEMENTUL TIMPULUI](https://haszno.com/hu/allasok/kulso/548077) – București · **64**
 - [Medic Medicină de Urgență / Medicină Generală cu Atestat](https://haszno.com/hu/allasok/kulso/547839) – București · **74**
 
-## Schaeffler (3)
+## SCHAEFFLER (3)
 
 Haszno Score: **79**/100
 
@@ -656,7 +675,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **77**
+- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **77** · 🆕
 
 ## WEBERBAU SRL (1)
 

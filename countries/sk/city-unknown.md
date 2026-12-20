@@ -1,0 +1,552 @@
+# Place not given – Hely nincs megadva · Slovakia – Szlovákia
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
+
+Haszno Score: **90**/100
+
+- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **90**
+
+## AbbVie (2)
+
+Haszno Score: **72**/100
+
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **72**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **72**
+
+## Adient (1)
+
+Haszno Score: **77**/100
+
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **77**
+
+## adm Group (1)
+
+Haszno Score: **78**/100
+
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **78**
+
+## Aktiia SA (1)
+
+Haszno Score: **82**/100
+
+- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **82**
+
+## Albamedica Sp. z o.o. (1)
+
+Haszno Score: **80**/100
+
+- [Telefonický konzultant, špecialista na telemarketing v oblasti zdravotného turizmu pre Slovensko a Česko s dobrou znalosťou anglického jazyka.](https://haszno.com/hu/allasok/kulso/548429) – Slovakia · remote · **80**
+
+## Aleph (2)
+
+Haszno Score: **72**/100
+
+- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **64**
+- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **80**
+
+## ALEX PETERSON s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodný zástupca - zdravotnícke pomôcky (m/ž)](https://haszno.com/hu/allasok/kulso/549710) – Slovakia · **74**
+
+## Alfa Laval (1)
+
+Haszno Score: **63**/100
+
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **63**
+
+## APO Lékárna s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Farmaceut/farmaceutka - 6 týždňov dovolenky](https://haszno.com/hu/allasok/kulso/546757) – Slovakia · remote · **82**
+
+## Arch Telecom (1)
+
+Haszno Score: **63**/100
+
+- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Slovakia · **63**
+
+## BairesDev (2)
+
+Haszno Score: **76**/100
+
+- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **76**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **76**
+
+## BEGARD - Real Estate HR (1)
+
+Haszno Score: **66**/100
+
+- [Projektový manažér - rezidenčné a priemyselné projekty na Slovensku](https://haszno.com/hu/allasok/kulso/546755) – Slovakia · **66**
+
+## Cloudbeds (1)
+
+Haszno Score: **76**/100
+
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **76**
+
+## CODERAMA s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Medior Manuálno/Automatizovaný/á Tester/ka](https://haszno.com/hu/allasok/kulso/546539) – Slovakia · remote · **71**
+
+## Confidential Company (1)
+
+Haszno Score: **53**/100
+
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Slovakia · **53**
+
+## Continental (1)
+
+Haszno Score: **51**/100
+
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **51**
+
+## Convatec (1)
+
+Haszno Score: **66**/100
+
+- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **66**
+
+## Danfoss (3)
+
+Haszno Score: **68**/100
+
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **72**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
+- [Vývojový konštruktér / Vývojová konštruktérka](https://haszno.com/hu/allasok/kulso/378038) – Slovakia · **61**
+
+## Dell Technologies (1)
+
+Haszno Score: **66**/100
+
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **66** · 🆕
+
+## Deloitte (2)
+
+Haszno Score: **72**/100
+
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **72**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **72**
+
+## Description Ciklum (1)
+
+Haszno Score: **80**/100
+
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80** · 🆕
+
+## Deutsche Telekom IT Solutions Slovakia (3)
+
+Haszno Score: **72**/100
+
+- [Industrial AI Cloud DevOps Engineer (Senior) + Sign on Bonus 3000 eur (m/f/d)](https://haszno.com/hu/allasok/kulso/437126) – Slovakia · remote · **75**
+- [SAP Architect with German (m/f/d)](https://haszno.com/hu/allasok/kulso/411026) – Slovakia · remote · **71**
+- [Learning Portfolio Product Owner (m/f/d)](https://haszno.com/hu/allasok/kulso/369532) – Slovakia · remote · **71**
+
+## DHL Express (1)
+
+Haszno Score: **63**/100
+
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **63**
+
+## Diebold Nixdorf (1)
+
+Haszno Score: **68**/100
+
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Slovakia · **68**
+
+## ECO PRODUKT s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Projektový manažér / stavbyvedúci – fotovoltické elektrárne pre firmy M/Ž](https://haszno.com/hu/allasok/kulso/548235) – Slovakia · remote · **76**
+
+## Enjoy Gaming LLC (2)
+
+Haszno Score: **83**/100
+
+- [Senior Product Analyst (iGaming)](https://haszno.com/hu/allasok/kulso/406734) – Slovakia · remote · **83**
+- [Technical Support Specialist (gambling)](https://haszno.com/hu/allasok/kulso/377136) – Slovakia · remote · **83**
+
+## Foxelli Group (2)
+
+Haszno Score: **80**/100
+
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **80**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **80**
+
+## GoodCall Slovakia s.r.o (1)
+
+Haszno Score: **69**/100
+
+- [Business Development &amp; Key Account Manager – Slovensko](https://haszno.com/hu/allasok/kulso/547691) – Slovakia · **69**
+
+## GoodWill Recruitment, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Špecialista/ka mzdovej agendy pre nemecký trh - Full remote](https://haszno.com/hu/allasok/kulso/548246) – Slovakia · remote · **82**
+- [Senior inžinier/ka lisovania - elektrotechnická oceľ](https://haszno.com/hu/allasok/kulso/541444) – Slovakia · remote · **82** · 🆕
+
+## Greg Hamm, s. r. o. (1)
+
+Haszno Score: **68**/100
+
+- [Brigáda Sales Promotér/ Hostesska - máš auto a voľné dni v týždni?](https://haszno.com/hu/allasok/kulso/548094) – Slovakia · **68**
+
+## GymBeam s.r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **71**
+
+## Haleon (2)
+
+Haszno Score: **61**/100
+
+- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **61**
+- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **61**
+
+## HEADSCOUT s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Senior Sales Engineer – obchodný inžinier / obchodná inžinierka pre priemyselnú automatizáciu \| Full Remote](https://haszno.com/hu/allasok/kulso/548420) – Slovakia · remote · **80**
+
+## Hedin Automotive Slovakia s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Predajca / predajkyňa jazdených vozidiel](https://haszno.com/hu/allasok/kulso/539811) – Slovakia · **63**
+
+## Holcim (1)
+
+Haszno Score: **69**/100
+
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **69**
+
+## Holcim Latinoamérica (1)
+
+Haszno Score: **75**/100
+
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **75**
+
+## Imperial Brands PLC (1)
+
+Haszno Score: **71**/100
+
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **71**
+
+## iubenda (1)
+
+Haszno Score: **73**/100
+
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **73**
+
+## Kanadevia Inova (3)
+
+Haszno Score: **67**/100
+
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **67**
+- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **69**
+- [Design Engineer](https://haszno.com/hu/allasok/kulso/378037) – Slovakia · **65**
+
+## KLARSTEIN (Berlin Brands Group) (1)
+
+Haszno Score: **71**/100
+
+- [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **71**
+
+## KONE (1)
+
+Haszno Score: **69**/100
+
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
+
+## KRAUSE Holding a.s. (1)
+
+Haszno Score: **69**/100
+
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **69**
+
+## KRONOSPAN, s.r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Vodič vysokozdvižného vozíka - expedícia](https://haszno.com/hu/allasok/kulso/539812) – Slovakia · **66**
+
+## Lenovo (2)
+
+Haszno Score: **66**/100
+
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **64**
+
+## localhost.company (1)
+
+Haszno Score: **67**/100
+
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Slovakia · **67**
+
+## Lugera &amp; Maklér spol.s r.o. (2)
+
+Haszno Score: **66**/100
+
+- [Obchodný manažér/Obchodná manažérka](https://haszno.com/hu/allasok/kulso/543734) – Slovakia · **63**
+- [Obchodný/á riaditeľ/ka](https://haszno.com/hu/allasok/kulso/542893) – Slovakia · **68**
+
+## Lunys (1)
+
+Haszno Score: **61**/100
+
+- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **61**
+
+## MATERNA Information &amp; Communications s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Test automation engineer / QA Automation Engineer s nemeckým jazykom (m/f)](https://haszno.com/hu/allasok/kulso/548241) – Remote work · **79**
+
+## Mindrift (2)
+
+Haszno Score: **71**/100
+
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/396721) – Slovakia · remote · **71**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/364161) – Slovakia · remote · **71**
+
+## Mubea (1)
+
+Haszno Score: **63**/100
+
+- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **63**
+
+## Národné športové centrum (1)
+
+Haszno Score: **57**/100
+
+- [Koordinátor športových aktivít](https://haszno.com/hu/allasok/kulso/547111) – Slovakia · **57**
+
+## Nestlé Slovensko s.r.o. (1)
+
+Haszno Score: **59**/100
+
+- [Key Account Executive](https://haszno.com/hu/allasok/kulso/548601) – Slovakia · **59**
+
+## Newport Group, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Slovakia · **82**
+
+## Nova Tissue s.r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný manažér B2B – Český trh \| Export Sales Manager](https://haszno.com/hu/allasok/kulso/549134) – Slovakia · **69**
+
+## O'Reilly Auto Parts (1)
+
+Haszno Score: **67**/100
+
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **67**
+
+## OB Partners s.r.o. (1)
+
+Haszno Score: **61**/100
+
+- [Obchodný zástupca – dodávky energií pre firmy (B2B)](https://haszno.com/hu/allasok/kulso/548607) – Slovakia · **61**
+
+## Packeta Slovakia s.r.o. (1)
+
+Haszno Score: **59**/100
+
+- [Account Manager (m/ž) - Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/549335) – Slovakia · **59**
+
+## Pro Diagnostic Group (1)
+
+Haszno Score: **63**/100
+
+- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Slovakia · **63**
+
+## Pro HR (1)
+
+Haszno Score: **76**/100
+
+- [Head of AI Strategy &amp; Adoption](https://haszno.com/hu/allasok/kulso/549534) – Slovakia · remote · **76**
+
+## Productive Playhouse (1)
+
+Haszno Score: **80**/100
+
+- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **80** · 🆕
+
+## PwC Slovakia (1)
+
+Haszno Score: **69**/100
+
+- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Slovakia · **69**
+
+## Qualco Group (1)
+
+Haszno Score: **70**/100
+
+- [Senior Cybersecurity Specialist (Microsoft Azure)](https://haszno.com/hu/allasok/kulso/396722) – Slovakia · remote · **70**
+
+## Quest Software (1)
+
+Haszno Score: **80**/100
+
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **80**
+
+## Raiffeisen Informatik SK s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **70**
+
+## RETAILORS (1)
+
+Haszno Score: **65**/100
+
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **65**
+
+## Roche (1)
+
+Haszno Score: **76**/100
+
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **76**
+
+## SCHAEFFLER (1)
+
+Haszno Score: **65**/100
+
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **65**
+
+## Shoptet (1)
+
+Haszno Score: **66**/100
+
+- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **66**
+
+## Siemens Healthcare s. r. o. (2)
+
+Haszno Score: **65**/100
+
+- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **66**
+- [Test Automation Engineer (m/f/d) - Hybrid - Košice](https://haszno.com/hu/allasok/kulso/544822) – Remote work · **64**
+
+## Slovak Chamber of Architects (1)
+
+Haszno Score: **59**/100
+
+- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **59**
+
+## SLOVNAFT, a.s. (2)
+
+Haszno Score: **65**/100
+
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **68**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
+
+## Solenis (1)
+
+Haszno Score: **57**/100
+
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
+
+## SupportYourApp (1)
+
+Haszno Score: **73**/100
+
+- [(Fluent English and Ukrainian) Freelance Content Writer (Slovakia, remote)](https://haszno.com/hu/allasok/kulso/411027) – Slovakia · remote · **73**
+
+## Swiss Re (1)
+
+Haszno Score: **68**/100
+
+- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **68**
+
+## TESCO STORES SR, a. s. (2)
+
+Haszno Score: **66**/100
+
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **66**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Slovakia · **66**
+
+## Torsus (1)
+
+Haszno Score: **61**/100
+
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **61**
+
+## ULIP s.r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Obsluha stavebných strojov](https://haszno.com/hu/allasok/kulso/548245) – Slovakia · **71**
+
+## Unilabs Slovensko (1)
+
+Haszno Score: **61**/100
+
+- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **61**
+
+## UNIQA Group Services (1)
+
+Haszno Score: **63**/100
+
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **63**
+
+## Vix Technology (1)
+
+Haszno Score: **54**/100
+
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/433826) – Slovakia · **54**
+
+## Voodoo (1)
+
+Haszno Score: **71**/100
+
+- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/433825) – Slovakia · remote · **71**
+
+## WAMM s.r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný zástupca / obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/547523) – Slovakia · **69**
+
+## Welo Global (2)
+
+Haszno Score: **70**/100
+
+- [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
+- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **76**
+
+## XXXLutz (1)
+
+Haszno Score: **61**/100
+
+- [SK - Vedenie obchodného domu v zácviku](https://haszno.com/hu/allasok/kulso/549336) – Slovakia · **61**
+
+## Yanfeng (1)
+
+Haszno Score: **56**/100
+
+- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **56**
+
+## Yusen Logistics (1)
+
+Haszno Score: **65**/100
+
+- [Head of Operations, Land Transport, CZ&amp;SK](https://haszno.com/hu/allasok/kulso/378036) – Slovakia · **65**
+
+## Zurich Insurance (1)
+
+Haszno Score: **67**/100
+
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **67**

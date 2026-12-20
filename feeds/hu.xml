@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Hungary</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T21:01:44.600Z</updated>
+  <entry>
+    <title>Facilities Manager – Flex</title>
+    <id>https://haszno.com/hu/allasok/kulso/550189</id>
+    <link href="https://haszno.com/hu/allasok/kulso/550189"/>
+    <published>2026-12-20T18:20:45.301Z</published>
+    <updated>2026-12-20T18:20:45.301Z</updated>
+    <summary>Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Legal Counsel – Vodafone</title>
+    <id>https://haszno.com/hu/allasok/kulso/550188</id>
+    <link href="https://haszno.com/hu/allasok/kulso/550188"/>
+    <published>2026-12-20T18:20:45.300Z</published>
+    <updated>2026-12-20T18:20:45.300Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Administrative Coordinator – Amgen</title>
+    <id>https://haszno.com/hu/allasok/kulso/540869</id>
+    <link href="https://haszno.com/hu/allasok/kulso/540869"/>
+    <published>2026-12-20T17:22:36.016Z</published>
+    <updated>2026-12-20T17:22:36.016Z</updated>
+    <summary>Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Associate Administrative Coordinator – Amgen</title>
+    <id>https://haszno.com/hu/allasok/kulso/540868</id>
+    <link href="https://haszno.com/hu/allasok/kulso/540868"/>
+    <published>2026-12-20T17:22:36.016Z</published>
+    <updated>2026-12-20T17:22:36.016Z</updated>
+    <summary>Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>AI developer – Deloitte AG</title>
+    <id>https://haszno.com/hu/allasok/kulso/540351</id>
+    <link href="https://haszno.com/hu/allasok/kulso/540351"/>
+    <published>2026-12-20T16:43:03.163Z</published>
+    <updated>2026-12-20T21:01:44.600Z</updated>
+    <summary>Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Eladó-pénztáros (Pilisvörösvár) – Pepco Hungary Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546246</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546246"/>
+    <published>2026-12-20T16:15:06.000Z</published>
+    <updated>2026-12-20T16:15:06.000Z</updated>
+    <summary>Pilisvörösvár · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>ELADÓ-PÉNZTÁROS (ALBERTIRSA) – Penny Market Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546247</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546247"/>
+    <published>2026-12-20T16:10:11.000Z</published>
+    <updated>2026-12-20T16:10:11.000Z</updated>
+    <summary>Albertirsa · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>ELADÓ-PÉNZTÁROS (GÖD) – Penny Market Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546248</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546248"/>
+    <published>2026-12-20T16:10:09.000Z</published>
+    <updated>2026-12-20T16:10:09.000Z</updated>
+    <summary>Göd · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Raktáros munkatárs – Profession Services</title>
+    <id>https://haszno.com/hu/allasok/kulso/546251</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546251"/>
+    <published>2026-12-20T15:56:58.000Z</published>
+    <updated>2026-12-20T15:56:58.000Z</updated>
+    <summary>Gyál · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Munka- és tűzvédelmi koordinátor – Starjobs Magyarország Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546252</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546252"/>
+    <published>2026-12-20T15:40:08.000Z</published>
+    <updated>2026-12-20T15:40:08.000Z</updated>
+    <summary>Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Göngyöleg raktári munkatárs (Üllő) – Spar Magyarország Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546254</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546254"/>
+    <published>2026-12-20T15:15:09.000Z</published>
+    <updated>2026-12-20T15:15:09.000Z</updated>
+    <summary>Üllő · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Eladó-pénztáros (Maglód) – Pepco Hungary Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546255</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546255"/>
+    <published>2026-12-20T15:15:07.000Z</published>
+    <updated>2026-12-20T15:15:07.000Z</updated>
+    <summary>Maglod · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Autószerelő – Fabian Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546154</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546154"/>
+    <published>2026-12-20T14:55:08.000Z</published>
+    <updated>2026-12-20T14:55:08.000Z</updated>
+    <summary>Székesfehérvár · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Vasúti járműszerelő – Stadler Magyarország Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546209</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546209"/>
+    <published>2026-12-20T14:55:04.000Z</published>
+    <updated>2026-12-20T14:55:04.000Z</updated>
+    <summary>Szolnok · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Product Specialist – Onco-Hemotalogy – Budapest – AstraZeneca</title>
+    <id>https://haszno.com/hu/allasok/kulso/539282</id>
+    <link href="https://haszno.com/hu/allasok/kulso/539282"/>
+    <published>2026-12-20T14:21:03.029Z</published>
+    <updated>2026-12-20T14:21:03.029Z</updated>
+    <summary>Budapest · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR – Raiffeisen Bank Zrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546156</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546156"/>
+    <published>2026-12-20T14:10:09.000Z</published>
+    <updated>2026-12-20T14:10:09.000Z</updated>
+    <summary>Székesfehérvár · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU – Raiffeisen Bank Zrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546186</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546186"/>
+    <published>2026-12-20T14:10:08.000Z</published>
+    <updated>2026-12-20T14:10:08.000Z</updated>
+    <summary>Berettyoujfalu · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Univerzális tanácsadó - Kapuvár – Mbh Bank Nyrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546173</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546173"/>
+    <published>2026-12-20T14:05:15.000Z</published>
+    <updated>2026-12-20T14:05:15.000Z</updated>
+    <summary>Kapuvar · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Éttermi munkatárs - Sopron Tesco – Kfc</title>
+    <id>https://haszno.com/hu/allasok/kulso/546174</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546174"/>
+    <published>2026-12-20T14:05:10.000Z</published>
+    <updated>2026-12-20T14:05:10.000Z</updated>
+    <summary>Sopron · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Targoncavezető – Menton Jobs Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546187</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546187"/>
+    <published>2026-12-20T14:05:07.000Z</published>
+    <updated>2026-12-20T14:05:07.000Z</updated>
+    <summary>Debrecen · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Fogászati asszisztens (Debrecen) – Medicare Zrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546188</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546188"/>
+    <published>2026-12-20T13:55:08.000Z</published>
+    <updated>2026-12-20T13:55:08.000Z</updated>
+    <summary>Debrecen · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Raktári műszakvezető – Ni Hungary Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546190</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546190"/>
+    <published>2026-12-20T13:45:05.000Z</published>
+    <updated>2026-12-20T13:45:05.000Z</updated>
+    <summary>Debrecen · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Logistics engineer – Zf Chassis Modules Hungary Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546189</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546189"/>
+    <published>2026-12-20T13:45:05.000Z</published>
+    <updated>2026-12-20T13:45:05.000Z</updated>
+    <summary>Debrecen · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Incoming &amp; shipping koordinátor – Off Highway Hungary Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546175</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546175"/>
+    <published>2026-12-20T13:30:11.000Z</published>
+    <updated>2026-12-20T13:30:11.000Z</updated>
+    <summary>Győr · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Titkársági és földügyi ügyintéző – Agromnia Holding Szövetkezet</title>
+    <id>https://haszno.com/hu/allasok/kulso/546310</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546310"/>
+    <published>2026-12-20T13:20:07.000Z</published>
+    <updated>2026-12-20T13:20:07.000Z</updated>
+    <summary>Pápa · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár) – Axial Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546159</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546159"/>
+    <published>2026-12-20T13:10:11.000Z</published>
+    <updated>2026-12-20T13:10:11.000Z</updated>
+    <summary>Székesfehérvár · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Mikro- és kisvállalati specialista - Székesfehérvár – Mbh Bank Nyrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546161</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546161"/>
+    <published>2026-12-20T13:05:14.000Z</published>
+    <updated>2026-12-20T13:05:14.000Z</updated>
+    <summary>Székesfehérvár · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Minőségbiztosítási technikus – Dana Hungary Gyártó Kft. Pt</title>
+    <id>https://haszno.com/hu/allasok/kulso/546176</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546176"/>
+    <published>2026-12-20T13:05:06.000Z</published>
+    <updated>2026-12-20T13:05:06.000Z</updated>
+    <summary>Győr · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Kereskedelmi asszisztens – Meal Trade Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546192</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546192"/>
+    <published>2026-12-20T12:45:06.000Z</published>
+    <updated>2026-12-20T12:45:06.000Z</updated>
+    <summary>Ebes · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Raktáros – Stx Horseboxes Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546162</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546162"/>
+    <published>2026-12-20T12:45:04.000Z</published>
+    <updated>2026-12-20T12:45:04.000Z</updated>
+    <summary>Székesfehérvár · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Festő operátor – Off Highway Hungary Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546178</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546178"/>
+    <published>2026-12-20T12:35:06.000Z</published>
+    <updated>2026-12-20T12:35:06.000Z</updated>
+    <summary>Győr · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>CNC gépkezelő – E S T M Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546312</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546312"/>
+    <published>2026-12-20T12:25:06.000Z</published>
+    <updated>2026-12-20T12:25:06.000Z</updated>
+    <summary>Monostorapati · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Forgácsoló – SCHAEFFLER</title>
+    <id>https://haszno.com/hu/allasok/kulso/537769</id>
+    <link href="https://haszno.com/hu/allasok/kulso/537769"/>
+    <published>2026-12-20T12:23:22.079Z</published>
+    <updated>2026-12-20T12:23:22.079Z</updated>
+    <summary>Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Talent Sourcing Partner (French Speaking) – Sanofi</title>
+    <id>https://haszno.com/hu/allasok/kulso/537768</id>
+    <link href="https://haszno.com/hu/allasok/kulso/537768"/>
+    <published>2026-12-20T12:23:22.079Z</published>
+    <updated>2026-12-20T12:23:22.079Z</updated>
+    <summary>Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Gépkezelő – Pannonjob Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546163</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546163"/>
+    <published>2026-12-20T12:10:08.000Z</published>
+    <updated>2026-12-20T12:10:08.000Z</updated>
+    <summary>Székesfehérvár · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Univerzális tanácsadó - Kisbér – Mbh Bank Nyrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546222</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546222"/>
+    <published>2026-12-20T12:05:10.000Z</published>
+    <updated>2026-12-20T12:05:10.000Z</updated>
+    <summary>Kisber · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Tesztmérnök – Menton Jobs Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546223</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546223"/>
+    <published>2026-12-20T12:05:05.000Z</published>
+    <updated>2026-12-20T12:05:05.000Z</updated>
+    <summary>Komárom · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság</title>
+    <id>https://haszno.com/hu/allasok/kulso/546212</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546212"/>
+    <published>2026-12-20T11:35:05.000Z</published>
+    <updated>2026-12-20T11:35:05.000Z</updated>
+    <summary>Szolnok · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Villamos üzemmérnök – Msb Met Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546314</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546314"/>
+    <published>2026-12-20T11:25:07.000Z</published>
+    <updated>2026-12-20T11:25:07.000Z</updated>
+    <summary>Balatonfüred · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Production Planner – Emerson Automation Fcp Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546196</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546196"/>
+    <published>2026-12-20T11:25:05.000Z</published>
+    <updated>2026-12-20T11:25:05.000Z</updated>
+    <summary>Eger · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Csomagolási specialista – Valeo Auto Electric Magyarország Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546315</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546315"/>
+    <published>2026-12-20T11:20:08.000Z</published>
+    <updated>2026-12-20T11:20:08.000Z</updated>
+    <summary>Veszprém · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Alkalmazásmérnök | Application Engineer – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/546198</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546198"/>
+    <published>2026-12-20T11:15:09.000Z</published>
+    <updated>2026-12-20T11:15:09.000Z</updated>
+    <summary>Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Vám- és logisztikai specialista | Customs and logistics specialist – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/546197</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546197"/>
+    <published>2026-12-20T11:15:09.000Z</published>
+    <updated>2026-12-20T11:15:09.000Z</updated>
+    <summary>Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>AI &amp; Software Developer – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/546199</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546199"/>
+    <published>2026-12-20T11:15:07.000Z</published>
+    <updated>2026-12-20T11:15:07.000Z</updated>
+    <summary>Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Üzemvezető / Műhelyvezető – Sümeg – Isopartner Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546316</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546316"/>
+    <published>2026-12-20T10:55:03.000Z</published>
+    <updated>2026-12-20T10:55:03.000Z</updated>
+    <summary>Sumeg · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Managing Director / General Manager – Pruszy Ski Sp Z O O</title>
+    <id>https://haszno.com/hu/allasok/kulso/546300</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546300"/>
+    <published>2026-12-20T10:40:09.000Z</published>
+    <updated>2026-12-20T10:40:09.000Z</updated>
+    <summary>Tormasliget · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Belföldi fuvarszervező – Persped Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546317</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546317"/>
+    <published>2026-12-20T10:35:08.000Z</published>
+    <updated>2026-12-20T10:35:08.000Z</updated>
+    <summary>Veszprém · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>HR generalista – Cellcomp Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/546301</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546301"/>
+    <published>2026-12-20T10:20:10.000Z</published>
+    <updated>2026-12-20T10:20:10.000Z</updated>
+    <summary>Celldomolk · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Integration &amp; Application Support Specialist – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/546200</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546200"/>
+    <published>2026-12-20T10:15:13.000Z</published>
+    <updated>2026-12-20T10:15:13.000Z</updated>
+    <summary>Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Manufacturing IT &amp; MES Engineer – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/546201</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546201"/>
+    <published>2026-12-20T10:15:12.000Z</published>
+    <updated>2026-12-20T10:15:12.000Z</updated>
+    <summary>Haszno Score 77/100</summary>
+  </entry>
+</feed>

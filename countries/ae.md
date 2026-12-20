@@ -1,8 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-13 open jobs · 10 companies · Haszno Score 75/100
+13 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – databricks – United Arab Emirates · remote · **80** · 🆕
 
 ## 115 Ventures (2)
 
@@ -37,11 +41,11 @@ Haszno Score: **79**/100
 
 - [Staff Customer Engineer](https://haszno.com/hu/allasok/kulso/439102) – United Arab Emirates · remote · **79**
 
-## Databricks (1)
+## databricks (1)
 
 Haszno Score: **80**/100
 
-- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **80**
+- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **80** · 🆕
 
 ## EverAI (1)
 

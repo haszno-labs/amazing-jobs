@@ -1,8 +1,13 @@
 # South Korea – Dél-Korea
 
-11 open jobs · 10 companies · Haszno Score 73/100
+11 open jobs · 10 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – GitLab – South Korea · remote · **83** · 🆕
+- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – Prointegrate – South Korea · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -20,7 +25,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **83**
+- [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **83** · 🆕
 
 ## Harper (1)
 
@@ -50,7 +55,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **75**
+- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **75** · 🆕
 
 ## Welo Global (2)
 

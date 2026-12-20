@@ -1,8 +1,12 @@
 # Denmark – Dánia
 
-7 open jobs · 7 companies · Haszno Score 75/100
+7 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – niederwieser – Denmark · **70** · 🆕
 
 ## Columbus (1)
 
@@ -16,7 +20,7 @@ Haszno Score: **77**/100
 
 - [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **77**
 
-## Databricks (1)
+## databricks (1)
 
 Haszno Score: **73**/100
 
@@ -26,7 +30,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **70**
+- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **70** · 🆕
 
 ## Palo Alto Networks (1)
 

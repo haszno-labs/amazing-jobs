@@ -1,8 +1,12 @@
 # Estonia – Észtország
 
-5 open jobs · 4 companies · Haszno Score 78/100
+5 open jobs · 4 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
-[Back to all countries](../README.md) · [Vissza az országokhoz](../README.hu.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
+[All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/537334) – Twilio – Estonia · remote · **82** · 🆕
 
 ## EverAI (1)
 
@@ -20,7 +24,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/537334) – Estonia · remote · **82**
+- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/537334) – Estonia · remote · **82** · 🆕
 
 ## Welo Global (2)
 

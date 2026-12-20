@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Romania</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Angajam Farmacist in orasul Ocna Mures Jud. Alba – VITAFARM SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/543009</id>
+    <link href="https://haszno.com/hu/allasok/kulso/543009"/>
+    <published>2026-12-20T10:11:32.000Z</published>
+    <updated>2026-12-20T10:11:32.000Z</updated>
+    <summary>Ocna Mureș · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Inginer productie – ARCA ROMANIA S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/543010</id>
+    <link href="https://haszno.com/hu/allasok/kulso/543010"/>
+    <published>2026-12-20T07:56:46.000Z</published>
+    <updated>2026-12-20T07:56:46.000Z</updated>
+    <summary>Blăgești (Bacău) · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Cloud Full- Stack Java Developer – Data Edge</title>
+    <id>https://haszno.com/hu/allasok/kulso/533854</id>
+    <link href="https://haszno.com/hu/allasok/kulso/533854"/>
+    <published>2026-12-20T05:07:10.000Z</published>
+    <updated>2026-12-20T05:07:10.000Z</updated>
+    <summary>Romania · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>montatori experimentați – EDISTAR SMART HOME SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544222</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544222"/>
+    <published>2026-12-19T22:19:46.000Z</published>
+    <updated>2026-12-19T22:19:46.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Medic ginecolog – Junior Fellow în colposcopie – CHI MEDICAL S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/544223</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544223"/>
+    <published>2026-12-19T22:19:25.000Z</published>
+    <updated>2026-12-19T22:19:25.000Z</updated>
+    <summary>București · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Tehnician Montator – ALPIN SUN SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544224</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544224"/>
+    <published>2026-12-19T22:19:23.000Z</published>
+    <updated>2026-12-19T22:19:23.000Z</updated>
+    <summary>Brașov · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Web Developer for Simulation (SBD 02) – APOLLO EDTECH S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/544225</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544225"/>
+    <published>2026-12-19T22:19:18.000Z</published>
+    <updated>2026-12-19T22:19:18.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Manager de Proiect – ALPIN SUN SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544226</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544226"/>
+    <published>2026-12-19T22:19:08.000Z</published>
+    <updated>2026-12-19T22:19:08.000Z</updated>
+    <summary>Brașov · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>personal – AVEX ONLINE SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544227</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544227"/>
+    <published>2026-12-19T22:19:07.000Z</published>
+    <updated>2026-12-19T22:19:07.000Z</updated>
+    <summary>Romania · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Business Developer (SBD 03) – APOLLO EDTECH S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/544228</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544228"/>
+    <published>2026-12-19T22:18:57.000Z</published>
+    <updated>2026-12-19T22:18:57.000Z</updated>
+    <summary>Romania · Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Mecanic de Utilaje – ALPIN SUN SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544229</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544229"/>
+    <published>2026-12-19T22:18:50.000Z</published>
+    <updated>2026-12-19T22:18:50.000Z</updated>
+    <summary>Brașov · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Marketing Manager (SBD 05) – APOLLO EDTECH S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/544230</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544230"/>
+    <published>2026-12-19T22:18:47.000Z</published>
+    <updated>2026-12-19T22:18:47.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Customer Success Officer (SBD 06) – APOLLO EDTECH S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/544231</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544231"/>
+    <published>2026-12-19T22:18:28.000Z</published>
+    <updated>2026-12-19T22:18:28.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>ajutor montatori – EDISTAR SMART HOME SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544232</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544232"/>
+    <published>2026-12-19T22:18:13.000Z</published>
+    <updated>2026-12-19T22:18:13.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Muncitor necalificat – ALPIN SUN SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544233</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544233"/>
+    <published>2026-12-19T22:18:11.000Z</published>
+    <updated>2026-12-19T22:18:11.000Z</updated>
+    <summary>Brașov · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Electrician de Joasă Tensiune – ALPIN SUN SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544234</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544234"/>
+    <published>2026-12-19T22:18:07.000Z</published>
+    <updated>2026-12-19T22:18:07.000Z</updated>
+    <summary>Brașov · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Analytics Engineer, Data Management – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/544235</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544235"/>
+    <published>2026-12-19T20:27:13.000Z</published>
+    <updated>2026-12-19T20:27:13.000Z</updated>
+    <summary>București · remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Sales Development Representative, with French… – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/544236</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544236"/>
+    <published>2026-12-19T20:26:44.000Z</published>
+    <updated>2026-12-19T20:26:44.000Z</updated>
+    <summary>București · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Sales Development Representative, Channel – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/544237</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544237"/>
+    <published>2026-12-19T20:25:54.000Z</published>
+    <updated>2026-12-19T20:25:54.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Associate Account Executive, Commercial Inside Sales… – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/544238</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544238"/>
+    <published>2026-12-19T20:22:10.000Z</published>
+    <updated>2026-12-19T20:22:10.000Z</updated>
+    <summary>București · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Embedded Software Eng. – SCHAEFFLER</title>
+    <id>https://haszno.com/hu/allasok/kulso/544239</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544239"/>
+    <published>2026-12-19T20:17:48.000Z</published>
+    <updated>2026-12-19T20:17:48.000Z</updated>
+    <summary>Brașov · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Business-Development-Specialist-located-in-Bulgaria – PHINIA</title>
+    <id>https://haszno.com/hu/allasok/kulso/544240</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544240"/>
+    <published>2026-12-19T20:15:53.000Z</published>
+    <updated>2026-12-19T20:15:53.000Z</updated>
+    <summary>Iași (Iași) · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>AI-Senior-Risk-Manager – LSEG</title>
+    <id>https://haszno.com/hu/allasok/kulso/544241</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544241"/>
+    <published>2026-12-19T20:05:16.000Z</published>
+    <updated>2026-12-19T20:05:16.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Finance Analyst(m/f/d) – Honeywell</title>
+    <id>https://haszno.com/hu/allasok/kulso/544242</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544242"/>
+    <published>2026-12-19T20:00:25.000Z</published>
+    <updated>2026-12-19T20:00:25.000Z</updated>
+    <summary>Lugoj · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Sculer matriter – DRÄXLMAIER Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/544243</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544243"/>
+    <published>2026-12-19T19:51:35.000Z</published>
+    <updated>2026-12-19T19:51:35.000Z</updated>
+    <summary>Hunedoara · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Processes &amp; Applications Advisor – Celestica</title>
+    <id>https://haszno.com/hu/allasok/kulso/544244</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544244"/>
+    <published>2026-12-19T19:51:13.000Z</published>
+    <updated>2026-12-19T19:51:13.000Z</updated>
+    <summary>Oradea · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>PTC Windchill Specialist – Airbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/544520</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544520"/>
+    <published>2026-12-19T19:46:07.000Z</published>
+    <updated>2026-12-19T19:46:07.000Z</updated>
+    <summary>Brașov · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Record to Report Analyst – Alstom</title>
+    <id>https://haszno.com/hu/allasok/kulso/544521</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544521"/>
+    <published>2026-12-19T19:45:43.000Z</published>
+    <updated>2026-12-19T19:45:43.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Plants &amp; Tools Technician / Assembler – Alstom</title>
+    <id>https://haszno.com/hu/allasok/kulso/544522</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544522"/>
+    <published>2026-12-19T19:45:30.000Z</published>
+    <updated>2026-12-19T19:45:30.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>VIE - Buyer with French/English (m/f) – Alstom</title>
+    <id>https://haszno.com/hu/allasok/kulso/544523</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544523"/>
+    <published>2026-12-19T19:41:36.000Z</published>
+    <updated>2026-12-19T19:41:36.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>SAP Data Migration Expert (m/f/d) – LEONI AG</title>
+    <id>https://haszno.com/hu/allasok/kulso/525578</id>
+    <link href="https://haszno.com/hu/allasok/kulso/525578"/>
+    <published>2026-12-19T18:51:35.000Z</published>
+    <updated>2026-12-19T18:51:35.000Z</updated>
+    <summary>Romania · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Inginer Ofertare - Decontare – KRONOS LIFE CONSTRUCT SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544530</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544530"/>
+    <published>2026-12-19T18:40:00.000Z</published>
+    <updated>2026-12-19T18:40:00.000Z</updated>
+    <summary>Târgu Mureș · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Economist – BS RECYCLING SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544531</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544531"/>
+    <published>2026-12-19T15:21:16.000Z</published>
+    <updated>2026-12-19T15:21:16.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Manager Birou Vanzari – DESIGN LUXURY SOLUTIONS S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/544532</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544532"/>
+    <published>2026-12-19T13:13:00.000Z</published>
+    <updated>2026-12-19T13:13:00.000Z</updated>
+    <summary>București · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Personal de Serviciu Adjud (f/m) – Sediul Regional Roman</title>
+    <id>https://haszno.com/hu/allasok/kulso/544533</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544533"/>
+    <published>2026-12-19T12:47:01.000Z</published>
+    <updated>2026-12-19T12:47:01.000Z</updated>
+    <summary>Aleșd · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Inginer Tehnico-Administrativ Construcții (Coordonare birou) – WEBERBAU SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/544534</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544534"/>
+    <published>2026-12-19T09:55:15.000Z</published>
+    <updated>2026-12-19T09:55:15.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Personal de Serviciu București, Ilioara (f/m) – Sediul Regional Fundeni</title>
+    <id>https://haszno.com/hu/allasok/kulso/544535</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544535"/>
+    <published>2026-12-19T08:47:02.000Z</published>
+    <updated>2026-12-19T08:47:02.000Z</updated>
+    <summary>București · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Vânzător București, Ilioara (f/m) – Sediul Regional Fundeni</title>
+    <id>https://haszno.com/hu/allasok/kulso/544536</id>
+    <link href="https://haszno.com/hu/allasok/kulso/544536"/>
+    <published>2026-12-19T07:47:02.000Z</published>
+    <updated>2026-12-19T07:47:02.000Z</updated>
+    <summary>București · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Specialist Administration Support – OMV Petrom</title>
+    <id>https://haszno.com/hu/allasok/kulso/545675</id>
+    <link href="https://haszno.com/hu/allasok/kulso/545675"/>
+    <published>2026-12-18T02:07:02.000Z</published>
+    <updated>2026-12-18T02:07:02.000Z</updated>
+    <summary>Constanța · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Expert Controlling Support – OMV Petrom</title>
+    <id>https://haszno.com/hu/allasok/kulso/545676</id>
+    <link href="https://haszno.com/hu/allasok/kulso/545676"/>
+    <published>2026-12-18T02:06:48.000Z</published>
+    <updated>2026-12-18T02:06:48.000Z</updated>
+    <summary>București · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Expert Reporting Analyst Reporting Hub – OMV Petrom</title>
+    <id>https://haszno.com/hu/allasok/kulso/545677</id>
+    <link href="https://haszno.com/hu/allasok/kulso/545677"/>
+    <published>2026-12-18T02:06:35.000Z</published>
+    <updated>2026-12-18T02:06:35.000Z</updated>
+    <summary>București · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Sr Expert FSC Subsidiaries OMV – OMV Petrom</title>
+    <id>https://haszno.com/hu/allasok/kulso/545682</id>
+    <link href="https://haszno.com/hu/allasok/kulso/545682"/>
+    <published>2026-12-18T02:05:12.000Z</published>
+    <updated>2026-12-18T02:05:12.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer – ICON plc</title>
+    <id>https://haszno.com/hu/allasok/kulso/526283</id>
+    <link href="https://haszno.com/hu/allasok/kulso/526283"/>
+    <published>2026-12-18T00:00:00.000Z</published>
+    <updated>2026-12-18T00:00:00.000Z</updated>
+    <summary>Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Buyer RFX &amp; Contract Admin, Bucharest or Timisoara – Wipro</title>
+    <id>https://haszno.com/hu/allasok/kulso/546671</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546671"/>
+    <published>2026-12-17T20:21:02.000Z</published>
+    <updated>2026-12-17T20:21:02.000Z</updated>
+    <summary>Timișoara · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Quality Control Specialist – Zentiva</title>
+    <id>https://haszno.com/hu/allasok/kulso/546672</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546672"/>
+    <published>2026-12-17T20:16:14.000Z</published>
+    <updated>2026-12-17T20:16:14.000Z</updated>
+    <summary>București · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>SAP Dispatcher – Zentiva</title>
+    <id>https://haszno.com/hu/allasok/kulso/546673</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546673"/>
+    <published>2026-12-17T20:15:50.000Z</published>
+    <updated>2026-12-17T20:15:50.000Z</updated>
+    <summary>București · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Account Executive, Commercial Inside Sales ( UK&amp;I) – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/546674</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546674"/>
+    <published>2026-12-17T20:15:26.000Z</published>
+    <updated>2026-12-17T20:15:26.000Z</updated>
+    <summary>București · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Associate Account Executive, Velocity Inside Sales ( French… – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/546675</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546675"/>
+    <published>2026-12-17T20:15:13.000Z</published>
+    <updated>2026-12-17T20:15:13.000Z</updated>
+    <summary>București · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Security Engineer – Siemens Energy</title>
+    <id>https://haszno.com/hu/allasok/kulso/546676</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546676"/>
+    <published>2026-12-17T20:11:53.000Z</published>
+    <updated>2026-12-17T20:11:53.000Z</updated>
+    <summary>București · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Business Analyst – Siemens Energy</title>
+    <id>https://haszno.com/hu/allasok/kulso/546677</id>
+    <link href="https://haszno.com/hu/allasok/kulso/546677"/>
+    <published>2026-12-17T20:10:45.000Z</published>
+    <updated>2026-12-17T20:10:45.000Z</updated>
+    <summary>București · Haszno Score 78/100</summary>
+  </entry>
+</feed>

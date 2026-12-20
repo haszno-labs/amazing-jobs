@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Chile</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cl.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cl.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-20T20:56:53.710Z</updated>
+  <entry>
+    <title>Ingeniero IA – Salfa Rent</title>
+    <id>https://haszno.com/hu/allasok/kulso/539291</id>
+    <link href="https://haszno.com/hu/allasok/kulso/539291"/>
+    <published>2026-12-20T14:42:22.138Z</published>
+    <updated>2026-12-20T14:42:22.138Z</updated>
+    <summary>Haszno Score 61/100</summary>
+  </entry>
+  <entry>
+    <title>Desarrolladores/as Full Stack - Python/CodeGPT – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/523519</id>
+    <link href="https://haszno.com/hu/allasok/kulso/523519"/>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
+</feed>
