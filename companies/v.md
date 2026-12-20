@@ -47,6 +47,12 @@ Haszno Score: **70**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/254404) – Vác · **70**
 
+## Vadstena Klosterhotell Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Kock till Vadstena klosterhotel](https://haszno.com/hu/allasok/kulso/541514) – Vadstena · **69**
+
 ## væridion (6)
 
 Haszno Score: **80**/100
@@ -57,6 +63,25 @@ Haszno Score: **80**/100
 - [Senior High Voltage Systems Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516922) – Munich HQ · **80**
 - [Senior BMS Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516921) – Munich HQ · **82**
 - [Business Development Manager – Dual Use (all genders)](https://haszno.com/hu/allasok/kulso/489004) – Munich HQ · **82**
+
+## Väg &amp; Miljö i Karlstad AB (1)
+
+Haszno Score: **77**/100
+
+- [Byggledare BAS Väg och Ledningsärenden till Borlänge](https://haszno.com/hu/allasok/kulso/541942) – Borlänge · **77**
+
+## Vaggeryds kommun (2)
+
+Haszno Score: **72**/100
+
+- [Sjuksköterska till Vaggeryds kommun](https://haszno.com/hu/allasok/kulso/542457) – Vaggeryd · **72**
+- [Mark- och exploateringsingenjör](https://haszno.com/hu/allasok/kulso/542426) – Vaggeryd · **72**
+
+## Vágner Corporation, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Performance Marketing Manager (PPC) \| Tři značky Jakuba Vágnera \| Globální růst](https://haszno.com/hu/allasok/kulso/542158) – Praha · **75**
 
 ## Vahan (1)
 
@@ -71,11 +96,19 @@ Haszno Score: **81**/100
 - [Senior Oracle Exadata Engineer](https://haszno.com/hu/allasok/kulso/485494) – United States · **81**
 - [WAN Engineer – Large-Scale Traffic Engineering](https://haszno.com/hu/allasok/kulso/477324) – United States · **81**
 
+## Vaillant Industrial Slovakia s.r.o. (3)
+
+Haszno Score: **81**/100
+
+- [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **82**
+- [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **80**
+- [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **82**
+
 ## Vajda Real Estate Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Dunafoldvar · **70**
+- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Dunafoldvar · **75**
 
 ## Vakok Allami Intezete (2)
 
@@ -89,6 +122,13 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
+
+## Valdemarsviks kommun (2)
+
+Haszno Score: **71**/100
+
+- [Undersköterska till Hemtjänst Valdemarsvik](https://haszno.com/hu/allasok/kulso/541157) – Valdemarsvik · **70**
+- [Undersköterska till nattpatrullen i Valdemarsvik](https://haszno.com/hu/allasok/kulso/541156) – Valdemarsvik · **72**
 
 ## Valdera (9)
 
@@ -120,10 +160,12 @@ Haszno Score: **68**/100
 - [SMT könyvelő](https://haszno.com/hu/allasok/kulso/464357) – Hungary · **65**
 - [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **72**
 
-## Valeo Auto Electric Magyarország Kft. (2)
+## Valeo Auto Electric Magyarország Kft. (4)
 
 Haszno Score: **81**/100
 
+- [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **81**
+- [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **81**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **81**
 
@@ -155,6 +197,25 @@ Haszno Score: **72**/100
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **73**
 - [Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/198040) – remote · **68**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **73**
+
+## Vallentuna kommun (1)
+
+Haszno Score: **69**/100
+
+- [Specialistsocionom till Barnenheten](https://haszno.com/hu/allasok/kulso/542338) – Vallentuna · **69**
+
+## Vallviks Bruk Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Vallviks bruk AB söker försäljning-och logistikadministratör](https://haszno.com/hu/allasok/kulso/542095) – Söderhamn · **69**
+
+## Valmet Aktiebolag (2)
+
+Haszno Score: **75**/100
+
+- [Senior Design Engineer](https://haszno.com/hu/allasok/kulso/542999) – Karlstad · **76**
+- [HSE Engineer](https://haszno.com/hu/allasok/kulso/541295) – Hagfors · **74**
 
 ## Valmont Industries, Inc. (1)
 
@@ -233,6 +294,12 @@ Haszno Score: **75**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/504371) – United States · remote · **75**
 
+## Vansbro kommun (1)
+
+Haszno Score: **69**/100
+
+- [Vi söker enhetschef till hemtjänsten Dala-Järna/Nås](https://haszno.com/hu/allasok/kulso/541895) – Vansbro · **69**
+
 ## VanSprint GmbH (2)
 
 Haszno Score: **76**/100
@@ -275,6 +342,30 @@ Haszno Score: **78**/100
 - [Safety Data Analyst (m/w/d) - temporary 16 months](https://haszno.com/hu/allasok/kulso/63548) – remote · **77**
 - [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/2863) – remote · **78**
 
+## Varberg Energi AB (1)
+
+Haszno Score: **77**/100
+
+- [Eltekniker](https://haszno.com/hu/allasok/kulso/542326) – Varberg · **77**
+
+## Varbergs kommun (1)
+
+Haszno Score: **69**/100
+
+- [Skolkurator till Team Öst](https://haszno.com/hu/allasok/kulso/542264) – Varberg · **69**
+
+## Vardaga AB (1)
+
+Haszno Score: **77**/100
+
+- [Timvikarie till Ullstämma hemtjänst](https://haszno.com/hu/allasok/kulso/541786) – Linköping · **77**
+
+## Vårdval Sigtuna AB (1)
+
+Haszno Score: **75**/100
+
+- [Sigtuna vårdcentral söker medarbetare](https://haszno.com/hu/allasok/kulso/542968) – Sigtuna · **75**
+
 ## Varga Akku Kft. (1)
 
 Haszno Score: **78**/100
@@ -302,6 +393,13 @@ Haszno Score: **70**/100
 - [Account Executive - International](https://haszno.com/hu/allasok/kulso/426982) – United Kingdom · remote · **72**
 - [Account Executive - International (French Speaking)](https://haszno.com/hu/allasok/kulso/426978) – United Kingdom · remote · **72**
 
+## Värmdö kommun (2)
+
+Haszno Score: **72**/100
+
+- [Gruppledare till öppenvården – tillsvidareanställning](https://haszno.com/hu/allasok/kulso/542738) – Värmdö · **72**
+- [Kanslichef Värmdö kommun](https://haszno.com/hu/allasok/kulso/541300) – Värmdö · **72**
+
 ## Városgazda XVIII. kerület Nonprofit Zrt. (1)
 
 Haszno Score: **73**/100
@@ -314,12 +412,24 @@ Haszno Score: **65**/100
 
 - [Gyógytornász](https://haszno.com/hu/allasok/kulso/400846) – Jaszarokszallas · **65**
 
+## Váš Lekár, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Lekár/lekárka v špecializácii endokrinológia, Poliklinika Váš Lekár v Bratislave](https://haszno.com/hu/allasok/kulso/550028) – Pribinova 40, Bratislava · **79**
+
 ## VAS MEGYEI KORMÁNYHIVATAL (2)
 
 Haszno Score: **79**/100
 
 - [Kormányablak osztályvezető](https://haszno.com/hu/allasok/kulso/539827) – Hungary · **82**
 - [Pénzügyi és számviteli osztályvezető](https://haszno.com/hu/allasok/kulso/404571) – Hungary · **75**
+
+## Vasagatan 50 restaurang AB (1)
+
+Haszno Score: **73**/100
+
+- [Omgående start Pressklubben](https://haszno.com/hu/allasok/kulso/541478) – Stockholm · **73**
 
 ## Vasalat Depo Kft. (1)
 
@@ -332,6 +442,35 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Gazdasági vezető](https://haszno.com/hu/allasok/kulso/178576) – Pacsony · **70**
+
+## Västerås kommun (1)
+
+Haszno Score: **69**/100
+
+- [Business controller till Mälarporten](https://haszno.com/hu/allasok/kulso/542752) – Västerås · **69**
+
+## Västerviks kommun (2)
+
+Haszno Score: **72**/100
+
+- [Lärare i fritidshem](https://haszno.com/hu/allasok/kulso/542046) – Västervik · **72**
+- [Chef för rehabenhet](https://haszno.com/hu/allasok/kulso/541608) – Västervik · **72**
+
+## VÄSTRA GÖTALANDSREGIONEN (11)
+
+Haszno Score: **74**/100
+
+- [PTP-Psykolog, Närhälsan Norrmalm och Billingen vårdcentral](https://haszno.com/hu/allasok/kulso/542755) – Skövde · **74**
+- [PTP-Psykolog, Närhälsan Herrljunga vårdcentral](https://haszno.com/hu/allasok/kulso/542086) – Herrljunga · **74**
+- [Logoped](https://haszno.com/hu/allasok/kulso/542074) – Skövde · **74**
+- [Psykolog](https://haszno.com/hu/allasok/kulso/541875) – Skövde · **74**
+- [Undersköterska MÄVA 2](https://haszno.com/hu/allasok/kulso/541851) – Uddevalla · **74**
+- [Psykiatrisjuksköterska/Sjuksköterska till mobilt psykiatriteam](https://haszno.com/hu/allasok/kulso/541802) – Skövde · **74**
+- [Skötare till mobilt psykiatriteam](https://haszno.com/hu/allasok/kulso/541742) – Skövde · **74**
+- [Registrator, Närhälsan Kansliavdelning](https://haszno.com/hu/allasok/kulso/541592) – Göteborg · **74**
+- [Specialistläkare Allmänmedicin, Närhälsan Dalaberg vårdcentral](https://haszno.com/hu/allasok/kulso/541423) – Uddevalla · **74**
+- [Enhetschef till Hälso- och sjukvårdstjänster Utveckling](https://haszno.com/hu/allasok/kulso/541015) – Göteborg · **74**
+- [Processledare till Område Måltider (Vikariat)](https://haszno.com/hu/allasok/kulso/540952) – Göteborg · **74**
 
 ## Vat Vakuumventile AG (27)
 
@@ -371,6 +510,15 @@ Haszno Score: **70**/100
 
 - [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **70**
 
+## Vattenfall AB (4)
+
+Haszno Score: **80**/100
+
+- [2nd Line Threat Hunter &amp; Detection Engineer](https://haszno.com/hu/allasok/kulso/542765) – Solna · **80**
+- [Anläggningsingenjör till Vattenfall Vattenkraft](https://haszno.com/hu/allasok/kulso/541712) – Sundsvall · **80**
+- [Anläggningsingenjör till Vattenfall Vattenkraft](https://haszno.com/hu/allasok/kulso/541680) – Sollefteå · **80**
+- [Ingenjör inom process- och säkerhetsanalys - Forsmarks Kraftgrupp](https://haszno.com/hu/allasok/kulso/541677) – Östhammar · **80**
+
 ## VaVa Virtual Assistants (2)
 
 Haszno Score: **58**/100
@@ -383,6 +531,24 @@ Haszno Score: **58**/100
 Haszno Score: **70**/100
 
 - [Manager, National System Strategy &amp; Operations](https://haszno.com/hu/allasok/kulso/533866) – United States · **70**
+
+## VÄXJÖ KOMMUN (1)
+
+Haszno Score: **69**/100
+
+- [Personlig assistent som skapar trygghet och gör skillnad](https://haszno.com/hu/allasok/kulso/542036) – Växjö · **69**
+
+## Växjö Pastorat (1)
+
+Haszno Score: **69**/100
+
+- [Administratör till församlingsexpeditionen på Skogslyckan.](https://haszno.com/hu/allasok/kulso/542131) – Växjö · **69**
+
+## Växthuset 365 AB (1)
+
+Haszno Score: **77**/100
+
+- [Underhållsledare El &amp; Mekanik](https://haszno.com/hu/allasok/kulso/542730) – Helsingborg · **77**
 
 ## VaynerMedia (2)
 
@@ -414,6 +580,15 @@ Haszno Score: **62**/100
 Haszno Score: **65**/100
 
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/431720) – United States · **65**
+
+## VCAG d.o.o. (4)
+
+Haszno Score: **63**/100
+
+- [Koordinator v kleparsko-ličarski delavnici Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548986) – Ljubljana · **60**
+- [Servisni svetovalec – sprejemnik vozil Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548985) – Ljubljana · **60**
+- [Avtomehanik v VOLVO Centru Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/548984) – Ljubljana · **63**
+- [Regionalni Aftersales manager Geely (m/ž)](https://haszno.com/hu/allasok/kulso/545922) – Ljubljana · **68**
 
 ## vCluster Labs (7)
 
@@ -454,11 +629,26 @@ Haszno Score: **76**/100
 - [Medical Billing Supervisor \| Work from Home](https://haszno.com/hu/allasok/kulso/402484) – Philippines · **76**
 - [Dental Billing Team Leader \| Work from Home](https://haszno.com/hu/allasok/kulso/402451) – Philippines · **76**
 
-## Ved Sz Kft. (1)
+## VEDOS, s.r.o. (4)
 
-Haszno Score: **70**/100
+Haszno Score: **80**/100
 
-- [Bérszámfejtő, tb-ügyintéző](https://haszno.com/hu/allasok/kulso/115345) – Dunaújváros · **70**
+- [Executive Assistant / Asistent/ka vrcholového manažmentu](https://haszno.com/hu/allasok/kulso/549342) – VEDOS, s. r. o., Petrovany - vysielač · **77**
+- [Právnik/čka](https://haszno.com/hu/allasok/kulso/548603) – VEDOS, s. r. o., Petrovany - vysielač · **82**
+- [Obchodník/čka pre logistiku a dopravu](https://haszno.com/hu/allasok/kulso/548602) – Petrovany - vysielač · **80**
+- [Likvidátor/ka poistných udalostí](https://haszno.com/hu/allasok/kulso/545990) – Betonáreň VEDOS Prešov, Petrovany · **82**
+
+## Veeam (7)
+
+Haszno Score: **78**/100
+
+- [Manager, People applications](https://haszno.com/hu/allasok/kulso/550012) – București · remote · **76**
+- [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/546675) – București · **80**
+- [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/546674) – București · **80**
+- [Associate Account Executive, Commercial Inside Sales…](https://haszno.com/hu/allasok/kulso/544238) – București · **80**
+- [Sales Development Representative, Channel](https://haszno.com/hu/allasok/kulso/544237) – București · **76**
+- [Senior Sales Development Representative, with French…](https://haszno.com/hu/allasok/kulso/544236) – București · **78**
+- [Analytics Engineer, Data Management](https://haszno.com/hu/allasok/kulso/544235) – București · remote · **76**
 
 ## Veeam Software (15)
 
@@ -596,6 +786,12 @@ Haszno Score: **69**/100
 
 - [Konstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/508929) – Velbert · **69**
 
+## Velden s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/548010) – Zwickau, Nemecko · **65**
+
 ## Velera (4)
 
 Haszno Score: **72**/100
@@ -618,6 +814,13 @@ Haszno Score: **81**/100
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **81**
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/489216) – India · **81**
 
+## Velog d.o.o. (2)
+
+Haszno Score: **62**/100
+
+- [Prodavac u maloprodaji - kasir](https://haszno.com/hu/allasok/kulso/548838) – Beograd · **62**
+- [Viljuškarista](https://haszno.com/hu/allasok/kulso/548837) – Beograd · **62**
+
 ## Velsera (1)
 
 Haszno Score: **69**/100
@@ -639,6 +842,12 @@ Haszno Score: **76**/100
 - [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/383895) – Sopron · **76**
 - [Logisztikai folyamatmérnök](https://haszno.com/hu/allasok/kulso/375241) – Fertoszentmiklos · **76**
 
+## VEM Chefsrekrytering &amp; Interim AB (1)
+
+Haszno Score: **77**/100
+
+- [Försäljnings- och Marknadschef - Swedrive](https://haszno.com/hu/allasok/kulso/542567) – Ljungby · **77**
+
 ## Vem Metal Kft. (1)
 
 Haszno Score: **78**/100
@@ -650,6 +859,18 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Key Account Manager - Central and Northeastern Europe](https://haszno.com/hu/allasok/kulso/243408) – remote · **70**
+
+## Vending d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Serviser za održavanje espresso aparata](https://haszno.com/hu/allasok/kulso/549021) – Beograd · **59**
+
+## Venditel d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Operater u call centru](https://haszno.com/hu/allasok/kulso/541963) – Beograd · **59**
 
 ## VendueTech (3)
 
@@ -721,19 +942,32 @@ Haszno Score: **57**/100
 
 ## Veolia Energia Magyarország Zrt. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**
-- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **73**
+- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **78**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/115375) – Budaörs · **73**
+
+## Veolia Energia Slovensko, a. s. (1)
+
+Haszno Score: **71**/100
+
+- [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **71**
+
+## Veolia Waste Vinča operator d.o.o. (2)
+
+Haszno Score: **62**/100
+
+- [Office Assistant](https://haszno.com/hu/allasok/kulso/549759) – Beograd · **62**
+- [HR Administrator](https://haszno.com/hu/allasok/kulso/545432) – Beograd · **62**
 
 ## Veolia Water Hungary Kft. (2)
 
 Haszno Score: **76**/100
 
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **73**
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **78**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **78**
+- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **73**
 
 ## Veracity Insurance (1)
 
@@ -782,19 +1016,31 @@ Haszno Score: **70**/100
 - [Security Engineer, Cloud](https://haszno.com/hu/allasok/kulso/406118) – United States · remote · **71**
 - [Security Software Engineer, Detection &amp; Response](https://haszno.com/hu/allasok/kulso/354658) – Canada, United Kingdom, United States · remote · **73**
 
+## VERDIS AB (1)
+
+Haszno Score: **77**/100
+
+- [Miljöarbetare / chaufför med C-körkort och YKB till Verdis](https://haszno.com/hu/allasok/kulso/541230) – Tomelilla · **77**
+
 ## VergeSense (1)
 
 Haszno Score: **65**/100
 
 - [Senior Content Marketing Manager](https://haszno.com/hu/allasok/kulso/414948) – United States · **65**
 
+## Verifex (1)
+
+Haszno Score: **67**/100
+
+- [Affiliate partner – Verifex (provize za přivedené zákazníky)](https://haszno.com/hu/allasok/kulso/544122) – Brno · **67**
+
 ## Veriff (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/537335) – Estonia, Spain, United Kingdom · remote · **74**
-- [VP of Product, Veriff Network](https://haszno.com/hu/allasok/kulso/476569) – remote · **78**
-- [Senior Director of Product Marketing](https://haszno.com/hu/allasok/kulso/426956) – Spain, United Kingdom, United States · remote · **74**
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/537335) – Estonia, Spain, United Kingdom · remote · **76**
+- [VP of Product, Veriff Network](https://haszno.com/hu/allasok/kulso/476569) – remote · **80**
+- [Senior Director of Product Marketing](https://haszno.com/hu/allasok/kulso/426956) – Spain, United Kingdom, United States · remote · **76**
 
 ## Veriforce (1)
 
@@ -814,6 +1060,17 @@ Haszno Score: **70**/100
 
 - [KfZ-Schadenexperte Belegprüfung (m/w/d)](https://haszno.com/hu/allasok/kulso/489232) – Germany · **73**
 - [Actuarial Opportunities](https://haszno.com/hu/allasok/kulso/427581) – United States · **66**
+
+## Veritaz AB (6)
+
+Haszno Score: **85**/100
+
+- [Site Infrastructure Lead – IT Infrastructure &amp; Service Delivery](https://haszno.com/hu/allasok/kulso/541821) – Helsingborg · **88**
+- [Data Coordinator – GDPR Access Requests in Banking &amp; Finance](https://haszno.com/hu/allasok/kulso/541717) – Stockholm · **82**
+- [Senior SAP Basis Administrator – SAP ECC on Windows Server](https://haszno.com/hu/allasok/kulso/541604) – Västerås · **84**
+- [Solution Architect – Transport (TMS)](https://haszno.com/hu/allasok/kulso/541332) – Solna · **84**
+- [Project Manager – Welfare Technology Procurement &amp; Requirements](https://haszno.com/hu/allasok/kulso/541311) – Uppsala · **88**
+- [Test Lead – Retail Store Systems &amp; UI Testing](https://haszno.com/hu/allasok/kulso/541107) – Stockholm · **82**
 
 ## Veritext (1)
 
@@ -851,6 +1108,13 @@ Haszno Score: **70**/100
 
 - [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/509136) – United States · **70**
 
+## Veropoulos d.o.o. (SuperVero &amp; Jumbo) (2)
+
+Haszno Score: **62**/100
+
+- [Vozač](https://haszno.com/hu/allasok/kulso/544566) – Beograd · **62**
+- [Haus majstor](https://haszno.com/hu/allasok/kulso/541971) – Beograd · **62**
+
 ## Versapay (5)
 
 Haszno Score: **76**/100
@@ -878,6 +1142,12 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **65**
+
+## Versigent Contract Services d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Reliability Coordinator](https://haszno.com/hu/allasok/kulso/544551) – Leskovac · **59**
 
 ## Version 1 (1)
 
@@ -944,12 +1214,24 @@ Haszno Score: **65**/100
 
 - [Director of Digital and Brand Marketing](https://haszno.com/hu/allasok/kulso/393956) – United States · **65**
 
+## Veslo Česko s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Telesales Agent](https://haszno.com/hu/allasok/kulso/542150) – Praha · **69**
+
 ## Vesoma (2)
 
 Haszno Score: **76**/100
 
 - [Project Manager - Applied AI](https://haszno.com/hu/allasok/kulso/488946) – Munich · **78**
 - [Product Manager - AI &amp; Capabilities](https://haszno.com/hu/allasok/kulso/402100) – Munich · **73**
+
+## Vespa bar d.o.o. - Vespa bar Mašinska (1)
+
+Haszno Score: **59**/100
+
+- [Kuvar](https://haszno.com/hu/allasok/kulso/543879) – Niš · **59**
 
 ## Vessel Advisors (2)
 
@@ -980,9 +1262,9 @@ Haszno Score: **85**/100
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **70**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **65**
 
 ## Veszpremi Foegyhazmegye (1)
 
@@ -1014,6 +1296,36 @@ Haszno Score: **75**/100
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **73**
 - [Senior Paralegal](https://haszno.com/hu/allasok/kulso/220538) – remote · **73**
 
+## Veterankraft AB (2)
+
+Haszno Score: **80**/100
+
+- [Vitvaruinstallatör sökes till Veterankraft i Linköping!](https://haszno.com/hu/allasok/kulso/542672) – Linköping · **80**
+- [Servicetekniker för vitvaror sökes till Veterankraft i Linköping!](https://haszno.com/hu/allasok/kulso/542608) – Linköping · **80**
+
+## Veterinarska Apoteka i Pet Shop Kod Sata d.o.o. Beograd (1)
+
+Haszno Score: **62**/100
+
+- [Veterinar u prodaji (odgovorno lice)](https://haszno.com/hu/allasok/kulso/548228) – Beograd · **62**
+
+## Veterinarska Apoteka PlusPlus d.o.o. (6)
+
+Haszno Score: **66**/100
+
+- [Vozač](https://haszno.com/hu/allasok/kulso/549191) – Šimanovci · **64**
+- [Prodavac u radnjama za kućne ljubimce -...](https://haszno.com/hu/allasok/kulso/548232) – Niš · **67**
+- [Doktor veterinarske medicine sa licencom...](https://haszno.com/hu/allasok/kulso/548231) – Niš · **67**
+- [Pomoćni radnik u magacinu - higijeničar](https://haszno.com/hu/allasok/kulso/548220) – Šimanovci · **67**
+- [Kontrolor u magacinu](https://haszno.com/hu/allasok/kulso/548219) – Šimanovci · **64**
+- [Doktor veterinarske medicine sa licencom...](https://haszno.com/hu/allasok/kulso/545871) – Beograd · **67**
+
+## Vetlanda kommun (1)
+
+Haszno Score: **69**/100
+
+- [Naturvårdshandläggare](https://haszno.com/hu/allasok/kulso/542671) – Vetlanda · **69**
+
 ## Vetric (2)
 
 Haszno Score: **77**/100
@@ -1039,6 +1351,12 @@ Haszno Score: **71**/100
 
 - [Supervisão Comercial - B2B (Remoto)](https://haszno.com/hu/allasok/kulso/492502) – Brazil · **73**
 - [Executivo(a) de Contas - Viagens Corporativas (Remoto)](https://haszno.com/hu/allasok/kulso/473061) – Brazil · **68**
+
+## Vezuv gaming group d.o.o. Volcano bet (1)
+
+Haszno Score: **62**/100
+
+- [Operater/-ka na uplatnom mestu](https://haszno.com/hu/allasok/kulso/547027) – Beograd · **62**
 
 ## VF Nutrition GmbH (3)
 
@@ -1081,6 +1399,13 @@ Haszno Score: **71**/100
 
 - [Senior Frontend Developer (Angular) - Remote (EU)](https://haszno.com/hu/allasok/kulso/228289) – remote · **69**
 - [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/228270) – remote · **73**
+
+## VIAGEM a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Odhadca nehnuteľností pre slovenský trh](https://haszno.com/hu/allasok/kulso/545218) – Gorkého 205/3, Bratislava · **78**
+- [Office manager/ka](https://haszno.com/hu/allasok/kulso/544610) – Gorkého 205/3, Bratislava · **80**
 
 ## Viaggio Partners, Inc. (1)
 
@@ -1125,6 +1450,26 @@ Haszno Score: **76**/100
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/392401) – Fonyod · **76**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/392400) – Fonyod · **76**
 
+## VIASALES AB (15)
+
+Haszno Score: **82**/100
+
+- [Fältsäljare - Ingen tidigare erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541355) – Göteborg · **82**
+- [Fältsäljare till Västra Sverige \| Snittlön 50 000 kr](https://haszno.com/hu/allasok/kulso/541350) – Göteborg · **82**
+- [Innesäljare till Telia - Rekordlön 210 000 kr](https://haszno.com/hu/allasok/kulso/541349) – Stockholm · **82**
+- [Fältsäljare till Södra Sverige \| Rekordlön 210.000 kr](https://haszno.com/hu/allasok/kulso/541339) – Malmö · **82**
+- [Fältsäljare till Mellan Sverige \| Snittlön 50 000 kr](https://haszno.com/hu/allasok/kulso/541338) – Stockholm · **82**
+- [Fältsäljare till Södra Sverige \| Rekordlön 210.000 kr](https://haszno.com/hu/allasok/kulso/541336) – Malmö · **82**
+- [Vi söker drivna fältsäljare \| Garantilön 20.000 kr + provision](https://haszno.com/hu/allasok/kulso/541335) – Göteborg · **82**
+- [Vi söker drivna fältsäljare \| Garantilön 20.000 kr + provision](https://haszno.com/hu/allasok/kulso/541328) – Stockholm · **82**
+- [Innesäljare - Snittlön 50 000 kr](https://haszno.com/hu/allasok/kulso/541324) – Stockholm · **82**
+- [Innesäljare - Ingen tidigare erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541322) – Stockholm · **82**
+- [Fältsäljare - Ingen tidigare erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541320) – Stockholm · **82**
+- [Fältsäljare - Ingen tidigare erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541319) – Göteborg · **82**
+- [Fältsäljare - Ingen tidigare erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541316) – Malmö · **82**
+- [Fältsäljare - Ingen tidigare erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541314) – Stockholm · **82**
+- [Fältsäljare - Starta i januari](https://haszno.com/hu/allasok/kulso/541312) – Stockholm · **82**
+
 ## VIATechnik Inc. (2)
 
 Haszno Score: **81**/100
@@ -1168,6 +1513,12 @@ Haszno Score: **84**/100
 - [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/2818) – remote · **84**
 - [Senior Enterprise Account Executive (Remote, EMEA)](https://haszno.com/hu/allasok/kulso/2286) – remote · **80**
 
+## Videomont d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Operater u alarm i video monitoring...](https://haszno.com/hu/allasok/kulso/544080) – Beograd · **59**
+
 ## Videoton Eas Kft. (1)
 
 Haszno Score: **75**/100
@@ -1192,6 +1543,12 @@ Haszno Score: **64**/100
 
 - [Battery Engineer](https://haszno.com/hu/allasok/kulso/464380) – Hungary · **65**
 - [Production / Process Engineer](https://haszno.com/hu/allasok/kulso/464377) – Hungary · **63**
+
+## Vienna Insurance Group AG (1)
+
+Haszno Score: **67**/100
+
+- [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **67**
 
 ## Viessmann (2)
 
@@ -1218,6 +1575,18 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Job Search Specialist (Reverse Recruiting Intern)](https://haszno.com/hu/allasok/kulso/410865) – India · **73**
+
+## Vilgain (1)
+
+Haszno Score: **70**/100
+
+- [Performance Manager](https://haszno.com/hu/allasok/kulso/544641) – Praha · **70**
+
+## Viljan Individ och Familj AB (1)
+
+Haszno Score: **77**/100
+
+- [Verksamhetschef sökes till Gotland](https://haszno.com/hu/allasok/kulso/541103) – Gotland · **77**
 
 ## VILL-KORR HUNGÁRIA Kft. (1)
 
@@ -1263,11 +1632,23 @@ Haszno Score: **70**/100
 
 - [Client Services Specialist - Specialty Administration Group](https://haszno.com/hu/allasok/kulso/517171) – United States · **70**
 
+## Vinarija Aleksandrović d.o.o. (1)
+
+Haszno Score: **62**/100
+
+- [Domaćin/Domaćica za vinske degustacije i...](https://haszno.com/hu/allasok/kulso/548640) – Topola · **62**
+
 ## VINCI Energies (1)
 
 Haszno Score: **65**/100
 
 - [Engenheiro de Planejamento](https://haszno.com/hu/allasok/kulso/472988) – Brazil · **65**
+
+## Vinnay s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Čašník/Čašníčka](https://haszno.com/hu/allasok/kulso/547529) – Hotel Vinnay \*\*\*, Vinné · **73**
 
 ## Vintage Mood Kft. (1)
 
@@ -1289,6 +1670,20 @@ Haszno Score: **71**/100
 - [AI Gamedev Agents Engineer](https://haszno.com/hu/allasok/kulso/513262) – Ukraine · **78**
 - [3D Artist](https://haszno.com/hu/allasok/kulso/86636) – remote · **68**
 - [Middle Legal Counsel](https://haszno.com/hu/allasok/kulso/2452) – remote · **68**
+
+## Virgin Active (9)
+
+Haszno Score: **75**/100
+
+- [Fitness Manager](https://haszno.com/hu/allasok/kulso/545109) – London · **74**
+- [Member Journey Host](https://haszno.com/hu/allasok/kulso/545106) – London · **74**
+- [Sales and Experience Consultant](https://haszno.com/hu/allasok/kulso/544918) – London · **74**
+- [Contracts Administrator](https://haszno.com/hu/allasok/kulso/544916) – London · **78**
+- [Regional Safety Advisor](https://haszno.com/hu/allasok/kulso/544913) – London · **74**
+- [Kauai - F&amp;B Team Member](https://haszno.com/hu/allasok/kulso/544910) – London · **74**
+- [Regional Maintenance Manager](https://haszno.com/hu/allasok/kulso/544908) – London · **74**
+- [Personal Trainer](https://haszno.com/hu/allasok/kulso/544906) – Benfleet · **78**
+- [Member Journey Host](https://haszno.com/hu/allasok/kulso/544903) – London · **74**
 
 ## Virtasant (4)
 
@@ -1391,6 +1786,12 @@ Haszno Score: **78**/100
 
 - [IT Security Specialist](https://haszno.com/hu/allasok/kulso/529697) – United States · **78**
 
+## Visaris d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Test Engineer (Junior-Mid Level)](https://haszno.com/hu/allasok/kulso/547796) – Beograd · **59**
+
 ## Viseca Payment Services AG (1)
 
 Haszno Score: **65**/100
@@ -1419,12 +1820,12 @@ Haszno Score: **71**/100
 
 ## Vision Recruitment Kft. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Laboratóriumi Vezető](https://haszno.com/hu/allasok/kulso/499267) – Hungary · **77**
-- [Dutch-Speaking Service Desk Agent](https://haszno.com/hu/allasok/kulso/475881) – Hungary · **77**
+- [Dutch-Speaking Service Desk Agent](https://haszno.com/hu/allasok/kulso/475881) – Hungary · **72**
 - [French-Speaking Service Desk Agent](https://haszno.com/hu/allasok/kulso/400967) – Hungary · **75**
-- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
+- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **67**
 - [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **72**
 - [Junior Termékvizsgálati mérnök](https://haszno.com/hu/allasok/kulso/157068) – Hungary · **72**
 
@@ -1458,6 +1859,18 @@ Haszno Score: **71**/100
 
 - [Lead Engineer, Dev Ops - WWE 2K](https://haszno.com/hu/allasok/kulso/472537) – Canada, United States · remote · **71**
 
+## VITA i Stockholm AB (1)
+
+Haszno Score: **77**/100
+
+- [Personlig Assistent Sökes i Linköping!](https://haszno.com/hu/allasok/kulso/542353) – Linköping · **77**
+
+## VITAFARM SRL (1)
+
+Haszno Score: **77**/100
+
+- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **77**
+
 ## Vital Catering Kft. (1)
 
 Haszno Score: **73**/100
@@ -1481,6 +1894,14 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Professor(a) Regente Radiologia - Biomedicina](https://haszno.com/hu/allasok/kulso/489280) – Brazil · **70**
+
+## Viva Bemanning AB (3)
+
+Haszno Score: **76**/100
+
+- [Sjuksköterska sökes till Kiruna i sommar v.24-33 2027!](https://haszno.com/hu/allasok/kulso/542369) – Kiruna · **76**
+- [Sjuksköterska sökes till Umeå i sommar v.24-33 2027!](https://haszno.com/hu/allasok/kulso/542365) – Umeå · **76**
+- [Sjuksköterska sökes till Piteå i sommar v.24-33 2027!](https://haszno.com/hu/allasok/kulso/542190) – Piteå · **76**
 
 ## Vivalyx GmbH (1)
 
@@ -1527,6 +1948,35 @@ Haszno Score: **73**/100
 
 - [Senior Consulting Director](https://haszno.com/hu/allasok/kulso/414919) – United States · **73**
 
+## Vizija računovodstvo d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Senior računovođa](https://haszno.com/hu/allasok/kulso/545866) – Niš · **59**
+
+## Vladprobygg AB (1)
+
+Haszno Score: **73**/100
+
+- [Byggnadsarbetare sökes till Vladprobygg AB](https://haszno.com/hu/allasok/kulso/541467) – Södertälje · **73**
+
+## VM Recruitment s.r.o. (6)
+
+Haszno Score: **75**/100
+
+- [Remeselné práce \| Nemecko \| od 2 570€ až 3 000€ mesačne, v čistom \| nemecká zmluva \| aj bez znalosti jazyka \| zadarmo ubytovanie](https://haszno.com/hu/allasok/kulso/549584) – Nemecko · **73**
+- [Elektrikári \| Rakúsko \| od 2 600 € do 3 200 € mesačne, v čistom \| rakúska pracovná zmluva I zadarmo ubytovanie](https://haszno.com/hu/allasok/kulso/549582) – Rakúsko · **73**
+- [Skladník \| Výrobný pracovník \| Rakúsko, viacero lokalít \| od 2 600€ v čistom mesačne \| rakúska pracovná zmluva \| ubytovanie zadarmo](https://haszno.com/hu/allasok/kulso/549569) – Rakúsko · **73**
+- [Remeselné práce \| Holandsko \| živnosť od 30€ do 35 € na hodinu \| samostatné izby \| nástup počas celého roka](https://haszno.com/hu/allasok/kulso/547658) – Holandsko · **77**
+- [Práca v skladoch, produkcii \| Holandsko \| mzda od 16.51€ brutto do 26.21€ \| možnosť samostatnej izby \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547506) – Holandsko · **77**
+- [Práca v dovolenkových rezortoch \| Holandsko \| od 2 774 € brutto, mesačne \| samostatná izba \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547496) – Holandsko · **77**
+
+## VMD Consulting s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **79**
+
 ## VMRay (4)
 
 Haszno Score: **76**/100
@@ -1535,13 +1985,6 @@ Haszno Score: **76**/100
 - [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **76**
 - [Pre-Sales Engineer – France &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/321720) – remote · **76**
 - [Global Head of Channel (M/F/D)](https://haszno.com/hu/allasok/kulso/313984) – remote · **76**
-
-## Vocal Media (2)
-
-Haszno Score: **70**/100
-
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/359295) – United States · remote · **71**
-- [Social Media Manager - Spanish Language Content](https://haszno.com/hu/allasok/kulso/359290) – United States · remote · **69**
 
 ## Vocalink Connections (1)
 
@@ -1555,12 +1998,27 @@ Haszno Score: **70**/100
 
 - [Corporate Counsel](https://haszno.com/hu/allasok/kulso/477213) – United States · **70**
 
-## Vodafone (2)
+## Vodafone (3)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **68**
 - [Data Analyst - Power BI - VOIS](https://haszno.com/hu/allasok/kulso/533977) – India · **75**
 - [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **78**
+
+## Voestalpine (9)
+
+Haszno Score: **75**/100
+
+- [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **74**
+- [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **74**
+- [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **74**
+- [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **74**
+- [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **78**
+- [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **78**
+- [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **74**
+- [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **74**
+- [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
 
 ## vOffice Software (1)
 
@@ -1581,9 +2039,9 @@ Haszno Score: **71**/100
 
 ## Vois (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Marketing Automation Specialist - Experienced](https://haszno.com/hu/allasok/kulso/475833) – Budapest · **75**
+- [Marketing Automation Specialist - Experienced](https://haszno.com/hu/allasok/kulso/475833) – Budapest · **70**
 - [German Speaking Sales Data Management Specialist (Commission Support)](https://haszno.com/hu/allasok/kulso/464373) – Hungary · remote · **68**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
 - [Controlling &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/206931) – Budapest · **65**
@@ -1683,10 +2141,10 @@ Haszno Score: **79**/100
 
 ## Volta Energy Solutions Hungary Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Létesítménykarbantartó mérnök](https://haszno.com/hu/allasok/kulso/341170) – Kornye · **81**
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **73**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **78**
 
 ## Volta Labs, Inc. (1)
 
@@ -1714,6 +2172,23 @@ Haszno Score: **73**/100
 
 - [Solution Engineer, BESS Optimization &amp; Trading](https://haszno.com/hu/allasok/kulso/345416) – remote · **73**
 
+## Volvo Business Services Aktiebolag (4)
+
+Haszno Score: **72**/100
+
+- [Head of Site Purchasing Eskilstuna](https://haszno.com/hu/allasok/kulso/542428) – Eskilstuna · **65**
+- [Digital Services &amp; Product Quality Lead](https://haszno.com/hu/allasok/kulso/542093) – Eskilstuna · **74**
+- [Financial Risk Analyst Volvo Group Treasury](https://haszno.com/hu/allasok/kulso/541221) – Göteborg · **74**
+- [Treasury Digital Specialist](https://haszno.com/hu/allasok/kulso/541219) – Göteborg · **74**
+
+## Volvo Car Slovakia s. r. o. (3)
+
+Haszno Score: **75**/100
+
+- [Absolventi technických odborov - príležitosť naštartovať svoju kariéru!](https://haszno.com/hu/allasok/kulso/550084) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **74**
+- [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/549133) – Volvo Car Košice, Valaliky · **74**
+- [Maintenance Supervisor (Body) / Supervízor(ka) údržby (Karosáreň)](https://haszno.com/hu/allasok/kulso/548940) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76**
+
 ## Vonage (6)
 
 Haszno Score: **76**/100
@@ -1730,6 +2205,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Desenvolvedor Especialista .NET / C\# \| Remoto \| PJ \| Media Tech](https://haszno.com/hu/allasok/kulso/517210) – Brazil · **70**
+
+## VONSCH spol. s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **77**
 
 ## Voodoo (2)
 
@@ -1830,6 +2311,33 @@ Haszno Score: **79**/100
 - [Áruátvevő-árukiadó (1 műszakos)](https://haszno.com/hu/allasok/kulso/500511) – Hungary · **78**
 - [FUVARSZERVEZŐ ADMINISZTRÁTOR](https://haszno.com/hu/allasok/kulso/494642) – Hungary · **78**
 
+## Vrba d.o.o. (1)
+
+Haszno Score: **60**/100
+
+- [Viličarist - Skladiščnik - Voznik kombija (m/ž)](https://haszno.com/hu/allasok/kulso/547449) – Hrušica - Jesenice · **60**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (7)
+
+Haszno Score: **78**/100
+
+- [Osobný Poradca/Poradkyňa klienta Prešov](https://haszno.com/hu/allasok/kulso/550088) – Prešov · **78**
+- [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
+- [Poradca/Poradkyňa klienta Bratislava - Herlianska](https://haszno.com/hu/allasok/kulso/549863) – Bratislava · **78**
+- [Vedúci/Vedúca tímu Trnava - Dolné Bašty](https://haszno.com/hu/allasok/kulso/549862) – Trnava · **80**
+- [Osobný poradca/poradkyňa klienta Trnava - OC Arkadia](https://haszno.com/hu/allasok/kulso/549708) – Trnava · **78**
+- [Poradca/Poradkyňa klienta Malacky](https://haszno.com/hu/allasok/kulso/549707) – Malacky · **78**
+- [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **78**
+
+## Všeobecná zdravotná poisťovňa, a. s. (4)
+
+Haszno Score: **74**/100
+
+- [Revízna sestra (ž/m)](https://haszno.com/hu/allasok/kulso/550087) – Bratislava · **74**
+- [Lekár/lekárka](https://haszno.com/hu/allasok/kulso/550029) – Bratislava · **74**
+- [Biznis analytik/analytička pre elektronické služby a reporting](https://haszno.com/hu/allasok/kulso/548103) – Bratislava · **72**
+- [IT analytik/analytička](https://haszno.com/hu/allasok/kulso/548100) – Bratislava · **74**
+
 ## VSP Vision (2)
 
 Haszno Score: **68**/100
@@ -1843,6 +2351,12 @@ Haszno Score: **68**/100
 
 - [Freelance Python Developer (Remote, South / Latin America)](https://haszno.com/hu/allasok/kulso/447943) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **68**
 - [Technical Blogger, Writer (Telecommute)](https://haszno.com/hu/allasok/kulso/435840) – United States · **68**
+
+## Vuković Benz d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Točilac naftnih derivata](https://haszno.com/hu/allasok/kulso/549199) – Veternik · **59**
 
 ## VulnCheck Inc. (1)
 
@@ -1883,6 +2397,12 @@ Haszno Score: **63**/100
 
 - [US Remote Patient Care Advocate (Customer Service)](https://haszno.com/hu/allasok/kulso/15282) – USA · **63**
 
+## Výdejní-Automaty.com (1)
+
+Haszno Score: **64**/100
+
+- [B2B Sales Representative (HW + SaaS)](https://haszno.com/hu/allasok/kulso/544632) – Praha · **64**
+
 ## Vynca (7)
 
 Haszno Score: **76**/100
@@ -1894,6 +2414,12 @@ Haszno Score: **76**/100
 - [Clinical Manager (LCSW/LMFT)](https://haszno.com/hu/allasok/kulso/427169) – United States · remote · **75**
 - [Strategic Sales Associate](https://haszno.com/hu/allasok/kulso/380595) – United States · remote · **75**
 - [Director of Account Management](https://haszno.com/hu/allasok/kulso/380588) – United States · remote · **75**
+
+## Vysoká škola zdravotníctva a sociálnej práce sv. Alžbety,n. o. (1)
+
+Haszno Score: **66**/100
+
+- [Tajomník/čka pracoviska](https://haszno.com/hu/allasok/kulso/549355) – Ústav sv. Jana Nepomuka Neumanna, VŠZaSP sv. Alžbety, Jiráskovy sady, Příbram II · **66**
 
 ## VytlOne (1)
 

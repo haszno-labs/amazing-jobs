@@ -2,6 +2,12 @@
 
 [Back to the overview](../README.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
 
+## Y Sports AB (1)
+
+Haszno Score: **77**/100
+
+- [Sjuksköterska till Age Back Clinic – bli vår nästa klinikstjärna](https://haszno.com/hu/allasok/kulso/542471) – Stockholm · **77**
+
 ## Yadimen Consulting Limited (10)
 
 Haszno Score: **81**/100
@@ -51,6 +57,21 @@ Haszno Score: **61**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/58733) – Hungary · **61**
 
+## YCLA AB (4)
+
+Haszno Score: **80**/100
+
+- [myNanny barnvakt Umeå, nanny/barnpassning 1 gång/vecka](https://haszno.com/hu/allasok/kulso/543165) – Umeå · **80**
+- [myNanny barnvakt Linköping nanny / barnpassning 2 gånger/vecka](https://haszno.com/hu/allasok/kulso/542663) – Linköping · **80**
+- [myNanny barnvakt Knivsta, nanny / barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/542417) – Knivsta · **80**
+- [myNanny barnvakt, Stockholm, nanny / barnpassning 2 gång/vecka](https://haszno.com/hu/allasok/kulso/541790) – Stockholm · **80**
+
+## yellowshark AG (1)
+
+Haszno Score: **72**/100
+
+- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/549577) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **72**
+
 ## Yelp, Inc (7)
 
 Haszno Score: **84**/100
@@ -63,13 +84,22 @@ Haszno Score: **84**/100
 - [Eastern Region - Inbound Retention Specialist - Sales - US Remote](https://haszno.com/hu/allasok/kulso/492492) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **85**
 - [Enterprise Account Director - US Remote (East Region)](https://haszno.com/hu/allasok/kulso/414857) – United States · **78**
 
+## Yeme (4)
+
+Haszno Score: **73**/100
+
+- [Predavač/ka YEME](https://haszno.com/hu/allasok/kulso/548236) – Bratislava · **72**
+- [Obsluha v kaviarni / barista/ka](https://haszno.com/hu/allasok/kulso/548104) – Bratislava · **72**
+- [Zmenový kuchár /ka pre moderné bistro v Yeme](https://haszno.com/hu/allasok/kulso/548095) – Bratislava · **74**
+- [Yeme pekár/ka](https://haszno.com/hu/allasok/kulso/548085) – Bratislava · **72**
+
 ## Yettel Hungary (4)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **75**
-- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **75**
-- [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **75**
+- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **70**
+- [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **70**
 - [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **73**
 
 ## Yext (2)
@@ -204,6 +234,12 @@ Haszno Score: **69**/100
 - [Forensic Accountant, Manager/Partner](https://haszno.com/hu/allasok/kulso/447883) – United States · **70**
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/385521) – United States · **68**
 
+## YoungTalentsGroup.com (1)
+
+Haszno Score: **59**/100
+
+- [Client Relations Manager (B2B)](https://haszno.com/hu/allasok/kulso/545196) – Serbia · remote · **59**
+
 ## Your Home Mortgage 411 (1)
 
 Haszno Score: **65**/100
@@ -268,20 +304,38 @@ Haszno Score: **72**/100
 - [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/1753) – remote · **72**
 - [Senior Angular Developer](https://haszno.com/hu/allasok/kulso/1751) – remote · **72**
 
+## Ystad kommun (1)
+
+Haszno Score: **69**/100
+
+- [Undersköterskor till Ystads hemtjänst](https://haszno.com/hu/allasok/kulso/541006) – Ystad · **69**
+
 ## Yubico (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/513335) – United States · **73**
 - [Enterprise Account Director, West](https://haszno.com/hu/allasok/kulso/500321) – United States · remote · **78**
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/496448) – Canada · **73**
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/435179) – Germany, United Kingdom, United States · remote · **76**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/435179) – Germany, United Kingdom, United States · remote · **71**
 
 ## YugabyteDB (1)
 
 Haszno Score: **63**/100
 
 - [Technical Support Engineer US](https://haszno.com/hu/allasok/kulso/427643) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **63**
+
+## YUGSTROI-SU-1 TOV (1)
+
+Haszno Score: **64**/100
+
+- [Руководитель отдела маркетинга](https://haszno.com/hu/allasok/kulso/549075) – Аязмото · **64**
+
+## Yum Yum City AB (1)
+
+Haszno Score: **75**/100
+
+- [Servitör/Servisvikarie YumYum City](https://haszno.com/hu/allasok/kulso/541461) – Västerås · **75**
 
 ## Yum! Restaurants International Limited &amp; Co. KG (1)
 
@@ -301,6 +355,19 @@ Haszno Score: **65**/100
 
 - [Social Media Manager Trading &amp; Finance (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/410883) – Germany · **65**
 
+## Yunycom d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Stručni saradnik - estetska medicina](https://haszno.com/hu/allasok/kulso/544775) – Beograd · **59**
+
+## Yusei Machinery d.o.o. (2)
+
+Haszno Score: **62**/100
+
+- [Operater na mašinama za brizganje...](https://haszno.com/hu/allasok/kulso/547786) – Niš · **62**
+- [Tehničar održavanja opreme](https://haszno.com/hu/allasok/kulso/544794) – Niš · **62**
+
 ## Yusen Logistics (3)
 
 Haszno Score: **65**/100
@@ -314,3 +381,9 @@ Haszno Score: **65**/100
 Haszno Score: **66**/100
 
 - [Customer Success Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/423060) – Besigheim · **66**
+
+## YVEX, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/548588) – Liptovská Osada · **79**

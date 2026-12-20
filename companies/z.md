@@ -2,6 +2,12 @@
 
 [Back to the overview](../README.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
 
+## Z - TRANS, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Prijmeme vodiča C+E , SK - FR - SK](https://haszno.com/hu/allasok/kulso/547693) – Francúzsko · **71**
+
 ## Z+D Nagykereskedelmi és Diszkont Kft. (1)
 
 Haszno Score: **66**/100
@@ -22,6 +28,12 @@ Haszno Score: **83**/100
 - [Founding Robotics Engineer - Manipulation](https://haszno.com/hu/allasok/kulso/488985) – Stuttgart · **82**
 - [Founding Robotics Engineer - Navigation and Safety](https://haszno.com/hu/allasok/kulso/488984) – Stuttgart · **86**
 - [Founding Software Engineer -Data Science and Agentic Workflows](https://haszno.com/hu/allasok/kulso/488982) – Stuttgart · **82**
+
+## Zábavné Učení (1)
+
+Haszno Score: **66**/100
+
+- [Obchodní zástupce pro Zábavné učení s.r.o.](https://haszno.com/hu/allasok/kulso/549375) – Plzeňský kraj · **66**
 
 ## Zabota LLC (3)
 
@@ -45,6 +57,18 @@ Haszno Score: **73**/100
 - [Systems Modeling Engineer (SysML)](https://haszno.com/hu/allasok/kulso/517254) – United States · **73**
 - [Simulation and Optimization Engineer](https://haszno.com/hu/allasok/kulso/500746) – United States · **73**
 
+## Zagožen d.o.o. (1)
+
+Haszno Score: **57**/100
+
+- [Računovodja (m/ž)](https://haszno.com/hu/allasok/kulso/548145) – Ložnica pri Žalcu · **57**
+
+## Zajednička advokatska kancelarija Dimitrijević, Mirić i Partneri (1)
+
+Haszno Score: **62**/100
+
+- [Advokatski pripravnik/-ca](https://haszno.com/hu/allasok/kulso/546453) – Beograd · **62**
+
 ## ZÁKÁNY SZERSZÁMHÁZ Kft. (1)
 
 Haszno Score: **70**/100
@@ -63,6 +87,26 @@ Haszno Score: **73**/100
 
 - [Polcszervizes](https://haszno.com/hu/allasok/kulso/442476) – Zalaegerszeg · **73**
 
+## Zaletsi.cz, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Social media &amp; content specialist](https://haszno.com/hu/allasok/kulso/545241) – Praha · **72**
+
+## Záložňa Breva (3)
+
+Haszno Score: **72**/100
+
+- [Pomocná pracovná sila na predajni v Košiciach, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/549541) – Košice · **72**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **72**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **72**
+
+## ZAPA beton a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Dispečer/ka betonárne, strojník/strojníčka - Sereď](https://haszno.com/hu/allasok/kulso/549525) – Vonkajší rad 789/14, Sereď · **72**
+
 ## Zapier (3)
 
 Haszno Score: **70**/100
@@ -70,6 +114,12 @@ Haszno Score: **70**/100
 - [Sales Assist Representative](https://haszno.com/hu/allasok/kulso/455877) – remote · **69**
 - [Account Executive, Mid Market](https://haszno.com/hu/allasok/kulso/455876) – United States · remote · **71**
 - [Sr. Technical Account Manager](https://haszno.com/hu/allasok/kulso/455875) – remote · **69**
+
+## Zariadenie sociálnych služieb Náruč (1)
+
+Haszno Score: **69**/100
+
+- [Zdravotná sestra/zdravotný brat](https://haszno.com/hu/allasok/kulso/548955) – Sušany 72, Sušany · **69**
 
 ## ZAUBAR (2)
 
@@ -96,6 +146,20 @@ Haszno Score: **67**/100
 Haszno Score: **78**/100
 
 - [Gépkocsivezető-áruszállító](https://haszno.com/hu/allasok/kulso/484115) – Kecskemét · **78**
+
+## Zavod Brez ovir so.p. (2)
+
+Haszno Score: **61**/100
+
+- [Osebni asistent / socialni oskrbovalec - Radovljica (m/ž)](https://haszno.com/hu/allasok/kulso/548346) – Radovljica · **60**
+- [Osebni asistent / socialni oskrbovalec - Radomlje (m/ž)](https://haszno.com/hu/allasok/kulso/543260) – Radomlje · **62**
+
+## Zavod za zdravstvenu zaštitu radnika Železnice Srbije (2)
+
+Haszno Score: **65**/100
+
+- [Doktor medicine](https://haszno.com/hu/allasok/kulso/548221) – Niš · **65**
+- [Doktor medicine - specijalista...](https://haszno.com/hu/allasok/kulso/548211) – Beograd · **65**
 
 ## Zayo Group (2)
 
@@ -128,6 +192,12 @@ Haszno Score: **70**/100
 
 - [Director of Paid Acquisition, Growth](https://haszno.com/hu/allasok/kulso/529659) – United States · **70**
 
+## ZE Talent Agency AB (1)
+
+Haszno Score: **77**/100
+
+- [Stockholm Urologicentrum söker en kontaktsjuksköterska](https://haszno.com/hu/allasok/kulso/541211) – Stockholm · **77**
+
 ## Zeal Network (3)
 
 Haszno Score: **78**/100
@@ -157,11 +227,36 @@ Haszno Score: **72**/100
 - [Operations Coordinator (LATAM - Wind Vertical)](https://haszno.com/hu/allasok/kulso/534001) – Brazil · **75**
 - [Account Executive EMEA — Renewable Energy (Wind, Solar &amp; Grid)](https://haszno.com/hu/allasok/kulso/393888) – United Kingdom · **68**
 
+## ZELAR RECRUITMENT SERVICES S.R.L. (1)
+
+Haszno Score: **69**/100
+
+- [Call Center Representative (3500 RON NET + Comision)](https://haszno.com/hu/allasok/kulso/548070) – București · **69**
+
 ## Zelara.ai (1)
 
 Haszno Score: **70**/100
 
 - [Growth Lead](https://haszno.com/hu/allasok/kulso/468655) – Berlin · **70**
+
+## Železnice Slovenskej republiky (2)
+
+Haszno Score: **74**/100
+
+- [Traťový robotník/robotníčka](https://haszno.com/hu/allasok/kulso/548596) – Jesenské · **74**
+- [Dozorca / Dozorkyňa výhybiek pre obvod ŽST Humenné - Medzilaborce, Koškovce](https://haszno.com/hu/allasok/kulso/547904) – Medzilaborce · **74**
+
+## Zelh (1)
+
+Haszno Score: **59**/100
+
+- [Regulatory Systems Specialist (USA...](https://haszno.com/hu/allasok/kulso/543652) – Serbia · remote · **59**
+
+## Želva d.o.o. (1)
+
+Haszno Score: **63**/100
+
+- [Strokovni delavec v zaposlitveni rehabilitaciji (m/ž)](https://haszno.com/hu/allasok/kulso/547453) – Ljubljana · **63**
 
 ## ZemiTek LLC (1)
 
@@ -228,11 +323,13 @@ Haszno Score: **69**/100
 - [Senior Technical Product Manager (Remote First)](https://haszno.com/hu/allasok/kulso/414972) – Canada · **68**
 - [Commercial Insurance Sales Broker (Remote First, PST Hours)](https://haszno.com/hu/allasok/kulso/393875) – Canada · **68**
 
-## Zentiva (1)
+## Zentiva (3)
 
-Haszno Score: **63**/100
+Haszno Score: **69**/100
 
-- [Team Lead FP&amp;A (m/f/o) - Remote work possible from Germany](https://haszno.com/hu/allasok/kulso/427723) – Germany · **63**
+- [SAP Dispatcher](https://haszno.com/hu/allasok/kulso/546673) – București · **72**
+- [Quality Control Specialist](https://haszno.com/hu/allasok/kulso/546672) – București · **70**
+- [Team Lead FP&amp;A (m/f/o) - Remote work possible from Germany](https://haszno.com/hu/allasok/kulso/427723) – Germany · **66**
 
 ## Zenzero Solutions Ltd (1)
 
@@ -270,6 +367,12 @@ Haszno Score: **78**/100
 
 - [Routing and Dispatch Representative](https://haszno.com/hu/allasok/kulso/529595) – United States · **78**
 
+## Zerrenpach s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Údržbár hotela /technik hotela](https://haszno.com/hu/allasok/kulso/548418) – Látky · **79**
+
 ## Zeta Global (3)
 
 Haszno Score: **69**/100
@@ -297,18 +400,32 @@ Haszno Score: **72**/100
 - [Lead Backend (Node.js/ Nest.js)](https://haszno.com/hu/allasok/kulso/481438) – Armenia · **75**
 - [Vice President of Software Engineering](https://haszno.com/hu/allasok/kulso/406522) – Armenia, Cyprus, Poland, Serbia · **68**
 
-## Zf Chassis Modules Hungary Kft. (2)
+## Zf Chassis Modules Hungary Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **81**
+- [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **83**
+- [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **76**
 - [Performance controller](https://haszno.com/hu/allasok/kulso/234255) – Debrecen · **78**
+
+## ZG Lighting SRB d.o.o. - Zumtobel Group (2)
+
+Haszno Score: **65**/100
+
+- [Project Engineer RND CPD](https://haszno.com/hu/allasok/kulso/547385) – Niš · **65**
+- [Junior Global Controller - GBC](https://haszno.com/hu/allasok/kulso/545858) – Niš · **65**
+
+## Zhong An Smart Technology s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Projektový manažér v stavebníctve](https://haszno.com/hu/allasok/kulso/550019) – Šurany · **64**
 
 ## Ziehl Abegg Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Marcali · **73**
+- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Marcali · **78**
 
 ## Zifo (1)
 
@@ -323,6 +440,12 @@ Haszno Score: **73**/100
 - [Level 3 Expert Functional Analyst](https://haszno.com/hu/allasok/kulso/521336) – United States · **73**
 - [Level 2 Technical Functional Analyst](https://haszno.com/hu/allasok/kulso/517274) – United States · **73**
 - [Functional Support Administrator - FSA](https://haszno.com/hu/allasok/kulso/517173) – United States · **73**
+
+## Ziili d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Menadžer maloprodaje](https://haszno.com/hu/allasok/kulso/547020) – Beograd · **59**
 
 ## Zikra Infotech LLC (1)
 
@@ -376,6 +499,12 @@ Haszno Score: **70**/100
 
 - [Journey Planning Developer](https://haszno.com/hu/allasok/kulso/377037) – remote · **70**
 
+## Zipser Balcanica (1)
+
+Haszno Score: **56**/100
+
+- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/548566) – Sky Park Bratislava, Čulenova, Staré Mesto · **56**
+
 ## ZipTalents (2)
 
 Haszno Score: **75**/100
@@ -388,6 +517,18 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Werkstudent Growth &amp; Development Yoga (m/w/d)](https://haszno.com/hu/allasok/kulso/423351) – Germany · **71**
+
+## ZK Aktiv AB (1)
+
+Haszno Score: **73**/100
+
+- [Professional truck driver from /to Port Helsingborg](https://haszno.com/hu/allasok/kulso/543099) – Malmö · **73**
+
+## Zlatibor Plaza d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Recepcioner/-ka](https://haszno.com/hu/allasok/kulso/549384) – Zlatibor · **59**
 
 ## Zocdoc (1)
 
@@ -456,11 +597,37 @@ Haszno Score: **78**/100
 
 - [Staff Product Security Engineer](https://haszno.com/hu/allasok/kulso/521303) – United States · **78**
 
+## ZOOM optika, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **66**
+
+## ŽOS Vrútky a.s. (3)
+
+Haszno Score: **82**/100
+
+- [Technológ / Technologička](https://haszno.com/hu/allasok/kulso/550025) – Vrútky · **82**
+- [Technológ / technologička zvárania](https://haszno.com/hu/allasok/kulso/549866) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **82**
+- [Strojársky konštruktér / konštruktérka](https://haszno.com/hu/allasok/kulso/546756) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **82**
+
 ## Zotec Partners (1)
 
 Haszno Score: **70**/100
 
 - [AR Specialist](https://haszno.com/hu/allasok/kulso/509272) – United States · **70**
+
+## Zrno Ra (1)
+
+Haszno Score: **59**/100
+
+- [Pekar – radnik u proizvodnji kiselog...](https://haszno.com/hu/allasok/kulso/549007) – Beograd · **59**
+
+## ZU apoteka Vegafarma (1)
+
+Haszno Score: **62**/100
+
+- [Diplomirani farmaceut za rad u apoteci u...](https://haszno.com/hu/allasok/kulso/548449) – Lazarevac · **62**
 
 ## Zukunft KlimaSozial ZKS gGmbH (1)
 
@@ -490,6 +657,29 @@ Haszno Score: **74**/100
 Haszno Score: **67**/100
 
 - [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **67**
+
+## Zurich Insurance Company Ltd, organizačná zložka (12)
+
+Haszno Score: **83**/100
+
+- [Pricing Analyst](https://haszno.com/hu/allasok/kulso/545778) – Bratislava · **79**
+- [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/545777) – Bratislava · **83**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/545612) – Bratislava · **79**
+- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/545599) – Bratislava · **79**
+- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/545598) – Bratislava · **79**
+- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/545403) – Bratislava · **83**
+- [Data Engineer with Python](https://haszno.com/hu/allasok/kulso/545216) – Bratislava · **84**
+- [Junior Pricing Analyst with R](https://haszno.com/hu/allasok/kulso/545069) – Bratislava · **82**
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/544829) – Bratislava · **86**
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/544823) – Bratislava · **88**
+- [ANAPLAN Model Builder FP&amp;A](https://haszno.com/hu/allasok/kulso/544619) – Bratislava · **84**
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/544615) – Bratislava · **86**
+
+## Zuzana Valeková - MARICA (1)
+
+Haszno Score: **67**/100
+
+- [Čašníčka](https://haszno.com/hu/allasok/kulso/548590) – Zverovka, Zuberec · **67**
 
 ## ZweiDigital GmbH (2)
 

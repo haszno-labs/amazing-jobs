@@ -79,6 +79,12 @@ Haszno Score: **65**/100
 
 - [Senior Engineering Designer - Remote](https://haszno.com/hu/allasok/kulso/472969) – United States · **65**
 
+## qed legal (1)
+
+Haszno Score: **71**/100
+
+- [Employment Law Paralegal](https://haszno.com/hu/allasok/kulso/544273) – Harrogate · **71**
+
 ## Qedma (1)
 
 Haszno Score: **65**/100
@@ -91,11 +97,12 @@ Haszno Score: **77**/100
 
 - [Projektmanager Konstruktion / Investrealisierung](https://haszno.com/hu/allasok/kulso/509010) – Staßfurt · **77**
 
-## Qest technologies s.r.o. (1)
+## Qest technologies s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/540874) – Praha · **77**
+- [Software QA Tester](https://haszno.com/hu/allasok/kulso/542138) – Praha · **80**
+- [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/540874) – Praha · **80**
 
 ## QESTIT (2)
 
@@ -133,11 +140,42 @@ Haszno Score: **65**/100
 
 - [Auditor/Investigator I](https://haszno.com/hu/allasok/kulso/402480) – United States · **65**
 
+## QLNR i Örebro AB (2)
+
+Haszno Score: **80**/100
+
+- [Hemstädare till Suzzie Städ](https://haszno.com/hu/allasok/kulso/542059) – Västerås · **80**
+- [Extrajobb vid sidan om studierna](https://haszno.com/hu/allasok/kulso/541196) – Västerås · **80**
+
 ## Qoria (1)
 
 Haszno Score: **65**/100
 
 - [Associate Education Monitoring Analyst - Shift 2-1030pm](https://haszno.com/hu/allasok/kulso/419337) – United Kingdom · **65**
+
+## QSG Bevakning AB (1)
+
+Haszno Score: **77**/100
+
+- [Affärsområdeschef Bevakning i Stockholm](https://haszno.com/hu/allasok/kulso/541215) – Stockholm · **77**
+
+## QteamSolutions (1)
+
+Haszno Score: **59**/100
+
+- [Customer Support Agent - French language](https://haszno.com/hu/allasok/kulso/547595) – Beograd · **59**
+
+## QTYM Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Sales Manager SaaS till Tamtron](https://haszno.com/hu/allasok/kulso/541676) – Karlstad · **69**
+
+## QuadraPharm s.r.o., organizačná zložka (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme farmaceuta so skúsenosťami na odbornú pozíciu v novootvorenej lekárni](https://haszno.com/hu/allasok/kulso/544612) – Mukačevská 29A, Prešov · **79**
 
 ## Quadratic Digital (1)
 
@@ -198,6 +236,12 @@ Haszno Score: **73**/100
 - [Cyber Security Incident Manager (remote/contract) (Bucharest, RO)](https://haszno.com/hu/allasok/kulso/517184) – Romania · **73**
 - [Cyber Security Automation Test Engineer (Buenos Aires, AR, C1057AAE)](https://haszno.com/hu/allasok/kulso/517117) – Argentina · **73**
 - [Cyber Security Incident Response Specialist (remote/contract based) (Bucharest,](https://haszno.com/hu/allasok/kulso/517115) – Romania · **73**
+
+## Quality Caviar Stockholm AB (1)
+
+Haszno Score: **77**/100
+
+- [Redovisningsekonom med administrativt ansvar deltid](https://haszno.com/hu/allasok/kulso/541003) – Huddinge · **77**
 
 ## Quality Digital (1)
 
@@ -262,11 +306,12 @@ Haszno Score: **65**/100
 
 - [Manager, Clinical Program Pharmacy](https://haszno.com/hu/allasok/kulso/460627) – United States · **65**
 
-## Quantum Machines (1)
+## Quantum Machines (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **70**
+- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Hungary · **72**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **73**
 
 ## Quantum Metric (13)
 
@@ -285,6 +330,14 @@ Haszno Score: **75**/100
 - [Solutions Engineer - Spain (German Speaking)](https://haszno.com/hu/allasok/kulso/333671) – Spain · remote · **73**
 - [Solutions Engineer - Spain (Italian Speaking)](https://haszno.com/hu/allasok/kulso/333670) – Spain · remote · **73**
 - [Solutions Engineer - UK (German Speaking)](https://haszno.com/hu/allasok/kulso/333669) – United Kingdom · remote · **73**
+
+## Quantum Scholars (3)
+
+Haszno Score: **74**/100
+
+- [AP/EOTAS Tutor](https://haszno.com/hu/allasok/kulso/544470) – Wokingham · **74**
+- [English and Literacy Tutor](https://haszno.com/hu/allasok/kulso/544063) – Minehead · **74**
+- [Primary Outreach Tutor](https://haszno.com/hu/allasok/kulso/541704) – Worcester · **74**
 
 ## Quantum Sky (2)
 
@@ -352,6 +405,12 @@ Haszno Score: **71**/100
 
 - [Platform Product Manager - Healthcare SaaS](https://haszno.com/hu/allasok/kulso/389183) – United States · remote · **71**
 - [Product Manager – Discovery &amp; Process Optimization](https://haszno.com/hu/allasok/kulso/367792) – United States · remote · **71**
+
+## Quest Consulting Sverige AB (1)
+
+Haszno Score: **77**/100
+
+- [Senior Projektcontroller](https://haszno.com/hu/allasok/kulso/543112) – Sundbyberg · **77**
 
 ## Quest Defense Systems &amp;\#038; Solutions, Inc. (6)
 
@@ -454,6 +513,16 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Oracle Cloud Architect](https://haszno.com/hu/allasok/kulso/3125) – remote · **71**
+
+## Quojobis Filiale di Dalmine (5)
+
+Haszno Score: **66**/100
+
+- [CAMERIERE/CAMERIERA PER MENSA – QUARONA](https://haszno.com/hu/allasok/kulso/545644) – Quarona (VC) · **62**
+- [CUOCO lunedi'/domenica – SAN PAOLO D'ARGON](https://haszno.com/hu/allasok/kulso/545643) – San Paolo d'Argon (BG) · **72**
+- [CUOCO lunedi'/domenica – PONTE SAN PIETRO](https://haszno.com/hu/allasok/kulso/545428) – Ponte San Pietro (BG) · **72**
+- [MAITRE/RESPONSABILE DI SALA - MILANO](https://haszno.com/hu/allasok/kulso/545159) – Quarona (VC) · **62**
+- [LAVAPIATTI PER MENSA PART TIME – LA SPEZIA](https://haszno.com/hu/allasok/kulso/544762) – La Spezia (SP) · **62**
 
 ## Quora (1)
 

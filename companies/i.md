@@ -8,6 +8,12 @@ Haszno Score: **73**/100
 
 - [Lakatos](https://haszno.com/hu/allasok/kulso/442452) – Csonge · **73**
 
+## I-sys, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Izolatér / Klampiar - Priemyselné izolácie](https://haszno.com/hu/allasok/kulso/547308) – Nemecko, Rakúsko, Holandsko · **67**
+
 ## I. Halper Paper Supplies (1)
 
 Haszno Score: **65**/100
@@ -31,6 +37,12 @@ Haszno Score: **72**/100
 Haszno Score: **59**/100
 
 - [Freelance Writer](https://haszno.com/hu/allasok/kulso/15283) – Worldwide · **59**
+
+## ICA Sverige AB (1)
+
+Haszno Score: **77**/100
+
+- [Processledare](https://haszno.com/hu/allasok/kulso/542562) – Västerås · **77**
 
 ## Icaro Tech (1)
 
@@ -135,11 +147,23 @@ Haszno Score: **78**/100
 - [Junior bérszámfejtő](https://haszno.com/hu/allasok/kulso/459185) – Budapest · **76**
 - [Bérszámfejtési csoportvezető](https://haszno.com/hu/allasok/kulso/459184) – Budapest · **76**
 
+## ICT industrial construction technologies s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Nastavovač/Nastavovačka CNC strojov](https://haszno.com/hu/allasok/kulso/550021) – Robotnícka 2192, Považská Bystrica · **71**
+
 ## ID consulting (1)
 
 Haszno Score: **66**/100
 
 - [Mitarbeiter\*in für digitales Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/460334) – Berlin, Remote · **66**
+
+## Idea Marketi d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Šef skladišta](https://haszno.com/hu/allasok/kulso/543437) – Beograd · **59**
 
 ## idealo internet GmbH (2)
 
@@ -159,6 +183,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [LATAM UX/UI Designer](https://haszno.com/hu/allasok/kulso/533983) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70**
+
+## Ideella fören Skyddsvärnet-anno 1910 med firma S (1)
+
+Haszno Score: **69**/100
+
+- [Sommarvikarier sökes](https://haszno.com/hu/allasok/kulso/541188) – Lund · **69**
 
 ## Ideematec Deutschland GmbH (1)
 
@@ -197,10 +227,28 @@ Haszno Score: **78**/100
 
 ## Idomsoft Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
-- [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **73**
+- [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **78**
+
+## IDOP + MIDOM s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **75**
+
+## Idrottens Bingo i Göteborg AB (1)
+
+Haszno Score: **77**/100
+
+- [Extrajobb som bingovärd i Uppsala!](https://haszno.com/hu/allasok/kulso/541367) – Uppsala · **77**
+
+## IdStory (1)
+
+Haszno Score: **64**/100
+
+- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **64**
 
 ## IEA Infrastructure and Energy Alternatives (7)
 
@@ -266,9 +314,15 @@ Haszno Score: **74**/100
 
 ## Ifk Ampron Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/475862) – Tata · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/475862) – Tata · **73**
+
+## IFK IDROTTSFÖRENINGEN KAMRATERNA ÖSTERSUND (1)
+
+Haszno Score: **69**/100
+
+- [IFK Östersund söker fotbolls- och ledarutvecklare](https://haszno.com/hu/allasok/kulso/540964) – Östersund · **69**
 
 ## iForce Connect (1)
 
@@ -294,11 +348,32 @@ Haszno Score: **64**/100
 
 - [Technical Relationship Manager (m/f/d) - EMEA](https://haszno.com/hu/allasok/kulso/470524) – remote · **64**
 
+## IGM Mladost d.o.o. (2)
+
+Haszno Score: **62**/100
+
+- [Inženjer mašinskog održavanja](https://haszno.com/hu/allasok/kulso/545452) – Leskovac · **62**
+- [Inženjer tehnologije u pogonu](https://haszno.com/hu/allasok/kulso/545449) – Leskovac · **62**
+
 ## iGrafx (1)
 
 Haszno Score: **70**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/267929) – remote · **70**
+
+## IGS Assistans AB (3)
+
+Haszno Score: **80**/100
+
+- [Personlig assistent till flicka på Gotland, vaken natt](https://haszno.com/hu/allasok/kulso/542754) – Gotland · **80**
+- [Personlig assistent sökes till äldre man i Burgsvik](https://haszno.com/hu/allasok/kulso/542743) – Gotland · **80**
+- [Personlig assistent sökes till man med ALS på norra Gotland (heltid)](https://haszno.com/hu/allasok/kulso/542676) – Gotland · **80**
+
+## IGT D&amp;B d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [SQA Engineer](https://haszno.com/hu/allasok/kulso/545854) – Beograd · **59**
 
 ## Ihi Magyarország Zrt. (6)
 
@@ -318,11 +393,39 @@ Haszno Score: **79**/100
 - [Raktáros munkatárs (éjszakai munkavégzés 40% műszakpótlékkal) - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/523528) – Hungary · **82**
 - [Store Visual Merchandiser/Activity Co-Worker - Budapest (Örs vezér tere)](https://haszno.com/hu/allasok/kulso/387667) – Hungary · **75**
 
+## IKEA Industry Slovakia s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [Elektrikár/ka - údržbár/ka liniek - nástupný bonus 1 000 €](https://haszno.com/hu/allasok/kulso/549860) – Trnava · **74**
+- [Elektrikár/ka - údržbár/ka liniek - nástupný bonus 1 000 €](https://haszno.com/hu/allasok/kulso/549859) – Majcichov · **74**
+
 ## Ikea Lakberendezesi Kft. (1)
 
 Haszno Score: **78**/100
 
 - [Logisztikai műszakvezető - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/516075) – Budapest · **78**
+
+## IKEA of Sweden AB (1)
+
+Haszno Score: **77**/100
+
+- [Product Lifecycle Engineer](https://haszno.com/hu/allasok/kulso/541224) – Älmhult · **77**
+
+## Ikett Personalpartner AB (3)
+
+Haszno Score: **80**/100
+
+- [Lagerarbetare packning](https://haszno.com/hu/allasok/kulso/543098) – Landskrona · **80**
+- [Vi söker en verktygsmakare!](https://haszno.com/hu/allasok/kulso/541515) – Uppsala · **80**
+- [Produktionsassistent sökes till växande företag](https://haszno.com/hu/allasok/kulso/541353) – Landskrona · **80**
+
+## IKG Group AB (2)
+
+Haszno Score: **80**/100
+
+- [Produktionsingenjör](https://haszno.com/hu/allasok/kulso/542317) – Solna · **80**
+- [Teknisk projektledare](https://haszno.com/hu/allasok/kulso/542304) – Solna · **80**
 
 ## Iktara Infotech (1)
 
@@ -361,9 +464,9 @@ Haszno Score: **77**/100
 
 ## Ilogistic Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/475872) – Biatorbágy · **78**
+- [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/475872) – Biatorbágy · **73**
 
 ## iLogos Game Studios (2)
 
@@ -377,6 +480,18 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Working Student - Partner Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/513221) – Germany · **70**
+
+## IM Måleriservice Halland AB (1)
+
+Haszno Score: **75**/100
+
+- [Målare sökes](https://haszno.com/hu/allasok/kulso/541134) – Falkenberg · **75**
+
+## IM Skövde AB (1)
+
+Haszno Score: **70**/100
+
+- [Sushikock](https://haszno.com/hu/allasok/kulso/541082) – Skövde · **70**
 
 ## Imaginary Cloud (2)
 
@@ -408,6 +523,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Dispute Selection Specialist](https://haszno.com/hu/allasok/kulso/402476) – United States · **65**
+
+## ImagineLive (1)
+
+Haszno Score: **59**/100
+
+- [Game Presenter](https://haszno.com/hu/allasok/kulso/545848) – Serbia · remote · **59**
 
 ## imago stock &amp; people GmbH (1)
 
@@ -446,6 +567,15 @@ Haszno Score: **65**/100
 
 - [Findest du deinen Traumjob nicht? Dann schick uns eine Spontan-Bewerbung](https://haszno.com/hu/allasok/kulso/292317) – remote · **65**
 
+## Imlek a.d. (4)
+
+Haszno Score: **62**/100
+
+- [Specijalista projekata i performansi u...](https://haszno.com/hu/allasok/kulso/547599) – Beograd · **62**
+- [Tehničar fizičko-hemijskih ispitivanja](https://haszno.com/hu/allasok/kulso/545014) – Subotica · **62**
+- [Izlagač robe](https://haszno.com/hu/allasok/kulso/544785) – Beograd · **62**
+- [Stručni saradnik za bezbednost i zdravlje...](https://haszno.com/hu/allasok/kulso/543646) – Subotica · **62**
+
 ## Immiland Canada (2)
 
 Haszno Score: **73**/100
@@ -462,6 +592,19 @@ Haszno Score: **72**/100
 - [Wirtschaftsinformatiker/-in - Vollzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/393678) – Bochum · **69**
 - [Werkstudent/-in (m/w/d) Finanzbuchhaltung (Schwerpunkt Forderungsmanagement)](https://haszno.com/hu/allasok/kulso/393677) – Bochum · **69**
 - [Bürokaufmann/-frau (m/w/d) in Vollzeit](https://haszno.com/hu/allasok/kulso/381024) – Germany · **70**
+
+## IMOBILIARE NAPO CASA REAL ESTATE SRL (1)
+
+Haszno Score: **79**/100
+
+- [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **79**
+
+## IMP PUMPS, d.o.o. (2)
+
+Haszno Score: **65**/100
+
+- [Proizvodni delavec - Sestavljalec (m/ž)](https://haszno.com/hu/allasok/kulso/548557) – Komenda · **66**
+- [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/548556) – Komenda · **63**
 
 ## Impact Advisors (1)
 
@@ -525,6 +668,20 @@ Haszno Score: **70**/100
 - [VP of Engineering](https://haszno.com/hu/allasok/kulso/435932) – Argentina · **70**
 - [AI Full-Stack Engineer (Platform team)](https://haszno.com/hu/allasok/kulso/431649) – Georgia · **70**
 
+## IN Hotel (3)
+
+Haszno Score: **62**/100
+
+- [Spremač/Spremačica u hotelu](https://haszno.com/hu/allasok/kulso/548002) – Beograd · **62**
+- [Recepcioner/recepcionerka](https://haszno.com/hu/allasok/kulso/547794) – Beograd · **62**
+- [Referent za rezervacije](https://haszno.com/hu/allasok/kulso/543444) – Beograd · **62**
+
+## In Staklo Enterijer d.o.o (1)
+
+Haszno Score: **59**/100
+
+- [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/544997) – Beograd · **59**
+
 ## Inato (2)
 
 Haszno Score: **77**/100
@@ -561,6 +718,12 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Diszponens](https://haszno.com/hu/allasok/kulso/499255) – Siófok · **78**
+
+## Incopia Sverige AB (1)
+
+Haszno Score: **79**/100
+
+- [Supply &amp; Inventory Planner](https://haszno.com/hu/allasok/kulso/541750) – Trelleborg · **79**
 
 ## Incubator Lab (1)
 
@@ -609,6 +772,24 @@ Haszno Score: **76**/100
 - [Central Monitor-Philippines](https://haszno.com/hu/allasok/kulso/389704) – Philippines · **73**
 - [Medical Monitor, Rheumatology, Europe](https://haszno.com/hu/allasok/kulso/87187) – remote · **74**
 - [Medical Monitor, Dermatology, Europe](https://haszno.com/hu/allasok/kulso/2979) – remote · **74**
+
+## INDEX NOSLUŠ s.r.o. (13)
+
+Haszno Score: **78**/100
+
+- [Projektový inžinier pre rozbeh novej výrobnej linky s aktívnou znalosťou AJ (m/ž)](https://haszno.com/hu/allasok/kulso/549344) – Žilina · **77**
+- [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **75**
+- [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **75**
+- [Industrialisation Engineer \| Rozbeh veľkosériovej výroby](https://haszno.com/hu/allasok/kulso/549151) – Žilinský kraj · **77**
+- [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **78**
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
+- [Forklift (VZV) Operator in Trnava – Earn Up to €1,625/Month + Signing Bonus!](https://haszno.com/hu/allasok/kulso/548258) – Trnava · **69**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **80**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548250) – Kežmarok · **80**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548249) – Poprad · **80**
+- [Špecialista audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/548101) – Bratislava · **82**
+- [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/546381) – Nové Mesto nad Váhom · **80**
+- [Pracovník na retraku vo výrobe - 3 zmeny - plat až 1400€ + doprava z niektorých smerov zabezpečená](https://haszno.com/hu/allasok/kulso/545974) – Priemyselná · **80**
 
 ## INDG (3)
 
@@ -685,6 +866,19 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Recruiter - inVision](https://haszno.com/hu/allasok/kulso/538035) – Kazakhstan · **70**
+
+## Industrija skroba Jabuka d.o.o. (1)
+
+Haszno Score: **62**/100
+
+- [Laboratorijski tehničar – kontrola...](https://haszno.com/hu/allasok/kulso/544321) – Pančevo · **62**
+
+## INEL d.o.o. (2)
+
+Haszno Score: **67**/100
+
+- [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/545493) – Celje · **68**
+- [CNC operater - strugar (m/ž)](https://haszno.com/hu/allasok/kulso/545480) – Celje · **65**
 
 ## Inetum (5)
 
@@ -832,11 +1026,34 @@ Haszno Score: **75**/100
 
 - [Inside Sales Representative (DACH)](https://haszno.com/hu/allasok/kulso/519075) – remote · **75**
 
+## Infranord AB (2)
+
+Haszno Score: **80**/100
+
+- [Signaltekniker till Helsingborg](https://haszno.com/hu/allasok/kulso/543069) – Helsingborg · **80**
+- [Bantekniker till Luleå](https://haszno.com/hu/allasok/kulso/543062) – Luleå · **80**
+
 ## INFUSE (1)
 
 Haszno Score: **18**/100
 
 - [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/379068) – Hungary · **18**
+
+## ING Group (5)
+
+Haszno Score: **66**/100
+
+- [Internship\: AI adoption consultant](https://haszno.com/hu/allasok/kulso/545458) · **68**
+- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **66**
+- [Product Owner – Operational Excellence \| Collections](https://haszno.com/hu/allasok/kulso/545456) · **66**
+- [Product Owner for Savings](https://haszno.com/hu/allasok/kulso/545304) · **66**
+- [Meewerkstage Marketing ING Private Banking](https://haszno.com/hu/allasok/kulso/543776) · **66**
+
+## Ing. Milan Singhofer s.r.o. - Broker Consulting, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Finance &amp; Back Office Asistent pre regionálneho riaditeľa v Bratislave](https://haszno.com/hu/allasok/kulso/547528) – Trnavská cesta 3, Bratislava · **79**
 
 ## Ingenieurbüro Fokus Versorgung GmbH (2)
 
@@ -863,6 +1080,12 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Global Data Analyst](https://haszno.com/hu/allasok/kulso/443928) – Mexico · **65**
+
+## Ingridskolan AB (1)
+
+Haszno Score: **77**/100
+
+- [Elevassistent till gymnasiet (naturvetenskaplig linje)](https://haszno.com/hu/allasok/kulso/541199) – Stockholm · **77**
 
 ## Ingyen Energia Haz Kft. (1)
 
@@ -922,6 +1145,12 @@ Haszno Score: **65**/100
 - [Senior Sales Manager – EMEA](https://haszno.com/hu/allasok/kulso/456052) – Munich, Bavaria, Germany · **67**
 - [Senior Sales Manager – EMEA](https://haszno.com/hu/allasok/kulso/372252) · **56**
 
+## Inn - Farm (1)
+
+Haszno Score: **59**/100
+
+- [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/547384) – Beograd · **59**
+
 ## inno-train Diagnostik GmbH (1)
 
 Haszno Score: **77**/100
@@ -963,6 +1192,12 @@ Haszno Score: **70**/100
 
 - [Lead Engineer Infrastructure &amp; Cloud](https://haszno.com/hu/allasok/kulso/496489) – Canada · **70**
 
+## Innovation Roundtable (1)
+
+Haszno Score: **59**/100
+
+- [Event Operations Coordinator](https://haszno.com/hu/allasok/kulso/549200) – Serbia · remote · **59**
+
 ## InnovationTeam (1)
 
 Haszno Score: **65**/100
@@ -988,16 +1223,31 @@ Haszno Score: **71**/100
 
 - [auditect GmbH/Assistenz der Geschäftsführung/Founder’s Associate (m/w/d), VZ/TZ oder Studienendspurt](https://haszno.com/hu/allasok/kulso/477019) – Stuttgart · **71**
 
+## Inobačka d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Poslovni sekretar i administrator...](https://haszno.com/hu/allasok/kulso/547592) – Novi Sad · **59**
+
 ## Inogen (1)
 
 Haszno Score: **70**/100
 
 - [Direct to Patient Specialist II](https://haszno.com/hu/allasok/kulso/477317) – United States · **70**
 
-## InPost (3)
+## InPlace (3)
+
+Haszno Score: **69**/100
+
+- [Meccanico/Manutentore in strada - Verona](https://haszno.com/hu/allasok/kulso/547413) – provincia di Verona · **72**
+- [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/544516) – Sant'Angelo Le Fratte (PZ) · **72**
+- [GUARDIA GIURATA - LECCO](https://haszno.com/hu/allasok/kulso/544095) – provincia di Lecco · **62**
+
+## InPost (4)
 
 Haszno Score: **73**/100
 
+- [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/549084) – Polonia · **72**
 - [System Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/521237) – Poland · **73**
 - [Engineering Program Manager](https://haszno.com/hu/allasok/kulso/496470) – Poland · **73**
 - [Młodszy/a Analityk/Analityczka Biznesowy/a](https://haszno.com/hu/allasok/kulso/492538) – Poland · **73**
@@ -1007,6 +1257,15 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Head of Business Development](https://haszno.com/hu/allasok/kulso/376950) – United States · **65**
+
+## Insamlingsstift Läxhjälpen (4)
+
+Haszno Score: **72**/100
+
+- [Jobba som läxhjälpare på Hisingen!](https://haszno.com/hu/allasok/kulso/541831) – Göteborg · **72**
+- [Jobba som läxhjälpare i Göteborg!](https://haszno.com/hu/allasok/kulso/541822) – Göteborg · **72**
+- [Jobba som läxhjälpare i Landskrona!](https://haszno.com/hu/allasok/kulso/541143) – Landskrona · **72**
+- [Jobba som läxhjälpare i Växjö!](https://haszno.com/hu/allasok/kulso/541142) – Växjö · **72**
 
 ## Insider One (1)
 
@@ -1036,6 +1295,12 @@ Haszno Score: **68**/100
 
 - [Senior Solutions Architect – Government Systems](https://haszno.com/hu/allasok/kulso/410896) – United States · **68**
 - [Senior Technical Project Manager – Public Sector IT](https://haszno.com/hu/allasok/kulso/410832) – United States · **68**
+
+## Inspektionen För Strategiska Produkter (1)
+
+Haszno Score: **69**/100
+
+- [HR-generalist](https://haszno.com/hu/allasok/kulso/542810) – Solna · **69**
 
 ## Inspira Education (2)
 
@@ -1082,6 +1347,24 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Looking for Non IT Recruiter / Technical Recruiter - Strong on Sales Hiring for](https://haszno.com/hu/allasok/kulso/485536) – India · **70**
+
+## Inštitút bankového vzdelávania NBS, n. o. (1)
+
+Haszno Score: **77**/100
+
+- [Manažér/ka lektorských aktivít finančného vzdelávania programu 5PEŇAZÍ Národnej banky Slovenska](https://haszno.com/hu/allasok/kulso/547333) – Bratislava · **77**
+
+## Institut Vatrogas d.o.o. Novi Sad (1)
+
+Haszno Score: **62**/100
+
+- [Analitičar za fizičko-hemijska...](https://haszno.com/hu/allasok/kulso/547209) – Novi Sad · **62**
+
+## Institut za ortopediju Banjica (1)
+
+Haszno Score: **59**/100
+
+- [Vozač sanitetskog vozila](https://haszno.com/hu/allasok/kulso/548459) – Beograd · **59**
 
 ## Institute for Energy Economics and Financial Analysis (2)
 
@@ -1179,6 +1462,12 @@ Haszno Score: **65**/100
 
 - [Data Science Operations / ML Ops Engineer](https://haszno.com/hu/allasok/kulso/393866) – Pakistan · **65**
 
+## INTECTIV d.o.o. (1)
+
+Haszno Score: **57**/100
+
+- [Kontrolor v fizikalnem laboratoriju (m/ž)](https://haszno.com/hu/allasok/kulso/548134) – Kranj · **57**
+
 ## Integral De (1)
 
 Haszno Score: **66**/100
@@ -1217,6 +1506,15 @@ Haszno Score: **65**/100
 
 - [Loan Officer - Alabama (All)](https://haszno.com/hu/allasok/kulso/435979) – United States · **65**
 
+## Integrity Maganklinika Kft. (4)
+
+Haszno Score: **81**/100
+
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **81**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **81**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **81**
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **81**
+
 ## Integrity Management Services, Inc. (1)
 
 Haszno Score: **78**/100
@@ -1228,6 +1526,12 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Senior Cyber Incident Response Analyst](https://haszno.com/hu/allasok/kulso/468919) – France · **65**
+
+## Integro Consulting AB (1)
+
+Haszno Score: **81**/100
+
+- [Electronics Design Engineer– MedTech](https://haszno.com/hu/allasok/kulso/542838) – Göteborg · **81**
 
 ## Intel Corporation (2)
 
@@ -1287,12 +1591,6 @@ Haszno Score: **70**/100
 
 - [SEO Manager (Part-Time \| Remote)](https://haszno.com/hu/allasok/kulso/529605) – Philippines · **70**
 
-## Intelvill Mernoki Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **70**/100
-
-- [Bérszámfejtő, tb-ügyintéző](https://haszno.com/hu/allasok/kulso/115349) – Debrecen · **70**
-
 ## Intempt (1)
 
 Haszno Score: **67**/100
@@ -1347,12 +1645,6 @@ Haszno Score: **78**/100
 - [Senior AI-Native Full-Stack Developer - Python + React I Remote within Europe](https://haszno.com/hu/allasok/kulso/335434) – remote · **78**
 - [Senior AI-Native Full-Stack Developer - .NET (C\#) + React I Remote within Europe](https://haszno.com/hu/allasok/kulso/319232) – remote · **78**
 
-## Interakcio Produkcio Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Gyártásvezető](https://haszno.com/hu/allasok/kulso/375328) – Budapest · **73**
-
 ## intercom (7)
 
 Haszno Score: **74**/100
@@ -1384,6 +1676,13 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Senior Interior Designer -Senior Belsőépítész Tervező](https://haszno.com/hu/allasok/kulso/218752) – Budapest · **75**
+
+## Interim dynamics Aktiebolag (2)
+
+Haszno Score: **64**/100
+
+- [Säljare Stockholm / Göteborg](https://haszno.com/hu/allasok/kulso/541179) – Sweden · **64**
+- [Teamledare Stockholm / Göteborg](https://haszno.com/hu/allasok/kulso/541178) – Sweden · **64**
 
 ## Interim HealthCare of Manhattan (1)
 
@@ -1420,6 +1719,20 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/410849) – United Kingdom · **65**
+
+## Intermezzo System d.o.o. (3)
+
+Haszno Score: **65**/100
+
+- [Prodavac za rad u kiosku - Novi Beograd i...](https://haszno.com/hu/allasok/kulso/544341) – Beograd · **65**
+- [Prodavac za rad u mini marketu - Zvezdara](https://haszno.com/hu/allasok/kulso/544339) – Beograd · **65**
+- [Radnik na prijemu, skladištenju i...](https://haszno.com/hu/allasok/kulso/544336) – Beograd · **65**
+
+## Intermobile d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Automehaničar](https://haszno.com/hu/allasok/kulso/549390) – Beograd · **59**
 
 ## Internal Consulting Group (1)
 
@@ -1462,6 +1775,15 @@ Haszno Score: **68**/100
 - [Vice President, International Youth Federation](https://haszno.com/hu/allasok/kulso/256394) – remote · **68**
 - [Senior Executive Assistant](https://haszno.com/hu/allasok/kulso/256389) – remote · **68**
 - [Government Relations Adviser](https://haszno.com/hu/allasok/kulso/256380) – remote · **66**
+
+## Internationella Engelska Skolan i Sverige AB (4)
+
+Haszno Score: **81**/100
+
+- [Speciallärare](https://haszno.com/hu/allasok/kulso/543127) – Växjö · **80**
+- [Principal](https://haszno.com/hu/allasok/kulso/543006) – Täby · **82**
+- [School Administrator](https://haszno.com/hu/allasok/kulso/540969) – Stockholm · **80**
+- [Teacher, Wood / Metal](https://haszno.com/hu/allasok/kulso/540968) – Stockholm · **80**
 
 ## Internet Society (1)
 
@@ -1520,24 +1842,36 @@ Haszno Score: **83**/100
 - [Senior Business Transformation Analyst – Quality Management](https://haszno.com/hu/allasok/kulso/476991) – Düsseldorf, Nordrhein-Westfalen, Germany · **84**
 - [Working Student Finance](https://haszno.com/hu/allasok/kulso/414665) – Düsseldorf, Nordrhein-Westfalen, Germany · **79**
 
-## Intersnack Magyarország Kft. (4)
+## Intersnack Magyarország Kft. (3)
+
+Haszno Score: **80**/100
+
+- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/522989) – Hungary · **80**
+- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **78**
+- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **81**
+
+## Intersnack Slovensko, a.s. (1)
 
 Haszno Score: **79**/100
 
-- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/522989) – Hungary · **80**
-- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **83**
-- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **81**
-- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/300288) – Budapest · **73**
+- [Pridajte sa k nášmu tímu ako účtovník na čiastočný úväzok](https://haszno.com/hu/allasok/kulso/546911) – Bratislavská 852, Záblatie, Trenčín · **79**
 
 ## Interspar (5)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **80**
 - [Áruházvezető (Debrecen)](https://haszno.com/hu/allasok/kulso/426133) – Debrecen · **73**
-- [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **78**
-- [Áruházi működési vezető (Diósd)](https://haszno.com/hu/allasok/kulso/375316) – Diosd · **78**
+- [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **73**
+- [Áruházi működési vezető (Diósd)](https://haszno.com/hu/allasok/kulso/375316) – Diosd · **73**
 - [Áruházvezető (Szombathely)](https://haszno.com/hu/allasok/kulso/72710) – Szombathely · **66**
+
+## Intersport ISI, d.o.o. (2)
+
+Haszno Score: **68**/100
+
+- [Komisionar - skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/543985) – Naklo, Naklo pri Kranju · **68**
+- [Prodajalec - Slovenj Gradec (m/ž)](https://haszno.com/hu/allasok/kulso/543983) – Slovenj Gradec · **68**
 
 ## Interstates Companies (1)
 
@@ -1586,11 +1920,18 @@ Haszno Score: **66**/100
 
 - [Software Engineering](https://haszno.com/hu/allasok/kulso/402103) – Munich · **66**
 
+## Intro (2)
+
+Haszno Score: **74**/100
+
+- [Video Editor, Social Media (Contract)](https://haszno.com/hu/allasok/kulso/551041) – United States · remote · **74**
+- [Brand Designer, Marketing (Contract)](https://haszno.com/hu/allasok/kulso/551035) – United States · remote · **74**
+
 ## Intrum Zrt. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Személyes felkereső (vállalkozói jogviszony)](https://haszno.com/hu/allasok/kulso/248596) – Hungary · **62**
+- [Személyes felkereső (vállalkozói jogviszony)](https://haszno.com/hu/allasok/kulso/248596) – Hungary · **67**
 
 ## Intuitive (3)
 
@@ -1599,6 +1940,12 @@ Haszno Score: **73**/100
 - [Supply Chain Analyst](https://haszno.com/hu/allasok/kulso/481338) – United States · **77**
 - [Endoluminal Sales Representative](https://haszno.com/hu/allasok/kulso/468909) – Italy · **72**
 - [Ion Endoluminal Territory Associate](https://haszno.com/hu/allasok/kulso/423359) – Germany · **70**
+
+## Invest Gradnja d.o.o. (1)
+
+Haszno Score: **62**/100
+
+- [Operater na fiber laseru ili na presi za...](https://haszno.com/hu/allasok/kulso/544553) – Beograd · **62**
 
 ## InvestEngine (1)
 
@@ -1832,6 +2179,13 @@ Haszno Score: **51**/100
 - [Georgian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/1391) – remote · **42**
 - [Kinyarwanda Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/1376) – remote · **42**
 
+## Invity (2)
+
+Haszno Score: **70**/100
+
+- [Social Media Lead](https://haszno.com/hu/allasok/kulso/545519) – Praha · **65**
+- [Head of Financial Crime (AML &amp; Fraud)](https://haszno.com/hu/allasok/kulso/543516) – Praha · **74**
+
 ## Involves (1)
 
 Haszno Score: **70**/100
@@ -1891,6 +2245,41 @@ Haszno Score: **72**/100
 - [Senior Project Manager / Project Manager – Life &amp; Annuity Solutions](https://haszno.com/hu/allasok/kulso/517228) – United States · **75**
 - [QA Analyst](https://haszno.com/hu/allasok/kulso/402337) – United States · **68**
 
+## Ipsos (30)
+
+Haszno Score: **76**/100
+
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544055) – Birmingham · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544054) – Manchester · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544053) – Cromarty · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544052) – Hemel Hempstead · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544051) – Wrexham · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544050) – Liverpool · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544049) – Northern Ireland · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544048) – Ipswich · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544047) – Stoke-on-Trent · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544046) – Warrington · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544045) – Omagh · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543869) – St. Albans · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543868) – Launceston · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543867) – Strabane · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543866) – Fareham · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543865) – Swansea · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543864) – Newport · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543863) – Cardiff · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543862) – Blackburn · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543861) – Truro · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543860) – Staines-upon-Thames · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543859) – Derry · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543858) – Luton · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543857) – Orkney · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543856) – Torquay · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543855) – Belfast · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543854) – Doncaster · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543853) – Letchworth Garden City · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543852) – Margate · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543851) – Wisbech · **76**
+
 ## IQ Technologies for Earth and Space GmbH (1)
 
 Haszno Score: **77**/100
@@ -1909,6 +2298,13 @@ Haszno Score: **75**/100
 - [Experienced Clinical Research Associate - Multi-Sponsored Model](https://haszno.com/hu/allasok/kulso/456348) – Greece · **72**
 - [Clinical Research Associate - Sponsor Dedicated](https://haszno.com/hu/allasok/kulso/431741) – United States · **72**
 - [Medical Strategy Lead, Oncology (Home-Based)](https://haszno.com/hu/allasok/kulso/431732) – Poland · **72**
+
+## IQVIA Holdings Inc. (2)
+
+Haszno Score: **81**/100
+
+- [Bioinformaticist](https://haszno.com/hu/allasok/kulso/550129) – Livingston · **82**
+- [Associate Director, Business Development, Digital Technologies - IQVIA Laboratories](https://haszno.com/hu/allasok/kulso/544677) – Livingston · remote · **80**
 
 ## IR&amp;L Cloud Store (1)
 
@@ -2017,6 +2413,17 @@ Haszno Score: **65**/100
 
 - [C++ Software Developer](https://haszno.com/hu/allasok/kulso/435907) – Poland · **65**
 
+## iSales AB (6)
+
+Haszno Score: **82**/100
+
+- [Account Manager B2B – Telekom &amp; Företagstjänster \| iSales Stockholm](https://haszno.com/hu/allasok/kulso/541545) – Stockholm · **82**
+- [Har du butikserfarenhet? Ta nästa steg inom försäljning](https://haszno.com/hu/allasok/kulso/541542) – Stockholm · **84**
+- [Säljare till iSales, 35 000–60 000 kr/mån \| Ingen erfarenhet krävs](https://haszno.com/hu/allasok/kulso/541539) – Stockholm · **82**
+- [Starta din karriär inom försäljning hos iSales](https://haszno.com/hu/allasok/kulso/541531) – Stockholm · **82**
+- [Bli säljare på iSales – vi ger dig verktygen att lyckas](https://haszno.com/hu/allasok/kulso/541529) – Stockholm · **82**
+- [Account Manager B2B – arbeta på distans från Sverige eller Cypern](https://haszno.com/hu/allasok/kulso/541524) – Stockholm · **82**
+
 ## isaraerospace (14)
 
 Haszno Score: **78**/100
@@ -2057,11 +2464,45 @@ Haszno Score: **68**/100
 
 - [Strategy Consultant or Engagement Manager](https://haszno.com/hu/allasok/kulso/135615) – remote · **68**
 
+## ISG Personalmanagement GmbH (2)
+
+Haszno Score: **72**/100
+
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/548731) – Bulgaria · **74**
+- [Office Mitarbeiter (m/w) für Halbzeitjob](https://haszno.com/hu/allasok/kulso/543191) – Bulgaria · **70**
+
+## Iskra d.o.o. (16)
+
+Haszno Score: **70**/100
+
+- [Urejevalec v proizvodnji PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/548996) – Kranj · **67**
+- [Vzdrževalec - tehnik - Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/547000) – Kranj · **70**
+- [Konstrukter ohišij in mehanskih delov - PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/546582) – Kranj · **70**
+- [Razvijalec strojne opreme – HW - PE Kranj m/ž](https://haszno.com/hu/allasok/kulso/546581) – Kranj · **70**
+- [Razvijalec programske opreme – SW - PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/546580) – Kranj · **72**
+- [Razvijalec vgrajene programske opreme – FW - PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/546579) – Kranj · **72**
+- [Proizvodni delavec za najzahtevnejša dela (m/ž) - Kranj](https://haszno.com/hu/allasok/kulso/545494) – Kranj · **72**
+- [Proizvodni delavec za zahtevnejša dela - PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/545492) – Kranj · **70**
+- [Samostojni tehnolog (m/ž) – Področje merilne tehnike (THT – elektronika)](https://haszno.com/hu/allasok/kulso/545491) – Kranj · **72**
+- [Samostojni tehnolog (normiranje/kalkulacije) OE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/545489) – Kranj · **70**
+- [Višji tehnolog (m/ž) – Področje merilne tehnike Kranj (elektronika)](https://haszno.com/hu/allasok/kulso/545488) – Kranj · **72**
+- [Samostojni tehnolog (m/ž) – Področje obdelovalnice Kranj](https://haszno.com/hu/allasok/kulso/545485) – Kranj · **72**
+- [Samostojni tehnolog (m/ž) – Področje stikalne tehnike (montaža) PE Kranj](https://haszno.com/hu/allasok/kulso/545483) – Kranj · **67**
+- [Produktni vodja - PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/543696) – Kranj · **72**
+- [Energetik - Semič (m/ž)](https://haszno.com/hu/allasok/kulso/543695) – Semič · **67**
+- [Vzdrževalec (program termoenergetika) – PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/543483) – Kranj · **72**
+
 ## iSoftStone (1)
 
 Haszno Score: **70**/100
 
 - [Sr. AI-First Test Engineer / QA Lead](https://haszno.com/hu/allasok/kulso/489190) – United States · **70**
+
+## Isopartner Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Üzemvezető / Műhelyvezető – Sümeg](https://haszno.com/hu/allasok/kulso/546316) – Sumeg · **78**
 
 ## iSpeedtoLead (12)
 
@@ -2082,10 +2523,10 @@ Haszno Score: **76**/100
 
 ## iSpot (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [RVP, Brand Partnerships](https://haszno.com/hu/allasok/kulso/476799) – United States · remote · **76**
-- [Brand Partnerships Client Account Executive](https://haszno.com/hu/allasok/kulso/460095) – United States · remote · **76**
+- [Brand Partnerships Client Account Executive](https://haszno.com/hu/allasok/kulso/460095) – United States · remote · **71**
 - [Brand Partnerships Sr. Account Executive](https://haszno.com/hu/allasok/kulso/460084) – United States · remote · **78**
 - [Director, Brand Partnerships](https://haszno.com/hu/allasok/kulso/460078) – United States · remote · **78**
 
@@ -2101,6 +2542,12 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70**
+
+## Issitex d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Prodavac - trgovac](https://haszno.com/hu/allasok/kulso/547993) – Novi Sad · **59**
 
 ## ISTA Personnel Solutions (2)
 
@@ -2292,6 +2739,38 @@ Haszno Score: **73**/100
 
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **73**
 
+## IUC Jämtland Härjedalen AB (1)
+
+Haszno Score: **77**/100
+
+- [Ingenjör](https://haszno.com/hu/allasok/kulso/541657) – Östersund · **77**
+
+## IVC Evidensia (21)
+
+Haszno Score: **76**/100
+
+- [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546962) – Brighton · **76**
+- [Registered Veterinary Nurse](https://haszno.com/hu/allasok/kulso/546961) – Kilmarnock · **76**
+- [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546959) – Skegness · **76**
+- [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546808) – Bourne · **76**
+- [Veterinary Surgeon - Small Animal (Surgical Bias)](https://haszno.com/hu/allasok/kulso/546807) – Hull · **78**
+- [Registered Veterinary Nurse (Part-Time 12-month FTC)](https://haszno.com/hu/allasok/kulso/546806) – Halesowen · **74**
+- [Veterinary Surgeon - Emergency Out of Hours](https://haszno.com/hu/allasok/kulso/546805) – Macclesfield · **80**
+- [Veterinary Receptionist](https://haszno.com/hu/allasok/kulso/546804) – Burnley · **76**
+- [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546803) – Derby · **80**
+- [Registered Veterinary Nurse (Permanent or 12-month FTC)](https://haszno.com/hu/allasok/kulso/546802) – Inverness · **74**
+- [Registered Veterinary Nurse](https://haszno.com/hu/allasok/kulso/546801) – Glasgow · **76**
+- [Veterinary Surgeon - Small Animal](https://haszno.com/hu/allasok/kulso/546800) – Stroud · **78**
+- [Fixed Term Small Animal Veterinary Surgeon](https://haszno.com/hu/allasok/kulso/546798) – Musselburgh · **74**
+- [Night Registered Veterinary Nurse](https://haszno.com/hu/allasok/kulso/546797) – Bristol · **76**
+- [Registered Veterinary Nurse - Part-Time](https://haszno.com/hu/allasok/kulso/546795) – Birmingham · **76**
+- [Client Care Advisor](https://haszno.com/hu/allasok/kulso/546794) – Edinburgh · **76**
+- [Director of Practice and Clinical Services - The Oak Veterinary Group](https://haszno.com/hu/allasok/kulso/546792) – Haverfordwest · **78**
+- [Registered Veterinary Nurse (Part-Time)](https://haszno.com/hu/allasok/kulso/546791) – Cannock · **76**
+- [Director of Practice](https://haszno.com/hu/allasok/kulso/546789) – Manchester · **74**
+- [Mixed Veterinary Surgeon](https://haszno.com/hu/allasok/kulso/546788) – Banchory · **76**
+- [Veterinary Surgeon - Emergency Out of Hours](https://haszno.com/hu/allasok/kulso/546787) – Nottingham · **80**
+
 ## iVigee Services, a.s. (1)
 
 Haszno Score: **75**/100
@@ -2337,3 +2816,34 @@ Haszno Score: **79**/100
 - [Senior Account Manager](https://haszno.com/hu/allasok/kulso/328051) – remote · **80**
 - [Game Designer](https://haszno.com/hu/allasok/kulso/321722) – remote · **82**
 - [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/305343) – remote · **75**
+
+## Iziwork SpA (26)
+
+Haszno Score: **75**/100
+
+- [Addetto alle pulizie](https://haszno.com/hu/allasok/kulso/543919) – Roma (RM) · **74**
+- [Meccanico manutentore (macchine)](https://haszno.com/hu/allasok/kulso/543918) – Rudiano (BS) · **74**
+- [Operaio produzione](https://haszno.com/hu/allasok/kulso/543917) – Verona (VR) · **76**
+- [Addetto Ristorazione](https://haszno.com/hu/allasok/kulso/543916) – Como (CO) · **76**
+- [Commesso](https://haszno.com/hu/allasok/kulso/543915) – Abbiategrasso (MI) · **74**
+- [Commesso](https://haszno.com/hu/allasok/kulso/543914) – Biella (BI) · **74**
+- [Commesso](https://haszno.com/hu/allasok/kulso/543913) – Lonato (BS) · **74**
+- [Impiegata Amministrativo/a](https://haszno.com/hu/allasok/kulso/543912) – San Quirino (PN) · **76**
+- [Commesso](https://haszno.com/hu/allasok/kulso/543911) – Santa Maria Capua Vetere (CE) · **74**
+- [Commesso](https://haszno.com/hu/allasok/kulso/543910) – Terni (TR) · **74**
+- [Commesso](https://haszno.com/hu/allasok/kulso/543909) – Vigevano (PV) · **74**
+- [Operaio generico](https://haszno.com/hu/allasok/kulso/543908) – Traversetolo (PR) · **76**
+- [Magazziniere 2 turni](https://haszno.com/hu/allasok/kulso/543907) – Ponte di Piave (TV) · **74**
+- [Carrellista Retrattilista](https://haszno.com/hu/allasok/kulso/543906) – Collecchio (PR) · **74**
+- [Addetto/a alle vendite](https://haszno.com/hu/allasok/kulso/543905) – Parma (PR) · **76**
+- [Addetto/a Controllo Qualità](https://haszno.com/hu/allasok/kulso/543904) – San Vito al Tagliamento (PN) · **74**
+- [Addetto alle vendite](https://haszno.com/hu/allasok/kulso/543903) – Busnago (MB) · **74**
+- [Addetto alle vendite](https://haszno.com/hu/allasok/kulso/543902) – Bergamo (BG) · **74**
+- [Social Media Manager &amp; Sales](https://haszno.com/hu/allasok/kulso/543901) – Bariano (BG) · **76**
+- [Magazziniere](https://haszno.com/hu/allasok/kulso/543900) – Cornuda (TV) · **76**
+- [Operaio/a Addetto allo Stampaggio](https://haszno.com/hu/allasok/kulso/543899) – Telgate (BG) · **76**
+- [Operaio (Generico)](https://haszno.com/hu/allasok/kulso/543898) – Cazzago San Martino (BS) · **74**
+- [Addetto alle pulizie](https://haszno.com/hu/allasok/kulso/543241) – Roma (RM) · **74**
+- [Addetto all'avvolgimento motori elettrici](https://haszno.com/hu/allasok/kulso/543240) – Montecchio Maggiore (VI) · **76**
+- [Autista C-CQC](https://haszno.com/hu/allasok/kulso/543239) – Bolzano - Bozen (BZ) · **74**
+- [Addetto/a Montaggio Cassetti](https://haszno.com/hu/allasok/kulso/543238) – Regione VENETO · **74**

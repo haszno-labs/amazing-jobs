@@ -2,11 +2,17 @@
 
 [Back to the overview](../README.md) · [Search all jobs on Haszno](https://haszno.com/hu/allasok)
 
+## X express d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Magacioner](https://haszno.com/hu/allasok/kulso/549769) – Beograd · **59**
+
 ## X Metal Sheet Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **73**
+- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **78**
 
 ## X2 Nations (5)
 
@@ -63,11 +69,11 @@ Haszno Score: **75**/100
 
 ## Xentral ERP Software (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **85**
 - [Senior FP&amp;A Manager (m/f/d) - Remote (Parental Cover)](https://haszno.com/hu/allasok/kulso/348998) – remote · **80**
-- [HR Business Partner (m/f/d) - Remote](https://haszno.com/hu/allasok/kulso/299864) – remote · **82**
+- [HR Business Partner (m/f/d) - Remote](https://haszno.com/hu/allasok/kulso/299864) – remote · **77**
 - [HR Business Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/299786) – remote · **78**
 - [Head of Finance (m/f/d) - remote](https://haszno.com/hu/allasok/kulso/1706) – remote · **69**
 
@@ -109,6 +115,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Ellenőrzési munkatárs (Folyamatkontroller)](https://haszno.com/hu/allasok/kulso/316078) – Budapest · **70**
+
+## XIMEA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Plánovač/ka výroby v technologicky zaujímavej firme (ž/m)](https://haszno.com/hu/allasok/kulso/548773) – Lozornianska 41, Zohor · **77**
 
 ## XION (2)
 
@@ -309,3 +321,17 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Partnership Manager](https://haszno.com/hu/allasok/kulso/1684) – remote · **73**
+
+## XXL Sport &amp; Vildmark AB (1)
+
+Haszno Score: **77**/100
+
+- [Sales Assistant med vapenansvar](https://haszno.com/hu/allasok/kulso/542092) – Linköping · **77**
+
+## XXXLutz (3)
+
+Haszno Score: **67**/100
+
+- [SK - Vedenie obchodného domu v zácviku](https://haszno.com/hu/allasok/kulso/549336) – Slovakia · **61**
+- [SK - Predajca oddelenia kuchýň (m/ž)](https://haszno.com/hu/allasok/kulso/549149) – BRATISLAVA, Bratislava · **69**
+- [Servírka/čašník v reštaurácii XXXLutz - Bratislava](https://haszno.com/hu/allasok/kulso/548956) – Bratislava · **72**
