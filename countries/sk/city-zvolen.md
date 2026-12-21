@@ -1,13 +1,15 @@
 # Zvolen · Slovakia – Szlovákia
 
-25 open jobs · 18 companies · Haszno Score 79/100
+29 open jobs · 19 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (4)
+## AGEL SK a.s. (6)
 
 Haszno Score: **83**/100
 
+- [Junior špecialista aplikačnej podpory pre medicínske informačné systémy na strednom Slovensku (m/ž)](https://haszno.com/hu/allasok/kulso/574826) – Zvolen · **82**
+- [Pracovník(m/ž) v sklade triedenie prádla \_ Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/574564) – Kuzmányho nábrežie, Zvolen · **84**
 - [Neonatologické oddelenie\_Manažérka dennej zmeny (m/ž) v Nemocnici AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/555880) – Kuzmányho nábrežie, Zvolen · **82**
 - [Ponúkame náborový príspevok 3000€ až 5000€ - Lekár na odd. ortopedicko-traumatologickom (m/ž) - absolvent, v špec. príprave resp. špecialista](https://haszno.com/hu/allasok/kulso/555717) – Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra (m/ž) - Neonatologické oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549857) – Zvolen · **82**
@@ -63,12 +65,19 @@ Haszno Score: **72**/100
 - [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **69**
 - [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **74**
 
-## MERKURY SHOP s.r.o. (2)
+## MERKURY SHOP s.r.o. (3)
 
 Haszno Score: **82**/100
 
+- [Pokladník/Pokladníčka - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/574903) – Zvolen · **82**
 - [Predajca/predajkyňa - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/567109) – Zvolen · **82**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market vo Zvolene](https://haszno.com/hu/allasok/kulso/567088) – Zvolen · **82**
+
+## Predajno-servisná sieť a importér Škoda Auto (1)
+
+Haszno Score: **60**/100
+
+- [Automechanik](https://haszno.com/hu/allasok/kulso/574633) – Zvolen · **60**
 
 ## Prima banka Slovensko, a.s. (1)
 

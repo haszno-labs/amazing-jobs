@@ -1,8 +1,13 @@
 # Slovenia – Szlovénia
 
-913 open jobs · 139 companies · Haszno Score 61/100
+920 open jobs · 140 companies · Haszno Score 61/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Razvijalec rešitev v robotiki (m/ž)](https://haszno.com/hu/allasok/kulso/574353) – FirstClass d.o.o. – Ljubljana · **64** · 🆕
+- [Strokovni sodelavec v računovodstvu (m/ž)](https://haszno.com/hu/allasok/kulso/574352) – Fotona d.o.o. – Ljubljana · **62** · 🆕
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -209,10 +214,11 @@ Haszno Score: **59**/100
 
 - [Inženir gradbene smeri za delovno mesto VODJA PROJEKTOV – ZAČETNIK (m/ž)](https://haszno.com/hu/allasok/kulso/543718) – Ljubljana, Občasno Celje. Večina dela poteka v pisarni in nekaj na terenu po Sloveniji. · **59**
 
-## FirstClass d.o.o. (20)
+## FirstClass d.o.o. (21)
 
-Haszno Score: **60**/100
+Haszno Score: **61**/100
 
+- [Razvijalec rešitev v robotiki (m/ž)](https://haszno.com/hu/allasok/kulso/574353) – Ljubljana · **64** · 🆕
 - [Direktor podjetja (m/ž)](https://haszno.com/hu/allasok/kulso/554025) – Štajerska regija · **59**
 - [Analitik za podporo poslovnim odločitvam (m/ž)](https://haszno.com/hu/allasok/kulso/552732) – Ljubljana · **59**
 - [Vodja trženja dejavnosti (m/ž)](https://haszno.com/hu/allasok/kulso/552715) – Ljubljana · **59**
@@ -247,10 +253,11 @@ Haszno Score: **60**/100
 - [STROKOVNI SODELAVEC ZA VZDRŽEVANJE (m/ž) - Osrednja Slovenija, Gorenjska in Dolenjska](https://haszno.com/hu/allasok/kulso/547920) – Kranj, Ljubljana, Novo Mesto · **60**
 - [STROJNIK (m/ž) v Distribucijskem centru v Zalogu](https://haszno.com/hu/allasok/kulso/547919) – Ljubljana · **60**
 
-## Fotona d.o.o. (3)
+## Fotona d.o.o. (4)
 
-Haszno Score: **58**/100
+Haszno Score: **59**/100
 
+- [Strokovni sodelavec v računovodstvu (m/ž)](https://haszno.com/hu/allasok/kulso/574352) – Ljubljana · **62** · 🆕
 - [Kadrovski analitik (m/ž)](https://haszno.com/hu/allasok/kulso/541914) – Ljubljana · **57**
 - [Planer proizvodnje (m/ž)](https://haszno.com/hu/allasok/kulso/541913) – Ljubljana, Ljubljana · **57**
 - [Tehnični sodelavec v proizvodnji medicinskih naprav (m/ž)](https://haszno.com/hu/allasok/kulso/541912) – Ljubljana · **60**
@@ -1490,6 +1497,16 @@ Haszno Score: **60**/100
 - [Servisni svetovalec – sprejemnik vozil Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548985) – Ljubljana · **59**
 - [Avtomehanik v VOLVO Centru Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/548984) – Ljubljana · **59**
 - [Regionalni Aftersales manager Geely (m/ž)](https://haszno.com/hu/allasok/kulso/545922) – Ljubljana · **62**
+
+## Vitadom (5)
+
+Haszno Score: **64**/100
+
+- [Srednja medicinska sestra, PE Škofljica (m/ž)](https://haszno.com/hu/allasok/kulso/574350) – Škofljica, Ob potoku 11 · **64**
+- [Diplomirana medicinska sestra Škofljica (m/ž)](https://haszno.com/hu/allasok/kulso/574349) – Škofljica, Ob potoku 11 · **64**
+- [Bolničar - negovalec, Dom starejših Škofljica (m/ž)](https://haszno.com/hu/allasok/kulso/574348) – Škofljica · **64**
+- [Strežnik (m/ž) - socialno varstvo, Dom starejših Škofljica](https://haszno.com/hu/allasok/kulso/574347) – Škofljica · **64**
+- [Pomočnik kuharja III v ZSV, PE Škofljica (m/ž)](https://haszno.com/hu/allasok/kulso/574346) – Škofljica · **64**
 
 ## Vrba d.o.o. (1)
 

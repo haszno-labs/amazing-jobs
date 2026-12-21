@@ -1,6 +1,6 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-29 open jobs · 20 companies · Haszno Score 77/100
+32 open jobs · 22 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,11 +10,24 @@ Haszno Score: **82**/100
 
 - [Obchodný zástupca – logistika](https://haszno.com/hu/allasok/kulso/545057) – Liptovský Mikuláš · **82**
 
+## Aktivity Liptov, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Víkendová brigáda – predajca bytových dekorácií a kvetov v obchodíku Joy Decor](https://haszno.com/hu/allasok/kulso/574688) – Liptovský Mikuláš · **77**
+
 ## Albín Ligas (1)
 
 Haszno Score: **71**/100
 
 - [Barman - barmanka , čašník - čašníčka](https://haszno.com/hu/allasok/kulso/566179) – Pavla Vilikovského, Pavla Vilikovského, Palúdzka, Liptovský Mikuláš · **71**
+
+## BENU / PHOENIX (2)
+
+Haszno Score: **73**/100
+
+- [Farmaceut /Farmaceutka - nová lekáreň Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/574674) – Liptovský Mikuláš · **74**
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/574673) – Liptovský Mikuláš · **72**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 

@@ -1,11 +1,17 @@
 # Spain – Spanyolország
 
-90 open jobs · 36 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+93 open jobs · 35 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Mindrift – Spain · **77** · 🆕
+- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Akamai Technologies – Spain · **77** · 🆕
+- [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572727) – Welo Global – Spain · remote · **81** · 🆕
+- [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Welo Global – Spain · remote · **81** · 🆕
+- [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Welo Global – Spain · remote · **81** · 🆕
+- [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Fever – Spain · remote · **82** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Mindrift – Spain · **77** · 🆕
 - [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Fistrek – Spain · **75** · 🆕
 - [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – 1NCE – Spain · **70** · 🆕
@@ -15,9 +21,6 @@
 - [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – TECDATA ENGINEERING – Spain · **78** · 🆕
 - [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Magnific – Spain · **75** · 🆕
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – GitLab – Spain · remote · **83** · 🆕
-- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Baufest – Spain · **75** · 🆕
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – GitLab – Spain · **80** · 🆕
-- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Skillbourg – Spania · remote · **72** · 🆕
 
 ## 1NCE (1)
 
@@ -31,6 +34,12 @@ Haszno Score: **73**/100
 
 - [Business Development Manager in Spain (Fire Market)](https://haszno.com/hu/allasok/kulso/422668) – Spain · remote · **73**
 
+## Akamai Technologies (1)
+
+Haszno Score: **77**/100
+
+- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Spain · **77** · 🆕
+
 ## Appfire (1)
 
 Haszno Score: **69**/100
@@ -41,7 +50,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **75** · 🆕
+- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **75**
 
 ## Bjak (1)
 
@@ -88,15 +97,16 @@ Haszno Score: **73**/100
 
 - [Customer Success Manager I \| Spain](https://haszno.com/hu/allasok/kulso/410089) – Spain · remote · **73**
 
-## Fever (8)
+## Fever (9)
 
 Haszno Score: **77**/100
 
+- [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **82** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **84**
 - [Staff Product Design Engineer — Data](https://haszno.com/hu/allasok/kulso/484788) – Spain · remote · **78**
-- [Senior Analytics Engineer (Data Modeling &amp; BI)](https://haszno.com/hu/allasok/kulso/435188) – Spain · remote · **80**
-- [Senior PHP/Wordpress Developer](https://haszno.com/hu/allasok/kulso/435186) – Spain · remote · **82**
-- [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/435180) – Spain · remote · **80**
+- [Senior Analytics Engineer (Data Modeling &amp; BI)](https://haszno.com/hu/allasok/kulso/435188) – Spain · remote · **78**
+- [Senior PHP/Wordpress Developer](https://haszno.com/hu/allasok/kulso/435186) – Spain · remote · **80**
+- [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/435180) – Spain · remote · **78**
 - [Client Director, Sponsorship Sales](https://haszno.com/hu/allasok/kulso/422655) – Spain · remote · **71**
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/422654) – Spain · remote · **73**
 - [Cyber Incident Response Manager](https://haszno.com/hu/allasok/kulso/380371) – Spain · remote · **71**
@@ -109,11 +119,11 @@ Haszno Score: **75**/100
 
 ## GitLab (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **83** · 🆕
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **80** · 🆕
-- [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **85**
+- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **80**
+- [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **83**
 
 ## Grafana Labs (3)
 
@@ -142,10 +152,11 @@ Haszno Score: **75**/100
 
 - [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **75** · 🆕
 
-## Mindrift (3)
+## Mindrift (4)
 
 Haszno Score: **77**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **77** · 🆕
@@ -174,12 +185,6 @@ Haszno Score: **89**/100
 
 - [Vendor Operations Specialist](https://haszno.com/hu/allasok/kulso/518880) – Spain · remote · **89**
 
-## Pigment (1)
-
-Haszno Score: **80**/100
-
-- [Enterprise Account Executive - Iberia](https://haszno.com/hu/allasok/kulso/325213) – Spain · remote · **80**
-
 ## Ping Identity (1)
 
 Haszno Score: **80**/100
@@ -191,13 +196,6 @@ Haszno Score: **80**/100
 Haszno Score: **75**/100
 
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **75** · 🆕
-
-## Quantum Metric (2)
-
-Haszno Score: **73**/100
-
-- [Solutions Engineer - Spain (German Speaking)](https://haszno.com/hu/allasok/kulso/333671) – Spain · remote · **73**
-- [Solutions Engineer - Spain (Italian Speaking)](https://haszno.com/hu/allasok/kulso/333670) – Spain · remote · **73**
 
 ## Remote Labs SRL (2)
 
@@ -244,7 +242,7 @@ Haszno Score: **72**/100
 - [Contable Junior](https://haszno.com/hu/allasok/kulso/543348) – Spania · remote · **72**
 - [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543033) – Spania · remote · **72**
 - [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543030) – Spania · remote · **72**
-- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Spania · remote · **72** · 🆕
+- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Spania · remote · **72**
 
 ## Superside (1)
 
@@ -260,9 +258,9 @@ Haszno Score: **78**/100
 
 ## Tremendous (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Founding Sales Development Representative (Southern Europe)](https://haszno.com/hu/allasok/kulso/438913) – Spain · remote · **80**
+- [Founding Sales Development Representative (Southern Europe)](https://haszno.com/hu/allasok/kulso/438913) – Spain · remote · **78**
 
 ## Valdera (1)
 
@@ -277,12 +275,15 @@ Haszno Score: **79**/100
 - [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **76**
 - [Legal Counsel (German-Speaking)](https://haszno.com/hu/allasok/kulso/459846) – Spain · remote · **82**
 
-## Welo Global (7)
+## Welo Global (10)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **81** · 🆕
+- [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Spain · remote · **81** · 🆕
+- [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572727) – Spain · remote · **81** · 🆕
 - [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **81**
-- [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **81**
+- [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **79**
 - [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **74**
 - [Hydrus - Session Director — Spanish (Spain)](https://haszno.com/hu/allasok/kulso/354685) – Spain · remote · **74**
 - [Project Lion - Senior Prompt Engineer - Spain (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354661) – Spain · remote · **76**

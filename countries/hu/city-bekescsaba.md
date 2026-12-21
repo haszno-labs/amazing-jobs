@@ -1,8 +1,14 @@
 # Békéscsaba · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 78/100
+18 open jobs · 13 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Villmotorok Drive Kereskedelmi és Szolgáltató Kft. – Békéscsaba · **81** · 🆕
+- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Villmotorok Drive Kereskedelmi és Szolgáltató Kft. – Békéscsaba · **81** · 🆕
+- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Mbh Bank Nyrt. – Békéscsaba · **88** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -30,10 +36,10 @@ Haszno Score: **66**/100
 
 ## Hirschmann Car Communication Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/484134) – Békéscsaba · **81**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **81**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/484134) – Békéscsaba · **76**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **76**
 
 ## Hovany Csoport (1)
 
@@ -47,17 +53,11 @@ Haszno Score: **72**/100
 
 - [Üzletvezető (Békéscsaba)](https://haszno.com/hu/allasok/kulso/416139) – Békéscsaba · **72**
 
-## Juszt Optika Kft. (1)
-
-Haszno Score: **76**/100
-
-- [Látszerész, eladó](https://haszno.com/hu/allasok/kulso/383959) – Békéscsaba · **76**
-
 ## Koros Plazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **78**
+- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **73**
 
 ## Magyar Allamkincstar (1)
 
@@ -65,19 +65,14 @@ Haszno Score: **88**/100
 
 - [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **88**
 
-## Mbh Bank Nyrt. (3)
+## Mbh Bank Nyrt. (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **88**
+- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **88** · 🆕
+- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **83**
 - [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **83**
 - [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **83**
-
-## Mind-Diák Iskolaszövetkezet (1)
-
-Haszno Score: **78**/100
-
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/358134) – Békéscsaba · **78**
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
@@ -85,14 +80,15 @@ Haszno Score: **74**/100
 
 - [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/434489) – Békéscsaba · **74**
 
-## New Yorker Hungary Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Eladó - Békéscsaba](https://haszno.com/hu/allasok/kulso/383958) – Békéscsaba · **73**
-
 ## Unicredit Bank Zrt. (1)
 
 Haszno Score: **85**/100
 
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **85**
+
+## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **81** · 🆕
+- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **81** · 🆕

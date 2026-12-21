@@ -1,17 +1,13 @@
 # Belgium
 
-124 open jobs · 18 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+126 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Production Manager - Oudenaarde, BE](https://haszno.com/hu/allasok/kulso/543013) – Syensqo – Belgia · **78** · 🆕
-- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543019) – Skillbourg – Belgia · remote · **72** · 🆕
-- [IT-projectmanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543020) – Skillbourg – Belgia · **74** · 🆕
-- [Junior Directieassistent (m/v/x)](https://haszno.com/hu/allasok/kulso/543021) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Junior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543022) – Skillbourg – Belgia · **74** · 🆕
-- [Compliance Officer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543023) – Skillbourg – Belgia · remote · **72** · 🆕
+- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – UZ Leuven – Belgia · **72** · 🆕
+- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Welo Global – Belgium · remote · **63** · 🆕
 
 ## AB InBev (4)
 
@@ -31,9 +27,9 @@ Haszno Score: **74**/100
 
 ## ATENA (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **74**
+- [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **76**
 
 ## Car Specialist, s. r. o. (2)
 
@@ -178,11 +174,11 @@ Haszno Score: **73**/100
 - [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543345) – Belgia · remote · **72**
 - [Gestionnaire back-office Senior (H/F)](https://haszno.com/hu/allasok/kulso/543029) – Belgia · remote · **72**
 - [Analyste LCB-FT / KYC confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543027) – Belgia · remote · **72**
-- [Compliance Officer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543023) – Belgia · remote · **72** · 🆕
-- [Junior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543022) – Belgia · **74** · 🆕
-- [Junior Directieassistent (m/v/x)](https://haszno.com/hu/allasok/kulso/543021) – Belgia · remote · **72** · 🆕
-- [IT-projectmanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543020) – Belgia · **74** · 🆕
-- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543019) – Belgia · remote · **72** · 🆕
+- [Compliance Officer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543023) – Belgia · remote · **72**
+- [Junior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543022) – Belgia · **74**
+- [Junior Directieassistent (m/v/x)](https://haszno.com/hu/allasok/kulso/543021) – Belgia · remote · **72**
+- [IT-projectmanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543020) – Belgia · **74**
+- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543019) – Belgia · remote · **72**
 
 ## Syensqo (3)
 
@@ -190,7 +186,7 @@ Haszno Score: **75**/100
 
 - [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555639) – Belgia · **72**
 - [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555638) – Belgia · **76**
-- [Production Manager - Oudenaarde, BE](https://haszno.com/hu/allasok/kulso/543013) – Belgia · **78** · 🆕
+- [Production Manager - Oudenaarde, BE](https://haszno.com/hu/allasok/kulso/543013) – Belgia · **78**
 
 ## TEZA DROŻDŻ SPÓŁKA KOMANDYTOWA (1)
 
@@ -215,14 +211,21 @@ Haszno Score: **74**/100
 - [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74**
 - [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74**
 
-## UZ Leuven (1)
+## UZ Leuven (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **69**
+- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **72** · 🆕
+- [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **72**
 
 ## Veeam Software (1)
 
 Haszno Score: **80**/100
 
 - [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **80**
+
+## Welo Global (1)
+
+Haszno Score: **63**/100
+
+- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **63** · 🆕

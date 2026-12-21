@@ -1,8 +1,13 @@
 # Education – Oktatás · Hungary – Magyarország
 
-64 open jobs · 50 companies · Haszno Score 73/100
+68 open jobs · 52 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Bernath Kalman Reformatus Gimnazium – Vác · **85** · 🆕
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Kucko – Maganovoda · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -22,13 +27,14 @@ Haszno Score: **61**/100
 
 - [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/65502) – Szolgalat · **61**
 
-## Bernath Kalman Reformatus Gimnazium (5)
+## Bernath Kalman Reformatus Gimnazium (6)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **85** · 🆕
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **85**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/499363) – Vác · **85**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **78**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/226421) – Vác · **75**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **80**
 
@@ -46,9 +52,9 @@ Haszno Score: **78**/100
 
 ## Brit Magyar Oktatasert Alapítvány (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **70**
+- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **75**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -70,9 +76,9 @@ Haszno Score: **65**/100
 
 ## Business Class Education Centre Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **62**
+- [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **67**
 
 ## Ceglédi Tankerületi Központ (2)
 
@@ -83,9 +89,9 @@ Haszno Score: **69**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **73**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **75**
 
 ## DATAPAO (1)
 
@@ -107,9 +113,9 @@ Haszno Score: **75**/100
 
 ## Eduforyou Szakkepzo Iskola és Technikum (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/349634) – Pilisjaszfalu · **73**
+- [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/349634) – Pilisjaszfalu · **78**
 
 ## Edupark Nonprofit Kft. (1)
 
@@ -186,6 +192,12 @@ Haszno Score: **75**/100
 
 - [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **75**
 
+## Kucko (1)
+
+Haszno Score: **70**/100
+
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **70** · 🆕
+
 ## Kurt Alternativ Gimnazium (1)
 
 Haszno Score: **66**/100
@@ -251,9 +263,9 @@ Haszno Score: **85**/100
 
 ## Reformatus Szeretetszolgalat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **73**
+- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **70**
 
 ## Rgm Solution Kft. (2)
 
@@ -299,10 +311,17 @@ Haszno Score: **73**/100
 
 - [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/375383) – Tatabánya · **73**
 
-## Uj Suli Alapitvanyi Altalanos (2)
+## Teleki Blanka Kozgazdasagi Technikum (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
+- [Matematika-bármely szakos oktató](https://haszno.com/hu/allasok/kulso/572057) – Budapest · **70**
+
+## Uj Suli Alapitvanyi Altalanos (3)
+
+Haszno Score: **76**/100
+
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/572056) – Iskola · **81**
 - [Gyógypedagógust](https://haszno.com/hu/allasok/kulso/450756) – Iskola · **74**
 - [Digitális kultúra tanár/digitális kultúra műveltségterülettel rendelkező tanító](https://haszno.com/hu/allasok/kulso/450755) – Iskola · **74**
 

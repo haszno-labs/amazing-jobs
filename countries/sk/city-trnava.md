@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-85 open jobs · 57 companies · Haszno Score 75/100
+94 open jobs · 64 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,6 +31,12 @@ Haszno Score: **77**/100
 - [SENIOR Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/557504) – Trnava · **78**
 - [SENIOR Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/557503) – Trnava · **78**
 
+## ATALIAN SK s. r. o. (1)
+
+Haszno Score: **68**/100
+
+- [Upratovač - Trnava](https://haszno.com/hu/allasok/kulso/574596) – Zavarská, Trnava · **68**
+
 ## BENU / PHOENIX (1)
 
 Haszno Score: **76**/100
@@ -39,9 +45,9 @@ Haszno Score: **76**/100
 
 ## Bistro.sk, s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Kuriér pre Bistro.sk v Trnave](https://haszno.com/hu/allasok/kulso/567312) – Trnava · **72**
+- [Kuriér pre Bistro.sk v Trnave](https://haszno.com/hu/allasok/kulso/567312) – Trnava · **74**
 
 ## CALZEDONIA SLOVAK s.r.o. (1)
 
@@ -80,11 +86,23 @@ Haszno Score: **74**/100
 - [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Plný úväzok](https://haszno.com/hu/allasok/kulso/567010) – Trnava · **74**
 - [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **74**
 
+## DEMI šport plus, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Senior účtovník / účtovníčka športovej firmy v Trnave](https://haszno.com/hu/allasok/kulso/574913) – Juraja Slottu 47, Trnava · **77**
+
 ## Divadlo Jána Palárika v Trnave (1)
 
 Haszno Score: **71**/100
 
 - [Maliar - štukatér / maliarka - štukatérka](https://haszno.com/hu/allasok/kulso/566270) – Trojičné námestie, Trnava · **71**
+
+## DRAFTCOM s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Hľadáš novú zákazku? Ponúkame 10 €hod. + príplatky](https://haszno.com/hu/allasok/kulso/574942) – Automobilová 1, Trnava · **76**
 
 ## DUPOS INVEST, a.s. (1)
 
@@ -137,12 +155,14 @@ Haszno Score: **74**/100
 
 - [Elektrikár/ka - údržbár/ka liniek - nástupný bonus 1 000 €](https://haszno.com/hu/allasok/kulso/549860) – Trnava · **74**
 
-## Inalfa Roof Systems Slovakia, s.r.o. (2)
+## Inalfa Roof Systems Slovakia, s.r.o. (4)
 
 Haszno Score: **82**/100
 
-- [Expert Process &amp; Technology Global SCM](https://haszno.com/hu/allasok/kulso/560015) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **81**
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/560009) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **83**
+- [Sr Specialist Project Quality Maturity Assurance](https://haszno.com/hu/allasok/kulso/574778) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **79**
+- [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **81**
+- [Expert Process &amp; Technology Global SCM](https://haszno.com/hu/allasok/kulso/560015) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **83**
+- [Senior account manager](https://haszno.com/hu/allasok/kulso/560009) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **85**
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
@@ -163,6 +183,12 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Pracovník prevádzky (m/ž) - obchodný dom v Trnave (Trstínska)](https://haszno.com/hu/allasok/kulso/544841) – Trnava · **76**
+
+## KONN s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Kuchár Konn Food Bar TRNAVA](https://haszno.com/hu/allasok/kulso/574899) – Trnava · **75**
 
 ## Lekárne Dr.Max (1)
 
@@ -233,16 +259,22 @@ Haszno Score: **72**/100
 
 ## NEW YORKER Slovakia, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Asistent/ka predaja - NEW YORKER - Trnava - OC Galéria](https://haszno.com/hu/allasok/kulso/566497) – Trnava · **73**
-- [Asistent/ka predaja - NEW YORKER - Trnava OC Galéria polovičný úväzok (20 hod. týždenne)](https://haszno.com/hu/allasok/kulso/566380) – Trnava · **76**
+- [Asistent/ka predaja - NEW YORKER - Trnava - OC Galéria](https://haszno.com/hu/allasok/kulso/566497) – Trnava · **75**
+- [Asistent/ka predaja - NEW YORKER - Trnava OC Galéria polovičný úväzok (20 hod. týždenne)](https://haszno.com/hu/allasok/kulso/566380) – Trnava · **78**
 
 ## Newport Group, a.s. (1)
 
 Haszno Score: **82**/100
 
 - [Asistent/ka vedenia školy - Súkromná stredná odborná škola DSA Trnava](https://haszno.com/hu/allasok/kulso/546376) – Koniarekova, Trnava · **82**
+
+## O2 Slovakia, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574669) – Trnava · **70**
 
 ## PERFORA s.r.o. (1)
 
@@ -295,6 +327,18 @@ Haszno Score: **72**/100
 
 - [Sociálny pracovník/sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/552575) – Trnava · **70**
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/545978) – Bratislavská 8, Trnava · **74**
+
+## SK Dental TT časť A, s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/574652) – Novomestská 8, Trnava · **67**
+
+## Slovenská sporiteľňa, a.s. (1)
+
+Haszno Score: **68**/100
+
+- [Osobný konzultant / Osobná konzultantka Trnava](https://haszno.com/hu/allasok/kulso/574881) – Trnava · **68**
 
 ## SOLID LIGAS s.r.o. (1)
 
@@ -364,9 +408,9 @@ Haszno Score: **79**/100
 
 ## Západoslovenská energetika, a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Vedúci tímu prevádzky a výstavby (m/ž) – Trnava](https://haszno.com/hu/allasok/kulso/566384) – Trnava · **78**
+- [Vedúci tímu prevádzky a výstavby (m/ž) – Trnava](https://haszno.com/hu/allasok/kulso/566384) – Trnava · **80**
 
 ## ŽOS Trnava, a.s. (1)
 

@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-43 open jobs · 32 companies · Haszno Score 74/100
+50 open jobs · 36 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **82**/100
 
 ## ATENA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Elektrikár/elektrikárka – Operátor/operátorka rozvodne ( 22, 23) \| Priamo do kmeňa + ubytovanie](https://haszno.com/hu/allasok/kulso/555076) – Banská Bystrica · **72**
+- [Elektrikár/elektrikárka – Operátor/operátorka rozvodne ( 22, 23) \| Priamo do kmeňa + ubytovanie](https://haszno.com/hu/allasok/kulso/555076) – Banská Bystrica · **74**
 
 ## Autocentrum AAA Auto a. s. (2)
 
@@ -23,18 +23,27 @@ Haszno Score: **74**/100
 - [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555598) – Banská Bystrica · **71**
 - [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/554781) – Banská Bystrica · **76**
 
-## Banskobystrický samosprávny kraj (2)
+## Banskobystrický samosprávny kraj (5)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Manažér / manažérka digitálnej transformácie – senior](https://haszno.com/hu/allasok/kulso/557277) – Banská Bystrica · **72**
-- [Odborný/á referent/ka oddelenia majetkovo-právneho usporiadania](https://haszno.com/hu/allasok/kulso/555484) – Banská Bystrica · **67**
+- [Odborný/á referent/ka Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574698) – Banská Bystrica · **76**
+- [Analytik / analytička Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574696) – Banská Bystrica · **76**
+- [Odborný/á referent/ka pre komunikáciu Kancelária predsedu BBSK](https://haszno.com/hu/allasok/kulso/574695) – Banská Bystrica · **72**
+- [Manažér / manažérka digitálnej transformácie – senior](https://haszno.com/hu/allasok/kulso/557277) – Banská Bystrica · **74**
+- [Odborný/á referent/ka oddelenia majetkovo-právneho usporiadania](https://haszno.com/hu/allasok/kulso/555484) – Banská Bystrica · **69**
 
 ## Bistro.sk, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Kuriér pre Bistro.sk v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/566176) – Banská Bystrica · **74**
+- [Kuriér pre Bistro.sk v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/566176) – Banská Bystrica · **76**
+
+## Človek v ohrození, n.o. (1)
+
+Haszno Score: **67**/100
+
+- [Sociálny - komunitný pracovník/čka](https://haszno.com/hu/allasok/kulso/574672) – Banská Bystrica · **67**
 
 ## COOP Jednota (1)
 
@@ -49,6 +58,18 @@ Haszno Score: **75**/100
 - [Stavbyvedúci / CA](https://haszno.com/hu/allasok/kulso/566416) – Banská Bystrica, okres Banská Bystrica · **75**
 - [Výrobný prípravár / výrobná prípravárka](https://haszno.com/hu/allasok/kulso/566415) – Banská Bystrica · **75**
 
+## Fio banka, a. s., pobočka zahraničnej banky (1)
+
+Haszno Score: **75**/100
+
+- [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **75**
+
+## Gastro HM, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Kuchár / kuchárka](https://haszno.com/hu/allasok/kulso/574895) – Zvolenská cesta 37, Banská Bystrica · **69**
+
 ## Grafton Slovakia s.r.o. (1)
 
 Haszno Score: **84**/100
@@ -57,9 +78,9 @@ Haszno Score: **84**/100
 
 ## HEADSCOUT s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Plant Manager](https://haszno.com/hu/allasok/kulso/548935) – Banská Bystrica · **84**
+- [Plant Manager](https://haszno.com/hu/allasok/kulso/548935) – Banská Bystrica · **86**
 
 ## Helena Žitňanová - CATUS Slovakia (1)
 
@@ -97,9 +118,9 @@ Haszno Score: **79**/100
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Müller Drogérie - Vedúci/Vedúca oddelenia Drogéria/Parfüméria/Hračky a Papiernictvo](https://haszno.com/hu/allasok/kulso/547517) – Europa Shopping Center, Na Troskách, Banská Bystrica · **72**
+- [Müller Drogérie - Vedúci/Vedúca oddelenia Drogéria/Parfüméria/Hračky a Papiernictvo](https://haszno.com/hu/allasok/kulso/547517) – Europa Shopping Center, Na Troskách, Banská Bystrica · **74**
 
 ## New Originals (SK) s.r.o. (3)
 
@@ -175,6 +196,12 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/547130) – Zvolenská cesta 279/1, Banská Bystrica · **79**
+
+## Stredoslovenská distribučná, a.s. (1)
+
+Haszno Score: **78**/100
+
+- [Trainee študent pre rozvoj optických sietí \[m/ž\]](https://haszno.com/hu/allasok/kulso/574885) – Banská Bystrica · **78**
 
 ## Stredoslovenský ústav srdcových a cievnych chorôb, a.s. (1)
 

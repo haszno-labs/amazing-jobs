@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-37 open jobs · 27 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+36 open jobs · 27 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,12 +60,11 @@ Haszno Score: **78**/100
 
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **78**
 
-## Mads Marton Aron Iskolaszövetkezet (2)
+## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **80**
-- [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/383795) – Szolnok · **78**
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
@@ -78,7 +77,7 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **78**
-- [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **76**
+- [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **73**
 - [Járműszerelő (Mozdony, motorkocsijavítás)](https://haszno.com/hu/allasok/kulso/300307) – Szolnok · **73**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
 
@@ -161,9 +160,9 @@ Haszno Score: **78**/100
 
 ## Szolnok Megyei Jogu Varos Onkormanyzata (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/484062) – Szolnok · **78**
+- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/484062) – Szolnok · **73**
 
 ## Tpa Hu Kft. (1)
 

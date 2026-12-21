@@ -1,19 +1,25 @@
 # Netherlands – Hollandia
 
-101 open jobs · 35 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+106 open jobs · 38 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Akamai Technologies – Netherlands · **77** · 🆕
+- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Welo Global – Netherlands · remote · **59** · 🆕
+- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – ATENA – Holandsko · **76** · 🆕
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Chainguard – Netherlands · **77** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Deloitte – Netherlands · remote · **80** · 🆕
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Chainguard – Netherlands · **77** · 🆕
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Mozilla – Netherlands · remote · **80** · 🆕
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – GitLab – Netherlands · remote · **81** · 🆕
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Veeam Software – Netherlands · **77** · 🆕
-- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Bjak – Netherlands · remote · **76** · 🆕
-- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Reddit – Netherlands · remote · **78** · 🆕
+
+## Akamai Technologies (1)
+
+Haszno Score: **77**/100
+
+- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Netherlands · **77** · 🆕
 
 ## Akodomus B.V. (3)
 
@@ -22,6 +28,12 @@ Haszno Score: **72**/100
 - [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/547864) – Montfoort, Holandsko · **72**
 - [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/545360) – Utrecht, Holandsko · **72**
 - [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/544599) – Utrecht, Holandsko · **72**
+
+## ATENA (1)
+
+Haszno Score: **76**/100
+
+- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – Holandsko · **76** · 🆕
 
 ## Axon (2)
 
@@ -41,7 +53,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76** · 🆕
+- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **74**
 
 ## Brafton (1)
@@ -148,16 +160,23 @@ Haszno Score: **66**/100
 
 - [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **66**
 
+## International Comprehensive Care Association (1)
+
+Haszno Score: **69**/100
+
+- [Opatrovateľ/ka / Zdravotná sestra v Holandsku \| Nurse/Caregiver for the Netherlands](https://haszno.com/hu/allasok/kulso/574947) – Holandsko · **69**
+
 ## Job Partners s. r. o. (1)
 
 Haszno Score: **71**/100
 
 - [Práca Holandsko sklady? Motivujúci zárobok + Bonusy za zodpovednosť. Viac info v popise.](https://haszno.com/hu/allasok/kulso/552248) – Holandsko · **71**
 
-## Joxfy s. r. o. (9)
+## Joxfy s. r. o. (10)
 
 Haszno Score: **67**/100
 
+- [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/574699) – Netherlands · **66**
 - [Top ponuka! Sklady s oblečením módnych značiek ZARA, BERSHKA, PULL&amp;BEAR a STRADIVARIUS – zarob až 3 183 € mesačne! Teplý sklad, vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549571) – Holandsko · **67**
 - [Práca v sklade DPD! Zarob až 3 183 € mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549570) – Holandsko · **67**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/549152) – Netherlands · **68**
@@ -182,6 +201,12 @@ Haszno Score: **71**/100
 - [Terminal Driver (Category C or Tractor Licence Required)](https://haszno.com/hu/allasok/kulso/548405) – Barendrecht, Netherlands · **75**
 - [Pracovník v sklade – kompletizácia objednávok](https://haszno.com/hu/allasok/kulso/548395) – Barendrecht, Holandsko · **67**
 
+## MARKET TRADING, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Hľadáme montéra alebo zemného robotníka do Holandska – výhodná mzda do 20 € za hodinu](https://haszno.com/hu/allasok/kulso/574684) – Holandsko · **69**
+
 ## Mozilla (2)
 
 Haszno Score: **79**/100
@@ -191,9 +216,9 @@ Haszno Score: **79**/100
 
 ## OKX (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **81**
+- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **79**
 - [Assistant VIP Relationship Manager - Western Europe](https://haszno.com/hu/allasok/kulso/380373) – Netherlands · remote · **72**
 
 ## OTTO Work Force Slovakia s.r.o. (3)
@@ -210,17 +235,11 @@ Haszno Score: **80**/100
 
 - [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **80**
 
-## Pigment (1)
-
-Haszno Score: **80**/100
-
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/325215) – Netherlands · remote · **80**
-
 ## Reddit (1)
 
 Haszno Score: **78**/100
 
-- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78** · 🆕
+- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78**
 
 ## T.W.S Tig Welding Support B.V. (1)
 
@@ -257,7 +276,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77** · 🆕
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77**
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **80**
 
 ## VM Recruitment s.r.o. (6)
@@ -271,10 +290,11 @@ Haszno Score: **77**/100
 - [Práca v skladoch, produkcii \| Holandsko \| mzda od 16.51€ brutto do 26.21€ \| možnosť samostatnej izby \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547506) – Holandsko · **77**
 - [Práca v dovolenkových rezortoch \| Holandsko \| od 2 774 € brutto, mesačne \| samostatná izba \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547496) – Holandsko · **77**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **79**/100
+Haszno Score: **72**/100
 
+- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **59** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://haszno.com/hu/allasok/kulso/455594) – Netherlands · remote · **81**
 - [Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354663) – Netherlands · remote · **76**
 

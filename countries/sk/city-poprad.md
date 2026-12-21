@@ -1,14 +1,32 @@
 # Poprad · Slovakia – Szlovákia
 
-30 open jobs · 22 companies · Haszno Score 75/100
+34 open jobs · 26 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## AmiNet s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Event/kongres manažér/ka](https://haszno.com/hu/allasok/kulso/574553) – Poprad · **77**
 
 ## Aureola s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Junior operátor/operátorka callcentra](https://haszno.com/hu/allasok/kulso/547895) – Poprad · **77**
+
+## BENU / PHOENIX (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/574782) – Poprad · **71**
+
+## Čerpacie stanice OMV Slovensko (1)
+
+Haszno Score: **62**/100
+
+- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **62**
 
 ## Decathlon SK s. r. o. (1)
 
@@ -74,11 +92,11 @@ Haszno Score: **71**/100
 
 ## Lunys, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **82**
-- [Senior obchodník pre nákladnú dopravu a zasielateľstvo (m/ž)](https://haszno.com/hu/allasok/kulso/557148) – Poprad · **80**
-- [Disponent pre nákladnú cestnú dopravu (m/ž)](https://haszno.com/hu/allasok/kulso/554660) – Poprad · **82**
+- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **84**
+- [Senior obchodník pre nákladnú dopravu a zasielateľstvo (m/ž)](https://haszno.com/hu/allasok/kulso/557148) – Poprad · **82**
+- [Disponent pre nákladnú cestnú dopravu (m/ž)](https://haszno.com/hu/allasok/kulso/554660) – Poprad · **84**
 
 ## Neovízia s. r. o. (1)
 
@@ -100,6 +118,12 @@ Haszno Score: **80**/100
 
 - [Prémium bankár/ka - Poprad](https://haszno.com/hu/allasok/kulso/566381) – Poprad · **80**
 - [Privátny bankár/ka \| Poprad](https://haszno.com/hu/allasok/kulso/566369) – Poprad · **80**
+
+## PLASTOBAL SK s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodníčka/obchodník v segmente gastro obalov, čistiacich a upratovacích potrieb pre Tatry a okolie](https://haszno.com/hu/allasok/kulso/575012) – Poprad · **71**
 
 ## Poprad East s.r.o. (1)
 

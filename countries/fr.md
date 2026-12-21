@@ -1,11 +1,13 @@
 # France – Franciaország
 
-213 open jobs · 45 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
+214 open jobs · 46 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – Pentera – France · **70** · 🆕
+- [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – Welo Global – France · remote · **63** · 🆕
 - [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – L'atelier des Chefs – France · **70** · 🆕
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – NVIDIA – France · **77** · 🆕
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – NVIDIA – France · **77** · 🆕
@@ -13,12 +15,6 @@
 - [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – Septeo – France · **70** · 🆕
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – TransPerfect – France · **80** · 🆕
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – TransPerfect – France · **80** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – Harmattan AI – France · **65** · 🆕
-- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – Filigran – France · remote · **78** · 🆕
-- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – Filigran – France · remote · **78** · 🆕
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – Dougs – France · **75** · 🆕
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – SproClub – France · **70** · 🆕
-- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Skillbourg – Franta · remote · **72** · 🆕
 
 ## Accenture France (1)
 
@@ -74,6 +70,12 @@ Haszno Score: **65**/100
 
 - [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **65**
 
+## Comextrans, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Vodič/ka MKD C+E do dvojosádky alebo dvojosádka \| Slovensko – Francúzsko – Slovensko](https://haszno.com/hu/allasok/kulso/574911) – Francúzsko · **82**
+
 ## Dataiku (2)
 
 Haszno Score: **78**/100
@@ -92,11 +94,11 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **75** · 🆕
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **75** · 🆕
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **75**
 
-## Dust (14)
+## Dust (13)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **93**
 - [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **91**
@@ -110,7 +112,6 @@ Haszno Score: **82**/100
 - [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **72**
 - [IT Ops](https://haszno.com/hu/allasok/kulso/162188) – Paris · **81**
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/162187) – Paris · **76**
-- [Global Head of Support Engineering (Paris)](https://haszno.com/hu/allasok/kulso/162183) – Paris · **74**
 - [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **82**
 
 ## Elevenlabs (1)
@@ -136,8 +137,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78** · 🆕
-- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78** · 🆕
+- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
+- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
 
 ## GitLab (2)
@@ -155,15 +156,15 @@ Haszno Score: **78**/100
 
 ## Harmattan AI (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – France · **65** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – Paris, Île-de-France, France · **73**
 
 ## Horizon3.ai (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/438909) – France · remote · **82**
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/438909) – France · remote · **80**
 
 ## Inato (2)
 
@@ -192,9 +193,9 @@ Haszno Score: **70**/100
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **82**
+- [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **80**
 - [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **78**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (79)
@@ -369,6 +370,12 @@ Haszno Score: **80**/100
 - [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **80**
 - [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **80**
 
+## Pentera (1)
+
+Haszno Score: **70**/100
+
+- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70** · 🆕
+
 ## Pigment (3)
 
 Haszno Score: **77**/100
@@ -408,19 +415,13 @@ Haszno Score: **72**/100
 - [Assistant administratif Junior (H/F)](https://haszno.com/hu/allasok/kulso/543362) – Franta · remote · **72**
 - [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Franta · remote · **72**
 - [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **74**
-- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72** · 🆕
+- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72**
 
 ## SproClub (1)
 
 Haszno Score: **70**/100
 
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **70** · 🆕
-
-## Testlio (1)
-
-Haszno Score: **73**/100
-
-- [Test a Streaming Platform in France](https://haszno.com/hu/allasok/kulso/367611) – France · remote · **73**
+- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **70**
 
 ## TransPerfect (2)
 
@@ -429,10 +430,11 @@ Haszno Score: **80**/100
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **80** · 🆕
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **80** · 🆕
 
-## Welo Global (6)
+## Welo Global (7)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
+- [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63** · 🆕
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **81**
 - [Hydrus - Voice Contributor - French (France)](https://haszno.com/hu/allasok/kulso/354683) – France · remote · **74**
 - [Hydrus - Session Director - French (France)](https://haszno.com/hu/allasok/kulso/354680) – France · remote · **74**
@@ -454,6 +456,6 @@ Haszno Score: **71**/100
 
 ## Zip (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Strategic Account Executive - France](https://haszno.com/hu/allasok/kulso/435184) – France · remote · **80**
+- [Strategic Account Executive - France](https://haszno.com/hu/allasok/kulso/435184) – France · remote · **78**

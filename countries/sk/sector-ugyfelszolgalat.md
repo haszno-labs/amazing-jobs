@@ -42,9 +42,9 @@ Haszno Score: **64**/100
 
 ## GymBeam s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **79**
+- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **82**
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **71**
 
 ## KLARSTEIN (Berlin Brands Group) (2)
@@ -71,9 +71,9 @@ Haszno Score: **79**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **70**
+- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **72**
 
 ## PROPLUSCO spol. s r. o. (1)
 

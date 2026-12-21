@@ -1,13 +1,14 @@
 # Ukraine – Ukrajna
 
-10 open jobs · 9 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+11 open jobs · 9 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Nextiva – Ukraine · remote · **80** · 🆕
 - [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – CommIT – Ukraine · **77** · 🆕
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Description Ciklum – Ukraine · **75** · 🆕
+- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Description Ciklum – Ukraine · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Mindrift – Ukraine · **77** · 🆕
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Boosta – Ukraine · **80** · 🆕
 
@@ -32,9 +33,9 @@ Haszno Score: **77**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **75** · 🆕
+- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **77** · 🆕
 
 ## EverAI (1)
 
@@ -48,11 +49,12 @@ Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **77** · 🆕
 
-## Nextiva (1)
+## Nextiva (2)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
-- [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **71**
+- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80** · 🆕
+- [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **73**
 
 ## Pearl (1)
 

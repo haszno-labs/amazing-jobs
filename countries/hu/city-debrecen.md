@@ -1,11 +1,14 @@
 # Debrecen · Hungary – Magyarország
 
-91 open jobs · 58 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+94 open jobs · 60 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/571978) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **85** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – BlackBelt Technology – Debrecen · **78** · 🆕
+- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Dtg Cement Kft. – Debrecen · **78** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Menton Jobs Kft. – Debrecen · **85** · 🆕
 - [Fogászati asszisztens (Debrecen)](https://haszno.com/hu/allasok/kulso/546188) – Medicare Zrt. – Debrecen · **88** · 🆕
 - [Raktári műszakvezető](https://haszno.com/hu/allasok/kulso/546190) – Ni Hungary Kft. – Debrecen · **78** · 🆕
@@ -52,6 +55,12 @@ Haszno Score: **84**/100
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/490905) – Debrecen · **85**
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **80**
 
+## BlackBelt Technology (1)
+
+Haszno Score: **78**/100
+
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **78** · 🆕
+
 ## Bmw AG (1)
 
 Haszno Score: **75**/100
@@ -64,14 +73,15 @@ Haszno Score: **73**/100
 
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **73**
 
-## Contemporary Amperex Technology Hungary Kft. Cath (4)
+## Contemporary Amperex Technology Hungary Kft. Cath (5)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/300223) – Debrecen · **78**
-- [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **78**
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **73**
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/185791) – Debrecen · **73**
+- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/571978) – Debrecen · **85** · 🆕
+- [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/300223) – Debrecen · **80**
+- [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **80**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **75**
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/185791) – Debrecen · **75**
 
 ## Debreceni Nemzetkozi Iskola (1)
 
@@ -87,9 +97,9 @@ Haszno Score: **73**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **78**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **73**
 
 ## Derek Bt. (1)
 
@@ -127,6 +137,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Végrehajtó Irodai asszisztens](https://haszno.com/hu/allasok/kulso/400902) – Debrecen · **70**
+
+## Dtg Cement Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78** · 🆕
 
 ## Ecopro Bm Hungary Zrt. (5)
 
@@ -267,9 +283,9 @@ Haszno Score: **85**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
 
 ## Ni Hungary Kft. (1)
 
@@ -310,9 +326,9 @@ Haszno Score: **80**/100
 
 ## Saubermacher Kristaly Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **83**
+- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **78**
 - [Csigás tömörítő Gépkezelő](https://haszno.com/hu/allasok/kulso/276661) – Debrecen · **73**
 - [Gépkezelő, karbantartó](https://haszno.com/hu/allasok/kulso/87533) – Debrecen · **69**
 
@@ -331,9 +347,9 @@ Haszno Score: **73**/100
 
 ## Shoprenter Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/392314) – Debrecen · **78**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/392314) – Debrecen · **73**
 
 ## Smoking Acc International Kft. (1)
 
@@ -362,9 +378,9 @@ Haszno Score: **73**/100
 
 ## Trans Sped Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **75**
+- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **70**
 
 ## Tranzit Ker Zrt. (1)
 

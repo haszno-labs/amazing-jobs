@@ -1,8 +1,14 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-31 open jobs · 19 companies · Haszno Score 75/100
+34 open jobs · 19 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/571402) – Mindrift – Hungary · remote · **78** · 🆕
+- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Welo Global – Hungary · remote · **63** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Mindrift – Hungary · remote · **78** · 🆕
 
 ## ASC Global (1)
 
@@ -58,10 +64,12 @@ Haszno Score: **68**/100
 
 - [Freelance Translation Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/283345) – Hungary · remote · **68**
 
-## Mindrift (3)
+## Mindrift (5)
 
 Haszno Score: **77**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Hungary · remote · **78** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/571402) – Hungary · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/471600) – Hungary · remote · **78**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/372652) – Hungary · remote · **76**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/369442) – Hungary · remote · **76**
@@ -82,9 +90,9 @@ Haszno Score: **77**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **76**
+- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **81**
 
 ## Sanofi (1)
 
@@ -124,8 +132,9 @@ Haszno Score: **79**/100
 
 - [Freelance Transcriptionist \| Hungarian Language (Task-Based)](https://haszno.com/hu/allasok/kulso/309313) – Hungary · remote · **79**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **53**/100
+Haszno Score: **58**/100
 
+- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **63** · 🆕
 - [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/228311) – Hungary · remote · **53**

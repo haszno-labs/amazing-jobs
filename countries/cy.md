@@ -1,8 +1,12 @@
 # Cyprus – Ciprus
 
-16 open jobs · 4 companies · Haszno Score 78/100
+17 open jobs · 4 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – HyperHug – Cyprus · remote · **80** · 🆕
 
 ## EverAI (1)
 
@@ -10,10 +14,11 @@ Haszno Score: **82**/100
 
 - [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **82**
 
-## HyperHug (9)
+## HyperHug (10)
 
 Haszno Score: **74**/100
 
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **80** · 🆕
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **80**
 - [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **78**
 - [Live Ops Game Designer](https://haszno.com/hu/allasok/kulso/405804) – Cyprus · remote · **73**

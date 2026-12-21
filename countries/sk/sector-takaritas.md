@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-13 open jobs · 8 companies · Haszno Score 76/100
+14 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **82**/100
 Haszno Score: **80**/100
 
 - [Krupiér/ka, Inšpektor/ka s praxou na živú hru](https://haszno.com/hu/allasok/kulso/566271) – Košice · **80**
+
+## EDYMAX Job Management a.s. (1)
+
+Haszno Score: **80**/100
+
+- [Inšpektor/ka kvality - pre ľudí z okolia Hričova - bez dopravy!](https://haszno.com/hu/allasok/kulso/574870) – Bratislavská, Dolný Hričov · **80**
 
 ## eliastech s.r.o. (1)
 

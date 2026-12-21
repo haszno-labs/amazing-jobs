@@ -8,6 +8,12 @@ Haszno Score: **90**/100
 
 - [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **90**
 
+## A&amp;A Telepartners s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zarábaj z pohodlia domova ako telefonista/ka\: Flexibilná spolupráca na živnosť (ideálne od 4 hodín denne, vhodné popri inej práci)](https://haszno.com/hu/allasok/kulso/574929) – Slovakia · remote · **69**
+
 ## AbbVie (2)
 
 Haszno Score: **72**/100
@@ -15,10 +21,11 @@ Haszno Score: **72**/100
 - [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **72**
 - [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **72**
 
-## Accenture, s.r.o. (3)
+## Accenture, s.r.o. (4)
 
 Haszno Score: **83**/100
 
+- [Microsoft 365 Consultant with German](https://haszno.com/hu/allasok/kulso/574838) – Remote work · **80**
 - [Integration Developer – APIs &amp; Low-Code](https://haszno.com/hu/allasok/kulso/565275) – Remote work · **86**
 - [Senior Integration Developer – APIs &amp; Low-Code Platforms](https://haszno.com/hu/allasok/kulso/565174) – Remote work · **82**
 - [Senior Data Specialist – Microsoft Azure](https://haszno.com/hu/allasok/kulso/552392) – Remote work · **82**
@@ -34,6 +41,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **73**
+
+## AGEL a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **77**
 
 ## Aktiia SA (1)
 
@@ -66,11 +79,24 @@ Haszno Score: **63**/100
 
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **63**
 
+## Alliance Healthcare s.r.o. (2)
+
+Haszno Score: **83**/100
+
+- [Sales Representative pro Košický kraj](https://haszno.com/hu/allasok/kulso/574769) – Remote work · **81**
+- [Sales Representative pro západné Slovensko](https://haszno.com/hu/allasok/kulso/574591) – Remote work · **84**
+
 ## Alternex s. r. o. (1)
 
 Haszno Score: **66**/100
 
 - [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **66**
+
+## Animateam Slovensko s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Lektor / Lektorka krúžkov v škôlkach](https://haszno.com/hu/allasok/kulso/574575) – Slovakia · **63**
 
 ## APO Lékárna s.r.o. (1)
 
@@ -128,6 +154,25 @@ Haszno Score: **71**/100
 
 - [Medior Manuálno/Automatizovaný/á Tester/ka](https://haszno.com/hu/allasok/kulso/546539) – Slovakia · remote · **71**
 
+## COLAS Slovakia, a.s. (1)
+
+Haszno Score: **60**/100
+
+- [Tenders Manager (m/ž) - Buď pri projektoch, ktoré doslova otvárajú cesty celému Slovensku](https://haszno.com/hu/allasok/kulso/574952) – Slovakia · **60**
+
+## Comextrans, s.r.o. (2)
+
+Haszno Score: **74**/100
+
+- [Vodič/ka vnútroštátnej dopravy C+E \| KAUFLAND](https://haszno.com/hu/allasok/kulso/574910) – Slovakia · **74**
+- [Vodič/ka C+E \| Slovensko - Česko - Slovensko](https://haszno.com/hu/allasok/kulso/574854) – Slovakia · **74**
+
+## CONTEG, spol. s r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Stavbyvedoucí TZB - Slovensko](https://haszno.com/hu/allasok/kulso/574712) – Štěrboholská 1404, Praha 15-Hostivař · **65**
+
 ## Continental (1)
 
 Haszno Score: **51**/100
@@ -160,17 +205,24 @@ Haszno Score: **72**/100
 - [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **72**
 - [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **72**
 
-## Description Ciklum (1)
+## Demeters s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80** · 🆕
+- [Pracujte z domu a buďte súčasťou komunity, kde je rodina na prvom mieste! Vhodné aj pre maminky na rodičáku. Možná práca v LM alebo v BA aj online](https://haszno.com/hu/allasok/kulso/574750) – Slovakia · remote · **77**
+
+## Description Ciklum (2)
+
+Haszno Score: **82**/100
+
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82** · 🆕
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
 
 ## Deutsche Telekom IT Solutions Slovakia (3)
 
 Haszno Score: **72**/100
 
-- [Industrial AI Cloud DevOps Engineer (Senior) + Sign on Bonus 3000 eur (m/f/d)](https://haszno.com/hu/allasok/kulso/437126) – Slovakia · remote · **75**
+- [Industrial AI Cloud DevOps Engineer (Senior) + Sign on Bonus 3000 eur (m/f/d)](https://haszno.com/hu/allasok/kulso/437126) – Slovakia · remote · **73**
 - [SAP Architect with German (m/f/d)](https://haszno.com/hu/allasok/kulso/411026) – Slovakia · remote · **71**
 - [Learning Portfolio Product Owner (m/f/d)](https://haszno.com/hu/allasok/kulso/369532) – Slovakia · remote · **71**
 
@@ -185,6 +237,12 @@ Haszno Score: **63**/100
 Haszno Score: **68**/100
 
 - [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Slovakia · **68**
+
+## DOBRÉ REALITY s. r. o. (1)
+
+Haszno Score: **61**/100
+
+- [Spokojní Realitní Makléri spolupracujú s nami! Vaša spokojnosť je našou prioritou! Aj popri zamestnaní, aj pre tímy realitných maklérov.](https://haszno.com/hu/allasok/kulso/574654) – Slovakia · **61**
 
 ## Duke Technologies s. r. o. (1)
 
@@ -204,12 +262,24 @@ Haszno Score: **47**/100
 
 - [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **47**
 
+## Enitech s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [AI Software Development Moveworks / ServiceNow](https://haszno.com/hu/allasok/kulso/574793) – Remote work · **74**
+
 ## Enjoy Gaming LLC (2)
 
 Haszno Score: **83**/100
 
 - [Senior Product Analyst (iGaming)](https://haszno.com/hu/allasok/kulso/406734) – Slovakia · remote · **83**
 - [Technical Support Specialist (gambling)](https://haszno.com/hu/allasok/kulso/377136) – Slovakia · remote · **83**
+
+## ESFIA, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Elektroprojektant](https://haszno.com/hu/allasok/kulso/574924) – Slovakia · remote · **77**
 
 ## ETIS Slovakia, a.s. (1)
 
@@ -269,16 +339,16 @@ Haszno Score: **71**/100
 
 ## Haleon (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **59**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **59**
+- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **61**
+- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **61**
 
 ## HEADSCOUT s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Sales Engineer – obchodný inžinier / obchodná inžinierka pre priemyselnú automatizáciu \| Full Remote](https://haszno.com/hu/allasok/kulso/548420) – Slovakia · remote · **80**
+- [Senior Sales Engineer – obchodný inžinier / obchodná inžinierka pre priemyselnú automatizáciu \| Full Remote](https://haszno.com/hu/allasok/kulso/548420) – Slovakia · remote · **82**
 
 ## Hedin Automotive Slovakia s. r. o. (1)
 
@@ -361,6 +431,12 @@ Haszno Score: **69**/100
 
 - [Senior biomedicínsky/a inžinier/ka](https://haszno.com/hu/allasok/kulso/565888) – Slovakia · **69**
 
+## localhost s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Experienced Data Platform Engineer (SQL, AWS, Python)](https://haszno.com/hu/allasok/kulso/574827) – Remote work · **80**
+
 ## Lörincz, spol. s r.o. (1)
 
 Haszno Score: **57**/100
@@ -386,10 +462,17 @@ Haszno Score: **79**/100
 
 - [Test automation engineer / QA Automation Engineer s nemeckým jazykom (m/f)](https://haszno.com/hu/allasok/kulso/548241) – Remote work · **79**
 
-## Mindrift (4)
+## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
+
+Haszno Score: **61**/100
+
+- [Finančný konzultant / Finančná konzultantka](https://haszno.com/hu/allasok/kulso/574990) – Slovakia · **61**
+
+## Mindrift (5)
 
 Haszno Score: **75**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Slovakia · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Slovakia · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/396721) – Slovakia · remote · **71**
@@ -418,6 +501,12 @@ Haszno Score: **63**/100
 Haszno Score: **57**/100
 
 - [Koordinátor športových aktivít](https://haszno.com/hu/allasok/kulso/547111) – Slovakia · **57**
+
+## Natuvion Slovakia s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Senior SAP FI Consultant](https://haszno.com/hu/allasok/kulso/574974) – Slovakia · remote · **82**
 
 ## Nestlé Slovensko s.r.o. (1)
 
@@ -481,9 +570,9 @@ Haszno Score: **74**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [IT Workplace Engineer, SharePoint and AI (m/f)](https://haszno.com/hu/allasok/kulso/557641) – Remote work · **82**
+- [IT Workplace Engineer, SharePoint and AI (m/f)](https://haszno.com/hu/allasok/kulso/557641) – Remote work · **84**
 
 ## Pro Diagnostic Group, a.s. (1)
 
@@ -497,10 +586,11 @@ Haszno Score: **76**/100
 
 - [Head of AI Strategy &amp; Adoption](https://haszno.com/hu/allasok/kulso/549534) – Slovakia · remote · **76**
 
-## Productive Playhouse (1)
+## Productive Playhouse (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **78** · 🆕
 - [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **80** · 🆕
 
 ## PRP, s.r.o. (1)
@@ -508,12 +598,6 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Vodič/Vodička MKD](https://haszno.com/hu/allasok/kulso/566284) – Slovakia · **72**
-
-## PwC Slovakia (1)
-
-Haszno Score: **69**/100
-
-- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Slovakia · **69**
 
 ## Qualco Group (1)
 
@@ -680,6 +764,12 @@ Haszno Score: **61**/100
 
 - [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **61**
 
+## TSMG (1)
+
+Haszno Score: **79**/100
+
+- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **79** · 🆕
+
 ## Tyco Electronics Czech s.r.o. (1)
 
 Haszno Score: **84**/100
@@ -698,10 +788,11 @@ Haszno Score: **61**/100
 
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **61**
 
-## UNIQA Group Services (2)
+## UNIQA Group Services (3)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
+- [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **62**
 - [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/562261) – Remote work · **64**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **68**
 
@@ -747,10 +838,11 @@ Haszno Score: **69**/100
 
 - [Obchodný zástupca / obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/547523) – Slovakia · **69**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
+- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63** · 🆕
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
 - [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **76**
 

@@ -1,8 +1,12 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-21 open jobs · 15 companies · Haszno Score 76/100
+23 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Horeca Premium Segment Executive - BA, TT kraj](https://haszno.com/hu/allasok/kulso/574510) – Philip Morris Slovakia s.r.o. – Bratislavský kraj, Trnavský kraj · **82** · 🆕
 
 ## Greg Hamm, s. r. o. (1)
 
@@ -64,10 +68,11 @@ Haszno Score: **84**/100
 - [Warehouse Manager](https://haszno.com/hu/allasok/kulso/546746) – Trnavský kraj · **82**
 - [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **86**
 
-## Manuvia, a. s. (1)
+## Manuvia, a. s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
+- [Hlohovec - Hľadáme operátorov/ky výroby- Možná mzda až 2060 eur (1986\*1.004)](https://haszno.com/hu/allasok/kulso/574977) – Trnavský kraj · **74**
 - [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **69**
 
 ## MS Express s.r.o. (1)
@@ -81,6 +86,12 @@ Haszno Score: **79**/100
 Haszno Score: **84**/100
 
 - [Obchodno-technický zástupca – západné Slovensko](https://haszno.com/hu/allasok/kulso/545989) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **84**
+
+## Philip Morris Slovakia s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Horeca Premium Segment Executive - BA, TT kraj](https://haszno.com/hu/allasok/kulso/574510) – Bratislavský kraj, Trnavský kraj · **82** · 🆕
 
 ## Railtrans International, a.s. (1)
 

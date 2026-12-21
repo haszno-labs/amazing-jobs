@@ -1,8 +1,19 @@
 # Serbia – Szerbia
 
-2,035 open jobs · 1,234 companies · Haszno Score 59/100
+2,042 open jobs · 1,236 companies · Haszno Score 59/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [Menadžer slot kluba](https://haszno.com/hu/allasok/kulso/574303) – Grand Slot d.o.o. – Beograd · **64** · 🆕
+- [Kitchen Manager/Šef kuhinje](https://haszno.com/hu/allasok/kulso/574302) – Begcafe d.o.o. - Hard Rock Cafe – Beograd · **59** · 🆕
+- [Komercijalista u turizmu](https://haszno.com/hu/allasok/kulso/574301) – Trip Top Travel d.o.o. – Beograd · **59** · 🆕
+- [Customer Care Advisor (French Speaking,...](https://haszno.com/hu/allasok/kulso/574300) – Clarivate – Beograd · **62** · 🆕
+- [Roulette Experience Lead](https://haszno.com/hu/allasok/kulso/574299) – Maple Media d.o.o. - ARRISE – Beograd · **64** · 🆕
+- [Baccarat Experience Lead](https://haszno.com/hu/allasok/kulso/574298) – Maple Media d.o.o. - ARRISE – Beograd · **64** · 🆕
+- [Blackjack Experience Lead](https://haszno.com/hu/allasok/kulso/574297) – Maple Media d.o.o. - ARRISE – Beograd · **64** · 🆕
+- [Konobar/Šanker](https://haszno.com/hu/allasok/kulso/574296) – Sportsko rekreativni centar SRC - Dorćol – Beograd · **59** · 🆕
 
 ## 3M STR (1)
 
@@ -920,6 +931,12 @@ Haszno Score: **57**/100
 
 - [Taksi vozač](https://haszno.com/hu/allasok/kulso/553853) – Pančevo · **57**
 
+## Begcafe d.o.o. - Hard Rock Cafe (1)
+
+Haszno Score: **59**/100
+
+- [Kitchen Manager/Šef kuhinje](https://haszno.com/hu/allasok/kulso/574302) – Beograd · **59** · 🆕
+
 ## Begej Shipyards Group d.o.o. (2)
 
 Haszno Score: **57**/100
@@ -1419,10 +1436,11 @@ Haszno Score: **54**/100
 
 - [Građevinski inženjer - sa licencom](https://haszno.com/hu/allasok/kulso/556449) – Beograd · **54**
 
-## Clarivate (2)
+## Clarivate (3)
 
 Haszno Score: **62**/100
 
+- [Customer Care Advisor (French Speaking,...](https://haszno.com/hu/allasok/kulso/574300) – Beograd · **62** · 🆕
 - [Associate Trademark Search Analyst -...](https://haszno.com/hu/allasok/kulso/548447) – Beograd · **62**
 - [Associate Trademark Watch Analyst...](https://haszno.com/hu/allasok/kulso/544081) – Beograd · **62**
 
@@ -2892,10 +2910,11 @@ Haszno Score: **57**/100
 - [Doktor stomatologije – protetika i...](https://haszno.com/hu/allasok/kulso/565611) – Beograd · **57**
 - [Stomatološka sestra/asistent](https://haszno.com/hu/allasok/kulso/565610) – Beograd · **57**
 
-## Grand Slot d.o.o. (6)
+## Grand Slot d.o.o. (7)
 
 Haszno Score: **61**/100
 
+- [Menadžer slot kluba](https://haszno.com/hu/allasok/kulso/574303) – Beograd · **64** · 🆕
 - [Operater/-ka u slot klubu](https://haszno.com/hu/allasok/kulso/557364) – Beograd · **59**
 - [Radnik obezbeđenja](https://haszno.com/hu/allasok/kulso/556974) – Beograd · **59**
 - [Radnik obezbeđenja - patrola](https://haszno.com/hu/allasok/kulso/556973) – Beograd · **62**
@@ -4109,10 +4128,13 @@ Haszno Score: **57**/100
 
 - [Finansijski kontrolor](https://haszno.com/hu/allasok/kulso/549937) – Leštane · **57**
 
-## Maple Media d.o.o. - ARRISE (5)
+## Maple Media d.o.o. - ARRISE (8)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
+- [Roulette Experience Lead](https://haszno.com/hu/allasok/kulso/574299) – Beograd · **64** · 🆕
+- [Baccarat Experience Lead](https://haszno.com/hu/allasok/kulso/574298) – Beograd · **64** · 🆕
+- [Blackjack Experience Lead](https://haszno.com/hu/allasok/kulso/574297) – Beograd · **64** · 🆕
 - [Game Presenter with English](https://haszno.com/hu/allasok/kulso/566112) – Beograd · **59**
 - [Shuffler](https://haszno.com/hu/allasok/kulso/566111) – Beograd · **59**
 - [Workforce Management Specialist](https://haszno.com/hu/allasok/kulso/553667) – Beograd · **62**
@@ -5210,12 +5232,6 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Agent prodaje FMCG](https://haszno.com/hu/allasok/kulso/554788) – Serbia · remote · **57**
-
-## Orion Innovation (1)
-
-Haszno Score: **73**/100
-
-- [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/325218) – Serbia · remote · **73**
 
 ## Orion Telekom d.o.o. (1)
 
@@ -6956,6 +6972,12 @@ Haszno Score: **57**/100
 
 - [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/549945) – Beograd · **57**
 
+## Sportsko rekreativni centar SRC - Dorćol (1)
+
+Haszno Score: **59**/100
+
+- [Konobar/Šanker](https://haszno.com/hu/allasok/kulso/574296) – Beograd · **59** · 🆕
+
 ## SPREMNO 011 d.o.o. - Pekara Taze (1)
 
 Haszno Score: **59**/100
@@ -7530,6 +7552,12 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Lekar u medicinskom kontakt centru](https://haszno.com/hu/allasok/kulso/548658) – Beograd · **57**
+
+## Trip Top Travel d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Komercijalista u turizmu](https://haszno.com/hu/allasok/kulso/574301) – Beograd · **59** · 🆕
 
 ## Triple Crown d.o.o. (1)
 

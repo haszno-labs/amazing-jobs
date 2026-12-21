@@ -1,13 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-24 open jobs · 21 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+24 open jobs · 21 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Schaeffler Savaria Kft. – Szombathely · **81** · 🆕
-- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Schaeffler Savaria Kft. – Szombathely · **81** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -104,7 +103,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **81**/100
 
-- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **81** · 🆕
+- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **81**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **81** · 🆕
 
 ## Tdk Hungary Components Kft. (2)

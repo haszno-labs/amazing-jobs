@@ -18,13 +18,13 @@ Haszno Score: **78**/100
 
 ## Bosch Group (5)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **71**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **71**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **66**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **66**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/403030) – Vecsés, , Hungary · **64**
-- [HR-Associate Management Trainee](https://haszno.com/hu/allasok/kulso/386049) – Vecsés, , Hungary · **64**
+- [HR-Associate Management Trainee](https://haszno.com/hu/allasok/kulso/386049) – Vecsés, , Hungary · **59**
 
 ## Fresh Corner Restaurants Kft. (2)
 

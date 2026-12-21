@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-22 open jobs · 16 companies · Haszno Score 73/100
+28 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **65**/100
 
 - [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **65**
+
+## Action Slovakia s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Zástupca/-kyňa vedúceho predajne - Action Piešťany](https://haszno.com/hu/allasok/kulso/574646) – Piešťany · **68**
 
 ## Bytový podnik Piešťany, s.r.o. (1)
 
@@ -85,6 +91,16 @@ Haszno Score: **78**/100
 - [Chyžná](https://haszno.com/hu/allasok/kulso/560028) – Piešťany · **77**
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/557643) – Piešťany · **78**
 - [Masér](https://haszno.com/hu/allasok/kulso/554639) – Piešťany · **80**
+
+## STAKOTRA MANUFACTURING, s.r.o. (5)
+
+Haszno Score: **82**/100
+
+- [Strojný zámočník / Strojná zámočníčka](https://haszno.com/hu/allasok/kulso/574820) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
+- [Programátor / Programátorka CNC obrábacieho centra](https://haszno.com/hu/allasok/kulso/574819) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
+- [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/574817) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
+- [Zvárač / Zváračka MAG + TIG](https://haszno.com/hu/allasok/kulso/574816) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
+- [Programátor/Programátorka, Obsluha zváracieho robota](https://haszno.com/hu/allasok/kulso/574812) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
 
 ## Technický skúšobný ústav Piešťany, a. s. (2)
 

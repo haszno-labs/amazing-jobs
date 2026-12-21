@@ -1,13 +1,16 @@
 # Czechia – Csehország
 
-6,928 open jobs · 4,065 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
+6,932 open jobs · 4,066 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Elektroúdržbář - 1 směna](https://haszno.com/hu/allasok/kulso/574086) – ManpowerGroup s.r.o. – Kraj Vysočina · **82** · 🆕
+- [Obsluha CNC či NC soustruhu \| Pouze R/O směna!](https://haszno.com/hu/allasok/kulso/574085) – ManpowerGroup s.r.o. – Jihomoravský kraj · **84** · 🆕
+- [Konstruktér - strojní či elektro](https://haszno.com/hu/allasok/kulso/574084) – ManpowerGroup s.r.o. – Pardubický kraj · **82** · 🆕
 - [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Jimmy Technologies – Czechia · **77** · 🆕
 - [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Choice QR s.r.o. – Praha · **77** · 🆕
 
@@ -2110,9 +2113,9 @@ Haszno Score: **62**/100
 
 ## AXEL GROUP s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Obsluha strojů a zařízení na výrobu skla (ZamK, progr KZ, m/ž)](https://haszno.com/hu/allasok/kulso/558831) – Frýdlant nad Ostravicí · **70**
+- [Obsluha strojů a zařízení na výrobu skla (ZamK, progr KZ, m/ž)](https://haszno.com/hu/allasok/kulso/558831) – Frýdlant nad Ostravicí · **73**
 
 ## AXEL spool s.r.o. (2)
 
@@ -10868,21 +10871,3 @@ Haszno Score: **72**/100
 - [Řidič/ka sk. B](https://haszno.com/hu/allasok/kulso/560782) – Pardubice · **73**
 - [Pekař/ka](https://haszno.com/hu/allasok/kulso/560131) – Bořanovice · **73**
 - [Pekař/ka](https://haszno.com/hu/allasok/kulso/560129) – Bořanovice · **73**
-
-## Jiří Appl (1)
-
-Haszno Score: **57**/100
-
-- [Řidiči osobních a malých dodávkových automobilů (kromě taxikářů a řidičů zdravotnické dopravní služby)](https://haszno.com/hu/allasok/kulso/559770) – Zlín · **57**
-
-## Jiří Fiala, s.r.o. (1)
-
-Haszno Score: **71**/100
-
-- [OSTATNÍ ZPRACOVATELÉ MASA, RYB A PŘÍBUZNÍ PRACOVNÍCI](https://haszno.com/hu/allasok/kulso/559414) – Nymburk · **71**
-
-## Jiří Janáček (1)
-
-Haszno Score: **57**/100
-
-- [Kuchař/ka](https://haszno.com/hu/allasok/kulso/560209) – Benešov · **57**

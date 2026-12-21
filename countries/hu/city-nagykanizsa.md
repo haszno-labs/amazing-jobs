@@ -1,6 +1,6 @@
 # Nagykanizsa · Hungary – Magyarország
 
-16 open jobs · 7 companies · Haszno Score 78/100
+16 open jobs · 7 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **78**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/87668) – Nagykanizsa · **71**
+- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/87668) – Nagykanizsa · **74**
 
 ## Momax (2)
 
@@ -45,9 +45,9 @@ Haszno Score: **73**/100
 
 ## Montazs Szolgáltató és Kereskedelmi Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Technológiai szerelő](https://haszno.com/hu/allasok/kulso/467446) – Nagykanizsa · **78**
+- [Technológiai szerelő](https://haszno.com/hu/allasok/kulso/467446) – Nagykanizsa · **73**
 
 ## Warema Pt Hungary Kft. (1)
 

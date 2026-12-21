@@ -1,14 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-38 open jobs · 29 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+38 open jobs · 29 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Garazs Varazs Kft. – Budapest · **78** · 🆕
 - [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Flex – Hungary · **77** · 🆕
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Civil Zrt. – Budapest · **83** · 🆕
-- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Civil Zrt. – Komárom · **83** · 🆕
 
 ## Atalian (1)
 
@@ -39,7 +39,7 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83** · 🆕
-- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83** · 🆕
+- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 - [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **81**
 
 ## Corliv Production Kft. (1)
@@ -54,17 +54,23 @@ Haszno Score: **62**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/416133) – Hungary · **62**
 
-## Expol System Biztonsagi Szolgaltatasok Kft. (1)
+## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **81**/100
 
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/383849) – Hungary · **65**
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **81**
 
 ## Flex (1)
 
 Haszno Score: **77**/100
 
 - [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Hungary · **77** · 🆕
+
+## Garazs Varazs Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **78** · 🆕
 
 ## Green Comfort Clean Szolgáltató Kft. (1)
 
@@ -74,9 +80,9 @@ Haszno Score: **65**/100
 
 ## Green Shield Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/484021) – Hungary · **73**
+- [Vagyonőr](https://haszno.com/hu/allasok/kulso/484021) – Hungary · **68**
 
 ## Guardians (1)
 
@@ -126,12 +132,6 @@ Haszno Score: **62**/100
 Haszno Score: **73**/100
 
 - [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
-
-## Nemzeti Sportugynokseg Nonprofit Zrt. (1)
-
-Haszno Score: **76**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/383977) – Szeged · **76**
 
 ## Obsitos Clean Team Kft. (2)
 

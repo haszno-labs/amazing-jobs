@@ -1,8 +1,12 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-42 open jobs · 36 companies · Haszno Score 75/100
+49 open jobs · 43 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/574543) – Siemens Slovensko – Bratislava · **64** · 🆕
 
 ## A3 Soft s.r.o. (1)
 
@@ -27,6 +31,12 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Servisný technik okien a dverí \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/557501) – Bratislavský kraj · **71**
+
+## ant s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Servisný technik / čka– stabilný pracovný čas 7\:30–16\:30, piatky skrátené!](https://haszno.com/hu/allasok/kulso/574806) – Staré Grunty, Karlova Ves · **80**
 
 ## ANTES GM, spol. s r.o. (1)
 
@@ -107,6 +117,12 @@ Haszno Score: **69**/100
 
 - [Montážny/Servisný technik, klimatizácia, tepelné čerpadlo](https://haszno.com/hu/allasok/kulso/567092) – Bratislavský kraj, Trnavský kraj · **69**
 
+## INDEX NOSLUŠ s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Stabilné zamestnanie - hľadáme šikovných betonárov na živnosť](https://haszno.com/hu/allasok/kulso/574997) – Modra · **73**
+
 ## JobWave s. r. o. (1)
 
 Haszno Score: **74**/100
@@ -140,6 +156,12 @@ Haszno Score: **82**/100
 
 - [Elektroúdržbár - §22 Veľká Ida (p1092)](https://haszno.com/hu/allasok/kulso/566387) – Veľká Ida · **82**
 
+## Mountfield SK, s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Servisný technik, MOUNTFIELD - Košice; mzda1600 Eur (Ref. č.\: 2001566582)](https://haszno.com/hu/allasok/kulso/574637) – Košice · **65**
+
 ## Muehlbauer Technologies s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -170,6 +192,12 @@ Haszno Score: **72**/100
 
 - [AI Business Architect (m/ž)](https://haszno.com/hu/allasok/kulso/545797) – Bratislava · **72**
 
+## POLYTEC Composites Slovakia s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Elektroúdržbár (m/ž)](https://haszno.com/hu/allasok/kulso/574658) – Veľkoúľanská cesta 1051, Sládkovičovo · **77**
+
 ## PPA CONTROLL, a.s. (1)
 
 Haszno Score: **82**/100
@@ -195,6 +223,18 @@ Haszno Score: **70**/100
 - [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549725) – Žilina · **70**
 - [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549724) – Bratislava · **70**
 
+## Semikron Danfoss, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Servisný technik/ Servisná technička - Meracie zariadenia](https://haszno.com/hu/allasok/kulso/574860) – Šteruská cesta, Vrbové · **80**
+
+## Siemens Slovensko (1)
+
+Haszno Score: **64**/100
+
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/574543) – Bratislava · **64** · 🆕
+
 ## Stores inSPORTline SK, s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -206,6 +246,12 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **76**
+
+## TRIGON Consulting s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Servisný technik klimatizácie a vzduchotechniky M/Ž](https://haszno.com/hu/allasok/kulso/574825) – Bratislavský kraj · **80**
 
 ## VEDOS, s.r.o. (2)
 

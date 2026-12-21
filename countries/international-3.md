@@ -1,44 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-6,298 open jobs · 1,839 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
+6,277 open jobs · 1,830 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · [2](international-2.md) · **3**
-
-## Zabota LLC (3)
-
-Haszno Score: **84**/100
-
-- [Creative Strategist](https://haszno.com/hu/allasok/kulso/266759) – remote · **83**
-- [Creative Graphic Designer](https://haszno.com/hu/allasok/kulso/208509) – remote · **83**
-- [Senior Creative Strategist](https://haszno.com/hu/allasok/kulso/153196) – remote · **85**
-
-## Zact (2)
-
-Haszno Score: **71**/100
-
-- [Project Manager - Software Development (Fintech)](https://haszno.com/hu/allasok/kulso/444513) – remote · **69**
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/170534) – remote · **73**
-
-## Zapier (2)
-
-Haszno Score: **69**/100
-
-- [Sales Assist Representative](https://haszno.com/hu/allasok/kulso/455877) – remote · **69**
-- [Sr. Technical Account Manager](https://haszno.com/hu/allasok/kulso/455875) – remote · **69**
-
-## ZAVA (1)
-
-Haszno Score: **67**/100
-
-- [Clinical Doctor (German-speaking)](https://haszno.com/hu/allasok/kulso/1640) – remote · **67**
-
-## Zazz (1)
-
-Haszno Score: **73**/100
-
-- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **73**
 
 ## ZBD (1)
 

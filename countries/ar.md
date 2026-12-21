@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-40 open jobs · 25 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+40 open jobs · 25 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – The Ward Law Group – Argentina · **75** · 🆕
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Halker Consulting – Argentina · **75** · 🆕
@@ -14,9 +14,6 @@
 - [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Avenga – Argentina · **75** · 🆕
 - [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Youtooz – Argentina · **73** · 🆕
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – CookUnity – Argentina · remote · **82** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – R/GA – Argentina · remote · **73** · 🆕
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Elevenlabs – Argentina · remote · **82** · 🆕
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – DHNN – Argentina · **70** · 🆕
 
 ## 3Y Health (5)
 
@@ -69,13 +66,13 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **70** · 🆕
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **70**
 
 ## Elevenlabs (1)
 
 Haszno Score: **82**/100
 
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82** · 🆕
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82**
 
 ## Genius Sports (1)
 
@@ -110,9 +107,9 @@ Haszno Score: **77**/100
 
 ## Mural (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **75**
+- [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **73**
 
 ## Newsweek (6)
 
@@ -142,7 +139,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73**
 
 ## Silver.dev (2)
 

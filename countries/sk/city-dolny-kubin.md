@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-15 open jobs · 10 companies · Haszno Score 72/100
+16 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,6 +50,12 @@ Haszno Score: **70**/100
 
 - [Technológ montáže (plastové komponenty)](https://haszno.com/hu/allasok/kulso/543743) – Dolný Kubín · **69**
 - [Technik/technička kvality – lakovňa](https://haszno.com/hu/allasok/kulso/541452) – Dolný Kubín · **70**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Špecialista/Špecialistka finančného controllingu](https://haszno.com/hu/allasok/kulso/574590) – Dolný Kubín · **84**
 
 ## Štátny veterinárny a potravinový ústav (1)
 

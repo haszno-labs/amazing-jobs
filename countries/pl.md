@@ -1,21 +1,64 @@
 # Poland – Lengyelország
 
-261 open jobs · 44 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+283 open jobs · 46 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Knowit Group – Poland · **75** · 🆕
+- [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Akamai Technologies – Poland · **77** · 🆕
+- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Manara – Poland · **77** · 🆕
+- [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Akamai Technologies – Poland · **77** · 🆕
+- [Senior Architect (Security) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573480) – Akamai Technologies – Poland · **77** · 🆕
+- [Senior DevOps Engineer - Remote in Poland](https://haszno.com/hu/allasok/kulso/573485) – Akamai Technologies – Poland · **77** · 🆕
+- [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Manara – Poland · **77** · 🆕
+- [Test Architect - Remote - Poland](https://haszno.com/hu/allasok/kulso/573507) – Akamai Technologies – Poland · **77** · 🆕
+- [Senior DevOps Engineer - Poland - Remote](https://haszno.com/hu/allasok/kulso/573512) – Akamai Technologies – Poland · **77** · 🆕
+- [Software Engineer II (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573526) – Akamai Technologies – Poland · **77** · 🆕
+- [Site Reliability Engineer Senior](https://haszno.com/hu/allasok/kulso/573532) – Akamai Technologies – Poland · **77** · 🆕
+- [Senior Software Engineer (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573540) – Akamai Technologies – Poland · **77** · 🆕
+- [Senior Network Reliability Engineer](https://haszno.com/hu/allasok/kulso/573547) – Akamai Technologies – Poland · **77** · 🆕
+- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/573553) – Akamai Technologies – Poland · **77** · 🆕
+- [Security Architect II with Italian - Poland - Remote](https://haszno.com/hu/allasok/kulso/573555) – Akamai Technologies – Poland · **77** · 🆕
+- [Senior Data Analytics Specialist](https://haszno.com/hu/allasok/kulso/573557) – Akamai Technologies – Poland · **77** · 🆕
+- [Software Engineer II - Remote Poland](https://haszno.com/hu/allasok/kulso/573559) – Akamai Technologies – Poland · **77** · 🆕
+- [Site Reliability Engineer Mid (SaltStack)](https://haszno.com/hu/allasok/kulso/573563) – Akamai Technologies – Poland · **77** · 🆕
+- [Site Reliability Engineer Senior (Cassandra)](https://haszno.com/hu/allasok/kulso/573562) – Akamai Technologies – Poland · **77** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Akamai Technologies – Poland · **77** · 🆕
+- [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Akamai Technologies – Poland · **77** · 🆕
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Akamai Technologies – Costa Rica, Poland · **77** · 🆕
+- [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Welo Global – Poland · remote · **81** · 🆕
 - [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Intuition Machines – Poland · **70** · 🆕
 - [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Kodland – Poland · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Mindrift – Poland · **77** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Avenga – Poland · **75** · 🆕
 - [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – OSW Group – Poland · **70** · 🆕
 - [Account Director, Central and Eastern Europe / Ukraine](https://haszno.com/hu/allasok/kulso/537331) – OpenAI – Poland · remote · **80** · 🆕
-- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Avenga – Poland · **75** · 🆕
-- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – CommIT – Poland · **77** · 🆕
-- [Senior Tech QA Analyst - Audio](https://haszno.com/hu/allasok/kulso/543014) – CD PROJEKT RED – Polonia · **76** · 🆕
-- [Build Engineer, DevOps](https://haszno.com/hu/allasok/kulso/543015) – CD PROJEKT RED – Polonia · **76** · 🆕
+
+## Akamai Technologies (19)
+
+Haszno Score: **77**/100
+
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Costa Rica, Poland · **77** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Poland · **77** · 🆕
+- [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Poland · **77** · 🆕
+- [Site Reliability Engineer Mid (SaltStack)](https://haszno.com/hu/allasok/kulso/573563) – Poland · **77** · 🆕
+- [Site Reliability Engineer Senior (Cassandra)](https://haszno.com/hu/allasok/kulso/573562) – Poland · **77** · 🆕
+- [Software Engineer II - Remote Poland](https://haszno.com/hu/allasok/kulso/573559) – Poland · **77** · 🆕
+- [Senior Data Analytics Specialist](https://haszno.com/hu/allasok/kulso/573557) – Poland · **77** · 🆕
+- [Security Architect II with Italian - Poland - Remote](https://haszno.com/hu/allasok/kulso/573555) – Poland · **77** · 🆕
+- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/573553) – Poland · **77** · 🆕
+- [Senior Network Reliability Engineer](https://haszno.com/hu/allasok/kulso/573547) – Poland · **77** · 🆕
+- [Senior Software Engineer (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573540) – Poland · **77** · 🆕
+- [Site Reliability Engineer Senior](https://haszno.com/hu/allasok/kulso/573532) – Poland · **77** · 🆕
+- [Software Engineer II (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573526) – Poland · **77** · 🆕
+- [Senior DevOps Engineer - Poland - Remote](https://haszno.com/hu/allasok/kulso/573512) – Poland · **77** · 🆕
+- [Test Architect - Remote - Poland](https://haszno.com/hu/allasok/kulso/573507) – Poland · **77** · 🆕
+- [Senior DevOps Engineer - Remote in Poland](https://haszno.com/hu/allasok/kulso/573485) – Poland · **77** · 🆕
+- [Senior Architect (Security) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573480) – Poland · **77** · 🆕
+- [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Poland · **77** · 🆕
+- [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **77** · 🆕
 
 ## Alimentiv (1)
 
@@ -61,7 +104,7 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **75** · 🆕
-- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **75** · 🆕
+- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **75**
 
 ## Bjak (1)
 
@@ -91,14 +134,14 @@ Haszno Score: **77**/100
 - [Senior 2D Motion Designer](https://haszno.com/hu/allasok/kulso/545688) – Polonia · **80**
 - [Brand Art Director](https://haszno.com/hu/allasok/kulso/545687) – Polonia · **76**
 - [Senior Marketing Partnerships Manager](https://haszno.com/hu/allasok/kulso/545686) – Polonia · **76**
-- [Build Engineer, DevOps](https://haszno.com/hu/allasok/kulso/543015) – Polonia · **76** · 🆕
-- [Senior Tech QA Analyst - Audio](https://haszno.com/hu/allasok/kulso/543014) – Polonia · **76** · 🆕
+- [Build Engineer, DevOps](https://haszno.com/hu/allasok/kulso/543015) – Polonia · **76**
+- [Senior Tech QA Analyst - Audio](https://haszno.com/hu/allasok/kulso/543014) – Polonia · **76**
 
 ## CommIT (1)
 
 Haszno Score: **77**/100
 
-- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **77** · 🆕
+- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **77**
 
 ## Distro (1)
 
@@ -133,12 +176,6 @@ Haszno Score: **80**/100
 - [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **78**
 - [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **82**
 
-## ExtraHop (1)
-
-Haszno Score: **73**/100
-
-- [Customer Success Manager I \| Poland](https://haszno.com/hu/allasok/kulso/333667) – Poland · remote · **73**
-
 ## FreeBalance (1)
 
 Haszno Score: **71**/100
@@ -147,9 +184,9 @@ Haszno Score: **71**/100
 
 ## GitLab (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **83**
+- [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **81**
 - [Intermediate Backend Engineer](https://haszno.com/hu/allasok/kulso/426952) – Poland · remote · **79**
 - [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **79**
 - [Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/337746) – Poland · remote · **74**
@@ -195,6 +232,12 @@ Haszno Score: **76**/100
 - [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **76**
 - [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **74**
 - [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **76**
+
+## Knowit Group (1)
+
+Haszno Score: **75**/100
+
+- [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **75** · 🆕
 
 ## Kodland (1)
 
@@ -305,6 +348,13 @@ Haszno Score: **74**/100
 - [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544525) – Polonia · **74**
 - [Technik / Techniczka Sterylizacji Medycznej](https://haszno.com/hu/allasok/kulso/544524) – Polonia · **72**
 - [Specjalista / Specjalistka ds. Administracyjnych (LUX MED…](https://haszno.com/hu/allasok/kulso/543352) – Polonia · **74**
+
+## Manara (2)
+
+Haszno Score: **77**/100
+
+- [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **77** · 🆕
+- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **77** · 🆕
 
 ## Mindrift (1)
 
@@ -485,10 +535,11 @@ Haszno Score: **77**/100
 - [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **82**
 - [Senior Creative Director](https://haszno.com/hu/allasok/kulso/388938) – Poland · remote · **71**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **81** · 🆕
 - [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **59**
 - [Entry-Level AI Data Rater - Swedish (Poland)](https://haszno.com/hu/allasok/kulso/333648) – Poland · remote · **80**
 

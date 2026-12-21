@@ -1,12 +1,12 @@
 # Denmark – Dánia
 
-7 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+8 open jobs · 8 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – niederwieser – Denmark · **70** · 🆕
+- [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – TSMG – Denmark · **80** · 🆕
 
 ## Columbus (1)
 
@@ -30,13 +30,19 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **70** · 🆕
+- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **70**
 
 ## Palo Alto Networks (1)
 
 Haszno Score: **80**/100
 
 - [Solutions Consultant 2](https://haszno.com/hu/allasok/kulso/525608) – Denmark · **80**
+
+## TSMG (1)
+
+Haszno Score: **80**/100
+
+- [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – Denmark · **80** · 🆕
 
 ## Welo Global (1)
 
@@ -46,6 +52,6 @@ Haszno Score: **76**/100
 
 ## Zip (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Strategic Account Executive - Denmark](https://haszno.com/hu/allasok/kulso/438912) – Denmark · remote · **82**
+- [Strategic Account Executive - Denmark](https://haszno.com/hu/allasok/kulso/438912) – Denmark · remote · **80**

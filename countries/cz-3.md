@@ -1,10 +1,24 @@
 # Czechia – Csehország
 
-6,928 open jobs · 4,065 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
+6,932 open jobs · 4,066 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## SNĚŽNÍK, a.s. (3)
+
+Haszno Score: **71**/100
+
+- [Správce objektů (M/Ž)](https://haszno.com/hu/allasok/kulso/560915) – Dolní Morava · **71**
+- [Pracovník prádelny (M/Ž)](https://haszno.com/hu/allasok/kulso/560912) – Dolní Morava · **71**
+- [Pracovník úklidu (M/Ž)](https://haszno.com/hu/allasok/kulso/560905) – Dolní Morava · **71**
+
+## Sociální služby města Doksy, příspěvková organizace (1)
+
+Haszno Score: **62**/100
+
+- [Pracovník/pracovnice pro základní výchovnou nepedagogickou činnost - aktivizační pracovník/pracovnice](https://haszno.com/hu/allasok/kulso/563993) – Doksy · **62**
 
 ## Sociální služby města Kroměříže, příspěvková organizace (6)
 
@@ -5490,6 +5504,12 @@ Haszno Score: **57**/100
 Haszno Score: **60**/100
 
 - [Obsluha čerpací stanice](https://haszno.com/hu/allasok/kulso/563041) – Křižanov · **60**
+
+## Zdenek Petrecký (1)
+
+Haszno Score: **65**/100
+
+- [Pracovník na stavbe](https://haszno.com/hu/allasok/kulso/574682) – Praha · **65**
 
 ## Zdeněk Šmíd (1)
 

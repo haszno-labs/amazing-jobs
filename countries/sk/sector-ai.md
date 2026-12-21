@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-22 open jobs · 12 companies · Haszno Score 74/100
+26 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,6 +35,12 @@ Haszno Score: **81**/100
 - [AI Product Manager – Intelligent Learning Experiences- KE](https://haszno.com/hu/allasok/kulso/544831) – Košice · **84**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
 - [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **70**
+
+## Enitech s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [AI Software Development Moveworks / ServiceNow](https://haszno.com/hu/allasok/kulso/574793) – Remote work · **74**
 
 ## ESET, spol. s r.o. (2)
 
@@ -79,6 +85,24 @@ Haszno Score: **62**/100
 Haszno Score: **77**/100
 
 - [Senior Software Engineer / Engineerin – Applied AI &amp; Intelligent Document Processing](https://haszno.com/hu/allasok/kulso/549332) – Tehelná, Nitra · **77**
+
+## The Capital Markets Company Slovakia, s. r. o. (1)
+
+Haszno Score: **73**/100
+
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **73**
+
+## VSE (1)
+
+Haszno Score: **72**/100
+
+- [AI Platform Engineer (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/574741) – Košice · **72**
+
+## Západoslovenská energetika, a.s. (1)
+
+Haszno Score: **80**/100
+
+- [AI Platform Engineer (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/574740) – Bratislava · **80**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (1)
 

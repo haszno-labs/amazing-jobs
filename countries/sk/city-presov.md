@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-49 open jobs · 31 companies · Haszno Score 75/100
+56 open jobs · 35 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -91,10 +91,11 @@ Haszno Score: **72**/100
 
 - [Obchodný zástupca\_Prešov](https://haszno.com/hu/allasok/kulso/555085) – Diaľničná cesta 20, Prešov · **72**
 
-## GoodWill Recruitment, s.r.o. (2)
+## GoodWill Recruitment, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Vedúci/a zmeny vo výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/575002) – Prešov · **78**
 - [Inžinier robotického zvárania/Welding Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/566365) – Prešov · **78**
 - [Finančný účtovník / Finančná účtovníčka](https://haszno.com/hu/allasok/kulso/565781) – Prešov · **84**
 
@@ -123,10 +124,17 @@ Haszno Score: **77**/100
 
 - [Pracovníčka odbytu](https://haszno.com/hu/allasok/kulso/566014) – Prešov · **77**
 
-## Lepšia Práca (1)
+## Kono group s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Samostatný BRUNCH &amp; BISTRO kuchár/kuchárka - Vinyl caffe/Kult bistro](https://haszno.com/hu/allasok/kulso/574686) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **69**
+
+## Lepšia Práca (2)
 
 Haszno Score: **74**/100
 
+- [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **74**
 - [Pracovník oddelenia služieb zákazníkom (operátor callcentra) (UNIZDRAV Prešov, s.r.o.)](https://haszno.com/hu/allasok/kulso/554641) – Lastovičia 7, Šalgovík, Prešov · **74**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
@@ -136,10 +144,17 @@ Haszno Score: **71**/100
 - [Programátor zváracích robotov](https://haszno.com/hu/allasok/kulso/544411) – Prešov · **69**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/543529) – Prešov · **72**
 
-## Manuvia, a. s. (10)
+## LUTO Group SK, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **82**/100
 
+- [Operátor v strojárskej výrobe (muž/ žena) - aj bez praxe !](https://haszno.com/hu/allasok/kulso/574788) – Prešov · **82**
+
+## Manuvia, a. s. (11)
+
+Haszno Score: **71**/100
+
+- [Práca pri Prešove - Župčany- operátor/ka výroby elektrických zariadení (349\*5.002) stredná škola podmienkou!!!vlastná doprava !!!](https://haszno.com/hu/allasok/kulso/574680) – Prešov · **62**
 - [CNC operátor (m/ž)](https://haszno.com/hu/allasok/kulso/545774) – Prešov · **71**
 - [Programátor CNC sústruhu (m/ž)](https://haszno.com/hu/allasok/kulso/545618) – Prešov · **71**
 - [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **71**
@@ -164,6 +179,12 @@ Haszno Score: **74**/100
 
 - [Predavač (M/Ž) na skrátený úväzok 20 hod. týždenne v predajni obuvi CCC Prešov Novum](https://haszno.com/hu/allasok/kulso/556485) – Prešov · **74**
 
+## O2 Slovakia, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574585) – Prešov · **70**
+
 ## Prima banka Slovensko, a.s. (1)
 
 Haszno Score: **84**/100
@@ -187,6 +208,12 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Kuchár Pilsnerka Novum](https://haszno.com/hu/allasok/kulso/552751) – Pilsnerka Novum, Námestie legionárov, Prešov · **69**
+
+## TOP STAVBA SLOVAKIA s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Fakturantka / Administratívna asistentka](https://haszno.com/hu/allasok/kulso/574980) – Jesenná 8670, Solivar, Prešov · **69**
 
 ## UNIQA Group Services (2)
 

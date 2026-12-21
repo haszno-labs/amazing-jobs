@@ -1,10 +1,28 @@
 # Czechia – Csehország
 
-6,928 open jobs · 4,065 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
+6,932 open jobs · 4,066 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Jiří Appl (1)
+
+Haszno Score: **57**/100
+
+- [Řidiči osobních a malých dodávkových automobilů (kromě taxikářů a řidičů zdravotnické dopravní služby)](https://haszno.com/hu/allasok/kulso/559770) – Zlín · **57**
+
+## Jiří Fiala, s.r.o. (1)
+
+Haszno Score: **71**/100
+
+- [OSTATNÍ ZPRACOVATELÉ MASA, RYB A PŘÍBUZNÍ PRACOVNÍCI](https://haszno.com/hu/allasok/kulso/559414) – Nymburk · **71**
+
+## Jiří Janáček (1)
+
+Haszno Score: **57**/100
+
+- [Kuchař/ka](https://haszno.com/hu/allasok/kulso/560209) – Benešov · **57**
 
 ## Jiří Pliska (1)
 
@@ -2943,10 +2961,13 @@ Haszno Score: **62**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **62**
 
-## ManpowerGroup s.r.o. (306)
+## ManpowerGroup s.r.o. (309)
 
 Haszno Score: **79**/100
 
+- [Elektroúdržbář - 1 směna](https://haszno.com/hu/allasok/kulso/574086) – Kraj Vysočina · **82** · 🆕
+- [Obsluha CNC či NC soustruhu \| Pouze R/O směna!](https://haszno.com/hu/allasok/kulso/574085) – Jihomoravský kraj · **84** · 🆕
+- [Konstruktér - strojní či elektro](https://haszno.com/hu/allasok/kulso/574084) – Pardubický kraj · **82** · 🆕
 - [Operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/563797) – Mošnov · **72**
 - [Obsluha strojů a technických zařízení - obsluha stacionárních strojů a zařízení jinde neuvedená](https://haszno.com/hu/allasok/kulso/558553) – Kladno · **75**
 - [Obsluha CNC či NC soustruhu \| Pouze R/O směna!](https://haszno.com/hu/allasok/kulso/545359) – Jihomoravský kraj · **75**
@@ -7949,7 +7970,7 @@ Haszno Score: **73**/100
 
 - [Pracovník úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/558601) – Dolní Bečva · **73**
 
-## ProSmile Clinic s.r.o. (1)
+## ProSmile Clinic, s. r. o. (1)
 
 Haszno Score: **67**/100
 
@@ -10415,17 +10436,3 @@ Haszno Score: **80**/100
 Haszno Score: **60**/100
 
 - [Pomocní/á kuchaři/kuchařka](https://haszno.com/hu/allasok/kulso/559323) – Czechia · **60**
-
-## SNĚŽNÍK, a.s. (3)
-
-Haszno Score: **71**/100
-
-- [Správce objektů (M/Ž)](https://haszno.com/hu/allasok/kulso/560915) – Dolní Morava · **71**
-- [Pracovník prádelny (M/Ž)](https://haszno.com/hu/allasok/kulso/560912) – Dolní Morava · **71**
-- [Pracovník úklidu (M/Ž)](https://haszno.com/hu/allasok/kulso/560905) – Dolní Morava · **71**
-
-## Sociální služby města Doksy, příspěvková organizace (1)
-
-Haszno Score: **62**/100
-
-- [Pracovník/pracovnice pro základní výchovnou nepedagogickou činnost - aktivizační pracovník/pracovnice](https://haszno.com/hu/allasok/kulso/563993) – Doksy · **62**

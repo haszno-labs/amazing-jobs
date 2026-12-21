@@ -1,18 +1,13 @@
 # Austria – Ausztria
 
-147 open jobs · 23 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+149 open jobs · 25 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – SALESIANER MIETTEX s. r. o. – Bratislavský kraj, Rakúsko · **74** · 🆕
 - [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – MYFLEXBOX Austria GmbH – Austria · **83** · 🆕
-- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Bjak – Austria · remote · **74** · 🆕
-- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Bjak – Austria · remote · **76** · 🆕
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Bjak – Austria · remote · **74** · 🆕
-- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Bjak – Austria · remote · **74** · 🆕
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – ÖBB – Austria · **74** · 🆕
-- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – ÖBB – Austria · **74** · 🆕
 
 ## A1 Telekom Austria (2)
 
@@ -44,10 +39,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74** · 🆕
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74** · 🆕
-- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76** · 🆕
-- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74** · 🆕
+- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
+- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
+- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
 
 ## ecosio (2)
 
@@ -121,6 +116,12 @@ Haszno Score: **77**/100
 
 - [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/548561) – Rakúsko · **77**
 
+## MB cleaning &amp; Services, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Chyžná/ý v hoteli vo Viedni](https://haszno.com/hu/allasok/kulso/574574) – Viedeň, Rakúsko · **69**
+
 ## MYFLEXBOX Austria GmbH (1)
 
 Haszno Score: **83**/100
@@ -144,8 +145,8 @@ Haszno Score: **73**/100
 - [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74**
 - [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **74**
 - [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **74**
-- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74** · 🆕
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74** · 🆕
+- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74**
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74**
 
 ## pi-jobs GmbH (6)
 
@@ -170,6 +171,12 @@ Haszno Score: **83**/100
 - [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **82**
 - [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **84**
 - [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86**
+
+## SALESIANER MIETTEX s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **74** · 🆕
 
 ## SPAR Österreich (51)
 

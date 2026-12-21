@@ -1,11 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-62 open jobs · 42 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
+63 open jobs · 43 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Denso Gyártó Magyarország Korlátolt Felelősségű Társaság – Székesfehérvár · **78** · 🆕
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Fabian Kft. – Székesfehérvár · **78** · 🆕
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Raiffeisen Bank Zrt. – Székesfehérvár · **85** · 🆕
 - [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Axial Kft. – Székesfehérvár · **81** · 🆕
@@ -28,9 +29,9 @@ Haszno Score: **85**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **73**
 
 ## Axial Kft. (1)
 
@@ -43,6 +44,12 @@ Haszno Score: **81**/100
 Haszno Score: **85**/100
 
 - [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **85**
+
+## Denso Gyártó Magyarország Korlátolt Felelősségű Társaság (1)
+
+Haszno Score: **78**/100
+
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **78** · 🆕
 
 ## Emerson Process Management Mo Kft. (3)
 

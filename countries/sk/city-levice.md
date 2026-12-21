@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 75/100
+17 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,12 +24,19 @@ Haszno Score: **70**/100
 
 - [Terénny sociálny pracovník / pracovníčka pre cieľovú skupinu ľudia bez domova - Levice](https://haszno.com/hu/allasok/kulso/567163) – Levice · **70**
 
-## Haleon (2)
+## BENU / PHOENIX (1)
 
-Haszno Score: **60**/100
+Haszno Score: **71**/100
 
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **57**
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **62**
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/574790) – Levice · **71**
+
+## Haleon (3)
+
+Haszno Score: **62**/100
+
+- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **62**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
 
 ## Kanadevia Inova Slovensko s.r.o. (1)
 
@@ -51,9 +58,9 @@ Haszno Score: **82**/100
 
 ## Západoslovenská energetika, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) Levice](https://haszno.com/hu/allasok/kulso/554192) – Levice · **80**
+- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) Levice](https://haszno.com/hu/allasok/kulso/554192) – Levice · **82**
 
 ## ZF (4)
 

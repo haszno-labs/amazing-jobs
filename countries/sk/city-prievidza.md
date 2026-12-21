@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-19 open jobs · 15 companies · Haszno Score 76/100
+22 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,18 @@
 Haszno Score: **76**/100
 
 - [Farmaceut/Farmaceutka (M/Ž) - Prievidza](https://haszno.com/hu/allasok/kulso/554345) – Prievidza · **76**
+
+## Bistro.sk, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Kuriér pre Bistro.sk v Prievidzi](https://haszno.com/hu/allasok/kulso/574796) – Prievidza · **74**
+
+## Daffer spol. s r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Asistent/ka personálneho oddelenia a administratívy Daffer, Prievidza](https://haszno.com/hu/allasok/kulso/574915) – Včelárska, Prievidza · **70**
 
 ## DAK s.r.o. (1)
 
@@ -45,6 +57,12 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Predvianočná brigáda\: Balenie a predaj vianočných stromčekov v Prievidzi s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556824) – Prievidza · **78**
+
+## Ing. Dušan Baranec N.B.D. (1)
+
+Haszno Score: **69**/100
+
+- [Špecialista/ka predaja](https://haszno.com/hu/allasok/kulso/574982) – Košovská cesta 23, Priemyselný obvod, Prievidza · **69**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 

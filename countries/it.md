@@ -1,16 +1,17 @@
 # Italy – Olaszország
 
-2,012 open jobs · 657 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+2,015 open jobs · 659 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Fortive – Italy · **80** · 🆕
+- [Security Consultant II - Italy/Remote](https://haszno.com/hu/allasok/kulso/573492) – Akamai Technologies – Italy · **77** · 🆕
+- [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Welo Global – Italy · remote · **63** · 🆕
 - [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – knowmad mood – Italy · **77** · 🆕
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – LeTueLezioni – Italy · **77** · 🆕
 - [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – ShopFully – Italy · remote · **80** · 🆕
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – ISS International SpA – Italy · **70** · 🆕
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Magna Financial – Italy · **70** · 🆕
 
 ## AB Lavoro (10)
 
@@ -600,6 +601,12 @@ Haszno Score: **80**/100
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **82**
 - [Channel Sales Manager North-Central Italy](https://haszno.com/hu/allasok/kulso/422667) – Italy · remote · **75**
 
+## Akamai Technologies (1)
+
+Haszno Score: **77**/100
+
+- [Security Consultant II - Italy/Remote](https://haszno.com/hu/allasok/kulso/573492) – Italy · **77** · 🆕
+
 ## Ali Spa - Filiale di Fano (1)
 
 Haszno Score: **59**/100
@@ -916,10 +923,10 @@ Haszno Score: **79**/100
 
 ## Datadog (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **84**
-- [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **84**
+- [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **82**
 
 ## Deloitte (1)
 
@@ -1500,6 +1507,12 @@ Haszno Score: **78**/100
 
 - [ADDETTO/A ALLE PULIZIE PART TIME – BELGIOIOSO (PV)](https://haszno.com/hu/allasok/kulso/552697) – Belgioioso · **78**
 - [ADDETTA/O ALLE PULIZIE PART-TIME ALBA](https://haszno.com/hu/allasok/kulso/547819) – Alba · **78**
+
+## Fortive (1)
+
+Haszno Score: **80**/100
+
+- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **80** · 🆕
 
 ## Gi Group - RPO CV (4)
 
@@ -2293,7 +2306,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70** · 🆕
+- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70**
 
 ## Iziwork SpA (32)
 
@@ -2533,7 +2546,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **70** · 🆕
+- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **70**
 
 ## Manpower - 881 Core Onsite (2)
 
@@ -3705,9 +3718,9 @@ Haszno Score: **73**/100
 
 ## Quince (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Cashmere Lab Testing &amp; Quality Leader](https://haszno.com/hu/allasok/kulso/435192) – Italy · remote · **82**
+- [Cashmere Lab Testing &amp; Quality Leader](https://haszno.com/hu/allasok/kulso/435192) – Italy · remote · **80**
 
 ## Quojobis Filiale di Dalmine (6)
 
@@ -5269,10 +5282,11 @@ Haszno Score: **82**/100
 
 - [Legal Counsel- (German-Speaking)](https://haszno.com/hu/allasok/kulso/459843) – Italy · remote · **82**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
+- [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Italy · remote · **63** · 🆕
 - [Maps Personalization Relevance Rater - Italian (Milan - Italy)](https://haszno.com/hu/allasok/kulso/354672) – Italy · remote · **74**
 - [Project Lion - Senior Prompt Engineer - Italy (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354664) – Italy · remote · **76**
 

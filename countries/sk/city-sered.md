@@ -1,6 +1,6 @@
 # Sereď · Slovakia – Szlovákia
 
-23 open jobs · 15 companies · Haszno Score 76/100
+24 open jobs · 16 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,6 +67,12 @@ Haszno Score: **76**/100
 
 - [Lekár (špecialista) - Neurológ - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567070) – Sereď · **76**
 - [Lekár (špecialista) - Ortopéd - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567053) – Sereď · **76**
+
+## SLOVATYS, spol. s r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Vodič/vodička na rozvoz tovaru](https://haszno.com/hu/allasok/kulso/574655) – Niklová 55, Sereď · **67**
 
 ## SLOVCLEAN a.s. (1)
 

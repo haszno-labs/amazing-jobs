@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-25 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+22 open jobs · 12 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,13 +38,6 @@ Haszno Score: **72**/100
 
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **74**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/367585) – Ireland · remote · **69**
-
-## Concentric (2)
-
-Haszno Score: **72**/100
-
-- [Behavioral Threat Assessment Manager, EMEA (Dublin) Remote](https://haszno.com/hu/allasok/kulso/325219) – Ireland · remote · **71**
-- [Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA](https://haszno.com/hu/allasok/kulso/325214) – Ireland · remote · **73**
 
 ## Dropbox (2)
 
@@ -87,12 +80,6 @@ Haszno Score: **74**/100
 
 - [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **74**
 - [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **74**
-
-## Teleport (1)
-
-Haszno Score: **75**/100
-
-- [Senior Backend Engineer - Performance - Ireland](https://haszno.com/hu/allasok/kulso/325235) – Ireland · remote · **75**
 
 ## Twilio (4)
 

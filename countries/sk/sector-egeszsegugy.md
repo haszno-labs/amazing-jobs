@@ -1,8 +1,13 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-42 open jobs · 38 companies · Haszno Score 73/100
+53 open jobs · 45 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Pracujte ako sestra ( m/ž) pri lôžku v Nemocnici AGEL Levoča. Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574536) – AGEL SK a.s. – Nemocnica AGEL Levoča a.s., Probstnerova cesta, Levoča · **84** · 🆕
+- [Hľadáme posilu do nášho tímu na pozícii Lekár/ka pre oddelení Pediatrie v Nemocnica AGEL Levoča a.s.](https://haszno.com/hu/allasok/kulso/574509) – AGEL SK a.s. – Nemocnica AGEL Levoča a.s., Probstnerova cesta, Levoča · **84** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -10,10 +15,14 @@ Haszno Score: **69**/100
 
 - [Sestra, zdravotnícky asistent do detskej ambulancie](https://haszno.com/hu/allasok/kulso/549530) – Bratislava Petržalka, Petržalka · **69**
 
-## AGEL SK a.s. (2)
+## AGEL SK a.s. (6)
 
 Haszno Score: **82**/100
 
+- [Pridajte sa k nášmu tímu ako Sestra na lôžkovom oddelení (m/ž) ODIS - AGEL Chronicare Bratislava](https://haszno.com/hu/allasok/kulso/574959) – Ružinovská 10, Ružinov · **80**
+- [Sestra pri lôžku (m/ž) - Železničná nemocnica Košice](https://haszno.com/hu/allasok/kulso/574922) – Masarykova 9, Košice · **82**
+- [Pracujte ako sestra ( m/ž) pri lôžku v Nemocnici AGEL Levoča. Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574536) – Nemocnica AGEL Levoča a.s., Probstnerova cesta, Levoča · **84** · 🆕
+- [Hľadáme posilu do nášho tímu na pozícii Lekár/ka pre oddelení Pediatrie v Nemocnica AGEL Levoča a.s.](https://haszno.com/hu/allasok/kulso/574509) – Nemocnica AGEL Levoča a.s., Probstnerova cesta, Levoča · **84** · 🆕
 - [Sestra (m/ž) - Neonatologické oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549857) – Zvolen · **82**
 - [Sestra dennej zmeny Interná JIS (m/ž)Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549531) – Kuzmányho nábrežie, Zvolen · **82**
 
@@ -28,6 +37,12 @@ Haszno Score: **82**/100
 Haszno Score: **69**/100
 
 - [Zubný asistent / Sestra v stomatológii](https://haszno.com/hu/allasok/kulso/566117) – Hlavná 5, Košice · **69**
+
+## Centrum Chuť žiť (EDI Slovensko o.z.) (1)
+
+Haszno Score: **67**/100
+
+- [Psychológ / psychologička](https://haszno.com/hu/allasok/kulso/575008) – Košice · **67**
 
 ## Centrum sociálnych služieb Ľadoveň (1)
 
@@ -71,6 +86,18 @@ Haszno Score: **72**/100
 
 - [Zdravotná sestra (Bc., Mgr., DiS.) – očná ambulancia DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/567266) – Povodská cesta, Dunajská Streda · **72**
 
+## DUOS očná ambulancia - MUDr. Stanislava Bírócziová s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra (Bc., Mgr., DiS.) – očné ambulancie DUOS \| Bratislava, Senec, Stupava](https://haszno.com/hu/allasok/kulso/574751) – Bratislavský kraj · **77**
+
+## FamilyOrtho,s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/574572) – Poliklinika Karlova Ves, Líščie údolie, Bratislava-Karlova Ves-Karlova Ves · **69**
+
 ## FMC - dialyzačné služby, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -89,6 +116,12 @@ Haszno Score: **77**/100
 
 - [Manažér/ka hygieny a kvality stravovacích prevádzok](https://haszno.com/hu/allasok/kulso/546534) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **77**
 
+## Gynsana s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pôrodná asistentka / zdravotná sestra](https://haszno.com/hu/allasok/kulso/574835) – Tomášikova 19081/28b, Ružinov, Bratislava · **77**
+
 ## Kodano.sk s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -100,6 +133,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Zdravotná setra pre pediatrickú ambulanciu](https://haszno.com/hu/allasok/kulso/552395) – Zdravotné stredisko Leopoldov, Ul. 1. mája, Leopoldov · **69**
+
+## LIKAVA - centrum sociálnych služieb (1)
+
+Haszno Score: **66**/100
+
+- [Úseková sestra (M/Ž)](https://haszno.com/hu/allasok/kulso/574760) – Likavka · **66**
 
 ## Manuvia, a. s. (1)
 
@@ -131,6 +170,12 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Zdravotnícky pracovník / zdravotnícka pracovníčka v povolaní sestra](https://haszno.com/hu/allasok/kulso/552581) – Vyšné Hágy, Vysoké Tatry-Vyšné Hágy · **71**
+
+## NATA-DENT s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Sestra do zubnej ambulancie](https://haszno.com/hu/allasok/kulso/574578) – Veľké Zálužie · **75**
 
 ## Nemocnica BORY, a. s. (3)
 
@@ -175,6 +220,12 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Zubný asistent / Zdravotná sestra](https://haszno.com/hu/allasok/kulso/555474) – Drieňová 1g, Bratislava · **64**
+
+## SK Dental TT časť A, s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/574652) – Novomestská 8, Trnava · **67**
 
 ## ŠNOP Bratislava n.o. (1)
 

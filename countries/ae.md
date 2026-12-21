@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-15 open jobs · 12 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+14 open jobs · 12 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,13 +28,12 @@ Haszno Score: **75**/100
 
 - [Senior Customer Engineer Middle East, Oil &amp; Gas](https://haszno.com/hu/allasok/kulso/468478) – United Arab Emirates · remote · **75**
 
-## Binance (3)
+## Binance (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Deputy Regulatory Compliance Officer - ADGM](https://haszno.com/hu/allasok/kulso/491998) – United Arab Emirates · remote · **82**
 - [MLRO - ADGM](https://haszno.com/hu/allasok/kulso/443394) – United Arab Emirates · remote · **75**
-- [Senior Talent Acquisition Specialist (Corporate)](https://haszno.com/hu/allasok/kulso/367795) – United Arab Emirates · remote · **75**
 
 ## Collibra (1)
 

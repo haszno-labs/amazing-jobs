@@ -1,8 +1,19 @@
 # Tatabánya · Hungary – Magyarország
 
-17 open jobs · 17 companies · Haszno Score 77/100
+19 open jobs · 19 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Pannon Work Iskolaszövetkezet – Tatabánya · **85** · 🆕
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Delego Szemelyzeti Szolgáltató Kft. – Tatabánya · **78** · 🆕
+
+## Delego Szemelyzeti Szolgáltató Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **78** · 🆕
 
 ## Graboplast Zrt. (1)
 
@@ -51,6 +62,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Ingatlanszakértő](https://haszno.com/hu/allasok/kulso/212970) – Tatabánya · **70**
+
+## Pannon Work Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **85** · 🆕
 
 ## Pepco Hungary Kft. (1)
 

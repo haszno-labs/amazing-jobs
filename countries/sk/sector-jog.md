@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-9 open jobs · 7 companies · Haszno Score 71/100
+10 open jobs · 8 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **66**/100
 Haszno Score: **60**/100
 
 - [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **60**
+
+## BTCS Slovakia s. r. o. (1)
+
+Haszno Score: **72**/100
+
+- [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **72**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 

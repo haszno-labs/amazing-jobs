@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-30 open jobs · 23 companies · Haszno Score 78/100
+37 open jobs · 27 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,6 +40,12 @@ Haszno Score: **82**/100
 
 - [Elektromontér (ka) - (pre ŽSR)](https://haszno.com/hu/allasok/kulso/566325) – Košický kraj · **82**
 
+## Goldrein Plus s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Objektový vedúci - Michalovce, Trebišov, Sobrance (invalidný dôchodca/dôchodkyňa)](https://haszno.com/hu/allasok/kulso/574918) – Košický kraj · **75**
+
 ## Hycory, s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -52,6 +58,12 @@ Haszno Score: **84**/100
 
 - [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553565) – Prešovský kraj, Košický kraj · **84**
 
+## Kofola a.s. (1)
+
+Haszno Score: **80**/100
+
+- [Obchodný zástupca/obchodná zástupkyňa Gastro Poprad, Spišský Štvrtok, Spišská Nová Ves, Rožňava a okolie](https://haszno.com/hu/allasok/kulso/574697) – Prešovský kraj, Košický kraj · **80**
+
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
 Haszno Score: **73**/100
@@ -61,9 +73,9 @@ Haszno Score: **73**/100
 
 ## LUTO Group SK, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Tím líder výroby](https://haszno.com/hu/allasok/kulso/553905) – Košický kraj · **82**
+- [Tím líder výroby](https://haszno.com/hu/allasok/kulso/553905) – Košický kraj · **84**
 
 ## Manuvia, a. s. (3)
 
@@ -72,6 +84,12 @@ Haszno Score: **71**/100
 - [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **71**
 - [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **71**
 - [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **71**
+
+## MIVA Market, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný zástupca/Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/574601) – Prešovský kraj, Košický kraj · **69**
 
 ## MULLDEX s.r.o. (2)
 
@@ -85,6 +103,15 @@ Haszno Score: **81**/100
 Haszno Score: **79**/100
 
 - [Servisný technik/Servisná technička - TN/KE kraj](https://haszno.com/hu/allasok/kulso/566474) – Trenčiansky kraj, Košický kraj · **79**
+
+## PETROSTAV SK s.r.o. (4)
+
+Haszno Score: **80**/100
+
+- [Pozor vodič/ka C a E – pripoj sa k NÁM!](https://haszno.com/hu/allasok/kulso/574905) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
+- [Strojník/strojníčka pásového rýpadla](https://haszno.com/hu/allasok/kulso/574902) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
+- [Majster STL/VTL plynovodov (m+ž)](https://haszno.com/hu/allasok/kulso/574888) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
+- [Stavbyvedúci plynárenských stavieb (STL / VTL)](https://haszno.com/hu/allasok/kulso/574876) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
 
 ## Pharmonia s.r.o. (1)
 
@@ -106,9 +133,9 @@ Haszno Score: **84**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **82**
+- [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **84**
 
 ## Reinter s.r.o. (1)
 
@@ -130,9 +157,9 @@ Haszno Score: **76**/100
 
 ## TRIGON Consulting s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Obchodný zástupca pre východné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567209) – Prešovský kraj, Košický kraj · **78**
+- [Obchodný zástupca pre východné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567209) – Prešovský kraj, Košický kraj · **80**
 
 ## VEDOS, s.r.o. (4)
 

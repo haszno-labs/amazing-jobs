@@ -1,12 +1,8 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+18 open jobs · 15 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Mikro Roll Kft. – Szekszárd · **78** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -68,7 +64,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **78** · 🆕
+- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **78**
 
 ## Obi Hungary Retail Kft. (1)
 

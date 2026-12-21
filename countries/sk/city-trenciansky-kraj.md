@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-49 open jobs · 13 companies · Haszno Score 72/100
+51 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **80**/100
 Haszno Score: **77**/100
 
 - [Servisný technik v Žiline (m/ž)](https://haszno.com/hu/allasok/kulso/556492) – Žilinský kraj, Trenčiansky kraj · **77**
+
+## ČSOB Finančná skupina (1)
+
+Haszno Score: **76**/100
+
+- [Vzťahový manažér pre externé siete - ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/574640) – Bratislavský kraj, Trenčiansky kraj · **76**
 
 ## FOKUS očná optika, a.s. (2)
 
@@ -87,6 +93,12 @@ Haszno Score: **70**/100
 - [Špecialista/ Špecialistka kvality](https://haszno.com/hu/allasok/kulso/542886) – Trenčiansky kraj · **74**
 - [Elektrokonštruktér/ Elektrokonštruktérka](https://haszno.com/hu/allasok/kulso/541454) – Trenčiansky kraj · **74**
 
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/574597) – Trenčiansky kraj · **82**
+
 ## PRIMACLIMA, a.s. (1)
 
 Haszno Score: **80**/100
@@ -95,9 +107,9 @@ Haszno Score: **80**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **77**
+- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **79**
 
 ## Sociálna poisťovňa, ústredie (1)
 

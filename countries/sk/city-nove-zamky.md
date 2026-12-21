@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-16 open jobs · 15 companies · Haszno Score 76/100
+19 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,6 +40,12 @@ Haszno Score: **72**/100
 
 - [Zástupca/Zástupkyňa vedúcej v nocľahárni a útulku v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/566431) – Považská 24, Pri Bani, Nové Zámky · **72**
 
+## GASTRO - HAAL, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **75**
+
 ## MERKURY SHOP s.r.o. (1)
 
 Haszno Score: **82**/100
@@ -59,17 +65,29 @@ Haszno Score: **72**/100
 
 - [Lekár/ka v odbernom centre Nové Zámky](https://haszno.com/hu/allasok/kulso/566279) – Nové Zámky · **72**
 
+## NELAPEK s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Nočný vrátnik](https://haszno.com/hu/allasok/kulso/574580) – Vinohrady 9727/3D, Pri Bani, Nové Zámky · **68**
+
 ## NEW YORKER Slovakia, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **78**
+- [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **80**
 
 ## PEKAREŇ JURAJ OREMUS spol. s r.o. (1)
 
 Haszno Score: **71**/100
 
 - [Expedient / Plánovač výroby](https://haszno.com/hu/allasok/kulso/566019) – Nové Zámky · **71**
+
+## Peter Szkokan (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme spoľahlivého administratívneho pracovníka do dynamického tímu](https://haszno.com/hu/allasok/kulso/574705) – Nové Zámky · **71**
 
 ## SLOVCLEAN a.s. (1)
 

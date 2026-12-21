@@ -1,8 +1,14 @@
 # Malacky · Slovakia – Szlovákia
 
-20 open jobs · 14 companies · Haszno Score 73/100
+22 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## A-Centrum (1)
+
+Haszno Score: **66**/100
+
+- [Hlavný kuchár,ka](https://haszno.com/hu/allasok/kulso/575011) – Brnianska 4, Malacky · **66**
 
 ## Adriána Hmiráková (1)
 
@@ -36,6 +42,12 @@ Haszno Score: **77**/100
 Haszno Score: **62**/100
 
 - [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **62**
+
+## Forbo Siegling s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/Asistentka prepravných dokumentov](https://haszno.com/hu/allasok/kulso/574722) – Malacky · **77**
 
 ## IDEAL Automotive Malacky, s. r. o. (2)
 

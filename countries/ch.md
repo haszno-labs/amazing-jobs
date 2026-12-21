@@ -1,15 +1,13 @@
 # Switzerland – Svájc
 
-92 open jobs · 19 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+91 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – CXC – Switzerland · **61** · 🆕
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – adesso Schweiz AG – Switzerland · **76** · 🆕
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Cloudflare – Switzerland · **75** · 🆕
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Nestlé – Elvetia · **74** · 🆕
 
 ## ABB (8)
 
@@ -48,7 +46,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **75** · 🆕
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **75**
 
 ## CXC (1)
 
@@ -62,17 +60,11 @@ Haszno Score: **75**/100
 
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **75**
 
-## Eth (1)
-
-Haszno Score: **70**/100
-
-- [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/375234) – Zurich · **70**
-
 ## Keyrock (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **83**
+- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **81**
 
 ## Nestlé (15)
 
@@ -92,7 +84,7 @@ Haszno Score: **75**/100
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **74** · 🆕
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **74**
 
 ## Roche (26)
 

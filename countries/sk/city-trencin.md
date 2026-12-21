@@ -1,8 +1,14 @@
 # Trenčín · Slovakia – Szlovákia
 
-42 open jobs · 31 companies · Haszno Score 75/100
+47 open jobs · 35 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Akebono Brake Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/574810) – Trenčín · **69**
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -28,11 +34,23 @@ Haszno Score: **79**/100
 
 - [Elektrikár / Elektromontér – stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/554646) – Trenčín · **79**
 
+## FINES, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **77**
+
 ## FOKUS očná optika, a.s. (1)
 
 Haszno Score: **84**/100
 
 - [Asistent/ Asistentka predaja - FOKUS očná optika, Trenčín](https://haszno.com/hu/allasok/kulso/556717) – Trenčín · **84**
+
+## GRANDIAN, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Koordinátor klientských zmien](https://haszno.com/hu/allasok/kulso/574569) – Trenčín · **69**
 
 ## Green Renewable Energy Company j.s.a. (4)
 
@@ -67,10 +85,11 @@ Haszno Score: **73**/100
 
 - [Pracovník vo výrobe - galvanizér](https://haszno.com/hu/allasok/kulso/567211) – Trenčín · **73**
 
-## Lepšia Práca (1)
+## Lepšia Práca (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
+- [Špecialista pre predaj a kontakt so zákazníkmi pre Trenčiansky kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/574748) – Bratislavská 31, Zlatovce, Trenčín · **71**
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/557045) – Vysokoškolákov 6, Trenčín · **76**
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
@@ -101,9 +120,9 @@ Haszno Score: **64**/100
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Müller - Hlavný pokladník/čka asistent/ka predaja - oddelenie Drogérie](https://haszno.com/hu/allasok/kulso/547522) – Trenčín · **72**
+- [Müller - Hlavný pokladník/čka asistent/ka predaja - oddelenie Drogérie](https://haszno.com/hu/allasok/kulso/547522) – Trenčín · **74**
 
 ## Penta Bank, a. s. (1)
 
@@ -186,6 +205,12 @@ Haszno Score: **81**/100
 - [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **82**
 - [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **80**
 - [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **80**
+
+## VALAKO s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Barman/čašník (m/ž) - brigádnik (m/ž)](https://haszno.com/hu/allasok/kulso/574557) – OC MAX Trenčín, Gen. M. R. Štefánika, Trenčín · **75**
 
 ## WELL IN s.r.o. (1)
 

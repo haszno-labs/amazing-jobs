@@ -1,6 +1,6 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-26 open jobs · 16 companies · Haszno Score 77/100
+27 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,10 +10,11 @@ Haszno Score: **82**/100
 
 - [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/546752) – Dunajská Streda · **82**
 
-## DEICHMANN-OBUV SK s.r.o. (1)
+## DEICHMANN-OBUV SK s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **70**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **72**
 
 ## DUNEA, a.s. (2)

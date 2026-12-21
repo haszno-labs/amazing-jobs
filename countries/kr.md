@@ -1,11 +1,13 @@
 # South Korea – Dél-Korea
 
-10 open jobs · 9 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+12 open jobs · 10 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – Precision Medicine Group – South Korea · remote · **83** · 🆕
+- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – Precision Medicine Group – South Korea · remote · **83** · 🆕
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – GitLab – South Korea · remote · **83** · 🆕
 
 ## Duolingo (1)
@@ -43,6 +45,13 @@ Haszno Score: **61**/100
 Haszno Score: **66**/100
 
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/376462) – South Korea · remote · **66**
+
+## Precision Medicine Group (2)
+
+Haszno Score: **83**/100
+
+- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **83** · 🆕
+- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **83** · 🆕
 
 ## Prointegrate (1)
 

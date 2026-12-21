@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T01:32:08.721Z</updated>
+  <updated>2026-12-21T07:50:30.873Z</updated>
+  <entry>
+    <title>Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž) – SALESIANER MIETTEX s. r. o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/574504</id>
+    <link href="https://haszno.com/hu/allasok/kulso/574504"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Bratislavský kraj, Rakúsko · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>DevOps Engineer (f/m/d) – MYFLEXBOX Austria GmbH</title>
     <id>https://haszno.com/hu/allasok/kulso/569271</id>
@@ -117,6 +125,14 @@
     <published>2026-12-20T01:07:29.000Z</published>
     <updated>2026-12-20T01:07:29.000Z</updated>
     <summary>Austria · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Chyžná/ý v hoteli vo Viedni – MB cleaning &amp; Services, s. r. o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/574574</id>
+    <link href="https://haszno.com/hu/allasok/kulso/574574"/>
+    <published>2026-12-20T00:00:00.000Z</published>
+    <updated>2026-12-20T00:00:00.000Z</updated>
+    <summary>Viedeň, Rakúsko · Haszno Score 69/100</summary>
   </entry>
   <entry>
     <title>Cloud Security Engineer (f/m/d) – ecosio</title>
@@ -389,21 +405,5 @@
     <published>2026-12-17T22:05:26.000Z</published>
     <updated>2026-12-17T22:05:26.000Z</updated>
     <summary>Austria · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Bäcker im Verkauf (m/w/d), 35 Std./Woche, IM33 – SPAR Österreich</title>
-    <id>https://haszno.com/hu/allasok/kulso/546473</id>
-    <link href="https://haszno.com/hu/allasok/kulso/546473"/>
-    <published>2026-12-17T22:00:15.000Z</published>
-    <updated>2026-12-17T22:00:15.000Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Verkäufer Allrounder (m/w/d) 25-38,5 Std./Wo - SPAR… – SPAR Österreich</title>
-    <id>https://haszno.com/hu/allasok/kulso/546474</id>
-    <link href="https://haszno.com/hu/allasok/kulso/546474"/>
-    <published>2026-12-17T21:50:28.000Z</published>
-    <updated>2026-12-17T21:50:28.000Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
   </entry>
 </feed>

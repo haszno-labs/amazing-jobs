@@ -1,16 +1,15 @@
 # Veszprém · Hungary – Magyarország
 
-30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+29 open jobs · 24 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Valeo Auto Electric Magyarország Kft. – Veszprém · **81** · 🆕
 - [Belföldi fuvarszervező](https://haszno.com/hu/allasok/kulso/546317) – Persped Kft. – Veszprém · **78** · 🆕
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – E On Eszak Dunantuli Aramhalozati Zrt. – Veszprém · **81** · 🆕
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Valeo Auto Electric Magyarország Kft. – Veszprém · **81** · 🆕
-- [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Jost Hungaria Kft. – Veszprém · **81** · 🆕
 
 ## Balluff Elektronika Kft. (1)
 
@@ -26,9 +25,9 @@ Haszno Score: **71**/100
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **78**
+- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **73**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **81** · 🆕
+- [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **81**
 - [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **81**
 
 ## Kfc (1)
@@ -121,12 +120,6 @@ Haszno Score: **78**/100
 Haszno Score: **85**/100
 
 - [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **85**
-
-## Savencia F D Hu Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/383838) – Veszprém · **73**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

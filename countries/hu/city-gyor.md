@@ -1,20 +1,22 @@
 # Győr · Hungary – Magyarország
 
-56 open jobs · 43 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+58 open jobs · 44 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Off Highway Hungary Kft. – Győr · **81** · 🆕
 - [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Dana Hungary Gyártó Kft. Pt – Győr · **78** · 🆕
 - [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Off Highway Hungary Kft. – Győr · **81** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **76**
+- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **81**
 - [Junior Product Manager (Weller)](https://haszno.com/hu/allasok/kulso/316031) – Győr · **78**
 
 ## Arrabona Burger Kft. (1)
@@ -47,6 +49,13 @@ Haszno Score: **85**/100
 Haszno Score: **78**/100
 
 - [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/341112) – Győr · **78**
+
+## Borondy Zsuzsanna Erzsebet (2)
+
+Haszno Score: **73**/100
+
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73** · 🆕
+- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **73** · 🆕
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
@@ -118,10 +127,10 @@ Haszno Score: **85**/100
 
 ## Intersnack Magyarország Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **78**
-- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **81**
+- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **80**
+- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **83**
 
 ## Kfc (1)
 
@@ -161,9 +170,9 @@ Haszno Score: **81**/100
 
 ## Mateco Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **78**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **73**
 
 ## Matusz Vad Zrt. (2)
 

@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-60 open jobs · 54 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+61 open jobs · 55 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,9 +35,9 @@ Haszno Score: **76**/100
 
 ## Blackrock Hungary Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/417678) – Hungary · **68**
+- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/417678) – Hungary · **70**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
@@ -53,9 +53,15 @@ Haszno Score: **76**/100
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **73**
+- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **78**
+
+## Byborg Enterprises (1)
+
+Haszno Score: **80**/100
+
+- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **80**
 
 ## Chargeblast (1)
 
@@ -187,9 +193,9 @@ Haszno Score: **78**/100
 
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **80**
+- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **85**
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
@@ -199,9 +205,9 @@ Haszno Score: **75**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **80**
+- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **83**
 
 ## Metro Kereskedelmi Kft. (1)
 
@@ -284,9 +290,9 @@ Haszno Score: **74**/100
 
 ## Tmf Magyarország Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **78**
+- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **83**
 - [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **81**
 
 ## Unicredit Bank Zrt. (1)
@@ -334,6 +340,6 @@ Haszno Score: **84**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **73**
+- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **75**

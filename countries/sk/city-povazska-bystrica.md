@@ -1,6 +1,6 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-32 open jobs · 16 companies · Haszno Score 75/100
+34 open jobs · 17 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,6 +20,13 @@ Haszno Score: **85**/100
 Haszno Score: **67**/100
 
 - [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **67**
+
+## DRB Dongil Rubber Belt Slovakia, s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [Elektrotechnik / Elektrotechnička na oddelení údržby (m/ž)](https://haszno.com/hu/allasok/kulso/574642) – Robotnícka, Považská Bystrica · **78**
+- [Mechanik / mechanička strojov a zariadení](https://haszno.com/hu/allasok/kulso/574639) – Robotnícka, Považská Bystrica · **78**
 
 ## ICT industrial construction technologies s. r. o. (1)
 

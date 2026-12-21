@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-46 open jobs · 23 companies · Haszno Score 78/100
+45 open jobs · 23 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,13 +55,12 @@ Haszno Score: **73**/100
 
 - [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **73**
 
-## Mads Marton Aron Iskolaszövetkezet (3)
+## Mads Marton Aron Iskolaszövetkezet (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **85**
 - [Gyorséttermi diákmunka a KFC-ben - Budaörs Tesco](https://haszno.com/hu/allasok/kulso/450796) – Budaörs · **80**
-- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/383802) – Budaörs · **78**
 
 ## Magnaindustrial Építő és Szereloipari Kft. (2)
 
@@ -115,10 +114,10 @@ Haszno Score: **73**/100
 
 ## Obi Hungary Retail Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/316142) – Budaörs · **76**
-- [Osztályvezető - Budaörs](https://haszno.com/hu/allasok/kulso/316141) – Budaörs · **76**
+- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/316142) – Budaörs · **73**
+- [Osztályvezető - Budaörs](https://haszno.com/hu/allasok/kulso/316141) – Budaörs · **73**
 
 ## Porsche Hungaria Kereskedelmi Kft. (2)
 
@@ -135,13 +134,13 @@ Haszno Score: **83**/100
 
 ## Tesco Global Zrt. (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **85**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **85**
 - [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **83**
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **83**
-- [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **83**
+- [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **78**
 
 ## Trenkwalder (1)
 
