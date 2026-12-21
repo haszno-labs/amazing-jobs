@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-57 open jobs · 44 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+61 open jobs · 48 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,6 +86,12 @@ Haszno Score: **73**/100
 
 - [Pracovník/pracovníčka SBS - Martin](https://haszno.com/hu/allasok/kulso/591906) – Lidl, Dúbravca, Košúty, Martin · **73**
 
+## Ferrata s. r. o. (1)
+
+Haszno Score: **59**/100
+
+- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **59**
+
 ## FRANCESCA CREATION, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -117,6 +123,12 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Ekonomicko-administratívny pracovník](https://haszno.com/hu/allasok/kulso/566423) – Kollárova, Martin · **64**
+
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Martin](https://haszno.com/hu/allasok/kulso/594445) – Martin · **71**
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
@@ -221,6 +233,18 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **71**
+
+## UNIKOB Martin s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **72**
+
+## Univerzitná nemocnica Martin (1)
+
+Haszno Score: **66**/100
+
+- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **66**
 
 ## Útvar hlavného architekta mesta Martin (1)
 

@@ -1,6 +1,6 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-71 open jobs · 39 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+81 open jobs · 45 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,10 +35,11 @@ Haszno Score: **72**/100
 
 - [Pracovník na výrobu hliníkových okien](https://haszno.com/hu/allasok/kulso/591663) – Dunajská Streda · **72**
 
-## BILLA s.r.o. (2)
+## BILLA s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
+- [Brigádnik (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/595207) – Dunajská Streda · **77**
 - [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/587059) – Dunajská Streda · **82** · 🆕
 - [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/546752) – Dunajská Streda · **82**
 
@@ -64,10 +65,18 @@ Haszno Score: **71**/100
 - [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **70**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **72**
 
-## DUNEA, a.s. (5)
+## DS-CAR s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Špecialista na predaj úžitkových vozidiel Volkswagen](https://haszno.com/hu/allasok/kulso/594606) – Istvána Gyurcsóa, Dunajská Streda · **74**
+
+## DUNEA, a.s. (7)
 
 Haszno Score: **80**/100
 
+- [Vážnik - expedient (m/ž)](https://haszno.com/hu/allasok/kulso/594694) – Dunajská Streda · **79**
+- [Kontrolór kvality potravín (m/ž)](https://haszno.com/hu/allasok/kulso/594626) – Dunajská Streda · **79**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592113) – Dunajská Streda · **77**
 - [Skladník / Skladníčka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/588421) – Dunajská Streda · **77**
 - [Farmár (m/ž)](https://haszno.com/hu/allasok/kulso/576884) – Dunajská Streda · **80**
@@ -131,6 +140,13 @@ Haszno Score: **76**/100
 
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/545048) – Dunajská Streda · **76**
 
+## Lekárne Dr.Max (2)
+
+Haszno Score: **71**/100
+
+- [Farmaceutický/á laborant/ka - Dunajská Streda](https://haszno.com/hu/allasok/kulso/595143) – Dunajská Streda · **71**
+- [Farmaceut/ka - Dunajská Streda](https://haszno.com/hu/allasok/kulso/595141) – Dunajská Streda · **71**
+
 ## LUTO Group SK, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -161,6 +177,12 @@ Haszno Score: **62**/100
 
 - [McDonald's Crew](https://haszno.com/hu/allasok/kulso/555197) – Dunajská Streda · **62**
 
+## MenkynaPartners Management Consulting, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [IT Manager](https://haszno.com/hu/allasok/kulso/595181) – Dunajská Streda · **77**
+
 ## MERKURY SHOP s.r.o. (2)
 
 Haszno Score: **81**/100
@@ -186,11 +208,23 @@ Haszno Score: **76**/100
 - [Inžinier/ka kvality (Quality Engineer)](https://haszno.com/hu/allasok/kulso/554775) – Dunajská Streda · **76**
 - [Profesionálny vodič na rozvoz tovaru](https://haszno.com/hu/allasok/kulso/544597) – Dunajská Streda · **76**
 
+## O.K. SHOOTING Security, s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovník / pracovníčka SBS - Dunajská Streda](https://haszno.com/hu/allasok/kulso/594514) – Galantská cesta, Dunajská Streda · **73**
+
 ## PERSONALITY, s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Chief Accoutant pre výrobno - obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/585073) – Dunajská Streda · **79**
+
+## Primelex s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Montážny pracovník/pracovníčka na stavby (Dunajská Streda)](https://haszno.com/hu/allasok/kulso/594866) – Dunajská Streda · **74**
 
 ## RECARO Aircraft Seating (2)
 
@@ -213,6 +247,12 @@ Haszno Score: **79**/100
 - [Manufacturing engineer- Mechanical f/m](https://haszno.com/hu/allasok/kulso/582457) – Viedenska Cesta 1, Dunajská Streda · **77**
 - [Manufacturing Engineer- Electrical f/m](https://haszno.com/hu/allasok/kulso/581962) – Dunajská Streda · **80**
 - [Incoming Inspection Specialist F/M](https://haszno.com/hu/allasok/kulso/575749) – Dunajská Streda · **80**
+
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Dunajská Streda - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594984) – Dunajská Streda · **79**
 
 ## Spojená škola, Gyulu Szabóa 21, Dunajská Streda (2)
 

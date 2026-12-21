@@ -1,6 +1,6 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-94 open jobs · 35 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+105 open jobs · 40 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,6 +13,12 @@
 Haszno Score: **72**/100
 
 - [Pracovník výroby – čistá práca bez praxe](https://haszno.com/hu/allasok/kulso/576859) – Považská Bystrica · **72**
+
+## CROMATOP, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **72**
 
 ## Danfoss Power Solutions a.s. (10)
 
@@ -88,13 +94,16 @@ Haszno Score: **67**/100
 
 - [Hľadáme do tímu nového kolegu\: skladník - predajca](https://haszno.com/hu/allasok/kulso/585771) – Považská Bystrica · **67**
 
-## IMC Slovakia s.r.o. (3)
+## IMC Slovakia s.r.o. (6)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Konštruktér/konštruktérka strojárstvo](https://haszno.com/hu/allasok/kulso/585596) – Šebešťanová 255, Považská Bystrica · **75**
-- [Práca pre skúseného operátora/operátorku CNC frézovania v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/585585) – Šebešťanová 255, Považská Bystrica · **75**
-- [Obsluha ohraňovacieho lisu – stabilná práca bez nočných zmien !](https://haszno.com/hu/allasok/kulso/576614) – Šebešťanová 255, Považská Bystrica · **78**
+- [Hľadáme CNC sústružníka](https://haszno.com/hu/allasok/kulso/595319) – Šebešťanová 255, Považská Bystrica · **77**
+- [Skúsený CNC alebo klasický frézar/frézarka - stabilná práca](https://haszno.com/hu/allasok/kulso/595314) – Šebešťanová 255, Považská Bystrica · **77**
+- [Zvárač/zváračka s ubytovaním alebo príspevkom na dopravu!](https://haszno.com/hu/allasok/kulso/594622) – Šebešťanová 255, Považská Bystrica · **77**
+- [Konštruktér/konštruktérka strojárstvo](https://haszno.com/hu/allasok/kulso/585596) – Šebešťanová 255, Považská Bystrica · **77**
+- [Práca pre skúseného operátora/operátorku CNC frézovania v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/585585) – Šebešťanová 255, Považská Bystrica · **77**
+- [Obsluha ohraňovacieho lisu – stabilná práca bez nočných zmien !](https://haszno.com/hu/allasok/kulso/576614) – Šebešťanová 255, Považská Bystrica · **80**
 
 ## J. Kuruc - DYNAX, s.r.o. (1)
 
@@ -108,6 +117,18 @@ Haszno Score: **75**/100
 
 - [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/566294) – Robotnícka, Považská Bystrica · **75**
 
+## KMT Group, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Skladník/skladníčka - manipulant/ka - práca na 1 zmenu](https://haszno.com/hu/allasok/kulso/595338) – Dolný Moštenec 259, Považská Bystrica · **66**
+
+## Koruna, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Predavač/pokladník - predavačka/pokladníčka KORUNA Považská Bystrica](https://haszno.com/hu/allasok/kulso/595004) – Laca Novomeského, Považská Bystrica · **69**
+
 ## KRP, s.r.o. (4)
 
 Haszno Score: **75**/100
@@ -116,6 +137,13 @@ Haszno Score: **75**/100
 - [CNC sústružník - nastavovač m/ž](https://haszno.com/hu/allasok/kulso/588476) – Robotnícka, Považská Bystrica · **75**
 - [Servisný technik CNC strojov m/ž](https://haszno.com/hu/allasok/kulso/588473) – Robotnícka, Považská Bystrica · **75**
 - [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **76**
+
+## ManpowerGroup Slovensko s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Inžinier/Inžinierka údržby](https://haszno.com/hu/allasok/kulso/595348) – Považská Bystrica · **79**
+- [Špecialista/Špecialistka optimalizácie výrobných procesov](https://haszno.com/hu/allasok/kulso/594567) – Považská Bystrica · **79**
 
 ## Manuvia, a. s. (1)
 
@@ -129,6 +157,12 @@ Haszno Score: **68**/100
 
 - [CNC frézar/ka - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/588112) – Robotnícka 4539, Považská Bystrica · **69**
 - [TIG / MIG Zvárač/ka zákazková výroba - dvojzmenná práca](https://haszno.com/hu/allasok/kulso/585077) – Považská Bystrica · **67**
+
+## MB idea SK, s. r. o. (1)
+
+Haszno Score: **68**/100
+
+- [Senior CAD Engineer – CATIA](https://haszno.com/hu/allasok/kulso/595061) – Považská Bystrica · **68**
 
 ## MD-MAX s. r. o. (1)
 
@@ -217,13 +251,15 @@ Haszno Score: **73**/100
 - [Manažér pre techniku a logistiku (m/ž)](https://haszno.com/hu/allasok/kulso/548950) – Považská Bystrica · **74**
 - [Obchodný manažér so strojárskym vzdelaním (m/ž)](https://haszno.com/hu/allasok/kulso/548948) – Robotnícka 1, Považská Bystrica · **74**
 
-## ŠČOTKA, a.s. (3)
+## ŠČOTKA, a.s. (5)
 
 Haszno Score: **80**/100
 
-- [Vedúci stavebného oddelenia/Vedúca stavebného oddelenia](https://haszno.com/hu/allasok/kulso/579136) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **80**
-- [Montážnik oceľových konštrukcií/Montážnica oceľových konštrukcií](https://haszno.com/hu/allasok/kulso/576838) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **80**
-- [Zvárač CO2/Zváračka CO2](https://haszno.com/hu/allasok/kulso/576356) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **80**
+- [Údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/595092) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **79**
+- [Prevádzkový a obchodný riaditeľ/Prevádzková a obchodná riaditeľka](https://haszno.com/hu/allasok/kulso/595057) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **77**
+- [Vedúci stavebného oddelenia/Vedúca stavebného oddelenia](https://haszno.com/hu/allasok/kulso/579136) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **82**
+- [Montážnik oceľových konštrukcií/Montážnica oceľových konštrukcií](https://haszno.com/hu/allasok/kulso/576838) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **82**
+- [Zvárač CO2/Zváračka CO2](https://haszno.com/hu/allasok/kulso/576356) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **82**
 
 ## SOLID LIGAS s.r.o. (1)
 

@@ -1,8 +1,12 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-32 open jobs · 20 companies · Haszno Score 74/100
+35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Železnice Slovenskej republiky – Dolný Kubín · **76** · 🆕
 
 ## ARRIVA (1)
 
@@ -81,10 +85,11 @@ Haszno Score: **66**/100
 
 - [Strojárenský robotník/Strojárska robotníčka 3; Galvanizér/Galvanizérka 3](https://haszno.com/hu/allasok/kulso/585172) – MAHLE Engine Components Slovakia s.r.o., Nábrežie Oravy, Mokraď, Dolný Kubín · **66**
 
-## ManpowerGroup Slovensko s.r.o. (1)
+## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
+- [Plánovač/ Plánovačka výroby](https://haszno.com/hu/allasok/kulso/594853) – Dolný Kubín · **77**
 - [Špecialista/Špecialistka finančného controllingu](https://haszno.com/hu/allasok/kulso/574590) – Dolný Kubín · **84**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
@@ -124,10 +129,11 @@ Haszno Score: **72**/100
 
 - [Poradca zákazníckeho centra Dolný Kubín (m/ž)](https://haszno.com/hu/allasok/kulso/555889) – Dolný Kubín · **72**
 
-## TRANSFER \| Personálna agentúra (1)
+## TRANSFER \| Personálna agentúra (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
+- [Práca v Dolnom Kubíne\: Operátor/ka výroby, mzda 1350 + dochádzkový bonus 100 € ...](https://haszno.com/hu/allasok/kulso/595019) – Dolný Kubín · **67**
 - [Práca v automotive – zarob až 1 350 € a získaj extra bonusy!](https://haszno.com/hu/allasok/kulso/557051) – Dolný Kubín · **72**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
@@ -135,3 +141,9 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Osobný poradca/poradkyňa klienta Dolný Kubín](https://haszno.com/hu/allasok/kulso/581946) – Dolný Kubín · **76**
+
+## Železnice Slovenskej republiky (1)
+
+Haszno Score: **76**/100
+
+- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Dolný Kubín · **76** · 🆕

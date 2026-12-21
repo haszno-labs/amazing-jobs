@@ -123,9 +123,9 @@ Haszno Score: **53**/100
 
 ## Hp Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **73**
+- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **71**
 
 ## ITS Kft. (1)
 
@@ -190,10 +190,10 @@ Haszno Score: **76**/100
 
 ## Obsitos Clean Team Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **74**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **74**
 
 ## Profi Risk Consulting Kft. (1)
 

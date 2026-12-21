@@ -1308,10 +1308,10 @@ Haszno Score: **73**/100
 
 ## Global App Testing (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Remote QA Tester\: Catch the Bugs Before Your Users Do (Flexible Hours)](https://haszno.com/hu/allasok/kulso/394051) – Hungary · remote · **70**
-- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/327541) – Hungary · remote · **76**
+- [Remote QA Tester\: Catch the Bugs Before Your Users Do (Flexible Hours)](https://haszno.com/hu/allasok/kulso/394051) – Hungary · remote · **68**
+- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/327541) – Hungary · remote · **74**
 
 ## Global Assistance Zrt. (1)
 
@@ -1693,10 +1693,10 @@ Haszno Score: **75**/100
 
 ## Istroseed Zrt. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **73**
-- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **73**
+- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **71**
+- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **71**
 
 ## ITC WORLDWIDE (1)
 
@@ -1768,9 +1768,9 @@ Haszno Score: **73**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **58**
+- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **61**
 
 ## Kazincbarcikai Tankerületi Központ (1)
 
@@ -1949,12 +1949,13 @@ Haszno Score: **69**/100
 - [Bérszámfejtő - Teljes-vagy részmunkaidő](https://haszno.com/hu/allasok/kulso/349580) – Hungary · **73**
 - [Jövedéki és Vámügyintéző](https://haszno.com/hu/allasok/kulso/300328) – Hungary · **65**
 
-## Kraken (2)
+## Kraken (3)
 
 Haszno Score: **69**/100
 
-- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **68**
-- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **70**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **72**
+- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **66**
+- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **68**
 
 ## Kramp (1)
 
@@ -2471,12 +2472,12 @@ Haszno Score: **62**/100
 
 ## Nagarro (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **83**
 - [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**
 - [Senior SAP SD Consultant with German](https://haszno.com/hu/allasok/kulso/228295) – Hungary · remote · **78**
-- [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **74**
+- [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **70**
 - [SAP PS Consultant with German](https://haszno.com/hu/allasok/kulso/58446) – Hungary · remote · **67**
 - [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/2664) – Hungary · remote · **72**
 - [SAP QM Consultant](https://haszno.com/hu/allasok/kulso/2143) – Hungary · remote · **70**
@@ -2835,9 +2836,9 @@ Haszno Score: **72**/100
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **66**
+- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **69**
 
 ## Prodiák Iskolaszövetkezet (7)
 
@@ -3315,10 +3316,11 @@ Haszno Score: **78**/100
 
 - [(German/Italian/Polish/Portuguese/French Speaking(any one language)) Order Management Specialist](https://haszno.com/hu/allasok/kulso/416123) – Hungary · remote · **78**
 
-## St Trinity Property Group (1)
+## St Trinity Property Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **76**
 - [Director of Business Development – Luxury Travel, Tourism &amp; Hospitality](https://haszno.com/hu/allasok/kulso/464361) – Hungary · remote · **71**
 
 ## Stanley Black &amp; Decker (1)

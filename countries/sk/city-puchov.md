@@ -1,6 +1,6 @@
 # Púchov · Slovakia – Szlovákia
 
-16 open jobs · 8 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+18 open jobs · 10 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,11 +34,23 @@ Haszno Score: **64**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **64**
 
+## FUTURUM, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Rádiologický asistent pre pracovisko Magnetickej rezonancie](https://haszno.com/hu/allasok/kulso/595157) – Púchov · **77**
+
 ## GIMA PLUS s.r.o. (1)
 
 Haszno Score: **72**/100
 
 - [Účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/582263) – Svätoplukova 1015, Púchov · **72**
+
+## LAMA SK a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Bezpečnostný pracovník na obchodné prevádzky Púchov](https://haszno.com/hu/allasok/kulso/595000) – Púchov · **69**
 
 ## Leadec s. r. o. (3)
 

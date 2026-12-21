@@ -1,8 +1,14 @@
 # Barca · Slovakia – Szlovákia
 
-16 open jobs · 7 companies · Haszno Score 72/100
+18 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## DACHSER Slovakia a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Referent zákazníckeho servisu - pobočka Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/594258) – DACHSER Slovakia a.s., K letisku, Barca · **69**
 
 ## Direct Parcel Distribution SK s.r.o. (1)
 
@@ -15,6 +21,12 @@ Haszno Score: **74**/100
 Haszno Score: **64**/100
 
 - [Strojník, operátor lisu](https://haszno.com/hu/allasok/kulso/585242) – Barca · **64**
+
+## HELI COMPANY s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Junior asistent/asistentka logistiky](https://haszno.com/hu/allasok/kulso/594581) – Medzinárodné letisko Košice - Kosice International Airport, K letisku, Barca · **77**
 
 ## Load Control International SK s. r. o. (1)
 

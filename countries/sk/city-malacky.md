@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-56 open jobs · 36 companies · Haszno Score 73/100
+63 open jobs · 40 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,11 +79,18 @@ Haszno Score: **74**/100
 
 - [Farmaceut/farmaceutka do lekárne v Malackách (na dohodu)](https://haszno.com/hu/allasok/kulso/579388) – Nádražná, Malacky · **74**
 
-## ESKULAPIUS, s. r. o. (1)
+## ESKULAPIUS, s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **64**
+- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **67**
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **67**
+
+## FirstFarms Agra M s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **62**
 
 ## Forbo Siegling s.r.o. (2)
 
@@ -91,6 +98,12 @@ Haszno Score: **79**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/576554) – Malacky · **78**
 - [Asistent/Asistentka prepravných dokumentov](https://haszno.com/hu/allasok/kulso/574722) – Malacky · **80**
+
+## FYTOPHARMA, a. s. (1)
+
+Haszno Score: **64**/100
+
+- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **64**
 
 ## HÍLEK a spol. a.s. Senica (3)
 
@@ -100,10 +113,11 @@ Haszno Score: **80**/100
 - [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576580) – Malacky · **80**
 - [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576577) – Malacky · **80**
 
-## IDEAL Automotive Malacky, s. r. o. (3)
+## IDEAL Automotive Malacky, s. r. o. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **69**
 - [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **69**
 - [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **72**
 - [Hľadáme skúseného nástrojára / nástrojárku foriem a prípravkov](https://haszno.com/hu/allasok/kulso/565788) – Malacky · **74**
@@ -159,11 +173,12 @@ Haszno Score: **77**/100
 
 - [Skladník s platným VZV preukazom v Malackách. Doprava zabezpečená. (p557)](https://haszno.com/hu/allasok/kulso/590316) – Malacky · **77**
 
-## NAFTA Production s. r. o. (1)
+## NAFTA Production s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **66**
+- [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **69**
+- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **69**
 
 ## NAY a.s. (1)
 
@@ -196,11 +211,23 @@ Haszno Score: **82**/100
 
 - [Odborný konzultant/odborná konzultantka Malacky](https://haszno.com/hu/allasok/kulso/581864) – Malacky · **82**
 
+## Šalátovo Hormi s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **64**
+
 ## Snop Automotive Malacky, a. s. (1)
 
 Haszno Score: **69**/100
 
 - [Vodič / Vodička vysokozdvižného vozíka](https://haszno.com/hu/allasok/kulso/582038) – Snop Automotive Malacky, a. s., Továrenská, Malacky · **69**
+
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Malacky - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594990) – Malacky · **79**
 
 ## SYNERGIE (2)
 

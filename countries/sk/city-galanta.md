@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-40 open jobs · 32 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+42 open jobs · 34 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,6 +129,12 @@ Haszno Score: **84**/100
 
 - [Prevádzkový/á manažér/ka pre NAY (Galanta, WEST MALL)](https://haszno.com/hu/allasok/kulso/557062) – Hodská, Galanta · **84**
 
+## PARADISE, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Predavačka](https://haszno.com/hu/allasok/kulso/594256) – Galanta · **68**
+
 ## Penta Hospitals SK, a. s. (1)
 
 Haszno Score: **69**/100
@@ -140,6 +146,12 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Asistent Predaja](https://haszno.com/hu/allasok/kulso/574626) – Galanta · **67**
+
+## PROXENTA a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Manažér logistiky a nákupu v potravinárstve Healthy Food Supplements s. r. o.](https://haszno.com/hu/allasok/kulso/594818) – Galanta · **69**
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 

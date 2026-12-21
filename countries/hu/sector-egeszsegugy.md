@@ -313,9 +313,9 @@ Haszno Score: **78**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **58**
+- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **61**
 
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 

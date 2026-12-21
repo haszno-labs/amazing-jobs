@@ -1,6 +1,6 @@
 # Valaliky · Slovakia – Szlovákia
 
-37 open jobs · 3 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+40 open jobs · 4 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,6 +10,12 @@
 - [Technik/technička údržby (elektrika) – príležitosť pre absolventov mechatroniky/elektrotechniky!](https://haszno.com/hu/allasok/kulso/580619) – Volvo Car Slovakia s. r. o. – Volvo Car Košice, Valaliky · **76** · 🆕
 - [Technik/technička údržby - príležitosť pre absolventov technických odborov](https://haszno.com/hu/allasok/kulso/580616) – Volvo Car Slovakia s. r. o. – Volvo Car Košice, Valaliky · **76** · 🆕
 
+## BUILDSYS SK s.r.o (1)
+
+Haszno Score: **77**/100
+
+- [Zmenový elektrikár/-ka 12 hod. zmena\_Košice](https://haszno.com/hu/allasok/kulso/594645) – Valaliky · **77**
+
 ## Delirest Slovakia s. r. o. (2)
 
 Haszno Score: **76**/100
@@ -17,10 +23,12 @@ Haszno Score: **76**/100
 - [Pracovná príležitosť pre pomocného kuchára / pomocnú kuchárku vo VOLVO, Valaliky – Stabilná práca v modernej gastroprevádzke!](https://haszno.com/hu/allasok/kulso/550023) – Valaliky · **76**
 - [Poď s nami variť! Hľadáme nadšeného kuchára/nadšenú kuchárku pre modernú firemnú reštauráciu vo VOLVO - Valaliky](https://haszno.com/hu/allasok/kulso/549543) – Valaliky · **76**
 
-## OPmobility (2)
+## OPmobility (4)
 
 Haszno Score: **72**/100
 
+- [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **71**
+- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **73**
 - [Pracovník/pracovníčka internej logistiky](https://haszno.com/hu/allasok/kulso/582395) – Valaliky Industrial Park, Valaliky · **69**
 - [Koordinátor/Koordinátorka skladu](https://haszno.com/hu/allasok/kulso/576403) – Valaliky · **74**
 

@@ -1,6 +1,6 @@
 # Stará Turá · Slovakia – Szlovákia
 
-21 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+22 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,10 +56,11 @@ Haszno Score: **81**/100
 - [HR Generalist](https://haszno.com/hu/allasok/kulso/582503) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **79**
 - [Finance Controller - Production site](https://haszno.com/hu/allasok/kulso/581966) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **82**
 
-## Honeywell Technologies (7)
+## Honeywell Technologies (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Senior inžinier vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/595103) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
 - [Nastavovač vstrekolisov / Technik ISC](https://haszno.com/hu/allasok/kulso/592565) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Manipulačný pracovník/čka](https://haszno.com/hu/allasok/kulso/592561) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Senior Supervízor Výroby](https://haszno.com/hu/allasok/kulso/579070) – Nám. Dr. A. Schweitzera, Stará Turá · **74**

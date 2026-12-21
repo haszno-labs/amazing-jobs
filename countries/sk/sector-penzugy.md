@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-236 open jobs · 107 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+248 open jobs · 116 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,6 +62,12 @@ Haszno Score: **64**/100
 - [Administration and Billing Specialist with German \[m/f\]](https://haszno.com/hu/allasok/kulso/557747) – Bratislava · **65**
 - [Administration and Billing Specialist with Dutch language \[m/f\]](https://haszno.com/hu/allasok/kulso/556175) – Bratislava · **62**
 
+## ASB Slovakia, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Senior Tax Consultant \| Bratislava](https://haszno.com/hu/allasok/kulso/594507) – Laurinská, Bratislava · **72**
+
 ## AURUM EDUCUM s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -89,9 +95,15 @@ Haszno Score: **65**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Tax &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/592232) – Obchodná 9076/3d, Žilina-Vlčince · **75**
+- [Tax &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/592232) – Obchodná 9076/3d, Žilina-Vlčince · **77**
+
+## BPS Tax, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Junior Tax Consultant (dôraz na transferové oceňovanie)](https://haszno.com/hu/allasok/kulso/594919) – Plynárenská 1, Ružinov, Bratislava · **66**
 
 ## BTCS Slovakia s. r. o. (2)
 
@@ -127,6 +139,12 @@ Haszno Score: **61**/100
 Haszno Score: **77**/100
 
 - [Audítor kvality](https://haszno.com/hu/allasok/kulso/574656) – Constellium Automotive Žilina, s.r.o., Gbeľany · **77**
+
+## CORWIN SK a.s. (1)
+
+Haszno Score: **65**/100
+
+- [Finance Controller](https://haszno.com/hu/allasok/kulso/594526) – Bratislava · **65**
 
 ## Covestro (2)
 
@@ -180,6 +198,12 @@ Haszno Score: **79**/100
 
 - [Finance and Lease Administrator with German language](https://haszno.com/hu/allasok/kulso/582007) – Digital Park II, Einsteinova, Petržalka, Bratislava · **79**
 
+## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Kuchár/kuchárka pre bankety a polpenzie pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/594254) – Damian Jasna Hotel Resort &amp; Residences, Demänovská Dolina · **79**
+
 ## Deloitte (3)
 
 Haszno Score: **63**/100
@@ -190,9 +214,9 @@ Haszno Score: **63**/100
 
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Audítor dodávateľov / Audítorka dodávateľov](https://haszno.com/hu/allasok/kulso/581882) – Pálenica 53/79, Liptovský Hrádok · **78**
+- [Audítor dodávateľov / Audítorka dodávateľov](https://haszno.com/hu/allasok/kulso/581882) – Pálenica 53/79, Liptovský Hrádok · **80**
 
 ## Dentsply Sirona Slovakia s. r. o. (3)
 
@@ -283,10 +307,11 @@ Haszno Score: **78**/100
 - [Bankový poradca/poradkyňa na pobočke Bratislava](https://haszno.com/hu/allasok/kulso/579044) – Bratislava · **78**
 - [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **78**
 
-## Grafton Slovakia s.r.o. (7)
+## Grafton Slovakia s.r.o. (8)
 
 Haszno Score: **80**/100
 
+- [Account Receivable with German](https://haszno.com/hu/allasok/kulso/594574) – Bratislava · **77**
 - [Accounting Team Leader / Vedúci účtovného tímu](https://haszno.com/hu/allasok/kulso/582248) – Nitra · **77**
 - [Bankár/ka pre privátnu klientelu](https://haszno.com/hu/allasok/kulso/579090) – Poprad · **80**
 - [Osobný bankár/ka](https://haszno.com/hu/allasok/kulso/579085) – Poprad · **80**
@@ -410,6 +435,12 @@ Haszno Score: **69**/100
 
 - [Insurance Broker - Employee Benefits specialty](https://haszno.com/hu/allasok/kulso/574721) – Bratislava · **69**
 
+## MATADOR Automotive Vráble, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **79**
+
 ## MATERASSO Slovakia s.r.o (1)
 
 Haszno Score: **80**/100
@@ -470,6 +501,12 @@ Haszno Score: **66**/100
 Haszno Score: **73**/100
 
 - [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **73**
+
+## Moxymind s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/594685) – Bratislava · **69**
 
 ## NB Consult s.r.o. (1)
 
@@ -553,6 +590,12 @@ Haszno Score: **83**/100
 - [Osobný bankár - Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/549873) – Rožňava · **84**
 - [Osobný bankár - Prešov (M/Ž)](https://haszno.com/hu/allasok/kulso/549864) – Prešov · **84**
 - [Firemný bankár pre Košický región (M/Ž)](https://haszno.com/hu/allasok/kulso/549713) – Košický kraj · **84**
+
+## PRO Business Solutions s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Finance manager m/ž](https://haszno.com/hu/allasok/kulso/594786) – Bratislavský kraj · **77**
 
 ## PwC (3)
 
@@ -680,15 +723,23 @@ Haszno Score: **73**/100
 
 - [Accountant (m/ž)](https://haszno.com/hu/allasok/kulso/567175) – Bratislava · **73**
 
-## Swiss Re (5)
+## Swiss Re (7)
 
 Haszno Score: **72**/100
 
+- [Senior Digital Risk Advisor for Finance IT Risks (Hybrid)](https://haszno.com/hu/allasok/kulso/594596) – Mlynské nivy 12, Bratislava · **75**
+- [Life &amp; Health Underwriting &amp; Claims Admin Support (1 Year Maternity Cover Contract)](https://haszno.com/hu/allasok/kulso/594569) – Mlynské nivy, Bratislava · **71**
 - [Junior L&amp;H Pricing Actuary](https://haszno.com/hu/allasok/kulso/587143) – Twin City B, Mlynské nivy, Bratislava · **73**
 - [L&amp;H Pricing Actuary](https://haszno.com/hu/allasok/kulso/587139) – Twin City B, Mlynské nivy, Bratislava · **71**
 - [Senior L&amp;H Pricing Actuary](https://haszno.com/hu/allasok/kulso/587135) – Twin City B, Mlynské nivy, Bratislava · **71**
 - [Senior Auditor with focus on Operations &amp; Change](https://haszno.com/hu/allasok/kulso/582268) – Mlynské nivy, Bratislava · **71**
 - [Accounts Payable Accountant (Hybrid)](https://haszno.com/hu/allasok/kulso/581952) – Mlynské nivy 12, Bratislava · **73**
+
+## Synpulse Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Delegated Underwriting Authority Associate](https://haszno.com/hu/allasok/kulso/595101) – Bottova, Bratislava · **79**
 
 ## Talent Solutions, s.r.o. (4)
 
@@ -727,6 +778,12 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Chief accountant / Accounting manager](https://haszno.com/hu/allasok/kulso/579160) – Budovateľská 38, Prešov · **81**
+
+## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
+
+Haszno Score: **77**/100
+
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/594978) – Bratislava · **77**
 
 ## UNIQA Group Services (1)
 

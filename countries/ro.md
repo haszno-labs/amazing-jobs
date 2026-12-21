@@ -1,11 +1,22 @@
 # Romania – Románia
 
-1,082 open jobs · 153 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
+1,093 open jobs · 153 companies · Haszno Score 75/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/593896) – LSEG – București · **76** · 🆕
+- [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/593898) – LSEG – București · **76** · 🆕
+- [Associate - F&amp;A - AP](https://haszno.com/hu/allasok/kulso/593899) – Genpact – Cluj-Napoca · remote · **74** · 🆕
+- [Specialist - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593900) – Genpact – București · **74** · 🆕
+- [Sr. Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593901) – Genpact – București · **72** · 🆕
+- [Sr. Associate - F&amp;A - AP](https://haszno.com/hu/allasok/kulso/593902) – Genpact – Cluj-Napoca · remote · **76** · 🆕
+- [Sr. Associate - Customer Care - Collections](https://haszno.com/hu/allasok/kulso/593903) – Genpact – Cluj-Napoca · remote · **76** · 🆕
+- [Inginer inginerie industriala (automotive)](https://haszno.com/hu/allasok/kulso/593904) – HARTING – Agnita · **74** · 🆕
+- [Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593905) – Genpact – Iași (Iași) · remote · **76** · 🆕
+- [Sr. Associate - F&amp;A - AP](https://haszno.com/hu/allasok/kulso/593906) – Genpact – Cluj-Napoca · remote · **76** · 🆕
+- [Sr. Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593907) – Genpact – Iași (Iași) · **72** · 🆕
 - [Development Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/580609) – NOKIAN TYRES EUROPE OPERATIONS S.R.L. – Oradea · **71** · 🆕
 - [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – EverAI – Romania · remote · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Mindrift – Romania · **77** · 🆕
@@ -19,10 +30,6 @@
 - [Consilier vanzari (5000 – 11380 lei brut)](https://haszno.com/hu/allasok/kulso/574517) – UNIX Auto – București · **62** · 🆕
 - [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Accenture – Romania · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Mindrift – Romania · **77** · 🆕
-- [Specialist Operatiuni Hotel](https://haszno.com/hu/allasok/kulso/562492) – Olala! – București · **69** · 🆕
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/562493) – Schaeffler – Brașov · **80** · 🆕
-- [Internship - Logistics - Materials](https://haszno.com/hu/allasok/kulso/562494) – Plexus – Oradea · **76** · 🆕
-- [CDSClear Lead Java Engineer](https://haszno.com/hu/allasok/kulso/562495) – LSEG – București · **76** · 🆕
 
 ## Accenture (1)
 
@@ -592,10 +599,18 @@ Haszno Score: **75**/100
 
 - [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **75**
 
-## Genpact (164)
+## Genpact (172)
 
 Haszno Score: **75**/100
 
+- [Sr. Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593907) – Iași (Iași) · **72** · 🆕
+- [Sr. Associate - F&amp;A - AP](https://haszno.com/hu/allasok/kulso/593906) – Cluj-Napoca · remote · **76** · 🆕
+- [Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593905) – Iași (Iași) · remote · **76** · 🆕
+- [Sr. Associate - Customer Care - Collections](https://haszno.com/hu/allasok/kulso/593903) – Cluj-Napoca · remote · **76** · 🆕
+- [Sr. Associate - F&amp;A - AP](https://haszno.com/hu/allasok/kulso/593902) – Cluj-Napoca · remote · **76** · 🆕
+- [Sr. Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593901) – București · **72** · 🆕
+- [Specialist - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/593900) – București · **74** · 🆕
+- [Associate - F&amp;A - AP](https://haszno.com/hu/allasok/kulso/593899) – Cluj-Napoca · remote · **74** · 🆕
 - [Specialist - F&amp;A - R2R](https://haszno.com/hu/allasok/kulso/566162) – București · **76**
 - [Sr. Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/566161) – Cluj-Napoca · remote · **70**
 - [Sr. Associate - F&amp;A - I2C](https://haszno.com/hu/allasok/kulso/566160) – București · **70**
@@ -779,10 +794,11 @@ Haszno Score: **77**/100
 
 - [Operator masina digitala de stantat etichete](https://haszno.com/hu/allasok/kulso/547842) – Cluj-Napoca · **77**
 
-## HARTING (12)
+## HARTING (13)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Inginer inginerie industriala (automotive)](https://haszno.com/hu/allasok/kulso/593904) – Agnita · **74** · 🆕
 - [Industrial engineering - New product development](https://haszno.com/hu/allasok/kulso/566163) – Sibiu · **72**
 - [SENIOR BUSINESS CONTROLLER](https://haszno.com/hu/allasok/kulso/566159) – Sibiu · **66**
 - [Quality Analist (cable assembly)](https://haszno.com/hu/allasok/kulso/565046) – Sibiu · **76**
@@ -952,10 +968,12 @@ Haszno Score: **71**/100
 
 - [Sales Stylist](https://haszno.com/hu/allasok/kulso/557337) – București · **71**
 
-## LSEG (31)
+## LSEG (33)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/593898) – București · **76** · 🆕
+- [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/593896) – București · **76** · 🆕
 - [Senior Software Developer - DotNet](https://haszno.com/hu/allasok/kulso/565935) – București · **74**
 - [Senior Software Engineer C++](https://haszno.com/hu/allasok/kulso/565933) – București · **74**
 - [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/565932) – București · **74**
@@ -966,7 +984,7 @@ Haszno Score: **75**/100
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/565682) – București · **74**
 - [Senior-Risk-Developer](https://haszno.com/hu/allasok/kulso/562497) – București · **74**
 - [CDSClear Senior Java Engineer](https://haszno.com/hu/allasok/kulso/562496) – București · **76**
-- [CDSClear Lead Java Engineer](https://haszno.com/hu/allasok/kulso/562495) – București · **76** · 🆕
+- [CDSClear Lead Java Engineer](https://haszno.com/hu/allasok/kulso/562495) – București · **76**
 - [Senior Full-Stack FinOps Engineer](https://haszno.com/hu/allasok/kulso/554441) – București · **74**
 - [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/554438) – București · **76**
 - [Lead DevOps Engineer – Workspace](https://haszno.com/hu/allasok/kulso/554437) – București · **76**
@@ -1155,7 +1173,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Specialist Operatiuni Hotel](https://haszno.com/hu/allasok/kulso/562492) – București · **69** · 🆕
+- [Specialist Operatiuni Hotel](https://haszno.com/hu/allasok/kulso/562492) – București · **69**
 
 ## OMS Retail GmbH (1)
 
@@ -1244,7 +1262,7 @@ Haszno Score: **75**/100
 - [AI Solutions - Enablement Manager](https://haszno.com/hu/allasok/kulso/564341) – Oradea · **74**
 - [systems-Engineer](https://haszno.com/hu/allasok/kulso/564337) – Oradea · **72**
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/564335) – Oradea · **72**
-- [Internship - Logistics - Materials](https://haszno.com/hu/allasok/kulso/562494) – Oradea · **76** · 🆕
+- [Internship - Logistics - Materials](https://haszno.com/hu/allasok/kulso/562494) – Oradea · **76**
 - [Supplier-Quality-Technician-I](https://haszno.com/hu/allasok/kulso/555791) – Oradea · **76**
 - [Desktop Administrator II](https://haszno.com/hu/allasok/kulso/554115) – Oradea · **76**
 - [Systems Administrator II](https://haszno.com/hu/allasok/kulso/554114) – Oradea · **74**
@@ -1425,7 +1443,7 @@ Haszno Score: **77**/100
 
 - [Muncitor scularie](https://haszno.com/hu/allasok/kulso/565447) – Brașov · **72**
 - [Mechanical Techn.](https://haszno.com/hu/allasok/kulso/565442) – Brașov · **78**
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/562493) – Brașov · **80** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/562493) – Brașov · **80**
 - [Senior Campus Network Engineer - Connectivity](https://haszno.com/hu/allasok/kulso/557707) – Brașov · **78**
 - [ServiceNow Platform Architect](https://haszno.com/hu/allasok/kulso/557706) – Brașov · **78**
 - [Validat. &amp; Verificat. Eng.](https://haszno.com/hu/allasok/kulso/557705) – Brașov · **78**

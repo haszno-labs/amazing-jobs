@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-6,979 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
+6,982 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2251,10 +2251,13 @@ Haszno Score: **73**/100
 
 - [Montér ocelových konstrukcí](https://haszno.com/hu/allasok/kulso/560606) – Mladá Boleslav · **73**
 
-## LEPŠÍ PRÁCE support s.r.o. (14)
+## LEPŠÍ PRÁCE support s.r.o. (17)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Výrobní operátor/ka v textilní výrobě • vhodné pro muže i ženy • týdenní zálohy na mzdu 2.000 Kč • možnost ubytování](https://haszno.com/hu/allasok/kulso/594895) – Brno · **77**
+- [Letiště Václava Havla v Praze • vykládka/nakládka zavazadel • spousty benefitů • možnost ubytování • týdenní zálohy na mzdu 2.000Kč](https://haszno.com/hu/allasok/kulso/594887) – Praha · **79**
+- [Práce ve skladu na letišti v Praze • bez řidičského oprávnění • mzda 40.000Kč • zajištěné ubytování](https://haszno.com/hu/allasok/kulso/594885) – Praha · **79**
 - [Skladník na letišti Václava Havla v Praze • bez řidičského oprávnění • mzda 40.000Kč • zajištěné ubytování](https://haszno.com/hu/allasok/kulso/557146) – Praha · **84**
 - [Vykládka/nakládka zavazadel na letišti v Praze • bez řidičského oprávnění • spousty benefitů • možnost ubytování • týdenní zálohy na mzdu 2.000Kč](https://haszno.com/hu/allasok/kulso/557145) – Praha · **82**
 - [Výrobní operátor/ka v textilní výrobě • vhodné pro muže i ženy • týdenní zálohy na mzdu 2.000 Kč • možnost ubytování](https://haszno.com/hu/allasok/kulso/549365) – Brno · **77**
@@ -10335,11 +10338,3 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Pomocní kuchaři](https://haszno.com/hu/allasok/kulso/564074) – Praha · **68**
-
-## SINOMA CBMI Czech Engineering s.r.o. (3)
-
-Haszno Score: **67**/100
-
-- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561512) – Brno-venkov · **65**
-- [Pracovník v oboru elektroniky (m/ž)](https://haszno.com/hu/allasok/kulso/561511) – Brno-venkov · **65**
-- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561510) – Brno-venkov · **71**

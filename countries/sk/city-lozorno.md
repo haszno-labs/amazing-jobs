@@ -1,6 +1,6 @@
 # Lozorno · Slovakia – Szlovákia
 
-23 open jobs · 16 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,10 +21,11 @@ Haszno Score: **71**/100
 - [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **69**
 - [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **72**
 
-## EF Logistic Services s.r.o. (2)
+## EF Logistic Services s.r.o. (3)
 
 Haszno Score: **77**/100
 
+- [Picker/ka v sklade - práca len na nočné zmeny!](https://haszno.com/hu/allasok/kulso/594981) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
 - [Junior disponent/ka logistiky. Staň sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/587903) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
 - [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
 
@@ -52,6 +53,12 @@ Haszno Score: **77**/100
 
 - [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **77**
 
+## Jobteq Solutions, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Finančný manager/ka](https://haszno.com/hu/allasok/kulso/594450) – Lozorno · **72**
+
 ## Manuvia, a. s. (1)
 
 Haszno Score: **76**/100
@@ -66,9 +73,9 @@ Haszno Score: **77**/100
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
+- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **76**
 
 ## OPmobility (5)
 

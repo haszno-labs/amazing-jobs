@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-72 open jobs · 57 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+80 open jobs · 64 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,13 @@ Haszno Score: **80**/100
 
 - [Staňte sa súčasťou nášho tímu - Inštrumentárka na JZS - AGEL Clinic Jelačičova](https://haszno.com/hu/allasok/kulso/587877) – Jelačičova 8, Ružinov · **79**
 - [Pridajte sa k nášmu tímu ako Sestra na lôžkovom oddelení (m/ž) ODIS - AGEL Chronicare Bratislava](https://haszno.com/hu/allasok/kulso/574959) – Ružinovská 10, Ružinov · **80**
+
+## ATOPS Development Services s. r. o. (2)
+
+Haszno Score: **68**/100
+
+- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **67**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **69**
 
 ## AUTO - IMPEX spol. s r.o. (1)
 
@@ -84,9 +91,15 @@ Haszno Score: **67**/100
 
 ## CED inžinierske staviteľstvo a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Účtovník](https://haszno.com/hu/allasok/kulso/588288) – Galvaniho 15/A, Ružinov · **74**
+- [Účtovník](https://haszno.com/hu/allasok/kulso/588288) – Galvaniho 15/A, Ružinov · **77**
+
+## CLEVER CONSULTING s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **72**
 
 ## CONAN, s.r.o. (1)
 
@@ -193,6 +206,12 @@ Haszno Score: **71**/100
 
 - [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **71**
 
+## LMT Group s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **72**
+
 ## MARTINA MK s. r. o. (1)
 
 Haszno Score: **74**/100
@@ -255,11 +274,23 @@ Haszno Score: **69**/100
 - [Správca / Správkyňa prevádzok a technickej údržby](https://haszno.com/hu/allasok/kulso/585752) – ProSmile Clinic, Mlynské nivy, Ružinov · **67**
 - [Hľadáme milú a usmievavú posilu na recepciu. Rozširujeme tím a na našu stomatologickú kliniku hľadáme práve Teba!](https://haszno.com/hu/allasok/kulso/574587) – Mlynské nivy 49, Ružinov · **72**
 
+## PUELLAvone s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **77**
+
 ## SCHNEIDER ELECTRIC SLOVAKIA, spol. s r.o. (1)
 
 Haszno Score: **76**/100
 
 - [Project Logistic Coordinator](https://haszno.com/hu/allasok/kulso/576847) – Karadžičova 16, Ružinov · **76**
+
+## SECURITON Servis, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Operátor/ka monitorovacieho strediska](https://haszno.com/hu/allasok/kulso/594930) – Ružinov · **66**
 
 ## Shvets clinic s. r. o. (1)
 
@@ -285,6 +316,12 @@ Haszno Score: **72**/100
 
 - [Manažér/ka pre medzinárodnú spoluprácu vo výskume a inováciách](https://haszno.com/hu/allasok/kulso/579220) – Bajkalská, Ružinov · **72**
 - [Správca/správkyňa aplikácií](https://haszno.com/hu/allasok/kulso/579217) – Bajkalská, Ružinov · **72**
+
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Bratislava Ružinov, Podunajské Biskupice - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594985) – Ružinov · **79**
 
 ## Starbucks (1)
 
@@ -329,6 +366,12 @@ Haszno Score: **67**/100
 
 - [Vedúci projektant/ka a Projektant/ka – stavebné odbory](https://haszno.com/hu/allasok/kulso/549350) – Plynárenská 5944/7A, Ružinov · **67**
 
+## Univerzitná nemocnica Bratislava (1)
+
+Haszno Score: **69**/100
+
+- [Praktická sestra (Zdravotnícky asistent) - Náborový príspevok 1 500 EUR!](https://haszno.com/hu/allasok/kulso/595144) – Pažítková, Ružinov · **69**
+
 ## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
 
 Haszno Score: **76**/100
@@ -343,9 +386,9 @@ Haszno Score: **64**/100
 
 ## WELL IN s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **80**
+- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **82**
 
 ## WESTech, spol. s r.o. (1)
 

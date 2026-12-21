@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-165 open jobs · 113 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+165 open jobs · 113 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Concentrix – Pécs · **84** · 🆕
 - [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Bio-Rad Laboratories, Inc. – Budapest · **73** · 🆕
@@ -13,7 +13,6 @@
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Concentrix – Pécs · **84** · 🆕
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Concentrix – Pécs · **84** · 🆕
 - [Telefonos ügyfélszolgálati munkatárs (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/572082) – Global Assistance Zrt. – Hungary · **70** · 🆕
-- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -113,7 +112,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Mosonmagyaróvár · **73** · 🆕
+- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Mosonmagyaróvár · **73**
 
 ## Cognizant (3)
 

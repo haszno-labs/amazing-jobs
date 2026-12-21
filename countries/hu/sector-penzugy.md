@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-332 open jobs · 203 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+332 open jobs · 203 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [French Speaking Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/589114) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [German Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/589115) – Computacenter Services Kft. – Budapest · **88** · 🆕
@@ -29,7 +29,6 @@
 - [Collection Specialist (French language knowledge preferred)](https://haszno.com/hu/allasok/kulso/572073) – Ipackchem Kft. – Hungary · **77** · 🆕
 - [Könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/579991) – Humán Centrum Kft. – Budapest XI. · **84** · 🆕
 - [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/577477) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82** · 🆕
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 
 ## ABBYY (13)
 
@@ -170,7 +169,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73** · 🆕
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73**
 
 ## Bosch Group (1)
 

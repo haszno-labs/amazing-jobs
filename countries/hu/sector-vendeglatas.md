@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-184 open jobs · 82 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+187 open jobs · 84 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,6 +12,12 @@
 - [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **81** · 🆕
 - [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Plazs Nyar Kft. – Siófok · **81** · 🆕
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Mind-Diák Iskolaszövetkezet – Budapest VII. · **78** · 🆕
+
+## Accent Hotel Solutions Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **85**
 
 ## Accor (8)
 
@@ -293,11 +299,18 @@ Haszno Score: **73**/100
 
 - [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **73**
 
-## KESZTHELYI KÓRHÁZ (1)
+## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **85**
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **83**
+
+## KESZTHELYI KÓRHÁZ (2)
+
+Haszno Score: **88**/100
+
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
+- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **88**
 
 ## Kfc (33)
 

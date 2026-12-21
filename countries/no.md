@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-10 open jobs · 7 companies · Haszno Score 74/100
+11 open jobs · 7 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,10 +28,11 @@ Haszno Score: **77**/100
 
 - [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **77**
 
-## Universal Consulting s.r.o. (3)
+## Universal Consulting s.r.o. (4)
 
 Haszno Score: **71**/100
 
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **71**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/588167) – Norway · **71**
 - [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **71**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/548576) – Norway · **71**

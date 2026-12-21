@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-386 open jobs · 200 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+421 open jobs · 221 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,6 +45,12 @@ Haszno Score: **64**/100
 Haszno Score: **66**/100
 
 - [Account Manager (IT distribúcia) / Obchodný zástupca/ Obchodná zástupkyňa – B2B](https://haszno.com/hu/allasok/kulso/587820) – Panónska cesta, Petržalka · **66**
+
+## AGRO CS a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Junior Sales Manager \| 100% remote - 50% travel](https://haszno.com/hu/allasok/kulso/595205) – Říkov 265, Říkov · **72**
 
 ## Aktrion s.r.o. (1)
 
@@ -120,6 +126,18 @@ Haszno Score: **77**/100
 
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/567143) – Hviezdna, Bratislava · **77**
 
+## Be Lenka s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/594819) – Obchodná 9076/3d, Žilina-Vlčince · **77**
+
+## BEGARD - Real Estate HR (1)
+
+Haszno Score: **71**/100
+
+- [Technický správca office a retail objektov - developerská spoločnosť](https://haszno.com/hu/allasok/kulso/595108) – Bratislava · **71**
+
 ## BELUPO, s.r.o. (1)
 
 Haszno Score: **71**/100
@@ -132,16 +150,21 @@ Haszno Score: **76**/100
 
 - [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **76**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (3)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **69**
+- [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **69**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **74**
 
-## BILLA s.r.o. (5)
+## BILLA s.r.o. (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Zástupca vedúceho predajne senior (ž/m)- Piešťany](https://haszno.com/hu/allasok/kulso/595167) – Piešťany · **77**
+- [Zástupca vedúceho predajne senior (ž/m)- Prešov](https://haszno.com/hu/allasok/kulso/594588) – Prešov · **77**
+- [Zástupca vedúceho predajne senior (ž/m)- Bratislava, Ružinov, Nové Mesto](https://haszno.com/hu/allasok/kulso/594579) – Bratislava · **77**
 - [Vedúci predajne (ž/m) Trainee - Žilinský kraj (Bytča)](https://haszno.com/hu/allasok/kulso/588106) – Žilinský kraj · **77**
 - [Vedúci predajne (ž/m) Trainee - Trenčiansky kraj (Nová Dubnica)](https://haszno.com/hu/allasok/kulso/588103) – Nová Dubnica · **77**
 - [Vedúci predajne (ž/m) Trainee - Trenčiansky kraj](https://haszno.com/hu/allasok/kulso/576665) – Trenčiansky kraj · **80**
@@ -219,10 +242,11 @@ Haszno Score: **77**/100
 
 - [Predavač/ka v značkovej predajni GARMIN - dočasný zástup](https://haszno.com/hu/allasok/kulso/567194) – Bratislava-Avion, Ivanská cesta, Ružinov · **77**
 
-## COOP Jednota (1)
+## COOP Jednota (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
+- [Vedúci-vedúca predajne Potraviny COOP Jednota Liptovské Revúce](https://haszno.com/hu/allasok/kulso/595261) – Liptovské Revúce · **59**
 - [Predavač/Predavačka v obslužnom úseku - predajňa Tempo Nitra](https://haszno.com/hu/allasok/kulso/574737) – Nitra · **62**
 
 ## COOP JEDNOTA POPRAD, spotrebné družstvo (1)
@@ -236,6 +260,18 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **66**
+
+## CROMATOP, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Predajca v podnikovej predajni / vodič](https://haszno.com/hu/allasok/kulso/594580) – Považská Bystrica · **72**
+
+## Crystal Call, a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Senior Sales Supervisor mit aktiver Telefonie](https://haszno.com/hu/allasok/kulso/594544) – Hálkova, Bratislava, Slowakei · **75**
 
 ## ČSOB Finančná skupina (1)
 
@@ -377,11 +413,12 @@ Haszno Score: **79**/100
 
 - [Odborný predajca / Zástupca vedúceho predajne (ž/m)](https://haszno.com/hu/allasok/kulso/585417) – Senica · **79**
 
-## FINES, a.s. (1)
+## FINES, a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **77**
+- [Referent/referentka predaja - predajňa Žilina](https://haszno.com/hu/allasok/kulso/594591) – Antona Bernoláka, Žilina · **77**
+- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **80**
 
 ## ForCamping Slovakia s. r. o. (1)
 
@@ -464,6 +501,12 @@ Haszno Score: **82**/100
 
 - [Sales Manager pre rozvoj nového biznisu \| Celé Slovensko](https://haszno.com/hu/allasok/kulso/557275) – Bratislava · **82**
 
+## GreenPharm s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Account Executive](https://haszno.com/hu/allasok/kulso/594867) – Buzinská, Šaca · **66**
+
 ## Greg Hamm, s. r. o. (10)
 
 Haszno Score: **74**/100
@@ -506,6 +549,12 @@ Haszno Score: **82**/100
 - [Sales Manager/Manažér](https://haszno.com/hu/allasok/kulso/574879) – Senec · **82**
 - [Senior Sales Engineer – obchodný inžinier / obchodná inžinierka pre priemyselnú automatizáciu \| Full Remote](https://haszno.com/hu/allasok/kulso/548420) – Slovakia · remote · **82**
 
+## HECHT SK, spol. s r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Manažér/ka predajne pripravovanej novej predajne záhradnej techniky HECHT - Bratislava; priemerná mesačná mzda na tejto pozícií je 2000€ brutto](https://haszno.com/hu/allasok/kulso/594845) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **67**
+
 ## Helena Žitňanová - CATUS Slovakia (1)
 
 Haszno Score: **71**/100
@@ -531,6 +580,12 @@ Haszno Score: **79**/100
 - [Predajný asistent / Predajná asistentka](https://haszno.com/hu/allasok/kulso/556174) – Hviezdoslavovo námestie 225/26, Staré Mesto · **78**
 - [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **80**
 
+## HOPI SK s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Business Development Manager (M/Ž)](https://haszno.com/hu/allasok/kulso/595075) – Diaľničná cesta, Senec · **79**
+
 ## HORTI s.r.o. (1)
 
 Haszno Score: **78**/100
@@ -554,6 +609,12 @@ Haszno Score: **72**/100
 Haszno Score: **84**/100
 
 - [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **84** · 🆕
+
+## iclean, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Sales manager - obchodný zástupca](https://haszno.com/hu/allasok/kulso/594582) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **74**
 
 ## Imperial Brands PLC (1)
 
@@ -585,6 +646,12 @@ Haszno Score: **68**/100
 
 - [Vedúca/i predajne Intersport Trnava](https://haszno.com/hu/allasok/kulso/575052) – INTERSPORT Trnava, Kollárova, Trnava · **68**
 
+## iRefurb s. r. o. (1)
+
+Haszno Score: **68**/100
+
+- [Key Account Manager](https://haszno.com/hu/allasok/kulso/595068) – Mlynské nivy, Bratislava · **68**
+
 ## iStyle s.r.o. (3)
 
 Haszno Score: **77**/100
@@ -608,10 +675,18 @@ Haszno Score: **80**/100
 - [Key account manager](https://haszno.com/hu/allasok/kulso/582427) – Bratislava · **79**
 - [Sales Administrator Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/556925) – Bratislava · **84**
 
-## JYSK s.r.o. (8)
+## Jozef Baláž s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Sales representative pre pobočku Allianz- TPP](https://haszno.com/hu/allasok/kulso/594857) – Liptovský Mikuláš · **66**
+
+## JYSK s.r.o. (10)
 
 Haszno Score: **80**/100
 
+- [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **79**
+- [Zástupca/kyňa manažéra predajne JYSK Stará Ľubovňa 1650 EUR brutto + bonusy (plný 37.5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595176) – Stará Ľubovňa · **79**
 - [Asistent/ka predaja v predajni JYSK Bratislava Podunajská Brána 1420 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588461) – Bratislava · **79**
 - [Asistent/ka predaja v predajni JYSK Lučenec so zodpovednosťou za sklad 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588458) – Lučenec · **79**
 - [Asistent/ka predaja v predajni JYSK Bratislava Rača 1420 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/585836) – Bratislava · **79**
@@ -629,9 +704,9 @@ Haszno Score: **78**/100
 
 ## KÄRCHER Slovakia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [E-commerce špecialista/ka](https://haszno.com/hu/allasok/kulso/588325) – Bratislavská 31, Nitra · **72**
+- [E-commerce špecialista/ka](https://haszno.com/hu/allasok/kulso/588325) – Bratislavská 31, Nitra · **75**
 
 ## Kinekus, s.r.o. (1)
 
@@ -694,10 +769,17 @@ Haszno Score: **72**/100
 
 - [Strážnik SBS-exkluzívne predajne v obchodných centrách](https://haszno.com/hu/allasok/kulso/579021) – Bratislava · **72**
 
-## Lepšia Práca (1)
+## Lenovo (Slovakia) s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
+- [LGFS Sales Support Specialist](https://haszno.com/hu/allasok/kulso/594823) – Bratislava · **77**
+
+## Lepšia Práca (2)
+
+Haszno Score: **70**/100
+
+- [Referent/ka predajno-obchodných služieb (ZTS Sabinov a.s.)](https://haszno.com/hu/allasok/kulso/594571) – Pečovská Nová Ves · **69**
 - [Predajca / vedúci predajne (MSP MARTIŠ, s.r.o.)](https://haszno.com/hu/allasok/kulso/584538) – Dojč, Senica · **71**
 
 ## Lidl Slovenská republika, s.r.o. (9)
@@ -786,9 +868,9 @@ Haszno Score: **77**/100
 
 ## MenkynaPartners Management Consulting, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/553427) – Bratislava · **79**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/553427) – Bratislava · **82**
 
 ## Mercurius Pro, o. c. p., a. s. (1)
 
@@ -845,6 +927,12 @@ Haszno Score: **71**/100
 - [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **74**
 - [Predavač (M/Ž) na skrátený úväzok 30h týždenne v predajni obuvi CCC Košice Aupark](https://haszno.com/hu/allasok/kulso/548242) – Košice · **74**
 - [Asistent/ka predaja v predajni Worldbox Central Bratislava 20 hodín týždenne (m/ž)](https://haszno.com/hu/allasok/kulso/546747) – Bratislava · **74**
+
+## Mplus Slovakia s. r. o. (1)
+
+Haszno Score: **68**/100
+
+- [Telekom \| Rozširujeme Sales Team v Nitre! Fix + bonusy 500 € a viac](https://haszno.com/hu/allasok/kulso/594969) – Nitra · **68**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
@@ -903,9 +991,9 @@ Haszno Score: **77**/100
 
 ## Nova Tissue s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Obchodný manažér B2B – Český trh \| Export Sales Manager](https://haszno.com/hu/allasok/kulso/549134) – Slovakia · **69**
+- [Obchodný manažér B2B – Český trh \| Export Sales Manager](https://haszno.com/hu/allasok/kulso/549134) – Slovakia · **72**
 
 ## O2 Slovakia, s.r.o. (1)
 
@@ -932,6 +1020,12 @@ Haszno Score: **79**/100
 
 - [Media Account Manager](https://haszno.com/hu/allasok/kulso/590354) – Pribinova 34, Bratislava · **79**
 
+## OMNIKO, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Hotel Sales Manager Tilia Resort](https://haszno.com/hu/allasok/kulso/594599) – Oravská Poruba · **74**
+
 ## Orange Slovensko, a.s. (2)
 
 Haszno Score: **70**/100
@@ -950,6 +1044,12 @@ Haszno Score: **74**/100
 Haszno Score: **62**/100
 
 - [Account Manager (m/ž) - Obchod s dôrazom na analytiku a čísla](https://haszno.com/hu/allasok/kulso/549335) – Slovakia · **62**
+
+## PETOMAR s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Category sales manager/ka - Produktový manažér/ka](https://haszno.com/hu/allasok/kulso/593881) – Dolná Streda · **69**
 
 ## Pharmonia s.r.o. (3)
 
@@ -976,9 +1076,9 @@ Haszno Score: **73**/100
 
 ## POSS-SLPC s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **79**
+- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **82**
 
 ## Potraviny KLAS - OMIDA, spol. s r.o. (1)
 
@@ -998,16 +1098,23 @@ Haszno Score: **77**/100
 
 - [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **77**
 
+## Pro Futuro Consulting (1)
+
+Haszno Score: **69**/100
+
+- [Business Development Manager (Zoho riešenia)](https://haszno.com/hu/allasok/kulso/594876) – Slovakia · remote · **69**
+
 ## Pro-Tech Shop, s. r. o. (1)
 
 Haszno Score: **64**/100
 
 - [E-commerce manažér/manažérka (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/592103) – 11. marca, Môťová, Zvolen · **64**
 
-## PROPLUSCO spol. s r. o. (4)
+## PROPLUSCO spol. s r. o. (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – Most pri Bratislave · **67**
 - [Inventúry v predajniach s oblečením \| Doprava zo Žiliny zabezpečená!](https://haszno.com/hu/allasok/kulso/580629) – Žilina · **72**
 - [Inventúry v predajniach oblečenia v Prievidzi \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575170) – Prievidza · **72**
 - [Inventúry v predajniach oblečenia v Liptovskom Mikuláši a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575164) – Liptovský Mikuláš · **72**
@@ -1126,6 +1233,12 @@ Haszno Score: **64**/100
 
 - [Business Development Manager – SaaS pre nákupné centrá \| ČR &amp; SR](https://haszno.com/hu/allasok/kulso/582382) – Slovakia · **64**
 
+## SITA Slovenská tlačová agentúra a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Senior Account manager](https://haszno.com/hu/allasok/kulso/594565) – Bratislava · **72**
+
 ## SLF EAST EUROPE SINGLE MEMBER S.A. FOR TRADE OF COSMETICS PRODUCTS (1)
 
 Haszno Score: **64**/100
@@ -1150,11 +1263,24 @@ Haszno Score: **77**/100
 
 - [Junior Sales Assistant – B2B obchod (EN + výhodou FR/IT/ES)](https://haszno.com/hu/allasok/kulso/579209) – Pri prachárni, Košice · **77**
 
+## SPARKYS SK, s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Predavač/predavačka v predajni hračiek Avion, Nivy, Petržalka a Bory Mall Bratislava](https://haszno.com/hu/allasok/kulso/595277) – Bratislava · **62**
+
 ## SPORTISIMO s.r.o. (1)
 
 Haszno Score: **78**/100
 
 - [Brigádnik/čka SPORTISIMO – Trenčín - Stop Shop (Ref. č.\: 2001577528)](https://haszno.com/hu/allasok/kulso/581819) – STOP SHOP Trenčín, Trenčín · **78**
+
+## Stengl a.s. (2)
+
+Haszno Score: **77**/100
+
+- [Sales Manager pre SK trh](https://haszno.com/hu/allasok/kulso/594841) – Bratislava · **77**
+- [Sales Manager pre rakúsky trh](https://haszno.com/hu/allasok/kulso/594827) – Bratislava · **77**
 
 ## STV GROUP a.s. (1)
 
@@ -1223,10 +1349,11 @@ Haszno Score: **80**/100
 - [Predavač / Pokladník (m/ž) maloobchodnej predajne TEDi - Bratislava Rača (STOP Shop)](https://haszno.com/hu/allasok/kulso/567248) – Bratislava · **80**
 - [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Poprad (Tatry Shopping Centre)](https://haszno.com/hu/allasok/kulso/565669) – Poprad · **82**
 
-## TERNO real estate s.r.o. (59)
+## TERNO real estate s.r.o. (60)
 
 Haszno Score: **81**/100
 
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/593878) – Bratislava · **79**
 - [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/592168) – Bratislava · **79**
 - [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **79**
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/588136) – Bratislava · **79**
@@ -1293,11 +1420,12 @@ Haszno Score: **75**/100
 
 - [Asistentka/asistent predaja v predajni Tescoma v Bratislave OC Bory](https://haszno.com/hu/allasok/kulso/579178) – Bratislava · **75**
 
-## Textile House for EURO TRADE, s.r.o. (1)
+## Textile House for EURO TRADE, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **77**
+- [Predavač/ka v predajni second hand textilu - Košice](https://haszno.com/hu/allasok/kulso/594491) – Parkovisko, Štúrova 50, Košice · **77**
+- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **80**
 
 ## Teya (1)
 
@@ -1325,6 +1453,12 @@ Haszno Score: **73**/100
 
 - [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/585252) – Mäsiarska 432/12, Košice · **73**
 
+## UNITED BRANDS SLOVAKIA, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Operative sales manager](https://haszno.com/hu/allasok/kulso/595199) – Lieskovská cesta 126, Lieskovec · **74**
+
 ## UNIX Auto s.r.o. (1)
 
 Haszno Score: **86**/100
@@ -1343,6 +1477,12 @@ Haszno Score: **80**/100
 
 - [Obsluha predajných (kávových a snackových) automatov pre Košice a Trebišov](https://haszno.com/hu/allasok/kulso/592243) – Košický kraj · **77**
 - [Obsluha predajných (kávových a snackových) automatov pre Bratislavu](https://haszno.com/hu/allasok/kulso/565792) – Bratislavský kraj · **82**
+
+## VEPRO AG (1)
+
+Haszno Score: **74**/100
+
+- [International Sales &amp; Business Development Manager (all genders)](https://haszno.com/hu/allasok/kulso/594605) – Remote work · **74**
 
 ## VERY GOODIES SK s. r. o. (1)
 

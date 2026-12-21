@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-50 open jobs · 31 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+52 open jobs · 32 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,10 +135,11 @@ Haszno Score: **64**/100
 
 - [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **64**
 
-## Pro HR (3)
+## Pro HR (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **75**
 - [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **71**
 - [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **71**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **71**
@@ -154,6 +155,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Senior Software Engineer / Engineerin – Applied AI &amp; Intelligent Document Processing](https://haszno.com/hu/allasok/kulso/549332) – Tehelná, Nitra · **77**
+
+## Slovak Telekom, a.s. (1)
+
+Haszno Score: **67**/100
+
+- [AI Engineer Senior/Expert (f/m)](https://haszno.com/hu/allasok/kulso/594813) – Bratislava · **67**
 
 ## Swiss Re (1)
 

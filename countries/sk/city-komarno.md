@@ -1,13 +1,13 @@
 # Komárno · Slovakia – Szlovákia
 
-34 open jobs · 25 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+37 open jobs · 26 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – CONFED SLOVAKIA s.r.o. – Hadovská cesta, Komárno · **80** · 🆕
-- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – RIEKER OBUV s.r.o. – Roľníckej Školy 1, Komárno · **75** · 🆕
+- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – RIEKER OBUV s.r.o. – Roľníckej Školy 1, Komárno · **78** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -112,11 +112,13 @@ Haszno Score: **77**/100
 
 - [Odborný predajca/predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/588210) – Real-K, Novozámocká cesta, Tehelňa, Komárno · **77**
 
-## RIEKER OBUV s.r.o. (1)
+## RIEKER OBUV s.r.o. (3)
 
 Haszno Score: **75**/100
 
-- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – Roľníckej Školy 1, Komárno · **75** · 🆕
+- [Skladník v sklade hotovej obuvi - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/594672) – Roľníckej Školy, Komárno · **73**
+- [Skladníčka v sklade hotovej obuvi - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/594671) – Roľníckej Školy, Komárno · **73**
+- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – Roľníckej Školy 1, Komárno · **78** · 🆕
 
 ## Silcotec Europe (SK) s. r. o. (2)
 
@@ -155,6 +157,12 @@ Haszno Score: **79**/100
 Haszno Score: **82**/100
 
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Komárno](https://haszno.com/hu/allasok/kulso/555200) – Komárno · **82**
+
+## UNIQA Mgr. Erich Makai (1)
+
+Haszno Score: **66**/100
+
+- [Obchodníkov je veľa. Budúcich lídrov len pár.](https://haszno.com/hu/allasok/kulso/595324) – Komárno · **66**
 
 ## ZaMED, s.r.o. (1)
 

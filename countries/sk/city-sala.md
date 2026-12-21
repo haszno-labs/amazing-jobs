@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-23 open jobs · 17 companies · Haszno Score 75/100
+26 open jobs · 20 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,6 +28,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Pracovník internetového predaja](https://haszno.com/hu/allasok/kulso/567091) – Diakovská cesta 14, Tešedíkovo, Šaľa · **73**
+
+## CITY STONE DESIGN s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/595309) – IN VEST s.r.o. - Výrobný závod\: Zámková dlažba, Hlavný závod, Šaľa · **72**
 
 ## Člen koncernu AGROFERT (4)
 
@@ -63,6 +69,12 @@ Haszno Score: **84**/100
 
 - [Asistent/ka predaja v predajni JYSK Šaľa 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/565544) – Šaľa · **84**
 
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Šaľa](https://haszno.com/hu/allasok/kulso/595130) – Šaľa · **71**
+
 ## Letmann, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -93,6 +105,12 @@ Haszno Score: **74**/100
 
 - [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **74**
 - [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **74**
+
+## Stredná odborná škola chovu koní a služieb - Lótenyésztési és Szolgáltatóipari Szakközépiskola, Štúrova 74, Šaľa (1)
+
+Haszno Score: **68**/100
+
+- [Ošetrovateľ koní / Ošetrovateľka koní](https://haszno.com/hu/allasok/kulso/594879) – Štúrova 74, Šaľa · **68**
 
 ## Tatra banka, a.s. (1)
 

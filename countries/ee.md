@@ -1,13 +1,15 @@
 # Estonia – Észtország
 
-602 open jobs · 281 companies · Haszno Score 58/100 · 🆕 79 new in 24 h
+607 open jobs · 282 companies · Haszno Score 58/100 · 🆕 81 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Mindrift – Estonia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Mindrift – Estonia · **77** · 🆕
+- [Digiehituse tootejuht](https://haszno.com/hu/allasok/kulso/593788) – Tallinna Strateegiakeskus – Estonia · **51** · 🆕
+- [Tugiisik Turba Kooli lasteaias (tähtajaline)](https://haszno.com/hu/allasok/kulso/593787) – Saue Vallavalitsuse allasutus – Estonia · **54** · 🆕
 - [IT Service Continuity &amp; Disaster Recovery Manager \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592459) – SEB – Estonia · **56** · 🆕
 - [Enterprise Architect in Product Development &amp; Technology \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592260) – SEB – Estonia · **56** · 🆕
 - [Finance Regulatory Reporting Expert \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592259) – SEB – Estonia · **56** · 🆕
@@ -44,9 +46,7 @@
 - [Digi- ja teabehaldusosakonna tehnoloogiajuht](https://haszno.com/hu/allasok/kulso/590336) – Siseturvalisuse karjäärikeskus – Estonia · **56** · 🆕
 - [Tallink hotellide vastuvõtu tiimijuht](https://haszno.com/hu/allasok/kulso/590335) – Tallink Grupp AS – Estonia · **62** · 🆕
 - [Eesti Kinnisvara Korrashoiu Liidu juht](https://haszno.com/hu/allasok/kulso/590334) – MTÜ Eesti Kinnisvara Korrashoiu Liit – Estonia · remote · **59** · 🆕
-- [Osakonnajuhataja asetäitja](https://haszno.com/hu/allasok/kulso/590333) – Tartu Linnavalitsus – Estonia · remote · **62** · 🆕
-- [Valvepuhastusteenindaja Port Arturisse](https://haszno.com/hu/allasok/kulso/590332) – SOL Baltics OÜ – Estonia · **56** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
+- … 41 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -745,10 +745,11 @@ Haszno Score: **54**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **54**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **54**
 
-## Kaitseressursside Amet (13)
+## Kaitseressursside Amet (14)
 
 Haszno Score: **55**/100
 
+- [Laohoidja](https://haszno.com/hu/allasok/kulso/593791) – Estonia · **54**
 - [Finantsarvestuse nõunik](https://haszno.com/hu/allasok/kulso/592504) – Estonia · **54**
 - [Arst](https://haszno.com/hu/allasok/kulso/592408) – Estonia · **54**
 - [Tootejuht](https://haszno.com/hu/allasok/kulso/592368) – Estonia · **54**
@@ -1315,10 +1316,12 @@ Haszno Score: **57**/100
 - [Administraatori asendaja](https://haszno.com/hu/allasok/kulso/592520) – Estonia · **52**
 - [Vanemadministraator](https://haszno.com/hu/allasok/kulso/590272) – Harju maakond · **62** · 🆕
 
-## Rimi Eesti Food AS (30)
+## Rimi Eesti Food AS (32)
 
 Haszno Score: **71**/100
 
+- [E-poe komplekteerija - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/593790) – Estonia · **70**
+- [Teenindaja - Juhkentali Rimi Mini](https://haszno.com/hu/allasok/kulso/593789) – Estonia · **70**
 - [Müügikorraldaja - Rapla Rimi Mini](https://haszno.com/hu/allasok/kulso/592428) – Estonia · **70**
 - [Teenindaja - Aardla Rimi Mini](https://haszno.com/hu/allasok/kulso/592427) – Estonia · **70**
 - [Kokk-pagar - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592354) – Estonia · **70**
@@ -1441,11 +1444,12 @@ Haszno Score: **62**/100
 - [Keskkonnaspetsialist](https://haszno.com/hu/allasok/kulso/591841) – Saue linn · remote · **62**
 - [Eripedagoog](https://haszno.com/hu/allasok/kulso/591691) – Laagri alevik · **62**
 
-## Saue Vallavalitsuse allasutus (1)
+## Saue Vallavalitsuse allasutus (2)
 
 Haszno Score: **57**/100
 
-- [Haridustehnoloog/õppekoordinaator Nissi Põhikooli](https://haszno.com/hu/allasok/kulso/592305) – Harjumaa · **57**
+- [Tugiisik Turba Kooli lasteaias (tähtajaline)](https://haszno.com/hu/allasok/kulso/593787) – Estonia · **54** · 🆕
+- [Haridustehnoloog/õppekoordinaator Nissi Põhikooli](https://haszno.com/hu/allasok/kulso/592305) – Harjumaa · **60**
 
 ## Scandagra Eesti AS (1)
 
@@ -1866,6 +1870,12 @@ Haszno Score: **55**/100
 Haszno Score: **51**/100
 
 - [Sotsiaaltöötaja (öömaja)](https://haszno.com/hu/allasok/kulso/591781) – Estonia · **51**
+
+## Tallinna Strateegiakeskus (1)
+
+Haszno Score: **51**/100
+
+- [Digiehituse tootejuht](https://haszno.com/hu/allasok/kulso/593788) – Estonia · **51** · 🆕
 
 ## TALLINNA SUUR-PAE LASTEAED (1)
 

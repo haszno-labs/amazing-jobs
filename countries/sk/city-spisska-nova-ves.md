@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-38 open jobs · 24 companies · Haszno Score 73/100
+41 open jobs · 26 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **79**/100
 
 - [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **79**
+
+## BILLA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný pracovník (ž/m) - Spišská Nová Ves, OC Madaras](https://haszno.com/hu/allasok/kulso/595186) – Spišská Nová Ves · **77**
 
 ## Bonaparte s. r. o. (1)
 
@@ -46,6 +52,12 @@ Haszno Score: **80**/100
 
 - [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **80**
 
+## KiK textil a Non-Food spol. s r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Predavač/ka KiK - Spišská Nová Ves - dohoda DBPŠ - VŠ/DVP](https://haszno.com/hu/allasok/kulso/595247) – Mlynská 39, Spišská Nová Ves · **69**
+
 ## Lekárne Dr.Max (1)
 
 Haszno Score: **74**/100
@@ -66,10 +78,11 @@ Haszno Score: **79**/100
 - [Asistent/ka obchodného riaditeľa](https://haszno.com/hu/allasok/kulso/579099) – Duklianska 51, Spišská Nová Ves · **80**
 - [Obchodný zástupca pre CZ a SK](https://haszno.com/hu/allasok/kulso/576546) – Duklianska 51, Spišská Nová Ves · **80**
 
-## Penta Hospitals SK, a. s. (12)
+## Penta Hospitals SK, a. s. (13)
 
 Haszno Score: **71**/100
 
+- [Záhradník/Záhradníčka - špecialista starostlivosti o zeleň - Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/594988) – Spišská Nová Ves · **69**
 - [Sestra inštrumentárka/Náborový príspevok 4000eur/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585832) – Spišská Nová Ves · **71**
 - [Lekár (špecialista) - Anestéziológ/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585353) – Spišská Nová Ves · **71**
 - [Lekár (špecialista) - Chirurg/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585352) – Spišská Nová Ves · **71**
@@ -110,9 +123,9 @@ Haszno Score: **59**/100
 
 ## SAMTEK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/587825) – Spišská Nová Ves · **74**
+- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/587825) – Spišská Nová Ves · **77**
 
 ## SERIO s.r.o. (1)
 

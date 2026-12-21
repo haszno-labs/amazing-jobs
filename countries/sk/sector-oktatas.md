@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-24 open jobs · 19 companies · Haszno Score 74/100
+27 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,6 +25,12 @@ Haszno Score: **78**/100
 - [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
+
+## Centrum pre deti a rodiny Lučenec (1)
+
+Haszno Score: **69**/100
+
+- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **69**
 
 ## DEUTSCHE SCHULE BRATISLAVA (1)
 
@@ -55,6 +61,12 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **72**
+
+## MQM stavebno obchodná spoločnosť s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **64**
 
 ## Mušla eu s.r.o. (1)
 
@@ -122,3 +134,9 @@ Haszno Score: **81**/100
 
 - [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **81**
 - [Agile Coach (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/588114) – Košice · **81**
+
+## Zbor väzenskej a justičnej stráže (1)
+
+Haszno Score: **62**/100
+
+- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **62**

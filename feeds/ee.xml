@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ee.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T19:11:40.330Z</updated>
+  <updated>2026-12-21T21:11:29.588Z</updated>
   <entry>
     <title>Record POV videos at home, flexible schedule – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/582830</id>
@@ -21,6 +21,22 @@
     <published>2026-12-21T07:23:32.000Z</published>
     <updated>2026-12-21T07:23:32.000Z</updated>
     <summary>Estonia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Digiehituse tootejuht – Tallinna Strateegiakeskus</title>
+    <id>https://haszno.com/hu/allasok/kulso/593788</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593788"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Haszno Score 51/100</summary>
+  </entry>
+  <entry>
+    <title>Tugiisik Turba Kooli lasteaias (tähtajaline) – Saue Vallavalitsuse allasutus</title>
+    <id>https://haszno.com/hu/allasok/kulso/593787</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593787"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Haszno Score 54/100</summary>
   </entry>
   <entry>
     <title>IT Service Continuity &amp; Disaster Recovery Manager | SEB, Tallinn – SEB</title>
@@ -389,21 +405,5 @@
     <published>2026-12-21T00:00:00.000Z</published>
     <updated>2026-12-21T00:00:00.000Z</updated>
     <summary>Haszno Score 56/100</summary>
-  </entry>
-  <entry>
-    <title>Lasteaiaõpetaja (vanemapuhkuse asendajaks) – Tallinna Liivaku Lasteaed</title>
-    <id>https://haszno.com/hu/allasok/kulso/590322</id>
-    <link href="https://haszno.com/hu/allasok/kulso/590322"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Haszno Score 51/100</summary>
-  </entry>
-  <entry>
-    <title>Õpiabirühma õpetaja detsember 2026 – Jakob Westholmi Gümnaasium</title>
-    <id>https://haszno.com/hu/allasok/kulso/590321</id>
-    <link href="https://haszno.com/hu/allasok/kulso/590321"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Haszno Score 51/100</summary>
   </entry>
 </feed>

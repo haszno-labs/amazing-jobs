@@ -287,9 +287,9 @@ Haszno Score: **71**/100
 
 ## Keywords Studios Plc (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Car Artist 2 - Lakshya Digital](https://haszno.com/hu/allasok/kulso/398100) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78**
+- [Car Artist 2 - Lakshya Digital](https://haszno.com/hu/allasok/kulso/398100) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **76**
 
 ## Kong Inc. (1)
 

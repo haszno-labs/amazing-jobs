@@ -59,9 +59,9 @@ Haszno Score: **76**/100
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **78**
+- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **75**
 
 ## Byborg Enterprises (1)
 

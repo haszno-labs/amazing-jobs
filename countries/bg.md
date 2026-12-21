@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,476 open jobs · 508 companies · Haszno Score 59/100 · 🆕 47 new in 24 h
+1,477 open jobs · 508 companies · Haszno Score 59/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
+- [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
 - [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – НелиВанес ЕООД – София · **62** · 🆕
 - [Асистент на Лекаря по Дентална Медицина](https://haszno.com/hu/allasok/kulso/590115) – АГППМПДМ МиР Дент ООД – Шумен · **59** · 🆕
 - [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/590114) – Ейч енд Ар Къмпани България ЕООД – София · **52** · 🆕
@@ -45,8 +46,7 @@
 - [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578182) – Н и Н Транспорт Логистика АД – София · **62** · 🆕
 - [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578181) – Н и Н Транспорт Логистика АД – Пловдив · **62** · 🆕
 - [Служител в магазин за дрехи втора употреба](https://haszno.com/hu/allasok/kulso/578180) – Илюжън 2026 ЕООД – София · **59** · 🆕
-- [Продавач - консултант нощна смяна на летище София](https://haszno.com/hu/allasok/kulso/578179) – АКАДЕМИЯТА БГ ЕООД – София · **64** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -83,10 +83,11 @@ Haszno Score: **57**/100
 
 - [Международен шофьор с категория C+E в Европа](https://haszno.com/hu/allasok/kulso/544427) – Bulgaria · **57**
 
-## Bulwork First IT/ ITES Recruitment Agency (38)
+## Bulwork First IT/ ITES Recruitment Agency (39)
 
 Haszno Score: **58**/100
 
+- [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64** · 🆕
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/553974) – София · **51**
 - [Junior Digital Payments &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/553833) – София · **61**
 - [ОПЕРАТОР НА CNC АБКАНТ МАШИНА](https://haszno.com/hu/allasok/kulso/553810) – София · **49**

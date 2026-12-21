@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-87 open jobs · 44 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+89 open jobs · 46 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,10 +101,10 @@ Haszno Score: **71**/100
 
 ## ELSPOL - SK, s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Strojník na bager - práca na týždňovky](https://haszno.com/hu/allasok/kulso/576814) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **70**
-- [Vodič C](https://haszno.com/hu/allasok/kulso/576662) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **70**
+- [Strojník na bager - práca na týždňovky](https://haszno.com/hu/allasok/kulso/576814) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **72**
+- [Vodič C](https://haszno.com/hu/allasok/kulso/576662) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **72**
 
 ## FOKUS očná optika, a.s. (2)
 
@@ -268,9 +268,9 @@ Haszno Score: **69**/100
 
 ## Special Service International SK s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Pracovník/čka upratovacieho servisu - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/590446) – Trenčiansky kraj · **74**
+- [Pracovník/čka upratovacieho servisu - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/590446) – Trenčiansky kraj · **77**
 
 ## ST. NICOLAUS Group a.s. (1)
 
@@ -289,6 +289,12 @@ Haszno Score: **76**/100
 Haszno Score: **64**/100
 
 - [Lektor angličtiny v materských školách](https://haszno.com/hu/allasok/kulso/585269) – Žilinský kraj, Trenčiansky kraj · **64**
+
+## TEXCON s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **74**
 
 ## TSR Slovakia, s.r.o. (1)
 
@@ -320,3 +326,9 @@ Haszno Score: **66**/100
 Haszno Score: **82**/100
 
 - [Konateľ / Konateľka - člen predstavenstva](https://haszno.com/hu/allasok/kulso/578259) – Trenčiansky kraj · **82** · 🆕
+
+## Workcontrol s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Koordinátor/koordinátorka - Trenčín a okolie](https://haszno.com/hu/allasok/kulso/594828) – Trenčiansky kraj · **77**

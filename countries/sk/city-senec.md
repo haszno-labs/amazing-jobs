@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-65 open jobs · 50 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+72 open jobs · 54 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,11 +23,12 @@ Haszno Score: **71**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/578895) – Senec · **71** · 🆕
 
-## Alžbetin Dom, o.z. (1)
+## Alžbetin Dom, o.z. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **68**/100
 
-- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **64**
+- [Kuchár v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/595351) – Slnečné jazerá - juh, Senec · **69**
+- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **67**
 
 ## Arthur WELTER SK s. r. o. (1)
 
@@ -73,11 +74,12 @@ Haszno Score: **64**/100
 
 - [Sestra v pediatrickej ambulancii](https://haszno.com/hu/allasok/kulso/582531) – Námestie 1. mája 6, Senec · **64**
 
-## DEVICE s.r.o. (1)
+## DEVICE s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **77**
+- [Stavbyvedúci - Pozemné stavby](https://haszno.com/hu/allasok/kulso/595306) – Senec · **75**
+- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **80**
 
 ## DHL Group (1)
 
@@ -110,6 +112,12 @@ Haszno Score: **75**/100
 
 - [Product Application Engineer](https://haszno.com/hu/allasok/kulso/574920) – Aurela Stodolu 8, Senec · **75**
 
+## Family Dental Care s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zubný lekár - Family Dental Care - Senec](https://haszno.com/hu/allasok/kulso/594787) – Senec · **69**
+
 ## GEBRÜDER WEISS, s r.o. (1)
 
 Haszno Score: **72**/100
@@ -128,10 +136,11 @@ Haszno Score: **82**/100
 
 - [Sales Manager/Manažér](https://haszno.com/hu/allasok/kulso/574879) – Senec · **82**
 
-## HOPI SK s.r.o. (2)
+## HOPI SK s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Business Development Manager (M/Ž)](https://haszno.com/hu/allasok/kulso/595075) – Diaľničná cesta, Senec · **79**
 - [Špeditér/ -ka pre medzinárodnú dopravu - junior](https://haszno.com/hu/allasok/kulso/579315) – Senec · **82**
 - [Špeditér/ -ka pre medzinárodnú dopravu](https://haszno.com/hu/allasok/kulso/579110) – Senec · **82**
 
@@ -173,6 +182,12 @@ Haszno Score: **73**/100
 - [Upratovač/upratovačka v priemyselnom parku v Senci](https://haszno.com/hu/allasok/kulso/581850) – Senec · **72**
 - [Bezpečnostný pracovník - objekt DHL Senec](https://haszno.com/hu/allasok/kulso/557168) – Senec · **74**
 
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Pracovník/Pracovníčka skladu Senec](https://haszno.com/hu/allasok/kulso/595128) – Diaľničná cesta, Senec · **71**
+
 ## Lepšia Práca (1)
 
 Haszno Score: **67**/100
@@ -193,6 +208,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [Skladník - vodič](https://haszno.com/hu/allasok/kulso/588141) – Senec · **64**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Brigáda - Balenie objednávok z eshopu](https://haszno.com/hu/allasok/kulso/595320) – Senec · **73**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
@@ -295,6 +316,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **69**
+
+## VEDOS, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Vodič/ka skupiny C \| Výplata od 1800 € v čistom \| Každý deň doma \| Víkend voľný](https://haszno.com/hu/allasok/kulso/595304) – Senec · **79**
 
 ## Vita-zel &amp; company s.r.o. (1)
 

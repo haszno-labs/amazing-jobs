@@ -1,11 +1,13 @@
 # Budapest · Hungary – Magyarország
 
-1,124 open jobs · 547 companies · Haszno Score 79/100 · 🆕 74 new in 24 h
+1,129 open jobs · 552 companies · Haszno Score 79/100 · 🆕 75 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (74)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (75)
 
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – The Magnum Ice Cream Company – Budapest · **69** · 🆕
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – ADAMA Ltd. – Budapest · **85** · 🆕
 - [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Kempinski Hotels – Budapest · **69** · 🆕
 - [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Bio-Rad Laboratories, Inc. – Budapest · **73** · 🆕
 - [French Speaking Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/589114) – Computacenter Services Kft. – Budapest · **88** · 🆕
@@ -44,9 +46,7 @@
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Zocks – Budapest · remote · **81** · 🆕
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Sandoz Hungária – Budapest · **75** · 🆕
 - [Accounting Team Leader](https://haszno.com/hu/allasok/kulso/581803) – Fressnapf Deutschland – Budapest · **76** · 🆕
-- [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Fressnapf Deutschland – Budapest · **80** · 🆕
-- [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Foxpost Kft. – Budapest · **83** · 🆕
-- … 34 more, marked 🆕 in the company list (all parts)
+- … 35 more, marked 🆕 in the company list (all parts)
 
 ## ABBYY (20)
 
@@ -85,6 +85,12 @@ Haszno Score: **78**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/358253) – Budapest · **78**
 
+## Accent Hotel Solutions Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **85**
+
 ## Accor (9)
 
 Haszno Score: **87**/100
@@ -110,6 +116,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Tengeren túli szállítmányozási ügyintéző](https://haszno.com/hu/allasok/kulso/276543) – Budapest · **70**
+
+## ADAMA Ltd. (1)
+
+Haszno Score: **85**/100
+
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – Budapest · **85** · 🆕
 
 ## Adecco Kft. (4)
 
@@ -578,9 +590,9 @@ Haszno Score: **80**/100
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **78**
+- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **75**
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
@@ -781,6 +793,12 @@ Haszno Score: **73**/100
 Haszno Score: **67**/100
 
 - [Business Development Manager - Budapešť](https://haszno.com/hu/allasok/kulso/585059) – Budapešť, Maďarsko · **67**
+
+## Credipass Magyarország (1)
+
+Haszno Score: **77**/100
+
+- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/594495) – Budapest · **77**
 
 ## Crome Communication Kft. (1)
 
@@ -1005,6 +1023,12 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Brand manager](https://haszno.com/hu/allasok/kulso/178540) – Budapest · **70**
+
+## dunnhumby (1)
+
+Haszno Score: **73**/100
+
+- [Senior Client Partner](https://haszno.com/hu/allasok/kulso/594529) – Budapest · **73**
 
 ## Dziugas Hungary Kft. (1)
 
@@ -1386,7 +1410,7 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Budapest · **83** · 🆕
-- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Budapest · **83** · 🆕
+- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Budapest · **83**
 
 ## Fr Management Partnership C V Magyarországi Fioktelepe (1)
 
@@ -1646,9 +1670,9 @@ Haszno Score: **78**/100
 
 ## Hp Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **73**
+- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **71**
 
 ## Hr Fix Kft. (1)
 
@@ -3529,6 +3553,12 @@ Haszno Score: **93**/100
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **98** · 🆕
 - [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/44069) – Budapest · remote · **87**
+
+## The Magnum Ice Cream Company (1)
+
+Haszno Score: **69**/100
+
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69** · 🆕
 
 ## The St Regis Budapest Hotel (2)
 

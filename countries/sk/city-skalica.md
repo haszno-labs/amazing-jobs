@@ -1,6 +1,6 @@
 # Skalica · Slovakia – Szlovákia
 
-22 open jobs · 9 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+27 open jobs · 11 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,10 +10,13 @@
 - [Lekár/lekárka absolvent so záujmom o rádiológiu](https://haszno.com/hu/allasok/kulso/574547) – AGEL SK a.s. – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82** · 🆕
 - [Lekár/lekárka absolvent so záujmom o ortopédiu M/Ž](https://haszno.com/hu/allasok/kulso/574546) – AGEL SK a.s. – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82** · 🆕
 
-## AGEL SK a.s. (12)
+## AGEL SK a.s. (15)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Otorinolaryngológ M/Ž](https://haszno.com/hu/allasok/kulso/595127) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
+- [Lekár / Lekárka so špec. Fyziatria, balneológia a liečebná rehabilitácia M/Ž](https://haszno.com/hu/allasok/kulso/595126) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
+- [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
 - [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/581998) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**
 - [Sestra na chirurgickú ambulanciu zameranú na ošetrovanie rán M/Ž](https://haszno.com/hu/allasok/kulso/581957) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **80**
 - [Rádiologický technik/čka](https://haszno.com/hu/allasok/kulso/576842) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**
@@ -38,6 +41,18 @@ Haszno Score: **79**/100
 Haszno Score: **67**/100
 
 - [Farmaceut/Farmaceutka - Skalica (Kaufland)](https://haszno.com/hu/allasok/kulso/588368) – Skalica · **67**
+
+## IMET, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Brusič - finálne brúsenie a superfinišovanie ložísk (ž/m)](https://haszno.com/hu/allasok/kulso/594647) – AKE Skalica, s.r.o., Nádražná, Skalica · **77**
+
+## LAMA SK a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Bezpečnostný pracovník na obchodnú prevádzku Skalica](https://haszno.com/hu/allasok/kulso/594999) – Skalica · **69**
 
 ## LPP Slovakia, s.r.o. (1)
 

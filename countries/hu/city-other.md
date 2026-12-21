@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-909 open jobs
+916 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -473,6 +473,11 @@
 - [Eladó/Pénztáros](https://haszno.com/hu/allasok/kulso/341162) – Hosszu Szivar Bt. – Dorog · **73**
 - [Minőségbiztosítási gyakornok](https://haszno.com/hu/allasok/kulso/564998) – Mind-Diák Iskolaszövetkezet – Dorog · **75**
 
+## Dömös (2)
+
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **74** · 🆕
+- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – KUMA - Kunstacademie Maldegem – Dömös · **69**
+
 ## Dunafoldvar (1)
 
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Vajda Real Estate Kft. – Dunafoldvar · **75**
@@ -896,8 +901,9 @@
 - [Logisztikai munkatárs (német nyelvtudással)](https://haszno.com/hu/allasok/kulso/307877) – Linde Gaz Magyarország Zrt. – Kazincbarcika · **75**
 - [ÜZLETVEZETŐ (KAZINCBARCIKA)](https://haszno.com/hu/allasok/kulso/80000) – Penny Market Kft. – Kazincbarcika · **74**
 
-## Kerekegyhaza (1)
+## Kerekegyháza (2)
 
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyházi Közös Önkormányzati Hivatal – Kerekegyháza · **83**
 - [Baromfi telepvezető](https://haszno.com/hu/allasok/kulso/58735) – Szijarto Bt. – Kerekegyhaza · **69**
 
 ## Kerepes (1)
@@ -908,9 +914,10 @@
 
 - [Kamionsofőr](https://haszno.com/hu/allasok/kulso/284349) – Barbo Cattle Kft. – Kerteszsziget · **75**
 
-## Keszthely (7)
+## Keszthely (8)
 
-- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – KESZTHELYI KÓRHÁZ – Keszthely · **85**
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – KESZTHELYI KÓRHÁZ – Keszthely · **88**
+- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – KESZTHELYI KÓRHÁZ – Keszthely · **88**
 - [Iskolapszichológus](https://haszno.com/hu/allasok/kulso/524116) – Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda – Keszthely · **78**
 - [Visual Merchandiser (Keszthely, teljes munkaidő)](https://haszno.com/hu/allasok/kulso/491048) – C A Mode Kft. – Keszthely · **78**
 - [Gazdasági vezető](https://haszno.com/hu/allasok/kulso/442472) – Antal Kft. – Keszthely · **76**
@@ -1079,7 +1086,7 @@
 
 - [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Ezust Evek Idosek Otthona Nonprofit Kft. – Madaras · **78**
 
-## Maďarsko (10)
+## Maďarsko (12)
 
 - [Obchodník/obchodníčka pre Maďarsko \| Rozvíjajte s nami trh od A po Z](https://haszno.com/hu/allasok/kulso/578309) – BABY DIREKT s.r.o. – Maďarsko · **80** · 🆕
 - [Obchodník/obchodníčka pre Maďarsko \| Rozvíjajte s nami trh od A po Z](https://haszno.com/hu/allasok/kulso/575454) – BABY DIREKT s.r.o. – Maďarsko · **80** · 🆕
@@ -1091,6 +1098,8 @@
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/585361) – Pokorny industries s.r.o. – Maďarsko · **75**
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/548209) – Pokorny industries s.r.o. – Maďarsko · **75**
 - [Asistent/ka vedenia a koordinátor/ka manažmentu](https://haszno.com/hu/allasok/kulso/587880) – DUNEA, a.s. – Maďarsko · **77**
+- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Banab s.r.o. – Maďarsko · **72**
+- [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – MATERASSO Slovakia s.r.o – Maďarsko · **77**
 
 ## Maganovoda (1)
 
@@ -1191,7 +1200,7 @@
 
 ## Mosonmagyaróvár (8)
 
-- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73** · 🆕
+- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73**
 - [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. – Mosonmagyaróvár · **78**
 - [Falugazdász tanácsadó (Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/507614) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Mosonmagyaróvár · **75**
 - [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – VÖRÖSKŐ Kft. – Mosonmagyaróvár · **88**
@@ -1804,9 +1813,10 @@
 
 - [Univerzális tanácsadó - Újszász (Erkel Fiók)](https://haszno.com/hu/allasok/kulso/143164) – Mbh Bank Nyrt. – Ujszasz · **78**
 
-## Und (1)
+## Und (2)
 
-- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – TRIDELTA CAMPUS HERMSDORF – Und · **69**
+- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – TRIDELTA CAMPUS HERMSDORF – Und · **72**
+- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – TRIDELTA CAMPUS HERMSDORF – Und · **72**
 
 ## Uri (1)
 

@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-9 open jobs · 8 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+9 open jobs · 8 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **78**/100
 
 ## Global App Testing (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [QA Tester Wanted\: Remote Role with Flexible Hours](https://haszno.com/hu/allasok/kulso/398139) – Croatia · **70**
+- [QA Tester Wanted\: Remote Role with Flexible Hours](https://haszno.com/hu/allasok/kulso/398139) – Croatia · **68**
 
 ## Mindrift (1)
 

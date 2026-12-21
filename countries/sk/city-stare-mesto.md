@@ -140,9 +140,9 @@ Haszno Score: **67**/100
 
 ## Univerzitná nemocnica - Nemocnica svätého Michala, a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Vedúci lekár ž/m oddelenia fyziatrie, balnelógie a liečebnej rehabilitácie, náborový príspevok 10 000€](https://haszno.com/hu/allasok/kulso/566133) – Satinského, Staré Mesto · **72**
+- [Vedúci lekár ž/m oddelenia fyziatrie, balnelógie a liečebnej rehabilitácie, náborový príspevok 10 000€](https://haszno.com/hu/allasok/kulso/566133) – Satinského, Staré Mesto · **74**
 
 ## Zipser Balcanica (1)
 

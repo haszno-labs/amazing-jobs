@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-31 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+36 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,11 +34,29 @@ Haszno Score: **76**/100
 
 - [Farmaceut/Farmaceutka (M/Ž) - nová lekáreň Bánovce nad Bebravou](https://haszno.com/hu/allasok/kulso/557373) – Bánovce nad Bebravou · **76**
 
+## BILLA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Brigádnik (ž/m) - Bánovce nad Bebravou - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/595172) – Bánovce nad Bebravou · **77**
+
+## Eurostyle Systems Bánovce (1)
+
+Haszno Score: **64**/100
+
+- [Operátor/operátorka výroby - práca vhodná pre mužov aj ženy](https://haszno.com/hu/allasok/kulso/594652) – Bánovce nad Bebravou · **64**
+
 ## Formel D Slovakia s.r.o. (1)
 
 Haszno Score: **80**/100
 
 - [Hľadáme skúseného vodiča VZV s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556694) – Bánovce nad Bebravou · **80**
+
+## Gi Group HR Services Slovakia s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Nástrojár / Nástrojárka – kovovýroba - nová pozícia](https://haszno.com/hu/allasok/kulso/594636) – Bánovce nad Bebravou · **77**
 
 ## HELLA (1)
 
@@ -46,10 +64,12 @@ Haszno Score: **72**/100
 
 - [Skladový/-á špecialista/-ka](https://haszno.com/hu/allasok/kulso/567290) – Bánovce nad Bebravou · **72**
 
-## Hörmann Automotive Slovakia s.r.o. (2)
+## Hörmann Automotive Slovakia s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
+- [Inžinier / Inžinierka kvality - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/595116) – Bánovce nad Bebravou · **77**
+- [Kontrolór/ka kvality - 3D meranie – nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/595085) – Bánovce nad Bebravou · **77**
 - [Pridajte sa k nám ako Hlavný/á Účtovník/čka a získajte nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/579211) – Partizánska 73, Bánovce nad Bebravou · **80**
 - [Operátor/Operátorka CNC strojov - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/578860) – Bánovce nad Bebravou · **82** · 🆕
 

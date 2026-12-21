@@ -1,8 +1,14 @@
 # Zlaté Moravce · Slovakia – Szlovákia
 
-22 open jobs · 16 companies · Haszno Score 77/100
+25 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## agere, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Zdravotná sestra v ADOS](https://haszno.com/hu/allasok/kulso/594878) – Zlaté Moravce · **64**
 
 ## ARRIVA (1)
 
@@ -21,6 +27,12 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **80**
+
+## Bauer Gear Motor Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **72**
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 
@@ -85,6 +97,12 @@ Haszno Score: **82**/100
 
 - [dispečer MKD](https://haszno.com/hu/allasok/kulso/565529) – Továrenská 60, Zlaté Moravce · **82**
 - [dispečer MKD](https://haszno.com/hu/allasok/kulso/547498) – Továrenská 60, Zlaté Moravce · **82**
+
+## NOVOPRINT SLOVENSKO s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **72**
 
 ## Sika Automotive Slovakia s.r.o. (1)
 

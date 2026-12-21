@@ -1,6 +1,6 @@
 # Lamač · Slovakia – Szlovákia
 
-15 open jobs · 7 companies · Haszno Score 74/100
+16 open jobs · 8 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,6 +40,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC BORY MALL v Bratislave](https://haszno.com/hu/allasok/kulso/567192) – Bory Mall, Lamač · **80**
+
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Bratislava Lamač, Bory, Dúbravka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594986) – Lamač · **79**
 
 ## Súkromná základná škola s materskou školou Marie Montessori (1)
 

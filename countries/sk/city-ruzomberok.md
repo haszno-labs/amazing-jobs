@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-39 open jobs · 33 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+40 open jobs · 34 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,6 +68,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Farmaceutický laborant/laborantka do novej lekárne v Ružomberku](https://haszno.com/hu/allasok/kulso/584452) – Ružomberok · **71**
+
+## EGEM, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Projektant/ka - elektro](https://haszno.com/hu/allasok/kulso/595120) – Ružomberok · **66**
 
 ## ENERGA s.r.o. (1)
 

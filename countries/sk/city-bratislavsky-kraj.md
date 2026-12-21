@@ -1,6 +1,6 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-126 open jobs · 78 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+133 open jobs · 81 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,6 +51,12 @@ Haszno Score: **79**/100
 Haszno Score: **80**/100
 
 - [Obchodný manažér/ka - stroje pre montáž potrubných systémov a energetických zariadení v Bratislave](https://haszno.com/hu/allasok/kulso/567233) – Bratislavský kraj · **80**
+
+## AQUA PRO EUROPE, a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Distribučný pracovník /čka so sk. C](https://haszno.com/hu/allasok/kulso/595011) – Bratislavský kraj · **75**
 
 ## ARRIVA (2)
 
@@ -110,10 +116,11 @@ Haszno Score: **80**/100
 
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **80**
 
-## Dopravný podnik Bratislava, akciová spoločnosť (7)
+## Dopravný podnik Bratislava, akciová spoločnosť (8)
 
 Haszno Score: **61**/100
 
+- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/594897) – Bratislavský kraj · **59**
 - [Brigádnik/brigádnička na účtovné oddelenie - pre študentov VŠ](https://haszno.com/hu/allasok/kulso/585844) – Bratislavský kraj · **59**
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/582406) – Bratislavský kraj · **59**
 - [Máte D-čko? Staňte sa vodičom/vodičkou trolejbusu a zarobte si 2 000 – 2 300 € v hrubom!](https://haszno.com/hu/allasok/kulso/582405) – Bratislavský kraj · **59**
@@ -121,6 +128,12 @@ Haszno Score: **61**/100
 - [Elektromechanik/čka](https://haszno.com/hu/allasok/kulso/579034) – Bratislavský kraj · **62**
 - [Zámočník/čka koľajových vozidiel na prevádzke električiek](https://haszno.com/hu/allasok/kulso/579032) – Bratislavský kraj · **62**
 - [Elektromontér trakčného vedenia (m/ž) - s náborovým príspevkom 2 000 €!](https://haszno.com/hu/allasok/kulso/565783) – Bratislavský kraj · **64**
+
+## DREAM CARE MEDICAL, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Lekár/ka v očnej ambulancii Malacky/ Bratislava](https://haszno.com/hu/allasok/kulso/594739) – Bratislavský kraj · **64**
 
 ## DUOS očná ambulancia - MUDr. Stanislava Bírócziová s.r.o. (1)
 
@@ -273,6 +286,12 @@ Haszno Score: **74**/100
 
 - [Špecialista/-tka bezbariérovosti](https://haszno.com/hu/allasok/kulso/547703) – Bratislavský kraj · **74**
 
+## MAKRO spol. s r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Učiteľky v MŠ a brigádnička](https://haszno.com/hu/allasok/kulso/594472) – Bratislavský kraj · **64**
+
 ## ManpowerGroup Slovensko s.r.o. (4)
 
 Haszno Score: **82**/100
@@ -329,10 +348,12 @@ Haszno Score: **74**/100
 
 - [Vodič/Kurier, závoz výdajných miest a samoobslužných Z-boxov (Bernolákovo)](https://haszno.com/hu/allasok/kulso/565421) – Bratislavský kraj · **74**
 
-## O2 Slovakia, s.r.o. (4)
+## O2 Slovakia, s.r.o. (6)
 
 Haszno Score: **68**/100
 
+- [Product Owner operátora Radosť](https://haszno.com/hu/allasok/kulso/594920) – Bratislavský kraj · **67**
+- [Senior špecialista kreditného rizika - zástup za MD/RD](https://haszno.com/hu/allasok/kulso/594593) – Bratislavský kraj · **67**
 - [Solution Architect / IT Designer](https://haszno.com/hu/allasok/kulso/587138) – Bratislavský kraj · **67**
 - [Junior Penetration Tester](https://haszno.com/hu/allasok/kulso/585852) – Bratislavský kraj · **67**
 - [Špecialista kybernetických rizík](https://haszno.com/hu/allasok/kulso/585848) – Bratislavský kraj · **67**
@@ -362,10 +383,11 @@ Haszno Score: **82**/100
 
 - [Firemný bankár pre Bratislavský región (M/Ž)](https://haszno.com/hu/allasok/kulso/578935) – Bratislavský kraj · **82**
 
-## PRO Business Solutions s.r.o. (2)
+## PRO Business Solutions s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Finance manager m/ž](https://haszno.com/hu/allasok/kulso/594786) – Bratislavský kraj · **77**
 - [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **77**
 - [Obchodný zástupca pre segment HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/578985) – Bratislavský kraj · **82**
 

@@ -1,14 +1,13 @@
 # Győr · Hungary – Magyarország
 
-58 open jobs · 45 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+58 open jobs · 45 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Bardi Auto Zrt. – Győr · **82** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -58,7 +57,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73** · 🆕
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73**
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **73** · 🆕
 
 ## Dana Hungary Gyártó Kft. Pt (1)

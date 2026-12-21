@@ -1,11 +1,12 @@
 # United States – Egyesült Államok
 
-2,145 open jobs · 958 companies · Haszno Score 74/100 · 🆕 335 new in 24 h
+2,146 open jobs · 958 companies · Haszno Score 74/100 · 🆕 335 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (335)
 
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – MaintainX – San Francisco, CA · **80** · 🆕
 - [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – SGS – United States · **77** · 🆕
 - [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/593024) – ScaleOps – United States · **70** · 🆕
 - [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/593028) – Miratech – United States · **77** · 🆕
@@ -30,7 +31,6 @@
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/591375) – Contentstack – United States · remote · **76** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/591376) – Solace – United States · remote · **80** · 🆕
 - [People AI Operations Specialist](https://haszno.com/hu/allasok/kulso/591377) – Deepgram – United States · remote · **76** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Crexi – Los Angeles, CA · remote · **73** · 🆕
 - [Program Coordinator](https://haszno.com/hu/allasok/kulso/591378) – Rain – United States · remote · **82** · 🆕
 - [SDET, Agentic AI (Desktop Apps)](https://haszno.com/hu/allasok/kulso/591379) – Deepgram – United States · remote · **78** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/591380) – Rain – United States · remote · **80** · 🆕
@@ -1582,7 +1582,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Los Angeles, CA · remote · **73** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Los Angeles, CA · remote · **73**
 
 ## CrossFit (2)
 
@@ -3721,10 +3721,11 @@ Haszno Score: **75**/100
 - [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **75**
 - [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **75**
 
-## MaintainX (2)
+## MaintainX (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **80** · 🆕
 - [Sr. Director, MaintainX AI](https://haszno.com/hu/allasok/kulso/455856) – United States · remote · **75**
 - [Manager, Integration Delivery - Professional Services](https://haszno.com/hu/allasok/kulso/422909) – United States · remote · **75**
 

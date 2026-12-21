@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-74 open jobs · 51 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+79 open jobs · 54 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Grafton Recruitment – Budapest · **76** · 🆕
 - [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – ABB – Kecskemét · **82** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Decathlon – Pécs · **80** · 🆕
@@ -54,6 +55,12 @@ Haszno Score: **85**/100
 
 - [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **85**
 
+## Banab s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **72**
+
 ## Birjáni Önkormányzat (1)
 
 Haszno Score: **83**/100
@@ -91,10 +98,11 @@ Haszno Score: **68**/100
 
 - [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **68**
 
-## Decathlon (1)
+## Decathlon (2)
 
 Haszno Score: **80**/100
 
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **80** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80** · 🆕
 
 ## Deutsche Telekom (1)
@@ -198,6 +206,18 @@ Haszno Score: **69**/100
 Haszno Score: **57**/100
 
 - [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **57**
+
+## KUMA - Kunstacademie Maldegem (1)
+
+Haszno Score: **69**/100
+
+- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **69**
+
+## MATERASSO Slovakia s.r.o (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **77**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
@@ -313,11 +333,12 @@ Haszno Score: **83**/100
 
 - [Család- és Gyermekjóléti Szolgálat](https://haszno.com/hu/allasok/kulso/575278) – Tiszasas · **83**
 
-## TRIDELTA CAMPUS HERMSDORF (1)
+## TRIDELTA CAMPUS HERMSDORF (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **69**
+- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **72**
+- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **72**
 
 ## VÖRÖSKŐ Kft. (1)
 

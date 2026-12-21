@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-116 open jobs · 81 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+125 open jobs · 89 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,6 +41,12 @@ Haszno Score: **66**/100
 Haszno Score: **68**/100
 
 - [Vodič kamiónu](https://haszno.com/hu/allasok/kulso/557058) – Slovakia · **68**
+
+## Bauer Gear Motor Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **72**
 
 ## BIC Slovakia, s.r.o. (2)
 
@@ -110,6 +116,12 @@ Haszno Score: **72**/100
 
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **72**
 
+## DeutschMann Internationale Spedition s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **72**
+
 ## DHL Group (1)
 
 Haszno Score: **76**/100
@@ -121,6 +133,12 @@ Haszno Score: **76**/100
 Haszno Score: **68**/100
 
 - [Vodič/vodička kamiónu pre MKD](https://haszno.com/hu/allasok/kulso/587779) – Dlhá 248, Senica · **68**
+
+## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
+
+Haszno Score: **76**/100
+
+- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **76**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
 
@@ -286,6 +304,12 @@ Haszno Score: **79**/100
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **79**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590461) – Bratislava · **79**
 
+## KONE Business Services (1)
+
+Haszno Score: **73**/100
+
+- [Logistics Specialist – Order management with German/French/Italian/Spanish (Kone Business Services) F/M](https://haszno.com/hu/allasok/kulso/594630) – Tomášikova 64, Bratislava · **73**
+
 ## KraussMaffei Technologies, spol. s r.o. (1)
 
 Haszno Score: **74**/100
@@ -347,9 +371,9 @@ Haszno Score: **71**/100
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
+- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **76**
 
 ## O'Reilly Auto Parts (1)
 
@@ -362,6 +386,18 @@ Haszno Score: **67**/100
 Haszno Score: **77**/100
 
 - [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **77**
+
+## Peek &amp; Cloppenburg (1)
+
+Haszno Score: **70**/100
+
+- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **70**
+
+## PERSONALITY, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Supply Chain Manager (m/ž)](https://haszno.com/hu/allasok/kulso/595291) – Nitriansky kraj · **77**
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (6)
 
@@ -380,17 +416,30 @@ Haszno Score: **76**/100
 
 - [Vodič/čka kamiónu v PLASTOBALE – SK/CZ \| Víkendy doma](https://haszno.com/hu/allasok/kulso/566016) – Humenné · **76**
 
-## POLYTEC Composites Slovakia s.r.o. (1)
+## POLYTEC Composites Slovakia s.r.o. (2)
 
 Haszno Score: **77**/100
 
+- [Logistický inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/594825) – POLYTEC COMPOSITES Slovakia s.r.o., Veľkoúľanská, Sládkovičovo · **77**
 - [Koordinátor Supply Chain (m/ž)](https://haszno.com/hu/allasok/kulso/582116) – Veľkoúľanská cesta 1051, Sládkovičovo · **77**
+
+## POSS-SLPC s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **75**
 
 ## PROPLUSCO spol. s r. o. (1)
 
 Haszno Score: **76**/100
 
 - [Koordinátor/ka projektov a tímu v logistickej spoločnosti](https://haszno.com/hu/allasok/kulso/576636) – Bratislava · **76**
+
+## Raiffeisen Informatik SK s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Procurement Specialist (part-time)](https://haszno.com/hu/allasok/kulso/594931) – Prešov · **65**
 
 ## SCHNEIDER ELECTRIC SLOVAKIA, spol. s r.o. (1)
 
@@ -423,9 +472,9 @@ Haszno Score: **72**/100
 
 ## SNP Slovakia, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Operational Purchaser](https://haszno.com/hu/allasok/kulso/585787) – Bratislava · **71**
+- [Operational Purchaser](https://haszno.com/hu/allasok/kulso/585787) – Bratislava · **73**
 
 ## SOITRON, s.r.o. (1)
 

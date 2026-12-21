@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-35 open jobs · 23 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+36 open jobs · 23 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,10 +80,11 @@ Haszno Score: **74**/100
 
 - [Hľadáme servisných technikov pre tepelné čerpadlá \| Poď pracovať do IME - najväčšej montážnej firmy na tepelné čerpadlá na SR](https://haszno.com/hu/allasok/kulso/585110) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **74**
 
-## ManpowerGroup Slovensko s.r.o. (3)
+## ManpowerGroup Slovensko s.r.o. (4)
 
 Haszno Score: **78**/100
 
+- [Industrial &amp; Tech Supervisor](https://haszno.com/hu/allasok/kulso/594916) – Prešovský kraj · **79**
 - [Farmaceut/ka Po-Pi](https://haszno.com/hu/allasok/kulso/587859) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **79**
 - [Technik kvality](https://haszno.com/hu/allasok/kulso/587162) – Prešovský kraj · **75**
 - [Konštruktér/ka](https://haszno.com/hu/allasok/kulso/585490) – Prešovský kraj · **79**

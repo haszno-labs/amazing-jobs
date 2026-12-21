@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T20:11:37.648Z</updated>
+  <updated>2026-12-21T21:11:29.588Z</updated>
   <entry>
     <title>Finance Operations Specialist with German (m/f) – PwC Slovakia</title>
     <id>https://haszno.com/hu/allasok/kulso/593740</id>
@@ -133,6 +133,22 @@
     <published>2026-12-21T01:07:32.000Z</published>
     <updated>2026-12-21T01:07:32.000Z</updated>
     <summary>remote · Haszno Score 63/100</summary>
+  </entry>
+  <entry>
+    <title>Technik/Technička údržby na lisovni – OPmobility</title>
+    <id>https://haszno.com/hu/allasok/kulso/593872</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593872"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Priemyselná 1, Šulekovo, Hlohovec · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Návestný majster/Návestná majsterka Dolný Kubín – Železnice Slovenskej republiky</title>
+    <id>https://haszno.com/hu/allasok/kulso/593871</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593871"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Dolný Kubín · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Product Owner Credit Card Processing Platform Infrastructure and Security Operations – Raiffeisen Informatik SK s.r.o.</title>
@@ -389,21 +405,5 @@
     <published>2026-12-21T00:00:00.000Z</published>
     <updated>2026-12-21T00:00:00.000Z</updated>
     <summary>Nemocnica AGEL Zvolen, Kuzmányho nábrežie, Zvolen · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Obchodný zástupca/zástupkyňa – ManpowerGroup Slovensko s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/587077</id>
-    <link href="https://haszno.com/hu/allasok/kulso/587077"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Trnavský kraj · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Supervízor tímu akvizičného predaja (telesales linka) (m/ž) – Západoslovenská energetika, a.s.</title>
-    <id>https://haszno.com/hu/allasok/kulso/587076</id>
-    <link href="https://haszno.com/hu/allasok/kulso/587076"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Nitra · Haszno Score 82/100</summary>
   </entry>
 </feed>

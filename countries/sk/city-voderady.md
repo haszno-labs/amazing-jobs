@@ -1,8 +1,14 @@
 # Voderady · Slovakia – Szlovákia
 
-16 open jobs · 9 companies · Haszno Score 74/100
+20 open jobs · 11 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
+
+Haszno Score: **69**/100
+
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/594452) – Voderady · **69**
 
 ## DRAFTCOM s.r.o. (1)
 
@@ -16,10 +22,11 @@ Haszno Score: **69**/100
 
 - [Do nášho malého tímu hľadáme administratívno-personálnu pracovníčku/pracovníka](https://haszno.com/hu/allasok/kulso/581883) – Voderady 401, Voderady · **69**
 
-## GOYA Vitality s. r. o. (2)
+## GOYA Vitality s. r. o. (3)
 
 Haszno Score: **69**/100
 
+- [Plavčík / plavčíčka s obsluhou baru – wellness GOYA Vitality Hotel \| Kaštieľ vo Voderadoch](https://haszno.com/hu/allasok/kulso/594905) – Voderady 250, Voderady · **69**
 - [Denná(ý) recepčná(ý) / Nočná(ý) recepčná(ý) pre kaštieľ Voderady](https://haszno.com/hu/allasok/kulso/584495) – Voderady 250, Voderady · **69**
 - [Marketing &amp; Sales manažér pre Kaštieľ Voderady M/Ž](https://haszno.com/hu/allasok/kulso/582425) – Voderady 250, Voderady · **69**
 
@@ -45,17 +52,24 @@ Haszno Score: **75**/100
 
 - [Manažér logistiky, skladu a expedície](https://haszno.com/hu/allasok/kulso/576507) – Voderady · **75**
 
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Maintenance technician](https://haszno.com/hu/allasok/kulso/595345) – Voderady · **79**
+
 ## Nagel Slovensko s.r.o. (1)
 
 Haszno Score: **80**/100
 
 - [Skladový/á pracovník/čka prekládkového skladu vo Voderadoch so zárobkom až 1500 eur Brutto / mesačne](https://haszno.com/hu/allasok/kulso/567314) – Voderady · **80**
 
-## POSS-SLPC s.r.o. (1)
+## POSS-SLPC s.r.o. (2)
 
 Haszno Score: **79**/100
 
-- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **79**
+- [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **75**
+- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **82**
 
 ## WaterRows s.r.o. (3)
 

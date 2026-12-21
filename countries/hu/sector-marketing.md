@@ -1,17 +1,24 @@
 # Marketing · Hungary – Magyarország
 
-181 open jobs · 130 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+183 open jobs · 132 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – ADAMA Ltd. – Budapest · **85** · 🆕
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Sandoz Hungária – Budapest · **75** · 🆕
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Mind-Diák Iskolaszövetkezet – Törökbálint · **85** · 🆕
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Lpp Hungary Kft. – Szeged · **85** · 🆕
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Rossmann Magyarország Kft. – Üllő · **84** · 🆕
 - [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – MailerLite – Budapest · remote · **85** · 🆕
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – BioTech Usa Kft – Budapest · **83** · 🆕
+
+## ADAMA Ltd. (1)
+
+Haszno Score: **85**/100
+
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – Budapest · **85** · 🆕
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
@@ -368,6 +375,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **78**
+
+## Kraken (1)
+
+Haszno Score: **72**/100
+
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **72**
 
 ## Larkin Lane Films Budapest Kft. (1)
 

@@ -1,6 +1,6 @@
 # Rožňava · Slovakia – Szlovákia
 
-21 open jobs · 17 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+23 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,6 +63,12 @@ Haszno Score: **74**/100
 
 - [Farmaceut/ka - Rožňava](https://haszno.com/hu/allasok/kulso/576448) – Rožňava · **74**
 
+## Lepšia Práca (1)
+
+Haszno Score: **65**/100
+
+- [Stavebný pracovník (ESIN, s. r. o.)](https://haszno.com/hu/allasok/kulso/594592) – Rožňava · **65**
+
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
 Haszno Score: **71**/100
@@ -107,6 +113,12 @@ Haszno Score: **69**/100
 Haszno Score: **74**/100
 
 - [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **74**
+
+## Zariadenie pre seniorov FOR REGION, n.o. (1)
+
+Haszno Score: **60**/100
+
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/594678) – Nadabula 256, Rožňava · **60**
 
 ## Železnice Slovenskej republiky (1)
 

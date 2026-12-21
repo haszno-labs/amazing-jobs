@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-38 open jobs · 31 companies · Haszno Score 73/100
+45 open jobs · 35 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,19 +10,27 @@ Haszno Score: **68**/100
 
 - [Administratívny pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/574728) – Pezinok · **68**
 
-## BILLA s.r.o. (2)
+## BILLA s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Špecialista oddelenia (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/594548) – Pezinok · **77**
 - [Brigádnik, práca vhodná pre študenta (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/580683) – Pezinok · **78**
 - [Obchodný pracovník (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/566412) – Pezinok · **82**
 
-## Casa Slovensko n.o. (2)
+## Casa Slovensko n.o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Opatrovateľ bez kurzu / s kurzom 12 hod. zmeny](https://haszno.com/hu/allasok/kulso/594655) – Kučišdorfská Dolina 6, Pezinok · **69**
 - [Praktická sestra/Sestra v zariadení sociálnych služieb - 8,5 hod. pracovný čas, víkendy voľné](https://haszno.com/hu/allasok/kulso/580623) – Kučišdorfská Dolina 6, Pezinok · **72**
 - [Fyzioterapeut/ka v zariadení sociálnych služieb](https://haszno.com/hu/allasok/kulso/574556) – Kučišdorfská Dolina, Pezinok · **74**
+
+## CITY GASTRO a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Pomocná sila do kuchyne – Domov seniorov Pezinok](https://haszno.com/hu/allasok/kulso/594963) – Hrnčiarska 37, Pezinok · **69**
 
 ## Copo Slovakia s.r.o. (3)
 
@@ -40,9 +48,9 @@ Haszno Score: **74**/100
 
 ## Family Dental Care s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [Zubný lekár/ka - Family Dental Care - Pezinok](https://haszno.com/hu/allasok/kulso/579163) – Pezinok · **59**
+- [Zubný lekár/ka - Family Dental Care - Pezinok](https://haszno.com/hu/allasok/kulso/579163) – Pezinok · **62**
 
 ## Health Consulting, s.r.o. (1)
 
@@ -104,6 +112,12 @@ Haszno Score: **74**/100
 
 - [Servisný technik - elektrikár , chladiar](https://haszno.com/hu/allasok/kulso/575755) – Moyzesova 4, Pezinok · **74**
 
+## Magda Zámečníková (1)
+
+Haszno Score: **66**/100
+
+- [Klientský špecialista Agentúrnej kancelárie Allianz Pezinok, Bratislava](https://haszno.com/hu/allasok/kulso/595333) – OC Plus, Holubyho 28, Pezinok · **66**
+
 ## ManpowerGroup Slovensko s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -118,9 +132,15 @@ Haszno Score: **65**/100
 
 ## Ministerstvo vnútra SR (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [hlavný radca/ hlavná radkyňa pozemkového a lesného odboru Okresného úradu Pezinok](https://haszno.com/hu/allasok/kulso/579164) – Holubyho, Pezinok · **69**
+- [hlavný radca/ hlavná radkyňa pozemkového a lesného odboru Okresného úradu Pezinok](https://haszno.com/hu/allasok/kulso/579164) – Holubyho, Pezinok · **72**
+
+## Nova Tissue s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor výroby papierových výrobkov \| Pezinok](https://haszno.com/hu/allasok/kulso/594531) – Bratislavská 87, Pezinok · **77**
 
 ## Pernoud Mold CE, s.r.o. (2)
 
@@ -128,6 +148,12 @@ Haszno Score: **80**/100
 
 - [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **77**
 - [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **82**
+
+## Persona Grata HR s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **79**
 
 ## Personálna agentúra WORK s.r.o. (1)
 
@@ -179,10 +205,11 @@ Haszno Score: **81**/100
 - [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **82**
 - [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **80**
 
-## TERNO real estate s.r.o. (1)
+## TERNO real estate s.r.o. (2)
 
 Haszno Score: **79**/100
 
+- [Predavač Pokladník (M/Ž) Terno- Pezinok](https://haszno.com/hu/allasok/kulso/593874) – Pezinok · **79**
 - [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **79**
 
 ## TESCO STORES SR, a.s. (1)

@@ -1,6 +1,6 @@
 # Stará Ľubovňa · Slovakia – Szlovákia
 
-18 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+20 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,6 +22,18 @@ Haszno Score: **80**/100
 - [Hľadáme precízneho účtovníka do nášho tímu](https://haszno.com/hu/allasok/kulso/585597) – Stará Ľubovňa · **77**
 - [Pracovná príležitosť pre technika výrobnej linky v stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/575189) – Prešovská 8, Stará Ľubovňa · **80**
 - [Hľadáme precízneho účtovníka do nášho tímu](https://haszno.com/hu/allasok/kulso/547905) – Stará Ľubovňa · **82**
+
+## Gurman s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Hľadáme skúseného údržbára do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/595269) – Stará Ľubovňa · **74**
+
+## JYSK s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Zástupca/kyňa manažéra predajne JYSK Stará Ľubovňa 1650 EUR brutto + bonusy (plný 37.5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595176) – Stará Ľubovňa · **79**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
@@ -51,9 +63,9 @@ Haszno Score: **66**/100
 
 ## LKQ SK s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca/zástupkyňa pobočka Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/592336) – Stará Ľubovňa · **74**
+- [Obchodný zástupca/zástupkyňa pobočka Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/592336) – Stará Ľubovňa · **77**
 
 ## OFTADENT s.r.o. (2)
 

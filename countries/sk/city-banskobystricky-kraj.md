@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-63 open jobs · 31 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+66 open jobs · 34 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -156,6 +156,12 @@ Haszno Score: **64**/100
 
 - [Medicínský reprezentant](https://haszno.com/hu/allasok/kulso/585078) – Banskobystrický kraj · **64**
 
+## SDS - Smart Delivery Service SK, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Hľadáme Obchodného manažéra pre región Banskej Bystrice - Rozvíjajte svoju kariéru v dynamickej a rastúcej spoločnosti!](https://haszno.com/hu/allasok/kulso/594898) – Banskobystrický kraj · **74**
+
 ## Skupina Metrostav (2)
 
 Haszno Score: **70**/100
@@ -194,6 +200,12 @@ Haszno Score: **72**/100
 - [Zvárač 141-8](https://haszno.com/hu/allasok/kulso/590242) – Banskobystrický kraj · **72** · 🆕
 - [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – Banskobystrický kraj · **72** · 🆕
 
+## TEAM 4 YOU SK s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Farmaceutický reprezentant / ka Banskobystrická kraj](https://haszno.com/hu/allasok/kulso/595349) – Banskobystrický kraj · **74**
+
 ## TERNO real estate s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -227,3 +239,9 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **71**
+
+## Záchranná zdravotná služba Bratislava (1)
+
+Haszno Score: **71**/100
+
+- [Lekár záchrannej zdravotnej služby](https://haszno.com/hu/allasok/kulso/595147) – Banskobystrický kraj · **71**

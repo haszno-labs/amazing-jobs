@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-438 open jobs · 262 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+439 open jobs · 263 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -376,6 +376,12 @@ Haszno Score: **80**/100
 - [Értékesítési képviselő – Zala megye](https://haszno.com/hu/allasok/kulso/491055) – Nagykanizsa · **78**
 - [Értékesítési adminisztrátor](https://haszno.com/hu/allasok/kulso/400798) – Budapest · **81**
 
+## dunnhumby (1)
+
+Haszno Score: **73**/100
+
+- [Senior Client Partner](https://haszno.com/hu/allasok/kulso/594529) – Budapest · **73**
+
 ## Dziugas Hungary Kft. (1)
 
 Haszno Score: **73**/100
@@ -746,9 +752,9 @@ Haszno Score: **70**/100
 
 ## Istroseed Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **73**
+- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **71**
 
 ## Ite Bus Truck Kft. (1)
 
@@ -1325,9 +1331,9 @@ Haszno Score: **72**/100
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **66**
+- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **69**
 
 ## Prodiák Iskolaszövetkezet (1)
 

@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-85 open jobs · 45 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+88 open jobs · 48 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,6 +63,12 @@ Haszno Score: **79**/100
 
 - [Autoelektrikár - diagnostik / diagnostička – autorizovaný servis Volkswagen](https://haszno.com/hu/allasok/kulso/554073) – Strážska cesta 9169, Zvolen · **79**
 
+## BaK TRANS s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Hľadáme skúseného vodiča LKV pre stabilnú prácu v overenej firme](https://haszno.com/hu/allasok/kulso/595271) – Zvolen · **65**
+
 ## BETAMONT s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -95,6 +101,12 @@ Haszno Score: **73**/100
 Haszno Score: **82**/100
 
 - [Prevádzkový elektrikár (m/ž), spoločnosť Premac spol. s.r.o.](https://haszno.com/hu/allasok/kulso/547900) – Zvolen · **82**
+
+## Domäsko s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Samostatný účtovník / účtovníčka pre evidenciu tržieb a fakturáciu](https://haszno.com/hu/allasok/kulso/595022) – Lieskovská cesta, Zvolen · **77**
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
@@ -265,6 +277,12 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Dokladanie tovaru - ovocie/zelenina](https://haszno.com/hu/allasok/kulso/576295) – Zvolen · **73**
+
+## T.T. SERVIS (1)
+
+Haszno Score: **57**/100
+
+- [Upratovač/Upratovačka](https://haszno.com/hu/allasok/kulso/594616) – Zvolen · **57**
 
 ## Technická univerzita vo Zvolene (1)
 

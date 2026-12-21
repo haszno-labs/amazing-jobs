@@ -1,6 +1,6 @@
 # Michalovce · Slovakia – Szlovákia
 
-33 open jobs · 24 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+36 open jobs · 27 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,11 +26,17 @@ Haszno Score: **75**/100
 
 - [Kontrolór/Kontrolórka kvality](https://haszno.com/hu/allasok/kulso/574670) – Michalovce · **75**
 
+## EXIsport, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Brigáda pre študentov – EXIsport Michalovce](https://haszno.com/hu/allasok/kulso/594781) – Michalovce · **75**
+
 ## HECHT SK, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Predavač/ka - predajný technik záhradnej techniky HECHT - Michalovce; priemerná mzda zamestnanca na tejto pozícií je 1550€ brutto](https://haszno.com/hu/allasok/kulso/585328) – HECHT špecialista na záhradu - Michalovce, Sobranecká cesta, Michalovce · **66**
+- [Predavač/ka - predajný technik záhradnej techniky HECHT - Michalovce; priemerná mzda zamestnanca na tejto pozícií je 1550€ brutto](https://haszno.com/hu/allasok/kulso/585328) – HECHT špecialista na záhradu - Michalovce, Sobranecká cesta, Michalovce · **69**
 
 ## HFM k.s. (1)
 
@@ -107,6 +113,18 @@ Haszno Score: **70**/100
 Haszno Score: **79**/100
 
 - [Realitný maklér, asistent realitného makléra.](https://haszno.com/hu/allasok/kulso/552579) – Michalovce, Košice Region · **79**
+
+## Súkromná bezpečnostná služba SHIELD, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Člen/členka zásahovej jednotky](https://haszno.com/hu/allasok/kulso/594797) – Michalovce · **66**
+
+## SYRÁREŇ BEL SLOVENSKO a.s. (1)
+
+Haszno Score: **74**/100
+
+- [Prevádzkový údržbár/ údržbárka](https://haszno.com/hu/allasok/kulso/595227) – Lastomírska 1, Michalovce · **74**
 
 ## Unomedical s.r.o. (5)
 

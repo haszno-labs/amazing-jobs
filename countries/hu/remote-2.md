@@ -1,19 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-4,156 open jobs · 1,346 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+4,149 open jobs · 1,344 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## RecruitPro (2)
-
-Haszno Score: **71**/100
-
-- [Lead Artist for AAA-Slots Production Studio](https://haszno.com/hu/allasok/kulso/442750) – remote · **65**
-- [2D Artist for Real-Money Slots Studio](https://haszno.com/hu/allasok/kulso/334830) – remote · **77**
 
 ## Red Sky (4)
 
@@ -78,9 +71,9 @@ Haszno Score: **77**/100
 
 ## Reign (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [GTM Lead – Europe (Ecommerce &amp; Payments)](https://haszno.com/hu/allasok/kulso/446948) – remote · **76**
+- [GTM Lead – Europe (Ecommerce &amp; Payments)](https://haszno.com/hu/allasok/kulso/446948) – remote · **74**
 
 ## Reinsurance Group of America (1)
 
@@ -569,9 +562,9 @@ Haszno Score: **65**/100
 
 ## Sidekick Network GmbH &amp; Co. KG (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote](https://haszno.com/hu/allasok/kulso/519072) – remote · **82**
+- [Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote](https://haszno.com/hu/allasok/kulso/519072) – remote · **84**
 
 ## Siegen HR Solutions, Inc. (1)
 
@@ -1343,10 +1336,10 @@ Haszno Score: **73**/100
 
 ## Talogy (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [AI Senior Software Engineer](https://haszno.com/hu/allasok/kulso/461489) – remote · **80**
-- [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **80**
+- [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **78**
 
 ## Tameson (2)
 
@@ -2332,7 +2325,7 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Analysis Engine Engineer (M/F/D)](https://haszno.com/hu/allasok/kulso/372649) – remote · **76**
-- [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **76**
+- [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **73**
 - [Pre-Sales Engineer – France &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/321720) – remote · **68**
 - [Global Head of Channel (M/F/D)](https://haszno.com/hu/allasok/kulso/313984) – remote · **73**
 
@@ -2938,13 +2931,6 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Product Manager (Ecommerce Apps)](https://haszno.com/hu/allasok/kulso/63546) – remote · **71**
-
-## ZenRows (2)
-
-Haszno Score: **72**/100
-
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/2128) – remote · **72**
-- [Developer Relations Lead](https://haszno.com/hu/allasok/kulso/1868) – remote · **72**
 
 ## Zipabout (1)
 

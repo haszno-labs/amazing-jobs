@@ -1,11 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-2,347 open jobs · 623 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
+2,348 open jobs · 624 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – Chubb – London, England, UK · **75** · 🆕
 - [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – ConnexAI – Manchester Area, United Kingdom · **71** · 🆕
 - [Principal, Business Borrowing &amp; Underwriting](https://haszno.com/hu/allasok/kulso/593022) – Monzo – United Kingdom · **77** · 🆕
 - [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – The Ardonagh Group – United Kingdom · **73** · 🆕
@@ -1049,6 +1050,12 @@ Haszno Score: **77**/100
 
 - [Administrator](https://haszno.com/hu/allasok/kulso/564497) – Harwich · **78**
 - [Administration Officer](https://haszno.com/hu/allasok/kulso/557036) – Machynlleth · **76**
+
+## Chubb (1)
+
+Haszno Score: **75**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **75** · 🆕
 
 ## CIPS (3)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-6,979 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
+6,982 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8261,12 +8261,12 @@ Haszno Score: **75**/100
 
 ## GEOtest, a.s. (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [inženýrský geolog/geoložka medior/senior](https://haszno.com/hu/allasok/kulso/563975) – Brno · **71**
-- [Hydrogeolog/hydrogeoložka](https://haszno.com/hu/allasok/kulso/563965) – Brno · **71**
-- [Vedoucí laboratoře mechaniky zemin](https://haszno.com/hu/allasok/kulso/563961) – Brno · **71**
-- [Laboratorní technik/technička zemin](https://haszno.com/hu/allasok/kulso/563959) – Brno · **68**
+- [inženýrský geolog/geoložka medior/senior](https://haszno.com/hu/allasok/kulso/563975) – Brno · **73**
+- [Hydrogeolog/hydrogeoložka](https://haszno.com/hu/allasok/kulso/563965) – Brno · **73**
+- [Vedoucí laboratoře mechaniky zemin](https://haszno.com/hu/allasok/kulso/563961) – Brno · **73**
+- [Laboratorní technik/technička zemin](https://haszno.com/hu/allasok/kulso/563959) – Brno · **70**
 
 ## Get24 (1)
 

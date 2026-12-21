@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-132 open jobs · 88 companies · Haszno Score 73/100
+139 open jobs · 94 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,6 +66,12 @@ Haszno Score: **74**/100
 
 - [Samostatný účtovník](https://haszno.com/hu/allasok/kulso/585818) – Trenčín · **74**
 
+## CSSK s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **64**
+
 ## DL Lauko, s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -103,9 +109,9 @@ Haszno Score: **69**/100
 
 ## FINES, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **77**
+- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **80**
 
 ## Fischer TireTech Slovakia, s. r. o. (2)
 
@@ -125,6 +131,12 @@ Haszno Score: **79**/100
 Haszno Score: **84**/100
 
 - [Asistent/ Asistentka predaja - FOKUS očná optika, Trenčín](https://haszno.com/hu/allasok/kulso/556717) – Trenčín · **84**
+
+## FUTURUM, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Rádiologický asistent pre pracovisko Magnetickej rezonancie](https://haszno.com/hu/allasok/kulso/595183) – Legionárska 28, Trenčín · **77**
 
 ## G &amp; M - PURO GUSTO s.r.o. (1)
 
@@ -152,15 +164,21 @@ Haszno Score: **73**/100
 
 ## HELI COMPANY s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Dispečer/dispečerka](https://haszno.com/hu/allasok/kulso/582418) – Letecké opravovne Trenčín, a.s., Legionárska, Biskupice, Trenčín · **74**
+- [Dispečer/dispečerka](https://haszno.com/hu/allasok/kulso/582418) – Letecké opravovne Trenčín, a.s., Legionárska, Biskupice, Trenčín · **77**
 
 ## HIGA, s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Administratívny referent/referentka](https://haszno.com/hu/allasok/kulso/576653) – Bratislavská 121, Zlatovce, Trenčín · **77**
+
+## Hospic Milosrdných sestier (1)
+
+Haszno Score: **66**/100
+
+- [Praktická sestra/zdravotnícky asistent](https://haszno.com/hu/allasok/kulso/595198) – Súvoz 739, Kubrá, Trenčín · **66**
 
 ## HRC Slovakia, s.r.o. (1)
 
@@ -192,11 +210,23 @@ Haszno Score: **71**/100
 
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Trenčíne (Pod Sokolice)](https://haszno.com/hu/allasok/kulso/545217) – Trenčín · **71**
 
+## KERAMING a.s. (1)
+
+Haszno Score: **70**/100
+
+- [Stavebný/á pracovník/čka - Murár/ka / Maliar/ka / Tesár/ka](https://haszno.com/hu/allasok/kulso/594869) – Trenčín · **70**
+
 ## Konštrukta - Galvanizovňa s.r.o. (1)
 
 Haszno Score: **73**/100
 
 - [Pracovník vo výrobe - galvanizér](https://haszno.com/hu/allasok/kulso/567211) – Trenčín · **73**
+
+## Krannich Solar s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodní zástupce (m/ž)](https://haszno.com/hu/allasok/kulso/594553) – Trenčín · **72**
 
 ## Lekárne Dr.Max (1)
 
@@ -216,6 +246,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Lakovník/Lakovníčka](https://haszno.com/hu/allasok/kulso/579012) – Legionárska, Trenčín · **77**
+
+## LEXUM Slovakia s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Staňte sa súčasťou nášho tímu – pozícia zdravotná sestra/zdravotný brat](https://haszno.com/hu/allasok/kulso/595189) – Trenčín · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
@@ -516,11 +552,12 @@ Haszno Score: **75**/100
 
 - [Barman/čašník (m/ž) - brigádnik (m/ž)](https://haszno.com/hu/allasok/kulso/574557) – OC MAX Trenčín, Gen. M. R. Štefánika, Trenčín · **75**
 
-## Veeser Plastic Slovakia k.s. (1)
+## Veeser Plastic Slovakia k.s. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Disponent/ka](https://haszno.com/hu/allasok/kulso/588425) – Bratislavská 517, Trenčín · **66**
+- [Nástrojár/ka](https://haszno.com/hu/allasok/kulso/595080) – Bratislavská 517, Trenčín · **69**
+- [Disponent/ka](https://haszno.com/hu/allasok/kulso/588425) – Bratislavská 517, Trenčín · **69**
 
 ## Veselá veda Slovensko o.z. (1)
 
@@ -546,9 +583,9 @@ Haszno Score: **77**/100
 
 ## WELL IN s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Trenčín](https://haszno.com/hu/allasok/kulso/565651) – NUTRIADAPT - Trenčín, Jesenského, Trenčín · **82**
+- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Trenčín](https://haszno.com/hu/allasok/kulso/565651) – NUTRIADAPT - Trenčín, Jesenského, Trenčín · **84**
 
 ## Xray, s.r.o. (1)
 

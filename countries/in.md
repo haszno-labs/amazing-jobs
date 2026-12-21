@@ -1,10 +1,10 @@
 # India
 
-93 open jobs · 73 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
+95 open jobs · 74 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – GitLab – Bengaluru, Karnataka, India · remote · **81** · 🆕
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Cornerstone OnDemand – Hyderabad, Telangana, India · **71** · 🆕
@@ -34,7 +34,6 @@
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – Miratech – India · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/569282) – Harris – India · **77** · 🆕
 - [IT Operations Manager](https://haszno.com/hu/allasok/kulso/569283) – Gold Standard – India · **75** · 🆕
-- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Flexiple – Bengaluru, Karnataka, India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -56,11 +55,12 @@ Haszno Score: **76**/100
 
 - [Applied AI Research Engineer](https://haszno.com/hu/allasok/kulso/398056) – India · **76**
 
-## Archer (1)
+## Archer (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **73**
+- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **76**
+- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **76**
 
 ## Bayard Vacations (1)
 
@@ -176,7 +176,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **75** · 🆕
+- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **75**
 
 ## Fortive (2)
 
@@ -419,6 +419,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/534025) – India · **78**
+
+## SS&amp;C Technologies (1)
+
+Haszno Score: **74**/100
+
+- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **74**
 
 ## Teladoc Health (1)
 

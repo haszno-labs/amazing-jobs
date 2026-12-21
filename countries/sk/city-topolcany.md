@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-46 open jobs · 23 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+50 open jobs · 27 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,12 @@
 
 - [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – ZKW – Topoľčany · **69** · 🆕
 - [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – TOPDENT, s. r. o. – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **71** · 🆕
+
+## AB-COM, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodný manažér / obchodná manažérka](https://haszno.com/hu/allasok/kulso/594600) – Topoľčany · **74**
 
 ## ALW, s.r.o. (1)
 
@@ -101,6 +107,12 @@ Haszno Score: **79**/100
 - [Inžinier/Inžinierka dodávateľskej a procesnej kvality](https://haszno.com/hu/allasok/kulso/576505) – Topoľčany · **80**
 - [Programátor/ Programátorka CNC strojov](https://haszno.com/hu/allasok/kulso/576504) – Topoľčany · **80**
 
+## ProSmart s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vodič / Vodička taxi Topoľčany (plný úväzok, alebo záskoky) Fix + Bonusy + Percentá od tržby](https://haszno.com/hu/allasok/kulso/595160) – Topoľčany · **72**
+
 ## Slovenský Červený kríž, územný spolok Topoľčany (1)
 
 Haszno Score: **64**/100
@@ -119,11 +131,23 @@ Haszno Score: **84**/100
 
 - [Topoľčany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 700€ bonus až 150 €](https://haszno.com/hu/allasok/kulso/546741) – Topoľčany · **84**
 
+## TOP Grafit, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [CNC sústružník / sústružníčka](https://haszno.com/hu/allasok/kulso/595098) – Topoľčany · **72**
+
 ## TOPDENT, s. r. o. (1)
 
 Haszno Score: **71**/100
 
 - [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **71** · 🆕
+
+## TRANSFER \| Personálna agentúra (1)
+
+Haszno Score: **69**/100
+
+- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **69**
 
 ## TRIO LEKÁRNE družstvo (1)
 

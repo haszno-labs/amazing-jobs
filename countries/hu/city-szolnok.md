@@ -98,10 +98,10 @@ Haszno Score: **74**/100
 
 ## Obsitos Clean Team Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **74**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **74**
 
 ## Otp Bank Nyrt. (1)
 

@@ -6,6 +6,45 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Puppetworks Budapest Produkcios Kft. (15)
+
+Haszno Score: **70**/100
+
+- [Render Wrangler](https://haszno.com/hu/allasok/kulso/467531) – Hungary · **70**
+- [Lead Environment Artist](https://haszno.com/hu/allasok/kulso/467426) – Hungary · **70**
+- [Asset Generalist](https://haszno.com/hu/allasok/kulso/467425) – Hungary · **70**
+- [Matte Painter](https://haszno.com/hu/allasok/kulso/467424) – Hungary · **70**
+- [Shot TD](https://haszno.com/hu/allasok/kulso/467423) – Hungary · **70**
+- [Junior Python Developer](https://haszno.com/hu/allasok/kulso/467422) – Hungary · **70**
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/467421) – Hungary · **70**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/467420) – Hungary · **70**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/467419) – Hungary · **70**
+- [Layout and Shot TD](https://haszno.com/hu/allasok/kulso/467418) – Hungary · **70**
+- [Production Assistant](https://haszno.com/hu/allasok/kulso/467417) – Hungary · **70**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/467416) – Hungary · **70**
+- [Rigging Artist](https://haszno.com/hu/allasok/kulso/467415) – Hungary · **70**
+- [Asset Technical Lead](https://haszno.com/hu/allasok/kulso/467391) – Hungary · **70**
+- [Backend Python Developer](https://haszno.com/hu/allasok/kulso/467386) – Hungary · **70**
+
+## Purpoint Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Faipari gépkezelő / Asztalos (Lapszabász)](https://haszno.com/hu/allasok/kulso/507629) – Budapest · **78**
+
+## Pusztavami Tejszovetkezet Zrt. (2)
+
+Haszno Score: **76**/100
+
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/467509) – Pusztavam · **76**
+- [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavam · **76**
+
+## PwC (1)
+
+Haszno Score: **57**/100
+
+- [Manager in Audit Banking – Global Markets &amp; ECL](https://haszno.com/hu/allasok/kulso/434414) – Hungary · **57**
+
 ## Qualysoft (3)
 
 Haszno Score: **66**/100
@@ -1071,10 +1110,11 @@ Haszno Score: **78**/100
 
 - [(German/Italian/Polish/Portuguese/French Speaking(any one language)) Order Management Specialist](https://haszno.com/hu/allasok/kulso/416123) – Hungary · remote · **78**
 
-## St Trinity Property Group (1)
+## St Trinity Property Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **76**
 - [Director of Business Development – Luxury Travel, Tourism &amp; Hospitality](https://haszno.com/hu/allasok/kulso/464361) – Hungary · remote · **71**
 
 ## Stadler Magyarország Kft. (3)
@@ -1778,6 +1818,12 @@ Haszno Score: **74**/100
 - [Minőségellenőr 3](https://haszno.com/hu/allasok/kulso/497703) – Hungary · **74**
 - [Packing tréning adminisztrátor](https://haszno.com/hu/allasok/kulso/494636) – Hungary · **74**
 
+## The Magnum Ice Cream Company (1)
+
+Haszno Score: **69**/100
+
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69** · 🆕
+
 ## The St Regis Budapest Hotel (2)
 
 Haszno Score: **69**/100
@@ -2040,11 +2086,12 @@ Haszno Score: **66**/100
 
 - [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **66**
 
-## TRIDELTA CAMPUS HERMSDORF (1)
+## TRIDELTA CAMPUS HERMSDORF (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **69**
+- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **72**
+- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **72**
 
 ## TRIGO (2)
 

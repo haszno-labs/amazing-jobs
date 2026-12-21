@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-48 open jobs · 39 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+52 open jobs · 43 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -139,6 +139,12 @@ Haszno Score: **80**/100
 
 - [Manažér stavby/Manažérka stavby \| Priemyselný projekt \| Nástup ASAP](https://haszno.com/hu/allasok/kulso/576470) – Prievidza · **80**
 
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **79**/100
+
+- [Team Leader / vedenie tímu (SZČO) – Prievidza, nástup ihneď (p623)](https://haszno.com/hu/allasok/kulso/594948) – Prievidza · **79**
+
 ## Michal Kurbel - KOVOMK (2)
 
 Haszno Score: **68**/100
@@ -170,6 +176,12 @@ Haszno Score: **80**/100
 
 - [Prémium bankár/ka - Prievidza](https://haszno.com/hu/allasok/kulso/566376) – Prievidza · **80**
 
+## Persona Grata HR s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **77**
+
 ## PIPE CONTROL s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -189,6 +201,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Inventúry v predajniach oblečenia v Prievidzi \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575170) – Prievidza · **72**
+
+## REMAX Techreality (1)
+
+Haszno Score: **66**/100
+
+- [Realitný maklér/ka REMAX v Prievidzi – získaj pre seba hodnotné zaškolenie, podporu skúseného tímu a zázemie úspešnej kancelárie](https://haszno.com/hu/allasok/kulso/595102) – Prievidza, Gustáva Švéniho, Prievidza · **66**
 
 ## SASI group, s. r. o. (1)
 
@@ -227,6 +245,12 @@ Haszno Score: **64**/100
 Haszno Score: **78**/100
 
 - [Osobný poradca/poradkyňa klienta Prievidza-Bojnická](https://haszno.com/hu/allasok/kulso/575771) – Prievidza · **78**
+
+## WELL IN s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Prievidza](https://haszno.com/hu/allasok/kulso/594464) – NUTRIADAPT - Prievidza, Matice slovenskej, Prievidza · **79**
 
 ## Work care agency s.r.o. (1)
 

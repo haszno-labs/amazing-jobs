@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-469 open jobs · 102 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+472 open jobs · 104 companies · Haszno Score 79/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,6 +32,12 @@
 Haszno Score: **75**/100
 
 - [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **75**
+
+## Accent Hotel Solutions Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **85**
 
 ## adm Group (1)
 
@@ -375,17 +381,24 @@ Haszno Score: **64**/100
 
 - [Szabadság Sugárúti Általános Iskola \_ Gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/396116) – Hungary · **64**
 
+## Kerekegyházi Közös Önkormányzati Hivatal (1)
+
+Haszno Score: **83**/100
+
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **83**
+
 ## KÉSZENLÉTI RENDŐRSÉG (1)
 
 Haszno Score: **67**/100
 
 - [raktáros](https://haszno.com/hu/allasok/kulso/474167) – Hungary · **67**
 
-## KESZTHELYI KÓRHÁZ (1)
+## KESZTHELYI KÓRHÁZ (2)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **85**
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
+- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **88**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (2)
 

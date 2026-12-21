@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-25 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+26 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,10 +74,11 @@ Haszno Score: **82**/100
 
 - [Inšpektor / inšpektorka kvality](https://haszno.com/hu/allasok/kulso/545980) – Fučíkova, Rajec · **82**
 
-## ManpowerGroup Slovensko s.r.o. (1)
+## ManpowerGroup Slovensko s.r.o. (2)
 
 Haszno Score: **79**/100
 
+- [Property/facility manager s technickým záberom](https://haszno.com/hu/allasok/kulso/594918) – Bratislava · **79**
 - [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **79**
 
 ## Sala kommun (1)

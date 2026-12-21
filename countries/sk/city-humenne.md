@@ -1,6 +1,6 @@
 # Humenné · Slovakia – Szlovákia
 
-17 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+19 open jobs · 15 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,6 +46,12 @@ Haszno Score: **78**/100
 
 - [CNC obrábač – brúska / horizontka (m,ž) - práca na zmeny](https://haszno.com/hu/allasok/kulso/579392) – Humenné · **78**
 
+## Lepšia Práca (1)
+
+Haszno Score: **69**/100
+
+- [Oftalmológ (PATRIX Quality s.r.o.)](https://haszno.com/hu/allasok/kulso/594979) – Snina, Humenné, Humenné · **69**
+
 ## MECOM GROUP s.r.o. (1)
 
 Haszno Score: **82**/100
@@ -89,3 +95,9 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Energetik/dispečer (m/ž) - miesto výkonu práce Humenné](https://haszno.com/hu/allasok/kulso/574779) – Humenné · **69**
+
+## WAGON SLOVAKIA Košice, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Čistička/čistič vozňov špeciálnej stavby v žst. Humenné](https://haszno.com/hu/allasok/kulso/594557) – Humenné · **77**

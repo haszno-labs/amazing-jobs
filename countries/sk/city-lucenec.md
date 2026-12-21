@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-21 open jobs · 21 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+25 open jobs · 24 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,11 +8,18 @@
 
 - [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Úrad pre dohľad nad zdravotnou starostlivosťou – Lučenec · **76** · 🆕
 
+## AGEL SK a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Lekár/lekárka do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594628) – Námestie Republiky, Lučenec · **79**
+- [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **79**
+
 ## ASCOMP spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/582119) – Lučenec · **64**
+- [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/582119) – Lučenec · **67**
 
 ## Autocentrum AAA Auto a. s. (1)
 
@@ -25,6 +32,12 @@ Haszno Score: **69**/100
 Haszno Score: **74**/100
 
 - [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **74**
+
+## Centrum pre deti a rodiny Lučenec (1)
+
+Haszno Score: **69**/100
+
+- [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **69**
 
 ## Člen koncernu AGROFERT (1)
 
@@ -67,6 +80,12 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [Predajca/Predajkyňa - Merkury Market Lučenec](https://haszno.com/hu/allasok/kulso/575770) – Lučenec · **80**
+
+## mobil online, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **72**
 
 ## Modivo Slovakia, s. r. o. (1)
 

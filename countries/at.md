@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-165 open jobs · 32 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+170 open jobs · 35 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,6 +121,12 @@ Haszno Score: **71**/100
 - [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/585311) – Rakúsko · **71**
 - [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **71**
 
+## JuiceFactory - JuiceBars GmbH (1)
+
+Haszno Score: **70**/100
+
+- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **70**
+
 ## LAPINTRANS, s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -148,9 +154,9 @@ Haszno Score: **71**/100
 
 ## MAPEI SK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Technológ betónu](https://haszno.com/hu/allasok/kulso/582346) – Rakúsko · **74**
+- [Technológ betónu](https://haszno.com/hu/allasok/kulso/582346) – Rakúsko · **77**
 
 ## MARKMONT, s.r.o. (2)
 
@@ -191,10 +197,12 @@ Haszno Score: **73**/100
 - [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74**
 - [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74**
 
-## pi-jobs GmbH (6)
+## pi-jobs GmbH (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Obsluha CNC strojov - sústružník](https://haszno.com/hu/allasok/kulso/594773) – Grieskirchen, Rakúsko · **77**
+- [Automechanik/mechanik poľnohospodárskych strojov](https://haszno.com/hu/allasok/kulso/594772) – Grieskichen, Rakúsko · **75**
 - [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565416) – Oberösterreich, Rakúsko · **80**
 - [Pracovník v drevovýrobe](https://haszno.com/hu/allasok/kulso/565286) – Landeck, Tirol, Landeck, Rakúsko · **82**
 - [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **80**
@@ -228,6 +236,12 @@ Haszno Score: **83**/100
 Haszno Score: **74**/100
 
 - [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **74** · 🆕
+
+## SEPS, a.s. (1)
+
+Haszno Score: **74**/100
+
+- [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **74**
 
 ## SPAR Österreich (51)
 
@@ -328,6 +342,12 @@ Haszno Score: **70**/100
 
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **80** · 🆕
 - [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **59**
+
+## Wesconi s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Site Manager / Senior Site Manager / Austria or Germany](https://haszno.com/hu/allasok/kulso/594702) – Graz, Austria · **81**
 
 ## Zscaler (1)
 

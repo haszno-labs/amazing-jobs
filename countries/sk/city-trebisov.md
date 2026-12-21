@@ -1,13 +1,15 @@
 # Trebišov · Slovakia – Szlovákia
 
-21 open jobs · 15 companies · Haszno Score 73/100
+25 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## adapa Slovakia Trebisov s.r.o. (2)
+## adapa Slovakia Trebisov s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
+- [Pomocný/á operátor/ka hĺbkotlače na potlač obalového materiálu](https://haszno.com/hu/allasok/kulso/595104) – Cukrovarská 8/32, Trebišov · **77**
+- [Operátor/ka laminovacieho stroja](https://haszno.com/hu/allasok/kulso/595100) – Cukrovarská 8/32, Trebišov · **77**
 - [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/582043) – Cukrovarská 8/32, Trebišov · **80**
 - [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **81**
 
@@ -28,6 +30,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Elektrotechnik/ elektrotechnička](https://haszno.com/hu/allasok/kulso/590260) – Cukrovarská 502, Trebišov · **70**
+
+## DeutschMann Internationale Spedition s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **72**
 
 ## EKOPLAST RA s.r.o. (1)
 
@@ -75,6 +83,12 @@ Haszno Score: **72**/100
 - [Lekár (absolvent) ( m/ ž) - Hematológ - Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576864) – Trebišov · **72**
 - [Sestra na oddelenie neurológie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576541) – Trebišov · **72**
 - [Sestra na interné oddelenie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576535) – Trebišov · **72**
+
+## Sinid International Logistics s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Otvorená pozícia Disponent/ka v špedícii – Trebišov](https://haszno.com/hu/allasok/kulso/595083) – SNP 110, Trebišov · **66**
 
 ## Slovenská sporiteľňa, a.s. (1)
 

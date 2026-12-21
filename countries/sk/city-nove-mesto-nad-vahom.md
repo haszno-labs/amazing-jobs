@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-83 open jobs · 30 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+87 open jobs · 34 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,6 +35,12 @@ Haszno Score: **80**/100
 
 - [Manažér/ka servisu v oblasti elektroinštalácií](https://haszno.com/hu/allasok/kulso/566410) – Nové Mesto nad Váhom · **80**
 
+## EWL Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Hľadáme zváračov](https://haszno.com/hu/allasok/kulso/594925) – Nové Mesto nad Váhom · **69**
+
 ## Flamengo kvety s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -66,6 +72,12 @@ Haszno Score: **71**/100
 Haszno Score: **60**/100
 
 - [Príprava stavieb, rozpočtovanie](https://haszno.com/hu/allasok/kulso/585816) – Nové Mesto nad Váhom · **60**
+
+## KOPEX TRANS s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Administrativny pracovnik/pracovníčka v dopravnej spolocnosti](https://haszno.com/hu/allasok/kulso/595265) – Nové Mesto nad Váhom · **70**
 
 ## Lekárne Dr.Max (1)
 
@@ -152,11 +164,23 @@ Haszno Score: **80**/100
 - [Chladiarenský a servisný technik Gastro zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576853) – Rybárska 1, Nové Mesto nad Váhom · **80**
 - [Servisný technik GASTRO zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576852) – Rybárska 1, Nové Mesto nad Váhom · **80**
 
+## ROIVIS.sk (1)
+
+Haszno Score: **68**/100
+
+- [IT / AI analytik a integrátor – účtovníctvo, dáta, ERP (m/ž)](https://haszno.com/hu/allasok/kulso/595161) – Ľudmily Podjavorinskej 5, Nové Mesto nad Váhom · **68**
+
 ## Slovenské elektrárne, a.s. (1)
 
 Haszno Score: **80**/100
 
 - [Majster skupiny (m/ž) \| Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/580645) – Nové Mesto nad Váhom · **80**
+
+## SP Moulding Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Nastavovač/nastavovačka vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/595270) – Trenčianska, Nové Mesto nad Váhom · **72**
 
 ## STAJAN Slovakia, s.r.o. (3)
 

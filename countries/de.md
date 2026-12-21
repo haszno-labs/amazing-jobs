@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,159 open jobs · 484 companies · Haszno Score 77/100 · 🆕 207 new in 24 h
+1,166 open jobs · 488 companies · Haszno Score 76/100 · 🆕 197 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (207)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (197)
 
 - [Senior Data Engineer (Databricks) (m/w/d)](https://haszno.com/hu/allasok/kulso/592834) – Collaboration Betters The World GmbH – Berlin · **84** · 🆕
 - [Senior Data Engineer (Databricks) (m/w/d)](https://haszno.com/hu/allasok/kulso/592832) – Collaboration Betters The World GmbH – Stuttgart · **84** · 🆕
@@ -46,7 +46,7 @@
 - [Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI](https://haszno.com/hu/allasok/kulso/592874) – OSCAR GmbH – Cologne · **77** · 🆕
 - [IT Operations &amp; Project Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/592872) – Dorothee Schumacher – Mannheim · **74** · 🆕
 - [Marketing Lead (w/m/d) Performance &amp; Brand](https://haszno.com/hu/allasok/kulso/592871) – MySpa Service GmbH – Stuttgart · **81** · 🆕
-- … 167 more, marked 🆕 in the company list (all parts)
+- … 157 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (2)
 
@@ -118,6 +118,12 @@ Haszno Score: **79**/100
 Haszno Score: **80**/100
 
 - [Hardware Test Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/537811) – Munich, Bavaria · **80**
+
+## AGROSERVICE Trnava s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Vodič MKD](https://haszno.com/hu/allasok/kulso/595081) – Nemecko · **70**
 
 ## ai-coustics (1)
 
@@ -372,7 +378,7 @@ Haszno Score: **77**/100
 Haszno Score: **80**/100
 
 - [Geschäftsführer\:in (m/w/d) \| Entscheidungsfreiheit \| Bezahlte Weiterbildung](https://haszno.com/hu/allasok/kulso/582601) – Munich · **82** · 🆕
-- [Geschäftsführer (m/w/d) \| Firmenwagen \| 30 Tage Urlaub](https://haszno.com/hu/allasok/kulso/568919) – Munich · **78** · 🆕
+- [Geschäftsführer (m/w/d) \| Firmenwagen \| 30 Tage Urlaub](https://haszno.com/hu/allasok/kulso/568919) – Munich · **78**
 
 ## Bausch Health US, LLC (1)
 
@@ -972,16 +978,23 @@ Haszno Score: **69**/100
 
 - [Analytics &amp; Experimentation Team Lead](https://haszno.com/hu/allasok/kulso/402102) – Frankfurt · **69**
 
+## Emoli, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Projektový manažér/projektová manažérka](https://haszno.com/hu/allasok/kulso/594911) – Nemecko · **64**
+
 ## encontec GmbH (1)
 
 Haszno Score: **84**/100
 
 - [Testingenieur (m/w/d) Vibration Testing](https://haszno.com/hu/allasok/kulso/525369) – Backnang, Baden-Württemberg, Deutschland · **84**
 
-## EndyMax EU, s. r. o. (3)
+## EndyMax EU, s. r. o. (4)
 
 Haszno Score: **69**/100
 
+- [Vodič LKW (C + CE) na TPP \| Nemecko – denné trasy – ubytovanie hradené](https://haszno.com/hu/allasok/kulso/594268) – Nemecko · **69**
 - [Vodič VZV \| Nemecko \| od 3900€ brutto \| hradené ubytko](https://haszno.com/hu/allasok/kulso/587949) – Nemecko · **67**
 - [Nemecko \| Práca pre mužov, ženy, páry na TPP](https://haszno.com/hu/allasok/kulso/581756) – Nemecko · **70**
 - [Nemecko \| Práca pre mužov, ženy, páry na TPP](https://haszno.com/hu/allasok/kulso/567227) – Nemecko · **70**
@@ -1330,11 +1343,17 @@ Haszno Score: **81**/100
 
 - [Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/551637) – Germany · **81**
 
+## GRUUT s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Skladník/Skladníčka Nemecko (bez znalosti nemeckého jazyka)](https://haszno.com/hu/allasok/kulso/594888) – Nemecko · **74**
+
 ## Gurobi Optimization (1)
 
 Haszno Score: **71**/100
 
-- [Security Engineer (EU Remote)](https://haszno.com/hu/allasok/kulso/568915) – Germany · **71** · 🆕
+- [Security Engineer (EU Remote)](https://haszno.com/hu/allasok/kulso/568915) – Germany · **71**
 
 ## Gusti Leder GmbH (1)
 
@@ -1379,7 +1398,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [Teamassistenz Personal &amp; vorbereitende Buchhaltung (m/w/d)](https://haszno.com/hu/allasok/kulso/568918) – Hamburg · **81** · 🆕
+- [Teamassistenz Personal &amp; vorbereitende Buchhaltung (m/w/d)](https://haszno.com/hu/allasok/kulso/568918) – Hamburg · **81**
 
 ## hey contact heroes GmbH (1)
 
@@ -1710,9 +1729,9 @@ Haszno Score: **73**/100
 
 ## Kraken (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Client Delivery Lead - German Speaking (m/w/d)](https://haszno.com/hu/allasok/kulso/533660) – Berlin, Germany · **76**
+- [Client Delivery Lead - German Speaking (m/w/d)](https://haszno.com/hu/allasok/kulso/533660) – Berlin, Germany · **74**
 
 ## KRALLMANN AG (1)
 
@@ -1763,11 +1782,12 @@ Haszno Score: **73**/100
 - [Praktikum Sales M&amp;A (m/w/d)](https://haszno.com/hu/allasok/kulso/537798) – Berlin, Remote · **72**
 - [Sales Manager M&amp;A (m/w/d), remote](https://haszno.com/hu/allasok/kulso/537797) – Berlin, Remote · **74**
 
-## Libertè-Reisen, J.&amp;T.Magner GbR (1)
+## Libertè-Reisen, J.&amp;T.Magner GbR (2)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/549167) – Nemecko · **64**
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/594462) – Nemecko · **67**
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/549167) – Nemecko · **67**
 
 ## Liebwein Personalmanagement und -service GmbH (1)
 
@@ -1934,10 +1954,11 @@ Haszno Score: **68**/100
 
 - [Chief of Staff (m/w/d)](https://haszno.com/hu/allasok/kulso/402124) – Berlin, Berlin, Allemagne · **68**
 
-## MAXIN´S GmbH - práca v Nemecku (38)
+## MAXIN´S GmbH - práca v Nemecku (39)
 
 Haszno Score: **80**/100
 
+- [Zvárač WIG/TIG - zváranie pri výrobe zásobníkov teplej vody - Nemecká pracovná zmluva / Stabilná práca - bez nemčiny](https://haszno.com/hu/allasok/kulso/595243) – Holzminden, Dolné Sasko, Nemecko · **79**
 - [Máš skúsenosť so sklolaminátom, živicou alebo laminovaním? - Nemecká pracovná zmluva / Stabilné zamestnanie + Ubytovanie priamo v areály firmy - NÁSTU](https://haszno.com/hu/allasok/kulso/591603) – Böhmenkirch, Nemecko · **79**
 - [Od Nového roka hľadáme retrakárov do Nemecka ( 2027 ) \| Štart 12.1.2027 \| Slovenská partia \| Plat od 16,08 -19,01 EUR/hod. + bonusy](https://haszno.com/hu/allasok/kulso/590412) – Ulm, Nemecko · **79**
 - [Máš prax na Vozíku?! - (NZV, VZV, Retrák) - vhodné pre Mužov - Nástupy po Novom roku 04. a 11.01.2027 - Nemecko ULM](https://haszno.com/hu/allasok/kulso/588430) – Ulm, Nemecko · **79**
@@ -2305,8 +2326,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) \| Munich \| Hybrid](https://haszno.com/hu/allasok/kulso/568917) – Munich · **82** · 🆕
-- [Working Student - Talent Acquisition](https://haszno.com/hu/allasok/kulso/568916) – Hamburg · **82** · 🆕
+- [Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) \| Munich \| Hybrid](https://haszno.com/hu/allasok/kulso/568917) – Munich · **82**
+- [Working Student - Talent Acquisition](https://haszno.com/hu/allasok/kulso/568916) – Hamburg · **82**
 
 ## newrelic (1)
 
@@ -3385,7 +3406,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.](https://haszno.com/hu/allasok/kulso/568920) – Nuremberg · **74** · 🆕
+- [Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.](https://haszno.com/hu/allasok/kulso/568920) – Nuremberg · **74**
 - [Full-Stack Entwickler (m/w/d) – Flutter &amp; Java \| KI-getriebene Softwareentwicklung](https://haszno.com/hu/allasok/kulso/568904) – Nuremberg · **72** · 🆕
 
 ## Vinteden (2)
@@ -3471,6 +3492,12 @@ Haszno Score: **77**/100
 
 - [AI Engineer, Agentic AI (m/w/d)](https://haszno.com/hu/allasok/kulso/397800) – Berlin, Remote · **77**
 
+## Weiss Projekt Management, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Elektrikári, Nemecko – Stuttgart](https://haszno.com/hu/allasok/kulso/594941) – Nemecko · **66**
+
 ## Wellhub (3)
 
 Haszno Score: **74**/100
@@ -3504,10 +3531,10 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Practice Director (m/f/d) - SAP Supply Chain Planning](https://haszno.com/hu/allasok/kulso/568914) – Heidelberg, Germany · **78** · 🆕
-- [Senior SAP Master Data Management Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/568913) – Heidelberg, Germany · **80** · 🆕
-- [Solution Architect SAP EWM (m/f/d)](https://haszno.com/hu/allasok/kulso/568912) – Heidelberg, Germany · **78** · 🆕
-- [Technical SAP Enterprise Architect (w/m/d)](https://haszno.com/hu/allasok/kulso/568911) – Heidelberg, Germany · **72** · 🆕
+- [Practice Director (m/f/d) - SAP Supply Chain Planning](https://haszno.com/hu/allasok/kulso/568914) – Heidelberg, Germany · **78**
+- [Senior SAP Master Data Management Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/568913) – Heidelberg, Germany · **80**
+- [Solution Architect SAP EWM (m/f/d)](https://haszno.com/hu/allasok/kulso/568912) – Heidelberg, Germany · **78**
+- [Technical SAP Enterprise Architect (w/m/d)](https://haszno.com/hu/allasok/kulso/568911) – Heidelberg, Germany · **72**
 
 ## Whalar (1)
 

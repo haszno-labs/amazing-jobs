@@ -1,6 +1,6 @@
 # Bardejov · Slovakia – Szlovákia
 
-27 open jobs · 23 companies · Haszno Score 73/100
+28 open jobs · 24 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,6 +102,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [SUZI STUDIO kaderníčka Bardejov](https://haszno.com/hu/allasok/kulso/587773) – Dlhý rad, Bardejov · **64**
+
+## Richard Matušovský (1)
+
+Haszno Score: **64**/100
+
+- [Hľadáme spoľahlivého pracovníka do skladu s nástupom ihneď](https://haszno.com/hu/allasok/kulso/594877) – Bardejov · **64**
 
 ## RIKOMA s. r. o. (1)
 

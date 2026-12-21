@@ -1,6 +1,6 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-59 open jobs · 39 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+62 open jobs · 41 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,6 +68,12 @@ Haszno Score: **69**/100
 Haszno Score: **80**/100
 
 - [Zubný lekár/Zubná lekárka](https://haszno.com/hu/allasok/kulso/581771) – Žilinský kraj · **80**
+
+## DOBIAŠOVÁ │ law firm s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Advokátsky/a koncipient/ka](https://haszno.com/hu/allasok/kulso/595275) – Žilinský kraj · **76**
 
 ## EDYMAX Job Management a.s. (2)
 
@@ -138,10 +144,11 @@ Haszno Score: **80**/100
 
 - [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **80**
 
-## Lekárne Dr.Max (1)
+## Lekárne Dr.Max (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Farmaceut/ka (Lietač/ka) - Martin a okolie](https://haszno.com/hu/allasok/kulso/594453) – Žilinský kraj · **71**
 - [Farmaceut/ka (Lietač/ka) - Žilina](https://haszno.com/hu/allasok/kulso/582079) – Žilinský kraj · **74**
 
 ## Lugera &amp; Maklér spol.s r.o. (6)
@@ -190,6 +197,12 @@ Haszno Score: **80**/100
 
 - [Hľadáme jednotlivcov aj skupiny elektromontérov so zápalom pre techniku a precíznosť, paragraf 23 (m+ž)](https://haszno.com/hu/allasok/kulso/574621) – Banskobystrický kraj, Žilinský kraj · **80**
 - [Stavebný majstri vítaní – spoľahlivá práca s perspektívou rastu, zemné a výkopové práce(m+ž)](https://haszno.com/hu/allasok/kulso/574618) – Banskobystrický kraj, Žilinský kraj · **80**
+
+## RS Mansory s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **62**
 
 ## SK Dental - Bratislava Ambulancia, s.r.o. (1)
 

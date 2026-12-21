@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-17 open jobs · 14 companies · Haszno Score 71/100
+21 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,11 +35,23 @@ Haszno Score: **74**/100
 - [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **73**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **74**
 
+## exe, a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **75**
+
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
 Haszno Score: **78**/100
 
 - [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **78**
+
+## MagnaPharm SK s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **76**
 
 ## Manuvia, a. s. (2)
 
@@ -47,6 +59,12 @@ Haszno Score: **73**/100
 
 - [Legal Counsel - Košice (m/f)](https://haszno.com/hu/allasok/kulso/545222) – Košice · **71**
 - [Senior AML Compliance špecialista (m/ž) pre TOP banku na trhu](https://haszno.com/hu/allasok/kulso/545211) – Bratislava · **74**
+
+## MATHISON legal s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **71**
 
 ## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
 
@@ -59,6 +77,12 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **68**
+
+## Slovenská sporiteľňa, a.s. (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **67**
 
 ## SLOVNAFT, a.s. (2)
 

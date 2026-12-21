@@ -1,10 +1,18 @@
 # Czechia – Csehország
 
-6,979 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
+6,982 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## SINOMA CBMI Czech Engineering s.r.o. (3)
+
+Haszno Score: **67**/100
+
+- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561512) – Brno-venkov · **65**
+- [Pracovník v oboru elektroniky (m/ž)](https://haszno.com/hu/allasok/kulso/561511) – Brno-venkov · **65**
+- [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561510) – Brno-venkov · **71**
 
 ## SINOP SMP s.r.o. (8)
 
@@ -4415,9 +4423,9 @@ Haszno Score: **72**/100
 
 ## Vysoká škola zdravotníctva a sociálnej práce sv. Alžbety,n. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Tajomník/čka pracoviska](https://haszno.com/hu/allasok/kulso/549355) – Ústav sv. Jana Nepomuka Neumanna, VŠZaSP sv. Alžbety, Jiráskovy sady, Příbram II · **66**
+- [Tajomník/čka pracoviska](https://haszno.com/hu/allasok/kulso/549355) – Ústav sv. Jana Nepomuka Neumanna, VŠZaSP sv. Alžbety, Jiráskovy sady, Příbram II · **69**
 
 ## Vyšší odborná škola a Střední zemědělská škola, Benešov, Mendelova 131 (1)
 

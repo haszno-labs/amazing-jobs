@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-9 open jobs · 6 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+10 open jobs · 7 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,6 +32,12 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Senior Engineering Manager, CV Platform](https://haszno.com/hu/allasok/kulso/491982) – Israel · remote · **78**
+
+## Nebius (1)
+
+Haszno Score: **77**/100
+
+- [Technical Project Manager (Major Maintenances)](https://haszno.com/hu/allasok/kulso/594728) – Amsterdam, Netherlands; London, United Kingdom; Remote - Europe; Tel Aviv, Israel · **77**
 
 ## Productive Playhouse (1)
 

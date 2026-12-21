@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-97 open jobs · 78 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+103 open jobs · 83 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,6 +106,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Servisný technik v Žiline (m/ž)](https://haszno.com/hu/allasok/kulso/556492) – Žilinský kraj, Trenčiansky kraj · **77**
+
+## Bosch (1)
+
+Haszno Score: **61**/100
+
+- [Servisný technik / Servisná technička - priemyselné kotly BOSCH](https://haszno.com/hu/allasok/kulso/594676) – Slovakia · **61**
 
 ## BRC Slovakia s.r.o. (1)
 
@@ -245,6 +251,19 @@ Haszno Score: **77**/100
 
 - [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **77**
 - [Vodič/ka - servisný technik/technička, pobočka Nové Zámky](https://haszno.com/hu/allasok/kulso/585162) – Nové Zámky · **77**
+
+## KLIMAK SERVICE, s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Servisný technik - elektrotechnik (M/Ž)](https://haszno.com/hu/allasok/kulso/594959) – Južná trieda 74, Košice · **79**
+- [Chladiar - Servisný technik (M/Ž)](https://haszno.com/hu/allasok/kulso/594953) – Štúrova 165, Kynek, Nitra · **79**
+
+## LiftTechnik s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **74**
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
@@ -471,11 +490,23 @@ Haszno Score: **75**/100
 
 - [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **75**
 
+## TRANSFER \| Personálna agentúra (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **71**
+
 ## TRIGON Consulting s.r.o. (1)
 
 Haszno Score: **80**/100
 
 - [Servisný technik klimatizácie a vzduchotechniky M/Ž](https://haszno.com/hu/allasok/kulso/574825) – Bratislavský kraj · **80**
+
+## Unlimit Recruitment, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [IT Process Architect ITIL - Remote, možnosť TPP/kontrakt](https://haszno.com/hu/allasok/kulso/595329) – Slovakia · remote · **79**
 
 ## VEDOS, s.r.o. (3)
 

@@ -1,6 +1,6 @@
 # Kežmarok · Slovakia – Szlovákia
 
-15 open jobs · 7 companies · Haszno Score 76/100
+16 open jobs · 7 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,10 +23,11 @@ Haszno Score: **66**/100
 
 - [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **66**
 
-## Hengstler, s.r.o. (2)
+## Hengstler, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
+- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **75**
 - [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **75**
 - [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **82**
 

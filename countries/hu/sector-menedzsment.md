@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-422 open jobs · 278 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
+425 open jobs · 281 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – The Magnum Ice Cream Company – Budapest · **69** · 🆕
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/589034) – Városgazda XVIII. kerület Nonprofit Zrt. – Budapest · **78** · 🆕
 - [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Kek Madar Alapítvány – Szekszárd · **78** · 🆕
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – A Credit Kft. – Székesfehérvár · **84** · 🆕
@@ -37,7 +38,6 @@
 - [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82** · 🆕
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Veeva Systems – Hungary · remote · **81** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
-- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Foxpost Kft. – Budapest · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -307,6 +307,12 @@ Haszno Score: **76**/100
 Haszno Score: **83**/100
 
 - [Early Talent Program - People &amp; Culture](https://haszno.com/hu/allasok/kulso/400876) – Dunaharaszti · **83**
+
+## Credipass Magyarország (1)
+
+Haszno Score: **77**/100
+
+- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/594495) – Budapest · **77**
 
 ## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (2)
 
@@ -618,7 +624,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Budapest · **83** · 🆕
+- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Budapest · **83**
 
 ## FOXPOST SRO. (1)
 
@@ -923,9 +929,9 @@ Haszno Score: **62**/100
 
 ## Kraken (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **68**
+- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **66**
 
 ## Kromberg és Schubert Kft. (1)
 
@@ -1573,6 +1579,12 @@ Haszno Score: **78**/100
 
 - [(German/Italian/Polish/Portuguese/French Speaking(any one language)) Order Management Specialist](https://haszno.com/hu/allasok/kulso/416123) – Hungary · remote · **78**
 
+## St Trinity Property Group (1)
+
+Haszno Score: **76**/100
+
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **76**
+
 ## Stadler Magyarország Kft. (1)
 
 Haszno Score: **83**/100
@@ -1657,6 +1669,12 @@ Haszno Score: **73**/100
 
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **76**
 - [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **70**
+
+## The Magnum Ice Cream Company (1)
+
+Haszno Score: **69**/100
+
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69** · 🆕
 
 ## Thermo Fisher Scientific (3)
 

@@ -97,9 +97,9 @@ Haszno Score: **62**/100
 
 ## NÁRUČ Senior &amp; Junior (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Sestra](https://haszno.com/hu/allasok/kulso/579066) – Fedákova, Dúbravka · **70**
+- [Sestra](https://haszno.com/hu/allasok/kulso/579066) – Fedákova, Dúbravka · **72**
 
 ## PAUL GREGORY s. r. o. (1)
 

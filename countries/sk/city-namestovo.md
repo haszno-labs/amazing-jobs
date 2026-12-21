@@ -1,6 +1,6 @@
 # Námestovo · Slovakia – Szlovákia
 
-16 open jobs · 8 companies · Haszno Score 77/100
+20 open jobs · 11 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,6 +22,18 @@ Haszno Score: **78**/100
 
 - [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **75**
 - [Upratovačka - Cez víkendy - Brigáda](https://haszno.com/hu/allasok/kulso/578956) – Námestovo · **80**
+
+## ELSPOL - SK, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Prípravar/rozpočtár](https://haszno.com/hu/allasok/kulso/594623) – Námestovo · **71**
+
+## Fokus Studio spol. s r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Social Media Manager / Content Lead](https://haszno.com/hu/allasok/kulso/594639) – Námestovo · **64**
 
 ## HERN s.r.o. (6)
 
@@ -48,10 +60,17 @@ Haszno Score: **72**/100
 - [Administratívny asistent/ka - Trainee](https://haszno.com/hu/allasok/kulso/578960) – Námestovo · **72**
 - [Trainee na oddelení kvality](https://haszno.com/hu/allasok/kulso/567153) – MAHLE Thermal and Fluid Systems Slovakia s.r.o., Námestovo · **72**
 
-## Yanfeng International Automotive Technology Slovakia s.r.o. (1)
+## PRIMAWOOD s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **72**/100
 
+- [Samostatná účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/595266) – Námestovo · **72**
+
+## Yanfeng International Automotive Technology Slovakia s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Procesný inžinier - výrobná technológia Assembly (m/ž)](https://haszno.com/hu/allasok/kulso/594267) – Námestovo · **79**
 - [Technik kvality (m/ž)](https://haszno.com/hu/allasok/kulso/567235) – Námestovo · **82**
 
 ## Žilinský samosprávny kraj (1)

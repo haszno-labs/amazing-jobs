@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-48 open jobs · 39 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+53 open jobs · 43 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,6 +69,13 @@ Haszno Score: **72**/100
 
 - [Zástupca/Zástupkyňa vedúcej v nocľahárni a útulku v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/566431) – Považská 24, Pri Bani, Nové Zámky · **72**
 
+## Eurofins (2)
+
+Haszno Score: **68**/100
+
+- [Technický pracovník/ pracovníčka – laborant/ka na prípravu vzoriek pre LC a GC analýzy](https://haszno.com/hu/allasok/kulso/594763) – Komjatická, Nové Zámky · **69**
+- [Technický pracovník-pracovníčka na homogenizáciu vzoriek](https://haszno.com/hu/allasok/kulso/594611) – Komjatická, Nové Zámky · **67**
+
 ## Fakultná nemocnica s poliklinikou Nové Zámky (1)
 
 Haszno Score: **66**/100
@@ -107,6 +114,12 @@ Haszno Score: **69**/100
 
 - [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **69**
 
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Nové Zámky](https://haszno.com/hu/allasok/kulso/595138) – Nové Zámky · **71**
+
 ## MAN Truck &amp; Bus Slovakia s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -118,6 +131,12 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **77**
+
+## MEMOLAK s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Technológ](https://haszno.com/hu/allasok/kulso/594741) – Nové Zámky · **72**
 
 ## MENSAJERO s. r. o. (1)
 
@@ -181,6 +200,12 @@ Haszno Score: **79**/100
 Haszno Score: **74**/100
 
 - [Expedient / Plánovač výroby](https://haszno.com/hu/allasok/kulso/566019) – Nové Zámky · **74**
+
+## PEMAZ Slovakia s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/595347) – Nové Zámky · **62**
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (2)
 

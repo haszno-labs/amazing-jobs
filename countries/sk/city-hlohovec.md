@@ -1,14 +1,24 @@
 # Hlohovec · Slovakia – Szlovákia
 
-29 open jobs · 17 companies · Haszno Score 73/100
+35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – OPmobility – Priemyselná 1, Šulekovo, Hlohovec · **76** · 🆕
 
 ## AGEL SK a.s. (1)
 
 Haszno Score: **82**/100
 
 - [Junior špecialista aplikačnej podpory pre medicínske informačné systémy na západnom Slovensku (m/ž)](https://haszno.com/hu/allasok/kulso/579014) – Hlohovec · **82**
+
+## BAYERN CENTER HC, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Autolakovník/lakovač v autorizovanom servise](https://haszno.com/hu/allasok/kulso/595097) – Hlohovec · **74**
 
 ## Bekaert (1)
 
@@ -21,6 +31,12 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **74**
+
+## EKOPLAST RA s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **75**
 
 ## GPV Austria Cable GmbH, organizačná zložka Slovensko (2)
 
@@ -40,6 +56,12 @@ Haszno Score: **76**/100
 Haszno Score: **76**/100
 
 - [Pracovník zabezpečujúci výrobu/operátor výroby Hlohovec](https://haszno.com/hu/allasok/kulso/553900) – Hlohovec · **76**
+
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Hlohovec](https://haszno.com/hu/allasok/kulso/595134) – Hlohovec · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -63,10 +85,11 @@ Haszno Score: **71**/100
 - [Referent/Referentka pre zeleň, ochranu prírody a krajiny (zástup počas rodičovskej dovolenky)](https://haszno.com/hu/allasok/kulso/578970) – M. R. Štefánika 1, Hlohovec · **72**
 - [Príslušník/Príslušníčka mestskej polície Mesta Hlohovec](https://haszno.com/hu/allasok/kulso/556587) – Hlohovec · **74**
 
-## OPmobility (6)
+## OPmobility (7)
 
 Haszno Score: **76**/100
 
+- [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76** · 🆕
 - [Technik/technička automatizovaných skladových systémov na víkendovej zmene](https://haszno.com/hu/allasok/kulso/574558) – Priemyselná 1, Šulekovo, Hlohovec · **76**
 - [Continuous Improvement Manager (M/F)](https://haszno.com/hu/allasok/kulso/567027) – Hlohovec · **78**
 - [Inžinier/ka vývoja vstrekovacích foriem a nástrojov (m/ž)](https://haszno.com/hu/allasok/kulso/557758) – Hlohovec · **69**
@@ -86,10 +109,17 @@ Haszno Score: **73**/100
 
 - [Psychológ](https://haszno.com/hu/allasok/kulso/579081) – Hlohovec · **73**
 
-## Saneca Pharmaceuticals a. s. (3)
+## SANAGRO a.s. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
+- [Referent / referentka pre agro dotácie](https://haszno.com/hu/allasok/kulso/594785) – Hlohovec · **77**
+
+## Saneca Pharmaceuticals a. s. (4)
+
+Haszno Score: **69**/100
+
+- [Technik/technička údržby pre Sterilnú výrobu-výroba injekcií-3-zmenná prevádzka](https://haszno.com/hu/allasok/kulso/594975) – Nitrianska 100, Hlohovec · **69**
 - [Bavia ťa stroje a technika? Pridaj sa k nám ako technik-nastavovač-zoraďovač \| Sterilná výroba - výroba injekcií (ž/m) - voľné víkendy](https://haszno.com/hu/allasok/kulso/588098) – Hlohovec · **67**
 - [Operátor/ka pre chemickú výrobu - nepretržitá prevádzka (12-hodinové zmeny)](https://haszno.com/hu/allasok/kulso/582342) – Nitrianska 100, Hlohovec · **69**
 - [Technik/technička výrobných liniek – nastavovanie, údržba a riešenie porúch \| Farmaceutická výroba - 3 zmeny](https://haszno.com/hu/allasok/kulso/582339) – Hlohovec · **69**
@@ -108,9 +138,9 @@ Haszno Score: **67**/100
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **77**
+- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **80**
 
 ## TRIGO Slovakia, s.r.o. (1)
 

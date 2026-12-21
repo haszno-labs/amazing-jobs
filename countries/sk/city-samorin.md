@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-21 open jobs · 13 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+25 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,6 +39,12 @@ Haszno Score: **72**/100
 - [Recepčná/recepčný v kasíne Admiral](https://haszno.com/hu/allasok/kulso/574719) – Šamorín · **74**
 - [Krupiér/krupierka v kasíne - krupiérsky kurz](https://haszno.com/hu/allasok/kulso/566237) – Šamorín · **74**
 
+## Coca-Cola HBC Česko a Slovensko, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **72**
+
 ## Domäsko s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -75,16 +81,29 @@ Haszno Score: **67**/100
 
 - [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **67**
 
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Šamorín](https://haszno.com/hu/allasok/kulso/595137) – Šamorín · **71**
+
+## MEVIS Slovakia, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Operátor/ka automatického stroja - zabezpečená doprava](https://haszno.com/hu/allasok/kulso/595005) – Šamorín · **72**
+
 ## Prisma Engineering s.r.o. (1)
 
 Haszno Score: **74**/100
 
 - [Operátor výroby – kovovýroba / montáž \| 1 600 € nadčasy navyše](https://haszno.com/hu/allasok/kulso/585668) – Šamorín · **74**
 
-## SPIRIT s.r.o. (1)
+## SPIRIT s.r.o. (2)
 
 Haszno Score: **79**/100
 
+- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/595159) – Šamorín · **79**
 - [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/591907) – Šamorín · **79**
 
 ## TERNO real estate s.r.o. (2)

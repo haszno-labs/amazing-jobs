@@ -1,6 +1,6 @@
 # Senica · Slovakia – Szlovákia
 
-40 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+41 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,10 +51,11 @@ Haszno Score: **68**/100
 
 - [Vodič/vodička kamiónu pre MKD](https://haszno.com/hu/allasok/kulso/587779) – Dlhá 248, Senica · **68**
 
-## EKOLEKAREN s. r. o. (1)
+## EKOLEKAREN s. r. o. (2)
 
 Haszno Score: **67**/100
 
+- [Farmaceut/Farmaceutka - Senica (TESCO)](https://haszno.com/hu/allasok/kulso/594962) – Senica · **67**
 - [Farmaceutický laborant / laborantka Senica (Tesco)](https://haszno.com/hu/allasok/kulso/588122) – Senica · **67**
 
 ## FaxCopy a.s. (1)
