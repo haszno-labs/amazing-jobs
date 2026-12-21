@@ -46,9 +46,9 @@ Haszno Score: **76**/100
 
 ## Arconic (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Service Desk Support](https://haszno.com/hu/allasok/kulso/443595) – Hungary · remote · **72**
+- [Service Desk Support](https://haszno.com/hu/allasok/kulso/443595) – Hungary · remote · **70**
 
 ## Auto Palace Delpest Kft. (1)
 
@@ -88,13 +88,13 @@ Haszno Score: **70**/100
 
 ## Bio-Rad Laboratories, Inc. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Customer Service Representative – Customer Relationship Management - English-speaking](https://haszno.com/hu/allasok/kulso/490346) – Hungary · **78**
-- [Customer Service Supervisor - French-speaking - Order Management](https://haszno.com/hu/allasok/kulso/462763) – Hungary · **73**
-- [Customer Service Representative - Portuguese-speaking](https://haszno.com/hu/allasok/kulso/462760) – Hungary · **73**
-- [Global Customer Service Process Owner](https://haszno.com/hu/allasok/kulso/462758) – Hungary · **77**
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/462750) – Hungary · **78**
+- [Customer Service Supervisor - French-speaking - Order Management](https://haszno.com/hu/allasok/kulso/462763) – Hungary · **71**
+- [Customer Service Representative - Portuguese-speaking](https://haszno.com/hu/allasok/kulso/462760) – Hungary · **71**
+- [Global Customer Service Process Owner](https://haszno.com/hu/allasok/kulso/462758) – Hungary · **75**
+- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/462750) – Hungary · **76**
 
 ## Cognizant (2)
 
@@ -194,9 +194,9 @@ Haszno Score: **84**/100
 
 ## FoxPost Hungary (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **62**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **60**
 
 ## Földi Nikolett EV (2)
 
@@ -345,14 +345,14 @@ Haszno Score: **65**/100
 
 ## Mind-Diák Iskolaszövetkezet (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Vevőtámogatási gyakornok (Customer Support Intern)](https://haszno.com/hu/allasok/kulso/565139) – Budapest II. · **75**
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/565002) – Országos · **75**
 - [Középvállalati ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564992) – Győr · **75**
 - [IT Service Desk Intern](https://haszno.com/hu/allasok/kulso/564988) – Budapest · **79**
-- [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564016) – Budapest XXII. · **80**
-- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Országos · **73**
+- [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564016) – Budapest XXII. · **77**
+- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Országos · **70**
 - [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **80**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **77**
 
@@ -384,9 +384,9 @@ Haszno Score: **87**/100
 
 ## MVM Csoport (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **76**
+- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **74**
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
@@ -501,9 +501,9 @@ Haszno Score: **66**/100
 
 ## ShopFully (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **66**
+- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **64**
 
 ## Signal Computer Kft. (1)
 

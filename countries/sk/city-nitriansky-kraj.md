@@ -1,6 +1,6 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-38 open jobs · 17 companies · Haszno Score 73/100
+50 open jobs · 27 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,18 @@ Haszno Score: **71**/100
 
 - [Servisný technik/technička pre lepiacu techniku s vyhláškou §21, 22 alebo 23](https://haszno.com/hu/allasok/kulso/562249) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **71**
 
+## Autorro Operations s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Komárno](https://haszno.com/hu/allasok/kulso/566125) – Nitriansky kraj · **62**
+
+## AVANTRA s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Stavbyvedúci / Projektový manažér](https://haszno.com/hu/allasok/kulso/567014) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **69**
+
 ## CWS Slovensko, s. r. o. (1)
 
 Haszno Score: **74**/100
@@ -27,6 +39,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Elektrikár/Elektrikárka, Elektromontér/Elektromontérka](https://haszno.com/hu/allasok/kulso/557633) – Nitriansky kraj · **77**
+
+## EURO-VAT AUTODIELY, spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Vodič, vodička pre rozvoz autodielov - NR okolie](https://haszno.com/hu/allasok/kulso/565667) – Nitriansky kraj · **71**
 
 ## Galleko SK s. r. o. (1)
 
@@ -54,9 +72,9 @@ Haszno Score: **65**/100
 
 ## INCAR, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553566) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **82**
+- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553566) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **84**
 
 ## Lindström, s.r.o. (1)
 
@@ -66,7 +84,7 @@ Haszno Score: **80**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (17)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Stavbyvedúci/a elektroinštalácií](https://haszno.com/hu/allasok/kulso/544407) – Nitriansky kraj · **69**
 - [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **69**
@@ -78,9 +96,9 @@ Haszno Score: **71**/100
 - [Nástrojár/ka pre vstrekovacie formy](https://haszno.com/hu/allasok/kulso/543740) – Nitriansky kraj · **69**
 - [Procesný inžinier/ Procesná inžinierka](https://haszno.com/hu/allasok/kulso/543736) – Nitriansky kraj · **69**
 - [Nastavovač/ka foriem a výrobných procesov](https://haszno.com/hu/allasok/kulso/543730) – Nitriansky kraj · **69**
-- [Technik/Technička údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/543721) – Nitriansky kraj · **72**
-- [Technik/Technička údržby výrobných zariadení - víkendová zmena](https://haszno.com/hu/allasok/kulso/543534) – Nitriansky kraj · **72**
-- [Nástrojár/ka pre vstrekovacie formy - víkendové zmeny](https://haszno.com/hu/allasok/kulso/542907) – Nitriansky kraj · **74**
+- [Technik/Technička údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/543721) – Nitriansky kraj · **69**
+- [Technik/Technička údržby výrobných zariadení - víkendová zmena](https://haszno.com/hu/allasok/kulso/543534) – Nitriansky kraj · **69**
+- [Nástrojár/ka pre vstrekovacie formy - víkendové zmeny](https://haszno.com/hu/allasok/kulso/542907) – Nitriansky kraj · **72**
 - [Obchodník/-čka pre NR región](https://haszno.com/hu/allasok/kulso/542896) – Nitriansky kraj · **74**
 - [Materiálový špecialista/Materiálová špecialistka na plasty](https://haszno.com/hu/allasok/kulso/541453) – Nitriansky kraj · **74**
 - [Vedúci/vedúca laboratória](https://haszno.com/hu/allasok/kulso/541449) – Nitriansky kraj · **74**
@@ -103,17 +121,55 @@ Haszno Score: **72**/100
 - [Elektromechanik (m/ž), Zlaté Moravce](https://haszno.com/hu/allasok/kulso/545062) – Nitriansky kraj · **74**
 - [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/544837) – Nitriansky kraj · **74**
 
+## Muehlbauer Technologies s.r.o. (3)
+
+Haszno Score: **80**/100
+
+- [Hľadáme End test špecialistu/tku na oživovanie strojov](https://haszno.com/hu/allasok/kulso/567252) – Nitriansky kraj · **82**
+- [Mechanik/Mechanička - pracujte v perspektívnej a modernej spoločnosti!](https://haszno.com/hu/allasok/kulso/567050) – Nitriansky kraj · **79**
+- [Elektrotechnik/Elektrotechnička - pozícia pre absolventov aj skúsených. Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/567049) – Nitriansky kraj · **79**
+
+## PERSONALITY, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [CEO stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/567019) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **84**
+
+## Pierre Baguette s.r.o (1)
+
+Haszno Score: **82**/100
+
+- [Obchodný zástupca / zástupkyňa s rozvozom NZ](https://haszno.com/hu/allasok/kulso/566000) – Nitriansky kraj · **82**
+
 ## Pigagro s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Ošetrovateľ/ka ošípaných 1.200Eur (Bruty) + ubytovanie zdarma!](https://haszno.com/hu/allasok/kulso/554509) – Nitriansky kraj · **79**
 
+## Sika Slovensko, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný zástupca (m/ž)](https://haszno.com/hu/allasok/kulso/566169) – Nitriansky kraj · **69**
+
+## Sociálna poisťovňa, ústredie (1)
+
+Haszno Score: **76**/100
+
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565406) – Nitriansky kraj · **76**
+
 ## ST. NICOLAUS Group a.s. (1)
 
 Haszno Score: **82**/100
 
 - [Obchodný zástupca - HORECA - M/Ž (Trnavský kraj, Nitriansky kraj)](https://haszno.com/hu/allasok/kulso/548237) – Trnavský kraj, Nitriansky kraj · **82**
+
+## Swietelsky-Slovakia spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Majster/asistent stavbyvedúceho](https://haszno.com/hu/allasok/kulso/565886) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **71**
 
 ## TAURIS, a.s. (1)
 
@@ -126,3 +182,9 @@ Haszno Score: **82**/100
 Haszno Score: **71**/100
 
 - [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **71**
+
+## TRIGO Slovakia, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Hľadáme skúseného regionálneho manažéra pre Slovensko](https://haszno.com/hu/allasok/kulso/565787) – Nitriansky kraj · **82**

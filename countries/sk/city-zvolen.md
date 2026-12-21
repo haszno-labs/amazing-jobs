@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-19 open jobs · 13 companies · Haszno Score 80/100
+25 open jobs · 18 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,6 +18,12 @@ Haszno Score: **83**/100
 Haszno Score: **79**/100
 
 - [Autoelektrikár - diagnostik / diagnostička – autorizovaný servis Volkswagen](https://haszno.com/hu/allasok/kulso/554073) – Strážska cesta 9169, Zvolen · **79**
+
+## BILLA s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodný pracovník (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/565786) – Zvolen - Delvita, Nám. SNP, Zvolen · **82**
 
 ## Danucem Slovensko a.s. (1)
 
@@ -38,6 +44,12 @@ Haszno Score: **81**/100
 - [Sales Representative pre slovenský trh (m, ž)](https://haszno.com/hu/allasok/kulso/549858) – Zvolen · **82**
 - [Staň sa súčasťou nášho tímu ako Video &amp; Design Creator!](https://haszno.com/hu/allasok/kulso/549540) – Zvolen · **80**
 
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Zvolen](https://haszno.com/hu/allasok/kulso/565417) – Zvolen · **71**
+
 ## Lidl Slovenská republika, s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -50,6 +62,19 @@ Haszno Score: **72**/100
 
 - [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **69**
 - [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **74**
+
+## MERKURY SHOP s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Predajca/predajkyňa - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/567109) – Zvolen · **82**
+- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market vo Zvolene](https://haszno.com/hu/allasok/kulso/567088) – Zvolen · **82**
+
+## Prima banka Slovensko, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Osobný bankár - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/566388) – Zvolen · **82**
 
 ## RODMA, s.r.o. (1)
 
@@ -72,9 +97,9 @@ Haszno Score: **84**/100
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Kontrolór/ka kvality - Zvolen](https://haszno.com/hu/allasok/kulso/550033) – Zvolen · **79**
+- [Kontrolór/ka kvality - Zvolen](https://haszno.com/hu/allasok/kulso/550033) – Zvolen · **82**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
@@ -87,3 +112,9 @@ Haszno Score: **80**/100
 Haszno Score: **79**/100
 
 - [Čatár - Team leader vo výrobe(m/ž)](https://haszno.com/hu/allasok/kulso/554065) – Zvolen · **79**
+
+## ZUBNÉ AMBULANCIE LONGAUER, s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/567151) – Zvolen · **63**

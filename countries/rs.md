@@ -1,12 +1,8 @@
 # Serbia – Szerbia
 
-1,866 open jobs · 1,153 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
+2,035 open jobs · 1,234 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Precision Medicine Group – Serbia · **80** · 🆕
 
 ## 3M STR (1)
 
@@ -29,11 +25,11 @@ Haszno Score: **60**/100
 
 ## A&amp;P d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Električar](https://haszno.com/hu/allasok/kulso/548654) – Surčin · **62**
-- [Mehaničar](https://haszno.com/hu/allasok/kulso/548653) – Surčin · **62**
-- [Operater na mašini](https://haszno.com/hu/allasok/kulso/548652) – Surčin · **62**
+- [Električar](https://haszno.com/hu/allasok/kulso/548654) – Surčin · **60**
+- [Mehaničar](https://haszno.com/hu/allasok/kulso/548653) – Surčin · **60**
+- [Operater na mašini](https://haszno.com/hu/allasok/kulso/548652) – Surčin · **60**
 
 ## A2 Group (1)
 
@@ -78,6 +74,12 @@ Haszno Score: **67**/100
 
 - [Asistentkinja/Asistent za italijansku...](https://haszno.com/hu/allasok/kulso/548225) – Serbia · remote · **67**
 
+## Ace co d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Magacioner](https://haszno.com/hu/allasok/kulso/565736) – Čačak · **54**
+
 ## ACIBADEM BEL MEDIC (1)
 
 Haszno Score: **59**/100
@@ -103,9 +105,9 @@ Haszno Score: **63**/100
 
 ## Admira d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Blagajnik](https://haszno.com/hu/allasok/kulso/556990) – Aleksandrovac · **57**
+- [Blagajnik](https://haszno.com/hu/allasok/kulso/556990) – Aleksandrovac · **54**
 
 ## AdmiralBet (2)
 
@@ -138,11 +140,18 @@ Haszno Score: **59**/100
 
 - [Advokatski pripravnik](https://haszno.com/hu/allasok/kulso/543882) – Niš · **59**
 
+## Advokatska kancelarija Aleksić sa saradnicima (2)
+
+Haszno Score: **65**/100
+
+- [Advokatski pripravnik (Novi Sad)](https://haszno.com/hu/allasok/kulso/566221) – Novi Sad · **65**
+- [Advokatski pripravnik (Beograd)](https://haszno.com/hu/allasok/kulso/566220) – Beograd · **65**
+
 ## Advokatska kancelarija Dubajić (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Office Manager](https://haszno.com/hu/allasok/kulso/557349) – Novi Sad · **57**
+- [Office Manager](https://haszno.com/hu/allasok/kulso/557349) – Novi Sad · **54**
 
 ## Aerodrom Ketering d.o.o. (1)
 
@@ -183,9 +192,9 @@ Haszno Score: **59**/100
 
 ## Agro-Atina d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Automehaničar u servisu](https://haszno.com/hu/allasok/kulso/556977) – Subotica · **57**
+- [Automehaničar u servisu](https://haszno.com/hu/allasok/kulso/556977) – Subotica · **54**
 
 ## Agro-Papuk d.o.o. - Naša kuća mesa (1)
 
@@ -195,9 +204,9 @@ Haszno Score: **59**/100
 
 ## Agroglobe d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Administrator vagar](https://haszno.com/hu/allasok/kulso/556318) – Novi Sad · **57**
+- [Administrator vagar](https://haszno.com/hu/allasok/kulso/556318) – Novi Sad · **54**
 
 ## AK Beauty (1)
 
@@ -213,9 +222,9 @@ Haszno Score: **59**/100
 
 ## Aktiva Skupina d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Saradnik/ca u službi finansija](https://haszno.com/hu/allasok/kulso/556458) – Beograd · **57**
+- [Saradnik/ca u službi finansija](https://haszno.com/hu/allasok/kulso/556458) – Beograd · **54**
 
 ## akYtec (1)
 
@@ -225,16 +234,16 @@ Haszno Score: **59**/100
 
 ## Alba Invest d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Junior računovođa](https://haszno.com/hu/allasok/kulso/557367) – Beograd · **60**
+- [Junior računovođa](https://haszno.com/hu/allasok/kulso/557367) – Beograd · **57**
 - [Sobar/Sobarica](https://haszno.com/hu/allasok/kulso/547218) – Beograd · **62**
 
 ## Aleks - Petra Pekara (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Pekar](https://haszno.com/hu/allasok/kulso/549583) – Subotica · **59**
+- [Pekar](https://haszno.com/hu/allasok/kulso/549583) – Subotica · **57**
 
 ## Aleksandar MN d.o.o. (2)
 
@@ -251,9 +260,9 @@ Haszno Score: **54**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Sr Clinical Research Associate (Serbia)](https://haszno.com/hu/allasok/kulso/422670) – Serbia · remote · **81**
+- [Sr Clinical Research Associate (Serbia)](https://haszno.com/hu/allasok/kulso/422670) – Serbia · remote · **76**
 
 ## All 4 hair d.o.o. - Bellissima Hair Spa &amp; Shop (1)
 
@@ -263,9 +272,9 @@ Haszno Score: **59**/100
 
 ## Almex d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Savetnik za bezbednost i zdravlje na radu](https://haszno.com/hu/allasok/kulso/556304) – Pančevo · **57**
+- [Savetnik za bezbednost i zdravlje na radu](https://haszno.com/hu/allasok/kulso/556304) – Pančevo · **54**
 
 ## Alodijum d.o.o. (2)
 
@@ -289,15 +298,17 @@ Haszno Score: **57**/100
 
 ## Alterra Gradnja d.o.o. (1)
 
-Haszno Score: **57**/100
-
-- [Šef gradilišta](https://haszno.com/hu/allasok/kulso/557472) – Beograd · **57**
-
-## Allyant (1)
-
 Haszno Score: **54**/100
 
-- [Guided Transcription Operator](https://haszno.com/hu/allasok/kulso/557855) – Serbia · remote · **54**
+- [Šef gradilišta](https://haszno.com/hu/allasok/kulso/557472) – Beograd · **54**
+
+## Allyant (3)
+
+Haszno Score: **57**/100
+
+- [Accessibility Engineer](https://haszno.com/hu/allasok/kulso/565374) – Serbia · remote · **57**
+- [Project Coordinator](https://haszno.com/hu/allasok/kulso/565373) – Serbia · remote · **57**
+- [Guided Transcription Operator](https://haszno.com/hu/allasok/kulso/557855) – Serbia · remote · **57**
 
 ## AM sport 2025 (1)
 
@@ -315,10 +326,10 @@ Haszno Score: **61**/100
 
 ## Aman d.o.o. - PTP DIS (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Kasir](https://haszno.com/hu/allasok/kulso/556612) – Beograd · **60**
-- [Prodavac na odeljenju delikatesa](https://haszno.com/hu/allasok/kulso/556611) – Aleksandrovac · **60**
+- [Kasir](https://haszno.com/hu/allasok/kulso/556612) – Beograd · **57**
+- [Prodavac na odeljenju delikatesa](https://haszno.com/hu/allasok/kulso/556611) – Aleksandrovac · **57**
 
 ## AMC Afrodite Mode Collection d.o.o. (1)
 
@@ -330,7 +341,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **63**/100
 
-- [Buyer/Planner](https://haszno.com/hu/allasok/kulso/556311) – Subotica · **62**
+- [Buyer/Planner](https://haszno.com/hu/allasok/kulso/556311) – Subotica · **59**
 - [Controlling Specialist](https://haszno.com/hu/allasok/kulso/555997) – Subotica · **62**
 - [Senior Industrial Engineering &amp;...](https://haszno.com/hu/allasok/kulso/547023) – Subotica · **64**
 - [Procurement Specialist](https://haszno.com/hu/allasok/kulso/546626) – Subotica · **64**
@@ -338,9 +349,9 @@ Haszno Score: **63**/100
 
 ## Amicus SRB d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Key Account Manager - Trade](https://haszno.com/hu/allasok/kulso/548651) – Serbia · remote · **59**
+- [Key Account Manager - Trade](https://haszno.com/hu/allasok/kulso/548651) – Serbia · remote · **57**
 
 ## AMR Auto Lav (1)
 
@@ -382,9 +393,9 @@ Haszno Score: **60**/100
 
 ## Apex Group d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Assistant Fund Controller](https://haszno.com/hu/allasok/kulso/549388) – Beograd · **59**
+- [Assistant Fund Controller](https://haszno.com/hu/allasok/kulso/549388) – Beograd · **57**
 
 ## Apoteka Maelia (2)
 
@@ -401,9 +412,9 @@ Haszno Score: **57**/100
 
 ## Apotekarska ustanova Filly Farm (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/548844) – Beograd · **59**
+- [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/548844) – Beograd · **57**
 
 ## Apotekarska ustanova Ilijašević (2)
 
@@ -433,9 +444,9 @@ Haszno Score: **54**/100
 
 ## Apotekarska ustanova Tarafarm (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Diplomirani farmaceut - magistar...](https://haszno.com/hu/allasok/kulso/553488) – Užice · **59**
+- [Diplomirani farmaceut - magistar...](https://haszno.com/hu/allasok/kulso/553488) – Užice · **57**
 
 ## Apotekarska ustanova Vida (2)
 
@@ -446,9 +457,9 @@ Haszno Score: **60**/100
 
 ## Apotekarska ustanova Višnja 11080 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Diplomirani farmaceut sa licencom](https://haszno.com/hu/allasok/kulso/556858) – Beograd · **57**
+- [Diplomirani farmaceut sa licencom](https://haszno.com/hu/allasok/kulso/556858) – Beograd · **54**
 
 ## Aquaeductus Co. d.o.o. (2)
 
@@ -478,15 +489,15 @@ Haszno Score: **54**/100
 
 ## Arcelormittal Projects Balkan d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [Sales Representative/Predstavnik u...](https://haszno.com/hu/allasok/kulso/544078) – Beograd · **59**
+- [Sales Representative/Predstavnik u...](https://haszno.com/hu/allasok/kulso/544078) – Beograd · **62**
 
 ## ARD Salon d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/556602) – Beograd · **57**
+- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/556602) – Beograd · **54**
 
 ## Aretol d.o.o. (1)
 
@@ -496,9 +507,9 @@ Haszno Score: **57**/100
 
 ## Argo Navis Bespoke Yachting d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Mehaničar - monter brodskih sistema](https://haszno.com/hu/allasok/kulso/556850) – Batajnica · **57**
+- [Mehaničar - monter brodskih sistema](https://haszno.com/hu/allasok/kulso/556850) – Batajnica · **54**
 
 ## Arhisolar d.o.o. (1)
 
@@ -519,17 +530,11 @@ Haszno Score: **62**/100
 - [Inženjer u proizvodnji](https://haszno.com/hu/allasok/kulso/548224) – Stara Pazova · **62**
 - [Šef gradilišta](https://haszno.com/hu/allasok/kulso/548223) – Stara Pazova · **62**
 
-## Army Shop (Bestex d.o.o.) (1)
-
-Haszno Score: **59**/100
-
-- [Prodavac/Prodavačica](https://haszno.com/hu/allasok/kulso/549772) – Subotica · **59**
-
 ## ART Gradnja Bar (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Financial Controller / FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/549198) – Serbia · remote · **59**
+- [Financial Controller / FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/549198) – Serbia · remote · **57**
 
 ## Art Group Energy d.o.o. (1)
 
@@ -542,6 +547,12 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Stomatološka sestra/Stomatološki tehničar](https://haszno.com/hu/allasok/kulso/552280) – Novi Sad · **57**
+
+## Artemis Invest d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Električar](https://haszno.com/hu/allasok/kulso/565498) – Beograd · **54**
 
 ## Artfrigo d.o.o. (2)
 
@@ -583,9 +594,9 @@ Haszno Score: **57**/100
 
 ## Astrea Recruitment (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Senior Customer Service &amp; Card Operations...](https://haszno.com/hu/allasok/kulso/556845) – Beograd · **57**
+- [Senior Customer Service &amp; Card Operations...](https://haszno.com/hu/allasok/kulso/556845) – Beograd · **54**
 
 ## Atalian Global Services-RS d.o.o. (1)
 
@@ -602,21 +613,22 @@ Haszno Score: **60**/100
 
 ## Atina Greek Market (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac u specijalizovanoj prodavnici](https://haszno.com/hu/allasok/kulso/549600) – Beograd · **59**
+- [Prodavac u specijalizovanoj prodavnici](https://haszno.com/hu/allasok/kulso/549600) – Beograd · **57**
 
 ## Atlantic Grupa (2)
 
-Haszno Score: **60**/100
-
-- [Unapređivač prodaje](https://haszno.com/hu/allasok/kulso/557489) – Beograd · **60**
-- [Komisioner](https://haszno.com/hu/allasok/kulso/554634) – Šimanovci · **60**
-
-## Atlas Security d.o.o. (2)
-
 Haszno Score: **59**/100
 
+- [Unapređivač prodaje](https://haszno.com/hu/allasok/kulso/557489) – Beograd · **57**
+- [Komisioner](https://haszno.com/hu/allasok/kulso/554634) – Šimanovci · **60**
+
+## Atlas Security d.o.o. (3)
+
+Haszno Score: **58**/100
+
+- [Inženjer zaštite od požara](https://haszno.com/hu/allasok/kulso/565489) – Beograd · **57**
 - [Operater u kontrolnom centru - komunalno...](https://haszno.com/hu/allasok/kulso/565237) – Beograd · **57**
 - [Službenik obezbeđenja u patrolnom timu](https://haszno.com/hu/allasok/kulso/552443) – Beograd · **60**
 
@@ -658,12 +670,14 @@ Haszno Score: **59**/100
 
 - [Samostalni knjigovođa sa licencom](https://haszno.com/hu/allasok/kulso/544331) – Kragujevac · **59**
 
-## AU BENU (2)
+## AU BENU (4)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
+- [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/565367) – Bajina Bašta · **57**
+- [Diplomirani farmaceut](https://haszno.com/hu/allasok/kulso/565366) – Alibunar · **57**
 - [Farmaceutski tehničar u laboratoriji](https://haszno.com/hu/allasok/kulso/553665) – Beograd · **60**
-- [Farmaceut u laboratoriji](https://haszno.com/hu/allasok/kulso/552807) – Beograd · **62**
+- [Farmaceut u laboratoriji](https://haszno.com/hu/allasok/kulso/552807) – Beograd · **60**
 
 ## AU Galen Pharm (2)
 
@@ -674,9 +688,9 @@ Haszno Score: **60**/100
 
 ## AU Laurus (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Magistar farmacije/Diplomirani farmaceut](https://haszno.com/hu/allasok/kulso/557232) – Beograd · **57**
+- [Magistar farmacije/Diplomirani farmaceut](https://haszno.com/hu/allasok/kulso/557232) – Beograd · **54**
 
 ## AU Medika Farm (1)
 
@@ -699,16 +713,16 @@ Haszno Score: **60**/100
 
 ## Audio BM d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Prodavac medicinskih pomagala](https://haszno.com/hu/allasok/kulso/548647) – Stara Pazova · **62**
+- [Prodavac medicinskih pomagala](https://haszno.com/hu/allasok/kulso/548647) – Stara Pazova · **60**
 - [Prodavac medicinskih pomagala](https://haszno.com/hu/allasok/kulso/544090) – Zrenjanin · **62**
 
 ## Aura d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Specijalista za regulativne poslove](https://haszno.com/hu/allasok/kulso/556316) – Niš · **57**
+- [Specijalista za regulativne poslove](https://haszno.com/hu/allasok/kulso/556316) – Niš · **54**
 
 ## Aurion Service (1)
 
@@ -724,10 +738,10 @@ Haszno Score: **57**/100
 
 ## Auto kuća Kompresor prodaja automobila d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Računovođa](https://haszno.com/hu/allasok/kulso/556857) – Beograd · **60**
-- [Prijemnik karoserije](https://haszno.com/hu/allasok/kulso/556601) – Beograd · **60**
+- [Računovođa](https://haszno.com/hu/allasok/kulso/556857) – Beograd · **57**
+- [Prijemnik karoserije](https://haszno.com/hu/allasok/kulso/556601) – Beograd · **57**
 
 ## Auto Rad d.o.o. (1)
 
@@ -743,9 +757,15 @@ Haszno Score: **54**/100
 
 ## Autokomerc d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Automehaničar](https://haszno.com/hu/allasok/kulso/549012) – Beograd · **59**
+- [Automehaničar](https://haszno.com/hu/allasok/kulso/549012) – Beograd · **57**
+
+## Autokuća Srem d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Autoelektričar-automehaničar](https://haszno.com/hu/allasok/kulso/565748) – Sremska Kamenica · **54**
 
 ## Autoprevoz 2. Maj (2)
 
@@ -798,9 +818,9 @@ Haszno Score: **54**/100
 
 ## Avenora Group D.O.O (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Saradnik/ca za razvoj prodaje i...](https://haszno.com/hu/allasok/kulso/556605) – Beograd · **57**
+- [Saradnik/ca za razvoj prodaje i...](https://haszno.com/hu/allasok/kulso/556605) – Beograd · **54**
 
 ## B.O.S. Kompani d.o.o. - B.O.S. Shop (1)
 
@@ -816,9 +836,15 @@ Haszno Score: **57**/100
 
 ## Baget&amp;Co pekara - Pizzeria Don d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/556986) – Beograd · **57**
+- [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/556986) – Beograd · **54**
+
+## Bali Detox &amp; Massage centar (1)
+
+Haszno Score: **54**/100
+
+- [Maserka/Maser...](https://haszno.com/hu/allasok/kulso/565856) – Beograd · **54**
 
 ## Balkan Bet d.o.o. (2)
 
@@ -829,9 +855,17 @@ Haszno Score: **62**/100
 
 ## Balkan Transport d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vozač autotransportera u međunarodnom...](https://haszno.com/hu/allasok/kulso/549589) – Šabac · **59**
+- [Vozač autotransportera u međunarodnom...](https://haszno.com/hu/allasok/kulso/549589) – Šabac · **57**
+
+## Banbus d.o.o. (3)
+
+Haszno Score: **57**/100
+
+- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/565605) – Beograd · **57**
+- [Tehničar u radionici za tahografe](https://haszno.com/hu/allasok/kulso/565499) – Beograd · **57**
+- [Računovođa](https://haszno.com/hu/allasok/kulso/565497) – Beograd · **57**
 
 ## Banca Intesa a.d. (2)
 
@@ -842,23 +876,24 @@ Haszno Score: **60**/100
 
 ## Banjanin d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Krojač/Šivač](https://haszno.com/hu/allasok/kulso/556454) – Beograd · **57**
+- [Krojač/Šivač](https://haszno.com/hu/allasok/kulso/556454) – Beograd · **54**
 
-## BaschHouse 1887 d.o.o. (2)
+## BaschHouse 1887 d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Barista - šanker](https://haszno.com/hu/allasok/kulso/549598) – Subotica · **62**
+- [Pizza majstor](https://haszno.com/hu/allasok/kulso/565981) – Subotica · **57**
+- [Barista - šanker](https://haszno.com/hu/allasok/kulso/549598) – Subotica · **60**
 - [Pomoćni radnik - sudoperač](https://haszno.com/hu/allasok/kulso/544563) – Subotica · **62**
 
 ## Bauatelier International d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Arhitekta - projektant](https://haszno.com/hu/allasok/kulso/556735) – Beograd · **60**
-- [Personalni/-na asistent/-kinja](https://haszno.com/hu/allasok/kulso/556732) – Beograd · **60**
+- [Arhitekta - projektant](https://haszno.com/hu/allasok/kulso/556735) – Beograd · **57**
+- [Personalni/-na asistent/-kinja](https://haszno.com/hu/allasok/kulso/556732) – Beograd · **57**
 
 ## BBE Marketing Inc (2)
 
@@ -873,17 +908,32 @@ Haszno Score: **59**/100
 
 - [Kuvar](https://haszno.com/hu/allasok/kulso/544565) – Stari Banovci · **59**
 
+## BDS Properties d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Marketing Associate/Saradnik u marketingu](https://haszno.com/hu/allasok/kulso/565858) – Beograd · **54**
+
 ## BEDEM Energy Solutions d.o.o. (1)
 
 Haszno Score: **57**/100
 
 - [Taksi vozač](https://haszno.com/hu/allasok/kulso/553853) – Pančevo · **57**
 
-## Belgrade Airport d.o.o. (1)
+## Begej Shipyards Group d.o.o. (2)
 
 Haszno Score: **57**/100
 
-- [Agent robnog magacina](https://haszno.com/hu/allasok/kulso/554473) – Beograd · **57**
+- [Magacioner](https://haszno.com/hu/allasok/kulso/565743) – Zrenjanin · **57**
+- [Referent materijalnog knjigovodstva i...](https://haszno.com/hu/allasok/kulso/565741) – Zrenjanin · **57**
+
+## Belgrade Airport d.o.o. (3)
+
+Haszno Score: **58**/100
+
+- [Operater kontradiverzione...](https://haszno.com/hu/allasok/kulso/565992) – Beograd · **57**
+- [Agent za brigu o korisnicima](https://haszno.com/hu/allasok/kulso/565991) – Beograd · **57**
+- [Agent robnog magacina](https://haszno.com/hu/allasok/kulso/554473) – Beograd · **60**
 
 ## Belodore d.o.o. (1)
 
@@ -893,9 +943,9 @@ Haszno Score: **59**/100
 
 ## Beltorg d.o.o. - Marketi Svetofor (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Kasir](https://haszno.com/hu/allasok/kulso/557225) – Novi Sad · **60**
+- [Kasir](https://haszno.com/hu/allasok/kulso/557225) – Novi Sad · **57**
 - [Kasir](https://haszno.com/hu/allasok/kulso/549936) – Beograd · **60**
 
 ## Benedictio d.o.o. (1)
@@ -904,15 +954,16 @@ Haszno Score: **57**/100
 
 - [Agent u call centru](https://haszno.com/hu/allasok/kulso/552451) – Beograd · **57**
 
-## Beo Sport System d.o.o. (6)
+## Beo Sport System d.o.o. (7)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
+- [Ski serviser](https://haszno.com/hu/allasok/kulso/565609) – Beograd · **59**
 - [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/564529) – Zlatibor · **59**
 - [Pica majstor](https://haszno.com/hu/allasok/kulso/562814) – Zlatibor · **59**
 - [Šanker/Šankerica](https://haszno.com/hu/allasok/kulso/562813) – Zlatibor · **59**
 - [Prodavac ski opreme](https://haszno.com/hu/allasok/kulso/562808) – Beograd · **59**
-- [Prodavac](https://haszno.com/hu/allasok/kulso/548649) – Beograd · **64**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/548649) – Beograd · **62**
 - [Vođa grupe radnika u skladištu](https://haszno.com/hu/allasok/kulso/544338) – Beograd · **64**
 
 ## Beohemija d.o.o. (1)
@@ -923,17 +974,17 @@ Haszno Score: **57**/100
 
 ## Beoinvex 021 d.o.o. - restoran Petrus (3)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Pomoćni radnik za pranje posuđa](https://haszno.com/hu/allasok/kulso/555859) – Novi Sad · **60**
-- [Kuvar](https://haszno.com/hu/allasok/kulso/549185) – Novi Sad · **62**
-- [Poslastičar](https://haszno.com/hu/allasok/kulso/549182) – Novi Sad · **59**
+- [Kuvar](https://haszno.com/hu/allasok/kulso/549185) – Novi Sad · **60**
+- [Poslastičar](https://haszno.com/hu/allasok/kulso/549182) – Novi Sad · **57**
 
 ## Beokolp d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/548440) – Beograd · **62**
+- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/548440) – Beograd · **60**
 - [Vozač B kategorije (magacioner...](https://haszno.com/hu/allasok/kulso/546444) – Šabac · **62**
 
 ## Beorol d.o.o. (1)
@@ -941,6 +992,12 @@ Haszno Score: **62**/100
 Haszno Score: **57**/100
 
 - [Šef računovodstva](https://haszno.com/hu/allasok/kulso/553508) – Surčin · **57**
+
+## Besko Logistics (1)
+
+Haszno Score: **44**/100
+
+- [Regruter vozača kamiona za američko...](https://haszno.com/hu/allasok/kulso/565352) – Zrenjanin · **44**
 
 ## Beslać trans d.o.o. (2)
 
@@ -951,17 +1008,17 @@ Haszno Score: **59**/100
 
 ## Beverly Group (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/549602) – Beograd · **62**
+- [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/549602) – Beograd · **60**
 - [After Hours Support Agent](https://haszno.com/hu/allasok/kulso/546836) – Čačak · **62**
 - [Recruiter](https://haszno.com/hu/allasok/kulso/541962) – Beograd · **62**
 
 ## Bexexpress d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Magacioner reklamacija](https://haszno.com/hu/allasok/kulso/557220) – Beograd · **57**
+- [Magacioner reklamacija](https://haszno.com/hu/allasok/kulso/557220) – Beograd · **54**
 
 ## BG Connector (1)
 
@@ -971,9 +1028,9 @@ Haszno Score: **59**/100
 
 ## BG reklam d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Magacioner](https://haszno.com/hu/allasok/kulso/548848) – Beograd · **59**
+- [Magacioner](https://haszno.com/hu/allasok/kulso/548848) – Beograd · **57**
 
 ## Bibus Industry (1)
 
@@ -1079,6 +1136,12 @@ Haszno Score: **54**/100
 
 - [Higijeničarka/Higijeničar](https://haszno.com/hu/allasok/kulso/557494) – Beograd · **54**
 
+## Blue Design GmbH (1)
+
+Haszno Score: **62**/100
+
+- [Operater u Call centru (nemački jezik)](https://haszno.com/hu/allasok/kulso/565979) – Novi Sad · **62**
+
 ## Bluesky Global Nails d.o.o. (1)
 
 Haszno Score: **59**/100
@@ -1092,23 +1155,35 @@ Haszno Score: **62**/100
 - [Diplomirani građevinski inženjer,...](https://haszno.com/hu/allasok/kulso/544093) – Beograd · **62**
 - [Diplomirani građevinski inženjer,...](https://haszno.com/hu/allasok/kulso/544089) – Beograd · **62**
 
+## BMM d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Pravnik - HR specijalista](https://haszno.com/hu/allasok/kulso/566106) – Kać · **54**
+
 ## Bomar d.o.o. (1)
 
 Haszno Score: **59**/100
 
 - [Savetnik za luksuzne satove i nakit](https://haszno.com/hu/allasok/kulso/545450) – Beograd · **59**
 
+## Bombaj textile d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Trgovac u maloprodaji](https://haszno.com/hu/allasok/kulso/565975) – Beograd · **54**
+
 ## Bottcher Srb d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Strugar](https://haszno.com/hu/allasok/kulso/552462) – Novi Sad · **59**
+- [Strugar](https://haszno.com/hu/allasok/kulso/552462) – Novi Sad · **57**
 
 ## Boysen Abgassysteme d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [EHS Associate](https://haszno.com/hu/allasok/kulso/548637) – Subotica · **62**
+- [EHS Associate](https://haszno.com/hu/allasok/kulso/548637) – Subotica · **60**
 - [Administrative and Accounting Associate](https://haszno.com/hu/allasok/kulso/548216) – Subotica · **62**
 
 ## Brack.Alltron d.o.o. (1)
@@ -1150,9 +1225,9 @@ Haszno Score: **57**/100
 
 ## Buona Sera (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pekar](https://haszno.com/hu/allasok/kulso/557471) – Kovin · **57**
+- [Pekar](https://haszno.com/hu/allasok/kulso/557471) – Kovin · **54**
 
 ## BWK Engineers d.o.o. (1)
 
@@ -1172,11 +1247,17 @@ Haszno Score: **62**/100
 
 - [Senior Logistics Specialist For USA...](https://haszno.com/hu/allasok/kulso/557478) – Novi Sad · **62**
 
+## C Orthopan Dental Center (1)
+
+Haszno Score: **54**/100
+
+- [Stomatološka sestra/tehničar](https://haszno.com/hu/allasok/kulso/565745) – Beograd · **54**
+
 ## Cable One d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Quality Engineer](https://haszno.com/hu/allasok/kulso/557355) – Smederevo · **57**
+- [Quality Engineer](https://haszno.com/hu/allasok/kulso/557355) – Smederevo · **54**
 
 ## Cada Dia S&amp;M DOO (2)
 
@@ -1272,9 +1353,9 @@ Haszno Score: **59**/100
 
 ## CENTROSPED 1995 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vozač C i CE kategorije](https://haszno.com/hu/allasok/kulso/557234) – Nova Pazova · **57**
+- [Vozač C i CE kategorije](https://haszno.com/hu/allasok/kulso/557234) – Nova Pazova · **54**
 
 ## Centrounion d.o.o. (3)
 
@@ -1304,9 +1385,9 @@ Haszno Score: **59**/100
 
 ## Chiccode d.o.o. - butik Chic (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/557350) – Beograd · **57**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/557350) – Beograd · **54**
 
 ## Chick Prom (1)
 
@@ -1328,15 +1409,15 @@ Haszno Score: **59**/100
 
 ## City Facility d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Inženjer tehničke podrške](https://haszno.com/hu/allasok/kulso/556972) – Beograd · **57**
+- [Inženjer tehničke podrške](https://haszno.com/hu/allasok/kulso/556972) – Beograd · **54**
 
 ## City Road Group d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Građevinski inženjer - sa licencom](https://haszno.com/hu/allasok/kulso/556449) – Beograd · **57**
+- [Građevinski inženjer - sa licencom](https://haszno.com/hu/allasok/kulso/556449) – Beograd · **54**
 
 ## Clarivate (2)
 
@@ -1347,9 +1428,9 @@ Haszno Score: **62**/100
 
 ## Cleanmate d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Referent naplate potraživanja](https://haszno.com/hu/allasok/kulso/548849) – Novi Sad · **59**
+- [Referent naplate potraživanja](https://haszno.com/hu/allasok/kulso/548849) – Novi Sad · **57**
 
 ## Clirel LTD - CRG (1)
 
@@ -1375,7 +1456,7 @@ Haszno Score: **57**/100
 Haszno Score: **61**/100
 
 - [Tehničar procesne kontrole kvaliteta](https://haszno.com/hu/allasok/kulso/554166) – Beograd · **60**
-- [Senior FP&amp;A Analyst](https://haszno.com/hu/allasok/kulso/549606) – Beograd · **62**
+- [Senior FP&amp;A Analyst](https://haszno.com/hu/allasok/kulso/549606) – Beograd · **60**
 - [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/543219) – Beograd · **62**
 
 ## Coficab Serbia d.o.o. (1)
@@ -1395,12 +1476,6 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Mašinski inženjer](https://haszno.com/hu/allasok/kulso/555866) – Beograd · **57**
-
-## Conces-Su - MOL pumpa (1)
-
-Haszno Score: **59**/100
-
-- [Blagajnik - točilac naftnih derivata](https://haszno.com/hu/allasok/kulso/549387) – Novi Sad · **59**
 
 ## Coneo Consulting d.o.o. (1)
 
@@ -1440,9 +1515,9 @@ Haszno Score: **59**/100
 
 ## Coris Assistance d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Operater u medicinskom kontakt centru](https://haszno.com/hu/allasok/kulso/556160) – Beograd · **57**
+- [Operater u medicinskom kontakt centru](https://haszno.com/hu/allasok/kulso/556160) – Beograd · **54**
 
 ## Cormel d.o.o. (1)
 
@@ -1456,23 +1531,35 @@ Haszno Score: **65**/100
 
 - [Marketing specijalista](https://haszno.com/hu/allasok/kulso/553662) – Beograd · **65**
 
+## Correcto Clean Shop d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Serviser mašina za čišćenje](https://haszno.com/hu/allasok/kulso/565620) – Leštane · **54**
+
 ## Cortex Labs d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Key Account Manager](https://haszno.com/hu/allasok/kulso/548636) – Beograd · **59**
+- [Key Account Manager](https://haszno.com/hu/allasok/kulso/548636) – Beograd · **57**
 
 ## CRAFTER d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Kasir prodavac](https://haszno.com/hu/allasok/kulso/556728) – Beograd · **57**
+- [Kasir prodavac](https://haszno.com/hu/allasok/kulso/556728) – Beograd · **54**
+
+## CREATEQ (1)
+
+Haszno Score: **54**/100
+
+- [Conversational AI Engineer](https://haszno.com/hu/allasok/kulso/565484) – Serbia · remote · **54**
 
 ## CRS International d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Računovođa](https://haszno.com/hu/allasok/kulso/557732) – Beograd · **57**
+- [Računovođa](https://haszno.com/hu/allasok/kulso/557732) – Beograd · **54**
 
 ## CRSC International Co., Ltd. (1)
 
@@ -1488,15 +1575,15 @@ Haszno Score: **57**/100
 
 ## CVS Services d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Kontrolor na liniji tehničkog pregleda](https://haszno.com/hu/allasok/kulso/556309) – Beograd · **57**
+- [Kontrolor na liniji tehničkog pregleda](https://haszno.com/hu/allasok/kulso/556309) – Beograd · **54**
 
 ## CSI Tehničko održavanje d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Hausmajstor](https://haszno.com/hu/allasok/kulso/556299) – Beograd · **57**
+- [Hausmajstor](https://haszno.com/hu/allasok/kulso/556299) – Beograd · **54**
 
 ## D Express d.o.o. (2)
 
@@ -1507,15 +1594,21 @@ Haszno Score: **61**/100
 
 ## d.o.o. Gepard (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Radnik u proizvodnji - radnik u montaži](https://haszno.com/hu/allasok/kulso/557108) – Novi Sad · **57**
+- [Radnik u proizvodnji - radnik u montaži](https://haszno.com/hu/allasok/kulso/557108) – Novi Sad · **54**
 
 ## Dalux G.R. (1)
 
 Haszno Score: **57**/100
 
 - [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/555390) – Beograd · **57**
+
+## Danubian d.o.o. - Burger King (1)
+
+Haszno Score: **54**/100
+
+- [Član tima u restoranu](https://haszno.com/hu/allasok/kulso/565733) – Beograd · **54**
 
 ## Danubius d.o.o. (2)
 
@@ -1526,9 +1619,9 @@ Haszno Score: **60**/100
 
 ## Darex Home d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vozač kamiona do 3,5 t - B kategorija](https://haszno.com/hu/allasok/kulso/556976) – Beograd · **57**
+- [Vozač kamiona do 3,5 t - B kategorija](https://haszno.com/hu/allasok/kulso/556976) – Beograd · **54**
 
 ## Data Status d.o.o. (3)
 
@@ -1546,9 +1639,9 @@ Haszno Score: **59**/100
 
 ## Decowork Construction and Maintenance d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Odgovorni izvođač radova- Project Manager](https://haszno.com/hu/allasok/kulso/549603) – Beograd · **59**
+- [Odgovorni izvođač radova- Project Manager](https://haszno.com/hu/allasok/kulso/549603) – Beograd · **57**
 
 ## Dedijer&amp;Farmer d.o.o. (1)
 
@@ -1558,9 +1651,9 @@ Haszno Score: **54**/100
 
 ## Deichmann trgovina obućom SRB d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/556736) – Beograd · **60**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/556736) – Beograd · **57**
 - [Prodavac/prodavačica](https://haszno.com/hu/allasok/kulso/554948) – Beograd · **60**
 
 ## DELFI knjižare d.o.o. (1)
@@ -1569,15 +1662,19 @@ Haszno Score: **59**/100
 
 - [Saradnik za prijem i pripremu Gift...](https://haszno.com/hu/allasok/kulso/547804) – Beograd · **59**
 
-## Delhaize Serbia d.o.o. (12)
+## Delhaize Serbia d.o.o. (16)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
+- [Prodavac/Prodavačica - Stara Pazova](https://haszno.com/hu/allasok/kulso/565871) – Stara Pazova · **59**
+- [Prodavac/Prodavačica - Pančevo](https://haszno.com/hu/allasok/kulso/565870) – Pančevo · **59**
+- [Prodavac na odeljenju mesa, ribe i...](https://haszno.com/hu/allasok/kulso/565869) – Bor · **59**
+- [Prodavac/Prodavačica - Negotin](https://haszno.com/hu/allasok/kulso/565867) – Negotin · **59**
 - [Prodavac/Prodavačica - Novi Sad](https://haszno.com/hu/allasok/kulso/564545) – Novi Sad · **59**
 - [Radnik u skladištu - komisionar robe](https://haszno.com/hu/allasok/kulso/560252) – Nova Pazova · **59**
 - [Vozač - dostavljač u logistici](https://haszno.com/hu/allasok/kulso/560251) – Nova Pazova · **59**
 - [Prodavac/Prodavačica - Nova Pazova](https://haszno.com/hu/allasok/kulso/557606) – Nova Pazova · **59**
-- [Menadžer / Menadžerka objekta - Sivac](https://haszno.com/hu/allasok/kulso/556603) – Kula · **62**
+- [Menadžer / Menadžerka objekta - Sivac](https://haszno.com/hu/allasok/kulso/556603) – Kula · **59**
 - [Loyalty and Promo Communication Marketing...](https://haszno.com/hu/allasok/kulso/547986) – Beograd · **64**
 - [Operater u Kontakt centru za internet...](https://haszno.com/hu/allasok/kulso/547232) – Beograd · **64**
 - [Prodavac na odeljenju mesa, ribe i...](https://haszno.com/hu/allasok/kulso/543873) – Beograd · **64**
@@ -1608,9 +1705,9 @@ Haszno Score: **57**/100
 
 ## Delta term d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Knjigovođa](https://haszno.com/hu/allasok/kulso/556987) – Surčin · **57**
+- [Knjigovođa](https://haszno.com/hu/allasok/kulso/556987) – Surčin · **54**
 
 ## Delta Transportni Sistem - D.T.S. d.o.o. (1)
 
@@ -1620,9 +1717,9 @@ Haszno Score: **57**/100
 
 ## Deltateks d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/549379) – Beograd · **59**
+- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/549379) – Beograd · **57**
 
 ## Delux Enterijeri d.o.o. (1)
 
@@ -1644,24 +1741,24 @@ Haszno Score: **57**/100
 
 ## Destino d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Kuvar](https://haszno.com/hu/allasok/kulso/557240) – Beograd · **57**
+- [Kuvar](https://haszno.com/hu/allasok/kulso/557240) – Beograd · **54**
 
 ## DHG d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Direktor marketinga](https://haszno.com/hu/allasok/kulso/549202) – Beograd · **59**
+- [Direktor marketinga](https://haszno.com/hu/allasok/kulso/549202) – Beograd · **57**
 
 ## Di Napoli (4)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Prodavačica/Prodavac](https://haszno.com/hu/allasok/kulso/556743) – Beograd · **60**
-- [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/556737) – Beograd · **60**
+- [Prodavačica/Prodavac](https://haszno.com/hu/allasok/kulso/556743) – Beograd · **57**
+- [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/556737) – Beograd · **57**
 - [Kuvar](https://haszno.com/hu/allasok/kulso/549776) – Beograd · **60**
-- [Pomoćna radnica/Pomoćni radnik u kuhinji...](https://haszno.com/hu/allasok/kulso/548634) – Beograd · **62**
+- [Pomoćna radnica/Pomoćni radnik u kuhinji...](https://haszno.com/hu/allasok/kulso/548634) – Beograd · **60**
 
 ## Diamond beauty kozmetički studio (1)
 
@@ -1683,11 +1780,11 @@ Haszno Score: **57**/100
 
 ## Direct Advertising d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Bravar-zavarivač](https://haszno.com/hu/allasok/kulso/549197) – Subotica · **62**
-- [Rukovalac mašina u proizvodnji](https://haszno.com/hu/allasok/kulso/549195) – Subotica · **62**
-- [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/549193) – Subotica · **62**
+- [Bravar-zavarivač](https://haszno.com/hu/allasok/kulso/549197) – Subotica · **60**
+- [Rukovalac mašina u proizvodnji](https://haszno.com/hu/allasok/kulso/549195) – Subotica · **60**
+- [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/549193) – Subotica · **60**
 
 ## Divizija automobili d.o.o. (1)
 
@@ -1721,15 +1818,15 @@ Haszno Score: **59**/100
 
 ## Document Storage Center d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Radnik u arhivskom depou - dostavljač](https://haszno.com/hu/allasok/kulso/556596) – Beograd · **57**
+- [Radnik u arhivskom depou - dostavljač](https://haszno.com/hu/allasok/kulso/556596) – Beograd · **54**
 
 ## Doga d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Operater digitalne štampe, dizajna i...](https://haszno.com/hu/allasok/kulso/556738) – Beograd · **57**
+- [Operater digitalne štampe, dizajna i...](https://haszno.com/hu/allasok/kulso/556738) – Beograd · **54**
 
 ## DOKA 26 (1)
 
@@ -1739,17 +1836,17 @@ Haszno Score: **59**/100
 
 ## Dom Avalska Oaza (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Higijeničarka/Higijeničar](https://haszno.com/hu/allasok/kulso/556844) – Beograd · **60**
+- [Higijeničarka/Higijeničar](https://haszno.com/hu/allasok/kulso/556844) – Beograd · **57**
 - [Glavna medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/552631) – Beograd · **60**
 - [Negovatelj/Negovateljica](https://haszno.com/hu/allasok/kulso/546068) – Beograd · **62**
 
 ## Dom Princip d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Negovatelj/Negovateljica](https://haszno.com/hu/allasok/kulso/556739) – Beograd · **57**
+- [Negovatelj/Negovateljica](https://haszno.com/hu/allasok/kulso/556739) – Beograd · **54**
 
 ## Dom za smeštaj odraslih i starijih lica Zlatna nega (1)
 
@@ -1757,11 +1854,12 @@ Haszno Score: **59**/100
 
 - [Diplomirani socijalni radnik](https://haszno.com/hu/allasok/kulso/546062) – Stari Banovci · **59**
 
-## Domaća trgovina d.o.o. (1)
+## Domaća trgovina d.o.o. (2)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [Kasir](https://haszno.com/hu/allasok/kulso/557612) – Beograd · **54**
+- [Magacioner u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/565735) – Beograd · **57**
+- [Kasir](https://haszno.com/hu/allasok/kulso/557612) – Beograd · **57**
 
 ## Doming d.o.o. (1)
 
@@ -1801,16 +1899,16 @@ Haszno Score: **57**/100
 
 ## Dr. Oetker d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Program prakse](https://haszno.com/hu/allasok/kulso/553501) – Šimanovci · **60**
-- [Tehničar/-ka kontrole kvaliteta](https://haszno.com/hu/allasok/kulso/549755) – Šimanovci · **62**
+- [Tehničar/-ka kontrole kvaliteta](https://haszno.com/hu/allasok/kulso/549755) – Šimanovci · **60**
 
 ## Drager Tehnika d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Terenski predstavnik prodaje](https://haszno.com/hu/allasok/kulso/548656) – Beograd · **59**
+- [Terenski predstavnik prodaje](https://haszno.com/hu/allasok/kulso/548656) – Beograd · **57**
 
 ## DreamLand LLC (1)
 
@@ -1820,9 +1918,9 @@ Haszno Score: **67**/100
 
 ## DreamWeb \| Hosting (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [L2 Linux Hosting Support Engineer](https://haszno.com/hu/allasok/kulso/556597) – Beograd · **57**
+- [L2 Linux Hosting Support Engineer](https://haszno.com/hu/allasok/kulso/556597) – Beograd · **54**
 
 ## Drenik ND d.o.o. (1)
 
@@ -1850,9 +1948,9 @@ Haszno Score: **59**/100
 
 ## Driveline d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vozač](https://haszno.com/hu/allasok/kulso/557238) – Beograd · **57**
+- [Vozač](https://haszno.com/hu/allasok/kulso/557238) – Beograd · **54**
 
 ## Društvo Kronos d.o.o. (1)
 
@@ -1862,9 +1960,9 @@ Haszno Score: **59**/100
 
 ## DSK Logistics Inc (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Maintenance Manager](https://haszno.com/hu/allasok/kulso/560247) – Novi Sad · **65**
+- [Maintenance Manager](https://haszno.com/hu/allasok/kulso/560247) – Novi Sad · **62**
 
 ## DTC BAU d.o.o. (1)
 
@@ -1872,17 +1970,23 @@ Haszno Score: **59**/100
 
 - [Armirač](https://haszno.com/hu/allasok/kulso/543196) – Serbia · remote · **59**
 
+## DTL PerSu marketi (1)
+
+Haszno Score: **54**/100
+
+- [Prodavac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/565481) – Beograd · **54**
+
 ## DTM Company d.o.o. (1)
-
-Haszno Score: **59**/100
-
-- [Komercijalista](https://haszno.com/hu/allasok/kulso/549391) – Beograd · **59**
-
-## Dual Aluminium Systems d.o.o. (1)
 
 Haszno Score: **57**/100
 
-- [Operater u proizvodnji – sklapanje...](https://haszno.com/hu/allasok/kulso/557243) – Beograd · **57**
+- [Komercijalista](https://haszno.com/hu/allasok/kulso/549391) – Beograd · **57**
+
+## Dual Aluminium Systems d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Operater u proizvodnji – sklapanje...](https://haszno.com/hu/allasok/kulso/557243) – Beograd · **54**
 
 ## Ducla Trading d.o.o. (2)
 
@@ -1890,6 +1994,12 @@ Haszno Score: **62**/100
 
 - [Šef finansijsko-računovodstvene službe](https://haszno.com/hu/allasok/kulso/541967) – Beograd · **62**
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/541966) – Beograd · **62**
+
+## Dudi Co. d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Rukovodilac komercijale](https://haszno.com/hu/allasok/kulso/565622) – Subotica · **54**
 
 ## Dunavprevoz d.o.o. (2)
 
@@ -1904,6 +2014,12 @@ Haszno Score: **54**/100
 
 - [Menadžer proizvodnje](https://haszno.com/hu/allasok/kulso/560243) – Kruševac · **54**
 
+## e-Intelligence (1)
+
+Haszno Score: **54**/100
+
+- [Agent prodaje softverskih rešenja](https://haszno.com/hu/allasok/kulso/565478) – Beograd · **54**
+
 ## Easy Tax Store (1)
 
 Haszno Score: **59**/100
@@ -1912,15 +2028,21 @@ Haszno Score: **59**/100
 
 ## Ebexprom d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Transportation Coordinator - Track and...](https://haszno.com/hu/allasok/kulso/556152) – Novi Sad · **57**
+- [Transportation Coordinator - Track and...](https://haszno.com/hu/allasok/kulso/556152) – Novi Sad · **54**
+
+## Edostavnica d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Direktor prodaje (B2B) – eDostavnica.rs i...](https://haszno.com/hu/allasok/kulso/565475) – Pančevo · **54**
 
 ## Efekt Plus - Cvećara La Lotuso (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac - aranžer](https://haszno.com/hu/allasok/kulso/556599) – Beograd · **57**
+- [Prodavac - aranžer](https://haszno.com/hu/allasok/kulso/556599) – Beograd · **54**
 
 ## EJ Alustone d.o.o. (1)
 
@@ -1928,11 +2050,17 @@ Haszno Score: **57**/100
 
 - [Junior tehničar – pomoćnik tehnologa za...](https://haszno.com/hu/allasok/kulso/553854) – Novi Sad · **57**
 
+## eKapija.com d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Software Engineering Intern – PHP/LAMP](https://haszno.com/hu/allasok/kulso/565350) – Beograd · **54**
+
 ## Eko Elektrofrigo d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Magacioner](https://haszno.com/hu/allasok/kulso/549196) – Beograd · **59**
+- [Magacioner](https://haszno.com/hu/allasok/kulso/549196) – Beograd · **57**
 
 ## Ekonomik komerc d.o.o. (1)
 
@@ -1955,15 +2083,21 @@ Haszno Score: **57**/100
 
 ## Ekovela d.o.o. - Yves Rocher (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac-konsultant (Yves Rocher)](https://haszno.com/hu/allasok/kulso/549590) – Beograd · **59**
+- [Prodavac-konsultant (Yves Rocher)](https://haszno.com/hu/allasok/kulso/549590) – Beograd · **57**
 
 ## Ekpet Construction (1)
 
 Haszno Score: **59**/100
 
 - [Odgovorni izvođač radova - Chief Engineer](https://haszno.com/hu/allasok/kulso/545658) – Beograd · **59**
+
+## Electroplast packaging d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Radnik održavanja](https://haszno.com/hu/allasok/kulso/565850) – Kruševac · **54**
 
 ## Eleks-M d.o.o. - Winner Slot (1)
 
@@ -1981,7 +2115,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **62**/100
 
-- [Šef računovodstva](https://haszno.com/hu/allasok/kulso/556457) – Beograd · **62**
+- [Šef računovodstva](https://haszno.com/hu/allasok/kulso/556457) – Beograd · **59**
 - [Šef za održavanje bušećih garnitura za...](https://haszno.com/hu/allasok/kulso/555256) – Beograd · **62**
 - [Rukovalac građevinskim mašinama -...](https://haszno.com/hu/allasok/kulso/554951) – Beograd · **62**
 - [Knjigovođa](https://haszno.com/hu/allasok/kulso/553847) – Beograd · **62**
@@ -1995,9 +2129,9 @@ Haszno Score: **57**/100
 
 ## Elixir Medical (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/549018) – Beograd · **59**
+- [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/549018) – Beograd · **57**
 
 ## Elkron Medica d.o.o. (1)
 
@@ -2040,9 +2174,9 @@ Haszno Score: **54**/100
 
 ## Emmezeta Srbija d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Prodavac na odeljenju nameštaja](https://haszno.com/hu/allasok/kulso/548441) – Beograd · **62**
+- [Prodavac na odeljenju nameštaja](https://haszno.com/hu/allasok/kulso/548441) – Beograd · **60**
 - [Prodavac - magacioner u mobilnom timu](https://haszno.com/hu/allasok/kulso/547793) – Beograd · **62**
 - [Prodavac](https://haszno.com/hu/allasok/kulso/544334) – Beograd · **62**
 
@@ -2080,15 +2214,15 @@ Haszno Score: **57**/100
 
 ## Eqytech d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Finance Associate](https://haszno.com/hu/allasok/kulso/549180) – Beograd · **59**
+- [Finance Associate](https://haszno.com/hu/allasok/kulso/549180) – Beograd · **57**
 
 ## ERG d.o.o. (VOX Electronics) (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Viljuškarista](https://haszno.com/hu/allasok/kulso/556725) – Šimanovci · **57**
+- [Viljuškarista](https://haszno.com/hu/allasok/kulso/556725) – Šimanovci · **54**
 
 ## Ergomade d.o.o. (1)
 
@@ -2109,23 +2243,30 @@ Haszno Score: **64**/100
 
 ## ESB Hub (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/556741) – Beograd · **57**
+- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/556741) – Beograd · **54**
 
-## ESON Security (3)
+## ESM d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
+- [Bravar – zavarivač](https://haszno.com/hu/allasok/kulso/565370) – Sremska Mitrovica · **54**
+
+## ESON Security (4)
+
+Haszno Score: **58**/100
+
+- [Službenik obezbeđenja u...](https://haszno.com/hu/allasok/kulso/565480) – Beograd · **57**
 - [Vođa smene (obezbeđenja) - Airport City](https://haszno.com/hu/allasok/kulso/562794) – Beograd · **57**
 - [Službenik fizičko-tehničkog obezbeđenja...](https://haszno.com/hu/allasok/kulso/557740) – Beograd · **57**
 - [Službenik obezbeđenja - patrola - Airport...](https://haszno.com/hu/allasok/kulso/547806) – Beograd · **62**
 
 ## Essex Solutions Balkan d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Strategic Metal Buyer Clerk](https://haszno.com/hu/allasok/kulso/549179) – Zrenjanin · **59**
+- [Strategic Metal Buyer Clerk](https://haszno.com/hu/allasok/kulso/549179) – Zrenjanin · **57**
 
 ## Estia d.o.o. (1)
 
@@ -2160,9 +2301,9 @@ Haszno Score: **57**/100
 
 ## Euro Petrol d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Poslovođa benzinske stanice (m/ž)](https://haszno.com/hu/allasok/kulso/549025) – Beograd · **59**
+- [Poslovođa benzinske stanice (m/ž)](https://haszno.com/hu/allasok/kulso/549025) – Beograd · **57**
 
 ## Euro Sumar d.o.o. (1)
 
@@ -2190,21 +2331,15 @@ Haszno Score: **54**/100
 
 ## Euromedik (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Građevinski tehničar](https://haszno.com/hu/allasok/kulso/556971) – Beograd · **57**
+- [Građevinski tehničar](https://haszno.com/hu/allasok/kulso/556971) – Beograd · **54**
 
 ## Europroduct d.o.o. (1)
 
 Haszno Score: **59**/100
 
 - [Operater – podešavač proizvodnih mašina](https://haszno.com/hu/allasok/kulso/545867) – Beočin · **59**
-
-## Euroview d.o.o. (1)
-
-Haszno Score: **54**/100
-
-- [Call Center Agent](https://haszno.com/hu/allasok/kulso/557603) – Beograd · **54**
 
 ## EverAI (1)
 
@@ -2233,9 +2368,9 @@ Haszno Score: **59**/100
 
 ## Exclusive Change d.o.o.Beograd (Zvezdara) (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Blagajnik/Blagajnica](https://haszno.com/hu/allasok/kulso/549761) – Šabac · **59**
+- [Blagajnik/Blagajnica](https://haszno.com/hu/allasok/kulso/549761) – Šabac · **57**
 
 ## Exing Element d.o.o. (1)
 
@@ -2257,18 +2392,21 @@ Haszno Score: **57**/100
 
 ## Extra Mile International Inc (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Truck Driver Recruiter](https://haszno.com/hu/allasok/kulso/556148) – Beograd · **65**
+- [Truck Driver Recruiter](https://haszno.com/hu/allasok/kulso/556148) – Beograd · **62**
 
-## Fabher LLC (4)
+## Fabher LLC (7)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
-- [Purchasing Assistant](https://haszno.com/hu/allasok/kulso/560253) – Beograd · **65**
-- [Truck Driver Recruiter](https://haszno.com/hu/allasok/kulso/555111) – Beograd · **68**
-- [Logistics Coordinator – Truckload](https://haszno.com/hu/allasok/kulso/546834) – Beograd · **70**
-- [Business Analyst (Manufacturing)](https://haszno.com/hu/allasok/kulso/541965) – Beograd · **70**
+- [Documentation Specialist](https://haszno.com/hu/allasok/kulso/566105) – Beograd · **67**
+- [Finance and Accounts Receivable...](https://haszno.com/hu/allasok/kulso/566104) – Beograd · **67**
+- [Logistics and Inventory Specialist](https://haszno.com/hu/allasok/kulso/566103) – Beograd · **67**
+- [Purchasing Assistant](https://haszno.com/hu/allasok/kulso/560253) – Beograd · **67**
+- [Truck Driver Recruiter](https://haszno.com/hu/allasok/kulso/555111) – Beograd · **70**
+- [Logistics Coordinator – Truckload](https://haszno.com/hu/allasok/kulso/546834) – Beograd · **72**
+- [Business Analyst (Manufacturing)](https://haszno.com/hu/allasok/kulso/541965) – Beograd · **72**
 
 ## Faktor d.o.o. (1)
 
@@ -2284,43 +2422,49 @@ Haszno Score: **59**/100
 
 ## Fashion Company d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Senior marketing specijalista](https://haszno.com/hu/allasok/kulso/554327) – Beograd · **60**
 - [Prodavac u TC RAJIĆEVA za Fashion&amp;Friends...](https://haszno.com/hu/allasok/kulso/554004) – Beograd · **60**
 - [Prodavac u XYZ radnji u TC Galerija](https://haszno.com/hu/allasok/kulso/553839) – Beograd · **60**
-- [Prodavac u Fashion&amp;Friends i Mono...](https://haszno.com/hu/allasok/kulso/548437) – Beograd · **62**
+- [Prodavac u Fashion&amp;Friends i Mono...](https://haszno.com/hu/allasok/kulso/548437) – Beograd · **60**
 
 ## Femić Co d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/549596) – Beograd · **62**
-- [Radnica/Radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/549594) – Beograd · **62**
+- [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/549596) – Beograd · **60**
+- [Radnica/Radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/549594) – Beograd · **60**
+
+## Fenix MVJ d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Agent prodaje za wellness program](https://haszno.com/hu/allasok/kulso/565491) – Niš · **54**
 
 ## Feromont oprema a.d. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Zavarivač CO2 (MIG/MAG)](https://haszno.com/hu/allasok/kulso/556308) – Pančevo · **57**
+- [Zavarivač CO2 (MIG/MAG)](https://haszno.com/hu/allasok/kulso/556308) – Pančevo · **54**
 
 ## Ferrmont s.r.o. - ogranak Beograd (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Projekt menadžer](https://haszno.com/hu/allasok/kulso/556854) – Beograd · **65**
+- [Projekt menadžer](https://haszno.com/hu/allasok/kulso/556854) – Beograd · **62**
 
 ## Filip Travel d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Turistički predstavnik](https://haszno.com/hu/allasok/kulso/549010) – Beograd · **59**
+- [Turistički predstavnik](https://haszno.com/hu/allasok/kulso/549010) – Beograd · **57**
 
 ## Find Staff d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Business Development Representative,...](https://haszno.com/hu/allasok/kulso/549599) – Serbia · remote · **62**
+- [Business Development Representative,...](https://haszno.com/hu/allasok/kulso/549599) – Serbia · remote · **60**
 - [Reservation/Dispatch Agent (Santa Cruz,...](https://haszno.com/hu/allasok/kulso/546632) – Serbia · remote · **62**
 
 ## Finestamping Technology Co. d.o.o. (1)
@@ -2331,11 +2475,11 @@ Haszno Score: **54**/100
 
 ## FitBar (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Konobar/konobarica](https://haszno.com/hu/allasok/kulso/557233) – Beograd · **60**
-- [Pomoćni kuvar/kuvarica](https://haszno.com/hu/allasok/kulso/549380) – Beograd · **62**
-- [Kuvar/Kuvarica](https://haszno.com/hu/allasok/kulso/549378) – Beograd · **62**
+- [Konobar/konobarica](https://haszno.com/hu/allasok/kulso/557233) – Beograd · **57**
+- [Pomoćni kuvar/kuvarica](https://haszno.com/hu/allasok/kulso/549380) – Beograd · **60**
+- [Kuvar/Kuvarica](https://haszno.com/hu/allasok/kulso/549378) – Beograd · **60**
 
 ## Flender d.o.o. Subotica (1)
 
@@ -2345,10 +2489,10 @@ Haszno Score: **59**/100
 
 ## Flying Cargo YU d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Referent carinskih poslova](https://haszno.com/hu/allasok/kulso/554622) – Beograd · **60**
-- [Senior Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/549757) – Beograd · **62**
+- [Senior Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/549757) – Beograd · **60**
 
 ## Fondacija SOS Dečija sela Srbija (1)
 
@@ -2358,9 +2502,9 @@ Haszno Score: **59**/100
 
 ## Fondacija Tempus (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Savetnik za projekte u oblasti visokog...](https://haszno.com/hu/allasok/kulso/549192) – Beograd · **59**
+- [Savetnik za projekte u oblasti visokog...](https://haszno.com/hu/allasok/kulso/549192) – Beograd · **57**
 
 ## Fontana - Onore - kafe restoran (2)
 
@@ -2371,10 +2515,10 @@ Haszno Score: **62**/100
 
 ## Food &amp; Fun (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Servir/-ka](https://haszno.com/hu/allasok/kulso/548456) – Stara Pazova · **62**
-- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/548454) – Stara Pazova · **62**
+- [Servir/-ka](https://haszno.com/hu/allasok/kulso/548456) – Stara Pazova · **60**
+- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/548454) – Stara Pazova · **60**
 
 ## Food Hub Fashion d.o.o. (1)
 
@@ -2384,12 +2528,12 @@ Haszno Score: **54**/100
 
 ## Food System d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Administrativni referent](https://haszno.com/hu/allasok/kulso/556009) – Beograd · **60**
 - [Operater transporta u hladnom lancu](https://haszno.com/hu/allasok/kulso/556002) – Beograd · **60**
 - [Prodavačica/Prodavac u objektu domaće...](https://haszno.com/hu/allasok/kulso/554009) – Beograd · **60**
-- [Radnica/Radnik u proizvodnji pita](https://haszno.com/hu/allasok/kulso/549382) – Beograd · **62**
+- [Radnica/Radnik u proizvodnji pita](https://haszno.com/hu/allasok/kulso/549382) – Beograd · **60**
 
 ## FoodHub NCR d.o.o. - Wok Republic (1)
 
@@ -2414,9 +2558,9 @@ Haszno Score: **61**/100
 
 ## Forma Ideale d.o.o. - Sofa Style (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Viljuškarista – skladištar u magacinima](https://haszno.com/hu/allasok/kulso/549183) – Majdanpek · **59**
+- [Viljuškarista – skladištar u magacinima](https://haszno.com/hu/allasok/kulso/549183) – Majdanpek · **57**
 
 ## Forma VS d.o.o. (1)
 
@@ -2424,16 +2568,30 @@ Haszno Score: **57**/100
 
 - [Radnik u otpremi robe](https://haszno.com/hu/allasok/kulso/556008) – Beograd · **57**
 
-## Friendly HR - Agencija za zapošljavanje (13)
+## FractureCode Corporation d.o.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **54**/100
 
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/565744) – Beograd · **54**
+
+## Friendly HR - Agencija za zapošljavanje (21)
+
+Haszno Score: **61**/100
+
+- [Specijalista za regrutaciju i selekciju](https://haszno.com/hu/allasok/kulso/565987) – Beograd · **59**
+- [Roštilj majstor](https://haszno.com/hu/allasok/kulso/565986) – Beograd · **59**
+- [Agent rezervacija](https://haszno.com/hu/allasok/kulso/565982) – Serbia · remote · **59**
+- [Menadžer hotelske prodaje i recepcije](https://haszno.com/hu/allasok/kulso/565978) – Serbia · remote · **59**
+- [Operater u proizvodnji (pekarska...](https://haszno.com/hu/allasok/kulso/565977) – Serbia · remote · **59**
+- [Savetnik za bezbednost i zdravlje na radu](https://haszno.com/hu/allasok/kulso/565603) – Beograd · **59**
+- [Ventilacioni tehničar (Belgija)](https://haszno.com/hu/allasok/kulso/565601) – Serbia · remote · **59**
+- [Instalater vodovodnih i grejnih sistema...](https://haszno.com/hu/allasok/kulso/565600) – Serbia · remote · **59**
 - [Senior računovođa](https://haszno.com/hu/allasok/kulso/564532) – Leštane · **59**
 - [Menadžer tržišta](https://haszno.com/hu/allasok/kulso/562792) – Beograd · **59**
 - [Vođa proizvodne linije](https://haszno.com/hu/allasok/kulso/550140) – Serbia · remote · **62**
 - [Vođa pakovanja](https://haszno.com/hu/allasok/kulso/550136) – Serbia · remote · **62**
 - [Magacioner (pekarska industrija)](https://haszno.com/hu/allasok/kulso/550133) – Serbia · remote · **62**
-- [Radnik na održavanju higijene u...](https://haszno.com/hu/allasok/kulso/548852) – Serbia · remote · **64**
+- [Radnik na održavanju higijene u...](https://haszno.com/hu/allasok/kulso/548852) – Serbia · remote · **62**
 - [Konobar (sezona 2027.)](https://haszno.com/hu/allasok/kulso/547598) – Serbia · remote · **64**
 - [Sobar/ica - sezona 2027](https://haszno.com/hu/allasok/kulso/547230) – Serbia · remote · **64**
 - [Kuvar (Chef de Partie) - sezona 2027.](https://haszno.com/hu/allasok/kulso/547228) – Serbia · remote · **64**
@@ -2444,12 +2602,12 @@ Haszno Score: **63**/100
 
 ## Friglo d.o.o. (4)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Viljuškarista](https://haszno.com/hu/allasok/kulso/556867) – Sečanj · **60**
-- [Električar](https://haszno.com/hu/allasok/kulso/556864) – Sečanj · **60**
-- [Kompresorista](https://haszno.com/hu/allasok/kulso/556859) – Sečanj · **60**
-- [Operater na pakerici](https://haszno.com/hu/allasok/kulso/556851) – Sečanj · **60**
+- [Viljuškarista](https://haszno.com/hu/allasok/kulso/556867) – Sečanj · **57**
+- [Električar](https://haszno.com/hu/allasok/kulso/556864) – Sečanj · **57**
+- [Kompresorista](https://haszno.com/hu/allasok/kulso/556859) – Sečanj · **57**
+- [Operater na pakerici](https://haszno.com/hu/allasok/kulso/556851) – Sečanj · **57**
 
 ## Frigo Tranšped (1)
 
@@ -2467,10 +2625,10 @@ Haszno Score: **61**/100
 
 ## Frikom d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Merchandiser](https://haszno.com/hu/allasok/kulso/556314) – Požarevac · **60**
-- [Električar](https://haszno.com/hu/allasok/kulso/549005) – Beograd · **62**
+- [Merchandiser](https://haszno.com/hu/allasok/kulso/556314) – Požarevac · **57**
+- [Električar](https://haszno.com/hu/allasok/kulso/549005) – Beograd · **60**
 - [Merchandiser](https://haszno.com/hu/allasok/kulso/548222) – Beograd · **62**
 - [Prodajni predstavnik](https://haszno.com/hu/allasok/kulso/547990) – Beograd · **62**
 
@@ -2482,17 +2640,19 @@ Haszno Score: **57**/100
 
 ## Froneri Adriatic d.o.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Rukovalac procesnom opremom na pripremi...](https://haszno.com/hu/allasok/kulso/556313) – Stara Pazova · **60**
+- [Rukovalac procesnom opremom na pripremi...](https://haszno.com/hu/allasok/kulso/556313) – Stara Pazova · **57**
 - [Inženjer automatike u održavanju](https://haszno.com/hu/allasok/kulso/553850) – Stara Pazova · **60**
 - [Specijalista za razvoj ambalaže...](https://haszno.com/hu/allasok/kulso/547585) – Stara Pazova · **62**
 
-## Fruvita d.o.o. (1)
+## Fruvita d.o.o. (3)
 
 Haszno Score: **59**/100
 
-- [Tehnolog proizvodnje bezalkoholnih pića](https://haszno.com/hu/allasok/kulso/544325) – Smederevo · **59**
+- [Radnik na održavanju - električar](https://haszno.com/hu/allasok/kulso/565727) – Smederevo · **57**
+- [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/565725) – Smederevo · **57**
+- [Tehnolog proizvodnje bezalkoholnih pića](https://haszno.com/hu/allasok/kulso/544325) – Smederevo · **62**
 
 ## FUSH d.o.o. (1)
 
@@ -2502,9 +2662,9 @@ Haszno Score: **59**/100
 
 ## G4S Secure Solutions d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Pratilac u transportu novca i vrednosti](https://haszno.com/hu/allasok/kulso/548639) – Beograd · **62**
+- [Pratilac u transportu novca i vrednosti](https://haszno.com/hu/allasok/kulso/548639) – Beograd · **60**
 - [Security Specialist](https://haszno.com/hu/allasok/kulso/545853) – Beograd · **62**
 - [HR Administrator](https://haszno.com/hu/allasok/kulso/545851) – Beograd · **62**
 
@@ -2536,10 +2696,10 @@ Haszno Score: **60**/100
 
 ## Gastro Oprema d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Bravar - varilac](https://haszno.com/hu/allasok/kulso/556595) – Niš · **60**
-- [Rukovalac na CNC mašini](https://haszno.com/hu/allasok/kulso/556468) – Niš · **60**
+- [Bravar - varilac](https://haszno.com/hu/allasok/kulso/556595) – Niš · **57**
+- [Rukovalac na CNC mašini](https://haszno.com/hu/allasok/kulso/556468) – Niš · **57**
 
 ## Gategroup Services (1)
 
@@ -2585,9 +2745,9 @@ Haszno Score: **57**/100
 
 ## Geppetto d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/549017) – Pančevo · **59**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/549017) – Pančevo · **57**
 
 ## GET - Global Engineering Technologies (2)
 
@@ -2635,9 +2795,9 @@ Haszno Score: **59**/100
 
 ## Goat Co. d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Komercijalista](https://haszno.com/hu/allasok/kulso/548845) – Novi Sad · **62**
+- [Komercijalista](https://haszno.com/hu/allasok/kulso/548845) – Novi Sad · **60**
 - [Magacioner](https://haszno.com/hu/allasok/kulso/547010) – Leštane · **62**
 
 ## GoDaddy (1)
@@ -2652,11 +2812,12 @@ Haszno Score: **57**/100
 
 - [Brand Export Coordinator](https://haszno.com/hu/allasok/kulso/553674) – Beograd · **57**
 
-## Gold Standard 2020 d.o.o. (1)
+## Gold Standard 2020 d.o.o. (2)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [Radnik u proizvodnji i na montaži...](https://haszno.com/hu/allasok/kulso/557483) – Šabac · **54**
+- [Komercijalista na terenu](https://haszno.com/hu/allasok/kulso/565616) – Šabac · **57**
+- [Radnik u proizvodnji i na montaži...](https://haszno.com/hu/allasok/kulso/557483) – Šabac · **57**
 
 ## Goldair Handling SRB d.o.o. (2)
 
@@ -2679,17 +2840,17 @@ Haszno Score: **57**/100
 
 ## Gomex d.o.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Poslovođa maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/556723) – Kovin · **60**
+- [Poslovođa maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/556723) – Kovin · **57**
 - [Prodavac - kasir](https://haszno.com/hu/allasok/kulso/548218) – Alibunar · **62**
 - [Vođa smene maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/548217) – Bačka Palanka · **62**
 
 ## Good Game 021 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Konobar - šanker](https://haszno.com/hu/allasok/kulso/556979) – Novi Sad · **57**
+- [Konobar - šanker](https://haszno.com/hu/allasok/kulso/556979) – Novi Sad · **54**
 
 ## Good Way Trucking Inc (1)
 
@@ -2706,9 +2867,9 @@ Haszno Score: **62**/100
 
 ## Goodwill Pharma d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [E-Commerce Manadžer](https://haszno.com/hu/allasok/kulso/556866) – Subotica · **57**
+- [E-Commerce Manadžer](https://haszno.com/hu/allasok/kulso/556866) – Subotica · **54**
 
 ## Gota Car d.o.o. (3)
 
@@ -2724,12 +2885,19 @@ Haszno Score: **59**/100
 
 - [Tehničar za održavanje hardvera i...](https://haszno.com/hu/allasok/kulso/547994) – Beograd · **59**
 
+## Grand Dental (2)
+
+Haszno Score: **57**/100
+
+- [Doktor stomatologije – protetika i...](https://haszno.com/hu/allasok/kulso/565611) – Beograd · **57**
+- [Stomatološka sestra/asistent](https://haszno.com/hu/allasok/kulso/565610) – Beograd · **57**
+
 ## Grand Slot d.o.o. (6)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Operater/-ka u slot klubu](https://haszno.com/hu/allasok/kulso/557364) – Beograd · **62**
-- [Radnik obezbeđenja](https://haszno.com/hu/allasok/kulso/556974) – Beograd · **62**
+- [Operater/-ka u slot klubu](https://haszno.com/hu/allasok/kulso/557364) – Beograd · **59**
+- [Radnik obezbeđenja](https://haszno.com/hu/allasok/kulso/556974) – Beograd · **59**
 - [Radnik obezbeđenja - patrola](https://haszno.com/hu/allasok/kulso/556973) – Beograd · **62**
 - [Operaterka/Operater Slot Kluba (nepuno...](https://haszno.com/hu/allasok/kulso/555245) – Beograd · **62**
 - [Serviser - održavanje](https://haszno.com/hu/allasok/kulso/554176) – Beograd · **62**
@@ -2755,9 +2923,9 @@ Haszno Score: **59**/100
 
 ## Grim d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Automehaničar](https://haszno.com/hu/allasok/kulso/557368) – Inđija · **57**
+- [Automehaničar](https://haszno.com/hu/allasok/kulso/557368) – Inđija · **54**
 
 ## Grovia d.o.o. - Najmodavac (1)
 
@@ -2773,9 +2941,9 @@ Haszno Score: **54**/100
 
 ## GSB-inženjering d.o.o. - GSB Ketering (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Administrativni radnik za rad u keteringu](https://haszno.com/hu/allasok/kulso/548834) – Beograd · **59**
+- [Administrativni radnik za rad u keteringu](https://haszno.com/hu/allasok/kulso/548834) – Beograd · **57**
 
 ## Guevara d.o.o. (2)
 
@@ -2786,9 +2954,9 @@ Haszno Score: **59**/100
 
 ## Gurmanski Đevrek (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac na šalteru](https://haszno.com/hu/allasok/kulso/548648) – Beograd · **59**
+- [Prodavac na šalteru](https://haszno.com/hu/allasok/kulso/548648) – Beograd · **57**
 
 ## Gyros (Max) 021 (1)
 
@@ -2798,16 +2966,16 @@ Haszno Score: **54**/100
 
 ## Gyros Master (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavačice/Prodavci](https://haszno.com/hu/allasok/kulso/556969) – Novi Sad · **57**
+- [Prodavačice/Prodavci](https://haszno.com/hu/allasok/kulso/556969) – Novi Sad · **54**
 
 ## H&amp;M Hennes &amp; Mauritz d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Prodajni savetnik (Ada Mall Beograd)](https://haszno.com/hu/allasok/kulso/556861) – Beograd · **60**
-- [Prodajni savetnik (Galerija Beograd)](https://haszno.com/hu/allasok/kulso/548855) – Beograd · **62**
+- [Prodajni savetnik (Ada Mall Beograd)](https://haszno.com/hu/allasok/kulso/556861) – Beograd · **57**
+- [Prodajni savetnik (Galerija Beograd)](https://haszno.com/hu/allasok/kulso/548855) – Beograd · **60**
 - [Prodajni savetnik (Delta City Beograd)](https://haszno.com/hu/allasok/kulso/545444) – Beograd · **62**
 - [Prodajni savetnik (Big Fashion Beograd)](https://haszno.com/hu/allasok/kulso/541983) – Beograd · **62**
 
@@ -2866,11 +3034,10 @@ Haszno Score: **59**/100
 
 - [Business Development Associate (Remote \|...](https://haszno.com/hu/allasok/kulso/548657) – Serbia · remote · **59**
 
-## Health Medic House d.o.o. (2)
+## Health Medic House d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
-- [Medicinska sestra/tehničar (rad na pultu)](https://haszno.com/hu/allasok/kulso/557239) – Novi Sad · **57**
 - [Medicinska sestra/tehničar (bolnički rad)](https://haszno.com/hu/allasok/kulso/553495) – Novi Sad · **60**
 
 ## Hemofarm a.d. (6)
@@ -2896,6 +3063,12 @@ Haszno Score: **57**/100
 
 - [Prodavac prirodne kozmetike](https://haszno.com/hu/allasok/kulso/555858) – Beograd · **57**
 
+## Hermed d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Call Agent](https://haszno.com/hu/allasok/kulso/565994) – Beograd · **54**
+
 ## Hidrosanitas tretman vode i inženjering d.o.o. (3)
 
 Haszno Score: **57**/100
@@ -2912,9 +3085,9 @@ Haszno Score: **57**/100
 
 ## Hisense Europe shared service Center d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Customer Care Representative with German](https://haszno.com/hu/allasok/kulso/557475) – Serbia · remote · **57**
+- [Customer Care Representative with German](https://haszno.com/hu/allasok/kulso/557475) – Serbia · remote · **54**
 
 ## Hleb i kifle d.o.o. (1)
 
@@ -2941,6 +3114,13 @@ Haszno Score: **59**/100
 
 - [Servirka/Servir](https://haszno.com/hu/allasok/kulso/547017) – Beograd · **59**
 
+## Hotel Villa Breg (2)
+
+Haszno Score: **57**/100
+
+- [Menadžeri prodaje za hotele u Vršcu](https://haszno.com/hu/allasok/kulso/565999) – Vršac · **57**
+- [Projekt menadžer za vođenje radova na...](https://haszno.com/hu/allasok/kulso/565618) – Vršac · **57**
+
 ## HR Code - Prince Aviation (1)
 
 Haszno Score: **57**/100
@@ -2962,9 +3142,15 @@ Haszno Score: **59**/100
 
 ## HTUP Park d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Poslastičar](https://haszno.com/hu/allasok/kulso/549397) – Novi Sad · **59**
+- [Poslastičar](https://haszno.com/hu/allasok/kulso/549397) – Novi Sad · **57**
+
+## Huizhong Automobile Chassis System Europe Limited Company (1)
+
+Haszno Score: **62**/100
+
+- [Viljuškarista](https://haszno.com/hu/allasok/kulso/565606) – Kać · **62**
 
 ## Human Capital Solutions Executive Search d.o.o. (1)
 
@@ -2974,15 +3160,21 @@ Haszno Score: **59**/100
 
 ## Hutchinson d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Inženjer kvaliteta](https://haszno.com/hu/allasok/kulso/557102) – Ruma · **57**
+- [Inženjer kvaliteta](https://haszno.com/hu/allasok/kulso/557102) – Ruma · **54**
+
+## Hyatt Regency (1)
+
+Haszno Score: **54**/100
+
+- [Konobar](https://haszno.com/hu/allasok/kulso/566109) – Beograd · **54**
 
 ## Hyperoptic Ltd (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Marketing Executive](https://haszno.com/hu/allasok/kulso/549608) – Beograd · **67**
+- [Marketing Executive](https://haszno.com/hu/allasok/kulso/549608) – Beograd · **65**
 
 ## IBC Technologies d.o.o. (4)
 
@@ -2993,11 +3185,13 @@ Haszno Score: **60**/100
 - [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/556015) – Beograd · **60**
 - [Elektroničar automatike](https://haszno.com/hu/allasok/kulso/556014) – Beograd · **60**
 
-## Idea Marketi d.o.o. (2)
+## Idea Marketi d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Mesar](https://haszno.com/hu/allasok/kulso/556301) – Bačka Palanka · **60**
+- [Prodavac (više gradova)](https://haszno.com/hu/allasok/kulso/566226) – Banja Koviljača · **57**
+- [Magacioner u logističko-distributivnom...](https://haszno.com/hu/allasok/kulso/566225) – Beograd · **57**
+- [Mesar](https://haszno.com/hu/allasok/kulso/556301) – Bačka Palanka · **57**
 - [Šef skladišta](https://haszno.com/hu/allasok/kulso/543437) – Beograd · **62**
 
 ## IGM Mladost d.o.o. (2)
@@ -3006,6 +3200,12 @@ Haszno Score: **62**/100
 
 - [Inženjer mašinskog održavanja](https://haszno.com/hu/allasok/kulso/545452) – Leskovac · **62**
 - [Inženjer tehnologije u pogonu](https://haszno.com/hu/allasok/kulso/545449) – Leskovac · **62**
+
+## Igor Veselinov PR Sivnet (1)
+
+Haszno Score: **54**/100
+
+- [Monter optičkih instalacija (FTTH)](https://haszno.com/hu/allasok/kulso/565732) – Beograd · **54**
 
 ## IGT D&amp;B d.o.o. (4)
 
@@ -3051,24 +3251,31 @@ Haszno Score: **62**/100
 
 ## IMS Pipe Vision d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Zavarivač](https://haszno.com/hu/allasok/kulso/556985) – Niš · **57**
+- [Zavarivač](https://haszno.com/hu/allasok/kulso/556985) – Niš · **54**
 
-## IN Hotel (4)
+## IN Hotel (5)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
-- [Kuvar](https://haszno.com/hu/allasok/kulso/560245) – Beograd · **57**
-- [Spremač/Spremačica u hotelu](https://haszno.com/hu/allasok/kulso/548002) – Beograd · **62**
-- [Recepcioner/recepcionerka](https://haszno.com/hu/allasok/kulso/547794) – Beograd · **62**
-- [Referent za rezervacije](https://haszno.com/hu/allasok/kulso/543444) – Beograd · **62**
+- [Sobar/Sobarica](https://haszno.com/hu/allasok/kulso/565988) – Beograd · **59**
+- [Kuvar](https://haszno.com/hu/allasok/kulso/560245) – Beograd · **59**
+- [Spremač/Spremačica u hotelu](https://haszno.com/hu/allasok/kulso/548002) – Beograd · **64**
+- [Recepcioner/recepcionerka](https://haszno.com/hu/allasok/kulso/547794) – Beograd · **64**
+- [Referent za rezervacije](https://haszno.com/hu/allasok/kulso/543444) – Beograd · **64**
 
 ## In Staklo Enterijer d.o.o (1)
 
 Haszno Score: **59**/100
 
 - [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/544997) – Beograd · **59**
+
+## Incanto Industries d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Modni konsultant - prodavac](https://haszno.com/hu/allasok/kulso/565990) – Beograd · **54**
 
 ## Inditex (1)
 
@@ -3090,28 +3297,29 @@ Haszno Score: **59**/100
 
 ## Innovation Roundtable (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Associate Program Lead - Speaker Programs](https://haszno.com/hu/allasok/kulso/556613) – Serbia · remote · **60**
-- [Event Operations Coordinator](https://haszno.com/hu/allasok/kulso/549200) – Serbia · remote · **62**
+- [Event Operations Coordinator](https://haszno.com/hu/allasok/kulso/549200) – Serbia · remote · **60**
 
-## Inobačka d.o.o. (1)
+## Inobačka d.o.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
-- [Poslovni sekretar i administrator...](https://haszno.com/hu/allasok/kulso/547592) – Novi Sad · **59**
+- [Domaćica/Domaćin objekta](https://haszno.com/hu/allasok/kulso/565363) – Novi Sad · **57**
+- [Poslovni sekretar i administrator...](https://haszno.com/hu/allasok/kulso/547592) – Novi Sad · **62**
 
 ## Insightful d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Office &amp; HR Administrator](https://haszno.com/hu/allasok/kulso/557474) – Beograd · **57**
+- [Office &amp; HR Administrator](https://haszno.com/hu/allasok/kulso/557474) – Beograd · **54**
 
 ## Inspira grupa - Krojačeva škola (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodajni savetnik](https://haszno.com/hu/allasok/kulso/556992) – Subotica · **57**
+- [Prodajni savetnik](https://haszno.com/hu/allasok/kulso/556992) – Subotica · **54**
 
 ## Institut Vatrogas d.o.o. Novi Sad (1)
 
@@ -3121,15 +3329,21 @@ Haszno Score: **59**/100
 
 ## Institut za ortopediju Banjica (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vozač sanitetskog vozila](https://haszno.com/hu/allasok/kulso/548459) – Beograd · **59**
+- [Vozač sanitetskog vozila](https://haszno.com/hu/allasok/kulso/548459) – Beograd · **57**
 
 ## Institut za zaštitu na radu a.d. (1)
 
 Haszno Score: **57**/100
 
 - [Supervizor - elektroinženjer](https://haszno.com/hu/allasok/kulso/552456) – Novi Sad · **57**
+
+## Integra Connects d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Call Center Specialist](https://haszno.com/hu/allasok/kulso/565482) – Beograd · **54**
 
 ## Integraltehnic (1)
 
@@ -3139,9 +3353,9 @@ Haszno Score: **54**/100
 
 ## Integro Tech d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Električar - elektroinstalater](https://haszno.com/hu/allasok/kulso/556847) – Serbia · remote · **57**
+- [Električar - elektroinstalater](https://haszno.com/hu/allasok/kulso/556847) – Serbia · remote · **54**
 
 ## Inter Cars d.o.o. (2)
 
@@ -3167,9 +3381,9 @@ Haszno Score: **62**/100
 
 ## Intermobile d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Automehaničar](https://haszno.com/hu/allasok/kulso/549390) – Beograd · **59**
+- [Automehaničar](https://haszno.com/hu/allasok/kulso/549390) – Beograd · **57**
 
 ## International Health d.o.o. (1)
 
@@ -3183,11 +3397,23 @@ Haszno Score: **57**/100
 
 - [Zamenik rukovodioca operative – Tehnički...](https://haszno.com/hu/allasok/kulso/555106) – Beograd · **57**
 
+## Intouch d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [International Customer Support Specialist...](https://haszno.com/hu/allasok/kulso/565355) – Beograd · **54**
+
 ## Invest Gradnja d.o.o. (1)
 
 Haszno Score: **59**/100
 
 - [Operater na fiber laseru ili na presi za...](https://haszno.com/hu/allasok/kulso/544553) – Beograd · **59**
+
+## Irmovo a.d. (1)
+
+Haszno Score: **54**/100
+
+- [Knjigovođa](https://haszno.com/hu/allasok/kulso/565983) – Novi Sad · **54**
 
 ## ISCO d.o.o. (1)
 
@@ -3221,9 +3447,9 @@ Haszno Score: **57**/100
 
 ## Ivexmobili d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac/Prodavačica – savetnik u salonu...](https://haszno.com/hu/allasok/kulso/556863) – Novi Sad · **57**
+- [Prodavac/Prodavačica – savetnik u salonu...](https://haszno.com/hu/allasok/kulso/556863) – Novi Sad · **54**
 
 ## Ivković d.o.o. (1)
 
@@ -3253,9 +3479,9 @@ Haszno Score: **54**/100
 
 ## Javni izvršitelj Tamara Lučić (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/548439) – Beograd · **59**
+- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/548439) – Beograd · **57**
 
 ## Javnobeležnička kancelarija - Javni beležnik Nataša Govedarica (1)
 
@@ -3265,16 +3491,16 @@ Haszno Score: **54**/100
 
 ## Javornik d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Poslovođa - šef gradilišta](https://haszno.com/hu/allasok/kulso/557100) – Subotica · **60**
+- [Poslovođa - šef gradilišta](https://haszno.com/hu/allasok/kulso/557100) – Subotica · **57**
 - [Poslovni administrator - saradnik za...](https://haszno.com/hu/allasok/kulso/545183) – Subotica · **62**
 
 ## JEEP Commerce (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [IT tehničar](https://haszno.com/hu/allasok/kulso/556312) – Beograd · **60**
+- [IT tehničar](https://haszno.com/hu/allasok/kulso/556312) – Beograd · **57**
 - [Vozač – kurir](https://haszno.com/hu/allasok/kulso/543203) – Beograd · **62**
 - [Inženjer proizvodnje](https://haszno.com/hu/allasok/kulso/541976) – Beograd · **62**
 
@@ -3298,16 +3524,16 @@ Haszno Score: **59**/100
 
 ## JKP Toplovod Obrenovac (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Samostalni inženjer mašinskog...](https://haszno.com/hu/allasok/kulso/548644) – Obrenovac · **62**
-- [Glavni inženjer građevinskog...](https://haszno.com/hu/allasok/kulso/548638) – Obrenovac · **62**
+- [Samostalni inženjer mašinskog...](https://haszno.com/hu/allasok/kulso/548644) – Obrenovac · **60**
+- [Glavni inženjer građevinskog...](https://haszno.com/hu/allasok/kulso/548638) – Obrenovac · **60**
 
 ## Jovanović P (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/556989) – Beograd · **57**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/556989) – Beograd · **54**
 
 ## JP Gradsko stambeno Beograd (5)
 
@@ -3321,16 +3547,16 @@ Haszno Score: **64**/100
 
 ## JT International AD (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Mehaničar u proizvodnji](https://haszno.com/hu/allasok/kulso/553672) – Senta · **60**
-- [EHS Engineer associate](https://haszno.com/hu/allasok/kulso/549605) – Senta · **62**
+- [EHS Engineer associate](https://haszno.com/hu/allasok/kulso/549605) – Senta · **60**
 
 ## Jugodom d.o.o. - Domino (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Samostalni knjigovođa sa certifikatom](https://haszno.com/hu/allasok/kulso/549595) – Novi Sad · **59**
+- [Samostalni knjigovođa sa certifikatom](https://haszno.com/hu/allasok/kulso/549595) – Novi Sad · **57**
 
 ## Jugoinspekt Beograd a.d. (3)
 
@@ -3348,9 +3574,9 @@ Haszno Score: **59**/100
 
 ## Juli Automation Production (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Mašinski tehničar](https://haszno.com/hu/allasok/kulso/565094) – Subotica · **57**
+- [Mašinski tehničar](https://haszno.com/hu/allasok/kulso/565094) – Subotica · **54**
 
 ## Junyue d.o.o. - LDS hotel (1)
 
@@ -3363,6 +3589,12 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Prodavac](https://haszno.com/hu/allasok/kulso/556154) – Novi Sad · **57**
+
+## Kabex Group Sum d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Administrativni radnik u računovodstvu](https://haszno.com/hu/allasok/kulso/565730) – Požega · **54**
 
 ## Kafeterija Šoljica (2)
 
@@ -3390,6 +3622,12 @@ Haszno Score: **60**/100
 - [Prodavac/Korisnička podrška (srpski...](https://haszno.com/hu/allasok/kulso/543888) – Beograd · **60**
 - [Sales person/Client support (English...](https://haszno.com/hu/allasok/kulso/543886) – Niš · **60**
 
+## Karanović &amp; Partners (1)
+
+Haszno Score: **54**/100
+
+- [Legal Trainee](https://haszno.com/hu/allasok/kulso/565739) – Beograd · **54**
+
 ## Karcher d.o.o. (1)
 
 Haszno Score: **59**/100
@@ -3398,15 +3636,15 @@ Haszno Score: **59**/100
 
 ## Karusel (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Domar](https://haszno.com/hu/allasok/kulso/549389) – Beograd · **59**
+- [Domar](https://haszno.com/hu/allasok/kulso/549389) – Beograd · **57**
 
 ## Kebe d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Quality Control Supervisor](https://haszno.com/hu/allasok/kulso/556614) – Smederevo · **57**
+- [Quality Control Supervisor](https://haszno.com/hu/allasok/kulso/556614) – Smederevo · **54**
 
 ## Keramika Jovanović d.o.o. (1)
 
@@ -3420,11 +3658,17 @@ Haszno Score: **57**/100
 
 - [Dispečer](https://haszno.com/hu/allasok/kulso/556155) – Novi Sad · **57**
 
+## Kfc (1)
+
+Haszno Score: **59**/100
+
+- [KFC Team Member](https://haszno.com/hu/allasok/kulso/566227) – Beograd · **59**
+
 ## Kids Beba d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Retail Manager](https://haszno.com/hu/allasok/kulso/556868) – Beograd · **57**
+- [Retail Manager](https://haszno.com/hu/allasok/kulso/556868) – Beograd · **54**
 
 ## Kimex Reciklaža (1)
 
@@ -3451,11 +3695,12 @@ Haszno Score: **59**/100
 
 - [Knjigovođa](https://haszno.com/hu/allasok/kulso/547606) – Subotica · **59**
 
-## Knez Petrol d.o.o. (1)
+## Knez Petrol d.o.o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Referent za obračun zarada](https://haszno.com/hu/allasok/kulso/552633) – Beograd · **57**
+- [Poslovođa benzinske stanice](https://haszno.com/hu/allasok/kulso/565737) – Beograd · **57**
+- [Referent za obračun zarada](https://haszno.com/hu/allasok/kulso/552633) – Beograd · **60**
 
 ## Knjaz Miloš a.d. (1)
 
@@ -3471,23 +3716,23 @@ Haszno Score: **59**/100
 
 ## Knjižare Vulkan d.o.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Prodavac - knjižar](https://haszno.com/hu/allasok/kulso/557362) – Kruševac · **60**
+- [Prodavac - knjižar](https://haszno.com/hu/allasok/kulso/557362) – Kruševac · **57**
 - [Prodavac - knjižar](https://haszno.com/hu/allasok/kulso/553496) – Beograd · **60**
 - [Prodavac - knjižar](https://haszno.com/hu/allasok/kulso/545202) – Čačak · **62**
 
 ## Kodeks konslating d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pomoćnik splajseriste](https://haszno.com/hu/allasok/kulso/556455) – Beograd · **57**
+- [Pomoćnik splajseriste](https://haszno.com/hu/allasok/kulso/556455) – Beograd · **54**
 
 ## Kolektor Components d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Menadžer prodaje](https://haszno.com/hu/allasok/kulso/557363) – Kragujevac · **57**
+- [Menadžer prodaje](https://haszno.com/hu/allasok/kulso/557363) – Kragujevac · **54**
 
 ## Kolor-pres d.o.o. (2)
 
@@ -3517,9 +3762,9 @@ Haszno Score: **57**/100
 
 ## Koncern Bambi a.d. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Supervizor/-ka kreditne kontrole](https://haszno.com/hu/allasok/kulso/556733) – Požarevac · **60**
+- [Supervizor/-ka kreditne kontrole](https://haszno.com/hu/allasok/kulso/556733) – Požarevac · **57**
 - [Supervizor Kopak centra](https://haszno.com/hu/allasok/kulso/555855) – Požarevac · **60**
 
 ## Kondor As d.o.o. (1)
@@ -3543,9 +3788,9 @@ Haszno Score: **62**/100
 
 ## Kopaonik Construction d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Rukovodilac gradilišta](https://haszno.com/hu/allasok/kulso/557360) – Kopaonik · **57**
+- [Rukovodilac gradilišta](https://haszno.com/hu/allasok/kulso/557360) – Kopaonik · **54**
 
 ## Korisna Knjiga d.o.o. (1)
 
@@ -3555,9 +3800,9 @@ Haszno Score: **54**/100
 
 ## Kosanović d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac suhomesnatih proizvoda](https://haszno.com/hu/allasok/kulso/557476) – Beograd · **57**
+- [Prodavac suhomesnatih proizvoda](https://haszno.com/hu/allasok/kulso/557476) – Beograd · **54**
 
 ## Koteks Viscofan d.o.o. (1)
 
@@ -3600,9 +3845,9 @@ Haszno Score: **54**/100
 
 ## Kvantalux (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/549184) – Novi Sad · **59**
+- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/549184) – Novi Sad · **57**
 
 ## La linea verde d.o.o. (3)
 
@@ -3631,11 +3876,13 @@ Haszno Score: **57**/100
 
 - [Key Account Manager - prodaja hemijski...](https://haszno.com/hu/allasok/kulso/556164) – Beograd · **57**
 
-## LC Waikiki Retail RS d.o.o. (1)
+## LC Waikiki Retail RS d.o.o. (3)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [Chief Accountant](https://haszno.com/hu/allasok/kulso/560260) – Beograd · **54**
+- [Section Manager](https://haszno.com/hu/allasok/kulso/565984) – Beograd · **57**
+- [Magacioner](https://haszno.com/hu/allasok/kulso/565738) – Beograd · **57**
+- [Chief Accountant](https://haszno.com/hu/allasok/kulso/560260) – Beograd · **57**
 
 ## Le Bélier Kikinda (2)
 
@@ -3646,15 +3893,16 @@ Haszno Score: **60**/100
 
 ## Leading Edge Corporation d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **60**/100
 
-- [Sales Consultant - English language](https://haszno.com/hu/allasok/kulso/554002) – Beograd · **57**
+- [Sales Consultant - English language](https://haszno.com/hu/allasok/kulso/554002) – Beograd · **60**
 
-## Leon Conditors d.o.o. (2)
+## Leon Conditors d.o.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Referent komercijale](https://haszno.com/hu/allasok/kulso/556853) – Vranje · **60**
+- [Rukovodilac maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/565369) – Beograd · **57**
+- [Referent komercijale](https://haszno.com/hu/allasok/kulso/556853) – Vranje · **57**
 - [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/547607) – Beograd · **62**
 
 ## Leoni Wiring Systems Southeast d.o.o. (1)
@@ -3665,9 +3913,9 @@ Haszno Score: **59**/100
 
 ## Lesnina s d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Magacinski radnik](https://haszno.com/hu/allasok/kulso/556460) – Beograd · **57**
+- [Magacinski radnik](https://haszno.com/hu/allasok/kulso/556460) – Beograd · **54**
 
 ## Lianbo Precision Technology Serbia d.o.o. (1)
 
@@ -3681,11 +3929,13 @@ Haszno Score: **59**/100
 
 - [Samostalni knjigovođa](https://haszno.com/hu/allasok/kulso/548444) – Novi Sad · **59**
 
-## Lidl Srbija KD (1)
+## Lidl Srbija KD (3)
 
-Haszno Score: **57**/100
+Haszno Score: **58**/100
 
-- [Specijalista za planiranje i upravljanje...](https://haszno.com/hu/allasok/kulso/556006) – Nova Pazova · **57**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/566223) – Lazarevac · **57**
+- [Prodavac - Beograd](https://haszno.com/hu/allasok/kulso/566222) – Beograd · **57**
+- [Specijalista za planiranje i upravljanje...](https://haszno.com/hu/allasok/kulso/556006) – Nova Pazova · **60**
 
 ## Life Divizma Nova d.o.o. (1)
 
@@ -3707,9 +3957,9 @@ Haszno Score: **54**/100
 
 ## Limo Squad d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Billing Department Manager](https://haszno.com/hu/allasok/kulso/564536) – Novi Sad · **57**
+- [Billing Department Manager](https://haszno.com/hu/allasok/kulso/564536) – Novi Sad · **54**
 
 ## Linglong International Europe d.o.o. (4)
 
@@ -3735,11 +3985,11 @@ Haszno Score: **57**/100
 
 ## LOGO DOO (7)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Saradnik u logistici](https://haszno.com/hu/allasok/kulso/557114) – Beograd · **62**
-- [Monter sistema slabe struje](https://haszno.com/hu/allasok/kulso/557113) – Beograd · **62**
-- [Vodeći inženjer – projektant u sektoru...](https://haszno.com/hu/allasok/kulso/557110) – Beograd · **62**
+- [Saradnik u logistici](https://haszno.com/hu/allasok/kulso/557114) – Beograd · **59**
+- [Monter sistema slabe struje](https://haszno.com/hu/allasok/kulso/557113) – Beograd · **59**
+- [Vodeći inženjer – projektant u sektoru...](https://haszno.com/hu/allasok/kulso/557110) – Beograd · **59**
 - [Tehničar u projektovanju / Design...](https://haszno.com/hu/allasok/kulso/556598) – Beograd · **62**
 - [Quality Control Officer](https://haszno.com/hu/allasok/kulso/556594) – Beograd · **62**
 - [Vodeći inženjer u službi projektovanja](https://haszno.com/hu/allasok/kulso/555850) – Beograd · **62**
@@ -3755,9 +4005,15 @@ Haszno Score: **60**/100
 
 ## LT Partner (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pomoćni građevinski radnik](https://haszno.com/hu/allasok/kulso/556983) – Beograd · **57**
+- [Pomoćni građevinski radnik](https://haszno.com/hu/allasok/kulso/556983) – Beograd · **54**
+
+## Luna MNE d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Računovođa](https://haszno.com/hu/allasok/kulso/565485) – Serbia · remote · **54**
 
 ## M Enterijer Gradnja d.o.o. (1)
 
@@ -3767,13 +4023,13 @@ Haszno Score: **57**/100
 
 ## M Plus Serbia d.o.o. (8)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Agent za rešavanje incidenata - engleski...](https://haszno.com/hu/allasok/kulso/556607) – Beograd · **62**
+- [Agent za rešavanje incidenata - engleski...](https://haszno.com/hu/allasok/kulso/556607) – Beograd · **59**
 - [Service Planner - Benelux](https://haszno.com/hu/allasok/kulso/554791) – Beograd · **62**
-- [Call One Service Coordinator - English...](https://haszno.com/hu/allasok/kulso/548840) – Beograd · **64**
-- [Call One Service Coordinator - Spanish...](https://haszno.com/hu/allasok/kulso/548839) – Beograd · **64**
-- [Call One Service Coordinator - Portuguese...](https://haszno.com/hu/allasok/kulso/548650) – Beograd · **64**
+- [Call One Service Coordinator - English...](https://haszno.com/hu/allasok/kulso/548840) – Beograd · **62**
+- [Call One Service Coordinator - Spanish...](https://haszno.com/hu/allasok/kulso/548839) – Beograd · **62**
+- [Call One Service Coordinator - Portuguese...](https://haszno.com/hu/allasok/kulso/548650) – Beograd · **62**
 - [Deployment Coordinator](https://haszno.com/hu/allasok/kulso/545448) – Beograd · **64**
 - [Field Support Agent - US](https://haszno.com/hu/allasok/kulso/545440) – Beograd · **64**
 - [Deployment Project Coordinator - French...](https://haszno.com/hu/allasok/kulso/543217) – Beograd · **64**
@@ -3800,9 +4056,9 @@ Haszno Score: **54**/100
 
 ## M&amp;Millenium Plus d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Specijalista za transport i komercijalne...](https://haszno.com/hu/allasok/kulso/549187) – Novi Sad · **59**
+- [Specijalista za transport i komercijalne...](https://haszno.com/hu/allasok/kulso/549187) – Novi Sad · **57**
 
 ## Maestral books d.o.o. (1)
 
@@ -3821,6 +4077,12 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Pomoćni radnik u servisu](https://haszno.com/hu/allasok/kulso/543884) – Kragujevac · **59**
+
+## Magnum Freight d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Dispečer (53ft REEFER) sa iskustvom](https://haszno.com/hu/allasok/kulso/565861) – Beograd · **54**
 
 ## Maison Crown d.o.o. - Hotel Maison Royale (1)
 
@@ -3847,19 +4109,21 @@ Haszno Score: **57**/100
 
 - [Finansijski kontrolor](https://haszno.com/hu/allasok/kulso/549937) – Leštane · **57**
 
-## Maple Media d.o.o. - ARRISE (3)
+## Maple Media d.o.o. - ARRISE (5)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
-- [Workforce Management Specialist](https://haszno.com/hu/allasok/kulso/553667) – Beograd · **60**
-- [Majstor za održavanje i popravke](https://haszno.com/hu/allasok/kulso/543434) – Beograd · **62**
-- [Security Agent](https://haszno.com/hu/allasok/kulso/543433) – Beograd · **62**
+- [Game Presenter with English](https://haszno.com/hu/allasok/kulso/566112) – Beograd · **59**
+- [Shuffler](https://haszno.com/hu/allasok/kulso/566111) – Beograd · **59**
+- [Workforce Management Specialist](https://haszno.com/hu/allasok/kulso/553667) – Beograd · **62**
+- [Majstor za održavanje i popravke](https://haszno.com/hu/allasok/kulso/543434) – Beograd · **64**
+- [Security Agent](https://haszno.com/hu/allasok/kulso/543433) – Beograd · **64**
 
 ## Mara Home d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac kancelarijskog nameštaja (B2B...](https://haszno.com/hu/allasok/kulso/557344) – Beograd · **57**
+- [Prodavac kancelarijskog nameštaja (B2B...](https://haszno.com/hu/allasok/kulso/557344) – Beograd · **54**
 
 ## Marbo Product d.o.o. (2)
 
@@ -3870,15 +4134,15 @@ Haszno Score: **60**/100
 
 ## Marel d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Mašinski inženjer](https://haszno.com/hu/allasok/kulso/549764) – Kruševac · **59**
+- [Mašinski inženjer](https://haszno.com/hu/allasok/kulso/549764) – Kruševac · **57**
 
 ## Market 011 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Kasir/Kasirka](https://haszno.com/hu/allasok/kulso/549004) – Beograd · **59**
+- [Kasir/Kasirka](https://haszno.com/hu/allasok/kulso/549004) – Beograd · **57**
 
 ## Marketech Solutions d.o.o. (1)
 
@@ -3888,21 +4152,27 @@ Haszno Score: **59**/100
 
 ## Markoni sport d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Prodavac/Kasir - serviser u maloprodajnom...](https://haszno.com/hu/allasok/kulso/557479) – Novi Sad · **57**
+- [Prodavac/Kasir - serviser u maloprodajnom...](https://haszno.com/hu/allasok/kulso/557479) – Novi Sad · **54**
 
 ## Markoni sport d.o.o. - Bliss (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Savetnik u prodaji](https://haszno.com/hu/allasok/kulso/556609) – Beograd · **57**
+- [Savetnik u prodaji](https://haszno.com/hu/allasok/kulso/556609) – Beograd · **54**
 
 ## Martin Caffe d.o.o. (1)
 
 Haszno Score: **54**/100
 
 - [Serviser-punilac za Vending aparate](https://haszno.com/hu/allasok/kulso/564542) – Beograd · **54**
+
+## Masaža Ekselencija (1)
+
+Haszno Score: **54**/100
+
+- [Maser/Maserka](https://haszno.com/hu/allasok/kulso/565372) – Beograd · **54**
 
 ## MassData Commerce (2)
 
@@ -3911,11 +4181,17 @@ Haszno Score: **60**/100
 - [Customer Service - Wholesale Account...](https://haszno.com/hu/allasok/kulso/554174) – Subotica · **60**
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/554172) – Novi Sad · **60**
 
+## Master Frigo Projekt d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Računovođa](https://haszno.com/hu/allasok/kulso/565734) – Beograd · **54**
+
 ## Mat-Real Estate d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Električar](https://haszno.com/hu/allasok/kulso/549773) – Novi Sad · **62**
+- [Električar](https://haszno.com/hu/allasok/kulso/549773) – Novi Sad · **60**
 - [Rukovodilac garni hotela](https://haszno.com/hu/allasok/kulso/549401) – Novi Sad · **60**
 
 ## Matrix, Inc. (1)
@@ -3931,10 +4207,11 @@ Haszno Score: **60**/100
 - [Operater/ka na uplatnom mestu](https://haszno.com/hu/allasok/kulso/555556) – Batajnica · **60**
 - [Konobar/ica](https://haszno.com/hu/allasok/kulso/554480) – Beograd · **60**
 
-## MB Care Europe d.o.o. (3)
+## MB Care Europe d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
+- [Fiat Payments Agent](https://haszno.com/hu/allasok/kulso/565851) – Kragujevac · **57**
 - [Sports Support Representative](https://haszno.com/hu/allasok/kulso/548006) – Kragujevac · **62**
 - [Responsible Gambling Analyst](https://haszno.com/hu/allasok/kulso/548005) – Kragujevac · **62**
 - [Responsible Gambling Analyst](https://haszno.com/hu/allasok/kulso/548003) – Beograd · **62**
@@ -3957,6 +4234,12 @@ Haszno Score: **54**/100
 
 - [Menadžer restorana u Skadarliji](https://haszno.com/hu/allasok/kulso/557722) – Beograd · **54**
 
+## MD Exclusive (1)
+
+Haszno Score: **54**/100
+
+- [Agent prodaje u agenciji za nekretnine](https://haszno.com/hu/allasok/kulso/566100) – Beograd · **54**
+
 ## MD projekt institut d.o.o. (1)
 
 Haszno Score: **54**/100
@@ -3965,21 +4248,28 @@ Haszno Score: **54**/100
 
 ## MDD Group d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Skladištar](https://haszno.com/hu/allasok/kulso/556448) – Kać · **57**
+- [Skladištar](https://haszno.com/hu/allasok/kulso/556448) – Kać · **54**
+
+## MDPI AG (1)
+
+Haszno Score: **62**/100
+
+- [Assistant Editor](https://haszno.com/hu/allasok/kulso/565860) – Beograd · **62**
 
 ## Mea Compa (1)
 
-Haszno Score: **59**/100
-
-- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/549024) – Kać · **59**
-
-## Mebit d.o.o. (1)
-
 Haszno Score: **57**/100
 
-- [Analista per il gioco responsabile](https://haszno.com/hu/allasok/kulso/554318) – Beograd · **57**
+- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/549024) – Kać · **57**
+
+## Mebit d.o.o. (2)
+
+Haszno Score: **59**/100
+
+- [Higijeničar/-ka](https://haszno.com/hu/allasok/kulso/565874) – Beograd · **57**
+- [Analista per il gioco responsabile](https://haszno.com/hu/allasok/kulso/554318) – Beograd · **60**
 
 ## Mechatronics Unmanned Systems &amp; Technology Solutions d.o.o. (5)
 
@@ -3999,16 +4289,16 @@ Haszno Score: **57**/100
 
 ## MEDICON Specijalna bolnica za hemodijalizu (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/549023) – Beograd · **59**
+- [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/549023) – Beograd · **57**
 
 ## MedicRada (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Lekar specijalista radiologije](https://haszno.com/hu/allasok/kulso/549778) – Beograd · **62**
-- [Lekar specijalista interne medicine](https://haszno.com/hu/allasok/kulso/549777) – Beograd · **62**
+- [Lekar specijalista radiologije](https://haszno.com/hu/allasok/kulso/549778) – Beograd · **60**
+- [Lekar specijalista interne medicine](https://haszno.com/hu/allasok/kulso/549777) – Beograd · **60**
 
 ## MediGroup (2)
 
@@ -4056,9 +4346,9 @@ Haszno Score: **57**/100
 
 ## Menzies Aviation d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Agent kontrole opsluge aviona](https://haszno.com/hu/allasok/kulso/549381) – Surčin · **59**
+- [Agent kontrole opsluge aviona](https://haszno.com/hu/allasok/kulso/549381) – Surčin · **57**
 
 ## Meridianbet (1)
 
@@ -4074,15 +4364,21 @@ Haszno Score: **57**/100
 
 ## Metal Art d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [CNC operater na laseru](https://haszno.com/hu/allasok/kulso/557106) – Doljevac · **57**
+- [CNC operater na laseru](https://haszno.com/hu/allasok/kulso/557106) – Doljevac · **54**
+
+## Metalika Z (1)
+
+Haszno Score: **54**/100
+
+- [Pomoćnik kontrolora kvaliteta](https://haszno.com/hu/allasok/kulso/565993) – Stara Pazova · **54**
 
 ## Metalopromet d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Šef računovodstva](https://haszno.com/hu/allasok/kulso/549395) – Kula · **59**
+- [Šef računovodstva](https://haszno.com/hu/allasok/kulso/549395) – Kula · **57**
 
 ## MG Group HR Services d.o.o. (11)
 
@@ -4108,15 +4404,15 @@ Haszno Score: **57**/100
 
 ## Mikrotec Optika d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Lager operater (zamena do povratka sa...](https://haszno.com/hu/allasok/kulso/549028) – Kać · **59**
+- [Lager operater (zamena do povratka sa...](https://haszno.com/hu/allasok/kulso/549028) – Kać · **57**
 
 ## Milenijum Osiguranje a.d.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Saradnik za aktuarstvo](https://haszno.com/hu/allasok/kulso/556450) – Beograd · **60**
+- [Saradnik za aktuarstvo](https://haszno.com/hu/allasok/kulso/556450) – Beograd · **57**
 - [Stručni saradnik za upravljanje...](https://haszno.com/hu/allasok/kulso/554167) – Beograd · **60**
 - [Poslovni arhitekta - upravljanje štetama](https://haszno.com/hu/allasok/kulso/547399) – Beograd · **62**
 
@@ -4146,6 +4442,12 @@ Haszno Score: **61**/100
 - [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/554323) – Loznica · **60**
 - [Administrative Specialist](https://haszno.com/hu/allasok/kulso/541974) – Loznica · **62**
 
+## Mirabel d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Kozmetičar](https://haszno.com/hu/allasok/kulso/565353) – Beograd · **54**
+
 ## MITER International d.o.o. (1)
 
 Haszno Score: **57**/100
@@ -4154,9 +4456,9 @@ Haszno Score: **57**/100
 
 ## Mix trade d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Menadžer proizvodnje i razvoja](https://haszno.com/hu/allasok/kulso/557347) – Bački Petrovac · **57**
+- [Menadžer proizvodnje i razvoja](https://haszno.com/hu/allasok/kulso/557347) – Bački Petrovac · **54**
 
 ## MK Group d.o.o. (1)
 
@@ -4166,30 +4468,31 @@ Haszno Score: **57**/100
 
 ## Mlekara Ub d.o.o. - dr Milk (1)
 
+Haszno Score: **57**/100
+
+- [Referent otkupa sirovog mleka](https://haszno.com/hu/allasok/kulso/548457) – Ub · **57**
+
+## MLMG FOOD - The risotto bar (4)
+
 Haszno Score: **59**/100
 
-- [Referent otkupa sirovog mleka](https://haszno.com/hu/allasok/kulso/548457) – Ub · **59**
-
-## MLMG FOOD - The risotto bar (3)
-
-Haszno Score: **60**/100
-
+- [Menadžer lokala - MLMG FOOD - The risotto bar](https://haszno.com/hu/allasok/kulso/565602) – Niš · **57**
 - [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/565097) – Beograd · **57**
 - [Corporate Chef](https://haszno.com/hu/allasok/kulso/553851) – Beograd · **60**
-- [Šef pripreme](https://haszno.com/hu/allasok/kulso/549587) – Beograd · **62**
+- [Šef pripreme](https://haszno.com/hu/allasok/kulso/549587) – Beograd · **60**
 
 ## MM Dabis 2014 d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Monter telekomunikacione opreme](https://haszno.com/hu/allasok/kulso/549762) – Beograd · **59**
+- [Monter telekomunikacione opreme](https://haszno.com/hu/allasok/kulso/549762) – Beograd · **57**
 
 ## MML Alliance (4)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Box Truck Dispatcher](https://haszno.com/hu/allasok/kulso/565102) – Beograd · **60**
-- [Safety Representative](https://haszno.com/hu/allasok/kulso/557366) – Beograd · **60**
+- [Safety Representative](https://haszno.com/hu/allasok/kulso/557366) – Beograd · **57**
 - [Truck Driver Recruiter](https://haszno.com/hu/allasok/kulso/553500) – Beograd · **60**
 - [Afterhours Support Agent - Track and...](https://haszno.com/hu/allasok/kulso/545200) – Beograd · **62**
 
@@ -4199,6 +4502,12 @@ Haszno Score: **57**/100
 
 - [Poslovni asistent/Referent domaće prodaje](https://haszno.com/hu/allasok/kulso/554170) – Inđija · **57**
 
+## Mobilland d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Prodavac](https://haszno.com/hu/allasok/kulso/565749) – Beograd · **54**
+
 ## Model 5 d.o.o. (1)
 
 Haszno Score: **59**/100
@@ -4207,10 +4516,10 @@ Haszno Score: **59**/100
 
 ## Modivo d.o.o. Beograd - CCC (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Zamenik menadžera radnje](https://haszno.com/hu/allasok/kulso/555710) – Novi Sad · **60**
-- [Prodavac/Prodavačica](https://haszno.com/hu/allasok/kulso/549189) – Beograd · **62**
+- [Prodavac/Prodavačica](https://haszno.com/hu/allasok/kulso/549189) – Beograd · **60**
 
 ## Modivo d.o.o. Beograd - HalfPrice (2)
 
@@ -4254,9 +4563,9 @@ Haszno Score: **57**/100
 
 ## Mona Plaza d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Konobar/-ica](https://haszno.com/hu/allasok/kulso/549771) – Beograd · **59**
+- [Konobar/-ica](https://haszno.com/hu/allasok/kulso/549771) – Beograd · **57**
 
 ## Mondo Inc d.o.o. - Kurir (2)
 
@@ -4264,6 +4573,12 @@ Haszno Score: **69**/100
 
 - [Operater MCR](https://haszno.com/hu/allasok/kulso/556297) – Beograd · **68**
 - [Kamerman - kran operater](https://haszno.com/hu/allasok/kulso/541982) – Beograd · **70**
+
+## Monitoring sistem d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Inženjer za poslove planiranja,...](https://haszno.com/hu/allasok/kulso/565607) – Novi Sad · **54**
 
 ## Monro trade d.o.o. (1)
 
@@ -4273,15 +4588,21 @@ Haszno Score: **57**/100
 
 ## Montenegro Warmth d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Menadžer/-ka recepcije (Front Office...](https://haszno.com/hu/allasok/kulso/556459) – Serbia · remote · **57**
+- [Menadžer/-ka recepcije (Front Office...](https://haszno.com/hu/allasok/kulso/556459) – Serbia · remote · **54**
 
 ## Monus (1)
 
 Haszno Score: **57**/100
 
 - [Analitičar - administrator prodaje](https://haszno.com/hu/allasok/kulso/556012) – Beograd · **57**
+
+## Morava d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Knjigovođa](https://haszno.com/hu/allasok/kulso/565853) – Beograd · **54**
 
 ## Moravka Pro d.o.o. (5)
 
@@ -4301,16 +4622,28 @@ Haszno Score: **59**/100
 
 ## Motospeed d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Fakturista](https://haszno.com/hu/allasok/kulso/549383) – Beograd · **62**
+- [Fakturista](https://haszno.com/hu/allasok/kulso/549383) – Beograd · **60**
 - [Vozač B kategorije (kombi produženi)](https://haszno.com/hu/allasok/kulso/545438) – Čačak · **62**
+
+## Move In Apartments - ApartHotel Belgrade (1)
+
+Haszno Score: **54**/100
+
+- [Recepcioner](https://haszno.com/hu/allasok/kulso/565493) – Beograd · **54**
 
 ## Movem Co d.o.o. (1)
 
 Haszno Score: **57**/100
 
 - [Prodavac – blagajnik](https://haszno.com/hu/allasok/kulso/553838) – Beograd · **57**
+
+## Mozzart d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Operater/-ka na uplatnom mestu](https://haszno.com/hu/allasok/kulso/566214) – Ada · **54**
 
 ## Mr. Horeco d.o.o. (1)
 
@@ -4323,6 +4656,12 @@ Haszno Score: **54**/100
 Haszno Score: **59**/100
 
 - [Knjigovođa](https://haszno.com/hu/allasok/kulso/541961) – Beograd · **59**
+
+## MS Mobility d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Taxi vozač B kategorije](https://haszno.com/hu/allasok/kulso/565351) – Beograd · **54**
 
 ## Mucho Gusto d.o.o. - Restoran Ginger (1)
 
@@ -4367,13 +4706,19 @@ Haszno Score: **59**/100
 
 - [Prodavac](https://haszno.com/hu/allasok/kulso/545195) – Beograd · **59**
 
+## Nađa Šuković PR Sharmeraj - Miha Body Corner (1)
+
+Haszno Score: **54**/100
+
+- [EMS trener](https://haszno.com/hu/allasok/kulso/565619) – Beograd · **54**
+
 ## Naftaprom 2018 d.o.o. (3)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Konobar šanker](https://haszno.com/hu/allasok/kulso/556451) – Kruševac · **60**
-- [Kasir/Točilac goriva](https://haszno.com/hu/allasok/kulso/556446) – Beograd · **60**
-- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/556319) – Beograd · **60**
+- [Konobar šanker](https://haszno.com/hu/allasok/kulso/556451) – Kruševac · **57**
+- [Kasir/Točilac goriva](https://haszno.com/hu/allasok/kulso/556446) – Beograd · **57**
+- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/556319) – Beograd · **57**
 
 ## Nascim d.o.o. (1)
 
@@ -4381,18 +4726,25 @@ Haszno Score: **59**/100
 
 - [Operativni rukovodilac gradilišta](https://haszno.com/hu/allasok/kulso/548234) – Serbia · remote · **59**
 
+## Nationwide Freight (1)
+
+Haszno Score: **54**/100
+
+- [Dispatcher](https://haszno.com/hu/allasok/kulso/565854) – Kruševac · **54**
+
 ## Naučni institut za veterinarstvo Srbije (1)
 
 Haszno Score: **59**/100
 
 - [Veterinarski tehničar - tehnički saradnik...](https://haszno.com/hu/allasok/kulso/545849) – Beograd · **59**
 
-## NCR Voyix (3)
+## NCR Voyix (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
+- [Customer Support Agent - Portuguese...](https://haszno.com/hu/allasok/kulso/565492) – Beograd · **57**
 - [Customer Support Agent - English Speaker](https://haszno.com/hu/allasok/kulso/565083) – Beograd · **57**
-- [Customer Support Agent - German speaker](https://haszno.com/hu/allasok/kulso/549006) – Beograd · **62**
+- [Customer Support Agent - German speaker](https://haszno.com/hu/allasok/kulso/549006) – Beograd · **60**
 - [Field Service Coordinator](https://haszno.com/hu/allasok/kulso/547398) – Beograd · **62**
 
 ## Nectar Group (1)
@@ -4422,9 +4774,9 @@ Haszno Score: **68**/100
 
 ## NEO Inženjering d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Tehničar - elektroinstalater](https://haszno.com/hu/allasok/kulso/556444) – Novi Sad · **57**
+- [Tehničar - elektroinstalater](https://haszno.com/hu/allasok/kulso/556444) – Novi Sad · **54**
 
 ## Neofyton d.o.o. (1)
 
@@ -4434,9 +4786,9 @@ Haszno Score: **59**/100
 
 ## Neoplanta d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Bravar varilac - senior](https://haszno.com/hu/allasok/kulso/556466) – Novi Sad · **60**
+- [Bravar varilac - senior](https://haszno.com/hu/allasok/kulso/556466) – Novi Sad · **57**
 - [Operater energetskih postrojenja - junior](https://haszno.com/hu/allasok/kulso/545194) – Novi Sad · **62**
 
 ## Neretva Komerc d.o.o. (3)
@@ -4479,10 +4831,10 @@ Haszno Score: **57**/100
 
 ## Nikom-auto d.o.o. (3)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Prodavac automobila](https://haszno.com/hu/allasok/kulso/557354) – Beograd · **60**
-- [Specijalista za garancije](https://haszno.com/hu/allasok/kulso/557353) – Beograd · **60**
+- [Prodavac automobila](https://haszno.com/hu/allasok/kulso/557354) – Beograd · **57**
+- [Specijalista za garancije](https://haszno.com/hu/allasok/kulso/557353) – Beograd · **57**
 - [Prodavac automobila - salon FIAT](https://haszno.com/hu/allasok/kulso/556305) – Niš · **60**
 
 ## Nina May - Elena James Restaurant (1)
@@ -4499,15 +4851,16 @@ Haszno Score: **59**/100
 
 ## Ninamedia Kliping d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Client Service Specialist](https://haszno.com/hu/allasok/kulso/549186) – Novi Sad · **59**
+- [Client Service Specialist](https://haszno.com/hu/allasok/kulso/549186) – Novi Sad · **57**
 
-## NIS - Naftna Industrija Srbije (7)
+## NIS - Naftna Industrija Srbije (8)
 
 Haszno Score: **63**/100
 
-- [Glavni specijalista robnih tokova i...](https://haszno.com/hu/allasok/kulso/556722) – Novi Sad · **62**
+- [Kasir/točilac na NIS Petrol ili Gazprom...](https://haszno.com/hu/allasok/kulso/566224) – Ada · **64**
+- [Glavni specijalista robnih tokova i...](https://haszno.com/hu/allasok/kulso/556722) – Novi Sad · **59**
 - [Ekspert korporativne zaštite](https://haszno.com/hu/allasok/kulso/554941) – Zrenjanin · **62**
 - [Ekspert za finansijsku analizu](https://haszno.com/hu/allasok/kulso/554324) – Novi Sad · **62**
 - [Operater za rad na CNC mašinama](https://haszno.com/hu/allasok/kulso/550112) – Pančevo · **62**
@@ -4517,10 +4870,10 @@ Haszno Score: **63**/100
 
 ## Niš-ekspres d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Kuvar](https://haszno.com/hu/allasok/kulso/552810) – Niš · **60**
-- [Organizator saobraćaja](https://haszno.com/hu/allasok/kulso/549760) – Niš · **62**
+- [Organizator saobraćaja](https://haszno.com/hu/allasok/kulso/549760) – Niš · **60**
 
 ## Nole Mont d.o.o. (1)
 
@@ -4530,15 +4883,15 @@ Haszno Score: **57**/100
 
 ## Nomis d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Saradnik za postprodajnu podršku i...](https://haszno.com/hu/allasok/kulso/549949) – Beograd · **59**
+- [Saradnik za postprodajnu podršku i...](https://haszno.com/hu/allasok/kulso/549949) – Beograd · **57**
 
 ## Nordic Apartrent (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Project Coordinator (English + French,...](https://haszno.com/hu/allasok/kulso/556721) – Beograd · **57**
+- [Project Coordinator (English + French,...](https://haszno.com/hu/allasok/kulso/556721) – Beograd · **54**
 
 ## Nordic NS d.o.o. (1)
 
@@ -4548,9 +4901,9 @@ Haszno Score: **59**/100
 
 ## Norma Grupa (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Senior Group Controller](https://haszno.com/hu/allasok/kulso/548643) – Novi Sad · **59**
+- [Senior Group Controller](https://haszno.com/hu/allasok/kulso/548643) – Novi Sad · **57**
 
 ## Nova budućnost d.o.o. (1)
 
@@ -4588,6 +4941,12 @@ Haszno Score: **54**/100
 
 - [Vozač E kategorije - kada (obavezno...](https://haszno.com/hu/allasok/kulso/565244) – Obrenovac · **54**
 
+## NS Plakat (1)
+
+Haszno Score: **54**/100
+
+- [Operater dorade u kartonaži](https://haszno.com/hu/allasok/kulso/566107) – Novi Sad · **54**
+
 ## NS Total 021 d.o.o. (1)
 
 Haszno Score: **54**/100
@@ -4596,29 +4955,29 @@ Haszno Score: **54**/100
 
 ## NS- Group nekretnine d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Posrednik u prodaji nekretnina](https://haszno.com/hu/allasok/kulso/549386) – Novi Sad · **59**
+- [Posrednik u prodaji nekretnina](https://haszno.com/hu/allasok/kulso/549386) – Novi Sad · **57**
 
 ## Nsourcing 4 you d.o.o. (3)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Luxury Transportation Dispatch &amp; Customer...](https://haszno.com/hu/allasok/kulso/556988) – Bečej · **60**
-- [Remote Client Support &amp; Dispatch...](https://haszno.com/hu/allasok/kulso/556865) – Serbia · remote · **60**
+- [Luxury Transportation Dispatch &amp; Customer...](https://haszno.com/hu/allasok/kulso/556988) – Bečej · **57**
+- [Remote Client Support &amp; Dispatch...](https://haszno.com/hu/allasok/kulso/556865) – Serbia · remote · **57**
 - [Italian/English Support Representative](https://haszno.com/hu/allasok/kulso/554487) – Novi Sad · **60**
 
 ## NT Bolero d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Fakturista](https://haszno.com/hu/allasok/kulso/549203) – Čačak · **59**
+- [Fakturista](https://haszno.com/hu/allasok/kulso/549203) – Čačak · **57**
 
 ## Nugat &amp; Tajne d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vozač kombija dostava robe](https://haszno.com/hu/allasok/kulso/557345) – Beograd · **57**
+- [Vozač kombija dostava robe](https://haszno.com/hu/allasok/kulso/557345) – Beograd · **54**
 
 ## Numeric Marine d.o.o. (1)
 
@@ -4634,16 +4993,16 @@ Haszno Score: **59**/100
 
 ## Obuća Metro (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Shop Assistant - prodavac](https://haszno.com/hu/allasok/kulso/556856) – Šabac · **57**
+- [Shop Assistant - prodavac](https://haszno.com/hu/allasok/kulso/556856) – Šabac · **54**
 
 ## Ocean Call Group (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Agent korisničke podrške - turistički...](https://haszno.com/hu/allasok/kulso/557726) – Novi Sad · **60**
-- [Agent korisničke podrške - turistički...](https://haszno.com/hu/allasok/kulso/557725) – Novi Sad · **60**
+- [Agent korisničke podrške - turistički...](https://haszno.com/hu/allasok/kulso/557726) – Novi Sad · **57**
+- [Agent korisničke podrške - turistički...](https://haszno.com/hu/allasok/kulso/557725) – Novi Sad · **57**
 - [Agent korisničke podrške - turistički...](https://haszno.com/hu/allasok/kulso/547026) – Novi Sad · **62**
 
 ## Ocsial Balkan d.o.o. (3)
@@ -4662,15 +5021,21 @@ Haszno Score: **57**/100
 
 ## Office &amp; More d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/548453) – Beograd · **59**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/548453) – Beograd · **57**
 
 ## Ogiana d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [B2B konsultant prodaje FM rešenja na...](https://haszno.com/hu/allasok/kulso/552627) – Beograd · **59**
+- [B2B konsultant prodaje FM rešenja na...](https://haszno.com/hu/allasok/kulso/552627) – Beograd · **57**
+
+## Ogranak Delta Freight Systems LLC (1)
+
+Haszno Score: **62**/100
+
+- [Track &amp; Trace Representative](https://haszno.com/hu/allasok/kulso/565617) – Beograd · **62**
 
 ## Okov International d.o.o. (2)
 
@@ -4681,9 +5046,9 @@ Haszno Score: **62**/100
 
 ## OktagonBet - Alphapex d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pravnik sa položenim pravosudnim ispitom](https://haszno.com/hu/allasok/kulso/556980) – Beograd · **57**
+- [Pravnik sa položenim pravosudnim ispitom](https://haszno.com/hu/allasok/kulso/556980) – Beograd · **54**
 
 ## Old Bridge Group (1)
 
@@ -4695,7 +5060,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **63**/100
 
-- [Administrativni radnik za poslove u...](https://haszno.com/hu/allasok/kulso/556610) – Šimanovci · **62**
+- [Administrativni radnik za poslove u...](https://haszno.com/hu/allasok/kulso/556610) – Šimanovci · **59**
 - [Radnik u sektoru za kartičarsko...](https://haszno.com/hu/allasok/kulso/555861) – Beograd · **62**
 - [Agent putničkih usluga](https://haszno.com/hu/allasok/kulso/555539) – Beograd · **62**
 - [Office asistent u salonu automobila](https://haszno.com/hu/allasok/kulso/554959) – Beograd · **62**
@@ -4710,11 +5075,11 @@ Haszno Score: **63**/100
 
 ## Omladinska Zadruga DOB (20)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
-- [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/556729) – Nova Pazova · **62**
-- [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/556720) – Pančevo · **62**
-- [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/556604) – Beograd · **62**
+- [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/556729) – Nova Pazova · **59**
+- [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/556720) – Pančevo · **59**
+- [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/556604) – Beograd · **59**
 - [Pomoćni prodavac u prodavnici dečijih...](https://haszno.com/hu/allasok/kulso/554940) – Beograd · **62**
 - [Pomoćni prodavac u prodavnici igračaka](https://haszno.com/hu/allasok/kulso/554939) – Beograd · **62**
 - [Refiler za Novi Sad](https://haszno.com/hu/allasok/kulso/552455) – Novi Sad · **62**
@@ -4722,7 +5087,7 @@ Haszno Score: **63**/100
 - [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/552439) – Beograd · **62**
 - [Pomoćni prodavac u prodavnici kozmetičkih...](https://haszno.com/hu/allasok/kulso/552287) – Beograd · **62**
 - [Pomoćni prodavac u prodavnici...](https://haszno.com/hu/allasok/kulso/552286) – Stara Pazova · **62**
-- [Pomoćni radnik za utovar i istovar uglja...](https://haszno.com/hu/allasok/kulso/549016) – Beograd · **64**
+- [Pomoćni radnik za utovar i istovar uglja...](https://haszno.com/hu/allasok/kulso/549016) – Beograd · **62**
 - [Pomoćni prodavac u prodavnici igračaka u...](https://haszno.com/hu/allasok/kulso/547602) – Beograd · **64**
 - [Pomoćni prodavac u prodavnici sportske...](https://haszno.com/hu/allasok/kulso/547221) – Beograd · **64**
 - [Pomoćni prodavac u prodavnici dečijih...](https://haszno.com/hu/allasok/kulso/547219) – Mladenovac · **64**
@@ -4733,10 +5098,14 @@ Haszno Score: **63**/100
 - [Pomoćni prodavac u prodavnici dečijih...](https://haszno.com/hu/allasok/kulso/545660) – Beograd · **64**
 - [Pomoćni prodavac u prodavnici igračaka na...](https://haszno.com/hu/allasok/kulso/544558) – Beograd · **64**
 
-## Omladinska zadruga Grof (12)
+## Omladinska zadruga Grof (16)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
+- [Radnik za deklarisanje robe](https://haszno.com/hu/allasok/kulso/565364) – Stara Pazova · **59**
+- [Prodavac u prodavnici zdrave hrane](https://haszno.com/hu/allasok/kulso/565361) – Beograd · **59**
+- [Higijeničarka/Higijeničar u poslovnoj...](https://haszno.com/hu/allasok/kulso/565359) – Beograd · **59**
+- [Radnik u maloprodajnom objektu -...](https://haszno.com/hu/allasok/kulso/565358) – Beograd · **59**
 - [Kasir na pumpi (Vidikovac)](https://haszno.com/hu/allasok/kulso/565241) – Beograd · **59**
 - [Radnik na pakovanju knjiga](https://haszno.com/hu/allasok/kulso/555542) – Beograd · **62**
 - [Perač posuđa](https://haszno.com/hu/allasok/kulso/552271) – Beograd · **62**
@@ -4746,36 +5115,39 @@ Haszno Score: **62**/100
 - [Sakupljanje kolica u robnoj kući](https://haszno.com/hu/allasok/kulso/549947) – Beograd · **62**
 - [Etiketiranje i pakovanje robe](https://haszno.com/hu/allasok/kulso/549943) – Beograd · **62**
 - [Strečovanje paleta](https://haszno.com/hu/allasok/kulso/549939) – Beograd · **62**
-- [Kasir na pumpi (Novi Beograd)](https://haszno.com/hu/allasok/kulso/548851) – Beograd · **64**
+- [Kasir na pumpi (Novi Beograd)](https://haszno.com/hu/allasok/kulso/548851) – Beograd · **62**
 - [Pomoćni kuvar u hotelu](https://haszno.com/hu/allasok/kulso/545665) – Beograd · **64**
 - [Prodavac na štandu – Novi Beograd](https://haszno.com/hu/allasok/kulso/541980) – Beograd · **64**
 
-## Omladinska zadruga LEI (2)
+## Omladinska zadruga LEI (5)
 
 Haszno Score: **60**/100
 
-- [Prodavac krofni i kafe](https://haszno.com/hu/allasok/kulso/557743) – Beograd · **57**
-- [Pakovanje Online porudžbina za Web](https://haszno.com/hu/allasok/kulso/541978) – Beograd · **62**
+- [Account Manager Assistant](https://haszno.com/hu/allasok/kulso/565852) – Beograd · **59**
+- [Konobar - Vračar](https://haszno.com/hu/allasok/kulso/565608) – Beograd · **59**
+- [Tehničar u magacinu rezervnih delova](https://haszno.com/hu/allasok/kulso/565483) – Beograd · **59**
+- [Prodavac krofni i kafe](https://haszno.com/hu/allasok/kulso/557743) – Beograd · **59**
+- [Pakovanje Online porudžbina za Web](https://haszno.com/hu/allasok/kulso/541978) – Beograd · **64**
 
 ## Omladinska zadruga Nefertiti (29)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
-- [Barista](https://haszno.com/hu/allasok/kulso/556852) – Beograd · **62**
-- [Konobar/Šanker - Rakija bar](https://haszno.com/hu/allasok/kulso/556849) – Beograd · **62**
-- [Pomoćni kuvar - Rakija bar](https://haszno.com/hu/allasok/kulso/556848) – Beograd · **62**
-- [Support agent u Woltu - Beograd](https://haszno.com/hu/allasok/kulso/556719) – Beograd · **62**
-- [Support agent u Woltu - Kragujevac](https://haszno.com/hu/allasok/kulso/556618) – Kragujevac · **62**
-- [Pomoćni poslastičar](https://haszno.com/hu/allasok/kulso/556617) – Beograd · **62**
-- [Poslastičar (Gelato)](https://haszno.com/hu/allasok/kulso/556616) – Beograd · **62**
-- [Omladinac za deklarisanje robe – Zemun](https://haszno.com/hu/allasok/kulso/556615) – Beograd · **62**
+- [Barista](https://haszno.com/hu/allasok/kulso/556852) – Beograd · **59**
+- [Konobar/Šanker - Rakija bar](https://haszno.com/hu/allasok/kulso/556849) – Beograd · **59**
+- [Pomoćni kuvar - Rakija bar](https://haszno.com/hu/allasok/kulso/556848) – Beograd · **59**
+- [Support agent u Woltu - Beograd](https://haszno.com/hu/allasok/kulso/556719) – Beograd · **59**
+- [Support agent u Woltu - Kragujevac](https://haszno.com/hu/allasok/kulso/556618) – Kragujevac · **59**
+- [Pomoćni poslastičar](https://haszno.com/hu/allasok/kulso/556617) – Beograd · **59**
+- [Poslastičar (Gelato)](https://haszno.com/hu/allasok/kulso/556616) – Beograd · **59**
+- [Omladinac za deklarisanje robe – Zemun](https://haszno.com/hu/allasok/kulso/556615) – Beograd · **59**
 - [Prodavac - N FASHION](https://haszno.com/hu/allasok/kulso/556170) – Beograd · **62**
 - [Prodavac - Princess Puff](https://haszno.com/hu/allasok/kulso/555687) – Beograd · **62**
 - [Deklarant kozmetike-Dobanovci](https://haszno.com/hu/allasok/kulso/554636) – Beograd · **62**
 - [E-Commerce Junior Menadžer](https://haszno.com/hu/allasok/kulso/554007) – Beograd · **62**
 - [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/553858) – Beograd · **62**
 - [Omladinac za rad u Starbaksu-Zeleni venac](https://haszno.com/hu/allasok/kulso/552793) – Beograd · **62**
-- [Recepcioner u poslovnoj zgradi](https://haszno.com/hu/allasok/kulso/549008) – Beograd · **64**
+- [Recepcioner u poslovnoj zgradi](https://haszno.com/hu/allasok/kulso/549008) – Beograd · **62**
 - [Omladinac za rad u MCD (radnik na...](https://haszno.com/hu/allasok/kulso/547589) – Beograd · **64**
 - [Blagajnik - MTS dvorana](https://haszno.com/hu/allasok/kulso/546456) – Beograd · **64**
 - [Konobar - Walter](https://haszno.com/hu/allasok/kulso/546435) – Beograd · **64**
@@ -4793,10 +5165,10 @@ Haszno Score: **63**/100
 
 ## Omladinska zadruga SAT (4)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodajni savetnik / Moving Consultant](https://haszno.com/hu/allasok/kulso/557361) – Beograd · **50**
-- [Prodavac na aerodromu](https://haszno.com/hu/allasok/kulso/556730) – Beograd · **60**
+- [Prodajni savetnik / Moving Consultant](https://haszno.com/hu/allasok/kulso/557361) – Beograd · **47**
+- [Prodavac na aerodromu](https://haszno.com/hu/allasok/kulso/556730) – Beograd · **57**
 - [Host/-ese / Redari](https://haszno.com/hu/allasok/kulso/546452) – Surčin · **62**
 - [Tehničko osoblje](https://haszno.com/hu/allasok/kulso/546449) – Surčin · **62**
 
@@ -4820,6 +5192,12 @@ Haszno Score: **59**/100
 Haszno Score: **57**/100
 
 - [Medicinska sestra - tehničar](https://haszno.com/hu/allasok/kulso/556007) – Novi Sad · **57**
+
+## Optimus Line (1)
+
+Haszno Score: **54**/100
+
+- [Konsultant za telefonsku B2B prodaju –...](https://haszno.com/hu/allasok/kulso/565740) – Serbia · remote · **54**
 
 ## Oralent d.o.o. (1)
 
@@ -4857,12 +5235,6 @@ Haszno Score: **59**/100
 
 - [Advokatski pripravnik/ca](https://haszno.com/hu/allasok/kulso/544337) – Beograd · **59**
 
-## OSCE Mission to Serbia (1)
-
-Haszno Score: **54**/100
-
-- [Senior Security Assistant (SRM000141)](https://haszno.com/hu/allasok/kulso/562793) – Beograd · **54**
-
 ## Osnovna škola Mina Karadžić (1)
 
 Haszno Score: **59**/100
@@ -4871,23 +5243,23 @@ Haszno Score: **59**/100
 
 ## Osum Grup (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Konobar](https://haszno.com/hu/allasok/kulso/548655) – Kopaonik · **59**
+- [Konobar](https://haszno.com/hu/allasok/kulso/548655) – Kopaonik · **57**
 
 ## OTP banka Srbija (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Saradnik za upravljanje gotovinom](https://haszno.com/hu/allasok/kulso/549019) – Kragujevac · **70**
+- [Saradnik za upravljanje gotovinom](https://haszno.com/hu/allasok/kulso/549019) – Kragujevac · **68**
 - [Ekspert za regulatorno izveštavanje](https://haszno.com/hu/allasok/kulso/547601) – Beograd · **70**
 - [Ekspert u Digitalnoj ekspozituri](https://haszno.com/hu/allasok/kulso/545433) – Beograd · **70**
 
 ## OTP Leasing (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Menadžer prodaje](https://haszno.com/hu/allasok/kulso/548645) – Beograd · **59**
+- [Menadžer prodaje](https://haszno.com/hu/allasok/kulso/548645) – Beograd · **57**
 
 ## Outdoor Sports d.o.o. (1)
 
@@ -4897,23 +5269,23 @@ Haszno Score: **59**/100
 
 ## OZ Tim (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Omladinac za pomoćne poslove -...](https://haszno.com/hu/allasok/kulso/554790) – Stara Pazova · **60**
 - [Promoterka/Promoter za promociju...](https://haszno.com/hu/allasok/kulso/554633) – Ruma · **60**
-- [Radnik za pakovanje voća i povrća](https://haszno.com/hu/allasok/kulso/548438) – Beograd · **62**
+- [Radnik za pakovanje voća i povrća](https://haszno.com/hu/allasok/kulso/548438) – Beograd · **60**
 
 ## Pacient d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Doktor medicine - specijalista opšte...](https://haszno.com/hu/allasok/kulso/548641) – Serbia · remote · **59**
+- [Doktor medicine - specijalista opšte...](https://haszno.com/hu/allasok/kulso/548641) – Serbia · remote · **57**
 
 ## Paket Aranžman d.o.o. (1)
 
-Haszno Score: **47**/100
+Haszno Score: **44**/100
 
-- [Vozač - dostavljač (renta skutera/e-bike...](https://haszno.com/hu/allasok/kulso/557235) – Beograd · **47**
+- [Vozač - dostavljač (renta skutera/e-bike...](https://haszno.com/hu/allasok/kulso/557235) – Beograd · **44**
 
 ## Palata Oh My Goodness Massage (1)
 
@@ -4969,6 +5341,12 @@ Haszno Score: **59**/100
 
 - [Prodavac/Prodavačica u optičarskoj radnji](https://haszno.com/hu/allasok/kulso/545435) – Beograd · **59**
 
+## Paragraf Lex d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Account Manager za pravno - ekonomsku...](https://haszno.com/hu/allasok/kulso/565365) – Novi Sad · **54**
+
 ## Parica diskont (1)
 
 Haszno Score: **59**/100
@@ -4983,15 +5361,15 @@ Haszno Score: **59**/100
 
 ## Partners &amp; Orka d.o.o. (52)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
-- [Građevinski inženjer za visokogradnju -...](https://haszno.com/hu/allasok/kulso/556982) – Serbia · remote · **62**
-- [Sobar/ica - Čistač/ica za rad u...](https://haszno.com/hu/allasok/kulso/556467) – Serbia · remote · **62**
-- [Stolar - majstor za nameštaj/kancelarije,...](https://haszno.com/hu/allasok/kulso/556465) – Serbia · remote · **62**
-- [Konobar/-ica sa iskustvom - letnja sezona...](https://haszno.com/hu/allasok/kulso/556464) – Serbia · remote · **62**
-- [Samostalni kuvar/-ica mediteranske...](https://haszno.com/hu/allasok/kulso/556462) – Serbia · remote · **62**
-- [Električar/-ka za održavanje pogona mesne...](https://haszno.com/hu/allasok/kulso/556453) – Surčin · **62**
-- [Delovođa niskogradnje - Ljubljana](https://haszno.com/hu/allasok/kulso/556317) – Serbia · remote · **62**
+- [Građevinski inženjer za visokogradnju -...](https://haszno.com/hu/allasok/kulso/556982) – Serbia · remote · **59**
+- [Sobar/ica - Čistač/ica za rad u...](https://haszno.com/hu/allasok/kulso/556467) – Serbia · remote · **59**
+- [Stolar - majstor za nameštaj/kancelarije,...](https://haszno.com/hu/allasok/kulso/556465) – Serbia · remote · **59**
+- [Konobar/-ica sa iskustvom - letnja sezona...](https://haszno.com/hu/allasok/kulso/556464) – Serbia · remote · **59**
+- [Samostalni kuvar/-ica mediteranske...](https://haszno.com/hu/allasok/kulso/556462) – Serbia · remote · **59**
+- [Električar/-ka za održavanje pogona mesne...](https://haszno.com/hu/allasok/kulso/556453) – Surčin · **59**
+- [Delovođa niskogradnje - Ljubljana](https://haszno.com/hu/allasok/kulso/556317) – Serbia · remote · **59**
 - [Građevinski kalkulant za rad iz biroa](https://haszno.com/hu/allasok/kulso/556167) – Serbia · remote · **62**
 - [Samostalni električar/-ka](https://haszno.com/hu/allasok/kulso/556158) – Serbia · remote · **62**
 - [Agent/Agentica korisničke podrške -...](https://haszno.com/hu/allasok/kulso/555853) – Niš · **62**
@@ -5015,8 +5393,8 @@ Haszno Score: **63**/100
 - [Grill/Roštilj majstor/-ica (Galenika)](https://haszno.com/hu/allasok/kulso/553676) – Beograd · **62**
 - [Monter kuhinja](https://haszno.com/hu/allasok/kulso/553661) – Serbia · remote · **62**
 - [Viša medicinska sestra UKC Ljubljana](https://haszno.com/hu/allasok/kulso/552461) – Serbia · remote · **62**
-- [Građevinski poslovođa delovanja -...](https://haszno.com/hu/allasok/kulso/549756) – Serbia · remote · **64**
-- [Farbara/Lakirer - profesionalni farbar...](https://haszno.com/hu/allasok/kulso/549593) – Serbia · remote · **64**
+- [Građevinski poslovođa delovanja -...](https://haszno.com/hu/allasok/kulso/549756) – Serbia · remote · **62**
+- [Farbara/Lakirer - profesionalni farbar...](https://haszno.com/hu/allasok/kulso/549593) – Serbia · remote · **62**
 - [Radnik u proizvodnji - Češka](https://haszno.com/hu/allasok/kulso/548442) – Serbia · remote · **64**
 - [KV stolar - okolina Zagreba](https://haszno.com/hu/allasok/kulso/547996) – Serbia · remote · **64**
 - [Restoranski kuvar...](https://haszno.com/hu/allasok/kulso/547995) – Serbia · remote · **64**
@@ -5038,6 +5416,12 @@ Haszno Score: **63**/100
 - [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/543214) – Serbia · remote · **64**
 - [Rukovalac građevinskim dizalicama težeg...](https://haszno.com/hu/allasok/kulso/543200) – Serbia · remote · **64**
 
+## Pavleski Law (1)
+
+Haszno Score: **54**/100
+
+- [Advokatski pripravnik](https://haszno.com/hu/allasok/kulso/565998) – Beograd · **54**
+
 ## Pavlov (1)
 
 Haszno Score: **59**/100
@@ -5052,9 +5436,9 @@ Haszno Score: **59**/100
 
 ## Pekara Branković d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Trgovac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/557226) – Niš · **57**
+- [Trgovac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/557226) – Niš · **54**
 
 ## Pekara Domaće Kiflice (1)
 
@@ -5064,9 +5448,9 @@ Haszno Score: **54**/100
 
 ## Pekara Kirćanski (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Prodavačica/Prodavac hleba i peciva](https://haszno.com/hu/allasok/kulso/549201) – Beograd · **62**
+- [Prodavačica/Prodavac hleba i peciva](https://haszno.com/hu/allasok/kulso/549201) – Beograd · **60**
 - [Vozač - magacioner, isključivo prva smena](https://haszno.com/hu/allasok/kulso/544776) – Beograd · **62**
 
 ## Pekara Pons (1)
@@ -5077,10 +5461,10 @@ Haszno Score: **59**/100
 
 ## Pekarska industrija AS (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Majstor za održavanje opreme](https://haszno.com/hu/allasok/kulso/557222) – Beograd · **68**
-- [Komercijalista](https://haszno.com/hu/allasok/kulso/556310) – Beograd · **68**
+- [Majstor za održavanje opreme](https://haszno.com/hu/allasok/kulso/557222) – Beograd · **65**
+- [Komercijalista](https://haszno.com/hu/allasok/kulso/556310) – Beograd · **65**
 - [Specijalista za prodaju žitarica i...](https://haszno.com/hu/allasok/kulso/547394) – Požarevac · **70**
 
 ## Pelcer d.o.o. (1)
@@ -5106,15 +5490,21 @@ Haszno Score: **62**/100
 
 ## Perfect company d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Službenik obezbeđenja - portir](https://haszno.com/hu/allasok/kulso/556456) – Beograd · **57**
+- [Službenik obezbeđenja - portir](https://haszno.com/hu/allasok/kulso/556456) – Beograd · **54**
 
 ## Perfekta TS (1)
 
 Haszno Score: **57**/100
 
 - [Administrativni asistent](https://haszno.com/hu/allasok/kulso/557241) – Novi Sad · **57**
+
+## Perox Trade d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/566101) – Beograd · **54**
 
 ## Pet Centar Max d.o.o. (1)
 
@@ -5130,17 +5520,17 @@ Haszno Score: **59**/100
 
 ## Pet Network SRB veterinarska apoteka (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Veterinar sa licencom](https://haszno.com/hu/allasok/kulso/556862) – Beograd · **60**
+- [Veterinar sa licencom](https://haszno.com/hu/allasok/kulso/556862) – Beograd · **57**
 - [Diplomirani farmaceut](https://haszno.com/hu/allasok/kulso/552808) – Beograd · **60**
 
 ## Pet Spot Veterinarska Apoteka d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/548854) – Beograd · **62**
-- [Doktor veterinarske medicine](https://haszno.com/hu/allasok/kulso/548853) – Beograd · **62**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/548854) – Beograd · **60**
+- [Doktor veterinarske medicine](https://haszno.com/hu/allasok/kulso/548853) – Beograd · **60**
 - [Referent za online prodaju](https://haszno.com/hu/allasok/kulso/545661) – Beograd · **62**
 
 ## Petra Hotel Belgrade (1)
@@ -5149,11 +5539,12 @@ Haszno Score: **59**/100
 
 - [Administrator sektora za hranu i...](https://haszno.com/hu/allasok/kulso/548436) – Beograd · **59**
 
-## Petrokor d.o.o. (1)
+## Petrokor d.o.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
-- [Pravnik - administrator](https://haszno.com/hu/allasok/kulso/546847) – Beograd · **59**
+- [Kontrolor na liniji tehničkog pregleda](https://haszno.com/hu/allasok/kulso/566102) – Beograd · **57**
+- [Pravnik - administrator](https://haszno.com/hu/allasok/kulso/546847) – Beograd · **62**
 
 ## PFL Services - carpark.rs (1)
 
@@ -5212,9 +5603,9 @@ Haszno Score: **60**/100
 
 ## Pizzeria Impero (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Konobar](https://haszno.com/hu/allasok/kulso/557357) – Beograd · **57**
+- [Konobar](https://haszno.com/hu/allasok/kulso/557357) – Beograd · **54**
 
 ## PKC Wiring Systems d.o.o. (1)
 
@@ -5224,9 +5615,9 @@ Haszno Score: **59**/100
 
 ## Planeta Sport d.o.o. (5)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [Operativni saradnik u nabavci ePlanete](https://haszno.com/hu/allasok/kulso/557229) – Beograd · **62**
+- [Operativni saradnik u nabavci ePlanete](https://haszno.com/hu/allasok/kulso/557229) – Beograd · **59**
 - [Šef magacina](https://haszno.com/hu/allasok/kulso/545184) – Vršac · **64**
 - [Menadžer maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/543205) – Beograd · **64**
 - [Prodavac u Beogradu](https://haszno.com/hu/allasok/kulso/543204) – Beograd · **64**
@@ -5240,22 +5631,22 @@ Haszno Score: **59**/100
 
 ## Platna institucija - Vakel d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Regionalni menadžer prodaje](https://haszno.com/hu/allasok/kulso/549181) – Serbia · remote · **59**
+- [Regionalni menadžer prodaje](https://haszno.com/hu/allasok/kulso/549181) – Serbia · remote · **57**
 
 ## Player Support d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Operation Manager](https://haszno.com/hu/allasok/kulso/562807) – Serbia · remote · **57**
-- [Escalation Lead](https://haszno.com/hu/allasok/kulso/548635) – Serbia · remote · **62**
+- [Escalation Lead](https://haszno.com/hu/allasok/kulso/548635) – Serbia · remote · **60**
 
 ## Podrum pića 10 d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/549377) – Beograd · **59**
+- [Prodavac u maloprodaji](https://haszno.com/hu/allasok/kulso/549377) – Beograd · **57**
 
 ## Point X Inc (2)
 
@@ -5285,9 +5676,9 @@ Haszno Score: **59**/100
 
 ## Politek d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Referent za poslovnu i kadrovsku...](https://haszno.com/hu/allasok/kulso/556463) – Kragujevac · **57**
+- [Referent za poslovnu i kadrovsku...](https://haszno.com/hu/allasok/kulso/556463) – Kragujevac · **54**
 
 ## Pollard Digital Solutions (1)
 
@@ -5329,14 +5720,15 @@ Haszno Score: **57**/100
 
 ## Poslovni sistem Tina d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Referent za obračun zarada](https://haszno.com/hu/allasok/kulso/549026) – Beograd · **59**
+- [Referent za obračun zarada](https://haszno.com/hu/allasok/kulso/549026) – Beograd · **57**
 
-## Power Construction Corporation of China Limited Ogranak (1)
+## Power Construction Corporation of China Limited Ogranak (2)
 
 Haszno Score: **65**/100
 
+- [Saradnik u finansijama i računovodstvu](https://haszno.com/hu/allasok/kulso/565857) – Beograd · **65**
 - [Odgovorni izvođač radova za konstrukcije](https://haszno.com/hu/allasok/kulso/556606) – Beograd · **65**
 
 ## PPU Beskrajna priča (1)
@@ -5351,6 +5743,12 @@ Haszno Score: **57**/100
 
 - [Medicinska sestra - vaspitač](https://haszno.com/hu/allasok/kulso/553678) – Beograd · **57**
 
+## PPU Dečiji san (1)
+
+Haszno Score: **54**/100
+
+- [Vaspitač](https://haszno.com/hu/allasok/kulso/565488) – Beograd · **54**
+
 ## PPU Igralište (1)
 
 Haszno Score: **57**/100
@@ -5359,21 +5757,21 @@ Haszno Score: **57**/100
 
 ## PPU Mačak Garfild (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vaspitač](https://haszno.com/hu/allasok/kulso/556452) – Beograd · **57**
+- [Vaspitač](https://haszno.com/hu/allasok/kulso/556452) – Beograd · **54**
 
 ## PR Ulemek transport (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vozač B i C kategorije za međunarodni...](https://haszno.com/hu/allasok/kulso/549592) – Ada · **59**
+- [Vozač B i C kategorije za međunarodni...](https://haszno.com/hu/allasok/kulso/549592) – Ada · **57**
 
 ## Precision Medicine Group (2)
 
 Haszno Score: **81**/100
 
-- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **80** · 🆕
+- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **80**
 - [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **81**
 
 ## Predškolska ustanova ABC Junior (1)
@@ -5391,10 +5789,17 @@ Haszno Score: **62**/100
 
 ## Predškolska ustanova Kreativno pero (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Vaspitač/Vaspitačica](https://haszno.com/hu/allasok/kulso/553497) – Beograd · **62**
-- [Medicinska sestra/tehničar za preventivnu...](https://haszno.com/hu/allasok/kulso/549009) – Beograd · **62**
+- [Vaspitač/Vaspitačica](https://haszno.com/hu/allasok/kulso/553497) – Beograd · **60**
+- [Medicinska sestra/tehničar za preventivnu...](https://haszno.com/hu/allasok/kulso/549009) – Beograd · **60**
+
+## Predškolska ustanova Loly (2)
+
+Haszno Score: **57**/100
+
+- [Medicinska sestra - vaspitač](https://haszno.com/hu/allasok/kulso/565873) – Beograd · **57**
+- [Vaspitač](https://haszno.com/hu/allasok/kulso/565872) – Beograd · **57**
 
 ## Preduzeće Novos d.o.o. (1)
 
@@ -5422,15 +5827,15 @@ Haszno Score: **54**/100
 
 ## Prevent-TRO-S (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Samostalni kontrolor kvaliteta](https://haszno.com/hu/allasok/kulso/552621) – Bačka Topola · **59**
+- [Samostalni kontrolor kvaliteta](https://haszno.com/hu/allasok/kulso/552621) – Bačka Topola · **57**
 
 ## Prima Nova d.o.o. - Zlatan Trag (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Poslovođa maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/556740) – Kruševac · **60**
+- [Poslovođa maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/556740) – Kruševac · **57**
 - [Radnik u supermarketu - prodavac](https://haszno.com/hu/allasok/kulso/554942) – Niš · **60**
 
 ## Primax d.o.o. (1)
@@ -5465,12 +5870,18 @@ Haszno Score: **60**/100
 - [Prodavac medicinskih sredstava](https://haszno.com/hu/allasok/kulso/555387) – Novi Sad · **60**
 - [Prodavac medicinskih sredstava](https://haszno.com/hu/allasok/kulso/555259) – Beograd · **60**
 
+## Pro Chef d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Kuvar](https://haszno.com/hu/allasok/kulso/565357) – Surčin · **54**
+
 ## Pro Team d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Skladištar - viljuškarista](https://haszno.com/hu/allasok/kulso/550143) – Kragujevac · **60**
-- [Spremač/-ica](https://haszno.com/hu/allasok/kulso/549020) – Surčin · **62**
+- [Spremač/-ica](https://haszno.com/hu/allasok/kulso/549020) – Surčin · **60**
 
 ## Procar Security d.o.o. (1)
 
@@ -5480,9 +5891,9 @@ Haszno Score: **54**/100
 
 ## PRODYNA (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Senior Windows Systems Administrator –...](https://haszno.com/hu/allasok/kulso/549775) – Beograd · **59**
+- [Senior Windows Systems Administrator –...](https://haszno.com/hu/allasok/kulso/549775) – Beograd · **57**
 
 ## ProfexD d.o.o. (1)
 
@@ -5543,9 +5954,9 @@ Haszno Score: **57**/100
 
 ## Prowellness d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Tehničar za postprodajne usluge...](https://haszno.com/hu/allasok/kulso/549768) – Beograd · **59**
+- [Tehničar za postprodajne usluge...](https://haszno.com/hu/allasok/kulso/549768) – Beograd · **57**
 
 ## Prunk d.o.o. (1)
 
@@ -5558,6 +5969,12 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Taksi vozač](https://haszno.com/hu/allasok/kulso/543654) – Niš · **59**
+
+## PRVI TAXI - Rodoljub Živanović PR Taksi prevoz (1)
+
+Haszno Score: **54**/100
+
+- [Vozač](https://haszno.com/hu/allasok/kulso/565997) – Niš · **54**
 
 ## PTP Čar Export - Import d.o.o. (1)
 
@@ -5597,6 +6014,12 @@ Haszno Score: **61**/100
 Haszno Score: **57**/100
 
 - [Higijeničarka/Higijeničar](https://haszno.com/hu/allasok/kulso/553845) – Beograd · **57**
+
+## PU Peekaboo (1)
+
+Haszno Score: **54**/100
+
+- [Vaspitač](https://haszno.com/hu/allasok/kulso/565976) – Beograd · **54**
 
 ## PU Vrtić sportić (1)
 
@@ -5657,9 +6080,9 @@ Haszno Score: **57**/100
 
 ## R-VIK (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vodoinstalater](https://haszno.com/hu/allasok/kulso/557359) – Beograd · **57**
+- [Vodoinstalater](https://haszno.com/hu/allasok/kulso/557359) – Beograd · **54**
 
 ## Računovodstveni centar AMN PLUS (1)
 
@@ -5693,9 +6116,9 @@ Haszno Score: **57**/100
 
 ## Raiffeisen banka a.d. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Menadžer prihvatne mreže](https://haszno.com/hu/allasok/kulso/556855) – Beograd · **68**
+- [Menadžer prihvatne mreže](https://haszno.com/hu/allasok/kulso/556855) – Beograd · **65**
 - [Posrednik u direktnoj prodaji proizvoda...](https://haszno.com/hu/allasok/kulso/554953) – Arilje · **68**
 - [Posrednik za kreditiranje u maloprodaji](https://haszno.com/hu/allasok/kulso/554946) – Beograd · **68**
 
@@ -5801,6 +6224,13 @@ Haszno Score: **57**/100
 
 - [Specijalista kontrolinga](https://haszno.com/hu/allasok/kulso/554475) – Zrenjanin · **57**
 
+## Rentoo d.o.o. (2)
+
+Haszno Score: **57**/100
+
+- [Saradnik za pravne i administrativne...](https://haszno.com/hu/allasok/kulso/565486) – Beograd · **57**
+- [Operations Specialist – Courier...](https://haszno.com/hu/allasok/kulso/565362) – Beograd · **57**
+
 ## Repro Market d.o.o. (1)
 
 Haszno Score: **59**/100
@@ -5815,9 +6245,9 @@ Haszno Score: **57**/100
 
 ## Restoran Botako (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Call operater](https://haszno.com/hu/allasok/kulso/556860) – Beograd · **57**
+- [Call operater](https://haszno.com/hu/allasok/kulso/556860) – Beograd · **54**
 
 ## Restoran Durmitor (1)
 
@@ -5839,24 +6269,24 @@ Haszno Score: **59**/100
 
 ## Retro Drinks &amp; Sweets d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Konobar](https://haszno.com/hu/allasok/kulso/549392) – Niš · **59**
+- [Konobar](https://haszno.com/hu/allasok/kulso/549392) – Niš · **57**
 
 ## Ribarnica Ćorić (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/557237) – Kragujevac · **57**
+- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/557237) – Kragujevac · **54**
 
 ## Rilex Co d.o.o. (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Kontrolor higijene - predradnik](https://haszno.com/hu/allasok/kulso/557729) – Beograd · **57**
 - [Higijeničar/ka](https://haszno.com/hu/allasok/kulso/557356) – Beograd · **57**
-- [Higijeničar/ka (Noćna smena)](https://haszno.com/hu/allasok/kulso/549935) – Beograd · **62**
-- [Higijeničar/ka](https://haszno.com/hu/allasok/kulso/548842) – Beograd · **62**
+- [Higijeničar/ka (Noćna smena)](https://haszno.com/hu/allasok/kulso/549935) – Beograd · **60**
+- [Higijeničar/ka](https://haszno.com/hu/allasok/kulso/548842) – Beograd · **60**
 
 ## Rim Group d.o.o. (1)
 
@@ -5866,9 +6296,9 @@ Haszno Score: **59**/100
 
 ## Rio Pharmaceuticals d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/549194) – Beograd · **59**
+- [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/549194) – Beograd · **57**
 
 ## Road Star d.o.o. - Voga (1)
 
@@ -5897,11 +6327,13 @@ Haszno Score: **44**/100
 
 - [Vozač - dostavljač Wolt/Glovo](https://haszno.com/hu/allasok/kulso/565234) – Beograd · **44**
 
-## Royal SB (1)
+## Royal SB (3)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Recepcioner/-ka u frizersko-kozmetičkom...](https://haszno.com/hu/allasok/kulso/546844) – Beograd · **59**
+- [Kozmetičar (manikir/pedikir)](https://haszno.com/hu/allasok/kulso/565996) – Beograd · **60**
+- [Frizer](https://haszno.com/hu/allasok/kulso/565995) – Beograd · **60**
+- [Recepcioner/-ka u frizersko-kozmetičkom...](https://haszno.com/hu/allasok/kulso/546844) – Beograd · **62**
 
 ## RSM Serbia d.o.o. (1)
 
@@ -5915,11 +6347,17 @@ Haszno Score: **54**/100
 
 - [Supervizor proslava](https://haszno.com/hu/allasok/kulso/562801) – Pirot · **54**
 
+## Rubypoint, LLC (1)
+
+Haszno Score: **62**/100
+
+- [Software Engineer (C++ / Systems /...](https://haszno.com/hu/allasok/kulso/565621) – Beograd · **62**
+
 ## Rudnik i flotacija d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pomoćnik rudara podzemne eksploatacije](https://haszno.com/hu/allasok/kulso/556727) – Gornji Milanovac · **57**
+- [Pomoćnik rudara podzemne eksploatacije](https://haszno.com/hu/allasok/kulso/556727) – Gornji Milanovac · **54**
 
 ## Rutina bar (1)
 
@@ -5927,13 +6365,26 @@ Haszno Score: **57**/100
 
 - [Konobar/Šanker](https://haszno.com/hu/allasok/kulso/553675) – Beograd · **57**
 
+## S.B. Menssana (2)
+
+Haszno Score: **57**/100
+
+- [Medicinska sestra - tehničar](https://haszno.com/hu/allasok/kulso/565614) – Beograd · **57**
+- [Medicinska sestra - instrumentar](https://haszno.com/hu/allasok/kulso/565613) – Beograd · **57**
+
 ## S.R.M.A. d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Komercijalista](https://haszno.com/hu/allasok/kulso/549770) – Beograd · **62**
-- [Rukovodilac novog...](https://haszno.com/hu/allasok/kulso/549763) – Sremska Mitrovica · **62**
-- [Komercijalista maloprodaje](https://haszno.com/hu/allasok/kulso/549393) – Sremska Mitrovica · **62**
+- [Komercijalista](https://haszno.com/hu/allasok/kulso/549770) – Beograd · **60**
+- [Rukovodilac novog...](https://haszno.com/hu/allasok/kulso/549763) – Sremska Mitrovica · **60**
+- [Komercijalista maloprodaje](https://haszno.com/hu/allasok/kulso/549393) – Sremska Mitrovica · **60**
+
+## SACS AIRvenik d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Programer na CNC mašini - glodalica](https://haszno.com/hu/allasok/kulso/565490) – Opovo · **54**
 
 ## Sajonara d.o.o. (1)
 
@@ -5979,9 +6430,9 @@ Haszno Score: **59**/100
 
 ## Sara Socks d.o.o. - Sara Fashion (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/549944) – Beograd · **59**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/549944) – Beograd · **57**
 
 ## Sava car d.o.o. (1)
 
@@ -6003,9 +6454,9 @@ Haszno Score: **59**/100
 
 ## Savacoop d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Električar](https://haszno.com/hu/allasok/kulso/557230) – Srbobran · **57**
+- [Električar](https://haszno.com/hu/allasok/kulso/557230) – Srbobran · **54**
 
 ## SB Company d.o.o. (1)
 
@@ -6031,17 +6482,19 @@ Haszno Score: **54**/100
 
 - [Operater u kontrolnom centru - komunalno...](https://haszno.com/hu/allasok/kulso/565239) – Beograd · **54**
 
-## Securitas Se d.o.o. (1)
+## Securitas Se d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [Tehničar za alarmne sisteme, mehaničku...](https://haszno.com/hu/allasok/kulso/560240) – Beograd · **62**
+- [Službenik obezbeđenja](https://haszno.com/hu/allasok/kulso/565728) – Beograd · **65**
+- [Tehničar za alarmne sisteme, mehaničku...](https://haszno.com/hu/allasok/kulso/560240) – Beograd · **65**
 
-## SEGULA Slovensko s.r.o. (1)
+## SEGULA Slovensko s.r.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [SW Resident Engineer RS](https://haszno.com/hu/allasok/kulso/557490) – Kragujevac · **62**
+- [AGV/AMR Engineer - International...](https://haszno.com/hu/allasok/kulso/565604) – Kragujevac · **65**
+- [SW Resident Engineer RS](https://haszno.com/hu/allasok/kulso/557490) – Kragujevac · **65**
 
 ## Semenarna d.o.o. (2)
 
@@ -6056,11 +6509,17 @@ Haszno Score: **59**/100
 
 - [Freelance Content Writer](https://haszno.com/hu/allasok/kulso/547401) – Beograd · **59**
 
+## Serark Logistics d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Sea &amp; Land Freight Representative](https://haszno.com/hu/allasok/kulso/566215) – Beograd · **54**
+
 ## Serbia Zijin Copper d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Saradnik u Kancelariji za usaglašavanje i...](https://haszno.com/hu/allasok/kulso/556315) – Bor · **57**
+- [Saradnik u Kancelariji za usaglašavanje i...](https://haszno.com/hu/allasok/kulso/556315) – Bor · **54**
 
 ## Serbia Zijin Mining d.o.o. (2)
 
@@ -6071,9 +6530,9 @@ Haszno Score: **61**/100
 
 ## Set Up Systems Real Estate d.o.o. - Apart Hotel Mamut (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Kuvar](https://haszno.com/hu/allasok/kulso/556461) – Kopaonik · **57**
+- [Kuvar](https://haszno.com/hu/allasok/kulso/556461) – Kopaonik · **54**
 
 ## SGPRO kuhinje (1)
 
@@ -6089,9 +6548,9 @@ Haszno Score: **59**/100
 
 ## Shimadzu d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Specijalista prodaje medicinske opreme](https://haszno.com/hu/allasok/kulso/556447) – Beograd · **57**
+- [Specijalista prodaje medicinske opreme](https://haszno.com/hu/allasok/kulso/556447) – Beograd · **54**
 
 ## Shipyard Kladovo d.o.o. (1)
 
@@ -6108,10 +6567,10 @@ Haszno Score: **57**/100
 
 ## Sienna Charles LLC (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Bookkeeping Manager](https://haszno.com/hu/allasok/kulso/555110) – Serbia · remote · **68**
-- [Financial Operations Manager](https://haszno.com/hu/allasok/kulso/549609) – Serbia · remote · **70**
+- [Financial Operations Manager](https://haszno.com/hu/allasok/kulso/549609) – Serbia · remote · **68**
 
 ## Šifra 24 d.o.o. (1)
 
@@ -6140,9 +6599,9 @@ Haszno Score: **59**/100
 
 ## Silver Bell Group d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/556978) – Beograd · **60**
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/556978) – Beograd · **57**
 - [Sales Agent – English language](https://haszno.com/hu/allasok/kulso/547021) – Beograd · **62**
 
 ## Sinergija plus d.o.o. (1)
@@ -6177,7 +6636,26 @@ Haszno Score: **60**/100
 - [Sales Manager – Češki jezik (Czech...](https://haszno.com/hu/allasok/kulso/554956) – Beograd · **52**
 - [HR menadžer / regruter](https://haszno.com/hu/allasok/kulso/554954) – Beograd · **62**
 - [Sales Manager (English Speaking)](https://haszno.com/hu/allasok/kulso/552630) – Beograd · **62**
-- [IT System Administrator](https://haszno.com/hu/allasok/kulso/549190) – Beograd · **64**
+- [IT System Administrator](https://haszno.com/hu/allasok/kulso/549190) – Beograd · **62**
+
+## Skynet 021 (1)
+
+Haszno Score: **54**/100
+
+- [Monter za GPON i HFC mrežu priključenje...](https://haszno.com/hu/allasok/kulso/565726) – Ruma · **54**
+
+## SLAJsystems-SRB d.o.o. (2)
+
+Haszno Score: **57**/100
+
+- [Magacioner](https://haszno.com/hu/allasok/kulso/565731) – Beograd · **57**
+- [Elektrotehničar za šemiranje električnih...](https://haszno.com/hu/allasok/kulso/565729) – Beograd · **57**
+
+## Slavija d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Medior Accountant (knjigovođa)](https://haszno.com/hu/allasok/kulso/565859) – Beograd · **54**
 
 ## Slavija Hoteli d.o.o. (1)
 
@@ -6209,6 +6687,12 @@ Haszno Score: **57**/100
 
 - [Strukovni fizioterapeut - viši...](https://haszno.com/hu/allasok/kulso/553491) – Beograd · **57**
 
+## Smart Automotive Solutions d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Tehničar za ugradnju i održavanje sistema...](https://haszno.com/hu/allasok/kulso/565624) – Beograd · **54**
+
 ## SMART Construction d.o.o. (1)
 
 Haszno Score: **57**/100
@@ -6230,9 +6714,9 @@ Haszno Score: **57**/100
 
 ## Smart Kolektiv (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Specijalista za administraciju u...](https://haszno.com/hu/allasok/kulso/549607) – Beograd · **59**
+- [Specijalista za administraciju u...](https://haszno.com/hu/allasok/kulso/549607) – Beograd · **57**
 
 ## Smart Traffic d.o.o. (1)
 
@@ -6242,9 +6726,9 @@ Haszno Score: **57**/100
 
 ## SmartX3M - Icrom Logistics (1)
 
-Haszno Score: **47**/100
+Haszno Score: **44**/100
 
-- [Dispatcher Dry Van](https://haszno.com/hu/allasok/kulso/557358) – Novi Sad · **47**
+- [Dispatcher Dry Van](https://haszno.com/hu/allasok/kulso/557358) – Novi Sad · **44**
 
 ## SMG Swiss Marketplace Group d.o.o. (1)
 
@@ -6272,35 +6756,35 @@ Haszno Score: **57**/100
 
 ## Smurfit Westrock d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Viljuškarista](https://haszno.com/hu/allasok/kulso/548857) – Beograd · **62**
+- [Viljuškarista](https://haszno.com/hu/allasok/kulso/548857) – Beograd · **60**
 - [Pomoćnik kotlovođe](https://haszno.com/hu/allasok/kulso/544774) – Beograd · **62**
 
 ## Snaga mladosti OZ (60)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
-- [Kuvar/-ica - Borča](https://haszno.com/hu/allasok/kulso/557224) – Beograd · **62**
-- [Muško - ženski frizer](https://haszno.com/hu/allasok/kulso/557223) – Beograd · **62**
-- [Šalterski radnik u fast food-u - Zvezdara](https://haszno.com/hu/allasok/kulso/557221) – Beograd · **62**
-- [Šnajder kožne galanterije i odeće](https://haszno.com/hu/allasok/kulso/557219) – Beograd · **62**
-- [Prodavac kožne galanterije](https://haszno.com/hu/allasok/kulso/557118) – Beograd · **62**
-- [Pomoćni radnik na mašini za flekso štampu](https://haszno.com/hu/allasok/kulso/557112) – Beograd · **62**
-- [Pomoćni radnik na mašini za laminaciju](https://haszno.com/hu/allasok/kulso/557111) – Beograd · **62**
-- [Radnik obezbeđenja](https://haszno.com/hu/allasok/kulso/557109) – Beograd · **62**
-- [Kasir na benzinskoj pumpi - Zemun](https://haszno.com/hu/allasok/kulso/557107) – Beograd · **62**
-- [Prodajni savetnik - komercijalista...](https://haszno.com/hu/allasok/kulso/557105) – Beograd · **62**
-- [Prodavac gotovih jela za poneti -...](https://haszno.com/hu/allasok/kulso/557104) – Beograd · **62**
-- [Pomoćni kuvar nacionalne kuhinje - Dorćol](https://haszno.com/hu/allasok/kulso/557103) – Beograd · **62**
-- [Serviser klima uređaja](https://haszno.com/hu/allasok/kulso/557101) – Beograd · **62**
-- [Pomoćni radnik u kuhinji - Vidikovac](https://haszno.com/hu/allasok/kulso/557098) – Beograd · **62**
-- [Radnik u fast food-u na Novom Beogradu](https://haszno.com/hu/allasok/kulso/557097) – Beograd · **62**
-- [Konobar - Senjak](https://haszno.com/hu/allasok/kulso/557096) – Beograd · **62**
-- [Šanker - Senjak](https://haszno.com/hu/allasok/kulso/557095) – Beograd · **62**
-- [Mašinsko održavanje tržnog centra u...](https://haszno.com/hu/allasok/kulso/557094) – Beograd · **62**
-- [Higijeničari u tržnom centu](https://haszno.com/hu/allasok/kulso/556993) – Beograd · **62**
-- [Prodavac za pultom u poslastičarnici -...](https://haszno.com/hu/allasok/kulso/556991) – Beograd · **62**
+- [Kuvar/-ica - Borča](https://haszno.com/hu/allasok/kulso/557224) – Beograd · **59**
+- [Muško - ženski frizer](https://haszno.com/hu/allasok/kulso/557223) – Beograd · **59**
+- [Šalterski radnik u fast food-u - Zvezdara](https://haszno.com/hu/allasok/kulso/557221) – Beograd · **59**
+- [Šnajder kožne galanterije i odeće](https://haszno.com/hu/allasok/kulso/557219) – Beograd · **59**
+- [Prodavac kožne galanterije](https://haszno.com/hu/allasok/kulso/557118) – Beograd · **59**
+- [Pomoćni radnik na mašini za flekso štampu](https://haszno.com/hu/allasok/kulso/557112) – Beograd · **59**
+- [Pomoćni radnik na mašini za laminaciju](https://haszno.com/hu/allasok/kulso/557111) – Beograd · **59**
+- [Radnik obezbeđenja](https://haszno.com/hu/allasok/kulso/557109) – Beograd · **59**
+- [Kasir na benzinskoj pumpi - Zemun](https://haszno.com/hu/allasok/kulso/557107) – Beograd · **59**
+- [Prodajni savetnik - komercijalista...](https://haszno.com/hu/allasok/kulso/557105) – Beograd · **59**
+- [Prodavac gotovih jela za poneti -...](https://haszno.com/hu/allasok/kulso/557104) – Beograd · **59**
+- [Pomoćni kuvar nacionalne kuhinje - Dorćol](https://haszno.com/hu/allasok/kulso/557103) – Beograd · **59**
+- [Serviser klima uređaja](https://haszno.com/hu/allasok/kulso/557101) – Beograd · **59**
+- [Pomoćni radnik u kuhinji - Vidikovac](https://haszno.com/hu/allasok/kulso/557098) – Beograd · **59**
+- [Radnik u fast food-u na Novom Beogradu](https://haszno.com/hu/allasok/kulso/557097) – Beograd · **59**
+- [Konobar - Senjak](https://haszno.com/hu/allasok/kulso/557096) – Beograd · **59**
+- [Šanker - Senjak](https://haszno.com/hu/allasok/kulso/557095) – Beograd · **59**
+- [Mašinsko održavanje tržnog centra u...](https://haszno.com/hu/allasok/kulso/557094) – Beograd · **59**
+- [Higijeničari u tržnom centu](https://haszno.com/hu/allasok/kulso/556993) – Beograd · **59**
+- [Prodavac za pultom u poslastičarnici -...](https://haszno.com/hu/allasok/kulso/556991) – Beograd · **59**
 - [Prodavac u butiku - TC Beo šoping centar](https://haszno.com/hu/allasok/kulso/555863) – Beograd · **62**
 - [Prodavac - izlagač robe u supermarketu...](https://haszno.com/hu/allasok/kulso/555096) – Beograd · **62**
 - [Giros majstor - Novi Beograd](https://haszno.com/hu/allasok/kulso/555095) – Beograd · **62**
@@ -6354,10 +6838,11 @@ Haszno Score: **54**/100
 
 - [Elektroinstalater](https://haszno.com/hu/allasok/kulso/562810) – Beograd · **54**
 
-## Soffilli Logistics - Iron Logistics (2)
+## Soffilli Logistics - Iron Logistics (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
+- [Truck Dispatcher for Dry Van](https://haszno.com/hu/allasok/kulso/565862) – Beograd · **57**
 - [Maintenance Specialist for Semi-Trucks](https://haszno.com/hu/allasok/kulso/553493) – Beograd · **60**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/548230) – Beograd · **62**
 
@@ -6379,22 +6864,23 @@ Haszno Score: **59**/100
 
 - [Operater u proizvodnji](https://haszno.com/hu/allasok/kulso/545863) – Novi Sad · **59**
 
-## Sopharma Trading d.o.o. (3)
+## Sopharma Trading d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Vozač](https://haszno.com/hu/allasok/kulso/556307) – Šabac · **60**
-- [Radnik/Radnica u magacinu](https://haszno.com/hu/allasok/kulso/548858) – Šabac · **62**
-- [Radnik na ekspediciji](https://haszno.com/hu/allasok/kulso/548856) – Šabac · **62**
+- [Vozač](https://haszno.com/hu/allasok/kulso/565494) – Novi Sad · **57**
+- [Vozač](https://haszno.com/hu/allasok/kulso/556307) – Šabac · **57**
+- [Radnik/Radnica u magacinu](https://haszno.com/hu/allasok/kulso/548858) – Šabac · **60**
+- [Radnik na ekspediciji](https://haszno.com/hu/allasok/kulso/548856) – Šabac · **60**
 
 ## Sopharmacy apoteka (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
 - [Magistar farmacije/Diplomirani farmaceut](https://haszno.com/hu/allasok/kulso/554484) – Niš · **60**
-- [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/549015) – Beograd · **62**
-- [Magistar farmacije/Diplomirani farmaceut...](https://haszno.com/hu/allasok/kulso/549014) – Inđija · **62**
-- [Farmaceutski tehničar (Inđija)](https://haszno.com/hu/allasok/kulso/549013) – Inđija · **62**
+- [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/549015) – Beograd · **60**
+- [Magistar farmacije/Diplomirani farmaceut...](https://haszno.com/hu/allasok/kulso/549014) – Inđija · **60**
+- [Farmaceutski tehničar (Inđija)](https://haszno.com/hu/allasok/kulso/549013) – Inđija · **60**
 
 ## Soufflet Malt SSC EMEA (2)
 
@@ -6429,19 +6915,20 @@ Haszno Score: **59**/100
 - [Lekar opšte prakse](https://haszno.com/hu/allasok/kulso/565225) – Beograd · **57**
 - [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/555550) – Beograd · **60**
 
-## Specijalna bolnica V Clinic (3)
+## Specijalna bolnica V Clinic (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
+- [Menadžer prodaje za nemačko govorno...](https://haszno.com/hu/allasok/kulso/565863) – Beograd · **57**
 - [Radni - okupacioni terapeut](https://haszno.com/hu/allasok/kulso/565088) – Beograd · **57**
 - [Psiholog - specijalni pedagog](https://haszno.com/hu/allasok/kulso/554950) – Beograd · **60**
 - [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/546441) – Beograd · **62**
 
 ## SPL LLC (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Dispečer - SAD tržište](https://haszno.com/hu/allasok/kulso/549601) – Beograd · **67**
+- [Dispečer - SAD tržište](https://haszno.com/hu/allasok/kulso/549601) – Beograd · **65**
 
 ## Sport Pro food (1)
 
@@ -6483,15 +6970,15 @@ Haszno Score: **57**/100
 
 ## Srđan Ivić PR Taksi prevoz (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Taksista za taksi prevoz - taxi vozač](https://haszno.com/hu/allasok/kulso/549591) – Beograd · **59**
+- [Taksista za taksi prevoz - taxi vozač](https://haszno.com/hu/allasok/kulso/549591) – Beograd · **57**
 
 ## Stajić grupa (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Agent za nekretnine sa licencom](https://haszno.com/hu/allasok/kulso/549022) – Beograd · **59**
+- [Agent za nekretnine sa licencom](https://haszno.com/hu/allasok/kulso/549022) – Beograd · **57**
 
 ## Star Bet (1)
 
@@ -6526,9 +7013,9 @@ Haszno Score: **62**/100
 
 ## Stomatološka ordinacija Stević stomatologija (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Stomatološka sestra - tehničar](https://haszno.com/hu/allasok/kulso/549597) – Beograd · **59**
+- [Stomatološka sestra - tehničar](https://haszno.com/hu/allasok/kulso/549597) – Beograd · **57**
 
 ## STR Blok Shop (1)
 
@@ -6556,10 +7043,14 @@ Haszno Score: **61**/100
 - [Radnik obezbeđenja - portir](https://haszno.com/hu/allasok/kulso/550131) – Stara Pazova · **60**
 - [Higijeničar/ka](https://haszno.com/hu/allasok/kulso/544343) – Stara Pazova · **62**
 
-## Studentska i omladinska zadruga Bulevar (10)
+## Studentska i omladinska zadruga Bulevar (14)
 
 Haszno Score: **60**/100
 
+- [Radnik u proizvodnji kartonske ambalaže](https://haszno.com/hu/allasok/kulso/566219) – Beograd · **59**
+- [Radnik u butiku](https://haszno.com/hu/allasok/kulso/566099) – Ub · **59**
+- [Radnik u računovodstvu i finansijama](https://haszno.com/hu/allasok/kulso/565360) – Beograd · **59**
+- [Radnik u butiku](https://haszno.com/hu/allasok/kulso/565354) – Zaječar · **59**
 - [Magacinski radnik](https://haszno.com/hu/allasok/kulso/565247) – Mladenovac · **59**
 - [Magacinski radnik](https://haszno.com/hu/allasok/kulso/565245) – Zemun Polje · **59**
 - [Radnik u butiku](https://haszno.com/hu/allasok/kulso/565242) – Jagodina · **59**
@@ -6571,10 +7062,15 @@ Haszno Score: **60**/100
 - [Agent za rad sa putnicima na aerodromu](https://haszno.com/hu/allasok/kulso/555544) – Beograd · **62**
 - [Radnik na pakovanju i deklarisanju...](https://haszno.com/hu/allasok/kulso/547391) – Beograd · **64**
 
-## Studentsko omladinska zadruga Box Poslovi (8)
+## Studentsko omladinska zadruga Box Poslovi (13)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
+- [Radnik za pakovanje robe](https://haszno.com/hu/allasok/kulso/566110) – Novi Sad · **59**
+- [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/566108) – Novi Sad · **59**
+- [Radnik na kasi u supermarketu](https://haszno.com/hu/allasok/kulso/565980) – Novi Sad · **59**
+- [Bar host - event animator](https://haszno.com/hu/allasok/kulso/565747) – Novi Sad · **59**
+- [Administrativni radnik/-ca](https://haszno.com/hu/allasok/kulso/565496) – Niš · **59**
 - [Radnik za pakovanje online porudžbina](https://haszno.com/hu/allasok/kulso/557723) – Beograd · **59**
 - [Fotograf na terenu](https://haszno.com/hu/allasok/kulso/557620) – Beograd · **59**
 - [Pomoćni radnik u proizvodnji](https://haszno.com/hu/allasok/kulso/557481) – Novi Sad · **59**
@@ -6584,18 +7080,24 @@ Haszno Score: **62**/100
 - [Kuvar u restoranu](https://haszno.com/hu/allasok/kulso/544327) – Novi Sad · **64**
 - [Kasir u restoranu](https://haszno.com/hu/allasok/kulso/544084) – Novi Sad · **64**
 
+## Studio Imperio d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Projektant nameštaja - tehničke razrade...](https://haszno.com/hu/allasok/kulso/565368) – Beograd · **54**
+
 ## Subo-izgradnja - Hotel PBG (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Recepcioner](https://haszno.com/hu/allasok/kulso/556981) – Subotica · **57**
+- [Recepcioner](https://haszno.com/hu/allasok/kulso/556981) – Subotica · **54**
 
 ## Superlab d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Analitičar u laboratoriji Institut...](https://haszno.com/hu/allasok/kulso/557228) – Beograd · **60**
-- [Uzorkivač u laboratoriji institut...](https://haszno.com/hu/allasok/kulso/557227) – Beograd · **60**
+- [Analitičar u laboratoriji Institut...](https://haszno.com/hu/allasok/kulso/557228) – Beograd · **57**
+- [Uzorkivač u laboratoriji institut...](https://haszno.com/hu/allasok/kulso/557227) – Beograd · **57**
 
 ## SUPR Gril Motta (1)
 
@@ -6608,6 +7110,12 @@ Haszno Score: **54**/100
 Haszno Score: **59**/100
 
 - [Kuvar](https://haszno.com/hu/allasok/kulso/544548) – Kraljevo · **59**
+
+## Suzana Stošić PR Drumski prevoz tereta (1)
+
+Haszno Score: **54**/100
+
+- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/565868) – Niš · **54**
 
 ## Svetlost Teatar d.o.o. (1)
 
@@ -6640,9 +7148,9 @@ Haszno Score: **64**/100
 
 ## SZCR Ivona (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/556153) – Beograd · **60**
+- [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/556153) – Beograd · **57**
 - [Cvećarka/Cvećar](https://haszno.com/hu/allasok/kulso/549604) – Beograd · **60**
 
 ## SZPUTR Costa Azzura (1)
@@ -6659,9 +7167,9 @@ Haszno Score: **59**/100
 
 ## TAD Pharma (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Pharmaceutical Sales Trainer](https://haszno.com/hu/allasok/kulso/554177) – Serbia · remote · **59**
+- [Pharmaceutical Sales Trainer](https://haszno.com/hu/allasok/kulso/554177) – Serbia · remote · **57**
 
 ## Takko Fashion Serbia d.o.o. (1)
 
@@ -6699,15 +7207,15 @@ Haszno Score: **63**/100
 
 ## Teacheng Studio (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Nastavnik engleskog jezika](https://haszno.com/hu/allasok/kulso/557348) – Beograd · **57**
+- [Nastavnik engleskog jezika](https://haszno.com/hu/allasok/kulso/557348) – Beograd · **54**
 
 ## Technosteel &amp; Consulting (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Magacioner](https://haszno.com/hu/allasok/kulso/549385) – Ruma · **59**
+- [Magacioner](https://haszno.com/hu/allasok/kulso/549385) – Ruma · **57**
 
 ## Tehno Coop d.o.o. (1)
 
@@ -6717,9 +7225,9 @@ Haszno Score: **59**/100
 
 ## Tehnoterm-Komerc d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Mašinski inženjer u izvođenju](https://haszno.com/hu/allasok/kulso/556600) – Beograd · **57**
+- [Mašinski inženjer u izvođenju](https://haszno.com/hu/allasok/kulso/556600) – Beograd · **54**
 
 ## Teikom d.o.o. (1)
 
@@ -6727,24 +7235,32 @@ Haszno Score: **59**/100
 
 - [Građevinski inženjer- odgovorni izvođač...](https://haszno.com/hu/allasok/kulso/547387) – Beograd · **59**
 
+## TELCONA d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [B2B Marketing &amp; Business Development...](https://haszno.com/hu/allasok/kulso/565477) – Beograd · **54**
+
 ## Telefonkabl d.o.o. (1)
 
 Haszno Score: **54**/100
 
 - [Rukovodilac operative](https://haszno.com/hu/allasok/kulso/557853) – Beograd · **54**
 
-## Telekom Srbija a.d. (1)
+## Telekom Srbija a.d. (3)
 
 Haszno Score: **59**/100
 
-- [Agent tehničke podrške u Kontakt centru](https://haszno.com/hu/allasok/kulso/544783) – Beograd · **59**
+- [Agent kontakt centra - nemački jezik](https://haszno.com/hu/allasok/kulso/565985) – Beograd · **57**
+- [Agent prodaje - mts prodajna mesta](https://haszno.com/hu/allasok/kulso/565356) – Arilje · **57**
+- [Agent tehničke podrške u Kontakt centru](https://haszno.com/hu/allasok/kulso/544783) – Beograd · **62**
 
 ## TeleTrader d.o.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [AI Filmmaker](https://haszno.com/hu/allasok/kulso/557599) – Beograd · **57**
-- [Data Entry Operator (Fund Data)](https://haszno.com/hu/allasok/kulso/557116) – Beograd · **60**
+- [Data Entry Operator (Fund Data)](https://haszno.com/hu/allasok/kulso/557116) – Beograd · **57**
 
 ## Temma Trade d.o.o. (2)
 
@@ -6758,6 +7274,12 @@ Haszno Score: **62**/100
 Haszno Score: **59**/100
 
 - [Mehaničar za održavanje voznog parka](https://haszno.com/hu/allasok/kulso/547998) – Serbia · remote · **59**
+
+## Tenge d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Viljuškarista](https://haszno.com/hu/allasok/kulso/565623) – Beograd · **54**
 
 ## Tenge Rent d.o.o. (1)
 
@@ -6773,17 +7295,17 @@ Haszno Score: **54**/100
 
 ## Teoma Transport d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Dispečer/Logističar](https://haszno.com/hu/allasok/kulso/548846) – Stara Pazova · **62**
-- [Saradnik/Saradnica u finansijama](https://haszno.com/hu/allasok/kulso/548843) – Stara Pazova · **62**
-- [Vozač](https://haszno.com/hu/allasok/kulso/548841) – Stara Pazova · **62**
+- [Dispečer/Logističar](https://haszno.com/hu/allasok/kulso/548846) – Stara Pazova · **60**
+- [Saradnik/Saradnica u finansijama](https://haszno.com/hu/allasok/kulso/548843) – Stara Pazova · **60**
+- [Vozač](https://haszno.com/hu/allasok/kulso/548841) – Stara Pazova · **60**
 
-## TeraSteel d.o.o. (1)
+## Termičar d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Referent nabavke](https://haszno.com/hu/allasok/kulso/557099) – Leskovac · **57**
+- [Administrativni radnik](https://haszno.com/hu/allasok/kulso/565615) – Bečej · **54**
 
 ## Termoinženjering d.o.o. (1)
 
@@ -6793,9 +7315,9 @@ Haszno Score: **59**/100
 
 ## Termoklik plus d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/557477) – Beograd · **57**
+- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/557477) – Beograd · **54**
 
 ## Termomont d.o.o. (1)
 
@@ -6803,19 +7325,20 @@ Haszno Score: **54**/100
 
 - [Građevinski inženjer](https://haszno.com/hu/allasok/kulso/557610) – Serbia · remote · **54**
 
-## Tesla Panels d.o.o. (2)
+## Tesla Panels d.o.o. (3)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
+- [Referent nabavke](https://haszno.com/hu/allasok/kulso/565746) – Šimanovci · **57**
 - [Portir](https://haszno.com/hu/allasok/kulso/565248) – Šimanovci · **57**
 - [Viljuškarista u proizvodnji](https://haszno.com/hu/allasok/kulso/546445) – Šimanovci · **62**
 
 ## Textile House d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Prodavac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/556726) – Niš · **60**
-- [Poslovođa maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/556724) – Beograd · **60**
+- [Prodavac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/556726) – Niš · **57**
+- [Poslovođa maloprodajnog objekta](https://haszno.com/hu/allasok/kulso/556724) – Beograd · **57**
 
 ## TG Commerce d.o.o. (1)
 
@@ -6883,6 +7406,12 @@ Haszno Score: **54**/100
 
 - [Knjigovođa](https://haszno.com/hu/allasok/kulso/565090) – Pančevo · **54**
 
+## TMF Services d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/565742) – Beograd · **54**
+
 ## Točak Auto d.o.o. (1)
 
 Haszno Score: **57**/100
@@ -6891,16 +7420,16 @@ Haszno Score: **57**/100
 
 ## Tomm Transport (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Vozač - dostavljač](https://haszno.com/hu/allasok/kulso/555540) – Futog · **60**
-- [Dispečer u drumskom saobraćaju](https://haszno.com/hu/allasok/kulso/549394) – Futog · **62**
+- [Dispečer u drumskom saobraćaju](https://haszno.com/hu/allasok/kulso/549394) – Futog · **60**
 
 ## TOP Security Services d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Službenik obezbeđenja](https://haszno.com/hu/allasok/kulso/556165) – Beograd · **57**
+- [Službenik obezbeđenja](https://haszno.com/hu/allasok/kulso/556165) – Beograd · **54**
 
 ## Toranj d.o.o. (1)
 
@@ -6916,9 +7445,9 @@ Haszno Score: **59**/100
 
 ## TP Mesokombinat promet d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/549027) – Beograd · **59**
+- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/549027) – Beograd · **57**
 
 ## TPR Divna Jazak (1)
 
@@ -6928,10 +7457,10 @@ Haszno Score: **57**/100
 
 ## TR Royal Line - Shopito.rs (2)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Prodavac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/556846) – Novi Sad · **60**
-- [Prodavac u maloprodajnom objektu TC Ušće,...](https://haszno.com/hu/allasok/kulso/556742) – Beograd · **60**
+- [Prodavac u maloprodajnom objektu](https://haszno.com/hu/allasok/kulso/556846) – Novi Sad · **57**
+- [Prodavac u maloprodajnom objektu TC Ušće,...](https://haszno.com/hu/allasok/kulso/556742) – Beograd · **57**
 
 ## Trange-Frange (1)
 
@@ -6949,16 +7478,16 @@ Haszno Score: **59**/100
 
 Haszno Score: **62**/100
 
-- [Recepcioner/ka](https://haszno.com/hu/allasok/kulso/548847) – Novi Sad · **62**
+- [Recepcioner/ka](https://haszno.com/hu/allasok/kulso/548847) – Novi Sad · **60**
 - [Agent korisničke podrške na holandskom...](https://haszno.com/hu/allasok/kulso/543435) – Serbia · remote · **62**
 - [Agent tehničke podrške za nemački jezik...](https://haszno.com/hu/allasok/kulso/543209) – Serbia · remote · **62**
 - [Savetnik u oblasti bele tehnike...](https://haszno.com/hu/allasok/kulso/541969) – Serbia · remote · **62**
 
 ## Transfer team plus d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Referent računovodstva](https://haszno.com/hu/allasok/kulso/557365) – Batajnica · **57**
+- [Referent računovodstva](https://haszno.com/hu/allasok/kulso/557365) – Batajnica · **54**
 
 ## Transfera d.o.o. (1)
 
@@ -6998,9 +7527,15 @@ Haszno Score: **57**/100
 
 ## Triglav osiguranje a.d.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Lekar u medicinskom kontakt centru](https://haszno.com/hu/allasok/kulso/548658) – Beograd · **59**
+- [Lekar u medicinskom kontakt centru](https://haszno.com/hu/allasok/kulso/548658) – Beograd · **57**
+
+## Triple Crown d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Rukovodilac korporativnih...](https://haszno.com/hu/allasok/kulso/565612) – Niš · **54**
 
 ## Triplex-Yu Lift d.o.o. (1)
 
@@ -7035,6 +7570,12 @@ Haszno Score: **62**/100
 Haszno Score: **59**/100
 
 - [Pomoćni magacinski radnik - komisionar](https://haszno.com/hu/allasok/kulso/543661) – Beograd · **59**
+
+## TutorABC Global Ltd. (1)
+
+Haszno Score: **62**/100
+
+- [Remote English Teacher](https://haszno.com/hu/allasok/kulso/566216) – Serbia · remote · **62**
 
 ## Two Brothers Freight, Inc. (1)
 
@@ -7072,11 +7613,17 @@ Haszno Score: **57**/100
 
 - [Doktor stomatologije](https://haszno.com/hu/allasok/kulso/556151) – Subotica · **57**
 
-## Unijapak d.o.o. (1)
+## Unigradnja Miljković d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Referent računovodstva](https://haszno.com/hu/allasok/kulso/557493) – Niš · **57**
+- [Arhitekta](https://haszno.com/hu/allasok/kulso/565476) – Beograd · **54**
+
+## UNIJA ETL Accounting (1)
+
+Haszno Score: **54**/100
+
+- [Senior računovođa](https://haszno.com/hu/allasok/kulso/565495) – Beograd · **54**
 
 ## Uniline Inc (1)
 
@@ -7084,11 +7631,12 @@ Haszno Score: **67**/100
 
 - [ELD Operator – Trucking Operations](https://haszno.com/hu/allasok/kulso/546837) – Beograd · **67**
 
-## Uniqly Solutions d.o.o. (1)
+## Uniqly Solutions d.o.o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Experienced Truckload Dispatcher](https://haszno.com/hu/allasok/kulso/554333) – Beograd · **57**
+- [Track and Trace Specialist](https://haszno.com/hu/allasok/kulso/565855) – Niš · **57**
+- [Experienced Truckload Dispatcher](https://haszno.com/hu/allasok/kulso/554333) – Beograd · **60**
 
 ## United Alloy-Tech Europe (MINTH Group) (1)
 
@@ -7098,15 +7646,18 @@ Haszno Score: **54**/100
 
 ## United Fleet Corp (2)
 
-Haszno Score: **63**/100
-
-- [Freight Broker Sales Representative (US...](https://haszno.com/hu/allasok/kulso/557608) – Serbia · remote · **68**
-- [Dispatcher for USA-Logistics](https://haszno.com/hu/allasok/kulso/555547) – Serbia · remote · **58**
-
-## Univerexport d.o.o. (14)
-
 Haszno Score: **62**/100
 
+- [Freight Broker Sales Representative (US...](https://haszno.com/hu/allasok/kulso/557608) – Serbia · remote · **65**
+- [Dispatcher for USA-Logistics](https://haszno.com/hu/allasok/kulso/555547) – Serbia · remote · **58**
+
+## Univerexport d.o.o. (17)
+
+Haszno Score: **61**/100
+
+- [Izlagač robe – noćni rad](https://haszno.com/hu/allasok/kulso/565989) – Novi Sad · **59**
+- [Prodavac na specijalnim odeljenjima...](https://haszno.com/hu/allasok/kulso/565864) – Beograd · **59**
+- [Prodavac na odeljenju voća i povrća](https://haszno.com/hu/allasok/kulso/565371) – Beograd · **59**
 - [Kasir - prodavac](https://haszno.com/hu/allasok/kulso/565084) – Beograd · **59**
 - [Komercijalista na terenu za veleprodaju](https://haszno.com/hu/allasok/kulso/557613) – Mladenovac · **59**
 - [Rukovodilac kadrovske službe](https://haszno.com/hu/allasok/kulso/557600) – Novi Sad · **59**
@@ -7131,10 +7682,10 @@ Haszno Score: **62**/100
 
 ## Univerzitet u Beogradu - Filozofski fakultet (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Čistačica/Čistač](https://haszno.com/hu/allasok/kulso/548642) – Beograd · **62**
-- [Samostalni stručno-tehnički saradnik za...](https://haszno.com/hu/allasok/kulso/548455) – Beograd · **62**
+- [Čistačica/Čistač](https://haszno.com/hu/allasok/kulso/548642) – Beograd · **60**
+- [Samostalni stručno-tehnički saradnik za...](https://haszno.com/hu/allasok/kulso/548455) – Beograd · **60**
 
 ## UPC Konsalting Beograd d.o.o. (1)
 
@@ -7169,9 +7720,9 @@ Haszno Score: **57**/100
 
 ## Vapeks d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Referent prodaje u Back Office-u](https://haszno.com/hu/allasok/kulso/556970) – Čačak · **57**
+- [Referent prodaje u Back Office-u](https://haszno.com/hu/allasok/kulso/556970) – Čačak · **54**
 
 ## Varvarin Voće d.o.o. (1)
 
@@ -7186,11 +7737,17 @@ Haszno Score: **60**/100
 - [Serviser zaštite od požara (vatrogasni...](https://haszno.com/hu/allasok/kulso/554628) – Beograd · **60**
 - [Serviser zaštite od požara (sistemi za...](https://haszno.com/hu/allasok/kulso/554171) – Beograd · **60**
 
+## VBRS d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Specijalista za regulatorne poslove i...](https://haszno.com/hu/allasok/kulso/565479) – Beograd · **54**
+
 ## Vega Food Store d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Konobar - šanker](https://haszno.com/hu/allasok/kulso/556445) – Kragujevac · **57**
+- [Konobar - šanker](https://haszno.com/hu/allasok/kulso/556445) – Kragujevac · **54**
 
 ## Velog d.o.o. (2)
 
@@ -7201,22 +7758,22 @@ Haszno Score: **62**/100
 
 ## Vending d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Serviser za održavanje espresso aparata](https://haszno.com/hu/allasok/kulso/549021) – Beograd · **59**
+- [Serviser za održavanje espresso aparata](https://haszno.com/hu/allasok/kulso/549021) – Beograd · **57**
 
 ## Venditel d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Agent prodaje Yettel usluga na terenu](https://haszno.com/hu/allasok/kulso/556734) – Aleksinac · **60**
+- [Agent prodaje Yettel usluga na terenu](https://haszno.com/hu/allasok/kulso/556734) – Aleksinac · **57**
 - [Operater u call centru](https://haszno.com/hu/allasok/kulso/541963) – Beograd · **62**
 
 ## Veolia Waste Vinča operator d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Office Assistant](https://haszno.com/hu/allasok/kulso/549759) – Beograd · **62**
+- [Office Assistant](https://haszno.com/hu/allasok/kulso/549759) – Beograd · **60**
 - [HR Administrator](https://haszno.com/hu/allasok/kulso/545432) – Beograd · **62**
 
 ## Verni d.o.o. (1)
@@ -7257,11 +7814,12 @@ Haszno Score: **57**/100
 
 - [Grupni AML direktor](https://haszno.com/hu/allasok/kulso/553989) – Beograd · **57**
 
-## Vespa bar d.o.o. - Vespa bar Mašinska (1)
+## Vespa bar d.o.o. - Vespa bar Mašinska (2)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
-- [Kuvar](https://haszno.com/hu/allasok/kulso/543879) – Niš · **59**
+- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/565866) – Niš · **57**
+- [Kuvar](https://haszno.com/hu/allasok/kulso/543879) – Niš · **62**
 
 ## Veterinarska Apoteka i Pet Shop Kod Sata d.o.o. Beograd (1)
 
@@ -7277,11 +7835,11 @@ Haszno Score: **57**/100
 
 ## Veterinarska Apoteka PlusPlus d.o.o. (6)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [Vozač](https://haszno.com/hu/allasok/kulso/549191) – Šimanovci · **64**
-- [Prodavac u radnjama za kućne ljubimce -...](https://haszno.com/hu/allasok/kulso/548232) – Niš · **64**
-- [Doktor veterinarske medicine sa licencom...](https://haszno.com/hu/allasok/kulso/548231) – Niš · **64**
+- [Vozač](https://haszno.com/hu/allasok/kulso/549191) – Šimanovci · **62**
+- [Prodavac u radnjama za kućne ljubimce -...](https://haszno.com/hu/allasok/kulso/548232) – Niš · **62**
+- [Doktor veterinarske medicine sa licencom...](https://haszno.com/hu/allasok/kulso/548231) – Niš · **62**
 - [Pomoćni radnik u magacinu - higijeničar](https://haszno.com/hu/allasok/kulso/548220) – Šimanovci · **64**
 - [Kontrolor u magacinu](https://haszno.com/hu/allasok/kulso/548219) – Šimanovci · **64**
 - [Doktor veterinarske medicine sa licencom...](https://haszno.com/hu/allasok/kulso/545871) – Beograd · **64**
@@ -7310,6 +7868,12 @@ Haszno Score: **57**/100
 
 - [Konobar/Šanker](https://haszno.com/hu/allasok/kulso/555867) – Niš · **57**
 
+## Vinum d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Tehnolog u proizvodnji](https://haszno.com/hu/allasok/kulso/565865) – Sremski Karlovci · **54**
+
 ## VIP sistem d.o.o. (2)
 
 Haszno Score: **60**/100
@@ -7331,9 +7895,9 @@ Haszno Score: **59**/100
 
 ## Vizura Sport (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Sobarica/Sobar](https://haszno.com/hu/allasok/kulso/556731) – Beograd · **57**
+- [Sobarica/Sobar](https://haszno.com/hu/allasok/kulso/556731) – Beograd · **54**
 
 ## Voćara Kamenica (1)
 
@@ -7367,9 +7931,9 @@ Haszno Score: **59**/100
 
 ## Walter BBQ d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/548850) – Aranđelovac · **62**
+- [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/548850) – Aranđelovac · **60**
 - [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/545203) – Aranđelovac · **62**
 - [Šanker/Šankerica](https://haszno.com/hu/allasok/kulso/544545) – Aranđelovac · **62**
 
@@ -7406,10 +7970,10 @@ Haszno Score: **59**/100
 
 ## West Truck d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Prodavac](https://haszno.com/hu/allasok/kulso/548836) – Beograd · **62**
-- [Knjigovođa](https://haszno.com/hu/allasok/kulso/548835) – Beograd · **62**
+- [Prodavac](https://haszno.com/hu/allasok/kulso/548836) – Beograd · **60**
+- [Knjigovođa](https://haszno.com/hu/allasok/kulso/548835) – Beograd · **60**
 
 ## WHG d.o.o. (1)
 
@@ -7426,9 +7990,9 @@ Haszno Score: **62**/100
 
 ## Wild Vision d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Video Editor](https://haszno.com/hu/allasok/kulso/556975) – Beograd · **57**
+- [Video Editor](https://haszno.com/hu/allasok/kulso/556975) – Beograd · **54**
 
 ## Wine &amp; Brandy d.o.o (1)
 
@@ -7482,10 +8046,10 @@ Haszno Score: **57**/100
 
 ## X express d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Dostavljač - vozač u kurirskoj službi](https://haszno.com/hu/allasok/kulso/554958) – Beograd · **60**
-- [Magacioner](https://haszno.com/hu/allasok/kulso/549769) – Beograd · **62**
+- [Magacioner](https://haszno.com/hu/allasok/kulso/549769) – Beograd · **60**
 
 ## X-Ray Doors (Refaflex d.o.o.) (1)
 
@@ -7532,9 +8096,9 @@ Haszno Score: **62**/100
 
 ## Zadruga 100 žena (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Radnik u proizvodnji - podrumar](https://haszno.com/hu/allasok/kulso/552285) – Niš · **59**
+- [Radnik u proizvodnji - podrumar](https://haszno.com/hu/allasok/kulso/552285) – Niš · **57**
 
 ## Zajednička advokatska kancelarija Dimitrijević, Mirić i Partneri (2)
 
@@ -7606,6 +8170,12 @@ Haszno Score: **57**/100
 
 - [Mlinar](https://haszno.com/hu/allasok/kulso/552811) – Inđija · **57**
 
+## Živ Dom d.o.o. (1)
+
+Haszno Score: **54**/100
+
+- [Građevinski inženjer](https://haszno.com/hu/allasok/kulso/565487) – Beograd · **54**
+
 ## Zlatibor Plaza d.o.o. (1)
 
 Haszno Score: **59**/100
@@ -7614,24 +8184,24 @@ Haszno Score: **59**/100
 
 ## Zorka Keramika d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Referent nabavke](https://haszno.com/hu/allasok/kulso/557115) – Šabac · **60**
+- [Referent nabavke](https://haszno.com/hu/allasok/kulso/557115) – Šabac · **57**
 - [Čistač](https://haszno.com/hu/allasok/kulso/554485) – Šabac · **60**
 
 ## Zrno Ra (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Interni računovođa – administrativni...](https://haszno.com/hu/allasok/kulso/556000) – Beograd · **60**
-- [Pekar – radnik u proizvodnji kiselog...](https://haszno.com/hu/allasok/kulso/549007) – Beograd · **62**
+- [Pekar – radnik u proizvodnji kiselog...](https://haszno.com/hu/allasok/kulso/549007) – Beograd · **60**
 
 ## ZU apoteka Vegafarma (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Farmaceutski tehničar](https://haszno.com/hu/allasok/kulso/554160) – Beograd · **60**
-- [Diplomirani farmaceut za rad u apoteci u...](https://haszno.com/hu/allasok/kulso/548449) – Lazarevac · **62**
+- [Diplomirani farmaceut za rad u apoteci u...](https://haszno.com/hu/allasok/kulso/548449) – Lazarevac · **60**
 
 ## Zuka dil d.o.o. (1)
 

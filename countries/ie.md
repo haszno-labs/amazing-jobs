@@ -1,13 +1,12 @@
 # Ireland – Írország
 
-25 open jobs · 14 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+25 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Twilio – Ireland · remote · **82** · 🆕
-- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Grifols – Ireland · **70** · 🆕
 
 ## Ajax Systems (1)
 
@@ -67,7 +66,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **70** · 🆕
+- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **70**
 
 ## Ipsos (1)
 
@@ -97,9 +96,9 @@ Haszno Score: **75**/100
 
 ## Twilio (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82** · 🆕
-- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **76**
+- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
 - [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **75**
 - [DevOps Engineer (Observability)](https://haszno.com/hu/allasok/kulso/367612) – Ireland · remote · **75**

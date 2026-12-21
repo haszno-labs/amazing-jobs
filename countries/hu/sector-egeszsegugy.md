@@ -1,15 +1,8 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-158 open jobs · 87 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+158 open jobs · 87 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Ezust Evek Idosek Otthona Nonprofit Kft. – Madaras · **78** · 🆕
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -189,7 +182,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **78**/100
 
-- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **78** · 🆕
+- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **78**
 
 ## Fagron Magyarország Kft. (1)
 
@@ -238,9 +231,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **81** · 🆕
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **81** · 🆕
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **81** · 🆕
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **81**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **81**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **81**
 
 ## intellect (1)
 

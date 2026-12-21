@@ -1,19 +1,18 @@
 # Other – Egyéb · Hungary – Magyarország
 
-187 open jobs · 129 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+185 open jobs · 128 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Sanofi – Hungary · **74** · 🆕
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Shell Hungary Kereskedelmi Zrt. – Kiskunfélegyháza · **83** · 🆕
 
 ## Accenture Korlátolt Felelősségű Tarsasag (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **80**
+- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **78**
 
 ## Adecco Kft. (1)
 
@@ -179,12 +178,6 @@ Haszno Score: **59**/100
 
 - [ADDETTO / A RICERCA E SVILUPPO IN STAGE](https://haszno.com/hu/allasok/kulso/544515) – Zola Predosa (BO) · **59**
 
-## Faerch Group (1)
-
-Haszno Score: **72**/100
-
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Hungary · **72**
-
 ## Fgsz Foldgazszallito Zrt. (1)
 
 Haszno Score: **76**/100
@@ -262,10 +255,10 @@ Haszno Score: **70**/100
 
 ## Humán Centrum Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Roncsolásmentes anyagvizsgáló](https://haszno.com/hu/allasok/kulso/559969) – Veresegyház · **78**
-- [Számlakezelési munkatárs](https://haszno.com/hu/allasok/kulso/559964) – Budapest III. · **84**
+- [Számlakezelési munkatárs](https://haszno.com/hu/allasok/kulso/559964) – Budapest III. · **82**
 
 ## HumanField Executive and Specialist Search (1)
 
@@ -439,9 +432,9 @@ Haszno Score: **74**/100
 
 ## Mercedes-Benz Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Gyakornok a karosszériaüzem területén](https://haszno.com/hu/allasok/kulso/457485) – Hungary · **76**
+- [Gyakornok a karosszériaüzem területén](https://haszno.com/hu/allasok/kulso/457485) – Hungary · **74**
 
 ## Metrans Szeged Kft. (1)
 
@@ -456,11 +449,10 @@ Haszno Score: **72**/100
 - [Üzemeltetési főmunkatárs](https://haszno.com/hu/allasok/kulso/72666) – Budapest · **72**
 - [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **72**
 
-## Mind-Diák Iskolaszövetkezet (15)
+## Mind-Diák Iskolaszövetkezet (14)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Épületfenntartási gyakornok](https://haszno.com/hu/allasok/kulso/565129) – Budapest · **77**
 - [Változásmenedzsment igazgatósági gyakornok](https://haszno.com/hu/allasok/kulso/565003) – Budapest XI. · **79**
 - [Loyalty Partner Sourcer gyakornok](https://haszno.com/hu/allasok/kulso/564991) – Budapest · **75**
 - [Délutános küldeményrendszerező](https://haszno.com/hu/allasok/kulso/564987) – Budapest XVIII. · **77**
@@ -491,9 +483,9 @@ Haszno Score: **76**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Senior GHG and Environmental Protection Expert](https://haszno.com/hu/allasok/kulso/100776) – Budapest · **75**
+- [Senior GHG and Environmental Protection Expert](https://haszno.com/hu/allasok/kulso/100776) – Budapest · **71**
 
 ## Morgan Stanley (1)
 
@@ -717,9 +709,9 @@ Haszno Score: **70**/100
 
 ## Sanmina (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Solderer II](https://haszno.com/hu/allasok/kulso/464362) – Hungary · **58**
+- [Solderer II](https://haszno.com/hu/allasok/kulso/464362) – Hungary · **56**
 
 ## Sanofi (1)
 
@@ -737,12 +729,12 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **83** · 🆕
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **83**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/484024) – Tata · **83**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467524) – Szigetszentmiklós · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467523) – Hungary · **70**
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434465) – Pécs · **78**
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434455) – Lajosmizse · **78**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434465) – Pécs · **76**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434455) – Lajosmizse · **76**
 
 ## Swibeco SA (1)
 
@@ -789,9 +781,9 @@ Haszno Score: **73**/100
 
 ## TK Elevator (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **69**
+- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **72**
 
 ## Trenkwalder (1)
 

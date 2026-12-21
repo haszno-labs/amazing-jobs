@@ -1,14 +1,14 @@
 # AI – MI · Slovakia – Szlovákia
 
-19 open jobs · 9 companies · Haszno Score 75/100
+22 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Caterpillar Slovakia, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/554925) – Košice · **74**
+- [Senior Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/554925) – Košice · **72**
 
 ## Cloudbeds (1)
 
@@ -25,12 +25,12 @@ Haszno Score: **62**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (8)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [AI SERVICES - Principal Python Engineer for Agentic AI /KE/](https://haszno.com/hu/allasok/kulso/545212) – Košice · **82**
 - [Senior AI Expert – Methodology &amp; Innovation](https://haszno.com/hu/allasok/kulso/545064) – Bratislava · **82**
-- [AI SERVICES-Senior Software Engineer AI applications - BA](https://haszno.com/hu/allasok/kulso/545055) – Bratislava · **84**
-- [AI SERVICES-Senior Software Engineer AI applications - KE](https://haszno.com/hu/allasok/kulso/545054) – Košice · **84**
+- [AI SERVICES-Senior Software Engineer AI applications - BA](https://haszno.com/hu/allasok/kulso/545055) – Bratislava · **82**
+- [AI SERVICES-Senior Software Engineer AI applications - KE](https://haszno.com/hu/allasok/kulso/545054) – Košice · **82**
 - [AI Product Manager – Intelligent Learning Experiences- BA](https://haszno.com/hu/allasok/kulso/544832) – Bratislava · **84**
 - [AI Product Manager – Intelligent Learning Experiences- KE](https://haszno.com/hu/allasok/kulso/544831) – Košice · **84**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
@@ -43,11 +43,23 @@ Haszno Score: **64**/100
 - [Machine Learning Researcher/Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/557625) – Bratislava · **64**
 - [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **64**
 
+## Fores Technology Group (1)
+
+Haszno Score: **67**/100
+
+- [Fullstack developer/developerka .NET / Angular s nadšením pre AI](https://haszno.com/hu/allasok/kulso/567221) – Prievozská, Ružinov, Bratislava · **67**
+
 ## ING Hubs Slovakia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **73**
+- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **76**
+
+## KONE Business Services (1)
+
+Haszno Score: **68**/100
+
+- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **68**
 
 ## Orange Slovensko, a.s. (2)
 
@@ -55,6 +67,12 @@ Haszno Score: **72**/100
 
 - [Senior AI Engineer (ž/m)](https://haszno.com/hu/allasok/kulso/549537) – Bratislava · **72**
 - [AI Architect (ž/m)](https://haszno.com/hu/allasok/kulso/545795) – Bratislava · **72**
+
+## Predajno-servisná sieť a importér Škoda Auto (1)
+
+Haszno Score: **62**/100
+
+- [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **62**
 
 ## Scanpoint Slovakia s.r.o. (1)
 

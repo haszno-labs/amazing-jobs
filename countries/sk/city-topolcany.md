@@ -1,20 +1,25 @@
-# Topolčany · Slovakia – Szlovákia
+# Topoľčany · Slovakia – Szlovákia
 
-21 open jobs · 8 companies · Haszno Score 75/100
+26 open jobs · 8 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Člen koncernu AGROFERT (1)
+## Člen koncernu AGROFERT (6)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Hyza Spracovateľ/ka mäsa, kostí - navešovanie, 1.800 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565414) – Odbojárov 2279/37, Topoľčany · **74**
+- [Hyza Obsluha ESPERY - obsluha vážiacich a etiketovacích zariadení - 1.500 Eur pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565413) – Odbojárov 2279/37, Topoľčany · **76**
+- [Hyza Spracovateľ/ka mäsa, kostí - Ukrajina - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565412) – Hyza a.s., Odbojárov, Topoľčany · **76**
+- [Hyza Pracovník/čka do výroby - trojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565401) – Odbojárov 2279/37, Topoľčany · **74**
+- [Hyza Pracovník/čka do výroby - dvojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565400) – Odbojárov 2279/37, Topoľčany · **74**
 - [Mechanik / Mechanička osobných a nákladných vozidiel, Topoľčany](https://haszno.com/hu/allasok/kulso/556031) – Topoľčany · **74**
 
 ## DP World (1)
 
 Haszno Score: **78**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topolčany · **78**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **78**
 
 ## FOKUS očná optika, a.s. (1)
 
@@ -30,7 +35,7 @@ Haszno Score: **73**/100
 - [Špecialista/-tka funkčnej bezpečnosti](https://haszno.com/hu/allasok/kulso/544182) – Topolčany · **69**
 - [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **69**
 - [Inžinier/Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/543920) – Topolčany · **71**
-- [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **74**
+- [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **71**
 - [Inžinier/ka elektroniky ovládacích programov](https://haszno.com/hu/allasok/kulso/543522) – Topolčany · **72**
 - [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **74**
 - [Expert/ka na architektúru elektronických systémov](https://haszno.com/hu/allasok/kulso/543520) – Topolčany · **74**
@@ -41,9 +46,9 @@ Haszno Score: **73**/100
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Topoľčany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 700€ bonus až 150 €](https://haszno.com/hu/allasok/kulso/546741) – Topoľčany · **79**
+- [Topoľčany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 700€ bonus až 150 €](https://haszno.com/hu/allasok/kulso/546741) – Topoľčany · **82**
 
 ## TRIO LEKÁRNE družstvo (1)
 

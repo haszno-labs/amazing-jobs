@@ -1,15 +1,14 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-288 open jobs · 185 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+287 open jobs · 185 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Work Vox B V – Nyíregyháza · **73** · 🆕
 - [Kontrolling szakértő](https://haszno.com/hu/allasok/kulso/546291) – Mvm Informatika Zrt. – Paks · **83** · 🆕
 - [Advisory \| Accounting \| Audit \| Tax \| Payroll](https://haszno.com/hu/allasok/kulso/540026) – ITC WORLDWIDE – Hungary · remote · **76** · 🆕
-- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Si Energy Kereskedelmi és Szolgáltató Kft. – Pécs · **78** · 🆕
 
 ## ABBYY (13)
 
@@ -339,9 +338,9 @@ Haszno Score: **81**/100
 
 ## Erste Group Bank (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Bankfióki tanácsadó - Kálvin tér](https://haszno.com/hu/allasok/kulso/443594) – Hungary · **75**
+- [Bankfióki tanácsadó - Kálvin tér](https://haszno.com/hu/allasok/kulso/443594) – Hungary · **73**
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/416132) – Nyíregyháza · **81**
 
 ## Erste Magyarország (1)
@@ -398,12 +397,11 @@ Haszno Score: **68**/100
 
 - [Banki tanácsadó (alkalmazott vagy vállalkozó)](https://haszno.com/hu/allasok/kulso/400818) – Hungary · **68**
 
-## Ford Motor Company (2)
+## Ford Motor Company (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Senior Finance Analyst - Netherlands](https://haszno.com/hu/allasok/kulso/490352) – Hungary · **74**
-- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/379076) – Hungary · **67**
 
 ## Fornetti Kft. (1)
 
@@ -500,9 +498,9 @@ Haszno Score: **78**/100
 
 ## Humán Centrum Kft. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/559963) – Budapest III. · **82**
+- [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/559963) – Budapest III. · **80**
 
 ## HumanField Executive and Specialist Search (1)
 
@@ -573,12 +571,12 @@ Haszno Score: **70**/100
 
 ## K H Bank Zrt. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [banki tanácsadó (kkv) - Kiskunhalas](https://haszno.com/hu/allasok/kulso/524093) – Kiskunhalas · **88**
 - [banki tanácsadó - befektetések - BUDAPEST, XI., ALLEE](https://haszno.com/hu/allasok/kulso/507733) – Budapest · **88**
 - [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **83**
-- [digitális lakossági hitelek folyamatmenedzser](https://haszno.com/hu/allasok/kulso/451872) – Hungary · **77**
+- [digitális lakossági hitelek folyamatmenedzser](https://haszno.com/hu/allasok/kulso/451872) – Hungary · **70**
 - [folyamatmenedzser - vállalat és KKV hitelezés](https://haszno.com/hu/allasok/kulso/72672) – Budapest · **74**
 
 ## Kelly Services, Inc. (1)
@@ -755,9 +753,9 @@ Haszno Score: **80**/100
 
 ## Mkb Bank Nyrt (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **80**
+- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **78**
 
 ## Mkk Zrt. (1)
 
@@ -981,7 +979,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **78** · 🆕
+- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **78**
 
 ## Sinbon Hungary Kft. (1)
 
@@ -1115,10 +1113,10 @@ Haszno Score: **83**/100
 
 ## Valeo (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/464357) – Hungary · **65**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **72**
+- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/464357) – Hungary · **63**
+- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **70**
 
 ## Varga Istvan (1)
 

@@ -1,15 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-38 open jobs · 29 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+38 open jobs · 29 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Flex – Hungary · **77** · 🆕
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Civil Zrt. – Budapest · **83** · 🆕
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Civil Zrt. – Komárom · **83** · 🆕
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Sun Palace Fitness Kft. – Hungary · **73** · 🆕
 
 ## Atalian (1)
 
@@ -124,9 +123,9 @@ Haszno Score: **62**/100
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **76**
+- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
 
 ## Nemzeti Sportugynokseg Nonprofit Zrt. (1)
 
@@ -174,7 +173,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **73**/100
 
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **73** · 🆕
+- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **73**
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 

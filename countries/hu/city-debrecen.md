@@ -249,9 +249,9 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **76**
+- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **78**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **85**
 

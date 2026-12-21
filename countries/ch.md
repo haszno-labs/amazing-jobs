@@ -1,18 +1,15 @@
 # Switzerland – Svájc
 
-91 open jobs · 19 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+92 open jobs · 19 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – CXC – Switzerland · **61** · 🆕
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – adesso Schweiz AG – Switzerland · **76** · 🆕
 - [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Cloudflare – Switzerland · **75** · 🆕
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Nestlé – Elvetia · **74** · 🆕
-- [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – UBS – Elvetia · **74** · 🆕
-- [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – UBS – Elvetia · **74** · 🆕
-- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – UBS – Elvetia · **74** · 🆕
 
 ## ABB (8)
 
@@ -40,11 +37,12 @@ Haszno Score: **76**/100
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76** · 🆕
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/523522) – Switzerland · **76**
 
-## autocentrum gmbh (1)
+## autocentrum gmbh (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
+- [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
+- [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 
 ## Cloudflare (1)
 
@@ -100,7 +98,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Project Leader - Urinalysis &amp; cobas ultra integrated…](https://haszno.com/hu/allasok/kulso/557457) – Elvetia · **74**
+- [Project Leader - Urinalysis &amp; cobas ultra integrated…](https://haszno.com/hu/allasok/kulso/557457) – Elvetia · **72**
 - [Treasury Specialist](https://haszno.com/hu/allasok/kulso/556144) – Elvetia · **74**
 - [Global Lead Building Technology](https://haszno.com/hu/allasok/kulso/556143) – Elvetia · **74**
 - [Restaurantfachfrau / Restaurantfachmann EFZ, Barista…](https://haszno.com/hu/allasok/kulso/556142) – Elvetia · **74**
@@ -176,9 +174,9 @@ Haszno Score: **75**/100
 - [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **76**
 - [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **78**
 - [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **76**
-- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74** · 🆕
-- [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74** · 🆕
-- [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – Elvetia · **74** · 🆕
+- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74**
+- [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74**
+- [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – Elvetia · **74**
 
 ## Veeam Software (1)
 

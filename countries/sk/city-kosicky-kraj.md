@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-22 open jobs · 15 companies · Haszno Score 78/100
+30 open jobs · 23 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,11 +22,35 @@ Haszno Score: **71**/100
 
 - [Správca stávkových terminálov - SPORTBOXY DOXXbet (m/ž) \| Michalovce, Humenné a okolie! \| živnosť](https://haszno.com/hu/allasok/kulso/547531) – Košický kraj · **71**
 
-## INCAR, s.r.o. (1)
+## ELIMER, a.s. (1)
 
 Haszno Score: **82**/100
 
-- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553565) – Prešovský kraj, Košický kraj · **82**
+- [Servisný technik/servisná technička slaboprúdových elektroinštalácií](https://haszno.com/hu/allasok/kulso/566301) – Trenčiansky kraj, Košický kraj · **82**
+
+## EUROtruck, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **82**
+
+## EZ-ELEKTROSYSTÉMY Košice s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Elektromontér (ka) - (pre ŽSR)](https://haszno.com/hu/allasok/kulso/566325) – Košický kraj · **82**
+
+## Hycory, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Manažér lesníckych projektov na Východnom Slovensku](https://haszno.com/hu/allasok/kulso/565659) – Prešovský kraj, Košický kraj · **69**
+
+## INCAR, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Vodič kamiónu (m/ž)](https://haszno.com/hu/allasok/kulso/553565) – Prešovský kraj, Košický kraj · **84**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -43,11 +67,11 @@ Haszno Score: **82**/100
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **71**
 - [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **71**
-- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **74**
+- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **71**
 
 ## MULLDEX s.r.o. (2)
 
@@ -55,6 +79,18 @@ Haszno Score: **81**/100
 
 - [Stavbyvedúci pozemných, a/alebo líniových, a/alebo dopravných stavieb](https://haszno.com/hu/allasok/kulso/556819) – Košický kraj · **80**
 - [Projektový manažér pre oblasť pozemných stavieb](https://haszno.com/hu/allasok/kulso/556718) – Košický kraj · **82**
+
+## NEEDLE RECRUITMENT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Servisný technik/Servisná technička - TN/KE kraj](https://haszno.com/hu/allasok/kulso/566474) – Trenčiansky kraj, Košický kraj · **79**
+
+## Pharmonia s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [KAM- hospital predaj](https://haszno.com/hu/allasok/kulso/566002) – Košický kraj · **82**
 
 ## PMP Montex s. r. o. (1)
 
@@ -85,6 +121,18 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Projektový manažér / projektová manažérka](https://haszno.com/hu/allasok/kulso/565154) – Prešovský kraj, Košický kraj · **79**
+
+## Sociálna poisťovňa, ústredie (1)
+
+Haszno Score: **76**/100
+
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565410) – Košický kraj · **76**
+
+## TRIGON Consulting s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Obchodný zástupca pre východné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567209) – Prešovský kraj, Košický kraj · **78**
 
 ## VEDOS, s.r.o. (4)
 

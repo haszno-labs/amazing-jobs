@@ -1,17 +1,16 @@
 # Veszprém · Hungary – Magyarország
 
-30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+30 open jobs · 25 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Valeo Auto Electric Magyarország Kft. – Veszprém · **81** · 🆕
 - [Belföldi fuvarszervező](https://haszno.com/hu/allasok/kulso/546317) – Persped Kft. – Veszprém · **78** · 🆕
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – E On Eszak Dunantuli Aramhalozati Zrt. – Veszprém · **81** · 🆕
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Valeo Auto Electric Magyarország Kft. – Veszprém · **81** · 🆕
 - [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Jost Hungaria Kft. – Veszprém · **81** · 🆕
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Rapko Door Kft. – Veszprém · **85** · 🆕
 
 ## Balluff Elektronika Kft. (1)
 
@@ -121,7 +120,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **85** · 🆕
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **85**
 
 ## Savencia F D Hu Zrt. (1)
 

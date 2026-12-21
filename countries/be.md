@@ -1,10 +1,10 @@
 # Belgium
 
-126 open jobs · 20 companies · Haszno Score 74/100 · 🆕 46 new in 24 h
+124 open jobs · 18 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Production Manager - Oudenaarde, BE](https://haszno.com/hu/allasok/kulso/543013) – Syensqo – Belgia · **78** · 🆕
 - [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543019) – Skillbourg – Belgia · remote · **72** · 🆕
@@ -12,41 +12,6 @@
 - [Junior Directieassistent (m/v/x)](https://haszno.com/hu/allasok/kulso/543021) – Skillbourg – Belgia · remote · **72** · 🆕
 - [Junior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543022) – Skillbourg – Belgia · **74** · 🆕
 - [Compliance Officer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543023) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Analyste LCB-FT / KYC confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543027) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Elia Group – Belgia · **74** · 🆕
-- [Gestionnaire back-office Senior (H/F)](https://haszno.com/hu/allasok/kulso/543029) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Umicore – Belgia · **74** · 🆕
-- [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543345) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Medior Data Scientist (m/v/x)](https://haszno.com/hu/allasok/kulso/543346) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Umicore – Belgia · **74** · 🆕
-- [Développeur Java Junior (H/F)](https://haszno.com/hu/allasok/kulso/543351) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Senior Medewerker aankoop (m/v/x)](https://haszno.com/hu/allasok/kulso/543354) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Medior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543355) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Analyste risques confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543365) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Medior Administratief medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543369) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Senior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543574) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Gestionnaire back-office confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543577) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Senior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543580) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Medior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543581) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543584) – Skillbourg – Belgia · **74** · 🆕
-- [Développeur Java Junior (H/F)](https://haszno.com/hu/allasok/kulso/543585) – Skillbourg – Belgia · **74** · 🆕
-- [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543586) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/543587) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Assistant achats Senior (H/F)](https://haszno.com/hu/allasok/kulso/543591) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Compliance Officer Junior (H/F)](https://haszno.com/hu/allasok/kulso/543594) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Office Manager Senior (H/F)](https://haszno.com/hu/allasok/kulso/543770) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Medior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543771) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Développeur Java Senior (H/F)](https://haszno.com/hu/allasok/kulso/543773) – Skillbourg – Belgia · **74** · 🆕
-- [Head of Compliance (m/v/x)](https://haszno.com/hu/allasok/kulso/543774) – Skillbourg – Belgia · **74** · 🆕
-- [Senior Medewerker aankoop (m/v/x)](https://haszno.com/hu/allasok/kulso/543783) – Skillbourg – Belgia · **74** · 🆕
-- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543786) – Skillbourg – Belgia · **74** · 🆕
-- [Medior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543787) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Junior Administratief medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543788) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543792) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543996) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543998) – Skillbourg – Belgia · remote · **72** · 🆕
-- [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/544000) – Skillbourg – Belgia · **74** · 🆕
-- … 6 more, marked 🆕 in the company list (all parts)
 
 ## AB InBev (4)
 
@@ -63,6 +28,12 @@ Haszno Score: **74**/100
 
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **74**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **74**
+
+## ATENA (1)
+
+Haszno Score: **74**/100
+
+- [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **74**
 
 ## Car Specialist, s. r. o. (2)
 
@@ -101,12 +72,6 @@ Haszno Score: **74**/100
 - [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **76**
 - [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **74**
 
-## CrazyGames (1)
-
-Haszno Score: **68**/100
-
-- [\[REMOTE\] Lifecycle &amp; CRM Marketing Manager](https://haszno.com/hu/allasok/kulso/381161) – Belgium · **68**
-
 ## ELAN Languages (1)
 
 Haszno Score: **70**/100
@@ -115,33 +80,21 @@ Haszno Score: **70**/100
 
 ## Elia Group (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **76**
+- [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **74**
 - [Stage - Business Intern, Standards &amp; Methods](https://haszno.com/hu/allasok/kulso/554906) – Belgia · **76**
 - [Product Owner Infra Project Portfolio](https://haszno.com/hu/allasok/kulso/549468) – Belgia · **74**
 - [Domain Architect Corporate IT &amp; AI](https://haszno.com/hu/allasok/kulso/549466) – Belgia · **78**
 - [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **76**
 - [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **76**
-- [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Belgia · **74** · 🆕
-
-## GE HealthCare (1)
-
-Haszno Score: **73**/100
-
-- [Payroll Specialist BeLux](https://haszno.com/hu/allasok/kulso/381017) – Belgium · **73**
+- [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Belgia · **74**
 
 ## Horizon3.ai (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **80**
-
-## ICF (1)
-
-Haszno Score: **70**/100
-
-- [Senior Online Communication Consultant](https://haszno.com/hu/allasok/kulso/381019) – Belgium · **70**
+- [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **75**
 
 ## Jan De Nul Group (1)
 
@@ -184,47 +137,47 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **77** · 🆕
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **77**
 
 ## Skillbourg (40)
 
 Haszno Score: **73**/100
 
-- [Développeur Java confirmé (H/F)](https://haszno.com/hu/allasok/kulso/544015) – Belgia · remote · **72** · 🆕
-- [Senior AI Engineer (Generatieve AI / LLM) (m/v/x)](https://haszno.com/hu/allasok/kulso/544012) – Belgia · **74** · 🆕
-- [Senior AI Engineer (Generatieve AI / LLM) (m/v/x)](https://haszno.com/hu/allasok/kulso/544009) – Belgia · **74** · 🆕
-- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/544002) – Belgia · **74** · 🆕
-- [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/544000) – Belgia · **74** · 🆕
-- [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543998) – Belgia · remote · **72** · 🆕
-- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543996) – Belgia · remote · **72** · 🆕
-- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543792) – Belgia · remote · **72** · 🆕
-- [Junior Administratief medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543788) – Belgia · remote · **72** · 🆕
-- [Medior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543787) – Belgia · remote · **72** · 🆕
-- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543786) – Belgia · **74** · 🆕
-- [Senior Medewerker aankoop (m/v/x)](https://haszno.com/hu/allasok/kulso/543783) – Belgia · **74** · 🆕
-- [Head of Compliance (m/v/x)](https://haszno.com/hu/allasok/kulso/543774) – Belgia · **74** · 🆕
-- [Développeur Java Senior (H/F)](https://haszno.com/hu/allasok/kulso/543773) – Belgia · **74** · 🆕
-- [Medior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543771) – Belgia · remote · **72** · 🆕
-- [Office Manager Senior (H/F)](https://haszno.com/hu/allasok/kulso/543770) – Belgia · remote · **72** · 🆕
-- [Compliance Officer Junior (H/F)](https://haszno.com/hu/allasok/kulso/543594) – Belgia · remote · **72** · 🆕
-- [Assistant achats Senior (H/F)](https://haszno.com/hu/allasok/kulso/543591) – Belgia · remote · **72** · 🆕
-- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/543587) – Belgia · remote · **72** · 🆕
-- [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543586) – Belgia · remote · **72** · 🆕
-- [Développeur Java Junior (H/F)](https://haszno.com/hu/allasok/kulso/543585) – Belgia · **74** · 🆕
-- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543584) – Belgia · **74** · 🆕
-- [Medior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543581) – Belgia · remote · **72** · 🆕
-- [Senior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543580) – Belgia · remote · **72** · 🆕
-- [Gestionnaire back-office confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543577) – Belgia · remote · **72** · 🆕
-- [Senior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543574) – Belgia · remote · **72** · 🆕
-- [Medior Administratief medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543369) – Belgia · remote · **72** · 🆕
-- [Analyste risques confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543365) – Belgia · remote · **72** · 🆕
-- [Medior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543355) – Belgia · remote · **72** · 🆕
-- [Senior Medewerker aankoop (m/v/x)](https://haszno.com/hu/allasok/kulso/543354) – Belgia · remote · **72** · 🆕
-- [Développeur Java Junior (H/F)](https://haszno.com/hu/allasok/kulso/543351) – Belgia · remote · **72** · 🆕
-- [Medior Data Scientist (m/v/x)](https://haszno.com/hu/allasok/kulso/543346) – Belgia · remote · **72** · 🆕
-- [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543345) – Belgia · remote · **72** · 🆕
-- [Gestionnaire back-office Senior (H/F)](https://haszno.com/hu/allasok/kulso/543029) – Belgia · remote · **72** · 🆕
-- [Analyste LCB-FT / KYC confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543027) – Belgia · remote · **72** · 🆕
+- [Développeur Java confirmé (H/F)](https://haszno.com/hu/allasok/kulso/544015) – Belgia · remote · **72**
+- [Senior AI Engineer (Generatieve AI / LLM) (m/v/x)](https://haszno.com/hu/allasok/kulso/544012) – Belgia · **74**
+- [Senior AI Engineer (Generatieve AI / LLM) (m/v/x)](https://haszno.com/hu/allasok/kulso/544009) – Belgia · **74**
+- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/544002) – Belgia · **74**
+- [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/544000) – Belgia · **74**
+- [Junior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543998) – Belgia · remote · **72**
+- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543996) – Belgia · remote · **72**
+- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543792) – Belgia · remote · **72**
+- [Junior Administratief medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543788) – Belgia · remote · **72**
+- [Medior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543787) – Belgia · remote · **72**
+- [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543786) – Belgia · **74**
+- [Senior Medewerker aankoop (m/v/x)](https://haszno.com/hu/allasok/kulso/543783) – Belgia · **74**
+- [Head of Compliance (m/v/x)](https://haszno.com/hu/allasok/kulso/543774) – Belgia · **74**
+- [Développeur Java Senior (H/F)](https://haszno.com/hu/allasok/kulso/543773) – Belgia · **74**
+- [Medior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543771) – Belgia · remote · **72**
+- [Office Manager Senior (H/F)](https://haszno.com/hu/allasok/kulso/543770) – Belgia · remote · **72**
+- [Compliance Officer Junior (H/F)](https://haszno.com/hu/allasok/kulso/543594) – Belgia · remote · **72**
+- [Assistant achats Senior (H/F)](https://haszno.com/hu/allasok/kulso/543591) – Belgia · remote · **72**
+- [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/543587) – Belgia · remote · **72**
+- [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543586) – Belgia · remote · **72**
+- [Développeur Java Junior (H/F)](https://haszno.com/hu/allasok/kulso/543585) – Belgia · **74**
+- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543584) – Belgia · **74**
+- [Medior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543581) – Belgia · remote · **72**
+- [Senior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543580) – Belgia · remote · **72**
+- [Gestionnaire back-office confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543577) – Belgia · remote · **72**
+- [Senior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543574) – Belgia · remote · **72**
+- [Medior Administratief medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543369) – Belgia · remote · **72**
+- [Analyste risques confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543365) – Belgia · remote · **72**
+- [Medior Machine Learning Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543355) – Belgia · remote · **72**
+- [Senior Medewerker aankoop (m/v/x)](https://haszno.com/hu/allasok/kulso/543354) – Belgia · remote · **72**
+- [Développeur Java Junior (H/F)](https://haszno.com/hu/allasok/kulso/543351) – Belgia · remote · **72**
+- [Medior Data Scientist (m/v/x)](https://haszno.com/hu/allasok/kulso/543346) – Belgia · remote · **72**
+- [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/543345) – Belgia · remote · **72**
+- [Gestionnaire back-office Senior (H/F)](https://haszno.com/hu/allasok/kulso/543029) – Belgia · remote · **72**
+- [Analyste LCB-FT / KYC confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543027) – Belgia · remote · **72**
 - [Compliance Officer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543023) – Belgia · remote · **72** · 🆕
 - [Junior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543022) – Belgia · **74** · 🆕
 - [Junior Directieassistent (m/v/x)](https://haszno.com/hu/allasok/kulso/543021) – Belgia · remote · **72** · 🆕
@@ -258,9 +211,9 @@ Haszno Score: **74**/100
 - [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **74**
 - [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **74**
 - [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **74**
-- [Project chemist Pb-Cu](https://haszno.com/hu/allasok/kulso/544004) – Belgia · **74** · 🆕
-- [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74** · 🆕
-- [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74** · 🆕
+- [Project chemist Pb-Cu](https://haszno.com/hu/allasok/kulso/544004) – Belgia · **74**
+- [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74**
+- [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74**
 
 ## UZ Leuven (1)
 

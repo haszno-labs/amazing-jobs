@@ -1,12 +1,8 @@
 # Cyprus – Ciprus
 
-16 open jobs · 4 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+16 open jobs · 4 companies · Haszno Score 78/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Sumsub – Cyprus · **78** · 🆕
 
 ## EverAI (1)
 
@@ -42,4 +38,4 @@ Haszno Score: **84**/100
 
 Haszno Score: **78**/100
 
-- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **78** · 🆕
+- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **78**

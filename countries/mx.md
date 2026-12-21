@@ -1,11 +1,13 @@
 # Mexico – Mexikó
 
-75 open jobs · 40 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+74 open jobs · 39 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Orb Group – Mexico · **70** · 🆕
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – SupportYourApp – Mexico · **77** · 🆕
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – SupportYourApp – Mexico · **77** · 🆕
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Motive – Mexico · **77** · 🆕
 - [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Strada – Mexico · **80** · 🆕
@@ -13,9 +15,6 @@
 - [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – AlertMedia – Mexico · remote · **78** · 🆕
 - [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Palmstreet – Mexico · remote · **80** · 🆕
 - [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Onebeat – Mexico · **70** · 🆕
-- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Kenny Habetz Injury Law – Mexico · **73** · 🆕
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Nixtla – Mexico · **75** · 🆕
-- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Prointegrate – Mexico · **75** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -133,10 +132,10 @@ Haszno Score: **77**/100
 
 ## Instructure (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [CX Insights Analyst](https://haszno.com/hu/allasok/kulso/491943) – Mexico · remote · **83**
-- [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/460067) – Mexico · remote · **85**
+- [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/460067) – Mexico · remote · **80**
 
 ## JumpCloud (3)
 
@@ -150,7 +149,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **73** · 🆕
+- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **73**
 
 ## Kinsta (1)
 
@@ -185,13 +184,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **75** · 🆕
-
-## Okendo (1)
-
-Haszno Score: **65**/100
-
-- [SaaS Account Executive, Mexico](https://haszno.com/hu/allasok/kulso/381058) – Mexico · **65**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **75**
 
 ## Okta (1)
 
@@ -205,11 +198,11 @@ Haszno Score: **70**/100
 
 - [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **70** · 🆕
 
-## Ottimate (1)
+## Orb Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Risk Analyst](https://haszno.com/hu/allasok/kulso/381112) – Mexico · **65**
+- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **70** · 🆕
 
 ## Palmstreet (2)
 
@@ -234,13 +227,13 @@ Haszno Score: **85**/100
 
 Haszno Score: **75**/100
 
-- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **75** · 🆕
+- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **75**
 
 ## Proper AI (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Accountant II - Mexico remote](https://haszno.com/hu/allasok/kulso/468476) – Mexico · remote · **74**
+- [Accountant II - Mexico remote](https://haszno.com/hu/allasok/kulso/468476) – Mexico · remote · **69**
 - [Accounting Manager - Mexico remote](https://haszno.com/hu/allasok/kulso/468461) – Mexico · remote · **78**
 - [General Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468460) – Mexico · remote · **76**
 - [Senior Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468458) – Mexico · remote · **76**
@@ -261,17 +254,17 @@ Haszno Score: **73**/100
 
 - [BOILERMAN](https://haszno.com/hu/allasok/kulso/525644) – Mexico · **73**
 
-## Strada (2)
+## Strada (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Mexico · **80** · 🆕
-- [Consultor/a SAP HCM PY](https://haszno.com/hu/allasok/kulso/381011) – Mexico · **73**
 
-## SupportYourApp (1)
+## SupportYourApp (2)
 
 Haszno Score: **77**/100
 
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **77** · 🆕
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **77** · 🆕
 
 ## Truelogic (4)

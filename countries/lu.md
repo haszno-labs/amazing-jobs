@@ -1,12 +1,8 @@
 # Luxembourg – Luxemburg
 
-92 open jobs · 9 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+92 open jobs · 9 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – CACEIS Bank – Luxemburg · **84** · 🆕
 
 ## Amazon (12)
 
@@ -29,9 +25,9 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **80**
+- [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **78**
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **80**
-- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **84** · 🆕
+- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **84**
 
 ## Cactus (6)
 
@@ -85,9 +81,9 @@ Haszno Score: **72**/100
 
 ## Post Luxembourg (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **72**
+- [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **70**
 - [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **72**
 - [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **72**
 

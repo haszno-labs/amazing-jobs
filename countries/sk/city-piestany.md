@@ -1,8 +1,20 @@
 # Piešťany · Slovakia – Szlovákia
 
-18 open jobs · 12 companies · Haszno Score 73/100
+22 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## A R A V E R a. s. (1)
+
+Haszno Score: **65**/100
+
+- [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **65**
+
+## Bytový podnik Piešťany, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **79**
 
 ## EMPIRIA Maráček s. r. o. (1)
 
@@ -30,10 +42,10 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Priemyselný/á geodet/-ka](https://haszno.com/hu/allasok/kulso/544187) – Piešťany · **69**
-- [Technik/technička zváracích robotov](https://haszno.com/hu/allasok/kulso/543723) – Piešťany · **68**
+- [Technik/technička zváracích robotov](https://haszno.com/hu/allasok/kulso/543723) – Piešťany · **65**
 - [Špecialista/špecialistka CNC obrábania – programovanie a obsluha strojov](https://haszno.com/hu/allasok/kulso/543316) – Piešťany · **70**
 
 ## M.A. TRADE SK, s. r. o. (1)
@@ -41,6 +53,18 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Pekár/ pekarka, cukrár /cukrarka](https://haszno.com/hu/allasok/kulso/557372) – Bratislavská 11A, Piešťany · **69**
+
+## MICHELL, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC AUPARK Piešťany](https://haszno.com/hu/allasok/kulso/567198) – Aupark Piešťany, Nitrianska, Piešťany · **74**
+
+## ON Semiconductor Slovakia, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566424) – Piešťany · **82**
 
 ## PROPLUSCO spol. s r. o. (1)
 

@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-272 open jobs · 188 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+274 open jobs · 190 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Dana Hungary Gyártó Kft. Pt – Győr · **78** · 🆕
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/546312) – E S T M Kft. – Monostorapati · **83** · 🆕
@@ -15,7 +15,6 @@
 - [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Mertcontrol Metric Kft. – Hungary · **70** · 🆕
 - [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Kaiser Food Kft. – Szolnok · **78** · 🆕
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Schaeffler Savaria Kft. – Szombathely · **81** · 🆕
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/532502) – Ujvari Forgacsolomuhely Ipari és Szolgáltató Kft. – Akaszto · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -44,9 +43,9 @@ Haszno Score: **73**/100
 
 ## AmRest Holdings SE (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Junior Műszakvezető - Cegléd](https://haszno.com/hu/allasok/kulso/443590) – Cegléd · **76**
+- [Junior Műszakvezető - Cegléd](https://haszno.com/hu/allasok/kulso/443590) – Cegléd · **74**
 
 ## Asmpt Magyarország Kft. (1)
 
@@ -351,6 +350,12 @@ Haszno Score: **81**/100
 
 - [Operátor](https://haszno.com/hu/allasok/kulso/400946) – Szigetszentmiklós · **81**
 
+## Faerch Group (1)
+
+Haszno Score: **80**/100
+
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **80**
+
 ## Faerch Hungary Kft. (1)
 
 Haszno Score: **76**/100
@@ -399,6 +404,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Felületbevonó operátor](https://haszno.com/hu/allasok/kulso/107867) – Kecskemét · **75**
+
+## FrieslandCampina (1)
+
+Haszno Score: **77**/100
+
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **77**
 
 ## Fusetech Kft. (1)
 
@@ -541,7 +552,7 @@ Haszno Score: **79**/100
 - [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/560002) – Böhönye · **78**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/559996) – Újhartyán · **81**
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/559980) – Nyírbátor · **80**
-- [Forgácsoló gépkezelő](https://haszno.com/hu/allasok/kulso/559977) – Nyírbátor · **80**
+- [Forgácsoló gépkezelő](https://haszno.com/hu/allasok/kulso/559977) – Nyírbátor · **77**
 - [Plazmaszóró gépkezelő](https://haszno.com/hu/allasok/kulso/559971) – Veresegyház · **80**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/559967) – Szada · **82**
 - [Betanított tartálybevonó munkatárs](https://haszno.com/hu/allasok/kulso/559961) – Budapest 9.kerület · **78**
@@ -713,9 +724,9 @@ Haszno Score: **75**/100
 
 ## Mecsek Füszért Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Pécsi élelmiszer boltunkba 7 órás műszakvezetőt felveszünk.](https://haszno.com/hu/allasok/kulso/443585) – Hungary · **75**
+- [Pécsi élelmiszer boltunkba 7 órás műszakvezetőt felveszünk.](https://haszno.com/hu/allasok/kulso/443585) – Hungary · **73**
 
 ## Mektec Manufacturing Corporation Europe Hu Kft. (1)
 
@@ -752,7 +763,7 @@ Haszno Score: **77**/100
 - [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564993) – Füzesgyarmat · **77**
 - [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **75**
 - [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **75**
-- [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Budapest XXII. · **82**
+- [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Budapest XXII. · **79**
 - [Ajándékcsomag-összeállító és csomagoló munkatárs](https://haszno.com/hu/allasok/kulso/564007) – Budapest XXII. · **76**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **78**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Budapest X. · **78**
@@ -848,9 +859,9 @@ Haszno Score: **83**/100
 
 ## OSI International Holding GmbH (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Minőségbiztosítási csoportvezető](https://haszno.com/hu/allasok/kulso/443589) – Hungary · **70**
+- [Minőségbiztosítási csoportvezető](https://haszno.com/hu/allasok/kulso/443589) – Hungary · **68**
 
 ## Pannonjob Kft. (2)
 
@@ -1147,7 +1158,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/532502) – Akaszto · **78** · 🆕
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/532502) – Akaszto · **78**
 
 ## Unique People (1)
 

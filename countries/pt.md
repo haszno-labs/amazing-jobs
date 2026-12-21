@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-25 open jobs · 18 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+22 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,18 +81,6 @@ Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73** · 🆕
 
-## Mindera (1)
-
-Haszno Score: **68**/100
-
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/381046) – Portugal · **68**
-
-## Mira (1)
-
-Haszno Score: **68**/100
-
-- [Video Editor (Ads, Full time, Remote)](https://haszno.com/hu/allasok/kulso/381150) – Portugal · **68**
-
 ## SingleStore (1)
 
 Haszno Score: **73**/100
@@ -106,12 +94,6 @@ Haszno Score: **68**/100
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/557334) – Portugalia · **62**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Audio Data Collection Participant - Portuguese language](https://haszno.com/hu/allasok/kulso/381066) – Portugal · **73**
 
 ## Wellhub (1)
 

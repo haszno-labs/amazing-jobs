@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-4 open jobs · 4 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+3 open jobs · 3 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@
 Haszno Score: **73**/100
 
 - [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **73** · 🆕
-
-## Bybit (1)
-
-Haszno Score: **73**/100
-
-- [Social Media Intern](https://haszno.com/hu/allasok/kulso/381128) – Pakistan · **73**
 
 ## Mashreq (1)
 

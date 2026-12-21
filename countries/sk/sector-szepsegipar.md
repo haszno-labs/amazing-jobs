@@ -1,8 +1,15 @@
 # Beauty – Szépségipar · Slovakia – Szlovákia
 
-1 open jobs · 1 companies · Haszno Score 69/100
+3 open jobs · 2 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Dobre a zdravo a.s. (2)
+
+Haszno Score: **82**/100
+
+- [Barman/barmanka vo Wellness Hoteli Jason\*\*\*\*](https://haszno.com/hu/allasok/kulso/566265) – Vršatské Podhradie · **82**
+- [Chyžná/chyžný vo Wellness Hoteli Jason \*\*\*\*](https://haszno.com/hu/allasok/kulso/566261) – Vršatské Podhradie · **82**
 
 ## TARGET Executive Search (1)
 

@@ -1,20 +1,16 @@
 # Australia – Ausztrália
 
-41 open jobs · 29 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+40 open jobs · 28 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Kinsta – Australia · **73** · 🆕
 - [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – EXL – Australia · **75** · 🆕
 - [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Axon – Australia · remote · **82** · 🆕
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – GitLab – Australia · remote · **83** · 🆕
 - [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – GitLab – Australia · remote · **81** · 🆕
-- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Deccan AI – Australia · remote · **72** · 🆕
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Collibra – Australia · **77** · 🆕
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Scale-X Solutions – Australia · **75** · 🆕
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Scale-X Solutions – Australia · **75** · 🆕
 
 ## Actian (1)
 
@@ -50,7 +46,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **77** · 🆕
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **77**
 - [Senior Customer Support Engineer](https://haszno.com/hu/allasok/kulso/435415) – Australia · remote · **75**
 
 ## Cresta (2)
@@ -64,7 +60,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72** · 🆕
+- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
 
 ## Elevenlabs (1)
 
@@ -132,12 +128,6 @@ Haszno Score: **73**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **73** · 🆕
 
-## Matillion (1)
-
-Haszno Score: **65**/100
-
-- [Enterprise Account Executive - Australia](https://haszno.com/hu/allasok/kulso/381075) – Australia · **65**
-
 ## Nash (2)
 
 Haszno Score: **74**/100
@@ -149,8 +139,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **75** · 🆕
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **75** · 🆕
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **75**
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **75**
 
 ## Socket (1)
 

@@ -1,11 +1,13 @@
 # Argentina – Argentína
 
-39 open jobs · 24 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+40 open jobs · 25 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – The Ward Law Group – Argentina · **75** · 🆕
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Halker Consulting – Argentina · **75** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Mindrift – Argentina · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Mindrift – Argentina · **77** · 🆕
 - [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Anyone AI – Argentina · **77** · 🆕
@@ -15,8 +17,6 @@
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – R/GA – Argentina · remote · **73** · 🆕
 - [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Elevenlabs – Argentina · remote · **82** · 🆕
 - [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – DHNN – Argentina · **70** · 🆕
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Kenny Habetz Injury Law – Argentina · **73** · 🆕
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – On City – Argentina · **75** · 🆕
 
 ## 3Y Health (5)
 
@@ -83,6 +83,12 @@ Haszno Score: **71**/100
 
 - [Lead Officiating Manager – Argentina (SAOT)](https://haszno.com/hu/allasok/kulso/389167) – Argentina · remote · **71**
 
+## Halker Consulting (1)
+
+Haszno Score: **75**/100
+
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **75** · 🆕
+
 ## Hopper (1)
 
 Haszno Score: **73**/100
@@ -93,7 +99,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73** · 🆕
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73**
 
 ## Mindrift (2)
 
@@ -123,7 +129,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75** · 🆕
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75**
 
 ## Particle41 (2)
 
@@ -140,9 +146,9 @@ Haszno Score: **73**/100
 
 ## Silver.dev (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **80**
+- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **75**
 - [Stardex - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/443383) – Argentina · remote · **77**
 
 ## Software Mind (1)
@@ -151,11 +157,11 @@ Haszno Score: **70**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **70**
 
-## Unilever (1)
+## The Ward Law Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Field Sales Supervisor\_Modern Trade](https://haszno.com/hu/allasok/kulso/381156) – Argentina · **70**
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **75** · 🆕
 
 ## Welo Global (3)
 

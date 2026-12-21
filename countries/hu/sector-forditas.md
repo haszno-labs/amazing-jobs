@@ -42,9 +42,9 @@ Haszno Score: **56**/100
 
 ## Lifted (an Upwork Company) (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **81**
+- [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **79**
 
 ## Lotte Infracell Hungary Kft. (1)
 

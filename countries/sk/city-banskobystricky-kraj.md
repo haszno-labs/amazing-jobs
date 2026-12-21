@@ -1,14 +1,26 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-19 open jobs · 8 companies · Haszno Score 72/100
+24 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Aduco, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Servisný technik junior - možnosť získať odborné oprávnenia napr. §21 (m/ž)](https://haszno.com/hu/allasok/kulso/566487) – Banskobystrický kraj · **69**
 
 ## BENU / PHOENIX (1)
 
 Haszno Score: **76**/100
 
 - [Lietajúci Farmaceut/Lietajúca Farmaceutka (M/Ž) - Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/554357) – Banskobystrický kraj · **76**
+
+## INCAR, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **82**
 
 ## Lekárne Dr.Max (1)
 
@@ -35,7 +47,7 @@ Haszno Score: **71**/100
 - [Projektový/á manažér/ka](https://haszno.com/hu/allasok/kulso/543738) – Banskobystrický kraj · **67**
 - [Očný lekár/očná lekárka](https://haszno.com/hu/allasok/kulso/543302) – Banskobystrický kraj · **70**
 - [HR manažér/ka](https://haszno.com/hu/allasok/kulso/543300) – Banskobystrický kraj · **72**
-- [Elektrikár/ka - údržbár/ka výrobných zariadení](https://haszno.com/hu/allasok/kulso/542904) – Banskobystrický kraj · **74**
+- [Elektrikár/ka - údržbár/ka výrobných zariadení](https://haszno.com/hu/allasok/kulso/542904) – Banskobystrický kraj · **72**
 - [Vedúci/vedúca oddelenia analytickej chémie](https://haszno.com/hu/allasok/kulso/542889) – Banskobystrický kraj · **74**
 - [Špecialista/špecialistka údržby](https://haszno.com/hu/allasok/kulso/542885) – Banskobystrický kraj · **74**
 
@@ -47,15 +59,28 @@ Haszno Score: **79**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **67**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **70**
 
 ## Persona Grata HR s.r.o. (1)
 
 Haszno Score: **82**/100
 
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/553753) – Banskobystrický kraj · **82**
+
+## Sociálna poisťovňa, ústredie (1)
+
+Haszno Score: **76**/100
+
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565408) – Banskobystrický kraj · **76**
+
+## TRIGON Consulting s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [CNC frézar M/Ž](https://haszno.com/hu/allasok/kulso/567316) – Banskobystrický kraj · **78**
+- [CNC sústružník / Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/567300) – Banskobystrický kraj · **78**
 
 ## WorldOffice RS s. r. o. (1)
 

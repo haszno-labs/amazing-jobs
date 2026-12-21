@@ -1,10 +1,10 @@
 # Székesfehérvár · Hungary – Magyarország
 
-62 open jobs · 42 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+62 open jobs · 42 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Fabian Kft. – Székesfehérvár · **78** · 🆕
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Raiffeisen Bank Zrt. – Székesfehérvár · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Mbh Bank Nyrt. – Székesfehérvár · **88** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Stx Horseboxes Kft. – Székesfehérvár · **78** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Pannonjob Kft. – Székesfehérvár · **88** · 🆕
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Rapko Door Kft. – Székesfehérvár · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -215,7 +214,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **85**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **85** · 🆕
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **85**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

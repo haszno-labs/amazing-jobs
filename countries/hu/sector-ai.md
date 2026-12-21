@@ -107,10 +107,10 @@ Haszno Score: **79**/100
 
 ## Snapsoft Informatikai és Szolgáltató Kft. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **77**
-- [Senior Product Owner (AI &amp; Agentic Automation)](https://haszno.com/hu/allasok/kulso/315999) – Hungary · **70**
+- [Senior Product Owner (AI &amp; Agentic Automation)](https://haszno.com/hu/allasok/kulso/315999) – Hungary · **67**
 - [Medior/Senior AI Engineer](https://haszno.com/hu/allasok/kulso/315994) – Hungary · **70**
 
 ## Sogelink Group (1)

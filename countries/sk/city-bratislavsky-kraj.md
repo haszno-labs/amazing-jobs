@@ -1,12 +1,8 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-38 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+49 open jobs · 33 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Projektant/-tka / Statik/-čka pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/541440) – Lugera &amp; Maklér spol.s r.o. – Bratislavský kraj · **76** · 🆕
 
 ## aKomfort Solutions s. r. o. (1)
 
@@ -20,11 +16,23 @@ Haszno Score: **69**/100
 
 - [Účtovník / Účtovníčka – flexibilná spolupráca](https://haszno.com/hu/allasok/kulso/557509) – Bratislavský kraj · **69**
 
+## Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) (1)
+
+Haszno Score: **60**/100
+
+- [Obchodník s vášňou pre predaj v HR riešeniach – Bratislava](https://haszno.com/hu/allasok/kulso/567152) – Bratislavský kraj · **60**
+
 ## Alpen Pharma SK, s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Medicínsky reprezentant / medicínska reprezentantka pre oblasť ortopédie](https://haszno.com/hu/allasok/kulso/554212) – Bratislavský kraj · **79**
+
+## ant s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Obchodný manažér/ka - stroje pre montáž potrubných systémov a energetických zariadení v Bratislave](https://haszno.com/hu/allasok/kulso/567233) – Bratislavský kraj · **80**
 
 ## ARRIVA (1)
 
@@ -40,15 +48,40 @@ Haszno Score: **67**/100
 
 ## BUSINESS ESSENTIALS spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Projektový manažér – elektrotechnika/bezpečnostné systémy](https://haszno.com/hu/allasok/kulso/547887) – Bratislavský kraj · **69**
+- [Projektový manažér – elektrotechnika/bezpečnostné systémy](https://haszno.com/hu/allasok/kulso/547887) – Bratislavský kraj · **72**
+
+## DEICHMANN-OBUV SK s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Asistent/ka predaja pre Bratislavu a okolie](https://haszno.com/hu/allasok/kulso/566113) – Bratislavský kraj · **72**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (1)
 
 Haszno Score: **80**/100
 
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **80**
+
+## Dopravný podnik Bratislava, akciová spoločnosť (1)
+
+Haszno Score: **62**/100
+
+- [Elektromontér trakčného vedenia (m/ž) - s náborovým príspevkom 2 000 €!](https://haszno.com/hu/allasok/kulso/565783) – Bratislavský kraj · **62**
+
+## ESCO Integra, s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [Servisný/á technik/-čka TZB](https://haszno.com/hu/allasok/kulso/566172) – Bratislavský kraj · **74**
+- [Senior projektový manažér (TZB, HVAC, energetické služby)](https://haszno.com/hu/allasok/kulso/566171) – Bratislavský kraj · **74**
+
+## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
+
+Haszno Score: **62**/100
+
+- [Operátor/ka kontaktného centra](https://haszno.com/hu/allasok/kulso/566017) – Bratislavský kraj · **62**
 
 ## Krúžky v škole o.z. (1)
 
@@ -72,9 +105,9 @@ Haszno Score: **72**/100
 - [Autoelektrikár/ka - automechanik/-čka BA a PO kraj](https://haszno.com/hu/allasok/kulso/544178) – Bratislavský kraj · **69**
 - [Hlavný/á stavbyvedúci/-ca / Senior Project Manager](https://haszno.com/hu/allasok/kulso/543928) – Bratislavský kraj · **71**
 - [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **71**
-- [Projektový manažér/manažérka stavebných projektov.](https://haszno.com/hu/allasok/kulso/543720) – Bratislavský kraj · **74**
+- [Projektový manažér/manažérka stavebných projektov.](https://haszno.com/hu/allasok/kulso/543720) – Bratislavský kraj · **71**
 - [Vedúci/Vedúca obchodnej skupiny CZ/SK](https://haszno.com/hu/allasok/kulso/542895) – Bratislavský kraj · **76**
-- [Senior Projektant/-tka / Statik/-čka pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/541440) – Bratislavský kraj · **76** · 🆕
+- [Senior Projektant/-tka / Statik/-čka pozemných stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/541440) – Bratislavský kraj · **76**
 
 ## Magistrát hlavného mesta SR Bratislavy (1)
 
@@ -104,6 +137,24 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [News Content Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/557518) – Bratislavský kraj · **70**
+
+## Národná transfúzna služba SR (1)
+
+Haszno Score: **72**/100
+
+- [Lekár/ka v Spracovateľskom centre Bratislava](https://haszno.com/hu/allasok/kulso/566281) – Bratislavský kraj · **72**
+
+## Noris Trans, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Vodič/Kurier, závoz výdajných miest a samoobslužných Z-boxov (Bernolákovo)](https://haszno.com/hu/allasok/kulso/565421) – Bratislavský kraj · **74**
+
+## O2 Slovakia, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **70**
 
 ## OMEGA Lekáreň (1)
 
@@ -136,6 +187,12 @@ Haszno Score: **79**/100
 - [Vedúci predajne (M/Ž) Terno Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/555468) – Bratislavský kraj · **79**
 - [Vedúci predajne (M/Ž) Terno (Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/555331) – Bratislavský kraj · **79**
 
+## VENDING, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obsluha predajných (kávových a snackových) automatov pre Bratislavu](https://haszno.com/hu/allasok/kulso/565792) – Bratislavský kraj · **79**
+
 ## XLSK nábytok, s.r.o (1)
 
 Haszno Score: **84**/100
@@ -144,9 +201,9 @@ Haszno Score: **84**/100
 
 ## YIT Slovakia a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Senior Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/557623) – Bratislavský kraj · **77**
+- [Senior Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/557623) – Bratislavský kraj · **80**
 
 ## Železnice Slovenskej republiky (1)
 

@@ -1,15 +1,13 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-176 open jobs · 79 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+176 open jobs · 79 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Éttermi munkatárs - Sopron Tesco](https://haszno.com/hu/allasok/kulso/546174) – Kfc – Sopron · **77** · 🆕
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Padthaiwokbar Kft. – Budapest · **81** · 🆕
-- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Sun Palace Fitness Kft. – Hungary · **73** · 🆕
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -233,9 +231,9 @@ Haszno Score: **83**/100
 
 ## HD Direkt Hungary Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Host/ Hostess/ Recepciós (Bp. XI.kerület)](https://haszno.com/hu/allasok/kulso/443586) – Hungary · **68**
+- [Host/ Hostess/ Recepciós (Bp. XI.kerület)](https://haszno.com/hu/allasok/kulso/443586) – Hungary · **66**
 
 ## Helita Idegenforgalmi és Szallodafenntarto Korlátolt Felelősségű (1)
 
@@ -269,7 +267,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **81**/100
 
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **81** · 🆕
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **81**
 
 ## Investrest Kft. (1)
 
@@ -522,9 +520,9 @@ Haszno Score: **73**/100
 
 ## Silhouette Consulting Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Rendezvényszervező munkatárs](https://haszno.com/hu/allasok/kulso/93675) – Budapest · **70**
+- [Rendezvényszervező munkatárs](https://haszno.com/hu/allasok/kulso/93675) – Budapest · **66**
 
 ## Stag Hotels Hungary Kft. (1)
 
@@ -536,7 +534,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **73** · 🆕
+- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **73**
 
 ## The St Regis Budapest Hotel (1)
 

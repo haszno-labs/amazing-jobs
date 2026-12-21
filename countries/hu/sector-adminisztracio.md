@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-310 open jobs · 207 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+308 open jobs · 206 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -144,15 +144,15 @@ Haszno Score: **67**/100
 
 ## Bio-Rad Laboratories, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **75**
+- [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **73**
 
 ## BKM Nonprofit Zrt (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Felvételező adminisztrátor](https://haszno.com/hu/allasok/kulso/468635) – Hungary · **70**
+- [Felvételező adminisztrátor](https://haszno.com/hu/allasok/kulso/468635) – Hungary · **68**
 
 ## BMW Group (1)
 
@@ -235,12 +235,6 @@ Haszno Score: **74**/100
 
 - [Specialized Talent Sourcer- German Speaking](https://haszno.com/hu/allasok/kulso/385788) – Hungary · remote · **74**
 - [Specialized Talent Administrator &amp; Coordinator with German](https://haszno.com/hu/allasok/kulso/53231) – Hungary · remote · **74**
-
-## Cielo Talent (1)
-
-Haszno Score: **60**/100
-
-- [Manufacturing Recruiter, Arabic and French/Spanish required](https://haszno.com/hu/allasok/kulso/379077) – Hungary · **60**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
@@ -734,9 +728,9 @@ Haszno Score: **72**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **79**
+- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **77**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -790,14 +784,13 @@ Haszno Score: **62**/100
 
 - [Toborzó munkatárs](https://haszno.com/hu/allasok/kulso/471147) – Hungary · **62**
 
-## Mind-Diák Iskolaszövetkezet (30)
+## Mind-Diák Iskolaszövetkezet (29)
 
 Haszno Score: **80**/100
 
 - [French speaking HR Trainee](https://haszno.com/hu/allasok/kulso/565137) – Budapest XIV. · **82**
 - [French Speaking HR Learning Solutions Trainee](https://haszno.com/hu/allasok/kulso/565135) – Budapest XIV. · **82**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/565133) – Budapest XII. kerület · **82**
-- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/565131) – Békéscsaba · **77**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **77**
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/564026) – Budapest · **77**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/564025) – Budapest XI. · **77**
@@ -805,8 +798,8 @@ Haszno Score: **80**/100
 - [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Budapest XIII. · **72**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **78**
 - [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/562058) – Budapest XIII. · **78**
-- [Adatrögzítő](https://haszno.com/hu/allasok/kulso/562054) – Budapest XIII. · **77**
-- [Recruitment Intern](https://haszno.com/hu/allasok/kulso/562052) – Budapest XI. · **84**
+- [Adatrögzítő](https://haszno.com/hu/allasok/kulso/562054) – Budapest XIII. · **75**
+- [Recruitment Intern](https://haszno.com/hu/allasok/kulso/562052) – Budapest XI. · **81**
 - [Műszaki adminisztrátor](https://haszno.com/hu/allasok/kulso/562045) – Budapest · **84**
 - [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **82**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **82**
@@ -1127,9 +1120,9 @@ Haszno Score: **63**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **65**
+- [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **63**
 
 ## Synlab Hungary Kft. (1)
 

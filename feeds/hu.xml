@@ -5,14 +5,30 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-20T21:54:24.819Z</updated>
+  <updated>2026-12-21T01:32:08.721Z</updated>
+  <entry>
+    <title>Serial Life Quality Engineer – Faurecia</title>
+    <id>https://haszno.com/hu/allasok/kulso/567065</id>
+    <link href="https://haszno.com/hu/allasok/kulso/567065"/>
+    <published>2026-12-20T22:22:43.961Z</published>
+    <updated>2026-12-20T22:22:43.961Z</updated>
+    <summary>Pecs Metropolitan Area · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Manager - Digital Consulting (Life Sciences) – Veeva Systems</title>
+    <id>https://haszno.com/hu/allasok/kulso/566739</id>
+    <link href="https://haszno.com/hu/allasok/kulso/566739"/>
+    <published>2026-12-20T21:53:44.000Z</published>
+    <updated>2026-12-20T21:53:44.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>Procurement Manager - Indirect &amp; Operations (REMOTE, Other/Not Applicable, HU) – Leggett &amp; Platt</title>
-    <id>https://haszno.com/hu/allasok/kulso/551503</id>
-    <link href="https://haszno.com/hu/allasok/kulso/551503"/>
+    <id>https://haszno.com/hu/allasok/kulso/567849</id>
+    <link href="https://haszno.com/hu/allasok/kulso/567849"/>
     <published>2026-12-20T18:54:48.000Z</published>
     <updated>2026-12-20T18:54:48.000Z</updated>
-    <summary>Hungary · Haszno Score 70/100</summary>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Facilities Manager – Flex</title>
@@ -389,21 +405,5 @@
     <published>2026-12-20T10:40:09.000Z</published>
     <updated>2026-12-20T10:40:09.000Z</updated>
     <summary>Tormasliget · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Belföldi fuvarszervező – Persped Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/546317</id>
-    <link href="https://haszno.com/hu/allasok/kulso/546317"/>
-    <published>2026-12-20T10:35:08.000Z</published>
-    <updated>2026-12-20T10:35:08.000Z</updated>
-    <summary>Veszprém · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>HR generalista – Cellcomp Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/546301</id>
-    <link href="https://haszno.com/hu/allasok/kulso/546301"/>
-    <published>2026-12-20T10:20:10.000Z</published>
-    <updated>2026-12-20T10:20:10.000Z</updated>
-    <summary>Celldomolk · Haszno Score 81/100</summary>
   </entry>
 </feed>

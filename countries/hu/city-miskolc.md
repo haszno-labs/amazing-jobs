@@ -1,12 +1,8 @@
 # Miskolc · Hungary – Magyarország
 
-53 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+54 open jobs · 32 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Aranyablak Kft. – Miskolc · **81** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **81** · 🆕
+- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **81**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -77,9 +73,9 @@ Haszno Score: **53**/100
 
 ## Humán Centrum Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **84**
+- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **81**
 - [Gyógyszergyártó-csomagoló](https://haszno.com/hu/allasok/kulso/559994) – Miskolc · **81**
 
 ## Jasztej Kft. (1)
@@ -95,6 +91,12 @@ Haszno Score: **81**/100
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **86**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **84**
 - [Minőségellenőrzési mérnök](https://haszno.com/hu/allasok/kulso/72644) – Miskolc · **72**
+
+## Ketoil BT (1)
+
+Haszno Score: **79**/100
+
+- [Töltőállomás kezelő, shop eladó](https://haszno.com/hu/allasok/kulso/522978) – Miskolc · **79**
 
 ## Közszolgállás (1)
 
@@ -186,10 +188,10 @@ Haszno Score: **70**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **83**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434498) – Miskolc · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434498) – Miskolc · **76**
 
 ## Shinwa Magyarország Precizios Korlátolt Felelősségű Társaság (1)
 

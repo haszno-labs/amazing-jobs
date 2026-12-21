@@ -1,13 +1,8 @@
 # Kecskemét · Hungary – Magyarország
 
-47 open jobs · 33 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+47 open jobs · 33 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Shell Hungary Kereskedelmi Zrt. – Kecskemét · **83** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532423) – Shell Hungary Kereskedelmi Zrt. – Kecskemét · **83** · 🆕
 
 ## Abb Installacios Keszulekek Kft. (1)
 
@@ -80,9 +75,9 @@ Haszno Score: **78**/100
 
 ## Kecskemeti Szakkepzesi Centrum (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **76**
+- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **74**
 
 ## Kesz Ipari Technologiak Kft. (1)
 
@@ -171,8 +166,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532423) – Kecskemét · **83** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **83** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532423) – Kecskemét · **83**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **83**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 

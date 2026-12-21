@@ -194,9 +194,9 @@ Haszno Score: **79**/100
 
 ## Mkb Bank Nyrt (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **80**
+- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **78**
 
 ## Mnr Kft. (2)
 

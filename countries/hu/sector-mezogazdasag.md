@@ -48,9 +48,9 @@ Haszno Score: **75**/100
 
 ## Flex (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Kertgondnok](https://haszno.com/hu/allasok/kulso/471166) – Hungary · **74**
+- [Kertgondnok](https://haszno.com/hu/allasok/kulso/471166) – Hungary · **72**
 
 ## Fovarosi Vizmuvek Zrt. (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **75**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **71**
+- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **69**
 
 ## Szoza Plusz Kft. (1)
 

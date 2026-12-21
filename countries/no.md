@@ -1,14 +1,14 @@
 # Norway – Norvégia
 
-7 open jobs · 5 companies · Haszno Score 74/100
+7 open jobs · 5 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Cognite (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **74**
+- [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **69**
 
 ## Genius Sports (1)
 

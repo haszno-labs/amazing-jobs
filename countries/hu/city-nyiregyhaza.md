@@ -150,9 +150,9 @@ Haszno Score: **77**/100
 
 ## MVM Csoport (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **76**
+- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **74**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 

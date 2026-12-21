@@ -1,14 +1,12 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+18 open jobs · 15 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Mikro Roll Kft. – Szekszárd · **78** · 🆕
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Rapko Door Kft. – Szekszárd · **85** · 🆕
-- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Rapko Door Kft. – Szekszárd · **85** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -49,9 +47,9 @@ Haszno Score: **76**/100
 
 ## Lidl (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **71**
+- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **69**
 
 ## Magyar Allamkincstar (1)
 
@@ -88,8 +86,8 @@ Haszno Score: **85**/100
 
 Haszno Score: **85**/100
 
-- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **85** · 🆕
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **85** · 🆕
+- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **85**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **85**
 
 ## Samsonite Hungaria Kft. (1)
 

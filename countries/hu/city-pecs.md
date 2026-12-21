@@ -1,13 +1,8 @@
 # Pécs · Hungary – Magyarország
 
-42 open jobs · 35 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+42 open jobs · 35 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Si Energy Kereskedelmi és Szolgáltató Kft. – Pécs · **78** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Shell Hungary Kereskedelmi Zrt. – Pécs · **83** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -178,16 +173,16 @@ Haszno Score: **73**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **83** · 🆕
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434465) – Pécs · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **83**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434465) – Pécs · **76**
 
 ## Si Energy Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **78** · 🆕
+- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **78**
 
 ## Strauss Metal Kft. (1)
 

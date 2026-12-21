@@ -1,11 +1,13 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-12 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+15 open jobs · 12 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Mindrift – Slovakia · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Productive Playhouse – Slovakia · remote · **80** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
@@ -50,11 +52,19 @@ Haszno Score: **71**/100
 
 - [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **71**
 
-## Mindrift (1)
+## Mindrift (3)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Slovakia · remote · **78** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Slovakia · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/364161) – Slovakia · remote · **71**
+
+## Newport Group, a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Suplujúci Lektor/ka vzdelávacieho programu Pracovník/íčka automatizácie - pre Ružomberok, Považská Bystrica, Prešov, Nitra, Košice, Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567302) – Ružomberok · **72**
 
 ## Productive Playhouse (1)
 

@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-34 open jobs · 27 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+35 open jobs · 28 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – NVIDIA – Singapore · **77** · 🆕
 - [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – IO Tech Solutions Limited – Singapore · **78** · 🆕
 - [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – EY – Singapore · **74** · 🆕
 - [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Nethermind – Singapore · remote · **73** · 🆕
@@ -91,9 +92,9 @@ Haszno Score: **71**/100
 
 ## Higgsfield (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **74**
+- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **69**
 
 ## HubSpot (1)
 
@@ -131,6 +132,12 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **73** · 🆕
+
+## NVIDIA (1)
+
+Haszno Score: **77**/100
+
+- [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **77** · 🆕
 
 ## Pacific Environment (1)
 

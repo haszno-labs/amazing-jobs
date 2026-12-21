@@ -1,15 +1,8 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 16 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+29 open jobs · 16 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Integrity Maganklinika Kft. – Zalaegerszeg · **81** · 🆕
 
 ## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -39,10 +32,10 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **81** · 🆕
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **81** · 🆕
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **81** · 🆕
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **81** · 🆕
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **81**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **81**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **81**
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **81**
 
 ## Inter Cars Hungaria Kft. (1)
 

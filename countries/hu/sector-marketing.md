@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-169 open jobs · 123 companies · Haszno Score 74/100
+165 open jobs · 120 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -116,12 +116,6 @@ Haszno Score: **76**/100
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **79**
 - [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/2779) – Hungary · remote · **72**
 
-## CAST AI (1)
-
-Haszno Score: **65**/100
-
-- [Product Marketing Manager \| Kimchi AI Coding Platform\| EMEA](https://haszno.com/hu/allasok/kulso/379087) – Hungary · remote · **65**
-
 ## Cib Bank Zrt. (2)
 
 Haszno Score: **80**/100
@@ -149,11 +143,10 @@ Haszno Score: **78**/100
 
 - [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **78**
 
-## Danone Kft. (2)
+## Danone Kft. (1)
 
 Haszno Score: **70**/100
 
-- [Marketing Trainee (Milumil, Milupa)](https://haszno.com/hu/allasok/kulso/350827) – Hungary · **70**
 - [Medical Marketing &amp; Administrative Assistant](https://haszno.com/hu/allasok/kulso/178411) – Budapest · **70**
 
 ## Dare To Change Kft. (1)
@@ -201,9 +194,9 @@ Haszno Score: **63**/100
 
 ## Emerson (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Salesforce Marketing Cloud Administrator](https://haszno.com/hu/allasok/kulso/462751) – Hungary · **70**
+- [Salesforce Marketing Cloud Administrator](https://haszno.com/hu/allasok/kulso/462751) – Hungary · **68**
 
 ## Enloyd Kft. (1)
 
@@ -271,10 +264,10 @@ Haszno Score: **78**/100
 
 ## GoTo (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **74**
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **69**
+- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **67**
 
 ## Hamu és Gyemant Kft. (1)
 
@@ -302,9 +295,9 @@ Haszno Score: **75**/100
 
 ## Humán Centrum Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Retail Marketing Asszisztens](https://haszno.com/hu/allasok/kulso/559965) – Budapest XI. · **84**
+- [Retail Marketing Asszisztens](https://haszno.com/hu/allasok/kulso/559965) – Budapest XI. · **81**
 
 ## Hungaropharma Zrt. (1)
 
@@ -323,12 +316,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Senior Interior Designer -Senior Belsőépítész Tervező](https://haszno.com/hu/allasok/kulso/218752) – Budapest · **75**
-
-## Janus Henderson Investors (1)
-
-Haszno Score: **67**/100
-
-- [Advertising/Social Media Production Designer](https://haszno.com/hu/allasok/kulso/379075) – Hungary · **67**
 
 ## Job Force Iskolaszövetkezet (1)
 
@@ -360,12 +347,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **78**
-
-## Kimchi (1)
-
-Haszno Score: **65**/100
-
-- [Product Marketing Manager \| Kimchi AI Coding Platform\| EMEA](https://haszno.com/hu/allasok/kulso/379088) – Hungary · remote · **65**
 
 ## LastPass (1)
 
@@ -475,7 +456,7 @@ Haszno Score: **85**/100
 Haszno Score: **84**/100
 
 - [Diákmunka - Communications &amp; Brand Operations Intern](https://haszno.com/hu/allasok/kulso/515923) – Budapest · **85**
-- [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **90**
+- [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **85**
 - [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **84**
 - [Diákmunka - Marketing gyakornok](https://haszno.com/hu/allasok/kulso/400919) – Gyál · **78**
 - [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **86**
@@ -717,9 +698,9 @@ Haszno Score: **72**/100
 
 ## Tresorit (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **68**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **66**
 
 ## Ttc Magyarországi Kozvetlen Kereskedelmi Kepviselet (1)
 

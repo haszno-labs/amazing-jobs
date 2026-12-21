@@ -1,12 +1,8 @@
 # Martin · Slovakia – Szlovákia
 
-16 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+21 open jobs · 18 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Lidl Slovenská republika, s.r.o. – Martin · **72** · 🆕
 
 ## BENU / PHOENIX (1)
 
@@ -20,6 +16,12 @@ Haszno Score: **79**/100
 
 - [Čašníci/baristi](https://haszno.com/hu/allasok/kulso/544609) – Námestie Svetozára Hurbana Vajanského, Martin · **79**
 
+## Centrum sociálnych služieb Ľadoveň (1)
+
+Haszno Score: **69**/100
+
+- [Praktická sestra / Sestra](https://haszno.com/hu/allasok/kulso/566308) – J. Mazúra, Martin · **69**
+
 ## CORADO - SOAT, spol. s r.o. (1)
 
 Haszno Score: **67**/100
@@ -28,9 +30,9 @@ Haszno Score: **67**/100
 
 ## Daffer spol. s r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **71**
+- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **74**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
@@ -46,11 +48,17 @@ Haszno Score: **81**/100
 - [Výdajca/výdajkyňa stravy – kasárne Martin](https://haszno.com/hu/allasok/kulso/554512) – Martin · **82**
 - [Pracovník/pracovníčka na umývanie riadu](https://haszno.com/hu/allasok/kulso/554511) – Martin · **82**
 
+## J.M.MARTIN, spol. s r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Ekonomicko-administratívny pracovník](https://haszno.com/hu/allasok/kulso/566423) – Kollárova, Martin · **64**
+
 ## Lidl Slovenská republika, s.r.o. (1)
 
 Haszno Score: **72**/100
 
-- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **72** · 🆕
+- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **72**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -63,6 +71,13 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **75**
+
+## PROPLUSCO spol. s r. o. (2)
+
+Haszno Score: **73**/100
+
+- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/567292) – Martin · **74**
+- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **72**
 
 ## STAFF AG, a.s. (1)
 
@@ -87,6 +102,12 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
+
+## Wia Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **69**
 
 ## Zberné suroviny Žilina a.s. (1)
 

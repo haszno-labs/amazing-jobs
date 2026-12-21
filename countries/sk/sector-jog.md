@@ -1,8 +1,14 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-7 open jobs · 5 companies · Haszno Score 70/100
+9 open jobs · 7 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Alternex s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **66**
 
 ## ARVAL COMPETENCE CENTER (1)
 
@@ -35,3 +41,9 @@ Haszno Score: **70**/100
 
 - [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **72**
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **68**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
+
+Haszno Score: **80**/100
+
+- [Vedúci/Vedúca oddelenia Compliance a riadenia rizík pre VÚB Generali](https://haszno.com/hu/allasok/kulso/567206) – Bratislava · **80**

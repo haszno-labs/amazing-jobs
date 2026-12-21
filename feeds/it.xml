@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-20T20:56:53.710Z</updated>
+  <updated>2026-12-21T01:32:08.721Z</updated>
+  <entry>
+    <title>Data Engineer (Microsoft Fabric) – knowmad mood</title>
+    <id>https://haszno.com/hu/allasok/kulso/569154</id>
+    <link href="https://haszno.com/hu/allasok/kulso/569154"/>
+    <published>2026-12-20T22:31:05.000Z</published>
+    <updated>2026-12-20T22:31:05.000Z</updated>
+    <summary>Italy · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Cercasi Filologo per Lezioni di Greco e Letteratura Greca – LeTueLezioni</title>
+    <id>https://haszno.com/hu/allasok/kulso/569251</id>
+    <link href="https://haszno.com/hu/allasok/kulso/569251"/>
+    <published>2026-12-20T21:47:08.000Z</published>
+    <updated>2026-12-20T21:47:08.000Z</updated>
+    <summary>Italy · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Performance Marketing Specialist (12-month Contract) – ShopFully</title>
     <id>https://haszno.com/hu/allasok/kulso/537339</id>
@@ -315,8 +331,8 @@
     <id>https://haszno.com/hu/allasok/kulso/544308</id>
     <link href="https://haszno.com/hu/allasok/kulso/544308"/>
     <published>2026-12-19T00:00:00.000Z</published>
-    <updated>2026-12-19T00:00:00.000Z</updated>
-    <summary>Traversetolo (PR) · Haszno Score 57/100</summary>
+    <updated>2026-12-21T01:32:08.721Z</updated>
+    <summary>Traversetolo (PR) · Haszno Score 60/100</summary>
   </entry>
   <entry>
     <title>CARRELLISTA – Areajob Filiale di Viadana (MN)</title>
@@ -389,21 +405,5 @@
     <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-19T00:00:00.000Z</updated>
     <summary>Mornago (VA) · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>ADDETTO ALLA MANUTENZIONE STAMPI – Etjca SpA Bergamo</title>
-    <id>https://haszno.com/hu/allasok/kulso/544298</id>
-    <link href="https://haszno.com/hu/allasok/kulso/544298"/>
-    <published>2026-12-19T00:00:00.000Z</published>
-    <updated>2026-12-19T00:00:00.000Z</updated>
-    <summary>Bonate Sopra (BG) · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>MANUTENTORE ELETTROMECCANICO – Areajob Filiale di Firenze Sud</title>
-    <id>https://haszno.com/hu/allasok/kulso/544297</id>
-    <link href="https://haszno.com/hu/allasok/kulso/544297"/>
-    <published>2026-12-19T00:00:00.000Z</published>
-    <updated>2026-12-19T00:00:00.000Z</updated>
-    <summary>Bucine (AR) · Haszno Score 62/100</summary>
   </entry>
 </feed>

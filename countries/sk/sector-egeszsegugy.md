@@ -1,12 +1,8 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-32 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+42 open jobs · 38 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Sestra/Praktická sestra - asistent/ka na očnú ambulanciu](https://haszno.com/hu/allasok/kulso/560006) – Nemocnica BORY, a. s. – Bratislava · **74** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -21,11 +17,35 @@ Haszno Score: **82**/100
 - [Sestra (m/ž) - Neonatologické oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549857) – Zvolen · **82**
 - [Sestra dennej zmeny Interná JIS (m/ž)Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549531) – Kuzmányho nábrežie, Zvolen · **82**
 
+## B. Braun Medical s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **82**
+
+## Casa Dental, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zubný asistent / Sestra v stomatológii](https://haszno.com/hu/allasok/kulso/566117) – Hlavná 5, Košice · **69**
+
+## Centrum sociálnych služieb Ľadoveň (1)
+
+Haszno Score: **69**/100
+
+- [Praktická sestra / Sestra](https://haszno.com/hu/allasok/kulso/566308) – J. Mazúra, Martin · **69**
+
 ## CINRE s. r. o. (1)
 
 Haszno Score: **69**/100
 
 - [Sestra na arytmologickej ambulancii (m/ž)](https://haszno.com/hu/allasok/kulso/557144) – Cinre, Ivana Kadlečíka, Lamač · **69**
+
+## DENTAL MEDICARE s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Zubný asistent / sestra](https://haszno.com/hu/allasok/kulso/566297) – Poliklinika Mýtna, Mýtna, Bratislava · **67**
 
 ## Detský hospic PLAMIENOK n.o. (1)
 
@@ -44,6 +64,12 @@ Haszno Score: **74**/100
 Haszno Score: **79**/100
 
 - [Optometrista / Očný lekár - Skalica - Vysoké ohodnotenie, nástupný bonus a auto aj na súkromné účely!](https://haszno.com/hu/allasok/kulso/556490) – Skalica · **79**
+
+## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (1)
+
+Haszno Score: **72**/100
+
+- [Zdravotná sestra (Bc., Mgr., DiS.) – očná ambulancia DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/567266) – Povodská cesta, Dunajská Streda · **72**
 
 ## FMC - dialyzačné služby, s.r.o. (1)
 
@@ -81,6 +107,13 @@ Haszno Score: **74**/100
 
 - [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **74**
 
+## Mdent, s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Sestra / zdravotnícky asistent / zubný asistent](https://haszno.com/hu/allasok/kulso/566501) – Bratislava II · **82**
+- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/565661) – Jarabinková, Bratislava - Ružinov · **80**
+
 ## Mesto Senec - Mestský úrad (1)
 
 Haszno Score: **71**/100
@@ -99,12 +132,19 @@ Haszno Score: **71**/100
 
 - [Zdravotnícky pracovník / zdravotnícka pracovníčka v povolaní sestra](https://haszno.com/hu/allasok/kulso/552581) – Vyšné Hágy, Vysoké Tatry-Vyšné Hágy · **71**
 
-## Nemocnica BORY, a. s. (2)
+## Nemocnica BORY, a. s. (3)
 
 Haszno Score: **75**/100
 
+- [Sestra (bez špecializácie alebo špesialista/ka) na oddelenie ARO - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/565411) – Bratislava · **74**
 - [Praktická sestra - asistent/ka na oddelenia JZS - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/565027) – Bratislava · **76**
-- [Sestra/Praktická sestra - asistent/ka na očnú ambulanciu](https://haszno.com/hu/allasok/kulso/560006) – Bratislava · **74** · 🆕
+- [Sestra/Praktická sestra - asistent/ka na očnú ambulanciu](https://haszno.com/hu/allasok/kulso/560006) – Bratislava · **74**
+
+## PRAKTIKMED, spol. s r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Zdravotná sestra – moderná všeobecná ambulancia Bratislava (1600–2000 €, bez služieb)](https://haszno.com/hu/allasok/kulso/566344) – Bratislava · **67**
 
 ## Psychiatrická liečebňa Sučany (1)
 
@@ -153,6 +193,12 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Školský psychológ](https://haszno.com/hu/allasok/kulso/547896) – Stredná priemyselná škola dopravná, Kvačalova, Ružinov · **71**
+
+## Súkromná základná škola Felix Trnava (1)
+
+Haszno Score: **72**/100
+
+- [Školský psychológ/psychologička](https://haszno.com/hu/allasok/kulso/567283) – Súkromná základná škola FELIX, Zavarská, Trnava · **72**
 
 ## Unilabs Slovensko, s. r. o. (1)
 

@@ -1,10 +1,23 @@
 # Country not given – Ország nincs megadva
 
-8,377 open jobs · 4,203 companies · Haszno Score 72/100 · 🆕 98 new in 24 h
+8,357 open jobs · 4,207 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · [3](no-country-3.md) · **4**
+
+## Zexter (2)
+
+Haszno Score: **69**/100
+
+- [Lead Backend (Node.js/ Nest.js)](https://haszno.com/hu/allasok/kulso/481438) – Armenia · **70**
+- [Vice President of Software Engineering](https://haszno.com/hu/allasok/kulso/406522) – Armenia, Cyprus, Poland, Serbia · **68**
+
+## Zifo (1)
+
+Haszno Score: **65**/100
+
+- [Head - GMP Compliance Services](https://haszno.com/hu/allasok/kulso/464598) – United States · **65**
 
 ## Zigabyte (3)
 
@@ -73,7 +86,7 @@ Haszno Score: **76**/100
 - [Temporary Marketing Staff](https://haszno.com/hu/allasok/kulso/504940) – Japan · **80**
 - [Senior Systems Engineer - Monitoring](https://haszno.com/hu/allasok/kulso/443911) – United States · **75**
 - [Business Development Manager, Gov/Military (APAC)](https://haszno.com/hu/allasok/kulso/443900) – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **75**
-- [Territory Manager Public Safety - LATAM &amp; Caribbean](https://haszno.com/hu/allasok/kulso/431626) – Mexico, Panama · **75**
+- [Territory Manager Public Safety - LATAM &amp; Caribbean](https://haszno.com/hu/allasok/kulso/431626) – Mexico, Panama · **73**
 
 ## zollsoft GmbH (1)
 

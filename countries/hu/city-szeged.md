@@ -167,10 +167,10 @@ Haszno Score: **92**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **83**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434505) – Szeged · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434505) – Szeged · **76**
 
 ## Sherry Tavasz Kft. (1)
 

@@ -1,12 +1,8 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-34 open jobs · 24 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+43 open jobs · 32 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Manažér](https://haszno.com/hu/allasok/kulso/544602) – Margita Perátová – Bakossova 8, Banská Bystrica · **61** · 🆕
 
 ## Amberg Engineering Slovakia, s.r.o. (1)
 
@@ -34,17 +30,30 @@ Haszno Score: **70**/100
 - [Manažér / manažérka digitálnej transformácie – senior](https://haszno.com/hu/allasok/kulso/557277) – Banská Bystrica · **72**
 - [Odborný/á referent/ka oddelenia majetkovo-právneho usporiadania](https://haszno.com/hu/allasok/kulso/555484) – Banská Bystrica · **67**
 
+## Bistro.sk, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Kuriér pre Bistro.sk v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/566176) – Banská Bystrica · **74**
+
 ## COOP Jednota (1)
 
 Haszno Score: **64**/100
 
 - [Predavačka,pokladníčka COOP Jednota Krupina SD,Krivánska Banská Bystrica](https://haszno.com/hu/allasok/kulso/554199) – Banská Bystrica · **64**
 
+## EUROVIA SK, a.s. (2)
+
+Haszno Score: **75**/100
+
+- [Stavbyvedúci / CA](https://haszno.com/hu/allasok/kulso/566416) – Banská Bystrica, okres Banská Bystrica · **75**
+- [Výrobný prípravár / výrobná prípravárka](https://haszno.com/hu/allasok/kulso/566415) – Banská Bystrica · **75**
+
 ## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Pracovník zákazníckej podpory](https://haszno.com/hu/allasok/kulso/546363) – Banská Bystrica · **82**
+- [Pracovník zákazníckej podpory](https://haszno.com/hu/allasok/kulso/546363) – Banská Bystrica · **84**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -78,7 +87,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **61**/100
 
-- [Manažér](https://haszno.com/hu/allasok/kulso/544602) – Bakossova 8, Banská Bystrica · **61** · 🆕
+- [Manažér](https://haszno.com/hu/allasok/kulso/544602) – Bakossova 8, Banská Bystrica · **61**
 
 ## MOTOSHOP Žubor, s.r.o. (1)
 
@@ -119,6 +128,24 @@ Haszno Score: **64**/100
 - [Obchodný zástupca/obchodná zástupkyňa - Banská Bystrica](https://haszno.com/hu/allasok/kulso/564294) – Banská Bystrica · **64**
 - [Obchodný zástupca/obchodná zástupkyňa - Banská Bystrica](https://haszno.com/hu/allasok/kulso/554493) – Banská Bystrica · **64**
 
+## PAVIJAL s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Reštaurácia OLIVO prijme čašníka na TPP](https://haszno.com/hu/allasok/kulso/566316) – Námestie SNP, Banská Bystrica · **75**
+
+## Penta Bank, a. s. (1)
+
+Haszno Score: **80**/100
+
+- [Prémium bankár/ka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/566372) – Banská Bystrica · **80**
+
+## ROCO - SLOVAKIA, spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Nástrojár/nástrojárka](https://haszno.com/hu/allasok/kulso/566130) – Banská Bystrica · **71**
+
 ## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (1)
 
 Haszno Score: **73**/100
@@ -130,6 +157,18 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Pracovník/čka upratovacieho servisu](https://haszno.com/hu/allasok/kulso/553736) – Banská Bystrica · **80**
+
+## Slovenská inšpekcia životného prostredia (1)
+
+Haszno Score: **76**/100
+
+- [Štátny/á radca/radkyňa - inšpektor/ka životného prostredia v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/567222) – Banská Bystrica · **76**
+
+## SPEAK International School of Slovakia s. r. o. (1)
+
+Haszno Score: **75**/100
+
+- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **75**
 
 ## STAVIVO IBV, s.r.o. (1)
 
@@ -155,6 +194,12 @@ Haszno Score: **82**/100
 Haszno Score: **67**/100
 
 - [Účtovník/čka - naštartuj kariéru u nás!](https://haszno.com/hu/allasok/kulso/549147) – Hurbanova 14477/9a, Banská Bystrica · **67**
+
+## VÝVOJ Martin a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Technický asistent/ka vo výrobe](https://haszno.com/hu/allasok/kulso/566131) – Sládkovičova 29, Banská Bystrica · **77**
 
 ## XLSK nábytok, s.r.o (1)
 

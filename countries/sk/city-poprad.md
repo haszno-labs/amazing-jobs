@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-22 open jobs · 17 companies · Haszno Score 74/100
+30 open jobs · 22 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,15 @@ Haszno Score: **77**/100
 
 ## Decathlon SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **72**
+- [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **74**
+
+## Exact Forestall s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Pracovník/pracovníčka logistiky s VZV - 9€ / hodina](https://haszno.com/hu/allasok/kulso/566352) – Poprad · **78**
 
 ## GMT projekt, spol. s r.o. (1)
 
@@ -62,9 +68,9 @@ Haszno Score: **75**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **74**
+- [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **71**
 
 ## Lunys, s.r.o. (3)
 
@@ -80,12 +86,20 @@ Haszno Score: **74**/100
 
 - [Koordinátor/Koordinátorka zdravotnej starostlivosti](https://haszno.com/hu/allasok/kulso/556833) – Poprad · **74**
 
-## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
 Haszno Score: **64**/100
 
+- [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/567008) – Poprad · **64**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/562266) – Poprad · **64**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/555882) – Poprad · **64**
+
+## Penta Bank, a. s. (2)
+
+Haszno Score: **80**/100
+
+- [Prémium bankár/ka - Poprad](https://haszno.com/hu/allasok/kulso/566381) – Poprad · **80**
+- [Privátny bankár/ka \| Poprad](https://haszno.com/hu/allasok/kulso/566369) – Poprad · **80**
 
 ## Poprad East s.r.o. (1)
 
@@ -99,6 +113,19 @@ Haszno Score: **69**/100
 
 - [Vodič/cestár, vodička/cestárka](https://haszno.com/hu/allasok/kulso/547685) – Poprad · **69**
 
+## TATRAVAGÓNKA a.s. (2)
+
+Haszno Score: **82**/100
+
+- [Frézar horizontkár (M/Ž)](https://haszno.com/hu/allasok/kulso/566307) – Poprad · **82**
+- [Zváranie zváracím robotom - zvárač operátor (M/Ž)](https://haszno.com/hu/allasok/kulso/566306) – Poprad · **82**
+
+## TEDi Betriebs s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Poprad (Tatry Shopping Centre)](https://haszno.com/hu/allasok/kulso/565669) – Poprad · **82**
+
 ## TESCO STORES SR, a.s. (1)
 
 Haszno Score: **72**/100
@@ -107,6 +134,12 @@ Haszno Score: **72**/100
 
 ## VSE (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vodič - montér výstavby VN,NN (m/ž)](https://haszno.com/hu/allasok/kulso/555596) – Poprad · **67**
+- [Vodič - montér výstavby VN,NN (m/ž)](https://haszno.com/hu/allasok/kulso/555596) – Poprad · **69**
+
+## Zinc Euro, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Referent/referentka správy pohľadávok](https://haszno.com/hu/allasok/kulso/567315) – Karpatská 15, Poprad · **77**

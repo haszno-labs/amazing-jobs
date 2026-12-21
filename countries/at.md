@@ -1,32 +1,25 @@
 # Austria – Ausztria
 
-144 open jobs · 22 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
+147 open jobs · 23 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – MYFLEXBOX Austria GmbH – Austria · **83** · 🆕
 - [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Bjak – Austria · remote · **74** · 🆕
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Bjak – Austria · remote · **76** · 🆕
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Bjak – Austria · remote · **74** · 🆕
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Bjak – Austria · remote · **74** · 🆕
 - [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – ÖBB – Austria · **74** · 🆕
 - [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – ÖBB – Austria · **74** · 🆕
-- [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Erste Group – Austria · **74** · 🆕
-- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – A1 Telekom Austria – Austria · **72** · 🆕
-- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Red Bull GmbH – Austria · **86** · 🆕
-- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – ÖBB – Austria · **74** · 🆕
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – ÖBB – Austria · **74** · 🆕
-- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – ÖBB – Austria · **74** · 🆕
-- [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Erste Group – Austria · **76** · 🆕
-- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – ecosio – Austria · **80** · 🆕
 
 ## A1 Telekom Austria (2)
 
 Haszno Score: **73**/100
 
 - [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **74**
-- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **72** · 🆕
+- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **72**
 
 ## AMEOS (2)
 
@@ -60,7 +53,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **80** · 🆕
+- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **80**
 - [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **85**
 
 ## Erste Group (20)
@@ -85,8 +78,8 @@ Haszno Score: **75**/100
 - [Senior-Privatkundenbetreuer\:in](https://haszno.com/hu/allasok/kulso/544540) – Austria · **74**
 - [Reporting Engineer](https://haszno.com/hu/allasok/kulso/544539) – Austria · **74**
 - [Vorstandsassistenz Privatstiftung Kärntner Sparkasse](https://haszno.com/hu/allasok/kulso/544538) – Austria · **74**
-- [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Austria · **76** · 🆕
-- [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Austria · **74** · 🆕
+- [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Austria · **76**
+- [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Austria · **74**
 
 ## EverAI (1)
 
@@ -105,9 +98,9 @@ Haszno Score: **77**/100
 
 ## JOB 4U INTERNATIONAL s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **72**
+- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **68**
 
 ## Lindström, s.r.o. (1)
 
@@ -117,45 +110,53 @@ Haszno Score: **80**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Site Manager - Senior Project Manager / ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543542) – Rakúsko · **74**
-- [Stavbyvedúci-a / Construction Manager-ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543541) – Rakúsko · **74**
+- [Site Manager - Senior Project Manager / ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543542) – Rakúsko · **71**
+- [Stavbyvedúci-a / Construction Manager-ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543541) – Rakúsko · **71**
 
 ## MARKMONT, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/548561) – Rakúsko · **74**
+- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/548561) – Rakúsko · **77**
+
+## MYFLEXBOX Austria GmbH (1)
+
+Haszno Score: **83**/100
+
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **83** · 🆕
 
 ## ÖBB (15)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **74**
-- [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **74**
-- [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **74**
-- [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **74**
+- [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **72**
+- [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **72**
+- [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **72**
+- [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **72**
 - [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **74**
 - [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **74**
 - [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **74**
 - [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **74**
 - [Erfahrene\:r Liegenschafts- und Objektmanager\:in](https://haszno.com/hu/allasok/kulso/545893) – Austria · **74**
 - [Ausbilder\:in für den Lehrberuf Beruf Elektrotechnik -…](https://haszno.com/hu/allasok/kulso/545892) – Austria · **74**
-- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74** · 🆕
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **74** · 🆕
-- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **74** · 🆕
+- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74**
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **74**
+- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **74**
 - [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74** · 🆕
 - [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74** · 🆕
 
-## pi-jobs GmbH (4)
+## pi-jobs GmbH (6)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **78**
-- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565168) – Molln, Rakúsko · **78**
-- [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **80**
-- [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **80**
+- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565416) – Oberösterreich, Rakúsko · **80**
+- [Pracovník v drevovýrobe](https://haszno.com/hu/allasok/kulso/565286) – Landeck, Tirol, Landeck, Rakúsko · **82**
+- [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **80**
+- [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565168) – Molln, Rakúsko · **80**
+- [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **82**
+- [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **82**
 
 ## Red Bull GmbH (8)
 
@@ -168,7 +169,7 @@ Haszno Score: **83**/100
 - [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **82**
 - [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **82**
 - [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **84**
-- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86** · 🆕
+- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86**
 
 ## SPAR Österreich (51)
 
