@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-321 open jobs · 203 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+322 open jobs · 203 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1171,10 +1171,11 @@ Haszno Score: **73**/100
 
 - [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **73**
 
-## TESCO STORES SR, a.s. (2)
+## TESCO STORES SR, a.s. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/588092) – Budapest · **67**
 - [CZ/SK Speaking Finance Associate (fixed-term 6 months)](https://haszno.com/hu/allasok/kulso/574598) – Budapest · **70**
 - [Czech or Slovak Speaking Accounts Receivable Lead](https://haszno.com/hu/allasok/kulso/557054) – Budapest · **72**
 
@@ -1259,9 +1260,9 @@ Haszno Score: **75**/100
 
 ## Veeva Systems (3)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **85**
+- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **83**
 - [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **83**
 - [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **83**
 

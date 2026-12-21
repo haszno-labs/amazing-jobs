@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-5,286 open jobs · 1,559 companies · Haszno Score 77/100 · 🆕 3,300 new in 24 h
+5,287 open jobs · 1,560 companies · Haszno Score 77/100 · 🆕 3,294 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -870,7 +870,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [VI SÖKER ORDNINGSVAKTER](https://haszno.com/hu/allasok/kulso/540899) – Stockholm · **75** · 🆕
+- [VI SÖKER ORDNINGSVAKTER](https://haszno.com/hu/allasok/kulso/540899) – Stockholm · **75**
 
 ## Orsa kommun (1)
 
@@ -3011,6 +3011,12 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Bingovärd](https://haszno.com/hu/allasok/kulso/540906) – Lund · **77**
+
+## Skanska SK a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Majsterka/Majster - Švédsko](https://haszno.com/hu/allasok/kulso/588068) – Švédsko · **77**
 
 ## Skaraborgs Kommunalförbund (1)
 

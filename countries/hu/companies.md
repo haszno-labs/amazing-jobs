@@ -2423,7 +2423,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74** · 🆕
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74**
 - [Senior Transfer Pricing Advisor](https://haszno.com/hu/allasok/kulso/523510) – Hungary · **74**
 - [Senior Assistant / Assistant Manager, Audit &amp; Assurance Insurance](https://haszno.com/hu/allasok/kulso/507725) – Hungary · **75**
 - [Senior Consultant, Banking Technology](https://haszno.com/hu/allasok/kulso/507724) – Hungary · **75**
@@ -2834,6 +2834,12 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Környezetvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/332696) – Százhalombatta · **75**
+
+## DUNEA, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/ka vedenia a koordinátor/ka manažmentu](https://haszno.com/hu/allasok/kulso/587880) – Maďarsko · **77**
 
 ## Duvenbeck Immo Kft. (3)
 
@@ -3970,11 +3976,11 @@ Haszno Score: **73**/100
 
 ## Fresh Corner Restaurants Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **79**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **81**
-- [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Mosonmagyaróvár · **81**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **79**
+- [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Mosonmagyaróvár · **79**
 
 ## Fressnapf Deutschland (3)
 
@@ -4955,10 +4961,12 @@ Haszno Score: **70**/100
 
 - [LEAN mérnök](https://haszno.com/hu/allasok/kulso/129062) – Székesfehérvár · **70**
 
-## HSP Group (2)
+## HSP Group (4)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
+- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **82**
+- [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – Hungary - Remote · **90**
 - [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/274059) – Hungary · remote · **77**
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/192431) – Hungary · remote · **73**
 
@@ -5334,10 +5342,10 @@ Haszno Score: **81**/100
 
 ## intellect (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Behavioural Health Coach (Hungary)](https://haszno.com/hu/allasok/kulso/334894) – Hungary · remote · **81**
-- [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **81**
+- [Behavioural Health Coach (Hungary)](https://haszno.com/hu/allasok/kulso/334894) – Hungary · remote · **78**
+- [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **78**
 
 ## Intellifactory Fejleszto és Szolgáltató Kft. (1)
 
@@ -7143,7 +7151,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Budapest · **83** · 🆕
+- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Budapest · **83**
 - [Adat- és üzleti elemzési szakértő](https://haszno.com/hu/allasok/kulso/434419) – Budapest · **81**
 
 ## MAVIR ZRt. (3)
@@ -7802,13 +7810,14 @@ Haszno Score: **77**/100
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **76**
 - [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475868) – Budapest · **76**
 
-## Mol Group (3)
+## Mol Group (4)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **76** · 🆕
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Hungary · **69**
-- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **67**
-- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **67**
+- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **65**
+- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **65**
 
 ## Mol It Digital Gbs Kft. (1)
 

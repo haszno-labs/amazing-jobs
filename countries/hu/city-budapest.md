@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,074 open jobs · 525 companies · Haszno Score 79/100 · 🆕 39 new in 24 h
+1,076 open jobs · 526 companies · Haszno Score 79/100 · 🆕 39 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,6 +22,7 @@
 - [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Magyar Posta Zrt. – Budapest · **85** · 🆕
 - [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Bardi Auto Zrt. – Budapest · **88** · 🆕
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Hotel Garam Kft. – Budapest · **78** · 🆕
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Mol Group – Budapest · **76** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/585797) – BT Group – Budapest · **82** · 🆕
 - [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – MailerLite – Budapest · remote · **85** · 🆕
 - [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Bosch – Budapest · **84** · 🆕
@@ -44,7 +45,6 @@
 - [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/572102) – Kfc – Budapest · **77** · 🆕
 - [Éttermi munkatárs - Savoya Park](https://haszno.com/hu/allasok/kulso/572101) – Kfc – Budapest · **77** · 🆕
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/572103) – Kfc – Budapest · **77** · 🆕
-- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Mav Zrt. – Budapest · **83** · 🆕
 
 ## ABBYY (20)
 
@@ -2308,7 +2308,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Budapest · **83** · 🆕
+- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Budapest · **83**
 - [Adat- és üzleti elemzési szakértő](https://haszno.com/hu/allasok/kulso/434419) – Budapest · **81**
 
 ## MAVIR ZRt. (3)
@@ -2434,6 +2434,12 @@ Haszno Score: **76**/100
 - [Vevő folyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475870) – Budapest · **76**
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **76**
 - [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475868) – Budapest · **76**
+
+## Mol Group (1)
+
+Haszno Score: **76**/100
+
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **76** · 🆕
 
 ## Mol It Digital Gbs Kft. (1)
 
@@ -3362,10 +3368,11 @@ Haszno Score: **76**/100
 
 - [Buying Associate](https://haszno.com/hu/allasok/kulso/459083) – Budapest · **76**
 
-## TESCO STORES SR, a.s. (4)
+## TESCO STORES SR, a.s. (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/588092) – Budapest · **67**
 - [Buying Operations Specialist](https://haszno.com/hu/allasok/kulso/582294) – Budapest · **67**
 - [Czech or Slovak Speaking People Admin Associate](https://haszno.com/hu/allasok/kulso/576615) – Budapest · **70**
 - [CZ/SK Speaking Finance Associate (fixed-term 6 months)](https://haszno.com/hu/allasok/kulso/574598) – Budapest · **70**

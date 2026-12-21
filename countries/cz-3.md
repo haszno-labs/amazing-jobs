@@ -1,10 +1,16 @@
 # Czechia – Csehország
 
-6,968 open jobs · 4,077 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
+6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## SK Stavební, spol. s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Pracovníci povrchového čištění budov](https://haszno.com/hu/allasok/kulso/561631) – Mladá Boleslav · **62**
 
 ## SKALIČAN a.s. (1)
 
@@ -6103,9 +6109,9 @@ Haszno Score: **65**/100
 
 ## Zipser Balcanica (1)
 
-Haszno Score: **56**/100
+Haszno Score: **59**/100
 
-- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/548566) – Sky Park Bratislava, Čulenova, Staré Mesto · **56**
+- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/548566) – Sky Park Bratislava, Čulenova, Staré Mesto · **59**
 
 ## ZJP, s.r.o. (1)
 

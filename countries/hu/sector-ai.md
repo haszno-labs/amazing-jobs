@@ -1,12 +1,8 @@
 # AI – MI · Hungary – Magyarország
 
-33 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+33 open jobs · 24 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Deloitte AG – Hungary · **74** · 🆕
 
 ## Bamboo Works (1)
 
@@ -43,7 +39,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **74**/100
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74** · 🆕
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74**
 
 ## Diligent Governance Hungary Kft. (1)
 
@@ -151,12 +147,12 @@ Haszno Score: **71**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/324209) – Hungary · remote · **83**
+- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/324209) – Hungary · remote · **80**
 
 ## Welo Global (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **83**
+- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **81**

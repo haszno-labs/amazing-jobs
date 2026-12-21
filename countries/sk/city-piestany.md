@@ -1,13 +1,14 @@
 # Piešťany · Slovakia – Szlovákia
 
-69 open jobs · 35 companies · Haszno Score 73/100
+74 open jobs · 37 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## A R A V E R a. s. (3)
+## A R A V E R a. s. (4)
 
 Haszno Score: **68**/100
 
+- [Predajca náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587857) – Žilinská cesta, Piešťany · **69**
 - [Vedúci predaja náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587193) – Žilinská cesta, Piešťany · **69**
 - [Autoklampiar - karosár (Škoda/Seat/VW)](https://haszno.com/hu/allasok/kulso/582368) – Žilinská cesta, Piešťany · **67**
 - [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **68**
@@ -26,13 +27,20 @@ Haszno Score: **70**/100
 - [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **72**
 - [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **72**
 
-## ARRIVA (3)
+## ARRIVA (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587852) – Piešťany · **66**
+- [Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587853) – Piešťany · **71**
+- [Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587852) – Piešťany · **71**
 - [SENIOR Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587122) – Piešťany · **73**
 - [SENIOR Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587118) – Piešťany · **73**
+
+## BILLA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný pracovník (ž/m) - Piešťany, Krajinská ul.](https://haszno.com/hu/allasok/kulso/588076) – Piešťany · **77**
 
 ## Bytový podnik Piešťany, s.r.o. (2)
 
@@ -132,6 +140,12 @@ Haszno Score: **74**/100
 Haszno Score: **67**/100
 
 - [Hľadáš brigádu pred Vianocami ? Mzda od 1100 Eur Balenie na e-shop v Piešťanoch ! Možné výplaty každý týždeň. S nástupom ihned'](https://haszno.com/hu/allasok/kulso/585657) – Piešťany · **67**
+
+## Národný ústav reumatických chorôb (1)
+
+Haszno Score: **66**/100
+
+- [Lekár/Lekárka FBLR a Lekár/Lekárka Reumatológ](https://haszno.com/hu/allasok/kulso/587870) – Piešťany · **66**
 
 ## Nemocnica Alexandra Wintera (10)
 
@@ -235,10 +249,11 @@ Haszno Score: **77**/100
 
 - [Krupiér/krupiérka - čašník/čašníčka - CÉZAR Piešťany](https://haszno.com/hu/allasok/kulso/552262) – Piešťany · **77**
 
-## TRANSFER \| Personálna agentúra (8)
+## TRANSFER \| Personálna agentúra (9)
 
 Haszno Score: **70**/100
 
+- [Práca na 3 zmeny v Piešťanoch v elektro výrobe, doprava z okolia zabezpečená, možnosť záloh !](https://haszno.com/hu/allasok/kulso/588479) – Piešťany · **67**
 - [Práca na 3 zmeny v Piešťanoch v elektro výrobe ! ! Doprava z okolia zabezpečená, možnosť záloh ! !](https://haszno.com/hu/allasok/kulso/585685) – Piešťany · **67**
 - [Pracuj vo Vrbovom a jedz za 0,50 €! Mzda 1 350 € + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/585619) – Piešťany · **69**
 - [Chceš stabilnú prácu a peniaze navyše? Operátor výroby – mzda 1 150 € + bonusy!](https://haszno.com/hu/allasok/kulso/585432) – Piešťany · **67**

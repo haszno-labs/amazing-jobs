@@ -1,6 +1,6 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-23 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+25 open jobs · 19 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,6 +66,12 @@ Haszno Score: **77**/100
 
 - [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **77**
 
+## Medicínske zariadenie Mlynská dolina s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Sestra v neštátnom ambulantnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/588449) – Poliklinika Mlynská dolina, Staré Grunty, Karlova Ves · **66**
+
 ## N I K É , spol. s r.o. (1)
 
 Haszno Score: **72**/100
@@ -115,3 +121,9 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Referent/referentka pre verejné obstarávanie – oddelenie správy majetku štátu a investícií ŠVPS SR.](https://haszno.com/hu/allasok/kulso/575440) – Štátna veterinárna a potravinová správa, Botanická, Karlova Ves · **69**
+
+## TURINI s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588398) – Riviéra, Karlova Ves · **64**

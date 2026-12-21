@@ -1,6 +1,6 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-19 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,6 +59,12 @@ Haszno Score: **82**/100
 
 - [Pracovník hotela – recepcia a obsluha reštaurácie (p1086)](https://haszno.com/hu/allasok/kulso/579229) – Vysoké Tatry · **82**
 
+## PK Trading, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Nová prevádzka hľadá nový personál. Hľadá sa Čašník/ čašníčka - aj brigádne](https://haszno.com/hu/allasok/kulso/588110) – Szentiványho, Štrbské Pleso, Vysoké Tatry · **64**
+
 ## Sanatórium Dr.Guhra n.o. Tatranská Polianka (2)
 
 Haszno Score: **69**/100
@@ -66,10 +72,12 @@ Haszno Score: **69**/100
 - [Kuchár/ Kuchárka](https://haszno.com/hu/allasok/kulso/575116) – Tatranská Polianka, Vysoké Tatry · **68**
 - [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/575113) – Tatranská Polianka, Vysoké Tatry · **70**
 
-## SOREA, spol. s r.o. (1)
+## SOREA, spol. s r.o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
+- [Pomocná sila v kuchyni m/ž hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588048) – Tatranská Lomnica, Vysoké Tatry · **69**
+- [Kuchár/kuchárka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588047) – Tatranská Lomnica, Vysoké Tatry · **69**
 - [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **74**
 
 ## Tatry mountain resorts, a.s. (2)

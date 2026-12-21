@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-38 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+40 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,15 @@ Haszno Score: **75**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **66**/100
+Haszno Score: **71**/100
 
-- [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **66**
+- [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **71**
+
+## CASINO RESPECT s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Dealer (ka) /Inšpektor (ka) živej hry v kasíne](https://haszno.com/hu/allasok/kulso/588396) – Topoľčany · **75**
 
 ## Člen koncernu AGROFERT (6)
 
@@ -118,10 +124,11 @@ Haszno Score: **79**/100
 - [Poradca/Poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555321) – Topoľčany · **78**
 - [Osobný poradca/poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555320) – Topoľčany · **80**
 
-## Welding, s.r.o. (2)
+## Welding, s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
+- [Zvárač kovov (m/ž), náborový príspevok 1500, EUR](https://haszno.com/hu/allasok/kulso/588347) – Topoľčany · **77**
 - [CNC obrábač kovov - horizontkár (m/ž), náborový príspevok 1500 €](https://haszno.com/hu/allasok/kulso/554645) – Pod Kalváriou 1278, Topoľčany · **82**
 - [CNC obrábač kovov - karusel, sústružník väčších priemerov, náborový príspevok 1500,- €](https://haszno.com/hu/allasok/kulso/554643) – Pod Kalváriou 8, Topoľčany · **82**
 

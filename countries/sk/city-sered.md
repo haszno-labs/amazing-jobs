@@ -1,6 +1,6 @@
 # Sereď · Slovakia – Szlovákia
 
-43 open jobs · 23 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+45 open jobs · 24 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -160,6 +160,13 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76** · 🆕
+
+## Wangjin Europe s. r. o. (2)
+
+Haszno Score: **67**/100
+
+- [Finančný manažér/finančná manažérka](https://haszno.com/hu/allasok/kulso/588246) – Sereď · **67**
+- [Manažér kvality/Manažérka kvality](https://haszno.com/hu/allasok/kulso/588245) – Sereď · **67**
 
 ## ZAPA beton a.s. (1)
 

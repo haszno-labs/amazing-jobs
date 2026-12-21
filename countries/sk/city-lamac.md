@@ -1,0 +1,55 @@
+# Lamač · Slovakia – Szlovákia
+
+15 open jobs · 7 companies · Haszno Score 74/100
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## CINRE s. r. o. (5)
+
+Haszno Score: **72**/100
+
+- [Sestra špecialista v anestéziológii a intenzívnej starostlivosti úsek kardioanestézy a kardiochirurgie (m/ž)](https://haszno.com/hu/allasok/kulso/588201) – Cinre, Ivana Kadlečíka, Lamač · **71**
+- [Sestra na Centrálnych operačných sálach (so špecializáciou aj bez špecializácie) (m/ž)](https://haszno.com/hu/allasok/kulso/588199) – Cinre, Ivana Kadlečíka, Lamač · **71**
+- [Sanitár na centrálnych operačných sálach (m/ž)](https://haszno.com/hu/allasok/kulso/588198) – Cinre, Ivana Kadlečíka, Lamač · **71**
+- [Sestra na oddelení arytmológie (so špecializáciou aj bez špecializácie) (m/ž)](https://haszno.com/hu/allasok/kulso/588197) – Cinre, Ivana Kadlečíka, Lamač · **71**
+- [Sestra na arytmologickej ambulancii (m/ž)](https://haszno.com/hu/allasok/kulso/557144) – Cinre, Ivana Kadlečíka, Lamač · **74**
+
+## EDO KIN group,s.r.o. (4)
+
+Haszno Score: **78**/100
+
+- [Predač/predavačka predajne MUMUSO](https://haszno.com/hu/allasok/kulso/576286) – Bory Mall, Lamač · **75**
+- [Pekár/Pekárka Pan Pan bezlepková pekáreň,](https://haszno.com/hu/allasok/kulso/575449) – Bory Mall, Lamač · **80**
+- [Pomocný Pekár/Pekárka Pan Pan](https://haszno.com/hu/allasok/kulso/574749) – Bory Mall, Lamač · **77**
+- [Pomocný Pekár/Pekárka Pan Pan](https://haszno.com/hu/allasok/kulso/554923) – Bory Mall, Lamač · **80**
+
+## good lunch s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Pomocný kuchár/ka a pracovník/čka výdaja jedál](https://haszno.com/hu/allasok/kulso/588107) – Divoká Kačka, Lamač · **72**
+
+## Lekárne Dr.Max (1)
+
+Haszno Score: **74**/100
+
+- [Farmaceut/ka - Bory, Bratislava](https://haszno.com/hu/allasok/kulso/576349) – Lamač · **74**
+
+## MICHELL, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC BORY MALL v Bratislave](https://haszno.com/hu/allasok/kulso/567192) – Bory Mall, Lamač · **80**
+
+## Súkromná základná škola s materskou školou Marie Montessori (1)
+
+Haszno Score: **69**/100
+
+- [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **69**
+
+## Todos s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **75**
+- [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **77**

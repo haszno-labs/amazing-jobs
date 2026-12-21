@@ -36,9 +36,9 @@ Haszno Score: **76**/100
 
 ## Formel D Slovakia s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Hľadáme skúseného vodiča VZV s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556694) – Bánovce nad Bebravou · **78**
+- [Hľadáme skúseného vodiča VZV s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556694) – Bánovce nad Bebravou · **80**
 
 ## HELLA (1)
 

@@ -1,6 +1,6 @@
 # Kechnec · Slovakia – Szlovákia
 
-31 open jobs · 9 companies · Haszno Score 74/100
+33 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,10 +47,11 @@ Haszno Score: **72**/100
 
 - [Pracovník/-čka technickej prípravy výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/585698) – Kechnec · **72**
 
-## Magna (13)
+## Magna (14)
 
 Haszno Score: **72**/100
 
+- [Inžinier kvality pre Dodávateľov](https://haszno.com/hu/allasok/kulso/588367) – Kechnec · **71**
 - [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **69**
 - [Tímlíder/tímlíderka vo výrobe elektro-komponentov pre automobilový priemysel - 12 hodinové zmeny (nepretržitá prevádzka)](https://haszno.com/hu/allasok/kulso/579216) – Kechnec · **72**
 - [Warranty Engineer - Inžinier/ka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/576372) – Kechnec · **71**
@@ -79,3 +80,9 @@ Haszno Score: **81**/100
 
 - [Hľadáme šikovných operátorov na testovanie výrobkov v Kechneci (P1049)](https://haszno.com/hu/allasok/kulso/567202) – Kechnec · **80**
 - [Hľadáme pickerov do skladu- Kechnec - (P1090)](https://haszno.com/hu/allasok/kulso/566269) – Kechnec · **82**
+
+## MC POWER, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vodič/ka vysokozdvižného vozíka \| Práca na TPP \| Mzda až 8,67€hod.](https://haszno.com/hu/allasok/kulso/588271) – Kechnec · **72**

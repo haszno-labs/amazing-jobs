@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-161 open jobs · 101 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+162 open jobs · 102 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,6 +69,12 @@ Haszno Score: **78**/100
 - [eCOA Coordinator](https://haszno.com/hu/allasok/kulso/455797) – Canada · remote · **80**
 - [Image Service Coordinator](https://haszno.com/hu/allasok/kulso/389267) – Canada · remote · **78**
 - [ServiceNow Platform Specialist](https://haszno.com/hu/allasok/kulso/389265) – Canada · remote · **76**
+
+## AltaGas Ltd. (1)
+
+Haszno Score: **79**/100
+
+- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **79**
 
 ## Altera Digital Health (2)
 

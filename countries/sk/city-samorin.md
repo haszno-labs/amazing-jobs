@@ -41,9 +41,9 @@ Haszno Score: **72**/100
 
 ## Domäsko s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Predavač/ka mäsa a mäsových výrobkov - Šamorín](https://haszno.com/hu/allasok/kulso/579430) – Šamorín · **74**
+- [Predavač/ka mäsa a mäsových výrobkov - Šamorín](https://haszno.com/hu/allasok/kulso/579430) – Šamorín · **76**
 
 ## DUE FRATELLI s.r.o. (1)
 

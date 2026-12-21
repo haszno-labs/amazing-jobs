@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-35 open jobs · 21 companies · Haszno Score 72/100
+37 open jobs · 23 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,6 +77,12 @@ Haszno Score: **71**/100
 - [Lekár/Lekárka bez špecializácie/Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/574758) – Spišská Nová Ves · **71**
 - [Vrátnik Informátor/Vrátnička Informátorka - Spišská Nová Nemocnica!](https://haszno.com/hu/allasok/kulso/566454) – Spišská Nová Ves · **69**
 
+## Pepco Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Brigáda pre študentov - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/588075) – Spišská Nová Ves · **79**
+
 ## Performia s. r. o. (1)
 
 Haszno Score: **76**/100
@@ -101,6 +107,12 @@ Haszno Score: **59**/100
 Haszno Score: **74**/100
 
 - [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/587825) – Spišská Nová Ves · **74**
+
+## SERIO s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Prípravár stavieb CZT/TZB](https://haszno.com/hu/allasok/kulso/588257) – Spišská Nová Ves · **75**
 
 ## SLOVNORMAL, s.r.o. (1)
 
@@ -134,9 +146,9 @@ Haszno Score: **67**/100
 
 ## Unilabs Slovensko, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **67**
+- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **69**
 
 ## VMD Consulting s.r.o. (1)
 

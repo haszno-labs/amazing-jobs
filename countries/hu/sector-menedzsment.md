@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-408 open jobs · 269 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+409 open jobs · 270 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -394,6 +394,12 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Kintlévőségkezelési specialista](https://haszno.com/hu/allasok/kulso/515979) – Budapest · **78**
+
+## DUNEA, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/ka vedenia a koordinátor/ka manažmentu](https://haszno.com/hu/allasok/kulso/587880) – Maďarsko · **77**
 
 ## Eatrend Kft. (2)
 
@@ -1110,9 +1116,9 @@ Haszno Score: **76**/100
 
 ## Mol Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **67**
+- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **65**
 
 ## Mol Nyrt. (2)
 

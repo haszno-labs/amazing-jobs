@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-47 open jobs · 37 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+51 open jobs · 39 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,6 +59,14 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **76**
+
+## FAMIS PRO, s.r.o. (3)
+
+Haszno Score: **73**/100
+
+- [Sústružník - CNC sústruh / Sústružníčka - CNC sústruh](https://haszno.com/hu/allasok/kulso/588169) – Langsfeldova 1, Martin · **73**
+- [Horizontkár / Horizonkárka](https://haszno.com/hu/allasok/kulso/588146) – Langsfeldova 1, Martin · **73**
+- [CNC obrábač, frézar/ CNC obrábačka, frézarka](https://haszno.com/hu/allasok/kulso/588140) – Langsfeldova 1, Martin · **73**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
@@ -201,6 +209,12 @@ Haszno Score: **66**/100
 Haszno Score: **65**/100
 
 - [Pomocná účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/582207) – Martin · **65**
+
+## Veselá veda Slovensko o.z. (1)
+
+Haszno Score: **69**/100
+
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
 
 ## Via sano, s. r. o. (1)
 

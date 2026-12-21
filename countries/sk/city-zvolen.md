@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-71 open jobs · 40 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+75 open jobs · 41 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,10 +73,11 @@ Haszno Score: **72**/100
 
 - [Špeditér/špeditérka](https://haszno.com/hu/allasok/kulso/585606) – Zvolen · **72**
 
-## BILLA s.r.o. (2)
+## BILLA s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Špecialista oddelenia (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/588111) – Zvolen · **77**
 - [Brigádnik (m/ž) - Zvolen - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/582332) – Zvolen · **77**
 - [Obchodný pracovník (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/565786) – Zvolen - Delvita, Nám. SNP, Zvolen · **82**
 
@@ -120,16 +121,17 @@ Haszno Score: **72**/100
 
 ## KRONOSPAN, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Pracovník / Pracovníčka požiarnej ochrany](https://haszno.com/hu/allasok/kulso/582514) – Zvolen · **77**
-- [Sales Representative pre slovenský trh (m, ž)](https://haszno.com/hu/allasok/kulso/549858) – Zvolen · **82**
-- [Staň sa súčasťou nášho tímu ako Video &amp; Design Creator!](https://haszno.com/hu/allasok/kulso/549540) – Zvolen · **80**
+- [Pracovník / Pracovníčka požiarnej ochrany](https://haszno.com/hu/allasok/kulso/582514) – Zvolen · **79**
+- [Sales Representative pre slovenský trh (m, ž)](https://haszno.com/hu/allasok/kulso/549858) – Zvolen · **84**
+- [Staň sa súčasťou nášho tímu ako Video &amp; Design Creator!](https://haszno.com/hu/allasok/kulso/549540) – Zvolen · **82**
 
-## Lekárne Dr.Max (1)
+## Lekárne Dr.Max (2)
 
 Haszno Score: **71**/100
 
+- [Farmaceutický/á laborant/ka - Zvolen](https://haszno.com/hu/allasok/kulso/588381) – Zvolen · **71**
 - [Farmaceut/ka - Zvolen](https://haszno.com/hu/allasok/kulso/565417) – Zvolen · **71**
 
 ## Lidl Slovenská republika, s.r.o. (1)
@@ -226,9 +228,15 @@ Haszno Score: **79**/100
 
 ## SERVIS s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Pracovník/čka upratovacieho servisu](https://haszno.com/hu/allasok/kulso/576728) – Zvolen · **78**
+- [Pracovník/čka upratovacieho servisu](https://haszno.com/hu/allasok/kulso/576728) – Zvolen · **80**
+
+## SLOSO SERVIS s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Referentka/asistentka obsluhy a príjmu - auto pneu centrum](https://haszno.com/hu/allasok/kulso/588254) – Zvolen · **74**
 
 ## SpedDKa s.r.o. (1)
 
@@ -273,9 +281,10 @@ Haszno Score: **63**/100
 
 - [Zubný lekár](https://haszno.com/hu/allasok/kulso/567151) – Zvolen · **63**
 
-## Zvolenská mliekareň s.r.o. (2)
+## Zvolenská mliekareň s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Operátor/operátorka fermentácie ( ovládanie práce na PC je nutnosťou)](https://haszno.com/hu/allasok/kulso/587925) – Zvolen · **77**
 - [Plánovač/ plánovačka výroby.](https://haszno.com/hu/allasok/kulso/585845) – Zvolen · **77**
 - [Laborantka/laborant](https://haszno.com/hu/allasok/kulso/576845) – Zvolen · **80**

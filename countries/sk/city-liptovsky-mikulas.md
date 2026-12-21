@@ -1,6 +1,6 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-56 open jobs · 34 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+59 open jobs · 36 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,11 +104,18 @@ Haszno Score: **77**/100
 
 - [Recepčná/Recepčný](https://haszno.com/hu/allasok/kulso/579179) – Wellness Hotel\*\*\* Repiská, Liptovský Mikuláš · **77**
 
-## KOLODOM s. r. o. (1)
+## Hurricane Factory Tatralandia s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **66**/100
 
-- [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585640) – Liptovský Mikuláš · **62**
+- [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **66**
+
+## KOLODOM s. r. o. (2)
+
+Haszno Score: **66**/100
+
+- [Vedúci/vedúca výroby](https://haszno.com/hu/allasok/kulso/588443) – Liptovský Mikuláš · **67**
+- [Montážnik/Montážnička](https://haszno.com/hu/allasok/kulso/585640) – Liptovský Mikuláš · **65**
 
 ## Lekárne Dr.Max (1)
 
@@ -222,6 +229,12 @@ Haszno Score: **81**/100
 - [Staň sa súčasťou nášho tímu ako Recepčný/Recepčná v Demänová Rezort](https://haszno.com/hu/allasok/kulso/578340) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **84** · 🆕
 - [Chyžná / Chyžný v Demänová Rezort](https://haszno.com/hu/allasok/kulso/566430) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **79**
 - [Skladový/á pracovník/čka](https://haszno.com/hu/allasok/kulso/564279) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **80**
+
+## SlovTan Contract Tannery spol. s r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Operátor/ka kožiarskej výroby - Mokrá dielňa](https://haszno.com/hu/allasok/kulso/588062) – Liptovský Mikuláš · **62**
 
 ## SNICO, s.r.o. (2)
 

@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-339 open jobs · 227 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+340 open jobs · 227 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -504,10 +504,11 @@ Haszno Score: **81**/100
 
 - [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **81**
 
-## HSP Group (1)
+## HSP Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
+- [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – Hungary - Remote · **90**
 - [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/274059) – Hungary · remote · **77**
 
 ## Huawei Technologies Hungary Kft. (1)

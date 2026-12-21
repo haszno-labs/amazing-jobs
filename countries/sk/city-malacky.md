@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-52 open jobs · 32 companies · Haszno Score 73/100
+52 open jobs · 32 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,9 +45,9 @@ Haszno Score: **78**/100
 
 ## CASINO RESPECT s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Malacky](https://haszno.com/hu/allasok/kulso/549861) – Casino Respect Malacky, Pezinská 11, Malacky · **77**
+- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Malacky](https://haszno.com/hu/allasok/kulso/549861) – Casino Respect Malacky, Pezinská 11, Malacky · **80**
 
 ## ČSOB Finančná skupina (1)
 
@@ -168,9 +168,9 @@ Haszno Score: **71**/100
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Odborný konzultant/odborná konzultantka Malacky](https://haszno.com/hu/allasok/kulso/581864) – Malacky · **80**
+- [Odborný konzultant/odborná konzultantka Malacky](https://haszno.com/hu/allasok/kulso/581864) – Malacky · **82**
 
 ## Snop Automotive Malacky, a. s. (1)
 

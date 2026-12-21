@@ -1,6 +1,6 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-33 open jobs · 20 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+35 open jobs · 21 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,6 +31,12 @@ Haszno Score: **63**/100
 Haszno Score: **71**/100
 
 - [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **71**
+
+## EMPIRE SK s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Lektor/ka - nemecký, anglický, španielsky, taliansky alebo slovenský jazyk](https://haszno.com/hu/allasok/kulso/588429) – Empire, myhive Tower, Vajnorská, Bratislava · **66**
 
 ## FREEDU - centrum vzdelávania (1)
 
@@ -132,10 +138,11 @@ Haszno Score: **79**/100
 
 - [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **79** · 🆕
 
-## Veselá veda Slovensko o.z. (2)
+## Veselá veda Slovensko o.z. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
 - [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **69**
 - [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
 

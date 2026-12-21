@@ -1,10 +1,10 @@
 # Bulgaria – Bulgária
 
-1,469 open jobs · 505 companies · Haszno Score 59/100 · 🆕 41 new in 24 h
+1,469 open jobs · 505 companies · Haszno Score 59/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
 - [Сътрудник маркетинг и продажби на туристически пакети](https://haszno.com/hu/allasok/kulso/586405) – ТУЗАРИ 7 ЕООД – София · **59** · 🆕
 - [Детегледач/ка, кв. Лозенец](https://haszno.com/hu/allasok/kulso/586404) – АБЕЦЕ Комюникейшън ЕООД – София · **64** · 🆕
@@ -46,7 +46,6 @@
 - [CNC оператор / компютърна подготовка на проекти](https://haszno.com/hu/allasok/kulso/578174) – ФЕРАНО ЕООД – Несебър · **59** · 🆕
 - [Монтажник на метални конструкции – Пловдив](https://haszno.com/hu/allasok/kulso/578173) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Пловдив · **64** · 🆕
 - [Оператор на CNC машина – София](https://haszno.com/hu/allasok/kulso/578172) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **64** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -471,7 +470,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **77**/100
 
-- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **77** · 🆕
+- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **77**
 
 ## T AND S TRADING BULGARIA EOOD (1)
 

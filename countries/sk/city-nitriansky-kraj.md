@@ -1,6 +1,6 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-107 open jobs · 70 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+111 open jobs · 71 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,9 +50,9 @@ Haszno Score: **62**/100
 
 ## AVA-STAV s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Stavbyvedúci/stavbyvedúca](https://haszno.com/hu/allasok/kulso/582058) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **74**
+- [Stavbyvedúci/stavbyvedúca](https://haszno.com/hu/allasok/kulso/582058) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **76**
 
 ## AVANTRA s. r. o. (1)
 
@@ -85,10 +85,11 @@ Haszno Score: **67**/100
 
 - [Area Manager Pharma Zapadné Slovensko](https://haszno.com/hu/allasok/kulso/587120) – Bratislavský kraj, Trenčiansky kraj, Nitriansky kraj · **67**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Obchodný manažér pre Nitriansky kraj - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588231) – Nitriansky kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región juh (M/Ž)](https://haszno.com/hu/allasok/kulso/585161) – Nitriansky kraj · **69**
 - [Reprezentant ČSOB Poisťovne pre západné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578245) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **76** · 🆕
 - [Reprezentant ČSOB Poisťovne pre západné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/575389) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **74**
@@ -101,9 +102,9 @@ Haszno Score: **74**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **79**/100
 
-- [Junior stavbyvedúci/a (pozemné stavby)](https://haszno.com/hu/allasok/kulso/587828) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **74**
+- [Junior stavbyvedúci/a (pozemné stavby)](https://haszno.com/hu/allasok/kulso/587828) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **79**
 
 ## Detský Babylon (1)
 
@@ -174,6 +175,12 @@ Haszno Score: **78**/100
 
 - [Vodič/ka - pobočka Nitra](https://haszno.com/hu/allasok/kulso/547119) – Nitriansky kraj · **78**
 
+## GEMMA stavebná firma a.s. (1)
+
+Haszno Score: **70**/100
+
+- [Stavbyvedúci](https://haszno.com/hu/allasok/kulso/588032) – Nitriansky kraj · **70**
+
 ## GIB EnergyX Slovakia s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -228,10 +235,11 @@ Haszno Score: **80**/100
 
 - [Obchodný zástupca/zástupkyňa Retail (m/ž) špecialista moderný trh Trnavský, Nitriansky a juhozápad Trenč. kraja - zástup počas PN, materskej dovolenky](https://haszno.com/hu/allasok/kulso/574979) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **80**
 
-## Lekárne Dr.Max (1)
+## Lekárne Dr.Max (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Farmaceut/ka (Lietač/ka) - Nitra a okolie (Nitrianske Hrnčiarovce, Hlohovec, Sereď)](https://haszno.com/hu/allasok/kulso/587960) – Nitriansky kraj · **71**
 - [Farmaceut/ka (Lietač/ka) - Bánovce nad Bebravou - Topoľčany - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/582076) – Trenčiansky kraj, Nitriansky kraj · **74**
 
 ## Linde Material Handling Slovenská republika s.r.o. (1)
@@ -275,10 +283,11 @@ Haszno Score: **70**/100
 - [Vedúci/vedúca laboratória](https://haszno.com/hu/allasok/kulso/541449) – Nitriansky kraj · **74**
 - [Patentový inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/541447) – Nitriansky kraj · **72**
 
-## ManpowerGroup Slovensko s.r.o. (5)
+## ManpowerGroup Slovensko s.r.o. (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Senior špecialista vstrekovania plastov (globálna pozícia) (m/ž) 127534](https://haszno.com/hu/allasok/kulso/588402) – Nitriansky kraj · **79**
 - [Quality engineer](https://haszno.com/hu/allasok/kulso/585571) – Nitriansky kraj · **79**
 - [Electrical Engineer / realizácia stavby](https://haszno.com/hu/allasok/kulso/585549) – Nitriansky kraj · **79**
 - [Konštruktér (m/ž)](https://haszno.com/hu/allasok/kulso/585108) – Nitriansky kraj · **79**

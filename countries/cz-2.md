@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-6,968 open jobs · 4,077 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
+6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2960,6 +2960,12 @@ Haszno Score: **65**/100
 Haszno Score: **54**/100
 
 - [Montážní dělníci výrobků z kovů](https://haszno.com/hu/allasok/kulso/561589) – České Velenice · **54**
+
+## MAGNA, občianske združenie (1)
+
+Haszno Score: **69**/100
+
+- [Operational Finance Technician](https://haszno.com/hu/allasok/kulso/588049) – Kolmá 8, Prague 9-Vysočany, Czechia · **69**
 
 ## Magnecoil s.r.o. (1)
 
@@ -10363,9 +10369,3 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Elektrikář - montážní dělník/ce](https://haszno.com/hu/allasok/kulso/559449) – Želechovice nad Dřevnicí · **68**
-
-## SK Stavební, spol. s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Pracovníci povrchového čištění budov](https://haszno.com/hu/allasok/kulso/561631) – Mladá Boleslav · **62**

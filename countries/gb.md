@@ -1,10 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-2,349 open jobs · 628 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
+2,349 open jobs · 628 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – Hawksworth – London Area, United Kingdom · remote · **75** · 🆕
 - [Founding AI Engineer - Python, LLM's, Model Fine-Tuning &amp; Evaluation \| DeepTech × Enterprise SaaS Start-up \| Circa £150k Base, 1-2% equity \| London, Hybrid (Flexible)](https://haszno.com/hu/allasok/kulso/583525) – Owen Thomas \| B Corp™ – London Area, United Kingdom · **79** · 🆕
@@ -37,8 +37,6 @@
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – Colibri Digital – United Kingdom · **73** · 🆕
 - [Head, Enterprise Payments - Gaming &amp; Betting (Location flexible - Global)](https://haszno.com/hu/allasok/kulso/551631) – Flutterwave – United Kingdom · **70** · 🆕
 - [Senior Strategy &amp; Customer Analyst](https://haszno.com/hu/allasok/kulso/551636) – Cash Access UK – United Kingdom · **70** · 🆕
-- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/551662) – Praktika – United Kingdom · **70** · 🆕
-- [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – Vitalograph – United Kingdom · **70** · 🆕
 
 ## 2i Recruit Ltd (1)
 
@@ -3719,7 +3717,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/551662) – United Kingdom · **70** · 🆕
+- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/551662) – United Kingdom · **70**
 
 ## Precept Recruit (2)
 
@@ -5244,7 +5242,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – United Kingdom · **70** · 🆕
+- [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – United Kingdom · **70**
 
 ## VOX Consultants (1)
 

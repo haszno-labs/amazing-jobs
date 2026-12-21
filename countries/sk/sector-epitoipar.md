@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-82 open jobs · 68 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+86 open jobs · 71 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,11 +71,23 @@ Haszno Score: **69**/100
 
 - [Automechanik / Servisný technik](https://haszno.com/hu/allasok/kulso/567181) – Bratislava · **69**
 
+## BDO, spol. s r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/588282) – Bratislava · **65**
+
 ## BENA-SERVIS, s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **77**
+
+## BENTELER Automotive SK s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Hľadáme zručného elektroúdržbára/ku do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/588412) – Priemyselná 5471 · **74**
 
 ## BK, a.s. (1)
 
@@ -100,6 +112,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Servisný technik - Komerčné Chladenie (BA/MT/PD/BB/PP/Orava)](https://haszno.com/hu/allasok/kulso/557382) – Dlhá 91, Mikova Ves, Nitra · **77**
+
+## Clamason Slovakia, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Elektroúdržbár/Elektroúdržbárka](https://haszno.com/hu/allasok/kulso/587928) – Rastislavova 12, Mlynárce, Nitra · **77**
 
 ## Danucem Slovensko a.s. (3)
 
@@ -167,10 +185,10 @@ Haszno Score: **82**/100
 
 ## GOLEM TECH,s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Servisný technik / elektrikár - internetové a telekomunikačné siete - ZnH okolie, BBkraj](https://haszno.com/hu/allasok/kulso/587837) – Banskobystrický kraj · **74**
-- [Servisný technik / elektrikár - internetové a telekomunikačné siete - Čadca a okolie, Žilinský kraj](https://haszno.com/hu/allasok/kulso/585826) – Žilinský kraj · **77**
+- [Servisný technik / elektrikár - internetové a telekomunikačné siete - ZnH okolie, BBkraj](https://haszno.com/hu/allasok/kulso/587837) – Banskobystrický kraj · **79**
+- [Servisný technik / elektrikár - internetové a telekomunikačné siete - Čadca a okolie, Žilinský kraj](https://haszno.com/hu/allasok/kulso/585826) – Žilinský kraj · **79**
 
 ## HaboLNG s. r. o. (1)
 
@@ -234,10 +252,11 @@ Haszno Score: **74**/100
 
 - [Servisný technik/technička tlačiarní a kopírok](https://haszno.com/hu/allasok/kulso/579254) – Bratislavský kraj · **74**
 
-## ManpowerGroup Slovensko s.r.o. (1)
+## ManpowerGroup Slovensko s.r.o. (2)
 
 Haszno Score: **80**/100
 
+- [Elektroúdržbár/ka vstrekolisov (s dopravou)](https://haszno.com/hu/allasok/kulso/588126) – Čab · **79**
 - [Servisný technik/Servisná technička (§22) \| Bratislava](https://haszno.com/hu/allasok/kulso/576605) – Bratislava · **80**
 
 ## Manuvia, a. s. (2)
@@ -315,9 +334,9 @@ Haszno Score: **84**/100
 
 ## PREFA invest, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Betonár/ka, operátor/ka výroby predpätých stropov](https://haszno.com/hu/allasok/kulso/587145) – PREFA invest, a.s., Podhradská cesta, Sučany-Sučany - juh · **72**
+- [Betonár/ka, operátor/ka výroby predpätých stropov](https://haszno.com/hu/allasok/kulso/587145) – PREFA invest, a.s., Podhradská cesta, Sučany-Sučany - juh · **75**
 
 ## RAVEN a. s. (1)
 

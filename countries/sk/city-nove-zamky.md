@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-41 open jobs · 33 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+42 open jobs · 34 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,6 +93,12 @@ Haszno Score: **69**/100
 Haszno Score: **79**/100
 
 - [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **79**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **77**
 
 ## MENSAJERO s. r. o. (1)
 

@@ -1,6 +1,6 @@
 # Lozorno · Slovakia – Szlovákia
 
-17 open jobs · 14 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+21 open jobs · 15 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,6 +19,13 @@ Haszno Score: **61**/100
 Haszno Score: **69**/100
 
 - [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
+
+## EF Logistic Services s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Junior disponent/ka logistiky. Staň sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/587903) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
+- [Hľadáme sales asistenta/tku so znalosťou Excelu!](https://haszno.com/hu/allasok/kulso/587872) – P3 Logistic Parks\: P3 Bratislava D2, Lozorno · **77**
 
 ## ELEKTRO - HARAMIA s.r.o. (1)
 
@@ -56,10 +63,12 @@ Haszno Score: **73**/100
 
 - [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
 
-## OPmobility (3)
+## OPmobility (5)
 
 Haszno Score: **72**/100
 
+- [Process Paint Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/587935) – Lozorno · **71**
+- [Junior Paint Process Engineer (Suitable for Graduates) (m/ž)](https://haszno.com/hu/allasok/kulso/587924) – Lozorno · **73**
 - [Vedúci / vedúca skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/585424) – Lozorno · **69**
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585418) – Plastic Omnium Auto Exteriors, Lozorno · **71**
 - [Nástrojár - Toolshop technician M/Ž](https://haszno.com/hu/allasok/kulso/553573) – Lozorno · **76**

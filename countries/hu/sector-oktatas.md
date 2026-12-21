@@ -162,9 +162,9 @@ Haszno Score: **71**/100
 
 ## intellect (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Behavioural Health Coach (Hungary)](https://haszno.com/hu/allasok/kulso/334894) – Hungary · remote · **81**
+- [Behavioural Health Coach (Hungary)](https://haszno.com/hu/allasok/kulso/334894) – Hungary · remote · **78**
 
 ## International Testing Agency Sportfioktelepe (1)
 

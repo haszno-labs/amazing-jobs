@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-15 open jobs · 15 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+18 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,6 +38,18 @@ Haszno Score: **75**/100
 
 - [Predajný poradca/Predajná poradkyňa, skrátený pracovný pomer 20h týždenne, Galéria Lučenec](https://haszno.com/hu/allasok/kulso/582127) – Lučenec · **75**
 
+## I.K. Cafe s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Barman/ka Čašníčka od 1200€ v Kaviarni OC Galéria Lučenec](https://haszno.com/hu/allasok/kulso/587987) – Lučenec · **64**
+
+## JYSK s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Asistent/ka predaja v predajni JYSK Lučenec so zodpovednosťou za sklad 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588458) – Lučenec · **79**
+
 ## MERKURY SHOP s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -55,6 +67,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Čašníčka / Čašník \| TPP \| 7€h \| Moja Srdcovka Lučenec](https://haszno.com/hu/allasok/kulso/566342) – Lučenec · **69**
+
+## OMEGA Lekáreň (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **71**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 

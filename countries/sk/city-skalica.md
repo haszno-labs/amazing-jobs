@@ -1,6 +1,6 @@
 # Skalica · Slovakia – Szlovákia
 
-21 open jobs · 8 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+22 open jobs · 9 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,6 +32,12 @@ Haszno Score: **82**/100
 Haszno Score: **79**/100
 
 - [Optometrista / Očný lekár - Skalica - Vysoké ohodnotenie, nástupný bonus a auto aj na súkromné účely!](https://haszno.com/hu/allasok/kulso/556490) – Skalica · **79**
+
+## EKOLEKAREN s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Farmaceut/Farmaceutka - Skalica (Kaufland)](https://haszno.com/hu/allasok/kulso/588368) – Skalica · **67**
 
 ## LPP Slovakia, s.r.o. (1)
 

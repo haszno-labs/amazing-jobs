@@ -1,10 +1,10 @@
 # United States – Egyesült Államok
 
-2,170 open jobs · 1,003 companies · Haszno Score 74/100 · 🆕 362 new in 24 h
+2,172 open jobs · 1,004 companies · Haszno Score 74/100 · 🆕 349 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (362)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (349)
 
 - [Sr. Territory Manager-Eyecare](https://haszno.com/hu/allasok/kulso/582805) – AbbVie – United States · **77** · 🆕
 - [Solution Director](https://haszno.com/hu/allasok/kulso/582807) – SullivanCotter – United States · **70** · 🆕
@@ -46,7 +46,7 @@
 - [B2B Content Writer, Growth Marketing](https://haszno.com/hu/allasok/kulso/573395) – We Are Rosie – United States · **70** · 🆕
 - [Digital Business Systems Consulting Senior Associate - NetSuite Optimization](https://haszno.com/hu/allasok/kulso/573396) – Elliott Davis – United States · **73** · 🆕
 - [Sr Executive Partner](https://haszno.com/hu/allasok/kulso/573397) – Gartner – United States · **80** · 🆕
-- … 322 more, marked 🆕 in the company list (all parts)
+- … 309 more, marked 🆕 in the company list (all parts)
 
 ## 1mind (2)
 
@@ -357,7 +357,7 @@ Haszno Score: **85**/100
 Haszno Score: **82**/100
 
 - [Director, Integrated Campaign Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/573013) – United States · remote · **81** · 🆕
-- [Manager of Accounting](https://haszno.com/hu/allasok/kulso/551677) – United States · **80** · 🆕
+- [Manager of Accounting](https://haszno.com/hu/allasok/kulso/551677) – United States · **80**
 - [Account Director, Corporate (Energy and Industrials)](https://haszno.com/hu/allasok/kulso/551043) – United States · remote · **85**
 - [Digital Customer Success Manager, Corporate](https://haszno.com/hu/allasok/kulso/551037) – United States · remote · **81**
 - [Account Executive, Government &amp; Public Sector](https://haszno.com/hu/allasok/kulso/533470) – United States · remote · **81**
@@ -1491,7 +1491,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Workday Analyst](https://haszno.com/hu/allasok/kulso/551689) – United States · **70** · 🆕
+- [Workday Analyst](https://haszno.com/hu/allasok/kulso/551689) – United States · **70**
 
 ## Community Resources for Justice (1)
 
@@ -1734,7 +1734,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Network Operations Center (NOC) Analyst](https://haszno.com/hu/allasok/kulso/551674) – United States · **73** · 🆕
+- [Network Operations Center (NOC) Analyst](https://haszno.com/hu/allasok/kulso/551674) – United States · **73**
 - [Network Engineer](https://haszno.com/hu/allasok/kulso/533879) – United States · **73**
 
 ## Datadog (13)
@@ -1831,6 +1831,13 @@ Haszno Score: **76**/100
 
 - [Partnerships &amp; Alliances Manager](https://haszno.com/hu/allasok/kulso/573035) – United States · remote · **76** · 🆕
 - [Enterprise Account Executive, SaaS Sales -- Mountain and Pacific NW](https://haszno.com/hu/allasok/kulso/573031) – United States · remote · **76** · 🆕
+
+## Deloitte (2)
+
+Haszno Score: **78**/100
+
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **78**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **78**
 
 ## Demandbase, Inc. (2)
 
@@ -1939,7 +1946,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Associate Manager, Marketing Science, Organic Search &amp; AI Discovery](https://haszno.com/hu/allasok/kulso/551666) – United States · **73** · 🆕
+- [Associate Manager, Marketing Science, Organic Search &amp; AI Discovery](https://haszno.com/hu/allasok/kulso/551666) – United States · **73**
 - [Marketing Web Developer, Organic Search &amp; AI Discovery (Senior Associate)](https://haszno.com/hu/allasok/kulso/538013) – United States · **73**
 
 ## dormakaba (1)
@@ -2157,7 +2164,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Financial Customer Service Professional - March 2027 Start Date](https://haszno.com/hu/allasok/kulso/551671) – United States · **77** · 🆕
+- [Financial Customer Service Professional - March 2027 Start Date](https://haszno.com/hu/allasok/kulso/551671) – United States · **77**
 
 ## EnCharge AI (2)
 
@@ -2656,7 +2663,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/551670) – United States · **75** · 🆕
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/551670) – United States · **75**
 
 ## Gainwell Technologies (2)
 
@@ -3071,7 +3078,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Her Campus Wellness Editorial Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551672) – United States · **73** · 🆕
+- [Her Campus Wellness Editorial Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551672) – United States · **73**
 - [Social Media &amp; Content Creation Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551584) – United States · **73** · 🆕
 - [Multimedia Producer Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/538032) – United States · **73**
 - [Editorial Intern, Spoon University - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/533921) – United States · **73**
@@ -3337,7 +3344,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [National Account Manager - Sandwich &amp; Bakery](https://haszno.com/hu/allasok/kulso/551687) – United States · **70** · 🆕
+- [National Account Manager - Sandwich &amp; Bakery](https://haszno.com/hu/allasok/kulso/551687) – United States · **70**
 
 ## J. J. Keller &amp;\#038; Associates, Inc. (1)
 
@@ -3870,7 +3877,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [RevOps Systems Administrator](https://haszno.com/hu/allasok/kulso/551665) – United States · **75** · 🆕
+- [RevOps Systems Administrator](https://haszno.com/hu/allasok/kulso/551665) – United States · **75**
 - [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **75** · 🆕
 - [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **75** · 🆕
 
@@ -4535,7 +4542,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Associate Director, Data Partnerships - CVM/Renal](https://haszno.com/hu/allasok/kulso/551675) – United States · **73** · 🆕
+- [Associate Director, Data Partnerships - CVM/Renal](https://haszno.com/hu/allasok/kulso/551675) – United States · **73**
 
 ## NPR (National Public Radio) (2)
 
@@ -4675,7 +4682,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Payroll Tax Case Administrator](https://haszno.com/hu/allasok/kulso/551669) – United States · **70** · 🆕
+- [Payroll Tax Case Administrator](https://haszno.com/hu/allasok/kulso/551669) – United States · **70**
 
 ## OnSource (2)
 
@@ -5363,7 +5370,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Inventory Sales &amp; Value Recovery Manager (Remote - Midwest/Eastern US)](https://haszno.com/hu/allasok/kulso/551664) – United States · **70** · 🆕
+- [Inventory Sales &amp; Value Recovery Manager (Remote - Midwest/Eastern US)](https://haszno.com/hu/allasok/kulso/551664) – United States · **70**
 
 ## Recorded Future, Inc. (2)
 
@@ -5376,7 +5383,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **73**/100
 
-- [Associate Director, Regulatory Advisory (RID00268)](https://haszno.com/hu/allasok/kulso/551676) – United States · **73** · 🆕
+- [Associate Director, Regulatory Advisory (RID00268)](https://haszno.com/hu/allasok/kulso/551676) – United States · **73**
 - [Manager, Product Delivery (iTakeControl) - RID00274](https://haszno.com/hu/allasok/kulso/538019) – United States · **73**
 
 ## Reddit (5)

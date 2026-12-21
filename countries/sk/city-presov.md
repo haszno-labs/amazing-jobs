@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-117 open jobs · 69 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+128 open jobs · 76 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,11 +49,12 @@ Haszno Score: **77**/100
 - [Krajčírka](https://haszno.com/hu/allasok/kulso/579215) – Budovateľská 38, Prešov · **76**
 - [Pomocný pracovník v textilnej a odevnej výrobe](https://haszno.com/hu/allasok/kulso/565653) – Budovateľská 38, Prešov · **78**
 
-## ASKO - NÁBYTOK, spol. s r.o. (1)
+## ASKO - NÁBYTOK, spol. s r.o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
-- [Predajca plánovaných kuchýň (Prešov)](https://haszno.com/hu/allasok/kulso/575259) – Rusínska 15235/11, Prešov · **69**
+- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **67**
+- [Predajca plánovaných kuchýň (Prešov)](https://haszno.com/hu/allasok/kulso/575259) – Rusínska 15235/11, Prešov · **72**
 
 ## ATALIAN SK s. r. o. (1)
 
@@ -94,9 +95,9 @@ Haszno Score: **82**/100
 
 ## cafe de france s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Barman - Barmanka / Čašník - Čašníčka](https://haszno.com/hu/allasok/kulso/566495) – Námestie legionárov, Prešov · **67**
+- [Barman - Barmanka / Čašník - Čašníčka](https://haszno.com/hu/allasok/kulso/566495) – Námestie legionárov, Prešov · **70**
 
 ## CALZEDONIA SLOVAK s.r.o. (1)
 
@@ -185,6 +186,12 @@ Haszno Score: **77**/100
 - [Skladník/Skladníčka - Vodič/Vodička VZV](https://haszno.com/hu/allasok/kulso/585662) – Prešov · **77**
 - [HR Generalist ( ž/m)](https://haszno.com/hu/allasok/kulso/582273) – Petrovianska, Prešov · **77**
 
+## G&amp;F Elektro s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Učtovník / Účtovníčka](https://haszno.com/hu/allasok/kulso/587985) – Prešov · **66**
+
 ## GEBRÜDER WEISS, s r.o. (1)
 
 Haszno Score: **72**/100
@@ -248,6 +255,12 @@ Haszno Score: **77**/100
 
 - [Pracovníčka odbytu](https://haszno.com/hu/allasok/kulso/566014) – Prešov · **77**
 
+## KAVEJO s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **74**
+
 ## Kono group s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -273,6 +286,12 @@ Haszno Score: **71**/100
 
 - [Programátor zváracích robotov](https://haszno.com/hu/allasok/kulso/544411) – Prešov · **69**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/543529) – Prešov · **72**
+
+## Lukáš Ildža architekti s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Architekt/ka](https://haszno.com/hu/allasok/kulso/588173) – Slovenská 32, Prešov · **66**
 
 ## LUTO Group SK, s.r.o. (2)
 
@@ -325,10 +344,11 @@ Haszno Score: **79**/100
 
 - [Projektový manažér – technik v stavebníctve (p1076)](https://haszno.com/hu/allasok/kulso/576296) – Prešov · **79**
 
-## MERKURY SHOP s.r.o. (3)
+## MERKURY SHOP s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market vo Prešove](https://haszno.com/hu/allasok/kulso/587921) – Prešov · **77**
 - [Upratovanie predajne na 20 hod. týždenne - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/579265) – Prešov · **78**
 - [Hlavný sklad - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/567017) – Prešov · **82**
 - [Predajca/Predajkyňa - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/549722) – Prešov · **82**
@@ -382,16 +402,23 @@ Haszno Score: **78**/100
 
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/560005) – Prešov · **78**
 
+## Prvá stavebná sporiteľňa a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **79**
+
 ## QuadraPharm s.r.o., organizačná zložka (1)
 
 Haszno Score: **79**/100
 
 - [Hľadáme farmaceuta so skúsenosťami na odbornú pozíciu v novootvorenej lekárni](https://haszno.com/hu/allasok/kulso/544612) – Mukačevská 29A, Prešov · **79**
 
-## RENUVION Quality s. r. o. (1)
+## RENUVION Quality s. r. o. (2)
 
 Haszno Score: **69**/100
 
+- [Hľadáme operátorov výroby a strojníkov](https://haszno.com/hu/allasok/kulso/588028) – Prešov · **69**
 - [HR Support a HR Recruitment Asistent / Asistentka – vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582518) – Prešov · **69**
 
 ## SGS Technologies, s.r.o. (2)
@@ -407,16 +434,29 @@ Haszno Score: **69**/100
 
 - [Predavač / Predavačka - SMYK - Prešov Novum - detský sortiment](https://haszno.com/hu/allasok/kulso/578977) – Novum Prešov, Námestie legionárov, Prešov · **69**
 
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Prešov - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/588202) – Prešov · **79**
+
 ## SR invest s. r. o. (1)
 
 Haszno Score: **69**/100
 
 - [Kuchár Pilsnerka Novum](https://haszno.com/hu/allasok/kulso/552751) – Pilsnerka Novum, Námestie legionárov, Prešov · **69**
 
-## Tatra banka, a.s. (1)
+## Talent Solutions, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Operátor/operátorka výroby v Prešove. Práca vhodná aj pre absolventa/absolventku.](https://haszno.com/hu/allasok/kulso/588180) – Prešov · **79**
+
+## Tatra banka, a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Operátor (M/Ž) Service Descu](https://haszno.com/hu/allasok/kulso/588230) – Prešov · **77**
 - [Collector (M/Ž) - vymáhanie pohľadávok s aktívnym cudzím jazykom - maďarčina / nemčina / angličtina](https://haszno.com/hu/allasok/kulso/579182) – Prešov · **80**
 
 ## Telegärtner Slovakia a.s. (1)
@@ -457,6 +497,12 @@ Haszno Score: **71**/100
 Haszno Score: **67**/100
 
 - [Opatrovateľ/ka pre sociálne zariadenie pre deti a mladých dospelých](https://haszno.com/hu/allasok/kulso/576431) – Mirka Nešpora, Prešov · **67**
+
+## vila20 s. r. o. (1)
+
+Haszno Score: **57**/100
+
+- [čašník/čašníčka](https://haszno.com/hu/allasok/kulso/588264) – Prešov · **57**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (3)
 

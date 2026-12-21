@@ -1,15 +1,16 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-321 open jobs · 206 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+322 open jobs · 207 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81** · 🆕
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Rohlik Group – Budapest HQ · remote · **87** · 🆕
 - [Nemzetközi beszerzési specialista](https://haszno.com/hu/allasok/kulso/571939) – Humanfield Kft. – Hungary · **80** · 🆕
 - [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Magyar Posta Zrt. – Budapest · **85** · 🆕
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Mol Group – Budapest · **76** · 🆕
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/585205) – Vajda Papír Kft. – Budapest · **85** · 🆕
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Bardi Auto Zrt. – Mátészalka · **84** · 🆕
 - [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **80** · 🆕
@@ -835,6 +836,12 @@ Haszno Score: **81**/100
 Haszno Score: **77**/100
 
 - [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **77**
+
+## Mol Group (1)
+
+Haszno Score: **76**/100
+
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **76** · 🆕
 
 ## Momax (2)
 

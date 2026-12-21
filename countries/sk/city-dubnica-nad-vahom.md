@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-52 open jobs · 28 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+56 open jobs · 31 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,6 +90,12 @@ Haszno Score: **72**/100
 - [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **74** · 🆕
 - [Prijímací technik v autorizovanom servise Škoda, Citroen, Hongqi](https://haszno.com/hu/allasok/kulso/582582) – Dubnica nad Váhom · **69**
 
+## KONŠTRUKTA - Defence, a. s. (1)
+
+Haszno Score: **64**/100
+
+- [Obchodný riaditeľ/obchodná riaditeľka](https://haszno.com/hu/allasok/kulso/588043) – Dubnica nad Váhom · **64**
+
 ## KUKA Slovakia s.r.o. (1)
 
 Haszno Score: **81**/100
@@ -109,11 +115,12 @@ Haszno Score: **69**/100
 
 - [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/545776) – Dubnica nad Váhom, okres Ilava · **69**
 
-## Matador Group (1)
+## Matador Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Aplikačný/á inžinier/ka - Koncepčný/á pláner/ka](https://haszno.com/hu/allasok/kulso/581892) – Dubnica nad Váhom · **67**
+- [Sieťový/á špecialista/ka](https://haszno.com/hu/allasok/kulso/588305) – Dubnica nad Váhom · **67**
+- [Aplikačný/á inžinier/ka - Koncepčný/á pláner/ka](https://haszno.com/hu/allasok/kulso/581892) – Dubnica nad Váhom · **70**
 
 ## ODIMON s. r. o. (4)
 
@@ -130,6 +137,12 @@ Haszno Score: **76**/100
 
 - [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – Dubnica nad Váhom · **72** · 🆕
 - [Hľadáme šikovného lakovníka – Dubnica nad Váhom/HPP/IČO/3 zmeny !](https://haszno.com/hu/allasok/kulso/549539) – Dubnica nad Váhom · **80**
+
+## PEOPABLE, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **64**
 
 ## Poke House Dubnica s. r. o. (1)
 
@@ -157,6 +170,12 @@ Haszno Score: **76**/100
 
 - [Projekt pre SZČO striekač želkotu 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557052) – Dubnica nad Váhom · **76**
 - [Projekt pre SZČO Odformovač / Dokončovač 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557047) – Dubnica nad Váhom · **76**
+
+## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (1)
+
+Haszno Score: **64**/100
+
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588261) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **64**
 
 ## STV Machinery a. s. (8)
 

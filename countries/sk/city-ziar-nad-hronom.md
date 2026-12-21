@@ -1,6 +1,6 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-27 open jobs · 14 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+31 open jobs · 14 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,10 +8,13 @@
 
 - [Ponúkame pozíciu pre Prakticku sestru-asistenta (m/ž) na oddelenie vnútorného lekárstva alebo JIS chirurgiu v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/574508) – AGEL SK a.s. – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **84** · 🆕
 
-## AGEL SK a.s. (7)
+## AGEL SK a.s. (10)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
+- [Hľadáme Lekára (m/ž) s 5000€ náborovým príspevkom na oddelenie neurológie aby sa pridal (m/ž) do Nemocnice AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/588338) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **77**
+- [Hľadáme atestovaných lekárov (m/ž) s 5000€ náborovým príspevkom do Nemocnice AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/588337) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **77**
+- [Hľadáme zástup na pozíciu zdravotníckeho laboranta(m/ž) na HTO počas MD v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/588336) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **77**
 - [Po dlhom čase robíme nábor Opatrovateľov/ Pomocných pracovníkov (m/ž) na OAMIS - Nemocnica AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/575378) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **82**
 - [Pracujte ako Sanitár (m/ž) na odd OAMIS v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/575377) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **80**
 - [Ponúkame náborový príspevok 3000€ pre pozíciu Sestra m/ž na internom oddelení v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/574964) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **80**
@@ -69,10 +72,11 @@ Haszno Score: **76**/100
 
 - [Bezpečnostný pracovník v obchodnej prevádzke v Žiari nad Hronom.](https://haszno.com/hu/allasok/kulso/557292) – Žiar nad Hronom · **76**
 
-## Lekárne Dr.Max (1)
+## Lekárne Dr.Max (2)
 
 Haszno Score: **71**/100
 
+- [Farmaceutický/á laborant/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/587977) – Žiar nad Hronom · **71**
 - [Farmaceut/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/584486) – Žiar nad Hronom · **71**
 
 ## Slavia Medical, s. r. o. (1)

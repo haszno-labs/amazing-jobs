@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-101 open jobs · 73 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+108 open jobs · 76 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,6 +42,12 @@ Haszno Score: **80**/100
 
 - [Copacking Logistic Coordinator](https://haszno.com/hu/allasok/kulso/566426) – Sereď · **77**
 - [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **82**
+
+## BOSTA TRANS s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Dispečer / disponent – Kamiónová Doprava](https://haszno.com/hu/allasok/kulso/588490) – Pestovateľská, Bratislava · **66**
 
 ## CEVA Ground Logistics Slovakia s.r.o. (2)
 
@@ -141,10 +147,12 @@ Haszno Score: **74**/100
 
 - [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **74**
 
-## EUROtruck, s.r.o. (2)
+## EUROtruck, s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
+- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588377) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
+- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588376) – Banskobystrický kraj, Košický kraj · **77**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565291) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **82**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **82**
 
@@ -377,10 +385,12 @@ Haszno Score: **64**/100
 
 - [Project Planner (f/m)](https://haszno.com/hu/allasok/kulso/564287) – Žilina · **64**
 
-## SMINLO, s. r. o. (2)
+## SMINLO, s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Transport koordinátor/ka námorných prepráv Senior- BA](https://haszno.com/hu/allasok/kulso/588372) – Bratislavský kraj · **71**
+- [Transport koordinátor/ka leteckých prepráv Senior- BA](https://haszno.com/hu/allasok/kulso/588121) – Bratislavský kraj · **71**
 - [Transport koordinátor/ka námorných prepráv Senior- KE](https://haszno.com/hu/allasok/kulso/582289) – Košice · **71**
 - [Transport koordinátor/ka leteckých prepráv Senior- KE](https://haszno.com/hu/allasok/kulso/579040) – Košice · **74**
 
@@ -392,9 +402,9 @@ Haszno Score: **71**/100
 
 ## SOITRON, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **76**
+- [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **79**
 
 ## Talent Solutions, s.r.o. (1)
 
@@ -407,6 +417,12 @@ Haszno Score: **82**/100
 Haszno Score: **74**/100
 
 - [Transport Operations Specialist / Dispečer medzinárodnej dopravy (Диспетчер МДП)](https://haszno.com/hu/allasok/kulso/585270) – Košice · **74**
+
+## TE Connectivity Slovakia s.r.o (1)
+
+Haszno Score: **83**/100
+
+- [Tactical Buyer](https://haszno.com/hu/allasok/kulso/588389) – Rimavská Sobota · **83**
 
 ## TECHNOGYM E.E., s. r.o. (1)
 
@@ -446,6 +462,12 @@ Haszno Score: **74**/100
 - [Logistics Engineer (VCK)](https://haszno.com/hu/allasok/kulso/555329) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **71**
 - [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/555192) – Volvo Car Košice, Valaliky · **76**
 - [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/549133) – Volvo Car Košice, Valaliky · **76**
+
+## Webasto Convertibles Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **79**
 
 ## WHC Slovakia s.r.o. (1)
 

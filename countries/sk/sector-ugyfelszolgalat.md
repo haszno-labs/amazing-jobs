@@ -1,12 +1,12 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-36 open jobs · 29 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+39 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – ING Hubs Slovakia – Plynárenská, Bratislava · **76** · 🆕
+- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – ING Hubs Slovakia – Plynárenská, Bratislava · **78** · 🆕
 - [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – LEGRAND Slovensko, s.r.o. – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
 
 ## Aktiia SA (1)
@@ -47,9 +47,9 @@ Haszno Score: **84**/100
 
 ## Doklado s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/582519) – Doklado, Tallerova, Bratislava · **74**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/582519) – Doklado, Tallerova, Bratislava · **77**
 
 ## Enjoy Gaming LLC (1)
 
@@ -57,10 +57,11 @@ Haszno Score: **83**/100
 
 - [Technical Support Specialist (gambling)](https://haszno.com/hu/allasok/kulso/377136) – Slovakia · remote · **83**
 
-## ESET, spol. s r.o. (1)
+## ESET, spol. s r.o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
+- [Junior/Medior Customer Care Specialist with Danish language (m/f/n)](https://haszno.com/hu/allasok/kulso/587958) – Bratislava · **59**
 - [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **64**
 
 ## FixIS s.r.o. (1)
@@ -85,9 +86,9 @@ Haszno Score: **67**/100
 
 ## ING Hubs Slovakia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **76** · 🆕
+- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78** · 🆕
 
 ## KLARSTEIN (Berlin Brands Group) (2)
 
@@ -102,11 +103,23 @@ Haszno Score: **79**/100
 
 - [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
 
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Customer Service](https://haszno.com/hu/allasok/kulso/588170) – Bratislava · **81**
+
 ## Manuvia, a. s. (1)
 
 Haszno Score: **73**/100
 
 - [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **73**
+
+## NATEK SLOVAKIA, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Team Manager – Customer Success Manager](https://haszno.com/hu/allasok/kulso/587963) – Košice · **79**
 
 ## Netzon Slovakia s. r. o. (5)
 

@@ -756,7 +756,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74** · 🆕
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74**
 - [Senior Transfer Pricing Advisor](https://haszno.com/hu/allasok/kulso/523510) – Hungary · **74**
 - [Senior Assistant / Assistant Manager, Audit &amp; Assurance Insurance](https://haszno.com/hu/allasok/kulso/507725) – Hungary · **75**
 - [Senior Consultant, Banking Technology](https://haszno.com/hu/allasok/kulso/507724) – Hungary · **75**
@@ -1680,10 +1680,10 @@ Haszno Score: **71**/100
 
 ## intellect (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Behavioural Health Coach (Hungary)](https://haszno.com/hu/allasok/kulso/334894) – Hungary · remote · **81**
-- [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **81**
+- [Behavioural Health Coach (Hungary)](https://haszno.com/hu/allasok/kulso/334894) – Hungary · remote · **78**
+- [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **78**
 
 ## Intellifactory Fejleszto és Szolgáltató Kft. (1)
 
@@ -2428,11 +2428,11 @@ Haszno Score: **69**/100
 
 ## Mol Group (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Hungary · **69**
-- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **67**
-- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **67**
+- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **65**
+- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **65**
 
 ## Monori Tankerületi Központ (3)
 
@@ -3411,10 +3411,10 @@ Haszno Score: **68**/100
 
 ## Suvoda (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Contractor- Travel and Customer Service Coordinator-Hungary](https://haszno.com/hu/allasok/kulso/442631) – Hungary · remote · **71**
-- [Contractor- Global Study Coordinator (Hungarian&amp;French)](https://haszno.com/hu/allasok/kulso/442241) – Hungary · remote · **78**
+- [Contractor- Global Study Coordinator (Hungarian&amp;French)](https://haszno.com/hu/allasok/kulso/442241) – Hungary · remote · **75**
 
 ## Swibeco SA (1)
 
@@ -3835,7 +3835,7 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **81** · 🆕
-- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **85**
+- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **83**
 - [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/351676) – Hungary · remote · **78**
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **83**
 - [IT Consultant - Solutions Architect - Veeva Promomats](https://haszno.com/hu/allasok/kulso/351669) – Hungary · remote · **78**
@@ -3847,8 +3847,8 @@ Haszno Score: **80**/100
 - [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **78**
 - [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **83**
 - [IT Consultant - System Analyst - Veeva Promomats](https://haszno.com/hu/allasok/kulso/334829) – Hungary · remote · **78**
-- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/324209) – Hungary · remote · **83**
-- [IT Lead Consultant / Service Delivery Lead - Cloud CRM](https://haszno.com/hu/allasok/kulso/324207) – Hungary · remote · **78**
+- [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/324209) – Hungary · remote · **80**
+- [IT Lead Consultant / Service Delivery Lead - Cloud CRM](https://haszno.com/hu/allasok/kulso/324207) – Hungary · remote · **75**
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/82919) – Hungary · remote · **76**
 
 ## VELUX (1)
@@ -4008,7 +4008,7 @@ Haszno Score: **65**/100
 Haszno Score: **66**/100
 
 - [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **63** · 🆕
-- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **83**
+- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **81**
 - [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/228311) – Hungary · remote · **53**
 
 ## WHC Family (1)

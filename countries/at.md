@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-157 open jobs · 30 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+158 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,6 +108,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [QA Tester\: Hands-On Testing with Flexible Working Hours](https://haszno.com/hu/allasok/kulso/394002) – Austria · **70**
+
+## HCMS s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Zdravotná sestra/zdravotnícky asistent/zdravotnícka asistentka, Rakúsko](https://haszno.com/hu/allasok/kulso/588371) – Rakúsko · **74**
 
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 

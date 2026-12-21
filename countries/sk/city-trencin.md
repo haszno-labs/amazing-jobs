@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-91 open jobs · 68 companies · Haszno Score 74/100
+105 open jobs · 72 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,10 +52,19 @@ Haszno Score: **79**/100
 
 - [Elektrikár / Elektromontér – stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/554646) – Trenčín · **79**
 
-## Famivel, s. r. o. (2)
+## Famivel, s. r. o. (11)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
+- [Vedúci/vedúca lekárne, odborný zástupca - lekáreň Polikliniky Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587920) – Trenčín · **69**
+- [Lekár – Kardiológ / Kardiologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587919) – Trenčín · **69**
+- [Lekár – Gastroenterológ / Gastroenterologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587918) – Trenčín · **69**
+- [Lekár – Pediatrický gastroenterológ / gastroenterologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587917) – Trenčín · **69**
+- [Lekár – Dermatovenerológ / Dermatovenerologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587916) – Trenčín · **69**
+- [Lekár/ka pre sonografickú ambulanciu - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587915) – Trenčín · **69**
+- [Lekár – Neurológ / Neurologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587914) – Trenčín · **69**
+- [Lekár – Algeziológ / Algeziologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587913) – Trenčín · **69**
+- [Lekár – Ortopéd / Ortopedička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587912) – Trenčín · **69**
 - [Zdravotná Sestra ambulantná - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/585348) – Trenčín · **69**
 - [Zdravotná sestra do gastroenterologického centra - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/576361) – Trenčín · **72**
 
@@ -198,6 +207,12 @@ Haszno Score: **73**/100
 
 - [Asistent predaja Mr.Jeans](https://haszno.com/hu/allasok/kulso/582000) – OC Laugaricio, Belá, Trenčín · **73**
 
+## MSM LAND SYSTEMS s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Prevádzkový elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/587881) – Kasárenská 8, Zlatovce, Trenčín · **74**
+
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
 Haszno Score: **74**/100
@@ -260,6 +275,12 @@ Haszno Score: **77**/100
 
 - [Všeobecný lekár (m/ž) – okolie Trenčína](https://haszno.com/hu/allasok/kulso/585700) – Trenčín · **77**
 
+## Poke House Trenčín s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Čašník](https://haszno.com/hu/allasok/kulso/588348) – Trenčín · **64**
+
 ## PROPLUSCO spol. s r. o. (1)
 
 Haszno Score: **72**/100
@@ -292,9 +313,9 @@ Haszno Score: **75**/100
 
 ## Slovanet, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Medior Network Engineer / Špecialista sieťových služieb (ISP) m/ž - TN](https://haszno.com/hu/allasok/kulso/582459) – Trenčín · **69**
+- [Medior Network Engineer / Špecialista sieťových služieb (ISP) m/ž - TN](https://haszno.com/hu/allasok/kulso/582459) – Trenčín · **71**
 
 ## Slovenské elektrárne, a.s. (3)
 
@@ -321,6 +342,13 @@ Haszno Score: **66**/100
 Haszno Score: **79**/100
 
 - [Obsluha CNC Laserového stroja/ohraňovacieho lisu](https://haszno.com/hu/allasok/kulso/552261) – Trenčín · **79**
+
+## SYNERGIE (2)
+
+Haszno Score: **67**/100
+
+- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/588035) – Trenčín · **67**
+- [Fyzioterapeut (na skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588033) – Trenčín · **67**
 
 ## Tatra banka, a.s. (2)
 
@@ -395,6 +423,12 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [Barman/čašník (m/ž) - brigádnik (m/ž)](https://haszno.com/hu/allasok/kulso/574557) – OC MAX Trenčín, Gen. M. R. Štefánika, Trenčín · **75**
+
+## Veeser Plastic Slovakia k.s. (1)
+
+Haszno Score: **66**/100
+
+- [Disponent/ka](https://haszno.com/hu/allasok/kulso/588425) – Bratislavská 517, Trenčín · **66**
 
 ## Veselá veda Slovensko o.z. (1)
 

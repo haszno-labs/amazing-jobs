@@ -1,6 +1,6 @@
 # Myjava · Slovakia – Szlovákia
 
-15 open jobs · 10 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+16 open jobs · 11 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,6 +60,12 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – Myjava · **76** · 🆕
+
+## Talent Solutions, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Nastavovanie CNC tvarovacích strojov. Mzda od 1 600 € + atraktívne benefity.](https://haszno.com/hu/allasok/kulso/588182) – Myjava · **79**
 
 ## TAURIS, a.s. (1)
 

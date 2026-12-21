@@ -1,6 +1,6 @@
 # Šurany · Slovakia – Szlovákia
 
-20 open jobs · 8 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
+21 open jobs · 8 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,8 +67,9 @@ Haszno Score: **71**/100
 - [Obsluha strojov – umývanie a omieľanie](https://haszno.com/hu/allasok/kulso/581909) – Továrenská 1A, Šurany · **69**
 - [Obsluha a zoraďovač lisovacích strojov](https://haszno.com/hu/allasok/kulso/581860) – Továrenská 1A, Šurany · **72**
 
-## Zhong An Smart Technology s. r. o. (1)
+## Zhong An Smart Technology s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **70**/100
 
-- [Projektový manažér v stavebníctve](https://haszno.com/hu/allasok/kulso/550019) – Šurany · **64**
+- [Senior inžinier montáže potrubných systémov](https://haszno.com/hu/allasok/kulso/587983) – Šurany · **73**
+- [Projektový manažér v stavebníctve](https://haszno.com/hu/allasok/kulso/550019) – Šurany · **67**

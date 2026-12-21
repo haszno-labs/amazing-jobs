@@ -1,11 +1,12 @@
 # France – Franciaország
 
-216 open jobs · 48 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+218 open jobs · 48 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Alan – Paris, Île-de-France, France · **78** · 🆕
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – Pentera – France · **70** · 🆕
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – Welo Global – France · remote · **63** · 🆕
 - [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – L'atelier des Chefs – France · **70** · 🆕
@@ -38,10 +39,12 @@ Haszno Score: **84**/100
 - [Legal Counsel, AI, Data &amp; IP](https://haszno.com/hu/allasok/kulso/310824) – Paris · **86**
 - [AMI Scientist - Geometry and 3D Vision](https://haszno.com/hu/allasok/kulso/162164) – Paris · **80**
 
-## Alan (3)
+## Alan (5)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **78** · 🆕
+- [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **78**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **76**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **76**
 - [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **71**

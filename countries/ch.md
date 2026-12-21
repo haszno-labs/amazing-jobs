@@ -1,13 +1,12 @@
 # Switzerland – Svájc
 
-95 open jobs · 20 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+95 open jobs · 20 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – CXC – Switzerland · **61** · 🆕
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – adesso Schweiz AG – Switzerland · **76** · 🆕
 
 ## ABB (8)
 
@@ -32,7 +31,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76** · 🆕
+- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76**
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/523522) – Switzerland · **76**
 
 ## autocentrum gmbh (3)

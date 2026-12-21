@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-5,286 open jobs · 1,559 companies · Haszno Score 77/100 · 🆕 3,300 new in 24 h
+5,287 open jobs · 1,560 companies · Haszno Score 77/100 · 🆕 3,294 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–M** · [M–Z](se-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,300)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,294)
 
 - [Merchandiser till detaljhandeln inför en skönhetsrevidering i Härnösand!](https://haszno.com/hu/allasok/kulso/586638) – SRB Retail House Aktiebolag – Härnösand · **72** · 🆕
 - [Teknikintresserad medarbetare till vår digitala produktion](https://haszno.com/hu/allasok/kulso/586637) – Unident Aktiebolag – Västerås · **69** · 🆕
@@ -48,7 +48,7 @@
 - [Teamledare Säkerhet](https://haszno.com/hu/allasok/kulso/586601) – Stockholm Vatten AB – Stockholm · **80** · 🆕
 - [Elevcoacher till grundskolan](https://haszno.com/hu/allasok/kulso/586600) – Kristinehamns kommun – Kristinehamn · **74** · 🆕
 - [Psykiatriskola sommarvikariat för sjuksköterskestudenter](https://haszno.com/hu/allasok/kulso/586599) – VÄSTRA GÖTALANDSREGIONEN – Skövde · **74** · 🆕
-- … 3,260 more, marked 🆕 in the company list (all parts)
+- … 3,254 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (2)
 
@@ -1337,8 +1337,8 @@ Haszno Score: **82**/100
 
 Haszno Score: **73**/100
 
-- [Sushi &amp; wok kock](https://haszno.com/hu/allasok/kulso/540901) – Malung-Sälen · **73** · 🆕
-- [Pizza bagare](https://haszno.com/hu/allasok/kulso/540897) – Malung-Sälen · **73** · 🆕
+- [Sushi &amp; wok kock](https://haszno.com/hu/allasok/kulso/540901) – Malung-Sälen · **73**
+- [Pizza bagare](https://haszno.com/hu/allasok/kulso/540897) – Malung-Sälen · **73**
 
 ## B.King Group AB (1)
 
@@ -2604,7 +2604,7 @@ Haszno Score: **79**/100
 Haszno Score: **79**/100
 
 - [Fullstackutvecklare](https://haszno.com/hu/allasok/kulso/541869) – Solna · **78**
-- [Junior Business Developer](https://haszno.com/hu/allasok/kulso/540898) – Solna · **80** · 🆕
+- [Junior Business Developer](https://haszno.com/hu/allasok/kulso/540898) – Solna · **80**
 
 ## Dermadent Sweclinic AB (1)
 
@@ -3366,7 +3366,7 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [Mötesbokare till Finans Partner Scandinavia AB](https://haszno.com/hu/allasok/kulso/540902) – Stockholm · **80**
-- [Finansiell rådgivare Finans Partner Scandinavia AB](https://haszno.com/hu/allasok/kulso/540900) – Stockholm · **80** · 🆕
+- [Finansiell rådgivare Finans Partner Scandinavia AB](https://haszno.com/hu/allasok/kulso/540900) – Stockholm · **80**
 
 ## Finansinspektionen (3)
 
@@ -6875,7 +6875,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [AI &amp; XEO Growth Lead (SEO, GEO &amp; AEO) organisk tillväxt med AI](https://haszno.com/hu/allasok/kulso/540896) – Stockholm · **77** · 🆕
+- [AI &amp; XEO Growth Lead (SEO, GEO &amp; AEO) organisk tillväxt med AI](https://haszno.com/hu/allasok/kulso/540896) – Stockholm · **77**
 
 ## Malå kommun (2)
 

@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Slovakia – Szlovákia
 
-14 open jobs · 11 companies · Haszno Score 74/100
+15 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,6 +53,12 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Veterinárny lekár / Veterinárna lekárka – hovädzí dobytok](https://haszno.com/hu/allasok/kulso/576519) – Družstevná 414, Zuberec · **70**
+
+## SANAGRO a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Agronóm / Agronómka - junior](https://haszno.com/hu/allasok/kulso/588131) – Dubové pri Turcianskych Tepliciach, Dubové-Turčianske Teplice · **77**
 
 ## Tatra Forest Slovakia, s.r.o. (1)
 

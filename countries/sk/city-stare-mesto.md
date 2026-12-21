@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+21 open jobs · 19 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,6 +43,12 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **74**
+
+## Emineo Partners - financial services, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **74**
 
 ## Eneida s. r. o. (1)
 
@@ -111,3 +117,9 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Vedúci lekár ž/m oddelenia fyziatrie, balnelógie a liečebnej rehabilitácie, náborový príspevok 10 000€](https://haszno.com/hu/allasok/kulso/566133) – Satinského, Staré Mesto · **72**
+
+## Zipser Balcanica (1)
+
+Haszno Score: **59**/100
+
+- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/587992) – Sky Park Bratislava, Čulenova, Staré Mesto · **59**

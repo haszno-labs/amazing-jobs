@@ -1,6 +1,6 @@
 # Dúbravka · Slovakia – Szlovákia
 
-25 open jobs · 13 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+26 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,6 +17,12 @@ Haszno Score: **78**/100
 - [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
+
+## CITY GASTRO a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Predavač/Predavačka v bufete - Domov seniorov](https://haszno.com/hu/allasok/kulso/588024) – Zariadenie pre seniorov Pri Kríži, Pri kríži, Dúbravka · **69**
 
 ## CSSpKM pre deti a dospelých (1)
 

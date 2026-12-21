@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-33 open jobs · 26 companies · Haszno Score 73/100
+37 open jobs · 30 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,6 +129,12 @@ Haszno Score: **80**/100
 - [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **77**
 - [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **82**
 
+## Personálna agentúra WORK s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Pridajte sa k nášmu tímu ako skladník/skladníčka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/588242) – Pezinok · **75**
+
 ## PROPLUSCO spol. s r. o. (1)
 
 Haszno Score: **67**/100
@@ -142,6 +148,18 @@ Haszno Score: **70**/100
 - [Údržbár/ka - inštalatér/ka](https://haszno.com/hu/allasok/kulso/566228) – Malacká cesta, Pezinok · **70**
 - [Údržbár/ka - murár/ka](https://haszno.com/hu/allasok/kulso/566178) – Malacká cesta, Pezinok · **70**
 
+## ŠIMÁK ZÁMOK PEZINOK (1)
+
+Haszno Score: **66**/100
+
+- [Koordinátor/ka koncertov a eventov](https://haszno.com/hu/allasok/kulso/588222) – Šimák Zámok Pezinok, Mladoboleslavská, Pezinok · **66**
+
+## SOLUZIONA s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **66**
+
 ## Spojená škola, Myslenická 1, Pezinok (1)
 
 Haszno Score: **69**/100
@@ -154,6 +172,12 @@ Haszno Score: **81**/100
 
 - [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **82**
 - [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **80**
+
+## TERNO real estate s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **79**
 
 ## TESCO STORES SR, a.s. (1)
 

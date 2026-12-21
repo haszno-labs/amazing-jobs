@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-80 open jobs · 37 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+82 open jobs · 39 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,6 +69,12 @@ Haszno Score: **77**/100
 
 - [Obchodný zástupca - Prievidza/Partizánske](https://haszno.com/hu/allasok/kulso/579171) – Trenčiansky kraj · **77**
 
+## Comextrans, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Vodič/ka vnútroštátnej dopravy C+E \| Pravidelná linka Ilava - Nová Dubnica](https://haszno.com/hu/allasok/kulso/588356) – Trenčiansky kraj · **79**
+
 ## ČSOB Finančná skupina (1)
 
 Haszno Score: **76**/100
@@ -94,6 +100,12 @@ Haszno Score: **82**/100
 
 - [Cestujúci/a asistent/asistentka predaja\: Trenčín, NM, Stará Turá, Púchov](https://haszno.com/hu/allasok/kulso/557842) – Trenčiansky kraj · **79**
 - [Cestujúci/a asistent/asistentka predaja\: Trenčín, NM, Stará Turá, Púchov](https://haszno.com/hu/allasok/kulso/556716) – Trenčiansky kraj · **84**
+
+## fpoho, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný zástupca / obchodná zástupkyňa \| Stredné Slovensko](https://haszno.com/hu/allasok/kulso/588212) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **77**
 
 ## GEPARD FINANCE, s.r.o. (1)
 

@@ -1,17 +1,16 @@
 # Netherlands – Hollandia
 
-123 open jobs · 40 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+128 open jobs · 41 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Grafana Labs – Netherlands · **77** · 🆕
 - [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Akamai Technologies – Netherlands · **77** · 🆕
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Welo Global – Netherlands · remote · **59** · 🆕
 - [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – ATENA – Holandsko · **76** · 🆕
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Chainguard – Netherlands · **77** · 🆕
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Deloitte – Netherlands · remote · **80** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -93,7 +92,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **80** · 🆕
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **80**
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/523523) – Netherlands · remote · **80**
 
 ## Duijndam Works (2)
@@ -237,13 +236,15 @@ Haszno Score: **76**/100
 - [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **79**
 - [Assistant VIP Relationship Manager - Western Europe](https://haszno.com/hu/allasok/kulso/380373) – Netherlands · remote · **72**
 
-## OTTO Work Force Slovakia s.r.o. (3)
+## OTTO Work Force Slovakia s.r.o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Holandsko-Amsterdam-Vodič rozvozu dodávky pre Albert Heijn-Od 17,90€ hod+príplatky+garant. hod.Dobrá angličtina-Ubytovanie a odvoz v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548959) – Holandsko · **75**
-- [Holandsko-E-shopy Albert Heijn-Skladník-Od 17,54€ hod. + príplatky + garant. hod. - Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548734) – Holandsko · **77**
-- [Holandsko-Jumbo-Skladník-Od 17,54€ hod. + príplatky + garant. hodiny-Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548583) – Holandsko · **77**
+- [Holandsko-E-shopy Albert Heijn-Skladník-Od 17,54€ hod. + príplatky + garant. hod. - Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/588263) – Holandsko · **79**
+- [Holandsko-Jumbo-Skladník-Od 17,54€ hod. + príplatky + garant. hodiny-Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/588262) – Holandsko · **79**
+- [Holandsko-Amsterdam-Vodič rozvozu dodávky pre Albert Heijn-Od 17,90€ hod+príplatky+garant. hod.Dobrá angličtina-Ubytovanie a odvoz v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548959) – Holandsko · **77**
+- [Holandsko-E-shopy Albert Heijn-Skladník-Od 17,54€ hod. + príplatky + garant. hod. - Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548734) – Holandsko · **79**
+- [Holandsko-Jumbo-Skladník-Od 17,54€ hod. + príplatky + garant. hodiny-Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548583) – Holandsko · **79**
 
 ## Palo Alto Networks (1)
 
@@ -263,10 +264,18 @@ Haszno Score: **66**/100
 
 - [Zámočník – Zvárač TIG/MIG - Holandsko - Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/549376) – Holandsko · **66**
 
-## Universal Consulting s.r.o. (23)
+## Umbrellia s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Stolár/Stolárka kuchýň a skríň – Holandsko](https://haszno.com/hu/allasok/kulso/587904) – Holandsko · **66**
+
+## Universal Consulting s.r.o. (25)
 
 Haszno Score: **76**/100
 
+- [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/588436) – Netherlands · **69**
+- [Práca v skladoch a výrobe \| možnosť samostatnej izby \| kozmetika, oblečenie, umelecké produkty \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/588243) – Holandsko · **79**
 - [Sklady - Amsterdam \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/585281) – Amsterdam, Holandsko · **79**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/578999) – Holandsko · **82**
 - [Sklady/haly/skleníky - Amsterdam a okolie \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| UC](https://haszno.com/hu/allasok/kulso/575211) – Amsterdam, Holandsko · **82**

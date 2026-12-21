@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-69 open jobs · 52 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+75 open jobs · 55 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,10 +33,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/574782) – Poprad · **71**
 
-## BILLA s.r.o. (2)
+## BILLA s.r.o. (3)
 
 Haszno Score: **77**/100
 
+- [Obchodný pracovník (ž/m) - Poprad](https://haszno.com/hu/allasok/kulso/588130) – Poprad · **77**
 - [Obchodný pracovník (ž/m) - Poprad, OC Max](https://haszno.com/hu/allasok/kulso/585598) – Poprad · **77**
 - [Špecialista oddelenia (ž/m) - Poprad](https://haszno.com/hu/allasok/kulso/585109) – Poprad · **77**
 
@@ -70,6 +71,12 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Čeľustný ortopéd/ortodontista (m/ž), spolupráca už od 1–2 dní týždenne](https://haszno.com/hu/allasok/kulso/585827) – Poprad · **72**
+
+## DHA a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Software Testing / Quality Assurance](https://haszno.com/hu/allasok/kulso/588128) – Poprad · **72**
 
 ## Exact Forestall s.r.o. (1)
 
@@ -152,10 +159,11 @@ Haszno Score: **71**/100
 
 - [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **71**
 
-## Lunys, s.r.o. (3)
+## Lunys, s.r.o. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Projektový koordinátor pre školské programy (m/ž)](https://haszno.com/hu/allasok/kulso/587954) – Poprad · **77**
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **84**
 - [Senior obchodník pre nákladnú dopravu a zasielateľstvo (m/ž)](https://haszno.com/hu/allasok/kulso/557148) – Poprad · **82**
 - [Disponent pre nákladnú cestnú dopravu (m/ž)](https://haszno.com/hu/allasok/kulso/554660) – Poprad · **84**
@@ -172,10 +180,11 @@ Haszno Score: **82**/100
 
 - [Hľadáme vodiča na VZV Poprad - nástup IHNEĎ + príspevok na dopravu (p801)](https://haszno.com/hu/allasok/kulso/579224) – Poprad · **82**
 
-## Mesto Poprad (2)
+## Mesto Poprad (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
+- [Referent/referentka oddelenia stavebného poriadku](https://haszno.com/hu/allasok/kulso/588194) – Mestský úrad Poprad, Nábrežie Jána Pavla II, Poprad · **67**
 - [Vedúca/i odboru organizačného](https://haszno.com/hu/allasok/kulso/581916) – Nábrežie Jána Pavla II, Poprad · **69**
 - [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **68**
 
@@ -255,6 +264,12 @@ Haszno Score: **69**/100
 
 - [Vodič/cestár, vodička/cestárka](https://haszno.com/hu/allasok/kulso/547685) – Poprad · **69**
 
+## SYNERGIE (1)
+
+Haszno Score: **71**/100
+
+- [Predajca nových áut](https://haszno.com/hu/allasok/kulso/588014) – Poprad · **71**
+
 ## Tatra Clima, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -294,6 +309,12 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Pridajte sa k nášmu tímu profesionálnych kaderníkov](https://haszno.com/hu/allasok/kulso/579226) – Tatranské námestie 4582/5, Poprad · **77**
+
+## VESELY Očná Klinika, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra v operačnej sále](https://haszno.com/hu/allasok/kulso/588297) – Poprad · **77**
 
 ## VICTOR, s.r.o. (1)
 

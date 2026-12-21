@@ -1,6 +1,6 @@
 # Bardejov · Slovakia – Szlovákia
 
-23 open jobs · 19 companies · Haszno Score 74/100
+26 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **84**/100
 Haszno Score: **64**/100
 
 - [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **64**
+
+## cafe de france s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/588413) – Partizánska 2850, Bardejov · **60**
 
 ## CIMBAĽÁK s.r.o. (4)
 
@@ -36,6 +42,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575050) – Bardejov · **77**
+
+## Fond Židovského Dedičstva v Bardejove n.o. (1)
+
+Haszno Score: **66**/100
+
+- [Projektový manažér prestavby hotela – od prípravy po kolaudáciu (Bardejov)](https://haszno.com/hu/allasok/kulso/588468) – Bardejov · **66**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
@@ -60,6 +72,12 @@ Haszno Score: **80**/100
 Haszno Score: **84**/100
 
 - [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Bardejov · **84**
+
+## Pho Company, s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Čašník/čka, Barman/ ka do ázijskej reštaurácie](https://haszno.com/hu/allasok/kulso/588361) – Štefánikova, Bardejov · **62**
 
 ## Prima banka Slovensko, a.s. (1)
 

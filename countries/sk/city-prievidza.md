@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-39 open jobs · 33 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+42 open jobs · 36 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,6 +99,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Špecialista/ka predaja](https://haszno.com/hu/allasok/kulso/574982) – Košovská cesta 23, Priemyselný obvod, Prievidza · **69**
+
+## JRJ Company, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Koordinátor skladu a eshopu](https://haszno.com/hu/allasok/kulso/588175) – Šumperská 62, Prievidza · **64**
 
 ## Kaufland Slovenská republika v.o.s. (3)
 
@@ -202,6 +208,12 @@ Haszno Score: **78**/100
 
 - [Osobný poradca/poradkyňa klienta Prievidza-Bojnická](https://haszno.com/hu/allasok/kulso/575771) – Prievidza · **78**
 
+## Work care agency s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Obsadzujeme pozíciu Operátor výroby v Prievidzi](https://haszno.com/hu/allasok/kulso/588008) – Prievidza · **74**
+
 ## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
 
 Haszno Score: **71**/100
@@ -213,3 +225,9 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **74**
+
+## ZDRAVÝ ŽIVOT, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/587965) – Lekáreň Uniklinika, Nábrežná, Prievidza · **72**

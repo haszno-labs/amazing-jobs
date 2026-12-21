@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-55 open jobs · 44 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+64 open jobs · 51 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,6 +43,12 @@ Haszno Score: **69**/100
 
 - [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **69**
 
+## DanCzek Bratislava, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodný zástupca / Obchodná zástupkyňa pre Trnavský kraj](https://haszno.com/hu/allasok/kulso/588150) – Trnavský kraj · **72**
+
 ## DHL Group (1)
 
 Haszno Score: **74**/100
@@ -61,6 +67,12 @@ Haszno Score: **77**/100
 
 - [Obhliadkár/Obchodný zástupca EKOPLAST RA s.r.o.](https://haszno.com/hu/allasok/kulso/582334) – Bratislavský kraj, Trnavský kraj · **77**
 
+## ESPIK Group s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný zástupca/Obchodná zástupkyňa pre Trenčiansky kraj a okolie](https://haszno.com/hu/allasok/kulso/588248) – Žilinský kraj, Trenčiansky kraj, Trnavský kraj · **77**
+
 ## Greg Hamm, s. r. o. (1)
 
 Haszno Score: **76**/100
@@ -75,15 +87,22 @@ Haszno Score: **77**/100
 
 ## GURLEX, s.r.o. - distribúcia liehovín (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Obchodný reprezentant](https://haszno.com/hu/allasok/kulso/587772) – Bratislavský kraj, Trnavský kraj · **74**
+- [Obchodný reprezentant](https://haszno.com/hu/allasok/kulso/587772) – Bratislavský kraj, Trnavský kraj · **77**
 
 ## HaboLNG s. r. o. (1)
 
 Haszno Score: **69**/100
 
 - [Servisný technik / Údržbár](https://haszno.com/hu/allasok/kulso/581992) – Bratislavský kraj, Trnavský kraj · **69**
+
+## HANT BA, a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588304) – Bratislavský kraj, Trnavský kraj · **79**
+- [Stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/588300) – Bratislavský kraj, Trnavský kraj · **79**
 
 ## Helpol Trans s.r.o. (1)
 
@@ -168,10 +187,11 @@ Haszno Score: **70**/100
 - [Obrábač/ obrábačka kovov](https://haszno.com/hu/allasok/kulso/543303) – Trnavský kraj · **70**
 - [Špeditér/Špeditérka](https://haszno.com/hu/allasok/kulso/541441) – Trnavský kraj · **74**
 
-## ManpowerGroup Slovensko s.r.o. (4)
+## ManpowerGroup Slovensko s.r.o. (5)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Korporátny/a inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/588045) – Trnavský kraj · **79**
 - [Obchodný zástupca/zástupkyňa](https://haszno.com/hu/allasok/kulso/587077) – Trnavský kraj · **84** · 🆕
 - [Inžinier / inžinierka pre kalkulácie (RFQ)](https://haszno.com/hu/allasok/kulso/585551) – Trnavský kraj · **79**
 - [Warehouse Manager](https://haszno.com/hu/allasok/kulso/546746) – Trnavský kraj · **82**
@@ -196,6 +216,12 @@ Haszno Score: **72**/100
 Haszno Score: **82**/100
 
 - [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **82**
+
+## MST Trans s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vodič nákladného vozidla Senica- vnútroštátna doprava](https://haszno.com/hu/allasok/kulso/587991) – Trnavský kraj · **72**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -269,11 +295,29 @@ Haszno Score: **66**/100
 
 - [Vodič autobusu - Senica, Jablonica](https://haszno.com/hu/allasok/kulso/582516) – Bratislavský kraj, Trnavský kraj · **66**
 
+## Slovanet, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodný zástupca (ž/m ) Dunajská Streda](https://haszno.com/hu/allasok/kulso/588331) – Trnavský kraj · **69**
+
+## Smollan s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Merchandiser / ka Trnava a okolie Trnavy](https://haszno.com/hu/allasok/kulso/588440) – Trnavský kraj · **67**
+
 ## Sociálna poisťovňa, ústredie (1)
 
 Haszno Score: **76**/100
 
 - [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565404) – Trnavský kraj · **76**
+
+## SOLIDWAY, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Obchodný zástupca pre západné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/588059) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **75**
 
 ## TSC Slovakia s. r. o. (1)
 

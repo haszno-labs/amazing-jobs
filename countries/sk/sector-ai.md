@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-41 open jobs · 28 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+44 open jobs · 30 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -91,9 +91,9 @@ Haszno Score: **81**/100
 
 ## ING Hubs Slovakia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **76**
+- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **78**
 
 ## KONE Business Services (1)
 
@@ -127,10 +127,11 @@ Haszno Score: **64**/100
 
 - [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **64**
 
-## Pro HR (2)
+## Pro HR (3)
 
 Haszno Score: **71**/100
 
+- [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **71**
 - [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **71**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **71**
 
@@ -158,6 +159,12 @@ Haszno Score: **82**/100
 
 - [Junior Data&amp; AI Engineer](https://haszno.com/hu/allasok/kulso/579286) – Bottova 2a, Bratislava · **82**
 
+## Takeda (1)
+
+Haszno Score: **66**/100
+
+- [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **66**
+
 ## Tatra banka, a.s. (1)
 
 Haszno Score: **77**/100
@@ -170,6 +177,12 @@ Haszno Score: **75**/100
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/576827) – Bratislava · **74**
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **76**
+
+## UNIQA Group Services (1)
+
+Haszno Score: **59**/100
+
+- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **59**
 
 ## VSE (1)
 

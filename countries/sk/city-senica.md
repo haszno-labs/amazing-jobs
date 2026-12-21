@@ -1,6 +1,6 @@
 # Senica · Slovakia – Szlovákia
 
-33 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+38 open jobs · 20 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,6 +39,12 @@ Haszno Score: **68**/100
 
 - [Vodič/vodička kamiónu pre MKD](https://haszno.com/hu/allasok/kulso/587779) – Dlhá 248, Senica · **68**
 
+## EKOLEKAREN s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Farmaceutický laborant / laborantka Senica (Tesco)](https://haszno.com/hu/allasok/kulso/588122) – Senica · **67**
+
 ## FaxCopy a.s. (1)
 
 Haszno Score: **79**/100
@@ -64,10 +70,11 @@ Haszno Score: **71**/100
 
 - [Predajca / vedúci predajne (MSP MARTIŠ, s.r.o.)](https://haszno.com/hu/allasok/kulso/584538) – Dojč, Senica · **71**
 
-## MAHLE Thermal and Fluid Systems Senica s. r. o. (10)
+## MAHLE Thermal and Fluid Systems Senica s. r. o. (11)
 
 Haszno Score: **74**/100
 
+- [Supplier Quality Assurance Engineer Development (m/f)](https://haszno.com/hu/allasok/kulso/587868) – Čáčovská cesta 1447/1, Senica · **75**
 - [Výrobkový auditor (m/ž) Q/HR](https://haszno.com/hu/allasok/kulso/585365) – Čáčovská cesta, Senica · **71**
 - [Údržbár vstrekovacích foriem (toolshop operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/582476) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **71**
 - [Údržbár vstrekovacích foriem (toolshop operátor Senior) - (m/ž)](https://haszno.com/hu/allasok/kulso/582475) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **71**
@@ -91,17 +98,25 @@ Haszno Score: **75**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/566378) – Senica · **75**
 
+## MGS PLUS SK, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Asistent predaja](https://haszno.com/hu/allasok/kulso/588203) – Senica · **74**
+
 ## Štefan Kudoláni s. r. o. (1)
 
 Haszno Score: **59**/100
 
 - [Vodič MKD](https://haszno.com/hu/allasok/kulso/587847) – Senica · **59**
 
-## Syráreň Havran, a.s. (1)
+## Syráreň Havran, a.s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Operátor/operátorka velínu v syrárni – syrár/syrárka](https://haszno.com/hu/allasok/kulso/581844) – Priemyselná, Senica · **75**
+- [Operátor/operátorka baliacej linky](https://haszno.com/hu/allasok/kulso/588096) – Priemyselná 1339, Senica · **75**
+- [Referent výroby / predák (m/ž)](https://haszno.com/hu/allasok/kulso/588073) – Priemyselná, Senica · **75**
+- [Operátor/operátorka velínu v syrárni – syrár/syrárka](https://haszno.com/hu/allasok/kulso/581844) – Priemyselná, Senica · **78**
 
 ## Travelon, s. r. o. (1)
 

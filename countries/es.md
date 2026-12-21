@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-115 open jobs · 49 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
+115 open jobs · 49 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Fusion Consulting – Spain · **77** · 🆕
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Moniepoint – Spain · **73** · 🆕
@@ -22,7 +22,6 @@
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Mindrift – Spain · **77** · 🆕
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Productive Playhouse – Spain · **75** · 🆕
 - [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – TECDATA ENGINEERING – Spain · **78** · 🆕
-- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Magnific – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -195,7 +194,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **75** · 🆕
+- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **75**
 
 ## Mindrift (4)
 

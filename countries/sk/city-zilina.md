@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-177 open jobs · 118 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+183 open jobs · 122 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,7 +10,7 @@
 - [Operátor poruchovej linky a dohľadového centra - junior \[m/ž\] (zástup počas MD)](https://haszno.com/hu/allasok/kulso/584441) – Stredoslovenská distribučná, a.s. – Žilina · **82** · 🆕
 - [IT analytik/ IT analytička pre digitálne riešenia, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/584240) – Žilinský samosprávny kraj – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **72** · 🆕
 - [Sociálny pracovník / Sociálna pracovníčka, Asistent / Asistentka sociálnej práce v nocľahárni pre ľudí bez domova– Dom charity sv. Vincenta, Žilina](https://haszno.com/hu/allasok/kulso/578334) – Diecézna charita Žilina – Dom charity sv. Vincenta, Dom charity sv. Vincenta, Bratislavská, Žilina · **69** · 🆕
-- [Technology / Development Lead (TypeScript, Next.js)](https://haszno.com/hu/allasok/kulso/578319) – fpoho, s.r.o. – Kálov 356, Žilina · **79** · 🆕
+- [Technology / Development Lead (TypeScript, Next.js)](https://haszno.com/hu/allasok/kulso/578319) – fpoho, s.r.o. – Kálov 356, Žilina · **82** · 🆕
 - [Projektové plánovanie (ž/m)](https://haszno.com/hu/allasok/kulso/574537) – Siemens Slovensko – Žilina · **64** · 🆕
 - [Aplikačný inžinier – železničná automatizácia / SIMIS (ž/m)](https://haszno.com/hu/allasok/kulso/574532) – Siemens Slovensko – Žilina · **67** · 🆕
 
@@ -56,6 +56,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Krupiér-krupiérka na živú hru v kasíne](https://haszno.com/hu/allasok/kulso/587771) – Žilina · **77**
+
+## AURUM EDUCUM s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Staňte sa expertom, ktorý pomáha klientom rásť v investíciách](https://haszno.com/hu/allasok/kulso/588431) – Hálkova 13, Žilina · **66**
 
 ## BALANCED HR s.r.o. (1)
 
@@ -105,6 +111,12 @@ Haszno Score: **75**/100
 Haszno Score: **74**/100
 
 - [Pracovník/pracovníčka pekárenskej výroby - PEZA a.s., člen skupiny PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/579338) – Žilina · **74**
+
+## codium, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [QA Tester Brigádnik (študent/študentka / part-time)](https://haszno.com/hu/allasok/kulso/588116) – Kálov 356, Žilina · **74**
 
 ## ČSOB Finančná skupina (2)
 
@@ -177,9 +189,9 @@ Haszno Score: **73**/100
 
 ## fpoho, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Technology / Development Lead (TypeScript, Next.js)](https://haszno.com/hu/allasok/kulso/578319) – Kálov 356, Žilina · **79** · 🆕
+- [Technology / Development Lead (TypeScript, Next.js)](https://haszno.com/hu/allasok/kulso/578319) – Kálov 356, Žilina · **82** · 🆕
 
 ## Full services, s. r. o. (1)
 
@@ -204,6 +216,12 @@ Haszno Score: **75**/100
 Haszno Score: **66**/100
 
 - [Marketingový pracovník Holiday Inn Žilina \*\*\*\* m/ž](https://haszno.com/hu/allasok/kulso/585393) – Športová 2, Žilina · **66**
+
+## HOOK, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Hľadáme zamestnancov do zabehnutej prevádzky Mr. Kebab v Žiline, OC Aupark (Pracovník/Pracovníčka rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/587973) – Žilina · **74**
 
 ## HSF System SK, s.r.o. (1)
 
@@ -396,11 +414,12 @@ Haszno Score: **69**/100
 
 - [Projektant - m/ž](https://haszno.com/hu/allasok/kulso/574579) – Žilina · **69**
 
-## Motorr Žilina, s. r. o. (2)
+## Motorr Žilina, s. r. o. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
-- [Marketingový špecialista/Marketingová špecialistka – koordinácia tímu](https://haszno.com/hu/allasok/kulso/587850) – Motorr Žilina Mercedes-Benz, Rosinská cesta, Žilina · **64**
+- [Predajca/Predajkyňa vozidiel](https://haszno.com/hu/allasok/kulso/587894) – Rosinská cesta, Žilina · **67**
+- [Marketingový špecialista/Marketingová špecialistka – koordinácia tímu](https://haszno.com/hu/allasok/kulso/587850) – Motorr Žilina Mercedes-Benz, Rosinská cesta, Žilina · **67**
 - [Pradajca/Predajkyňa náhradných dielov – skladová operatíva](https://haszno.com/hu/allasok/kulso/585819) – Motorr Žilina, s. r. o., Rosinská cesta, Žilina · **67**
 
 ## MOZOLANI TRAININGS , s. r. o. (1)
@@ -477,9 +496,9 @@ Haszno Score: **80**/100
 
 ## Pepco Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Brigáda pre študentov - Žilina, ZOC MAX](https://haszno.com/hu/allasok/kulso/582252) – Žilina · **77**
+- [Brigáda pre študentov - Žilina, ZOC MAX](https://haszno.com/hu/allasok/kulso/582252) – Žilina · **79**
 
 ## PETRO SK s. r. o. (1)
 
@@ -580,10 +599,11 @@ Haszno Score: **71**/100
 - [Sieťový / Systémový špecialista](https://haszno.com/hu/allasok/kulso/553568) – Žilina · **72**
 - [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549725) – Žilina · **72**
 
-## Siemens Slovensko (17)
+## Siemens Slovensko (18)
 
 Haszno Score: **64**/100
 
+- [Konštruktér trakčných vedení](https://haszno.com/hu/allasok/kulso/588084) – Žilina · **59**
 - [Dokumentenmanager (w/m)](https://haszno.com/hu/allasok/kulso/585184) – Žilina · **59**
 - [Document Control Manager (f/m)](https://haszno.com/hu/allasok/kulso/579314) – Žilina · **62**
 - [Project Quality Manager (f/m)](https://haszno.com/hu/allasok/kulso/579313) – Žilina · **67**
@@ -704,6 +724,12 @@ Haszno Score: **63**/100
 
 - [Vedúca/i predajne Takko Fashion - Žilina](https://haszno.com/hu/allasok/kulso/585425) – Žilina · **63**
 
+## Tatra banka, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Akvizičný leasingový manažér (M/Ž) pre región Orava a Kysuce](https://haszno.com/hu/allasok/kulso/587871) – Žilina · **77**
+
 ## TME Slovakia, s. r. o. (1)
 
 Haszno Score: **64**/100
@@ -718,9 +744,9 @@ Haszno Score: **62**/100
 
 ## Trenkwalder, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Špecialista/ka BOZP](https://haszno.com/hu/allasok/kulso/585151) – Žilina · **69**
+- [Špecialista/ka BOZP](https://haszno.com/hu/allasok/kulso/585151) – Žilina · **71**
 
 ## TSC Slovakia s. r. o. (1)
 

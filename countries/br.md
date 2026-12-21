@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-147 open jobs · 97 companies · Haszno Score 74/100 · 🆕 34 new in 24 h
+147 open jobs · 97 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – CI&amp;T – Brazil · **75** · 🆕
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Welo Global – Brazil · **80** · 🆕
@@ -39,7 +39,6 @@
 - [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Libbs Farmacêutica (Oficial) – Brazil · **70** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Mindrift – Brazil · **77** · 🆕
 - [Revisor(a) de Texto - Remoto](https://haszno.com/hu/allasok/kulso/551654) – Brivia – Brazil · **75** · 🆕
-- [Desenvolvedor(a) Full Stack Sênior](https://haszno.com/hu/allasok/kulso/551673) – Domvs IT – Brazil · **70** · 🆕
 
 ## AE Studio (2)
 
@@ -235,7 +234,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Desenvolvedor(a) Full Stack Sênior](https://haszno.com/hu/allasok/kulso/551673) – Brazil · **70** · 🆕
+- [Desenvolvedor(a) Full Stack Sênior](https://haszno.com/hu/allasok/kulso/551673) – Brazil · **70**
 
 ## Double (1)
 

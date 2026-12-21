@@ -1,6 +1,6 @@
 # Komárno · Slovakia – Szlovákia
 
-27 open jobs · 22 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+32 open jobs · 25 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,10 +46,11 @@ Haszno Score: **74**/100
 - [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **72**
 - [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **76**
 
-## Duna Electronics, s.r.o. (1)
+## Duna Electronics, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Key Account Manager / Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/587976) – Komárno · **79**
 - [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **82**
 
 ## EC Pharmacies s. r. o. (1)
@@ -58,10 +59,17 @@ Haszno Score: **74**/100
 
 - [Farmaceutický laborant/laborantka do novej lekárne v Komárne](https://haszno.com/hu/allasok/kulso/554936) – Komárno · **74**
 
-## Lekárne Dr.Max (1)
+## FEAG Slovakia s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Pomocný pracovník/pomocná pracovníčka v elektrovýrobe](https://haszno.com/hu/allasok/kulso/588249) – Elektrárenská cesta 10, Komárno · **70**
+
+## Lekárne Dr.Max (2)
 
 Haszno Score: **71**/100
 
+- [Farmaceutický/á laborant/ka - Komárno](https://haszno.com/hu/allasok/kulso/588385) – Komárno · **71**
 - [Farmaceut/ka - Komárno](https://haszno.com/hu/allasok/kulso/584485) – Komárno · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
@@ -95,6 +103,12 @@ Haszno Score: **75**/100
 Haszno Score: **82**/100
 
 - [Osobný bankár - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/576348) – Komárno · **82**
+
+## REAL - K, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Odborný predajca/predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/588210) – Real-K, Novozámocká cesta, Tehelňa, Komárno · **77**
 
 ## RIEKER OBUV s.r.o. (1)
 
@@ -145,3 +159,9 @@ Haszno Score: **82**/100
 Haszno Score: **72**/100
 
 - [Vedúci/vedúca ekonomicko-personálneho oddelenia](https://haszno.com/hu/allasok/kulso/585769) – Komárno · **72**
+
+## Západoslovenská energetika, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) – Komárno](https://haszno.com/hu/allasok/kulso/588270) – Komárno · **77**

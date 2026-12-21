@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-49 open jobs · 39 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+55 open jobs · 45 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,6 +22,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/578895) – Senec · **71** · 🆕
+
+## Alžbetin Dom, o.z. (1)
+
+Haszno Score: **64**/100
+
+- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **64**
 
 ## Arthur WELTER SK s. r. o. (1)
 
@@ -161,6 +167,24 @@ Haszno Score: **73**/100
 - [Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/580611) – Diaľničná cesta 12, Senec · **71**
 - [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **74**
 
+## LUMAX, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Skladník - vodič](https://haszno.com/hu/allasok/kulso/588141) – Senec · **64**
+
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **79**/100
+
+- [Pracuj ako picker v Senci (p915)](https://haszno.com/hu/allasok/kulso/588283) – Senec · **79**
+
+## Mea Stoma s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Zubný/á asistent/ka](https://haszno.com/hu/allasok/kulso/587990) – Námestie 1. mája 10, Senec · **72**
+
 ## Mesto Senec - Mestský úrad (1)
 
 Haszno Score: **71**/100
@@ -178,6 +202,12 @@ Haszno Score: **64**/100
 Haszno Score: **79**/100
 
 - [Referent/ka zákazníckeho oddelenia e-shopu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/579332) – Senec · **79**
+
+## Nagel Slovensko s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Staňte sa Shift Leaderom/kou\: Využite svoju vodcovskú silu a ovplyvnite náš úspech!](https://haszno.com/hu/allasok/kulso/587883) – Senec · **79**
 
 ## NAY a.s. (4)
 
@@ -206,6 +236,12 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Hľadáme administratívnu pracovníčku s účtovníckymi znalosťami](https://haszno.com/hu/allasok/kulso/575429) – Senec · **67**
+
+## STOMAPET, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Zubný asistent / zdravotná sestra v zubnej klinike DentaSen v Senci](https://haszno.com/hu/allasok/kulso/587927) – Vajanského 1156/6, Senec · **74**
 
 ## teamative Slovakia s. r. o. (1)
 

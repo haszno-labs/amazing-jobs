@@ -1,6 +1,6 @@
 # Ivanka pri Dunaji · Slovakia – Szlovákia
 
-16 open jobs · 11 companies · Haszno Score 69/100
+17 open jobs · 12 companies · Haszno Score 69/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,6 +49,12 @@ Haszno Score: **72**/100
 Haszno Score: **82**/100
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/579208) – Ivanka pri Dunaji · **82**
+
+## Slovak Parcel Service s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Vedúci/vedúca colnej deklarácie](https://haszno.com/hu/allasok/kulso/588463) – Ivanka pri Dunaji · **79**
 
 ## Študentský servis, s.r.o. (1)
 

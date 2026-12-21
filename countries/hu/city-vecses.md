@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-19 open jobs · 13 companies · Haszno Score 76/100
+19 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,10 +34,10 @@ Haszno Score: **78**/100
 
 ## Fresh Corner Restaurants Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **79**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **81**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **79**
 
 ## Jusec Kft. (1)
 

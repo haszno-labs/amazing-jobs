@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-19 open jobs · 13 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+23 open jobs · 17 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,6 +25,12 @@ Haszno Score: **82**/100
 Haszno Score: **80**/100
 
 - [Krupiér/ka, Inšpektor/ka s praxou na živú hru](https://haszno.com/hu/allasok/kulso/566271) – Košice · **80**
+
+## CASINO RESPECT s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Dealer (ka) /Inšpektor (ka) živej hry v kasíne](https://haszno.com/hu/allasok/kulso/588396) – Topoľčany · **75**
 
 ## DONGWON SK, s.r.o. (1)
 
@@ -62,11 +68,29 @@ Haszno Score: **82**/100
 
 - [Inšpektor / inšpektorka kvality](https://haszno.com/hu/allasok/kulso/545980) – Fučíkova, Rajec · **82**
 
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **79**
+
 ## Sala kommun (1)
 
 Haszno Score: **74**/100
 
 - [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **74**
+
+## Semikron Danfoss, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **79**
+
+## SLOVCLEAN a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Regionálny manažér / Regionálna manažérka facility managementu – západné Slovensko](https://haszno.com/hu/allasok/kulso/588486) – Bratislavský kraj · **79**
 
 ## Slovenská inšpekcia životného prostredia (6)
 

@@ -48,9 +48,9 @@ Haszno Score: **70**/100
 
 ## Unilabs Slovensko, s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **70**
+- [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **72**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

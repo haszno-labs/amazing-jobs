@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-6,968 open jobs · 4,077 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
+6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8559,9 +8559,9 @@ Haszno Score: **62**/100
 
 ## Greenpeace Slovensko (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Junior Social Media Content Creator a Junior Social Media Video Creator](https://haszno.com/hu/allasok/kulso/548740) – Czechia · remote · **66**
+- [Junior Social Media Content Creator a Junior Social Media Video Creator](https://haszno.com/hu/allasok/kulso/548740) – Czechia · remote · **69**
 
 ## GreenplantationCom s.r.o. (3)
 

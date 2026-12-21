@@ -1,6 +1,6 @@
 # Michalovce · Slovakia – Szlovákia
 
-28 open jobs · 20 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+31 open jobs · 22 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,11 +32,12 @@ Haszno Score: **62**/100
 
 - [Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/585148) – Michalovce, Tovarenska 2, Michalovce · **62**
 
-## Kerex s.r.o. (1)
+## Kerex s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Zvárač CO2](https://haszno.com/hu/allasok/kulso/574852) – Michalovce · **73**
+- [Prípravár výroby](https://haszno.com/hu/allasok/kulso/587942) – Stavbárov, Michalovce · **75**
+- [Zvárač CO2](https://haszno.com/hu/allasok/kulso/574852) – Michalovce · **76**
 
 ## KUBA-JODA s.r.o. (1)
 
@@ -49,6 +50,12 @@ Haszno Score: **79**/100
 Haszno Score: **67**/100
 
 - [Informatik/informatička - IT servisný technik/technička](https://haszno.com/hu/allasok/kulso/575065) – Michalovce · **67**
+
+## Lepal Technik Michalovce, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Predajca / Predajkyňa vodoinštalačného sortimentu v Lepal Technik](https://haszno.com/hu/allasok/kulso/588415) – Okružná 2, Michalovce · **66**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -129,6 +136,12 @@ Haszno Score: **66**/100
 Haszno Score: **82**/100
 
 - [Vedúci prevádzky v tréningu - MÖBELIX Michalovce](https://haszno.com/hu/allasok/kulso/554926) – Michalovce, okres Michalovce · **82**
+
+## Zberné suroviny Žilina a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Vodič/ka nákladného motorového vozidla Michalovce](https://haszno.com/hu/allasok/kulso/587858) – Michalovce · **75**
 
 ## Železiarstvo Puškáš, s.r.o. (1)
 

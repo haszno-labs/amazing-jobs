@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,088 open jobs · 450 companies · Haszno Score 76/100 · 🆕 139 new in 24 h
+1,096 open jobs · 451 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (139)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (138)
 
 - [Führungspersönlichkeit im Sozial- und Gesundheitswesen (m/w/d)](https://haszno.com/hu/allasok/kulso/582596) – MICHAEL THIESS Management Consultants – Munich · **65** · 🆕
 - [Process &amp; Solutions Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/582595) – Pixida Group – Munich · **74** · 🆕
@@ -46,7 +46,7 @@
 - [Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)](https://haszno.com/hu/allasok/kulso/582640) – Kevin Kehr – Hamburg · **76** · 🆕
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/582643) – Tipico – Hamburg · **78** · 🆕
 - [AI Product Manager - Kundenprojekte](https://haszno.com/hu/allasok/kulso/582652) – Lucid Labs – Berlin · **69** · 🆕
-- … 99 more, marked 🆕 in the company list (all parts)
+- … 98 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -681,6 +681,12 @@ Haszno Score: **81**/100
 - [Director, Enterprise Sales (Germany)](https://haszno.com/hu/allasok/kulso/393725) – Remote, Remote · **77**
 - [Senior Partner Manager - Alliances (DACH)](https://haszno.com/hu/allasok/kulso/393724) – Remote, Remote · **77**
 
+## DAX Premium s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Pomocná sila do kuchyne pre 4\* hotel v Nemecku / nástup 18.12.2026](https://haszno.com/hu/allasok/kulso/588190) – Willingen, Nemecko · **64**
+
 ## Deepsetai (2)
 
 Haszno Score: **73**/100
@@ -688,10 +694,11 @@ Haszno Score: **73**/100
 - [Lead Product Marketing Manager](https://haszno.com/hu/allasok/kulso/512970) – Berlin · **76**
 - [Value Engineer](https://haszno.com/hu/allasok/kulso/397806) – Berlin · **69**
 
-## Deloitte (1)
+## Deloitte (2)
 
 Haszno Score: **78**/100
 
+- [Consultant AI Engineering (m/w/d) in Hamburg](https://haszno.com/hu/allasok/kulso/588153) – Hamburg, Germany · remote · **78**
 - [Consultant AI Engineering (m/w/d) in Hannover](https://haszno.com/hu/allasok/kulso/576620) – Hannover, Lower Saxony, Germany · remote · **78**
 
 ## detoxi Health GmbH (1)
@@ -921,10 +928,11 @@ Haszno Score: **84**/100
 
 - [Testingenieur (m/w/d) Vibration Testing](https://haszno.com/hu/allasok/kulso/525369) – Backnang, Baden-Württemberg, Deutschland · **84**
 
-## EndyMax EU, s. r. o. (2)
+## EndyMax EU, s. r. o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [Vodič VZV \| Nemecko \| od 3900€ brutto \| hradené ubytko](https://haszno.com/hu/allasok/kulso/587949) – Nemecko · **67**
 - [Nemecko \| Práca pre mužov, ženy, páry na TPP](https://haszno.com/hu/allasok/kulso/581756) – Nemecko · **70**
 - [Nemecko \| Práca pre mužov, ženy, páry na TPP](https://haszno.com/hu/allasok/kulso/567227) – Nemecko · **70**
 
@@ -1835,10 +1843,13 @@ Haszno Score: **68**/100
 
 - [Chief of Staff (m/w/d)](https://haszno.com/hu/allasok/kulso/402124) – Berlin, Berlin, Allemagne · **68**
 
-## MAXIN´S GmbH - práca v Nemecku (33)
+## MAXIN´S GmbH - práca v Nemecku (36)
 
 Haszno Score: **81**/100
 
+- [Máš prax na Vozíku?! - (NZV, VZV, Retrák) - vhodné pre Mužov - Nástupy po Novom roku 04. a 11.01.2027 - Nemecko ULM](https://haszno.com/hu/allasok/kulso/588430) – Ulm, Nemecko · **79**
+- [Koordinátor pracovníkov v Nemecku](https://haszno.com/hu/allasok/kulso/588244) – Nemecko · **79**
+- [Operátor výroby – balenie zmrzliny / nástup po novom roku - vhodné pre chlapov (potrebný vodičák alebo auto)](https://haszno.com/hu/allasok/kulso/588147) – Übach-Palenberg, Nemecko · **79**
 - [Nemecký sklad s československou partiou. Picker / aj bez nemčiny - nástup do Vianoc](https://haszno.com/hu/allasok/kulso/587106) – Kammlach, Nemecko · **79**
 - [Skladový manipulant / picker - nástup\: január 2027 - Top spoločnosť](https://haszno.com/hu/allasok/kulso/585263) – Ulm, Nemecko · **79**
 - [Ručný laminátor sklolaminátu (GFK) - Aj bez nemčiny/ Stabilné zamestnanie + Ubytovanie priamo v areály firmy - Nástup Január 2027](https://haszno.com/hu/allasok/kulso/585087) – Böhmenkirch, Nemecko · **79**
@@ -1973,10 +1984,11 @@ Haszno Score: **78**/100
 
 - [IT - System Engineer – Citrix &amp; Virtual Workplace (m/w/d)](https://haszno.com/hu/allasok/kulso/569158) – Germany · **78** · 🆕
 
-## mod-Personaldienstleistungen GmbH &amp; Co. KG (2)
+## mod-Personaldienstleistungen GmbH &amp; Co. KG (3)
 
 Haszno Score: **77**/100
 
+- [Elektrikář - Německo! Od 4000€ do 5000€ Brutto!](https://haszno.com/hu/allasok/kulso/588435) – Německo · **77**
 - [Svářeč - Německo Od 4000€ do 5000€ Brutto](https://haszno.com/hu/allasok/kulso/548751) – Německo · **77**
 - [Elektrikář - Německo! Od 4000€ do 5000€ Brutto!](https://haszno.com/hu/allasok/kulso/548742) – Německo · **77**
 
@@ -2471,7 +2483,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [Ukrainian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551668) – Germany · **75** · 🆕
+- [Ukrainian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551668) – Germany · **75**
 
 ## Prointegrate (1)
 
@@ -2919,10 +2931,11 @@ Haszno Score: **69**/100
 
 - [Junior Expert Dangerous Goods &amp; Packaging (m/w/d)](https://haszno.com/hu/allasok/kulso/546078) – Germania · **69**
 
-## SYNERGIE (4)
+## SYNERGIE (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Opatrovateľ / Opatrovateľka v Nemecku – zárobok až 2 200 € netto + ubytovanie a strava zdarma](https://haszno.com/hu/allasok/kulso/588069) – Nemecko · **71**
 - [Hľadáme vodičov VZV do Nemecka – nástup ihneď](https://haszno.com/hu/allasok/kulso/580627) – Nemecko · **72**
 - [Zvárač - Nemecko, zarob si až 3599 EUR netto](https://haszno.com/hu/allasok/kulso/579029) – Nemecko · **72**
 - [Zvárač hliníka MIG 131 - 4 230EUR/netto - Nemecko](https://haszno.com/hu/allasok/kulso/579009) – Nemecko · **72**

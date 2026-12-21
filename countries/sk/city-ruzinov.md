@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-54 open jobs · 46 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+61 open jobs · 51 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,10 +9,11 @@
 - [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – LEGRAND Slovensko, s.r.o. – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
 - [Obchodný manažér pre divíziu GPS monitoringu v Bratislave](https://haszno.com/hu/allasok/kulso/578260) – TSS Group a. s. – Mlynské nivy 58, Ružinov · **76** · 🆕
 
-## AGEL SK a.s. (1)
+## AGEL SK a.s. (2)
 
 Haszno Score: **80**/100
 
+- [Staňte sa súčasťou nášho tímu - Inštrumentárka na JZS - AGEL Clinic Jelačičova](https://haszno.com/hu/allasok/kulso/587877) – Jelačičova 8, Ružinov · **79**
 - [Pridajte sa k nášmu tímu ako Sestra na lôžkovom oddelení (m/ž) ODIS - AGEL Chronicare Bratislava](https://haszno.com/hu/allasok/kulso/574959) – Ružinovská 10, Ružinov · **80**
 
 ## BANDI VAMOS SK s.r.o. (1)
@@ -69,6 +70,12 @@ Haszno Score: **67**/100
 
 - [Predajca / predajkyňa v gastro stánku s talianskym občerstvením](https://haszno.com/hu/allasok/kulso/575216) – Eurovea Bratislava, Pribinova, Ružinov · **67**
 
+## CED inžinierske staviteľstvo a.s. (1)
+
+Haszno Score: **74**/100
+
+- [Účtovník](https://haszno.com/hu/allasok/kulso/588288) – Galvaniho 15/A, Ružinov · **74**
+
 ## CONAN, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -99,6 +106,13 @@ Haszno Score: **69**/100
 
 - [Technik / Technička STK a EK - Bratislava](https://haszno.com/hu/allasok/kulso/552580) – Rožňavská 2, Ružinov · **69**
 
+## FREQUENTIS Solutions &amp; Services s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Account Manager (Air Traffic Management)](https://haszno.com/hu/allasok/kulso/587876) – Karadžičova 8, Ružinov · **73**
+- [Account Manager (Public Safety)](https://haszno.com/hu/allasok/kulso/587875) – Karadžičova 8, Ružinov · **71**
+
 ## Hellmann Worldwide Logistics s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -118,6 +132,12 @@ Haszno Score: **78**/100
 
 - [Kozmetička](https://haszno.com/hu/allasok/kulso/575423) – Drieňová 40, Ružinov · **78**
 
+## JUDr. Martina Košťáliková, notárka (1)
+
+Haszno Score: **66**/100
+
+- [Notársky koncipient/ koncipientka](https://haszno.com/hu/allasok/kulso/588085) – Páričkova 24, Ružinov · **66**
+
 ## Justin Paukin (1)
 
 Haszno Score: **67**/100
@@ -135,6 +155,12 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
+
+## Letisko M.R.Štefánika - Airport Bratislava, a.s. (BTS) (1)
+
+Haszno Score: **79**/100
+
+- [Vodič/Vodička špeciálnych mechanizmov (Údržba letiska)](https://haszno.com/hu/allasok/kulso/588360) – Letisko / Airport, Letisko Bratislava M. R. Štefánika, Ružinov · **79**
 
 ## Letové prevádzkové služby Slovenskej republiky, štátny podnik (1)
 
@@ -211,6 +237,12 @@ Haszno Score: **59**/100
 Haszno Score: **69**/100
 
 - [Vedúci zmeny / Supervisor – Simon’s Burger Bratislava](https://haszno.com/hu/allasok/kulso/579202) – Eurovea Bratislava, Pribinova, Ružinov · **69**
+
+## Slavonia CEE (1)
+
+Haszno Score: **64**/100
+
+- [Office manažér/Office manažérka](https://haszno.com/hu/allasok/kulso/588174) – Trade Center, Mlynské nivy 73, Ružinov · **64**
 
 ## Slovenská inovačná a energetická agentúra (2)
 

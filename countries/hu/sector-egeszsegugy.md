@@ -287,9 +287,9 @@ Haszno Score: **81**/100
 
 ## intellect (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **81**
+- [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **78**
 
 ## Jozsefvarosi Szent Kozma Egeszsegugyi (4)
 
@@ -558,9 +558,9 @@ Haszno Score: **72**/100
 
 ## Suvoda (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Contractor- Global Study Coordinator (Hungarian&amp;French)](https://haszno.com/hu/allasok/kulso/442241) – Hungary · remote · **78**
+- [Contractor- Global Study Coordinator (Hungarian&amp;French)](https://haszno.com/hu/allasok/kulso/442241) – Hungary · remote · **75**
 
 ## Syneos Health India Private Limited (1)
 
