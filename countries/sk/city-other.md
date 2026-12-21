@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,274 open jobs
+1,275 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2661,13 +2661,14 @@
 - [Recepčný/á a sprievodca v galérii šliapacích autíčok PEDAL PLANET (vhodné aj pre študentov ako brigáda)](https://haszno.com/hu/allasok/kulso/585169) – DENTONET s.r.o. – Vysoké Tatry-Nová Polianka · **77**
 - [Špecialista / Špecialistka na predaj a servis stomatologických prístrojov a zariadení](https://haszno.com/hu/allasok/kulso/584539) – DENTONET s.r.o. – Nová Polianka, Vysoké Tatry-Nová Polianka · **77**
 
-## Vysoké Tatry-Starý Smokovec (6)
+## Vysoké Tatry-Starý Smokovec (7)
 
 - [Barman/Barmanka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567298) – Tatry mountain resorts, a.s. – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
 - [Čašník / čašníčka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567297) – Tatry mountain resorts, a.s. – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
 - [Kuchár/kuchárka v Bistre IBA.TU v Starom Smokovci](https://haszno.com/hu/allasok/kulso/581989) – JAM Gastro s. r. o. – Starý Smokovec 18101, Vysoké Tatry-Starý Smokovec · **69**
 - [Rezervačný agent/agentka](https://haszno.com/hu/allasok/kulso/574752) – Kúpele Nový Smokovec a.s. – KÚPELE NOVÝ SMOKOVEC, a.s., Nový Smokovec, Vysoké Tatry-Starý Smokovec · **72**
 - [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – TRINITY HOTELS, s.r.o. – Vysoké Tatry-Starý Smokovec · **77**
+- [Kuchár / kuchárka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/588495) – Tatry mountain resorts, a.s. – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **77**
 - [Brigáda - Koordinátor/ koordinátorka housekeepingu na zastupovanie](https://haszno.com/hu/allasok/kulso/588489) – Tatry mountain resorts, a.s. – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **79**
 
 ## Vysoké Tatry-Štrbské Pleso (6)

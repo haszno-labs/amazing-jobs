@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-42 open jobs · 34 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+43 open jobs · 34 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,10 +57,11 @@ Haszno Score: **72**/100
 
 - [Zástupca/Zástupkyňa vedúcej v nocľahárni a útulku v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/566431) – Považská 24, Pri Bani, Nové Zámky · **72**
 
-## GASTRO - HAAL, s.r.o. (2)
+## GASTRO - HAAL, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **77**
 - [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **80**
 - [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **78**
 

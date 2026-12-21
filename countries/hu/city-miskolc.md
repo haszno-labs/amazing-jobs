@@ -1,8 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-52 open jobs · 31 companies · Haszno Score 76/100
+53 open jobs · 32 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Ten Pao Electronics Hungary Kft. – Miskolc · **78** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -197,6 +201,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **73**
+
+## Ten Pao Electronics Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **78** · 🆕
 
 ## Thermo Silver Ipari Kereskedelmi és Szolgáltató Kft. (1)
 

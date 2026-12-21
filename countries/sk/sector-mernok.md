@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-537 open jobs · 271 companies · Haszno Score 75/100 · 🆕 24 new in 24 h
+539 open jobs · 273 companies · Haszno Score 75/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -369,10 +369,10 @@ Haszno Score: **78**/100
 
 ## Dr. Alex Aesthetics (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/588477) – Rusovská cesta 50, Petržalka · **69**
-- [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **66**
+- [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **69**
 
 ## DRB Dongil Rubber Belt Slovakia, s.r.o. (1)
 
@@ -430,6 +430,12 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [Aplikačný a implementačný technik/technička FindEMM](https://haszno.com/hu/allasok/kulso/585715) – Bratislavský kraj · **64**
+
+## Energetická Agentúra Smart Regiónu PSK (1)
+
+Haszno Score: **66**/100
+
+- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **66**
 
 ## ERNI (Slovakia) s.r.o. (1)
 
@@ -746,6 +752,12 @@ Haszno Score: **65**/100
 
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **65**
 - [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **65**
+
+## Kanadevia Inova Slovensko s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Site HSE Manager (Project Košice)](https://haszno.com/hu/allasok/kulso/588502) – Košice · **81**
 
 ## KK Group Cooling Slovakia s. r. o. (1)
 

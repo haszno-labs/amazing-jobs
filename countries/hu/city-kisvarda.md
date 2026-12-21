@@ -1,14 +1,14 @@
 # Kisvarda · Hungary – Magyarország
 
-19 open jobs · 5 companies · Haszno Score 81/100
+19 open jobs · 5 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Aero Space Power Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/392415) – Kisvarda · **73**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/392415) – Kisvarda · **68**
 
 ## Hada Kft. (1)
 
@@ -26,11 +26,11 @@ Haszno Score: **87**/100
 
 ## Master Good Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Kisvarda · **86**
-- [Villamos alállomás kezelő (Villanyszerelő)](https://haszno.com/hu/allasok/kulso/213026) – Kisvarda · **76**
-- [Villamos hálózat kezelő (Villanyszerelő)](https://haszno.com/hu/allasok/kulso/45292) – Kisvarda · **72**
+- [Villamos alállomás kezelő (Villanyszerelő)](https://haszno.com/hu/allasok/kulso/213026) – Kisvarda · **71**
+- [Villamos hálózat kezelő (Villanyszerelő)](https://haszno.com/hu/allasok/kulso/45292) – Kisvarda · **67**
 
 ## Szent Damjan Gorogkatolikus Kórház (11)
 

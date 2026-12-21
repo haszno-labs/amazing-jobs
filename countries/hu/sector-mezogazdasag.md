@@ -1,11 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-24 open jobs · 22 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+26 open jobs · 23 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
 - [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Europe Tanacsado Kft. – Hungary · **73** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
@@ -26,17 +27,23 @@ Haszno Score: **78**/100
 
 - [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **78**
 
+## Amerikai Egyesult Allamok Nagykovetsege (1)
+
+Haszno Score: **73**/100
+
+- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Budapest · **73** · 🆕
+
 ## Axial Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **75**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **70**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **81**
+- [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **76**
 
 ## Equi Sound Kft. (1)
 
@@ -76,9 +83,9 @@ Haszno Score: **83**/100
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **81**
+- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **76**
 
 ## Hevizi Szent Andras Reumakorhaz és Gyogyfurdo (1)
 
@@ -99,12 +106,13 @@ Haszno Score: **72**/100
 - [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **73**
 - [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/261235) – Hungary · **70**
 
-## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (2)
+## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **75**
+- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **80**
 
 ## Nova Human Resources Kft. (1)
 
@@ -138,6 +146,6 @@ Haszno Score: **69**/100
 
 ## Szoza Plusz Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **65**
+- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **70**

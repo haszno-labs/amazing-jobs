@@ -110,10 +110,10 @@ Haszno Score: **71**/100
 
 ## Dr. Alex Aesthetics (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/588477) – Rusovská cesta 50, Petržalka · **69**
-- [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **66**
+- [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **69**
 
 ## DTW, s.r.o. (1)
 

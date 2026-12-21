@@ -1,14 +1,14 @@
 # Kaposvár · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 78/100
+18 open jobs · 15 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **73**
 
 ## Fusetech Kft. (3)
 
@@ -20,21 +20,21 @@ Haszno Score: **74**/100
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **78**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **73**
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **88**
+- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **83**
 
 ## Kfc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Kaposvár](https://haszno.com/hu/allasok/kulso/442403) – Kaposvár · **77**
+- [Éttermi munkatárs - Kaposvár](https://haszno.com/hu/allasok/kulso/442403) – Kaposvár · **75**
 
 ## Kite Zrt. (1)
 
@@ -44,9 +44,9 @@ Haszno Score: **78**/100
 
 ## Kometa Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **75**
+- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **70**
 
 ## Luckympex Kft. (1)
 
@@ -81,18 +81,18 @@ Haszno Score: **76**/100
 
 ## Szigeti Co Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **78**
+- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **73**
 
 ## Trenkwalder (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/392398) – Kaposvár · **70**
+- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/392398) – Kaposvár · **65**
 
 ## Vem Metal Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **78**
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **73**

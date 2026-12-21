@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-169 open jobs · 118 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+170 open jobs · 119 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -197,6 +197,12 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [Sestra (na výber\: pracovisko HOSPIC alebo zariadenie pre seniorov) – Tatranská Štrba](https://haszno.com/hu/allasok/kulso/588065) – Horská 76/28, Tatranská Štrba, Štrba · **64**
+
+## Dom sociálnych služieb Senecio,n.o. (1)
+
+Haszno Score: **62**/100
+
+- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **62**
 
 ## Domov dôchodcov Hrachovište, n.o. (1)
 

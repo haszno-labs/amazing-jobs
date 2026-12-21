@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-7,389 open jobs · 3,867 companies · Haszno Score 71/100 · 🆕 98 new in 24 h
+7,395 open jobs · 3,872 companies · Haszno Score 71/100 · 🆕 88 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## Radiology Partners (1)
+
+Haszno Score: **65**/100
+
+- [Director - Operations Product Owner](https://haszno.com/hu/allasok/kulso/415008) – United States · **65**
 
 ## Radix (3)
 
@@ -2501,6 +2507,12 @@ Haszno Score: **68**/100
 - [Account Executive, Large Enterprise](https://haszno.com/hu/allasok/kulso/435849) – United States · **68**
 - [Billing Specialist](https://haszno.com/hu/allasok/kulso/435803) – Philippines · **68**
 
+## Spryker (1)
+
+Haszno Score: **84**/100
+
+- [Senior Cloud Security Engineer - AWS (m/f/d)](https://haszno.com/hu/allasok/kulso/589017) – Germany - Berlin; Remote - Europe · **84**
+
 ## SPS Commerce (3)
 
 Haszno Score: **68**/100
@@ -2660,9 +2672,9 @@ Haszno Score: **80**/100
 
 ## Stausberg &amp; Vosding GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Elektrokonstrukteur / Elektroplanung (m/w/d)](https://haszno.com/hu/allasok/kulso/443610) – Aachen · **74**
+- [Elektrokonstrukteur / Elektroplanung (m/w/d)](https://haszno.com/hu/allasok/kulso/443610) – Aachen · **72**
 
 ## SteadyState Work Partners (2)
 
@@ -2790,7 +2802,7 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Specialist, Operations](https://haszno.com/hu/allasok/kulso/569113) – Mexico, Philippines · **73** · 🆕
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **73** · 🆕
+- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **73**
 
 ## Strategic Education, Inc. (2)
 
@@ -3735,10 +3747,10 @@ Haszno Score: **68**/100
 
 ## TenMedia GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443618) – Berlin · **77**
-- [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443617) – Berlin · **77**
+- [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443618) – Berlin · **75**
+- [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443617) – Berlin · **75**
 
 ## TenneT (35)
 
@@ -4691,6 +4703,13 @@ Haszno Score: **70**/100
 
 - [Consultant - Enterprise Analytics Delivery](https://haszno.com/hu/allasok/kulso/496619) – India · **73**
 - [Associate Principal, Analytics](https://haszno.com/hu/allasok/kulso/443865) – United States · **66**
+
+## Tripledot Studios (2)
+
+Haszno Score: **86**/100
+
+- [Product Director (Midcore Direction)](https://haszno.com/hu/allasok/kulso/589019) – Remote Europe · **85**
+- [Product Director (Hybrid Casual)](https://haszno.com/hu/allasok/kulso/589018) – Remote Europe · **87**
 
 ## TripleTen (6)
 
@@ -6240,9 +6259,9 @@ Haszno Score: **62**/100
 
 ## WIEMEYER &amp; partners (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Geschäftsführender Gesellschafter Zerspanungstechnik CNC (m/w/d)](https://haszno.com/hu/allasok/kulso/443621) – Kiel · **66**
+- [Geschäftsführender Gesellschafter Zerspanungstechnik CNC (m/w/d)](https://haszno.com/hu/allasok/kulso/443621) – Kiel · **64**
 
 ## wige SOLUTIONS GmbH &amp; Co. KG (1)
 

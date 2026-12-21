@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-3,365 open jobs · 1,567 companies · Haszno Score 74/100 · 🆕 140 new in 24 h
+3,370 open jobs · 1,568 companies · Haszno Score 74/100 · 🆕 140 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3511,10 +3511,11 @@ Haszno Score: **77**/100
 
 - [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/587182) – Bajkalská, Bratislava · **77**
 
-## GASTRO - HAAL, s.r.o. (1)
+## GASTRO - HAAL, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **77**
 - [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **80**
 
 ## GASTRO DOM NZ, s.r.o. (1)
@@ -5165,9 +5166,9 @@ Haszno Score: **75**/100
 
 ## KRP, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **73**
+- [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **76**
 
 ## KRUP s.r.o. (1)
 
@@ -8108,20 +8109,14 @@ Haszno Score: **70**/100
 - [Údržbár/ka - inštalatér/ka](https://haszno.com/hu/allasok/kulso/566228) – Malacká cesta, Pezinok · **70**
 - [Údržbár/ka - murár/ka](https://haszno.com/hu/allasok/kulso/566178) – Malacká cesta, Pezinok · **70**
 
-## Ptáček - veľkoobchod, a. s. (6)
+## Ptáček - veľkoobchod, a. s. (7)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
+- [Predajca/kyňa nášho inštalatércentra v Trnave](https://haszno.com/hu/allasok/kulso/588494) – Trnava · **59**
 - [Poďte s nami predávať moderné kúpeľne - Bory](https://haszno.com/hu/allasok/kulso/588042) – Bratislava · **59**
 - [Obchodno-technický zástupca - Piešťany](https://haszno.com/hu/allasok/kulso/587189) – Piešťany · **59**
 - [Predajca (prac. doba max do 16\:30) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585428) – Spišská Nová Ves · **59**
 - [Vedúci pobočky - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585426) – Spišská Nová Ves · **59**
 - [Obchodno-technický zástupca - Poprad](https://haszno.com/hu/allasok/kulso/585423) – Poprad · **59**
 - [Vodič C, jedna zmena, voľné víkendy - Žilina](https://haszno.com/hu/allasok/kulso/579058) – Žilina · **62**
-
-## PwC (2)
-
-Haszno Score: **74**/100
-
-- [Účtovník/čka pre pobočky PwC](https://haszno.com/hu/allasok/kulso/588006) – Bratislava · **73**
-- [BI &amp; Data Specialist (m/f)](https://haszno.com/hu/allasok/kulso/582311) – Bratislava · **75**

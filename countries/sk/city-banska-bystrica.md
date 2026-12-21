@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-127 open jobs · 86 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+128 open jobs · 87 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -388,6 +388,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Vodič/ka nákladného vozidla skupiny C - denný návrat domov](https://haszno.com/hu/allasok/kulso/585671) – Majerská cesta, Banská Bystrica · **72**
+
+## Press Play Media Makers (1)
+
+Haszno Score: **64**/100
+
+- [Social media manažér/ka – správa sociálnych sietí pre klientov](https://haszno.com/hu/allasok/kulso/588500) – Medený Hámor, Banská Bystrica · **64**
 
 ## Prima banka Slovensko, a.s. (1)
 

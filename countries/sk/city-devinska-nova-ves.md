@@ -1,6 +1,6 @@
 # Devínska Nová Ves · Slovakia – Szlovákia
 
-22 open jobs · 14 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+23 open jobs · 15 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,6 +23,12 @@ Haszno Score: **75**/100
 
 - [Administratívny pracovník prevádzky m/ž](https://haszno.com/hu/allasok/kulso/585858) – Jána Jonáša, Devínska Nová Ves · **75**
 - [Majster prevádzky](https://haszno.com/hu/allasok/kulso/585857) – Jána Jonáša, Devínska Nová Ves · **75**
+
+## Dom sociálnych služieb Senecio,n.o. (1)
+
+Haszno Score: **62**/100
+
+- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **62**
 
 ## EUROPERSONAL (2)
 

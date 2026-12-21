@@ -57,9 +57,9 @@ Haszno Score: **72**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **87**/100
 
-- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **83**
+- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **88**
 - [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/349617) – Budapest · **86**
 
 ## Beck And Partners Kft. (2)
@@ -226,9 +226,9 @@ Haszno Score: **70**/100
 
 ## Eu Jobs Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Toborzási marketing specialista](https://haszno.com/hu/allasok/kulso/185857) – Budapest · **70**
+- [Toborzási marketing specialista](https://haszno.com/hu/allasok/kulso/185857) – Budapest · **75**
 
 ## Follow Marketing Kft. (4)
 
@@ -434,9 +434,9 @@ Haszno Score: **73**/100
 
 ## Malom Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **70**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **75**
 
 ## MarketFully (1)
 
@@ -531,9 +531,9 @@ Haszno Score: **73**/100
 
 ## Nagy Faloda Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Értékesítési marketing és üzletfejlesztési vezető](https://haszno.com/hu/allasok/kulso/324326) – Budapest · **73**
+- [Értékesítési marketing és üzletfejlesztési vezető](https://haszno.com/hu/allasok/kulso/324326) – Budapest · **70**
 
 ## Naos Hungary Kft. (1)
 
@@ -543,9 +543,9 @@ Haszno Score: **67**/100
 
 ## Nemzeti Media és Hirkozlesi Hatosag (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **81**
+- [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **86**
 
 ## Neocons Zrt. (1)
 
@@ -631,9 +631,9 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **80**
+- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **85**
 
 ## Roche (2)
 
@@ -651,9 +651,9 @@ Haszno Score: **79**/100
 
 ## Royal Borhaz Europa Kft. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Prémium értékesítő,vállalati reprezentációs tanácsadó](https://haszno.com/hu/allasok/kulso/212911) – Hungary · **67**
+- [Prémium értékesítő,vállalati reprezentációs tanácsadó](https://haszno.com/hu/allasok/kulso/212911) – Hungary · **62**
 
 ## Royal Traktor Zrt. (1)
 
@@ -736,9 +736,9 @@ Haszno Score: **86**/100
 
 ## Tamasi Hus Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **75**
+- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **70**
 
 ## Tchibo Budapest Kft. (1)
 

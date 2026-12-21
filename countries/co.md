@@ -1,17 +1,15 @@
 # Colombia – Kolumbia
 
-17 open jobs · 15 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+17 open jobs · 15 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Mindrift – Colombia · **77** · 🆕
 - [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Fortive – Colombia · **80** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Mindrift – Colombia · **77** · 🆕
 - [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Equisoft – Colombia · **70** · 🆕
-- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – GoGlobal – Colombia · **78** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Mindrift – Colombia · **77** · 🆕
 
 ## Anthology (1)
 
@@ -71,7 +69,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **78** · 🆕
+- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **78**
 
 ## Mindrift (3)
 
@@ -79,7 +77,7 @@ Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **77**
 
 ## Peak Support (1)
 

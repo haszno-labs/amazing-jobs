@@ -6,6 +6,16 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md)
 
+## HILKA Point, a. s. (5)
+
+Haszno Score: **72**/100
+
+- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **74** · 🆕
+- [Automechanik / Autoelektrikár](https://haszno.com/hu/allasok/kulso/587099) – Nedožerská cesta, Prievidza-Močidlá · **74** · 🆕
+- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76** · 🆕
+- [Prijímací technik v autorizovanom servise Škoda, Citroen, Hongqi](https://haszno.com/hu/allasok/kulso/582582) – Dubnica nad Váhom · **69**
+- [Prijímací technik/čka v autorizovanom servise Škoda, VW, Renault, Dacia](https://haszno.com/hu/allasok/kulso/582569) – Nedožerská cesta, Prievidza-Močidlá · **69**
+
 ## Hilti Slovakia spol. s r.o. (5)
 
 Haszno Score: **72**/100
@@ -983,6 +993,12 @@ Haszno Score: **68**/100
 
 - [Office and Coworking Coordinator](https://haszno.com/hu/allasok/kulso/556330) – Žilina · **68**
 
+## IZ - Dent s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Zubná asistentka / Zubný asistent](https://haszno.com/hu/allasok/kulso/588501) – Trnavský kraj, Nitriansky kraj · **70**
+
 ## IZAKAYA s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -1390,10 +1406,11 @@ Haszno Score: **77**/100
 
 - [Pracovníčka odbytu](https://haszno.com/hu/allasok/kulso/566014) – Prešov · **77**
 
-## KAMI PROFIT, s.r.o. (2)
+## KAMI PROFIT, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Stavbyvedúci/stavbyvedúca - projekty stredné Slovensko -Pozemné stavby](https://haszno.com/hu/allasok/kulso/588497) – Banskobystrický kraj, Nitriansky kraj · **77**
 - [Rozpočtár/ka / Prípravár/ka stavieb](https://haszno.com/hu/allasok/kulso/580618) – Bratislava · **82** · 🆕
 - [Finančný/á a mzdový/á účtovník/čka – stavebná spoločnosť](https://haszno.com/hu/allasok/kulso/549337) – Bratislava-Vajnory · **77**
 
@@ -1417,10 +1434,11 @@ Haszno Score: **65**/100
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **65**
 - [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **65**
 
-## Kanadevia Inova Slovensko s.r.o. (15)
+## Kanadevia Inova Slovensko s.r.o. (16)
 
 Haszno Score: **82**/100
 
+- [Site HSE Manager (Project Košice)](https://haszno.com/hu/allasok/kulso/588502) – Košice · **81**
 - [Spare Parts Coordinator](https://haszno.com/hu/allasok/kulso/588225) – Levice · **81**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588013) – Bratislava · **81**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588009) – Levice · **81**
@@ -2062,7 +2080,7 @@ Haszno Score: **75**/100
 - [CNC frézar - nastavovač 5-osových CNC fréz m/ž](https://haszno.com/hu/allasok/kulso/588478) – Robotnícka, Považská Bystrica · **75**
 - [CNC sústružník - nastavovač m/ž](https://haszno.com/hu/allasok/kulso/588476) – Robotnícka, Považská Bystrica · **75**
 - [Servisný technik CNC strojov m/ž](https://haszno.com/hu/allasok/kulso/588473) – Robotnícka, Považská Bystrica · **75**
-- [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **73**
+- [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **76**
 
 ## KRUP s.r.o. (1)
 
@@ -3353,10 +3371,11 @@ Haszno Score: **72**/100
 - [Predajný poradca / Predajná poradkyňa – MANGO Bratislava](https://haszno.com/hu/allasok/kulso/576686) – Bratislava · **72**
 - [Predajný poradca / Predajná poradkyňa – MANGO Košice](https://haszno.com/hu/allasok/kulso/557746) – Košice · **72**
 
-## ManpowerGroup Slovensko s.r.o. (79)
+## ManpowerGroup Slovensko s.r.o. (80)
 
 Haszno Score: **80**/100
 
+- [Commissioning Programmer](https://haszno.com/hu/allasok/kulso/588496) – Slovakia · **67**
 - [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **77**
 - [Senior špecialista vstrekovania plastov (globálna pozícia) (m/ž) 127534](https://haszno.com/hu/allasok/kulso/588402) – Nitriansky kraj · **79**
 - [Obchodno - technický zástupca/zástupkyňa](https://haszno.com/hu/allasok/kulso/588181) – Košický kraj · **79**
@@ -6847,44 +6866,3 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Osobný/á tréner/ka (fitness) a pohybový/á špecialista/ka](https://haszno.com/hu/allasok/kulso/585360) – Bratislava · **72**
-
-## Potraviny KLAS - OMIDA, spol. s r.o. (7)
-
-Haszno Score: **71**/100
-
-- [Pracovník SBS, potraviny Klas (m/ž)](https://haszno.com/hu/allasok/kulso/588037) – Košice · **67**
-- [Predavač/ka - pokladník/čka, Potraviny KLAS, Hemerková, Košice - KVP](https://haszno.com/hu/allasok/kulso/585234) – Košice · **67**
-- [Predavač/ka - pokladník/čka, Potraviny KLAS](https://haszno.com/hu/allasok/kulso/585091) – Poprad 10011/, Poprad · **67**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/578994) – Košice · **74**
-- [Zástupca/zástupkyňa vedúceho na úseku mäsa a mäsových výrobkov](https://haszno.com/hu/allasok/kulso/578901) – Košice · **76** · 🆕
-- [Zástupca/zástupkyňa vedúcej predajne - Potraviny Klas](https://haszno.com/hu/allasok/kulso/565785) – Košice · **74**
-- [Predavač/predavačka na úseku mäsa a mäsových výrobkov,Potraviny KLAS](https://haszno.com/hu/allasok/kulso/565784) – Košice · **72**
-
-## Potraviny Zlatica Murániová (1)
-
-Haszno Score: **60**/100
-
-- [Predavačka](https://haszno.com/hu/allasok/kulso/575010) – Lozorno · **60**
-
-## Power AS s. r. o. (1)
-
-Haszno Score: **67**/100
-
-- [Manažér/manažérka obchodnej siete](https://haszno.com/hu/allasok/kulso/576548) – Slovakia · **67**
-
-## POWER BATTERY, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Vodič/ka nákladného vozidla skupiny C - denný návrat domov](https://haszno.com/hu/allasok/kulso/585671) – Majerská cesta, Banská Bystrica · **72**
-
-## PPA CONTROLL, a.s. (6)
-
-Haszno Score: **77**/100
-
-- [Stavbyvedúci pre technologickú časť (m/ž)](https://haszno.com/hu/allasok/kulso/584474) – Slovakia · **71**
-- [Stavbyvedúci pre stavebnú časť (m/ž)](https://haszno.com/hu/allasok/kulso/584473) – Slovakia · **71**
-- [Technik prípravy výroby (elektro) m/ž](https://haszno.com/hu/allasok/kulso/582586) – Priemyselná 10, Bratislava · **79**
-- [Vedúci montér rozvodných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/582584) – Slovakia · **71**
-- [Elektromontér - výroba rozvádzačov](https://haszno.com/hu/allasok/kulso/566303) – Vajnorská 140, Bratislava · **84**
-- [Servisný technik pre batériové úložiská a FVE (m/ž)](https://haszno.com/hu/allasok/kulso/565790) – Trnava · **84**

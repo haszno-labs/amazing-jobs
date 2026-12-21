@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-5,287 open jobs · 1,560 companies · Haszno Score 77/100 · 🆕 3,294 new in 24 h
+5,287 open jobs · 1,560 companies · Haszno Score 77/100 · 🆕 3,281 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–M](se.md) · **M–Z**
-
-## Möllstrands Trafikskola AB (1)
-
-Haszno Score: **77**/100
-
-- [MC - AM Trafiklärare](https://haszno.com/hu/allasok/kulso/541069) – Helsingborg · **77**
 
 ## Mölndals kommun (6)
 

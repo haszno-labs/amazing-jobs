@@ -1,22 +1,21 @@
 # South Africa – Dél-afrikai Köztársaság
 
-15 open jobs · 14 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+15 open jobs · 14 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – JWC Distribution Inc. – South Africa · **83** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – Mindrift – South Africa · **77** · 🆕
 - [Solutions Architect - AI Factory, South Africa](https://haszno.com/hu/allasok/kulso/569195) – NVIDIA – South Africa · **77** · 🆕
 - [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – QuickTeam – South Africa · **70** · 🆕
-- [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – Affinity International – South Africa · **70** · 🆕
 
 ## Affinity International (1)
 
 Haszno Score: **70**/100
 
-- [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **70** · 🆕
+- [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **70**
 
 ## Decision Inc. (1)
 

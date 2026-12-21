@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-115 open jobs · 49 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
+115 open jobs · 49 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Fusion Consulting – Spain · **77** · 🆕
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Moniepoint – Spain · **73** · 🆕
@@ -21,7 +21,6 @@
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Mindrift – Spain · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Mindrift – Spain · **77** · 🆕
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Productive Playhouse – Spain · **75** · 🆕
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – TECDATA ENGINEERING – Spain · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -328,7 +327,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **78** · 🆕
+- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **78**
 - [Consultor/a de Seguridad – DLP &amp; Threat Prevention](https://haszno.com/hu/allasok/kulso/393849) – Spain · **71**
 
 ## Theradex Systems (1)

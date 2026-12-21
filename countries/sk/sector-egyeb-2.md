@@ -1,10 +1,17 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-3,365 open jobs · 1,567 companies · Haszno Score 74/100 · 🆕 140 new in 24 h
+3,370 open jobs · 1,568 companies · Haszno Score 74/100 · 🆕 140 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## PwC (2)
+
+Haszno Score: **74**/100
+
+- [Účtovník/čka pre pobočky PwC](https://haszno.com/hu/allasok/kulso/588006) – Bratislava · **73**
+- [BI &amp; Data Specialist (m/f)](https://haszno.com/hu/allasok/kulso/582311) – Bratislava · **75**
 
 ## QuadraPharm s.r.o., organizačná zložka (1)
 
@@ -1585,10 +1592,11 @@ Haszno Score: **80**/100
 - [Strojný zámočník - ložiskové komory (M/Ž)](https://haszno.com/hu/allasok/kulso/587221) – Poprad · **77**
 - [Frézar horizontkár (M/Ž)](https://haszno.com/hu/allasok/kulso/566307) – Poprad · **82**
 
-## Tatry mountain resorts, a.s. (3)
+## Tatry mountain resorts, a.s. (4)
 
 Haszno Score: **80**/100
 
+- [Kuchár / kuchárka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/588495) – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **77**
 - [HĽADÁME POSILU DO TÍMU TATRY MOTION - Predaj/Obsluha požičovne](https://haszno.com/hu/allasok/kulso/585636) – Tatry Motion - CHopok JUH, Brezno · **77**
 - [Barman/Barmanka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567298) – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
 - [Čašník / čašníčka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567297) – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
@@ -1980,10 +1988,11 @@ Haszno Score: **69**/100
 
 - [Skúsený údržbár - mechanik (m/ž)](https://haszno.com/hu/allasok/kulso/555188) – Sučianska 50, Priekopa, Martin · **69**
 
-## Trenkwalder, a. s. (2)
+## Trenkwalder, a. s. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Obchodný zástupca pre východné Slovensko](https://haszno.com/hu/allasok/kulso/588506) – Prešovský kraj, Košický kraj · **71**
 - [Pomocný robotník / Pomocná robotníčka v tlačiarni – brigáda, Banská Bystrica](https://haszno.com/hu/allasok/kulso/585508) – Banská Bystrica · **67**
 - [Vodič/ka sk. C - Bratislava](https://haszno.com/hu/allasok/kulso/579234) – Bratislava · **69**
 
@@ -2442,6 +2451,12 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **77**
+
+## VODRÁŽKA, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **70**
 
 ## Volvo Group Slovakia, s.r.o. (1)
 

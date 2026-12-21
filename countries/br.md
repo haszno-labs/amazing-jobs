@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-147 open jobs · 97 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
+147 open jobs · 97 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – CI&amp;T – Brazil · **75** · 🆕
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Welo Global – Brazil · **80** · 🆕
@@ -33,12 +33,6 @@
 - [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – AIR – Brazil · **77** · 🆕
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Fortive – Brazil · **80** · 🆕
 - [Aprendiz](https://haszno.com/hu/allasok/kulso/551543) – USA The Nature Conservancy – Brazil · **73** · 🆕
-- [Pessoa Product Manager \| Produtos com IA para professoras \| Vaga Afirmativa para](https://haszno.com/hu/allasok/kulso/551567) – Associação Nova Escola – Brazil · **73** · 🆕
-- [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Iconit Nextgen Solutions – Brazil · **73** · 🆕
-- [\[Infra e Suporte\] Analista de Suporte Sênior](https://haszno.com/hu/allasok/kulso/551624) – Contabilizei – Brazil · **73** · 🆕
-- [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Libbs Farmacêutica (Oficial) – Brazil · **70** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Mindrift – Brazil · **77** · 🆕
-- [Revisor(a) de Texto - Remoto](https://haszno.com/hu/allasok/kulso/551654) – Brivia – Brazil · **75** · 🆕
 
 ## AE Studio (2)
 
@@ -95,7 +89,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Pessoa Product Manager \| Produtos com IA para professoras \| Vaga Afirmativa para](https://haszno.com/hu/allasok/kulso/551567) – Brazil · **73** · 🆕
+- [Pessoa Product Manager \| Produtos com IA para professoras \| Vaga Afirmativa para](https://haszno.com/hu/allasok/kulso/551567) – Brazil · **73**
 - [Pessoa Product Designer \| Experiências com IA \| Vaga Afirmativa para Pessoas Neg](https://haszno.com/hu/allasok/kulso/538068) – Brazil · **73**
 
 ## BairesDev (1)
@@ -129,7 +123,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Revisor(a) de Texto - Remoto](https://haszno.com/hu/allasok/kulso/551654) – Brazil · **75** · 🆕
+- [Revisor(a) de Texto - Remoto](https://haszno.com/hu/allasok/kulso/551654) – Brazil · **75**
 
 ## BRQ (1)
 
@@ -202,7 +196,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [\[Infra e Suporte\] Analista de Suporte Sênior](https://haszno.com/hu/allasok/kulso/551624) – Brazil · **73** · 🆕
+- [\[Infra e Suporte\] Analista de Suporte Sênior](https://haszno.com/hu/allasok/kulso/551624) – Brazil · **73**
 - [\[Expert\] Consultor Fiscal Pleno - Foco no Atendimento](https://haszno.com/hu/allasok/kulso/533873) – Brazil · **73**
 
 ## DB Services (2)
@@ -376,7 +370,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **73** · 🆕
+- [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **73**
 
 ## Jadlog Logística SA (1)
 
@@ -414,7 +408,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Brazil · **70** · 🆕
+- [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Brazil · **70**
 
 ## LWSA (1)
 
@@ -439,7 +433,7 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Brazil · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Brazil · **77**
 
 ## MJV INNOVATION (1)
 

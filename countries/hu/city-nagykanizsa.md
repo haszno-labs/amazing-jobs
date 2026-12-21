@@ -1,14 +1,18 @@
 # Nagykanizsa · Hungary – Magyarország
 
-16 open jobs · 7 companies · Haszno Score 77/100
+17 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Schneider Autohaz Kft. – Nagykanizsa · **86** · 🆕
+
 ## Dreher Sorgyarak Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Értékesítési képviselő – Zala megye](https://haszno.com/hu/allasok/kulso/491055) – Nagykanizsa · **83**
+- [Értékesítési képviselő – Zala megye](https://haszno.com/hu/allasok/kulso/491055) – Nagykanizsa · **78**
 
 ## K H Bank Zrt. (1)
 
@@ -38,16 +42,22 @@ Haszno Score: **74**/100
 
 ## Momax (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Eladó-raktáros](https://haszno.com/hu/allasok/kulso/392454) – Nagykanizsa · **73**
-- [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Nagykanizsa · **73**
+- [Eladó-raktáros](https://haszno.com/hu/allasok/kulso/392454) – Nagykanizsa · **68**
+- [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Nagykanizsa · **68**
 
 ## Montazs Szolgáltató és Kereskedelmi Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Technológiai szerelő](https://haszno.com/hu/allasok/kulso/467446) – Nagykanizsa · **73**
+
+## Schneider Autohaz Kft. (1)
+
+Haszno Score: **86**/100
+
+- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Nagykanizsa · **86** · 🆕
 
 ## Warema Pt Hungary Kft. (1)
 

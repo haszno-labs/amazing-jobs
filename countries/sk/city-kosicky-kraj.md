@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-93 open jobs · 66 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+94 open jobs · 67 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -409,6 +409,12 @@ Haszno Score: **72**/100
 
 - [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **69**
 - [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **74**
+
+## Trenkwalder, a. s. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodný zástupca pre východné Slovensko](https://haszno.com/hu/allasok/kulso/588506) – Prešovský kraj, Košický kraj · **71**
 
 ## TRIGON Consulting s.r.o. (2)
 

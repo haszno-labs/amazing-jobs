@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
+6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – ACOMWARE s.r.o. – Praha · **80** · 🆕
 - [Senior IT Administrátor / Budoucí pravá ruka vedoucího IT (M/Ž)](https://haszno.com/hu/allasok/kulso/583638) – Elektroline a.s. – Praha · **82** · 🆕
@@ -35,7 +35,6 @@
 - [Obsluha CNC či NC soustruhu \| Pouze R/O směna!](https://haszno.com/hu/allasok/kulso/574085) – ManpowerGroup s.r.o. – Jihomoravský kraj · **84** · 🆕
 - [Konstruktér - strojní či elektro](https://haszno.com/hu/allasok/kulso/574084) – ManpowerGroup s.r.o. – Pardubický kraj · **82** · 🆕
 - [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Jimmy Technologies – Czechia · **77** · 🆕
-- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Choice QR s.r.o. – Praha · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -3936,7 +3935,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Praha · **77** · 🆕
+- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Praha · **77**
 
 ## CHOVSERVIS a.s. (1)
 
@@ -10781,3 +10780,14 @@ Haszno Score: **58**/100
 - [MZDOVÝ ÚČETNÍ M/Ž](https://haszno.com/hu/allasok/kulso/560741) – Nová Paka · **58**
 - [VEDOUCÍ PRODEJNY M/Ž](https://haszno.com/hu/allasok/kulso/558991) – Nová Paka · **60**
 - [ZÁSTUPCE VEDOUCÍHO M/Ž](https://haszno.com/hu/allasok/kulso/558984) – Nová Paka · **60**
+
+## Jednota, spotřební družstvo v Hodoníně (6)
+
+Haszno Score: **67**/100
+
+- [prodavač/ka na prodejnu typu C](https://haszno.com/hu/allasok/kulso/564070) – Odry · **65**
+- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/563872) – Hodonín · **65**
+- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/563869) – Těmice · **65**
+- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/560970) – Sudoměřice · **68**
+- [prodavač/prodavačka na prodejnu typu A](https://haszno.com/hu/allasok/kulso/559202) – Šardice · **70**
+- [prodavač/ka na prodejně typu B](https://haszno.com/hu/allasok/kulso/559009) – Babice · **70**

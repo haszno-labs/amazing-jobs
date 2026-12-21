@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-384 open jobs · 297 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+385 open jobs · 298 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -729,6 +729,12 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Personal Assistant for UHNWI](https://haszno.com/hu/allasok/kulso/582266) – Digital Park, Einsteinova, Petržalka · **73**
+
+## IZ - Dent s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Zubná asistentka / Zubný asistent](https://haszno.com/hu/allasok/kulso/588501) – Trnavský kraj, Nitriansky kraj · **70**
 
 ## J.M.MARTIN, spol. s r.o. (1)
 

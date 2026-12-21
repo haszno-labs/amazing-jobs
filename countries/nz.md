@@ -10,12 +10,12 @@
 
 ## Datacom (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **66**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **68**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524055) – New Zealand · **68**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524054) – New Zealand · **68**
+- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **68**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **70**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524055) – New Zealand · **70**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524054) – New Zealand · **70**
 
 ## Halter (7)
 

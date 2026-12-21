@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-588 open jobs · 371 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+589 open jobs · 372 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1651,6 +1651,12 @@ Haszno Score: **74**/100
 Haszno Score: **79**/100
 
 - [Technik prípravy výroby (elektro) m/ž](https://haszno.com/hu/allasok/kulso/582586) – Priemyselná 10, Bratislava · **79**
+
+## Press Play Media Makers (1)
+
+Haszno Score: **64**/100
+
+- [Social media manažér/ka – správa sociálnych sietí pre klientov](https://haszno.com/hu/allasok/kulso/588500) – Medený Hámor, Banská Bystrica · **64**
 
 ## Prince Charming s. r. o. (1)
 

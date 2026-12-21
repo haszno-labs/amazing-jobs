@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-28 open jobs · 18 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+29 open jobs · 19 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,6 +46,12 @@ Haszno Score: **67**/100
 Haszno Score: **79**/100
 
 - [Vodič vnútroštátnej dopravy C+E](https://haszno.com/hu/allasok/kulso/546737) – Prešovský kraj · **79**
+
+## Energetická Agentúra Smart Regiónu PSK (1)
+
+Haszno Score: **66**/100
+
+- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **66**
 
 ## ESPIK Group s.r.o. (1)
 

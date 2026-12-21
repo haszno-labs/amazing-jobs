@@ -1,12 +1,8 @@
 # Switzerland – Svájc
 
-95 open jobs · 20 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+95 open jobs · 20 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – CXC – Switzerland · **61** · 🆕
 
 ## ABB (8)
 
@@ -52,7 +48,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **61**/100
 
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **61** · 🆕
+- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **61**
 
 ## Daheim bleiben AG (2)
 

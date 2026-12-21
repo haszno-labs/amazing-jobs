@@ -1,27 +1,31 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 79/100
+19 open jobs · 16 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Kek Madar Alapítvány – Szekszárd · **78** · 🆕
+
 ## Adval Tech Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **73**
 
 ## Bhg Asz Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **76**
-- [CNC marós](https://haszno.com/hu/allasok/kulso/392423) – Szekszárd · **76**
+- [CNC marós](https://haszno.com/hu/allasok/kulso/392423) – Szekszárd · **71**
 
 ## Cabtec Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **81**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **76**
 
 ## Interspar (1)
 
@@ -40,6 +44,12 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Eladó - raktáros - Szekszárd](https://haszno.com/hu/allasok/kulso/409287) – Szekszárd · **76**
+
+## Kek Madar Alapítvány (1)
+
+Haszno Score: **78**/100
+
+- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **78** · 🆕
 
 ## Lidl (1)
 

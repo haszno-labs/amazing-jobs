@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-32 open jobs · 19 companies · Haszno Score 76/100
+32 open jobs · 19 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## Biofilter Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/392451) – Zalaegerszeg · **73**
+- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/392451) – Zalaegerszeg · **68**
 
 ## Euroleasing Zrt. (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **81**/100
 
 ## Inter Cars Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **78**
+- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **73**
 
 ## Otp Bank Nyrt. (1)
 
@@ -57,9 +57,9 @@ Haszno Score: **88**/100
 
 ## Pernix Pharma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **78**
+- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **73**
 
 ## Praktiker Zrt. (1)
 
@@ -69,22 +69,22 @@ Haszno Score: **75**/100
 
 ## Profession Services (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **63**
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **58**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **81**
+- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **76**
 
 ## Rheinmetall (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **80**
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/392456) – Zalaegerszeg · **73**
+- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **75**
+- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/392456) – Zalaegerszeg · **68**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **78**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **78**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **75**
@@ -105,9 +105,9 @@ Haszno Score: **86**/100
 
 ## Trend Phone Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **78**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **73**
 
 ## Trenkwalder (5)
 

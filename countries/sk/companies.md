@@ -4615,6 +4615,12 @@ Haszno Score: **64**/100
 
 - [Sestra (na výber\: pracovisko HOSPIC alebo zariadenie pre seniorov) – Tatranská Štrba](https://haszno.com/hu/allasok/kulso/588065) – Horská 76/28, Tatranská Štrba, Štrba · **64**
 
+## Dom sociálnych služieb Senecio,n.o. (1)
+
+Haszno Score: **62**/100
+
+- [Sestra, Zdravotnícky/a asistent/ka, Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/588498) – Na grbe 2, Devínska Nová Ves · **62**
+
 ## Domäsko s.r.o. (5)
 
 Haszno Score: **76**/100
@@ -4761,10 +4767,10 @@ Haszno Score: **71**/100
 
 ## Dr. Alex Aesthetics (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/588477) – Rusovská cesta 50, Petržalka · **69**
-- [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **66**
+- [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **69**
 
 ## Dr. Martin - Zubná klinika (1)
 
@@ -5361,6 +5367,12 @@ Haszno Score: **67**/100
 Haszno Score: **77**/100
 
 - [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **77**
+
+## Energetická Agentúra Smart Regiónu PSK (1)
+
+Haszno Score: **66**/100
+
+- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **66**
 
 ## Energie2, a.s. (1)
 
@@ -6644,10 +6656,11 @@ Haszno Score: **74**/100
 
 - [Projektant profesionálnych kuchyň Autocad - externá spolupráca](https://haszno.com/hu/allasok/kulso/585376) – Hraničná 2, Juh · **74**
 
-## GASTRO - HAAL, s.r.o. (2)
+## GASTRO - HAAL, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **77**
 - [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **80**
 - [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **78**
 
@@ -6823,6 +6836,12 @@ Haszno Score: **79**/100
 Haszno Score: **67**/100
 
 - [Predavač/ka v trafike ŽST Trnava](https://haszno.com/hu/allasok/kulso/579204) – Trnava · **67**
+
+## Gi Group HR Services Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Operátor výroby s priemernou mzdou 2000€](https://haszno.com/hu/allasok/kulso/588499) – Teplička nad Váhom, Žilina · **72**
 
 ## Giacomini Slovakia s.r.o. (1)
 
@@ -7648,13 +7667,3 @@ Haszno Score: **80**/100
 - [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576577) – Malacky · **80**
 - [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576576) – Senica · **80**
 - [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576575) – Senica · **80**
-
-## HILKA Point, a. s. (5)
-
-Haszno Score: **72**/100
-
-- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **74** · 🆕
-- [Automechanik / Autoelektrikár](https://haszno.com/hu/allasok/kulso/587099) – Nedožerská cesta, Prievidza-Močidlá · **74** · 🆕
-- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76** · 🆕
-- [Prijímací technik v autorizovanom servise Škoda, Citroen, Hongqi](https://haszno.com/hu/allasok/kulso/582582) – Dubnica nad Váhom · **69**
-- [Prijímací technik/čka v autorizovanom servise Škoda, VW, Renault, Dacia](https://haszno.com/hu/allasok/kulso/582569) – Nedožerská cesta, Prievidza-Močidlá · **69**

@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,096 open jobs · 451 companies · Haszno Score 76/100 · 🆕 138 new in 24 h
+1,097 open jobs · 452 companies · Haszno Score 76/100 · 🆕 135 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (138)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (135)
 
 - [Führungspersönlichkeit im Sozial- und Gesundheitswesen (m/w/d)](https://haszno.com/hu/allasok/kulso/582596) – MICHAEL THIESS Management Consultants – Munich · **65** · 🆕
 - [Process &amp; Solutions Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/582595) – Pixida Group – Munich · **74** · 🆕
@@ -46,7 +46,7 @@
 - [Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)](https://haszno.com/hu/allasok/kulso/582640) – Kevin Kehr – Hamburg · **76** · 🆕
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/582643) – Tipico – Hamburg · **78** · 🆕
 - [AI Product Manager - Kundenprojekte](https://haszno.com/hu/allasok/kulso/582652) – Lucid Labs – Berlin · **69** · 🆕
-- … 98 more, marked 🆕 in the company list (all parts)
+- … 95 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -220,7 +220,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **71**/100
 
-- [Werkstudent LinkedIn Copywriting &amp; Outreach (10 bis 20 Std./Woche \| 100 % remote \| Start ASAP)](https://haszno.com/hu/allasok/kulso/568930) – Berlin, Remote · **71** · 🆕
+- [Werkstudent LinkedIn Copywriting &amp; Outreach (10 bis 20 Std./Woche \| 100 % remote \| Start ASAP)](https://haszno.com/hu/allasok/kulso/568930) – Berlin, Remote · **71**
 
 ## Apaleo (5)
 
@@ -564,6 +564,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Business Developer, Tied Agents - Germany (m/w/d)\*](https://haszno.com/hu/allasok/kulso/538037) – Germany · **75**
+
+## Code Compass 🧭 (1)
+
+Haszno Score: **69**/100
+
+- [AI ML Engineer](https://haszno.com/hu/allasok/kulso/589021) – Hamburg, Germany · remote · **69**
 
 ## Code Gaia (1)
 
@@ -991,7 +997,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **69**/100
 
-- [Personalleiter (m/w/d) Personalentwicklung](https://haszno.com/hu/allasok/kulso/551287) – Düsseldorf · **69** · 🆕
+- [Personalleiter (m/w/d) Personalentwicklung](https://haszno.com/hu/allasok/kulso/551287) – Düsseldorf · **69**
 
 ## EverAI (1)
 
@@ -1229,7 +1235,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/551637) – Germany · **81** · 🆕
+- [Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/551637) – Germany · **81**
 
 ## Gurobi Optimization (1)
 
@@ -2684,7 +2690,7 @@ Haszno Score: **79**/100
 Haszno Score: **88**/100
 
 - [Project Engineer - Robotic Cells](https://haszno.com/hu/allasok/kulso/381748) – Stuttgart Schockenriedstr. 17 · remote · **95**
-- [Robotics Deployment Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/339053) – Stuttgart Schockenriedstr. 17 · **95**
+- [Robotics Deployment Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/339053) – Stuttgart Schockenriedstr. 17 · **92**
 - [Director of Robotics Performance, EU](https://haszno.com/hu/allasok/kulso/298254) – Stuttgart Schockenriedstr. 17 · remote · **88**
 - [Account Executive (m/f/d)](https://haszno.com/hu/allasok/kulso/259457) – Stuttgart Schockenriedstr. 17 · remote · **92**
 - [R&amp;D Intern – Humanoid Robotics &amp; Physical AI](https://haszno.com/hu/allasok/kulso/224671) – Stuttgart Schockenriedstr. 17 · remote · **92**

@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-752 open jobs · 412 companies · Haszno Score 75/100 · 🆕 38 new in 24 h
+753 open jobs · 413 companies · Haszno Score 75/100 · 🆕 38 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1281,6 +1281,12 @@ Haszno Score: **64**/100
 Haszno Score: **77**/100
 
 - [Operatívny a strategický nákup](https://haszno.com/hu/allasok/kulso/585125) – Priemyselná 5, Krakovany · **77**
+
+## KAMI PROFIT, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Stavbyvedúci/stavbyvedúca - projekty stredné Slovensko -Pozemné stavby](https://haszno.com/hu/allasok/kulso/588497) – Banskobystrický kraj, Nitriansky kraj · **77**
 
 ## Kanadevia Inova Slovensko s.r.o. (9)
 

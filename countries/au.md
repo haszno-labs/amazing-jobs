@@ -1,18 +1,18 @@
 # Australia – Ausztrália
 
-43 open jobs · 30 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+44 open jobs · 31 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Datacom – Golden Grove, South Australia, Australia · **78** · 🆕
 - [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – St Trinity \| Liviti – Australia · **70** · 🆕
 - [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Armada – Australia · remote · **82** · 🆕
 - [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Alimentiv – Australia · remote · **83** · 🆕
 - [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Braze – Australia · remote · **73** · 🆕
 - [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Armada – Australia · remote · **80** · 🆕
 - [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Armada – Australia · remote · **80** · 🆕
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Kinsta – Australia · **73** · 🆕
 
 ## Actian (1)
 
@@ -77,6 +77,12 @@ Haszno Score: **74**/100
 
 - [Senior Forward Deployed Engineer (AI Agent)](https://haszno.com/hu/allasok/kulso/435412) – Australia · remote · **73**
 - [Strategic Sales Director, Australia](https://haszno.com/hu/allasok/kulso/435411) – Australia · remote · **75**
+
+## Datacom (1)
+
+Haszno Score: **78**/100
+
+- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **78** · 🆕
 
 ## Deccan AI (1)
 
@@ -147,7 +153,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **73** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **73**
 
 ## Nash (2)
 

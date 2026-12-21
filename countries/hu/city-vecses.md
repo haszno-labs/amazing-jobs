@@ -47,9 +47,9 @@ Haszno Score: **70**/100
 
 ## Kfc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **77**
+- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **75**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 

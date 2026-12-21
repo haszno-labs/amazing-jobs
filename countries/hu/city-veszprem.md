@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 77/100
+29 open jobs · 24 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,16 +42,16 @@ Haszno Score: **70**/100
 
 ## Jost Hungaria Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **81**
-- [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **81**
+- [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **76**
 
 ## Kfc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **77**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **75**
 
 ## Krka Magyarország Kft. (1)
 
@@ -68,9 +68,9 @@ Haszno Score: **76**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **85**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **80**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -80,27 +80,27 @@ Haszno Score: **85**/100
 
 ## Mav Szemelyszallitasi Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **76**
+- [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **78**
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/44216) – Veszprém · **74**
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/44216) – Veszprém · **69**
 
 ## Modivo Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **81**
+- [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **76**
 
 ## Országos Vérellátó Szolgálat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/392449) – Veszprém · **65**
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/392449) – Veszprém · **60**
 
 ## Persped Kft. (1)
 
@@ -134,12 +134,12 @@ Haszno Score: **73**/100
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **81**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **81**
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **81**
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
@@ -149,6 +149,6 @@ Haszno Score: **65**/100
 
 ## Veszpremi Foegyhazmegye (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [IT támogató munkatárs](https://haszno.com/hu/allasok/kulso/213057) – Veszprém · **67**
+- [IT támogató munkatárs](https://haszno.com/hu/allasok/kulso/213057) – Veszprém · **62**

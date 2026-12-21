@@ -97,10 +97,10 @@ Haszno Score: **58**/100
 
 ## Dl Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **75**
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/392376) – Hungary · **68**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/392376) – Hungary · **63**
 
 ## DP World (1)
 

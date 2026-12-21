@@ -1,14 +1,14 @@
 # Nyíregyháza · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 77/100
+43 open jobs · 33 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Aktual Bau Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **75**
+- [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **70**
 
 ## Aman Kft. (1)
 
@@ -18,9 +18,9 @@ Haszno Score: **69**/100
 
 ## Axpel Composite Hungary Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/392411) – Nyíregyháza · **76**
+- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/392411) – Nyíregyháza · **71**
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **78**
 
 ## Bardi Auto Zrt. (1)
@@ -37,9 +37,9 @@ Haszno Score: **65**/100
 
 ## Caip Hungary Intelligent Cockpit System Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Operátor (interior trim gyártás)](https://haszno.com/hu/allasok/kulso/491010) – Nyíregyháza · **83**
+- [Operátor (interior trim gyártás)](https://haszno.com/hu/allasok/kulso/491010) – Nyíregyháza · **78**
 - [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **78**
 
 ## Erste Bank Hungary Zrt. (1)
@@ -68,9 +68,9 @@ Haszno Score: **69**/100
 
 ## Harmant Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/392412) – Nyíregyháza · **73**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/392412) – Nyíregyháza · **68**
 
 ## Hubner H Kft. (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **78**/100
 
 ## Lego Manufacturing Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Biztonsági Koordinátor](https://haszno.com/hu/allasok/kulso/392409) – Nyíregyháza · **73**
+- [Biztonsági Koordinátor](https://haszno.com/hu/allasok/kulso/392409) – Nyíregyháza · **68**
 
 ## Magyar Allamkincstar (1)
 
@@ -114,9 +114,9 @@ Haszno Score: **88**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Ügyfélmenedzser - Nyíregyháza](https://haszno.com/hu/allasok/kulso/45296) – Nyíregyháza · **74**
+- [Ügyfélmenedzser - Nyíregyháza](https://haszno.com/hu/allasok/kulso/45296) – Nyíregyháza · **69**
 
 ## Mf Credit Kft. (1)
 
@@ -126,9 +126,9 @@ Haszno Score: **75**/100
 
 ## Michelin Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **73**
 
 ## Minczer Laszlo Ferenc (1)
 
@@ -162,22 +162,22 @@ Haszno Score: **75**/100
 
 ## Obi Hungary Retail Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Lapszabász - Nyíregyháza](https://haszno.com/hu/allasok/kulso/491008) – Nyíregyháza · **83**
+- [Lapszabász - Nyíregyháza](https://haszno.com/hu/allasok/kulso/491008) – Nyíregyháza · **78**
 
 ## Opus Titasz Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/491005) – Nyíregyháza · **83**
-- [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **83**
+- [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/491005) – Nyíregyháza · **78**
+- [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **78**
 
 ## Raiffeisen Bank Zrt. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **80**
+- [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **85**
 - [TELEFONOS HITELTANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/316091) – Nyíregyháza · **80**
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **80**
 

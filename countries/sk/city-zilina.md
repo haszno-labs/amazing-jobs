@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-183 open jobs · 122 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+184 open jobs · 123 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -204,6 +204,12 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Expert/expertka GIS - výskumný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/585820) – Bôrická cesta, Žilina · **64**
+
+## Gi Group HR Services Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Operátor výroby s priemernou mzdou 2000€](https://haszno.com/hu/allasok/kulso/588499) – Teplička nad Váhom, Žilina · **72**
 
 ## Giacomini Slovakia s.r.o. (1)
 

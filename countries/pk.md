@@ -1,13 +1,12 @@
 # Pakistan – Pakisztán
 
-7 open jobs · 6 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+7 open jobs · 6 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – JWC Distribution Inc. – Pakistan · **83** · 🆕
-- [Bilingual Project Contributor (Sindhi / English)](https://haszno.com/hu/allasok/kulso/551646) – Productive Playhouse – Pakistan · **75** · 🆕
 
 ## AceCPAs (1)
 
@@ -38,7 +37,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Bilingual Project Contributor (Sindhi / English)](https://haszno.com/hu/allasok/kulso/551646) – Pakistan · **75** · 🆕
+- [Bilingual Project Contributor (Sindhi / English)](https://haszno.com/hu/allasok/kulso/551646) – Pakistan · **75**
 
 ## Smart Working (1)
 

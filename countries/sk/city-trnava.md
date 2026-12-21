@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-212 open jobs · 121 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+213 open jobs · 122 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -583,6 +583,12 @@ Haszno Score: **82**/100
 Haszno Score: **71**/100
 
 - [Fix 2 000 € brutto na TPP \| Telefonická obchodníčka – obchodník](https://haszno.com/hu/allasok/kulso/544824) – Zelený kríčok 2, Trnava · **71**
+
+## Ptáček - veľkoobchod, a. s. (1)
+
+Haszno Score: **59**/100
+
+- [Predajca/kyňa nášho inštalatércentra v Trnave](https://haszno.com/hu/allasok/kulso/588494) – Trnava · **59**
 
 ## Radaflex s.r.o. (2)
 

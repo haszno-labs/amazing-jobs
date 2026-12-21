@@ -1,12 +1,13 @@
 # Kecskemét · Hungary – Magyarország
 
-45 open jobs · 31 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+46 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – ABB – Kecskemét · **82** · 🆕
+- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Fuyao Glass Eastern Europe Kft. – Kecskemét · **85** · 🆕
 
 ## ABB (1)
 
@@ -50,9 +51,9 @@ Haszno Score: **79**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **73**
+- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **78**
 
 ## Enloyd Kft. (1)
 
@@ -71,6 +72,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/450778) – Kecskemét · **78**
+
+## Fuyao Glass Eastern Europe Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **85** · 🆕
 
 ## Hora Hungary Kft. (1)
 

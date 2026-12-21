@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-374 open jobs · 184 companies · Haszno Score 75/100 · 🆕 29 new in 24 h
+375 open jobs · 184 companies · Haszno Score 75/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -721,10 +721,11 @@ Haszno Score: **75**/100
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - m/ž](https://haszno.com/hu/allasok/kulso/555719) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **76**
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/555718) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
 
-## ManpowerGroup Slovensko s.r.o. (2)
+## ManpowerGroup Slovensko s.r.o. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **78**/100
 
+- [Commissioning Programmer](https://haszno.com/hu/allasok/kulso/588496) – Slovakia · **67**
 - [Finančný analytik / Finančná analytička so znalosťou Power BI](https://haszno.com/hu/allasok/kulso/588063) – Bratislava · **81**
 - [Simulation &amp; Software Development Engineer (FEM)](https://haszno.com/hu/allasok/kulso/584246) – Trenčiansky kraj · **86** · 🆕
 

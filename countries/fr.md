@@ -1,11 +1,12 @@
 # France – Franciaország
 
-218 open jobs · 48 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
+220 open jobs · 49 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – CODiLOG – Cesson-Sévigné, Brittany, France · **69** · 🆕
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Alan – Paris, Île-de-France, France · **78** · 🆕
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – Pentera – France · **70** · 🆕
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – Welo Global – France · remote · **63** · 🆕
@@ -61,11 +62,18 @@ Haszno Score: **63**/100
 
 - [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **63**
 
-## BIOCODEX (1)
+## BIOCODEX (2)
 
-Haszno Score: **61**/100
+Haszno Score: **68**/100
 
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **61**
+- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **72**
+- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **64**
+
+## CODiLOG (1)
+
+Haszno Score: **69**/100
+
+- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **69** · 🆕
 
 ## Coexya (1)
 

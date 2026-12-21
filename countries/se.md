@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-5,287 open jobs · 1,560 companies · Haszno Score 77/100 · 🆕 3,294 new in 24 h
+5,287 open jobs · 1,560 companies · Haszno Score 77/100 · 🆕 3,281 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–M** · [M–Z](se-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,294)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,281)
 
 - [Merchandiser till detaljhandeln inför en skönhetsrevidering i Härnösand!](https://haszno.com/hu/allasok/kulso/586638) – SRB Retail House Aktiebolag – Härnösand · **72** · 🆕
 - [Teknikintresserad medarbetare till vår digitala produktion](https://haszno.com/hu/allasok/kulso/586637) – Unident Aktiebolag – Västerås · **69** · 🆕
@@ -48,7 +48,7 @@
 - [Teamledare Säkerhet](https://haszno.com/hu/allasok/kulso/586601) – Stockholm Vatten AB – Stockholm · **80** · 🆕
 - [Elevcoacher till grundskolan](https://haszno.com/hu/allasok/kulso/586600) – Kristinehamns kommun – Kristinehamn · **74** · 🆕
 - [Psykiatriskola sommarvikariat för sjuksköterskestudenter](https://haszno.com/hu/allasok/kulso/586599) – VÄSTRA GÖTALANDSREGIONEN – Skövde · **74** · 🆕
-- … 3,254 more, marked 🆕 in the company list (all parts)
+- … 3,241 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (2)
 
@@ -2610,7 +2610,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Tandläkare till DermaDent i Sundbyberg](https://haszno.com/hu/allasok/kulso/540895) – Sundbyberg · **75** · 🆕
+- [Tandläkare till DermaDent i Sundbyberg](https://haszno.com/hu/allasok/kulso/540895) – Sundbyberg · **75**
 
 ## Devi Recruit AB (2)
 
@@ -2821,7 +2821,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Ekonomiadministratör till Edins byggkranar](https://haszno.com/hu/allasok/kulso/540887) – Upplands-Bro · **77** · 🆕
+- [Ekonomiadministratör till Edins byggkranar](https://haszno.com/hu/allasok/kulso/540887) – Upplands-Bro · **77**
 
 ## Edukatus Alliance AB (1)
 
@@ -2883,7 +2883,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [Senior AI-utvecklare Var med och forma framtidens tandvård på Ekebytand](https://haszno.com/hu/allasok/kulso/540894) – Uppsala · **69** · 🆕
+- [Senior AI-utvecklare Var med och forma framtidens tandvård på Ekebytand](https://haszno.com/hu/allasok/kulso/540894) – Uppsala · **69**
 
 ## Ekobrottsmyndigheten (1)
 
@@ -2948,14 +2948,14 @@ Haszno Score: **77**/100
 Haszno Score: **82**/100
 
 - [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/552238) – Falkenberg · **82** · 🆕
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – Halmstad · **82** · 🆕
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – Falkenberg · **82** · 🆕
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540891) – Varberg · **82** · 🆕
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540890) – Kungsbacka · **82** · 🆕
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540889) – Kungsbacka · **82** · 🆕
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540888) – Kungsbacka · **82** · 🆕
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540886) – Varberg · **82** · 🆕
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540884) – Halmstad · **82** · 🆕
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – Halmstad · **82**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – Falkenberg · **82**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540891) – Varberg · **82**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540890) – Kungsbacka · **82**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540889) – Kungsbacka · **82**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540888) – Kungsbacka · **82**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540886) – Varberg · **82**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540884) – Halmstad · **82**
 
 ## Emba Machinery Aktiebolag (4)
 
@@ -4618,7 +4618,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Lärare i idrott och träningsrelaterade ämnen](https://haszno.com/hu/allasok/kulso/540885) – Helsingborg · **77** · 🆕
+- [Lärare i idrott och träningsrelaterade ämnen](https://haszno.com/hu/allasok/kulso/540885) – Helsingborg · **77**
 
 ## Hemfrid i Sverige AB (5)
 
@@ -6054,7 +6054,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Endokrinolog till Krys digitala tjänst](https://haszno.com/hu/allasok/kulso/551635) – Sweden · **70** · 🆕
+- [Endokrinolog till Krys digitala tjänst](https://haszno.com/hu/allasok/kulso/551635) – Sweden · **70**
 
 ## Kry Primärvård AB (5)
 
@@ -7305,3 +7305,9 @@ Haszno Score: **78**/100
 
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **78**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529757) – Sweden · **77**
+
+## Möllstrands Trafikskola AB (1)
+
+Haszno Score: **77**/100
+
+- [MC - AM Trafiklärare](https://haszno.com/hu/allasok/kulso/541069) – Helsingborg · **77**

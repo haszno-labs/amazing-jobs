@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 59 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+65 open jobs · 59 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,11 +76,11 @@ Haszno Score: **75**/100
 
 - [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **75**
 
-## China Construction Bank Europe S A Magyarországi Fioktelepe (1)
+## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **70**
+- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **75**
 
 ## Dynata (1)
 
@@ -130,12 +130,11 @@ Haszno Score: **78**/100
 
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
 
-## HSP Group (2)
+## HSP Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **82**
-- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/192431) – Hungary · remote · **73**
 
 ## Indotek Group (1)
 

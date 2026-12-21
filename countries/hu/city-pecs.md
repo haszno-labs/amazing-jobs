@@ -20,9 +20,9 @@ Haszno Score: **76**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **76**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **81**
 
 ## Filmex Kft. (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **60**/100
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **76**
+- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **81**
 
 ## Harman Professional Kft. (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **75**/100
 
 ## Schneider Autohaz Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **69**
+- [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **72**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 

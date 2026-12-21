@@ -1,6 +1,6 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-111 open jobs · 71 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+113 open jobs · 73 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -223,11 +223,23 @@ Haszno Score: **67**/100
 
 - [Inštalatér/vodár/kurenár](https://haszno.com/hu/allasok/kulso/581880) – Trenčiansky kraj, Nitriansky kraj · **67**
 
+## IZ - Dent s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Zubná asistentka / Zubný asistent](https://haszno.com/hu/allasok/kulso/588501) – Trnavský kraj, Nitriansky kraj · **70**
+
 ## JABLOTRON SECURITY Slovakia s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Regionálny obchodný manažér/ka s kariérnym rastom pre západné Slovensko (m/ž/n)](https://haszno.com/hu/allasok/kulso/574767) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77**
+
+## KAMI PROFIT, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Stavbyvedúci/stavbyvedúca - projekty stredné Slovensko -Pozemné stavby](https://haszno.com/hu/allasok/kulso/588497) – Banskobystrický kraj, Nitriansky kraj · **77**
 
 ## Kofola a.s. (1)
 

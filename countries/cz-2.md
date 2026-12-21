@@ -1,21 +1,10 @@
 # Czechia – Csehország
 
-6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
+6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Jednota, spotřební družstvo v Hodoníně (6)
-
-Haszno Score: **67**/100
-
-- [prodavač/ka na prodejnu typu C](https://haszno.com/hu/allasok/kulso/564070) – Odry · **65**
-- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/563872) – Hodonín · **65**
-- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/563869) – Těmice · **65**
-- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/560970) – Sudoměřice · **68**
-- [prodavač/prodavačka na prodejnu typu A](https://haszno.com/hu/allasok/kulso/559202) – Šardice · **70**
-- [prodavač/ka na prodejně typu B](https://haszno.com/hu/allasok/kulso/559009) – Babice · **70**
 
 ## Jednota, spotřební družstvo v Mikulově (2)
 
@@ -10369,3 +10358,33 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Elektrikář - montážní dělník/ce](https://haszno.com/hu/allasok/kulso/559449) – Želechovice nad Dřevnicí · **68**
+
+## SK Stavební, spol. s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Pracovníci povrchového čištění budov](https://haszno.com/hu/allasok/kulso/561631) – Mladá Boleslav · **62**
+
+## SKALIČAN a.s. (1)
+
+Haszno Score: **77**/100
+
+- [ÚČETNÍ DO VÝROBY](https://haszno.com/hu/allasok/kulso/558743) – Česká Skalice · **77**
+
+## SKAROT CZ s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [POKLADNÍ](https://haszno.com/hu/allasok/kulso/563274) – Hlučín · **62**
+
+## SKD TRADE, a.s. (1)
+
+Haszno Score: **68**/100
+
+- [Obráběč kovů M/Ž](https://haszno.com/hu/allasok/kulso/562893) – Žleby · **68**
+
+## Skillmea (1)
+
+Haszno Score: **64**/100
+
+- [Digital Marketing Lead (AI-first)](https://haszno.com/hu/allasok/kulso/544141) – Praha · **64**

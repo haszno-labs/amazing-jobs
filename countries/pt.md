@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-29 open jobs · 22 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+30 open jobs · 23 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,6 +51,12 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Finance Manager - Portugal](https://haszno.com/hu/allasok/kulso/389576) – Portugal · **65**
+
+## Connexall (1)
+
+Haszno Score: **75**/100
+
+- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **75**
 
 ## Critical Software (2)
 

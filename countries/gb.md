@@ -1,11 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-2,349 open jobs · 628 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+2,351 open jobs · 630 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – ConnexAI – Manchester Area, United Kingdom · **71** · 🆕
 - [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – Hawksworth – London Area, United Kingdom · remote · **75** · 🆕
 - [Founding AI Engineer - Python, LLM's, Model Fine-Tuning &amp; Evaluation \| DeepTech × Enterprise SaaS Start-up \| Circa £150k Base, 1-2% equity \| London, Hybrid (Flexible)](https://haszno.com/hu/allasok/kulso/583525) – Owen Thomas \| B Corp™ – London Area, United Kingdom · **79** · 🆕
 - [Client Success Manager \| £27,500 Basic + Up to £7,500 Annual Bonus](https://haszno.com/hu/allasok/kulso/582802) – Yell Ltd – United Kingdom · **63** · 🆕
@@ -34,9 +35,6 @@
 - [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – Davies North America – United Kingdom · **77** · 🆕
 - [Customer Service Advisor - 12 Week FTC - Remote (Handforth, CHE, SK9 3RN)](https://haszno.com/hu/allasok/kulso/551541) – Pets at Home Limited – United Kingdom · **78** · 🆕
 - [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – Cygnet Healthcare – United Kingdom · **70** · 🆕
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – Colibri Digital – United Kingdom · **73** · 🆕
-- [Head, Enterprise Payments - Gaming &amp; Betting (Location flexible - Global)](https://haszno.com/hu/allasok/kulso/551631) – Flutterwave – United Kingdom · **70** · 🆕
-- [Senior Strategy &amp; Customer Analyst](https://haszno.com/hu/allasok/kulso/551636) – Cash Access UK – United Kingdom · **70** · 🆕
 
 ## 2i Recruit Ltd (1)
 
@@ -963,7 +961,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Strategy &amp; Customer Analyst](https://haszno.com/hu/allasok/kulso/551636) – United Kingdom · **70** · 🆕
+- [Senior Strategy &amp; Customer Analyst](https://haszno.com/hu/allasok/kulso/551636) – United Kingdom · **70**
 
 ## Cast UK Limited (1)
 
@@ -1121,6 +1119,12 @@ Haszno Score: **72**/100
 
 - [Channel Account Manager](https://haszno.com/hu/allasok/kulso/572734) – United Kingdom · remote · **72** · 🆕
 
+## CODA Technology Services (1)
+
+Haszno Score: **67**/100
+
+- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **67**
+
 ## Codec (1)
 
 Haszno Score: **68**/100
@@ -1131,7 +1135,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **73** · 🆕
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **73**
 
 ## Community integrated care (2)
 
@@ -1157,6 +1161,12 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Head of Economic Crime Risk Analytics](https://haszno.com/hu/allasok/kulso/565459) – Milton Keynes · **71**
+
+## ConnexAI (1)
+
+Haszno Score: **71**/100
+
+- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **71** · 🆕
 
 ## Contract Personnel Limited (2)
 
@@ -1697,7 +1707,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Head, Enterprise Payments - Gaming &amp; Betting (Location flexible - Global)](https://haszno.com/hu/allasok/kulso/551631) – United Kingdom · **70** · 🆕
+- [Head, Enterprise Payments - Gaming &amp; Betting (Location flexible - Global)](https://haszno.com/hu/allasok/kulso/551631) – United Kingdom · **70**
 
 ## Focus Search and Selection (2)
 

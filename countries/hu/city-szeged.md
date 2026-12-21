@@ -53,9 +53,9 @@ Haszno Score: **85**/100
 
 ## Griffsoft Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **73**
+- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **78**
 
 ## Hansa Invest Zrt. (1)
 

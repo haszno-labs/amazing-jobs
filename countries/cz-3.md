@@ -1,40 +1,10 @@
 # Czechia – Csehország
 
-6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 28 new in 24 h
+6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## SK Stavební, spol. s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Pracovníci povrchového čištění budov](https://haszno.com/hu/allasok/kulso/561631) – Mladá Boleslav · **62**
-
-## SKALIČAN a.s. (1)
-
-Haszno Score: **77**/100
-
-- [ÚČETNÍ DO VÝROBY](https://haszno.com/hu/allasok/kulso/558743) – Česká Skalice · **77**
-
-## SKAROT CZ s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [POKLADNÍ](https://haszno.com/hu/allasok/kulso/563274) – Hlučín · **62**
-
-## SKD TRADE, a.s. (1)
-
-Haszno Score: **68**/100
-
-- [Obráběč kovů M/Ž](https://haszno.com/hu/allasok/kulso/562893) – Žleby · **68**
-
-## Skillmea (1)
-
-Haszno Score: **64**/100
-
-- [Digital Marketing Lead (AI-first)](https://haszno.com/hu/allasok/kulso/544141) – Praha · **64**
 
 ## Skinon s.r.o. (1)
 

@@ -1,15 +1,14 @@
 # Singapore – Szingapúr
 
-33 open jobs · 28 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+33 open jobs · 28 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Orca-AI – Singapore · **70** · 🆕
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Crowdstrike – Singapore · **77** · 🆕
 - [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – NVIDIA – Singapore · **77** · 🆕
-- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – IO Tech Solutions Limited – Singapore · **78** · 🆕
 
 ## Airalo (1)
 
@@ -93,7 +92,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **78** · 🆕
+- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **78**
 
 ## Market Leaders (1)
 

@@ -1,6 +1,6 @@
 # Zlaté Moravce · Slovakia – Szlovákia
 
-18 open jobs · 14 companies · Haszno Score 77/100
+19 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,6 +83,12 @@ Haszno Score: **82**/100
 Haszno Score: **74**/100
 
 - [Procesný inžinier pre chemickú výrobu](https://haszno.com/hu/allasok/kulso/575748) – Zlaté Moravce - závody, Továrenská, Zlaté Moravce · **74**
+
+## VODRÁŽKA, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Plánovač/ka výroby](https://haszno.com/hu/allasok/kulso/588504) – Zlaté Moravce · **70**
 
 ## WACE Solutions s.r.o. (3)
 

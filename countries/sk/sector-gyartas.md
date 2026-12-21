@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-343 open jobs · 207 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+344 open jobs · 208 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -408,6 +408,12 @@ Haszno Score: **64**/100
 Haszno Score: **77**/100
 
 - [Operátor, Operátorka vo výrobe](https://haszno.com/hu/allasok/kulso/553575) – Liptovský Mikuláš · **77**
+
+## Gi Group HR Services Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Operátor výroby s priemernou mzdou 2000€](https://haszno.com/hu/allasok/kulso/588499) – Teplička nad Váhom, Žilina · **72**
 
 ## Glassgallery, s.r.o. (1)
 

@@ -1,18 +1,16 @@
 # Argentina – Argentína
 
-47 open jobs · 30 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+47 open jobs · 30 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Grow UP HR – Argentina · **70** · 🆕
 - [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – The Ward Law Group – Argentina · **75** · 🆕
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Halker Consulting – Argentina · **75** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Mindrift – Argentina · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Mindrift – Argentina · **77** · 🆕
-- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Anyone AI – Argentina · **77** · 🆕
-- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Avenga – Argentina · **77** · 🆕
 
 ## 3Y Health (5)
 
@@ -28,13 +26,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **77** · 🆕
+- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **77**
 
 ## Avenga (1)
 
 Haszno Score: **77**/100
 
-- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **77** · 🆕
+- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **77**
 
 ## Baufest (1)
 

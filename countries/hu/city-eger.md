@@ -1,8 +1,12 @@
 # Eger · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 76/100
+16 open jobs · 12 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Mvm Emasz Aramhalozati Kft. – Eger · **86** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -12,9 +16,9 @@ Haszno Score: **84**/100
 
 ## Direct Home Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/44234) – Eger · **69**
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/44234) – Eger · **64**
 
 ## Emerson Automation Fcp Kft. (1)
 
@@ -61,10 +65,11 @@ Haszno Score: **80**/100
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Eger · **80**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562049) – Eger · **80**
 
-## Mvm Emasz Aramhalozati Kft. (1)
+## Mvm Emasz Aramhalozati Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
+- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **86** · 🆕
 - [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **81**
 
 ## Otp Bank Nyrt. (1)

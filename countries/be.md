@@ -1,11 +1,12 @@
 # Belgium
 
-128 open jobs · 21 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+129 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Capyx – Brussels, Brussels Region, Belgium · **65** · 🆕
 - [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – UZ Leuven – Belgia · **72** · 🆕
 - [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Welo Global – Belgium · remote · **63** · 🆕
 
@@ -30,6 +31,12 @@ Haszno Score: **76**/100
 Haszno Score: **76**/100
 
 - [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **76**
+
+## Capyx (1)
+
+Haszno Score: **65**/100
+
+- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **65** · 🆕
 
 ## Car Specialist, s. r. o. (2)
 

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-2,057 open jobs · 683 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
+2,058 open jobs · 684 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -981,6 +981,12 @@ Haszno Score: **59**/100
 Haszno Score: **70**/100
 
 - [Operatore/trice CNC – settore legno](https://haszno.com/hu/allasok/kulso/547236) – San Giovanni al Natisone (UD) · **70**
+
+## Codice 1% (1)
+
+Haszno Score: **69**/100
+
+- [VIDEO MAKER](https://haszno.com/hu/allasok/kulso/589023) – Milan, Lombardy, Italy · **69**
 
 ## CPL &amp; Taylor by Synergos Srl (1)
 

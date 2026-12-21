@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-162 open jobs · 102 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+162 open jobs · 102 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Parallels – Canada · remote · **75** · 🆕
 - [Security Analyst - Remote in Canada](https://haszno.com/hu/allasok/kulso/582794) – GoodLife Fitness Centres Inc. – Canada · **81** · 🆕
@@ -24,11 +24,6 @@
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/551500) – J.D. Power – Canada · **78** · 🆕
 - [Archaeologist - Senior (Permit Holder)](https://haszno.com/hu/allasok/kulso/551531) – Ecofor Consulting Ltd. BC – Canada · **83** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/551533) – Fragomen – Canada · **73** · 🆕
-- [Program Assistant, Online Communities (Independent Contractor)](https://haszno.com/hu/allasok/kulso/551587) – Ipsos – Canada · **75** · 🆕
-- [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Revolution Medicines – Canada · **73** · 🆕
-- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/551622) – commonsku – Canada · **70** · 🆕
-- [Data Architect](https://haszno.com/hu/allasok/kulso/551627) – Verndale – Canada · **75** · 🆕
-- [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Samsara – Canada · **77** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -133,7 +128,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/551622) – Canada · **70** · 🆕
+- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/551622) – Canada · **70**
 
 ## Cresta (1)
 
@@ -291,7 +286,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Program Assistant, Online Communities (Independent Contractor)](https://haszno.com/hu/allasok/kulso/551587) – Canada · **75** · 🆕
+- [Program Assistant, Online Communities (Independent Contractor)](https://haszno.com/hu/allasok/kulso/551587) – Canada · **75**
 
 ## J.D. Power (1)
 
@@ -501,7 +496,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Canada · **73** · 🆕
+- [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Canada · **73**
 
 ## Roofr (1)
 
@@ -526,7 +521,7 @@ Haszno Score: **63**/100
 Haszno Score: **77**/100
 
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **77** · 🆕
-- [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **77** · 🆕
+- [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **77**
 
 ## Search Atlas (1)
 
@@ -646,7 +641,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/551627) – Canada · **75** · 🆕
+- [Data Architect](https://haszno.com/hu/allasok/kulso/551627) – Canada · **75**
 
 ## Versaterm (1)
 

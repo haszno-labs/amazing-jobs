@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-379 open jobs · 190 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
+380 open jobs · 191 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -645,6 +645,12 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Mechanik v pneuservise a autoservise](https://haszno.com/hu/allasok/kulso/587203) – Priemyselná 3, Košice · **74**
+
+## Kanadevia Inova Slovensko s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Site HSE Manager (Project Košice)](https://haszno.com/hu/allasok/kulso/588502) – Košice · **81**
 
 ## KKRE prvá správcovská, s.r.o. (1)
 

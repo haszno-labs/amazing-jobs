@@ -1,11 +1,13 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 38 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+49 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Langved Kft. – Pilisszentivan · **78** · 🆕
 - [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – B+N Referencia Zrt. – Szolnok · **83** · 🆕
 - [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Garazs Varazs Kft. – Budapest · **78** · 🆕
 - [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Flex – Hungary · **77** · 🆕
@@ -21,6 +23,12 @@ Haszno Score: **88**/100
 Haszno Score: **75**/100
 
 - [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **75**
+
+## Amerikai Egyesult Allamok Nagykovetsege (1)
+
+Haszno Score: **73**/100
+
+- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **73** · 🆕
 
 ## Atalian (1)
 
@@ -62,9 +70,9 @@ Haszno Score: **82**/100
 
 ## Corliv Production Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Takarító/Takarítónő](https://haszno.com/hu/allasok/kulso/45329) – Zirc · **69**
+- [Takarító/Takarítónő](https://haszno.com/hu/allasok/kulso/45329) – Zirc · **64**
 
 ## Debreceni Javítóintézet (1)
 
@@ -86,9 +94,9 @@ Haszno Score: **77**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **81**
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **79**
 
 ## Flex (1)
 
@@ -104,9 +112,9 @@ Haszno Score: **78**/100
 
 ## Gerex Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Épületüzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/392339) – Hungary · **65**
+- [Épületüzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/392339) – Hungary · **60**
 
 ## Green Comfort Clean Szolgáltató Kft. (1)
 
@@ -143,6 +151,12 @@ Haszno Score: **61**/100
 Haszno Score: **52**/100
 
 - [Személy- és Vagyonőr](https://haszno.com/hu/allasok/kulso/416127) – Hungary · **52**
+
+## Langved Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78** · 🆕
 
 ## Linartech Autoszalon Kft. (1)
 
