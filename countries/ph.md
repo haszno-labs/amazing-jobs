@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-82 open jobs · 51 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+82 open jobs · 51 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – C9 Staff – Philippines · **70** · 🆕
 - [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Sharesource Australia BPO Corporation – Philippines · **70** · 🆕
@@ -12,8 +12,6 @@
 - [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Dexcom – Philippines · **77** · 🆕
 - [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – RecruitGo – Philippines · **70** · 🆕
 - [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Innovative Restorations – Philippines · **70** · 🆕
-- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Exclusive Movers Removals &amp;\#038; Storage – Philippines · remote · **71** · 🆕
-- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Satellite Office – Philippines · **77** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -83,7 +81,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **71** · 🆕
+- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **71**
 
 ## EXL (2)
 
@@ -277,7 +275,7 @@ Haszno Score: **47**/100
 
 Haszno Score: **75**/100
 
-- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **77** · 🆕
+- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **77**
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **77**
 - [Senior Graphic &amp; Brand Artist – Creative, Digital &amp; Content](https://haszno.com/hu/allasok/kulso/402343) – Philippines · **70**
 

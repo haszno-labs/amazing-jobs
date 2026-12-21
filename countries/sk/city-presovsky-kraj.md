@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-29 open jobs · 19 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+35 open jobs · 23 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Autorro Operations s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Obchodný partner (SZČO) – predaj vozidiel \| AUTORRO Poprad](https://haszno.com/hu/allasok/kulso/565155) – Prešovský kraj · **74**
+- [Obchodný partner (SZČO) – predaj vozidiel \| AUTORRO Poprad](https://haszno.com/hu/allasok/kulso/565155) – Prešovský kraj · **76**
 
 ## AVANTRA s. r. o. (1)
 
@@ -95,25 +95,33 @@ Haszno Score: **69**/100
 - [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **69**
 - [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **69**
 
+## MG Zákaznícky servis, s. r. o. (1)
+
+Haszno Score: **61**/100
+
+- [B2B obchodný konzultant – predávaj služby, ktoré firmy zo zákona potrebujú](https://haszno.com/hu/allasok/kulso/591757) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **61**
+
 ## Mušla eu s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
 
-## Persona Grata HR s.r.o. (3)
+## Persona Grata HR s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/585072) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/582325) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/553754) – Prešovský kraj · **84**
 
-## Pharmonia s.r.o. (1)
+## Pharmonia s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **80**
+- [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/592660) – Žilinský kraj, Prešovský kraj · **79**
+- [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **82**
 
 ## PRO Business Solutions s.r.o. (1)
 
@@ -121,11 +129,29 @@ Haszno Score: **82**/100
 
 - [Účtovník/čka](https://haszno.com/hu/allasok/kulso/549129) – Prešovský kraj · **82**
 
+## SLOVAK PROPERTY GROUP a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Hlavný/á stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/592571) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
+
 ## Sociálna poisťovňa, ústredie (1)
 
 Haszno Score: **76**/100
 
 - [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565409) – Prešovský kraj · **76**
+
+## SYNERGIE (1)
+
+Haszno Score: **71**/100
+
+- [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590312) – Trnavský kraj, Žilinský kraj, Prešovský kraj · **71**
+
+## TOBI TEAN s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **75**
 
 ## VEDOS, s.r.o. (1)
 

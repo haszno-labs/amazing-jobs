@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-344 open jobs · 208 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+395 open jobs · 230 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,7 +10,7 @@
 - [Operátor poruchovej linky a dohľadového centra - junior \[m/ž\] (zástup počas MD)](https://haszno.com/hu/allasok/kulso/584441) – Stredoslovenská distribučná, a.s. – Žilina · **82** · 🆕
 - [Operátor výroby nalievanie polyuretánu](https://haszno.com/hu/allasok/kulso/584440) – ADELE s.r.o. – Trnavská 41, Cífer · **77** · 🆕
 - [Operátor /Operátorka výrobnej logistiky – Trstená, priemerná mzda 1150-1450,brutto](https://haszno.com/hu/allasok/kulso/584430) – ELKOND HHK, a.s. – Trstená · **79** · 🆕
-- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – CONFED SLOVAKIA s.r.o. – Hadovská cesta, Komárno · **77** · 🆕
+- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – CONFED SLOVAKIA s.r.o. – Hadovská cesta, Komárno · **80** · 🆕
 - [Náborový bonus 2 000 € pre operátora výroby v Myjave – mzda 1 390 € + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580588) – SYNERGIE – Trenčiansky kraj · **76** · 🆕
 - [Operátor/operátorka výroby - delenie materiálu](https://haszno.com/hu/allasok/kulso/578868) – Metal Service Centre - IMC Slovakia, s.r.o. – Považské Podhradie, Považská Bystrica · **79** · 🆕
 - [Operátor/Operátorka CNC strojov - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/578860) – Hörmann Automotive Slovakia s.r.o. – Bánovce nad Bebravou · **82** · 🆕
@@ -42,12 +42,24 @@ Haszno Score: **77**/100
 
 - [Operátor výroby nalievanie polyuretánu](https://haszno.com/hu/allasok/kulso/584440) – Trnavská 41, Cífer · **77** · 🆕
 
+## ALDAN, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [CNC frézar/ka / operátor/ka CNC frézy – možnosť odborného rastu](https://haszno.com/hu/allasok/kulso/591659) – Tomanoczyho 377, Nižná · **74**
+
 ## ALTVEX SPÓŁKA (2)
 
 Haszno Score: **70**/100
 
 - [Telefonický operátor / Odchádzajúca linka / 100 % Home office](https://haszno.com/hu/allasok/kulso/585121) – Slovakia · remote · **71**
 - [Telefonický operátor - zákaznícky servis a predaj \| Home Office](https://haszno.com/hu/allasok/kulso/582448) – Slovakia · remote · **69**
+
+## AMBROPEK, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Kontrolór/ka kvality v pekárenskej výrobe / Sütőipari minőségellenőr](https://haszno.com/hu/allasok/kulso/592774) – Dunajská Streda · **66**
 
 ## ARM servis s. r. o. (1)
 
@@ -72,9 +84,9 @@ Haszno Score: **74**/100
 
 ## Aureola s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Junior operátor/operátorka callcentra](https://haszno.com/hu/allasok/kulso/547895) – Poprad · **80**
+- [Junior operátor/operátorka callcentra](https://haszno.com/hu/allasok/kulso/547895) – Poprad · **82**
 
 ## AVEC trade SK, s.r.o. (1)
 
@@ -82,11 +94,27 @@ Haszno Score: **75**/100
 
 - [Pracuj ako operátor/ka výroby v Strečne so zabezpečenou dopravou](https://haszno.com/hu/allasok/kulso/576718) – Martin · **75**
 
-## Bekaert (1)
+## BEGE s.r.o. (4)
+
+Haszno Score: **74**/100
+
+- [Nastavovač a operátor (m/ž) ohýbačiek drôtu](https://haszno.com/hu/allasok/kulso/590264) – Brezová pod Bradlom · **73**
+- [Nastavovač a operátor CNC vysekávačky m/ž](https://haszno.com/hu/allasok/kulso/590259) – Brezová pod Bradlom · **73**
+- [Operátor / operátorka CNC laserového páliaceho stroja Mazak a Trumpf](https://haszno.com/hu/allasok/kulso/590258) – Brezová pod Bradlom · **75**
+- [Nastavovač - operátor CNC ohýbačky trubiek m/ž](https://haszno.com/hu/allasok/kulso/590256) – Brezová pod Bradlom · **73**
+
+## Bekaert (2)
 
 Haszno Score: **71**/100
 
+- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **71**
 - [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **71**
+
+## Bencros s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Operátor/ka gumárenskej výroby](https://haszno.com/hu/allasok/kulso/592548) – Bošany · **75**
 
 ## Bidfood Slovakia s. r. o. (1)
 
@@ -112,6 +140,12 @@ Haszno Score: **70**/100
 
 - [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/587911) – Dojč · **70**
 
+## BROCH "ADLER" SLOVAKIA s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [CNC frézar/ frézarka](https://haszno.com/hu/allasok/kulso/591812) – BROCH ADLER SLOVAKIA, s.r.o., Bytčianska, Považský Chlmec, Žilina · **65**
+
 ## c2i s.r.o. (4)
 
 Haszno Score: **78**/100
@@ -126,6 +160,12 @@ Haszno Score: **78**/100
 Haszno Score: **67**/100
 
 - [Operátor/ka montáže káblových zväzkov](https://haszno.com/hu/allasok/kulso/579218) – Dukelská 19, Giraltovce · **67**
+
+## Call4U s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **74**
 
 ## CASSPOS, a.s. (1)
 
@@ -157,10 +197,12 @@ Haszno Score: **74**/100
 
 - [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/578339) – Detva · **74** · 🆕
 
-## Člen koncernu AGROFERT (5)
+## Člen koncernu AGROFERT (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Údržbár/Údržbárka - elektrikár/elektrikárka - PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/592218) – Štúrova 74/138, Mlynárce, Nitra · **71**
+- [Majster / Majsterka pekárenskej výroby - PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/591747) – Bratislava · **69**
 - [Pracovník/pracovníčka pekárenskej výroby - PEZA a.s., člen skupiny PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/579338) – Žilina · **74**
 - [Údržbár - elektrikár / údržbárka - elektrikárka PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/576305) – Mikušovská, Lučenec · **74**
 - [Údržbár/Údržbarka - elektrikár/elektrikárka - PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/556825) – Šarišské pekárne a cukrárne, akciová spoločnosť, Budovateľská, Prešov · **76**
@@ -176,9 +218,9 @@ Haszno Score: **80**/100
 
 ## CONFED SLOVAKIA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **77** · 🆕
+- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80** · 🆕
 
 ## COOP Jednota (1)
 
@@ -188,9 +230,15 @@ Haszno Score: **59**/100
 
 ## Cortizo Slovakia, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Operátor výroby (m/ž). Doprava zdarma z Handlovej, Žiaru nad Hronom a Levíc.](https://haszno.com/hu/allasok/kulso/545984) – Nová Baňa · **82**
+- [Operátor výroby (m/ž). Doprava zdarma z Handlovej, Žiaru nad Hronom a Levíc.](https://haszno.com/hu/allasok/kulso/545984) – Nová Baňa · **84**
+
+## CPS components s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Chceš si dobre zarobiť ? Tak nastúp k nám, ponúkame najvyššiu mzdu v regióne na pozícii Operátor CNC strojov.](https://haszno.com/hu/allasok/kulso/590463) – Banská Bystrica · **74**
 
 ## Cresto Safety s.r.o. (2)
 
@@ -244,6 +292,12 @@ Haszno Score: **74**/100
 
 - [CNC operátor / operátorka](https://haszno.com/hu/allasok/kulso/582358) – Šebešťanová, Považská Bystrica · **74**
 
+## DIPLOMAT DENTAL s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [CNC sústružník/ sústružníčka](https://haszno.com/hu/allasok/kulso/591748) – Piešťany · **73**
+
 ## DONGHEE Slovakia, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -288,6 +342,12 @@ Haszno Score: **80**/100
 
 - [Spoľahlivý operátor kolesovej linky? Dopravíme vás z CA, LM, RK a ďalších](https://haszno.com/hu/allasok/kulso/574843) – Sv. Jána Nepomuckého, Teplička nad Váhom · **80**
 
+## eliastech s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor/ka výroby - drvič/ka](https://haszno.com/hu/allasok/kulso/591709) – Krásno nad Kysucou · **77**
+
 ## ELKOND HHK, a.s. (1)
 
 Haszno Score: **79**/100
@@ -314,9 +374,9 @@ Haszno Score: **77**/100
 
 ## Estamp Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **79**
+- [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **82**
 
 ## EUROPERSONAL (1)
 
@@ -335,6 +395,12 @@ Haszno Score: **66**/100
 Haszno Score: **78**/100
 
 - [Operátor strojárskej výroby (muž/žena)](https://haszno.com/hu/allasok/kulso/575195) – Priemyselná 12, Žiar nad Hronom · **78**
+
+## FAJP, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Pekár / Pekárka v tradičnej pekárni v Bytči](https://haszno.com/hu/allasok/kulso/592341) – Bytča · **74**
 
 ## FAMIS PRO, s.r.o. (2)
 
@@ -427,16 +493,26 @@ Haszno Score: **75**/100
 
 - [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **75**
 
-## GoodWill Recruitment, s.r.o. (1)
+## GoodWill Recruitment, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
+- [CNC operátor (m/ž) – sústruh, fréza, brúska na guľato](https://haszno.com/hu/allasok/kulso/591919) – Prešov · **75**
 - [Team Leader CNC výroby – frézovanie a programovanie (m,ž)](https://haszno.com/hu/allasok/kulso/566268) – Košice · **82**
 
-## Grafton Slovakia s.r.o. (1)
+## GPV Austria Cable GmbH, organizačná zložka Slovensko (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
+- [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **77**
+
+## Grafton Slovakia s.r.o. (4)
+
+Haszno Score: **78**/100
+
+- [Operátor/operátorka výroby v elektrovýrobe - 13.plat, mesačné bonusy](https://haszno.com/hu/allasok/kulso/592625) – Kechnec, okres Košice - okolie · **77**
+- [Operátor/ka výroby v elektrovýrobe-13.plat,bonusy,zvoz zo smeru Kráľovský Chlmec](https://haszno.com/hu/allasok/kulso/592624) – Kechnec, Košice · **77**
+- [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **77**
 - [CNC servisný inžinier](https://haszno.com/hu/allasok/kulso/565542) – Bratislava · **82**
 
 ## Haleon (3)
@@ -510,10 +586,11 @@ Haszno Score: **71**/100
 
 - [Nastavovač/Nastavovačka CNC strojov](https://haszno.com/hu/allasok/kulso/550021) – Robotnícka 2192, Považská Bystrica · **71**
 
-## INDEX NOSLUŠ s.r.o. (8)
+## INDEX NOSLUŠ s.r.o. (9)
 
 Haszno Score: **78**/100
 
+- [Production operator - component assembly - with secured accommodation](https://haszno.com/hu/allasok/kulso/591005) – Nitra · **75**
 - [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80** · 🆕
 - [Staň sa kľúčovou postavou automobilového sveta v Košiciach! Operátor/operátorka výroby!](https://haszno.com/hu/allasok/kulso/576655) – Košice pri letisku, Košice · **84**
 - [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **80**
@@ -529,6 +606,18 @@ Haszno Score: **80**/100
 
 - [Operátor strojov na výrobu vitamínových tabliet](https://haszno.com/hu/allasok/kulso/579372) – Dunajská Streda-Mliečany · **80**
 
+## INOX PROCESS s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Operátor CNC strojov + Náborový bonus 500€](https://haszno.com/hu/allasok/kulso/592797) – Rastislavova 12, Nitra-Lužianky · **75**
+
+## International Mobility Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [CNC operátor / operátorka s najlepším platom v regióne!](https://haszno.com/hu/allasok/kulso/591762) – Banská Bystrica · **69**
+
 ## IQ PRODUCT s.r.o. (1)
 
 Haszno Score: **82**/100
@@ -543,9 +632,9 @@ Haszno Score: **75**/100
 
 ## Jaguar Land Rover (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Výrobný pracovník / operátor/operátorka](https://haszno.com/hu/allasok/kulso/574968) – Nitra · **72**
+- [Výrobný pracovník / operátor/operátorka](https://haszno.com/hu/allasok/kulso/574968) – Nitra · **74**
 
 ## JOBS Temporary Services, s. r. o. (2)
 
@@ -573,10 +662,11 @@ Haszno Score: **75**/100
 
 - [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/566294) – Robotnícka, Považská Bystrica · **75**
 
-## KFTS s.r.o. (1)
+## KFTS s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
+- [Operátor / operátorka na lakovacej linke](https://haszno.com/hu/allasok/kulso/592544) – Fučíkova, Rajec · **75**
 - [Strojný operátor/ operátorka](https://haszno.com/hu/allasok/kulso/549720) – Fučíkova, Rajec · **77**
 
 ## KK Group Cooling Slovakia s. r. o. (2)
@@ -591,6 +681,13 @@ Haszno Score: **69**/100
 Haszno Score: **82**/100
 
 - [CNC ohýbanie (m/ž) - privítací bonus 500 EUR](https://haszno.com/hu/allasok/kulso/566246) – Trenčianske Stankovce · **82**
+
+## KOMPOZITUM s.r.o. (2)
+
+Haszno Score: **75**/100
+
+- [Operátor/ka výroby - Rezač - ranná zmena](https://haszno.com/hu/allasok/kulso/590407) – Dopravná 3A, Topoľčany · **75**
+- [Operátor/ka výroby - Brúsič - ranná zmena](https://haszno.com/hu/allasok/kulso/590405) – Topoľčany · **75**
 
 ## KRONOSPAN, s.r.o. (1)
 
@@ -614,14 +711,15 @@ Haszno Score: **70**/100
 
 ## Kváskovo s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Barist(k)a a predajca pekárskych výrobkov na TPP](https://haszno.com/hu/allasok/kulso/576334) – Vetvárska 9, Bratislava · **67**
+- [Barist(k)a a predajca pekárskych výrobkov na TPP](https://haszno.com/hu/allasok/kulso/576334) – Vetvárska 9, Bratislava · **70**
 
-## Lepšia Práca (2)
+## Lepšia Práca (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Obrábač kovov sústružník, zoraďovač CNC (Hydraulic SK, s.r.o.)](https://haszno.com/hu/allasok/kulso/592662) – Bardejov · **69**
 - [Operátor výroby odsirovacích zmesí (Opta Minerals (Kosice) a.s.)](https://haszno.com/hu/allasok/kulso/582276) – Vstupný areál Nippon steel, Košice · **69**
 - [Pracovník oddelenia služieb zákazníkom (operátor callcentra) (UNIZDRAV Prešov, s.r.o.)](https://haszno.com/hu/allasok/kulso/554641) – Lastovičia 7, Šalgovík, Prešov · **74**
 
@@ -639,6 +737,12 @@ Haszno Score: **69**/100
 - [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/544188) – Bratislava · **69**
 - [Servisný technik/ Servisná technička CNC strojov](https://haszno.com/hu/allasok/kulso/544174) – Žarnovica · **67**
 - [Špecialista/špecialistka CNC obrábania – programovanie a obsluha strojov](https://haszno.com/hu/allasok/kulso/543316) – Piešťany · **70**
+
+## LUMITECH spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [CNC operátor - obsluha CNC lasera resp. vysekavacieho stroja](https://haszno.com/hu/allasok/kulso/592627) – Kolárovo · **66**
 
 ## LUTO Group SK, s.r.o. (4)
 
@@ -680,10 +784,11 @@ Haszno Score: **78**/100
 
 - [Operátor výroby - Giraltovce M/Ž](https://haszno.com/hu/allasok/kulso/557375) – Giraltovce · **78**
 
-## ManpowerGroup Slovensko s.r.o. (8)
+## ManpowerGroup Slovensko s.r.o. (9)
 
 Haszno Score: **80**/100
 
+- [CNC frézar / CNC frézarka \| Veľkorozmerné obrábanie (s ubytovaním zdarma)](https://haszno.com/hu/allasok/kulso/591023) – Kechnec · **79**
 - [CNC nastavovač/ka (4 zmeny)](https://haszno.com/hu/allasok/kulso/588133) – Banská Bystrica · **79**
 - [Údržbár/ka - Mechanik/čka CNC strojov (2 zmeny)](https://haszno.com/hu/allasok/kulso/588022) – Banská Bystrica · **79**
 - [CNC zoraďovač/zoraďovačka - sústruhy a frézy](https://haszno.com/hu/allasok/kulso/585547) – Banskobystrický kraj · **77**
@@ -740,10 +845,12 @@ Haszno Score: **80**/100
 - [Operátor/ka výroby v strojárskom priemysle](https://haszno.com/hu/allasok/kulso/580634) – Vráble · **80**
 - [Operátor/Operátorka zoraďovania - Hotforming](https://haszno.com/hu/allasok/kulso/548252) – Nitra · **84**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (7)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Hľadáme operátorov výroby – Kriváň – s nástupom ihneď! (p897)](https://haszno.com/hu/allasok/kulso/592766) – Kriváň · **79**
+- [Operátor výroby TPP - Čachtice (Nové Mesto nad Váhom) p794](https://haszno.com/hu/allasok/kulso/592673) – Čachtice · **77**
 - [Operátor výroby – Dolný Kubín (p027)](https://haszno.com/hu/allasok/kulso/588474) – Dolný Kubín · **77**
 - [Operátor/ka - Montáž jadier TPP - Nové Mesto nad Váhom (p1077)](https://haszno.com/hu/allasok/kulso/585099) – Nové Mesto nad Váhom · **77**
 - [Operátor/operátorka výroby – Nitra + bonusy (p552)](https://haszno.com/hu/allasok/kulso/576783) – Nitra · **77**
@@ -772,9 +879,9 @@ Haszno Score: **79**/100
 
 ## MH Teplárenský holding, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Operátor/Operátorka energetických zariadení - strojovňa](https://haszno.com/hu/allasok/kulso/576290) – Žilina · **72**
+- [Operátor/Operátorka energetických zariadení - strojovňa](https://haszno.com/hu/allasok/kulso/576290) – Žilina · **75**
 
 ## Mobis Slovakia s.r.o. (1)
 
@@ -809,14 +916,15 @@ Haszno Score: **72**/100
 
 ## Národná agentúra pre sieťové a elektronické služby (agentúra NASES) (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Operátor/operátorka Ústredného kontaktného centra](https://haszno.com/hu/allasok/kulso/587754) – Bratislava · **66**
+- [Operátor/operátorka Ústredného kontaktného centra](https://haszno.com/hu/allasok/kulso/587754) – Bratislava · **69**
 
-## NEEDLE RECRUITMENT s.r.o. (1)
+## NEEDLE RECRUITMENT s.r.o. (2)
 
 Haszno Score: **77**/100
 
+- [Hľadáme špecialistu/špecialistku pre údržbu CNC strojov](https://haszno.com/hu/allasok/kulso/591763) – Banská Bystrica · **77**
 - [Vedúci/vedúca zmeny CNC – 2 zmeny, 8-hodinovky \| šanca aj pre skúseného CNC operátora](https://haszno.com/hu/allasok/kulso/585349) – Malacky · **77**
 
 ## NELAPEK s.r.o. (1)
@@ -831,6 +939,12 @@ Haszno Score: **77**/100
 
 - [Operátor/operátorka lisu TOFU](https://haszno.com/hu/allasok/kulso/585534) – Kremnička 71, Banská Bystrica · **77**
 
+## NEWAYS SLOVAKIA, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor v elektrovýrobe](https://haszno.com/hu/allasok/kulso/590395) – Ulica na Hlinách 998/7, Nová Dubnica · **77**
+
 ## Newport Group, a.s. (3)
 
 Haszno Score: **80**/100
@@ -844,6 +958,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Operátor logistiky](https://haszno.com/hu/allasok/kulso/565276) – Vráble · **73**
+
+## NPL-LH s. r. o. (1)
+
+Haszno Score: **59**/100
+
+- [Majster / Operátor vo výrobe](https://haszno.com/hu/allasok/kulso/592167) – Liptovský Hrádok · **59**
 
 ## OMPS, s. r. o. (2)
 
@@ -897,11 +1017,12 @@ Haszno Score: **80**/100
 
 - [Programátor/ Programátorka CNC strojov](https://haszno.com/hu/allasok/kulso/576504) – Topoľčany · **80**
 
-## PEOPABLE, s. r. o. (1)
+## PEOPABLE, s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **64**
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/592269) – Príles 1954, Príles, Trenčianska Teplá · **65**
+- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **67**
 
 ## Pernoud Mold CE, s.r.o. (1)
 
@@ -909,10 +1030,13 @@ Haszno Score: **77**/100
 
 - [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **77**
 
-## Persona Grata HR s.r.o. (9)
+## Persona Grata HR s.r.o. (12)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **79**
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **79**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/585072) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/585071) – Banskobystrický kraj · **79**
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/585070) – Žilinský kraj · **79**
@@ -1004,11 +1128,12 @@ Haszno Score: **77**/100
 
 - [CNC Horizontkár/ka](https://haszno.com/hu/allasok/kulso/548253) – Sovietskych hrdinov, Svidník · **77**
 
-## QLF Slovakia s. r. o. (1)
+## QLF Slovakia s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **68**/100
 
-- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **64**
+- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **69**
+- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **67**
 
 ## Radaflex s.r.o. (1)
 
@@ -1040,10 +1165,11 @@ Haszno Score: **75**/100
 
 - [Pekár/Pomocný Pekár v kváskovej pekárni OKOLO](https://haszno.com/hu/allasok/kulso/582387) – Mlynské nivy 10, Bratislava · **75**
 
-## RAVEN a. s. (1)
+## RAVEN a. s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
+- [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590410) – Robotnícka 1, Považská Bystrica · **69**
 - [Operátor pre automatizované deliace centrum s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/575261) – Robotnícka 1, Považská Bystrica · **74**
 
 ## RECARO Aircraft Seating (2)
@@ -1132,10 +1258,11 @@ Haszno Score: **72**/100
 
 - [Obsluha chemickej výroby - Operátor/ka chemickej výroby](https://haszno.com/hu/allasok/kulso/562253) – Bratislava · **72**
 
-## SLOVNORMAL, s.r.o. (2)
+## SLOVNORMAL, s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Pomocný pekár/pekárka Široké](https://haszno.com/hu/allasok/kulso/591602) – Široké · **75**
 - [Šéfpekár/šéfpekárka Pekárovej ženy – kvalita, receptúry, novinky](https://haszno.com/hu/allasok/kulso/585288) – Družstevná 170, Granč - Petrovce · **77**
 - [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **78**
 
@@ -1239,6 +1366,12 @@ Haszno Score: **82**/100
 
 - [Zváranie zváracím robotom - zvárač operátor (M/Ž)](https://haszno.com/hu/allasok/kulso/566306) – Poprad · **82**
 
+## TEAM INDUSTRIES, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor/ka tlakovania a čistenia nádrží](https://haszno.com/hu/allasok/kulso/591022) – Kpt. Nálepku 2, Lipany · **77**
+
 ## TESCO STORES SR, a.s. (2)
 
 Haszno Score: **69**/100
@@ -1270,10 +1403,12 @@ Haszno Score: **76**/100
 
 - [Pridajte sa k nášmu tímu ako CNC operátor ohraňovacieho lisu (m/ž)](https://haszno.com/hu/allasok/kulso/565009) – Družstevná 491, Horné Srnie · **76**
 
-## TRANSFER \| Personálna agentúra (13)
+## TRANSFER \| Personálna agentúra (15)
 
 Haszno Score: **72**/100
 
+- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **69**
+- [Strojárska výroba pri Prešove – CNC, sústruh, fréza, brúska \| 8/12-hodinové zmeny \| Vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/590447) – Prešov · **71**
 - [Pracuj ako operátor/ka výroby na 3 zmeny v blízkosti Nitry! Zabezpečená firemná doprava alebo ubytovanie zabezpečené!](https://haszno.com/hu/allasok/kulso/588240) – Nitra · **71**
 - [Operátor/ka výroby – výroba a balenie koreninových zmesí v blízkosti Popradu.](https://haszno.com/hu/allasok/kulso/587855) – Kežmarok · **69**
 - [Hľadáme operátora/operátorku do výroby – zabezpečená doprava aj ubytovanie so mzdou až 1250 €](https://haszno.com/hu/allasok/kulso/587173) – Nitra · **71**
@@ -1288,10 +1423,11 @@ Haszno Score: **72**/100
 - [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/547524) – Nitra · **74**
 - [Voľné pozície pre operátorov/operátorky výroby v Seredi na 3 zmeny, doprava TT GA SA ! !](https://haszno.com/hu/allasok/kulso/547319) – Trnava · **72**
 
-## TRIGON Consulting s.r.o. (2)
+## TRIGON Consulting s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Operátor / Nastavovač CNC ohraňovacieho lisu (vhodné aj pre absolventov) M/Ž](https://haszno.com/hu/allasok/kulso/592051) – Košice · **77**
 - [CNC frézar M/Ž](https://haszno.com/hu/allasok/kulso/567316) – Banskobystrický kraj · **80**
 - [CNC sústružník / Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/567300) – Banskobystrický kraj · **80**
 
@@ -1326,6 +1462,12 @@ Haszno Score: **74**/100
 
 - [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/587966) – Pusté Úľany · **74**
 
+## VitaPlanet, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **72**
+
 ## VM Telecom, s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -1348,11 +1490,23 @@ Haszno Score: **64**/100
 
 - [Operátor výrobnej linky](https://haszno.com/hu/allasok/kulso/585739) – Výskumný Ústav Chemických Vlákien, a.s., Štúrova, Svit · **64**
 
+## VÝVOJ Martin a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Nastavovač/ka (Zoraďovač/ka ) CNC strojov vo výrobe Banská Bystrica](https://haszno.com/hu/allasok/kulso/592441) – Sládkovičova 29, Banská Bystrica · **77**
+
 ## WEGU SLOVAKIA s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Operátor/ Operátorka výroby, vizuálna kontrola a balenie](https://haszno.com/hu/allasok/kulso/567006) – Nový Majer, Sereď-Nový majer · **79**
+
+## WELLCORE, s.r.o (1)
+
+Haszno Score: **72**/100
+
+- [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **72**
 
 ## Wia Slovakia s. r. o. (1)
 
@@ -1378,10 +1532,17 @@ Haszno Score: **71**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/574945) – K letisku, Barca · **71**
 
-## Yeme (1)
+## Xray, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
+- [Operátor vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/591899) – K výstavisku, Kubrá, Trenčín · **72**
+
+## Yeme (2)
+
+Haszno Score: **72**/100
+
+- [Yeme pekár/ka - Nitra](https://haszno.com/hu/allasok/kulso/592740) – Nitra · **69**
 - [Yeme pekár/ka](https://haszno.com/hu/allasok/kulso/548085) – Bratislava · **74**
 
 ## YURA Corporation Slovakia, s. r. o. (1)

@@ -1,22 +1,28 @@
 # Czechia – Csehország
 
-6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 27 new in 24 h
+6,977 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Oddin.gg – Czechia · remote · **72** · 🆕
 - [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – ACOMWARE s.r.o. – Praha · **80** · 🆕
 - [Senior IT Administrátor / Budoucí pravá ruka vedoucího IT (M/Ž)](https://haszno.com/hu/allasok/kulso/583638) – Elektroline a.s. – Praha · **82** · 🆕
 - [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – ACOMWARE s.r.o. – Praha · **80** · 🆕
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – EverAI – Czechia · remote · **82** · 🆕
 - [SRE Engineer (DevOps)](https://haszno.com/hu/allasok/kulso/577481) – Datamole – Praha · **72** · 🆕
 - [Analytik/Analytička kybernetické bezpečnosti - SOC L1](https://haszno.com/hu/allasok/kulso/577482) – T-Mobile Czech Republic a.s.; Slovak Telekom a.s. – Praha · **82** · 🆕
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – ROUVY – Praha · **74** · 🆕
 - [Market Builder pro špičkovou robotiku 🤖 (Business Development, EU)](https://haszno.com/hu/allasok/kulso/575453) – RoboTwin – Praha · **72** · 🆕
 - [Forward Deployed Engineer – Robotika 🤖 (Aplikační inženýr, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575451) – RoboTwin – Praha · **72** · 🆕
 - [Partner Catalysta pro špičkovou robotiku 🤖 (Technical Partner Manager, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575452) – RoboTwin – Praha · **72** · 🆕
+- [Skladový manipulant \| až 35.000!](https://haszno.com/hu/allasok/kulso/589753) – HOFMANN WIZARD s.r.o. – Moravskoslezský kraj · **84** · 🆕
+- [Řidič vzv \_nové pracovní prostředí (m/ž)](https://haszno.com/hu/allasok/kulso/589752) – HOFMANN WIZARD s.r.o. – Ostrava, Okres Ostrava · **82** · 🆕
+- [SKLADOVÝ operátor/vzv řidič\_Mošnov (m/ž)](https://haszno.com/hu/allasok/kulso/589751) – HOFMANN WIZARD s.r.o. – Ostrava, Okres Nový Jičín · **84** · 🆕
+- [Skladník (m/ž) – hledáme nové kolegy!](https://haszno.com/hu/allasok/kulso/589750) – HOFMANN WIZARD s.r.o. – Moravskoslezský kraj · **82** · 🆕
 - [Operátor výroby pneumatik s ubytováním zdarma nebo příspěvkem na dojíždění](https://haszno.com/hu/allasok/kulso/586406) – OPTIMA RECRUITMENT EUROPE, s.r.o. – Otrokovice · **82** · 🆕
 - [Obsluha CNC - i pro absolventy \| nástupní bonus 20 000 Kč](https://haszno.com/hu/allasok/kulso/583647) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
 - [Obráběč strojů - volné víkendy](https://haszno.com/hu/allasok/kulso/583646) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
@@ -244,9 +250,9 @@ Haszno Score: **62**/100
 
 ## AB Majstri s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Hľadáme partnerskú firmu na odporúčanie zákaziek /zarábajte popri Vašom biznise](https://haszno.com/hu/allasok/kulso/549158) – Czechia · remote · **64**
+- [Hľadáme partnerskú firmu na odporúčanie zákaziek /zarábajte popri Vašom biznise](https://haszno.com/hu/allasok/kulso/549158) – Czechia · remote · **67**
 
 ## ABA STAKO s.r.o. (1)
 
@@ -2926,9 +2932,9 @@ Haszno Score: **54**/100
 
 ## Bolt (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Senior Operations Manager, Ride-Hailing](https://haszno.com/hu/allasok/kulso/544134) – Praha · **64**
+- [Senior Operations Manager, Ride-Hailing](https://haszno.com/hu/allasok/kulso/544134) – Praha · **67**
 
 ## Bomba nebo nic s.r.o. (1)
 
@@ -3512,6 +3518,12 @@ Haszno Score: **61**/100
 - [lakýrník v kovovýrobě](https://haszno.com/hu/allasok/kulso/561681) – České Budějovice · **60**
 - [Lisař/ka](https://haszno.com/hu/allasok/kulso/561677) – České Budějovice · **62**
 
+## CentralWork Slovakia, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Skladník/vodič VZV - sklad s oblečením Praha, až 40.000Kč. Nástup Január 2027!](https://haszno.com/hu/allasok/kulso/591012) – Praha · **75**
+
 ## CENTROM z. s. (2)
 
 Haszno Score: **71**/100
@@ -3975,9 +3987,9 @@ Haszno Score: **62**/100
 
 ## Chytrá organizace s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Obchodný konzultant a školiteľ/Obchodná konzultantka a školiteľka systému Cardis](https://haszno.com/hu/allasok/kulso/548981) – Banskobystrický kraj · **72**
+- [Obchodný konzultant a školiteľ/Obchodná konzultantka a školiteľka systému Cardis](https://haszno.com/hu/allasok/kulso/548981) – Banskobystrický kraj · **75**
 
 ## CIE PLASTY CZ. s.r.o. (2)
 
@@ -7005,6 +7017,12 @@ Haszno Score: **57**/100
 
 - [Pracovník/pracovnice v zemědělství, traktorista/traktoristka](https://haszno.com/hu/allasok/kulso/564964) – Kunčice pod Ondřejníkem · **57**
 
+## EverAI (1)
+
+Haszno Score: **82**/100
+
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **82** · 🆕
+
 ## EVEREST GULMI s.r.o. (1)
 
 Haszno Score: **62**/100
@@ -9082,10 +9100,14 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (210)
+## HOFMANN WIZARD s.r.o. (214)
 
 Haszno Score: **80**/100
 
+- [Skladový manipulant \| až 35.000!](https://haszno.com/hu/allasok/kulso/589753) – Moravskoslezský kraj · **84** · 🆕
+- [Řidič vzv \_nové pracovní prostředí (m/ž)](https://haszno.com/hu/allasok/kulso/589752) – Ostrava, Okres Ostrava · **82** · 🆕
+- [SKLADOVÝ operátor/vzv řidič\_Mošnov (m/ž)](https://haszno.com/hu/allasok/kulso/589751) – Ostrava, Okres Nový Jičín · **84** · 🆕
+- [Skladník (m/ž) – hledáme nové kolegy!](https://haszno.com/hu/allasok/kulso/589750) – Moravskoslezský kraj · **82** · 🆕
 - [Inženýr kvality předsériové výroby / PPAP specialista (m/ž)](https://haszno.com/hu/allasok/kulso/579996) – Brandýs nad Labem-Stará Boleslav · **84** · 🆕
 - [MANIPULANT/KA](https://haszno.com/hu/allasok/kulso/560620) – Liberec · **73**
 - [Vedoucí elektroúdržby - 1 směna, 13. plat](https://haszno.com/hu/allasok/kulso/547107) – Jihlava · **79**
@@ -10765,29 +10787,3 @@ Haszno Score: **67**/100
 Haszno Score: **60**/100
 
 - [Skladník velkoobchodu potravin](https://haszno.com/hu/allasok/kulso/562295) – Hlinsko · **60**
-
-## JEDNOTA, spotřební družstvo Nová Paka (10)
-
-Haszno Score: **58**/100
-
-- [VEDOUCÍ PRODEJNY M/Ž](https://haszno.com/hu/allasok/kulso/564952) – Vitiněves · **55**
-- [Zástupce / zástupkyně vedoucí prodejny (ž/m)](https://haszno.com/hu/allasok/kulso/564937) – Týniště nad Orlicí · **65**
-- [Prodavač / prodavačka](https://haszno.com/hu/allasok/kulso/564917) – Týniště nad Orlicí · **65**
-- [VEDOUCÍ PRODEJNY M/Ž](https://haszno.com/hu/allasok/kulso/563871) – Třebnouševes · **55**
-- [PRODAVAČ / PRODAVAČKA](https://haszno.com/hu/allasok/kulso/563013) – Valdice · **55**
-- [PRODAVAČ / PRODAVAČKA](https://haszno.com/hu/allasok/kulso/563007) – Valdice · **55**
-- [ZÁSTUPCE VEDOUCÍ PRODEJNY M/Ž](https://haszno.com/hu/allasok/kulso/563002) – Valdice · **55**
-- [MZDOVÝ ÚČETNÍ M/Ž](https://haszno.com/hu/allasok/kulso/560741) – Nová Paka · **58**
-- [VEDOUCÍ PRODEJNY M/Ž](https://haszno.com/hu/allasok/kulso/558991) – Nová Paka · **60**
-- [ZÁSTUPCE VEDOUCÍHO M/Ž](https://haszno.com/hu/allasok/kulso/558984) – Nová Paka · **60**
-
-## Jednota, spotřební družstvo v Hodoníně (6)
-
-Haszno Score: **67**/100
-
-- [prodavač/ka na prodejnu typu C](https://haszno.com/hu/allasok/kulso/564070) – Odry · **65**
-- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/563872) – Hodonín · **65**
-- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/563869) – Těmice · **65**
-- [prodavač/prodavačka na prodejnu typu B](https://haszno.com/hu/allasok/kulso/560970) – Sudoměřice · **68**
-- [prodavač/prodavačka na prodejnu typu A](https://haszno.com/hu/allasok/kulso/559202) – Šardice · **70**
-- [prodavač/ka na prodejně typu B](https://haszno.com/hu/allasok/kulso/559009) – Babice · **70**

@@ -415,10 +415,10 @@ Haszno Score: **76**/100
 
 ## Magyar Muszaki és Kozlekedesi Muzeum (2)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Múzeumi regisztrátor](https://haszno.com/hu/allasok/kulso/107844) – Budapest · **65**
-- [Segédmuzeológus/Muzeológus](https://haszno.com/hu/allasok/kulso/107843) – Budapest · **65**
+- [Múzeumi regisztrátor](https://haszno.com/hu/allasok/kulso/107844) – Budapest · **61**
+- [Segédmuzeológus/Muzeológus](https://haszno.com/hu/allasok/kulso/107843) – Budapest · **61**
 
 ## MailerLite (1)
 

@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-75 open jobs · 41 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+85 open jobs · 45 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,10 +9,12 @@
 - [Praktická sestra \_Zdravotnícky asistent (m/ž) – odd. OAIM Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/587078) – AGEL SK a.s. – Nemocnica AGEL Zvolen, Kuzmányho nábrežie, Zvolen · **84** · 🆕
 - [Pôrodná asistentka (m/ž) - Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/578863) – AGEL SK a.s. – Nemocnica AGEL Zvolen, Kuzmányho nábrežie, Zvolen · **84** · 🆕
 
-## AGEL SK a.s. (13)
+## AGEL SK a.s. (15)
 
 Haszno Score: **81**/100
 
+- [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/592803) – Zvolen · **77**
+- [Sestra/zdr. záchranár Urgentný príjem - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/592781) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **77**
 - [Praktická sestra \_Zdravotnícky asistent (m/ž) – odd. OAIM Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/587078) – Nemocnica AGEL Zvolen, Kuzmányho nábrežie, Zvolen · **84** · 🆕
 - [Ponúkame náborový príspevok 3000€ až 5000€ - Lekár v odbore chirurgia (m/ž) - absolvent, v špec. príprave resp. špecialista](https://haszno.com/hu/allasok/kulso/584480) – Kuzmányho nábrežie, Zvolen · **77**
 - [Ponúkame náborový príspevok 3000€ až 5000€ - Lekár v odbore OAIM (m/ž) - absolvent, v špec. príprave resp. špecialista](https://haszno.com/hu/allasok/kulso/584476) – Zvolen · **77**
@@ -81,10 +83,11 @@ Haszno Score: **79**/100
 - [Brigádnik (m/ž) - Zvolen - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/582332) – Zvolen · **77**
 - [Obchodný pracovník (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/565786) – Zvolen - Delvita, Nám. SNP, Zvolen · **82**
 
-## ČSOB Finančná skupina (1)
+## ČSOB Finančná skupina (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/590417) – Zvolen · **71**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **74**
 
 ## Danucem Slovensko a.s. (1)
@@ -147,6 +150,12 @@ Haszno Score: **72**/100
 - [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **69**
 - [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **74**
 
+## Mäsokombinát NORD SVIT s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Predavač/ka](https://haszno.com/hu/allasok/kulso/592795) – Zvolen · **70**
+
 ## MERKURY SHOP s.r.o. (3)
 
 Haszno Score: **82**/100
@@ -155,10 +164,11 @@ Haszno Score: **82**/100
 - [Predajca/predajkyňa - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/567109) – Zvolen · **82**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market vo Zvolene](https://haszno.com/hu/allasok/kulso/567088) – Zvolen · **82**
 
-## MESTO ZVOLEN (3)
+## MESTO ZVOLEN (4)
 
 Haszno Score: **69**/100
 
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/592233) – Zvolen · **69**
 - [Referent správneho konania](https://haszno.com/hu/allasok/kulso/582304) – Mestská polícia, Námestie slobody, Zvolen · **69**
 - [Vedúci/vedúca oddelenia investícií](https://haszno.com/hu/allasok/kulso/582234) – Mestský úrad, Námestie slobody, Zvolen · **69**
 - [Referent/referentka investičnej výstavby](https://haszno.com/hu/allasok/kulso/582229) – Námestie slobody, Zvolen · **69**
@@ -214,6 +224,12 @@ Haszno Score: **82**/100
 
 - [Osobný bankár - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/566388) – Zvolen · **82**
 
+## Pro-Tech Shop, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [E-commerce manažér/manažérka (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/592103) – 11. marca, Môťová, Zvolen · **64**
+
 ## PURA SLOVAKIA s. r. o. (1)
 
 Haszno Score: **64**/100
@@ -250,6 +266,12 @@ Haszno Score: **73**/100
 
 - [Dokladanie tovaru - ovocie/zelenina](https://haszno.com/hu/allasok/kulso/576295) – Zvolen · **73**
 
+## Technická univerzita vo Zvolene (1)
+
+Haszno Score: **64**/100
+
+- [Pracovník / pracovníčka transferu technológií](https://haszno.com/hu/allasok/kulso/590444) – Zvolen · **64**
+
 ## TERNO real estate s.r.o. (2)
 
 Haszno Score: **84**/100
@@ -262,6 +284,12 @@ Haszno Score: **84**/100
 Haszno Score: **84**/100
 
 - [Kontrolór/ka kvality - Zvolen](https://haszno.com/hu/allasok/kulso/550033) – Zvolen · **84**
+
+## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
+
+Haszno Score: **77**/100
+
+- [Klientsky/a poradca/poradkyňa - Zvolen](https://haszno.com/hu/allasok/kulso/592765) – Zvolen · **77**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
@@ -281,10 +309,12 @@ Haszno Score: **63**/100
 
 - [Zubný lekár](https://haszno.com/hu/allasok/kulso/567151) – Zvolen · **63**
 
-## Zvolenská mliekareň s.r.o. (3)
+## Zvolenská mliekareň s.r.o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [Operátor/operátorka fermentácie ( ovládanie práce na PC je nutnosťou)](https://haszno.com/hu/allasok/kulso/587925) – Zvolen · **77**
-- [Plánovač/ plánovačka výroby.](https://haszno.com/hu/allasok/kulso/585845) – Zvolen · **77**
-- [Laborantka/laborant](https://haszno.com/hu/allasok/kulso/576845) – Zvolen · **80**
+- [Špecialista /špecialistka pre PPWR, EPR a ESG (vhodné aj pre absolventov)](https://haszno.com/hu/allasok/kulso/592567) – Zvolen · **77**
+- [Potravinársky technológ / technologička vývoja a výskumu (junior)](https://haszno.com/hu/allasok/kulso/592236) – T. G. Masaryka 8580, Zvolen · **79**
+- [Operátor/operátorka fermentácie ( ovládanie práce na PC je nutnosťou)](https://haszno.com/hu/allasok/kulso/587925) – Zvolen · **79**
+- [Plánovač/ plánovačka výroby.](https://haszno.com/hu/allasok/kulso/585845) – Zvolen · **79**
+- [Laborantka/laborant](https://haszno.com/hu/allasok/kulso/576845) – Zvolen · **82**

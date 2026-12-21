@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-56 open jobs · 31 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+70 open jobs · 36 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,6 +13,14 @@
 - [IT technik/čka – medior](https://haszno.com/hu/allasok/kulso/580594) – TSS Group a. s. – Továrenská 4201/50, Dubnica nad Váhom · **74** · 🆕
 - [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – P&amp;P Construction s.r.o. – Dubnica nad Váhom · **72** · 🆕
 - [Finančný Riaditeľ / Riaditeľka - Chief Financial Officer (CFO)](https://haszno.com/hu/allasok/kulso/578251) – WHC Slovakia s.r.o. – Dubnica nad Váhom · **82** · 🆕
+
+## APIS Plastic Slovakia s.r.o. (3)
+
+Haszno Score: **78**/100
+
+- [Mechanik/ka, údržbár/ka](https://haszno.com/hu/allasok/kulso/592546) – Dubnica nad Váhom · **77**
+- [Nastavovač/ka vstrekolisov 3 zmeny](https://haszno.com/hu/allasok/kulso/592334) – Dubnica nad Váhom · **77**
+- [IT programátor (m/ž)](https://haszno.com/hu/allasok/kulso/592330) – Dubnica nad Váhom · **79**
 
 ## B&amp;T Partners s.r.o. (1)
 
@@ -59,17 +67,38 @@ Haszno Score: **78**/100
 
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78** · 🆕
 
+## Danfoss Power Solutions a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/592346) – Dubnica nad Váhom · **79**
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/590466) – Dubnica nad Váhom · **79**
+
+## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Odborný predajca (Dubnica nad Váhom)](https://haszno.com/hu/allasok/kulso/592013) – Dubnica nad Váhom · **77**
+
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Nákupca](https://haszno.com/hu/allasok/kulso/555602) – Priemyselná 4600/1, Dubnica nad Váhom · **77**
 
-## DONGWON SK, s.r.o. (1)
+## DONGWON SK, s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **74**
+- [Strojný/a mechanik/čka](https://haszno.com/hu/allasok/kulso/591700) – Dubnica nad Váhom · **77**
+- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **77**
+
+## GRAFID, s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Servisný technik / Servisná technička – príležitosť pre tých, čo chcú rásť v odbore](https://haszno.com/hu/allasok/kulso/592718) – Dubnica nad Váhom · **77**
+- [Staň sa súčasťou nášho tímu v zákazníckej podpore](https://haszno.com/hu/allasok/kulso/592714) – Dubnica nad Váhom · **77**
 
 ## HAINBUCH Slovakia s. r. o. (1)
 
@@ -102,10 +131,18 @@ Haszno Score: **81**/100
 
 - [KUKA Slovakia hľadá kolegu/kolegyňu na pozíciu - Technický/á asistent/ka na oddelení dokumentácie](https://haszno.com/hu/allasok/kulso/554642) – Dubnica nad Váhom · **81**
 
-## LEONI Wiring Systems Slovakia, spol. s r.o. (2)
+## Lekárne Dr.Max (1)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Farmaceut/ka - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/591964) – Dubnica nad Váhom · **71**
+
+## LEONI Wiring Systems Slovakia, spol. s r.o. (4)
+
+Haszno Score: **71**/100
+
+- [Expert/ka Components Designer/ka (m/ž)](https://haszno.com/hu/allasok/kulso/592223) – Dubnica nad Váhom · **69**
+- [Components Designer/ka (m/ž)](https://haszno.com/hu/allasok/kulso/592222) – Dubnica nad Váhom · **69**
 - [Účtovník / Účtovníčka (m/f/d)](https://haszno.com/hu/allasok/kulso/579138) – Dubnica nad Váhom · **70**
 - [Purchasing Master Data Administration (m/f/d)](https://haszno.com/hu/allasok/kulso/575731) – Dubnica nad Váhom · **74**
 
@@ -140,9 +177,9 @@ Haszno Score: **76**/100
 
 ## PEOPABLE, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **64**
+- [Operátor/ka výroby, Skladník](https://haszno.com/hu/allasok/kulso/588148) – Továrenská, Dubnica nad Váhom · **67**
 
 ## Poke House Dubnica s. r. o. (1)
 
@@ -171,11 +208,13 @@ Haszno Score: **76**/100
 - [Projekt pre SZČO striekač želkotu 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557052) – Dubnica nad Váhom · **76**
 - [Projekt pre SZČO Odformovač / Dokončovač 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557047) – Dubnica nad Váhom · **76**
 
-## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (1)
+## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (3)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588261) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **64**
+- [Učiteľ / učiteľka SŠ - Elektrické merania, Elektronika, Elektrotechnika](https://haszno.com/hu/allasok/kulso/590298) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **67**
+- [Učiteľ / učiteľka SŠ - Informatika a výpočtová technika](https://haszno.com/hu/allasok/kulso/590265) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **67**
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588261) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **67**
 
 ## STV Machinery a. s. (8)
 

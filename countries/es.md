@@ -1,13 +1,14 @@
 # Spain – Spanyolország
 
-115 open jobs · 49 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+116 open jobs · 49 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Fusion Consulting – Spain · **77** · 🆕
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Moniepoint – Spain · **73** · 🆕
+- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Grafana Labs – Spain · remote · **78** · 🆕
 - [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Sika AG – Spain · **83** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Mindrift – Spain · **77** · 🆕
 - [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Akamai Technologies – Spain · **77** · 🆕
@@ -19,8 +20,6 @@
 - [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Fistrek – Spain · **75** · 🆕
 - [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – 1NCE – Spain · **70** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Mindrift – Spain · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Mindrift – Spain · **77** · 🆕
-- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Productive Playhouse – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -151,10 +150,11 @@ Haszno Score: **82**/100
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **80**
 - [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **83**
 
-## Grafana Labs (3)
+## Grafana Labs (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78** · 🆕
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **78**
 - [Product Marketing Operations Manager \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405822) – Spain · remote · **73**
 - [Senior Product Manager, App o11y \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405814) – Spain · remote · **73**
@@ -202,7 +202,7 @@ Haszno Score: **77**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **77**
 
 ## Moniepoint (1)
 
@@ -250,7 +250,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **75** · 🆕
+- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **75**
 
 ## Remote Labs SRL (2)
 

@@ -1,10 +1,23 @@
 # Country not given – Ország nincs megadva
 
-7,395 open jobs · 3,872 companies · Haszno Score 71/100 · 🆕 88 new in 24 h
+7,399 open jobs · 3,874 companies · Haszno Score 71/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## Rackspace US, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [BFSI Acquisition Sales Executive V - US](https://haszno.com/hu/allasok/kulso/485465) – United States · **73**
+
+## Radian Generation (2)
+
+Haszno Score: **72**/100
+
+- [Senior NERC O&amp;P Consultant](https://haszno.com/hu/allasok/kulso/513208) – United States · **75**
+- [Power Systems Engineer](https://haszno.com/hu/allasok/kulso/406612) – United States · **68**
 
 ## Radiology Partners (1)
 
@@ -1666,6 +1679,12 @@ Haszno Score: **65**/100
 
 - [Disease Management Nurse- Remote](https://haszno.com/hu/allasok/kulso/410734) – United States · **65**
 
+## ShareGate (1)
+
+Haszno Score: **84**/100
+
+- [Account Manager, EMEA Channel - ShareGate](https://haszno.com/hu/allasok/kulso/591894) – EMEA - Remote · **84**
+
 ## SharkNinja (1)
 
 Haszno Score: **68**/100
@@ -1915,7 +1934,7 @@ Haszno Score: **72**/100
 
 ## Skdse (20)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Data Operations &amp; Labeling Specialist (All Genders)](https://haszno.com/hu/allasok/kulso/508975) – Munich, Bavaria · **78**
 - [EW Network &amp; Embedded Software Engineer (All Genders)](https://haszno.com/hu/allasok/kulso/508974) – Berlin · **78**
@@ -1928,9 +1947,9 @@ Haszno Score: **72**/100
 - [Flight Test Engineer (All genders)](https://haszno.com/hu/allasok/kulso/476980) – Berlin · **71**
 - [Senior Cloud Engineer (All genders)](https://haszno.com/hu/allasok/kulso/476979) – Munich, Bavaria · **73**
 - [Working Student – Flight Software Engineering (PX4 / Autopilot) (All Genders)](https://haszno.com/hu/allasok/kulso/476978) · **67**
-- [Senior Embedded Software Engineer (All genders)](https://haszno.com/hu/allasok/kulso/447678) – Munich, Bavaria · **71**
-- [(Senior) Robotics Software Engineer (All genders)](https://haszno.com/hu/allasok/kulso/447677) – Berlin; Munich, Bavaria · **71**
-- [UAV System Engineer - Data Operations (All genders)](https://haszno.com/hu/allasok/kulso/447676) – Munich, Bavaria · **71**
+- [Senior Embedded Software Engineer (All genders)](https://haszno.com/hu/allasok/kulso/447678) – Munich, Bavaria · **69**
+- [(Senior) Robotics Software Engineer (All genders)](https://haszno.com/hu/allasok/kulso/447677) – Berlin; Munich, Bavaria · **69**
+- [UAV System Engineer - Data Operations (All genders)](https://haszno.com/hu/allasok/kulso/447676) – Munich, Bavaria · **69**
 - [Head of AI (All Genders)](https://haszno.com/hu/allasok/kulso/414651) – Berlin · **73**
 - [Machine Learning Engineer – Agentic Command &amp; Control (All genders)](https://haszno.com/hu/allasok/kulso/414650) – Berlin; Munich, Bavaria · **71**
 - [Quality Assurance Inspector (All Genders)](https://haszno.com/hu/allasok/kulso/414649) – Munich, Bavaria · **69**
@@ -2507,7 +2526,7 @@ Haszno Score: **68**/100
 - [Account Executive, Large Enterprise](https://haszno.com/hu/allasok/kulso/435849) – United States · **68**
 - [Billing Specialist](https://haszno.com/hu/allasok/kulso/435803) – Philippines · **68**
 
-## Spryker (1)
+## spryker (1)
 
 Haszno Score: **84**/100
 
@@ -2840,12 +2859,12 @@ Haszno Score: **78**/100
 
 ## Stripe (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Head of AI Startups, EMEA](https://haszno.com/hu/allasok/kulso/529646) – France, Germany, Ireland, Sweden, United Kingdom · **77**
 - [GTM Business Operations, Manager](https://haszno.com/hu/allasok/kulso/513257) – United States · **77**
 - [Specialist Solutions Architect, Money Management](https://haszno.com/hu/allasok/kulso/485545) – United States · **72**
-- [Enterprise Account Executive (Grower) - German Speaking](https://haszno.com/hu/allasok/kulso/447679) · **60**
+- [Enterprise Account Executive (Grower) - German Speaking](https://haszno.com/hu/allasok/kulso/447679) · **58**
 
 ## Strongpoint Partners (1)
 
@@ -5237,7 +5256,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Team Lead Fuselage, Doors &amp; Windows (all genders)](https://haszno.com/hu/allasok/kulso/568925) – Munich HQ · **78** · 🆕
+- [Team Lead Fuselage, Doors &amp; Windows (all genders)](https://haszno.com/hu/allasok/kulso/568925) – Munich HQ · **78**
 - [(Senior) Project Manager – Grant Projects (all genders)](https://haszno.com/hu/allasok/kulso/516925) – Munich HQ · **78**
 - [Senior Structures Design Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516924) – Munich HQ · **74**
 - [Senior Structures Materials &amp; Processes Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516923) – Munich HQ · **80**
@@ -5338,9 +5357,9 @@ Haszno Score: **73**/100
 
 ## VEAXO Unternehmensgruppe (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Schweißer/ Konstruktionsmechaniker/ Schlosser (m/w/d) als Teamleiter im Bereich Anarbeitung Metall- und Anlagenbau Freital in Vollzeit](https://haszno.com/hu/allasok/kulso/447684) – Freital, Sachsen, Deutschland · **64**
+- [Schweißer/ Konstruktionsmechaniker/ Schlosser (m/w/d) als Teamleiter im Bereich Anarbeitung Metall- und Anlagenbau Freital in Vollzeit](https://haszno.com/hu/allasok/kulso/447684) – Freital, Sachsen, Deutschland · **62**
 
 ## Vector Outsourcing Solutions Phils. Inc. (4)
 
@@ -6589,7 +6608,7 @@ Haszno Score: **75**/100
 - [Senior Consultant Media (Mensch)](https://haszno.com/hu/allasok/kulso/476985) – Dusseldorf · **73**
 - [Senior Mediaberater (Mensch) Finance](https://haszno.com/hu/allasok/kulso/476984) – Frankfurt · **71**
 - [Senior Partner Investment - Media Investment (Mensch)](https://haszno.com/hu/allasok/kulso/476983) – Dusseldorf · **71**
-- [Director Media Consulting (Mensch) Automotive](https://haszno.com/hu/allasok/kulso/447680) – Cologne; Dusseldorf · **71**
+- [Director Media Consulting (Mensch) Automotive](https://haszno.com/hu/allasok/kulso/447680) – Cologne; Dusseldorf · **69**
 
 ## Wpromote (1)
 
@@ -6884,7 +6903,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Regulatory Systems Specialist](https://haszno.com/hu/allasok/kulso/551494) – North Macedonia, Serbia, Ukraine · **73** · 🆕
+- [Regulatory Systems Specialist](https://haszno.com/hu/allasok/kulso/551494) – North Macedonia, Serbia, Ukraine · **73**
 
 ## Zencargo (1)
 

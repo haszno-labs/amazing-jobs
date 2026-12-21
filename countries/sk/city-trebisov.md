@@ -1,6 +1,6 @@
 # Trebišov · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 74/100
+21 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,12 +17,48 @@ Haszno Score: **72**/100
 
 - [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **72**
 
+## CHIRAMAX, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [prenájom kozmetiky aj s prístrojmi/IPL,Epilačný laser,Oxygen,lymfodrenáž a iné/](https://haszno.com/hu/allasok/kulso/591917) – SNP 110, Trebišov · **70**
+
+## ChocoSuc Partner, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Elektrotechnik/ elektrotechnička](https://haszno.com/hu/allasok/kulso/590260) – Cukrovarská 502, Trebišov · **70**
+
+## EKOPLAST RA s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Anketár](https://haszno.com/hu/allasok/kulso/592345) – Trebišov · **75**
+
+## Grafton Slovakia s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **77**
+
+## LEXSTAR, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodník / Špeditér - Trebišov, Michalovce](https://haszno.com/hu/allasok/kulso/592582) – Trebišov · **74**
+
 ## M.G.M. Logistik GmbH (2)
 
 Haszno Score: **76**/100
 
 - [Rozbehni nové obchody v M.G.M. Logistik. Hľadáme špeditéra s praxou a chuťou získavať zákazníkov.](https://haszno.com/hu/allasok/kulso/552759) – Trebišov · **72**
 - [Disponent nákladnej dopravy pre vlastný vozový park M.G.M.](https://haszno.com/hu/allasok/kulso/552757) – Trebišov · **80**
+
+## Mallogistic s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Obchodník/disponent](https://haszno.com/hu/allasok/kulso/591905) – Trebišov · **64**
 
 ## Newport Group, a.s. (1)
 

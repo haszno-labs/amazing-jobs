@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-16 open jobs · 12 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **84**/100
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **84**
-
-## Direct Home Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/44234) – Eger · **64**
 
 ## Emerson Automation Fcp Kft. (1)
 

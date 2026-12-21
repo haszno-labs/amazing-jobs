@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-52 open jobs · 32 companies · Haszno Score 74/100
+56 open jobs · 36 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,6 +61,12 @@ Haszno Score: **62**/100
 
 - [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **62**
 
+## Danucem Slovensko a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/590457) – Malacky · **79**
+
 ## DentLife Malacky s.r.o (1)
 
 Haszno Score: **72**/100
@@ -72,6 +78,12 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Farmaceut/farmaceutka do lekárne v Malackách (na dohodu)](https://haszno.com/hu/allasok/kulso/579388) – Nádražná, Malacky · **74**
+
+## ESKULAPIUS, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **64**
 
 ## Forbo Siegling s.r.o. (2)
 
@@ -140,6 +152,18 @@ Haszno Score: **74**/100
 - [Montážny pracovník/čka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/576309) – Priemyselná 6000, Malacky · **74**
 - [Konštruktér/ka a dizajnér/ka vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/575384) – Malacky · **74**
 - [CNC frézar/ka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/566483) – Priemyselná 6000, Malacky · **74**
+
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **77**/100
+
+- [Skladník s platným VZV preukazom v Malackách. Doprava zabezpečená. (p557)](https://haszno.com/hu/allasok/kulso/590316) – Malacky · **77**
+
+## NAFTA Production s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **66**
 
 ## NAY a.s. (1)
 

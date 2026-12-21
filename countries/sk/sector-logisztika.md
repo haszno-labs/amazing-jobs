@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-108 open jobs · 76 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+116 open jobs · 81 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,7 +8,7 @@
 
 - [Inžinier/ka údržby - zameranie na logistické zariadenia](https://haszno.com/hu/allasok/kulso/584404) – GIB EnergyX Slovakia s.r.o. – Šurany · **84** · 🆕
 - [Lead Strategic Buyer (Fluent German &amp; English)](https://haszno.com/hu/allasok/kulso/580615) – KraussMaffei Technologies, spol. s r.o. – KraussMaffei Technologies, Ulica priemyselná, Sučany · **74** · 🆕
-- [WMS/JIS Training and Implementation Specialist- Automotive Logistics](https://haszno.com/hu/allasok/kulso/578880) – CEVA Ground Logistics Slovakia s.r.o. – Trnava · **80** · 🆕
+- [WMS/JIS Training and Implementation Specialist- Automotive Logistics](https://haszno.com/hu/allasok/kulso/578880) – CEVA Ground Logistics Slovakia s.r.o. – Trnava · **82** · 🆕
 - [Logistics Engineer / Change coordinator](https://haszno.com/hu/allasok/kulso/574503) – Inalfa Roof Systems Slovakia, s.r.o. – Priemyselná, Krakovany, Piešťany - Krakovany · **84** · 🆕
 - [Dispečer/ka - pobočka Bratislava (Bernolákovo - logistický park VGP)](https://haszno.com/hu/allasok/kulso/574492) – Geis SK s.r.o. – Bernolákovo · **82** · 🆕
 
@@ -23,6 +23,12 @@ Haszno Score: **81**/100
 Haszno Score: **68**/100
 
 - [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **68**
+
+## ARVAL SLOVAKIA, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **74**
 
 ## ASAS, a. s. (1)
 
@@ -51,10 +57,10 @@ Haszno Score: **66**/100
 
 ## CEVA Ground Logistics Slovakia s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [WMS/JIS Training and Implementation Specialist- Automotive Logistics](https://haszno.com/hu/allasok/kulso/578880) – Trnava · **80** · 🆕
-- [Procurement Manager (Road Transport)](https://haszno.com/hu/allasok/kulso/576512) – Trnava · **80**
+- [WMS/JIS Training and Implementation Specialist- Automotive Logistics](https://haszno.com/hu/allasok/kulso/578880) – Trnava · **82** · 🆕
+- [Procurement Manager (Road Transport)](https://haszno.com/hu/allasok/kulso/576512) – Trnava · **82**
 
 ## Copo Slovakia s.r.o. (1)
 
@@ -64,15 +70,21 @@ Haszno Score: **77**/100
 
 ## ČSAD Uherské Hradiště a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **72**
+- [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **75**
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 
 Haszno Score: **74**/100
 
 - [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **74**
+
+## DACHSER Slovakia a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **69**
 
 ## Danfoss (1)
 
@@ -128,10 +140,11 @@ Haszno Score: **71**/100
 
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **71**
 
-## DSV Road s. r. o. (1)
+## DSV Road s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **69**
 - [Freight Forwarder/ Disponent, disponentka - Strečno, Dolný Hričov](https://haszno.com/hu/allasok/kulso/567147) – Strečno · **72**
 
 ## Duna Electronics, s.r.o. (2)
@@ -180,10 +193,11 @@ Haszno Score: **84**/100
 
 - [Inžinier/ka údržby - zameranie na logistické zariadenia](https://haszno.com/hu/allasok/kulso/584404) – Šurany · **84** · 🆕
 
-## GoodWill Recruitment, s.r.o. (3)
+## GoodWill Recruitment, s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [From Production to Customer. We look for a talented Logistics Specialist – Customer &amp; Outbound Logistics](https://haszno.com/hu/allasok/kulso/591610) – Košice region · **83**
 - [Customs &amp; Logistic Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/587782) – Košický kraj, Košice region · **81**
 - [Warehouse &amp; Logistics Manager](https://haszno.com/hu/allasok/kulso/587142) – Považská Bystrica · **81**
 - [Purchasing System buyer](https://haszno.com/hu/allasok/kulso/585620) – Košice · **81**
@@ -261,9 +275,16 @@ Haszno Score: **84**/100
 
 ## InoBat Europe j.s.a. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **71**
+- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **73**
+
+## Kanadevia Inova Slovensko s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **79**
+- [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590461) – Bratislava · **79**
 
 ## KraussMaffei Technologies, spol. s r.o. (1)
 
@@ -305,6 +326,12 @@ Haszno Score: **81**/100
 Haszno Score: **82**/100
 
 - [Resident Buyer - Interný nákupca(m/ž)](https://haszno.com/hu/allasok/kulso/566354) – Vráble · **82**
+
+## MAYSER Slovakia s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **67**
 
 ## METRO Cash &amp; Carry SR s. r. o. (1)
 
@@ -405,6 +432,12 @@ Haszno Score: **71**/100
 Haszno Score: **79**/100
 
 - [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **79**
+
+## SUPER EXPRES TRADE, s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **62**
 
 ## Talent Solutions, s.r.o. (1)
 

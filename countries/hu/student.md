@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-467 open jobs · 101 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+466 open jobs · 101 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -800,9 +800,9 @@ Haszno Score: **75**/100
 
 - [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **75**
 
-## Pannon Work Iskolaszövetkezet (11)
+## Pannon Work Iskolaszövetkezet (10)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **85** · 🆕
 - [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Kornye · **85** · 🆕
@@ -814,7 +814,6 @@ Haszno Score: **79**/100
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **80**
 - [Pénztáros diákmunka](https://haszno.com/hu/allasok/kulso/450659) – Sopron · **80**
 - [Primark Aréna Mall-ruhabolti kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/434448) – Hungary · **68**
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/392394) – Zala · **73**
 
 ## Pannondiak Iskolaszövetkezet (1)
 

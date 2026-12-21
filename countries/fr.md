@@ -1,10 +1,10 @@
 # France – Franciaország
 
-220 open jobs · 49 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
+220 open jobs · 49 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – CODiLOG – Cesson-Sévigné, Brittany, France · **69** · 🆕
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Alan – Paris, Île-de-France, France · **78** · 🆕
@@ -15,8 +15,6 @@
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – NVIDIA – France · **77** · 🆕
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – Dougs – France · **77** · 🆕
 - [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – Septeo – France · **70** · 🆕
-- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – TransPerfect – France · **80** · 🆕
-- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – TransPerfect – France · **80** · 🆕
 
 ## Accenture France (1)
 
@@ -450,8 +448,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **80** · 🆕
-- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **80** · 🆕
+- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **80**
+- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **80**
 
 ## Welo Global (7)
 

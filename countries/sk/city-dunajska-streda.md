@@ -1,6 +1,6 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-58 open jobs · 31 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+71 open jobs · 39 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 - [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – MINIT SLOVAKIA, spol. s r. o. – Dunajská Streda · **76** · 🆕
 - [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/587059) – BILLA s.r.o. – Dunajská Streda · **82** · 🆕
 - [Koordinátor/ka čistiacich prác](https://haszno.com/hu/allasok/kulso/584419) – MINIT SLOVAKIA, spol. s r. o. – Dunajská Streda · **76** · 🆕
+
+## AMBROPEK, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Kontrolór/ka kvality v pekárenskej výrobe / Sütőipari minőségellenőr](https://haszno.com/hu/allasok/kulso/592774) – Dunajská Streda · **66**
 
 ## ANRICO, s.r.o. (1)
 
@@ -22,6 +28,12 @@ Haszno Score: **77**/100
 
 - [Dentálna hygienička / hygienik Dunajská Streda](https://haszno.com/hu/allasok/kulso/582182) – Dunajská Streda · **77**
 - [Zubná asistentka / asistent - Dunajská Streda](https://haszno.com/hu/allasok/kulso/582173) – Dunajská Streda · **77**
+
+## BBAU s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Pracovník na výrobu hliníkových okien](https://haszno.com/hu/allasok/kulso/591663) – Dunajská Streda · **72**
 
 ## BILLA s.r.o. (2)
 
@@ -39,6 +51,12 @@ Haszno Score: **78**/100
 - [Operátor/ka výroby – brúsenie surových a lakovaných dielov](https://haszno.com/hu/allasok/kulso/579045) – Kračanská cesta 51, Dunajská Streda · **78**
 - [Operátor/ka výroby – tmelenie kompozitných dielov (tmelič/ka)](https://haszno.com/hu/allasok/kulso/579041) – Dunajská Streda · **80**
 
+## CET PLUS spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Predajca zájazdov RTravel-TUI ReiseCenter](https://haszno.com/hu/allasok/kulso/591708) – Bratislavská cesta 8, Dunajská Streda · **66**
+
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
 Haszno Score: **71**/100
@@ -46,10 +64,11 @@ Haszno Score: **71**/100
 - [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **70**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **72**
 
-## DUNEA, a.s. (4)
+## DUNEA, a.s. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592113) – Dunajská Streda · **77**
 - [Skladník / Skladníčka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/588421) – Dunajská Streda · **77**
 - [Farmár (m/ž)](https://haszno.com/hu/allasok/kulso/576884) – Dunajská Streda · **80**
 - [ERP špecialista/ka](https://haszno.com/hu/allasok/kulso/548097) – Dunajská Streda · **84**
@@ -79,6 +98,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Marketingový manažér](https://haszno.com/hu/allasok/kulso/587174) – Dunajská Streda · **77**
+
+## HEADSCOUT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/591646) – Dunajská Streda · **79**
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
@@ -111,6 +136,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Pridajte sa k nášmu tímu ako operátor CNC s modernými strojmi](https://haszno.com/hu/allasok/kulso/584428) – Dunajská Streda · **77**
+
+## Luxury Eyewear SK, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Vedúci / vedúca očnej optiky – DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/591711) – Dunajská Streda · **75**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -190,6 +221,15 @@ Haszno Score: **72**/100
 - [Učiteľ/ka elektrotechnických odborných predmetov](https://haszno.com/hu/allasok/kulso/547114) – Gyulu Szabóa 21, Dunajská Streda · **72**
 - [Učiteľ/ka strojárskych odborných predmetov](https://haszno.com/hu/allasok/kulso/546929) – Gyulu Szabóa 21, Dunajská Streda · **72**
 
+## Stavebniny DEK s.r.o. (4)
+
+Haszno Score: **79**/100
+
+- [Špecialista/ka predaja - Dunajská Streda](https://haszno.com/hu/allasok/kulso/591969) – Kračanská cesta 1249, Dunajská Streda · **79**
+- [Špecialista/ka požičovne – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591968) – Kračanská cesta, Dunajská Streda · **79**
+- [Skladník/skladníčka – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591967) – Kračanská cesta 1249, Dunajská Streda · **77**
+- [Oblastný/á zástupca/zástupkyňa – Dunajská Streda](https://haszno.com/hu/allasok/kulso/591960) – Kračanská cesta 42, Dunajská Streda · **79**
+
 ## STOXH s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -210,6 +250,19 @@ Haszno Score: **83**/100
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Dunajská Streda a okolie](https://haszno.com/hu/allasok/kulso/554765) – Dunajská Streda · **84**
 - [Vedúci predajne (M/Ž) TERNO Dunajská Streda a okolie](https://haszno.com/hu/allasok/kulso/554764) – Dunajská Streda · **84**
 - [Zástupca vedúceho predajne (M/Ž) TERNO - nová predajňa v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/554488) – Dunajská Streda · **84**
+
+## WERTHEIM Administration, s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Technik(čka) Bozp a OPP](https://haszno.com/hu/allasok/kulso/591898) – Kračanská cesta 49, Dunajská Streda · **77**
+- [Samostatný účtovník(čka)](https://haszno.com/hu/allasok/kulso/591863) – Dunajská Streda · **77**
+
+## WHC Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592485) – Dunajská Streda · **79**
 
 ## WINDOW GLASS, s.r.o. (1)
 

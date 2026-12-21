@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 76/100
+39 open jobs · 30 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,11 +16,10 @@ Haszno Score: **69**/100
 
 - [Épületgépészeti műszaki előkészítő](https://haszno.com/hu/allasok/kulso/58718) – Nyíregyháza · **69**
 
-## Axpel Composite Hungary Kft. (2)
+## Axpel Composite Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/392411) – Nyíregyháza · **71**
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **78**
 
 ## Bardi Auto Zrt. (1)
@@ -66,12 +65,6 @@ Haszno Score: **69**/100
 
 - [Key account manager assistant - Gluténments zab üzletág](https://haszno.com/hu/allasok/kulso/58882) – Nyíregyháza · **69**
 
-## Harmant Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/392412) – Nyíregyháza · **68**
-
 ## Hubner H Kft. (1)
 
 Haszno Score: **75**/100
@@ -100,23 +93,11 @@ Haszno Score: **78**/100
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **78**
 - [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **78**
 
-## Lego Manufacturing Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Biztonsági Koordinátor](https://haszno.com/hu/allasok/kulso/392409) – Nyíregyháza · **68**
-
 ## Magyar Allamkincstar (1)
 
 Haszno Score: **88**/100
 
 - [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **88**
-
-## Medicare Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [Ügyfélmenedzser - Nyíregyháza](https://haszno.com/hu/allasok/kulso/45296) – Nyíregyháza · **69**
 
 ## Mf Credit Kft. (1)
 

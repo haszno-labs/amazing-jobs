@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 233 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+350 open jobs · 233 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – wherewework Jobs – Vecsés · **80** · 🆕
 - [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Bardi Auto Zrt. – Budapest · **88** · 🆕
 - [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Immobilia Zrt. – Budapest · **78** · 🆕
 - [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Schneider Autohaz Kft. – Nagykanizsa · **86** · 🆕
@@ -95,11 +96,11 @@ Haszno Score: **75**/100
 
 - [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/307901) – Budapest · **75**
 
-## Axpel Composite Hungary Kft. (1)
+## Ayvens (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/392411) – Nyíregyháza · **71**
+- [SME Account Referent](https://haszno.com/hu/allasok/kulso/591640) – Budapest · **74**
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -1255,7 +1256,7 @@ Haszno Score: **81**/100
 
 - [Projektasszisztens munkatárs](https://haszno.com/hu/allasok/kulso/499230) – Budapest · **81**
 
-## Sps Germany GmbH Magyarországi Fioktelepe (1)
+## Sps Germany GmbH Magyarországi Fióktelepe (1)
 
 Haszno Score: **76**/100
 
@@ -1488,6 +1489,12 @@ Haszno Score: **68**/100
 
 - [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **68**
 
+## wherewework Jobs (1)
+
+Haszno Score: **80**/100
+
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **80** · 🆕
+
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 
 Haszno Score: **75**/100
@@ -1517,12 +1524,6 @@ Haszno Score: **85**/100
 Haszno Score: **73**/100
 
 - [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **73**
-
-## Zala Cerealia Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Ügyvezetői asszisztens](https://haszno.com/hu/allasok/kulso/115273) – Zalaszentgrot · **68**
 
 ## Zebra Neo Kft. (2)
 

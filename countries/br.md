@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-147 open jobs · 97 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
+148 open jobs · 98 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – CI&amp;T – Brazil · **75** · 🆕
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Welo Global – Brazil · **80** · 🆕
@@ -30,9 +30,6 @@
 - [UX/UI Designer Sênior \[Remoto - Brasil\]](https://haszno.com/hu/allasok/kulso/569175) – DB Services – Brazil · **73** · 🆕
 - [Agile Coach SR](https://haszno.com/hu/allasok/kulso/569181) – Grupo SysMap – Brazil · **73** · 🆕
 - [Analista III de Projetos e Governança - Canal Lojas - Vaga Temporária](https://haszno.com/hu/allasok/kulso/569249) – Grupo Boticário – Brazil · **73** · 🆕
-- [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – AIR – Brazil · **77** · 🆕
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Fortive – Brazil · **80** · 🆕
-- [Aprendiz](https://haszno.com/hu/allasok/kulso/551543) – USA The Nature Conservancy – Brazil · **73** · 🆕
 
 ## AE Studio (2)
 
@@ -45,7 +42,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **77** · 🆕
+- [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **77**
 
 ## Akamai Technologies (2)
 
@@ -291,13 +288,19 @@ Haszno Score: **80**/100
 
 - [Database Administration](https://haszno.com/hu/allasok/kulso/573541) – Brazil · **80** · 🆕
 - [Accounting Analyst](https://haszno.com/hu/allasok/kulso/573477) – Brazil · **80** · 🆕
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Brazil · **80** · 🆕
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Brazil · **80**
 
 ## Fretadão (1)
 
 Haszno Score: **65**/100
 
 - [Especialista em Revenue Operations](https://haszno.com/hu/allasok/kulso/394004) – Brazil · **65**
+
+## FullStack (1)
+
+Haszno Score: **73**/100
+
+- [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **73**
 
 ## Genesys (1)
 
@@ -610,7 +613,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Aprendiz](https://haszno.com/hu/allasok/kulso/551543) – Brazil · **73** · 🆕
+- [Aprendiz](https://haszno.com/hu/allasok/kulso/551543) – Brazil · **73**
 
 ## V4 Company (1)
 

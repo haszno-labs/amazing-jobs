@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 76/100
+17 open jobs · 14 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,12 +84,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **73**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/392398) – Kaposvár · **65**
 
 ## Vem Metal Kft. (1)
 

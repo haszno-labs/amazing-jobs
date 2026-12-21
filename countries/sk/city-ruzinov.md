@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-61 open jobs · 51 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+72 open jobs · 57 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **80**/100
 
 - [Staňte sa súčasťou nášho tímu - Inštrumentárka na JZS - AGEL Clinic Jelačičova](https://haszno.com/hu/allasok/kulso/587877) – Jelačičova 8, Ružinov · **79**
 - [Pridajte sa k nášmu tímu ako Sestra na lôžkovom oddelení (m/ž) ODIS - AGEL Chronicare Bratislava](https://haszno.com/hu/allasok/kulso/574959) – Ružinovská 10, Ružinov · **80**
+
+## AUTO - IMPEX spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Vedúci / vedúca servisu osobných vozidiel](https://haszno.com/hu/allasok/kulso/592242) – Rožňavská 28, Ružinov · **69**
 
 ## BANDI VAMOS SK s.r.o. (1)
 
@@ -39,6 +45,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Hľadáme pracovníka na dokončovacie práce do tlačiarne - finalizácia zákaziek](https://haszno.com/hu/allasok/kulso/575769) – Ivanská cesta 2C, Ružinov · **77**
+
+## BO - DENT s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Nájsť MB2 je niekedy jednoduchšie než dobrého kolegu. Tak skúšame aj inzerát. Hľadáme zubnú lekárku / lekára – BO DENT, Bratislava](https://haszno.com/hu/allasok/kulso/591015) – Ivanská cesta 32G, Ružinov · **74**
 
 ## Bratislavský samosprávny kraj (1)
 
@@ -82,6 +94,12 @@ Haszno Score: **77**/100
 
 - [Predavač/ka v značkovej predajni GARMIN - dočasný zástup](https://haszno.com/hu/allasok/kulso/567194) – Bratislava-Avion, Ivanská cesta, Ružinov · **77**
 
+## Copy.sk, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **70**
+
 ## D66 s.r.o (1)
 
 Haszno Score: **79**/100
@@ -105,6 +123,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Technik / Technička STK a EK - Bratislava](https://haszno.com/hu/allasok/kulso/552580) – Rožňavská 2, Ružinov · **69**
+
+## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **64**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 
@@ -144,11 +168,12 @@ Haszno Score: **67**/100
 
 - [Manažér/ka showroomu pánskej módy Justin Paukin \| Bratislava](https://haszno.com/hu/allasok/kulso/576613) – Jarabinková 6, Ružinov · **67**
 
-## KTM CENTRAL EAST EUROPE s.r.o. (1)
+## KTM CENTRAL EAST EUROPE s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Sales Administration Specialist](https://haszno.com/hu/allasok/kulso/582481) – Galvaniho 15/B, Ružinov · **78**
+- [Sales Manager Poland](https://haszno.com/hu/allasok/kulso/592698) – Galvaniho 15/B, Ružinov · **79**
+- [Sales Administration Specialist](https://haszno.com/hu/allasok/kulso/582481) – Galvaniho 15/B, Ružinov · **81**
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
@@ -174,6 +199,13 @@ Haszno Score: **74**/100
 
 - [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/549714) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **74**
 
+## Mestský súd Bratislava IV (2)
+
+Haszno Score: **67**/100
+
+- [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **67**
+- [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **67**
+
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
 Haszno Score: **72**/100
@@ -186,12 +218,13 @@ Haszno Score: **66**/100
 
 - [Technický manažér/technická manažérka](https://haszno.com/hu/allasok/kulso/582461) – CENTRAL Bratislava, Metodova, Ružinov · **66**
 
-## News and Media Holding a.s. (2)
+## News and Media Holding a.s. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [Video Sales Manager pre novú TV platformu FLOMI](https://haszno.com/hu/allasok/kulso/587199) – ROSUM, Bajkalská, Ružinov · **75**
-- [Redaktor šoubizu pre denník Nový Čas](https://haszno.com/hu/allasok/kulso/574892) – ROSUM, Bajkalská, Ružinov · **80**
+- [Redaktor domáceho spravodajstva pre Nový Čas](https://haszno.com/hu/allasok/kulso/591768) – ROSUM, Bajkalská, Ružinov · **79**
+- [Video Sales Manager pre novú TV platformu FLOMI](https://haszno.com/hu/allasok/kulso/587199) – ROSUM, Bajkalská, Ružinov · **77**
+- [Redaktor šoubizu pre denník Nový Čas](https://haszno.com/hu/allasok/kulso/574892) – ROSUM, Bajkalská, Ružinov · **82**
 
 ## Parfumerie Douglas Slovensko, s.r.o. (2)
 
@@ -200,10 +233,11 @@ Haszno Score: **75**/100
 - [Konzultant/ Vizážista (Ž/M) na plný úväzok - NIVY Bratislava](https://haszno.com/hu/allasok/kulso/584500) – Mlynské nivy 19034/5A, Ružinov · **75**
 - [Konzultant/ Vizážista (Ž/M) na plný úväzok - Eurovea Bratislava](https://haszno.com/hu/allasok/kulso/581921) – Pribinova 17191/8, Ružinov · **75**
 
-## Persona Grata HR s.r.o. (2)
+## Persona Grata HR s.r.o. (3)
 
 Haszno Score: **79**/100
 
+- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/592680) – Ružinov · **79**
 - [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/585589) – Ružinov · **79**
 - [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/582324) – Ružinov · **79**
 
@@ -213,10 +247,11 @@ Haszno Score: **75**/100
 
 - [Asistent / Asistentka predaja - Bratislava](https://haszno.com/hu/allasok/kulso/579212) – Metodova 6, Ružinov · **75**
 
-## ProSmile Clinic, s. r. o. (2)
+## ProSmile Clinic, s. r. o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [Hľadáme zubného lekára/lekárku s ambíciou neustále rásť a pôsobiť na špičkovej klinike - rozširujeme tím](https://haszno.com/hu/allasok/kulso/592545) – Mlynské nivy 49, Ružinov · **69**
 - [Správca / Správkyňa prevádzok a technickej údržby](https://haszno.com/hu/allasok/kulso/585752) – ProSmile Clinic, Mlynské nivy, Ružinov · **67**
 - [Hľadáme milú a usmievavú posilu na recepciu. Rozširujeme tím a na našu stomatologickú kliniku hľadáme práve Teba!](https://haszno.com/hu/allasok/kulso/574587) – Mlynské nivy 49, Ružinov · **72**
 
@@ -312,6 +347,12 @@ Haszno Score: **80**/100
 
 - [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **80**
 
+## WESTech, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **69**
+
 ## Základná škola, Medzilaborecká 11, Bratislava (2)
 
 Haszno Score: **69**/100
@@ -321,6 +362,6 @@ Haszno Score: **69**/100
 
 ## ZAR, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **77**
+- [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **79**

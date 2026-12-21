@@ -1,6 +1,6 @@
 # Zlaté Moravce · Slovakia – Szlovákia
 
-19 open jobs · 15 companies · Haszno Score 77/100
+22 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,16 +35,24 @@ Haszno Score: **74**/100
 
 - [Operátor / nastavovač transferových lisov (m/ž)](https://haszno.com/hu/allasok/kulso/553758) – Zlaté Moravce · **74**
 
-## Estamp Slovakia s.r.o. (1)
+## Estamp Slovakia s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **79**
+- [Procesný inžinier/Procesná inžinierka](https://haszno.com/hu/allasok/kulso/590359) – Zlaté Moravce · **77**
+- [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **82**
 
-## FENESTRA Sk, spol. s r.o. (1)
+## Exact Forestall s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
+- [Kontrola kvality v Zlatých Moravciach - 11€ / hodina](https://haszno.com/hu/allasok/kulso/592153) – Zlaté Moravce · **77**
+
+## FENESTRA Sk, spol. s r.o. (2)
+
+Haszno Score: **70**/100
+
+- [Informátor /vrátnik](https://haszno.com/hu/allasok/kulso/591861) – Priemyselná 17, Zlaté Moravce · **69**
 - [Obchodník/kalkulant, obchodníčka/kalkulantka ZM](https://haszno.com/hu/allasok/kulso/582365) – Priemyselná 17, Zlaté Moravce · **71**
 
 ## JZPVK - Company s.r.o. (1)

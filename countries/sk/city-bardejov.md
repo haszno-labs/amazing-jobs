@@ -1,6 +1,6 @@
 # Bardejov · Slovakia – Szlovákia
 
-26 open jobs · 22 companies · Haszno Score 73/100
+27 open jobs · 23 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,6 +60,12 @@ Haszno Score: **59**/100
 Haszno Score: **72**/100
 
 - [Účtovník / Účtovníčka](https://haszno.com/hu/allasok/kulso/582108) – Bardejov · **72**
+
+## Lepšia Práca (1)
+
+Haszno Score: **69**/100
+
+- [Obrábač kovov sústružník, zoraďovač CNC (Hydraulic SK, s.r.o.)](https://haszno.com/hu/allasok/kulso/592662) – Bardejov · **69**
 
 ## Management Solutions, s.r.o. (1)
 

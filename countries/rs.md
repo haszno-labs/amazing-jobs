@@ -1,12 +1,13 @@
 # Serbia – Szerbia
 
-2,044 open jobs · 1,238 companies · Haszno Score 59/100 · 🆕 10 new in 24 h
+2,045 open jobs · 1,238 companies · Haszno Score 59/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Mindrift – Serbia · **77** · 🆕
+- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – EverAI – Serbia · remote · **82** · 🆕
 - [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – CloudLinux – Serbia · **75** · 🆕
 - [Menadžer slot kluba](https://haszno.com/hu/allasok/kulso/574303) – Grand Slot d.o.o. – Beograd · **64** · 🆕
 - [Kitchen Manager/Šef kuhinje](https://haszno.com/hu/allasok/kulso/574302) – Begcafe d.o.o. - Hard Rock Cafe – Beograd · **59** · 🆕
@@ -2367,10 +2368,11 @@ Haszno Score: **59**/100
 
 - [Operater – podešavač proizvodnih mašina](https://haszno.com/hu/allasok/kulso/545867) – Beočin · **59**
 
-## EverAI (1)
+## EverAI (2)
 
 Haszno Score: **82**/100
 
+- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **82** · 🆕
 - [Affiliate Manager (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/455572) – Serbia · remote · **82**
 
 ## Evropa Lek Pharma d.o.o. (2)

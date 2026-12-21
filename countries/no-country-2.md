@@ -1,10 +1,22 @@
 # Country not given – Ország nincs megadva
 
-7,395 open jobs · 3,872 companies · Haszno Score 71/100 · 🆕 88 new in 24 h
+7,399 open jobs · 3,874 companies · Haszno Score 71/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2** · [3](no-country-3.md)
+
+## Frame Security (1)
+
+Haszno Score: **70**/100
+
+- [Mid Market Account Executive](https://haszno.com/hu/allasok/kulso/513175) – United States · **70**
+
+## Framestore (1)
+
+Haszno Score: **65**/100
+
+- [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **65**
 
 ## Frameworx Startup &amp; Innovation Hub (2)
 
@@ -613,7 +625,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/551527) – Cameroon, Canada, Colombia, Congo, The Democratic Republic of the, Germany, Ghana, Kenya, Malawi, Mozambique, Nigeria, Poland, Portugal, Rwanda, South Africa, Spain, Turkey, Uganda, United Kingdom, Un · **77** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/551527) – Cameroon, Canada, Colombia, Congo, The Democratic Republic of the, Germany, Ghana, Kenya, Malawi, Mozambique, Nigeria, Poland, Portugal, Rwanda, South Africa, Spain, Turkey, Uganda, United Kingdom, Un · **77**
 - [Social Content Producer (Manager)](https://haszno.com/hu/allasok/kulso/513236) – Kenya, United Kingdom, United States · **77**
 
 ## GiveWell (1)
@@ -789,10 +801,10 @@ Haszno Score: **70**/100
 
 ## GORNATION GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Content Strategist Social Media (m/w/d)](https://haszno.com/hu/allasok/kulso/447685) – Münster · **77**
-- [Content Creator &amp; Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/447674) – Münster · **77**
+- [Content Strategist Social Media (m/w/d)](https://haszno.com/hu/allasok/kulso/447685) – Münster · **75**
+- [Content Creator &amp; Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/447674) – Münster · **75**
 
 ## Gosoft(Thailand)Co.,Ltd. (1)
 
@@ -1705,7 +1717,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Performance Marketing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/551518) – France, Germany, Italy, Netherlands, Poland, Spain, United Kingdom, United States · **75** · 🆕
+- [Senior Performance Marketing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/551518) – France, Germany, Italy, Netherlands, Poland, Spain, United Kingdom, United States · **75**
 
 ## Holidu (5)
 
@@ -2997,7 +3009,7 @@ Haszno Score: **77**/100
 - [Working Student - Quality Management (m/f/d)](https://haszno.com/hu/allasok/kulso/508982) – Parsdorf, Bavaria · **80**
 - [Data Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/476988) – Parsdorf, Bavaria · **75**
 - [Senior Propulsion Design Engineer - Thrust Chamber Assembly](https://haszno.com/hu/allasok/kulso/476987) – Parsdorf, Bavaria · **75**
-- [Working Student Internal Communications (m/f/d)](https://haszno.com/hu/allasok/kulso/447681) – Parsdorf, Bavaria · **75**
+- [Working Student Internal Communications (m/f/d)](https://haszno.com/hu/allasok/kulso/447681) – Parsdorf, Bavaria · **73**
 - [Senior NX Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/414655) – Parsdorf, Bavaria · **73**
 - [Senior Security Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/414654) – Parsdorf, Bavaria · **71**
 - [(Senior) Telemetry Operations Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/414653) – Parsdorf, Bavaria · **73**
@@ -3944,7 +3956,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Spain \| Trial Class Manager](https://haszno.com/hu/allasok/kulso/551526) – Argentina, Colombia, Ecuador · **75** · 🆕
+- [Spain \| Trial Class Manager](https://haszno.com/hu/allasok/kulso/551526) – Argentina, Colombia, Ecuador · **75**
 - [APAC \| Digital Creativity ( Philippines,Indonesia,Malaysia )](https://haszno.com/hu/allasok/kulso/481364) – Indonesia, Malaysia, Philippines · **70**
 
 ## Kojo (1)
@@ -5760,8 +5772,8 @@ Haszno Score: **69**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551632) – Antigua and Barbuda · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551605) – Dominican Republic · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551571) – Guatemala · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551501) – El Salvador · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551498) – Belize · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551501) – El Salvador · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551498) – Belize · **77**
 - [Insured US Adult - Freelance Document Data Contributor](https://haszno.com/hu/allasok/kulso/521316) – United States · **57**
 - [Medical Lab Report Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521315) – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **57**
 - [Health Insurance Card Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521313) – United States · **57**
@@ -7598,7 +7610,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [AI First iOS Software Engineer](https://haszno.com/hu/allasok/kulso/551520) – Canada, United States · **73** · 🆕
+- [AI First iOS Software Engineer](https://haszno.com/hu/allasok/kulso/551520) – Canada, United States · **73**
 - [Franchise Account Executive - Remote EST](https://haszno.com/hu/allasok/kulso/517202) – United States · **73**
 
 ## OpenTable (1)
@@ -7841,7 +7853,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Sales Account Executive - Media, Advertising, Sponsorships (Bike, Snow, Run, Hik](https://haszno.com/hu/allasok/kulso/551504) – Canada, United States · **73** · 🆕
+- [Sales Account Executive - Media, Advertising, Sponsorships (Bike, Snow, Run, Hik](https://haszno.com/hu/allasok/kulso/551504) – Canada, United States · **73**
 
 ## Outsourced Pro Global (1)
 
@@ -8258,6 +8270,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Regional Director Revenue Management](https://haszno.com/hu/allasok/kulso/500781) – United States · **70**
+
+## Peak Design (1)
+
+Haszno Score: **87**/100
+
+- [Sales Operations Coordinator - Remote, Europe](https://haszno.com/hu/allasok/kulso/590292) – Eastern Europe - Remote · **87**
 
 ## Peakflo (2)
 
@@ -9165,7 +9183,7 @@ Haszno Score: **74**/100
 - [Pashto Language Project Contributor](https://haszno.com/hu/allasok/kulso/569200) – Afghanistan · **75** · 🆕
 - [Bilingual Project Contributor (Pashto / English)](https://haszno.com/hu/allasok/kulso/551644) – Afghanistan · **75**
 - [Lao Language Project Contributor](https://haszno.com/hu/allasok/kulso/551630) – Lao People's Democratic Republic · **75**
-- [Bilingual Project Contributor (Wolof / English)](https://haszno.com/hu/allasok/kulso/551535) – Senegal · **75** · 🆕
+- [Bilingual Project Contributor (Wolof / English)](https://haszno.com/hu/allasok/kulso/551535) – Senegal · **75**
 - [Mongolian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538045) – Mongolia · **75**
 - [Bilingual Project Contributor (Somali / English)](https://haszno.com/hu/allasok/kulso/538040) – Somalia · **75**
 - [Bilingual Project Contributor (Mongolian / English)](https://haszno.com/hu/allasok/kulso/538015) – Mongolia · **75**
@@ -9906,16 +9924,3 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [R&amp;D DevSecOps Engineer](https://haszno.com/hu/allasok/kulso/427693) – United States · **70**
-
-## Rackspace US, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [BFSI Acquisition Sales Executive V - US](https://haszno.com/hu/allasok/kulso/485465) – United States · **73**
-
-## Radian Generation (2)
-
-Haszno Score: **72**/100
-
-- [Senior NERC O&amp;P Consultant](https://haszno.com/hu/allasok/kulso/513208) – United States · **75**
-- [Power Systems Engineer](https://haszno.com/hu/allasok/kulso/406612) – United States · **68**

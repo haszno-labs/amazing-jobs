@@ -1,15 +1,19 @@
 # Italy – Olaszország
 
-2,058 open jobs · 684 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
+2,062 open jobs · 685 companies · Haszno Score 67/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Mindrift – Italy · **77** · 🆕
+- [Enterprise Account Executive, Acquisition \| Remote \| Italy](https://haszno.com/hu/allasok/kulso/591161) – Grafana Labs – Italy · remote · **80** · 🆕
 - [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Fortive – Italy · **80** · 🆕
 - [Security Consultant II - Italy/Remote](https://haszno.com/hu/allasok/kulso/573492) – Akamai Technologies – Italy · **77** · 🆕
 - [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Welo Global – Italy · remote · **63** · 🆕
+- [AREA MANAGER RETAIL - GENOVA](https://haszno.com/hu/allasok/kulso/589756) – AB Lavoro – provincia di Genova · **82** · 🆕
+- [ELETTROTECNICO ESPERTO CON RUOLO OPERATIVO E DI RESPONSABILITA' SUL PERSONALE DI CANTIERE - ZONA COMO](https://haszno.com/hu/allasok/kulso/589755) – AB Lavoro – provincia di Como · **80** · 🆕
+- [Falegname Strutturista](https://haszno.com/hu/allasok/kulso/589754) – Etjca SpA Rho Permanent – Italia · **74** · 🆕
 - [OSS E ASA](https://haszno.com/hu/allasok/kulso/586719) – Oggi Lavoro Spa Monselice – Ficarolo (RO) · **70** · 🆕
 - [ADDETTO/A AL MONTAGGIO ELETTROMECCANICO](https://haszno.com/hu/allasok/kulso/586718) – Oggi Lavoro Spa Belluno – Belluno (BL) · **60** · 🆕
 - [VERNICIATORE/TRICE JUNIOR](https://haszno.com/hu/allasok/kulso/586717) – Oggi Lavoro Spa Belluno – provincia di Belluno · **62** · 🆕
@@ -42,16 +46,14 @@
 - [Operaio sui Macchinari CNC (m/f/nb)](https://haszno.com/hu/allasok/kulso/577765) – Randstad Filiale di Pesaro – provincia di Pesaro Urbino · **67** · 🆕
 - [CAMERIERE/CAMERIERA](https://haszno.com/hu/allasok/kulso/577764) – Manpower VERCELLI Foà – provincia di Vercelli · **57** · 🆕
 - [Documentation Specialist - Categoria Protetta (L.68/99)](https://haszno.com/hu/allasok/kulso/577763) – Manpower Milano Engineering – provincia di Milano · **69** · 🆕
-- [Addetto/a riparazioni meccaniche - gommista](https://haszno.com/hu/allasok/kulso/577762) – Adecco Talent Attraction – provincia di Frosinone · **74** · 🆕
-- [IMPIEGATA AMMINISTRATIVA CONTABILE](https://haszno.com/hu/allasok/kulso/577761) – ADHR GROUP Carpi – Carpi (MO) · **62** · 🆕
-- [Addetta addetto alle vendite settore abbigliamento](https://haszno.com/hu/allasok/kulso/577760) – Openjobmetis Filiale di Taranto – Taranto (TA) · **69** · 🆕
-- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – knowmad mood – Italy · **77** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
-## AB Lavoro (10)
+## AB Lavoro (12)
 
 Haszno Score: **82**/100
 
+- [AREA MANAGER RETAIL - GENOVA](https://haszno.com/hu/allasok/kulso/589756) – provincia di Genova · **82** · 🆕
+- [ELETTROTECNICO ESPERTO CON RUOLO OPERATIVO E DI RESPONSABILITA' SUL PERSONALE DI CANTIERE - ZONA COMO](https://haszno.com/hu/allasok/kulso/589755) – provincia di Como · **80** · 🆕
 - [OTTICI MODENA (junior &amp;amp; senior) - Negozi su strada - Ottimo trattamento economico](https://haszno.com/hu/allasok/kulso/556241) – provincia di Modena · **80**
 - [ADDETI VENDITA / COMMESSI - Esperienza retail - Negozio su strada](https://haszno.com/hu/allasok/kulso/556240) – Modena (MO) · **82**
 - [Ottici esperti &amp;amp; ottico store manager - Piacenza - Negozio su strada (NO CENTRI COMMERCIALI, NO DOMENICHE)](https://haszno.com/hu/allasok/kulso/554234) – provincia di Piacenza · **82**
@@ -1386,10 +1388,11 @@ Haszno Score: **66**/100
 - [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/545828) – Rho (MI) · **64**
 - [ADDETTA/O AL CONFEZIONAMENTO](https://haszno.com/hu/allasok/kulso/545410) – Rho (MI) · **64**
 
-## Etjca SpA Rho Permanent (6)
+## Etjca SpA Rho Permanent (7)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Falegname Strutturista](https://haszno.com/hu/allasok/kulso/589754) – Italia · **74** · 🆕
 - [RESPONSABILE UFFICIO TECNICO - IMPIANTISTICA INDUSTRIALE](https://haszno.com/hu/allasok/kulso/557121) – Sarroch (CA) · **64**
 - [INSTALLATORE / SALDATORE TUBISTA JUNIOR - IMPIANTI INDUSTRIALI](https://haszno.com/hu/allasok/kulso/556072) – Cisano Bergamasco (BG) · **64**
 - [PROJECT QUALITY MANAGER](https://haszno.com/hu/allasok/kulso/552534) – Chivasso (TO) · **64**
@@ -2172,6 +2175,12 @@ Haszno Score: **69**/100
 - [Addetto/a vendita - Grado (GO)](https://haszno.com/hu/allasok/kulso/547812) – Grado (GO) · **68**
 - [Addetto/a vendita Part-time - Grado (GO)](https://haszno.com/hu/allasok/kulso/547619) – Grado (GO) · **70**
 - [Addetto/a Vendita - Montecchio Maggiore (VI)](https://haszno.com/hu/allasok/kulso/544514) – Montecchio Maggiore (VI) · **70**
+
+## Grafana Labs (1)
+
+Haszno Score: **80**/100
+
+- [Enterprise Account Executive, Acquisition \| Remote \| Italy](https://haszno.com/hu/allasok/kulso/591161) – Italy · remote · **80** · 🆕
 
 ## Gruppo Sopran Ciodue (10)
 

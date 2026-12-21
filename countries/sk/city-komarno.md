@@ -1,12 +1,12 @@
 # Komárno · Slovakia – Szlovákia
 
-32 open jobs · 25 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+34 open jobs · 25 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – CONFED SLOVAKIA s.r.o. – Hadovská cesta, Komárno · **77** · 🆕
+- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – CONFED SLOVAKIA s.r.o. – Hadovská cesta, Komárno · **80** · 🆕
 - [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – RIEKER OBUV s.r.o. – Roľníckej Školy 1, Komárno · **75** · 🆕
 
 ## Action Slovakia s.r.o. (1)
@@ -23,9 +23,9 @@ Haszno Score: **70**/100
 
 ## Aureola s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/585511) – Komárno · **77**
+- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/585511) – Komárno · **79**
 
 ## BILLA s.r.o. (1)
 
@@ -33,11 +33,12 @@ Haszno Score: **82**/100
 
 - [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/546742) – Komárno · **82**
 
-## CONFED SLOVAKIA s.r.o. (1)
+## CONFED SLOVAKIA s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **77** · 🆕
+- [Kvalitár](https://haszno.com/hu/allasok/kulso/591855) – Hadovská cesta 4175, Komárno · **75**
+- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80** · 🆕
 
 ## ČSOB Finančná skupina (2)
 
@@ -53,10 +54,11 @@ Haszno Score: **81**/100
 - [Key Account Manager / Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/587976) – Komárno · **79**
 - [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **82**
 
-## EC Pharmacies s. r. o. (1)
+## EC Pharmacies s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **71**
 - [Farmaceutický laborant/laborantka do novej lekárne v Komárne](https://haszno.com/hu/allasok/kulso/554936) – Komárno · **74**
 
 ## FEAG Slovakia s.r.o. (1)

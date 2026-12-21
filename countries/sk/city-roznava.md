@@ -1,6 +1,6 @@
 # Rožňava · Slovakia – Szlovákia
 
-20 open jobs · 17 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+21 open jobs · 17 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,10 +76,11 @@ Haszno Score: **81**/100
 - [Referent/ka zákazníckej podpory do Rožňavy](https://haszno.com/hu/allasok/kulso/581784) – Rožňava · **82**
 - [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/579444) – Rožňava · **80**
 
-## MAYSER Slovakia s. r. o. (2)
+## MAYSER Slovakia s. r. o. (3)
 
 Haszno Score: **68**/100
 
+- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **67**
 - [Operátor vo výrobe formovaných dielov](https://haszno.com/hu/allasok/kulso/588311) – Rožňava · **67**
 - [Vedúci zmeny vo výrobe lisovaných dielov](https://haszno.com/hu/allasok/kulso/582486) – Rožňava · **69**
 

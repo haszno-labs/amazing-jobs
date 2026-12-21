@@ -1,6 +1,6 @@
 # Senica · Slovakia – Szlovákia
 
-38 open jobs · 20 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+40 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,11 +21,23 @@ Haszno Score: **74**/100
 
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/552245) – Senica · **74**
 
+## BILLA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/592166) – Senica · **77**
+
 ## BYTSERVIS 2M s.r.o. (1)
 
 Haszno Score: **74**/100
 
 - [Montážny technik klimatizácií a vzduchotechniky](https://haszno.com/hu/allasok/kulso/567044) – Senica · **74**
+
+## CLUB Q PLAY s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Čašník/Čašníčka- Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/590299) – Senica · **74**
 
 ## ČSOB Finančná skupina (1)
 

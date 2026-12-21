@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-85 open jobs · 59 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+97 open jobs · 66 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,6 +33,12 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Barista/baristka a čašník/čašníčka do novej kaviarne v Malackách](https://haszno.com/hu/allasok/kulso/575214) – Malacky · **69**
+
+## Aventia, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Šéfkuchár / Sous chef / Kuchár do Rock Farm Restaurant (aj s ubytovaním)](https://haszno.com/hu/allasok/kulso/592433) – Veľká Lomnica · **77**
 
 ## B.S.R. a.s. (1)
 
@@ -102,6 +108,12 @@ Haszno Score: **63**/100
 
 - [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **63**
 
+## Exkluzívny Wellness &amp; Spa Hotel Zochova chata\*\*\*\* (1)
+
+Haszno Score: **69**/100
+
+- [Hľadáme skúseného kuchára pre Hotel Zochova chata\*\*\*\*](https://haszno.com/hu/allasok/kulso/590360) – Modra-Piesok, Okres Pezinok · **69**
+
 ## FBS-SK s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -114,6 +126,12 @@ Haszno Score: **74**/100
 
 - [Kuchár - commis chef/demi chef/chef de partie - Gašperov mlyn Batizovce](https://haszno.com/hu/allasok/kulso/588204) – Štúrova 121/75, Batizovce · **74**
 
+## Grand Hotel Kempinski High Tatras (1)
+
+Haszno Score: **66**/100
+
+- [Chyžná / Chyžný pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/592686) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **66**
+
 ## Grand Hotel Permon, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -125,6 +143,12 @@ Haszno Score: **80**/100
 Haszno Score: **66**/100
 
 - [Barman/Barmanka – Čašník/Čašníčka \| HOTEL11 Nitra](https://haszno.com/hu/allasok/kulso/582414) – Ďurková, Nitra · **66**
+
+## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Prevádzkár/ka hotela a skladového hospodárstva](https://haszno.com/hu/allasok/kulso/590454) – Wellness Hotel\*\*\* Repiská, Liptovský Mikuláš · **75**
 
 ## Hotel Aréna s.r.o. (1)
 
@@ -143,6 +167,12 @@ Haszno Score: **80**/100
 Haszno Score: **67**/100
 
 - [Chyžná/chyžný Hotel Mamut Poprad](https://haszno.com/hu/allasok/kulso/582220) – Moyzesova 5400/28, Poprad · **67**
+
+## HOTEL MIKADO\*\*\*\*, REŠTAURÁCIA ROUGE, LL real invest, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Hotelový recepčný/recepčná, nočný recepčný/recepčná](https://haszno.com/hu/allasok/kulso/592628) – Hotel Mikado, Hollého, Nitra · **72**
 
 ## IMET, a.s. (1)
 
@@ -193,6 +223,12 @@ Haszno Score: **74**/100
 
 - [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **74**
 
+## Kváskovo s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Barista a predajca pekárskych výrobkov (brigáda)](https://haszno.com/hu/allasok/kulso/591945) – Vetvárska 9, Bratislava · **65**
+
 ## Lepšia Práca (1)
 
 Haszno Score: **71**/100
@@ -223,10 +259,11 @@ Haszno Score: **66**/100
 
 - [Hlavný/á recepčný/á Front Office Manager](https://haszno.com/hu/allasok/kulso/588394) – Štúrovo · **66**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (3)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Front Office Manager/Recepčná/Hotel (p1082)](https://haszno.com/hu/allasok/kulso/592710) – Žilina · **79**
 - [Pracovník hotela – recepcia a obsluha reštaurácie (p1086)](https://haszno.com/hu/allasok/kulso/579229) – Vysoké Tatry · **82**
 - [F&amp;B Manager v hoteli (p1088)](https://haszno.com/hu/allasok/kulso/575191) – Žilina · **82**
 - [Šéfkuchár hotelovej reštaurácie (p1089)](https://haszno.com/hu/allasok/kulso/575184) – Žilina · **82**
@@ -248,6 +285,12 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Čašník/Čašníčka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/548248) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **69**
+
+## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
+
+Haszno Score: **74**/100
+
+- [Čašník / Čašníčka Hotela Orchidea \*\*\*](https://haszno.com/hu/allasok/kulso/592752) – Hotel Orchidea, Rozmarínová, Veľký Meder · **74**
 
 ## Panta Rhei, s.r.o. (2)
 
@@ -322,10 +365,12 @@ Haszno Score: **73**/100
 - [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **72**
 - [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **74**
 
-## Tatry mountain resorts, a.s. (10)
+## Tatry mountain resorts, a.s. (12)
 
 Haszno Score: **79**/100
 
+- [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **79**
+- [Hotelový manažér/ka pre Grandhotel Praha Tatranská Lomnica](https://haszno.com/hu/allasok/kulso/590393) – Grandhotel Praha\*\*\*\* Tatranská Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **75**
 - [Zástupca/zástupkyňa šéfkuchára - vedúci/a zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585612) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **79**
 - [Hľadáme recepčnú / recepčného – výpomoc pre Hotel Pošta\|4\* v Jasnej](https://haszno.com/hu/allasok/kulso/585588) – Hotel Pošta, Demänovská Dolina · **77**
@@ -376,13 +421,15 @@ Haszno Score: **74**/100
 
 - [Obsluha v kaviarni / barista/ka](https://haszno.com/hu/allasok/kulso/548104) – Bratislava · **74**
 
-## ZAR, a.s. (3)
+## ZAR, a.s. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **77**
-- [Interný školiteľ / Lektor pre gastro a hospitality](https://haszno.com/hu/allasok/kulso/574687) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **78**
-- [Chef de Partie - Kuchár pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/557162) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **82**
+- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **79**
+- [Manažér/ka reštaurácie pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592804) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
+- [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **79**
+- [Interný školiteľ / Lektor pre gastro a hospitality](https://haszno.com/hu/allasok/kulso/574687) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **80**
+- [Chef de Partie - Kuchár pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/557162) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **84**
 
 ## Zerrenpach s.r.o. (1)
 

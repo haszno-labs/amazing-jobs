@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-64 open jobs · 51 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+66 open jobs · 53 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,6 +23,12 @@ Haszno Score: **74**/100
 Haszno Score: **66**/100
 
 - [Sales Manager/ka – servisné zmluvy automatických dverí](https://haszno.com/hu/allasok/kulso/585746) – Bratislavský kraj, Trnavský kraj · **66**
+
+## Autorro Operations s. r. o. (1)
+
+Haszno Score: **59**/100
+
+- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Trnava](https://haszno.com/hu/allasok/kulso/591657) – Trnavský kraj · **59**
 
 ## AZ-Lines s. r. o. (1)
 
@@ -63,9 +69,9 @@ Haszno Score: **77**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obhliadkár/Obchodný zástupca EKOPLAST RA s.r.o.](https://haszno.com/hu/allasok/kulso/582334) – Bratislavský kraj, Trnavský kraj · **77**
+- [Obhliadkár/Obchodný zástupca EKOPLAST RA s.r.o.](https://haszno.com/hu/allasok/kulso/582334) – Bratislavský kraj, Trnavský kraj · **79**
 
 ## ESPIK Group s.r.o. (1)
 
@@ -81,9 +87,9 @@ Haszno Score: **76**/100
 
 ## GTH catering s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Manažér/ka hygieny a kvality stravovacích prevádzok](https://haszno.com/hu/allasok/kulso/546534) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **77**
+- [Manažér/ka hygieny a kvality stravovacích prevádzok](https://haszno.com/hu/allasok/kulso/546534) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **80**
 
 ## GURLEX, s.r.o. - distribúcia liehovín (1)
 
@@ -170,6 +176,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Vedúci regionálnej oblasti (VRO) Trnavský kraj](https://haszno.com/hu/allasok/kulso/579253) – Trnavský kraj · **71**
+
+## Lear Corporation (1)
+
+Haszno Score: **71**/100
+
+- [Skladník/čka / Vodič/ka retraku s praxou od 1644€ mesačne](https://haszno.com/hu/allasok/kulso/592533) – Trnavský kraj · **71**
 
 ## Lekárne Dr.Max (1)
 

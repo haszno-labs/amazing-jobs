@@ -1,6 +1,6 @@
 # Kechnec · Slovakia – Szlovákia
 
-33 open jobs · 10 companies · Haszno Score 74/100
+38 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,10 +12,11 @@ Haszno Score: **69**/100
 - [Upratovač/ka - pracovník/čka odpadového hospodárstva](https://haszno.com/hu/allasok/kulso/576694) – Kechnec · **70**
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/576693) – Kechnec · **68**
 
-## CROWN Bevcan Slovakia s. r. o. (3)
+## CROWN Bevcan Slovakia s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Hľadáme mechanika/mechaničku do prestavbového tímu do výrobného závodu s priemernou hrubou mesačnou mzdou 1 780 €](https://haszno.com/hu/allasok/kulso/592813) – Kechnec · **69**
 - [Vodič/vodička vysokozdvižného vozíka s priemernou hrubou mesačnou mzdou 1470 €](https://haszno.com/hu/allasok/kulso/574884) – Kechnec · **72**
 - [Hľadáme novú posilu na pozíciu Junior mechanik/mechanička do výrobného závodu v Kechneci!](https://haszno.com/hu/allasok/kulso/574858) – Kechnec 293, Kechnec · **72**
 - [Pridaj sa do nášho tímu ako HR asistent/ka - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/556473) – Kechnec, Kechnec · **74**
@@ -26,10 +27,11 @@ Haszno Score: **78**/100
 
 - [Lean Engineer / Inžinier neustáleho zlepšovania (m/ž)](https://haszno.com/hu/allasok/kulso/575003) – Kechnec · **78**
 
-## Grafton Slovakia s.r.o. (2)
+## Grafton Slovakia s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Operátor/operátorka výroby v elektrovýrobe - 13.plat, mesačné bonusy](https://haszno.com/hu/allasok/kulso/592625) – Kechnec, okres Košice - okolie · **77**
 - [Inžinier/ka kvality pre zákazníkov](https://haszno.com/hu/allasok/kulso/579080) – Kechnec, okres Košice - okolie · **80**
 - [Líder/ka do výroby](https://haszno.com/hu/allasok/kulso/579000) – Kechnec, okres Košice - okolie · **78**
 
@@ -46,6 +48,12 @@ Haszno Score: **82**/100
 Haszno Score: **72**/100
 
 - [Pracovník/-čka technickej prípravy výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/585698) – Kechnec · **72**
+
+## LUTO Group SK, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Technik laboratória (muž/ žena) s elektrotechnickým vzdelaním - aj absolventi!](https://haszno.com/hu/allasok/kulso/592692) – Kechnec · **79**
 
 ## Magna (14)
 
@@ -66,6 +74,12 @@ Haszno Score: **72**/100
 - [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Kechnec · **76**
 - [Brigáda pre študenta/ku - HR oddelenie](https://haszno.com/hu/allasok/kulso/547316) – Kechnec · **76**
 
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [CNC frézar / CNC frézarka \| Veľkorozmerné obrábanie (s ubytovaním zdarma)](https://haszno.com/hu/allasok/kulso/591023) – Kechnec · **79**
+
 ## Manuvia, a. s. (3)
 
 Haszno Score: **74**/100
@@ -73,6 +87,12 @@ Haszno Score: **74**/100
 - [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **71**
 - [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **76**
 - [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Kechnec, okres Košice - okolie · **76**
+
+## Marelli Kechnec Slovakia s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Opravár / Opravárka dosiek plošných spojov (PCB dosiek) vo výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/592388) – Magneti Marelli Slovakia, Kechnec · **74**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 

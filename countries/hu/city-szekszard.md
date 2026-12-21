@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-19 open jobs · 16 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 16 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,12 +14,11 @@ Haszno Score: **73**/100
 
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **73**
 
-## Bhg Asz Kft. (2)
+## Bhg Asz Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **76**
-- [CNC marós](https://haszno.com/hu/allasok/kulso/392423) – Szekszárd · **71**
 
 ## Cabtec Kft. (1)
 

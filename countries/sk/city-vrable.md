@@ -1,6 +1,6 @@
 # Vráble · Slovakia – Szlovákia
 
-26 open jobs · 13 companies · Haszno Score 77/100
+28 open jobs · 15 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **74**
+
+## DEXIS SLOVAKIA s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Hľadáme účtovníka /účtovníčku, ktorý/ktorá má rad(a) poriadok v číslach. A vie, čo sa za nimi skrýva.](https://haszno.com/hu/allasok/kulso/592340) – Hlavná 1893, Vráble · **72**
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
@@ -85,9 +91,15 @@ Haszno Score: **82**/100
 
 ## QLF Slovakia s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **64**
+- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **67**
+
+## ŠVEC a SPOL s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592773) – Staničná 502, Vráble · **72**
 
 ## VM PROJEKT, s.r.o. (1)
 

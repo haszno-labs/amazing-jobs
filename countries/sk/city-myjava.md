@@ -1,6 +1,6 @@
 # Myjava · Slovakia – Szlovákia
 
-16 open jobs · 11 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+18 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,6 +26,12 @@ Haszno Score: **77**/100
 
 - [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/582251) – Myjava · **77**
 
+## Bytový podnik Myjava spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Bytový technik / Bytová technička](https://haszno.com/hu/allasok/kulso/592107) – Myjava · **66**
+
 ## Kaufland Slovenská republika v.o.s. (2)
 
 Haszno Score: **71**/100
@@ -42,9 +48,9 @@ Haszno Score: **71**/100
 
 ## ML Produktion s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Vŕtač / m, ž / - prevádzka Lorünser Myjava](https://haszno.com/hu/allasok/kulso/579122) – Javorinská 1029/2, Myjava · **77**
+- [Vŕtač / m, ž / - prevádzka Lorünser Myjava](https://haszno.com/hu/allasok/kulso/579122) – Javorinská 1029/2, Myjava · **80**
 
 ## Reutter SK s.r.o. (4)
 
@@ -54,6 +60,12 @@ Haszno Score: **82**/100
 - [Procesný/á inžinier/ka (pre sériu)](https://haszno.com/hu/allasok/kulso/554080) – Myjava · **82**
 - [Kontrolór/ka kvality](https://haszno.com/hu/allasok/kulso/552570) – Myjava · **82**
 - [Mzdový/á účtovník/čka](https://haszno.com/hu/allasok/kulso/547885) – Myjava · **82**
+
+## SMARTSHOP 4ka (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **67**
 
 ## SYNERGIE (1)
 

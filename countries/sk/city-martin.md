@@ -1,12 +1,18 @@
 # Martin · Slovakia – Szlovákia
 
-51 open jobs · 39 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+57 open jobs · 44 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – ČSOB Finančná skupina – Martin · **76** · 🆕
+
+## AUTOTECHNA BARÁNEK, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Predajca/Predajkyňa náhradných dielov pre automobily a motocykle (Martin)](https://haszno.com/hu/allasok/kulso/592699) – Priehradka 18, Martin · **77**
 
 ## AVEC trade SK, s.r.o. (1)
 
@@ -60,6 +66,12 @@ Haszno Score: **76**/100
 
 - [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **76**
 
+## Danucem Slovensko a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **79**
+
 ## FAMIS PRO, s.r.o. (3)
 
 Haszno Score: **73**/100
@@ -67,6 +79,12 @@ Haszno Score: **73**/100
 - [Sústružník - CNC sústruh / Sústružníčka - CNC sústruh](https://haszno.com/hu/allasok/kulso/588169) – Langsfeldova 1, Martin · **73**
 - [Horizontkár / Horizonkárka](https://haszno.com/hu/allasok/kulso/588146) – Langsfeldova 1, Martin · **73**
 - [CNC obrábač, frézar/ CNC obrábačka, frézarka](https://haszno.com/hu/allasok/kulso/588140) – Langsfeldova 1, Martin · **73**
+
+## FENIX Security s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovník/pracovníčka SBS - Martin](https://haszno.com/hu/allasok/kulso/591906) – Lidl, Dúbravca, Košúty, Martin · **73**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
@@ -120,15 +138,21 @@ Haszno Score: **75**/100
 
 ## MAN Components s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **74**
+- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **77**
 
 ## Mesto Martin (1)
 
 Haszno Score: **69**/100
 
 - [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **69**
+
+## MIKONA TRADE, j.s.a. (1)
+
+Haszno Score: **69**/100
+
+- [Servisný mechanik/čka - automechanik/čka BestDrive Martin](https://haszno.com/hu/allasok/kulso/590367) – BestDrive - pneuservis a autoservis, Kollárova, Martin · **69**
 
 ## Motorr Žilina, s. r. o. (1)
 
@@ -235,10 +259,17 @@ Haszno Score: **78**/100
 
 - [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
 
-## Wia Slovakia s. r. o. (2)
+## WASABI MT s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **64**/100
 
+- ["Kuchár/ka"](https://haszno.com/hu/allasok/kulso/592486) – WASABI Sushi Bar, M. R. Štefánika, Martin · **64**
+
+## Wia Slovakia s. r. o. (3)
+
+Haszno Score: **70**/100
+
+- [Špecialista/Špecialistka PLC](https://haszno.com/hu/allasok/kulso/592205) – Martin · **69**
 - [Údržbár / údržbárka budov - zameranie elektro a technické zariadenia](https://haszno.com/hu/allasok/kulso/585142) – Martin · **69**
 - [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **72**
 

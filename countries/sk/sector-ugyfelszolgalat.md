@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-39 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+38 open jobs · 30 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,12 +50,6 @@ Haszno Score: **84**/100
 Haszno Score: **77**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/582519) – Doklado, Tallerova, Bratislava · **77**
-
-## Enjoy Gaming LLC (1)
-
-Haszno Score: **83**/100
-
-- [Technical Support Specialist (gambling)](https://haszno.com/hu/allasok/kulso/377136) – Slovakia · remote · **83**
 
 ## ESET, spol. s r.o. (2)
 

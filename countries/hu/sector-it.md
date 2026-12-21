@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-332 open jobs · 192 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+326 open jobs · 188 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,12 +39,11 @@ Haszno Score: **65**/100
 
 - [Senior/Medior Etikus Hacker](https://haszno.com/hu/allasok/kulso/467532) – Hungary · **65**
 
-## Adecco Kft. (2)
+## Adecco Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **85**/100
 
 - [Data analyst](https://haszno.com/hu/allasok/kulso/499332) – Budapest · **85**
-- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/392301) – Sopron · **73**
 
 ## Adverteyes (1)
 
@@ -67,9 +66,9 @@ Haszno Score: **65**/100
 
 ## Alex Staff Agency (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior QA Engineer with Automation](https://haszno.com/hu/allasok/kulso/292313) – Hungary · remote · **78**
+- [Senior QA Engineer with Automation](https://haszno.com/hu/allasok/kulso/292313) – Hungary · remote · **73**
 
 ## Alt Cash Pro Kft. (1)
 
@@ -250,9 +249,9 @@ Haszno Score: **78**/100
 
 ## CapsLock (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **78**
+- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **74**
 
 ## Cembra Money Bank AG (1)
 
@@ -283,12 +282,6 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Big Data Tech Lead (EU Remote)](https://haszno.com/hu/allasok/kulso/489299) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65**
-
-## Cleverant Kft. (1)
-
-Haszno Score: **68**/100
-
-- [IT On-site Support Specialist – Jászfényszaru](https://haszno.com/hu/allasok/kulso/392342) – Jászfényszaru · **68**
 
 ## Cloud Network Technology Kft. (1)
 
@@ -610,12 +603,6 @@ Haszno Score: **78**/100
 
 - [IT Recruitment Specialista](https://haszno.com/hu/allasok/kulso/459186) – Budapest · **78**
 
-## Johnson Electric Hungary Kft. (1)
-
-Haszno Score: **65**/100
-
-- [IT Gyakornok](https://haszno.com/hu/allasok/kulso/212935) – Hatvan · **65**
-
 ## K H Bank Zrt. Ict (1)
 
 Haszno Score: **75**/100
@@ -674,12 +661,6 @@ Haszno Score: **88**/100
 Haszno Score: **70**/100
 
 - [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **70**
-
-## Kron Manufacturing Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Cam-Programozó](https://haszno.com/hu/allasok/kulso/44408) – Kunsziget · **64**
 
 ## Larkin Lane Films Budapest Kft. (3)
 
@@ -876,12 +857,6 @@ Haszno Score: **73**/100
 
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Hungary · **73**
 
-## Msk Hungary Bt. (1)
-
-Haszno Score: **68**/100
-
-- [PLC programozó](https://haszno.com/hu/allasok/kulso/213027) – Nyirbator · **68**
-
 ## MŰISZ Iskolaszövetkezet (3)
 
 Haszno Score: **88**/100
@@ -948,12 +923,11 @@ Haszno Score: **78**/100
 - [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/426147) – Hungary · **78**
 - [Rendszermérnök](https://haszno.com/hu/allasok/kulso/163989) – Székesfehérvár · **83**
 
-## Profession Services (2)
+## Profession Services (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **75**
-- [Rendszergazda](https://haszno.com/hu/allasok/kulso/392420) – Hungary · **68**
 
 ## Prozenda Hungary Kft. (1)
 

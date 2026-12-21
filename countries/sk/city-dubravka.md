@@ -1,6 +1,6 @@
 # Dúbravka · Slovakia – Szlovákia
 
-26 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+30 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,6 +23,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Predavač/Predavačka v bufete - Domov seniorov](https://haszno.com/hu/allasok/kulso/588024) – Zariadenie pre seniorov Pri Kríži, Pri kríži, Dúbravka · **69**
+
+## Cord Blood Center Laboratories, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Administratívny pracovník v oddelení služieb zákazníkom](https://haszno.com/hu/allasok/kulso/592234) – Dúbravka · **74**
 
 ## CSSpKM pre deti a dospelých (1)
 
@@ -59,11 +65,14 @@ Haszno Score: **72**/100
 - [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **72**
 - [Hľadáme parťáka/parťáčku so srdcom pre zvieratá. Je to Tvoja práca snov? Sibra Bratislava](https://haszno.com/hu/allasok/kulso/557386) – Na vrátkach, Dúbravka · **72**
 
-## MEDICAL GLASS, a.s. (1)
+## MEDICAL GLASS, a.s. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Údržbár/ka - výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/566121) – Agátová, Dúbravka · **79**
+- [Pracovník/čka chemického laboratória](https://haszno.com/hu/allasok/kulso/591897) – Agátová 22, Dúbravka · **77**
+- [Nastavovač/ka výrobných liniek so zaujímavou zmennosťou](https://haszno.com/hu/allasok/kulso/591868) – Agátová 22, Dúbravka · **77**
+- [Stabilná práca pre farmaceutickú výrobnú spoločnosť (balenie a kontrolovanie kvality výrobkov)](https://haszno.com/hu/allasok/kulso/591796) – Agátová 22, Dúbravka · **77**
+- [Údržbár/ka - výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/566121) – Agátová, Dúbravka · **82**
 
 ## Micro-Epsilon Inspection s.r.o. (4)
 

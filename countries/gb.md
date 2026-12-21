@@ -1,10 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-2,351 open jobs · 630 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+2,356 open jobs · 631 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – ConnexAI – Manchester Area, United Kingdom · **71** · 🆕
 - [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – Hawksworth – London Area, United Kingdom · remote · **75** · 🆕
@@ -12,6 +12,10 @@
 - [Client Success Manager \| £27,500 Basic + Up to £7,500 Annual Bonus](https://haszno.com/hu/allasok/kulso/582802) – Yell Ltd – United Kingdom · **63** · 🆕
 - [Senior Manager, Supplier Performance, FinCrime, Fraud &amp; Disputes](https://haszno.com/hu/allasok/kulso/582809) – Monzo – United Kingdom · **77** · 🆕
 - [Credit Analyst](https://haszno.com/hu/allasok/kulso/582834) – Monzo – United Kingdom · **77** · 🆕
+- [Staff AI Engineer, Grafana AI/ML \| United Kingdom \| Remote](https://haszno.com/hu/allasok/kulso/591140) – Grafana Labs – United Kingdom · remote · **78** · 🆕
+- [Senior Observability Architect \| UK \| Remote](https://haszno.com/hu/allasok/kulso/591148) – Grafana Labs – United Kingdom · remote · **78** · 🆕
+- [Business Development Manager (West &amp; South Yorkshire)](https://haszno.com/hu/allasok/kulso/591150) – Ajax Systems – United Kingdom · remote · **80** · 🆕
+- [Business Development Manager (Greater Manchester, Cheshire &amp; Staffordshire)](https://haszno.com/hu/allasok/kulso/591153) – Ajax Systems – United Kingdom · remote · **80** · 🆕
 - [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – 9fin – London · **95** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – SailPoint – United Kingdom · **77** · 🆕
 - [AI Design Partner Programme\: Maintenance and Reliability Leaders (Advisory)](https://haszno.com/hu/allasok/kulso/582867) – MaxAccelerate – United Kingdom · **75** · 🆕
@@ -32,9 +36,6 @@
 - [Associate Director, Regulatory Advisory (RID00268)](https://haszno.com/hu/allasok/kulso/569187) – Red Nucleus – United Kingdom · **73** · 🆕
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – NVIDIA – United Kingdom · **77** · 🆕
 - [Senior Account Manager, Agentic AI Cyber Platform — UK&amp;I](https://haszno.com/hu/allasok/kulso/569212) – NVIDIA – United Kingdom · **77** · 🆕
-- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – Davies North America – United Kingdom · **77** · 🆕
-- [Customer Service Advisor - 12 Week FTC - Remote (Handforth, CHE, SK9 3RN)](https://haszno.com/hu/allasok/kulso/551541) – Pets at Home Limited – United Kingdom · **78** · 🆕
-- [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – Cygnet Healthcare – United Kingdom · **70** · 🆕
 
 ## 2i Recruit Ltd (1)
 
@@ -283,10 +284,12 @@ Haszno Score: **76**/100
 - [Corporate Associate \| Peterborough](https://haszno.com/hu/allasok/kulso/555348) – Peterborough · **76**
 - [Residential Property Conveyancer](https://haszno.com/hu/allasok/kulso/555338) – Cambridge · **76**
 
-## Ajax Systems (4)
+## Ajax Systems (6)
 
 Haszno Score: **80**/100
 
+- [Business Development Manager (Greater Manchester, Cheshire &amp; Staffordshire)](https://haszno.com/hu/allasok/kulso/591153) – United Kingdom · remote · **80** · 🆕
+- [Business Development Manager (West &amp; South Yorkshire)](https://haszno.com/hu/allasok/kulso/591150) – United Kingdom · remote · **80** · 🆕
 - [Business Development Manager (Central &amp; West London, Oxon, Bucks &amp; Beds)](https://haszno.com/hu/allasok/kulso/508427) – United Kingdom · remote · **80**
 - [Business Development Manager (Devon, Cornwall, Somerset &amp; Dorset)](https://haszno.com/hu/allasok/kulso/508425) – United Kingdom · remote · **80**
 - [Sales Manager (Team Lead) – UK South](https://haszno.com/hu/allasok/kulso/438911) – United Kingdom · remote · **80**
@@ -1267,7 +1270,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – United Kingdom · **70** · 🆕
+- [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – United Kingdom · **70**
 
 ## Danaher (1)
 
@@ -1312,7 +1315,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – United Kingdom · **77** · 🆕
+- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – United Kingdom · **77**
 - [Client Service Manager](https://haszno.com/hu/allasok/kulso/398047) – United Kingdom · **70**
 
 ## Dee Set (5)
@@ -1693,9 +1696,9 @@ Haszno Score: **75**/100
 
 ## Fivetran (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [UKI Enterprise Sales AE](https://haszno.com/hu/allasok/kulso/371834) – United Kingdom · remote · **71**
+- [UKI Enterprise Sales AE](https://haszno.com/hu/allasok/kulso/371834) – United Kingdom · remote · **73**
 
 ## Flosum (1)
 
@@ -1841,10 +1844,12 @@ Haszno Score: **65**/100
 
 - [Technical Lead / Head of Engineering](https://haszno.com/hu/allasok/kulso/393913) – United Kingdom · **65**
 
-## Grafana Labs (5)
+## Grafana Labs (7)
 
 Haszno Score: **77**/100
 
+- [Senior Observability Architect \| UK \| Remote](https://haszno.com/hu/allasok/kulso/591148) – United Kingdom · remote · **78** · 🆕
+- [Staff AI Engineer, Grafana AI/ML \| United Kingdom \| Remote](https://haszno.com/hu/allasok/kulso/591140) – United Kingdom · remote · **78** · 🆕
 - [People Technology Analyst \| United Kingdom \| Remote](https://haszno.com/hu/allasok/kulso/491739) – United Kingdom · remote · **82**
 - [Sales Development Representative \| UK \| Remote](https://haszno.com/hu/allasok/kulso/491735) – United Kingdom · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| UK \| Remote](https://haszno.com/hu/allasok/kulso/491730) – United Kingdom · remote · **78**
@@ -2206,6 +2211,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Global Head of Technical Regulatory &amp; Quality (CMC, Quality &amp; MDD)](https://haszno.com/hu/allasok/kulso/533948) – United Kingdom · **73**
+
+## Immunocore (1)
+
+Haszno Score: **73**/100
+
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592320) – Oxford, England, UK · **73**
 
 ## Impact Food Group (2)
 
@@ -2904,9 +2915,9 @@ Haszno Score: **78**/100
 
 ## Manpower (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/556770) – Leeds · **78**
+- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/556770) – Leeds · **80**
 
 ## Marble Partners (1)
 
@@ -2935,9 +2946,9 @@ Haszno Score: **73**/100
 
 ## Masabi (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/533167) – United Kingdom · remote · **80**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/533167) – United Kingdom · remote · **78**
 
 ## Matched Group (3)
 
@@ -3615,7 +3626,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Customer Service Advisor - 12 Week FTC - Remote (Handforth, CHE, SK9 3RN)](https://haszno.com/hu/allasok/kulso/551541) – United Kingdom · **78** · 🆕
+- [Customer Service Advisor - 12 Week FTC - Remote (Handforth, CHE, SK9 3RN)](https://haszno.com/hu/allasok/kulso/551541) – United Kingdom · **78**
 
 ## Philosophy Education Ltd (2)
 

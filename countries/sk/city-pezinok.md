@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-37 open jobs · 30 companies · Haszno Score 73/100
+38 open jobs · 31 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,9 +58,9 @@ Haszno Score: **73**/100
 
 ## International Mobility Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
-- [Konštruktér/ Konštruktérka do strojárskeho priemyslu - od návrhu až po realizáciu!](https://haszno.com/hu/allasok/kulso/581967) – Pezinok · **69**
+- [Konštruktér/ Konštruktérka do strojárskeho priemyslu - od návrhu až po realizáciu!](https://haszno.com/hu/allasok/kulso/581967) – Pezinok · **74**
 
 ## IT - svet mladých, o.z. (1)
 
@@ -131,9 +131,9 @@ Haszno Score: **80**/100
 
 ## Personálna agentúra WORK s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Pridajte sa k nášmu tímu ako skladník/skladníčka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/588242) – Pezinok · **75**
+- [Pridajte sa k nášmu tímu ako skladník/skladníčka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/588242) – Pezinok · **77**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -147,6 +147,12 @@ Haszno Score: **70**/100
 
 - [Údržbár/ka - inštalatér/ka](https://haszno.com/hu/allasok/kulso/566228) – Malacká cesta, Pezinok · **70**
 - [Údržbár/ka - murár/ka](https://haszno.com/hu/allasok/kulso/566178) – Malacká cesta, Pezinok · **70**
+
+## Róbert Gašparík s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Predavač/ka mäsa a mäsových výrobkov - Pezinok](https://haszno.com/hu/allasok/kulso/590464) – Pezinok · **75**
 
 ## ŠIMÁK ZÁMOK PEZINOK (1)
 

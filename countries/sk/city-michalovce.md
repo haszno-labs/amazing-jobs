@@ -1,12 +1,18 @@
 # Michalovce · Slovakia – Szlovákia
 
-31 open jobs · 22 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+33 open jobs · 24 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Manuvia, a. s. – Michalovce, okres Michalovce · **76** · 🆕
+
+## Arimex Bratislava spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Obchodný zástupca/obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/592721) – Michalovce · **66**
 
 ## Chemkostav, a.s. Michalovce (1)
 
@@ -112,6 +118,12 @@ Haszno Score: **81**/100
 - [Advanced Operations Project Engineer Ostomy Care](https://haszno.com/hu/allasok/kulso/576727) – Priemyselný park 3, Michalovce · **84**
 - [Technical Production Operator](https://haszno.com/hu/allasok/kulso/565160) – Priemyselný park 3, Michalovce · **84**
 
+## VAVD s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Hľadáme pomocného kuchára/kuchárku do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592052) – Agátová 48, Michalovce · **72**
+
 ## Veselá veda Slovensko o.z. (1)
 
 Haszno Score: **74**/100
@@ -127,9 +139,9 @@ Haszno Score: **79**/100
 
 ## WESTech, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **66**
+- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **69**
 
 ## XLSK nábytok, s.r.o (1)
 

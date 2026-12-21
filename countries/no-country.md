@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-7,395 open jobs · 3,872 companies · Haszno Score 71/100 · 🆕 88 new in 24 h
+7,399 open jobs · 3,874 companies · Haszno Score 71/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (88)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
 
 - [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Digicel Group – Willemstad, Curacao · **73** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582795) – Mindrift – Costa Rica · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Product Designer](https://haszno.com/hu/allasok/kulso/573433) – Zicasso – Argentina, Brazil, Colombia, Costa Rica · **73** · 🆕
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/573442) – Assist World – Philippines, South Africa, United Kingdom, United States · **70** · 🆕
 - [National Account Manager - Strategic Distributor Accounts](https://haszno.com/hu/allasok/kulso/573451) – Fortive – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **80** · 🆕
-- … 48 more, marked 🆕 in the company list (all parts)
+- … 37 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -171,7 +171,7 @@ Haszno Score: **65**/100
 Haszno Score: **82**/100
 
 - [Enterprise Project Manager](https://haszno.com/hu/allasok/kulso/551681) – Switzerland, United Kingdom · **85**
-- [Global Support Specialist (Tier 1 Software Support)](https://haszno.com/hu/allasok/kulso/551502) – Belgium, France, Switzerland · **85** · 🆕
+- [Global Support Specialist (Tier 1 Software Support)](https://haszno.com/hu/allasok/kulso/551502) – Belgium, France, Switzerland · **85**
 - [FSP Manager, Medical Writing](https://haszno.com/hu/allasok/kulso/473120) – Greece, Serbia · **80**
 - [Senior Regulatory Medical Writer, Client-embedded, FSP](https://haszno.com/hu/allasok/kulso/435967) – United States · **78**
 
@@ -5789,9 +5789,9 @@ Haszno Score: **78**/100
 
 ## Constellrgmbh (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Chief of Staff](https://haszno.com/hu/allasok/kulso/447675) – Munich · **73**
+- [Chief of Staff](https://haszno.com/hu/allasok/kulso/447675) – Munich · **71**
 - [Product Manager - Platform](https://haszno.com/hu/allasok/kulso/414645) – Berlin · **71**
 
 ## ConsulSAP (1)
@@ -5886,9 +5886,9 @@ Haszno Score: **72**/100
 
 ## CookUnity (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Director of Product, Marketplace](https://haszno.com/hu/allasok/kulso/485543) – United States · **70**
+- [Director of Product, Marketplace](https://haszno.com/hu/allasok/kulso/485543) – United States · **72**
 
 ## CoolSys (4)
 
@@ -6932,10 +6932,11 @@ Haszno Score: **68**/100
 
 - [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **68**
 
-## Deloitte (6)
+## Deloitte (7)
 
 Haszno Score: **78**/100
 
+- [Lead Applied AI Engineer II - PxE ServiceNow](https://haszno.com/hu/allasok/kulso/592319) – Hermitage, TN · **78**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588159) – Atlanta, GA · **78**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/588155) – Tulsa, OK · **78**
 - [Consultant(e) Expérimenté(e) en Technologie – Développement de solutions SaaS](https://haszno.com/hu/allasok/kulso/576626) – Tunis, Tunisia · **76**
@@ -7015,9 +7016,9 @@ Haszno Score: **78**/100
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **65**
+- [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **67**
 
 ## Deutscher Bauservice GmbH (4)
 
@@ -8345,10 +8346,11 @@ Haszno Score: **68**/100
 - [Coordinador/a de Canales Comerciales - Remoto ( Residencia Barcelona) (Barcelona](https://haszno.com/hu/allasok/kulso/452287) – Spain · **68**
 - [Coordinador/a de Canales Comerciales - Remoto ( Residencia Madrid) (Madrid, ES,](https://haszno.com/hu/allasok/kulso/452266) – Spain · **68**
 
-## Engine (2)
+## Engine (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
+- [Forward Deployed Engineer AI &amp; Agentic Systems](https://haszno.com/hu/allasok/kulso/592321) – Greater Pittsburgh Region · **73**
 - [Director, Events](https://haszno.com/hu/allasok/kulso/431757) – United States · **68**
 - [VP, Finance](https://haszno.com/hu/allasok/kulso/410837) – United States · **68**
 
@@ -9353,9 +9355,9 @@ Haszno Score: **73**/100
 
 ## Fivetran (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Sr. Analytics Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/414938) – Philippines · **68**
+- [Sr. Analytics Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/414938) – Philippines · **70**
 
 ## flatexDEGIRO SE (1)
 
@@ -9549,7 +9551,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [(Senior) Business Performance Analyst (all genders)](https://haszno.com/hu/allasok/kulso/447683) – München, Bayern, Deutschland · **81**
+- [(Senior) Business Performance Analyst (all genders)](https://haszno.com/hu/allasok/kulso/447683) – München, Bayern, Deutschland · **79**
 - [Senior Recruiter / Talent Acquisition Manager (all genders)](https://haszno.com/hu/allasok/kulso/431429) – München, Bayern, Deutschland · **77**
 - [Business Automation &amp; AI Manager (all genders)](https://haszno.com/hu/allasok/kulso/431428) – München, Bayern, Deutschland · **77**
 - [Senior Customer Success Manager (all genders)](https://haszno.com/hu/allasok/kulso/431427) – München, Bayern, Deutschland · **77**
@@ -9784,15 +9786,3 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Business Immigration Associate Attorney (3+ years) - remote](https://haszno.com/hu/allasok/kulso/447871) – United States · **68**
-
-## Frame Security (1)
-
-Haszno Score: **70**/100
-
-- [Mid Market Account Executive](https://haszno.com/hu/allasok/kulso/513175) – United States · **70**
-
-## Framestore (1)
-
-Haszno Score: **65**/100
-
-- [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **65**

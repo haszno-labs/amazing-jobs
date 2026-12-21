@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-27 open jobs · 15 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+31 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,6 +59,12 @@ Haszno Score: **80**/100
 
 - [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **80**
 
+## International Mobility Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Skladník/ Skladníčka do výrobnej spoločnosti! Práca iba na 1 zmenu!](https://haszno.com/hu/allasok/kulso/591801) – Bánovce nad Bebravou · **69**
+
 ## Lekárne Dr.Max (1)
 
 Haszno Score: **74**/100
@@ -72,11 +78,23 @@ Haszno Score: **68**/100
 - [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **67**
 - [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **69**
 
+## MAN Components s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **75**
+
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
 Haszno Score: **77**/100
 
 - [Hľadáme ASAP Skladníkov VZV - Bánovce nad Bebravou - od 1200 brutto + bonusy (p323)](https://haszno.com/hu/allasok/kulso/585107) – Bánovce nad Bebravou · **77**
+
+## MILSY a.s. Bánovce nad Bebravou (1)
+
+Haszno Score: **72**/100
+
+- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **72**
 
 ## MTA SLOVAKIA s.r.o. (2)
 
@@ -90,6 +108,12 @@ Haszno Score: **82**/100
 Haszno Score: **72**/100
 
 - [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **72**
+
+## QLF Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Operátor výroby/Kontrola kvality/vodič VZV v Bánovciach nad Bebravou](https://haszno.com/hu/allasok/kulso/592812) – Bánovce nad Bebravou · **69**
 
 ## SAVYZA, s. r. o. (1)
 

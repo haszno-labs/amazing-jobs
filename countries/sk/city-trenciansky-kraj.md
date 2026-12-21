@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-82 open jobs · 39 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+87 open jobs · 44 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,6 +20,12 @@ Haszno Score: **74**/100
 
 - [Výplaty možné každý týždeň! Operátor/ka do elektrovýroby – 2 smeny,mzda do 1850 € + príspevok na stravu,dopravu, možný nástup ihneď alebo po 1.1.2027](https://haszno.com/hu/allasok/kulso/566358) – Trenčiansky kraj · **72**
 - [Personalista/personalistka – koordinátor/koordinátorka (aj bez praxe)](https://haszno.com/hu/allasok/kulso/552413) – Trenčiansky kraj · **76**
+
+## ANDRITZ Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **79**
 
 ## ANTES GM, spol. s r.o. (1)
 
@@ -87,6 +93,12 @@ Haszno Score: **77**/100
 
 - [Hľadáme obchodníka. Nie na chvíľu, ale na roky. Stredné Slovensko](https://haszno.com/hu/allasok/kulso/576460) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **77**
 
+## EC Pharmacies s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Regionálny farmaceut/Regionálna farmaceutka (nástupný bonus 3 000 Eur)](https://haszno.com/hu/allasok/kulso/592002) – Žilinský kraj, Trenčiansky kraj · **71**
+
 ## ELSPOL - SK, s. r. o. (2)
 
 Haszno Score: **70**/100
@@ -127,9 +139,9 @@ Haszno Score: **71**/100
 
 ## KUK COILS Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Technik procesnej kvality](https://haszno.com/hu/allasok/kulso/575737) – Trenčiansky kraj · **69**
+- [Technik procesnej kvality](https://haszno.com/hu/allasok/kulso/575737) – Trenčiansky kraj · **72**
 
 ## Lugera &amp; Maklér spol.s r.o. (37)
 
@@ -242,11 +254,23 @@ Haszno Score: **76**/100
 
 - [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565405) – Trenčiansky kraj · **76**
 
+## Solutions HR Specialists (1)
+
+Haszno Score: **67**/100
+
+- [Regionálny manažér / Regionálna manažérka predaja pre technické produkty - región ZA &amp; TN](https://haszno.com/hu/allasok/kulso/592054) – Žilinský kraj, Trenčiansky kraj · **67**
+
 ## SPAREX SK, spol. s r. o. (1)
 
 Haszno Score: **69**/100
 
 - [Obchodný/á zástupca/zástupkyňa pre servis nákladných vozidiel a predaj ND](https://haszno.com/hu/allasok/kulso/585395) – Trenčiansky kraj · **69**
+
+## Special Service International SK s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Pracovník/čka upratovacieho servisu - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/590446) – Trenčiansky kraj · **74**
 
 ## ST. NICOLAUS Group a.s. (1)
 
@@ -284,6 +308,12 @@ Haszno Score: **76**/100
 
 - [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **76**
 - [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **76**
+
+## Výťahy H&amp;M lifts s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Montážnik výťahov](https://haszno.com/hu/allasok/kulso/592808) – Trenčiansky kraj · **66**
 
 ## WHC Slovakia s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Nová Dubnica · Slovakia – Szlovákia
 
-16 open jobs · 12 companies · Haszno Score 75/100
+18 open jobs · 12 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,10 +49,12 @@ Haszno Score: **74**/100
 
 - [Elektromechanik / Náborový bonus do výšky 1000 €](https://haszno.com/hu/allasok/kulso/588310) – Nová Dubnica · **74**
 
-## NEWAYS SLOVAKIA, a.s. (2)
+## NEWAYS SLOVAKIA, a.s. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
+- [Výrobný inžinier](https://haszno.com/hu/allasok/kulso/592447) – Trenčianska 864/68, Nová Dubnica · **75**
+- [Operátor v elektrovýrobe](https://haszno.com/hu/allasok/kulso/590395) – Ulica na Hlinách 998/7, Nová Dubnica · **77**
 - [Servisný technik I / II](https://haszno.com/hu/allasok/kulso/567229) – Ulica na Hlinách 998/7, Nová Dubnica · **80**
 - [Operatívny nákupca](https://haszno.com/hu/allasok/kulso/553906) – Ulica na Hlinách 998/7, Nová Dubnica · **82**
 

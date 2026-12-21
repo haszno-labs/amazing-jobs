@@ -1,6 +1,6 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-59 open jobs · 36 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+67 open jobs · 41 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,6 +80,12 @@ Haszno Score: **74**/100
 
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Liptovský Mikuláš (M/Ž)](https://haszno.com/hu/allasok/kulso/546916) – Liptovský Mikuláš · **74**
 
+## DARA group, s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Barman](https://haszno.com/hu/allasok/kulso/591664) – Liptovský Mikuláš · **64**
+
 ## Fareon-Z Nederland B.V. (1)
 
 Haszno Score: **69**/100
@@ -98,11 +104,12 @@ Haszno Score: **79**/100
 
 - [Obchodný manažér pre sťahovacie služby](https://haszno.com/hu/allasok/kulso/557291) – Priemyselná, Liptovský Mikuláš · **79**
 
-## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
+## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Recepčná/Recepčný](https://haszno.com/hu/allasok/kulso/579179) – Wellness Hotel\*\*\* Repiská, Liptovský Mikuláš · **77**
+- [Prevádzkár/ka hotela a skladového hospodárstva](https://haszno.com/hu/allasok/kulso/590454) – Wellness Hotel\*\*\* Repiská, Liptovský Mikuláš · **75**
+- [Recepčná/Recepčný](https://haszno.com/hu/allasok/kulso/579179) – Wellness Hotel\*\*\* Repiská, Liptovský Mikuláš · **80**
 
 ## Hurricane Factory Tatralandia s. r. o. (1)
 
@@ -143,10 +150,11 @@ Haszno Score: **69**/100
 
 - [Manažér technickej správy nákupného centra](https://haszno.com/hu/allasok/kulso/575360) – Liptovský Mikuláš · **69**
 
-## Maladinovo s.r.o. (2)
+## Maladinovo s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Recepčná/Recepčný v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/590403) – Liptovský Mikuláš · **77**
 - [Kuchár/ka - vedúci/a zmeny v reštaurácii Bernard Pub](https://haszno.com/hu/allasok/kulso/582197) – Pri Zátoke 66/6, Liptovský Mikuláš · **75**
 - [Hlavný čašník/čašníčka - Vedúci/a zmeny v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/576640) – Pri Zátoke, Liptovský Mikuláš · **80**
 
@@ -164,11 +172,12 @@ Haszno Score: **83**/100
 - [Pokladník/Pokladníčka - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/566489) – Liptovský Mikuláš · **84**
 - [Predajca/Predajkyňa - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/556341) – Liptovský Mikuláš · **82**
 
-## Mesto Liptovský Mikuláš (1)
+## Mesto Liptovský Mikuláš (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Referent/ka oddelenia účtovníctva a majetku, ekonóm/ka rozpočtových zariadení](https://haszno.com/hu/allasok/kulso/547888) – Mestský úrad Liptovský Mikuláš, Štúrova, Liptovský Mikuláš · **71**
+- [Príslušník/ príslušníčka mestskej polície, 2 miesta na priamy výkon služby, 1 miesto na administratívnu prácu na priestupkovom oddelení](https://haszno.com/hu/allasok/kulso/592825) – Liptovský Mikuláš · **69**
+- [Referent/ka oddelenia účtovníctva a majetku, ekonóm/ka rozpočtových zariadení](https://haszno.com/hu/allasok/kulso/547888) – Mestský úrad Liptovský Mikuláš, Štúrova, Liptovský Mikuláš · **74**
 
 ## MTS, spol. s r.o. (1)
 
@@ -230,6 +239,12 @@ Haszno Score: **81**/100
 - [Chyžná / Chyžný v Demänová Rezort](https://haszno.com/hu/allasok/kulso/566430) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **79**
 - [Skladový/á pracovník/čka](https://haszno.com/hu/allasok/kulso/564279) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **80**
 
+## Slovak Telekom, a.s. (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista/ špecialistka na fixné siete a služby - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/592749) – Liptovský Mikuláš · **67**
+
 ## SlovTan Contract Tannery spol. s r.o. (1)
 
 Haszno Score: **62**/100
@@ -248,3 +263,21 @@ Haszno Score: **82**/100
 Haszno Score: **80**/100
 
 - [Operátor/ka výroby v Liptovskom Mikuláši](https://haszno.com/hu/allasok/kulso/546360) – Liptovský Mikuláš · **80**
+
+## Stavebniny DEK s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Skladník/skladníčka - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/591949) – Liptovský Mikuláš · **77**
+
+## T&amp;T Family,s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Asistentka/Asistent predaja do pripravovanej predajne ázijských potravín Viet Market](https://haszno.com/hu/allasok/kulso/591912) – RGB Liptov, Kamenné pole, Liptovský Mikuláš · **72**
+
+## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
+
+Haszno Score: **77**/100
+
+- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/590451) – Liptovský Mikuláš · **77**

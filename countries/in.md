@@ -1,11 +1,12 @@
 # India
 
-96 open jobs · 76 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+98 open jobs · 78 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Cornerstone OnDemand – Hyderabad, Telangana, India · **71** · 🆕
 - [Territory Sales Officer - PRO](https://haszno.com/hu/allasok/kulso/582819) – Unilever – India · **77** · 🆕
 - [Sr. Ecommerce Accounting Expert](https://haszno.com/hu/allasok/kulso/582850) – Webgility – India · **70** · 🆕
 - [Key Account Executive](https://haszno.com/hu/allasok/kulso/582851) – Unilever – India · **77** · 🆕
@@ -32,7 +33,6 @@
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/569282) – Harris – India · **77** · 🆕
 - [IT Operations Manager](https://haszno.com/hu/allasok/kulso/569283) – Gold Standard – India · **75** · 🆕
 - [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Flexiple – Bengaluru, Karnataka, India · **75** · 🆕
-- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – Teladoc Health – India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -131,6 +131,12 @@ Haszno Score: **63**/100
 Haszno Score: **68**/100
 
 - [Senior Claude AI Enablement and Architecture Consultant](https://haszno.com/hu/allasok/kulso/393878) – India · **68**
+
+## Cornerstone OnDemand (1)
+
+Haszno Score: **71**/100
+
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **71** · 🆕
 
 ## CSG (1)
 
@@ -399,6 +405,12 @@ Haszno Score: **65**/100
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/582135) – Bangalore Urban, Karnataka, India · **65**
 
+## SCIKIQ (1)
+
+Haszno Score: **73**/100
+
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **73**
+
 ## Shuru (1)
 
 Haszno Score: **75**/100
@@ -421,7 +433,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **75** · 🆕
+- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **75**
 
 ## TELUS Digital (1)
 

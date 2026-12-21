@@ -1,6 +1,6 @@
 # Gbeľany · Slovakia – Szlovákia
 
-16 open jobs · 5 companies · Haszno Score 80/100
+17 open jobs · 5 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,11 @@ Haszno Score: **75**/100
 
 - [Operátor/Operátorka elektronických zariadení](https://haszno.com/hu/allasok/kulso/574710) – Gbeľany · **75**
 
-## Mobis Slovakia s.r.o. (11)
+## Mobis Slovakia s.r.o. (12)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Špecialista/ka plánovania výroby](https://haszno.com/hu/allasok/kulso/592497) – Mobis Slovakia s.r.o., Gbeľany · **79**
 - [Inžinier/ka elektronickej diagnostiky Senior](https://haszno.com/hu/allasok/kulso/588307) – Mobis Slovakia s.r.o., Gbeľany · **79**
 - [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/587172) – Mobis Slovakia s.r.o., Gbeľany · **79**
 - [Nákupca/Nákupkyňa](https://haszno.com/hu/allasok/kulso/585656) – Gbeľany · **79**

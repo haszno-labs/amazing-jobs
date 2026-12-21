@@ -1,12 +1,12 @@
 # Humenné · Slovakia – Szlovákia
 
-16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+17 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – MECOM GROUP s.r.o. – Humenné · **79** · 🆕
+- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – MECOM GROUP s.r.o. – Humenné · **82** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (3)
 
@@ -34,6 +34,12 @@ Haszno Score: **77**/100
 
 - [Asistent/ka predaja (Humenné)](https://haszno.com/hu/allasok/kulso/584491) – Humenné · **77**
 
+## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
+
+Haszno Score: **59**/100
+
+- [Klientský poradca/poradkyňa - klientské centrum Humenné a Snina](https://haszno.com/hu/allasok/kulso/592650) – Humenné · **59**
+
 ## GoodWill Recruitment, s.r.o. (1)
 
 Haszno Score: **78**/100
@@ -42,9 +48,9 @@ Haszno Score: **78**/100
 
 ## MECOM GROUP s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – Humenné · **79** · 🆕
+- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – Humenné · **82** · 🆕
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 

@@ -1,13 +1,14 @@
 # Canada – Kanada
 
-162 open jobs · 102 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
+163 open jobs · 103 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Parallels – Canada · remote · **75** · 🆕
 - [Security Analyst - Remote in Canada](https://haszno.com/hu/allasok/kulso/582794) – GoodLife Fitness Centres Inc. – Canada · **81** · 🆕
+- [Director, AI Solutions Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/591396) – Instacart – Canada · remote · **78** · 🆕
 - [Associate Relations Investigator - Remote in Canada](https://haszno.com/hu/allasok/kulso/582846) – GoodLife Fitness Centres Inc. – Canada · **81** · 🆕
 - [Dean, Faculty of Music (All locations, CA)](https://haszno.com/hu/allasok/kulso/573406) – Wilfrid Laurier University – Canada · **70** · 🆕
 - [Facilities Consultant - Architectural (Canada) Fully Bilingual in French/English](https://haszno.com/hu/allasok/kulso/573440) – Fortive – Canada · **80** · 🆕
@@ -21,9 +22,6 @@
 - [Spécialiste en recrutement de patients Sr. - poste à distance - Contrat de 12 mo](https://haszno.com/hu/allasok/kulso/569116) – Syneos Health India Private Limited – Canada · **88** · 🆕
 - [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – LocalEyes – Canada · **80** · 🆕
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Samsara – Canada · **77** · 🆕
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/551500) – J.D. Power – Canada · **78** · 🆕
-- [Archaeologist - Senior (Permit Holder)](https://haszno.com/hu/allasok/kulso/551531) – Ecofor Consulting Ltd. BC – Canada · **83** · 🆕
-- [Product Owner](https://haszno.com/hu/allasok/kulso/551533) – Fragomen – Canada · **73** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -159,7 +157,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **83**/100
 
-- [Archaeologist - Senior (Permit Holder)](https://haszno.com/hu/allasok/kulso/551531) – Canada · **83** · 🆕
+- [Archaeologist - Senior (Permit Holder)](https://haszno.com/hu/allasok/kulso/551531) – Canada · **83**
 
 ## EDB (2)
 
@@ -227,7 +225,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/551533) – Canada · **73** · 🆕
+- [Product Owner](https://haszno.com/hu/allasok/kulso/551533) – Canada · **73**
 
 ## Fullscript (5)
 
@@ -276,6 +274,12 @@ Haszno Score: **65**/100
 
 - [Content Creator, Social](https://haszno.com/hu/allasok/kulso/398015) – Canada · **65**
 
+## Instacart (1)
+
+Haszno Score: **78**/100
+
+- [Director, AI Solutions Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/591396) – Canada · remote · **78** · 🆕
+
 ## Invictus Direct (1)
 
 Haszno Score: **68**/100
@@ -292,7 +296,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/551500) – Canada · **78** · 🆕
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/551500) – Canada · **78**
 
 ## Jobber (1)
 

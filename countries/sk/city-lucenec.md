@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-18 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+21 open jobs · 21 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,6 +19,12 @@ Haszno Score: **64**/100
 Haszno Score: **69**/100
 
 - [Upratovač/-ka](https://haszno.com/hu/allasok/kulso/555462) – Lučenec · **69**
+
+## Call4U s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **74**
 
 ## Člen koncernu AGROFERT (1)
 
@@ -49,6 +55,12 @@ Haszno Score: **64**/100
 Haszno Score: **79**/100
 
 - [Asistent/ka predaja v predajni JYSK Lučenec so zodpovednosťou za sklad 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588458) – Lučenec · **79**
+
+## MABE TRADE s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **72**
 
 ## MERKURY SHOP s.r.o. (1)
 
@@ -85,6 +97,12 @@ Haszno Score: **59**/100
 Haszno Score: **84**/100
 
 - [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **84**
+
+## REALTHERM Slovakia s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **74**
 
 ## Stredná zdravotnícka škola Lučenec (1)
 

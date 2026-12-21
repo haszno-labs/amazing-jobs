@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-55 open jobs · 45 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+65 open jobs · 50 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,11 +41,13 @@ Haszno Score: **76**/100
 
 - [Farmaceut / Farmaceutka - Senec](https://haszno.com/hu/allasok/kulso/548414) – Senec · **76**
 
-## Carcoustics Slovakia Senec, s.r.o. (1)
+## Carcoustics Slovakia Senec, s.r.o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Kvality inžinier](https://haszno.com/hu/allasok/kulso/574757) – Diaľničná, Senec · **74**
+- [Personalista](https://haszno.com/hu/allasok/kulso/591901) – Diaľničná cesta, Senec · **77**
+- [Údržbár - elektromechanik](https://haszno.com/hu/allasok/kulso/591816) – Senec · **75**
+- [Kvality inžinier](https://haszno.com/hu/allasok/kulso/574757) – Diaľničná, Senec · **77**
 
 ## CENTRUM PHARMACIA I. s.r.o. (1)
 
@@ -89,10 +91,11 @@ Haszno Score: **75**/100
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/579016) – Diaľničná cesta, Senec · **75**
 
-## DSV Road s. r. o. (1)
+## DSV Road s. r. o. (2)
 
 Haszno Score: **69**/100
 
+- [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **69**
 - [Administratívny pracovník/pracovníčka v logistike](https://haszno.com/hu/allasok/kulso/585822) – Senec · **69**
 
 ## DUOS očná ambulancia - MUDr. Stanislava Bírócziová s.r.o. (1)
@@ -113,6 +116,12 @@ Haszno Score: **72**/100
 
 - [Skladník/čka v prekládkovom sklade](https://haszno.com/hu/allasok/kulso/555084) – Diaľničná cesta 20, Senec · **72**
 
+## HAGLEITNER HYGIENE SLOVENSKO s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Skladník - Operatívny logistik - Miesto práce\: Senec](https://haszno.com/hu/allasok/kulso/590294) – Senec · **74**
+
 ## HEADSCOUT s.r.o. (1)
 
 Haszno Score: **82**/100
@@ -131,6 +140,18 @@ Haszno Score: **82**/100
 Haszno Score: **80**/100
 
 - [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80** · 🆕
+
+## isklad (FREE Company s.r.o.) (1)
+
+Haszno Score: **72**/100
+
+- [Flexibilná spolupráca v modernom sklade \| až 9 €hod \| vyberáš si sám](https://haszno.com/hu/allasok/kulso/591946) – isklad, Diaľničná cesta, Senec · **72**
+
+## JOHNNY SERVIS s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **77**
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 
@@ -237,6 +258,14 @@ Haszno Score: **67**/100
 
 - [Hľadáme administratívnu pracovníčku s účtovníckymi znalosťami](https://haszno.com/hu/allasok/kulso/575429) – Senec · **67**
 
+## Stavebniny DEK s.r.o. (3)
+
+Haszno Score: **78**/100
+
+- [Skladník/skladníčka - Senec](https://haszno.com/hu/allasok/kulso/591998) – Poľná 5346/16, Senec · **77**
+- [Špecialista/ka predaja - Senec](https://haszno.com/hu/allasok/kulso/591966) – Senec · **79**
+- [Špecialista/ka požičovne – Senec](https://haszno.com/hu/allasok/kulso/591965) – Poľná, Senec · **79**
+
 ## STOMAPET, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -260,6 +289,12 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **69**
+
+## TRANSFER \| Personálna agentúra (1)
+
+Haszno Score: **69**/100
+
+- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **69**
 
 ## Vita-zel &amp; company s.r.o. (1)
 

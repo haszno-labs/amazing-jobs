@@ -20,9 +20,9 @@ Haszno Score: **82**/100
 
 ## FARMA INVEST, s. r. o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Hľadáme hlavného zootechnika v skupine Slovenské farmárske, a. s.](https://haszno.com/hu/allasok/kulso/585716) – Slovakia · **58**
+- [Hľadáme hlavného zootechnika v skupine Slovenské farmárske, a. s.](https://haszno.com/hu/allasok/kulso/585716) – Slovakia · **61**
 
 ## HardWood VetCare j. s. a. (1)
 

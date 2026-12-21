@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-188 open jobs · 85 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+184 open jobs · 82 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,13 +25,6 @@ Haszno Score: **87**/100
 - [Mosogató (megváltozott munkaképességű)](https://haszno.com/hu/allasok/kulso/577467) – Budapest · **90**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**
 - [Cukrász részlegvezető](https://haszno.com/hu/allasok/kulso/577465) – Budapest · **86**
-
-## Adecco Kft. (2)
-
-Haszno Score: **73**/100
-
-- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/392320) – Debrecen · **73**
-- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/392319) – Debrecen · **73**
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
@@ -553,12 +546,6 @@ Haszno Score: **78**/100
 
 - [Ellátásszervezési (recepciós) munkatárs](https://haszno.com/hu/allasok/kulso/499409) – Budapest · **78**
 
-## Schiller Kft. (1)
-
-Haszno Score: **68**/100
-
-- ["Beugrós" Pultos / Felszolgáló](https://haszno.com/hu/allasok/kulso/392443) – Balatonfüred · **68**
-
 ## Stag Hotels Hungary Kft. (1)
 
 Haszno Score: **73**/100
@@ -607,12 +594,6 @@ Haszno Score: **83**/100
 Haszno Score: **68**/100
 
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/450759) – Budapest · **68**
-
-## W Park Hotel Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Séf](https://haszno.com/hu/allasok/kulso/392303) – Mosonmagyaróvár · **68**
 
 ## Waffel And Shake Kft. (1)
 

@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-37 open jobs · 31 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+39 open jobs · 33 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,6 +50,12 @@ Haszno Score: **62**/100
 
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Biely Potok](https://haszno.com/hu/allasok/kulso/567242) – Ružomberok · **62**
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Ružomberok](https://haszno.com/hu/allasok/kulso/567241) – Ružomberok · **62**
+
+## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent predaja (Ružomberok)](https://haszno.com/hu/allasok/kulso/592017) – Ružomberok · **77**
 
 ## Dental group, s.r.o. (1)
 
@@ -162,6 +168,12 @@ Haszno Score: **74**/100
 Haszno Score: **67**/100
 
 - [Strojník - obsluha nakladača / bágra](https://haszno.com/hu/allasok/kulso/556829) – Ružomberok · **67**
+
+## RK Ademma s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592211) – Ružomberok · **74**
 
 ## RK SPIRIT, s.r.o. (1)
 

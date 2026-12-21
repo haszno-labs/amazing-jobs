@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-158 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+165 open jobs · 33 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -94,10 +94,14 @@ Haszno Score: **67**/100
 
 - [Obchodný zástupca pre Rakúsko s nemčinou – čerpacie stanice](https://haszno.com/hu/allasok/kulso/585239) – Rakúsko · **67**
 
-## GastroAgency s.r.o. (4)
+## GastroAgency s.r.o. (8)
 
 Haszno Score: **77**/100
 
+- [Pokojská do hotelu v Rakousku](https://haszno.com/hu/allasok/kulso/592432) – Rakousko · **77**
+- [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/592431) – Rakousko · **77**
+- [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/592430) – Rakousko · **77**
+- [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/592429) – Rakousko · **77**
 - [Pokojská do hotelu v Rakousku](https://haszno.com/hu/allasok/kulso/548973) – Rakousko · **77**
 - [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/548972) – Rakousko · **77**
 - [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **77**
@@ -121,6 +125,18 @@ Haszno Score: **71**/100
 
 - [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/585311) – Rakúsko · **71**
 - [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **71**
+
+## LAPINTRANS, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vodič/ Vodička MKD](https://haszno.com/hu/allasok/kulso/592215) – Banskobystrický kraj, Rakúsko · **72**
+
+## Lepšia Práca (1)
+
+Haszno Score: **71**/100
+
+- [Sadrokartonista - Montáž sadrokartónových konštrukcií a priečok (Mgr. Anna Pekarčíková HIC INTERNATIONAL)](https://haszno.com/hu/allasok/kulso/591020) – Rakúsko · **71**
 
 ## Lindström, s.r.o. (1)
 
@@ -191,10 +207,11 @@ Haszno Score: **81**/100
 - [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **82**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **82**
 
-## Pytloun Hotels Management s.r.o. (2)
+## Pytloun Hotels Management s.r.o. (3)
 
 Haszno Score: **76**/100
 
+- [Operations Manager – nově otevřený Wellness hotel v Rakousku (m/ž)](https://haszno.com/hu/allasok/kulso/591667) – Baden, Österreich · **77**
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **77**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **75**
 

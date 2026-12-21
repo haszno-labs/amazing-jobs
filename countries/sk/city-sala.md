@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-19 open jobs · 15 companies · Haszno Score 75/100
+23 open jobs · 17 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,13 @@
 Haszno Score: **82**/100
 
 - [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **82**
+
+## Aureola s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Krupiér-krupiérka na živú hru v kasíne](https://haszno.com/hu/allasok/kulso/592661) – Šaľa · **79**
+- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/592659) – Šaľa · **79**
 
 ## Avonova Hälsa AB (1)
 
@@ -22,10 +29,11 @@ Haszno Score: **73**/100
 
 - [Pracovník internetového predaja](https://haszno.com/hu/allasok/kulso/567091) – Diakovská cesta 14, Tešedíkovo, Šaľa · **73**
 
-## Člen koncernu AGROFERT (3)
+## Člen koncernu AGROFERT (4)
 
 Haszno Score: **71**/100
 
+- [Výskumný pracovník / výskumná pracovníčka v oblasti organickej chémie/technológie alebo anorganickej chémie/technológie](https://haszno.com/hu/allasok/kulso/592400) – Šaľa · **71**
 - [Laborant / laborantka](https://haszno.com/hu/allasok/kulso/587116) – Šaľa · **71**
 - [Pridajte sa k nášmu tímu ako všeobecný lekár/lekárka s výhodou podnikového nájomného bytu, Centrum zdravotnej starostlivosti pri Duslo, a.s.](https://haszno.com/hu/allasok/kulso/582006) – Šaľa · **71**
 - [Hľadá sa SAP konzultant / konzultantka Duslo, a.s.](https://haszno.com/hu/allasok/kulso/581979) – DUSLO, Šaľa, Močenok · **71**
@@ -66,6 +74,12 @@ Haszno Score: **80**/100
 Haszno Score: **75**/100
 
 - [Manuálne zručný pracovník - 2 až 3 zmeny podľa zaradenia pozície](https://haszno.com/hu/allasok/kulso/585154) – Šaľa · **75**
+
+## MONTREX.EU s. r. o (1)
+
+Haszno Score: **60**/100
+
+- [Stavebný robotník](https://haszno.com/hu/allasok/kulso/591950) – Diakovská 14, Šaľa · **60**
 
 ## POLLÁK ŠAĽA s.r.o. (1)
 

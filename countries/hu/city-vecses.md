@@ -1,8 +1,12 @@
 # Vecsés · Hungary – Magyarország
 
-19 open jobs · 13 companies · Haszno Score 75/100
+20 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – wherewework Jobs – Vecsés · **80** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -87,3 +91,9 @@ Haszno Score: **83**/100
 Haszno Score: **70**/100
 
 - [Légi szállítmányozási csoportvezető](https://haszno.com/hu/allasok/kulso/400831) – Vecsés · **70**
+
+## wherewework Jobs (1)
+
+Haszno Score: **80**/100
+
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **80** · 🆕

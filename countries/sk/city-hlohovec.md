@@ -1,6 +1,6 @@
 # Hlohovec · Slovakia – Szlovákia
 
-25 open jobs · 14 companies · Haszno Score 74/100
+29 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,11 +10,24 @@ Haszno Score: **82**/100
 
 - [Junior špecialista aplikačnej podpory pre medicínske informačné systémy na západnom Slovensku (m/ž)](https://haszno.com/hu/allasok/kulso/579014) – Hlohovec · **82**
 
+## Bekaert (1)
+
+Haszno Score: **71**/100
+
+- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **71**
+
 ## BENU / PHOENIX (1)
 
 Haszno Score: **74**/100
 
 - [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **74**
+
+## GPV Austria Cable GmbH, organizačná zložka Slovensko (2)
+
+Haszno Score: **77**/100
+
+- [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **77**
+- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **77**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -86,6 +99,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Konzultant/konzultantka Hlohovec](https://haszno.com/hu/allasok/kulso/576755) – Hlohovec · **70**
+
+## SMARTSHOP 4ka (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **67**
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 

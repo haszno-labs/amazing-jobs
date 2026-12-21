@@ -168,9 +168,9 @@ Haszno Score: **80**/100
 
 ## Royal Traktor Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Precíziós gazdálkodási és robotkormányzási rendszerek értékesítőjét keressük – Kecskemét](https://haszno.com/hu/allasok/kulso/365090) – Kecskemét · **83**
+- [Precíziós gazdálkodási és robotkormányzási rendszerek értékesítőjét keressük – Kecskemét](https://haszno.com/hu/allasok/kulso/365090) – Kecskemét · **78**
 - [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **78**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)

@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-77 open jobs · 46 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+78 open jobs · 46 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Lingaro – Mexico · remote · **82** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mindrift – Mexico · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mindrift – Mexico · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mindrift – Mexico · **77** · 🆕
@@ -176,10 +177,11 @@ Haszno Score: **70**/100
 
 - [Senior Engineer, Backend](https://haszno.com/hu/allasok/kulso/393877) – Mexico · **70**
 
-## Lingaro (1)
+## Lingaro (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **82** · 🆕
 - [Senior Business Analysis](https://haszno.com/hu/allasok/kulso/410330) – Mexico · remote · **75**
 
 ## micro1 (1)

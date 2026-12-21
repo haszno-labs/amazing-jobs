@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-60 open jobs · 47 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+58 open jobs · 45 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -223,12 +223,6 @@ Haszno Score: **76**/100
 - [CNC gépkezelő / CNC esztergályos](https://haszno.com/hu/allasok/kulso/400863) – Győr · **76**
 - [Tervezőmérnök](https://haszno.com/hu/allasok/kulso/400849) – Győr · **76**
 
-## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/212908) – Győr · **68**
-
 ## Nemak Gyor Kft. (3)
 
 Haszno Score: **76**/100
@@ -298,9 +292,3 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/358211) – Győr · **73**
-
-## Ups (1)
-
-Haszno Score: **65**/100
-
-- [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/392307) – Győr · **65**

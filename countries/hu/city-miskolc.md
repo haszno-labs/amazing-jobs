@@ -1,12 +1,13 @@
 # Miskolc · Hungary – Magyarország
 
-53 open jobs · 32 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+54 open jobs · 33 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Ten Pao Electronics Hungary Kft. – Miskolc · **78** · 🆕
+- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Deichmann – Miskolc · **76** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -49,6 +50,12 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **75**
+
+## Deichmann (1)
+
+Haszno Score: **76**/100
+
+- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76** · 🆕
 
 ## Eszak Ferr Kft. (1)
 

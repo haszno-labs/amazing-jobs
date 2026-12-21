@@ -1,13 +1,12 @@
 # Portugal – Portugália
 
-30 open jobs · 23 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+30 open jobs · 23 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Mindrift – Portugal · **77** · 🆕
-- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – EDP S.A. – Portugalia · **76** · 🆕
 
 ## Accenture (1)
 
@@ -71,7 +70,7 @@ Haszno Score: **72**/100
 
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **70**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/557719) – Portugalia · **70**
-- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **76** · 🆕
+- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **76**
 
 ## EVECTRA MOBILITY SERVICES S.L. (1)
 

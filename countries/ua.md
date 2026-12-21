@@ -1,11 +1,12 @@
 # Ukraine – Ukrajna
 
-14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+15 open jobs · 11 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – EverAI – Ukraine · remote · **82** · 🆕
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Nextiva – Ukraine · remote · **80** · 🆕
 - [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – CommIT – Ukraine · **77** · 🆕
 
@@ -40,10 +41,11 @@ Haszno Score: **68**/100
 
 - [Senior Java Engineer](https://haszno.com/hu/allasok/kulso/393997) – Ukraine · **68**
 
-## EverAI (1)
+## EverAI (2)
 
 Haszno Score: **82**/100
 
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82** · 🆕
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **82**
 
 ## HR Energy Recruitment Agency (2)

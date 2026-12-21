@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-67 open jobs · 46 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+63 open jobs · 43 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,12 +11,11 @@
 - [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház – Székesfehérvár · **78** · 🆕
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Denso Gyártó Magyarország Korlátolt Felelősségű Társaság – Székesfehérvár · **78** · 🆕
 
-## A Credit Kft. (2)
+## A Credit Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **84** · 🆕
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/44373) – Székesfehérvár · **69**
 
 ## Adecco Kft. (2)
 
@@ -109,12 +108,6 @@ Haszno Score: **78**/100
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
 - [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **78**
 
-## Hrcv Kft. (1)
-
-Haszno Score: **65**/100
-
-- [LEAN mérnök](https://haszno.com/hu/allasok/kulso/129062) – Székesfehérvár · **65**
-
 ## Hydro Extrusion Hungary Kft. (2)
 
 Haszno Score: **78**/100
@@ -139,12 +132,6 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/72827) – Székesfehérvár · **69**
-
-## Lpp Hungary Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Eladó Székesfehérvár új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/392289) – Székesfehérvár · **73**
 
 ## Magyar Kiraly Management Kft. (1)
 
@@ -251,12 +238,6 @@ Haszno Score: **78**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **78**
 
-## Supratec Membrane Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/392291) – Székesfehérvár · **68**
-
 ## Teya (1)
 
 Haszno Score: **86**/100
@@ -297,9 +278,9 @@ Haszno Score: **73**/100
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **66**
+- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **61**
 
 ## Wk Hu Kft. (2)
 

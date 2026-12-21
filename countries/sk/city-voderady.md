@@ -1,0 +1,66 @@
+# Voderady · Slovakia – Szlovákia
+
+16 open jobs · 9 companies · Haszno Score 74/100
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## DRAFTCOM s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Detailista/ka s dobrým okom? Pridaj sa k nám. Od 10€hod. + príplatky](https://haszno.com/hu/allasok/kulso/552411) – Voderady 454, Voderady · **75**
+
+## DSN s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Do nášho malého tímu hľadáme administratívno-personálnu pracovníčku/pracovníka](https://haszno.com/hu/allasok/kulso/581883) – Voderady 401, Voderady · **69**
+
+## GOYA Vitality s. r. o. (2)
+
+Haszno Score: **69**/100
+
+- [Denná(ý) recepčná(ý) / Nočná(ý) recepčná(ý) pre kaštieľ Voderady](https://haszno.com/hu/allasok/kulso/584495) – Voderady 250, Voderady · **69**
+- [Marketing &amp; Sales manažér pre Kaštieľ Voderady M/Ž](https://haszno.com/hu/allasok/kulso/582425) – Voderady 250, Voderady · **69**
+
+## Helpol Trans s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vodič/ka kamiónu VODERADY pravidelná denná linka](https://haszno.com/hu/allasok/kulso/576780) – Voderady · **77**
+
+## InoBat Europe j.s.a. (5)
+
+Haszno Score: **71**/100
+
+- [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/592391) – Voderady · **69**
+- [Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/592380) – Voderady · **71**
+- [Process Engineer](https://haszno.com/hu/allasok/kulso/592105) – Voderady pri Trnave, Voderady · **71**
+- [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **73**
+- [Process Engineer Module and Pack](https://haszno.com/hu/allasok/kulso/585463) – Voderady pri Trnave, Voderady · **71**
+
+## KNP s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Manažér logistiky, skladu a expedície](https://haszno.com/hu/allasok/kulso/576507) – Voderady · **75**
+
+## Nagel Slovensko s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Skladový/á pracovník/čka prekládkového skladu vo Voderadoch so zárobkom až 1500 eur Brutto / mesačne](https://haszno.com/hu/allasok/kulso/567314) – Voderady · **80**
+
+## POSS-SLPC s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **79**
+
+## WaterRows s.r.o. (3)
+
+Haszno Score: **76**/100
+
+- [Junior Účtovník / Junior Účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582372) – Voderady 406, Voderady · **77**
+- [Hlavný účtovník / Hlavná účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582371) – Voderady 406, Voderady · **77**
+- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **75**

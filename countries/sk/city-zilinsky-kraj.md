@@ -1,6 +1,6 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-53 open jobs · 35 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+59 open jobs · 39 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,6 +24,12 @@ Haszno Score: **81**/100
 - [Regionálny obchodný zástupca (Klimatizačná technika)](https://haszno.com/hu/allasok/kulso/552394) – Žilinský kraj · **82**
 - [Regionálny obchodný zástupca (m/ž) - meracia a regulačná technika](https://haszno.com/hu/allasok/kulso/549872) – Žilinský kraj · **79**
 
+## Autorro Operations s. r. o. (1)
+
+Haszno Score: **59**/100
+
+- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Čadca](https://haszno.com/hu/allasok/kulso/592496) – Žilinský kraj · **59**
+
 ## Auxilium - ADOS s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -32,9 +38,9 @@ Haszno Score: **75**/100
 
 ## AZ CAR, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Obchodný zástupca Tvrdošín, Dolný Kubín, Námestovo (senior)](https://haszno.com/hu/allasok/kulso/575082) – Žilinský kraj · **70**
+- [Obchodný zástupca Tvrdošín, Dolný Kubín, Námestovo (senior)](https://haszno.com/hu/allasok/kulso/575082) – Žilinský kraj · **72**
 
 ## BILLA s.r.o. (1)
 
@@ -163,10 +169,17 @@ Haszno Score: **67**/100
 
 - [Kuriér DPD- Čadca a Okolie](https://haszno.com/hu/allasok/kulso/582039) – Žilinský kraj · **67**
 
-## Persona Grata HR s.r.o. (3)
+## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **75**/100
 
+- [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **75**
+
+## Persona Grata HR s.r.o. (4)
+
+Haszno Score: **80**/100
+
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **79**
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/585070) – Žilinský kraj · **79**
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/582327) – Žilinský kraj · **79**
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/553752) – Žilinský kraj · **84**
@@ -177,6 +190,12 @@ Haszno Score: **80**/100
 
 - [Hľadáme jednotlivcov aj skupiny elektromontérov so zápalom pre techniku a precíznosť, paragraf 23 (m+ž)](https://haszno.com/hu/allasok/kulso/574621) – Banskobystrický kraj, Žilinský kraj · **80**
 - [Stavebný majstri vítaní – spoľahlivá práca s perspektívou rastu, zemné a výkopové práce(m+ž)](https://haszno.com/hu/allasok/kulso/574618) – Banskobystrický kraj, Žilinský kraj · **80**
+
+## SK Dental - Bratislava Ambulancia, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **74**
 
 ## Slovenská autobusová doprava Žilina , akciová spoločnosť (1)
 
@@ -203,16 +222,23 @@ Haszno Score: **78**/100
 - [Vodič/ka CE - Žilina, Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/549716) – Žilinský kraj · **78**
 - [Strojník/čka - Žilina, Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/549547) – Žilinský kraj · **78**
 
+## Trenkwalder, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Inžinier / Inžinierka pre návrh batériových úložísk](https://haszno.com/hu/allasok/kulso/592722) – Žilinský kraj · **69**
+
 ## TRIGON Consulting s.r.o. (1)
 
 Haszno Score: **80**/100
 
 - [Obchodný zástupca pre stredné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567259) – Banskobystrický kraj, Žilinský kraj · **80**
 
-## VÁHOSTAV, a.s. (1)
+## VÁHOSTAV, a.s. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Stavbyvedúci - predpínanie (inejktáže monolitických a prefabrikátovaných mostov)](https://haszno.com/hu/allasok/kulso/592449) – Žilinský kraj · **77**
 - [Stavbyvedúci - vodohospodárske a líniové stavby](https://haszno.com/hu/allasok/kulso/574709) – Žilinský kraj · **80**
 
 ## Vereš Roman - ROVER (1)

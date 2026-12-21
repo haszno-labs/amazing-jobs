@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-37 open jobs · 23 companies · Haszno Score 72/100
+38 open jobs · 24 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,12 @@ Haszno Score: **66**/100
 Haszno Score: **75**/100
 
 - [Asistent/ka v predajni (Spišská Nová Ves)](https://haszno.com/hu/allasok/kulso/584489) – Spišská Nová Ves · **75**
+
+## EKOPLAST RA s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Anketár](https://haszno.com/hu/allasok/kulso/592347) – Spišská Nová Ves · **75**
 
 ## FENERA s. r. o. (1)
 

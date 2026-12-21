@@ -1,6 +1,6 @@
 # Lozorno · Slovakia – Szlovákia
 
-21 open jobs · 15 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+23 open jobs · 16 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,11 +14,12 @@ Haszno Score: **61**/100
 
 - [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **61**
 
-## DACHSER Slovakia a. s. (1)
+## DACHSER Slovakia a. s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
+- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **69**
+- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **72**
 
 ## EF Logistic Services s.r.o. (2)
 
@@ -38,6 +39,12 @@ Haszno Score: **73**/100
 Haszno Score: **79**/100
 
 - [Controller trainee](https://haszno.com/hu/allasok/kulso/553425) – Lozorno, P3 Logistic Park, Lozorno · **79**
+
+## Hotel \*\*\* Karpatský dvor (1)
+
+Haszno Score: **64**/100
+
+- [Čašník/Čašníčka s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/590361) – Karpatský dvor Hotel, Námestie sv. Kataríny, Lozorno · **64**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 

@@ -1,11 +1,18 @@
 # Bulgaria – Bulgária
 
-1,469 open jobs · 505 companies · Haszno Score 59/100 · 🆕 40 new in 24 h
+1,476 open jobs · 508 companies · Haszno Score 59/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
+- [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – НелиВанес ЕООД – София · **62** · 🆕
+- [Асистент на Лекаря по Дентална Медицина](https://haszno.com/hu/allasok/kulso/590115) – АГППМПДМ МиР Дент ООД – Шумен · **59** · 🆕
+- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/590114) – Ейч енд Ар Къмпани България ЕООД – София · **52** · 🆕
+- [Ръководител техническа част металообработка](https://haszno.com/hu/allasok/kulso/590113) – Elevate/ Изи Консулт ООД – Пловдив · **64** · 🆕
+- [Медицинска сестра](https://haszno.com/hu/allasok/kulso/590112) – СТОЛИЧНА ОБЩИНА РАЙОН СЛАТИНА – София · **59** · 🆕
+- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" – София · **62** · 🆕
+- [Куриер/Доставчик на храна София](https://haszno.com/hu/allasok/kulso/590110) – СИТИ ФЛОУ ООД – София · **49** · 🆕
 - [Сътрудник маркетинг и продажби на туристически пакети](https://haszno.com/hu/allasok/kulso/586405) – ТУЗАРИ 7 ЕООД – София · **59** · 🆕
 - [Детегледач/ка, кв. Лозенец](https://haszno.com/hu/allasok/kulso/586404) – АБЕЦЕ Комюникейшън ЕООД – София · **64** · 🆕
 - [Служител - Основно почистване](https://haszno.com/hu/allasok/kulso/583708) – БЛИТЦ ЕР ООД – Bulgaria · **54** · 🆕
@@ -39,13 +46,7 @@
 - [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578181) – Н и Н Транспорт Логистика АД – Пловдив · **62** · 🆕
 - [Служител в магазин за дрехи втора употреба](https://haszno.com/hu/allasok/kulso/578180) – Илюжън 2026 ЕООД – София · **59** · 🆕
 - [Продавач - консултант нощна смяна на летище София](https://haszno.com/hu/allasok/kulso/578179) – АКАДЕМИЯТА БГ ЕООД – София · **64** · 🆕
-- [Обслужващ, бюфет/ лавка на летище София](https://haszno.com/hu/allasok/kulso/578178) – АКАДЕМИЯТА БГ ЕООД – София · **64** · 🆕
-- [Продавач-консултант - летище София](https://haszno.com/hu/allasok/kulso/578177) – АКАДЕМИЯТА БГ ЕООД – София · **64** · 🆕
-- [Служител търговски обекти на Летище София](https://haszno.com/hu/allasok/kulso/578176) – АКАДЕМИЯТА БГ ЕООД – София · **64** · 🆕
-- [Служител в обекти за бързо хранене на Летище София](https://haszno.com/hu/allasok/kulso/578175) – АКАДЕМИЯТА БГ ЕООД – София · **64** · 🆕
-- [CNC оператор / компютърна подготовка на проекти](https://haszno.com/hu/allasok/kulso/578174) – ФЕРАНО ЕООД – Несебър · **59** · 🆕
-- [Монтажник на метални конструкции – Пловдив](https://haszno.com/hu/allasok/kulso/578173) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Пловдив · **64** · 🆕
-- [Оператор на CNC машина – София](https://haszno.com/hu/allasok/kulso/578172) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – София · **64** · 🆕
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -195,10 +196,11 @@ Haszno Score: **57**/100
 
 - [Медицински представител](https://haszno.com/hu/allasok/kulso/544265) – София · **57**
 
-## Elevate/ Изи Консулт ООД (6)
+## Elevate/ Изи Консулт ООД (7)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
+- [Ръководител техническа част металообработка](https://haszno.com/hu/allasok/kulso/590113) – Пловдив · **64** · 🆕
 - [Customer support with german- without experience](https://haszno.com/hu/allasok/kulso/583706) – София · **64** · 🆕
 - [WFM Platform &amp; Automation Specialist - Remote or Hybrid](https://haszno.com/hu/allasok/kulso/583700) – София · **66** · 🆕
 - [CUSTOMER EXPERIENCE ADVISOR WITH GERMAN FOR TV PLATFORM &amp; TRAVEL PROJECTS](https://haszno.com/hu/allasok/kulso/583699) – София · **54** · 🆕
@@ -648,6 +650,12 @@ Haszno Score: **59**/100
 Haszno Score: **47**/100
 
 - [ПРОДАВАЧ-КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/554280) – София · **47**
+
+## АГППМПДМ МиР Дент ООД (1)
+
+Haszno Score: **59**/100
+
+- [Асистент на Лекаря по Дентална Медицина](https://haszno.com/hu/allasok/kulso/590115) – Шумен · **59** · 🆕
 
 ## АГРАБГ ООД (1)
 
@@ -1842,11 +1850,12 @@ Haszno Score: **62**/100
 - [Специалист обслужване на клиенти с немски език](https://haszno.com/hu/allasok/kulso/553654) – София · **60**
 - [Customer Support Specialist with Dutch](https://haszno.com/hu/allasok/kulso/544668) – София · **64**
 
-## Ейч енд Ар Къмпани България ЕООД (1)
+## Ейч енд Ар Къмпани България ЕООД (2)
 
-Haszno Score: **49**/100
+Haszno Score: **52**/100
 
-- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/543189) – София · **49**
+- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/590114) – София · **52** · 🆕
+- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/543189) – София · **52**
 
 ## ЕКО РЕСУРС - Р ООД (1)
 
@@ -2834,10 +2843,11 @@ Haszno Score: **64**/100
 - [Водопроводчик, поддръжка](https://haszno.com/hu/allasok/kulso/543184) – София · **64**
 - [Електротехник, поддръжка на сгради](https://haszno.com/hu/allasok/kulso/543183) – София · **64**
 
-## НелиВанес ЕООД (2)
+## НелиВанес ЕООД (3)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
+- [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – София · **62** · 🆕
 - [Продавач-консултант за магазин за вино и био храни – пазар „Младост 1“](https://haszno.com/hu/allasok/kulso/555767) – София · **57**
 - [Продавач-консултант – мобилни аксесоари - Пазар Димитър Петков](https://haszno.com/hu/allasok/kulso/553978) – София · **57**
 
@@ -3416,6 +3426,12 @@ Haszno Score: **62**/100
 - [Шофьори тежкотоварен автомобил С+Е за гондолa София](https://haszno.com/hu/allasok/kulso/547350) – София · **62**
 - [Шофьори на тежкотоварен автомобил С+Е за гондола Монтана](https://haszno.com/hu/allasok/kulso/547349) – Монтана · **62**
 
+## СИТИ ФЛОУ ООД (1)
+
+Haszno Score: **49**/100
+
+- [Куриер/Доставчик на храна София](https://haszno.com/hu/allasok/kulso/590110) – София · **49** · 🆕
+
 ## СК ТРАНС - 24 ЕООД (1)
 
 Haszno Score: **57**/100
@@ -3565,6 +3581,12 @@ Haszno Score: **56**/100
 Haszno Score: **54**/100
 
 - [Главен юрисконсулт](https://haszno.com/hu/allasok/kulso/546496) – София · **54**
+
+## СТОЛИЧНА ОБЩИНА РАЙОН СЛАТИНА (1)
+
+Haszno Score: **59**/100
+
+- [Медицинска сестра](https://haszno.com/hu/allasok/kulso/590112) – София · **59** · 🆕
 
 ## Столична община-Район Студентски (2)
 
@@ -3982,10 +4004,11 @@ Haszno Score: **57**/100
 
 - [Администратор склад и логистика](https://haszno.com/hu/allasok/kulso/545323) – Бургас · **57**
 
-## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (2)
+## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (3)
 
 Haszno Score: **61**/100
 
+- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **62** · 🆕
 - [Помощник-възпитател - непедагогически персонал](https://haszno.com/hu/allasok/kulso/554587) – София · **62**
 - [Работник поддръжка](https://haszno.com/hu/allasok/kulso/553479) – София · **60**
 

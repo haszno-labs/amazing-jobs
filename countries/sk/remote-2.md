@@ -1,12 +1,18 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,931 open jobs · 1,316 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,925 open jobs · 1,313 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## scutimarketingllc (1)
+
+Haszno Score: **73**/100
+
+- [Performance &amp; SEO Manager - Suchmaschinenoptimierung &amp; Digital Marketing](https://haszno.com/hu/allasok/kulso/535301) – remote · **73**
 
 ## SE Ranking (4)
 
@@ -178,12 +184,6 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Director of Strategic Partnerships](https://haszno.com/hu/allasok/kulso/453775) – remote · **64**
-
-## Sinergia CH (1)
-
-Haszno Score: **56**/100
-
-- [FRA-05-11-2021 Scala Spark (EU residents)](https://haszno.com/hu/allasok/kulso/3145) – remote · **56**
 
 ## SiTime (1)
 
@@ -422,12 +422,12 @@ Haszno Score: **65**/100
 
 ## Sporty Group (9)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Analytics Implementation Consultant](https://haszno.com/hu/allasok/kulso/534652) – remote · **85**
 - [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/492670) – remote · **85**
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/455438) – remote · **83**
-- [Lead Hybrid QA Engineer](https://haszno.com/hu/allasok/kulso/452956) – remote · **85**
+- [Lead Hybrid QA Engineer](https://haszno.com/hu/allasok/kulso/452956) – remote · **83**
 - [Weekend Backend Engineer](https://haszno.com/hu/allasok/kulso/444449) – remote · **81**
 - [Backend Software Engineering Team Lead](https://haszno.com/hu/allasok/kulso/442825) – remote · **78**
 - [Weekend DevOps Engineer](https://haszno.com/hu/allasok/kulso/375022) – remote · **79**
@@ -453,12 +453,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [SMB Account Executive US/EMEA](https://haszno.com/hu/allasok/kulso/191206) – remote · **73**
-
-## Spryker (1)
-
-Haszno Score: **71**/100
-
-- [Senior Cloud Security Engineer - AWS (m/f/d)](https://haszno.com/hu/allasok/kulso/551697) – remote · **71**
 
 ## SPUN (1)
 
@@ -1001,9 +995,9 @@ Haszno Score: **73**/100
 
 ## TechInsights (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [AI Market Intelligence Senior Analyst](https://haszno.com/hu/allasok/kulso/442916) – remote · **69**
+- [AI Market Intelligence Senior Analyst](https://haszno.com/hu/allasok/kulso/442916) – remote · **64**
 - [Data Analyst - Remote Europe/UK](https://haszno.com/hu/allasok/kulso/138415) – remote · **73**
 - [Data Analyst - Remote USA](https://haszno.com/hu/allasok/kulso/137446) – remote · **73**
 
@@ -1315,16 +1309,13 @@ Haszno Score: **63**/100
 
 - [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **63**
 
-## Tripledot Studios (7)
+## Tripledot Studios (4)
 
 Haszno Score: **75**/100
 
 - [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **76**
 - [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
-- [Senior Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/243309) – remote · **73**
-- [Product Director (Hybrid Casual)](https://haszno.com/hu/allasok/kulso/165848) – remote · **78**
-- [Product Director (Midcore Direction)](https://haszno.com/hu/allasok/kulso/159200) – remote · **76**
 - [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **72**
 
 ## TripleTen (2)
@@ -1450,11 +1441,11 @@ Haszno Score: **69**/100
 
 ## Udacity (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://haszno.com/hu/allasok/kulso/499929) – remote · **78**
-- [Cybersecurity Technical Mentor - Independent Contractor (US Canada, Europe, MENA](https://haszno.com/hu/allasok/kulso/444205) – remote · **76**
-- [Claude AI Engineer Technical Mentor - Independent Contractor (US Canada, Europe,](https://haszno.com/hu/allasok/kulso/442888) – remote · **76**
+- [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://haszno.com/hu/allasok/kulso/499929) – remote · **80**
+- [Cybersecurity Technical Mentor - Independent Contractor (US Canada, Europe, MENA](https://haszno.com/hu/allasok/kulso/444205) – remote · **78**
+- [Claude AI Engineer Technical Mentor - Independent Contractor (US Canada, Europe,](https://haszno.com/hu/allasok/kulso/442888) – remote · **78**
 
 ## ULTRA Recruitment (1)
 
@@ -1692,9 +1683,9 @@ Haszno Score: **73**/100
 
 ## Versus Trade (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [SMM &amp; Community Specialist](https://haszno.com/hu/allasok/kulso/327564) – remote · **77**
+- [SMM &amp; Community Specialist](https://haszno.com/hu/allasok/kulso/327564) – remote · **74**
 
 ## Vertex Inc. (1)
 
@@ -2139,7 +2130,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Gestionnaire de comptes, canal EMEA - ShareGate](https://haszno.com/hu/allasok/kulso/567850) – remote · **76** · 🆕
+- [Gestionnaire de comptes, canal EMEA - ShareGate](https://haszno.com/hu/allasok/kulso/567850) – remote · **76**
 
 ## WorkMotion (1)
 
@@ -2423,6 +2414,6 @@ Haszno Score: **77**/100
 
 ## Аrctic7 (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [🟢 Linux Systems Software Engineer](https://haszno.com/hu/allasok/kulso/327566) – remote · **72**
+- [🟢 Linux Systems Software Engineer](https://haszno.com/hu/allasok/kulso/327566) – remote · **69**

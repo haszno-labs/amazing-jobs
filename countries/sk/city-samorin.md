@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-20 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+21 open jobs · 13 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,6 +80,12 @@ Haszno Score: **67**/100
 Haszno Score: **74**/100
 
 - [Operátor výroby – kovovýroba / montáž \| 1 600 € nadčasy navyše](https://haszno.com/hu/allasok/kulso/585668) – Šamorín · **74**
+
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/591907) – Šamorín · **79**
 
 ## TERNO real estate s.r.o. (2)
 

@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-92 open jobs · 61 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+101 open jobs · 69 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,6 +54,12 @@ Haszno Score: **79**/100
 - [Servisný poradca/Garančný technik v autorizovanom servise Ford a Hyundai](https://haszno.com/hu/allasok/kulso/575125) – Panónska cesta, Petržalka · **80**
 - [Automechanik zn. Ford, Hyundai](https://haszno.com/hu/allasok/kulso/575124) – Petržalka · **80**
 
+## B. Braun Medical s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **77**
+
 ## Baobab services (1)
 
 Haszno Score: **67**/100
@@ -90,11 +96,12 @@ Haszno Score: **77**/100
 
 - [Ekonóm/ka - Ekonomický správca objektov](https://haszno.com/hu/allasok/kulso/574706) – Švabinského, Petržalka · **77**
 
-## Car Route, s. r. o. (1)
+## Car Route, s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Vodič dodávky do 3,5t (BA-W)](https://haszno.com/hu/allasok/kulso/585191) – Kopčianska 92, Petržalka · **64**
+- [Vodič dodávky do 3,5t - živnosť](https://haszno.com/hu/allasok/kulso/592226) – Kopčianska 92, Petržalka · **67**
+- [Vodič dodávky do 3,5t (BA-W)](https://haszno.com/hu/allasok/kulso/585191) – Kopčianska 92, Petržalka · **67**
 
 ## Digital Systems a.s. (1)
 
@@ -114,6 +121,12 @@ Haszno Score: **69**/100
 
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/588477) – Rusovská cesta 50, Petržalka · **69**
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **69**
+
+## Dr. Martin - Zubná klinika (1)
+
+Haszno Score: **57**/100
+
+- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **57**
 
 ## DTW, s.r.o. (1)
 
@@ -170,6 +183,12 @@ Haszno Score: **71**/100
 Haszno Score: **67**/100
 
 - [Zvárač/zváračka so skúsenosťami - posilni náš tím odborníkov](https://haszno.com/hu/allasok/kulso/576841) – Gogoľova 18, Petržalka · **67**
+
+## IMPA Bratislava, a.s. (1)
+
+Haszno Score: **74**/100
+
+- [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **74**
 
 ## Incheba, a.s. (2)
 
@@ -240,6 +259,12 @@ Haszno Score: **68**/100
 - [Predajca/predajkyňa automobilov OPEL/BYD](https://haszno.com/hu/allasok/kulso/588091) – Panónska cesta 43, Petržalka · **69**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/579156) – M a H Opel Bratislava, Panónska cesta, Petržalka · **70**
 - [Prijímací technik](https://haszno.com/hu/allasok/kulso/579155) – M a H Opel Bratislava, Panónska cesta, Petržalka · **66**
+
+## MASADA s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **70**
 
 ## Mercurius Pro, o. c. p., a. s. (3)
 
@@ -328,6 +353,18 @@ Haszno Score: **72**/100
 
 - [Pomocný skladník](https://haszno.com/hu/allasok/kulso/574898) – Kopčianska 3752/82j, Petržalka, Bratislava V · **72**
 
+## SF1 CLIPS s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Manažér/ka predajne Victoria´s Secret](https://haszno.com/hu/allasok/kulso/592590) – Aupark, Einsteinova, Petržalka · **72**
+
+## Ski Bekr s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Asistent predaja](https://haszno.com/hu/allasok/kulso/592436) – Kolmá 4, Petržalka · **64**
+
 ## SLF EAST EUROPE SINGLE MEMBER S.A. FOR TRADE OF COSMETICS PRODUCTS (1)
 
 Haszno Score: **64**/100
@@ -340,11 +377,23 @@ Haszno Score: **75**/100
 
 - [Automechanik\_autoelektrikár/automechanička\_autoelektrikárka - autorizovaný servis KIA](https://haszno.com/hu/allasok/kulso/567278) – Panónska cesta, Petržalka · **75**
 
+## Smart Dental Clinic s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Dentálna hygienička/dentálny hygienik](https://haszno.com/hu/allasok/kulso/590249) – Údernícka 7, Petržalka · **77**
+
 ## SPORTISIMO s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Predajca/kyňa Špecialista/tka - SPORTISIMO - Bratislava - OC Danubia](https://haszno.com/hu/allasok/kulso/585054) – Obchodné centrum Danubia, Panónska cesta, Petržalka · **79**
+
+## Stonadent spol. s r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Zubný asistent/ka ; Zdravotná sestra ; Praktická sestra-asistent](https://haszno.com/hu/allasok/kulso/591699) – Rovniankova 14, Petržalka · **66**
 
 ## Stredná odborná škola (1)
 

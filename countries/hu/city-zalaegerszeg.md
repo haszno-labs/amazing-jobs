@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-32 open jobs · 19 companies · Haszno Score 75/100
+29 open jobs · 17 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **73**/100
 
 - [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/467453) – Zalaegerszeg · **73**
-
-## Biofilter Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/392451) – Zalaegerszeg · **68**
 
 ## Euroleasing Zrt. (1)
 
@@ -67,24 +61,17 @@ Haszno Score: **75**/100
 
 - [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **75**
 
-## Profession Services (1)
-
-Haszno Score: **58**/100
-
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **58**
-
 ## Real Hungaria Élelmiszer Kft. (1)
 
 Haszno Score: **76**/100
 
 - [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **76**
 
-## Rheinmetall (6)
+## Rheinmetall (5)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **75**
-- [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/392456) – Zalaegerszeg · **68**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **78**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **78**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **75**

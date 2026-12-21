@@ -1,16 +1,14 @@
 # Argentina – Argentína
 
-47 open jobs · 30 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+47 open jobs · 30 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Grow UP HR – Argentina · **70** · 🆕
 - [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – The Ward Law Group – Argentina · **75** · 🆕
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Halker Consulting – Argentina · **75** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Mindrift – Argentina · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Mindrift – Argentina · **77** · 🆕
 
 ## 3Y Health (5)
 
@@ -48,10 +46,10 @@ Haszno Score: **77**/100
 
 ## CookUnity (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **82**
-- [Control Tower Supervisor](https://haszno.com/hu/allasok/kulso/376424) – Argentina · remote · **73**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **84**
+- [Control Tower Supervisor](https://haszno.com/hu/allasok/kulso/376424) – Argentina · remote · **75**
 
 ## CRAFTSMAN+ (1)
 
@@ -105,8 +103,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **77** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/398155) – Argentina · **70**
 
 ## Mural (1)

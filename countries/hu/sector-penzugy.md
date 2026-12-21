@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-335 open jobs · 204 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+332 open jobs · 203 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -140,13 +140,12 @@ Haszno Score: **73**/100
 
 - [Ékszerbecsüs (Budapest, XIII. kerület) - BÁV Zrt.](https://haszno.com/hu/allasok/kulso/426135) – Budapest · **73**
 
-## Beck And Partners Kft. (3)
+## Beck And Partners Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
 - [FINANCE AND OPERATIONS DIRECTOR](https://haszno.com/hu/allasok/kulso/589112) – Hungary · **77** · 🆕
 - [Teljes körű könyvelő](https://haszno.com/hu/allasok/kulso/490943) – Tata · **85**
-- [Kontroller](https://haszno.com/hu/allasok/kulso/392446) – Ajka · **73**
 
 ## Biggeorge Property Nyrt. (2)
 
@@ -976,12 +975,6 @@ Haszno Score: **83**/100
 
 - [Ügyfélforgalmi munkatárs - valutapénztári fókusszal](https://haszno.com/hu/allasok/kulso/157096) – Budapest · **83**
 
-## Pannonia Bio Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Banki könyvelő (Határozott időtartam)](https://haszno.com/hu/allasok/kulso/392418) – Dunafoldvar · **71**
-
 ## Patika Profi Kft. (1)
 
 Haszno Score: **78**/100
@@ -1131,11 +1124,10 @@ Haszno Score: **75**/100
 
 - [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/192999) – Budapest · **75**
 
-## Sps Germany GmbH Magyarországi Fioktelepe (3)
+## Sps Germany GmbH Magyarországi Fióktelepe (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Junior német bérszámfejtési munkatárs](https://haszno.com/hu/allasok/kulso/392436) – Rabahidveg · **71**
 - [Business Unit Controller](https://haszno.com/hu/allasok/kulso/254488) – Rabahidveg · **78**
 - [Finance Continuous Improvement Specialist](https://haszno.com/hu/allasok/kulso/254486) – Rabahidveg · **73**
 
@@ -1337,9 +1329,9 @@ Haszno Score: **81**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **67**
+- [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **70**
 
 ## Wipro (1)
 

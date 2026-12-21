@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-86 open jobs · 71 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+97 open jobs · 78 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,6 +35,12 @@ Haszno Score: **71**/100
 
 - [Servisný technik okien a dverí \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/557501) – Bratislavský kraj · **71**
 
+## ANDRITZ Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **79**
+
 ## ANJA AGROTECHNIK, s. r. o. (1)
 
 Haszno Score: **64**/100
@@ -58,6 +64,12 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **78**
+
+## ARMOVŇA Galanta s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Operátor strojov na ohýbanie betonárskej ocele](https://haszno.com/hu/allasok/kulso/591008) – Priemyselná, Galanta · **64**
 
 ## Atlas Copco s. r. o. (1)
 
@@ -119,19 +131,20 @@ Haszno Score: **77**/100
 
 - [Elektroúdržbár/Elektroúdržbárka](https://haszno.com/hu/allasok/kulso/587928) – Rastislavova 12, Mlynárce, Nitra · **77**
 
-## Danucem Slovensko a.s. (3)
+## Danucem Slovensko a.s. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **79**
 - [Vodič/-ka domiešavača - betón pumpy/čerpadla](https://haszno.com/hu/allasok/kulso/581766) – Košický kraj · **82**
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/575265) – Lietavská Lúčka · **82**
 - [Elektrikár (m/ž) pre naše betonárske prevádzky, Košice](https://haszno.com/hu/allasok/kulso/547886) – Košice · **84**
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [SAP Architect with German (m/f/d)](https://haszno.com/hu/allasok/kulso/411026) – Slovakia · remote · **71**
+- [SAP Architect with German (m/f/d)](https://haszno.com/hu/allasok/kulso/411026) – Slovakia · remote · **73**
 
 ## Diebold Nixdorf (1)
 
@@ -154,9 +167,9 @@ Haszno Score: **70**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Servisný technik/ pozáručný servis plastových okien.](https://haszno.com/hu/allasok/kulso/575255) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **76**
+- [Servisný technik/ pozáručný servis plastových okien.](https://haszno.com/hu/allasok/kulso/575255) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **78**
 
 ## ELIMER, a.s. (1)
 
@@ -214,17 +227,24 @@ Haszno Score: **80**/100
 
 - [Servisný technik pre montáž a servis techniky pre autoservisy - Stredné Slovensko](https://haszno.com/hu/allasok/kulso/575157) – Banskobystrický kraj, Žilinský kraj · **80**
 
+## IVAR SK, spol. s r.o. (1)
+
+Haszno Score: **58**/100
+
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **58**
+
 ## JobWave s. r. o. (1)
 
 Haszno Score: **76**/100
 
 - [Pracovná ponuka - Brúsič betónu](https://haszno.com/hu/allasok/kulso/566164) – Dunajská Lužná · **76**
 
-## JOHNNY SERVIS s.r.o. (1)
+## JOHNNY SERVIS s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Vodič/ka - servisný technik/technička, pobočka Nové Zámky](https://haszno.com/hu/allasok/kulso/585162) – Nové Zámky · **74**
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **77**
+- [Vodič/ka - servisný technik/technička, pobočka Nové Zámky](https://haszno.com/hu/allasok/kulso/585162) – Nové Zámky · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
@@ -338,6 +358,12 @@ Haszno Score: **75**/100
 
 - [Betonár/ka, operátor/ka výroby predpätých stropov](https://haszno.com/hu/allasok/kulso/587145) – PREFA invest, a.s., Podhradská cesta, Sučany-Sučany - juh · **75**
 
+## R4U s.r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Servisný technik / technička priemyselného chladenia](https://haszno.com/hu/allasok/kulso/592148) – Slovakia · **66**
+
 ## RAVEN a. s. (1)
 
 Haszno Score: **69**/100
@@ -370,10 +396,11 @@ Haszno Score: **74**/100
 
 - [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **74**
 
-## Scheidt &amp; Bachmann Slovensko s.r.o. (2)
+## Scheidt &amp; Bachmann Slovensko s.r.o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
+- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/591656) – Košice · **67**
 - [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549725) – Žilina · **72**
 - [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549724) – Bratislava · **72**
 
@@ -401,11 +428,18 @@ Haszno Score: **79**/100
 
 - [Servisný technik/technička pre Smarty - Bratislava](https://haszno.com/hu/allasok/kulso/584402) – Ivanská cesta 5740/16, Bratislava - Ružinov · **79** · 🆕
 
-## Stores inSPORTline SK, s. r. o. (1)
+## STARLIFT s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/556699) – Bratislavský kraj · **71**
+- [Servisný technik vysokozdvižných vozíkov](https://haszno.com/hu/allasok/kulso/591860) – Banskobystrický kraj · **72**
+
+## Stores inSPORTline SK, s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/592399) – Bratislavský kraj · **69**
+- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/556699) – Bratislavský kraj · **74**
 
 ## STRABAG (1)
 
@@ -419,11 +453,23 @@ Haszno Score: **72**/100
 
 - [Servisný technik/technička - Chladiarenských zariadení](https://haszno.com/hu/allasok/kulso/576441) – Pri prachárni 18, Košice · **72**
 
+## THG Elektro s. r. o. (1)
+
+Haszno Score: **61**/100
+
+- [Betonár](https://haszno.com/hu/allasok/kulso/592564) – Slovakia · **61**
+
 ## TM Sport s.r.o. (1)
 
 Haszno Score: **72**/100
 
 - [Predajca / servisný technik v športovej predajni](https://haszno.com/hu/allasok/kulso/585686) – Mallého 57, Skalica · **72**
+
+## TOBI TEAN s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **75**
 
 ## TRIGON Consulting s.r.o. (1)
 

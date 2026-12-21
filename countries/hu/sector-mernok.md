@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-197 open jobs · 132 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+193 open jobs · 129 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,13 +51,12 @@ Haszno Score: **88**/100
 
 - [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Budapest · **88** · 🆕
 
-## Beck And Partners Kft. (3)
+## Beck And Partners Kft. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Létesítményfőmérnök](https://haszno.com/hu/allasok/kulso/409208) – Budapest · **78**
 - [Műszaki support munkatárs](https://haszno.com/hu/allasok/kulso/400969) – Hungary · **70**
-- [Tervezőtámogató mérnök](https://haszno.com/hu/allasok/kulso/392445) – Hungary · **65**
 
 ## Bepatech Kft. (1)
 
@@ -292,12 +291,6 @@ Haszno Score: **81**/100
 
 - [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **81**
 
-## Henkel Magyarország Operations Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Vízkezelő Technikus](https://haszno.com/hu/allasok/kulso/392363) – Kornye · **73**
-
 ## Hilti Hungaria Kft. (1)
 
 Haszno Score: **81**/100
@@ -310,17 +303,11 @@ Haszno Score: **71**/100
 
 - [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/450680) – Székesfehérvár · **71**
 
-## Hrcv Kft. (1)
-
-Haszno Score: **65**/100
-
-- [LEAN mérnök](https://haszno.com/hu/allasok/kulso/129062) – Székesfehérvár · **65**
-
 ## Huber Suhner AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Project Engineer R&amp;D](https://haszno.com/hu/allasok/kulso/450678) – Hungary · **68**
+- [Project Engineer R&amp;D](https://haszno.com/hu/allasok/kulso/450678) – Hungary · **66**
 
 ## HumanField Executive and Specialist Search (1)
 
@@ -360,12 +347,6 @@ Haszno Score: **75**/100
 
 - [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **77** · 🆕
 - [Project Engineer, Electrical](https://haszno.com/hu/allasok/kulso/484084) – Hungary · **72**
-
-## Job Szemelyzeti Tanacsado Kft. (1)
-
-Haszno Score: **71**/100
-
-- [NPD engineer](https://haszno.com/hu/allasok/kulso/392369) – Rétság · **71**
 
 ## Jost Hungaria Kft. (1)
 

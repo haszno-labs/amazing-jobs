@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 76/100
+27 open jobs · 22 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,23 +84,11 @@ Haszno Score: **78**/100
 
 - [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **78**
 
-## Medicare Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/44216) – Veszprém · **69**
-
 ## Modivo Hungary Kft. (1)
 
 Haszno Score: **76**/100
 
 - [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **76**
-
-## Országos Vérellátó Szolgálat (1)
-
-Haszno Score: **60**/100
-
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/392449) – Veszprém · **60**
 
 ## Persped Kft. (1)
 

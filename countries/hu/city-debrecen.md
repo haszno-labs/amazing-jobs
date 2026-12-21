@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-99 open jobs · 63 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+94 open jobs · 61 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,19 +12,11 @@
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – BlackBelt Technology – Debrecen · **78** · 🆕
 - [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Dtg Cement Kft. – Debrecen · **78** · 🆕
 
-## Adecco Kft. (3)
-
-Haszno Score: **73**/100
-
-- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/392320) – Debrecen · **73**
-- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/392319) – Debrecen · **73**
-- [Dagasztó](https://haszno.com/hu/allasok/kulso/392318) – Debrecen · **73**
-
 ## ALDI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **82**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **84**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -236,12 +228,6 @@ Haszno Score: **73**/100
 
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/417805) – Debrecen · **73**
 
-## Landewyck Magyarország Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/392321) – Debrecen · **68**
-
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
 Haszno Score: **70**/100
@@ -342,12 +328,11 @@ Haszno Score: **80**/100
 
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - DEBRECEN](https://haszno.com/hu/allasok/kulso/129075) – Debrecen · **80**
 
-## Saubermacher Kristaly Kft. (3)
+## Saubermacher Kristaly Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **81**
-- [Csigás tömörítő Gépkezelő](https://haszno.com/hu/allasok/kulso/276661) – Debrecen · **71**
 - [Gépkezelő, karbantartó](https://haszno.com/hu/allasok/kulso/87533) – Debrecen · **72**
 
 ## Schaeffler Debrecen Kft. (2)

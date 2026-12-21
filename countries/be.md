@@ -1,6 +1,6 @@
 # Belgium
 
-129 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+130 open jobs · 23 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,6 +74,12 @@ Haszno Score: **74**/100
 - [Technicien bâtiment](https://haszno.com/hu/allasok/kulso/549455) – Belgia · **74**
 - [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **76**
 - [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **74**
+
+## DECRAN-SK s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Montážnik/Montážnica - Montér/Montérka Belgicko Mzda od 5000 € 5500 €](https://haszno.com/hu/allasok/kulso/592528) – Belgicko · **64**
 
 ## ELAN Languages (1)
 

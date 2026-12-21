@@ -1,12 +1,13 @@
 # Romania – Románia
 
-1,083 open jobs · 154 companies · Haszno Score 75/100 · 🆕 25 new in 24 h
+1,084 open jobs · 154 companies · Haszno Score 75/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Development Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/580609) – NOKIAN TYRES EUROPE OPERATIONS S.R.L. – Oradea · **71** · 🆕
+- [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – EverAI – Romania · remote · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Mindrift – Romania · **77** · 🆕
 - [Agent securitate incinte - Ramnicu Valcea](https://haszno.com/hu/allasok/kulso/574511) – DEDEMAN – Râmnicu Vâlcea · **74** · 🆕
 - [Inginer constructor - Bacau](https://haszno.com/hu/allasok/kulso/574512) – DEDEMAN – Bacău · **72** · 🆕
@@ -28,9 +29,6 @@
 - [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/552415) – LSEG – București · **76** · 🆕
 - [Learning Coordinator with French](https://haszno.com/hu/allasok/kulso/552416) – Alstom – Cluj-Napoca · **74** · 🆕
 - [HR Admin Senior Analyst with German](https://haszno.com/hu/allasok/kulso/552417) – Alstom – Cluj-Napoca · **74** · 🆕
-- [Network engineer](https://haszno.com/hu/allasok/kulso/552419) – FASTBIT SRL – Timișoara · **77** · 🆕
-- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Freudenberg Group – Romania · **75** · 🆕
-- [Curier / Livrator](https://haszno.com/hu/allasok/kulso/552420) – NASTIBO S.R.L. – București · **59** · 🆕
 
 ## Accenture (1)
 
@@ -580,10 +578,11 @@ Haszno Score: **74**/100
 - [Sourcing Manager – Transactional Sourcing (BSS+SSC) with…](https://haszno.com/hu/allasok/kulso/566206) – București · **72**
 - [Procurement Services Agent](https://haszno.com/hu/allasok/kulso/552429) – București · **72**
 
-## EverAI (2)
+## EverAI (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **82** · 🆕
 - [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **82**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Romania)](https://haszno.com/hu/allasok/kulso/405802) – Romania · remote · **71**
 
@@ -591,13 +590,13 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Network engineer](https://haszno.com/hu/allasok/kulso/552419) – Timișoara · **77** · 🆕
+- [Network engineer](https://haszno.com/hu/allasok/kulso/552419) – Timișoara · **77**
 
 ## Freudenberg Group (1)
 
 Haszno Score: **75**/100
 
-- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **75** · 🆕
+- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **75**
 
 ## Genpact (164)
 
@@ -1024,9 +1023,9 @@ Haszno Score: **73**/100
 
 ## Manpower (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Asistent marketing](https://haszno.com/hu/allasok/kulso/547650) – Turda (Cluj) · **72**
+- [Asistent marketing](https://haszno.com/hu/allasok/kulso/547650) – Turda (Cluj) · **74**
 
 ## Marquardt (37)
 
@@ -1072,9 +1071,9 @@ Haszno Score: **75**/100
 
 ## Masabi (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **78**
+- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **76**
 
 ## MedLife (1)
 
@@ -1131,7 +1130,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **59**/100
 
-- [Curier / Livrator](https://haszno.com/hu/allasok/kulso/552420) – București · **59** · 🆕
+- [Curier / Livrator](https://haszno.com/hu/allasok/kulso/552420) – București · **59**
 
 ## Nestlé (1)
 

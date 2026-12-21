@@ -1,8 +1,12 @@
 # Pécs · Hungary – Magyarország
 
-36 open jobs · 30 companies · Haszno Score 76/100
+37 open jobs · 31 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Concentrix – Pécs · **84** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -10,6 +14,12 @@ Haszno Score: **76**/100
 
 - [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **76**
 - [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **76**
+
+## Concentrix (1)
+
+Haszno Score: **84**/100
+
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Pécs · **84** · 🆕
 
 ## Csm Architect Szolgáltató és Tanacsado Kft. (2)
 

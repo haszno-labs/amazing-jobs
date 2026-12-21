@@ -1,6 +1,6 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-17 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+19 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,11 +22,12 @@ Haszno Score: **79**/100
 - [Upratovač – pomocné práce v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/575233) – Veľký Meder · **78**
 - [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **82**
 
-## Edscha Velky Meder, s.r.o. (1)
+## Edscha Velky Meder, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Výrobný zmenový kontrolór / Výrobná zmenová kontrolórka](https://haszno.com/hu/allasok/kulso/576341) – Veľký Meder · **77**
+- [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/592732) – Mostová 41, Veľký Meder · **77**
+- [Výrobný zmenový kontrolór / Výrobná zmenová kontrolórka](https://haszno.com/hu/allasok/kulso/576341) – Veľký Meder · **80**
 
 ## LPP Slovakia, s.r.o. (2)
 
@@ -55,6 +56,12 @@ Haszno Score: **71**/100
 Haszno Score: **84**/100
 
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/575073) – Veľký Meder · **84**
+
+## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
+
+Haszno Score: **74**/100
+
+- [Čašník / Čašníčka Hotela Orchidea \*\*\*](https://haszno.com/hu/allasok/kulso/592752) – Hotel Orchidea, Rozmarínová, Veľký Meder · **74**
 
 ## SKADENT s.r.o. (1)
 

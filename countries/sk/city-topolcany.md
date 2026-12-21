@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-40 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+46 open jobs · 23 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,10 +21,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **71**
 
-## CASINO RESPECT s.r.o. (1)
+## CASINO RESPECT s.r.o. (2)
 
 Haszno Score: **75**/100
 
+- [Krupiér / krupiérka / Barman/Barmanka v kasíne Topoľčany](https://haszno.com/hu/allasok/kulso/591820) – Štúrova, Topoľčany · **75**
 - [Dealer (ka) /Inšpektor (ka) živej hry v kasíne](https://haszno.com/hu/allasok/kulso/588396) – Topoľčany · **75**
 
 ## Člen koncernu AGROFERT (6)
@@ -50,11 +51,24 @@ Haszno Score: **78**/100
 
 - [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **78**
 
+## europlac s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Senior IT administrátor/ka](https://haszno.com/hu/allasok/kulso/592675) – Pod Kalváriou, Topoľčany · **74**
+
 ## FOKUS očná optika, a.s. (1)
 
 Haszno Score: **84**/100
 
 - [Asistent/ Asistentka predaja - FOKUS očná optika, Topoľčany](https://haszno.com/hu/allasok/kulso/556707) – Topoľčany · **84**
+
+## KOMPOZITUM s.r.o. (2)
+
+Haszno Score: **75**/100
+
+- [Operátor/ka výroby - Rezač - ranná zmena](https://haszno.com/hu/allasok/kulso/590407) – Dopravná 3A, Topoľčany · **75**
+- [Operátor/ka výroby - Brúsič - ranná zmena](https://haszno.com/hu/allasok/kulso/590405) – Topoľčany · **75**
 
 ## Lekárne Dr.Max (1)
 
@@ -87,6 +101,12 @@ Haszno Score: **79**/100
 - [Inžinier/Inžinierka dodávateľskej a procesnej kvality](https://haszno.com/hu/allasok/kulso/576505) – Topoľčany · **80**
 - [Programátor/ Programátorka CNC strojov](https://haszno.com/hu/allasok/kulso/576504) – Topoľčany · **80**
 
+## Slovenský Červený kríž, územný spolok Topoľčany (1)
+
+Haszno Score: **64**/100
+
+- [Terénna sociálna pracovníčka / terénny sociálny pracovník](https://haszno.com/hu/allasok/kulso/590406) – Topoľčany · **64**
+
 ## Sofa Trend s.r.o (1)
 
 Haszno Score: **72**/100
@@ -110,6 +130,12 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Farmaceutický laborant / laborantka – Lekáreň SALVE, Topoľčany](https://haszno.com/hu/allasok/kulso/545794) – Lekáreň SALVE, Pavla Országha Hviezdoslava, Topoľčany · **71**
+
+## Veselá veda Slovensko o.z. (1)
+
+Haszno Score: **67**/100
+
+- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **67**
 
 ## Volvo Group Slovakia, s.r.o. (1)
 

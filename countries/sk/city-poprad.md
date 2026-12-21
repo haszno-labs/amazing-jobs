@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-75 open jobs · 55 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+77 open jobs · 57 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,10 @@ Haszno Score: **77**/100
 
 ## Aureola s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Čašník - čašníčka výpomoc](https://haszno.com/hu/allasok/kulso/585629) – Poprad · **75**
-- [Junior operátor/operátorka callcentra](https://haszno.com/hu/allasok/kulso/547895) – Poprad · **80**
+- [Čašník - čašníčka výpomoc](https://haszno.com/hu/allasok/kulso/585629) – Poprad · **77**
+- [Junior operátor/operátorka callcentra](https://haszno.com/hu/allasok/kulso/547895) – Poprad · **82**
 
 ## AUTO VICTOR, s.r.o. (1)
 
@@ -65,6 +65,12 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **74**
+
+## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Odborný predajca (Poprad)](https://haszno.com/hu/allasok/kulso/592012) – Poprad · **77**
 
 ## DENTAKRA s.r.o. (1)
 
@@ -132,6 +138,12 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/555731) – Štefánikova 887/53, Poprad · **80**
+
+## jemslovenske s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Predajca remeselných potravín so zodpovednosťou za chod marketu Beňovský v Spišskej Sobote (objednávky, sklady, predaj, administratíva)](https://haszno.com/hu/allasok/kulso/591903) – Poprad · **69**
 
 ## Klinika Plastika s. r. o. (2)
 

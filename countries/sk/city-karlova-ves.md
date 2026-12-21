@@ -1,6 +1,6 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-25 open jobs · 19 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+30 open jobs · 23 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,10 +53,17 @@ Haszno Score: **72**/100
 
 - [Terénny sociálny pracovník/sociálna pracovníčka v terénnej službe krízovej intervencie](https://haszno.com/hu/allasok/kulso/567115) – Mokrohájska cesta 6, Karlova Ves · **72**
 
-## Inštitút pre pracovnú rehabilitáciu občanov so ZP (2)
+## FIBI TMS s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/592547) – Gymnázium, Ladislava Sáru, Karlova Ves · **70**
+
+## Inštitút pre pracovnú rehabilitáciu občanov so ZP (3)
+
+Haszno Score: **68**/100
+
+- [Kuchár/Kuchárka v školskej jedálni](https://haszno.com/hu/allasok/kulso/592537) – Mokrohájska cesta 1, Karlova Ves · **67**
 - [Vedúci/a prevádzkovo-technického úseku](https://haszno.com/hu/allasok/kulso/582230) – Mokrohájska cesta 1, Karlova Ves · **69**
 - [Psychológ/ psychologička školský v SOŠ](https://haszno.com/hu/allasok/kulso/582225) – Mokrohájska cesta 1, Karlova Ves · **69**
 
@@ -91,6 +98,12 @@ Haszno Score: **82**/100
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **82**
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **82**
 
+## SKYLEX, s. r. o., advokátska kancelária (1)
+
+Haszno Score: **66**/100
+
+- [M&amp;A advokát / advokátka \| SKYLEX](https://haszno.com/hu/allasok/kulso/592483) – Westend Gate, Dúbravská cesta, Karlova Ves · **66**
+
 ## Slovenská technická univerzita - Fakulta elektrotechniky a informatiky (1)
 
 Haszno Score: **69**/100
@@ -124,6 +137,18 @@ Haszno Score: **69**/100
 
 ## TURINI s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588398) – Riviéra, Karlova Ves · **64**
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588398) – Riviéra, Karlova Ves · **67**
+
+## Univerzita Komenského v Bratislave, Rektorát (1)
+
+Haszno Score: **71**/100
+
+- [Stolár / stolárka - montážnik / montážnička](https://haszno.com/hu/allasok/kulso/590362) – Mlyny UK, Staré Grunty, Karlova Ves · **71**
+
+## WHC Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Pracovník / pracovníčka v zdravotníctve – reumatológia](https://haszno.com/hu/allasok/kulso/592488) – Karlova Ves · **79**

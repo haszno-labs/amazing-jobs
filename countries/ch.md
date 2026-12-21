@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-95 open jobs · 20 companies · Haszno Score 75/100
+96 open jobs · 21 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,6 +161,12 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **78**
+
+## TT Transport AG (1)
+
+Haszno Score: **72**/100
+
+- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **72**
 
 ## UBS (12)
 

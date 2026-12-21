@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 21 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+19 open jobs · 19 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,12 +78,6 @@ Haszno Score: **78**/100
 
 - [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **78**
 
-## Orange Team Ingatlanforgalmazo Kft. Otthon Centrum (1)
-
-Haszno Score: **65**/100
-
-- [Ingatlanszakértő](https://haszno.com/hu/allasok/kulso/212970) – Tatabánya · **65**
-
 ## Pannon Work Iskolaszövetkezet (1)
 
 Haszno Score: **85**/100
@@ -113,12 +107,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **73**
-
-## Tatabanya Eromu Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/392359) – Tatabánya · **68**
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 

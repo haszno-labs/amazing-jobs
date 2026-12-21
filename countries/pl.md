@@ -1,15 +1,16 @@
 # Poland – Lengyelország
 
-293 open jobs · 54 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+294 open jobs · 54 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Fusion Consulting – Poland · **77** · 🆕
 - [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Codest Ltd. Company No. 12590542, VAT number\: GB363431020 – Poland · **78** · 🆕
 - [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Coupa Software, Inc. – Poland · **81** · 🆕
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582835) – Moniepoint – Poland · **73** · 🆕
+- [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Lingaro – Poland · remote · **80** · 🆕
 - [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Knowit Group – Poland · **75** · 🆕
 - [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Akamai Technologies – Poland · **77** · 🆕
 - [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Manara – Poland · **77** · 🆕
@@ -34,9 +35,6 @@
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Akamai Technologies – Costa Rica, Poland · **77** · 🆕
 - [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Welo Global – Poland · remote · **81** · 🆕
 - [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Intuition Machines – Poland · **70** · 🆕
-- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Kodland – Poland · **75** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Mindrift – Poland · **77** · 🆕
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Avenga – Poland · **77** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -105,7 +103,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **77** · 🆕
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **77**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **77**
 
 ## Bjak (1)
@@ -270,12 +268,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **75** · 🆕
+- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **75**
 
-## Lingaro (22)
+## Lingaro (23)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **80** · 🆕
 - [Azure Data Architect - freelance](https://haszno.com/hu/allasok/kulso/455568) – Poland · remote · **80**
 - [Fullstack Java Developer](https://haszno.com/hu/allasok/kulso/410103) – Poland · remote · **75**
 - [Fullstack Python Developer](https://haszno.com/hu/allasok/kulso/410102) – Poland · remote · **73**
@@ -387,7 +386,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **77**
 
 ## Mirek s.r.o. (1)
 

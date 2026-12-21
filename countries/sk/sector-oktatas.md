@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-23 open jobs · 18 companies · Haszno Score 74/100
+24 open jobs · 19 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,6 +109,12 @@ Haszno Score: **80**/100
 Haszno Score: **69**/100
 
 - [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **69**
+
+## Základná škola, Šarfická 301, Blatné (1)
+
+Haszno Score: **62**/100
+
+- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **62**
 
 ## Západoslovenská energetika, a.s. (2)
 

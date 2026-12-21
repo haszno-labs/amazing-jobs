@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-21 open jobs · 19 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+27 open jobs · 23 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,6 +19,12 @@ Haszno Score: **84**/100
 Haszno Score: **60**/100
 
 - [Sales Team Leader Small Enterprises (Profesia.sk)](https://haszno.com/hu/allasok/kulso/587107) – Pribinova 7828/19, Staré Mesto · **60**
+
+## BAM - EKO a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/590352) – Sedlárska, Staré Mesto · **75**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
 
@@ -44,6 +50,12 @@ Haszno Score: **74**/100
 
 - [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **74**
 
+## Doklado s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Manažér zákazníckej podpory a infolinky](https://haszno.com/hu/allasok/kulso/592271) – Tallerova, Staré Mesto · **77**
+
 ## Emineo Partners - financial services, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -56,12 +68,24 @@ Haszno Score: **67**/100
 
 - [Masér/Masérka](https://haszno.com/hu/allasok/kulso/574690) – Konventná 6, Staré Mesto · **67**
 
+## FIVESTARLIVING s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Seniorný interiérový architekt / Seniorná interiérová architektka](https://haszno.com/hu/allasok/kulso/591904) – Čulenova 5, Staré Mesto · **72**
+
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 
 Haszno Score: **79**/100
 
 - [Predajný asistent / Predajná asistentka](https://haszno.com/hu/allasok/kulso/556174) – Hviezdoslavovo námestie 225/26, Staré Mesto · **78**
 - [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **80**
+
+## Huawei Technologies (Czech) s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [IT Solution Sales Specialist](https://haszno.com/hu/allasok/kulso/592384) – Bottova 7939/2a, Staré Mesto · **76**
 
 ## Magistrát hlavného mesta SR Bratislavy (1)
 
@@ -81,11 +105,13 @@ Haszno Score: **70**/100
 
 - [Manažér/manažérka aplikácií a digitálnych riešení](https://haszno.com/hu/allasok/kulso/555187) – Radničná 577/1, Staré Mesto · **70**
 
-## NELIRENT, s. r. o. (1)
+## NELIRENT, s. r. o. (3)
 
 Haszno Score: **71**/100
 
-- [Účtovník/ka](https://haszno.com/hu/allasok/kulso/576317) – Staré Mesto · **71**
+- [Sales manager](https://haszno.com/hu/allasok/kulso/591817) – Staré Mesto · **69**
+- [Údržbár(technik)](https://haszno.com/hu/allasok/kulso/591802) – Staré Mesto · **69**
+- [Účtovník/ka](https://haszno.com/hu/allasok/kulso/576317) – Staré Mesto · **74**
 
 ## Panta Rhei, s.r.o. (2)
 

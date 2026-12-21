@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Malta</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mt.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mt.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-21T19:11:40.330Z</updated>
+  <entry>
+    <title>Vispārējās vidējās izglītības skolotājs – Reģ. Nr. 40900041769</title>
+    <id>https://haszno.com/hu/allasok/kulso/589307</id>
+    <link href="https://haszno.com/hu/allasok/kulso/589307"/>
+    <published>2026-12-17T00:00:00.000Z</published>
+    <updated>2026-12-17T00:00:00.000Z</updated>
+    <summary>Malta · Haszno Score 62/100</summary>
+  </entry>
+  <entry>
+    <title>Virsseržants /bocmanis (jūras spēkos) – Reģ. Nr. 40900041769</title>
+    <id>https://haszno.com/hu/allasok/kulso/589483</id>
+    <link href="https://haszno.com/hu/allasok/kulso/589483"/>
+    <published>2026-12-14T00:00:00.000Z</published>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <summary>Malta · Haszno Score 60/100</summary>
+  </entry>
+  <entry>
+    <title>Izglītības un skolu PSIHOLOGS – Reģ. Nr. 40900041769</title>
+    <id>https://haszno.com/hu/allasok/kulso/589482</id>
+    <link href="https://haszno.com/hu/allasok/kulso/589482"/>
+    <published>2026-12-14T00:00:00.000Z</published>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <summary>Malta · Haszno Score 60/100</summary>
+  </entry>
+  <entry>
+    <title>Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS – Reģ. Nr. 40900041769</title>
+    <id>https://haszno.com/hu/allasok/kulso/589481</id>
+    <link href="https://haszno.com/hu/allasok/kulso/589481"/>
+    <published>2026-12-14T00:00:00.000Z</published>
+    <updated>2026-12-14T00:00:00.000Z</updated>
+    <summary>Malta · Haszno Score 60/100</summary>
+  </entry>
+</feed>

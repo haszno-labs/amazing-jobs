@@ -1,12 +1,19 @@
 # Galanta · Slovakia – Szlovákia
 
-35 open jobs · 29 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+40 open jobs · 32 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – BILLA s.r.o. – Galanta · **82** · 🆕
 - [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – GEWE-TEC SK s.r.o. – Kolónia 3232/46, Galanta · **79** · 🆕
+
+## ARMOVŇA Galanta s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Operátor strojov na ohýbanie betonárskej ocele](https://haszno.com/hu/allasok/kulso/591008) – Priemyselná, Galanta · **64**
 
 ## AVA-STAV s.r.o. (3)
 
@@ -29,10 +36,11 @@ Haszno Score: **73**/100
 - [Farmaceut / farmaceutka - BENU Galanta](https://haszno.com/hu/allasok/kulso/575142) – Galanta · **74**
 - [Odborný zástupca/Odborná zástupkyňa lekárne - Galanta nová lekáreň](https://haszno.com/hu/allasok/kulso/575046) – Galanta · **72**
 
-## BILLA s.r.o. (2)
+## BILLA s.r.o. (3)
 
 Haszno Score: **80**/100
 
+- [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – Galanta · **82** · 🆕
 - [Špecialista oddelenia (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/584540) – Galanta · **77**
 - [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **82**
 
@@ -48,10 +56,17 @@ Haszno Score: **74**/100
 
 - [Klientsky pracovník pre Poštovú banku - Galanta (M/Ž)](https://haszno.com/hu/allasok/kulso/578992) – Galanta · **74**
 
-## Danucem Slovensko a.s. (1)
+## DAISY-ELEKTRO, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **66**
+
+## Danucem Slovensko a.s. (2)
 
 Haszno Score: **79**/100
 
+- [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/590456) – Galanta · **79**
 - [Technik/čka BOZP a PO](https://haszno.com/hu/allasok/kulso/588482) – Galanta · **79**
 
 ## E.M.A. - ELEKTROMATERIÁL spol s r.o. (1)
@@ -59,6 +74,12 @@ Haszno Score: **79**/100
 Haszno Score: **66**/100
 
 - [Pracovník e-shopu na balenie a prípravu objednávok v sklade](https://haszno.com/hu/allasok/kulso/588328) – Kpt. Uhra 2366/7, Galanta · **66**
+
+## GALANDIA, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **66**
 
 ## GEWE-TEC SK s.r.o. (1)
 
@@ -178,9 +199,9 @@ Haszno Score: **69**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **80**
+- [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **82**
 
 ## ZUBGA s.r.o. (1)
 

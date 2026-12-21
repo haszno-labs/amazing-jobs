@@ -1,10 +1,79 @@
 # Czechia – Csehország
 
-6,969 open jobs · 4,078 companies · Haszno Score 68/100 · 🆕 27 new in 24 h
+6,977 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Sírius, příspěvková organizace (2)
+
+Haszno Score: **53**/100
+
+- [VEDOUCÍ OŠETŘOVATELSKÉHO ÚSEKU - VŠEOBECNÁ SESTRA BEZ ODBORNÉHO DOHLEDU](https://haszno.com/hu/allasok/kulso/563685) – Dolní Životice · **50**
+- [PROVOZÁŘ/-KA - DOPRAVNÍ REFERENT](https://haszno.com/hu/allasok/kulso/559021) – Opava · **55**
+
+## Sitlamante s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/561754) – Praha · **62**
+
+## SIVOKA stavby s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [ŘIDIČ / ŘIDIČKA](https://haszno.com/hu/allasok/kulso/564888) – Nemyčeves · **62**
+
+## SJ REAL s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Technický pracovník remeselného pivovaru](https://haszno.com/hu/allasok/kulso/548980) – Žilinský kraj · **74**
+
+## SJOT s.r.o. (3)
+
+Haszno Score: **69**/100
+
+- [Číšníci, servírky, barmani a příbuzní pracovníci](https://haszno.com/hu/allasok/kulso/562930) – Praha · **65**
+- [Pomocný kuchař/ka](https://haszno.com/hu/allasok/kulso/559626) – Loket · **71**
+- [Obsluha v zařízeních rychlého občerstvení M/Ž](https://haszno.com/hu/allasok/kulso/559622) – Loket · **71**
+
+## SK Design, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Elektrikář - montážní dělník/ce](https://haszno.com/hu/allasok/kulso/559449) – Želechovice nad Dřevnicí · **68**
+
+## SK Stavební, spol. s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Pracovníci povrchového čištění budov](https://haszno.com/hu/allasok/kulso/561631) – Mladá Boleslav · **62**
+
+## SKALIČAN a.s. (1)
+
+Haszno Score: **77**/100
+
+- [ÚČETNÍ DO VÝROBY](https://haszno.com/hu/allasok/kulso/558743) – Česká Skalice · **77**
+
+## SKAROT CZ s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [POKLADNÍ](https://haszno.com/hu/allasok/kulso/563274) – Hlučín · **62**
+
+## SKD TRADE, a.s. (1)
+
+Haszno Score: **68**/100
+
+- [Obráběč kovů M/Ž](https://haszno.com/hu/allasok/kulso/562893) – Žleby · **68**
+
+## Skillmea (1)
+
+Haszno Score: **64**/100
+
+- [Digital Marketing Lead (AI-first)](https://haszno.com/hu/allasok/kulso/544141) – Praha · **64**
 
 ## Skinon s.r.o. (1)
 

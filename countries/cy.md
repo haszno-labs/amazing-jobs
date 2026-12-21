@@ -1,11 +1,12 @@
 # Cyprus – Ciprus
 
-19 open jobs · 6 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+21 open jobs · 7 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – HyperHug – Cyprus · remote · **78** · 🆕
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – HyperHug – Cyprus · remote · **80** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
@@ -26,10 +27,11 @@ Haszno Score: **82**/100
 
 - [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **82**
 
-## HyperHug (10)
+## HyperHug (11)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **78** · 🆕
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **80** · 🆕
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **80**
 - [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **78**
@@ -56,3 +58,9 @@ Haszno Score: **84**/100
 Haszno Score: **78**/100
 
 - [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **78**
+
+## T.F.Z Zensation Spa and Wellness Ltd (1)
+
+Haszno Score: **78**/100
+
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **78**

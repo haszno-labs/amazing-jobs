@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T16:26:16.064Z</updated>
+  <updated>2026-12-21T19:11:40.330Z</updated>
   <entry>
     <title>Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to- – Fusion Consulting</title>
     <id>https://haszno.com/hu/allasok/kulso/582818</id>
@@ -37,6 +37,14 @@
     <published>2026-12-21T10:47:05.000Z</published>
     <updated>2026-12-21T10:47:05.000Z</updated>
     <summary>Poland · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Data Engineering Tech Lead - freelance – Lingaro</title>
+    <id>https://haszno.com/hu/allasok/kulso/591147</id>
+    <link href="https://haszno.com/hu/allasok/kulso/591147"/>
+    <published>2026-12-21T10:43:19.000Z</published>
+    <updated>2026-12-21T10:43:19.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Agentic AI Software Engineer – Knowit Group</title>
@@ -397,13 +405,5 @@
     <published>2026-12-19T18:42:18.000Z</published>
     <updated>2026-12-19T18:42:18.000Z</updated>
     <summary>Poland · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Front-end Software Engineer 2 (React) – Allegro</title>
-    <id>https://haszno.com/hu/allasok/kulso/544736</id>
-    <link href="https://haszno.com/hu/allasok/kulso/544736"/>
-    <published>2026-12-19T03:21:23.000Z</published>
-    <updated>2026-12-19T03:21:23.000Z</updated>
-    <summary>Polonia · Haszno Score 76/100</summary>
   </entry>
 </feed>
