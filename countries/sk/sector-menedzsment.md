@@ -1,11 +1,12 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-849 open jobs · 444 companies · Haszno Score 75/100 · 🆕 38 new in 24 h
+853 open jobs · 445 companies · Haszno Score 75/100 · 🆕 39 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **75** · 🆕
 - [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Ayvens – Bratislava · **72** · 🆕
 - [TPM Koordinátor / koordinátorka](https://haszno.com/hu/allasok/kulso/587087) – New Originals (SK) s.r.o. – Kremnička, Banská Bystrica · **84** · 🆕
@@ -2248,6 +2249,15 @@ Haszno Score: **74**/100
 - [German-Speaking Senior Valuation Consultant (m/f)](https://haszno.com/hu/allasok/kulso/585318) – Bratislava · **71**
 - [Data &amp; AI Governance Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567024) – Bratislava · **78**
 - [Data Quality Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567023) – Bratislava · **78**
+
+## PwC Slovakia (4)
+
+Haszno Score: **80**/100
+
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78** · 🆕
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **82**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **80**
 
 ## radixal s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # France – Franciaország
 
-220 open jobs · 49 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+218 open jobs · 47 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -330,12 +330,6 @@ Haszno Score: **77**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77** · 🆕
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77** · 🆕
 
-## Orange Business (1)
-
-Haszno Score: **68**/100
-
-- [Architecte IAM F/H](https://haszno.com/hu/allasok/kulso/393963) – France · **68**
-
 ## Orange S.A. France (37)
 
 Haszno Score: **74**/100
@@ -390,12 +384,6 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70** · 🆕
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Freelance Transcriptionist - Hebrew (France)](https://haszno.com/hu/allasok/kulso/393989) – France · **70**
 
 ## Pigment (3)
 

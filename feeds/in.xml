@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T19:11:40.330Z</updated>
+  <updated>2026-12-21T20:11:37.648Z</updated>
+  <entry>
+    <title>Senior Software Engineer - AI Engineering: Agent Foundations – GitLab</title>
+    <id>https://haszno.com/hu/allasok/kulso/593779</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593779"/>
+    <published>2026-12-21T19:43:58.233Z</published>
+    <updated>2026-12-21T19:43:58.233Z</updated>
+    <summary>Bengaluru, Karnataka, India · remote · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>Associate AI Engineer – Cornerstone OnDemand</title>
     <id>https://haszno.com/hu/allasok/kulso/592328</id>
@@ -13,6 +21,14 @@
     <published>2026-12-21T18:42:48.816Z</published>
     <updated>2026-12-21T18:42:48.816Z</updated>
     <summary>Hyderabad, Telangana, India · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Google Dialogflow Engineer – Miratech</title>
+    <id>https://haszno.com/hu/allasok/kulso/593039</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593039"/>
+    <published>2026-12-21T14:44:10.000Z</published>
+    <updated>2026-12-21T14:44:10.000Z</updated>
+    <summary>India · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Territory Sales Officer - PRO – Unilever</title>
@@ -388,22 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/533991"/>
     <published>2026-12-20T02:12:28.000Z</published>
     <updated>2026-12-20T02:12:28.000Z</updated>
-    <summary>India · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Software Developer | Cellexia Labs – Cellexia Ltd</title>
-    <id>https://haszno.com/hu/allasok/kulso/533995</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533995"/>
-    <published>2026-12-20T02:12:27.000Z</published>
-    <updated>2026-12-20T02:12:27.000Z</updated>
-    <summary>India · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Media Analyst – Ebiquity</title>
-    <id>https://haszno.com/hu/allasok/kulso/533996</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533996"/>
-    <published>2026-12-20T02:12:26.000Z</published>
-    <updated>2026-12-20T02:12:26.000Z</updated>
     <summary>India · Haszno Score 70/100</summary>
   </entry>
 </feed>

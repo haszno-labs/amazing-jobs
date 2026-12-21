@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-441 open jobs · 264 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+438 open jobs · 262 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,9 +117,9 @@ Haszno Score: **81**/100
 
 ## Baseee (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Implementációs Szakértő E-commerce SAAS Területre](https://haszno.com/hu/allasok/kulso/444440) – Hungary · remote · **68**
+- [Implementációs Szakértő E-commerce SAAS Területre](https://haszno.com/hu/allasok/kulso/444440) – Hungary · remote · **70**
 
 ## Basf Hungaria Kft. (1)
 
@@ -548,12 +548,6 @@ Haszno Score: **73**/100
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/410927) – Hungary · remote · **73**
 
-## Futureal Sport (1)
-
-Haszno Score: **62**/100
-
-- [BOLTI ELADÓ](https://haszno.com/hu/allasok/kulso/365089) – Hungary · **62**
-
 ## Garzon Butor Zrt. (1)
 
 Haszno Score: **76**/100
@@ -826,9 +820,9 @@ Haszno Score: **81**/100
 
 ## Keller Executive Search (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **76**
+- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **78**
 
 ## Ketoil BT (1)
 
@@ -1433,13 +1427,6 @@ Haszno Score: **73**/100
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Celldomolk · **74**
 - [Budapest, XIII.kerület, Szent István körút - Eladó/Pénztáros, Kereskedelem](https://haszno.com/hu/allasok/kulso/443588) – Budapest · **67**
 - [Szigetvár - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/416128) – Hungary · **67**
-
-## Royal Traktor Zrt. (2)
-
-Haszno Score: **71**/100
-
-- [Precíziós gazdálkodási és robotkormányzási rendszerek értékesítőjét keressük – Kecskemét](https://haszno.com/hu/allasok/kulso/365090) – Kecskemét · **78**
-- [Értékesítési asszisztens Pápa](https://haszno.com/hu/allasok/kulso/365088) – Pápa · **64**
 
 ## Sanofi (2)
 

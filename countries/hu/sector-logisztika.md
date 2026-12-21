@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-325 open jobs · 211 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+326 open jobs · 211 companies · Haszno Score 76/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Digital Procurement Project Manager](https://haszno.com/hu/allasok/kulso/589118) – Itech Consult AG – Hungary · **77** · 🆕
 - [Beszerzési gyakornok (olasz nyelvtudással)](https://haszno.com/hu/allasok/kulso/589161) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -23,6 +23,7 @@
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Rohlik Group – Budapest HQ · remote · **87** · 🆕
 - [Nemzetközi beszerzési specialista](https://haszno.com/hu/allasok/kulso/571939) – Humanfield Kft. – Hungary · **80** · 🆕
 - [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Magyar Posta Zrt. – Budapest · **85** · 🆕
+- [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Rossmann HU – Üllő · **84** · 🆕
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Mol Group – Budapest · **76** · 🆕
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/585205) – Vajda Papír Kft. – Budapest · **85** · 🆕
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Bardi Auto Zrt. – Mátészalka · **84** · 🆕
@@ -139,7 +140,7 @@ Haszno Score: **71**/100
 
 - [Procurement Specialist](https://haszno.com/hu/allasok/kulso/462759) – Hungary · **71**
 
-## Bkk Zrt. (1)
+## BKK (1)
 
 Haszno Score: **70**/100
 
@@ -225,9 +226,9 @@ Haszno Score: **74**/100
 
 ## Decathlon (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **67**
+- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **70**
 
 ## Deligo (1)
 
@@ -1097,10 +1098,11 @@ Haszno Score: **85**/100
 
 - [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Jaszarokszallas · **85**
 
-## Rossmann HU (2)
+## Rossmann HU (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **84** · 🆕
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **76**
 - [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **69**
 

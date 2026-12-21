@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-148 open jobs · 98 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+139 open jobs · 90 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,12 +102,6 @@ Haszno Score: **76**/100
 - [Community and Events Specialist](https://haszno.com/hu/allasok/kulso/525137) – Brazil · remote · **80**
 - [Backend (Java) Engineer - 1 Year Contract (Fully Remote)](https://haszno.com/hu/allasok/kulso/443397) – Brazil · remote · **75**
 - [Internal Audit- Latam](https://haszno.com/hu/allasok/kulso/389243) – Brazil · remote · **73**
-
-## Bluelight Consulting (1)
-
-Haszno Score: **68**/100
-
-- [DevOps Engineer - Latin America, Remote](https://haszno.com/hu/allasok/kulso/394026) – Brazil · **68**
 
 ## Brafton (2)
 
@@ -233,12 +227,11 @@ Haszno Score: **71**/100
 
 - [Senior Fullstack Engineer (BR based only)](https://haszno.com/hu/allasok/kulso/389248) – Brazil · remote · **71**
 
-## EcomIT (2)
+## EcomIT (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Consultor SAP Ariba SLP](https://haszno.com/hu/allasok/kulso/569145) – Brazil · **75** · 🆕
-- [Tester QA Sênior](https://haszno.com/hu/allasok/kulso/394043) – Brazil · **68**
 
 ## EDB (1)
 
@@ -289,12 +282,6 @@ Haszno Score: **80**/100
 - [Database Administration](https://haszno.com/hu/allasok/kulso/573541) – Brazil · **80** · 🆕
 - [Accounting Analyst](https://haszno.com/hu/allasok/kulso/573477) – Brazil · **80** · 🆕
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Brazil · **80**
-
-## Fretadão (1)
-
-Haszno Score: **65**/100
-
-- [Especialista em Revenue Operations](https://haszno.com/hu/allasok/kulso/394004) – Brazil · **65**
 
 ## FullStack (1)
 
@@ -375,12 +362,6 @@ Haszno Score: **73**/100
 
 - [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **73**
 
-## Jadlog Logística SA (1)
-
-Haszno Score: **73**/100
-
-- [Jovem Aprendiz Administrativo](https://haszno.com/hu/allasok/kulso/394035) – Brazil · **73**
-
 ## Kemin (1)
 
 Haszno Score: **68**/100
@@ -412,12 +393,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Brazil · **70**
-
-## LWSA (1)
-
-Haszno Score: **65**/100
-
-- [Melhor Envio \| Analista de Operações Sênior (Inteligência e Modelagem de Malha)](https://haszno.com/hu/allasok/kulso/394015) – Brazil · **65**
 
 ## Machine Learning Reply (1)
 
@@ -515,18 +490,6 @@ Haszno Score: **68**/100
 
 - [Gerente de Projetos de Automação \| Remoto](https://haszno.com/hu/allasok/kulso/398127) – Brazil · **68**
 
-## Radix (1)
-
-Haszno Score: **68**/100
-
-- [Profissional Desenvolvedor Fullstack Pleno](https://haszno.com/hu/allasok/kulso/394012) – Brazil · **68**
-
-## RecargaPay (1)
-
-Haszno Score: **65**/100
-
-- [Sr. SAP BASIS Analyst](https://haszno.com/hu/allasok/kulso/394010) – Brazil · **65**
-
 ## RWS Group (1)
 
 Haszno Score: **77**/100
@@ -545,12 +508,6 @@ Haszno Score: **65**/100
 
 - [Solution Delivery Consultant \| Remote – Brazil](https://haszno.com/hu/allasok/kulso/398147) – Brazil · **65**
 
-## SLG - Sales Leaders Group (1)
-
-Haszno Score: **68**/100
-
-- [Talent Sourcer \| Hunter \| Remoto](https://haszno.com/hu/allasok/kulso/394038) – Brazil · **68**
-
 ## Social Mentes (1)
 
 Haszno Score: **65**/100
@@ -568,12 +525,6 @@ Haszno Score: **75**/100
 Haszno Score: **67**/100
 
 - [ANALISTA REQUISITOS PL](https://haszno.com/hu/allasok/kulso/533837) – Brazil · **67**
-
-## Tarken (1)
-
-Haszno Score: **65**/100
-
-- [Gerente Financeiro](https://haszno.com/hu/allasok/kulso/393945) – Brazil · **65**
 
 ## Tec2cloud (1)
 

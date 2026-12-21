@@ -597,9 +597,9 @@ Haszno Score: **68**/100
 
 ## Waffel And Shake Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Kürtőskalács készítő](https://haszno.com/hu/allasok/kulso/450763) – Hungary · **65**
+- [Kürtőskalács készítő](https://haszno.com/hu/allasok/kulso/450763) – Hungary · **63**
 
 ## Welstory Hungary Korlátolt Felelősségű Társaság (1)
 

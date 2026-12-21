@@ -1,10 +1,35 @@
 # Czechia – Csehország
 
-6,977 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 33 new in 24 h
+6,979 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## SINOP SMP s.r.o. (8)
+
+Haszno Score: **79**/100
+
+- [OBSLUHA ROBOT. SVAŘOVÁNÍ - OBSLUHA TRULASER (m/ž)](https://haszno.com/hu/allasok/kulso/560038) – Homole · **78**
+- [BRUSIČ (m/ž)](https://haszno.com/hu/allasok/kulso/559979) – Homole · **78**
+- [BRUSIČ - TRYSKAČ (m/ž)](https://haszno.com/hu/allasok/kulso/559933) – Homole · **78**
+- [SVÁŘEČ WIG - TIG (m/ž)](https://haszno.com/hu/allasok/kulso/559926) – Homole · **78**
+- [SVÁŘEČ TIG SPECIALISTA (m/ž)](https://haszno.com/hu/allasok/kulso/559922) – Homole · **80**
+- [OBSLUHA OHRAŇOVACÍHO LISU - KUSOVÁ VÝROBA (m/ž)](https://haszno.com/hu/allasok/kulso/559912) – Homole · **80**
+- [OBSLUHA STROJŮ - LASER, DĚROVACÍ STROJ (m/ž)](https://haszno.com/hu/allasok/kulso/559908) – Homole · **80**
+- [KONTROLOR STROJÍRENSKÉ VÝROBY (m/ž)](https://haszno.com/hu/allasok/kulso/558535) – Homole · **78**
+
+## SIPRAL a.s. (1)
+
+Haszno Score: **74**/100
+
+- [Projektant/ka pro statiku](https://haszno.com/hu/allasok/kulso/587776) – Třebohostická 3165, Strašnice, Praha · **74**
+
+## Sir Morava s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Pracovník / pracovnice ve výrobě mléčných výrobků](https://haszno.com/hu/allasok/kulso/561655) – Těšany · **65**
 
 ## Sírius, příspěvková organizace (2)
 

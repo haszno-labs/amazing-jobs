@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-294 open jobs · 54 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+292 open jobs · 52 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -406,12 +406,6 @@ Haszno Score: **80**/100
 
 - [Mid-Market Account Executive Rest of Region](https://haszno.com/hu/allasok/kulso/518848) – Poland · remote · **80**
 
-## Nexi Group (1)
-
-Haszno Score: **68**/100
-
-- [Card Scheme Compliance Senior Specialist](https://haszno.com/hu/allasok/kulso/394040) – Poland · **68**
-
 ## OpenAI (1)
 
 Haszno Score: **80**/100
@@ -525,12 +519,6 @@ Haszno Score: **83**/100
 Haszno Score: **83**/100
 
 - [Manager, Start Up Leads](https://haszno.com/hu/allasok/kulso/512524) – Poland · remote · **83**
-
-## Productiv Team (1)
-
-Haszno Score: **68**/100
-
-- [Salesforce Business Analyst (Poland)](https://haszno.com/hu/allasok/kulso/393974) – Poland · **68**
 
 ## PubNub (4)
 

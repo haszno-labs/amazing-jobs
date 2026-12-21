@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,118 open jobs · 546 companies · Haszno Score 79/100 · 🆕 68 new in 24 h
+1,124 open jobs · 547 companies · Haszno Score 79/100 · 🆕 74 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (68)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (74)
 
 - [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Kempinski Hotels – Budapest · **69** · 🆕
 - [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Bio-Rad Laboratories, Inc. – Budapest · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Accounting Team Leader](https://haszno.com/hu/allasok/kulso/581803) – Fressnapf Deutschland – Budapest · **76** · 🆕
 - [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Fressnapf Deutschland – Budapest · **80** · 🆕
 - [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Foxpost Kft. – Budapest · **83** · 🆕
-- … 28 more, marked 🆕 in the company list (all parts)
+- … 34 more, marked 🆕 in the company list (all parts)
 
 ## ABBYY (20)
 
@@ -390,13 +390,15 @@ Haszno Score: **83**/100
 
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **83** · 🆕
 
-## Bkk Zrt. (3)
+## BKK (5)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
-- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **78** · 🆕
-- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Budapest · **74** · 🆕
-- [Portfólió koordinátor](https://haszno.com/hu/allasok/kulso/525346) – Budapest · **74**
+- [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/593757) – Budapest · **80** · 🆕
+- [Jegyellenőr, Metró Jegyellenőr](https://haszno.com/hu/allasok/kulso/593751) – Budapest · **82** · 🆕
+- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80** · 🆕
+- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Budapest · **76** · 🆕
+- [Portfólió koordinátor](https://haszno.com/hu/allasok/kulso/525346) – Budapest · **76**
 
 ## Bkm Budapesti Kozmuvek Nonprofit Zartkoruen Mukodo Reszvenytarsasag (3)
 
@@ -2369,10 +2371,11 @@ Haszno Score: **83**/100
 - [Folyamatmérnök - Budapest](https://haszno.com/hu/allasok/kulso/307948) – Budapest · **80**
 - [Élelmiszermérnök - Budapest](https://haszno.com/hu/allasok/kulso/218849) – Budapest · **80**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (3)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
-Haszno Score: **91**/100
+Haszno Score: **92**/100
 
+- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92** · 🆕
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/548155) – Budapest · **90**
 - [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **92**
@@ -3572,6 +3575,14 @@ Haszno Score: **79**/100
 
 - [Betanított vegytisztító/ mosodai dolgozó](https://haszno.com/hu/allasok/kulso/515954) – Budapest · **86**
 - [Munkaügyi szakértő / HR munkatárs – részmunkaidőben is](https://haszno.com/hu/allasok/kulso/58903) – Budapest · **72**
+
+## TopTalents (3)
+
+Haszno Score: **76**/100
+
+- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – Budapest · **74** · 🆕
+- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **76** · 🆕
+- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **78** · 🆕
 
 ## Trans Sped Container Logistic Kft. (1)
 

@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-46 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+45 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,11 +166,10 @@ Haszno Score: **80**/100
 
 - [PARTNER JELZÁLOGHITELEZÉSI SZAKÉRTŐ - KECSKEMÉT](https://haszno.com/hu/allasok/kulso/178423) – Kecskemét · **80**
 
-## Royal Traktor Zrt. (2)
+## Royal Traktor Zrt. (1)
 
 Haszno Score: **78**/100
 
-- [Precíziós gazdálkodási és robotkormányzási rendszerek értékesítőjét keressük – Kecskemét](https://haszno.com/hu/allasok/kulso/365090) – Kecskemét · **78**
 - [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **78**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)

@@ -2353,11 +2353,17 @@ Haszno Score: **74**/100
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **74**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **78**
 
-## PwC Slovakia (1)
+## PwC Slovakia (7)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80** · 🆕
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78** · 🆕
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **82**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **80**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **82**
+- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **82**
 
 ## QLF Slovakia s. r. o. (2)
 
@@ -2501,7 +2507,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **73** · 🆕
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **73**
 
 ## RALU, s.r.o. (1)
 
@@ -6730,18 +6736,3 @@ Haszno Score: **79**/100
 - [CNC sústružník / Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/567300) – Banskobystrický kraj · **80**
 - [Obchodný zástupca pre stredné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567259) – Banskobystrický kraj, Žilinský kraj · **80**
 - [Obchodný zástupca pre východné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567209) – Prešovský kraj, Košický kraj · **80**
-
-## TRINITY HOTELS, s.r.o. (4)
-
-Haszno Score: **80**/100
-
-- [Rozdávaj úsmevy s nami! Hľadáme animátora/animátorku do MiniMe, detského kútika v Hoteli SITNO \*\*\*\*](https://haszno.com/hu/allasok/kulso/584249) – Hotel Sitno, Vyhne · **82** · 🆕
-- [À la carte kuchár / kuchárka v hoteli Sitno\*\*\*\* vo Vyhniach](https://haszno.com/hu/allasok/kulso/584245) – Hotel Sitno, Vyhne · **82** · 🆕
-- [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **80**
-- [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – Vysoké Tatry-Starý Smokovec · **77**
-
-## TRIO LEKÁRNE družstvo (1)
-
-Haszno Score: **71**/100
-
-- [Farmaceutický laborant / laborantka – Lekáreň SALVE, Topoľčany](https://haszno.com/hu/allasok/kulso/545794) – Lekáreň SALVE, Pavla Országha Hviezdoslava, Topoľčany · **71**

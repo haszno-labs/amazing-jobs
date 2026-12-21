@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 233 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+350 open jobs · 233 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – wherewework Jobs – Vecsés · **80** · 🆕
 - [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Bardi Auto Zrt. – Budapest · **88** · 🆕
@@ -14,7 +14,7 @@
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Nemzeti Elelmiszerlanc Biztonsagi Hivatal – Budapest · **85** · 🆕
 - [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Schott Hungary Kft. – Lukacshaza · **85** · 🆕
 - [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház – Székesfehérvár · **78** · 🆕
-- [Senior HR generalista](https://haszno.com/hu/allasok/kulso/589213) – Bkk Zrt. – Hungary · **75** · 🆕
+- [Senior HR generalista](https://haszno.com/hu/allasok/kulso/589213) – BKK – Hungary · **75** · 🆕
 - [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Coloplast Hungary Kft. Tatabanya – Tatabánya · **78** · 🆕
 - [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Foxpost Kft. – Budapest · **83** · 🆕
 - [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. – Budapest · **83** · 🆕
@@ -28,7 +28,6 @@
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Nemzeti Elelmiszerlanc Biztonsagi Hivatal – Budapest · **83** · 🆕
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/575467) – Mind-Diák Iskolaszövetkezet – Budapest XII. kerület · **80** · 🆕
 - [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest Fovaros Kormanyhivatala – Budapest · **83** · 🆕
-- [SAP S/4HANA HR Mini Master (HRMM) System Architect](https://haszno.com/hu/allasok/kulso/585041) – Fusion Consulting – Hungary · remote · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -161,7 +160,7 @@ Haszno Score: **73**/100
 
 - [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **73**
 
-## Bkk Zrt. (1)
+## BKK (1)
 
 Haszno Score: **75**/100
 
@@ -490,7 +489,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **80**/100
 
-- [SAP S/4HANA HR Mini Master (HRMM) System Architect](https://haszno.com/hu/allasok/kulso/585041) – Hungary · remote · **80** · 🆕
+- [SAP S/4HANA HR Mini Master (HRMM) System Architect](https://haszno.com/hu/allasok/kulso/585041) – Hungary · remote · **80**
 
 ## Ganz Transzformator és Villamos Forgogepgyarto Zrt. (1)
 

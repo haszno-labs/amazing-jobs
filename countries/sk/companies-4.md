@@ -6,6 +6,21 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
 
+## TRINITY HOTELS, s.r.o. (4)
+
+Haszno Score: **80**/100
+
+- [Rozdávaj úsmevy s nami! Hľadáme animátora/animátorku do MiniMe, detského kútika v Hoteli SITNO \*\*\*\*](https://haszno.com/hu/allasok/kulso/584249) – Hotel Sitno, Vyhne · **82** · 🆕
+- [À la carte kuchár / kuchárka v hoteli Sitno\*\*\*\* vo Vyhniach](https://haszno.com/hu/allasok/kulso/584245) – Hotel Sitno, Vyhne · **82** · 🆕
+- [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **80**
+- [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – Vysoké Tatry-Starý Smokovec · **77**
+
+## TRIO LEKÁRNE družstvo (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceutický laborant / laborantka – Lekáreň SALVE, Topoľčany](https://haszno.com/hu/allasok/kulso/545794) – Lekáreň SALVE, Pavla Országha Hviezdoslava, Topoľčany · **71**
+
 ## Tristone Flowtech Slovakia s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -281,7 +296,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **69**/100
 
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **69** · 🆕
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **69**
 
 ## UNIQA Group Services (15)
 

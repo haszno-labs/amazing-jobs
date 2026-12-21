@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-165 open jobs · 33 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+165 open jobs · 32 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Welo Global – Austria · **80** · 🆕
 - [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – SALESIANER MIETTEX s. r. o. – Bratislavský kraj, Rakúsko · **74** · 🆕
 - [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – MYFLEXBOX Austria GmbH – Austria · **83** · 🆕
 
@@ -106,12 +107,6 @@ Haszno Score: **77**/100
 - [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/548972) – Rakousko · **77**
 - [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **77**
 - [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **77**
-
-## Global App Testing (1)
-
-Haszno Score: **70**/100
-
-- [QA Tester\: Hands-On Testing with Flexible Working Hours](https://haszno.com/hu/allasok/kulso/394002) – Austria · **70**
 
 ## HCMS s.r.o. (1)
 
@@ -327,10 +322,11 @@ Haszno Score: **75**/100
 - [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **74**
 - [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **59**/100
+Haszno Score: **70**/100
 
+- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **80** · 🆕
 - [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **59**
 
 ## Zscaler (1)

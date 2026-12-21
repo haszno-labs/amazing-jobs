@@ -1,11 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-1,968 open jobs · 781 companies · Haszno Score 74/100 · 🆕 88 new in 24 h
+1,974 open jobs · 781 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (88)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (90)
 
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – PwC Slovakia – Bratislava · **80** · 🆕
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
 - [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Unique People Košice – Bratislava · remote · **73** · 🆕
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Energotel,a.s. – Bratislava · **81** · 🆕
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Covestro – Bratislava · **74** · 🆕
@@ -44,9 +46,7 @@
 - [Rozpočtár/ka / Prípravár/ka stavieb](https://haszno.com/hu/allasok/kulso/580618) – KAMI PROFIT, s.r.o. – Bratislava · **82** · 🆕
 - [NAJŠPORT \| Hľadáme skúseného servisného technika bicyklov – staň sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/580617) – Kedzo, s. r. o. – NAJŠPORT, Bajkalská, Bratislava · **69** · 🆕
 - [Logopéd v Súkromnom centre poradenstva a prevencie - Bratislava](https://haszno.com/hu/allasok/kulso/580614) – DETSKÉ CENTRUM, s. r. o. – Bratislava · **71** · 🆕
-- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Kaufland Slovenská republika v.o.s. – Bratislava · **72** · 🆕
-- [Vedúci oddelenia (m/ž) - obchodný dom v Bratislave (Záhorská Bystrica)](https://haszno.com/hu/allasok/kulso/580596) – Kaufland Slovenská republika v.o.s. – Bratislava · **76** · 🆕
-- … 48 more, marked 🆕 in the company list (all parts)
+- … 50 more, marked 🆕 in the company list (all parts)
 
 ## 1 Click, s. r. o. (1)
 
@@ -4250,11 +4250,17 @@ Haszno Score: **74**/100
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **74**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **78**
 
-## PwC Slovakia (1)
+## PwC Slovakia (7)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80** · 🆕
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78** · 🆕
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **82**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **80**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **82**
+- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **82**
 
 ## Qualysoft Digital - Erika Brestenská - Fervora (1)
 

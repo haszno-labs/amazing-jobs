@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-17 open jobs · 15 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+15 open jobs · 13 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **75**
-
-## Bluelight Consulting (1)
-
-Haszno Score: **68**/100
-
-- [DevOps Engineer - Latin America, Remote](https://haszno.com/hu/allasok/kulso/393903) – Colombia · **68**
 
 ## BRM S.A.S (1)
 
@@ -84,12 +78,6 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **75**
-
-## Power Digital Marketing (1)
-
-Haszno Score: **70**/100
-
-- [Paid Advertising Strategist](https://haszno.com/hu/allasok/kulso/393899) – Colombia · **70**
 
 ## Siigo (1)
 

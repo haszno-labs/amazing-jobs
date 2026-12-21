@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-2,062 open jobs · 685 companies · Haszno Score 67/100 · 🆕 45 new in 24 h
+2,057 open jobs · 681 companies · Haszno Score 67/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -648,18 +648,6 @@ Haszno Score: **77**/100
 
 - [Security Consultant II - Italy/Remote](https://haszno.com/hu/allasok/kulso/573492) – Italy · **77** · 🆕
 
-## Algomarketing (1)
-
-Haszno Score: **68**/100
-
-- [Partner Marketing Coordinator - Mat leave cover](https://haszno.com/hu/allasok/kulso/393897) – Italy · **68**
-
-## AlgoSec (1)
-
-Haszno Score: **65**/100
-
-- [Customer Success Manager, Italy](https://haszno.com/hu/allasok/kulso/393944) – Italy · **65**
-
 ## Ali Spa - Filiale di Fano (2)
 
 Haszno Score: **66**/100
@@ -1009,12 +997,6 @@ Haszno Score: **83**/100
 
 - [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **84**
 - [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **82**
-
-## Dedalus (1)
-
-Haszno Score: **68**/100
-
-- [Cybersecurity Manager on Service](https://haszno.com/hu/allasok/kulso/394005) – Italy · **68**
 
 ## Deloitte (1)
 
@@ -3225,12 +3207,11 @@ Haszno Score: **57**/100
 
 - [ADDETTI/ADDETTE AL CONFEZIONAMENTO ALIMENTARE](https://haszno.com/hu/allasok/kulso/554215) – Caravaggio (BG) · **57**
 
-## Mindrift (2)
+## Mindrift (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/393858) – Italy · **70**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (2)
 
@@ -4810,12 +4791,6 @@ Haszno Score: **66**/100
 - [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542012) – Verona · **66**
 - [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542011) – Vicenza · **66**
 - [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542010) – Viterbo · **66**
-
-## SGS (1)
-
-Haszno Score: **70**/100
-
-- [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/393868) – Italy · **70**
 
 ## ShopFully (1)
 

@@ -1,6 +1,6 @@
 # Belgium
 
-130 open jobs · 23 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+129 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,12 +104,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **75**
-
-## Huble (1)
-
-Haszno Score: **65**/100
-
-- [Technical CRM Project Manager (French Speaking)](https://haszno.com/hu/allasok/kulso/393995) – Belgium · **65**
 
 ## Jan De Nul Group (1)
 

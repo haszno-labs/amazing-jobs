@@ -1,12 +1,13 @@
 # Komárom · Hungary – Magyarország
 
-19 open jobs · 10 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+20 open jobs · 11 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Menton Jobs Kft. – Komárom · **85** · 🆕
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Viatris – Komárom · **83** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -76,3 +77,9 @@ Haszno Score: **80**/100
 Haszno Score: **88**/100
 
 - [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
+
+## Viatris (1)
+
+Haszno Score: **83**/100
+
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **83** · 🆕

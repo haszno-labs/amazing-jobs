@@ -1,6 +1,6 @@
 # China – Kína
 
-15 open jobs · 13 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+14 open jobs · 13 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,13 +69,12 @@ Haszno Score: **65**/100
 
 - [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65**
 
-## Welo Global (3)
+## Welo Global (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
 - [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **81**
 - [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **81**
-- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/393872) – China · **73**
 
 ## Z1 Tech (1)
 

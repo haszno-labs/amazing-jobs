@@ -1,14 +1,16 @@
 # Other – Egyéb · Hungary – Magyarország
 
-72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+74 open jobs · 51 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Grafton Recruitment – Budapest · **76** · 🆕
 - [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – ABB – Kecskemét · **82** · 🆕
-- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Bkk Zrt. – Budapest · **78** · 🆕
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Decathlon – Pécs · **80** · 🆕
+- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Budapest · **92** · 🆕
+- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – BKK – Budapest · **80** · 🆕
 - [Obchodník/obchodníčka pre Maďarsko \| Rozvíjajte s nami trh od A po Z](https://haszno.com/hu/allasok/kulso/578309) – BABY DIREKT s.r.o. – Maďarsko · **80** · 🆕
 - [Obchodník/obchodníčka pre Maďarsko \| Rozvíjajte s nami trh od A po Z](https://haszno.com/hu/allasok/kulso/575454) – BABY DIREKT s.r.o. – Maďarsko · **80** · 🆕
 
@@ -58,11 +60,11 @@ Haszno Score: **83**/100
 
 - [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **83**
 
-## Bkk Zrt. (1)
+## BKK (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **78** · 🆕
+- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80** · 🆕
 
 ## BlackBelt (2)
 
@@ -88,6 +90,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **68**
+
+## Decathlon (1)
+
+Haszno Score: **80**/100
+
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80** · 🆕
 
 ## Deutsche Telekom (1)
 
@@ -191,10 +199,11 @@ Haszno Score: **57**/100
 
 - [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **57**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
 Haszno Score: **92**/100
 
+- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92** · 🆕
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 
 ## Mckinsey Magyarországi (1)

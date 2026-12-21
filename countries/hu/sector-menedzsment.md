@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-419 open jobs · 276 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+422 open jobs · 278 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/589034) – Városgazda XVIII. kerület Nonprofit Zrt. – Budapest · **78** · 🆕
 - [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Kek Madar Alapítvány – Szekszárd · **78** · 🆕
@@ -29,8 +29,11 @@
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **81** · 🆕
 - [Manager – Controllership, Manufacturing](https://haszno.com/hu/allasok/kulso/571983) – Ipackchem Kft. – Hungary · **77** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – BlackBelt Technology – Debrecen · **78** · 🆕
+- [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/593757) – BKK – Budapest · **80** · 🆕
+- [Telepi koordinátor - Takácsi](https://haszno.com/hu/allasok/kulso/593750) – Hunland Group Holding Kft. – Bugyi · **81** · 🆕
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Viatris – Komárom · **83** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/585797) – BT Group – Budapest · **82** · 🆕
-- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Bkk Zrt. – Budapest · **74** · 🆕
+- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – BKK – Budapest · **76** · 🆕
 - [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82** · 🆕
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Veeva Systems – Hungary · remote · **81** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
@@ -175,12 +178,13 @@ Haszno Score: **70**/100
 
 - [Asset manager](https://haszno.com/hu/allasok/kulso/241719) – Hungary · **70**
 
-## Bkk Zrt. (2)
+## BKK (3)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Budapest · **74** · 🆕
-- [Portfólió koordinátor](https://haszno.com/hu/allasok/kulso/525346) – Budapest · **74**
+- [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/593757) – Budapest · **80** · 🆕
+- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Budapest · **76** · 🆕
+- [Portfólió koordinátor](https://haszno.com/hu/allasok/kulso/525346) – Budapest · **76**
 
 ## BlackBelt (1)
 
@@ -770,6 +774,12 @@ Haszno Score: **76**/100
 Haszno Score: **85**/100
 
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/507601) – Budapest · **85**
+
+## Hunland Group Holding Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Telepi koordinátor - Takácsi](https://haszno.com/hu/allasok/kulso/593750) – Bugyi · **81** · 🆕
 
 ## Indie Technologies Switzerland AG (1)
 
@@ -1490,9 +1500,9 @@ Haszno Score: **79**/100
 
 ## Sarreti Mezogazdasagi Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Növénytermesztési vezető](https://haszno.com/hu/allasok/kulso/332690) – Hungary · **65**
+- [Növénytermesztési vezető](https://haszno.com/hu/allasok/kulso/332690) – Hungary · **62**
 
 ## Saubermacher Kristaly Kft. (1)
 
@@ -1761,6 +1771,12 @@ Haszno Score: **79**/100
 Haszno Score: **95**/100
 
 - [Product Stewardship Specialist](https://haszno.com/hu/allasok/kulso/583614) – Oroszlány · **95**
+
+## Viatris (1)
+
+Haszno Score: **83**/100
+
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **83** · 🆕
 
 ## Voxov Logistics Kft. (1)
 

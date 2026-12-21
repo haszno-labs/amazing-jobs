@@ -1,11 +1,12 @@
 # Japan – Japán
 
-31 open jobs · 17 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+32 open jobs · 18 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Cohere – Tokyo, Japan · remote · **76** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Welo Global – Japan · **80** · 🆕
 - [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – SAP – Japan · **75** · 🆕
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Akamai Technologies – Japan · **77** · 🆕
@@ -47,6 +48,12 @@ Haszno Score: **74**/100
 
 - [Embedded Linux Consultant - Japan](https://haszno.com/hu/allasok/kulso/422953) – Japan · remote · **74**
 - [Embedded Devices Software Solution Sales Director (Japan)](https://haszno.com/hu/allasok/kulso/422939) – Japan · remote · **74**
+
+## Cohere (1)
+
+Haszno Score: **76**/100
+
+- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **76** · 🆕
 
 ## Filigran (1)
 

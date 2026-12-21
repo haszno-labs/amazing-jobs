@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-8,450 open jobs · 2,992 companies · Haszno Score 74/100 · 🆕 339 new in 24 h
+8,456 open jobs · 2,992 companies · Haszno Score 74/100 · 🆕 338 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,925)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,918)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 1,968 | 88 |
+| [Bratislava](sk/city-bratislava.md) | 1,974 | 90 |
 | [Košice](sk/city-kosice.md) | 411 | 13 |
 | [Nitra](sk/city-nitra.md) | 300 | 14 |
 | [Trnava](sk/city-trnava.md) | 229 | 10 |
@@ -97,8 +97,8 @@
 | [Voderady](sk/city-voderady.md) | 16 |  |
 | [Kežmarok](sk/city-kezmarok.md) | 15 |  |
 | [Lamač](sk/city-lamac.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,406 | 62 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 322 | 14 |
+| [Other places – Többi település](sk/city-other.md) | 1,406 | 61 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 322 | 12 |
 
 ## By sector – Szakterület szerint
 
@@ -106,29 +106,31 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 281 | 12 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 3,752 | 143 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 849 | 38 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 853 | 39 |
 | [Marketing](sk/sector-marketing.md) | 672 | 31 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 594 | 24 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 435 | 15 |
-| [IT](sk/sector-it.md) | 423 | 30 |
+| [IT](sk/sector-it.md) | 423 | 29 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 395 | 11 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 386 | 8 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 234 | 10 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 236 | 10 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 191 | 7 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 116 | 5 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 97 | 3 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 97 | 3 |
 | [AI – MI](sk/sector-ai.md) | 50 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 38 | 2 |
-| [Translation – Fordítás](sk/sector-forditas.md) | 35 | 7 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 35 | 6 |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 25 | 1 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 24 |  |
 | [Legal – Jog](sk/sector-jog.md) | 17 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 5 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (339)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (338)
 
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – PwC Slovakia – Bratislava · **80** · 🆕
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
 - [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Deutsche Telekom IT Solutions Slovakia – Slovakia · remote · **80** · 🆕
 - [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Unique People Košice – Bratislava · remote · **73** · 🆕
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **75** · 🆕
@@ -167,6 +169,4 @@
 - [Hľadáme kuchára](https://haszno.com/hu/allasok/kulso/587089) – PAUTINO s.r.o. – Gazdovská Stodola OC MAX Prešov, Vihorlatská, Sekčov, Prešov · **77** · 🆕
 - [Senior Manažér/ka pre spoluprácu so zmluvnými servismi](https://haszno.com/hu/allasok/kulso/587088) – Slovexperta, s.r.o. – Banskobystrický kraj, Nitriansky kraj · **82** · 🆕
 - [TPM Koordinátor / koordinátorka](https://haszno.com/hu/allasok/kulso/587087) – New Originals (SK) s.r.o. – Kremnička, Banská Bystrica · **84** · 🆕
-- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – ING Hubs Slovakia – Plynárenská, Bratislava · **78** · 🆕
-- [Vodič, Vodička Vysokozdvižného vozíka](https://haszno.com/hu/allasok/kulso/587085) – STIGA Slovakia, s.r.o. – Priemyselná 1, Poprad-Matejovce · **77** · 🆕
-- … 299 more, marked 🆕 in [the company list](sk/companies.md)
+- … 298 more, marked 🆕 in [the company list](sk/companies.md)

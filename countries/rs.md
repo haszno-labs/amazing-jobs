@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-2,045 open jobs · 1,238 companies · Haszno Score 59/100 · 🆕 11 new in 24 h
+2,046 open jobs · 1,238 companies · Haszno Score 59/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Mindrift – Serbia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Mindrift – Serbia · **77** · 🆕
 - [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – EverAI – Serbia · remote · **82** · 🆕
 - [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – CloudLinux – Serbia · **75** · 🆕
@@ -4461,10 +4462,11 @@ Haszno Score: **61**/100
 - [Krojač](https://haszno.com/hu/allasok/kulso/552637) – Beograd · **60**
 - [Šivač](https://haszno.com/hu/allasok/kulso/547408) – Beograd · **62**
 
-## Mindrift (1)
+## Mindrift (2)
 
 Haszno Score: **77**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **77** · 🆕
 
 ## Minox d.o.o. (1)

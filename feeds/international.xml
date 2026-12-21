@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T19:11:40.330Z</updated>
+  <updated>2026-12-21T20:11:37.648Z</updated>
+  <entry>
+    <title>Domain Researcher, Finance (M&amp;A) – micro1</title>
+    <id>https://haszno.com/hu/allasok/kulso/593026</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593026"/>
+    <published>2026-12-21T16:20:19.000Z</published>
+    <updated>2026-12-21T16:20:19.000Z</updated>
+    <summary>Remote (worldwide) · remote · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Study Start Up Lead – AbbVie</title>
     <id>https://haszno.com/hu/allasok/kulso/590493</id>
@@ -21,6 +29,14 @@
     <published>2026-12-21T12:58:59.000Z</published>
     <updated>2026-12-21T12:58:59.000Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>System Analyst Middle+ / Senior – Banco Plata, S.A., Institución de Banca Múltiple</title>
+    <id>https://haszno.com/hu/allasok/kulso/593709</id>
+    <link href="https://haszno.com/hu/allasok/kulso/593709"/>
+    <published>2026-12-21T12:47:05.000Z</published>
+    <updated>2026-12-21T12:47:05.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
   </entry>
   <entry>
     <title>Senior Revenue Ops – Alan</title>
@@ -389,21 +405,5 @@
     <published>2026-12-20T20:54:24.000Z</published>
     <updated>2026-12-21T07:50:30.873Z</updated>
     <summary>remote · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Roaming Engineer – WIRE IT</title>
-    <id>https://haszno.com/hu/allasok/kulso/567846</id>
-    <link href="https://haszno.com/hu/allasok/kulso/567846"/>
-    <published>2026-12-20T20:09:47.000Z</published>
-    <updated>2026-12-20T20:09:47.000Z</updated>
-    <summary>remote · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Manager, Start Up Leads – Precision Medicine Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/567847</id>
-    <link href="https://haszno.com/hu/allasok/kulso/567847"/>
-    <published>2026-12-20T19:59:15.000Z</published>
-    <updated>2026-12-20T19:59:15.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
   </entry>
 </feed>

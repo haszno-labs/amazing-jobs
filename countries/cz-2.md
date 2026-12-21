@@ -1,10 +1,25 @@
 # Czechia – Csehország
 
-6,977 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 33 new in 24 h
+6,979 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Jednota, obchodní družstvo Tábor (4)
+
+Haszno Score: **67**/100
+
+- [Prodavač/ka, pokladní](https://haszno.com/hu/allasok/kulso/563706) – Borotín · **65**
+- [Prodavač/ka, pokladní](https://haszno.com/hu/allasok/kulso/563703) – Bechyně · **67**
+- [Prodavač/ka, pokladní](https://haszno.com/hu/allasok/kulso/561003) – Chýnov · **68**
+- [Prodavačk/ka, pokladní](https://haszno.com/hu/allasok/kulso/559426) – Sezimovo Ústí · **68**
+
+## Jednota, spotřební družstvo Hlinsko (1)
+
+Haszno Score: **60**/100
+
+- [Skladník velkoobchodu potravin](https://haszno.com/hu/allasok/kulso/562295) – Hlinsko · **60**
 
 ## JEDNOTA, spotřební družstvo Nová Paka (10)
 
@@ -4684,10 +4699,11 @@ Haszno Score: **68**/100
 - [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **63**
 - [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **72**
 
-## Mindrift (1)
+## Mindrift (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/402330) – Czechia · **70**
 
 ## Mindwell (1)
@@ -10327,28 +10343,3 @@ Haszno Score: **67**/100
 - [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561512) – Brno-venkov · **65**
 - [Pracovník v oboru elektroniky (m/ž)](https://haszno.com/hu/allasok/kulso/561511) – Brno-venkov · **65**
 - [Technik žáruvzdorných materiálů (m/ž)](https://haszno.com/hu/allasok/kulso/561510) – Brno-venkov · **71**
-
-## SINOP SMP s.r.o. (8)
-
-Haszno Score: **79**/100
-
-- [OBSLUHA ROBOT. SVAŘOVÁNÍ - OBSLUHA TRULASER (m/ž)](https://haszno.com/hu/allasok/kulso/560038) – Homole · **78**
-- [BRUSIČ (m/ž)](https://haszno.com/hu/allasok/kulso/559979) – Homole · **78**
-- [BRUSIČ - TRYSKAČ (m/ž)](https://haszno.com/hu/allasok/kulso/559933) – Homole · **78**
-- [SVÁŘEČ WIG - TIG (m/ž)](https://haszno.com/hu/allasok/kulso/559926) – Homole · **78**
-- [SVÁŘEČ TIG SPECIALISTA (m/ž)](https://haszno.com/hu/allasok/kulso/559922) – Homole · **80**
-- [OBSLUHA OHRAŇOVACÍHO LISU - KUSOVÁ VÝROBA (m/ž)](https://haszno.com/hu/allasok/kulso/559912) – Homole · **80**
-- [OBSLUHA STROJŮ - LASER, DĚROVACÍ STROJ (m/ž)](https://haszno.com/hu/allasok/kulso/559908) – Homole · **80**
-- [KONTROLOR STROJÍRENSKÉ VÝROBY (m/ž)](https://haszno.com/hu/allasok/kulso/558535) – Homole · **78**
-
-## SIPRAL a.s. (1)
-
-Haszno Score: **74**/100
-
-- [Projektant/ka pro statiku](https://haszno.com/hu/allasok/kulso/587776) – Třebohostická 3165, Strašnice, Praha · **74**
-
-## Sir Morava s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Pracovník / pracovnice ve výrobě mléčných výrobků](https://haszno.com/hu/allasok/kulso/561655) – Těšany · **65**

@@ -1,12 +1,14 @@
 # India
 
-98 open jobs · 78 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+93 open jobs · 73 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – GitLab – Bengaluru, Karnataka, India · remote · **81** · 🆕
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Cornerstone OnDemand – Hyderabad, Telangana, India · **71** · 🆕
+- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – Miratech – India · **77** · 🆕
 - [Territory Sales Officer - PRO](https://haszno.com/hu/allasok/kulso/582819) – Unilever – India · **77** · 🆕
 - [Sr. Ecommerce Accounting Expert](https://haszno.com/hu/allasok/kulso/582850) – Webgility – India · **70** · 🆕
 - [Key Account Executive](https://haszno.com/hu/allasok/kulso/582851) – Unilever – India · **77** · 🆕
@@ -66,18 +68,6 @@ Haszno Score: **69**/100
 
 - [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/582132) – Bengaluru, Karnataka, India · **69**
 
-## BluePi (1)
-
-Haszno Score: **65**/100
-
-- [Cloud Architect](https://haszno.com/hu/allasok/kulso/393880) – India · **65**
-
-## Brainwonders (1)
-
-Haszno Score: **65**/100
-
-- [Telecaller (School Admissions)](https://haszno.com/hu/allasok/kulso/393909) – India · **65**
-
 ## Bristol Myers Squibb (1)
 
 Haszno Score: **77**/100
@@ -125,12 +115,6 @@ Haszno Score: **75**/100
 Haszno Score: **63**/100
 
 - [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **63**
-
-## Converge Technology Solutions (1)
-
-Haszno Score: **68**/100
-
-- [Senior Claude AI Enablement and Architecture Consultant](https://haszno.com/hu/allasok/kulso/393878) – India · **68**
 
 ## Cornerstone OnDemand (1)
 
@@ -213,6 +197,12 @@ Haszno Score: **70**/100
 
 - [Pipeline TD](https://haszno.com/hu/allasok/kulso/573432) – India · **70** · 🆕
 
+## GitLab (1)
+
+Haszno Score: **81**/100
+
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **81** · 🆕
+
 ## Give (1)
 
 Haszno Score: **70**/100
@@ -281,10 +271,11 @@ Haszno Score: **74**/100
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **77** · 🆕
 - [Senior Change Manager](https://haszno.com/hu/allasok/kulso/398027) – India · **70**
 
-## Miratech (2)
+## Miratech (3)
 
 Haszno Score: **77**/100
 
+- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **77** · 🆕
 - [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/573387) – India · **77** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – India · **77** · 🆕
 
@@ -435,12 +426,6 @@ Haszno Score: **75**/100
 
 - [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **75**
 
-## TELUS Digital (1)
-
-Haszno Score: **71**/100
-
-- [Online Live Photo Collection Study](https://haszno.com/hu/allasok/kulso/394022) – India · **71**
-
 ## TransPerfect (1)
 
 Haszno Score: **80**/100
@@ -508,16 +493,3 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Operations Manager,Cross Regional](https://haszno.com/hu/allasok/kulso/533991) – India · **70**
-
-## Xfactor Talent (2)
-
-Haszno Score: **68**/100
-
-- [US Accountant](https://haszno.com/hu/allasok/kulso/393912) – India · **68**
-- [FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/393894) – India · **68**
-
-## XTGLOBAL INFOTECH LIMITED (1)
-
-Haszno Score: **73**/100
-
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/393977) – India · **73**

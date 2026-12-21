@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-142 open jobs · 43 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+141 open jobs · 42 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Mozilla – Netherlands · **77** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Grafana Labs – Netherlands · remote · **78** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Grafana Labs – Netherlands · **77** · 🆕
 - [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Akamai Technologies – Netherlands · **77** · 🆕
@@ -130,15 +131,14 @@ Haszno Score: **69**/100
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **69**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **69**
 
-## GitLab (6)
+## GitLab (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **83**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **81**
-- [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/394023) – Netherlands · **73**
 - [Senior Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/337744) – Netherlands · remote · **78**
 
 ## Grafana Labs (3)
@@ -228,10 +228,11 @@ Haszno Score: **70**/100
 
 - [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **70**
 
-## Mozilla (2)
+## Mozilla (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **77** · 🆕
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **77**
 
@@ -342,12 +343,6 @@ Haszno Score: **77**/100
 - [Remeselné práce \| Holandsko \| živnosť od 30€ do 35 € na hodinu \| samostatné izby \| nástup počas celého roka](https://haszno.com/hu/allasok/kulso/547658) – Holandsko · **77**
 - [Práca v skladoch, produkcii \| Holandsko \| mzda od 16.51€ brutto do 26.21€ \| možnosť samostatnej izby \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547506) – Holandsko · **77**
 - [Práca v dovolenkových rezortoch \| Holandsko \| od 2 774 € brutto, mesačne \| samostatná izba \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547496) – Holandsko · **77**
-
-## Webbing (1)
-
-Haszno Score: **68**/100
-
-- [Workflow &amp; Provisioning Lead](https://haszno.com/hu/allasok/kulso/393886) – Netherlands · **68**
 
 ## Welo Global (3)
 

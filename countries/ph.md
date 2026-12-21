@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-82 open jobs · 51 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+77 open jobs · 45 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,12 +18,6 @@
 Haszno Score: **81**/100
 
 - [Sales Representative (Philippines)](https://haszno.com/hu/allasok/kulso/533930) – Philippines · **81**
-
-## BH Properties (1)
-
-Haszno Score: **65**/100
-
-- [Financial Analyst](https://haszno.com/hu/allasok/kulso/393976) – Philippines · **65**
 
 ## Binance (3)
 
@@ -128,12 +122,6 @@ Haszno Score: **70**/100
 
 - [Sr. "Rock Star" Web Developer For U.S. Digital Marketing Agency](https://haszno.com/hu/allasok/kulso/447928) – Philippines · **70**
 
-## Green Ocean Property Management (1)
-
-Haszno Score: **65**/100
-
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/393907) – Philippines · **65**
-
 ## Inizio Medical (2)
 
 Haszno Score: **71**/100
@@ -217,12 +205,6 @@ Haszno Score: **80**/100
 
 - [Deal Operations Support](https://haszno.com/hu/allasok/kulso/476771) – Philippines · remote · **80**
 
-## Pacvue (1)
-
-Haszno Score: **68**/100
-
-- [IT Engineer, Atlassian Administrator](https://haszno.com/hu/allasok/kulso/393947) – Philippines · **68**
-
 ## Palmetto Clean Technology (3)
 
 Haszno Score: **71**/100
@@ -249,12 +231,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **70** · 🆕
-
-## Remote Employee PH (1)
-
-Haszno Score: **65**/100
-
-- [Medical Biller](https://haszno.com/hu/allasok/kulso/394009) – Philippines · **65**
 
 ## RFA (4)
 
@@ -291,10 +267,11 @@ Haszno Score: **68**/100
 
 - [Audit Associate](https://haszno.com/hu/allasok/kulso/398182) – Philippines · **68**
 
-## St Trinity Property Group (1)
+## St Trinity Property Group (2)
 
 Haszno Score: **76**/100
 
+- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **76**
 - [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **76**
 
 ## STAFFVIRTUAL (2)
@@ -337,15 +314,3 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Work-From-Home Administrative Assistant - Sky Accountants (Ballarat Office)](https://haszno.com/hu/allasok/kulso/402319) – Philippines · **65**
-
-## World Animal Protection (1)
-
-Haszno Score: **68**/100
-
-- [Project Manager (Investing in Others)](https://haszno.com/hu/allasok/kulso/393982) – Philippines · **68**
-
-## Yokly (1)
-
-Haszno Score: **65**/100
-
-- [Account Lead](https://haszno.com/hu/allasok/kulso/393978) – Philippines · **65**

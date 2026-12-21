@@ -1,17 +1,19 @@
 # Thailand – Thaiföld
 
-9 open jobs · 8 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+10 open jobs · 8 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Cartrack – Thailand · **73** · 🆕
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Cartrack – Thailand · **73** · 🆕
 
-## Cartrack (1)
+## Cartrack (2)
 
 Haszno Score: **73**/100
 
+- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **73** · 🆕
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **73** · 🆕
 
 ## Cloudbeds (1)

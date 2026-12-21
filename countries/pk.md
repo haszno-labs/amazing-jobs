@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-7 open jobs · 6 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+5 open jobs · 4 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **75**/100
 
 - [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **75**
-
-## INTECH Process Automation (1)
-
-Haszno Score: **65**/100
-
-- [Data Science Operations / ML Ops Engineer](https://haszno.com/hu/allasok/kulso/393866) – Pakistan · **65**
 
 ## JWC Distribution Inc. (1)
 
@@ -38,9 +32,3 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Bilingual Project Contributor (Sindhi / English)](https://haszno.com/hu/allasok/kulso/551646) – Pakistan · **75**
-
-## Smart Working (1)
-
-Haszno Score: **65**/100
-
-- [Sr. ML Engineer (Remote, Full-Time) \[HR231\] (PK)](https://haszno.com/hu/allasok/kulso/393861) – Pakistan · **65**

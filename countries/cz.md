@@ -1,16 +1,18 @@
 # Czechia – Csehország
 
-6,977 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 33 new in 24 h
+6,979 open jobs · 4,081 companies · Haszno Score 68/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Esko – Prague, Czech Republic · remote · **78** · 🆕
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Oddin.gg – Czechia · remote · **72** · 🆕
 - [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – ACOMWARE s.r.o. – Praha · **80** · 🆕
 - [Senior IT Administrátor / Budoucí pravá ruka vedoucího IT (M/Ž)](https://haszno.com/hu/allasok/kulso/583638) – Elektroline a.s. – Praha · **82** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Mindrift – Czechia · **77** · 🆕
 - [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – ACOMWARE s.r.o. – Praha · **80** · 🆕
 - [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – EverAI – Czechia · remote · **82** · 🆕
 - [SRE Engineer (DevOps)](https://haszno.com/hu/allasok/kulso/577481) – Datamole – Praha · **72** · 🆕
@@ -4013,12 +4015,6 @@ Haszno Score: **68**/100
 - [Pomocný pracovník na střevárně ( m/ž )](https://haszno.com/hu/allasok/kulso/564432) – Kostelec · **68**
 - [Pomocný pracovník v živočišné výrobě](https://haszno.com/hu/allasok/kulso/564237) – Horní Suchá · **68**
 
-## Cimpress/Vista (1)
-
-Haszno Score: **68**/100
-
-- [Lead Software Engineer- Czechia Remote (Prague, Prague 5, CZ, 150 000)](https://haszno.com/hu/allasok/kulso/393970) – Czechia · **68**
-
 ## Cindy Salon s.r.o. (1)
 
 Haszno Score: **67**/100
@@ -6852,6 +6848,13 @@ Haszno Score: **67**/100
 Haszno Score: **62**/100
 
 - [Pekař/ka](https://haszno.com/hu/allasok/kulso/561161) – Praha · **62**
+
+## Esko (2)
+
+Haszno Score: **78**/100
+
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **78** · 🆕
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **78**
 
 ## ESM INVEST s.r.o. (1)
 
@@ -10772,18 +10775,3 @@ Haszno Score: **77**/100
 - [Junior marketingový specialista Google Ads, Meta Ads, Bing Ads (m/ž)](https://haszno.com/hu/allasok/kulso/562269) – Louny · **77**
 - [Junior social media a UGC tvůrce se zkušenostmi s grafikou (m/ž)](https://haszno.com/hu/allasok/kulso/562268) – Louny · **77**
 - [Junior AI developer Claude, Gemini, ChatGPT (m/ž)](https://haszno.com/hu/allasok/kulso/562239) – Louny · **77**
-
-## Jednota, obchodní družstvo Tábor (4)
-
-Haszno Score: **67**/100
-
-- [Prodavač/ka, pokladní](https://haszno.com/hu/allasok/kulso/563706) – Borotín · **65**
-- [Prodavač/ka, pokladní](https://haszno.com/hu/allasok/kulso/563703) – Bechyně · **67**
-- [Prodavač/ka, pokladní](https://haszno.com/hu/allasok/kulso/561003) – Chýnov · **68**
-- [Prodavačk/ka, pokladní](https://haszno.com/hu/allasok/kulso/559426) – Sezimovo Ústí · **68**
-
-## Jednota, spotřební družstvo Hlinsko (1)
-
-Haszno Score: **60**/100
-
-- [Skladník velkoobchodu potravin](https://haszno.com/hu/allasok/kulso/562295) – Hlinsko · **60**

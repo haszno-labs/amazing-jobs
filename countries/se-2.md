@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-5,418 open jobs · 1,585 companies · Haszno Score 77/100 · 🆕 3,401 new in 24 h
+5,418 open jobs · 1,585 companies · Haszno Score 77/100 · 🆕 3,394 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -918,8 +918,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Glad tjej söker flera personliga assistenter! Dag/kväll-helg](https://haszno.com/hu/allasok/kulso/552229) – Katrineholm · **80** · 🆕
-- [Glad tjej söker flera personliga assistenter- vaken natt](https://haszno.com/hu/allasok/kulso/552228) – Katrineholm · **80** · 🆕
+- [Glad tjej söker flera personliga assistenter! Dag/kväll-helg](https://haszno.com/hu/allasok/kulso/552229) – Katrineholm · **80**
+- [Glad tjej söker flera personliga assistenter- vaken natt](https://haszno.com/hu/allasok/kulso/552228) – Katrineholm · **80**
 - [Kvinnligt Personlig assistent som älskar att resa sökes.](https://haszno.com/hu/allasok/kulso/541190) – Sundbyberg · **80**
 
 ## Omtanken Assistans i Norden AB (1)
@@ -4245,9 +4245,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Beräkningsingenjör](https://haszno.com/hu/allasok/kulso/552227) – Trollhättan · **80** · 🆕
-- [Senior PLC Programmerare](https://haszno.com/hu/allasok/kulso/552226) – Trollhättan · **80** · 🆕
-- [Erfaren Elkraftskonstruktör](https://haszno.com/hu/allasok/kulso/552225) – Trollhättan · **80** · 🆕
+- [Beräkningsingenjör](https://haszno.com/hu/allasok/kulso/552227) – Trollhättan · **80**
+- [Senior PLC Programmerare](https://haszno.com/hu/allasok/kulso/552226) – Trollhättan · **80**
+- [Erfaren Elkraftskonstruktör](https://haszno.com/hu/allasok/kulso/552225) – Trollhättan · **80**
 
 ## Svenska Trygghetslösningar AB (1)
 

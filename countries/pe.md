@@ -1,6 +1,6 @@
 # Peru
 
-7 open jobs · 5 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,9 +33,8 @@ Haszno Score: **76**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **76** · 🆕
 
-## Universidad Continental (2)
+## Universidad Continental (1)
 
 Haszno Score: **68**/100
 
 - [Asistente Administrativo del Centro de Atención y Soluciones - Universidad Conti](https://haszno.com/hu/allasok/kulso/398156) – Peru · **68**
-- [Director de Programas II Contabilidad (Modalidad Distancia)](https://haszno.com/hu/allasok/kulso/394018) – Peru · **68**

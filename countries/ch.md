@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-96 open jobs · 21 companies · Haszno Score 75/100
+95 open jobs · 20 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,12 +149,6 @@ Haszno Score: **86**/100
 Haszno Score: **69**/100
 
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **69**
-
-## Tangem AG (1)
-
-Haszno Score: **73**/100
-
-- [Middle-Senior Accountant](https://haszno.com/hu/allasok/kulso/393895) – Switzerland · **73**
 
 ## Tenable (1)
 

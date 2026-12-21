@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,084 open jobs · 154 companies · Haszno Score 75/100 · 🆕 23 new in 24 h
+1,082 open jobs · 153 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Development Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/580609) – NOKIAN TYRES EUROPE OPERATIONS S.R.L. – Oradea · **71** · 🆕
 - [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – EverAI – Romania · remote · **82** · 🆕
@@ -23,12 +23,6 @@
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/562493) – Schaeffler – Brașov · **80** · 🆕
 - [Internship - Logistics - Materials](https://haszno.com/hu/allasok/kulso/562494) – Plexus – Oradea · **76** · 🆕
 - [CDSClear Lead Java Engineer](https://haszno.com/hu/allasok/kulso/562495) – LSEG – București · **76** · 🆕
-- [CDSClear Senior Java Engineer](https://haszno.com/hu/allasok/kulso/562496) – LSEG – București · **76** · 🆕
-- [Senior-Risk-Developer](https://haszno.com/hu/allasok/kulso/562497) – LSEG – București · **74** · 🆕
-- [Senior-Quant-Risk-Developer](https://haszno.com/hu/allasok/kulso/552414) – LSEG – București · **74** · 🆕
-- [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/552415) – LSEG – București · **76** · 🆕
-- [Learning Coordinator with French](https://haszno.com/hu/allasok/kulso/552416) – Alstom – Cluj-Napoca · **74** · 🆕
-- [HR Admin Senior Analyst with German](https://haszno.com/hu/allasok/kulso/552417) – Alstom – Cluj-Napoca · **74** · 🆕
 
 ## Accenture (1)
 
@@ -116,8 +110,8 @@ Haszno Score: **74**/100
 - [Plants &amp; Tools Technician / Genirail Driver](https://haszno.com/hu/allasok/kulso/565436) – Brașov · **76**
 - [Buyer VIE with French and English (m/f) 1 1](https://haszno.com/hu/allasok/kulso/565431) – Cluj-Napoca · **74**
 - [Product Introduction Data Management Key-user](https://haszno.com/hu/allasok/kulso/565430) – București · **74**
-- [HR Admin Senior Analyst with German](https://haszno.com/hu/allasok/kulso/552417) – Cluj-Napoca · **74** · 🆕
-- [Learning Coordinator with French](https://haszno.com/hu/allasok/kulso/552416) – Cluj-Napoca · **74** · 🆕
+- [HR Admin Senior Analyst with German](https://haszno.com/hu/allasok/kulso/552417) – Cluj-Napoca · **74**
+- [Learning Coordinator with French](https://haszno.com/hu/allasok/kulso/552416) – Cluj-Napoca · **74**
 - [Project Work Package Controlling](https://haszno.com/hu/allasok/kulso/547266) – Cluj-Napoca · **74**
 - [Procure to Pay Senior Associate](https://haszno.com/hu/allasok/kulso/547264) – Cluj-Napoca · **74**
 - [Procure to Pay Senior Analyst - Payments](https://haszno.com/hu/allasok/kulso/547080) – Cluj-Napoca · **74**
@@ -885,12 +879,6 @@ Haszno Score: **79**/100
 
 - [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **79**
 
-## Inetum (1)
-
-Haszno Score: **70**/100
-
-- [Senior IT Business Analyst \| Pharma / Life Sciences](https://haszno.com/hu/allasok/kulso/393951) – Romania · **70**
-
 ## INSTAL 5F CONSTRUCT SRL (1)
 
 Haszno Score: **75**/100
@@ -976,8 +964,8 @@ Haszno Score: **75**/100
 - [Software Engineer - Nodejs Backend](https://haszno.com/hu/allasok/kulso/565807) – București · **74**
 - [Assistant Manager, Company Secretariat](https://haszno.com/hu/allasok/kulso/565683) – București · **76**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/565682) – București · **74**
-- [Senior-Risk-Developer](https://haszno.com/hu/allasok/kulso/562497) – București · **74** · 🆕
-- [CDSClear Senior Java Engineer](https://haszno.com/hu/allasok/kulso/562496) – București · **76** · 🆕
+- [Senior-Risk-Developer](https://haszno.com/hu/allasok/kulso/562497) – București · **74**
+- [CDSClear Senior Java Engineer](https://haszno.com/hu/allasok/kulso/562496) – București · **76**
 - [CDSClear Lead Java Engineer](https://haszno.com/hu/allasok/kulso/562495) – București · **76** · 🆕
 - [Senior Full-Stack FinOps Engineer](https://haszno.com/hu/allasok/kulso/554441) – București · **74**
 - [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/554438) – București · **76**
@@ -986,8 +974,8 @@ Haszno Score: **75**/100
 - [Senior Manager, AI Productivity](https://haszno.com/hu/allasok/kulso/553617) – București · **76**
 - [Quantitative Support Engineer](https://haszno.com/hu/allasok/kulso/553616) – București · **78**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/553437) – București · **74**
-- [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/552415) – București · **76** · 🆕
-- [Senior-Quant-Risk-Developer](https://haszno.com/hu/allasok/kulso/552414) – București · **74** · 🆕
+- [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/552415) – București · **76**
+- [Senior-Quant-Risk-Developer](https://haszno.com/hu/allasok/kulso/552414) – București · **74**
 - [Senior-Quality-Assurance-Engineer](https://haszno.com/hu/allasok/kulso/546873) – București · **76**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/546872) – București · **76**
 - [Principal Network Test Automation Engineer](https://haszno.com/hu/allasok/kulso/546871) – București · **76**
@@ -1111,13 +1099,12 @@ Haszno Score: **75**/100
 - [Services Customer Operations Manager (S-COM)](https://haszno.com/hu/allasok/kulso/553620) – București · **76**
 - [Support Engineering Manager](https://haszno.com/hu/allasok/kulso/550151) – București · **74**
 
-## Mindrift (3)
+## Mindrift (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/393984) – Romania · **70**
 
 ## MODIVO ROMANIA S.A. (2)
 

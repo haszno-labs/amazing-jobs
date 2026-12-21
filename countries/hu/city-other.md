@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-922 open jobs
+909 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -339,6 +339,10 @@
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/559966) – Humán Centrum Kft. – Budapest XXIII. · **80**
 - [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/559962) – Humán Centrum Kft. – Budapest XXIII. · **82**
 
+## Bugyi (1)
+
+- [Telepi koordinátor - Takácsi](https://haszno.com/hu/allasok/kulso/593750) – Hunland Group Holding Kft. – Bugyi · **81** · 🆕
+
 ## Buk (2)
 
 - [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/459108) – Old Eye Kft. – Buk · **73**
@@ -574,6 +578,10 @@
 
 - [Kisszériás kompozit gyártás munkakör](https://haszno.com/hu/allasok/kulso/572066) – Flaar Mernoki Tervezo és Szolgáltató Kft. – Etyek · **81** · 🆕
 - [Marketing asszisztens](https://haszno.com/hu/allasok/kulso/276633) – Etyeki Tuzep Kft. – Etyek · **70**
+
+## FE (1)
+
+- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – VT METAL KFT. – FE · **85** · 🆕
 
 ## Feked (1)
 
@@ -1336,14 +1344,13 @@
 
 - [Szálláshelyvezető helyettes](https://haszno.com/hu/allasok/kulso/300347) – Graviso Kft. – Palhaza · **70**
 
-## Pápa (6)
+## Pápa (5)
 
 - [Titkársági és földügyi ügyintéző](https://haszno.com/hu/allasok/kulso/546310) – Agromnia Holding Szövetkezet – Pápa · **78**
 - [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – ALDI – Pápa · **76**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/442458) – Sulco Magyarország Kft. – Pápa · **71**
 - [Munkaügyi ügyintéző (HR és bérszámfejtés)](https://haszno.com/hu/allasok/kulso/400795) – Papai Grof Esterhazy Kórház és Rendelointezeti Szakrendelo – Pápa · **73**
 - [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Papai Vizmu Zrt. – Pápa · **78**
-- [Értékesítési asszisztens Pápa](https://haszno.com/hu/allasok/kulso/365088) – Royal Traktor Zrt. – Pápa · **64**
 
 ## Paszto (1)
 
@@ -1804,23 +1811,6 @@
 ## Uri (1)
 
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Melon Hr Technology Kft. – Uri · **83**
-
-## Üllő (14)
-
-- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – DHL Supply Chain – Üllő · **75** · 🆕
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Rossmann Magyarország Kft. – Üllő · **88** · 🆕
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Rossmann Magyarország Kft. – Üllő · **84** · 🆕
-- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Spar Magyarország Kft. – Üllő · **88**
-- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Human Bioplazma Kft. – Üllő · **78**
-- [Szociális gondozó](https://haszno.com/hu/allasok/kulso/475751) – Civil Ertek Egyesulet – Üllő · **73**
-- [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Rossmann Magyarország Kft. – Üllő · **88**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Rossmann Magyarország Kft. – Üllő · **86**
-- [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Spar Magyarország Kft. – Üllő · **78**
-- [Compensation &amp; Benefits Analyst](https://haszno.com/hu/allasok/kulso/143229) – Dhl Supply Chain Magyarország Kft. – Üllő · **78**
-- [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/122111) – Rossmann Magyarország Kft. – Üllő · **78**
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/65483) – Rossmann Magyarország Kft. – Üllő · **74**
-- [Adatmérnök (Medior Data Engineer)](https://haszno.com/hu/allasok/kulso/58764) – Rossmann Magyarország Kft. – Üllő · **74**
-- [FUVARSZERVEZŐ ADMINISZTRÁTOR](https://haszno.com/hu/allasok/kulso/44202) – Euronics Vorosko Kft. – Üllő · **72**
 
 ## Vác (11)
 

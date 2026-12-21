@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-44 open jobs · 31 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+43 open jobs · 30 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **81**/100
 - [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **80** · 🆕
 - [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **80** · 🆕
 - [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **82** · 🆕
-
-## Atlassian (1)
-
-Haszno Score: **70**/100
-
-- [Principal Product Designer, Service Collection](https://haszno.com/hu/allasok/kulso/393887) – Australia · **70**
 
 ## Axon (1)
 

@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-182 open jobs · 131 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+181 open jobs · 130 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,12 +48,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Junior brand manager](https://haszno.com/hu/allasok/kulso/254447) – Budapest · **75**
-
-## AsiaLocalize (1)
-
-Haszno Score: **72**/100
-
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/3138) – Hungary · remote · **72**
 
 ## Bardi Auto Zrt. (2)
 

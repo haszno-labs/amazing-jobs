@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-5,418 open jobs · 1,585 companies · Haszno Score 77/100 · 🆕 3,401 new in 24 h
+5,418 open jobs · 1,585 companies · Haszno Score 77/100 · 🆕 3,394 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–M** · [M–Z](se-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,401)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,394)
 
 - [Lärare - korttidsvikariat](https://haszno.com/hu/allasok/kulso/590147) – AcadeMedia Support AB – Halmstad · **82** · 🆕
 - [Teamleader Lager/Logistik till Klädesholmen Seafood på Tjörn](https://haszno.com/hu/allasok/kulso/590146) – Sjötun Rekrytering AB – Tjörn · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Project Manager Consultant](https://haszno.com/hu/allasok/kulso/590154) – Deel Sweden AB – Stockholm · **77** · 🆕
 - [Hälsokoordinator](https://haszno.com/hu/allasok/kulso/590155) – Värnamo kommun – Värnamo · **74** · 🆕
 - [Specialistläkare till kardiologiska kliniken](https://haszno.com/hu/allasok/kulso/590156) – REGION ÖSTERGÖTLAND – Linköping · **74** · 🆕
-- … 3,361 more, marked 🆕 in the company list (all parts)
+- … 3,354 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (2)
 
@@ -4858,7 +4858,7 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Amanuenser till Avdelningen för ekonomi](https://haszno.com/hu/allasok/kulso/586914) – Gävle · **72** · 🆕
-- [Professor i arbetshälsovetenskap](https://haszno.com/hu/allasok/kulso/552224) – Gävle · **72** · 🆕
+- [Professor i arbetshälsovetenskap](https://haszno.com/hu/allasok/kulso/552224) – Gävle · **72**
 - [Doktorand i företagsekonomi](https://haszno.com/hu/allasok/kulso/542300) – Gävle · **72**
 
 ## Högskolan i Halmstad (2)
@@ -6312,7 +6312,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Innesäljare till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/552223) – Göteborg · **72** · 🆕
+- [Innesäljare till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/552223) – Göteborg · **72**
 - [Innesäljare till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/540944) – Göteborg · **72**
 - [Säkerhetsanalytiker till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/540943) – Göteborg · **72**
 

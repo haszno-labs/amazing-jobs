@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-326 open jobs · 188 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+329 open jobs · 189 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior DevOps Engineer – Kafka, Kubernetes &amp; Elasticsearch - English](https://haszno.com/hu/allasok/kulso/589074) – Swisslinx AG – Hungary · **75** · 🆕
 - [Customer Master Data Specialist](https://haszno.com/hu/allasok/kulso/589142) – Grafton – Recruitment · **73** · 🆕
@@ -14,6 +14,9 @@
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Zocks – Budapest · remote · **81** · 🆕
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/572004) – Fachhochschule Nordwestschweiz – Fhnw · **73** · 🆕
 - [Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)](https://haszno.com/hu/allasok/kulso/571913) – Blackrock Hungary Kft. – Hungary · **77** · 🆕
+- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – TopTalents – Budapest · **74** · 🆕
+- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – TopTalents – Budapest · **76** · 🆕
+- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – TopTalents – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -171,7 +174,7 @@ Haszno Score: **71**/100
 - [Medior fejlesztő / developer](https://haszno.com/hu/allasok/kulso/515886) – Hungary · **73**
 - [Szenior fejlesztő / senior developer](https://haszno.com/hu/allasok/kulso/467396) – Hungary · **68**
 
-## Bkk Zrt. (2)
+## BKK (2)
 
 Haszno Score: **73**/100
 
@@ -424,9 +427,9 @@ Haszno Score: **71**/100
 
 ## Fivesky (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [SOC Analyst - L3](https://haszno.com/hu/allasok/kulso/444514) – Hungary · remote · **68**
+- [SOC Analyst - L3](https://haszno.com/hu/allasok/kulso/444514) – Hungary · remote · **70**
 
 ## Formlabs (12)
 
@@ -1153,6 +1156,14 @@ Haszno Score: **91**/100
 Haszno Score: **80**/100
 
 - [SAP Application Support MM](https://haszno.com/hu/allasok/kulso/241766) – Jászfényszaru · **80**
+
+## TopTalents (3)
+
+Haszno Score: **76**/100
+
+- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – Budapest · **74** · 🆕
+- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **76** · 🆕
+- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **78** · 🆕
 
 ## TRIGO (1)
 

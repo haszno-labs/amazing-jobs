@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-290 open jobs · 201 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
+292 open jobs · 203 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – A Credit Kft. – Mór · **88** · 🆕
 - [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Schott Hungary Kft. – Lukacshaza · **85** · 🆕
@@ -20,6 +20,8 @@
 - [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/571980) – Humanfield Kft. – Hungary · **80** · 🆕
 - [Hidegburkoló](https://haszno.com/hu/allasok/kulso/572065) – Czinkoczi Team Kft. – Gyöngyös · **81** · 🆕
 - [Kisszériás kompozit gyártás munkakör](https://haszno.com/hu/allasok/kulso/572066) – Flaar Mernoki Tervezo és Szolgáltató Kft. – Etyek · **81** · 🆕
+- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – VT METAL KFT. – FE · **85** · 🆕
+- [Jegyellenőr, Metró Jegyellenőr](https://haszno.com/hu/allasok/kulso/593751) – BKK – Budapest · **82** · 🆕
 - [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Fuyao Glass Eastern Europe Kft. – Kecskemét · **85** · 🆕
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/577478) – Mind-Diák Iskolaszövetkezet – Budapest X. · **80** · 🆕
 - [Textilipari műszaki szakértő, műszakvezető](https://haszno.com/hu/allasok/kulso/571988) – Napfeny Paplan Kft. – Bukkszenterzsebet · **78** · 🆕
@@ -118,6 +120,12 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Tisztatéri csomagoló](https://haszno.com/hu/allasok/kulso/426221) – Diosd · **78**
+
+## BKK (1)
+
+Haszno Score: **82**/100
+
+- [Jegyellenőr, Metró Jegyellenőr](https://haszno.com/hu/allasok/kulso/593751) – Budapest · **82** · 🆕
 
 ## Bluebird International Zrt. (1)
 
@@ -1302,6 +1310,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Műszaki ajánlatkészítő / Cost Engineer – elektronikai gyártás (EMS)](https://haszno.com/hu/allasok/kulso/226491) – Budapest · **75**
+
+## VT METAL KFT. (1)
+
+Haszno Score: **85**/100
+
+- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – FE · **85** · 🆕
 
 ## Warema Pt Hungary Kft. (1)
 

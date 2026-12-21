@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-30 open jobs · 23 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+29 open jobs · 22 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – TLG Global – Portugal · **70** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Mindrift – Portugal · **77** · 🆕
 
 ## Accenture (1)
@@ -72,12 +73,6 @@ Haszno Score: **72**/100
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/557719) – Portugalia · **70**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **76**
 
-## EVECTRA MOBILITY SERVICES S.L. (1)
-
-Haszno Score: **65**/100
-
-- [Electrical or Industrial Engineer/Engenheiro Electrotécnico – EV Charging Infras](https://haszno.com/hu/allasok/kulso/393908) – Portugal · **65**
-
 ## EverAI (2)
 
 Haszno Score: **77**/100
@@ -129,11 +124,11 @@ Haszno Score: **68**/100
 
 - [SAP Sales &amp; Distribution (SD) Lead Consultant (all genders) (Any location in Por](https://haszno.com/hu/allasok/kulso/398168) – Portugal · **68**
 
-## Valtech (1)
+## TLG Global (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Lead Experience Analytics &amp; Optimisation Consultant](https://haszno.com/hu/allasok/kulso/393981) – Portugal · **68**
+- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **70** · 🆕
 
 ## Wellhub (1)
 

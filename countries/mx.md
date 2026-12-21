@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-78 open jobs · 46 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+75 open jobs · 42 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mindrift – Mexico · **77** · 🆕
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Lingaro – Mexico · remote · **82** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mindrift – Mexico · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mindrift – Mexico · **77** · 🆕
@@ -73,12 +74,6 @@ Haszno Score: **72**/100
 - [Senior Engineer](https://haszno.com/hu/allasok/kulso/389242) – Mexico · remote · **69**
 - [Senior Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/389221) – Mexico · remote · **71**
 
-## Consorcio ARA, S.A.B. de C.V. (1)
-
-Haszno Score: **65**/100
-
-- [Analista de Habitabilidad Infonavit - sustentabilidad](https://haszno.com/hu/allasok/kulso/393917) – Mexico · **65**
-
 ## Crowdstrike (1)
 
 Haszno Score: **70**/100
@@ -122,23 +117,11 @@ Haszno Score: **65**/100
 
 - [Assistant Property Service Manager (Remote\: Guadalajara) for Industry-Leading PM](https://haszno.com/hu/allasok/kulso/398191) – Mexico · **65**
 
-## Flabelus (1)
-
-Haszno Score: **65**/100
-
-- [Pop-up Project Manager - USA](https://haszno.com/hu/allasok/kulso/393925) – Mexico · **65**
-
 ## Fortive (1)
 
 Haszno Score: **80**/100
 
 - [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **80** · 🆕
-
-## Grupo Kabat (1)
-
-Haszno Score: **65**/100
-
-- [FullStack Developer](https://haszno.com/hu/allasok/kulso/393998) – Mexico · **65**
 
 ## Harvey (1)
 
@@ -171,12 +154,6 @@ Haszno Score: **76**/100
 
 - [Support Engineer](https://haszno.com/hu/allasok/kulso/485006) – Mexico · remote · **76**
 
-## Launch Potato (1)
-
-Haszno Score: **70**/100
-
-- [Senior Engineer, Backend](https://haszno.com/hu/allasok/kulso/393877) – Mexico · **70**
-
 ## Lingaro (2)
 
 Haszno Score: **79**/100
@@ -190,10 +167,11 @@ Haszno Score: **80**/100
 
 - [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **80**
 
-## Mindrift (3)
+## Mindrift (4)
 
 Haszno Score: **77**/100
 
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **77** · 🆕
