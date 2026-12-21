@@ -1,15 +1,12 @@
 # Szolnok · Hungary – Magyarország
 
-36 open jobs · 27 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+38 open jobs · 29 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Stadler Magyarország Kft. – Szolnok · **83** · 🆕
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag – Szolnok · **78** · 🆕
-- [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Stadler Magyarország Kft. – Szolnok · **83** · 🆕
-- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Kaiser Food Kft. – Szolnok · **78** · 🆕
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – B+N Referencia Zrt. – Szolnok · **83** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -17,11 +14,17 @@ Haszno Score: **81**/100
 
 - [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **81**
 
+## B+N Referencia Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83** · 🆕
+
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **80**
+- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **78**
 
 ## Daniella Kft. (2)
 
@@ -52,7 +55,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **78** · 🆕
+- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **78**
 
 ## Lospiti Kft. (1)
 
@@ -65,6 +68,12 @@ Haszno Score: **78**/100
 Haszno Score: **80**/100
 
 - [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **80**
+
+## Magyar Máltai Szeretetszolgálat – ÉAR (1)
+
+Haszno Score: **77**/100
+
+- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **77**
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
@@ -114,9 +123,9 @@ Haszno Score: **78**/100
 
 ## Ozirisz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/442358) – Szolnok · **73**
+- [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/442358) – Szolnok · **71**
 
 ## Penta Unio Zrt. (1)
 
@@ -128,21 +137,21 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **78** · 🆕
+- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **78**
 
 ## Ryde Hungary Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442357) – Szolnok · **78**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442357) – Szolnok · **76**
 - [Minőségellenőr](https://haszno.com/hu/allasok/kulso/392348) – Szolnok · **76**
 
 ## Stadler Magyarország Kft. (3)
 
 Haszno Score: **81**/100
 
-- [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Szolnok · **83** · 🆕
-- [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **83** · 🆕
+- [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Szolnok · **83**
+- [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **83**
 - [Sales Projekt Manager](https://haszno.com/hu/allasok/kulso/292382) – Szolnok · **78**
 
 ## Stadler Szolnok Kft. (2)
@@ -154,9 +163,9 @@ Haszno Score: **82**/100
 
 ## Szollak Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **78**
+- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **75**
 
 ## Szolnok Megyei Jogu Varos Onkormanyzata (1)
 

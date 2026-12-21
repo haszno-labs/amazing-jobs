@@ -1,16 +1,15 @@
 # Singapore – Szingapúr
 
-30 open jobs · 25 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+33 open jobs · 28 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Orca-AI – Singapore · **70** · 🆕
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Crowdstrike – Singapore · **77** · 🆕
 - [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – NVIDIA – Singapore · **77** · 🆕
 - [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – IO Tech Solutions Limited – Singapore · **78** · 🆕
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – EY – Singapore · **74** · 🆕
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Nethermind – Singapore · remote · **73** · 🆕
 
 ## Airalo (1)
 
@@ -20,9 +19,9 @@ Haszno Score: **83**/100
 
 ## Binance (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Techical Support Engineer](https://haszno.com/hu/allasok/kulso/443385) – Singapore · remote · **77**
+- [Techical Support Engineer](https://haszno.com/hu/allasok/kulso/443385) – Singapore · remote · **75**
 
 ## CertiK (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **74** · 🆕
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **74**
 
 ## Filigran (1)
 
@@ -104,22 +103,28 @@ Haszno Score: **70**/100
 
 ## Motional (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **76**
-- [Principal Software Engineer - Remote Vehicle Assistance](https://haszno.com/hu/allasok/kulso/427197) – Singapore · remote · **71**
+- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **78**
+- [Principal Software Engineer - Remote Vehicle Assistance](https://haszno.com/hu/allasok/kulso/427197) – Singapore · remote · **73**
 
 ## Nethermind (1)
 
 Haszno Score: **73**/100
 
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **73** · 🆕
+- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **73**
 
 ## NVIDIA (1)
 
 Haszno Score: **77**/100
 
 - [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **77** · 🆕
+
+## Orca-AI (1)
+
+Haszno Score: **70**/100
+
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **70** · 🆕
 
 ## Ping Identity (1)
 
@@ -166,3 +171,15 @@ Haszno Score: **79**/100
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **80**
 - [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **78**
 - [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **78**
+
+## User Experience Researchers Pte Ltd (1)
+
+Haszno Score: **73**/100
+
+- [Software Engineer REQ135-1/2](https://haszno.com/hu/allasok/kulso/398119) – Singapore · **73**
+
+## World Animal Protection (1)
+
+Haszno Score: **68**/100
+
+- [Project Manager (Investing in Others)](https://haszno.com/hu/allasok/kulso/402329) – Singapore · **68**

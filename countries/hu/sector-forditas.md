@@ -1,11 +1,13 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-34 open jobs · 19 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+35 open jobs · 18 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582995) – Mindrift – Hungary · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Mindrift – Hungary · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/571402) – Mindrift – Hungary · remote · **78** · 🆕
 - [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Welo Global – Hungary · remote · **63** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Mindrift – Hungary · remote · **78** · 🆕
@@ -18,14 +20,14 @@ Haszno Score: **70**/100
 
 ## Delivery Hero (6)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Vendor Operations Team Lead - Czech speaker](https://haszno.com/hu/allasok/kulso/563887) – Budapest · **93**
-- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/563860) – Budapest · **97**
-- [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/563858) – Budapest · **97**
-- [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/517790) – Budapest, , Hungary · **71**
-- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/517789) – Budapest, , Hungary · **71**
-- [Service Operations Coordinator - English speaker](https://haszno.com/hu/allasok/kulso/452803) – Budapest, , Hungary · **66**
+- [Vendor Operations Team Lead - Czech speaker](https://haszno.com/hu/allasok/kulso/563887) – Budapest · **91**
+- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/563860) – Budapest · **95**
+- [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/563858) – Budapest · **95**
+- [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/517790) – Budapest, , Hungary · **69**
+- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/517789) – Budapest, , Hungary · **69**
+- [Service Operations Coordinator - English speaker](https://haszno.com/hu/allasok/kulso/452803) – Budapest, , Hungary · **62**
 
 ## Ecopro Bm Hungary Zrt. (1)
 
@@ -35,9 +37,9 @@ Haszno Score: **85**/100
 
 ## foodora (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **69**
+- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **72**
 
 ## Invisible Technologies (2)
 
@@ -58,16 +60,12 @@ Haszno Score: **72**/100
 
 - [Vezetőségi tolmács (koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/72791) – Kornye · **72**
 
-## MarketFully (1)
-
-Haszno Score: **68**/100
-
-- [Freelance Translation Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/283345) – Hungary · remote · **68**
-
-## Mindrift (5)
+## Mindrift (7)
 
 Haszno Score: **77**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582995) – Hungary · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Hungary · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Hungary · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/571402) – Hungary · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/471600) – Hungary · remote · **78**
@@ -96,9 +94,9 @@ Haszno Score: **81**/100
 
 ## Sanofi (1)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
-- [Global Translation Manager](https://haszno.com/hu/allasok/kulso/93692) – Budapest · **63**
+- [Global Translation Manager](https://haszno.com/hu/allasok/kulso/93692) – Budapest · **66**
 
 ## SME Careers (1)
 

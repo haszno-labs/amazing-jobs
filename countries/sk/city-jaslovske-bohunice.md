@@ -1,8 +1,12 @@
 # Jaslovské Bohunice · Slovakia – Szlovákia
 
-17 open jobs · 3 companies · Haszno Score 81/100
+21 open jobs · 3 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Supervízor BOZP a OPP (m/ž)](https://haszno.com/hu/allasok/kulso/578248) – Slovenské elektrárne, a.s. – Jaslovské Bohunice · **82** · 🆕
 
 ## Ochrana a bezpečnosť SE, s.r.o. (1)
 
@@ -16,10 +20,14 @@ Haszno Score: **75**/100
 
 - [Bezpečnostný pracovník v Jaslovských Bohuniciach](https://haszno.com/hu/allasok/kulso/566360) – Jaslovské Bohunice 360, Jaslovské Bohunice · **75**
 
-## Slovenské elektrárne, a.s. (15)
+## Slovenské elektrárne, a.s. (19)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Zámočník - reaktor (m/ž)](https://haszno.com/hu/allasok/kulso/579197) – Jaslovské Bohunice · **80**
+- [Supervízor BOZP a OPP (m/ž)](https://haszno.com/hu/allasok/kulso/578248) – Jaslovské Bohunice · **82** · 🆕
+- [Manažér inžinieringu (Manažér inžinierskeho kompetenčného centra) \| JE Jaslovské Bohunice (m/ž)](https://haszno.com/hu/allasok/kulso/575373) – Jaslovské Bohunice · **80**
+- [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| JE Jaslovské Bohunice](https://haszno.com/hu/allasok/kulso/575204) – Jaslovské Bohunice · **80**
 - [Elektrikár - údržba \| motory, generátory a servopohony (m/ž)](https://haszno.com/hu/allasok/kulso/574744) – Jaslovské Bohunice · **80**
 - [Elektrikár - údržba \| rozvodne NN, VN, VVN (m/ž)](https://haszno.com/hu/allasok/kulso/574631) – Jaslovské Bohunice · **80**
 - [Technik údržby \| elektro zariadenia (m/ž)](https://haszno.com/hu/allasok/kulso/574607) – Jaslovské Bohunice · **82**

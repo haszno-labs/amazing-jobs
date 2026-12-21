@@ -1,0 +1,99 @@
+# Šaľa · Slovakia – Szlovákia
+
+19 open jobs · 15 companies · Haszno Score 75/100
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Annsam AB (1)
+
+Haszno Score: **82**/100
+
+- [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **82**
+
+## Avonova Hälsa AB (1)
+
+Haszno Score: **77**/100
+
+- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **77**
+
+## Bubulákovo s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovník internetového predaja](https://haszno.com/hu/allasok/kulso/567091) – Diakovská cesta 14, Tešedíkovo, Šaľa · **73**
+
+## Člen koncernu AGROFERT (3)
+
+Haszno Score: **71**/100
+
+- [Laborant / laborantka](https://haszno.com/hu/allasok/kulso/587116) – Šaľa · **71**
+- [Pridajte sa k nášmu tímu ako všeobecný lekár/lekárka s výhodou podnikového nájomného bytu, Centrum zdravotnej starostlivosti pri Duslo, a.s.](https://haszno.com/hu/allasok/kulso/582006) – Šaľa · **71**
+- [Hľadá sa SAP konzultant / konzultantka Duslo, a.s.](https://haszno.com/hu/allasok/kulso/581979) – DUSLO, Šaľa, Močenok · **71**
+
+## ENVI-GEOS Nitra, s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Vodič nákladného vozidla (zber komunálneho odpadu v meste Šaľa) (m/ž)](https://haszno.com/hu/allasok/kulso/554211) – Šaľa · **78**
+
+## GECO, s. r. o. (2)
+
+Haszno Score: **67**/100
+
+- [Predavač/ka zástupca/kyňa vedúceho/ej\_Šaľa](https://haszno.com/hu/allasok/kulso/582479) – Šaľa · **67**
+- [Predavač/ka zástupca/kyňa vedúceho/ej\_Šaľa](https://haszno.com/hu/allasok/kulso/557763) – Šaľa · **67**
+
+## JY, s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **67**
+
+## JYSK s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Asistent/ka predaja v predajni JYSK Šaľa 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/565544) – Šaľa · **84**
+
+## Letmann, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Predavačka na TPP - Šaľa](https://haszno.com/hu/allasok/kulso/574568) – Staničná 1, Šaľa · **80**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Manuálne zručný pracovník - 2 až 3 zmeny podľa zaradenia pozície](https://haszno.com/hu/allasok/kulso/585154) – Šaľa · **75**
+
+## POLLÁK ŠAĽA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/565293) – Diakovská 6245/9C, Šaľa · **79**
+
+## Sala kommun (2)
+
+Haszno Score: **74**/100
+
+- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **74**
+- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **74**
+
+## Tatra banka, a.s. (1)
+
+Haszno Score: **80**/100
+
+- [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **80**
+
+## VIVA TAXI s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **77**
+
+## Západoslovenská energetika, a.s. (1)
+
+Haszno Score: **80**/100
+
+- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) – Šaľa](https://haszno.com/hu/allasok/kulso/576457) – Šaľa · **80**

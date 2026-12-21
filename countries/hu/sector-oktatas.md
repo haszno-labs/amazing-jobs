@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-68 open jobs · 52 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+73 open jobs · 56 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,10 +82,10 @@ Haszno Score: **67**/100
 
 ## Ceglédi Tankerületi Központ (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **72**
-- [7 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/424545) – Hungary · **65**
+- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **74**
+- [7 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/424545) – Hungary · **67**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
@@ -101,9 +101,15 @@ Haszno Score: **91**/100
 
 ## Debreceni Nemzetkozi Iskola (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **78**
+- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **75**
+
+## Dél-Budai Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **77**
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 
@@ -172,19 +178,26 @@ Haszno Score: **65**/100
 
 - [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **65**
 
+## Kazincbarcikai Tankerületi Központ (2)
+
+Haszno Score: **76**/100
+
+- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **80**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **72**
+
 ## Kecskemeti Szakkepzesi Centrum (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **76**
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **74**
+- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **78**
+- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **76**
 
 ## Közép-Pesti Tankerületi Központ (2)
 
-Haszno Score: **63**/100
+Haszno Score: **67**/100
 
-- [gyógypedagógus (tanulásban akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451874) – Hungary · **63**
-- [gyógypedagógus (értelmileg akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451873) – Hungary · **63**
+- [gyógypedagógus (tanulásban akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451874) – Hungary · **67**
+- [gyógypedagógus (értelmileg akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451873) – Hungary · **67**
 
 ## Krka Magyarország Kft. (1)
 
@@ -200,15 +213,21 @@ Haszno Score: **70**/100
 
 ## Kurt Alternativ Gimnazium (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Angol nyelvtanár](https://haszno.com/hu/allasok/kulso/93695) – Budapest · **66**
+- [Angol nyelvtanár](https://haszno.com/hu/allasok/kulso/93695) – Budapest · **69**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
 Haszno Score: **78**/100
 
 - [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **78**
+
+## Magyar Kepzomuveszeti Egyetem (1)
+
+Haszno Score: **83**/100
+
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **83**
 
 ## Mohácsi Tankerületi Központ (1)
 
@@ -242,6 +261,12 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Gyógymasszőr óraadó oktató](https://haszno.com/hu/allasok/kulso/44220) – Budapest · **69**
+
+## Penta Unio Zrt. (1)
+
+Haszno Score: **70**/100
+
+- [Képzésmenedzser és vizsgaszervező](https://haszno.com/hu/allasok/kulso/157207) – Szolnok · **70**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
@@ -282,9 +307,9 @@ Haszno Score: **83**/100
 
 ## Semmelweis Egyetem Szak és Tovabbkepzesi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Oktatásszervező (e-learning és digitális rendszerek)](https://haszno.com/hu/allasok/kulso/450746) – Budapest · **73**
+- [Oktatásszervező (e-learning és digitális rendszerek)](https://haszno.com/hu/allasok/kulso/450746) – Budapest · **71**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
@@ -300,9 +325,9 @@ Haszno Score: **73**/100
 
 ## Székesfehérvári Tankerületi Központ (2)
 
-Haszno Score: **66**/100
+Haszno Score: **70**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Hungary · **64**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **72**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/396117) – Hungary · **67**
 
 ## Tatabanyai Szakkepzesi Centrum (1)
@@ -327,9 +352,9 @@ Haszno Score: **76**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **77**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Hungary · **69**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **77**
 
 ## Zenit Altalanos Iskola (1)
 

@@ -1,0 +1,98 @@
+# Vysoké Tatry · Slovakia – Szlovákia
+
+19 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – VPS Vysoké Tatry, s.r.o. – Vysoké Tatry · **75** · 🆕
+
+## APLEND, s.r.o. (3)
+
+Haszno Score: **80**/100
+
+- [Prevádzkový/á manažér/ka Rezort Starý Smokovec](https://haszno.com/hu/allasok/kulso/579446) – Koliba Kamzík, Starý Smokovec, Vysoké Tatry · **80**
+- [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **77**
+- [Kuchár/ka v reštauráciach spoločbosti APLEND, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554498) – Vysoké Tatry · **82**
+
+## COOP Jednota Bratislava - vidiek, spotrebné družstvo (1)
+
+Haszno Score: **67**/100
+
+- [Cukrár/cukrárka](https://haszno.com/hu/allasok/kulso/579203) – Tatranská Lomnica 46, Tatranská Lomnica, Vysoké Tatry · **67**
+
+## DENTONET s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [AI špecialista / špecialistka](https://haszno.com/hu/allasok/kulso/556570) – Nová Polianka, Vysoké Tatry · **80**
+
+## GASTRO INTERNATIONAL, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Čašníčka / čašník](https://haszno.com/hu/allasok/kulso/585587) – Tatranská Lomnica, Vysoké Tatry · **72**
+
+## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Brigádnik/Brigádnička – obsluha v reštaurácii Zubačka, Štrbské Pleso.](https://haszno.com/hu/allasok/kulso/546364) – Vysoké Tatry · **82**
+
+## Hotel Elements Services, s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Rozširujeme tím a hľadáme Chyžnú pre prémiový hotel vo Vysokých Tatrách, jediný hotel na Slovensku člen Small Luxury Hotels of the World](https://haszno.com/hu/allasok/kulso/582035) – Tatranská Lomnica, Vysoké Tatry · **72**
+- [Rozširujeme tím a hľadáme Čašníka/Čašníčku pre prémiový hotel vo Vysokých Tatrách, jediný hotel na Slovensku člen Small Luxury Hotels of the World](https://haszno.com/hu/allasok/kulso/549535) – Tatranská Lomnica, Vysoké Tatry · **72**
+
+## LONIK, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Čašník/Čašníčka do reštaurácie Furkotka](https://haszno.com/hu/allasok/kulso/582505) – Furkotka, Štrbské Plesa, Vysoké Tatry · **72**
+
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **82**/100
+
+- [Pracovník hotela – recepcia a obsluha reštaurácie (p1086)](https://haszno.com/hu/allasok/kulso/579229) – Vysoké Tatry · **82**
+
+## Sanatórium Dr.Guhra n.o. Tatranská Polianka (2)
+
+Haszno Score: **69**/100
+
+- [Kuchár/ Kuchárka](https://haszno.com/hu/allasok/kulso/575116) – Tatranská Polianka, Vysoké Tatry · **68**
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/575113) – Tatranská Polianka, Vysoké Tatry · **70**
+
+## SOREA, spol. s r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **74**
+
+## Tatry mountain resorts, a.s. (2)
+
+Haszno Score: **83**/100
+
+- [Pracovník/pracovníčka v gastre - reštaurácie Panoráma alebo Pizza &amp; Pasta, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554917) – Vysoké Tatry · **84**
+- [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **82**
+
+## TRINITY HOTELS, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **80**
+
+## VPS Vysoké Tatry, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **75** · 🆕
+
+## Zora Family s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Chyžná](https://haszno.com/hu/allasok/kulso/582302) – Tatranská Lomnica, Vysoké Tatry · **64**

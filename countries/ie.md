@@ -1,12 +1,8 @@
 # Ireland – Írország
 
-22 open jobs · 12 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Twilio – Ireland · remote · **82** · 🆕
 
 ## Ajax Systems (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **82**/100
 
 ## Armada (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Manufacturing Operations Manager- Modular Data Centers](https://haszno.com/hu/allasok/kulso/426959) – Ireland · remote · **80**
+- [Manufacturing Operations Manager- Modular Data Centers](https://haszno.com/hu/allasok/kulso/426959) – Ireland · remote · **75**
 
 ## Bjak (1)
 
@@ -69,23 +65,29 @@ Haszno Score: **76**/100
 
 ## Montu UK (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Consultant Psychiatrist (Remote, Ireland)](https://haszno.com/hu/allasok/kulso/422675) – Ireland · remote · **67**
-- [Consultant Neurologist (Remote, Ireland)](https://haszno.com/hu/allasok/kulso/422672) – Ireland · remote · **69**
+- [Consultant Psychiatrist (Remote, Ireland)](https://haszno.com/hu/allasok/kulso/422675) – Ireland · remote · **69**
+- [Consultant Neurologist (Remote, Ireland)](https://haszno.com/hu/allasok/kulso/422672) – Ireland · remote · **71**
 
 ## Nearform (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **74**
-- [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **74**
+- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **76**
+- [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **76**
+
+## OpenText (1)
+
+Haszno Score: **69**/100
+
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **69**
 
 ## Twilio (4)
 
 Haszno Score: **76**/100
 
-- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82** · 🆕
+- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
 - [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
 - [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **75**
 - [DevOps Engineer (Observability)](https://haszno.com/hu/allasok/kulso/367612) – Ireland · remote · **75**

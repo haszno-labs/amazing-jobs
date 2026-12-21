@@ -1,20 +1,25 @@
 # Szeged · Hungary – Magyarország
 
-42 open jobs · 30 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+44 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Lpp Hungary Kft. – Szeged · **85** · 🆕
 - [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged Megyei Jogu Varos Polgarmesteri Hivatala – Szeged · **81** · 🆕
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – E Hungary Zrt. – Szeged · **83** · 🆕
 
 ## Alarm Trade Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **73**
+
+## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
+
+Haszno Score: **75**/100
+
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **75**
 
 ## Bonafarm Zrt. (1)
 
@@ -32,7 +37,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **83** · 🆕
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **83**
 
 ## Four Creation Kft. (1)
 
@@ -60,9 +65,9 @@ Haszno Score: **73**/100
 
 ## Helo Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/434508) – Szeged · **71**
+- [Büfé eladó](https://haszno.com/hu/allasok/kulso/434508) – Szeged · **73**
 
 ## Hungarosun Bt. (4)
 
@@ -81,16 +86,16 @@ Haszno Score: **78**/100
 
 ## Linartech Autoszalon Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **76**
+- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **78**
 
 ## Lpp Hungary Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85** · 🆕
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **76**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **80**
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/300283) – Szeged · **75**
 
 ## Mbh Bank Nyrt. (2)
@@ -102,10 +107,16 @@ Haszno Score: **79**/100
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **83**
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **83**
+- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
+
+## METRO Magyarország (1)
+
+Haszno Score: **78**/100
+
+- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **78**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
@@ -129,9 +140,9 @@ Haszno Score: **87**/100
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **79**
+- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **81**
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
@@ -160,10 +171,10 @@ Haszno Score: **92**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **83**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434505) – Szeged · **76**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **85**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434505) – Szeged · **78**
 
 ## Sherry Tavasz Kft. (1)
 

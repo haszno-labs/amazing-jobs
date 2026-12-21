@@ -1,20 +1,51 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-26 open jobs · 13 companies · Haszno Score 74/100
+45 open jobs · 23 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – SYNERGIE – Banskobystrický kraj · **72** · 🆕
+- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578243) – ČSOB Finančná skupina – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
+
 ## Aduco, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Servisný technik junior - možnosť získať odborné oprávnenia napr. §21 (m/ž)](https://haszno.com/hu/allasok/kulso/566487) – Banskobystrický kraj · **69**
+- [Servisný technik junior - možnosť získať odborné oprávnenia napr. §21 (m/ž)](https://haszno.com/hu/allasok/kulso/566487) – Banskobystrický kraj · **71**
 
 ## BENU / PHOENIX (1)
 
 Haszno Score: **76**/100
 
 - [Lietajúci Farmaceut/Lietajúca Farmaceutka (M/Ž) - Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/554357) – Banskobystrický kraj · **76**
+
+## Centrum podporných služieb BBSK (2)
+
+Haszno Score: **65**/100
+
+- [Referent/ka pre rozpočet a financovanie](https://haszno.com/hu/allasok/kulso/587849) – Banskobystrický kraj · **66**
+- [Finančný analytik / finančná analytička](https://haszno.com/hu/allasok/kulso/587140) – Banskobystrický kraj · **64**
+
+## ČSOB Finančná skupina (2)
+
+Haszno Score: **75**/100
+
+- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578243) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
+- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/575388) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **74**
+
+## GOLEM TECH,s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Servisný technik / elektrikár - internetové a telekomunikačné siete - ZnH okolie, BBkraj](https://haszno.com/hu/allasok/kulso/587837) – Banskobystrický kraj · **74**
+
+## H &amp; T company s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Obchodný zástupca](https://haszno.com/hu/allasok/kulso/575729) – Banskobystrický kraj · **78**
 
 ## INCAR, s.r.o. (1)
 
@@ -28,10 +59,17 @@ Haszno Score: **67**/100
 
 - [Senior sociálna/y pracovníčka/ík, Case manažér/ka oblasť BB, BŠ, BR, DT, KA, LC, PT, RA, RS, VK, ZV, ZC, ZH](https://haszno.com/hu/allasok/kulso/574925) – Banskobystrický kraj · **67**
 
-## Lekárne Dr.Max (1)
+## JPF Czech s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Výkonný riaditeľ/ka pre riadenie a rozvoj firiem](https://haszno.com/hu/allasok/kulso/576502) – Banskobystrický kraj · **78**
+
+## Lekárne Dr.Max (2)
+
+Haszno Score: **74**/100
+
+- [Farmaceut/ka (Lietač/ka) - Rimavská Sobota, Lučenec, Fiľakovo](https://haszno.com/hu/allasok/kulso/584479) – Banskobystrický kraj · **71**
 - [Farmaceut/ka (Lietač/ka) - Žiar nad Hronom a okolie (Žarnovica, Nová Baňa, Kremnica, Handlová)](https://haszno.com/hu/allasok/kulso/552412) – Banskobystrický kraj · **76**
 
 ## Lenka Janeková - LARA BAGS (1)
@@ -57,10 +95,12 @@ Haszno Score: **71**/100
 - [Vedúci/vedúca oddelenia analytickej chémie](https://haszno.com/hu/allasok/kulso/542889) – Banskobystrický kraj · **74**
 - [Špecialista/špecialistka údržby](https://haszno.com/hu/allasok/kulso/542885) – Banskobystrický kraj · **74**
 
-## ManpowerGroup Slovensko s.r.o. (1)
+## ManpowerGroup Slovensko s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Vedúci údržby výrobných zariadení \| Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/585553) – Banskobystrický kraj · **79**
+- [CNC zoraďovač/zoraďovačka - sústruhy a frézy](https://haszno.com/hu/allasok/kulso/585547) – Banskobystrický kraj · **77**
 - [Vedúci/Vedúca laboratória \| Príležitosť pre skúseného lídra/líderku v oblasti analytickej chémie](https://haszno.com/hu/allasok/kulso/549345) – Banskobystrický kraj · **79**
 
 ## O2 Slovakia, s.r.o. (1)
@@ -69,11 +109,25 @@ Haszno Score: **72**/100
 
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **72**
 
-## Persona Grata HR s.r.o. (1)
+## Persona Grata HR s.r.o. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/585071) – Banskobystrický kraj · **79**
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/582326) – Banskobystrický kraj · **79**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/553753) – Banskobystrický kraj · **84**
+
+## QUICKSEAL INTERNATIONAL (1)
+
+Haszno Score: **64**/100
+
+- [Medicínský reprezentant](https://haszno.com/hu/allasok/kulso/585078) – Banskobystrický kraj · **64**
+
+## Smollan s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Merchandiser / ka Žiar nad Hronom + okolie](https://haszno.com/hu/allasok/kulso/582105) – Banskobystrický kraj · **67**
 
 ## Sociálna poisťovňa, ústredie (1)
 
@@ -81,10 +135,30 @@ Haszno Score: **76**/100
 
 - [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565408) – Banskobystrický kraj · **76**
 
-## TRIGON Consulting s.r.o. (3)
+## SYNERGIE (1)
+
+Haszno Score: **72**/100
+
+- [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – Banskobystrický kraj · **72** · 🆕
+
+## TERNO real estate s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Stredné Slovensko](https://haszno.com/hu/allasok/kulso/585198) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **79**
+
+## TESCO STORES SR, a.s. (1)
+
+Haszno Score: **67**/100
+
+- [Špecialista/tka mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/575764) – Banskobystrický kraj · **67**
+
+## TRIGON Consulting s.r.o. (5)
 
 Haszno Score: **80**/100
 
+- [Obchodno-technický zástupca pre unikátnu spoločnosť (M/Ž)](https://haszno.com/hu/allasok/kulso/585322) – Banskobystrický kraj · **79**
+- [Stavbyvedúci M/Ž - príležitosť aj pre juniornejšieho kandidáta](https://haszno.com/hu/allasok/kulso/579295) – Banskobystrický kraj · **80**
 - [Brúsič kovov M/Ž](https://haszno.com/hu/allasok/kulso/574600) – Banskobystrický kraj · **80**
 - [CNC frézar M/Ž](https://haszno.com/hu/allasok/kulso/567316) – Banskobystrický kraj · **80**
 - [CNC sústružník / Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/567300) – Banskobystrický kraj · **80**

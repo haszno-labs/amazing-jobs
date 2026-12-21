@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-149 open jobs · 25 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+157 open jobs · 30 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,11 +76,23 @@ Haszno Score: **75**/100
 - [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Austria · **76**
 - [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Austria · **74**
 
+## ETIS Slovakia, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodný reprezentant / Obchodná reprezentantka pre Rakúsko](https://haszno.com/hu/allasok/kulso/579278) – Bratislavský kraj, Rakúsko · **82**
+
 ## EverAI (1)
 
 Haszno Score: **78**/100
 
 - [Mid/Senior Talent Acquisition Specialist (Remote - Austria)](https://haszno.com/hu/allasok/kulso/500079) – Austria · remote · **78**
+
+## FixDistribution s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Obchodný zástupca pre Rakúsko s nemčinou – čerpacie stanice](https://haszno.com/hu/allasok/kulso/585239) – Rakúsko · **67**
 
 ## GastroAgency s.r.o. (4)
 
@@ -91,17 +103,24 @@ Haszno Score: **77**/100
 - [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **77**
 - [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **77**
 
-## JOB 4U INTERNATIONAL s.r.o. (1)
+## Global App Testing (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **68**
+- [QA Tester\: Hands-On Testing with Flexible Working Hours](https://haszno.com/hu/allasok/kulso/394002) – Austria · **70**
+
+## JOB 4U INTERNATIONAL s.r.o. (2)
+
+Haszno Score: **71**/100
+
+- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/585311) – Rakúsko · **71**
+- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **71**
 
 ## Lindström, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Fast Track Sales Representative - Rakúsko, Viedeň a okolie - Obchodná výzva pre ľudí, ktorí chcú viac!](https://haszno.com/hu/allasok/kulso/554662) – Rakúsko · **80**
+- [Fast Track Sales Representative - Rakúsko, Viedeň a okolie - Obchodná výzva pre ľudí, ktorí chcú viac!](https://haszno.com/hu/allasok/kulso/554662) – Rakúsko · **82**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -110,10 +129,17 @@ Haszno Score: **71**/100
 - [Site Manager - Senior Project Manager / ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543542) – Rakúsko · **71**
 - [Stavbyvedúci-a / Construction Manager-ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543541) – Rakúsko · **71**
 
-## MARKMONT, s.r.o. (1)
+## MAPEI SK, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Technológ betónu](https://haszno.com/hu/allasok/kulso/582346) – Rakúsko · **74**
+
+## MARKMONT, s.r.o. (2)
 
 Haszno Score: **77**/100
 
+- [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/587826) – Rakúsko · **77**
 - [Obsluha ohraňovacieho lisu - Rakúsko (Linz), Rakúska pracovná zmluva](https://haszno.com/hu/allasok/kulso/548561) – Rakúsko · **77**
 
 ## MB cleaning &amp; Services, s. r. o. (1)
@@ -158,6 +184,13 @@ Haszno Score: **81**/100
 - [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565168) – Molln, Rakúsko · **80**
 - [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **82**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **82**
+
+## Pytloun Hotels Management s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **77**
+- [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **75**
 
 ## Red Bull GmbH (8)
 

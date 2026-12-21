@@ -1,12 +1,18 @@
 # China – Kína
 
-11 open jobs · 10 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+14 open jobs · 12 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – Traveloka – China · **65** · 🆕
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – 立邦中国 – Shanghai, China · **69** · 🆕
+
+## ABC Education (1)
+
+Haszno Score: **68**/100
+
+- [Virtual School Admissions Manager (China-based)](https://haszno.com/hu/allasok/kulso/398042) – China · **68**
 
 ## Binance (1)
 
@@ -54,17 +60,24 @@ Haszno Score: **68**/100
 
 Haszno Score: **65**/100
 
-- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65** · 🆕
+- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
 - [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **81**
 - [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **81**
+- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/393872) – China · **73**
 
 ## Z1 Tech (1)
 
 Haszno Score: **70**/100
 
 - [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **70**
+
+## 立邦中国 (1)
+
+Haszno Score: **69**/100
+
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **69** · 🆕

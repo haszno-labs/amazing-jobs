@@ -1,12 +1,24 @@
 # Cyprus – Ciprus
 
-17 open jobs · 4 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+19 open jobs · 6 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – HyperHug – Cyprus · remote · **80** · 🆕
+
+## Agentúra PRO-STAFF s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hotelový personál v 4 a 5-hviezdičkových hoteloch na Cypre - strava a ubytovanie zabezpečené, vhodné aj pre páry a študentov](https://haszno.com/hu/allasok/kulso/579235) – Cyprus · **79**
+
+## Emerald Zebra (1)
+
+Haszno Score: **71**/100
+
+- [Lead Product Designer, Fintech, Remote](https://haszno.com/hu/allasok/kulso/398094) – Cyprus · **71**
 
 ## EverAI (1)
 

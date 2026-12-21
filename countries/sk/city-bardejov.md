@@ -1,0 +1,123 @@
+# Bardejov · Slovakia – Szlovákia
+
+23 open jobs · 19 companies · Haszno Score 74/100
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## AGEL SK a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Primár/ka Interného a geriatrického oddelenia NsP Sv. Jakuba, n.o., Bardejov](https://haszno.com/hu/allasok/kulso/565776) – Svätého Jakuba 21, Bardejov · **84**
+
+## Arbeit Group (1)
+
+Haszno Score: **64**/100
+
+- [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **64**
+
+## CIMBAĽÁK s.r.o. (4)
+
+Haszno Score: **81**/100
+
+- [Obchodný asistent/asistentka](https://haszno.com/hu/allasok/kulso/582352) – Duklianska 17, Bardejov · **77**
+- [Skladník mraziarenského skladu – stabilná práca s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/579004) – Duklianska 17, Bardejov · **82**
+- [Skladník nočnej expedície](https://haszno.com/hu/allasok/kulso/578997) – Duklianska 17, Bardejov · **82**
+- [Pracovník SBS – vrátnik / vrátnička](https://haszno.com/hu/allasok/kulso/565530) – Duklianska 17, Bardejov · **84**
+
+## ČSOB Finančná skupina (1)
+
+Haszno Score: **76**/100
+
+- [Klientsky pracovník pre Poštovú banku - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/557151) – Bardejov · **76**
+
+## EKOMAX s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575050) – Bardejov · **77**
+
+## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
+
+Haszno Score: **59**/100
+
+- [Poradca/poradkyňa klienta - klientské centrum Bardejov](https://haszno.com/hu/allasok/kulso/582193) – Bardejov · **59**
+
+## HUDOS s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Účtovník / Účtovníčka](https://haszno.com/hu/allasok/kulso/582108) – Bardejov · **72**
+
+## Management Solutions, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **80**
+
+## Newport Group, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Bardejov · **84**
+
+## Prima banka Slovensko, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Osobný bankár - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/552397) – Bardejov · **84**
+
+## PS9-HVAR, s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Administratívny pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/574713) – Bardejov · **73**
+
+## RC SLOVAK BAU s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [SUZI STUDIO kaderníčka Bardejov](https://haszno.com/hu/allasok/kulso/587773) – Dlhý rad, Bardejov · **64**
+
+## RIKOMA s. r. o. (1)
+
+Haszno Score: **70**/100
+
+- [Manažér s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/578961) – Bardejov · **70**
+
+## Smile Care, s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/582057) – Tačevská 43, Bardejov · **65**
+
+## SUPER ZOO (1)
+
+Haszno Score: **68**/100
+
+- [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **68**
+
+## TESCO STORES SR, a.s. (2)
+
+Haszno Score: **70**/100
+
+- [Pomocný pracovník/čka na upratovanie - skrátený úväzok 25 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/574746) – Bardejov · **67**
+- [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/557516) – Bardejov · **72**
+
+## VIJOFEL group s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Predavač/ka - pokladník/čka](https://haszno.com/hu/allasok/kulso/575745) – Bardejov · **74**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
+
+Haszno Score: **80**/100
+
+- [Osobný poradca/poradkyňa klienta Bardejov](https://haszno.com/hu/allasok/kulso/562246) – Bardejov · **80**
+
+## woodbard s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Práca v e-shope](https://haszno.com/hu/allasok/kulso/565527) – Priemyselná, Bardejov · **69**

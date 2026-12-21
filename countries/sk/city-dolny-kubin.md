@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-16 open jobs · 11 companies · Haszno Score 73/100
+26 open jobs · 18 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,6 +10,19 @@ Haszno Score: **76**/100
 
 - [Opravár motorových vozidiel - Autoelektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/566024) – Dolný Kubín · **76**
 
+## AZ CAR, s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Rozvoz autodielov Dolný Kubín, Tvrdošín a okolie - regionálny zásobovač](https://haszno.com/hu/allasok/kulso/581758) – Dolný Kubín · **78**
+
+## Bourbon Automotive Plastics Dolný Kubín, s.r.o., v skratke Bourbon AP Dolný Kubín, s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Skladník/skladníčka, práca v Dolnom Kubíne( práca na zmeny)](https://haszno.com/hu/allasok/kulso/582226) – Dolný Kubín · **77**
+- [Operátor/operátor výroby (práca na zmeny)](https://haszno.com/hu/allasok/kulso/581934) – Dolný Kubín · **75**
+
 ## COOP Jednota (2)
 
 Haszno Score: **62**/100
@@ -17,11 +30,19 @@ Haszno Score: **62**/100
 - [Zástupca/kyňa vedúcej Supermarket COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567257) – Dolný Kubín · **62**
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567256) – Dolný Kubín · **62**
 
-## ČSOB Finančná skupina (1)
+## ČSOB Finančná skupina (2)
 
 Haszno Score: **74**/100
 
+- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/578981) – Dolný Kubín · **74**
 - [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **74**
+
+## FONTANA, a.s. (2)
+
+Haszno Score: **79**/100
+
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/576647) – Mokraď, Dolný Kubín · **80**
+- [Nastavovač / nastavovačka CNC strojov](https://haszno.com/hu/allasok/kulso/576568) – Mokraď, Dolný Kubín · **78**
 
 ## JIT Quality s.r.o. (1)
 
@@ -51,11 +72,29 @@ Haszno Score: **70**/100
 - [Technológ montáže (plastové komponenty)](https://haszno.com/hu/allasok/kulso/543743) – Dolný Kubín · **69**
 - [Technik/technička kvality – lakovňa](https://haszno.com/hu/allasok/kulso/541452) – Dolný Kubín · **70**
 
+## MAHLE Powertrain and Charging Slovakia s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Strojárenský robotník/Strojárska robotníčka 3; Galvanizér/Galvanizérka 3](https://haszno.com/hu/allasok/kulso/585172) – MAHLE Engine Components Slovakia s.r.o., Nábrežie Oravy, Mokraď, Dolný Kubín · **66**
+
 ## ManpowerGroup Slovensko s.r.o. (1)
 
 Haszno Score: **84**/100
 
 - [Špecialista/Špecialistka finančného controllingu](https://haszno.com/hu/allasok/kulso/574590) – Dolný Kubín · **84**
+
+## Prima banka Slovensko, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Osobný bankár - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/576375) – Dolný Kubín · **82**
+
+## SEZ DK a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Nákupca / Nákupkyňa](https://haszno.com/hu/allasok/kulso/575418) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **79**
 
 ## Štátny veterinárny a potravinový ústav (1)
 
@@ -74,3 +113,9 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Práca v automotive – zarob až 1 350 € a získaj extra bonusy!](https://haszno.com/hu/allasok/kulso/557051) – Dolný Kubín · **72**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
+
+Haszno Score: **76**/100
+
+- [Osobný poradca/poradkyňa klienta Dolný Kubín](https://haszno.com/hu/allasok/kulso/581946) – Dolný Kubín · **76**

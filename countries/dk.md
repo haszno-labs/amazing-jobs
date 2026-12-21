@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-8 open jobs · 8 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+9 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,6 +25,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/405795) – Denmark · remote · **73**
+
+## Deloitte (1)
+
+Haszno Score: **76**/100
+
+- [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **76**
 
 ## niederwieser (1)
 

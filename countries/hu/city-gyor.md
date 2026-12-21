@@ -1,16 +1,14 @@
 # Győr · Hungary – Magyarország
 
-58 open jobs · 44 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+60 open jobs · 47 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Bardi Auto Zrt. – Győr · **82** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
-- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Off Highway Hungary Kft. – Győr · **81** · 🆕
-- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Dana Hungary Gyártó Kft. Pt – Győr · **78** · 🆕
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Off Highway Hungary Kft. – Győr · **81** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -37,6 +35,12 @@ Haszno Score: **75**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **75**
 
+## Bardi Auto Zrt. (1)
+
+Haszno Score: **82**/100
+
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82** · 🆕
+
 ## Beck And Partners Kft. (2)
 
 Haszno Score: **85**/100
@@ -61,7 +65,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Győr · **78** · 🆕
+- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Győr · **78**
 
 ## Dana Limited (1)
 
@@ -83,9 +87,9 @@ Haszno Score: **78**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Győr · **70**
+- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Győr · **68**
 
 ## Grantool Kft. (1)
 
@@ -95,9 +99,9 @@ Haszno Score: **78**/100
 
 ## Greenwest Invest Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/426227) – Győr · **71**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/426227) – Győr · **73**
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
@@ -113,11 +117,17 @@ Haszno Score: **81**/100
 - [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **81**
 - [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **81**
 
+## Győri Tankerületi Központ (1)
+
+Haszno Score: **80**/100
+
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
+
 ## Hilti Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **65**
+- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **73**
 
 ## Hire-One Kft (1)
 
@@ -174,12 +184,11 @@ Haszno Score: **73**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **73**
 
-## Matusz Vad Zrt. (2)
+## Matusz Vad Zrt. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Áruszállító B kategóriás jogosítvánnyal - Győr](https://haszno.com/hu/allasok/kulso/359475) – Győr · **81**
-- [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **83**
+- [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **80**
 
 ## Melecs Ews GmbH Magyarországi Fioktelepe (1)
 
@@ -224,7 +233,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/442321) – Győr · **81**
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/442321) – Győr · **79**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/307946) – Győr · **76**
 - [Minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/58817) – Győr · **72**
 
@@ -232,8 +241,14 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **81** · 🆕
-- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81** · 🆕
+- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **81**
+- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81**
+
+## Országos Gyermekvédelmi Szakszolgálat (1)
+
+Haszno Score: **75**/100
+
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **75**
 
 ## Pannon Viz Zrt. (1)
 
@@ -249,9 +264,9 @@ Haszno Score: **85**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **85**
+- [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **88**
 
 ## Porsche Inter Auto Hungaria Kft. (1)
 
@@ -261,9 +276,9 @@ Haszno Score: **69**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **80**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **78**
 
 ## Teya (2)
 

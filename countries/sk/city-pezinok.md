@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-15 open jobs · 14 companies · Haszno Score 74/100
+33 open jobs · 26 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,29 +10,69 @@ Haszno Score: **68**/100
 
 - [Administratívny pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/574728) – Pezinok · **68**
 
-## BILLA s.r.o. (1)
+## BILLA s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
+- [Brigádnik, práca vhodná pre študenta (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/580683) – Pezinok · **78**
 - [Obchodný pracovník (ž/m) - Pezinok](https://haszno.com/hu/allasok/kulso/566412) – Pezinok · **82**
 
-## Casa Slovensko n.o. (1)
+## Casa Slovensko n.o. (2)
+
+Haszno Score: **73**/100
+
+- [Praktická sestra/Sestra v zariadení sociálnych služieb - 8,5 hod. pracovný čas, víkendy voľné](https://haszno.com/hu/allasok/kulso/580623) – Kučišdorfská Dolina 6, Pezinok · **72**
+- [Fyzioterapeut/ka v zariadení sociálnych služieb](https://haszno.com/hu/allasok/kulso/574556) – Kučišdorfská Dolina, Pezinok · **74**
+
+## Copo Slovakia s.r.o. (3)
+
+Haszno Score: **78**/100
+
+- [Technik/Technička údržby výrobných liniek](https://haszno.com/hu/allasok/kulso/585397) – Drevárska 23/1649, Pezinok · **77**
+- [Logistic Teamleader - Máte logistiku v krvi? Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/582291) – Drevárska 23/1649, Pezinok · **77**
+- [Hľadáme šikovného skladníka/skladníčku s VZV! Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574604) – Pezinok · **80**
+
+## ČSOB Finančná skupina (1)
 
 Haszno Score: **74**/100
 
-- [Fyzioterapeut/ka v zariadení sociálnych služieb](https://haszno.com/hu/allasok/kulso/574556) – Kučišdorfská Dolina, Pezinok · **74**
+- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **74**
 
-## Copo Slovakia s.r.o. (1)
+## Family Dental Care s. r. o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **59**/100
 
-- [Hľadáme šikovného skladníka/skladníčku s VZV! Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574604) – Pezinok · **77**
+- [Zubný lekár/ka - Family Dental Care - Pezinok](https://haszno.com/hu/allasok/kulso/579163) – Pezinok · **59**
 
 ## Health Consulting, s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/543298) – Pezinok · **79**
+
+## INDEX NOSLUŠ s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **73**
+
+## International Mobility Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Konštruktér/ Konštruktérka do strojárskeho priemyslu - od návrhu až po realizáciu!](https://haszno.com/hu/allasok/kulso/581967) – Pezinok · **69**
+
+## IT - svet mladých, o.z. (1)
+
+Haszno Score: **74**/100
+
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **74**
+
+## JMP - Stavební stroje s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Máte vzťah k technike? Bagre Mecalac hľadajú servisáka.](https://haszno.com/hu/allasok/kulso/576601) – Pezinok · **75**
 
 ## KONN s.r.o. (1)
 
@@ -52,17 +92,42 @@ Haszno Score: **69**/100
 
 - [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **69**
 
+## Lyreco CE, SE (1)
+
+Haszno Score: **62**/100
+
+- [Práca v sklade - Lyreco - jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/585542) – Pezinok · **62**
+
+## M-TEQ, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Servisný technik - elektrikár , chladiar](https://haszno.com/hu/allasok/kulso/575755) – Moyzesova 4, Pezinok · **74**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Brigáda v Pezinku pre manuálne zručných \| Možnosť dlhodobej spolupráce na TPP](https://haszno.com/hu/allasok/kulso/587184) – Pezinok · **75**
+
 ## Mimi a Monty, o.z. (1)
 
 Haszno Score: **65**/100
 
 - [učiteľ nemeckého jazyka](https://haszno.com/hu/allasok/kulso/567167) – Rozálka, Pezinok · **65**
 
-## Pernoud Mold CE, s.r.o. (1)
+## Ministerstvo vnútra SR (1)
 
-Haszno Score: **79**/100
+Haszno Score: **69**/100
 
-- [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **79**
+- [hlavný radca/ hlavná radkyňa pozemkového a lesného odboru Okresného úradu Pezinok](https://haszno.com/hu/allasok/kulso/579164) – Holubyho, Pezinok · **69**
+
+## Pernoud Mold CE, s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **77**
+- [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **82**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -77,11 +142,24 @@ Haszno Score: **70**/100
 - [Údržbár/ka - inštalatér/ka](https://haszno.com/hu/allasok/kulso/566228) – Malacká cesta, Pezinok · **70**
 - [Údržbár/ka - murár/ka](https://haszno.com/hu/allasok/kulso/566178) – Malacká cesta, Pezinok · **70**
 
-## Tatra banka, a.s. (1)
+## Spojená škola, Myslenická 1, Pezinok (1)
 
-Haszno Score: **80**/100
+Haszno Score: **69**/100
 
+- [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575132) – Myslenická 1, Pezinok · **69**
+
+## Tatra banka, a.s. (2)
+
+Haszno Score: **81**/100
+
+- [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **82**
 - [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **80**
+
+## TESCO STORES SR, a.s. (1)
+
+Haszno Score: **67**/100
+
+- [Pracovník /čka príjmu tovaru pre Tesco Pezinok](https://haszno.com/hu/allasok/kulso/585670) – Pezinok · **67**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

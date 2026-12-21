@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## Fusetech Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Áruátvevő/Raktáros](https://haszno.com/hu/allasok/kulso/442405) – Kaposvár · **81**
+- [Áruátvevő/Raktáros](https://haszno.com/hu/allasok/kulso/442405) – Kaposvár · **79**
 - [Sajtoló üzem supervisor](https://haszno.com/hu/allasok/kulso/87612) – Kaposvár · **72**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/72649) – Kaposvár · **72**
 
@@ -50,9 +50,9 @@ Haszno Score: **75**/100
 
 ## Luckympex Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/442408) – Kaposvár · **73**
+- [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/442408) – Kaposvár · **71**
 
 ## Magyar Allamkincstar (2)
 
@@ -75,9 +75,9 @@ Haszno Score: **74**/100
 
 ## Spg Sportcikk Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Eladó-szaktanácsadó](https://haszno.com/hu/allasok/kulso/442413) – Kaposvár · **78**
+- [Eladó-szaktanácsadó](https://haszno.com/hu/allasok/kulso/442413) – Kaposvár · **76**
 
 ## Szigeti Co Kft. (1)
 

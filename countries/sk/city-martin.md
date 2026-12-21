@@ -1,14 +1,33 @@
 # Martin · Slovakia – Szlovákia
 
-21 open jobs · 18 companies · Haszno Score 74/100
+47 open jobs · 37 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – ČSOB Finančná skupina – Martin · **76** · 🆕
+
+## AVEC trade SK, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Pracuj ako operátor/ka výroby v Strečne so zabezpečenou dopravou](https://haszno.com/hu/allasok/kulso/576718) – Martin · **75**
 
 ## BENU / PHOENIX (1)
 
 Haszno Score: **71**/100
 
 - [Farmaceut/Farmaceutka (M/Ž) - Martin - skrátený úväzok PO - PIA 6 hod. PO - PIA do 14\:30](https://haszno.com/hu/allasok/kulso/555480) – Martin · **71**
+
+## BILLA s.r.o. (4)
+
+Haszno Score: **79**/100
+
+- [Obchodný pracovník (ž/m) - Martin, Jilemnického](https://haszno.com/hu/allasok/kulso/587794) – Martin · **77**
+- [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **77**
+- [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **80**
+- [Koordinátor administratívy a procesov (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/575120) – Martin · **80**
 
 ## Café Strojár, s.r.o. (1)
 
@@ -28,11 +47,18 @@ Haszno Score: **67**/100
 
 - [Pracovník bezpečnostnej služby Martin](https://haszno.com/hu/allasok/kulso/553742) – Martin · **67**
 
+## ČSOB Finančná skupina (2)
+
+Haszno Score: **75**/100
+
+- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – Martin · **76** · 🆕
+- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/575391) – Martin · **74**
+
 ## Daffer spol. s r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **74**
+- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **76**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
@@ -47,6 +73,18 @@ Haszno Score: **81**/100
 - [Kuchár/kuchárka a zástupca/zástupkyňa šéfkuchára](https://haszno.com/hu/allasok/kulso/554638) – Martin · **80**
 - [Výdajca/výdajkyňa stravy – kasárne Martin](https://haszno.com/hu/allasok/kulso/554512) – Martin · **82**
 - [Pracovník/pracovníčka na umývanie riadu](https://haszno.com/hu/allasok/kulso/554511) – Martin · **82**
+
+## Grafton Slovakia s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [PLC programátor](https://haszno.com/hu/allasok/kulso/580638) – Martin · **80**
+
+## HBM Pharma s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zriaďovač/zriaďovačka vo farmaceutickej výrobe](https://haszno.com/hu/allasok/kulso/582010) – Sklabinská, Martin · **77**
 
 ## J.M.MARTIN, spol. s r.o. (1)
 
@@ -72,12 +110,67 @@ Haszno Score: **75**/100
 
 - [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **75**
 
+## MAN Components s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **74**
+
+## Mesto Martin (1)
+
+Haszno Score: **69**/100
+
+- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **69**
+
+## Motorr Žilina, s. r. o. (1)
+
+Haszno Score: **70**/100
+
+- [Predajca/Predajkyňa vozidiel](https://haszno.com/hu/allasok/kulso/576373) – Francúzskych partizánov 5831, Záturčie, Martin · **70**
+
+## Mountfield SK, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Montážny technik - pre bazény, Martin; Mzda 1 850 Eur](https://haszno.com/hu/allasok/kulso/579173) – Martin · **68**
+
+## Národná transfúzna služba SR (1)
+
+Haszno Score: **70**/100
+
+- [Lekár/ka v odbernom centre Martin](https://haszno.com/hu/allasok/kulso/581888) – Martin · **70**
+
+## NEW YORKER Slovakia, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Študenti/tky - Brigádnici/čky - NEW YORKER - Martin - OC Galeria (Predavač/ka)](https://haszno.com/hu/allasok/kulso/576603) – Martin · **80**
+
+## OMPS, s. r. o. (2)
+
+Haszno Score: **67**/100
+
+- [CNC obrábač kovov - frézar / frézarka](https://haszno.com/hu/allasok/kulso/582556) – Martin · **67**
+- [CNC obrábač kovov - sústružník / sústružníčka](https://haszno.com/hu/allasok/kulso/582255) – Martin · **67**
+
+## ProAct People Slovensko, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **75**
+
 ## PROPLUSCO spol. s r. o. (2)
 
 Haszno Score: **73**/100
 
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/567292) – Martin · **74**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **72**
+
+## SLOVCLEAN a.s. (1)
+
+Haszno Score: **77**/100
+
+- [upratovač/čka](https://haszno.com/hu/allasok/kulso/582309) – Martin · **77**
 
 ## STAFF AG, a.s. (1)
 
@@ -97,17 +190,49 @@ Haszno Score: **71**/100
 
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **71**
 
+## Útvar hlavného architekta mesta Martin (1)
+
+Haszno Score: **66**/100
+
+- [Architekt/ka, urbanista/ka](https://haszno.com/hu/allasok/kulso/585373) – Námestie Svetozára Hurbana Vajanského, Martin · **66**
+
+## Vereš Roman - ROVER (1)
+
+Haszno Score: **65**/100
+
+- [Pomocná účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/582207) – Martin · **65**
+
+## Via sano, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Detský psychológ/psychologička](https://haszno.com/hu/allasok/kulso/575161) – Martin · **69**
+
+## VOLZ Filters SK s. r. o. (2)
+
+Haszno Score: **69**/100
+
+- [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **67**
+- [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **70**
+
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
 Haszno Score: **78**/100
 
 - [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
 
-## Wia Slovakia s. r. o. (1)
+## Wia Slovakia s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **69**
+- [Údržbár / údržbárka budov - zameranie elektro a technické zariadenia](https://haszno.com/hu/allasok/kulso/585142) – Martin · **69**
+- [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **72**
+
+## Wineservice, s. r. o (1)
+
+Haszno Score: **67**/100
+
+- [Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/575029) – Martin · **67**
 
 ## Zberné suroviny Žilina a.s. (1)
 

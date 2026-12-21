@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/id.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-21T07:50:30.873Z</updated>
+  <updated>2026-12-21T16:26:16.064Z</updated>
   <entry>
     <title>Front End Developer – PT.Bina Kompetisi Indonesia</title>
     <id>https://haszno.com/hu/allasok/kulso/573464</id>
@@ -37,5 +37,13 @@
     <published>2026-12-19T18:47:16.000Z</published>
     <updated>2026-12-19T18:47:16.000Z</updated>
     <summary>Indonesia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Principal Engineer, Service Delivery – dell</title>
+    <id>https://haszno.com/hu/allasok/kulso/393975</id>
+    <link href="https://haszno.com/hu/allasok/kulso/393975"/>
+    <published>2026-12-11T18:16:00.000Z</published>
+    <updated>2026-12-11T18:16:00.000Z</updated>
+    <summary>Indonesia · Haszno Score 70/100</summary>
   </entry>
 </feed>

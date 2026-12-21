@@ -1,20 +1,38 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-38 open jobs · 29 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+47 open jobs · 38 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – B+N Referencia Zrt. – Szolnok · **83** · 🆕
 - [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Garazs Varazs Kft. – Budapest · **78** · 🆕
 - [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Flex – Hungary · **77** · 🆕
-- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Civil Zrt. – Budapest · **83** · 🆕
+
+## Accor (1)
+
+Haszno Score: **88**/100
+
+- [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/577464) – Budapest · **88**
+
+## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
+
+Haszno Score: **75**/100
+
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **75**
 
 ## Atalian (1)
 
 Haszno Score: **52**/100
 
 - [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **52**
+
+## B+N Referencia Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83** · 🆕
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
@@ -38,7 +56,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **82**/100
 
-- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83** · 🆕
+- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 - [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **81**
 
@@ -53,6 +71,18 @@ Haszno Score: **69**/100
 Haszno Score: **62**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/416133) – Hungary · **62**
+
+## Debreceni Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **77**
+
+## Dél-Pesti Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **77**
 
 ## Elmu Halozati Eloszto Kft. (1)
 
@@ -71,6 +101,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **78** · 🆕
+
+## Gerex Kft. (1)
+
+Haszno Score: **65**/100
+
+- [Épületüzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/392339) – Hungary · **65**
 
 ## Green Comfort Clean Szolgáltató Kft. (1)
 
@@ -108,6 +144,12 @@ Haszno Score: **52**/100
 
 - [Személy- és Vagyonőr](https://haszno.com/hu/allasok/kulso/416127) – Hungary · **52**
 
+## Linartech Autoszalon Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **78**
+
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
 Haszno Score: **86**/100
@@ -132,6 +174,18 @@ Haszno Score: **62**/100
 Haszno Score: **73**/100
 
 - [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
+
+## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
+
+Haszno Score: **75**/100
+
+- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **75**
+
+## Nke Campus Xxi Nonprofit Kft. (1)
+
+Haszno Score: **76**/100
+
+- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **76**
 
 ## Obsitos Clean Team Kft. (2)
 

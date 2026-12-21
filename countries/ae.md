@@ -1,13 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-14 open jobs · 12 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+16 open jobs · 14 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Brain Co. – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
 - [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – NVIDIA – United Arab Emirates · **77** · 🆕
-- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – databricks – United Arab Emirates · remote · **80** · 🆕
 
 ## 115 Ventures (2)
 
@@ -30,22 +30,34 @@ Haszno Score: **75**/100
 
 ## Binance (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Deputy Regulatory Compliance Officer - ADGM](https://haszno.com/hu/allasok/kulso/491998) – United Arab Emirates · remote · **82**
-- [MLRO - ADGM](https://haszno.com/hu/allasok/kulso/443394) – United Arab Emirates · remote · **75**
+- [MLRO - ADGM](https://haszno.com/hu/allasok/kulso/443394) – United Arab Emirates · remote · **73**
+
+## Brain Co. (1)
+
+Haszno Score: **74**/100
+
+- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
 
 ## Collibra (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Staff Customer Engineer](https://haszno.com/hu/allasok/kulso/439102) – United Arab Emirates · remote · **79**
+- [Staff Customer Engineer](https://haszno.com/hu/allasok/kulso/439102) – United Arab Emirates · remote · **77**
 
 ## databricks (1)
 
 Haszno Score: **80**/100
 
-- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **80** · 🆕
+- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **80**
+
+## Emirates Airlines (1)
+
+Haszno Score: **57**/100
+
+- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **57**
 
 ## Etihad (1)
 
@@ -79,6 +91,6 @@ Haszno Score: **77**/100
 
 ## Sayari (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **71**
+- [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **73**

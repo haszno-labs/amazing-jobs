@@ -1,22 +1,38 @@
 # Levice · Slovakia – Szlovákia
 
-17 open jobs · 10 companies · Haszno Score 74/100
+51 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (1)
+## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
-Haszno Score: **84**/100
+Haszno Score: **62**/100
 
-- [Hľadáme Sestru (m/ž) na rehabilitačné oddelenie – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/556035) – Nemocnica AGEL Levice, SNP, Levice · **84**
+- [Praktická sestra - asistent](https://haszno.com/hu/allasok/kulso/582166) – Komenského 1033/29, Levice · **62**
 
-## ANDRITZ Slovakia s.r.o. (3)
+## AGEL SK a.s. (4)
 
 Haszno Score: **81**/100
 
-- [Pracovník/pracovníčka pre výpočet sít](https://haszno.com/hu/allasok/kulso/556938) – Ku Bratke 5, Levice · **80**
-- [Tkáč/ tkáčka na automatických zotkávacích strojoch](https://haszno.com/hu/allasok/kulso/556937) – Ku Bratke 5, Levice · **82**
-- [Mechanik/Mechatronik (m/ž)](https://haszno.com/hu/allasok/kulso/556934) – Ku Bratke 5, Levice · **82**
+- [Špecialista/tka marketingu a komunikácie v nemocnici Levice - zástup počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/585090) – Nemocnica AGEL Levice, SNP, Levice · **79**
+- [Hľadáme Sestru (m/ž) pri lôžku – Oddelenie vnútorného lekárstva (OVL), Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/582077) – Nemocnica AGEL Levice, SNP, Levice · **82**
+- [Fyzioterapeut (m/ž) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/576432) – Nemocnica AGEL Levice, SNP, Levice · **80**
+- [Hľadáme Sestru (m/ž) na rehabilitačné oddelenie – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/556035) – Nemocnica AGEL Levice, SNP, Levice · **84**
+
+## Albéa Slovakia, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Vedúci/Vedúca zmeny - výroba \| Priemerný zárobok až 2300 € brutto \| 4 dni voľna po 4 zmenách \| Levice](https://haszno.com/hu/allasok/kulso/585371) – Albea Levice, E. Sachsa, Levice · **74**
+
+## ANDRITZ Slovakia s.r.o. (4)
+
+Haszno Score: **82**/100
+
+- [Poďte si k nám privyrobiť pred Vianocami ako šič/šička.](https://haszno.com/hu/allasok/kulso/585060) – Švédska 1, Géňa, Levice · **77**
+- [Pracovník/pracovníčka pre výpočet sít](https://haszno.com/hu/allasok/kulso/556938) – Ku Bratke 5, Levice · **82**
+- [Tkáč/ tkáčka na automatických zotkávacích strojoch](https://haszno.com/hu/allasok/kulso/556937) – Ku Bratke 5, Levice · **84**
+- [Mechanik/Mechatronik (m/ž)](https://haszno.com/hu/allasok/kulso/556934) – Ku Bratke 5, Levice · **84**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -30,19 +46,72 @@ Haszno Score: **71**/100
 
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/574790) – Levice · **71**
 
-## Haleon (3)
+## Constellium Extrusions Levice s.r.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **78**/100
 
+- [Robotník / Robotníčka hutnej druhovýroby](https://haszno.com/hu/allasok/kulso/587780) – Géňa, Levice · **75**
+- [Mechanik/Mechanička údržby - elektro a MaR](https://haszno.com/hu/allasok/kulso/576352) – Levice · **80**
+- [Technológ obrábania / Technologička obrábania](https://haszno.com/hu/allasok/kulso/575227) – Levice · **80**
+
+## EKOFLUID, s.r.o. (3)
+
+Haszno Score: **78**/100
+
+- [Pracovník/čka povrchovej úpravy](https://haszno.com/hu/allasok/kulso/587762) – Ku Bratke, Levice · **77**
+- [Technický/á manažér/ka - náhradné diely a zákaznícky servis](https://haszno.com/hu/allasok/kulso/579011) – Ku Bratke 5189, Levice · **78**
+- [Delivery Lead Onsite Service (m/ž)](https://haszno.com/hu/allasok/kulso/576648) – Ku Bratke, Levice · **78**
+
+## FARMOL SLOVAKIA, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/579373) – Levice · **77**
+
+## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)
+
+Haszno Score: **67**/100
+
+- [Učiteľ/učiteľka anglického jazyka - zastupovanie počas rodičovskej dovolenky](https://haszno.com/hu/allasok/kulso/579422) – Mierová 5, Levice · **67**
+
+## Haleon (5)
+
+Haszno Score: **61**/100
+
+- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **59**
+- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **59**
 - [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **62**
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
 - [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
 
-## Kanadevia Inova Slovensko s.r.o. (1)
+## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
-- [Construction Support &amp; Resource Coordinator](https://haszno.com/hu/allasok/kulso/554496) – Levice · **84**
+- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **80**
+- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **80**
+
+## IT - svet mladých, o.z. (1)
+
+Haszno Score: **74**/100
+
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **74**
+
+## Kanadevia Inova Slovensko s.r.o. (5)
+
+Haszno Score: **83**/100
+
+- [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582183) – Levice · **81**
+- [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582036) – Levice · **82**
+- [Group Leader Supplier Quality Expeditors](https://haszno.com/hu/allasok/kulso/580676) – Levice · **82**
+- [Business Process Excellence Partner](https://haszno.com/hu/allasok/kulso/575436) – Levice · **82**
+- [Construction Support &amp; Resource Coordinator](https://haszno.com/hu/allasok/kulso/554496) – Levice · **86**
+
+## LAMA SK a. s. (1)
+
+Haszno Score: **72**/100
+
+- [Bezpečnostný pracovník na obchodnú prevádzku v Leviciach](https://haszno.com/hu/allasok/kulso/576602) – Levice · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -50,11 +119,43 @@ Haszno Score: **79**/100
 
 - [Inžinier/inžinierka stavebnej podpory \| Príprava a podpora priemyselných projektov](https://haszno.com/hu/allasok/kulso/549330) – Levice · **79**
 
+## Manuvia, a. s. (1)
+
+Haszno Score: **67**/100
+
+- [Pracuj ako operátor/ka výroby v Leviciach!](https://haszno.com/hu/allasok/kulso/585182) – Levice · **67**
+
 ## MERKURY SHOP s.r.o. (1)
 
 Haszno Score: **82**/100
 
 - [Predajca/Predajkyňa - Merkury Market Levice](https://haszno.com/hu/allasok/kulso/552263) – Levice · **82**
+
+## MIKONA TRADE, j.s.a. (1)
+
+Haszno Score: **69**/100
+
+- [Hľadáme servisného mechanika/mechaničku do tímu BestDrive Levice](https://haszno.com/hu/allasok/kulso/582096) – BestDrive Levice - pneuservis a autoservis, Kasárenská, Levice · **69**
+
+## Oppermann Industrial Webbing s.r.o. (3)
+
+Haszno Score: **77**/100
+
+- [Operátor/Operátorka farbiaceho stroja](https://haszno.com/hu/allasok/kulso/576469) – Levice · **76**
+- [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/576468) – Ku Bratke 5, Levice · **76**
+- [Manažér/-ka predaja](https://haszno.com/hu/allasok/kulso/576465) – Levice · **78**
+
+## SLOVAK FINANCE s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Automechanik – autoelektrikár](https://haszno.com/hu/allasok/kulso/579101) – Levice · **75**
+
+## Spilatex, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Zoraďovač/ka - nastavovač/ka strojov](https://haszno.com/hu/allasok/kulso/585579) – Levice, Levice · **72**
 
 ## Západoslovenská energetika, a.s. (1)
 
@@ -62,10 +163,13 @@ Haszno Score: **82**/100
 
 - [Samostatný elektrotechnik prevádzky VN, NN (m/ž) Levice](https://haszno.com/hu/allasok/kulso/554192) – Levice · **82**
 
-## ZF (4)
+## ZF (7)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Supervisor of Production (m/f/d)](https://haszno.com/hu/allasok/kulso/585748) – Levice · **71**
+- [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **73**
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **75**
 - [Operátor logistiky - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566427) – Levice · **69**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566421) – Levice · **69**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566420) – Levice · **69**

@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## Bhg Asz Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **78**
+- [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **76**
 - [CNC marós](https://haszno.com/hu/allasok/kulso/392423) – Szekszárd · **76**
 
 ## Cabtec Kft. (1)
@@ -31,9 +31,9 @@ Haszno Score: **80**/100
 
 ## Investrest Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **73**
+- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **71**
 
 ## Jysk Kft. (1)
 
@@ -68,15 +68,15 @@ Haszno Score: **78**/100
 
 ## Obi Hungary Retail Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/442437) – Szekszárd · **78**
+- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/442437) – Szekszárd · **76**
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
-- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **85**
+- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **86**
 
 ## Rapko Door Kft. (2)
 

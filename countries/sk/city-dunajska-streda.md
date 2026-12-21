@@ -1,14 +1,43 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-27 open jobs · 16 companies · Haszno Score 77/100
+57 open jobs · 31 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## BILLA s.r.o. (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – MINIT SLOVAKIA, spol. s r. o. – Dunajská Streda · **76** · 🆕
+- [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/587059) – BILLA s.r.o. – Dunajská Streda · **82** · 🆕
+- [Koordinátor/ka čistiacich prác](https://haszno.com/hu/allasok/kulso/584419) – MINIT SLOVAKIA, spol. s r. o. – Dunajská Streda · **76** · 🆕
+
+## ANRICO, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Návrhár / predajca nábytku na mieru – ANRICO](https://haszno.com/hu/allasok/kulso/575122) – Dunajská Streda · **77**
+
+## AXIS-DENT, s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Dentálna hygienička / hygienik Dunajská Streda](https://haszno.com/hu/allasok/kulso/582182) – Dunajská Streda · **77**
+- [Zubná asistentka / asistent - Dunajská Streda](https://haszno.com/hu/allasok/kulso/582173) – Dunajská Streda · **77**
+
+## BILLA s.r.o. (2)
 
 Haszno Score: **82**/100
 
+- [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/587059) – Dunajská Streda · **82** · 🆕
 - [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/546752) – Dunajská Streda · **82**
+
+## c2i s.r.o. (4)
+
+Haszno Score: **78**/100
+
+- [Operátor/ka výroby – laminátor/ka karbónových dielov](https://haszno.com/hu/allasok/kulso/582240) – Dunajská Streda · **77**
+- [Operátor/ka výroby – lepenie a aplikácia povrchových materiálov](https://haszno.com/hu/allasok/kulso/579233) – Dunajská Streda · **77**
+- [Operátor/ka výroby – brúsenie surových a lakovaných dielov](https://haszno.com/hu/allasok/kulso/579045) – Kračanská cesta 51, Dunajská Streda · **78**
+- [Operátor/ka výroby – tmelenie kompozitných dielov (tmelič/ka)](https://haszno.com/hu/allasok/kulso/579041) – Dunajská Streda · **80**
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
@@ -17,12 +46,13 @@ Haszno Score: **71**/100
 - [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **70**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **72**
 
-## DUNEA, a.s. (2)
+## DUNEA, a.s. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
-- [ERP špecialista/ka](https://haszno.com/hu/allasok/kulso/548097) – Dunajská Streda · **82**
-- [Špecialista/ka IT podpory (1. a 2. level)](https://haszno.com/hu/allasok/kulso/548088) – Dunajská Streda · **80**
+- [Farmár (m/ž)](https://haszno.com/hu/allasok/kulso/576884) – Dunajská Streda · **80**
+- [ERP špecialista/ka](https://haszno.com/hu/allasok/kulso/548097) – Dunajská Streda · **84**
+- [Špecialista/ka IT podpory (1. a 2. level)](https://haszno.com/hu/allasok/kulso/548088) – Dunajská Streda · **82**
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (2)
 
@@ -31,23 +61,55 @@ Haszno Score: **73**/100
 - [Zdravotná sestra (Bc., Mgr., DiS.) – očná ambulancia DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/567266) – Povodská cesta, Dunajská Streda · **72**
 - [Očný lekár / oftalmológ – DUOS očná ambulancia Dunajská Streda](https://haszno.com/hu/allasok/kulso/553430) – Dunajská Streda · **74**
 
+## Eco 3 Energy spol. s r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Hľadáme montážneho a servisného technika pre VZT a klimatizácie](https://haszno.com/hu/allasok/kulso/587166) – Dunajská Streda · **66**
+
 ## EUROPROJEKTDS-PLUS s.r.o. (1)
 
 Haszno Score: **77**/100
 
 - [Administratívna pracovníčka v stavebnej firme](https://haszno.com/hu/allasok/kulso/567234) – Dunajská Streda · **77**
 
-## INDEX NOSLUŠ s.r.o. (1)
+## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
+- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/587174) – Dunajská Streda · **77**
+
+## INDEX NOSLUŠ s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Pravá ruka obchodného riaditeľa - Senior asistent/ka s anglickým jazykom - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/575106) – Dunajská Streda · **80**
 - [Executive Assistant - podpora obchodu, reportingu a zahraničných aktivít - (m/ž)](https://haszno.com/hu/allasok/kulso/554210) – Dunajská Streda · **82**
+
+## Innopharma s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/585290) – Mliečany, Dunajská Streda · **81**
+- [Kontrolór kvality v potravinárskej výrobe](https://haszno.com/hu/allasok/kulso/579350) – Mliečany, Dunajská Streda · **78**
+
+## KAMIONSERVIS s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Pridajte sa k nášmu tímu ako automechanik/automechanička](https://haszno.com/hu/allasok/kulso/584526) – KAMIONSERVIS s.r.o., Letištná, Dunajská Streda · **74**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
 Haszno Score: **76**/100
 
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/545048) – Dunajská Streda · **76**
+
+## LUTO Group SK, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pridajte sa k nášmu tímu ako operátor CNC s modernými strojmi](https://haszno.com/hu/allasok/kulso/584428) – Dunajská Streda · **77**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -67,20 +129,36 @@ Haszno Score: **62**/100
 
 - [McDonald's Crew](https://haszno.com/hu/allasok/kulso/555197) – Dunajská Streda · **62**
 
-## MERKURY SHOP s.r.o. (1)
+## MERKURY SHOP s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/579293) – Dunajská Streda · **80**
 - [Hlavný sklad - Merkury Market Dunajská Streda](https://haszno.com/hu/allasok/kulso/564301) – Dunajská Streda · **82**
 
-## MINIT SLOVAKIA, spol. s r. o. (4)
+## Mesto Dunajská Streda (2)
+
+Haszno Score: **71**/100
+
+- [Koordinátor/koordinátorka mestských služieb a životného prostredia](https://haszno.com/hu/allasok/kulso/580625) – Hlavná 50/16, Dunajská Streda · **72**
+- [vedúci/vedúca oddelenia sociálnych vecí](https://haszno.com/hu/allasok/kulso/579434) – Hlavná 50/16, Dunajská Streda · **70**
+
+## MINIT SLOVAKIA, spol. s r. o. (6)
 
 Haszno Score: **76**/100
 
+- [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – Dunajská Streda · **76** · 🆕
+- [Koordinátor/ka čistiacich prác](https://haszno.com/hu/allasok/kulso/584419) – Dunajská Streda · **76** · 🆕
 - [Údržbár - elektrotechnik](https://haszno.com/hu/allasok/kulso/556321) – Dunajská Streda · **76**
 - [Strojník / strojníčka na baliacej linke](https://haszno.com/hu/allasok/kulso/555895) – Dunajská Streda · **76**
 - [Inžinier/ka kvality (Quality Engineer)](https://haszno.com/hu/allasok/kulso/554775) – Dunajská Streda · **76**
 - [Profesionálny vodič na rozvoz tovaru](https://haszno.com/hu/allasok/kulso/544597) – Dunajská Streda · **76**
+
+## PERSONALITY, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Chief Accoutant pre výrobno - obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/585073) – Dunajská Streda · **79**
 
 ## RECARO Aircraft Seating (2)
 
@@ -91,9 +169,18 @@ Haszno Score: **78**/100
 
 ## Schindler Dunajská Streda a. s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **73**
+- [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **76**
+
+## SCHINDLER ESKALÁTORY, s.r.o. (4)
+
+Haszno Score: **79**/100
+
+- [Software Engineer- Sales f/m](https://haszno.com/hu/allasok/kulso/585701) – Dunajská Streda · **77**
+- [Manufacturing engineer- Mechanical f/m](https://haszno.com/hu/allasok/kulso/582457) – Viedenska Cesta 1, Dunajská Streda · **77**
+- [Manufacturing Engineer- Electrical f/m](https://haszno.com/hu/allasok/kulso/581962) – Dunajská Streda · **80**
+- [Incoming Inspection Specialist F/M](https://haszno.com/hu/allasok/kulso/575749) – Dunajská Streda · **80**
 
 ## Spojená škola, Gyulu Szabóa 21, Dunajská Streda (2)
 
@@ -101,6 +188,18 @@ Haszno Score: **72**/100
 
 - [Učiteľ/ka elektrotechnických odborných predmetov](https://haszno.com/hu/allasok/kulso/547114) – Gyulu Szabóa 21, Dunajská Streda · **72**
 - [Učiteľ/ka strojárskych odborných predmetov](https://haszno.com/hu/allasok/kulso/546929) – Gyulu Szabóa 21, Dunajská Streda · **72**
+
+## STOXH s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/582360) – Dunajská Streda · **74**
+
+## Tatra banka, a.s. (1)
+
+Haszno Score: **75**/100
+
+- [Promotér/ka pre Raiffeisen banku v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/585315) – Dunajská Streda · **75**
 
 ## TERNO real estate s.r.o. (4)
 
@@ -110,3 +209,15 @@ Haszno Score: **83**/100
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Dunajská Streda a okolie](https://haszno.com/hu/allasok/kulso/554765) – Dunajská Streda · **84**
 - [Vedúci predajne (M/Ž) TERNO Dunajská Streda a okolie](https://haszno.com/hu/allasok/kulso/554764) – Dunajská Streda · **84**
 - [Zástupca vedúceho predajne (M/Ž) TERNO - nová predajňa v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/554488) – Dunajská Streda · **84**
+
+## WINDOW GLASS, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Mechatronik / mechatronička/Junior PLC programátor/programátorka](https://haszno.com/hu/allasok/kulso/582147) – Mliečany, Dunajská Streda · **77**
+
+## Železnice Slovenskej republiky (1)
+
+Haszno Score: **74**/100
+
+- [Dozorca / Dozorkyňa dopravne na diaľkovo ovládanej trati pre obvod NŽST Dunajská Streda](https://haszno.com/hu/allasok/kulso/576526) – Dunajská Streda · **74**

@@ -1,13 +1,20 @@
 # Budapest XIII. · Hungary – Magyarország
 
-15 open jobs · 1 companies · Haszno Score 78/100
+17 open jobs · 1 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Mind-Diák Iskolaszövetkezet (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82** · 🆕
+- [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **80** · 🆕
+
+## Mind-Diák Iskolaszövetkezet (17)
 
 Haszno Score: **78**/100
 
+- [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Budapest XIII. · **82** · 🆕
+- [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Budapest XIII. · **80** · 🆕
 - [Értékesítés-kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/565146) – Budapest XIII. · **78**
 - [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **78**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/565142) – Budapest XIII. · **79**

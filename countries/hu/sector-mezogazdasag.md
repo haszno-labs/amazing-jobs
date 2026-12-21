@@ -1,13 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-24 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+24 open jobs · 22 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Europe Tanacsado Kft. – Hungary · **73** · 🆕
-- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Equi Sound Kft. – Budapest · **78** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -29,9 +28,9 @@ Haszno Score: **78**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **73**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **75**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -43,7 +42,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **78** · 🆕
+- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **78**
 
 ## Europe Tanacsado Kft. (1)
 

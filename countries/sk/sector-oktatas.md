@@ -1,15 +1,30 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-10 open jobs · 9 companies · Haszno Score 74/100
+21 open jobs · 17 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## British International School Bratislava (2)
+## All Right (1)
 
 Haszno Score: **77**/100
 
-- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **78**
-- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **76**
+- [Online English Teacher for kids All Right](https://haszno.com/hu/allasok/kulso/585344) – Remote work · **77**
+
+## Bowling Academy, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Pozícia Čašník/Barman v Bowling Academy s.r.o.](https://haszno.com/hu/allasok/kulso/579082) – Žilina · **75**
+
+## British International School Bratislava (5)
+
+Haszno Score: **78**/100
+
+- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **76**
+- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **76**
+- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
+- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
+- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
 
 ## DEUTSCHE SCHULE BRATISLAVA (1)
 
@@ -19,15 +34,27 @@ Haszno Score: **72**/100
 
 ## Erste Digital GmbH (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **70**
+- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **72**
 
 ## Komunita Kráľovnej pokoja (1)
 
 Haszno Score: **69**/100
 
 - [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **69**
+
+## Mestská časť Bratislava-Petržalka (1)
+
+Haszno Score: **69**/100
+
+- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **69**
+
+## MIDESTA s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **72**
 
 ## Mušla eu s.r.o. (1)
 
@@ -40,6 +67,24 @@ Haszno Score: **79**/100
 Haszno Score: **75**/100
 
 - [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **75**
+
+## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (1)
+
+Haszno Score: **72**/100
+
+- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **72**
+
+## Súkromná základná škola BESST (1)
+
+Haszno Score: **72**/100
+
+- [Primary and Secondary Teacher - Native English Speaker (Cambridge Curriculum)](https://haszno.com/hu/allasok/kulso/579141) – Trnava · **72**
+
+## Súkromná základná škola FELIX (1)
+
+Haszno Score: **67**/100
+
+- [Pedagogický asistent / asistentka (2. stupeň ZŠ)](https://haszno.com/hu/allasok/kulso/579036) – Petržalka · **67**
 
 ## Súkromná základná škola s materskou školou Marie Montessori (1)
 
@@ -58,3 +103,9 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **80**
+
+## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (1)
+
+Haszno Score: **69**/100
+
+- [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **69**

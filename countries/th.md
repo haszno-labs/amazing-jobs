@@ -1,19 +1,24 @@
 # Thailand – Thaiföld
 
-7 open jobs · 5 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+9 open jobs · 8 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Rippling – Thailand · **75** · 🆕
+- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Cartrack – Thailand · **73** · 🆕
 
-## Cloudbeds (2)
+## Cartrack (1)
+
+Haszno Score: **73**/100
+
+- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **73** · 🆕
+
+## Cloudbeds (1)
 
 Haszno Score: **69**/100
 
 - [Customer Support Coach – Integrations](https://haszno.com/hu/allasok/kulso/439148) – Thailand · remote · **69**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/372036) – Thailand · remote · **69**
 
 ## Datadog (2)
 
@@ -28,11 +33,23 @@ Haszno Score: **78**/100
 
 - [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **78**
 
+## Mize (1)
+
+Haszno Score: **65**/100
+
+- [Integration Manager - Thailand](https://haszno.com/hu/allasok/kulso/398068) – Thailand · **65**
+
 ## Rippling (1)
 
 Haszno Score: **75**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **75** · 🆕
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **75**
+
+## SupportYourApp (1)
+
+Haszno Score: **70**/100
+
+- [(Native Dutch &amp; English C1) Customer Support Specialist (Global, remote)](https://haszno.com/hu/allasok/kulso/398185) – Thailand · **70**
 
 ## Welo Global (1)
 

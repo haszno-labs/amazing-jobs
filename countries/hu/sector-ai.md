@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-30 open jobs · 23 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+33 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,10 +22,10 @@ Haszno Score: **92**/100
 
 ## Bosch Group (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **66**
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **66**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **64**
 
 ## Cloudbeds (1)
 
@@ -59,12 +59,12 @@ Haszno Score: **82**/100
 
 ## Hiflylabs (4)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
 - [Senior Data Scientist with AI product mindset](https://haszno.com/hu/allasok/kulso/569881) – Budapest · **89**
 - [Expression of Interest - Mobile Development Consultant](https://haszno.com/hu/allasok/kulso/569880) – Budapest · **93**
-- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **83**
-- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **89**
+- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **80**
+- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **86**
 
 ## Humanfield Kft. (1)
 
@@ -84,11 +84,25 @@ Haszno Score: **76**/100
 
 - [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
 
-## Mind-Diák Iskolaszövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **78**
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **88**
+
+## Poland and Central-Eastern Europe (2)
+
+Haszno Score: **77**/100
+
+- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **76**
+- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **77**
+
+## Raiffeisen Bank Polska S.A. (1)
+
+Haszno Score: **82**/100
+
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **82**
 
 ## SEON (1)
 
@@ -146,9 +160,3 @@ Haszno Score: **83**/100
 Haszno Score: **83**/100
 
 - [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **83**
-
-## WorldQuant (1)
-
-Haszno Score: **79**/100
-
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/44049) – Budapest · **79**

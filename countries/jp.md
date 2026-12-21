@@ -1,11 +1,12 @@
 # Japan – Japán
 
-29 open jobs · 15 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+31 open jobs · 17 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Welo Global – Japan · **80** · 🆕
 - [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – SAP – Japan · **75** · 🆕
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Akamai Technologies – Japan · **77** · 🆕
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Akamai Technologies – Japan · **77** · 🆕
@@ -19,7 +20,6 @@
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Akamai Technologies – Japan · **77** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Akamai Technologies – Japan · **77** · 🆕
 - [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – NVIDIA – Japan · **77** · 🆕
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – GitLab – Japan · remote · **83** · 🆕
 
 ## Akamai Technologies (9)
 
@@ -34,6 +34,12 @@ Haszno Score: **77**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **77** · 🆕
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **77** · 🆕
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **77** · 🆕
+
+## BioCryst (1)
+
+Haszno Score: **65**/100
+
+- [Rare Disease Specialist (営業担当) - 日本](https://haszno.com/hu/allasok/kulso/398003) – Japan · **65**
 
 ## Canonical (2)
 
@@ -59,7 +65,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83** · 🆕
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **83**
 
 ## Horizon3.ai (1)
@@ -100,9 +106,9 @@ Haszno Score: **75**/100
 
 ## Sayari (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Field Intelligence Analyst (Tokyo)](https://haszno.com/hu/allasok/kulso/439146) – Japan · remote · **71**
+- [Field Intelligence Analyst (Tokyo)](https://haszno.com/hu/allasok/kulso/439146) – Japan · remote · **73**
 
 ## Sonatus (1)
 
@@ -124,3 +130,9 @@ Haszno Score: **76**/100
 - [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
 - [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
 - [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**
+
+## Welo Global (1)
+
+Haszno Score: **80**/100
+
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **80** · 🆕

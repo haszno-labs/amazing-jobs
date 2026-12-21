@@ -1,11 +1,13 @@
 # Serbia – Szerbia
 
-2,042 open jobs · 1,236 companies · Haszno Score 59/100 · 🆕 8 new in 24 h
+2,044 open jobs · 1,238 companies · Haszno Score 59/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Mindrift – Serbia · **77** · 🆕
+- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – CloudLinux – Serbia · **75** · 🆕
 - [Menadžer slot kluba](https://haszno.com/hu/allasok/kulso/574303) – Grand Slot d.o.o. – Beograd · **64** · 🆕
 - [Kitchen Manager/Šef kuhinje](https://haszno.com/hu/allasok/kulso/574302) – Begcafe d.o.o. - Hard Rock Cafe – Beograd · **59** · 🆕
 - [Komercijalista u turizmu](https://haszno.com/hu/allasok/kulso/574301) – Trip Top Travel d.o.o. – Beograd · **59** · 🆕
@@ -500,9 +502,9 @@ Haszno Score: **54**/100
 
 ## Arcelormittal Projects Balkan d.o.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Sales Representative/Predstavnik u...](https://haszno.com/hu/allasok/kulso/544078) – Beograd · **62**
+- [Sales Representative/Predstavnik u...](https://haszno.com/hu/allasok/kulso/544078) – Beograd · **59**
 
 ## ARD Salon d.o.o. (1)
 
@@ -1463,6 +1465,12 @@ Haszno Score: **60**/100
 - [IT tehničar za računarske i sigurnosne...](https://haszno.com/hu/allasok/kulso/556150) – Beograd · **60**
 - [Sistemski inženjer za IT i integraciju...](https://haszno.com/hu/allasok/kulso/556147) – Beograd · **60**
 
+## CloudLinux (1)
+
+Haszno Score: **75**/100
+
+- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – Serbia · **75** · 🆕
+
 ## CMM Investment Consulting Group Montenegro (1)
 
 Haszno Score: **57**/100
@@ -2186,9 +2194,9 @@ Haszno Score: **57**/100
 
 ## Emirates Airlines (1)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/564534) – Serbia · remote · **54**
+- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/564534) – Serbia · remote · **57**
 
 ## Emmezeta Srbija d.o.o. (3)
 
@@ -3055,9 +3063,9 @@ Haszno Score: **59**/100
 
 ## Health Medic House d.o.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Medicinska sestra/tehničar (bolnički rad)](https://haszno.com/hu/allasok/kulso/553495) – Novi Sad · **60**
+- [Medicinska sestra/tehničar (bolnički rad)](https://haszno.com/hu/allasok/kulso/553495) – Novi Sad · **57**
 
 ## Hemofarm a.d. (6)
 
@@ -3912,9 +3920,9 @@ Haszno Score: **60**/100
 
 ## Leading Edge Corporation d.o.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Sales Consultant - English language](https://haszno.com/hu/allasok/kulso/554002) – Beograd · **60**
+- [Sales Consultant - English language](https://haszno.com/hu/allasok/kulso/554002) – Beograd · **57**
 
 ## Leon Conditors d.o.o. (3)
 
@@ -4450,6 +4458,12 @@ Haszno Score: **61**/100
 
 - [Krojač](https://haszno.com/hu/allasok/kulso/552637) – Beograd · **60**
 - [Šivač](https://haszno.com/hu/allasok/kulso/547408) – Beograd · **62**
+
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **77** · 🆕
 
 ## Minox d.o.o. (1)
 
@@ -6505,7 +6519,7 @@ Haszno Score: **65**/100
 - [Službenik obezbeđenja](https://haszno.com/hu/allasok/kulso/565728) – Beograd · **65**
 - [Tehničar za alarmne sisteme, mehaničku...](https://haszno.com/hu/allasok/kulso/560240) – Beograd · **65**
 
-## SEGULA Slovensko s.r.o. (2)
+## Segula Slovensko s.r.o. (2)
 
 Haszno Score: **65**/100
 

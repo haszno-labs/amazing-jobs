@@ -1,0 +1,96 @@
+# Lozorno · Slovakia – Szlovákia
+
+17 open jobs · 14 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – SYNERGIE – Lozorno · **76** · 🆕
+
+## Confidential Company (1)
+
+Haszno Score: **61**/100
+
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **61**
+
+## DACHSER Slovakia a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
+
+## ELEKTRO - HARAMIA s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Viazač bremien](https://haszno.com/hu/allasok/kulso/566390) – Železničná 927, Lozorno · **73**
+
+## Faurecia Automotive Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Controller trainee](https://haszno.com/hu/allasok/kulso/553425) – Lozorno, P3 Logistic Park, Lozorno · **79**
+
+## INDEX NOSLUŠ s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **77**
+
+## Manuvia, a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **76**
+
+## MUZIKER a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Hľadáme retrakára/ku do Muziker skladu v Lozorne - priemerný zárobok až do 1 700 €](https://haszno.com/hu/allasok/kulso/582224) – Lozorno · **77**
+
+## O.K. SHOOTING Security, s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
+
+## OPmobility (3)
+
+Haszno Score: **72**/100
+
+- [Vedúci / vedúca skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/585424) – Lozorno · **69**
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585418) – Plastic Omnium Auto Exteriors, Lozorno · **71**
+- [Nástrojár - Toolshop technician M/Ž](https://haszno.com/hu/allasok/kulso/553573) – Lozorno · **76**
+
+## PERSONALITY, s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/582165) – Lozorno · **77**
+- [Špecialista životného prostredia / Environmental Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/545995) – Lozorno · **82**
+
+## Potraviny Zlatica Murániová (1)
+
+Haszno Score: **60**/100
+
+- [Predavačka](https://haszno.com/hu/allasok/kulso/575010) – Lozorno · **60**
+
+## PROPLUSCO spol. s r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Máš skúsenosti s pickovaním? Pridaj sa k nám na nočnú prácu ako manipulant/ka v sklade v Lozorne](https://haszno.com/hu/allasok/kulso/549137) – P3 Bratislava D2, Lozorno · **71**
+
+## SYNERGIE (1)
+
+Haszno Score: **76**/100
+
+- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – Lozorno · **76** · 🆕
+
+## Webasto Convertibles Slovakia s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Elektrotechnik / Elektrotechnička údržby](https://haszno.com/hu/allasok/kulso/582191) – Lozorno 1006, Lozorno · **77**

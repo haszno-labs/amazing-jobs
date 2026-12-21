@@ -1,14 +1,42 @@
 # Ružomberok · Slovakia – Szlovákia
 
-15 open jobs · 14 companies · Haszno Score 70/100
+32 open jobs · 28 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vodič \_ mechanik /vodička \_ mechanička (B+E)](https://haszno.com/hu/allasok/kulso/584403) – BESTRENT s. r. o. – Ružomberok · **69** · 🆕
+
 ## Action Slovakia s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Store manager/ managerka predajne - Action Ružomberok](https://haszno.com/hu/allasok/kulso/567258) – Ružomberok · **68**
+- [Store manager/ managerka predajne - Action Ružomberok](https://haszno.com/hu/allasok/kulso/567258) – Ružomberok · **70**
+
+## BESTRENT s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Vodič \_ mechanik /vodička \_ mechanička (B+E)](https://haszno.com/hu/allasok/kulso/584403) – Ružomberok · **69** · 🆕
+
+## Bonsai s.r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Časníčka/čašník](https://haszno.com/hu/allasok/kulso/579365) – Mostová 16, Ružomberok · **71**
+
+## BVK-PRO, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Konštruktér - projektant nosných konštrukcií stavieb - Nová pobočka v Ružomberku](https://haszno.com/hu/allasok/kulso/582513) – Hviezdoslavova, Ružomberok · **77**
+
+## CIPI, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Kontrolór / kontrolórka kvality](https://haszno.com/hu/allasok/kulso/575092) – Ružomberok · **77**
 
 ## COOP Jednota (2)
 
@@ -16,6 +44,18 @@ Haszno Score: **62**/100
 
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Biely Potok](https://haszno.com/hu/allasok/kulso/567242) – Ružomberok · **62**
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Ružomberok](https://haszno.com/hu/allasok/kulso/567241) – Ružomberok · **62**
+
+## Dental group, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/581936) – Ružomberok · **75**
+
+## EC Pharmacies s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceutický laborant/laborantka do novej lekárne v Ružomberku](https://haszno.com/hu/allasok/kulso/584452) – Ružomberok · **71**
 
 ## ENERGA s.r.o. (1)
 
@@ -29,17 +69,30 @@ Haszno Score: **75**/100
 
 - [Predavač/predavačka, Pekár/pekárka](https://haszno.com/hu/allasok/kulso/556183) – Hlavná stanica, Ružomberok · **75**
 
-## Jozef Badánik - BADAS (1)
+## Jozef Badánik - BADAS (2)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
-- [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **65**
+- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/578958) – Mostová 1, Ružomberok · **63**
+- [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **68**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
 Haszno Score: **71**/100
 
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Ružomberku](https://haszno.com/hu/allasok/kulso/545228) – Ružomberok · **71**
+
+## L-3, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Purchasing &amp; Business Development Manager (nákup, FMCG, e-commerce)](https://haszno.com/hu/allasok/kulso/584469) – Textilná 23, Rybárpole, Ružomberok · **66**
+
+## Lekárne Dr.Max (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/585777) – Ružomberok · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -53,11 +106,12 @@ Haszno Score: **71**/100
 
 - [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **71**
 
-## Mondi SCP, a.s. (1)
+## Mondi SCP, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Špecialista/tka pre Výrobu celulózy\_Dispečer/ka](https://haszno.com/hu/allasok/kulso/552742) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **79**
+- [Strojný špecialista/tka pre Centrálnu údržbu v Mondi SCP](https://haszno.com/hu/allasok/kulso/585570) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **77**
+- [Špecialista/tka pre Výrobu celulózy\_Dispečer/ka](https://haszno.com/hu/allasok/kulso/552742) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **82**
 
 ## Motajka Grill &amp;Bar (1)
 
@@ -77,6 +131,18 @@ Haszno Score: **77**/100
 
 - [HR koordinátor/HR koordinátorka](https://haszno.com/hu/allasok/kulso/567218) – Ružomberok · **77**
 
+## NORTHON s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Projektová asistentka / asistent – práca vhodná aj na skrátený úväzok alebo počas MD](https://haszno.com/hu/allasok/kulso/585623) – Ružomberok · **74**
+
+## OMEGA Lekáreň (1)
+
+Haszno Score: **72**/100
+
+- [Farmaceut/ka RK, 1.900€ (po-pia 8 hod zmeny), nástupný bonus 3000 €](https://haszno.com/hu/allasok/kulso/582053) – Ružomberok · **72**
+
 ## PK Metrostav a. s. (1)
 
 Haszno Score: **67**/100
@@ -88,3 +154,28 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Realitný maklér/ka/Obchodný riaditeľ/ka, Ružomberok](https://haszno.com/hu/allasok/kulso/552744) – Bystrická cesta 5649/4a, Ružomberok · **69**
+
+## Slovenská sporiteľňa, a.s. (1)
+
+Haszno Score: **70**/100
+
+- [Konzultant/ Konzultantka Ružomberok](https://haszno.com/hu/allasok/kulso/575206) – Ružomberok · **70**
+
+## TRANSFER \| Personálna agentúra (1)
+
+Haszno Score: **70**/100
+
+- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **70**
+
+## YELL cuisine, s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Kuchár / kuchárka YELL CUISINE rozširuje tím!](https://haszno.com/hu/allasok/kulso/585720) – Bystrická cesta, Ružomberok · **75**
+- [Čašník/čašníčka hľadáme tvár našej reštaurácie](https://haszno.com/hu/allasok/kulso/585719) – Bystrická cesta, Ružomberok · **77**
+
+## Žilinský samosprávny kraj (1)
+
+Haszno Score: **72**/100
+
+- [Riaditeľ/riaditeľka SOŠ polytechnickej, SOŠ obchodu a služieb, Obchodnej akadémie a Školy umeleckého priemyslu, Ružomberok](https://haszno.com/hu/allasok/kulso/576765) – Scota Viatora, Ružomberok · **72**

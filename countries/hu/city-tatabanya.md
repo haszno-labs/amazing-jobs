@@ -1,13 +1,20 @@
 # Tatabánya · Hungary – Magyarország
 
-19 open jobs · 19 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+19 open jobs · 19 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Pannon Work Iskolaszövetkezet – Tatabánya · **85** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Bardi Auto Zrt. – Tatabánya · **82** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Delego Szemelyzeti Szolgáltató Kft. – Tatabánya · **78** · 🆕
+
+## Bardi Auto Zrt. (1)
+
+Haszno Score: **82**/100
+
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82** · 🆕
 
 ## Delego Szemelyzeti Szolgáltató Kft. (1)
 
@@ -53,9 +60,9 @@ Haszno Score: **80**/100
 
 ## Nhsz Tatabanya Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **76**
+- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **78**
 
 ## Orange Team Ingatlanforgalmazo Kft. Otthon Centrum (1)
 
@@ -71,9 +78,9 @@ Haszno Score: **85**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **78**
+- [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **81**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -92,12 +99,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **78**
-
-## Tabak Team Kft. (1)
-
-Haszno Score: **79**/100
-
-- [Dohánybolti eladó - Tatabánya](https://haszno.com/hu/allasok/kulso/387663) – Tatabánya · **79**
 
 ## Tatabanya Eromu Kft. (1)
 
@@ -119,6 +120,6 @@ Haszno Score: **81**/100
 
 ## Versigent (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **65**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **63**

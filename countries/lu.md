@@ -1,8 +1,12 @@
 # Luxembourg – Luxemburg
 
-92 open jobs · 9 companies · Haszno Score 77/100
+93 open jobs · 10 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Deloitte – Luxembourg · **68** · 🆕
 
 ## Amazon (12)
 
@@ -39,6 +43,12 @@ Haszno Score: **72**/100
 - [Technicien de maintenance \@Cactus SA](https://haszno.com/hu/allasok/kulso/548933) – Luxemburg · **72**
 - [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **72**
 - [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **72**
+
+## Deloitte (1)
+
+Haszno Score: **68**/100
+
+- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **68** · 🆕
 
 ## Ferrero International S.A. (27)
 

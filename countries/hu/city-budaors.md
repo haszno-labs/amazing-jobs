@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-45 open jobs · 23 companies · Haszno Score 78/100
+51 open jobs · 26 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **85**/100
 Haszno Score: **75**/100
 
 - [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **75**
+
+## Auchan Retail Magyarország (1)
+
+Haszno Score: **77**/100
+
+- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **77**
 
 ## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (3)
 
@@ -32,9 +38,9 @@ Haszno Score: **88**/100
 
 ## Geodis Hungary Logistics Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **78**
+- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **75**
 
 ## Kfc (2)
 
@@ -71,10 +77,10 @@ Haszno Score: **81**/100
 
 ## Medi Radiopharma Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **83**
-- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **69**
+- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
+- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **72**
 
 ## Mercarius Kft. (1)
 
@@ -128,9 +134,9 @@ Haszno Score: **74**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **83**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **85**
 
 ## Tesco Global Zrt. (5)
 
@@ -142,19 +148,34 @@ Haszno Score: **83**/100
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **83**
 - [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **78**
 
+## Tesco Magyarország (1)
+
+Haszno Score: **75**/100
+
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **75**
+
 ## Trenkwalder (1)
 
 Haszno Score: **70**/100
 
 - [Gyógyszeripari raktárvezető](https://haszno.com/hu/allasok/kulso/409340) – Budaörs · **70**
 
-## Ups (3)
+## Ups (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **75**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **77**
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **72**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/392390) – Budaörs · **70**
+
+## Veolia (3)
+
+Haszno Score: **95**/100
+
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **95**
+- [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **95**
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **95**
 
 ## Veolia Energia Magyarország Zrt. (3)
 

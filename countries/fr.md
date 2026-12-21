@@ -1,6 +1,6 @@
 # France – Franciaország
 
-214 open jobs · 46 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+216 open jobs · 48 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,7 +11,7 @@
 - [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – L'atelier des Chefs – France · **70** · 🆕
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – NVIDIA – France · **77** · 🆕
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – NVIDIA – France · **77** · 🆕
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – Dougs – France · **75** · 🆕
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – Dougs – France · **77** · 🆕
 - [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – Septeo – France · **70** · 🆕
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – TransPerfect – France · **80** · 🆕
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – TransPerfect – France · **80** · 🆕
@@ -42,15 +42,15 @@ Haszno Score: **84**/100
 
 Haszno Score: **74**/100
 
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **74**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **74**
-- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **74**
+- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **76**
+- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **76**
+- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **71**
 
 ## Algolia (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **78**
+- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **73**
 
 ## ASI ® (1)
 
@@ -91,10 +91,10 @@ Haszno Score: **68**/100
 
 ## Dougs (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **75** · 🆕
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **75**
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77** · 🆕
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **77**
 
 ## Dust (13)
 
@@ -193,10 +193,10 @@ Haszno Score: **70**/100
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **80**
-- [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **78**
+- [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (79)
 
@@ -284,9 +284,9 @@ Haszno Score: **83**/100
 
 ## marcus evans (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **70**
+- [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **67**
 
 ## Mirakl (2)
 
@@ -297,10 +297,10 @@ Haszno Score: **73**/100
 
 ## Mozilla (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **78**
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **78**
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **73**
 - [Field Marketing Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/405806) – France · remote · **71**
 
 ## Nabla (6)
@@ -320,6 +320,12 @@ Haszno Score: **77**/100
 
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77** · 🆕
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77** · 🆕
+
+## Orange Business (1)
+
+Haszno Score: **68**/100
+
+- [Architecte IAM F/H](https://haszno.com/hu/allasok/kulso/393963) – France · **68**
 
 ## Orange S.A. France (37)
 
@@ -375,6 +381,12 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70** · 🆕
+
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - Hebrew (France)](https://haszno.com/hu/allasok/kulso/393989) – France · **70**
 
 ## Pigment (3)
 

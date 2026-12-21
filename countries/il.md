@@ -1,16 +1,16 @@
 # Israel – Izrael
 
-8 open jobs · 5 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+9 open jobs · 6 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Hebrew Voice Recording Participant (Native Hebrew Speaker)](https://haszno.com/hu/allasok/kulso/582882) – TSMG – Israel · **80** · 🆕
 - [Senior Product Manager – Micro-Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573447) – Akamai Technologies – Israel · **77** · 🆕
 - [Senior Product Manager – Cloud Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573453) – Akamai Technologies – Israel · **77** · 🆕
 - [Senior C++ Developer - Remote](https://haszno.com/hu/allasok/kulso/573546) – Akamai Technologies – Israel · **77** · 🆕
 - [API Security \| Sr. Product Manager - Remote](https://haszno.com/hu/allasok/kulso/573560) – Akamai Technologies – Israel · **77** · 🆕
-- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Productive Playhouse – Israel · **75** · 🆕
 
 ## Akamai Technologies (4)
 
@@ -37,7 +37,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **75** · 🆕
+- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **75**
+
+## TSMG (1)
+
+Haszno Score: **80**/100
+
+- [Hebrew Voice Recording Participant (Native Hebrew Speaker)](https://haszno.com/hu/allasok/kulso/582882) – Israel · **80** · 🆕
 
 ## Welo Global (1)
 

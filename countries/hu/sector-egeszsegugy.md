@@ -1,19 +1,22 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 92 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+171 open jobs · 99 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Barber](https://haszno.com/hu/allasok/kulso/571951) – Bar And Barber Kft. – Hungary · **70** · 🆕
 - [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Tovabb Elni Egyesulet – Perbal · **81** · 🆕
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **70** · 🆕
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest Fovaros Kormanyhivatala – Budapest · **83** · 🆕
 - [Vérvételi asszisztens (Budapest Lurdy)](https://haszno.com/hu/allasok/kulso/571956) – Biolife Plazma Hungary Kft. – Budapest · **78** · 🆕
-- [Szövettani szakasszisztens](https://haszno.com/hu/allasok/kulso/571958) – Eurofins Medserv Kft. – Budapest · **78** · 🆕
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Szent Lorinc Patika Bt. – Budapest · **78** · 🆕
-- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Tech People Hungary Kft. – Budapest · **85** · 🆕
+
+## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
+
+Haszno Score: **75**/100
+
+- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **75**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -78,9 +81,9 @@ Haszno Score: **73**/100
 
 ## Bg Distribution Hungary Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **68**
+- [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **70**
 
 ## Biolife Plazma Hungary Kft. (1)
 
@@ -112,17 +115,17 @@ Haszno Score: **64**/100
 
 ## Budapest Fovaros Kormanyhivatala (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **83** · 🆕
-- [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **78**
+- [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **76**
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [(szak) ápoló](https://haszno.com/hu/allasok/kulso/358221) – Budapest · **78**
-- [Ápoló - szakápoló-segédápoló](https://haszno.com/hu/allasok/kulso/358220) – Budapest · **78**
+- [(szak) ápoló](https://haszno.com/hu/allasok/kulso/358221) – Budapest · **76**
+- [Ápoló - szakápoló-segédápoló](https://haszno.com/hu/allasok/kulso/358220) – Budapest · **76**
 
 ## Carahr Ltd. (1)
 
@@ -143,12 +146,11 @@ Haszno Score: **73**/100
 
 - [Szociális gondozó](https://haszno.com/hu/allasok/kulso/475751) – Üllő · **73**
 
-## Clario (4)
+## Clario (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Project Manager, eCOA](https://haszno.com/hu/allasok/kulso/399287) – Hungary · remote · **83**
-- [Clinical Project Manager, Specialty Solutions](https://haszno.com/hu/allasok/kulso/2505) – Hungary · remote · **71**
 - [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **76**
 - [Cardiac Specialist I](https://haszno.com/hu/allasok/kulso/1628) – Hungary · remote · **76**
 
@@ -160,11 +162,11 @@ Haszno Score: **72**/100
 - [Delivery Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475742) – Budapest · **72**
 - [Dutch speaking Affiliate Pharmacovigilance Associate](https://haszno.com/hu/allasok/kulso/475741) – Budapest · **72**
 
-## Cogstate (1)
+## Delirest Magyarország Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/3161) – Hungary · remote · **74**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **73**
 
 ## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
 
@@ -198,15 +200,15 @@ Haszno Score: **73**/100
 
 ## Enelis Zrt. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Gyógyszertári rendszertanácsadó-Északnyugat/ Délnyugat Magyarország](https://haszno.com/hu/allasok/kulso/87640) – Hungary · **58**
+- [Gyógyszertári rendszertanácsadó-Északnyugat/ Délnyugat Magyarország](https://haszno.com/hu/allasok/kulso/87640) – Hungary · **61**
 
 ## Eurofins Medserv Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Szövettani szakasszisztens](https://haszno.com/hu/allasok/kulso/571958) – Budapest · **78** · 🆕
+- [Szövettani szakasszisztens](https://haszno.com/hu/allasok/kulso/571958) – Budapest · **78**
 
 ## Ezust Evek Idosek Otthona Nonprofit Kft. (1)
 
@@ -226,6 +228,12 @@ Haszno Score: **70**/100
 
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Budapest · **70** · 🆕
 
+## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
+
+Haszno Score: **77**/100
+
+- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **77**
+
 ## Glaxosmithkline Biologicals Kft. (1)
 
 Haszno Score: **75**/100
@@ -237,6 +245,12 @@ Haszno Score: **75**/100
 Haszno Score: **67**/100
 
 - [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **67**
+
+## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
+
+Haszno Score: **75**/100
+
+- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **75**
 
 ## Haema Plasma Kft. (2)
 
@@ -300,6 +314,12 @@ Haszno Score: **78**/100
 - [Csecsemő - és gyermek szakápoló/ápoló](https://haszno.com/hu/allasok/kulso/400835) – Nagykanizsa · **78**
 - [Szakorvos](https://haszno.com/hu/allasok/kulso/400834) – Nagykanizsa · **78**
 
+## Katholische Kirche in Oberösterreich (1)
+
+Haszno Score: **58**/100
+
+- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **58**
+
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 
 Haszno Score: **65**/100
@@ -323,9 +343,9 @@ Haszno Score: **78**/100
 
 ## Koncz Medikids Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **76**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **78**
 
 ## Koros Plazma Kft. (1)
 
@@ -358,11 +378,17 @@ Haszno Score: **76**/100
 
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **76**
 
+## Magyar Máltai Szeretetszolgálat – ÉAR (1)
+
+Haszno Score: **77**/100
+
+- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **77**
+
 ## Medi Radiopharma Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **69**
+- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **72**
 
 ## Medical Egeszsegcentrum Kft. (2)
 
@@ -442,6 +468,12 @@ Haszno Score: **78**/100
 - [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/484139) – Orosháza · **78**
 - [Neurológus szakorvos](https://haszno.com/hu/allasok/kulso/484138) – Orosháza · **78**
 
+## Országos Gyermekvédelmi Szakszolgálat (1)
+
+Haszno Score: **75**/100
+
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **75**
+
 ## Orszagos Rendor Fokapitanysag (2)
 
 Haszno Score: **69**/100
@@ -480,9 +512,9 @@ Haszno Score: **79**/100
 
 ## Profession Services (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **67**
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **63**
 
 ## PSI CRO (2)
 
@@ -508,21 +540,21 @@ Haszno Score: **77**/100
 
 ## Santen (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **70**
+- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **65**
 
 ## Semmelweis University (1)
 
-Haszno Score: **67**/100
+Haszno Score: **82**/100
 
-- [adminisztratív munkatárs-Fogorvostudományi Kar](https://haszno.com/hu/allasok/kulso/387678) – Hungary · **67**
+- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **82**
 
 ## Sobi (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **74**
+- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **72**
 
 ## Suvoda (1)
 
@@ -555,7 +587,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Budapest · **78** · 🆕
+- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Budapest · **78**
 
 ## Tatabányai Tankerületi Központ (1)
 
@@ -567,7 +599,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **85**/100
 
-- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Budapest · **85** · 🆕
+- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Budapest · **85**
 
 ## Telemedi (1)
 
@@ -624,6 +656,12 @@ Haszno Score: **65**/100
 Haszno Score: **83**/100
 
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **83**
+
+## Veolia (1)
+
+Haszno Score: **93**/100
+
+- [Műszakvezető-laboráns](https://haszno.com/hu/allasok/kulso/583617) – Oroszlány · **93**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 

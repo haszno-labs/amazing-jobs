@@ -1,8 +1,20 @@
 # Prievidza · Slovakia – Szlovákia
 
-22 open jobs · 18 companies · Haszno Score 75/100
+39 open jobs · 33 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – HILKA Point, a. s. – Nedožerská cesta 44, Močidlá, Prievidza · **76** · 🆕
+- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Kaufland Slovenská republika v.o.s. – Prievidza · **76** · 🆕
+- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Nestlé Slovensko s.r.o. – Prievidza · **70** · 🆕
+
+## A.A.Service, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Prijímací technik/technička autoservisu pre poistné udalosti](https://haszno.com/hu/allasok/kulso/585828) – Prievidza · **66**
 
 ## BENU / PHOENIX (1)
 
@@ -16,11 +28,17 @@ Haszno Score: **74**/100
 
 - [Kuriér pre Bistro.sk v Prievidzi](https://haszno.com/hu/allasok/kulso/574796) – Prievidza · **74**
 
+## Brose Prievidza, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Testovací technik pre automotive vývoj](https://haszno.com/hu/allasok/kulso/575774) – Prievidza · **69**
+
 ## Daffer spol. s r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Asistent/ka personálneho oddelenia a administratívy Daffer, Prievidza](https://haszno.com/hu/allasok/kulso/574915) – Včelárska, Prievidza · **70**
+- [Asistent/ka personálneho oddelenia a administratívy Daffer, Prievidza](https://haszno.com/hu/allasok/kulso/574915) – Včelárska, Prievidza · **72**
 
 ## DAK s.r.o. (1)
 
@@ -33,6 +51,12 @@ Haszno Score: **77**/100
 Haszno Score: **82**/100
 
 - [Asistent predaja (Prievidza)](https://haszno.com/hu/allasok/kulso/541435) – Prievidza · **82**
+
+## DSI DATA, a. s. (1)
+
+Haszno Score: **70**/100
+
+- [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **70**
 
 ## Dustream production s.r.o. (1)
 
@@ -52,6 +76,18 @@ Haszno Score: **82**/100
 
 - [Práca v optike na 6 hodín denne – Prievidza Korzo](https://haszno.com/hu/allasok/kulso/556712) – Prievidza · **82**
 
+## Gymnázium V. B. Nedožerského (1)
+
+Haszno Score: **64**/100
+
+- [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **64**
+
+## HILKA Point, a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76** · 🆕
+
 ## INDEX NOSLUŠ s.r.o. (1)
 
 Haszno Score: **78**/100
@@ -64,12 +100,37 @@ Haszno Score: **69**/100
 
 - [Špecialista/ka predaja](https://haszno.com/hu/allasok/kulso/574982) – Košovská cesta 23, Priemyselný obvod, Prievidza · **69**
 
-## Kaufland Slovenská republika v.o.s. (2)
+## Kaufland Slovenská republika v.o.s. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76** · 🆕
 - [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545781) – Prievidza · **67**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **71**
+
+## KOVOK PRIEVIDZA, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Technológ zvárania / líder zváračskej výroby](https://haszno.com/hu/allasok/kulso/582415) – Cesta poľnohospodárov, Priemyselný obvod, Prievidza · **72**
+
+## LIND MOBLER SLOVAKIA, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Šič/ka/Krajčír/ka (Prievidza)](https://haszno.com/hu/allasok/kulso/576887) – Ciglianska cesta, Prievidza · **80**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Manažér stavby/Manažérka stavby \| Priemyselný projekt \| Nástup ASAP](https://haszno.com/hu/allasok/kulso/576470) – Prievidza · **80**
+
+## Michal Kurbel - KOVOMK (1)
+
+Haszno Score: **66**/100
+
+- [Hľadáme šikovného odborného predavača/predavačku - technický sortiment – Práca s priateľským tímom.](https://haszno.com/hu/allasok/kulso/582568) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **66**
 
 ## MICHELL, s.r.o. (1)
 
@@ -77,11 +138,29 @@ Haszno Score: **74**/100
 
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC KORZO v Prievidzi](https://haszno.com/hu/allasok/kulso/567189) – OC KORZO, Nábrežná, Prievidza · **74**
 
+## Nestlé Slovensko s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **70** · 🆕
+
+## PARADIGMA, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Telefonický predajca / predajkyňa - Prievidza](https://haszno.com/hu/allasok/kulso/585287) – Prievidza · **77**
+
 ## Penta Bank, a. s. (1)
 
 Haszno Score: **80**/100
 
 - [Prémium bankár/ka - Prievidza](https://haszno.com/hu/allasok/kulso/566376) – Prievidza · **80**
+
+## PIPE CONTROL s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **77**
 
 ## PLANEO (3)
 
@@ -91,10 +170,17 @@ Haszno Score: **73**/100
 - [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566170) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **74**
 - [Skladník/skladníčka na predajni v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/554783) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **72**
 
-## Scheuch s.r.o. (2)
+## PROPLUSCO spol. s r. o. (1)
+
+Haszno Score: **72**/100
+
+- [Inventúry v predajniach oblečenia v Prievidzi \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575170) – Prievidza · **72**
+
+## Scheuch s.r.o. (3)
 
 Haszno Score: **81**/100
 
+- [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **80**
 - [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **80**
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
 
@@ -104,6 +190,18 @@ Haszno Score: **75**/100
 
 - [Zámočník/Zámočníčka/Zvárač/Zváračka](https://haszno.com/hu/allasok/kulso/567305) – Prievidza · **75**
 
+## UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť (1)
+
+Haszno Score: **72**/100
+
+- [Magento vývojár/ka (PHP / Hyvä)](https://haszno.com/hu/allasok/kulso/575414) – Prievidza · **72**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
+
+Haszno Score: **78**/100
+
+- [Osobný poradca/poradkyňa klienta Prievidza-Bojnická](https://haszno.com/hu/allasok/kulso/575771) – Prievidza · **78**
+
 ## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
 
 Haszno Score: **71**/100
@@ -112,6 +210,6 @@ Haszno Score: **71**/100
 
 ## Záložňa Breva (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **72**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **74**

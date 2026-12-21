@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 16 companies · Haszno Score 76/100
+32 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,15 +18,21 @@ Haszno Score: **73**/100
 
 ## Euroleasing Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **78**
+- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **76**
+
+## Exact Systems (1)
+
+Haszno Score: **77**/100
+
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **77**
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Étel- és Csomagfutár (Zalaegerszeg, Veszprém, Pápa, Nagykanizsa,)](https://haszno.com/hu/allasok/kulso/442473) – Zalaegerszeg · **70**
+- [Étel- és Csomagfutár (Zalaegerszeg, Veszprém, Pápa, Nagykanizsa,)](https://haszno.com/hu/allasok/kulso/442473) – Zalaegerszeg · **68**
 
 ## Integrity Maganklinika Kft. (4)
 
@@ -43,6 +49,12 @@ Haszno Score: **78**/100
 
 - [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **78**
 
+## Otp Bank Nyrt. (1)
+
+Haszno Score: **88**/100
+
+- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **88**
+
 ## Pernix Pharma Kft. (1)
 
 Haszno Score: **78**/100
@@ -57,9 +69,9 @@ Haszno Score: **75**/100
 
 ## Profession Services (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **67**
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/100902) – Zalaegerszeg · **63**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
@@ -109,6 +121,12 @@ Haszno Score: **74**/100
 
 ## Zala Pamaty Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Polcszervizes](https://haszno.com/hu/allasok/kulso/442476) – Zalaegerszeg · **73**
+- [Polcszervizes](https://haszno.com/hu/allasok/kulso/442476) – Zalaegerszeg · **71**
+
+## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
+
+Haszno Score: **83**/100
+
+- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **83**

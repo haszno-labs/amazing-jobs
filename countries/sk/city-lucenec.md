@@ -1,0 +1,99 @@
+# Lučenec · Slovakia – Szlovákia
+
+15 open jobs · 15 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Úrad pre dohľad nad zdravotnou starostlivosťou – Lučenec · **76** · 🆕
+
+## ASCOMP spol. s r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/582119) – Lučenec · **64**
+
+## Autocentrum AAA Auto a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Upratovač/-ka](https://haszno.com/hu/allasok/kulso/555462) – Lučenec · **69**
+
+## Člen koncernu AGROFERT (1)
+
+Haszno Score: **74**/100
+
+- [Údržbár - elektrikár / údržbárka - elektrikárka PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/576305) – Mikušovská, Lučenec · **74**
+
+## ČSOB Finančná skupina (1)
+
+Haszno Score: **74**/100
+
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/546915) – Lučenec · **74**
+
+## H &amp; M Hennes &amp; Mauritz SK s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Predajný poradca/Predajná poradkyňa, skrátený pracovný pomer 20h týždenne, Galéria Lučenec](https://haszno.com/hu/allasok/kulso/582127) – Lučenec · **75**
+
+## MERKURY SHOP s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Predajca/Predajkyňa - Merkury Market Lučenec](https://haszno.com/hu/allasok/kulso/575770) – Lučenec · **80**
+
+## Modivo Slovakia, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **74**
+
+## Moja Srdcovka (1)
+
+Haszno Score: **69**/100
+
+- [Čašníčka / Čašník \| TPP \| 7€h \| Moja Srdcovka Lučenec](https://haszno.com/hu/allasok/kulso/566342) – Lučenec · **69**
+
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
+
+Haszno Score: **59**/100
+
+- [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Lučenec](https://haszno.com/hu/allasok/kulso/585726) – Lučenec · **59**
+
+## Prima banka Slovensko, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **84**
+
+## Stredná zdravotnícka škola Lučenec (1)
+
+Haszno Score: **67**/100
+
+- [učiteľ/ka informatiky](https://haszno.com/hu/allasok/kulso/581777) – Lúčna 2, Lučenec · **67**
+
+## Tretia vlna (1)
+
+Haszno Score: **67**/100
+
+- [Terénny sociálny pracovník/pracovníčka - Lučenec](https://haszno.com/hu/allasok/kulso/580670) – Lučenec · **67**
+
+## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
+
+Haszno Score: **76**/100
+
+- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Lučenec · **76** · 🆕
+
+## Veolia Energia Slovensko, a. s. (1)
+
+Haszno Score: **71**/100
+
+- [Údržbár(ka) – strojní(č)k(a)](https://haszno.com/hu/allasok/kulso/574856) – Lučenec · **71**
+
+## VIOLKA n. o. (1)
+
+Haszno Score: **67**/100
+
+- [Sestra v Zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/576573) – Rúbanisko III, Lučenec · **67**

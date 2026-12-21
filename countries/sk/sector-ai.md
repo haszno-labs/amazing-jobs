@@ -1,20 +1,48 @@
 # AI – MI · Slovakia – Szlovákia
 
-26 open jobs · 16 companies · Haszno Score 74/100
+41 open jobs · 28 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [AI/Software Engineering Manager (m/f)](https://haszno.com/hu/allasok/kulso/578871) – PwC – Bratislava · **76** · 🆕
+
+## ATEM Services s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Python / Full-Stack Developer AI &amp; Internal Applications (m/ž)](https://haszno.com/hu/allasok/kulso/575733) – Bratislava · **69**
+
+## Bizzcom s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Senior AI-assisted Full-stack Application Developer (m/w) – on-site](https://haszno.com/hu/allasok/kulso/582434) – Bučany · **75**
+
 ## Caterpillar Slovakia, s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/554925) – Košice · **72**
+- [Senior Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/554925) – Košice · **74**
+
+## CGI Slovakia s. r. o. (1)
+
+Haszno Score: **70**/100
+
+- [AI Architect](https://haszno.com/hu/allasok/kulso/581971) – Landererova 12, Bratislava · **70**
 
 ## Cloudbeds (1)
 
 Haszno Score: **76**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **76**
+
+## ComAp Slovakia s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Embedded Software Engineer C/C++ \| Application layer (M/F)](https://haszno.com/hu/allasok/kulso/585676) – Košice · **72**
 
 ## Dell Technologies (2)
 
@@ -55,6 +83,12 @@ Haszno Score: **67**/100
 
 - [Fullstack developer/developerka .NET / Angular s nadšením pre AI](https://haszno.com/hu/allasok/kulso/567221) – Prievozská, Ružinov, Bratislava · **67**
 
+## GoodWill Recruitment, s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [ML Ops / AI Platform Engineer (Custom product development)](https://haszno.com/hu/allasok/kulso/582143) – Remote work · **81**
+
 ## ING Hubs Slovakia (1)
 
 Haszno Score: **76**/100
@@ -63,9 +97,22 @@ Haszno Score: **76**/100
 
 ## KONE Business Services (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **68**
+- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **71**
+
+## Lenovo (Slovakia) s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Staff Data &amp; AI Solutions Architect](https://haszno.com/hu/allasok/kulso/585729) – Bratislava · **79**
+
+## OHPEN Technology Slovakia, s.r.o. (2)
+
+Haszno Score: **84**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/579301) – Bratislava · **84**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/579300) – Žilina · **84**
 
 ## Orange Slovensko, a.s. (2)
 
@@ -76,9 +123,22 @@ Haszno Score: **72**/100
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **62**
+- [Prijímací/-ia technik/čka](https://haszno.com/hu/allasok/kulso/565789) – Nitra · **64**
+
+## Pro HR (2)
+
+Haszno Score: **71**/100
+
+- [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **71**
+- [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **71**
+
+## PwC (1)
+
+Haszno Score: **76**/100
+
+- [AI/Software Engineering Manager (m/f)](https://haszno.com/hu/allasok/kulso/578871) – Bratislava · **76** · 🆕
 
 ## Scanpoint Slovakia s.r.o. (1)
 
@@ -86,11 +146,30 @@ Haszno Score: **77**/100
 
 - [Senior Software Engineer / Engineerin – Applied AI &amp; Intelligent Document Processing](https://haszno.com/hu/allasok/kulso/549332) – Tehelná, Nitra · **77**
 
-## The Capital Markets Company Slovakia, s. r. o. (1)
+## Swiss Re (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **73**
+- [Application Engineer - Java &amp; Agentic Development](https://haszno.com/hu/allasok/kulso/582168) – Twin City B, Mlynské nivy, Bratislava · **71**
+
+## Synpulse Slovakia s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Junior Data&amp; AI Engineer](https://haszno.com/hu/allasok/kulso/579286) – Bottova 2a, Bratislava · **82**
+
+## Tatra banka, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Forward Deployed AI Engineer (M/Ž)](https://haszno.com/hu/allasok/kulso/579261) – Bratislava · **77**
+
+## The Capital Markets Company Slovakia, s. r. o. (2)
+
+Haszno Score: **75**/100
+
+- [AI Architect](https://haszno.com/hu/allasok/kulso/576827) – Bratislava · **74**
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **76**
 
 ## VSE (1)
 

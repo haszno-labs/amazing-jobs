@@ -1,6 +1,6 @@
 # Belgium
 
-126 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+128 open jobs · 21 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,10 +20,10 @@ Haszno Score: **84**/100
 
 ## Alan (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **74**
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **74**
+- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **76**
+- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **76**
 
 ## ATENA (1)
 
@@ -92,6 +92,12 @@ Haszno Score: **75**/100
 
 - [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **75**
 
+## Huble (1)
+
+Haszno Score: **65**/100
+
+- [Technical CRM Project Manager (French Speaking)](https://haszno.com/hu/allasok/kulso/393995) – Belgium · **65**
+
 ## Jan De Nul Group (1)
 
 Haszno Score: **75**/100
@@ -128,6 +134,12 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Pripojte sa k nášmu tímu ako mechanik a zámočník v Belgicku](https://haszno.com/hu/allasok/kulso/565151) – Rijkevorsel, Belgicko · **69**
+
+## MOOSE PROJECTS BV (1)
+
+Haszno Score: **77**/100
+
+- [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **77**
 
 ## Mozilla (1)
 

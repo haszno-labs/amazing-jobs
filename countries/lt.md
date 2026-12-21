@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-3 open jobs · 3 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+4 open jobs · 4 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,6 +19,12 @@ Haszno Score: **82**/100
 Haszno Score: **75**/100
 
 - [Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/574937) – Vilnius, Vilniaus, Lithuania · **75**
+
+## ScaleTech (1)
+
+Haszno Score: **65**/100
+
+- [Growth Marketing Manager (Creative Strategy &amp; Product Growth)](https://haszno.com/hu/allasok/kulso/393990) – Lithuania · **65**
 
 ## Welo Global (1)
 

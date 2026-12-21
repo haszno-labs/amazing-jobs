@@ -1,6 +1,6 @@
 # Finland – Finnország
 
-3 open jobs · 3 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+4 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,6 +13,12 @@
 Haszno Score: **77**/100
 
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529756) – Finland · **77**
+
+## OP Pohjola (1)
+
+Haszno Score: **73**/100
+
+- [(Senior) AI Engineer, Predictive Analytics teams, Pohjola Vakuutus, Helsinki](https://haszno.com/hu/allasok/kulso/585436) – Helsinki, Uusimaa, Finland · **73**
 
 ## Telenor Group (1)
 

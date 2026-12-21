@@ -1,8 +1,12 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-19 open jobs · 18 companies · Haszno Score 76/100
+41 open jobs · 33 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Formár/formárka](https://haszno.com/hu/allasok/kulso/584406) – CIKAUTXO SK s.r.o. – Nové Zámky · **82** · 🆕
 
 ## A&amp;V design, s.r.o. (1)
 
@@ -22,11 +26,24 @@ Haszno Score: **71**/100
 
 - [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555482) – Nové Zámky · **71**
 
+## Bytkomfort - Servis, s.r.o. (2)
+
+Haszno Score: **73**/100
+
+- [Zmenový elektrikár /Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/585403) – Nové Zámky · **73**
+- [Servisný technik/Servisná technička pracovník/čka obsluhy tepelných zariadení](https://haszno.com/hu/allasok/kulso/585185) – Nové Zámky · **73**
+
 ## CASTRUM INVEST s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Skladník/Skladníčka pre e-shop](https://haszno.com/hu/allasok/kulso/556843) – Nové Zámky · **79**
+
+## CIKAUTXO SK s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Formár/formárka](https://haszno.com/hu/allasok/kulso/584406) – Nové Zámky · **82** · 🆕
 
 ## DAMI - TZB, spol. s r.o. (1)
 
@@ -40,16 +57,54 @@ Haszno Score: **72**/100
 
 - [Zástupca/Zástupkyňa vedúcej v nocľahárni a útulku v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/566431) – Považská 24, Pri Bani, Nové Zámky · **72**
 
-## GASTRO - HAAL, s.r.o. (1)
+## GASTRO - HAAL, s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **80**
+- [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **78**
+
+## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
+
+Haszno Score: **62**/100
+
+- [Riaditeľ/ka Firemného centra Nové Zámky](https://haszno.com/hu/allasok/kulso/575133) – Nové Zámky · **62**
+
+## Hanak Contract, s.r.o. (1)
 
 Haszno Score: **75**/100
 
-- [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **75**
+- [Technik, konštruktér](https://haszno.com/hu/allasok/kulso/579348) – Nové Zámky · **75**
 
-## MERKURY SHOP s.r.o. (1)
+## JOHNNY SERVIS s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **74**/100
 
+- [Vodič/ka - servisný technik/technička, pobočka Nové Zámky](https://haszno.com/hu/allasok/kulso/585162) – Nové Zámky · **74**
+
+## Kabelschlepp-Systemtechnik, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **69**
+
+## MAN Truck &amp; Bus Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **79**
+
+## MENSAJERO s. r. o. (1)
+
+Haszno Score: **64**/100
+
+- [Kuriér Slovenskej pošty](https://haszno.com/hu/allasok/kulso/584521) – Námestie republiky 10, Nové Zámky · **64**
+
+## MERKURY SHOP s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **80**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **82**
 
 ## Motory International, s.r.o. (2)
@@ -67,9 +122,9 @@ Haszno Score: **72**/100
 
 ## NELAPEK s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Nočný vrátnik](https://haszno.com/hu/allasok/kulso/574580) – Vinohrady 9727/3D, Pri Bani, Nové Zámky · **68**
+- [Nočný vrátnik](https://haszno.com/hu/allasok/kulso/574580) – Vinohrady 9727/3D, Pri Bani, Nové Zámky · **71**
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
@@ -77,11 +132,25 @@ Haszno Score: **80**/100
 
 - [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **80**
 
+## OSRAM, a.s. (2)
+
+Haszno Score: **79**/100
+
+- [CNC Frézar / Frézarka](https://haszno.com/hu/allasok/kulso/585728) – Nové Zámky · **77**
+- [Mechanik/mechanička strojov a zariadení – zriaďovač/zriaďovačka](https://haszno.com/hu/allasok/kulso/576860) – Nové Zámky · **80**
+
 ## PEKAREŇ JURAJ OREMUS spol. s r.o. (1)
 
 Haszno Score: **71**/100
 
 - [Expedient / Plánovač výroby](https://haszno.com/hu/allasok/kulso/566019) – Nové Zámky · **71**
+
+## Peter Juhás - AUTODOPRAVA, s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582032) – Nové Zámky · **80**
+- [Senior dispečer/ka, Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582031) – Nové Zámky · **80**
 
 ## Peter Szkokan (1)
 
@@ -89,11 +158,31 @@ Haszno Score: **71**/100
 
 - [Hľadáme spoľahlivého administratívneho pracovníka do dynamického tímu](https://haszno.com/hu/allasok/kulso/574705) – Nové Zámky · **71**
 
+## QUICK TRANS s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Samostatný mechanik/autoelektrikár áut do 3,5 tony m/ž](https://haszno.com/hu/allasok/kulso/576562) – Nové Zámky · **75**
+
 ## SLOVCLEAN a.s. (1)
 
 Haszno Score: **75**/100
 
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/566023) – Nové Zámky · **75**
+
+## T a M trans spedition, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/585501) – Nové Zámky · **70**
+
+## Talent Solutions, s.r.o. (3)
+
+Haszno Score: **80**/100
+
+- [Špecialista / Špecialistka kvality a systémového manažmentu](https://haszno.com/hu/allasok/kulso/585535) – Nové Zámky · **79**
+- [Obchodný zástupca / Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/585525) – Nové Zámky · **79**
+- [Účtovníčka / účtovník pre medzinárodnú spoločnosť v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/576564) – Nové Zámky · **82**
 
 ## TERNO real estate s.r.o. (1)
 
@@ -101,14 +190,26 @@ Haszno Score: **84**/100
 
 - [Zástupca vedúceho predajne (M/Ž) Terno - Nové Zámky](https://haszno.com/hu/allasok/kulso/554785) – Nové Zámky · **84**
 
+## TRIGO Slovakia, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Staňte sa súčasťou nášho tímu na kontrole kvality - Nové Zámky](https://haszno.com/hu/allasok/kulso/576294) – Nové Zámky · **79**
+
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
 Haszno Score: **80**/100
 
 - [Vedúci/Vedúca tímu Nové Zámky](https://haszno.com/hu/allasok/kulso/566466) – Nové Zámky · **80**
 
+## Z &amp; H Group, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [technik, obchodný zástupca](https://haszno.com/hu/allasok/kulso/584542) – Nové Zámky · **68**
+
 ## Železničná spoločnosť Slovensko, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **82**
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **84**

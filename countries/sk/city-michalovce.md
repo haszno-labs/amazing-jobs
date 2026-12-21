@@ -1,0 +1,137 @@
+# Michalovce · Slovakia – Szlovákia
+
+28 open jobs · 20 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+
+[All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Manuvia, a. s. – Michalovce, okres Michalovce · **76** · 🆕
+
+## Chemkostav, a.s. Michalovce (1)
+
+Haszno Score: **77**/100
+
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/581878) – Michalovce · **77**
+
+## ELEKTROCONNECT, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Kontrolór/Kontrolórka kvality](https://haszno.com/hu/allasok/kulso/574670) – Michalovce · **75**
+
+## HECHT SK, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Predavač/ka - predajný technik záhradnej techniky HECHT - Michalovce; priemerná mzda zamestnanca na tejto pozícií je 1550€ brutto](https://haszno.com/hu/allasok/kulso/585328) – HECHT špecialista na záhradu - Michalovce, Sobranecká cesta, Michalovce · **66**
+
+## HFM k.s. (1)
+
+Haszno Score: **62**/100
+
+- [Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/585148) – Michalovce, Tovarenska 2, Michalovce · **62**
+
+## Kerex s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Zvárač CO2](https://haszno.com/hu/allasok/kulso/574852) – Michalovce · **73**
+
+## KUBA-JODA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Dispečer / dispečerka medzinárodnej prepravy osôb](https://haszno.com/hu/allasok/kulso/553411) – Michalovce · **79**
+
+## LEKOS - Internet a televízia (1)
+
+Haszno Score: **67**/100
+
+- [Informatik/informatička - IT servisný technik/technička](https://haszno.com/hu/allasok/kulso/575065) – Michalovce · **67**
+
+## Lugera &amp; Maklér spol.s r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Technik / Technička údržby](https://haszno.com/hu/allasok/kulso/543531) – Michalovce · **72**
+
+## MALKI s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **81**
+
+## Manuvia, a. s. (3)
+
+Haszno Score: **73**/100
+
+- [Michalovce \: Pracuj ako operátor/ka výroby zdravotníckych pomôcok - možná mzda až 1250 eur mesačne brutto (4790\*5.003)](https://haszno.com/hu/allasok/kulso/585443) – Michalovce · **71**
+- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Michalovce, okres Michalovce · **76** · 🆕
+- [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **72**
+
+## ORION TRANS EUROPE s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **77**
+
+## Pulse Europe s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Operations Manager (m/ž)](https://haszno.com/hu/allasok/kulso/582177) – Michalovce, Michalovce · **69**
+- [Planning Manager (m/ž) – medzinárodná špedícia, Michalovce](https://haszno.com/hu/allasok/kulso/579213) – Štefana Tučeka, Michalovce · **74**
+
+## Slovenská sporiteľňa, a.s. (1)
+
+Haszno Score: **70**/100
+
+- [Konzultant/ Konzultantka Michalovce](https://haszno.com/hu/allasok/kulso/579383) – Michalovce · **70**
+
+## StoneR s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Realitný maklér, asistent realitného makléra.](https://haszno.com/hu/allasok/kulso/552579) – Michalovce, Košice Region · **79**
+
+## Unomedical s.r.o. (5)
+
+Haszno Score: **81**/100
+
+- [Technician I](https://haszno.com/hu/allasok/kulso/585791) – Priemyselný park 3, Michalovce · **79**
+- [Production Operator](https://haszno.com/hu/allasok/kulso/585790) – Priemyselný park 3, Michalovce · **79**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **79**
+- [Advanced Operations Project Engineer Ostomy Care](https://haszno.com/hu/allasok/kulso/576727) – Priemyselný park 3, Michalovce · **84**
+- [Technical Production Operator](https://haszno.com/hu/allasok/kulso/565160) – Priemyselný park 3, Michalovce · **84**
+
+## Veselá veda Slovensko o.z. (1)
+
+Haszno Score: **74**/100
+
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
+
+Haszno Score: **79**/100
+
+- [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **80**
+- [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **78**
+
+## WESTech, spol. s r.o. (1)
+
+Haszno Score: **66**/100
+
+- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **66**
+
+## XLSK nábytok, s.r.o (1)
+
+Haszno Score: **82**/100
+
+- [Vedúci prevádzky v tréningu - MÖBELIX Michalovce](https://haszno.com/hu/allasok/kulso/554926) – Michalovce, okres Michalovce · **82**
+
+## Železiarstvo Puškáš, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Predavač/ka](https://haszno.com/hu/allasok/kulso/579134) – Pekárenská 8, Michalovce · **77**

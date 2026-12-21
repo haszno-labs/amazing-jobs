@@ -1,11 +1,13 @@
 # Romania – Románia
 
-1,080 open jobs · 152 companies · Haszno Score 75/100 · 🆕 25 new in 24 h
+1,083 open jobs · 154 companies · Haszno Score 75/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Development Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/580609) – NOKIAN TYRES EUROPE OPERATIONS S.R.L. – Oradea · **71** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Mindrift – Romania · **77** · 🆕
 - [Agent securitate incinte - Ramnicu Valcea](https://haszno.com/hu/allasok/kulso/574511) – DEDEMAN – Râmnicu Vâlcea · **74** · 🆕
 - [Inginer constructor - Bacau](https://haszno.com/hu/allasok/kulso/574512) – DEDEMAN – Bacău · **72** · 🆕
 - [Financial Officer (French Speaker)](https://haszno.com/hu/allasok/kulso/574513) – VEO – Iași (Iași) · **69** · 🆕
@@ -27,10 +29,8 @@
 - [Learning Coordinator with French](https://haszno.com/hu/allasok/kulso/552416) – Alstom – Cluj-Napoca · **74** · 🆕
 - [HR Admin Senior Analyst with German](https://haszno.com/hu/allasok/kulso/552417) – Alstom – Cluj-Napoca · **74** · 🆕
 - [Network engineer](https://haszno.com/hu/allasok/kulso/552419) – FASTBIT SRL – Timișoara · **77** · 🆕
-- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Freudenberg Group – Romania · **77** · 🆕
+- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Freudenberg Group – Romania · **75** · 🆕
 - [Curier / Livrator](https://haszno.com/hu/allasok/kulso/552420) – NASTIBO S.R.L. – București · **59** · 🆕
-- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – VITAFARM SRL – Ocna Mureș · **77** · 🆕
-- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – ARCA ROMANIA S.R.L. – Blăgești (Bacău) · **69** · 🆕
 
 ## Accenture (1)
 
@@ -159,7 +159,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **69**/100
 
-- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – Blăgești (Bacău) · **69** · 🆕
+- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – Blăgești (Bacău) · **69**
 
 ## ASAMAR DEVELOPMENT S.R.L. (1)
 
@@ -595,9 +595,9 @@ Haszno Score: **77**/100
 
 ## Freudenberg Group (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **77** · 🆕
+- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **75** · 🆕
 
 ## Genpact (164)
 
@@ -876,15 +876,21 @@ Haszno Score: **75**/100
 
 ## ICON plc (1)
 
-Haszno Score: **73**/100
+Haszno Score: **81**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Romania · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **81**
 
 ## IMOBILIARE NAPO CASA REAL ESTATE SRL (1)
 
 Haszno Score: **79**/100
 
 - [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **79**
+
+## Inetum (1)
+
+Haszno Score: **70**/100
+
+- [Senior IT Business Analyst \| Pharma / Life Sciences](https://haszno.com/hu/allasok/kulso/393951) – Romania · **70**
 
 ## INSTAL 5F CONSTRUCT SRL (1)
 
@@ -1064,12 +1070,11 @@ Haszno Score: **75**/100
 - [Accident Prevention Regulations - Operational support (F/M)](https://haszno.com/hu/allasok/kulso/552773) – Sibiu · **78**
 - [Senior Critical Parts Specialist- Global Supply Chain](https://haszno.com/hu/allasok/kulso/552772) – Sibiu · **78**
 
-## Masabi (2)
+## Masabi (1)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
 - [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **78**
-- [Software Engineer - Data team](https://haszno.com/hu/allasok/kulso/333666) – Romania · remote · **69**
 
 ## MedLife (1)
 
@@ -1107,11 +1112,13 @@ Haszno Score: **75**/100
 - [Services Customer Operations Manager (S-COM)](https://haszno.com/hu/allasok/kulso/553620) – București · **76**
 - [Support Engineering Manager](https://haszno.com/hu/allasok/kulso/550151) – București · **74**
 
-## Mindrift (1)
+## Mindrift (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/393984) – Romania · **70**
 
 ## MODIVO ROMANIA S.A. (2)
 
@@ -1145,6 +1152,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [IP Network Designer](https://haszno.com/hu/allasok/kulso/550148) – București · **73**
+
+## NOKIAN TYRES EUROPE OPERATIONS S.R.L. (1)
+
+Haszno Score: **71**/100
+
+- [Development Engineer - R&amp;D](https://haszno.com/hu/allasok/kulso/580609) – Oradea · **71** · 🆕
 
 ## NOV (1)
 
@@ -1746,7 +1759,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **77** · 🆕
+- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **77**
 
 ## WEBERBAU SRL (1)
 

@@ -12,9 +12,9 @@ Haszno Score: **83**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [univerzális tanácsadó - Nagykanizsa](https://haszno.com/hu/allasok/kulso/442468) – Nagykanizsa · **83**
+- [univerzális tanácsadó - Nagykanizsa](https://haszno.com/hu/allasok/kulso/442468) – Nagykanizsa · **81**
 
 ## Kanizsai Dorottya Kórház (9)
 
@@ -51,6 +51,6 @@ Haszno Score: **73**/100
 
 ## Warema Pt Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/442475) – Nagykanizsa · **78**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/442475) – Nagykanizsa · **76**

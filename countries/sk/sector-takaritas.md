@@ -1,8 +1,18 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-14 open jobs · 9 companies · Haszno Score 76/100
+19 open jobs · 13 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Facility Coordinator \| Správa priemyselných budov a technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/587075) – Talent Solutions, s.r.o. – Bratislavský kraj · **82** · 🆕
+
+## ALPHA Slovakia s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/576848) – Bánovce nad Bebravou · **74**
 
 ## Arcos FM SK, s.r.o. (Saller Group) (1)
 
@@ -16,6 +26,12 @@ Haszno Score: **80**/100
 
 - [Krupiér/ka, Inšpektor/ka s praxou na živú hru](https://haszno.com/hu/allasok/kulso/566271) – Košice · **80**
 
+## DONGWON SK, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **74**
+
 ## EDYMAX Job Management a.s. (1)
 
 Haszno Score: **80**/100
@@ -24,15 +40,21 @@ Haszno Score: **80**/100
 
 ## eliastech s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/567075) – Krásno nad Kysucou · **80**
+- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/567075) – Krásno nad Kysucou · **82**
 
 ## IKEA Bratislava, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **67**
+- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **70**
+
+## JOB FARM s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Regionálny manažér / Regionálna manažérka facility managementu – západné Slovensko](https://haszno.com/hu/allasok/kulso/581937) – Bratislavský kraj · **79**
 
 ## KFTS s.r.o. (1)
 
@@ -42,9 +64,9 @@ Haszno Score: **82**/100
 
 ## Sala kommun (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **72**
+- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **74**
 
 ## Slovenská inšpekcia životného prostredia (6)
 
@@ -57,8 +79,15 @@ Haszno Score: **75**/100
 - [Štátny/á radca/radkyňa - inšpektor/ka životného prostredia v Banskej Bystrici](https://haszno.com/hu/allasok/kulso/567222) – Banská Bystrica · **76**
 - [Štátny/á radca/radkyňa - inšpektor/ka životného prostredia v Košiciach](https://haszno.com/hu/allasok/kulso/567213) – Košice · **76**
 
-## TECHNICKÁ INŠPEKCIA (1)
+## Talent Solutions, s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **82**/100
 
-- [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **71**
+- [Facility Coordinator \| Správa priemyselných budov a technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/587075) – Bratislavský kraj · **82** · 🆕
+
+## TECHNICKÁ INŠPEKCIA (2)
+
+Haszno Score: **72**/100
+
+- [Inšpektor/inšpektorka zdvíhacích zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/585190) – Prešovský kraj, Košický kraj · **69**
+- [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **74**

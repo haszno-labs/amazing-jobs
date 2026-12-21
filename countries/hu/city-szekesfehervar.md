@@ -1,18 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-63 open jobs · 43 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+64 open jobs · 44 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Denso Gyártó Magyarország Korlátolt Felelősségű Társaság – Székesfehérvár · **78** · 🆕
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Fabian Kft. – Székesfehérvár · **78** · 🆕
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Raiffeisen Bank Zrt. – Székesfehérvár · **85** · 🆕
-- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Axial Kft. – Székesfehérvár · **81** · 🆕
-- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Mbh Bank Nyrt. – Székesfehérvár · **88** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Stx Horseboxes Kft. – Székesfehérvár · **78** · 🆕
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Pannonjob Kft. – Székesfehérvár · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -35,9 +29,9 @@ Haszno Score: **73**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **81** · 🆕
+- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **83**
 
 ## Beck And Partners Kft. (1)
 
@@ -63,7 +57,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **78** · 🆕
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **78**
 
 ## Garzon Butor Zrt. (2)
 
@@ -152,7 +146,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **88**/100
 
-- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88** · 🆕
+- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88**
 
 ## Medicare Zrt. (1)
 
@@ -182,7 +176,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **84**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **88** · 🆕
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **88**
 - [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **83**
 - [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475734) – Székesfehérvár · **83**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **86**
@@ -199,10 +193,10 @@ Haszno Score: **78**/100
 
 ## Profession Services (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **77**
-- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **77**
+- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **75**
 
 ## Rack Auto Kft. (1)
 
@@ -214,7 +208,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **85** · 🆕
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **85**
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/129051) – Székesfehérvár · **80**
 
 ## Rapko Door Kft. (1)
@@ -225,15 +219,21 @@ Haszno Score: **85**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **83**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **85**
+
+## Spektrum (1)
+
+Haszno Score: **86**/100
+
+- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **86**
 
 ## Stx Horseboxes Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **78**
 
 ## Supratec Membrane Kft. (1)
 
@@ -243,9 +243,9 @@ Haszno Score: **73**/100
 
 ## Teya (1)
 
-Haszno Score: **89**/100
+Haszno Score: **86**/100
 
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **89**
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 
 ## Teya Hungary Zrt. (1)
 
@@ -255,11 +255,11 @@ Haszno Score: **81**/100
 
 ## Trimetrik Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **81**
-- [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/442306) – Székesfehérvár · **76**
-- [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **81**
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **79**
+- [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/442306) – Székesfehérvár · **74**
+- [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **79**
 
 ## Vertes Ker Kft. (1)
 
@@ -275,9 +275,9 @@ Haszno Score: **75**/100
 
 ## Videoton Holding Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Karbantartó csoportvezető](https://haszno.com/hu/allasok/kulso/434356) – Székesfehérvár · **71**
+- [Karbantartó csoportvezető](https://haszno.com/hu/allasok/kulso/434356) – Székesfehérvár · **73**
 
 ## WHC PERSONAL KFT. (1)
 

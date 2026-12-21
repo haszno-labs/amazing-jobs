@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-11 open jobs · 9 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,10 +14,10 @@
 
 ## Binance (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **84**
-- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **80**
+- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **78**
 
 ## Boosta (1)
 
@@ -37,11 +37,24 @@ Haszno Score: **77**/100
 
 - [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **77** · 🆕
 
+## Dripify (1)
+
+Haszno Score: **68**/100
+
+- [Senior Java Engineer](https://haszno.com/hu/allasok/kulso/393997) – Ukraine · **68**
+
 ## EverAI (1)
 
 Haszno Score: **82**/100
 
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **82**
+
+## HR Energy Recruitment Agency (2)
+
+Haszno Score: **70**/100
+
+- [Marketing Manager (Ukraine)](https://haszno.com/hu/allasok/kulso/398117) – Ukraine · **70**
+- [Service Engineer (Ukraine)](https://haszno.com/hu/allasok/kulso/398039) – Ukraine · **70**
 
 ## Mindrift (1)
 
@@ -64,6 +77,6 @@ Haszno Score: **71**/100
 
 ## Solidgate (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **82**
+- [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **77**

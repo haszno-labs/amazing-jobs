@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-91 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+95 open jobs · 20 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,10 +35,11 @@ Haszno Score: **76**/100
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76** · 🆕
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/523522) – Switzerland · **76**
 
-## autocentrum gmbh (2)
+## autocentrum gmbh (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Pracovníčka v oblasti prípravy vozidiel / Car Detailer](https://haszno.com/hu/allasok/kulso/575056) – Hauptstrasse 70, 9323 Steinach, Švajčiarsko · **78**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 
@@ -54,11 +55,18 @@ Haszno Score: **61**/100
 
 - [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **61** · 🆕
 
-## Daheim bleiben AG (1)
+## Daheim bleiben AG (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **75**
+- [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/576857) – Schweiz · **78**
+- [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **78**
+
+## FOXJOBS AG (1)
+
+Haszno Score: **77**/100
+
+- [Elektrikári do Švajčiarska](https://haszno.com/hu/allasok/kulso/579335) – Švajčiarsko · **77**
 
 ## Keyrock (1)
 
@@ -146,6 +154,12 @@ Haszno Score: **86**/100
 Haszno Score: **69**/100
 
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **69**
+
+## Tangem AG (1)
+
+Haszno Score: **73**/100
+
+- [Middle-Senior Accountant](https://haszno.com/hu/allasok/kulso/393895) – Switzerland · **73**
 
 ## Tenable (1)
 
