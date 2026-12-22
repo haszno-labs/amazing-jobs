@@ -1,14 +1,13 @@
 # Tatabánya · Hungary – Magyarország
 
-19 open jobs · 19 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+18 open jobs · 18 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – K H Bank Zrt. – Tatabánya · **88** · 🆕
 - [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Coloplast Hungary Kft. Tatabanya – Tatabánya · **78** · 🆕
-- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Pannon Work Iskolaszövetkezet – Tatabánya · **85** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -36,9 +35,9 @@ Haszno Score: **73**/100
 
 ## Grundfos Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **73**
+- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **78**
 
 ## Hr Fix Kft. (1)
 
@@ -54,9 +53,9 @@ Haszno Score: **88**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/490945) – Tatabánya · **88**
+- [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/490945) – Tatabánya · **83**
 
 ## Medicare Zrt. (1)
 
@@ -80,7 +79,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **85** · 🆕
+- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **85**
 
 ## Pepco Hungary Kft. (1)
 
@@ -105,12 +104,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **73**
-
-## Tatabanyai Szakkepzesi Centrum (1)
-
-Haszno Score: **73**/100
-
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/375383) – Tatabánya · **73**
 
 ## Teya Hungary Zrt. (1)
 

@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-9,432 open jobs · 3,315 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+9,432 open jobs · 3,315 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,806)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,781)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,195 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,195 | 4 |
 | [Košice](sk/city-kosice.md) | 471 |  |
 | [Nitra](sk/city-nitra.md) | 335 |  |
 | [Trnava](sk/city-trnava.md) | 245 |  |
@@ -100,36 +100,36 @@
 | [Lamač](sk/city-lamac.md) | 16 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,572 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 358 | 6 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 358 | 1 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 329 | 1 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 329 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,222 |  |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 938 | 3 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 938 | 2 |
 | [Marketing](sk/sector-marketing.md) | 762 |  |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 661 | 2 |
-| [IT](sk/sector-it.md) | 484 | 3 |
+| [IT](sk/sector-it.md) | 484 | 2 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 473 | 1 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 439 |  |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 425 |  |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 248 | 3 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 248 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 216 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 126 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 112 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 103 |  |
 | [AI – MI](sk/sector-ai.md) | 52 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 40 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 35 | 4 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 35 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 27 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Legal – Jog](sk/sector-jog.md) | 21 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – PwC Slovakia – Bratislava · **80** · 🆕
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
@@ -139,11 +139,3 @@
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Danfoss – Dubnica nad Váhom · **78** · 🆕
 - [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – ZKW – Topoľčany · **69** · 🆕
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Energotel,a.s. – Bratislava · **81** · 🆕
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Covestro – Bratislava · **74** · 🆕
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Ayvens – Bratislava · **72** · 🆕
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Covestro – Bratislava · **74** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/578449) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – TSMG – Slovakia · remote · **79** · 🆕
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Description Ciklum – Slovakia · remote · **82** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Welo Global – Slovakia · remote · **63** · 🆕

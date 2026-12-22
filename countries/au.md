@@ -1,18 +1,16 @@
 # Australia – Ausztrália
 
-43 open jobs · 30 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+42 open jobs · 30 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – St Trinity \| Liviti – Australia · **73** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Shura – Australia · **70** · 🆕
+- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – StackAdapt – Australia · remote · **76** · 🆕
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Datacom – Golden Grove, South Australia, Australia · **78** · 🆕
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – St Trinity \| Liviti – Australia · **70** · 🆕
-- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Armada – Australia · remote · **82** · 🆕
-- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Alimentiv – Australia · remote · **83** · 🆕
-- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Braze – Australia · remote · **73** · 🆕
-- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Armada – Australia · remote · **80** · 🆕
-- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Armada – Australia · remote · **80** · 🆕
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – St Trinity \| Liviti – Australia · **73** · 🆕
 
 ## Actian (1)
 
@@ -24,15 +22,15 @@ Haszno Score: **71**/100
 
 Haszno Score: **83**/100
 
-- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **83** · 🆕
+- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **83**
 
 ## Armada (3)
 
 Haszno Score: **81**/100
 
-- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **80** · 🆕
-- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **80** · 🆕
-- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **82** · 🆕
+- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **80**
+- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **80**
+- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **82**
 
 ## Axon (1)
 
@@ -44,7 +42,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **73**/100
 
-- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **73** · 🆕
+- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **73**
 
 ## Chrysos Corporation (1)
 
@@ -122,20 +120,11 @@ Haszno Score: **80**/100
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **83**
 - [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/439103) – Australia · remote · **76**
 
-## Halter (1)
-
-Haszno Score: **69**/100
-
-- [Business Development Executive (South Australia and Tasmania, Dairy)](https://haszno.com/hu/allasok/kulso/389238) – Australia · remote · **69**
-
-## Huntress (4)
+## Huntress (1)
 
 Haszno Score: **75**/100
 
 - [Security Operations Analyst](https://haszno.com/hu/allasok/kulso/393427) – Australia · remote · **75**
-- [Channel Account Manager I](https://haszno.com/hu/allasok/kulso/389234) – Australia · remote · **75**
-- [Channel Account Manager II](https://haszno.com/hu/allasok/kulso/389227) – Australia · remote · **75**
-- [Principal Security Operations Center Analyst](https://haszno.com/hu/allasok/kulso/389214) – Australia · remote · **73**
 
 ## Kasada (1)
 
@@ -151,9 +140,9 @@ Haszno Score: **73**/100
 
 ## Nash (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Technical Support Specialist, AU](https://haszno.com/hu/allasok/kulso/455869) – Australia · remote · **75**
+- [Technical Support Specialist, AU](https://haszno.com/hu/allasok/kulso/455869) – Australia · remote · **73**
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/406107) – Australia · remote · **73**
 
 ## Scale-X Solutions (2)
@@ -163,22 +152,30 @@ Haszno Score: **75**/100
 - [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **75**
 - [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **75**
 
+## Shura (1)
+
+Haszno Score: **70**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **70** · 🆕
+
 ## Socket (1)
 
 Haszno Score: **74**/100
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **74**
 
-## St Trinity \| Liviti (1)
-
-Haszno Score: **70**/100
-
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **70** · 🆕
-
-## StackAdapt (1)
+## St Trinity \| Liviti (2)
 
 Haszno Score: **73**/100
 
+- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **73** · 🆕
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **73** · 🆕
+
+## StackAdapt (2)
+
+Haszno Score: **75**/100
+
+- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **76** · 🆕
 - [Senior Sales Manager, Victoria](https://haszno.com/hu/allasok/kulso/439149) – Australia · remote · **73**
 
 ## Temporal Technologies (1)
@@ -203,6 +200,6 @@ Haszno Score: **83**/100
 
 ## Zscaler (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **82**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **85**

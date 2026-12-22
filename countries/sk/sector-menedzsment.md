@@ -1,14 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-938 open jobs · 484 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+938 open jobs · 484 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **75** · 🆕
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Ayvens – Bratislava · **72** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -295,7 +294,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72** · 🆕
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72**
 
 ## B+N Slovakia Facility Services spol. s r.o. (1)
 

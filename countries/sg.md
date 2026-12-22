@@ -1,13 +1,17 @@
 # Singapore – Szingapúr
 
-33 open jobs · 28 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+36 open jobs · 29 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – User Experience Researchers Pte Ltd – Singapore · **78** · 🆕
+- [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – GitLab – Singapore · remote · **83** · 🆕
+- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Relativity – Singapore · **70** · 🆕
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
+- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Orca-AI – Singapore · **70** · 🆕
-- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Crowdstrike – Singapore · **77** · 🆕
 
 ## Airalo (1)
 
@@ -31,7 +35,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **77** · 🆕
+- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **77**
 
 ## Customer.io (1)
 
@@ -57,10 +61,18 @@ Haszno Score: **80**/100
 
 - [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **80**
 
-## GitLab (1)
+## FPT Asia Pacific Pte Ltd (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **83** · 🆕
+- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **83** · 🆕
+
+## GitLab (2)
+
+Haszno Score: **82**/100
+
+- [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **83** · 🆕
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **81**
 
 ## Grafana Labs (1)
@@ -126,9 +138,9 @@ Haszno Score: **70**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **80**
+- [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **82**
 
 ## Precision Medicine Group (1)
 
@@ -143,6 +155,12 @@ Haszno Score: **77**/100
 - [Senior Account Executive App Dev, APAC](https://haszno.com/hu/allasok/kulso/427157) – Singapore · remote · **77**
 - [Senior Client Account Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/427156) – Singapore · remote · **77**
 - [Senior Client Partner App Dev, APAC](https://haszno.com/hu/allasok/kulso/427155) – Singapore · remote · **77**
+
+## Relativity (1)
+
+Haszno Score: **70**/100
+
+- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70** · 🆕
 
 ## Roboflow (1)
 
@@ -172,12 +190,6 @@ Haszno Score: **79**/100
 
 ## User Experience Researchers Pte Ltd (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Software Engineer REQ135-1/2](https://haszno.com/hu/allasok/kulso/398119) – Singapore · **73**
-
-## World Animal Protection (1)
-
-Haszno Score: **68**/100
-
-- [Project Manager (Investing in Others)](https://haszno.com/hu/allasok/kulso/402329) – Singapore · **68**
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **78** · 🆕

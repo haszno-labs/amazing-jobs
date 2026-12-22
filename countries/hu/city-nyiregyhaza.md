@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 30 companies · Haszno Score 76/100
+38 open jobs · 29 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@ Haszno Score: **78**/100
 
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **78**
 
-## Bardi Auto Zrt. (1)
-
-Haszno Score: **74**/100
-
-- [Telefonos ügyféltámogatási munkatárs – műszaki területen(Nyíregyháza)](https://haszno.com/hu/allasok/kulso/44354) – Nyíregyháza · **74**
-
 ## Bonduelle (1)
 
 Haszno Score: **65**/100
@@ -43,9 +37,9 @@ Haszno Score: **78**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **85**
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **80**
 
 ## Erste Group Bank (1)
 
@@ -156,11 +150,11 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **85**
 - [TELEFONOS HITELTANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/316091) – Nyíregyháza · **80**
-- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **80**
+- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **75**
 
 ## Randstad Hungary (1)
 

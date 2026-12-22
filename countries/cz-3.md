@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-6,972 open jobs · 4,080 companies · Haszno Score 68/100 · 🆕 13 new in 24 h
+6,970 open jobs · 4,080 companies · Haszno Score 68/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## ŠKODA JS a.s. (7)
-
-Haszno Score: **80**/100
-
-- [Vedoucí odboru Systémy řízení](https://haszno.com/hu/allasok/kulso/562948) – Plzeň · **77**
-- [Vedoucí investičního oddělení](https://haszno.com/hu/allasok/kulso/559609) – Plzeň · **80**
-- [Programátor/ka CNC strojů](https://haszno.com/hu/allasok/kulso/559607) – Plzeň · **80**
-- [Facility manager](https://haszno.com/hu/allasok/kulso/559604) – Plzeň · **82**
-- [Pracovník/ce technické kontroly](https://haszno.com/hu/allasok/kulso/559596) – Plzeň · **80**
-- [Soustružník/ce](https://haszno.com/hu/allasok/kulso/559595) – Plzeň · **80**
-- [Manažer/ka zlepšování - Technik/čka kvality](https://haszno.com/hu/allasok/kulso/559583) – Plzeň · **80**
 
 ## ŠKODA PARS k.s. (1)
 
@@ -4471,12 +4459,11 @@ Haszno Score: **64**/100
 
 - [Usměvavá-vý Servírka/číšník](https://haszno.com/hu/allasok/kulso/548982) – Dolní Bušínov, Zábřeh · **64**
 
-## Welo Global (2)
+## Welo Global (1)
 
 Haszno Score: **76**/100
 
 - [Language Content Reviewer – Czech](https://haszno.com/hu/allasok/kulso/354678) – Czechia · remote · **76**
-- [Freelance Patent Linguists \| English into Czech-Biology](https://haszno.com/hu/allasok/kulso/333654) – Czechia · remote · **76**
 
 ## Wenming Hou (1)
 

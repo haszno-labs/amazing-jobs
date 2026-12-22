@@ -1,18 +1,15 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,195 open jobs · 854 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+2,195 open jobs · 854 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – PwC Slovakia – Bratislava · **80** · 🆕
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
 - [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Unique People Košice – Bratislava · remote · **73** · 🆕
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Energotel,a.s. – Bratislava · **81** · 🆕
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Covestro – Bratislava · **74** · 🆕
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Ayvens – Bratislava · **72** · 🆕
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Covestro – Bratislava · **74** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -514,7 +511,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72** · 🆕
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72**
 
 ## AZOWO s. r. o. (1)
 
@@ -1175,8 +1172,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **74**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74** · 🆕
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **74** · 🆕
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **74**
 
 ## Covestro (Slovakia) Services s. r. o. (4)
 

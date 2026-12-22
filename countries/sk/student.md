@@ -1,12 +1,8 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-329 open jobs · 200 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+329 open jobs · 200 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Covestro – Bratislava · **74** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -269,7 +265,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74** · 🆕
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (2)
 

@@ -813,9 +813,9 @@ Haszno Score: **77**/100
 
 ## Aktiia SA (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **82**
+- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **79**
 
 ## Aktin (Vilgain s.r.o.) (1)
 
@@ -2164,7 +2164,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72** · 🆕
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72**
 
 ## AZ CAR, s.r.o. (5)
 
@@ -4539,8 +4539,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74** · 🆕
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **74** · 🆕
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **74**
 
 ## Covestro (Slovakia) Services s. r. o. (4)
 
@@ -5408,7 +5408,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82** · 🆕
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
 
 ## Desma Slovakia s.r.o. (1)

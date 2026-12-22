@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-23 open jobs · 20 companies · Haszno Score 76/100
+22 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## Alpok Audit Bt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Könyvelői csoportvezető](https://haszno.com/hu/allasok/kulso/268348) – Szombathely · **70**
+- [Könyvelői csoportvezető](https://haszno.com/hu/allasok/kulso/268348) – Szombathely · **75**
 
 ## Domofire Kft. (1)
 
@@ -64,12 +64,6 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Univerzális tanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/58848) – Szombathely · **74**
-
-## Pannonjob Kft. (1)
-
-Haszno Score: **74**/100
-
-- [HR koordinátor](https://haszno.com/hu/allasok/kulso/44266) – Szombathely · **74**
 
 ## Pepco Hungary Kft. (1)
 

@@ -1,11 +1,12 @@
 # Pécs · Hungary – Magyarország
 
-41 open jobs · 32 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+41 open jobs · 32 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság – Pécs · **78** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Concentrix – Pécs · **84** · 🆕
 
@@ -15,6 +16,12 @@ Haszno Score: **76**/100
 
 - [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **76**
 - [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **76**
+
+## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
+
+Haszno Score: **78**/100
+
+- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **78** · 🆕
 
 ## Concentrix (3)
 
@@ -92,12 +99,6 @@ Haszno Score: **81**/100
 
 - [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **81**
 - [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **81**
-
-## Hr Rent Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Gépjavító munkatárs](https://haszno.com/hu/allasok/kulso/300224) – Pécs · **70**
 
 ## K H Bank Zrt. (1)
 
@@ -200,9 +201,9 @@ Haszno Score: **70**/100
 
 ## Tundental Fogaszati Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **73**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **71**
 
 ## Veolia (1)
 

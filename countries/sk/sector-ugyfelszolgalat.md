@@ -6,9 +6,9 @@
 
 ## Aktiia SA (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **82**
+- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **79**
 
 ## Beiersdorf Slovakia, s.r.o. (1)
 

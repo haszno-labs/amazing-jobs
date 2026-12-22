@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-171 open jobs · 36 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+172 open jobs · 37 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Field Application Engineer (m/w/d) - Energietechnik - Remote - Bayern &amp; Österre](https://haszno.com/hu/allasok/kulso/598489) – TE Connectivity – Austria · **80** · 🆕
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Welo Global – Austria · **80** · 🆕
 
 ## A1 Telekom Austria (2)
@@ -26,7 +27,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **76**
+- [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **74**
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **74**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **76**
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **74**
@@ -52,11 +53,11 @@ Haszno Score: **83**/100
 
 ## Erste Group (20)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Expert\:in Conduct Compliance](https://haszno.com/hu/allasok/kulso/557070) – Austria · **74**
-- [Assistent\:in Kommerzcenter](https://haszno.com/hu/allasok/kulso/557069) – Austria · **74**
-- [FH-/Uni-Praktikant\:in IT Strategy und Transformation](https://haszno.com/hu/allasok/kulso/556968) – Austria · **74**
+- [Expert\:in Conduct Compliance](https://haszno.com/hu/allasok/kulso/557070) – Austria · **72**
+- [Assistent\:in Kommerzcenter](https://haszno.com/hu/allasok/kulso/557069) – Austria · **72**
+- [FH-/Uni-Praktikant\:in IT Strategy und Transformation](https://haszno.com/hu/allasok/kulso/556968) – Austria · **72**
 - [AI Controller (all genders)](https://haszno.com/hu/allasok/kulso/556296) – Austria · **78**
 - [Teamleiter\:in Geschäftsstellen Unteres Lavanttal](https://haszno.com/hu/allasok/kulso/556294) – Austria · **74**
 - [Kreditsachbearbeiter\:in](https://haszno.com/hu/allasok/kulso/556293) – Austria · **74**
@@ -220,8 +221,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **82**
-- [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **84**
+- [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **80**
+- [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **82**
 - [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **84**
 - [On Premise Marketing Specialist](https://haszno.com/hu/allasok/kulso/556281) – Austria · **82**
 - [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **82**
@@ -303,6 +304,12 @@ Haszno Score: **64**/100
 
 - [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **64**
 
+## TE Connectivity (1)
+
+Haszno Score: **80**/100
+
+- [Field Application Engineer (m/w/d) - Energietechnik - Remote - Bayern &amp; Österre](https://haszno.com/hu/allasok/kulso/598489) – Austria · **80** · 🆕
+
 ## Trummer kadrovska agencija d.o.o. (3)
 
 Haszno Score: **59**/100
@@ -355,6 +362,6 @@ Haszno Score: **81**/100
 
 ## Zscaler (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **82**
+- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **85**

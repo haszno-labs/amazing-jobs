@@ -1,11 +1,13 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-26 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+28 open jobs · 25 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Drpg Kereskedemi és Szolgáltató Kft. – Hungary · **70** · 🆕
+- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
 - [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
@@ -37,6 +39,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **70**
+
+## Drpg Kereskedemi és Szolgáltató Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **70** · 🆕
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -79,6 +87,12 @@ Haszno Score: **72**/100
 Haszno Score: **83**/100
 
 - [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **83**
+
+## Gyhg Nonprofit Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78** · 🆕
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 

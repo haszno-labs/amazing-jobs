@@ -1,14 +1,14 @@
 # Ukraine – Ukrajna
 
-15 open jobs · 11 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+14 open jobs · 11 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Fluent Trade Technologies – Ukraine · **78** · 🆕
 - [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Kyivstar – Ukraine · **70** · 🆕
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – EverAI – Ukraine · remote · **82** · 🆕
-- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Nextiva – Ukraine · remote · **80** · 🆕
 
 ## Binance (2)
 
@@ -42,12 +42,11 @@ Haszno Score: **82**/100
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82** · 🆕
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **82**
 
-## HR Energy Recruitment Agency (2)
+## Fluent Trade Technologies (1)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Marketing Manager (Ukraine)](https://haszno.com/hu/allasok/kulso/398117) – Ukraine · **70**
-- [Service Engineer (Ukraine)](https://haszno.com/hu/allasok/kulso/398039) – Ukraine · **70**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78** · 🆕
 
 ## Kyivstar (1)
 
@@ -65,7 +64,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80** · 🆕
+- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80**
 - [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **73**
 
 ## Pearl (1)

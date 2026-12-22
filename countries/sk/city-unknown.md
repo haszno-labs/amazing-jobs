@@ -66,9 +66,9 @@ Haszno Score: **73**/100
 
 ## Aktiia SA (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **82**
+- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **79**
 
 ## Albamedica Sp. z o.o. (1)
 
@@ -358,7 +358,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82** · 🆕
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
 
 ## Deutsche Telekom IT Solutions Slovakia (3)
@@ -863,8 +863,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/578449) – Slovakia · remote · **78** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Slovakia · remote · **78** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/578449) – Slovakia · remote · **78**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Slovakia · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Slovakia · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Slovakia · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/396721) – Slovakia · remote · **71**
@@ -1088,10 +1088,10 @@ Haszno Score: **76**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **78**
-- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **80**
+- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **80**
+- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **82**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -1429,7 +1429,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **79**/100
 
-- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **79** · 🆕
+- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **79**
 
 ## Tyco Electronics Czech s.r.o. (2)
 
@@ -1521,7 +1521,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **67**/100
 
-- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63** · 🆕
+- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
 - [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **76**
 

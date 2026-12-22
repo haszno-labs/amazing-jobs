@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-55 open jobs · 34 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+69 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,29 +26,44 @@ Haszno Score: **73**/100
 
 - [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
 
-## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (4)
+## Bosch (19)
 
-Haszno Score: **78**/100
+Haszno Score: **89**/100
 
-- [Műszermérnök](https://haszno.com/hu/allasok/kulso/400844) – Miskolc · **78**
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/400841) – Miskolc · **78**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/400839) – Miskolc · **78**
-- [Technológiai ügyintéző vagy technológiai mérnök](https://haszno.com/hu/allasok/kulso/400794) – Miskolc · **78**
+- [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **63**
+- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **88**
+- [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599229) – Miskolc · **86**
+- [Karbantartó mérnök - Épületvillamossági terület](https://haszno.com/hu/allasok/kulso/599227) – Miskolc · **88**
+- [SAP Key User - eBike terület (Fizikai Logisztikai terület)](https://haszno.com/hu/allasok/kulso/599220) – Miskolc · **88**
+- [Projektmenedzsment gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599219) – Miskolc · **86**
+- [Value Stream Engineer /McP - kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599216) – Miskolc · **88**
+- [Villamos karbantartó technikus \| Electrical Maintenance Technician](https://haszno.com/hu/allasok/kulso/599213) – Miskolc · **88**
+- [Beszerzési Minőségbiztosítási Mérnök - autóipari terület \| Purchasing Quality Engineer - automotive area](https://haszno.com/hu/allasok/kulso/599212) – Miskolc · **88**
+- [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **92**
+- [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **92**
+- [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **92**
+- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **90**
+- [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**
+- [Fejlesztőmérnök gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599188) – Miskolc · **93**
+- [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/599187) – Miskolc · **95**
+- [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **95**
+- [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **93**
+- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **95**
 
 ## Bosch Group (4)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **66**
-- [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/403029) – Miskolc, , Hungary · **64**
-- [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/403028) – Miskolc, , Hungary · **64**
-- [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/403027) – Miskolc, , Hungary · **64**
+- [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/403029) – Miskolc, , Hungary · **59**
+- [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/403028) – Miskolc, , Hungary · **59**
+- [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/403027) – Miskolc, , Hungary · **59**
 
 ## Boseg Trade Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **75**
+- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **70**
 
 ## Dauch (1)
 
@@ -154,9 +169,9 @@ Haszno Score: **72**/100
 
 ## Nivokerites Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **73**
+- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **71**
 
 ## Penny Market Kft. (1)
 
@@ -188,12 +203,6 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Miskolc - homlokzati és beltéri nyílászáró beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/417774) – Miskolc · **78**
-
-## Regio Fejleszteseert Alapítvány (1)
-
-Haszno Score: **70**/100
-
-- [Projekt asszisztens](https://haszno.com/hu/allasok/kulso/300162) – Miskolc · **70**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
@@ -228,7 +237,7 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (2)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **77**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **72**
+- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **72**
+- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **70**

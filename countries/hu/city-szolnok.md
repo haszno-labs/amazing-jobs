@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-35 open jobs · 27 companies · Haszno Score 77/100
+34 open jobs · 27 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **78**/100
 
 ## Jysk Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **83**
+- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **78**
 
 ## Kaiser Food Kft. (1)
 
@@ -71,14 +71,13 @@ Haszno Score: **75**/100
 
 - [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **75**
 
-## Magyar Vagon Vasuti Kft. (4)
+## Magyar Vagon Vasuti Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **78**
 - [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **73**
-- [Járműszerelő (Mozdony, motorkocsijavítás)](https://haszno.com/hu/allasok/kulso/300307) – Szolnok · **73**
-- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
+- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

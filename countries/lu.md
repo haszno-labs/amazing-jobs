@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-93 open jobs · 10 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+93 open jobs · 10 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,26 +52,26 @@ Haszno Score: **68**/100
 
 ## Ferrero International S.A. (27)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **78**
 - [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **74**
 - [Consumer and Shopper Understanding Specialist Africa-Levant](https://haszno.com/hu/allasok/kulso/557823) – Luxemburg · **74**
 - [INTERNSHIP Agri Competence Center (Starting from March)](https://haszno.com/hu/allasok/kulso/557822) – Luxemburg · **74**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/557821) – Luxemburg · **74**
-- [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **78**
-- [INTERSHIP Reward Europe](https://haszno.com/hu/allasok/kulso/557071) – Luxemburg · **78**
-- [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **78**
-- [Travel Market Controlling Specialist (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/556966) – Luxemburg · **76**
-- [INTERNSHIP eCommerce Channel Development (D2C) (Starting…](https://haszno.com/hu/allasok/kulso/556965) – Luxemburg · **76**
-- [Hazelnut Procurement PMO](https://haszno.com/hu/allasok/kulso/556964) – Luxemburg · **80**
-- [Cybersecurity Planning &amp; PMO Specialist](https://haszno.com/hu/allasok/kulso/556963) – Luxemburg · **76**
-- [INTERNSHIP Finance\: Kinder Controlling (Starting from March)](https://haszno.com/hu/allasok/kulso/556962) – Luxemburg · **78**
-- [INTERNSHIP Accounting &amp; Financial Reporting (Starting from…](https://haszno.com/hu/allasok/kulso/556957) – Luxemburg · **76**
-- [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/556951) – Luxemburg · **76**
-- [INTERNSHIP Customer Service Specialist - Levante (starting…](https://haszno.com/hu/allasok/kulso/556948) – Luxemburg · **76**
-- [INTERNSHIP Junior Category Planning Specialist (starting…](https://haszno.com/hu/allasok/kulso/556947) – Luxemburg · **76**
-- [INTERNSHIP Junior HRBP Global Marketing (starting from…](https://haszno.com/hu/allasok/kulso/556945) – Luxemburg · **78**
+- [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **76**
+- [INTERSHIP Reward Europe](https://haszno.com/hu/allasok/kulso/557071) – Luxemburg · **76**
+- [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **76**
+- [Travel Market Controlling Specialist (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/556966) – Luxemburg · **74**
+- [INTERNSHIP eCommerce Channel Development (D2C) (Starting…](https://haszno.com/hu/allasok/kulso/556965) – Luxemburg · **74**
+- [Hazelnut Procurement PMO](https://haszno.com/hu/allasok/kulso/556964) – Luxemburg · **78**
+- [Cybersecurity Planning &amp; PMO Specialist](https://haszno.com/hu/allasok/kulso/556963) – Luxemburg · **74**
+- [INTERNSHIP Finance\: Kinder Controlling (Starting from March)](https://haszno.com/hu/allasok/kulso/556962) – Luxemburg · **76**
+- [INTERNSHIP Accounting &amp; Financial Reporting (Starting from…](https://haszno.com/hu/allasok/kulso/556957) – Luxemburg · **74**
+- [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/556951) – Luxemburg · **74**
+- [INTERNSHIP Customer Service Specialist - Levante (starting…](https://haszno.com/hu/allasok/kulso/556948) – Luxemburg · **74**
+- [INTERNSHIP Junior Category Planning Specialist (starting…](https://haszno.com/hu/allasok/kulso/556947) – Luxemburg · **74**
+- [INTERNSHIP Junior HRBP Global Marketing (starting from…](https://haszno.com/hu/allasok/kulso/556945) – Luxemburg · **76**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/548486) – Luxemburg · **76**
 - [INTERNSHIP Cocoa Value Chain Analyst (Starting from March)](https://haszno.com/hu/allasok/kulso/548485) – Luxemburg · **76**
 - [North America Light Convergence Project Manager](https://haszno.com/hu/allasok/kulso/548308) – Luxemburg · **76**

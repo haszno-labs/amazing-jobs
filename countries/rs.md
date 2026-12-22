@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,859 open jobs · 1,153 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
+1,858 open jobs · 1,152 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -174,9 +174,9 @@ Haszno Score: **57**/100
 
 ## Aghanim (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Accountant (Part-time)](https://haszno.com/hu/allasok/kulso/455584) – Serbia · remote · **73**
+- [Accountant (Part-time)](https://haszno.com/hu/allasok/kulso/455584) – Serbia · remote · **71**
 
 ## Agro - Đole d.o.o. (2)
 
@@ -2154,10 +2154,10 @@ Haszno Score: **59**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **82** · 🆕
-- [Affiliate Manager (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/455572) – Serbia · remote · **82**
+- [Affiliate Manager (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/455572) – Serbia · remote · **80**
 
 ## Evropa Lek Pharma d.o.o. (2)
 
@@ -7363,12 +7363,6 @@ Haszno Score: **61**/100
 - [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/548850) – Aranđelovac · **60**
 - [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/545203) – Aranđelovac · **62**
 - [Šanker/Šankerica](https://haszno.com/hu/allasok/kulso/544545) – Aranđelovac · **62**
-
-## Welo Global (1)
-
-Haszno Score: **76**/100
-
-- [Freelance Patent Linguists \| English into Serbian Cyrillic- Biology](https://haszno.com/hu/allasok/kulso/333651) – Serbia · remote · **76**
 
 ## Wersirius Robotics d.o.o. (1)
 

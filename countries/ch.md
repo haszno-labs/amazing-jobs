@@ -1,8 +1,12 @@
 # Switzerland – Svájc
 
-95 open jobs · 20 companies · Haszno Score 75/100
+96 open jobs · 21 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Speechify – Switzerland · **80** · 🆕
 
 ## ABB (8)
 
@@ -65,9 +69,9 @@ Haszno Score: **77**/100
 
 ## Keyrock (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **81**
+- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
 
 ## Nestlé (15)
 
@@ -149,6 +153,12 @@ Haszno Score: **86**/100
 Haszno Score: **69**/100
 
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **69**
+
+## Speechify (1)
+
+Haszno Score: **80**/100
+
+- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **80** · 🆕
 
 ## Tenable (1)
 

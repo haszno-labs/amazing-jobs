@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-6,972 open jobs · 4,080 companies · Haszno Score 68/100 · 🆕 13 new in 24 h
+6,970 open jobs · 4,080 companies · Haszno Score 68/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Esko – Prague, Czech Republic · remote · **78** · 🆕
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Oddin.gg – Czechia · remote · **72** · 🆕
@@ -18,9 +18,6 @@
 - [SRE Engineer (DevOps)](https://haszno.com/hu/allasok/kulso/577481) – Datamole – Praha · **72** · 🆕
 - [Analytik/Analytička kybernetické bezpečnosti - SOC L1](https://haszno.com/hu/allasok/kulso/577482) – T-Mobile Czech Republic a.s.; Slovak Telekom a.s. – Praha · **82** · 🆕
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – ROUVY – Praha · **74** · 🆕
-- [Market Builder pro špičkovou robotiku 🤖 (Business Development, EU)](https://haszno.com/hu/allasok/kulso/575453) – RoboTwin – Praha · **72** · 🆕
-- [Forward Deployed Engineer – Robotika 🤖 (Aplikační inženýr, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575451) – RoboTwin – Praha · **72** · 🆕
-- [Partner Catalysta pro špičkovou robotiku 🤖 (Technical Partner Manager, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575452) – RoboTwin – Praha · **72** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -10828,3 +10825,21 @@ Haszno Score: **73**/100
 Haszno Score: **52**/100
 
 - [DĚLNÍK NA VÝSTAVBĚ VODOVODŮ A KANALIZACÍ (m/ž)](https://haszno.com/hu/allasok/kulso/560235) – Czechia · **52**
+
+## Jezbera a syn-topení, voda, plyn, s.r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Prodavač / skladník](https://haszno.com/hu/allasok/kulso/559508) – Děčín · **71**
+
+## JF Logistics GROUP s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Řidič/ka sk. B](https://haszno.com/hu/allasok/kulso/559105) – Opatovice nad Labem · **65**
+
+## JH Styl s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Číšníci, servírky, barmani a příbuzní pracovníci](https://haszno.com/hu/allasok/kulso/563444) – Praha · **62**

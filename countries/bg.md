@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,376 open jobs · 477 companies · Haszno Score 59/100
+1,374 open jobs · 475 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -330,12 +330,6 @@ Haszno Score: **58**/100
 
 - [MIG/MAG Welder (Estonia) \| Relocation Support](https://haszno.com/hu/allasok/kulso/543822) – Bulgaria · **58**
 
-## Payforge (1)
-
-Haszno Score: **65**/100
-
-- [Principal .NET Engineer](https://haszno.com/hu/allasok/kulso/398199) – Bulgaria · **65**
-
 ## PERA Construct SL (1)
 
 Haszno Score: **49**/100
@@ -450,12 +444,6 @@ Haszno Score: **68**/100
 - [Customer Consultant – with Included Italian Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544851) – София · **68**
 - [Customer Consultant – with Included Spanish Language Training (B2 Level)](https://haszno.com/hu/allasok/kulso/544850) – София · **68**
 - [Customer Consultant – with Included Spanish Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544849) – София · **68**
-
-## Welo Global (1)
-
-Haszno Score: **80**/100
-
-- [Entry-Level AI Data Rater - Swedish (Bulgaria)](https://haszno.com/hu/allasok/kulso/333662) – Bulgaria · remote · **80**
 
 ## YD Express GmbH (1)
 

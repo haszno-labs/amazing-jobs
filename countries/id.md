@@ -1,19 +1,32 @@
 # Indonesia – Indonézia
 
-5 open jobs · 5 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+7 open jobs · 7 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Codekeeper – Indonesia · **75** · 🆕
+- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – DECA – Indonesia · **70** · 🆕
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Travelodge Hotels - Asia – Indonesia · **70** · 🆕
-- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – PT.Bina Kompetisi Indonesia – Indonesia · **70** · 🆕
+
+## Codekeeper (1)
+
+Haszno Score: **75**/100
+
+- [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Indonesia · **75** · 🆕
 
 ## Danaher (1)
 
 Haszno Score: **77**/100
 
 - [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **77**
+
+## DECA (1)
+
+Haszno Score: **70**/100
+
+- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **70** · 🆕
 
 ## Game5Mobile (1)
 
@@ -25,7 +38,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **70** · 🆕
+- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **70**
 
 ## Travelodge Hotels - Asia (1)
 

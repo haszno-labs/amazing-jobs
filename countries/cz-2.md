@@ -1,28 +1,10 @@
 # Czechia – Csehország
 
-6,972 open jobs · 4,080 companies · Haszno Score 68/100 · 🆕 13 new in 24 h
+6,970 open jobs · 4,080 companies · Haszno Score 68/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Jezbera a syn-topení, voda, plyn, s.r.o. (1)
-
-Haszno Score: **71**/100
-
-- [Prodavač / skladník](https://haszno.com/hu/allasok/kulso/559508) – Děčín · **71**
-
-## JF Logistics GROUP s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Řidič/ka sk. B](https://haszno.com/hu/allasok/kulso/559105) – Opatovice nad Labem · **65**
-
-## JH Styl s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Číšníci, servírky, barmani a příbuzní pracovníci](https://haszno.com/hu/allasok/kulso/563444) – Praha · **62**
 
 ## JIA YU EUROPE s.r.o. (1)
 
@@ -4626,12 +4608,11 @@ Haszno Score: **68**/100
 - [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **63**
 - [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **72**
 
-## Mindrift (2)
+## Mindrift (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/402330) – Czechia · **70**
 
 ## Mindwell (1)
 
@@ -9045,9 +9026,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Market Builder pro špičkovou robotiku 🤖 (Business Development, EU)](https://haszno.com/hu/allasok/kulso/575453) – Praha · **72** · 🆕
-- [Partner Catalysta pro špičkovou robotiku 🤖 (Technical Partner Manager, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575452) – Praha · **72** · 🆕
-- [Forward Deployed Engineer – Robotika 🤖 (Aplikační inženýr, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575451) – Praha · **72** · 🆕
+- [Market Builder pro špičkovou robotiku 🤖 (Business Development, EU)](https://haszno.com/hu/allasok/kulso/575453) – Praha · **72**
+- [Partner Catalysta pro špičkovou robotiku 🤖 (Technical Partner Manager, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575452) – Praha · **72**
+- [Forward Deployed Engineer – Robotika 🤖 (Aplikační inženýr, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575451) – Praha · **72**
 
 ## ROC - Galvanik s.r.o. (5)
 
@@ -10378,3 +10359,15 @@ Haszno Score: **65**/100
 - [Číšníci a servírky](https://haszno.com/hu/allasok/kulso/561326) – Harrachov · **65**
 - [Kuchaři (kromě šéfkuchařů), pomocní kuchaři](https://haszno.com/hu/allasok/kulso/561325) – Harrachov · **65**
 - [Provozní pracovníci v restauraci](https://haszno.com/hu/allasok/kulso/561320) – Harrachov · **65**
+
+## ŠKODA JS a.s. (7)
+
+Haszno Score: **80**/100
+
+- [Vedoucí odboru Systémy řízení](https://haszno.com/hu/allasok/kulso/562948) – Plzeň · **77**
+- [Vedoucí investičního oddělení](https://haszno.com/hu/allasok/kulso/559609) – Plzeň · **80**
+- [Programátor/ka CNC strojů](https://haszno.com/hu/allasok/kulso/559607) – Plzeň · **80**
+- [Facility manager](https://haszno.com/hu/allasok/kulso/559604) – Plzeň · **82**
+- [Pracovník/ce technické kontroly](https://haszno.com/hu/allasok/kulso/559596) – Plzeň · **80**
+- [Soustružník/ce](https://haszno.com/hu/allasok/kulso/559595) – Plzeň · **80**
+- [Manažer/ka zlepšování - Technik/čka kvality](https://haszno.com/hu/allasok/kulso/559583) – Plzeň · **80**

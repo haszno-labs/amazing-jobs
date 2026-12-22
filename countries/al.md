@@ -18,6 +18,6 @@ Haszno Score: **77**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Bilingual Project Contributor (Albanian / English)](https://haszno.com/hu/allasok/kulso/538046) – Albania · **75**
+- [Bilingual Project Contributor (Albanian / English)](https://haszno.com/hu/allasok/kulso/538046) – Albania · **77**

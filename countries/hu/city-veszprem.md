@@ -90,6 +90,12 @@ Haszno Score: **76**/100
 
 - [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **76**
 
+## OPSWAT (1)
+
+Haszno Score: **84**/100
+
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
+
 ## Persped Kft. (1)
 
 Haszno Score: **78**/100
@@ -104,21 +110,15 @@ Haszno Score: **85**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **85**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **80**
 
 ## Szerencsejatek Zrt. (1)
 
 Haszno Score: **83**/100
 
 - [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **83**
-
-## Tudatos Diak Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/324391) – Veszprém · **73**
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 

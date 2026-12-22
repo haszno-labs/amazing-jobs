@@ -1,12 +1,8 @@
 # Denmark – Dánia
 
-9 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+9 open jobs · 9 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – TSMG – Denmark · **80** · 🆕
 
 ## Columbus (1)
 
@@ -48,7 +44,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – Denmark · **80** · 🆕
+- [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – Denmark · **80**
 
 ## Welo Global (1)
 

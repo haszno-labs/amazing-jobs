@@ -1,13 +1,18 @@
 # Finland – Finnország
 
-4 open jobs · 4 companies · Haszno Score 74/100
+5 open jobs · 4 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Mozilla (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602962) – Mozilla – Finland · **77** · 🆕
+
+## Mozilla (2)
 
 Haszno Score: **77**/100
 
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602962) – Finland · **77** · 🆕
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529756) – Finland · **77**
 
 ## OP Pohjola (1)

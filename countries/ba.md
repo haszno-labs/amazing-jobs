@@ -1,11 +1,11 @@
 # Bosnia & Herzegovina – Bosznia-Hercegovina
 
-1 open jobs · 1 companies · Haszno Score 75/100
+1 open jobs · 1 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Productive Playhouse (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Bosnian Language Project Contributor](https://haszno.com/hu/allasok/kulso/569272) – Bosnia and Herzegovina · **75**
+- [Bosnian Language Project Contributor](https://haszno.com/hu/allasok/kulso/569272) – Bosnia and Herzegovina · **77**

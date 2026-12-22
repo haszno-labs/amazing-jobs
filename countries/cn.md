@@ -1,11 +1,13 @@
 # China – Kína
 
-14 open jobs · 13 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+15 open jobs · 13 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – Welo Global – China · **80** · 🆕
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – Bausch Health – China · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – ABB – Xiamen, Fujian, China · **80** · 🆕
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – 立邦中国 – Shanghai, China · **69** · 🆕
 
@@ -15,11 +17,11 @@ Haszno Score: **80**/100
 
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **80** · 🆕
 
-## ABC Education (1)
+## Bausch Health (1)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
-- [Virtual School Admissions Manager (China-based)](https://haszno.com/hu/allasok/kulso/398042) – China · **68**
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75** · 🆕
 
 ## Binance (1)
 
@@ -69,10 +71,11 @@ Haszno Score: **65**/100
 
 - [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65**
 
-## Welo Global (2)
+## Welo Global (3)
 
 Haszno Score: **81**/100
 
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **80** · 🆕
 - [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **81**
 - [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **81**
 

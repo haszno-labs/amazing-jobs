@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-33 open jobs · 24 companies · Haszno Score 77/100
+36 open jobs · 26 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,14 @@ Haszno Score: **71**/100
 Haszno Score: **92**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **92**
+
+## Bosch (3)
+
+Haszno Score: **88**/100
+
+- [Senior/Lead Software Developer – Agentic Orchestrator](https://haszno.com/hu/allasok/kulso/599225) – Budapest · **82**
+- [Senior Software Developer – Agentic Coder (Java)](https://haszno.com/hu/allasok/kulso/599210) – Budapest · **88**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/599166) – Budapest · **95**
 
 ## Bosch Group (2)
 
@@ -64,9 +72,9 @@ Haszno Score: **87**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **75**
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **80**
 
 ## ICF Tech Hungary Kft. (1)
 
@@ -86,6 +94,13 @@ Haszno Score: **83**/100
 
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **78**
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **88**
+
+## OPSWAT (2)
+
+Haszno Score: **85**/100
+
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
+- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **86**
 
 ## Poland and Central-Eastern Europe (2)
 
@@ -118,13 +133,11 @@ Haszno Score: **79**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/44101) – Budapest, Budapest, Hungary · **79**
 
-## Snapsoft Informatikai és Szolgáltató Kft. (3)
+## Snapsoft Informatikai és Szolgáltató Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **77**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **77**
-- [Senior Product Owner (AI &amp; Agentic Automation)](https://haszno.com/hu/allasok/kulso/315999) – Hungary · **67**
-- [Medior/Senior AI Engineer](https://haszno.com/hu/allasok/kulso/315994) – Hungary · **67**
 
 ## Sogelink Group (1)
 
@@ -140,9 +153,9 @@ Haszno Score: **65**/100
 
 ## Vat Vakuumventile AG (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/450702) – Hungary · **72**
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/450702) – Hungary · **70**
 - [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/434444) – Hungary · **70**
 
 ## Veeva Systems (1)

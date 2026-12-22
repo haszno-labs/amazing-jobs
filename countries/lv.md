@@ -1,14 +1,14 @@
 # Latvia – Lettország
 
-842 open jobs · 235 companies · Haszno Score 59/100
+841 open jobs · 234 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Productive Playhouse (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Latvian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538056) – Latvia · **75**
+- [Latvian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538056) – Latvia · **77**
 
 ## Reģ. Nr. 2919902697 (1)
 
@@ -2014,9 +2014,3 @@ Haszno Score: **61**/100
 Haszno Score: **57**/100
 
 - [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/589428) – Rīga · **57**
-
-## Welo Global (1)
-
-Haszno Score: **80**/100
-
-- [Entry-Level AI Data Rater - Swedish (Latvia)](https://haszno.com/hu/allasok/kulso/333649) – Latvia · remote · **80**

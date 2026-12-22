@@ -1,14 +1,25 @@
 # Kaposvár · Hungary – Magyarország
 
-17 open jobs · 14 companies · Haszno Score 76/100
+19 open jobs · 16 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Pannon Work Iskolaszövetkezet – Kaposvár · **85** · 🆕
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – E On Kozep Dunantuli Gazhalozati Zrt. – Kaposvár · **78** · 🆕
 
 ## Adokontroll Bt. (1)
 
 Haszno Score: **73**/100
 
 - [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **73**
+
+## E On Kozep Dunantuli Gazhalozati Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78** · 🆕
 
 ## Fusetech Kft. (3)
 
@@ -56,9 +67,9 @@ Haszno Score: **71**/100
 
 ## Magyar Allamkincstar (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **88**
+- [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **83**
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **88**
 
 ## Mega Logistic Zrt. (1)
@@ -72,6 +83,12 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Régiós gépjárművezető Kaposvár](https://haszno.com/hu/allasok/kulso/58857) – Kaposvár · **74**
+
+## Pannon Work Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **85** · 🆕
 
 ## Spg Sportcikk Kft. (1)
 

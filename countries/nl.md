@@ -1,22 +1,22 @@
 # Netherlands – Hollandia
 
-147 open jobs · 42 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+148 open jobs · 43 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – GitLab – Netherlands · **80** · 🆕
+- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Speechify – Netherlands · **80** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Mozilla – Netherlands · **77** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Grafana Labs – Netherlands · remote · **78** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Grafana Labs – Netherlands · **77** · 🆕
-- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Akamai Technologies – Netherlands · **77** · 🆕
-- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Welo Global – Netherlands · remote · **59** · 🆕
 
 ## Akamai Technologies (1)
 
 Haszno Score: **77**/100
 
-- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Netherlands · **77** · 🆕
+- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Netherlands · **77**
 
 ## Akodomus B.V. (4)
 
@@ -135,11 +135,11 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **80** · 🆕
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **83**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **76**
-- [Senior Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/337744) – Netherlands · remote · **78**
 
 ## Grafana Labs (3)
 
@@ -238,9 +238,9 @@ Haszno Score: **78**/100
 
 ## OKX (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **79**
+- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **74**
 - [Assistant VIP Relationship Manager - Western Europe](https://haszno.com/hu/allasok/kulso/380373) – Netherlands · remote · **72**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
@@ -273,6 +273,12 @@ Haszno Score: **75**/100
 - [CNC Operátor - práca v zlievarni v Holandsku s nástupom ihneď!](https://haszno.com/hu/allasok/kulso/592595) – Nieuw-Bergen, Holandsko · **75**
 - [Zariaďte si prácu bez nočných! Práca v sklade - vychystávanie objednávok nábytku v Holandsku – iba denné zmeny](https://haszno.com/hu/allasok/kulso/592492) – Raamsdonksveer, Holandsko · **75**
 - [Staňte sa kľúčovým členom nášho tímu v Holandsku - hľadáme koordinátora](https://haszno.com/hu/allasok/kulso/590266) – Roosendaal, Holandsko · **75**
+
+## Speechify (1)
+
+Haszno Score: **80**/100
+
+- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **80** · 🆕
 
 ## T.W.S Tig Welding Support B.V. (2)
 
@@ -350,10 +356,10 @@ Haszno Score: **77**/100
 
 ## Welo Global (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **59** · 🆕
-- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://haszno.com/hu/allasok/kulso/455594) – Netherlands · remote · **81**
+- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **59**
+- [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://haszno.com/hu/allasok/kulso/455594) – Netherlands · remote · **79**
 - [Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354663) – Netherlands · remote · **76**
 
 ## werken bij Careyn (1)
@@ -364,7 +370,7 @@ Haszno Score: **70**/100
 
 ## Zscaler (2)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **82**
-- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **82**
+- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **85**
+- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **85**

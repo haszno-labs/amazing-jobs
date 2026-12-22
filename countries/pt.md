@@ -1,11 +1,14 @@
 # Portugal – Portugália
 
-29 open jobs · 22 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+30 open jobs · 23 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Inetum – Portugal · **77** · 🆕
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Fusion Consulting – Portugal · **77** · 🆕
+- [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Speechify – Portugal · **80** · 🆕
 - [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – TLG Global – Portugal · **70** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Mindrift – Portugal · **77** · 🆕
 
@@ -35,10 +38,10 @@ Haszno Score: **71**/100
 
 ## Capital on Tap (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **80**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **82**
+- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **78**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **80**
 
 ## Cloudbeds (1)
 
@@ -75,9 +78,9 @@ Haszno Score: **72**/100
 
 ## EverAI (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **82**
+- [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **80**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
 
 ## FARFETCH (1)
@@ -92,11 +95,23 @@ Haszno Score: **71**/100
 
 - [Staff Information Security Engineer](https://haszno.com/hu/allasok/kulso/422676) – Portugal · remote · **71**
 
+## Fusion Consulting (1)
+
+Haszno Score: **77**/100
+
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **77** · 🆕
+
 ## HAVI (1)
 
 Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73**
+
+## Inetum (1)
+
+Haszno Score: **77**/100
+
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **77** · 🆕
 
 ## Mindrift (1)
 
@@ -110,19 +125,19 @@ Haszno Score: **73**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **73**
 
+## Speechify (1)
+
+Haszno Score: **80**/100
+
+- [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **80** · 🆕
+
 ## TAP Air Portugal (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/557334) – Portugalia · **62**
-- [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
-- [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**
-
-## Tenthpin (1)
-
-Haszno Score: **68**/100
-
-- [SAP Sales &amp; Distribution (SD) Lead Consultant (all genders) (Any location in Por](https://haszno.com/hu/allasok/kulso/398168) – Portugal · **68**
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/557334) – Portugalia · **60**
+- [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **70**
+- [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **68**
 
 ## TLG Global (1)
 
@@ -141,9 +156,3 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Project Lion - Senior Prompt Engineer - Portugal (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354662) – Portugal · remote · **76**
-
-## WIRE IT (1)
-
-Haszno Score: **73**/100
-
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/398001) – Portugal · **73**

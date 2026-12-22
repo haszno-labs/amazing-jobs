@@ -1,12 +1,8 @@
 # Szeged · Hungary – Magyarország
 
-44 open jobs · 32 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+42 open jobs · 32 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Lpp Hungary Kft. – Szeged · **85** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -46,9 +42,9 @@ Haszno Score: **73**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **85**
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **80**
 
 ## Griffsoft Zrt. (1)
 
@@ -89,13 +85,12 @@ Haszno Score: **78**/100
 
 - [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **78**
 
-## Lpp Hungary Kft. (3)
+## Lpp Hungary Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85** · 🆕
+- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **80**
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/300283) – Szeged · **75**
 
 ## Mbh Bank Nyrt. (2)
 
@@ -155,12 +150,11 @@ Haszno Score: **75**/100
 
 - [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **75**
 
-## Rheinmetall (2)
+## Rheinmetall (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **75**
-- [Minőségügyi technikus (CMM tapasztalattal)](https://haszno.com/hu/allasok/kulso/300231) – Szeged · **70**
 
 ## Securitas (1)
 

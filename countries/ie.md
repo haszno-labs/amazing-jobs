@@ -1,20 +1,28 @@
 # Ireland – Írország
 
-26 open jobs · 15 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+28 open jobs · 17 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – AlphaSense – Ireland · remote · **81** · 🆕
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Speechify – Ireland · **80** · 🆕
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Grafana Labs – Ireland · remote · **78** · 🆕
 - [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – EverAI – Ireland · remote · **82** · 🆕
 - [International Accounting Manager](https://haszno.com/hu/allasok/kulso/591159) – Fivetran – Ireland · remote · **80** · 🆕
 
 ## Ajax Systems (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Technical Manager (Ireland)](https://haszno.com/hu/allasok/kulso/455587) – Ireland · remote · **82**
+- [Technical Manager (Ireland)](https://haszno.com/hu/allasok/kulso/455587) – Ireland · remote · **80**
+
+## AlphaSense (1)
+
+Haszno Score: **81**/100
+
+- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – Ireland · remote · **81** · 🆕
 
 ## Armada (1)
 
@@ -91,9 +99,9 @@ Haszno Score: **70**/100
 
 ## Nearform (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **76**
+- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **74**
 - [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **76**
 
 ## OpenText (1)
@@ -101,6 +109,12 @@ Haszno Score: **76**/100
 Haszno Score: **69**/100
 
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **69**
+
+## Speechify (1)
+
+Haszno Score: **80**/100
+
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **80** · 🆕
 
 ## Twilio (4)
 

@@ -1,14 +1,13 @@
 # South Korea – Dél-Korea
 
-13 open jobs · 10 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+14 open jobs · 10 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – GitLab – South Korea · remote · **83** · 🆕
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – Welo Global – South Korea · **80** · 🆕
-- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – Precision Medicine Group – South Korea · remote · **83** · 🆕
-- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – Precision Medicine Group – South Korea · remote · **83** · 🆕
 
 ## Cohere (1)
 
@@ -22,10 +21,11 @@ Haszno Score: **78**/100
 
 - [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **78**
 
-## GitLab (1)
+## GitLab (2)
 
 Haszno Score: **83**/100
 
+- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **83** · 🆕
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **83**
 
 ## Harper (1)
@@ -50,8 +50,8 @@ Haszno Score: **61**/100
 
 Haszno Score: **83**/100
 
-- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **83** · 🆕
-- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **83** · 🆕
+- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **83**
+- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **83**
 
 ## Prointegrate (1)
 
@@ -69,6 +69,6 @@ Haszno Score: **81**/100
 
 ## WSAudiology (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Sr. Speialist, Audiology&amp;Training](https://haszno.com/hu/allasok/kulso/334360) – South Korea · **65**
+- [Sr. Speialist, Audiology&amp;Training](https://haszno.com/hu/allasok/kulso/334360) – South Korea · **62**

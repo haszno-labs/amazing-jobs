@@ -1,15 +1,19 @@
 # France – Franciaország
 
-219 open jobs · 47 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+225 open jobs · 51 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – MEDvidi – France · **77** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – Semperis – France · remote · **74** · 🆕
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – Grafana Labs – France · **77** · 🆕
+- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – BioCatch – France · **73** · 🆕
+- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – Speechify – France · **80** · 🆕
+- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – Speechify – France · **80** · 🆕
 - [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – CODiLOG – Cesson-Sévigné, Brittany, France · **69** · 🆕
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Alan – Paris, Île-de-France, France · **78** · 🆕
-- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – Pentera – France · **70** · 🆕
-- [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – Welo Global – France · remote · **63** · 🆕
 
 ## Accenture France (1)
 
@@ -54,6 +58,12 @@ Haszno Score: **73**/100
 Haszno Score: **63**/100
 
 - [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **63**
+
+## BioCatch (1)
+
+Haszno Score: **73**/100
+
+- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **73** · 🆕
 
 ## BIOCODEX (2)
 
@@ -132,9 +142,9 @@ Haszno Score: **69**/100
 
 ## EverAI (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **82**
+- [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **80**
 - [Mid/Senior Talent Acquisition Specialist (Remote - France)](https://haszno.com/hu/allasok/kulso/405805) – France · remote · **71**
 
 ## Filigran (3)
@@ -152,10 +162,11 @@ Haszno Score: **79**/100
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **81**
 - [Senior Professional Services Project Manager, Paris](https://haszno.com/hu/allasok/kulso/405801) – France · remote · **76**
 
-## Grafana Labs (1)
+## Grafana Labs (2)
 
 Haszno Score: **78**/100
 
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77** · 🆕
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **78**
 
 ## Harmattan AI (1)
@@ -292,6 +303,12 @@ Haszno Score: **67**/100
 
 - [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **67**
 
+## MEDvidi (1)
+
+Haszno Score: **77**/100
+
+- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – France · **77** · 🆕
+
 ## Mirakl (3)
 
 Haszno Score: **73**/100
@@ -330,14 +347,14 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/557333) – Franta · **74**
-- [Stage Chef de projet événementiel technique F/H](https://haszno.com/hu/allasok/kulso/557323) – Franta · **74**
-- [Conseillère vendeuse / Conseiller vendeur](https://haszno.com/hu/allasok/kulso/557212) – Franta · **74**
-- [Stage Ingénieur Showroom Audiovisuel (F/H)](https://haszno.com/hu/allasok/kulso/557209) – Franta · **74**
-- [Directrice / Directeur de magasin](https://haszno.com/hu/allasok/kulso/557207) – Franta · **74**
-- [Chef de projet MOE Confirmé F/H](https://haszno.com/hu/allasok/kulso/557199) – Franta · **74**
-- [Technicien support N1](https://haszno.com/hu/allasok/kulso/557197) – Franta · **74**
-- [Stage - Diagnostic de l'entraînement distribué de modèles…](https://haszno.com/hu/allasok/kulso/557090) – Franta · **74**
+- [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/557333) – Franta · **72**
+- [Stage Chef de projet événementiel technique F/H](https://haszno.com/hu/allasok/kulso/557323) – Franta · **72**
+- [Conseillère vendeuse / Conseiller vendeur](https://haszno.com/hu/allasok/kulso/557212) – Franta · **72**
+- [Stage Ingénieur Showroom Audiovisuel (F/H)](https://haszno.com/hu/allasok/kulso/557209) – Franta · **72**
+- [Directrice / Directeur de magasin](https://haszno.com/hu/allasok/kulso/557207) – Franta · **72**
+- [Chef de projet MOE Confirmé F/H](https://haszno.com/hu/allasok/kulso/557199) – Franta · **72**
+- [Technicien support N1](https://haszno.com/hu/allasok/kulso/557197) – Franta · **72**
+- [Stage - Diagnostic de l'entraînement distribué de modèles…](https://haszno.com/hu/allasok/kulso/557090) – Franta · **72**
 - [Pilote d'activité client et réseau contrat Atlas F/H](https://haszno.com/hu/allasok/kulso/556282) – Franta · **74**
 - [Stage Data Science - Traces de mobilité et indicateurs…](https://haszno.com/hu/allasok/kulso/556278) – Franta · **74**
 - [Ingénieur Exploitation Réseaux (F/H)](https://haszno.com/hu/allasok/kulso/556276) – Franta · **74**
@@ -379,7 +396,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70** · 🆕
+- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70**
 
 ## Pigment (3)
 
@@ -402,6 +419,12 @@ Haszno Score: **78**/100
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **78**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **78**
 
+## Semperis (1)
+
+Haszno Score: **74**/100
+
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **74** · 🆕
+
 ## Septeo (1)
 
 Haszno Score: **70**/100
@@ -422,6 +445,13 @@ Haszno Score: **72**/100
 - [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **74**
 - [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72**
 
+## Speechify (2)
+
+Haszno Score: **80**/100
+
+- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **80** · 🆕
+- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **80** · 🆕
+
 ## SproClub (1)
 
 Haszno Score: **70**/100
@@ -439,7 +469,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63** · 🆕
+- [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **81**
 - [Hydrus - Voice Contributor - French (France)](https://haszno.com/hu/allasok/kulso/354683) – France · remote · **74**
 - [Hydrus - Session Director - French (France)](https://haszno.com/hu/allasok/kulso/354680) – France · remote · **74**

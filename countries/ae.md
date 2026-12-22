@@ -10,10 +10,10 @@
 
 ## 115 Ventures (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **73**
-- [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **71**
+- [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **71**
+- [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **69**
 
 ## Al-Futtaim (1)
 

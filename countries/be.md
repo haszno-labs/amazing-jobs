@@ -1,14 +1,13 @@
 # Belgium
 
-129 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+130 open jobs · 22 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Mozilla – Belgium · **77** · 🆕
 - [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Capyx – Brussels, Brussels Region, Belgium · **65** · 🆕
-- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – UZ Leuven – Belgia · **72** · 🆕
-- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Welo Global – Belgium · remote · **63** · 🆕
 
 ## AB InBev (4)
 
@@ -148,10 +147,11 @@ Haszno Score: **77**/100
 
 - [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **77**
 
-## Mozilla (1)
+## Mozilla (2)
 
 Haszno Score: **77**/100
 
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77** · 🆕
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **77**
 
 ## Skillbourg (40)
@@ -234,7 +234,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **72**/100
 
-- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **72** · 🆕
+- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **72**
 - [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **72**
 
 ## Veeam Software (1)
@@ -247,4 +247,4 @@ Haszno Score: **80**/100
 
 Haszno Score: **63**/100
 
-- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **63** · 🆕
+- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **63**

@@ -1,11 +1,18 @@
 # Argentina – Argentína
 
-44 open jobs · 27 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+45 open jobs · 27 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Mize – Argentina · **70** · 🆕
+- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Mitto – Argentina · **78** · 🆕
+- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Halter – Argentina · remote · **78** · 🆕
+- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Halter – Argentina · remote · **78** · 🆕
+- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Halter – Argentina · remote · **78** · 🆕
+- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Halter – Argentina · remote · **78** · 🆕
+- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Happy Agencies – Argentina · **73** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Mindrift – Argentina · **77** · 🆕
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Grow UP HR – Argentina · **70** · 🆕
 
@@ -37,24 +44,11 @@ Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
 
-## Binance (1)
+## CookUnity (1)
 
-Haszno Score: **77**/100
-
-- [Customer Service Representative ( Spanish / English)](https://haszno.com/hu/allasok/kulso/389244) – Argentina · remote · **77**
-
-## CookUnity (2)
-
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
 - [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **84**
-- [Control Tower Supervisor](https://haszno.com/hu/allasok/kulso/376424) – Argentina · remote · **75**
-
-## CRAFTSMAN+ (1)
-
-Haszno Score: **66**/100
-
-- [Rich Media Designer](https://haszno.com/hu/allasok/kulso/389252) – Argentina · remote · **66**
 
 ## DHNN (1)
 
@@ -86,20 +80,46 @@ Haszno Score: **75**/100
 
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **75**
 
+## Halter (4)
+
+Haszno Score: **78**/100
+
+- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **78** · 🆕
+- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **78** · 🆕
+- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **78** · 🆕
+- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **78** · 🆕
+
+## Happy Agencies (1)
+
+Haszno Score: **73**/100
+
+- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73** · 🆕
+
 ## Kenny Habetz Injury Law (1)
 
 Haszno Score: **73**/100
 
 - [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73**
 
-## Mindrift (4)
+## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/398155) – Argentina · **70**
+
+## Mitto (1)
+
+Haszno Score: **78**/100
+
+- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **78** · 🆕
+
+## Mize (1)
+
+Haszno Score: **70**/100
+
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **70** · 🆕
 
 ## Mural (1)
 
@@ -117,12 +137,6 @@ Haszno Score: **75**/100
 - [Magazine Designer](https://haszno.com/hu/allasok/kulso/443377) – Argentina · remote · **75**
 - [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **71**
 - [Director of Technology, Ad Tech](https://haszno.com/hu/allasok/kulso/410328) – Argentina · remote · **71**
-
-## Nurdsoft (1)
-
-Haszno Score: **68**/100
-
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/398059) – Argentina · **68**
 
 ## On City (1)
 
@@ -155,12 +169,6 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **70**
-
-## Syneos Health India Private Limited (1)
-
-Haszno Score: **81**/100
-
-- [RA Regulatory Lead (Regulatory Consultant in Argentina)](https://haszno.com/hu/allasok/kulso/402325) – Argentina · **81**
 
 ## The Ward Law Group (1)
 

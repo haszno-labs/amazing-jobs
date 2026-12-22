@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-48 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+46 open jobs · 38 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,19 +51,13 @@ Haszno Score: **76**/100
 
 - [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/409259) – Budapest · **76**
 
-## Budapesti Metropolitan Egyetem (1)
-
-Haszno Score: **71**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/300317) – Budapest · **71**
-
 ## Civil Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
-- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **81**
+- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **78**
 
 ## Debreceni Javítóintézet (1)
 
@@ -205,12 +199,11 @@ Haszno Score: **65**/100
 
 - [Épülettakarító munkatárs](https://haszno.com/hu/allasok/kulso/417726) – Hungary · **65**
 
-## Prohuman Zrt. (2)
+## Prohuman Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
 - [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **83**
-- [Általános takarító](https://haszno.com/hu/allasok/kulso/300306) – Budapest · **75**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-80 open jobs · 55 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+81 open jobs · 56 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,7 +62,7 @@ Haszno Score: **83**/100
 
 - [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **83**
 
-## BKK (1)
+## Bkk Zrt. (1)
 
 Haszno Score: **80**/100
 
@@ -74,6 +74,12 @@ Haszno Score: **79**/100
 
 - [!Most Wanted!](https://haszno.com/hu/allasok/kulso/44107) – Budapest, Budapest, Magyarország · **76**
 - [Future Contract Projects](https://haszno.com/hu/allasok/kulso/44106) – Budapest, Budapest, Magyarország · **81**
+
+## Bosch (1)
+
+Haszno Score: **86**/100
+
+- [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/599226) – Maklár · **86**
 
 ## BYD (1)
 

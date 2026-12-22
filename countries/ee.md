@@ -1,13 +1,12 @@
 # Estonia – Észtország
 
-601 open jobs · 279 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+599 open jobs · 278 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Mindrift – Estonia · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Mindrift – Estonia · **77** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -947,7 +946,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **77**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **77**
 
@@ -1150,9 +1149,9 @@ Haszno Score: **71**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **75**
+- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **77**
 
 ## Projektibüroo OÜ (2)
 
@@ -1991,13 +1990,6 @@ Haszno Score: **55**/100
 Haszno Score: **57**/100
 
 - [Autojuht–abitööline (B-, C- ja CE-kategooria) / Водитель–подсобный рабочий](https://haszno.com/hu/allasok/kulso/591994) – Estonia · **57**
-
-## Welo Global (2)
-
-Haszno Score: **78**/100
-
-- [Entry-Level AI Data Rater - Swedish (Estonia)](https://haszno.com/hu/allasok/kulso/333661) – Estonia · remote · **80**
-- [Freelance Patent Linguists \| English into Estonian - Biology](https://haszno.com/hu/allasok/kulso/333653) – Estonia · remote · **76**
 
 ## Wihuri OÜ (1)
 

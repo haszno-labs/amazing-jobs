@@ -10,9 +10,9 @@
 
 ## Club Tihany Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **78**
+- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **81**
 
 ## Dorothea Hotel Zrt. (1)
 

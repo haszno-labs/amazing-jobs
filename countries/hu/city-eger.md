@@ -41,10 +41,10 @@ Haszno Score: **86**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **72**
-- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **72**
+- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **70**
+- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **70**
 
 ## Marshall Ablakgyar Kft. (1)
 

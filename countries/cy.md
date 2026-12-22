@@ -1,13 +1,13 @@
 # Cyprus – Ciprus
 
-21 open jobs · 7 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+21 open jobs · 7 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Citrus Systems – Cyprus · **70** · 🆕
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – HyperHug – Cyprus · remote · **78** · 🆕
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – HyperHug – Cyprus · remote · **80** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -15,26 +15,26 @@ Haszno Score: **79**/100
 
 - [Hotelový personál v 4 a 5-hviezdičkových hoteloch na Cypre - strava a ubytovanie zabezpečené, vhodné aj pre páry a študentov](https://haszno.com/hu/allasok/kulso/579235) – Cyprus · **79**
 
-## Emerald Zebra (1)
+## Citrus Systems (1)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Lead Product Designer, Fintech, Remote](https://haszno.com/hu/allasok/kulso/398094) – Cyprus · **71**
+- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **70** · 🆕
 
 ## EverAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **82**
+- [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **80**
 
 ## HyperHug (11)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **78** · 🆕
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **80** · 🆕
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **80**
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **80**
-- [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **78**
+- [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **73**
 - [Live Ops Game Designer](https://haszno.com/hu/allasok/kulso/405804) – Cyprus · remote · **73**
 - [3D Environment &amp; Prop Artist](https://haszno.com/hu/allasok/kulso/388950) – Cyprus · remote · **73**
 - [Support Agent](https://haszno.com/hu/allasok/kulso/388943) – Cyprus · remote · **73**

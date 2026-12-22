@@ -1,8 +1,16 @@
 # Győr · Hungary – Magyarország
 
-58 open jobs · 45 companies · Haszno Score 78/100
+61 open jobs · 47 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Flowtrio Kft. – Győr · **81** · 🆕
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
+- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Matusz Vad Zrt. – Győr · **85** · 🆕
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Bardon Bardon Kft. – Győr · **78** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -34,6 +42,12 @@ Haszno Score: **75**/100
 Haszno Score: **82**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
+
+## Bardon Bardon Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78** · 🆕
 
 ## Beck And Partners Kft. (2)
 
@@ -75,9 +89,16 @@ Haszno Score: **76**/100
 
 ## Eto Futball Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **78**
+- [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **73**
+
+## Flowtrio Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **81** · 🆕
+- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **81** · 🆕
 
 ## Futar Hr Kft. (1)
 
@@ -96,6 +117,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/426227) – Győr · **73**
+
+## Gyhg Nonprofit Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78** · 🆕
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
@@ -178,10 +205,11 @@ Haszno Score: **73**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **73**
 
-## Matusz Vad Zrt. (1)
+## Matusz Vad Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **85** · 🆕
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **80**
 
 ## Melecs Ews GmbH Magyarországi Fioktelepe (1)
@@ -209,13 +237,6 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **78**
-
-## Mnr Kft. (2)
-
-Haszno Score: **76**/100
-
-- [CNC gépkezelő / CNC esztergályos](https://haszno.com/hu/allasok/kulso/400863) – Győr · **76**
-- [Tervezőmérnök](https://haszno.com/hu/allasok/kulso/400849) – Győr · **76**
 
 ## Nemak Gyor Kft. (3)
 

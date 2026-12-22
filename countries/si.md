@@ -1,6 +1,6 @@
 # Slovenia – Szlovénia
 
-951 open jobs · 145 companies · Haszno Score 61/100 · 🆕 1 new in 24 h
+950 open jobs · 145 companies · Haszno Score 61/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1563,12 +1563,11 @@ Haszno Score: **57**/100
 
 - [Viličarist - Skladiščnik - Voznik kombija (m/ž)](https://haszno.com/hu/allasok/kulso/547449) – Hrušica - Jesenice · **57**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **70**/100
+Haszno Score: **63**/100
 
 - [Ads Quality Rater - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/516731) – Slovenia · remote · **63**
-- [Freelance Patent Linguists \| English into Slovenian - Biology](https://haszno.com/hu/allasok/kulso/333650) – Slovenia · remote · **76**
 
 ## WHC d.o.o. (82)
 
