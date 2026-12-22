@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-693 open jobs · 350 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+693 open jobs · 350 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – SOLUZIONA s. r. o. – Pezinok · **74** · 🆕
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – OPmobility – Plastic Omnium Technical Center, Lozorno · **80** · 🆕
@@ -12,8 +12,6 @@
 - [Engineer II - Research and Development](https://haszno.com/hu/allasok/kulso/608882) – Unomedical s.r.o. – Priemyselný park 3, Michalovce · **84** · 🆕
 - [Technik/technička PKO a E](https://haszno.com/hu/allasok/kulso/608464) – eustream, a.s. – Plavecký Peter · **79** · 🆕
 - [Inžinier testovania a uvádzania požiarnych systémov do prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/607509) – Foxconn Slovakia, spol. s r.o. – Nitra · **64** · 🆕
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Danfoss – Dubnica nad Váhom · **78** · 🆕
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – ZKW – Topoľčany · **69** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -407,7 +405,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78** · 🆕
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78**
 
 ## Danfoss Power Solutions a.s. (4)
 
@@ -2440,7 +2438,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **69** · 🆕
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **69**
 
 ## ZKW Slovakia s.r.o. (4)
 

@@ -1,18 +1,14 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-338 open jobs · 225 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+337 open jobs · 225 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **74** · 🆕
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – wherewework Jobs – Vecsés · **80** · 🆕
 - [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Bardi Auto Zrt. – Budapest · **85** · 🆕
-- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Immobilia Zrt. – Budapest · **78** · 🆕
-- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Schneider Autohaz Kft. – Nagykanizsa · **86** · 🆕
-- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debreceni Vizmu Zrt. – Debrecen · **81** · 🆕
-- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Reformatus Szeretetszolgalat – Budapest · **75** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -255,7 +251,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81** · 🆕
+- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81**
 
 ## Delivery Hero (1)
 
@@ -429,11 +425,10 @@ Haszno Score: **65**/100
 
 - [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **65**
 
-## Formlabs (2)
+## Formlabs (1)
 
-Haszno Score: **76**/100
+Haszno Score: **91**/100
 
-- [Senior Recruiter](https://haszno.com/hu/allasok/kulso/407686) – Hungary · **60**
 - [Senior Recruiter](https://haszno.com/hu/allasok/kulso/155325) – Budapest, Hungary · **91**
 
 ## Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona (1)
@@ -590,7 +585,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Budapest · **78** · 🆕
+- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Budapest · **78**
 
 ## Indotek Group (2)
 
@@ -772,7 +767,7 @@ Haszno Score: **83**/100
 - [MFP pályázati referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/375256) – Kecskemét · **81**
 - [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/358131) – Kecskemét · **78**
 - [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/358130) – Pécs · **78**
-- [RFP közbeszerzés ellenőrzési referens (Győr)](https://haszno.com/hu/allasok/kulso/341117) – Győr · **81**
+- [RFP közbeszerzés ellenőrzési referens (Győr)](https://haszno.com/hu/allasok/kulso/341117) – Győr · **78**
 - [HR kontrolling szakértő](https://haszno.com/hu/allasok/kulso/72736) – Budapest · **74**
 
 ## Magyar Kereskedelmi és Iparkamara (1)
@@ -1127,7 +1122,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Budapest · **75** · 🆕
+- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Budapest · **75**
 
 ## Rohlik Group (1)
 
@@ -1169,7 +1164,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **86**/100
 
-- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Nagykanizsa · **86** · 🆕
+- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Nagykanizsa · **86**
 
 ## Schott Hungary Kft. (1)
 
@@ -1284,9 +1279,9 @@ Haszno Score: **72**/100
 
 ## Tedi Arukereskedelmi Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Műszaki asszisztens, épületüzemeltetés](https://haszno.com/hu/allasok/kulso/459105) – Budapest · **85**
+- [Műszaki asszisztens, épületüzemeltetés](https://haszno.com/hu/allasok/kulso/459105) – Budapest · **83**
 
 ## Tempus Kozalapitvany (1)
 

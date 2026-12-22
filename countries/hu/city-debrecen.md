@@ -1,14 +1,13 @@
 # Debrecen · Hungary – Magyarország
 
-96 open jobs · 62 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+96 open jobs · 62 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
-- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debreceni Vizmu Zrt. – Debrecen · **81** · 🆕
 
 ## ALDI (1)
 
@@ -93,7 +92,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81** · 🆕
+- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81**
 - [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **79**
 
 ## Delirest Magyarország Kft. (1)
@@ -128,9 +127,9 @@ Haszno Score: **80**/100
 
 ## Dp World Logistics Hungary Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Planning manager](https://haszno.com/hu/allasok/kulso/459132) – Debrecen · **83**
+- [Planning manager](https://haszno.com/hu/allasok/kulso/459132) – Debrecen · **81**
 - [Teamkoordinátor](https://haszno.com/hu/allasok/kulso/442331) – Debrecen · **81**
 
 ## Dr Kiss Miklos Ugyvedi Iroda (1)
@@ -175,11 +174,11 @@ Haszno Score: **83**/100
 
 ## Eve Power Hungary Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Létesítményüzemeltetési technikus](https://haszno.com/hu/allasok/kulso/442333) – Debrecen · **76**
-- [Kazángépész](https://haszno.com/hu/allasok/kulso/341133) – Debrecen · **81**
-- [Villamos Alállomás-kezelő](https://haszno.com/hu/allasok/kulso/341132) – Debrecen · **81**
+- [Kazángépész](https://haszno.com/hu/allasok/kulso/341133) – Debrecen · **78**
+- [Villamos Alállomás-kezelő](https://haszno.com/hu/allasok/kulso/341132) – Debrecen · **78**
 
 ## Gt Service Kft. (1)
 

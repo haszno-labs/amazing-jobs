@@ -5159,7 +5159,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78** · 🆕
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78**
 - [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
 - [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **68**
 
@@ -5654,7 +5654,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80** · 🆕
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80**
 - [Industrial AI Cloud DevOps Engineer (Senior) + Sign on Bonus 3000 eur (m/f/d)](https://haszno.com/hu/allasok/kulso/437126) – Slovakia · remote · **75**
 - [SAP Architect with German (m/f/d)](https://haszno.com/hu/allasok/kulso/411026) – Slovakia · remote · **73**
 

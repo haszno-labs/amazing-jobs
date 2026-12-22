@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-196 open jobs · 84 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+196 open jobs · 84 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Diákmunka a Pizza Hut-ban - Self Store](https://haszno.com/hu/allasok/kulso/601421) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Liszt Ferenc Repülőtér](https://haszno.com/hu/allasok/kulso/601423) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -17,8 +17,6 @@
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – R Ing Kft. – Visegrad · **81** · 🆕
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 - [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Computacenter Services Kft. – Budapest · **88** · 🆕
-- [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Padthaiwokbar Kft. – Budapest · **83** · 🆕
-- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Ik Hotels Kft. – Budapest · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -268,7 +266,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **78** · 🆕
+- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **78**
 
 ## Integrity Maganklinika Kft. (1)
 
@@ -489,7 +487,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **83** · 🆕
+- [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **83**
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **83**
 - [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **76**
 

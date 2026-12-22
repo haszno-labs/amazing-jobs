@@ -1,10 +1,10 @@
 # Luxembourg – Luxemburg
 
-112 open jobs · 13 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+112 open jobs · 13 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Post Luxembourg – Luxemburg · **72** · 🆕
 - [Software Development Engineer – 2027](https://haszno.com/hu/allasok/kulso/610973) – Amazon – Luxemburg · **74** · 🆕
@@ -16,7 +16,6 @@
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Ferrero International S.A. – Luxemburg · **76** · 🆕
-- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Deloitte – Luxembourg · **68** · 🆕
 
 ## Amazon (21)
 
@@ -80,7 +79,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **68**/100
 
-- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **68** · 🆕
+- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **68**
 
 ## Ferrero International S.A. (32)
 

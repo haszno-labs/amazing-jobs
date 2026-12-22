@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 60 companies · Haszno Score 77/100
+64 open jobs · 59 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -295,12 +295,6 @@ Haszno Score: **84**/100
 Haszno Score: **65**/100
 
 - [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **65**
-
-## Syngenta Group (1)
-
-Haszno Score: **58**/100
-
-- [Data Privacy &amp; AI Compliance Support Consultant](https://haszno.com/hu/allasok/kulso/407678) – Hungary · **58**
 
 ## Szerencsejatek Zrt. (1)
 

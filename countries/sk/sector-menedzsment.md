@@ -1,10 +1,10 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-999 open jobs · 507 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+999 open jobs · 507 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Quality Manager (m/f)](https://haszno.com/hu/allasok/kulso/610868) – Torsus Slovakia, s. r. o. – Ilava · **78** · 🆕
 - [Referent / Špecialista pre BOZP a správu majetku](https://haszno.com/hu/allasok/kulso/610865) – Impera s.r.o. – Veľké Kozmálovce · **79** · 🆕
@@ -35,7 +35,6 @@
 - [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – BILLA s.r.o. – Šurany · **82** · 🆕
 - [Senior Backup Consultant](https://haszno.com/hu/allasok/kulso/607499) – SOITRON, s.r.o. – Bratislava region · **88** · 🆕
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **75** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -2433,7 +2432,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **75** · 🆕
+- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **75**
 
 ## Pôdohospodárska Platobná Agentúra (2)
 

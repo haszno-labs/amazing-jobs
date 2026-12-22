@@ -1,18 +1,14 @@
 # Chile
 
-35 open jobs · 7 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+35 open jobs · 7 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – BairesDev – Chile · remote · **78** · 🆕
 
 ## BairesDev (1)
 
 Haszno Score: **78**/100
 
-- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **78** · 🆕
+- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **78**
 
 ## BCI (1)
 

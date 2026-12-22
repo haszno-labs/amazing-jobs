@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-6,448 open jobs · 3,380 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,449 open jobs · 3,381 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## Strategic Financial Reporting, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [Bookkeeper for Remote Accounting Firm](https://haszno.com/hu/allasok/kulso/443901) – United States · **73**
 
 ## StreamPrime (1)
 
@@ -235,10 +241,10 @@ Haszno Score: **58**/100
 
 ## Sword (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/604578) – Remote - Europe · **76**
-- [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/604577) – Remote - Europe · **76**
+- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/604578) – Remote - Europe · **73**
+- [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/604577) – Remote - Europe · **73**
 
 ## Sword Health (1)
 
@@ -431,9 +437,9 @@ Haszno Score: **65**/100
 
 ## talenthafen GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Social Media &amp; Content Producer (m/w/d)](https://haszno.com/hu/allasok/kulso/460299) – Hamburg · **72**
+- [Social Media &amp; Content Producer (m/w/d)](https://haszno.com/hu/allasok/kulso/460299) – Hamburg · **70**
 
 ## TalentIn (1)
 
@@ -1073,7 +1079,7 @@ Haszno Score: **76**/100
 - [Mechanical Analyses Engineer](https://haszno.com/hu/allasok/kulso/488949) – Munich, Germany · **77**
 - [Procurement Manager -ECLSS/TCS](https://haszno.com/hu/allasok/kulso/488948) – Munich, Germany · **77**
 - [Intern- GNC](https://haszno.com/hu/allasok/kulso/488947) – Munich, Germany · **75**
-- [Integration Hall Coordinator](https://haszno.com/hu/allasok/kulso/460306) – Munich, Germany · **75**
+- [Integration Hall Coordinator](https://haszno.com/hu/allasok/kulso/460306) – Munich, Germany · **73**
 - [Thermal Analysis Engineer](https://haszno.com/hu/allasok/kulso/431420) – Munich, Germany · **73**
 - [Senior Project Manager \: Avionics, GNC &amp; Flight Software](https://haszno.com/hu/allasok/kulso/431419) – Munich, Germany · **75**
 - [Manufacturing Engineer - Production Planner Space Sector](https://haszno.com/hu/allasok/kulso/431418) – Düsseldorf · **75**

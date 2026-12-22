@@ -3827,7 +3827,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **75** · 🆕
+- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **75**
 
 ## Plastmont-SK, s.r.o. (1)
 

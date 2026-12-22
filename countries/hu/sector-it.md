@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-352 open jobs · 196 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
+353 open jobs · 197 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Nagarro – Hungary · remote · **83** · 🆕
 - [Software Engineer, AI Data - Budapest, Hungary](https://haszno.com/hu/allasok/kulso/611756) – Speechify – Budapest · remote · **76** · 🆕
@@ -12,6 +12,7 @@
 - [Szenior menedzsment és informatikai tanácsadó](https://haszno.com/hu/allasok/kulso/601394) – Vialto Consulting Kft. – Hungary · **73** · 🆕
 - [IT projektvezető partner](https://haszno.com/hu/allasok/kulso/601499) – Vialto Consulting Kft. – Hungary · **73** · 🆕
 - [OpenShift Platform Engineer](https://haszno.com/hu/allasok/kulso/601470) – Pont Systems Zrt. – Hungary · **75** · 🆕
+- [IT Szerviz mérnök / Szerviztechnikus](https://haszno.com/hu/allasok/kulso/614889) – MONTANA Tudásmenedzsment Kft. – Budapest · **85** · 🆕
 - [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Ericsson – Budapest · **72** · 🆕
 - [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Fliff – Hungary · remote · **78** · 🆕
 - [Senior DevOps Engineer – Kafka, Kubernetes &amp; Elasticsearch - English](https://haszno.com/hu/allasok/kulso/589074) – Swisslinx AG – Hungary · **75** · 🆕
@@ -515,10 +516,10 @@ Haszno Score: **78**/100
 
 ## Grafton (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Customer Master Data Specialist](https://haszno.com/hu/allasok/kulso/589142) – Recruitment · **73**
-- [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/459048) – Recruitment · **68**
+- [IT Rendszergazda](https://haszno.com/hu/allasok/kulso/459048) – Recruitment · **66**
 
 ## Greehill Europe Kft. (1)
 
@@ -754,10 +755,10 @@ Haszno Score: **68**/100
 
 ## Magyar Allamkincstar (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Üzleti elemző- rendszerszervező (Nagygépes Alkalmazás Fejlesztési Osztály)](https://haszno.com/hu/allasok/kulso/459051) – Budapest · **83**
-- [Üzleti elemző - rendszerszervező (C\# Alkalmazás Fejlesztési Osztály)](https://haszno.com/hu/allasok/kulso/459050) – Budapest · **83**
+- [Üzleti elemző- rendszerszervező (Nagygépes Alkalmazás Fejlesztési Osztály)](https://haszno.com/hu/allasok/kulso/459051) – Budapest · **81**
+- [Üzleti elemző - rendszerszervező (C\# Alkalmazás Fejlesztési Osztály)](https://haszno.com/hu/allasok/kulso/459050) – Budapest · **81**
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
@@ -873,6 +874,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [IT Business Partner](https://haszno.com/hu/allasok/kulso/499328) – Budapest · **73**
+
+## MONTANA Tudásmenedzsment Kft. (1)
+
+Haszno Score: **85**/100
+
+- [IT Szerviz mérnök / Szerviztechnikus](https://haszno.com/hu/allasok/kulso/614889) – Budapest · **85** · 🆕
 
 ## Morgan Stanley (1)
 

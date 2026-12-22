@@ -1,12 +1,8 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-18 open jobs · 14 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 14 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Huniroyal Kft. – Szigetszentmiklós · **78** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -43,15 +39,15 @@ Haszno Score: **65**/100
 
 ## Filtrona Filters Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **76**
 
 ## Huniroyal Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **78** · 🆕
+- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **78**
 
 ## Mbh Bank Nyrt. (1)
 

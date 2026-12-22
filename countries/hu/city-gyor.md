@@ -1,14 +1,15 @@
 # Győr · Hungary – Magyarország
 
-61 open jobs · 47 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+62 open jobs · 47 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Mateco Hungary Kft. – Győr · **83** · 🆕
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Matusz Vad Zrt. – Győr · **85** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
@@ -194,14 +195,15 @@ Haszno Score: **80**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [RFP közbeszerzés ellenőrzési referens (Győr)](https://haszno.com/hu/allasok/kulso/341117) – Győr · **81**
+- [RFP közbeszerzés ellenőrzési referens (Győr)](https://haszno.com/hu/allasok/kulso/341117) – Győr · **78**
 
-## Mateco Hungary Kft. (1)
+## Mateco Hungary Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **83** · 🆕
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **73**
 
 ## Matusz Vad Zrt. (2)

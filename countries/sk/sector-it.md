@@ -1,10 +1,10 @@
 # IT · Slovakia – Szlovákia
 
-496 open jobs · 226 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+496 open jobs · 226 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Development Manager - rezidenčný developer](https://haszno.com/hu/allasok/kulso/608865) – BEGARD - Real Estate HR – Bratislava · **74** · 🆕
 - [Business konzultant/ka – implementácia ERP systému ONIX](https://haszno.com/hu/allasok/kulso/608862) – KROS a.s. – Bytčická, Žilina · **82** · 🆕
@@ -12,7 +12,6 @@
 - [Senior IT obchodník – B2B](https://haszno.com/hu/allasok/kulso/608806) – eGroup Solutions, a. s. – BBC 5, Plynárenská, Ružinov, Bratislava · **69** · 🆕
 - [Senior Information Security Enginee](https://haszno.com/hu/allasok/kulso/608452) – Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) – Pribinova 19, Bratislava · **62** · 🆕
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – UNIQA Group Services – Remote work · **64** · 🆕
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Unique People Košice – Bratislava · remote · **73** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -1528,7 +1527,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **73** · 🆕
+- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **73**
 
 ## Unlimit Recruitment, s.r.o. (3)
 

@@ -148,10 +148,10 @@ Haszno Score: **64**/100
 
 ## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **80**
-- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **80**
+- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **78**
 
 ## Gyori Szakkepzesi Centrum (1)
 

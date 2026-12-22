@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-200 open jobs · 129 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+200 open jobs · 129 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **80** · 🆕
 - [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80** · 🆕
@@ -12,8 +12,6 @@
 - [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – SOLARKIT – Budapest · **78** · 🆕
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Muki Labor Kft. – Budapest · **78** · 🆕
-- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Menton Jobs Kft. – Komárom · **85** · 🆕
-- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Ten Pao Electronics Hungary Kft. – Miskolc · **78** · 🆕
 
 ## Accelleron (1)
 
@@ -445,7 +443,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **85**/100
 
-- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **85** · 🆕
+- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **85**
 
 ## Mercedes-Benz Group (1)
 
@@ -691,7 +689,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **78** · 🆕
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **78**
 
 ## Textron (1)
 

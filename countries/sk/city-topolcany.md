@@ -1,12 +1,8 @@
 # Topoľčany · Slovakia – Szlovákia
 
-50 open jobs · 27 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+50 open jobs · 27 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – ZKW – Topoľčany · **69** · 🆕
 
 ## AB-COM, s.r.o. (1)
 
@@ -191,4 +187,4 @@ Haszno Score: **64**/100
 
 Haszno Score: **69**/100
 
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **69** · 🆕
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **69**

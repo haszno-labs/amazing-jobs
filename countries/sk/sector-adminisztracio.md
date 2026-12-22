@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-495 open jobs · 379 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+495 open jobs · 379 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Voderady · **72** · 🆕
 - [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – M Concept s. r. o. – Eurovea, Pribinova, Ružinov · **71** · 🆕
@@ -13,7 +13,6 @@
 - [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – DHL Group – Senec · **76** · 🆕
 - [Naštartuj kariéru v HR! Asistent/ka náboru a administratívy - mzda od 1600€ brutto](https://haszno.com/hu/allasok/kulso/608451) – INDEX NOSLUŠ s.r.o. – Bratislava · **80** · 🆕
 - [Referent / referentka účtovania s anglickým jazykom pre oddelenie Intercompany](https://haszno.com/hu/allasok/kulso/607511) – Schaeffler – Žilina · **78** · 🆕
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Deutsche Telekom IT Solutions Slovakia – Slovakia · remote · **80** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -455,7 +454,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80** · 🆕
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (5)
 

@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-35 open jobs · 26 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+36 open jobs · 27 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Decskill – Lisbon, Portugal · **71** · 🆕
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Körber – Portugal · **73** · 🆕
 - [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Inetum – Portugal · **77** · 🆕
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – TAP Air Portugal – Portugalia · **72** · 🆕
@@ -80,6 +81,12 @@ Haszno Score: **76**/100
 
 - [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **76**
 - [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **76**
+
+## Decskill (1)
+
+Haszno Score: **71**/100
+
+- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71** · 🆕
 
 ## EDP S.A. (4)
 

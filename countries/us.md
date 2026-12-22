@@ -1,10 +1,10 @@
 # United States – Egyesült Államok
 
-2,624 open jobs · 1,256 companies · Haszno Score 74/100 · 🆕 353 new in 24 h
+2,624 open jobs · 1,256 companies · Haszno Score 74/100 · 🆕 351 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (353)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (351)
 
 - [BCS Business Card Consultant - Las Vegas](https://haszno.com/hu/allasok/kulso/609436) – U.S. Bank – United States · **78** · 🆕
 - [Partnerships Lead, Channel &amp; Resellers](https://haszno.com/hu/allasok/kulso/609439) – Ketch – United States · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Specialist, Quality Improvement](https://haszno.com/hu/allasok/kulso/609505) – Vibrant Emotional Health – United States · **73** · 🆕
 - [Import/Export Analyst](https://haszno.com/hu/allasok/kulso/609507) – Stryker – United States · **73** · 🆕
 - [Grants Financial Analyst II - Department of Medicine](https://haszno.com/hu/allasok/kulso/609509) – Washington University in St. Louis – United States · **75** · 🆕
-- … 313 more, marked 🆕 in the company list (all parts)
+- … 311 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2541,7 +2541,7 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [Manager Consulting](https://haszno.com/hu/allasok/kulso/602931) – United States · **75** · 🆕
-- [Dynatrace Software Engineering](https://haszno.com/hu/allasok/kulso/593029) – United States · **75** · 🆕
+- [Dynatrace Software Engineering](https://haszno.com/hu/allasok/kulso/593029) – United States · **75**
 
 ## Dycom Industries Inc (11)
 
@@ -5167,7 +5167,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/593028) – United States · **77** · 🆕
+- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/593028) – United States · **77**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/423402) – United States · **70**
 
 ## Mirum Pharmaceuticals (4)

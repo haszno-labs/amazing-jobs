@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-188 open jobs · 121 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+188 open jobs · 121 companies · Haszno Score 74/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Thomson Reuters – Toronto, Ontario, Canada · **76** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/610162) – Manulife – Toronto, Ontario, Canada · **76** · 🆕
@@ -28,7 +28,6 @@
 - [Customer Success Business Operations Manager](https://haszno.com/hu/allasok/kulso/602942) – Dropbox – Canada · **77** · 🆕
 - [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/598550) – Sargent &amp; Lundy – Canada · **70** · 🆕
 - [AI Engineer, Innovation](https://haszno.com/hu/allasok/kulso/595892) – MNP – Calgary, Alberta, Canada · **73** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Parallels – Canada · remote · **75** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -140,10 +139,10 @@ Haszno Score: **82**/100
 
 ## Cognizant (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior AI Engineer – Python, LLM &amp; Agentic AI](https://haszno.com/hu/allasok/kulso/506571) – Canada · remote · **78**
-- [Senior AI / Python Engineer](https://haszno.com/hu/allasok/kulso/506570) – Canada · remote · **78**
+- [Senior AI Engineer – Python, LLM &amp; Agentic AI](https://haszno.com/hu/allasok/kulso/506571) – Canada · remote · **73**
+- [Senior AI / Python Engineer](https://haszno.com/hu/allasok/kulso/506570) – Canada · remote · **73**
 
 ## CoLab Software (1)
 
@@ -556,7 +555,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **75** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **75**
 
 ## PointClickCare (3)
 
@@ -637,10 +636,10 @@ Haszno Score: **70**/100
 
 ## Search Atlas (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [People Operations &amp; Talent Team Lead](https://haszno.com/hu/allasok/kulso/423316) – Canada · **73**
-- [SEO Customer Success Team Lead](https://haszno.com/hu/allasok/kulso/3254) – Canada · remote · **71**
+- [People Operations &amp; Talent Team Lead](https://haszno.com/hu/allasok/kulso/423316) – Canada · **71**
+- [SEO Customer Success Team Lead](https://haszno.com/hu/allasok/kulso/3254) – Canada · remote · **69**
 
 ## SOCi (1)
 

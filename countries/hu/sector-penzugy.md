@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-329 open jobs · 193 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+330 open jobs · 194 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – MOL Group – Budapest · **80** · 🆕
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Blackrock Hungary Kft. – Hungary · **77** · 🆕
@@ -17,8 +17,6 @@
 - [English Speaking Accounts Payable Senior Associate](https://haszno.com/hu/allasok/kulso/589116) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/589117) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – DS Smith – Budapest · **71** · 🆕
-- [Jelzálog tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/589148) – Mbh Bank Nyrt. – Hajdúböszörmény · **88** · 🆕
-- [Audit senior](https://haszno.com/hu/allasok/kulso/601403) – Rsm Hungary Konyvvizsgalo Zrt. – Budapest · **78** · 🆕
 
 ## ABBYY (13)
 
@@ -775,7 +773,7 @@ Haszno Score: **83**/100
 Haszno Score: **83**/100
 
 - [Jelzálog specialista - Gödöllő](https://haszno.com/hu/allasok/kulso/589152) – Gödöllő · **88**
-- [Jelzálog tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/589148) – Hajdúböszörmény · **88** · 🆕
+- [Jelzálog tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/589148) – Hajdúböszörmény · **88**
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572092) – Hungary · **80**
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **88**
 - [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/571936) – Vác · **88**
@@ -1012,6 +1010,12 @@ Haszno Score: **75**/100
 
 - [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **75**
 
+## Rossmann HU (1)
+
+Haszno Score: **82**/100
+
+- [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **82**
+
 ## Rossmann Magyarország Kft. (1)
 
 Haszno Score: **88**/100
@@ -1022,7 +1026,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **78**/100
 
-- [Audit senior](https://haszno.com/hu/allasok/kulso/601403) – Budapest · **78** · 🆕
+- [Audit senior](https://haszno.com/hu/allasok/kulso/601403) – Budapest · **78**
 
 ## Rsm Hungary Zrt. (1)
 

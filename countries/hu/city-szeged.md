@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 78/100
+43 open jobs · 33 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **78**
+
+## Cégcsoport\: Bonafarm Csoport (1)
+
+Haszno Score: **78**/100
+
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
 
 ## Divian Mega Kft. (1)
 

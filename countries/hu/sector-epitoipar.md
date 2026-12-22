@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-301 open jobs · 214 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+302 open jobs · 214 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,7 +14,7 @@
 - [Lakatos-hegesztő](https://haszno.com/hu/allasok/kulso/601467) – Edil Komszer Szerkezetgyarto Szolgáltató és Kereskedelmi Kft. – Komlo · **82** · 🆕
 - [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/601434) – Szebb Otthon Kft. – Hungary · **73** · 🆕
-- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Mvm Emasz Aramhalozati Kft. – Eger · **86** · 🆕
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Mateco Hungary Kft. – Győr · **83** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -157,9 +157,9 @@ Haszno Score: **65**/100
 
 ## Bkm Budapesti Kozmuvek Nonprofit Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Villamosmérnök projektmenedzser](https://haszno.com/hu/allasok/kulso/459095) – Budapest · **78**
+- [Villamosmérnök projektmenedzser](https://haszno.com/hu/allasok/kulso/459095) – Budapest · **76**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
@@ -371,10 +371,10 @@ Haszno Score: **70**/100
 
 ## Eve Power Hungary Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Kazángépész](https://haszno.com/hu/allasok/kulso/341133) – Debrecen · **81**
-- [Villamos Alállomás-kezelő](https://haszno.com/hu/allasok/kulso/341132) – Debrecen · **81**
+- [Kazángépész](https://haszno.com/hu/allasok/kulso/341133) – Debrecen · **78**
+- [Villamos Alállomás-kezelő](https://haszno.com/hu/allasok/kulso/341132) – Debrecen · **78**
 
 ## Exact Systems (1)
 
@@ -764,10 +764,11 @@ Haszno Score: **73**/100
 
 - [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **73**
 
-## Mateco Hungary Kft. (1)
+## Mateco Hungary Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **83** · 🆕
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **73**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
@@ -867,7 +868,7 @@ Haszno Score: **84**/100
 
 - [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **85**
 - [Diákmunka - Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/507699) – Budapest · **85**
-- [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **80**
+- [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **78**
 - [Diákmunka - Villamosmérnök gyakornok (Napelemes területen)](https://haszno.com/hu/allasok/kulso/442398) – Szodliget · **78**
 - [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/371025) – Budapest 2. ker. · **90**
 - [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – Szentendre · **83**
@@ -884,7 +885,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **86**/100
 
-- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **86** · 🆕
+- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **86**
 
 ## Mvm Erbe Zrt. (1)
 

@@ -1,12 +1,8 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-75 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+75 open jobs · 38 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Danfoss – Dubnica nad Váhom · **78** · 🆕
 
 ## APIS Plastic Slovakia s.r.o. (3)
 
@@ -59,7 +55,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78** · 🆕
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78**
 
 ## Danfoss Power Solutions a.s. (2)
 

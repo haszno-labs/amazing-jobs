@@ -1,13 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-46 open jobs · 38 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+47 open jobs · 39 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Langved Kft. – Pilisszentivan · **78** · 🆕
 
 ## Accor (1)
 
@@ -50,6 +49,12 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/409259) – Budapest · **76**
+
+## Cégcsoport\: Bonafarm Csoport (1)
+
+Haszno Score: **78**/100
+
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
 
 ## Civil Zrt. (3)
 
@@ -141,7 +146,7 @@ Haszno Score: **52**/100
 
 Haszno Score: **78**/100
 
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78** · 🆕
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
 
 ## Linartech Autoszalon Kft. (1)
 

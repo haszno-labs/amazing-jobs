@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-82 open jobs · 57 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+84 open jobs · 59 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Cégcsoport\: Bonafarm Csoport – Szentes · **76** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Grafton Recruitment – Budapest · **76** · 🆕
 
@@ -85,6 +86,12 @@ Haszno Score: **86**/100
 Haszno Score: **75**/100
 
 - [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **75**
+
+## Cégcsoport\: Bonafarm Csoport (1)
+
+Haszno Score: **76**/100
+
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **76** · 🆕
 
 ## Ceva Santé Animale (1)
 
@@ -338,6 +345,12 @@ Haszno Score: **78**/100
 Haszno Score: **67**/100
 
 - [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **67**
+
+## Teva Pharmaceuticals (1)
+
+Haszno Score: **75**/100
+
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **75**
 
 ## Tiszasas Községi Önkormányzat (1)
 

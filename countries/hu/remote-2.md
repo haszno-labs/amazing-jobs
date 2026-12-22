@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,987 open jobs · 1,333 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
+3,983 open jobs · 1,333 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Salute (1)
-
-Haszno Score: **71**/100
-
-- [Technical Director AI Infrastructure](https://haszno.com/hu/allasok/kulso/37870) – remote · **71**
 
 ## Salve.Inno Consulting (4)
 
@@ -98,10 +92,10 @@ Haszno Score: **81**/100
 
 ## Search Atlas (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [SEO Automation Engineer](https://haszno.com/hu/allasok/kulso/185238) – remote · **78**
-- [SEO Customer Success Manager – Enterprise Accounts](https://haszno.com/hu/allasok/kulso/92639) – remote · **74**
+- [SEO Automation Engineer](https://haszno.com/hu/allasok/kulso/185238) – remote · **76**
+- [SEO Customer Success Manager – Enterprise Accounts](https://haszno.com/hu/allasok/kulso/92639) – remote · **72**
 
 ## SECFORCE (1)
 
@@ -395,12 +389,10 @@ Haszno Score: **78**/100
 - [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **77**
 - [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **77**
 
-## SoftwareONE Deutschland GmbH (3)
+## SoftwareONE Deutschland GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Frontier Factory Lead - Secure AI](https://haszno.com/hu/allasok/kulso/2467) – remote · **77**
-- [Frontier Factory Lead - Building Agents](https://haszno.com/hu/allasok/kulso/2442) – remote · **77**
 - [AI Product Portfolio Manager](https://haszno.com/hu/allasok/kulso/49) – remote · **75**
 
 ## Softworld (1)
@@ -529,7 +521,7 @@ Haszno Score: **65**/100
 
 ## Sporty Group (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Analytics Implementation Consultant](https://haszno.com/hu/allasok/kulso/534652) – remote · **85**
 - [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/492670) – remote · **85**
@@ -538,7 +530,7 @@ Haszno Score: **81**/100
 - [Weekend Backend Engineer](https://haszno.com/hu/allasok/kulso/444449) – remote · **81**
 - [Weekend DevOps Engineer](https://haszno.com/hu/allasok/kulso/375022) – remote · **79**
 - [SEO Site Manager ZA](https://haszno.com/hu/allasok/kulso/266738) – remote · **78**
-- [Senior Commercial Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/3439) – remote · **72**
+- [Senior Commercial Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/3439) – remote · **67**
 
 ## Spotify (3)
 
@@ -709,12 +701,6 @@ Haszno Score: **80**/100
 Haszno Score: **59**/100
 
 - [Head of Engineering](https://haszno.com/hu/allasok/kulso/444172) – remote · **59**
-
-## Streem Energy (1)
-
-Haszno Score: **64**/100
-
-- [Junior Commercial Manager](https://haszno.com/hu/allasok/kulso/2969) – remote · **64**
 
 ## Strike (1)
 

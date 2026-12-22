@@ -3453,7 +3453,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **73** · 🆕
+- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **73**
 
 ## UNITAS Group, s. r. o. (1)
 
@@ -5486,7 +5486,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **69**/100
 
-- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **69** · 🆕
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **69**
 
 ## ZKW Slovakia s.r.o. (4)
 

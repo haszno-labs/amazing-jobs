@@ -1,13 +1,14 @@
 # Country not given – Ország nincs megadva
 
-6,448 open jobs · 3,380 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,449 open jobs · 3,381 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (101)
 
+- [AI Automation Engineer – Investment Banking](https://haszno.com/hu/allasok/kulso/614885) – FMI – Raleigh, NC · remote · **75** · 🆕
 - [Chichewa (Nyanja) Language Project Contributor](https://haszno.com/hu/allasok/kulso/609438) – Productive Playhouse – Malawi · **77** · 🆕
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/605759) – Evlo AI – Minneapolis, MN · **78** · 🆕
 - [Machine Learning Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/605756) – City National Bank of Florida – Coral Gables, FL · **83** · 🆕
@@ -47,8 +48,7 @@
 - [Mitarbeiter Marketing für Kommunikation](https://haszno.com/hu/allasok/kulso/609345) – Mühldorfer Nutrition Holding GmbH – Hamminkeln · **77** · 🆕
 - [Senior Electrical Engineer (m/f/d), Ground Systems](https://haszno.com/hu/allasok/kulso/609348) – isaraerospace – Parsdorf, Bavaria · **82** · 🆕
 - [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/609349) – thinkcellsoftware · **68** · 🆕
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/609350) – Mozilla · **72** · 🆕
-- … 63 more, marked 🆕 in the company list (all parts)
+- … 61 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -2251,9 +2251,9 @@ Haszno Score: **70**/100
 
 ## Avk (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [European Service Manager](https://haszno.com/hu/allasok/kulso/460302) – Frankfurt · **66**
+- [European Service Manager](https://haszno.com/hu/allasok/kulso/460302) – Frankfurt · **64**
 
 ## Avo (1)
 
@@ -3804,7 +3804,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **88**/100
 
-- [Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)](https://haszno.com/hu/allasok/kulso/600290) – Worldwide – Remote · **88** · 🆕
+- [Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)](https://haszno.com/hu/allasok/kulso/600290) – Worldwide – Remote · **88**
 
 ## Carbmee (3)
 
@@ -5677,11 +5677,11 @@ Haszno Score: **68**/100
 
 ## Customer.io (5)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Senior Account Executive - UK&amp;I (Remote)](https://haszno.com/hu/allasok/kulso/596634) – EMEA Remote · **93**
 - [Mid-Market Account Executive, UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/596633) – EMEA Remote · **86**
-- [Commercial Account Manager, UK&amp;I (Remote)](https://haszno.com/hu/allasok/kulso/596632) – EMEA Remote · **93**
+- [Commercial Account Manager, UK&amp;I (Remote)](https://haszno.com/hu/allasok/kulso/596632) – EMEA Remote · **91**
 - [Associate Account Executive, UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/596631) – EMEA Remote · **84**
 - [Account Manager, AMER](https://haszno.com/hu/allasok/kulso/477232) – Canada, United States · **72**
 
@@ -6106,9 +6106,9 @@ Haszno Score: **71**/100
 
 ## Dell Technologies (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **66**
+- [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **61**
 
 ## Deloitte (7)
 
@@ -6628,9 +6628,9 @@ Haszno Score: **76**/100
 
 ## Dragos (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Associate Principal Incident Responder](https://haszno.com/hu/allasok/kulso/460300) · **62**
+- [Associate Principal Incident Responder](https://haszno.com/hu/allasok/kulso/460300) · **60**
 
 ## DRC Search (1)
 
@@ -8343,6 +8343,12 @@ Haszno Score: **70**/100
 
 - [Trip Fulfillment Team Member- India](https://haszno.com/hu/allasok/kulso/509094) – India · **70**
 
+## FMI (1)
+
+Haszno Score: **75**/100
+
+- [AI Automation Engineer – Investment Banking](https://haszno.com/hu/allasok/kulso/614885) – Raleigh, NC · remote · **75** · 🆕
+
 ## FMX (1)
 
 Haszno Score: **65**/100
@@ -9600,9 +9606,9 @@ Haszno Score: **87**/100
 
 ## Halliburton (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [AI Engineer, Agent Platform (Professional - Senior - Principal)](https://haszno.com/hu/allasok/kulso/506578) · **67**
+- [AI Engineer, Agent Platform (Professional - Senior - Principal)](https://haszno.com/hu/allasok/kulso/506578) · **62**
 
 ## Halotalent (1)
 
@@ -9668,9 +9674,3 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Key Account Manager Foundry - GMSA](https://haszno.com/hu/allasok/kulso/496441) – France · **65**
-
-## Harbor (1)
-
-Haszno Score: **65**/100
-
-- [Legal Contract Intelligence Consultant (CLM)](https://haszno.com/hu/allasok/kulso/485597) – Canada, United States · **65**

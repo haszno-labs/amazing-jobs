@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-6,448 open jobs · 3,380 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,449 open jobs · 3,381 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2** · [3](no-country-3.md)
+
+## Harbor (1)
+
+Haszno Score: **65**/100
+
+- [Legal Contract Intelligence Consultant (CLM)](https://haszno.com/hu/allasok/kulso/485597) – Canada, United States · **65**
 
 ## Hard Rock Digital (1)
 
@@ -415,13 +421,13 @@ Haszno Score: **75**/100
 
 ## Holidu (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Data Science - Dynamic Pricing &amp; Revenue Management](https://haszno.com/hu/allasok/kulso/488943) – Munich · **75**
 - [Data Scientist – Mid-level/Senior](https://haszno.com/hu/allasok/kulso/488942) – Munich · **73**
 - [Senior Data Scientist - Rankings &amp; Recommendations (all genders)](https://haszno.com/hu/allasok/kulso/488941) – Munich · **73**
-- [DevOps Engineer (all genders)](https://haszno.com/hu/allasok/kulso/460305) – Munich · **69**
-- [(Senior) DevOps Engineer (all genders)](https://haszno.com/hu/allasok/kulso/460304) – Munich · **69**
+- [DevOps Engineer (all genders)](https://haszno.com/hu/allasok/kulso/460305) – Munich · **67**
+- [(Senior) DevOps Engineer (all genders)](https://haszno.com/hu/allasok/kulso/460304) – Munich · **67**
 
 ## Homaris (1)
 
@@ -522,7 +528,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **72**/100
 
-- [IT Application Manager ERP &amp; SAP (m/w/d) Support und Systembetreuung](https://haszno.com/hu/allasok/kulso/592866) – Isny im Allgäu · **76** · 🆕
+- [IT Application Manager ERP &amp; SAP (m/w/d) Support und Systembetreuung](https://haszno.com/hu/allasok/kulso/592866) – Isny im Allgäu · **76**
 - [IT Security Manager (m/w/d) GRC](https://haszno.com/hu/allasok/kulso/504585) – Munich · **76**
 - [IT System Administrator (m/w/d) Security](https://haszno.com/hu/allasok/kulso/492151) – Munich · **71**
 - [Head of Creator Management (m/w/d)](https://haszno.com/hu/allasok/kulso/476966) – Munich · **71**
@@ -3049,9 +3055,9 @@ Haszno Score: **68**/100
 
 ## Linro (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Junior Backend Engineer (all genders) - Berlin (hybrid)](https://haszno.com/hu/allasok/kulso/460303) – Berlin, Germany · **70**
+- [Junior Backend Engineer (all genders) - Berlin (hybrid)](https://haszno.com/hu/allasok/kulso/460303) – Berlin, Germany · **68**
 
 ## Lio (1)
 
@@ -8180,10 +8186,10 @@ Haszno Score: **78**/100
 
 ## Riverstate Premium Recruiting (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Baukaufmann / Kaufmännischer Mitarbeiter (m/w/d)](https://haszno.com/hu/allasok/kulso/504646) – Worms · **69**
-- [Teamleiter Sekundärtechnik (m/w/d) \| Mittelspannung](https://haszno.com/hu/allasok/kulso/460307) – Berlin · **71**
+- [Teamleiter Sekundärtechnik (m/w/d) \| Mittelspannung](https://haszno.com/hu/allasok/kulso/460307) – Berlin · **69**
 
 ## Rivianvw.tech (7)
 
@@ -8674,11 +8680,11 @@ Haszno Score: **75**/100
 
 ## SAP (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/526274) – Greater São Paulo Area · **76**
 - [AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/509788) – Greater São Paulo Area · **76**
-- [Senior AI Application Engineering](https://haszno.com/hu/allasok/kulso/506573) · **66**
+- [Senior AI Application Engineering](https://haszno.com/hu/allasok/kulso/506573) · **61**
 - [Working Student (f/m/d) or Intern (f/m/d)\: Talent Discovery Solutions &amp; Innovati](https://haszno.com/hu/allasok/kulso/485612) – Germany · **70**
 
 ## Sapiens (1)
@@ -9618,7 +9624,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **71**/100
 
-- [Mitarbeiter im Kundenservice-Center (m/w/d)](https://haszno.com/hu/allasok/kulso/592869) – Cham · **71** · 🆕
+- [Mitarbeiter im Kundenservice-Center (m/w/d)](https://haszno.com/hu/allasok/kulso/592869) – Cham · **71**
 
 ## Sparkasse Karlsruhe (3)
 
@@ -10035,9 +10041,3 @@ Haszno Score: **76**/100
 
 - [Sr. Solutions Consultant](https://haszno.com/hu/allasok/kulso/439561) – United States · **76**
 - [Assistant Faculty (Part-Time), Accounting](https://haszno.com/hu/allasok/kulso/431731) – United States · **76**
-
-## Strategic Financial Reporting, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Bookkeeper for Remote Accounting Firm](https://haszno.com/hu/allasok/kulso/443901) – United States · **73**
