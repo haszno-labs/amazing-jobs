@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,469 open jobs · 980 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
+4,473 open jobs · 981 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
 
+- [AI Engineer - Permanent](https://haszno.com/hu/allasok/kulso/623725) – Collective.work – London, England, UK · **69** · 🆕
 - [Customer Marketing Manager](https://haszno.com/hu/allasok/kulso/619576) – CreativeX – London, England, UK · **71** · 🆕
 - [PMS Site Works Manager](https://haszno.com/hu/allasok/kulso/622372) – Flex – United Kingdom · **80** · 🆕
 - [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – Sport Alliance GmbH – United Kingdom · **81** · 🆕
@@ -47,7 +48,6 @@
 - [Casual Juno House – Casual Fundraising Content Creator](https://haszno.com/hu/allasok/kulso/602892) – Bath Spa University – United Kingdom · **73** · 🆕
 - [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/602898) – Bermuda Commercial Bank – United Kingdom · **78** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – Zone &amp;\#038; Co – United Kingdom · remote · **73** · 🆕
-- [Mid-Market Account Executive - EMEA](https://haszno.com/hu/allasok/kulso/602144) – MaintainX – United Kingdom · remote · **78** · 🆕
 - … 14 more, marked 🆕 in the company list (all parts)
 
 ## 2i Recruit Ltd (2)
@@ -492,9 +492,9 @@ Haszno Score: **88**/100
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/608651) – Basingstoke · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608647) – Andover · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608646) – Basingstoke · **88**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **88**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **88**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **88**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **86**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **86**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **86**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549111) – Farnborough · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549109) – Fleet · **88**
@@ -987,10 +987,11 @@ Haszno Score: **73**/100
 - [Casual Juno House – Casual Fundraising Content Creator](https://haszno.com/hu/allasok/kulso/602892) – United Kingdom · **73** · 🆕
 - [Casual Juno House – Fundraising Strategist &amp; Researcher](https://haszno.com/hu/allasok/kulso/602816) – United Kingdom · **73** · 🆕
 
-## Baxter Story (7)
+## Baxter Story (8)
 
 Haszno Score: **79**/100
 
+- [Chef Manager](https://haszno.com/hu/allasok/kulso/623061) – Gateshead · **80**
 - [Operations Support Manager](https://haszno.com/hu/allasok/kulso/618233) – Old Kent Road · **76**
 - [Vending Assistant](https://haszno.com/hu/allasok/kulso/618231) – Nottingham · **78**
 - [Head Chef](https://haszno.com/hu/allasok/kulso/618230) – Manchester · **80**
@@ -1693,7 +1694,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **75** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **75**
 
 ## Churchill Howard Limited (1)
 
@@ -1871,6 +1872,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **73**
+
+## Collective.work (1)
+
+Haszno Score: **69**/100
+
+- [AI Engineer - Permanent](https://haszno.com/hu/allasok/kulso/623725) – London, England, UK · **69** · 🆕
 
 ## Communicate Recruitment Solutions LTD (1)
 
@@ -6320,10 +6327,11 @@ Haszno Score: **71**/100
 
 - [Export Coordinator](https://haszno.com/hu/allasok/kulso/612009) – Tamworth · **71**
 
-## Prospero Teaching (24)
+## Prospero Teaching (25)
 
 Haszno Score: **78**/100
 
+- [Special Needs Tutor](https://haszno.com/hu/allasok/kulso/623059) – Enfield · **78**
 - [QTS Tutor](https://haszno.com/hu/allasok/kulso/621990) – North London · **82**
 - [Special Needs Tutor](https://haszno.com/hu/allasok/kulso/621939) – South East London · **78**
 - [Functional Skills Tutor](https://haszno.com/hu/allasok/kulso/621803) – South East London · **78**
@@ -6439,10 +6447,11 @@ Haszno Score: **65**/100
 
 - [Associate Education Monitoring Analyst - Shift 2-1030pm](https://haszno.com/hu/allasok/kulso/419337) – United Kingdom · **65**
 
-## QUALITEACH EDUCATION GROUP LTD (7)
+## QUALITEACH EDUCATION GROUP LTD (8)
 
 Haszno Score: **84**/100
 
+- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/623060) – South East London · **84**
 - [SEN Teaching Assistant](https://haszno.com/hu/allasok/kulso/618912) – East London · **84**
 - [SEN TA](https://haszno.com/hu/allasok/kulso/617709) – Enfield · **84**
 - [SEN TA](https://haszno.com/hu/allasok/kulso/617643) – East London · **84**

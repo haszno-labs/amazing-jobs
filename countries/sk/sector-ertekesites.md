@@ -67,9 +67,9 @@ Haszno Score: **83**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **63**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **58**
 
 ## AlfaPro spol. s r.o. (1)
 
@@ -467,10 +467,10 @@ Haszno Score: **74**/100
 
 ## Foxelli Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **80**
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **80**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **75**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **75**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 

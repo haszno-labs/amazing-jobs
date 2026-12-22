@@ -606,13 +606,12 @@ Haszno Score: **74**/100
 - [Specialized Talent Sourcer- German Speaking](https://haszno.com/hu/allasok/kulso/385788) – Hungary · remote · **74**
 - [Specialized Talent Administrator &amp; Coordinator with German](https://haszno.com/hu/allasok/kulso/53231) – Hungary · remote · **74**
 
-## Clario (5)
+## Clario (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Project Manager, eCOA](https://haszno.com/hu/allasok/kulso/399287) – Hungary · remote · **78**
 - [Imaging Research Associate I](https://haszno.com/hu/allasok/kulso/103598) – Hungary · remote · **71**
-- [Project Manager (f/m/x) Respiratory](https://haszno.com/hu/allasok/kulso/2952) – Hungary · remote · **71**
 - [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **76**
 - [Cardiac Specialist I](https://haszno.com/hu/allasok/kulso/1628) – Hungary · remote · **71**
 
@@ -2390,10 +2389,10 @@ Haszno Score: **55**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **66**
-- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **51**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **68**
+- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **53**
 
 ## MP Solutions Ltd. (1)
 

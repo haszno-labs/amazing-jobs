@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-339 open jobs · 224 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+339 open jobs · 224 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Személyi asszisztens / Executive Assistant (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/619596) – Spa Operator Kft. – Budapest · **78** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Street Kitchen Kft. – Hungary · **75** · 🆕
@@ -15,7 +15,6 @@
 - [HR generalist](https://haszno.com/hu/allasok/kulso/619691) – Huawei Technologies Hungary Kft. – Budapest · **83** · 🆕
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Tudatos Diak Iskolaszövetkezet – Miskolc · **81** · 🆕
 - [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Prizma Work Kft. – Budapest · **78** · 🆕
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **74** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -673,7 +672,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **74** · 🆕
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **74**
 
 ## Katolikus Karitasz Caritas Hungarica (1)
 

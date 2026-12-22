@@ -1,12 +1,19 @@
 # Bulgaria – Bulgária
 
-1,416 open jobs · 490 companies · Haszno Score 59/100 · 🆕 41 new in 24 h
+1,423 open jobs · 491 companies · Haszno Score 59/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – GoDaddy – Bulgaria · remote · **76** · 🆕
+- [Оператор, център за обаждания с арабски език](https://haszno.com/hu/allasok/kulso/623078) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с албански език](https://haszno.com/hu/allasok/kulso/623077) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с амхарски език](https://haszno.com/hu/allasok/kulso/623076) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с арменски език](https://haszno.com/hu/allasok/kulso/623075) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с бразилски португалски език](https://haszno.com/hu/allasok/kulso/623074) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [СПЕЦИАЛИСТ ОБСЛУЖВАНЕ НА КЛИЕНТИ](https://haszno.com/hu/allasok/kulso/623073) – Ейч Ар Сървисиз ЕООД – София · **52** · 🆕
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/623072) – Ейч Ар Сървисиз ЕООД – София · **62** · 🆕
 - [Служител в автоморга](https://haszno.com/hu/allasok/kulso/619794) – П.ГАНЧЕВ И СИН ЕООД – Лесново · **59** · 🆕
 - [Пътнически асистент](https://haszno.com/hu/allasok/kulso/619793) – Тренквалдер ЕООД – София · **64** · 🆕
 - [ЕЛЕКТРОТЕХНИК](https://haszno.com/hu/allasok/kulso/614960) – Столичен електротранспорт ЕАД – София · **52** · 🆕
@@ -39,14 +46,7 @@
 - [СПЕЦИАЛИСТ ПРОДАЖБИ- МЕКА МЕБЕЛ](https://haszno.com/hu/allasok/kulso/606176) – Мебел Стил ООД – София · **49** · 🆕
 - [Асансьорен техник](https://haszno.com/hu/allasok/kulso/606175) – МАКСИ ЛИФТ ЕООД – София · **59** · 🆕
 - [Сервизен техник / инженер](https://haszno.com/hu/allasok/kulso/606174) – САН МАКС ТРЕЙД ЕООД – София · **59** · 🆕
-- [Хигиенист/ка за офис 06\:00-12\:00](https://haszno.com/hu/allasok/kulso/606173) – Лорес ЕООД – София · **59** · 🆕
-- [„Главен експерт“ в отдел ЛПМИ, дирекция „Лекарствена политика“ в Министерството на здравеопазването](https://haszno.com/hu/allasok/kulso/606172) – Министерство на здравеопазването – София · **62** · 🆕
-- [Аранжор на студена витрина](https://haszno.com/hu/allasok/kulso/606171) – ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД – София · **64** · 🆕
-- [ОХРАНИТЕЛИ/КИ – ГР. СОФИЯ](https://haszno.com/hu/allasok/kulso/606170) – БОДУ ЕООД – София · **54** · 🆕
-- [Служител опаковка](https://haszno.com/hu/allasok/kulso/606169) – Ay-Packing GmbH – Bulgaria · **59** · 🆕
-- [Оператор в производство](https://haszno.com/hu/allasok/kulso/606168) – HUMAN POWER BG LTD – София · **72** · 🆕
-- [СПЕЦИАЛИСТ ПРОДАЖБИ/ ТЪРГОВСКИ ПРЕДСТАВИТЕЛ в електросферата](https://haszno.com/hu/allasok/kulso/606167) – HUMAN POWER BG LTD – София · **72** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -502,10 +502,15 @@ Haszno Score: **51**/100
 
 - [Механици на камиони и автобуси – Нидерландия \| 660 € нето/седмица – All Inclusive](https://haszno.com/hu/allasok/kulso/546141) – Bulgaria · **51**
 
-## TELUS Digital Bulgaria (8)
+## TELUS Digital Bulgaria (13)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
+- [Оператор, център за обаждания с арабски език](https://haszno.com/hu/allasok/kulso/623078) – София · **64** · 🆕
+- [Оператор, център за обаждания с албански език](https://haszno.com/hu/allasok/kulso/623077) – София · **64** · 🆕
+- [Оператор, център за обаждания с амхарски език](https://haszno.com/hu/allasok/kulso/623076) – София · **64** · 🆕
+- [Оператор, център за обаждания с арменски език](https://haszno.com/hu/allasok/kulso/623075) – София · **64** · 🆕
+- [Оператор, център за обаждания с бразилски португалски език](https://haszno.com/hu/allasok/kulso/623074) – София · **64** · 🆕
 - [Customer Consultant – with Included French Language Training (B2 Level)](https://haszno.com/hu/allasok/kulso/544857) – София · **68**
 - [Customer Consultant – with Included French Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544856) – София · **68**
 - [Customer Consultant – with Included German Language Training (B2 Level)](https://haszno.com/hu/allasok/kulso/544855) – София · **68**
@@ -1744,6 +1749,13 @@ Haszno Score: **64**/100
 - [Product Manager / Продуктов мениджър – Системи за сигурност](https://haszno.com/hu/allasok/kulso/543419) – София · **64**
 - [B2B Търговски консултант](https://haszno.com/hu/allasok/kulso/543418) – София · **64**
 - [Техник поддръжка](https://haszno.com/hu/allasok/kulso/543416) – София · **64**
+
+## Ейч Ар Сървисиз ЕООД (2)
+
+Haszno Score: **57**/100
+
+- [СПЕЦИАЛИСТ ОБСЛУЖВАНЕ НА КЛИЕНТИ](https://haszno.com/hu/allasok/kulso/623073) – София · **52** · 🆕
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/623072) – София · **62** · 🆕
 
 ## ЕЙЧ АР ТАНЯ СТИЛ-ПЕРСНАЛ МЕНИДЖМЪНТ ЕООД (1)
 

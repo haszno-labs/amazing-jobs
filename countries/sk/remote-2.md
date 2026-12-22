@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,724 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
+3,720 open jobs · 1,298 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 

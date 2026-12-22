@@ -6,6 +6,21 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md)
 
+## Marthe, s.r.o. (2)
+
+Haszno Score: **75**/100
+
+- [Barman/ka/Čašník/čka/Shishaman/Manažér/ka prevádzky - kumulovaná pozícia](https://haszno.com/hu/allasok/kulso/581994) – Námestie 1. mája 4, Bratislava · **75**
+- [Barman / barmanka, Čašník / čašníčka, Manažér/ka prevádzky](https://haszno.com/hu/allasok/kulso/579391) – Obchodná 3, Bratislava · **75**
+
+## MARTINA MK s. r. o. (3)
+
+Haszno Score: **71**/100
+
+- [Odborný Predajca – VOŇAVÝ DOMOV (kiosk)](https://haszno.com/hu/allasok/kulso/585289) – OC Galéria, Toryská, Košice - mestská časť Západ · **69**
+- [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/582331) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **69**
+- [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/549714) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **74**
+
 ## Martinrea Slovakia Fluid Systems s.r.o. (2)
 
 Haszno Score: **79**/100
@@ -407,6 +422,12 @@ Haszno Score: **66**/100
 
 - [Sestra v neštátnom ambulantnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/588449) – Poliklinika Mlynská dolina, Staré Grunty, Karlova Ves · **66**
 
+## MEDIFEM s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Sestra alebo pôrodná asistentka](https://haszno.com/hu/allasok/kulso/623071) – Björnsonova 7, Bratislava · **77** · 🆕
+
 ## MEDIINVEST Consulting, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -530,6 +551,12 @@ Haszno Score: **74**/100
 Haszno Score: **66**/100
 
 - [Stavebný inžinier/ka - Projektant/ka](https://haszno.com/hu/allasok/kulso/582535) – Dunajská, Bratislava · **66**
+
+## Mela-Feed Group Kft. (1)
+
+Haszno Score: **79**/100
+
+- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Lučenec · **79** · 🆕
 
 ## Melli Interiéry, s.r.o. (1)
 
@@ -5354,6 +5381,12 @@ Haszno Score: **66**/100
 
 - [odborný pracovník/odborná pracovníčka na oddelení podpory zdravia a výchovy k zdraviu](https://haszno.com/hu/allasok/kulso/582213) – Regionálny úrad verejného zdravotníctva so sídlom v Rožňave, Špitálska, Rožňava · **66**
 
+## REHAU Industries s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **81** · 🆕
+
 ## Reinter s.r.o. (2)
 
 Haszno Score: **77**/100
@@ -6110,7 +6143,7 @@ Haszno Score: **73**/100
 - [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/547516) – Kysucké Nové Mesto · **76**
 - [Digital Business Solution Professional (m/ž)](https://haszno.com/hu/allasok/kulso/547515) – Kysucké Nové Mesto · **74**
 - [Špecialista digitálnych riešení](https://haszno.com/hu/allasok/kulso/547514) – Kysucké Nové Mesto · **74**
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **65**
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **63**
 
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (7)
 
@@ -6942,12 +6975,3 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Špecialista / Špecialistka (komunikácie)](https://haszno.com/hu/allasok/kulso/557749) – Bratislava · **77**
-
-## Slovenská Grafia a. s. (4)
-
-Haszno Score: **69**/100
-
-- [Knihár/ka - skladanie](https://haszno.com/hu/allasok/kulso/595091) – Pekná cesta 6, Bratislava · **69**
-- [Knihár/ka- rezač/ka](https://haszno.com/hu/allasok/kulso/595090) – Pekná cesta 6, Bratislava · **69**
-- [Knihár/ka-zoraďovač/ka V1](https://haszno.com/hu/allasok/kulso/595089) – Pekná cesta 6, Bratislava · **69**
-- [Nastavovač/ka orezových liniek](https://haszno.com/hu/allasok/kulso/595088) – Pekná cesta 6, Bratislava · **69**

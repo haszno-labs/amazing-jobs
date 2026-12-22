@@ -51,9 +51,9 @@ Haszno Score: **72**/100
 
 ## AbbVie (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **72**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **67**
 
 ## Action Slovakia s.r.o. (1)
 
@@ -150,9 +150,9 @@ Haszno Score: **64**/100
 
 ## Aleph (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **78**
+- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **73**
 
 ## Alexia Clinic s.r.o. (1)
 
@@ -559,10 +559,10 @@ Haszno Score: **73**/100
 
 ## Deloitte (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **67**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **72**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **67**
 
 ## Demeters s.r.o. (1)
 
@@ -1412,9 +1412,9 @@ Haszno Score: **69**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **69**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
 
 ## KRAUSE s. r. o. (1)
 
@@ -1467,9 +1467,9 @@ Haszno Score: **78**/100
 
 ## Lenovo (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **64**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (2)
 

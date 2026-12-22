@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-86 open jobs · 61 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+87 open jobs · 61 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,8 +8,8 @@
 
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Sensirion AG – Hungary · **73** · 🆕
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Budapest · **92** · 🆕
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Cégcsoport\: Bonafarm Csoport – Szentes · **76** · 🆕
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
 
 ## ABB (1)
 
@@ -110,7 +110,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **80**/100
 
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **80** · 🆕
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **80**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80**
 
 ## Deutsche Telekom (1)
@@ -233,10 +233,11 @@ Haszno Score: **77**/100
 
 - [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **77**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (3)
 
 Haszno Score: **92**/100
 
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92** · 🆕
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 

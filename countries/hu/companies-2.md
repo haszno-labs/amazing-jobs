@@ -6,6 +6,13 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## PPA CONTROLL, a.s. (2)
+
+Haszno Score: **81**/100
+
+- [Vedúci realizácie/Site manager s priemernou mzdou až 3610 EUR a nástupným bonusom až 3000 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/578932) – Maďarsko · **82**
+- [Technik OTK elektro – revízny technik s maďarským osvedčením (m/ž)](https://haszno.com/hu/allasok/kulso/566433) – Maďarsko · **80**
+
 ## Praktiker Zrt. (2)
 
 Haszno Score: **71**/100
@@ -2139,7 +2146,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69** · 🆕
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69**
 
 ## The St Regis Budapest Hotel (2)
 
@@ -2659,11 +2666,12 @@ Haszno Score: **75**/100
 
 - [Közbeszerzési asszisztens](https://haszno.com/hu/allasok/kulso/226399) – Budapest · **75**
 
-## Váci Tankerületi Központ (1)
+## Váci Tankerületi Központ (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **77**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **76**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **80**
 
 ## Vaci Varosfejleszto Kft. (1)
 
@@ -3156,10 +3164,11 @@ Haszno Score: **69**/100
 
 - [Irodai adminisztrátor-kismama](https://haszno.com/hu/allasok/kulso/494637) – Hungary · **69**
 
-## WHC Heads (3)
+## WHC Heads (4)
 
-Haszno Score: **66**/100
+Haszno Score: **70**/100
 
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **80**
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/494640) – Hungary · **65**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/490350) – Hungary · **67**
 - [Junior Brand Manager](https://haszno.com/hu/allasok/kulso/490348) – Hungary · **67**

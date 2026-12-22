@@ -899,9 +899,9 @@ Haszno Score: **85**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **66**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **68**
 
 ## MP Solutions Ltd. (1)
 

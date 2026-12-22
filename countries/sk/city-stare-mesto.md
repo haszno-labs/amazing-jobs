@@ -1,14 +1,24 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-29 open jobs · 24 companies · Haszno Score 73/100
+30 open jobs · 25 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – ALIEN RESORT s. r. o. – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
 
 ## AGEL SK a.s. (1)
 
 Haszno Score: **82**/100
 
 - [Sestra - inštrumentárka na operačnú sálu s náborovým príspevkom 3000 Eur](https://haszno.com/hu/allasok/kulso/567081) – Univerzitná nemocnica AGEL Milosrdní bratia, Treskoňova, Staré Mesto · **82**
+
+## ALIEN RESORT s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
 
 ## Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) (1)
 
@@ -55,9 +65,9 @@ Haszno Score: **77**/100
 
 ## Emineo Partners - financial services, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **74**
+- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **77**
 
 ## Eneida s. r. o. (1)
 

@@ -1,11 +1,13 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-496 open jobs · 380 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+498 open jobs · 380 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Kanadevia Inova Slovensko s.r.o. – Bratislava · **86** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Kanadevia Inova Slovensko s.r.o. – Levice · **86** · 🆕
 - [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – TAURIS, a.s. – Potravinárska 6, Rimavská Sobota · **84** · 🆕
 - [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Voderady · **72** · 🆕
 - [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – M Concept s. r. o. – Eurovea, Pribinova, Ružinov · **71** · 🆕
@@ -992,10 +994,12 @@ Haszno Score: **79**/100
 
 - [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **79**
 
-## Kanadevia Inova Slovensko s.r.o. (4)
+## Kanadevia Inova Slovensko s.r.o. (6)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86** · 🆕
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593883) – Bratislava · **81**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **81**
 - [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **81**

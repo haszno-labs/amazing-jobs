@@ -4541,10 +4541,10 @@ Haszno Score: **68**/100
 
 ## CreativeDock Czech s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior UX / Product Designer – Liiiv, Prague](https://haszno.com/hu/allasok/kulso/543502) – Praha · **77**
-- [Head of Growth – Liiiv, Prague](https://haszno.com/hu/allasok/kulso/543501) – Praha · **78**
+- [Head of Growth – Liiiv, Prague](https://haszno.com/hu/allasok/kulso/543501) – Praha · **75**
 
 ## CreativitySwap s.r.o. (1)
 

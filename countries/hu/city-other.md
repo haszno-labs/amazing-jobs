@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-943 open jobs
+945 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -421,9 +421,10 @@
 
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/358132) – Csobankai Polgarmesteri Hivatal – Csobanka · **75**
 
-## Csomor (3)
+## Csomor (4)
 
 - [Belső biztonsági munkatárs](https://haszno.com/hu/allasok/kulso/601406) – Auchan Mh Magyarország Kft. – Csomor · **83**
+- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör Nagyközség Önkormányzata – Csömör · **83**
 - [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/459179) – Procter Gamble Hyginett Kft. Csomor – Csomor · **76**
 - [Process Engineer/Manufacturing Leader/Production Manager Traineeship Program](https://haszno.com/hu/allasok/kulso/332746) – Procter Gamble Hyginett Kft. Csomor – Csomor · **73**
 
@@ -477,7 +478,7 @@
 
 ## Dömös (2)
 
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **74** · 🆕
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **74**
 - [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – KUMA - Kunstacademie Maldegem – Dömös · **69**
 
 ## Dunafoldvar (1)
@@ -1454,6 +1455,10 @@
 
 - [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Aranyalma Integralt Szocialis Intezmeny Fejer Varmegye – Polgardi · **65**
 
+## Pomáz (1)
+
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Váci Tankerületi Központ – Pomáz · **76**
+
 ## Pusztavam (2)
 
 - [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavami Tejszovetkezet Zrt. – Pusztavam · **76**
@@ -1515,9 +1520,8 @@
 
 - [Fűrészüzemi készletkezelő és FSC/PEFC referens](https://haszno.com/hu/allasok/kulso/248694) – Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság – Ronok · **75**
 
-## S (3)
+## S (2)
 
-- [Head of Product Design](https://haszno.com/hu/allasok/kulso/622415) – MailerLite – Armenia, Austria, Bulgaria, Croatia, Cyprus, Czechia, Estonia, France, Georgia, Greece, Hungary, Italy, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, North Macedonia, Poland, Portugal, Romania, Serbia, S · **80** · 🆕
 - [Épületkarbantartási (Facility) Csoportvezető](https://haszno.com/hu/allasok/kulso/248549) – Grundfos Holding A – S · **70**
 - [Termelési Csoportvezető](https://haszno.com/hu/allasok/kulso/248552) – Grundfos Holding A – S · **70**
 
@@ -1866,7 +1870,7 @@
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Bernath Kalman Reformatus Gimnazium – Vác · **85**
 - [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/571936) – Mbh Bank Nyrt. – Vác · **88**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Bernath Kalman Reformatus Gimnazium – Vác · **85**
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Váci Tankerületi Központ – Vác · **77**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Váci Tankerületi Központ – Vác · **80**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/499363) – Bernath Kalman Reformatus Gimnazium – Vác · **80**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Bernath Kalman Reformatus Gimnazium – Vác · **83**
 - [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560341) – Humán Centrum Kft. – Vác · **76**
@@ -1900,8 +1904,9 @@
 
 - [Karbantartó csoportvezető (Velence)](https://haszno.com/hu/allasok/kulso/490872) – Rwi Zrt. – Velence · **73**
 
-## Veresegyház (11)
+## Veresegyház (12)
 
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – WHC Heads – Veresegyház · **80**
 - [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Mind-Diák Iskolaszövetkezet – Veresegyház · **78**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Mind-Diák Iskolaszövetkezet – Veresegyház · **82**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Mind-Diák Iskolaszövetkezet – Veresegyhaz · **80**

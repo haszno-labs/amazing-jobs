@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-473 open jobs · 104 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+477 open jobs · 106 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Sensirion AG – Hungary · **73** · 🆕
@@ -17,6 +17,7 @@
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Mads Marton Aron Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Mads Marton Aron Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Csatlakozz a Pizza Hut csapatához – diákmunka a belvárosban! - Arany János utca](https://haszno.com/hu/allasok/kulso/601424) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Budapest · **92** · 🆕
 - [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Eco Energy Group Kft. – Budapest XIII. kerület · **85** · 🆕
 - [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82** · 🆕
 - [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82** · 🆕
@@ -172,6 +173,12 @@ Haszno Score: **74**/100
 - [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **78**
 - [Host/hostess - Király utca](https://haszno.com/hu/allasok/kulso/349611) – Hungary · **70**
 
+## Csömör Nagyközség Önkormányzata (1)
+
+Haszno Score: **83**/100
+
+- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör · **83**
+
 ## Debreceni Javítóintézet (1)
 
 Haszno Score: **62**/100
@@ -207,6 +214,12 @@ Haszno Score: **85**/100
 Haszno Score: **86**/100
 
 - [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **86**
+
+## Egri Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **77**
 
 ## Envirotis Holding Zrt. (2)
 
@@ -522,10 +535,11 @@ Haszno Score: **77**/100
 
 - [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **77**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (11)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (12)
 
 Haszno Score: **86**/100
 
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92** · 🆕
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
@@ -990,11 +1004,12 @@ Haszno Score: **81**/100
 - [HR gyakornok cseh/szlovák nyelvtudással](https://haszno.com/hu/allasok/kulso/524153) – Budapest · **81**
 - [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/515971) – Budapest · **81**
 
-## Váci Tankerületi Központ (1)
+## Váci Tankerületi Központ (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **77**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **76**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **80**
 
 ## VAS MEGYEI KORMÁNYHIVATAL (1)
 

@@ -1,17 +1,21 @@
 # Italy – Olaszország
 
-4,100 open jobs · 1,050 companies · Haszno Score 67/100 · 🆕 2,041 new in 24 h
+4,104 open jobs · 1,052 companies · Haszno Score 67/100 · 🆕 2,045 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,041)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,045)
 
 - [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – La Rosée – Italy · **70** · 🆕
 - [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – B&amp;A Consulting – Italy · **73** · 🆕
 - [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Evonik Industries AG – Italy · **83** · 🆕
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Sysdig – Italy · **77** · 🆕
+- [Night Auditor / Portiere di Notte](https://haszno.com/hu/allasok/kulso/623082) – Randstad Talent Selection Lecco – provincia di Lecco · **69** · 🆕
+- [MONTATORI MECCANICI/ELETTRICI](https://haszno.com/hu/allasok/kulso/623081) – Gi Group SpA Filiale di San Bonifacio – provincia di Verona · **62** · 🆕
+- [Stage Segreteria Generale \| Roma Centro](https://haszno.com/hu/allasok/kulso/623080) – Randstad Filiale di Roma Secretary – provincia di Roma · **69** · 🆕
+- [ASSEMBLATORI MECCANICI](https://haszno.com/hu/allasok/kulso/623079) – Gi Group SpA Filiale di San Bonifacio – provincia di Verona · **62** · 🆕
 - [Consulente Commerciale \| Pisa](https://haszno.com/hu/allasok/kulso/621912) – Culligan spa – Pisa Provincia · **74** · 🆕
 - [Consulente Commerciale \| Bari](https://haszno.com/hu/allasok/kulso/621911) – Culligan spa – Bari (BA) · **74** · 🆕
 - [Consulente Commerciale \| Firenze](https://haszno.com/hu/allasok/kulso/621910) – Culligan spa – Firenze (FI) · **74** · 🆕
@@ -44,11 +48,7 @@
 - [Consulente Commerciale \| Como](https://haszno.com/hu/allasok/kulso/621858) – Culligan spa – Como (CO) · **74** · 🆕
 - [Magazziniere Carrellista](https://haszno.com/hu/allasok/kulso/621857) – Culligan spa – Basiano (MI) · **74** · 🆕
 - [Tecnico Manutentore - Minervino Murge](https://haszno.com/hu/allasok/kulso/621856) – Culligan spa – Barletta-Andria-Trani Provincia · **74** · 🆕
-- [Consulente Commerciale \| Modena](https://haszno.com/hu/allasok/kulso/621855) – Culligan spa – Modena Provincia · **74** · 🆕
-- [Consulente Commerciale \| La Spezia](https://haszno.com/hu/allasok/kulso/621854) – Culligan spa – La Spezia Provincia · **74** · 🆕
-- [Consulente Commerciale \| Pisa](https://haszno.com/hu/allasok/kulso/621853) – Culligan spa – Pisa Provincia · **74** · 🆕
-- [Consulente Commerciale \| Lucca](https://haszno.com/hu/allasok/kulso/621852) – Culligan spa – Lucca (LU) · **74** · 🆕
-- … 2,001 more, marked 🆕 in the company list (all parts)
+- … 2,005 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -3594,11 +3594,13 @@ Haszno Score: **59**/100
 
 - [TIROCINANTE ADDETTO/ADDETTA ALLE VENDITE](https://haszno.com/hu/allasok/kulso/556870) – provincia di Salerno · **59**
 
-## Gi Group SpA Filiale di San Bonifacio (1)
+## Gi Group SpA Filiale di San Bonifacio (3)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [MONTATORI MECCANICI/ELETTRICI](https://haszno.com/hu/allasok/kulso/606011) – provincia di Verona · **59** · 🆕
+- [MONTATORI MECCANICI/ELETTRICI](https://haszno.com/hu/allasok/kulso/623081) – provincia di Verona · **62** · 🆕
+- [ASSEMBLATORI MECCANICI](https://haszno.com/hu/allasok/kulso/623079) – provincia di Verona · **62** · 🆕
+- [MONTATORI MECCANICI/ELETTRICI](https://haszno.com/hu/allasok/kulso/606011) – provincia di Verona · **62** · 🆕
 
 ## Gi Group SpA Filiale di Sassuolo (2)
 

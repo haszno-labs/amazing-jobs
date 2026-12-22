@@ -69,9 +69,9 @@ Haszno Score: **70**/100
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **65**
+- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **63**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -364,6 +364,6 @@ Haszno Score: **78**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **77**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **80**

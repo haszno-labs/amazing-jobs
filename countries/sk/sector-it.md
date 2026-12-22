@@ -1,11 +1,13 @@
 # IT · Slovakia – Szlovákia
 
-502 open jobs · 227 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+504 open jobs · 227 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Kanadevia Inova Slovensko s.r.o. – Levice · **84** · 🆕
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623065) – Kanadevia Inova Slovensko s.r.o. – Bratislava · **84** · 🆕
 - [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **84** · 🆕
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/616063) – IstroSec s.r.o. – Nové Mesto, Bratislava · **82** · 🆕
 - [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – CODERAMA s. r. o. – Slovakia · remote · **74** · 🆕
@@ -751,10 +753,12 @@ Haszno Score: **66**/100
 
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **66**
 
-## Kanadevia Inova Slovensko s.r.o. (2)
+## Kanadevia Inova Slovensko s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84** · 🆕
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623065) – Bratislava · **84** · 🆕
 - [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582037) – Bratislava · **77**
 - [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582036) – Levice · **79**
 

@@ -1,11 +1,13 @@
 # Levice · Slovakia – Szlovákia
 
-91 open jobs · 35 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+93 open jobs · 35 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Kanadevia Inova Slovensko s.r.o. – Levice · **86** · 🆕
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Kanadevia Inova Slovensko s.r.o. – Levice · **84** · 🆕
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – BENU / PHOENIX – Levice · **76** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
@@ -151,10 +153,12 @@ Haszno Score: **79**/100
 
 - [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **79**
 
-## Kanadevia Inova Slovensko s.r.o. (12)
+## Kanadevia Inova Slovensko s.r.o. (14)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86** · 🆕
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84** · 🆕
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **81**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **81**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **81**

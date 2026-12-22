@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-203 open jobs · 131 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+204 open jobs · 132 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -852,6 +852,12 @@ Haszno Score: **81**/100
 Haszno Score: **72**/100
 
 - [Junior Termékvizsgálati mérnök](https://haszno.com/hu/allasok/kulso/157068) – Hungary · **72**
+
+## WHC Heads (1)
+
+Haszno Score: **80**/100
+
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **80**
 
 ## Wise (2)
 

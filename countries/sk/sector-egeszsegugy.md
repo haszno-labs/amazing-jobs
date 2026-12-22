@@ -1,11 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-227 open jobs · 148 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+228 open jobs · 149 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Sestra alebo pôrodná asistentka](https://haszno.com/hu/allasok/kulso/623071) – MEDIFEM s.r.o. – Björnsonova 7, Bratislava · **77** · 🆕
 - [Riadiaci zdravotnícky pracovník - vrchná sestra](https://haszno.com/hu/allasok/kulso/616052) – DOM SENIOROV CENTRUM ODDYCHU – Slnečné jazerá - juh 2769, Senec · **71** · 🆕
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – ADOS Partizánske, s.r.o. – Partizánske · **77** · 🆕
 - [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – B. Braun Medical s.r.o. – Dolný Kubín · **82** · 🆕
@@ -37,9 +38,9 @@ Haszno Score: **72**/100
 
 ## AbbVie (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **72**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **67**
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
@@ -531,6 +532,12 @@ Haszno Score: **77**/100
 Haszno Score: **66**/100
 
 - [Sestra v neštátnom ambulantnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/588449) – Poliklinika Mlynská dolina, Staré Grunty, Karlova Ves · **66**
+
+## MEDIFEM s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Sestra alebo pôrodná asistentka](https://haszno.com/hu/allasok/kulso/623071) – Björnsonova 7, Bratislava · **77** · 🆕
 
 ## Mediunia s.r.o. (1)
 

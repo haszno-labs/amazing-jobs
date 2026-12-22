@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-294 open jobs · 208 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+298 open jobs · 212 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -262,6 +262,12 @@ Haszno Score: **76**/100
 
 - [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **76**
 
+## Csömör Nagyközség Önkormányzata (1)
+
+Haszno Score: **83**/100
+
+- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör · **83**
+
 ## D B Z Vill Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **78**/100
@@ -341,6 +347,12 @@ Haszno Score: **80**/100
 Haszno Score: **85**/100
 
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/475776) – Budapest · **85**
+
+## Egri Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **77**
 
 ## Elmu Halozati Eloszto Kft. (2)
 
@@ -435,6 +447,12 @@ Haszno Score: **82**/100
 Haszno Score: **80**/100
 
 - [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Budapest · **80**
+
+## Fuyao Glass Eastern Europe Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **88**
 
 ## Gaal Auto Kft. (1)
 
@@ -1285,6 +1303,12 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Ingatlan üzemeltetési és beruházási manager](https://haszno.com/hu/allasok/kulso/459008) – Budapest · **83**
+
+## Váci Tankerületi Központ (1)
+
+Haszno Score: **76**/100
+
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **76**
 
 ## Vajda Real Estate Kft. (1)
 

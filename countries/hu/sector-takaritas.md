@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 38 companies · Haszno Score 75/100
+48 open jobs · 38 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,11 +28,12 @@ Haszno Score: **50**/100
 
 - [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **50**
 
-## B+N Referencia Zrt. (1)
+## B+N Referencia Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83**
+- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 

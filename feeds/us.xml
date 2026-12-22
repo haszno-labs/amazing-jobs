@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T20:11:51.891Z</updated>
+  <updated>2026-12-22T21:11:33.717Z</updated>
+  <entry>
+    <title>Principal Applied AI Engineer – MaintainX</title>
+    <id>https://haszno.com/hu/allasok/kulso/623727</id>
+    <link href="https://haszno.com/hu/allasok/kulso/623727"/>
+    <published>2026-12-22T20:45:28.054Z</published>
+    <updated>2026-12-22T20:45:28.054Z</updated>
+    <summary>Austin, TX · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>LLM / GenAI Engineer – Evlo AI</title>
+    <id>https://haszno.com/hu/allasok/kulso/623724</id>
+    <link href="https://haszno.com/hu/allasok/kulso/623724"/>
+    <published>2026-12-22T20:45:28.051Z</published>
+    <updated>2026-12-22T20:45:28.051Z</updated>
+    <summary>Boston, MA · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Senior Director, Technology Operations, Marketplace – Walmart - Internal</title>
     <id>https://haszno.com/hu/allasok/kulso/622337</id>
@@ -389,21 +405,5 @@
     <published>2026-12-22T15:36:25.000Z</published>
     <updated>2026-12-22T15:36:25.000Z</updated>
     <summary>United States · Haszno Score 67/100</summary>
-  </entry>
-  <entry>
-    <title>Level1 Technical Support Specialist - Remote - 90 Day Contract – Netfor, Inc.</title>
-    <id>https://haszno.com/hu/allasok/kulso/622472</id>
-    <link href="https://haszno.com/hu/allasok/kulso/622472"/>
-    <published>2026-12-22T15:34:33.000Z</published>
-    <updated>2026-12-22T15:34:33.000Z</updated>
-    <summary>United States · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Cloud Infrastructure Engineer – Job Mobz</title>
-    <id>https://haszno.com/hu/allasok/kulso/622482</id>
-    <link href="https://haszno.com/hu/allasok/kulso/622482"/>
-    <published>2026-12-22T15:31:36.000Z</published>
-    <updated>2026-12-22T15:31:36.000Z</updated>
-    <summary>United States · Haszno Score 73/100</summary>
   </entry>
 </feed>

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T20:11:51.891Z</updated>
+  <updated>2026-12-22T21:11:33.717Z</updated>
   <entry>
     <title>Dell OEM Alliance Manager – Canonical</title>
     <id>https://haszno.com/hu/allasok/kulso/619577</id>
@@ -21,6 +21,14 @@
     <published>2026-12-22T17:21:09.000Z</published>
     <updated>2026-12-22T17:21:09.000Z</updated>
     <summary>remote · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Frontend Engineer – Remote-First – European Payments Initiative (EPI)</title>
+    <id>https://haszno.com/hu/allasok/kulso/623429</id>
+    <link href="https://haszno.com/hu/allasok/kulso/623429"/>
+    <published>2026-12-22T16:57:05.000Z</published>
+    <updated>2026-12-22T16:57:05.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Senior Site Reliability Engineer – Alpaca</title>
@@ -39,20 +47,28 @@
     <summary>remote · Haszno Score 81/100</summary>
   </entry>
   <entry>
+    <title>Head of Product Design – MailerLite</title>
+    <id>https://haszno.com/hu/allasok/kulso/623310</id>
+    <link href="https://haszno.com/hu/allasok/kulso/623310"/>
+    <published>2026-12-22T16:07:44.000Z</published>
+    <updated>2026-12-22T16:07:44.000Z</updated>
+    <summary>remote · Haszno Score 79/100</summary>
+  </entry>
+  <entry>
+    <title>Card Processing Engineer – Back Office – Paysend</title>
+    <id>https://haszno.com/hu/allasok/kulso/623324</id>
+    <link href="https://haszno.com/hu/allasok/kulso/623324"/>
+    <published>2026-12-22T16:05:31.000Z</published>
+    <updated>2026-12-22T16:05:31.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
     <title>Fractional Chief Digital Marketing Officer (Mobile Apps) – Arcanys</title>
     <id>https://haszno.com/hu/allasok/kulso/622540</id>
     <link href="https://haszno.com/hu/allasok/kulso/622540"/>
     <published>2026-12-22T15:59:30.000Z</published>
     <updated>2026-12-22T15:59:30.000Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Link Builder (Remote - Worldwide) – Keepgo</title>
-    <id>https://haszno.com/hu/allasok/kulso/622437</id>
-    <link href="https://haszno.com/hu/allasok/kulso/622437"/>
-    <published>2026-12-22T15:55:07.000Z</published>
-    <updated>2026-12-22T15:55:07.000Z</updated>
-    <summary>Remote (worldwide) · remote · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Office &amp; Finance Manager (m/w/d) – Experts Inside AG</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T03:01:02.000Z</published>
     <updated>2026-12-22T03:01:02.000Z</updated>
     <summary>remote · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>VP of Communications – TRM Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/602137</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602137"/>
-    <published>2026-12-22T02:41:20.000Z</published>
-    <updated>2026-12-22T02:41:20.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Enterprise Sales Engineer - France – Chainguard</title>
-    <id>https://haszno.com/hu/allasok/kulso/602140</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602140"/>
-    <published>2026-12-22T02:39:28.000Z</published>
-    <updated>2026-12-22T02:39:28.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
   </entry>
 </feed>

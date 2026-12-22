@@ -1,26 +1,10 @@
 # Country not given – Ország nincs megadva
 
-6,627 open jobs · 3,401 companies · Haszno Score 71/100 · 🆕 148 new in 24 h
+6,633 open jobs · 3,400 companies · Haszno Score 71/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2** · [3](no-country-3.md)
-
-## hairfree (5)
-
-Haszno Score: **69**/100
-
-- [(Senior) Sales Manager (m/w/d) \| Trier](https://haszno.com/hu/allasok/kulso/472760) – Trier · **69**
-- [(Senior) Sales Manager (m/w/d) \| Heidenheim](https://haszno.com/hu/allasok/kulso/472759) – Heidenheim · **69**
-- [(Senior) Sales Manager (m/w/d) \| Neuss](https://haszno.com/hu/allasok/kulso/472757) – Neuss · **69**
-- [(Senior) Sales Manager (m/w/d) \| München-Schwabing](https://haszno.com/hu/allasok/kulso/472756) – München · **69**
-- [(Senior) Sales Manager (m/w/d) \| Köln](https://haszno.com/hu/allasok/kulso/472755) – Köln · **69**
-
-## Halcyon (1)
-
-Haszno Score: **87**/100
-
-- [VP Sales, Europe](https://haszno.com/hu/allasok/kulso/598213) – Remote, Europe · **87**
 
 ## Halliburton (1)
 
@@ -2425,10 +2409,17 @@ Haszno Score: **68**/100
 - [Manager\:in IT &amp; Analytics (m/w/d)](https://haszno.com/hu/allasok/kulso/492213) – Hamburg · **69**
 - [Werkstudent\:in Administration Ökostrom (m/w/d)](https://haszno.com/hu/allasok/kulso/492196) – Hamburg · **67**
 
-## KLM Royal Dutch Airlines (24)
+## KLM Royal Dutch Airlines (31)
 
-Haszno Score: **64**/100
+Haszno Score: **65**/100
 
+- [Employee composites](https://haszno.com/hu/allasok/kulso/623146) · **66** · 🆕
+- [Logistiek Medewerker - Warehouse Operations](https://haszno.com/hu/allasok/kulso/623144) · **66** · 🆕
+- [Finance business analyst](https://haszno.com/hu/allasok/kulso/623143) · **66** · 🆕
+- [Safety &amp; Compliance Stagiair(e) - E&amp;M Safety Seminar 2027](https://haszno.com/hu/allasok/kulso/623142) · **66** · 🆕
+- [Schilder-spuiter](https://haszno.com/hu/allasok/kulso/623141) · **66** · 🆕
+- [Rostering Analyst](https://haszno.com/hu/allasok/kulso/623140) · **66** · 🆕
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/623138) · **66** · 🆕
 - [Technical Sales Manager](https://haszno.com/hu/allasok/kulso/618999) · **65**
 - [Stagiair(e) Communicatie](https://haszno.com/hu/allasok/kulso/617556) · **64**
 - [cleaning metal stripper](https://haszno.com/hu/allasok/kulso/617554) · **64**
@@ -4429,6 +4420,12 @@ Haszno Score: **77**/100
 
 - [Art Director (m/f/d)](https://haszno.com/hu/allasok/kulso/508914) – Düsseldorf · **77**
 
+## Morgan Stanley (1)
+
+Haszno Score: **78**/100
+
+- [Principal Software Engineer (AI Platform) - Parametric](https://haszno.com/hu/allasok/kulso/623728) – Minneapolis, MN · remote · **78** · 🆕
+
 ## Morph Labs (1)
 
 Haszno Score: **65**/100
@@ -6326,12 +6323,6 @@ Haszno Score: **70**/100
 
 - [Senior/Lead SecOps Engineer](https://haszno.com/hu/allasok/kulso/521251) – Poland, Portugal · **70**
 
-## Paysend (1)
-
-Haszno Score: **70**/100
-
-- [Card Processing Engineer – Back Office](https://haszno.com/hu/allasok/kulso/622420) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **70** · 🆕
-
 ## Paystone (1)
 
 Haszno Score: **65**/100
@@ -6787,12 +6778,6 @@ Haszno Score: **68**/100
 - [Creative Strategist – Meta Ads (m/w/d)](https://haszno.com/hu/allasok/kulso/460375) – Germany · **69**
 - [Account Executive Inbound (m/w/d)](https://haszno.com/hu/allasok/kulso/460374) – Germany · **67**
 - [Sales Manager Inbound (m/w/d)](https://haszno.com/hu/allasok/kulso/460373) – Germany · **67**
-
-## Planet A Ventures (1)
-
-Haszno Score: **70**/100
-
-- [Brand &amp; Storytelling Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/602911) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **70** · 🆕
 
 ## planetlabs (2)
 
@@ -9779,3 +9764,27 @@ Haszno Score: **66**/100
 Haszno Score: **68**/100
 
 - [Boilerman](https://haszno.com/hu/allasok/kulso/468983) – Chile · **68**
+
+## Sólides Tecnologia S.A. (1)
+
+Haszno Score: **55**/100
+
+- [ANALISTA DE SUPORTE PL - FOLHA DIGITAL](https://haszno.com/hu/allasok/kulso/473009) – Brazil · **55**
+
+## Sollit (1)
+
+Haszno Score: **65**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/485579) – Netherlands · **65**
+
+## solreco GmbH (1)
+
+Haszno Score: **76**/100
+
+- [🚀Senior Consultant SAP Real Estate (m/w/d)](https://haszno.com/hu/allasok/kulso/439308) – Langen · **76**
+
+## SolutionHealth (1)
+
+Haszno Score: **65**/100
+
+- [EPIC Applications Analyst (1-4)\: Hospital Billing Admin and Hospital Billing Cla](https://haszno.com/hu/allasok/kulso/435885) – United States · **65**

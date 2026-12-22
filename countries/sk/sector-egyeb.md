@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,424 open jobs · 2,024 companies · Haszno Score 73/100 · 🆕 83 new in 24 h
+4,425 open jobs · 2,025 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (83)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
 
+- [Senior daňový/á konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/623069) – Emineo Partners - financial services, s.r.o. – Hviezdoslavovo námestie, Bratislava · **80** · 🆕
 - [Samostaný účtovník/Samostatná účtovníčka](https://haszno.com/hu/allasok/kulso/619801) – BROTHER INDUSTRIES (SLOVAKIA) s.r.o. – Osloboditeľov 929/15, Krupina · **82** · 🆕
 - [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Manuvia, a. s. – Prešovský kraj · **74** · 🆕
 - [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/619798) – Manuvia, a. s. – Prešov · **74** · 🆕
@@ -47,8 +48,7 @@
 - [Predajca nových áut](https://haszno.com/hu/allasok/kulso/610848) – SYNERGIE – Poprad · **76** · 🆕
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/610847) – SYNERGIE – Bratislava · **76** · 🆕
 - [Pomocný/á pracovník/čka v zdravotníctve / Sanitár/ka na centrálne operačné sály - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/609218) – Nemocnica BORY, a. s. – Bratislava · **76** · 🆕
-- [Skladník / Skladníčka (Obsluha RVZ, VZV)](https://haszno.com/hu/allasok/kulso/608901) – MOTOKOM SLOVAKIA s. r. o. – Veľký Meder · **76** · 🆕
-- … 43 more, marked 🆕 in the company list (all parts)
+- … 44 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -3860,6 +3860,12 @@ Haszno Score: **66**/100
 Haszno Score: **64**/100
 
 - [Barman/barmanka, Čašník/čašníčka v Spezax caffe](https://haszno.com/hu/allasok/kulso/591914) – Hlavná 90, Košice · **64**
+
+## Emineo Partners - financial services, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Senior daňový/á konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/623069) – Hviezdoslavovo námestie, Bratislava · **80** · 🆕
 
 ## EMPARK s.r.o. (1)
 

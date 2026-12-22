@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-15 open jobs · 11 companies · Haszno Score 77/100
+16 open jobs · 12 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **84**/100
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **84**
+
+## Egri Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **77**
 
 ## Emerson Automation Fcp Kft. (1)
 

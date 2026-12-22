@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-131 open jobs · 94 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+132 open jobs · 95 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Mela-Feed Group Kft. – Lučenec · **79** · 🆕
 - [Purchasing Manager - Retail / FMCG](https://haszno.com/hu/allasok/kulso/610870) – Arthur Hunt s.r.o. – Bratislava Region · **88** · 🆕
 - [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – MOTOKOM SLOVAKIA s. r. o. – Okočská 72, Veľký Meder · **78** · 🆕
 
@@ -365,6 +366,12 @@ Haszno Score: **82**/100
 Haszno Score: **67**/100
 
 - [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **67**
+
+## Mela-Feed Group Kft. (1)
+
+Haszno Score: **79**/100
+
+- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Lučenec · **79** · 🆕
 
 ## METRO Cash &amp; Carry SR s. r. o. (1)
 

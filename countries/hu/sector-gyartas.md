@@ -461,9 +461,9 @@ Haszno Score: **72**/100
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **85**
+- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **88**
 
 ## GE Vernova (1)
 

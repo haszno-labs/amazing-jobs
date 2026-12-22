@@ -1,11 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,004 open jobs · 508 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
+1,006 open jobs · 509 companies · Haszno Score 74/100 · 🆕 35 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – REHAU Industries s.r.o. – Kopčianska 82a, Petržalka · **81** · 🆕
+- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/623062) – MARKÍZA - SLOVAKIA, spol. s r.o. – Bratislava · **72** · 🆕
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – SLOVNAFT, a.s. – Bratislava · **72** · 🆕
 - [Administratíva - projekťáčka /projekťák](https://haszno.com/hu/allasok/kulso/616059) – Spanner SK, k.s. – Robotnícka 4352, Považská Bystrica · **76** · 🆕
 - [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Manuvia, a. s. – Lozorno · **76** · 🆕
@@ -135,9 +137,9 @@ Haszno Score: **80**/100
 
 ## Aleph (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **62**
+- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **57**
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -936,9 +938,9 @@ Haszno Score: **77**/100
 
 ## Emineo Partners - financial services, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **74**
+- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **77**
 
 ## EMIS s.r.o. (1)
 
@@ -1905,10 +1907,11 @@ Haszno Score: **69**/100
 
 - [Facility Costing Manager](https://haszno.com/hu/allasok/kulso/587180) – Bratislava · **69**
 
-## MARKÍZA - SLOVAKIA, spol. s r.o. (2)
+## MARKÍZA - SLOVAKIA, spol. s r.o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/623062) – Bratislava · **72** · 🆕
 - [Digital Traffic Manager (m/ž)](https://haszno.com/hu/allasok/kulso/592609) – Bratislava · **67**
 - [News Content Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/557518) – Bratislavský kraj · **68**
 
@@ -2631,6 +2634,12 @@ Haszno Score: **71**/100
 
 - [Koordinátor/koordinátorka údržby](https://haszno.com/hu/allasok/kulso/595045) – Rimavská Sobota · **71**
 - [Špecialista/špecialistka internej logistiky](https://haszno.com/hu/allasok/kulso/588105) – Rimavská Sobota · **71**
+
+## REHAU Industries s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **81** · 🆕
 
 ## REMA SLOVAKIA s. r. o. (1)
 

@@ -12,9 +12,9 @@ Haszno Score: **81**/100
 
 ## B+N Referencia Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83**
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
 
 ## Cib Bank Zrt. (1)
 

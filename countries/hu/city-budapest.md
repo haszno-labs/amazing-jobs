@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,224 open jobs · 573 companies · Haszno Score 80/100 · 🆕 55 new in 24 h
+1,227 open jobs · 575 companies · Haszno Score 80/100 · 🆕 55 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,7 +121,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – Budapest · **85** · 🆕
+- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – Budapest · **85**
 
 ## Adecco Kft. (4)
 
@@ -284,6 +284,12 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Üzemeltetési koordinátor ( I.kerület, TERC és Excel ismerettel)](https://haszno.com/hu/allasok/kulso/507639) – Budapest · **78**
+
+## B+N Referencia Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
 
 ## Babolna Bio Zrt. (1)
 
@@ -605,9 +611,9 @@ Haszno Score: **75**/100
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **65**
+- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **63**
 
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
 
@@ -1683,6 +1689,12 @@ Haszno Score: **86**/100
 - [Senior Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/563816) – Hungary, Budapest · remote · **89**
 - [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **82**
 
+## HELIT Kereskedelmi Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Kategória Menedzser](https://haszno.com/hu/allasok/kulso/623669) – Budapest · **81** · 🆕
+
 ## Helita Idegenforgalmi és Szallodafenntarto Korlátolt Felelősségű (1)
 
 Haszno Score: **78**/100
@@ -2479,10 +2491,11 @@ Haszno Score: **78**/100
 - [Folyamatmérnök - Budapest](https://haszno.com/hu/allasok/kulso/307948) – Budapest · **75**
 - [Élelmiszermérnök - Budapest](https://haszno.com/hu/allasok/kulso/218849) – Budapest · **75**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
 
 Haszno Score: **92**/100
 
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92** · 🆕
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/548155) – Budapest · **90**
@@ -3745,7 +3758,7 @@ Haszno Score: **93**/100
 
 Haszno Score: **69**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69** · 🆕
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69**
 
 ## The St Regis Budapest Hotel (2)
 

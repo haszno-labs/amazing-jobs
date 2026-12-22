@@ -1,11 +1,13 @@
 # United States – Egyesült Államok
 
-2,643 open jobs · 1,245 companies · Haszno Score 74/100 · 🆕 480 new in 24 h
+2,645 open jobs · 1,246 companies · Haszno Score 74/100 · 🆕 481 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (480)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (481)
 
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – MaintainX – Austin, TX · **80** · 🆕
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/623724) – Evlo AI – Boston, MA · **78** · 🆕
 - [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – Walmart - Internal – United States · **77** · 🆕
 - [Named Regional Account Manager](https://haszno.com/hu/allasok/kulso/622340) – Fortinet – United States · **77** · 🆕
 - [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/622342) – iFIT – United States · **77** · 🆕
@@ -44,9 +46,7 @@
 - [Specialist Seller, Smart Trailers (Enterprise Core)](https://haszno.com/hu/allasok/kulso/622443) – Samsara – United States · **77** · 🆕
 - [QA Automation Engineer - Quantitative Sports](https://haszno.com/hu/allasok/kulso/622444) – Hard Rock Digital – United States · **73** · 🆕
 - [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – Wealth Enhancement – United States · **70** · 🆕
-- [Enterprise Account Manager - Remote US - San Francisco Bay/New York Area](https://haszno.com/hu/allasok/kulso/622451) – Open – United States · **77** · 🆕
-- [QA Lead \| Client Coordination and Offshore Team Management](https://haszno.com/hu/allasok/kulso/622453) – 10Pearls – United States · **70** · 🆕
-- … 440 more, marked 🆕 in the company list (all parts)
+- … 441 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2908,6 +2908,12 @@ Haszno Score: **73**/100
 
 - [Senior Accounts Payable Coordinator](https://haszno.com/hu/allasok/kulso/609608) – United States · **73** · 🆕
 
+## Evlo AI (1)
+
+Haszno Score: **78**/100
+
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/623724) – Boston, MA · **78** · 🆕
+
 ## Evolent (1)
 
 Haszno Score: **68**/100
@@ -4770,13 +4776,14 @@ Haszno Score: **75**/100
 - [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **75**
 - [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **75**
 
-## MaintainX (5)
+## MaintainX (6)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – Austin, TX · **80** · 🆕
 - [Inside Sales Representative - Enterprise](https://haszno.com/hu/allasok/kulso/602394) – United States · remote · **82** · 🆕
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/602393) – United States · remote · **82** · 🆕
-- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **80** · 🆕
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **80**
 - [Sr. Director, MaintainX AI](https://haszno.com/hu/allasok/kulso/455856) – United States · remote · **73**
 - [Manager, Integration Delivery - Professional Services](https://haszno.com/hu/allasok/kulso/422909) – United States · remote · **75**
 

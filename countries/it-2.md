@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,100 open jobs · 1,050 companies · Haszno Score 67/100 · 🆕 2,041 new in 24 h
+4,104 open jobs · 1,052 companies · Haszno Score 67/100 · 🆕 2,045 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -876,6 +876,12 @@ Haszno Score: **67**/100
 
 - [addetta mensa Roma](https://haszno.com/hu/allasok/kulso/613333) – provincia di Roma · **67** · 🆕
 
+## Randstad Filiale di Roma Secretary (1)
+
+Haszno Score: **69**/100
+
+- [Stage Segreteria Generale \| Roma Centro](https://haszno.com/hu/allasok/kulso/623080) – provincia di Roma · **69** · 🆕
+
 ## Randstad Filiale di Roma Tiburtina 3 (2)
 
 Haszno Score: **72**/100
@@ -1282,6 +1288,12 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Impiegato/a Amministrativo Contabile](https://haszno.com/hu/allasok/kulso/554670) – provincia di Vicenza · **69**
+
+## Randstad Talent Selection Lecco (1)
+
+Haszno Score: **69**/100
+
+- [Night Auditor / Portiere di Notte](https://haszno.com/hu/allasok/kulso/623082) – provincia di Lecco · **69** · 🆕
 
 ## Randstad Talent Selection Lucca (3)
 

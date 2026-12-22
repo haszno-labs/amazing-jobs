@@ -23,10 +23,10 @@ Haszno Score: **67**/100
 
 ## AbbVie (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **72**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **72**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **67**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **67**
 
 ## Accenture, s.r.o. (8)
 
@@ -79,10 +79,10 @@ Haszno Score: **80**/100
 
 ## Aleph (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **62**
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **78**
+- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **57**
+- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **73**
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -92,9 +92,9 @@ Haszno Score: **74**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **63**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **58**
 
 ## All Right (1)
 
@@ -347,10 +347,10 @@ Haszno Score: **66**/100
 
 ## Deloitte (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **67**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **72**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **67**
 
 ## Demeters s.r.o. (1)
 
@@ -528,10 +528,10 @@ Haszno Score: **67**/100
 
 ## Foxelli Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **80**
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **80**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **75**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **75**
 
 ## Fpt Slovakia s.r.o. (1)
 
@@ -710,9 +710,9 @@ Haszno Score: **58**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **65**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **63**
 - [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **65**
 
 ## Kinstellar (2)
@@ -755,9 +755,9 @@ Haszno Score: **65**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **69**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
 
 ## KRONOSPAN, s.r.o. (1)
 
@@ -785,10 +785,10 @@ Haszno Score: **61**/100
 
 ## Lenovo (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **64**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
 
 ## LES-WOOD s.r.o. (1)
 
@@ -1234,9 +1234,9 @@ Haszno Score: **65**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **65**
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **63**
 
 ## Seasons s.r.o. (1)
 
@@ -1299,10 +1299,10 @@ Haszno Score: **59**/100
 
 ## SLOVNAFT, a.s. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **68**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **59**
 
 ## SOAR sk, a.s. (1)
 
@@ -1318,9 +1318,9 @@ Haszno Score: **63**/100
 
 ## Solenis (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **55**
 
 ## SOR SLOVAKIA, s.r.o. (1)
 

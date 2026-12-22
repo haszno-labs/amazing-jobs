@@ -1,6 +1,6 @@
 # India
 
-143 open jobs · 109 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+144 open jobs · 109 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -209,10 +209,11 @@ Haszno Score: **70**/100
 
 - [Media Analyst](https://haszno.com/hu/allasok/kulso/533996) – India · **70**
 
-## Ecolab (3)
+## Ecolab (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **74**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **74**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555818) – Bengaluru East, Karnataka, India · **74**
@@ -428,10 +429,10 @@ Haszno Score: **70**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **76**
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **76**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **78**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **78**
 
 ## Motive (2)
 

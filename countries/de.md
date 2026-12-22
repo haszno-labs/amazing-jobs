@@ -1,11 +1,22 @@
 # Germany – Németország
 
-1,493 open jobs · 582 companies · Haszno Score 76/100 · 🆕 245 new in 24 h
+1,504 open jobs · 582 companies · Haszno Score 76/100 · 🆕 256 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (245)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (256)
 
+- [Werkstudent Risikomanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/623136) – STACKIT – Germania · **74** · 🆕
+- [Sicherheitsmitarbeiter Notruf- und Serviceleitstelle (m/w/d)](https://haszno.com/hu/allasok/kulso/623137) – STACKIT – Germania · **74** · 🆕
+- [Senior Professional M&amp;A / Market Intelligence (m/w/d)](https://haszno.com/hu/allasok/kulso/623139) – STACKIT – Germania · **74** · 🆕
+- [Senior Cyber Security Auditor International (m/w/d)](https://haszno.com/hu/allasok/kulso/623145) – STACKIT – Germania · **74** · 🆕
+- [Sachbearbeiter Beschaffung International - Dienstleistungen…](https://haszno.com/hu/allasok/kulso/623147) – STACKIT – Germania · **74** · 🆕
+- [Praktikant Social Media (m/w/d)](https://haszno.com/hu/allasok/kulso/623148) – STACKIT – Germania · **76** · 🆕
+- [Praktikant Engineering - Agentic AI &amp; Robotics (m/w/d)](https://haszno.com/hu/allasok/kulso/623149) – STACKIT – Germania · **74** · 🆕
+- [Consultant Tax Technology (m/w/d)](https://haszno.com/hu/allasok/kulso/623150) – STACKIT – Germania · **74** · 🆕
+- [Einkäufer Beschaffung international - Kältetechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/623151) – STACKIT – Germania · **74** · 🆕
+- [Business Analyst Treasury Management Systems (m/w/d)](https://haszno.com/hu/allasok/kulso/623152) – STACKIT – Germania · **74** · 🆕
+- [(Senior) Platform Engineer - AI Platform (m/w/d)](https://haszno.com/hu/allasok/kulso/623153) – STACKIT – Germania · **74** · 🆕
 - [Senior Customer Delivery Manager (w/m/d/x) Software for Insurances](https://haszno.com/hu/allasok/kulso/622150) – EMIL Group GmbH – Berlin · **79** · 🆕
 - [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/622149) – JayKay GmbH – Berlin, Remote · **81** · 🆕
 - [Security Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/622152) – EWERK GROUP – Leipzig · **76** · 🆕
@@ -35,18 +46,7 @@
 - [HANNOVER - Fahrzeugaufbereiter (m/w/d)](https://haszno.com/hu/allasok/kulso/622181) – Roadsurfer – Hannover · **78** · 🆕
 - [HANNOVER - Car Cleaner Tourism Industry (m/f/d)](https://haszno.com/hu/allasok/kulso/622180) – Roadsurfer – Hannover · **78** · 🆕
 - [Senior iOS Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/622179) – adjoe – Hamburg · **76** · 🆕
-- [Technical Product Owner (f/m/d)](https://haszno.com/hu/allasok/kulso/622178) – adjoe – Hamburg · **76** · 🆕
-- [Senior People Business Partner - EMEA](https://haszno.com/hu/allasok/kulso/622185) – Applied – Munich · **78** · 🆕
-- [Analytics Engineer - Product (m/f/d)](https://haszno.com/hu/allasok/kulso/622184) – Voize – Berlin · **78** · 🆕
-- [Werkstudent Controlling (m/w/d)](https://haszno.com/hu/allasok/kulso/622187) – ADVITOS GmbH – Munich · **80** · 🆕
-- [Junior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622191) – Lionflence – Berlin · **76** · 🆕
-- [Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622190) – Lionflence – Berlin · **76** · 🆕
-- [Senior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622189) – Lionflence – Berlin · **76** · 🆕
-- [Werkstudent Customer Success (m/w/d)](https://haszno.com/hu/allasok/kulso/622188) – Machineseeker Group GmbH – Essen · **84** · 🆕
-- [Head of Product and Menu (m/w/d)](https://haszno.com/hu/allasok/kulso/622196) – Domino's Pizza Deutschland – Hamburg · **69** · 🆕
-- [Customer Service Agent - petolo (all genders)](https://haszno.com/hu/allasok/kulso/622195) – getolo GmbH – Berlin · **84** · 🆕
-- [Lösungsarchitekt (m/w/d)](https://haszno.com/hu/allasok/kulso/622494) – qinX – Germany · **73** · 🆕
-- … 205 more, marked 🆕 in the company list (all parts)
+- … 216 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (4)
 
@@ -3697,10 +3697,21 @@ Haszno Score: **84**/100
 
 - [Founders Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/582634) – Berlin · **84**
 
-## STACKIT (37)
+## STACKIT (48)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [(Senior) Platform Engineer - AI Platform (m/w/d)](https://haszno.com/hu/allasok/kulso/623153) – Germania · **74** · 🆕
+- [Business Analyst Treasury Management Systems (m/w/d)](https://haszno.com/hu/allasok/kulso/623152) – Germania · **74** · 🆕
+- [Einkäufer Beschaffung international - Kältetechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/623151) – Germania · **74** · 🆕
+- [Consultant Tax Technology (m/w/d)](https://haszno.com/hu/allasok/kulso/623150) – Germania · **74** · 🆕
+- [Praktikant Engineering - Agentic AI &amp; Robotics (m/w/d)](https://haszno.com/hu/allasok/kulso/623149) – Germania · **74** · 🆕
+- [Praktikant Social Media (m/w/d)](https://haszno.com/hu/allasok/kulso/623148) – Germania · **76** · 🆕
+- [Sachbearbeiter Beschaffung International - Dienstleistungen…](https://haszno.com/hu/allasok/kulso/623147) – Germania · **74** · 🆕
+- [Senior Cyber Security Auditor International (m/w/d)](https://haszno.com/hu/allasok/kulso/623145) – Germania · **74** · 🆕
+- [Senior Professional M&amp;A / Market Intelligence (m/w/d)](https://haszno.com/hu/allasok/kulso/623139) – Germania · **74** · 🆕
+- [Sicherheitsmitarbeiter Notruf- und Serviceleitstelle (m/w/d)](https://haszno.com/hu/allasok/kulso/623137) – Germania · **74** · 🆕
+- [Werkstudent Risikomanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/623136) – Germania · **74** · 🆕
 - [IT Security Auditor &amp; Penetration Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/622091) – Germania · **69**
 - [Manager Internal Audit / Revision International (m/w/d)](https://haszno.com/hu/allasok/kulso/622009) – Germania · **69**
 - [Junior Einkäufer Beschaffung International - Logistik- &amp;…](https://haszno.com/hu/allasok/kulso/621984) – Germania · **69**

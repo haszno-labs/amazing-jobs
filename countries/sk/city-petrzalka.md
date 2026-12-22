@@ -1,11 +1,12 @@
 # Petržalka · Slovakia – Szlovákia
 
-121 open jobs · 78 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+122 open jobs · 79 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – REHAU Industries s.r.o. – Kopčianska 82a, Petržalka · **81** · 🆕
 - [Údržbár/ka v modernej prevádzke](https://haszno.com/hu/allasok/kulso/608884) – SALESIANER MIETTEX s. r. o. – Panónska cesta 3943, Petržalka · **76** · 🆕
 - [Špecialista/Špecialistka pre dovoz a licencie (Import &amp; Licenses Špecialista/ka)](https://haszno.com/hu/allasok/kulso/608869) – EU Poultry s.r.o. – Digital Park II, Einsteinova, Petržalka · **80** · 🆕
 
@@ -371,6 +372,12 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Prevádzkový manažér / Prevádzková manažérka - Súkromná klinika](https://haszno.com/hu/allasok/kulso/585056) – Urpínska 1, Petržalka · **72**
+
+## REHAU Industries s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **81** · 🆕
 
 ## SALESIANER MIETTEX s. r. o. (4)
 

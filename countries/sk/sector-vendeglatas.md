@@ -1,11 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-118 open jobs · 79 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+119 open jobs · 80 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – ALIEN RESORT s. r. o. – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
 - [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/619802) – Grand Hotel Kempinski High Tatras – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **74** · 🆕
 - [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Mikulášska chata s.r.o. – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
 - [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – MUDYS, s. r. o. – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
@@ -21,6 +22,12 @@ Haszno Score: **82**/100
 Haszno Score: **69**/100
 
 - [Barman , barista, čašník, čašníčka](https://haszno.com/hu/allasok/kulso/575026) – Volgogradská, Prešov · **69**
+
+## ALIEN RESORT s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
 
 ## Alto Real Estate j.s.a. (1)
 
