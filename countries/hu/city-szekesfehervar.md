@@ -1,11 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-65 open jobs · 44 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+65 open jobs · 45 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Medicare Zrt. – Székesfehérvár · **85** · 🆕
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Pannonjob Kft. – Székesfehérvár · **85** · 🆕
@@ -98,6 +99,12 @@ Haszno Score: **81**/100
 - [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **81**
 - [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **81**
 
+## Howmet Aerospace (1)
+
+Haszno Score: **71**/100
+
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71** · 🆕
+
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
 Haszno Score: **73**/100
@@ -112,12 +119,11 @@ Haszno Score: **76**/100
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
 - [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **73**
 
-## Hydro Extrusion Hungary Kft. (2)
+## Hydro Extrusion Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **83**/100
 
 - [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **83**
-- [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/307816) – Székesfehérvár · **68**
 
 ## K H Bank Zrt. (1)
 

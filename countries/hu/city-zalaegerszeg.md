@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 17 companies · Haszno Score 76/100
+27 open jobs · 17 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -96,15 +96,13 @@ Haszno Score: **73**/100
 
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **73**
 
-## Trenkwalder (5)
+## Trenkwalder (3)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/524150) – Zalaegerszeg · **77**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **77**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **77**
-- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/409371) – Zalaegerszeg · **65**
-- [Lakatos](https://haszno.com/hu/allasok/kulso/409314) – Zalaegerszeg · **65**
 
 ## Zala Pamaty Kft. (1)
 

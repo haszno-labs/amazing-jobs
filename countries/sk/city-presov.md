@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-171 open jobs · 100 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+172 open jobs · 100 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/619798) – Manuvia, a. s. – Prešov · **74** · 🆕
 - [Manažér verejného obstarávania](https://haszno.com/hu/allasok/kulso/615966) – MEDIINVEST Consulting, s.r.o. – Bezručova 10, Prešov · **77** · 🆕
 - [Lekár špecialista – Internista – Poliklinika ProCare Prešov (m/ž)](https://haszno.com/hu/allasok/kulso/608899) – Penta Hospitals SK, a. s. – Prešov · **74** · 🆕
 - [Lekár špecialista – ortopéd – Poliklinika ProCare Prešov (m/ž)](https://haszno.com/hu/allasok/kulso/608885) – Penta Hospitals SK, a. s. – Prešov · **76** · 🆕
@@ -362,10 +363,11 @@ Haszno Score: **80**/100
 - [Špecialista/ka zákazníckeho servisu s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/578301) – Prešov · **82**
 - [Operátor/ operátorka v pekárenskej výrobe](https://haszno.com/hu/allasok/kulso/576865) – Prešov · **78**
 
-## Manuvia, a. s. (12)
+## Manuvia, a. s. (13)
 
 Haszno Score: **71**/100
 
+- [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/619798) – Prešov · **74** · 🆕
 - [Haniska pri Prešove - Operátor/ka (m/ž) CNC strojov! Vhodné aj pre absolventov technických škôl. Priemerná mzda 1650 € (3230\*4.004)](https://haszno.com/hu/allasok/kulso/585444) – Prešov · **69**
 - [Práca pri Prešove - Župčany- operátor/ka výroby elektrických zariadení (349\*5.002) stredná škola podmienkou!!!vlastná doprava !!!](https://haszno.com/hu/allasok/kulso/574680) – Prešov · **62**
 - [CNC operátor (m/ž)](https://haszno.com/hu/allasok/kulso/545774) – Prešov · **71**

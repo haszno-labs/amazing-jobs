@@ -1,11 +1,12 @@
 # France – Franciaország
 
-450 open jobs · 59 companies · Haszno Score 75/100 · 🆕 65 new in 24 h
+542 open jobs · 59 companies · Haszno Score 75/100 · 🆕 66 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (66)
 
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – Grafana Labs – France · remote · **80** · 🆕
 - [Stage - Chargé(e) de communication externe F/H](https://haszno.com/hu/allasok/kulso/608771) – Orange S.A. France – Franta · **74** · 🆕
 - [CDI -Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/608784) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de Communication RSE F/H](https://haszno.com/hu/allasok/kulso/608787) – Orange S.A. France – Franta · **74** · 🆕
@@ -45,8 +46,7 @@
 - [Stage - Assistant.e Collection Merchandising PAP Femme…](https://haszno.com/hu/allasok/kulso/611275) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant.e Collection Merchandising Maroquinerie…](https://haszno.com/hu/allasok/kulso/611276) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [Responsable Développement Produits HQ (F/H) – Pôle Exotique](https://haszno.com/hu/allasok/kulso/611277) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [Stage Juriste Droit Social F/H](https://haszno.com/hu/allasok/kulso/611278) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 25 more, marked 🆕 in the company list (all parts)
+- … 26 more, marked 🆕 in the company list (all parts)
 
 ## Accenture France (1)
 
@@ -248,10 +248,11 @@ Haszno Score: **79**/100
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **81**
 - [Senior Professional Services Project Manager, Paris](https://haszno.com/hu/allasok/kulso/405801) – France · remote · **76**
 
-## Grafana Labs (2)
+## Grafana Labs (3)
 
 Haszno Score: **78**/100
 
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80** · 🆕
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77** · 🆕
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **78**
 
@@ -305,10 +306,44 @@ Haszno Score: **74**/100
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
 - [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
 
-## LVMH Moët Hennessy Louis Vuitton SE (141)
+## LVMH Moët Hennessy Louis Vuitton SE (175)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Stage - Management de la Qualité Fournisseurs – Division…](https://haszno.com/hu/allasok/kulso/622105) – Franta · **77**
+- [Stage - Assistant·e Chef·fe de projet Omnichannel…](https://haszno.com/hu/allasok/kulso/622104) – Franta · **79**
+- [Stage - Assistant·e Chef·fe de projet Omni-Retail &amp; CRM -…](https://haszno.com/hu/allasok/kulso/622103) – Franta · **79**
+- [Stage-Coordinateur.trice des Opérations Evénementielles…](https://haszno.com/hu/allasok/kulso/622102) – Franta · **79**
+- [Comptable Général F/H - Samaritaine](https://haszno.com/hu/allasok/kulso/622101) – Franta · **79**
+- [Stage - Assistant(e) Merchandising Analyst (F/H/X)](https://haszno.com/hu/allasok/kulso/622098) – Franta · **77**
+- [Global retail Talent Development Manager (F/H)](https://haszno.com/hu/allasok/kulso/621463) – Franta · **79**
+- [Conseiller(e) de vente (F/H) - Clermont Ferrand Nacarat -…](https://haszno.com/hu/allasok/kulso/621412) – Franta · **77**
+- [CDI - DIRECTEUR/DIRECTRICE SECURITE &amp; SURETE - FRANCE, UK,…](https://haszno.com/hu/allasok/kulso/621411) – Franta · **77**
+- [Stage - Assistant(e) Communication Vins et Développement…](https://haszno.com/hu/allasok/kulso/621410) – Franta · **77**
+- [CDI - Senior CRM Manager (F/M/X)](https://haszno.com/hu/allasok/kulso/621409) – Franta · **77**
+- [Stage Suivi de projet - Déploiement d'outil (H/F)](https://haszno.com/hu/allasok/kulso/621408) – Franta · **79**
+- [IT Business Operations Manager / Core Apps (Esker, Concur,…](https://haszno.com/hu/allasok/kulso/621407) – Franta · **81**
+- [Internship - Talent &amp; HR Data Strategy (F/M)](https://haszno.com/hu/allasok/kulso/621406) – Franta · **77**
+- [Responsable d'Atelier Conditionnement parfum f/h](https://haszno.com/hu/allasok/kulso/621405) – Franta · **77**
+- [Responsable Service Clients On Trade (F/H/X)](https://haszno.com/hu/allasok/kulso/621404) – Franta · **77**
+- [E-MERCHANDISING MANAGER (F/H)](https://haszno.com/hu/allasok/kulso/621403) – Franta · **79**
+- [Chef(fe) de Projet Digital SI (F/H)](https://haszno.com/hu/allasok/kulso/621402) – Franta · **77**
+- [Stage Assistant Développement Commercial Asie-Pacifique H/F](https://haszno.com/hu/allasok/kulso/621401) – Franta · **79**
+- [Technicien de maintenance (H/F)](https://haszno.com/hu/allasok/kulso/621400) – Franta · **79**
+- [CDD - Coordinateur de Post-Production (F/H)](https://haszno.com/hu/allasok/kulso/621399) – Franta · **77**
+- [Stage - Assistant Support IT](https://haszno.com/hu/allasok/kulso/621398) – Franta · **79**
+- [Sous Chef - Restaurant Italien Langosteria (H/F)](https://haszno.com/hu/allasok/kulso/621397) – Franta · **77**
+- [Commis de cuisine - Restaurant italien Langosteria (H/F)](https://haszno.com/hu/allasok/kulso/621396) – Franta · **79**
+- [LG Finished Products Style Coordinator - Temporary Contract](https://haszno.com/hu/allasok/kulso/621395) – Franta · **79**
+- [Visual Merchandising Specialist](https://haszno.com/hu/allasok/kulso/621394) – Franta · **79**
+- [LG Finished Products Style Coordinator](https://haszno.com/hu/allasok/kulso/621393) – Franta · **79**
+- [STAGE ASSISTANT(E) Administration des Ventes](https://haszno.com/hu/allasok/kulso/621392) – Franta · **77**
+- [SENIOR MEN'S LEATHER GOODS DESIGNER (F/M/X)](https://haszno.com/hu/allasok/kulso/621391) – Franta · **79**
+- [Rédacteur multimédia Print/Web Investir stagiaire H/F](https://haszno.com/hu/allasok/kulso/621390) – Franta · **79**
+- [STAGE - Assistant PMO S1 Program (F/H/X)](https://haszno.com/hu/allasok/kulso/621389) – Franta · **77**
+- [STAGE - Assistant(e) Junior Project Manager IT (H/F/X)](https://haszno.com/hu/allasok/kulso/621388) – Franta · **77**
+- [CDI - Chef de projet SAP Finance (M/F/X)](https://haszno.com/hu/allasok/kulso/621337) – Franta · **77**
+- [Assistant Studio Design Show Femme F/H - STAGE AVRIL](https://haszno.com/hu/allasok/kulso/621336) – Franta · **79**
 - [Stagiaire Community Management/Édition web - Historia](https://haszno.com/hu/allasok/kulso/618932) – Franta · **77**
 - [CDD - Contrôleur de Gestion Marketing](https://haszno.com/hu/allasok/kulso/618108) – Franta · **77**
 - [Responsable de Service QHSE F/H](https://haszno.com/hu/allasok/kulso/618107) – Franta · **79**
@@ -388,13 +423,13 @@ Haszno Score: **82**/100
 - [CDI - HR Controller - F/H](https://haszno.com/hu/allasok/kulso/555384) – Franta · **80**
 - [Conseiller(e) de vente (F/H) - Paris Passy - CDI 35H](https://haszno.com/hu/allasok/kulso/555383) – Franta · **80**
 - [Conseiller(e) de vente (F/H) - Narbonne - CDD 35h](https://haszno.com/hu/allasok/kulso/555382) – Franta · **80**
-- [Assistant Ingénieur logistique Core Model F/H - Stage](https://haszno.com/hu/allasok/kulso/554888) – Franta · **82**
-- [CDD - Chef de projet design Merchandising Fragrances…](https://haszno.com/hu/allasok/kulso/554887) – Franta · **82**
-- [Internship- HR Employee Listening &amp; Transformation -Janvier…](https://haszno.com/hu/allasok/kulso/554762) – Franta · **84**
-- [Stage - Supply Chain POSM (H/F)](https://haszno.com/hu/allasok/kulso/554761) – Franta · **82**
-- [Responsable de Boutique](https://haszno.com/hu/allasok/kulso/554760) – Franta · **84**
-- [Ouvrier Vigneron Saisonnier F/H](https://haszno.com/hu/allasok/kulso/553959) – Franta · **84**
-- [Stage - Automatisation montée de version OS - 1er semestre…](https://haszno.com/hu/allasok/kulso/553958) – Franta · **84**
+- [Assistant Ingénieur logistique Core Model F/H - Stage](https://haszno.com/hu/allasok/kulso/554888) – Franta · **80**
+- [CDD - Chef de projet design Merchandising Fragrances…](https://haszno.com/hu/allasok/kulso/554887) – Franta · **80**
+- [Internship- HR Employee Listening &amp; Transformation -Janvier…](https://haszno.com/hu/allasok/kulso/554762) – Franta · **82**
+- [Stage - Supply Chain POSM (H/F)](https://haszno.com/hu/allasok/kulso/554761) – Franta · **80**
+- [Responsable de Boutique](https://haszno.com/hu/allasok/kulso/554760) – Franta · **82**
+- [Ouvrier Vigneron Saisonnier F/H](https://haszno.com/hu/allasok/kulso/553959) – Franta · **82**
+- [Stage - Automatisation montée de version OS - 1er semestre…](https://haszno.com/hu/allasok/kulso/553958) – Franta · **82**
 - [Responsable Pédagogique Innovations 3 Axes (F/H/X)](https://haszno.com/hu/allasok/kulso/552766) – Franta · **84**
 - [CDI - Conseiller.e Relation Clientèle (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/552765) – Franta · **82**
 - [Sous Chef Pâtissier F/H](https://haszno.com/hu/allasok/kulso/552606) – Franta · **82**
@@ -503,10 +538,58 @@ Haszno Score: **77**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77**
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77**
 
-## Orange S.A. France (110)
+## Orange S.A. France (158)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Architecte technique Enablers SIM et Services Mobiles F/H](https://haszno.com/hu/allasok/kulso/622128) – Franta · **71**
+- [OW - Stage Product Owner &amp; QA Order Management F/H](https://haszno.com/hu/allasok/kulso/622119) – Franta · **71**
+- [Responsable de la Sécurité des Systèmes d'Information…](https://haszno.com/hu/allasok/kulso/622092) – Franta · **69**
+- [Manager &amp; Conseil en Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/622087) – Franta · **69**
+- [Security Manager F/H](https://haszno.com/hu/allasok/kulso/622062) – Franta · **69**
+- [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/622061) – Franta · **69**
+- [Expert réseau d'accès mobile F/H](https://haszno.com/hu/allasok/kulso/622059) – Franta · **69**
+- [Consultant.e Chef de projet réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/622057) – Franta · **69**
+- [Architect PHP/Symfony F/H](https://haszno.com/hu/allasok/kulso/622053) – Franta · **69**
+- [Consultant confirmé F/H](https://haszno.com/hu/allasok/kulso/622051) – Franta · **69**
+- [Tech lead PHP/ Angular F/H](https://haszno.com/hu/allasok/kulso/622050) – Franta · **69**
+- [Technicien d'Intervention Réseau Boucle Locale - Secteur…](https://haszno.com/hu/allasok/kulso/622048) – Franta · **69**
+- [Senior Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/622047) – Franta · **69**
+- [Ingénieur commercial Connectivité/Workplace F/H](https://haszno.com/hu/allasok/kulso/622041) – Franta · **69**
+- [Technicien d'intervention Boucle Locale - Aureilhan F/H](https://haszno.com/hu/allasok/kulso/622040) – Franta · **69**
+- [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/620184) – Franta · **69**
+- [Consultant confirmé Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/620133) – Franta · **69**
+- [Security Manager F/H](https://haszno.com/hu/allasok/kulso/620131) – Franta · **69**
+- [CDD - Ingénieur DevOps Kubernetes junior F/H](https://haszno.com/hu/allasok/kulso/620128) – Franta · **69**
+- [Consultant Senior - TransformationRH &amp; SIRH](https://haszno.com/hu/allasok/kulso/620126) – Franta · **69**
+- [Stage - Consultant CX Advisory - Experience Client](https://haszno.com/hu/allasok/kulso/620125) – Franta · **69**
+- [Senior Manager Smart Building H/F](https://haszno.com/hu/allasok/kulso/620123) – Franta · **69**
+- [Stage - Consultant Fabrique Digitale](https://haszno.com/hu/allasok/kulso/620122) – Franta · **69**
+- [Engagement Manager Cloud F/H](https://haszno.com/hu/allasok/kulso/620120) – Franta · **69**
+- [Tech Lead CRM Dynamics F/H](https://haszno.com/hu/allasok/kulso/620119) – Franta · **69**
+- [Consultant senior en gestion de crise cyber et résilience…](https://haszno.com/hu/allasok/kulso/620118) – Franta · **69**
+- [Directeur(trice) du Portfolio Digital, Data et IA (DDIA) H/F](https://haszno.com/hu/allasok/kulso/620117) – Franta · **69**
+- [Ingénieur Support Vidéo / Audiovisuel (F/H)](https://haszno.com/hu/allasok/kulso/620116) – Franta · **69**
+- [Business Analyst F/H](https://haszno.com/hu/allasok/kulso/620115) – Franta · **69**
+- [Consultant Snowflake/ETL F/H](https://haszno.com/hu/allasok/kulso/620114) – Franta · **69**
+- [Data Engineer Databricks F/H](https://haszno.com/hu/allasok/kulso/620113) – Franta · **69**
+- [Spécialiste Avant-Vente Offres Internationales -…](https://haszno.com/hu/allasok/kulso/620111) – Franta · **71**
+- [Stage - Développeur - Wallets Aliro sur iOS ou Android H/F](https://haszno.com/hu/allasok/kulso/620110) – Franta · **69**
+- [Administrateur système - Linux F/H](https://haszno.com/hu/allasok/kulso/620109) – Franta · **69**
+- [Ingénieur Avant Vente Confirmé](https://haszno.com/hu/allasok/kulso/620058) – Franta · **69**
+- [Engagement Manager Cloud Sénior F/H](https://haszno.com/hu/allasok/kulso/620057) – Franta · **69**
+- [Stage - Ingénieur d'Affaires Junior](https://haszno.com/hu/allasok/kulso/620056) – Franta · **69**
+- [Ingénieur DevOps / Cloud F/H](https://haszno.com/hu/allasok/kulso/620055) – Franta · **73**
+- [Ingénieur développeur Back PHP devOps](https://haszno.com/hu/allasok/kulso/620054) – Franta · **69**
+- [Consultant Principal – Secteur public local H/F](https://haszno.com/hu/allasok/kulso/620053) – Franta · **69**
+- [Security Product Manager H/F](https://haszno.com/hu/allasok/kulso/620051) – Franta · **69**
+- [Directeur(trice) de la Direction Digital, Data et IA (DDIA)…](https://haszno.com/hu/allasok/kulso/620049) – Franta · **69**
+- [Data Engineer Senior F/H](https://haszno.com/hu/allasok/kulso/620047) – Franta · **69**
+- [Business Manager Digital, Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/620045) – Franta · **69**
+- [Expert Conseil IA - Stratégie et Transformation F/H](https://haszno.com/hu/allasok/kulso/620044) – Franta · **69**
+- [STAGE Ingénieur Identity Governance &amp; Administration (H/F)](https://haszno.com/hu/allasok/kulso/620043) – Franta · **69**
+- [Ingénieur Avant-vente Audiovisuel F/H](https://haszno.com/hu/allasok/kulso/620042) – Franta · **71**
+- [Concepteur Intégrateur Technique F/H](https://haszno.com/hu/allasok/kulso/620041) – Franta · **69**
 - [Data Scientist Senior F/H](https://haszno.com/hu/allasok/kulso/619015) – Franta · **69**
 - [Chef de projet implémentation Intéropérabilité Santé H/F](https://haszno.com/hu/allasok/kulso/619014) – Franta · **69**
 - [Business Analyst Salesforce F/H](https://haszno.com/hu/allasok/kulso/619013) – Franta · **69**
@@ -597,7 +680,7 @@ Haszno Score: **72**/100
 - [Stage Assistant chef de projet portefolio H/F](https://haszno.com/hu/allasok/kulso/555650) – Franta · **72**
 - [Stage - Sciences humaines et sociales pour l'innovation…](https://haszno.com/hu/allasok/kulso/555648) – Franta · **72**
 - [Stage Assistant.e Conduite du Changement et Communications…](https://haszno.com/hu/allasok/kulso/555057) – Franta · **72**
-- [Senior Data &amp; IA Engineer F/H](https://haszno.com/hu/allasok/kulso/553956) – Franta · **74**
+- [Senior Data &amp; IA Engineer F/H](https://haszno.com/hu/allasok/kulso/553956) – Franta · **72**
 - [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/552610) – Franta · **74**
 - [Technicien d'Intervention boucle locale F/H](https://haszno.com/hu/allasok/kulso/548700) – Franta · **74**
 - [Project Manager Officer GEO (LLM/IAO) – Orange et Sosh F/H](https://haszno.com/hu/allasok/kulso/548699) – Franta · **74**
@@ -631,17 +714,24 @@ Haszno Score: **70**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70**
 
-## Pigment (2)
+## Pigment (1)
 
 Haszno Score: **76**/100
 
 - [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/405796) – France · remote · **76**
-- [Senior GenAI Engineer - AI Backbone Community](https://haszno.com/hu/allasok/kulso/346202) – France · remote · **76**
 
-## RMT Labs (53)
+## RMT Labs (61)
 
 Haszno Score: **69**/100
 
+- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/622097) – Franta · **71**
+- [Coordinateur recrutement Junior (H/F)](https://haszno.com/hu/allasok/kulso/621551) – Franta · remote · **67**
+- [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621550) – Franta · remote · **67**
+- [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621549) – Franta · remote · **67**
+- [Coordinateur recrutement Senior (H/F)](https://haszno.com/hu/allasok/kulso/621539) – Franta · remote · **67**
+- [Coordinateur recrutement Senior (H/F)](https://haszno.com/hu/allasok/kulso/621538) – Franta · **69**
+- [Recruteur IT Senior (H/F)](https://haszno.com/hu/allasok/kulso/621487) – Franta · remote · **67**
+- [Talent Sourcer Senior (H/F)](https://haszno.com/hu/allasok/kulso/621486) – Franta · remote · **67**
 - [Ingénieur MLOps confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618847) – Franta · remote · **67**
 - [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618846) – Franta · remote · **67**
 - [Responsable IA (H/F)](https://haszno.com/hu/allasok/kulso/618795) – Franta · remote · **67**
@@ -721,10 +811,12 @@ Haszno Score: **70**/100
 
 - [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **70**
 
-## Skillbourg (9)
+## Skillbourg (11)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/621480) – Franta · remote · **73**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/621479) – Franta · remote · **73**
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **72**
 - [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **74**
 - [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **72**

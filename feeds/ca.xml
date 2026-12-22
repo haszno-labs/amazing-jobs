@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T16:07:46.265Z</updated>
+  <updated>2026-12-22T19:11:37.766Z</updated>
+  <entry>
+    <title>Développeuse ou développeur IA agentique – ODESIA INTELLIGENCE</title>
+    <id>https://haszno.com/hu/allasok/kulso/622116</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622116"/>
+    <published>2026-12-22T18:41:51.982Z</published>
+    <updated>2026-12-22T18:41:51.982Z</updated>
+    <summary>Montreal, Quebec, Canada · Haszno Score 69/100</summary>
+  </entry>
   <entry>
     <title>Staff Software Engineer - AI I – Thomson Reuters</title>
     <id>https://haszno.com/hu/allasok/kulso/610167</id>
@@ -71,12 +79,60 @@
     <summary>Canada · Haszno Score 75/100</summary>
   </entry>
   <entry>
+    <title>Staff Security Engineer – Trolley</title>
+    <id>https://haszno.com/hu/allasok/kulso/621132</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621132"/>
+    <published>2026-12-22T11:19:32.000Z</published>
+    <updated>2026-12-22T11:19:32.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI Enablement Engineer – Trolley</title>
+    <id>https://haszno.com/hu/allasok/kulso/621134</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621134"/>
+    <published>2026-12-22T11:18:55.000Z</published>
+    <updated>2026-12-22T11:18:55.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Principal Architect – Trolley</title>
+    <id>https://haszno.com/hu/allasok/kulso/621144</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621144"/>
+    <published>2026-12-22T11:17:13.000Z</published>
+    <updated>2026-12-22T11:17:13.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Senior FP&amp;A Manager – Varicent</title>
+    <id>https://haszno.com/hu/allasok/kulso/621155</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621155"/>
+    <published>2026-12-22T11:15:03.000Z</published>
+    <updated>2026-12-22T11:15:03.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Data Annotator I (Fixed Term) – Torc Robotics</title>
+    <id>https://haszno.com/hu/allasok/kulso/621179</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621179"/>
+    <published>2026-12-22T07:04:01.000Z</published>
+    <updated>2026-12-22T07:04:01.000Z</updated>
+    <summary>remote · Haszno Score 56/100</summary>
+  </entry>
+  <entry>
     <title>Event Manager (Canada) – PointClickCare</title>
     <id>https://haszno.com/hu/allasok/kulso/602781</id>
     <link href="https://haszno.com/hu/allasok/kulso/602781"/>
     <published>2026-12-22T05:30:34.000Z</published>
     <updated>2026-12-22T05:30:34.000Z</updated>
     <summary>Canada · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Lead Pro Success Specialist, Pro Tools – Thumbtack</title>
+    <id>https://haszno.com/hu/allasok/kulso/621209</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621209"/>
+    <published>2026-12-22T04:25:13.000Z</published>
+    <updated>2026-12-22T04:25:13.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Delivery Architect, Canada – AlgoSec</title>
@@ -107,16 +163,16 @@
     <id>https://haszno.com/hu/allasok/kulso/602377</id>
     <link href="https://haszno.com/hu/allasok/kulso/602377"/>
     <published>2026-12-22T02:38:49.000Z</published>
-    <updated>2026-12-22T02:38:49.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
+    <updated>2026-12-22T19:11:37.766Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Senior Data Scientist (Applied ML) - Canada – NerdWallet</title>
     <id>https://haszno.com/hu/allasok/kulso/602385</id>
     <link href="https://haszno.com/hu/allasok/kulso/602385"/>
     <published>2026-12-22T02:38:30.000Z</published>
-    <updated>2026-12-22T02:38:30.000Z</updated>
-    <summary>remote · Haszno Score 74/100</summary>
+    <updated>2026-12-22T19:11:37.766Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>SEO Strategist - Canada – Brafton</title>
@@ -349,61 +405,5 @@
     <published>2026-12-20T17:26:44.000Z</published>
     <updated>2026-12-20T17:26:44.000Z</updated>
     <summary>Canada · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Manager, Product Design – commonsku</title>
-    <id>https://haszno.com/hu/allasok/kulso/551622</id>
-    <link href="https://haszno.com/hu/allasok/kulso/551622"/>
-    <published>2026-12-20T17:26:10.000Z</published>
-    <updated>2026-12-20T17:26:10.000Z</updated>
-    <summary>Canada · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Data Architect – Verndale</title>
-    <id>https://haszno.com/hu/allasok/kulso/551627</id>
-    <link href="https://haszno.com/hu/allasok/kulso/551627"/>
-    <published>2026-12-20T17:22:12.000Z</published>
-    <updated>2026-12-20T17:22:12.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Applied Scientist – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/551655</id>
-    <link href="https://haszno.com/hu/allasok/kulso/551655"/>
-    <published>2026-12-20T17:06:31.000Z</published>
-    <updated>2026-12-20T17:06:31.000Z</updated>
-    <summary>Canada · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Member of Technical Staff, Engineering – FirstPrinciples</title>
-    <id>https://haszno.com/hu/allasok/kulso/551038</id>
-    <link href="https://haszno.com/hu/allasok/kulso/551038"/>
-    <published>2026-12-20T14:59:23.000Z</published>
-    <updated>2026-12-20T14:59:23.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Manager, Account Management - ShareGate – Workleap</title>
-    <id>https://haszno.com/hu/allasok/kulso/538009</id>
-    <link href="https://haszno.com/hu/allasok/kulso/538009"/>
-    <published>2026-12-20T12:51:41.000Z</published>
-    <updated>2026-12-20T12:51:41.000Z</updated>
-    <summary>Canada · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Data Product Analyst – EXL</title>
-    <id>https://haszno.com/hu/allasok/kulso/538133</id>
-    <link href="https://haszno.com/hu/allasok/kulso/538133"/>
-    <published>2026-12-20T11:41:30.000Z</published>
-    <updated>2026-12-20T11:41:30.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Sr Product Manager – EXL</title>
-    <id>https://haszno.com/hu/allasok/kulso/538135</id>
-    <link href="https://haszno.com/hu/allasok/kulso/538135"/>
-    <published>2026-12-20T11:41:18.000Z</published>
-    <updated>2026-12-20T11:41:18.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
 </feed>

@@ -1,11 +1,14 @@
 # Bulgaria – Bulgária
 
-1,413 open jobs · 488 companies · Haszno Score 59/100 · 🆕 38 new in 24 h
+1,416 open jobs · 490 companies · Haszno Score 59/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – GoDaddy – Bulgaria · remote · **76** · 🆕
+- [Служител в автоморга](https://haszno.com/hu/allasok/kulso/619794) – П.ГАНЧЕВ И СИН ЕООД – Лесново · **59** · 🆕
+- [Пътнически асистент](https://haszno.com/hu/allasok/kulso/619793) – Тренквалдер ЕООД – София · **64** · 🆕
 - [ЕЛЕКТРОТЕХНИК](https://haszno.com/hu/allasok/kulso/614960) – Столичен електротранспорт ЕАД – София · **52** · 🆕
 - [Шофьор международни превози с категория C+E](https://haszno.com/hu/allasok/kulso/607722) – САНДИЛА ЕООД – София · **59** · 🆕
 - [Медицинска сестра](https://haszno.com/hu/allasok/kulso/607721) – СБАЛ Йоан Павел ЕООД – София · **59** · 🆕
@@ -43,7 +46,7 @@
 - [Служител опаковка](https://haszno.com/hu/allasok/kulso/606169) – Ay-Packing GmbH – Bulgaria · **59** · 🆕
 - [Оператор в производство](https://haszno.com/hu/allasok/kulso/606168) – HUMAN POWER BG LTD – София · **72** · 🆕
 - [СПЕЦИАЛИСТ ПРОДАЖБИ/ ТЪРГОВСКИ ПРЕДСТАВИТЕЛ в електросферата](https://haszno.com/hu/allasok/kulso/606167) – HUMAN POWER BG LTD – София · **72** · 🆕
-- [Главен експерт](https://haszno.com/hu/allasok/kulso/606166) – Комисия за защита на потребителите – София · **62** · 🆕
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -241,6 +244,12 @@ Haszno Score: **61**/100
 Haszno Score: **59**/100
 
 - [Supplier Sourcing Manager (remote/hybrid)](https://haszno.com/hu/allasok/kulso/547941) – София · **59**
+
+## GoDaddy (1)
+
+Haszno Score: **76**/100
+
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **76** · 🆕
 
 ## GOLDEN FIRST LINE LLC (1)
 
@@ -2906,6 +2915,12 @@ Haszno Score: **54**/100
 
 - [МЕЖДУНАРОДЕН ШОФЬОР - категория С+Е за прави курсове](https://haszno.com/hu/allasok/kulso/545930) – Русе · **54**
 
+## П.ГАНЧЕВ И СИН ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Служител в автоморга](https://haszno.com/hu/allasok/kulso/619794) – Лесново · **59** · 🆕
+
 ## ПАКТРА ГЛОБАЛ ЕООД (1)
 
 Haszno Score: **44**/100
@@ -3584,10 +3599,11 @@ Haszno Score: **47**/100
 
 - [МЕЖДУНАРОДЕН ШОФЬОР C+Е ИСПАНИЯ - ЗАПАДНА ЕВРОПА](https://haszno.com/hu/allasok/kulso/554275) – Пловдив · **47**
 
-## Тренквалдер ЕООД (5)
+## Тренквалдер ЕООД (6)
 
-Haszno Score: **60**/100
+Haszno Score: **61**/100
 
+- [Пътнически асистент](https://haszno.com/hu/allasok/kulso/619793) – София · **64** · 🆕
 - [КУРИЕР – ШОФЬОР](https://haszno.com/hu/allasok/kulso/545541) – София · **49**
 - [Електрокарист / Оператор склад](https://haszno.com/hu/allasok/kulso/545099) – Пловдив · **62**
 - [Опаковчик - козметика](https://haszno.com/hu/allasok/kulso/544655) – София · **62**

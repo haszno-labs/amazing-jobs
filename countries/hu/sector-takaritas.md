@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-48 open jobs · 39 companies · Haszno Score 75/100
+47 open jobs · 38 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **77**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **85**
+- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **88**
 
 ## Garazs Varazs Kft. (1)
 
@@ -156,12 +156,6 @@ Haszno Score: **86**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **82**
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **90**
-
-## Mav Palyamukodtetesi Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/409234) – Budapest · **73**
 
 ## Mezőkövesdi Tankerületi Központ (1)
 

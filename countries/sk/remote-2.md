@@ -1,20 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,747 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
+3,746 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 62 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## StackandCo (3)
-
-Haszno Score: **71**/100
-
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/436293) – remote · **71**
-- [Principal Engineer SaaS Scale Up - Remote](https://haszno.com/hu/allasok/kulso/436279) – remote · **71**
-- [Senior Software Engineer - GenAI](https://haszno.com/hu/allasok/kulso/419609) – remote · **71**
 
 ## Staff Outsource Solutions (1)
 
@@ -835,10 +827,11 @@ Haszno Score: **66**/100
 - [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **66**
 - [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **66**
 
-## TRM Labs (5)
+## TRM Labs (6)
 
 Haszno Score: **72**/100
 
+- [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76** · 🆕
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **78**
 - [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **74**
 - [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **69**

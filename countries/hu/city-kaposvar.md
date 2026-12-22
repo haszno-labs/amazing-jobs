@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-19 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+18 open jobs · 15 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,12 +76,6 @@ Haszno Score: **83**/100
 Haszno Score: **74**/100
 
 - [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **74**
-
-## Otp Bank Nyrt. (1)
-
-Haszno Score: **69**/100
-
-- [Régiós gépjárművezető Kaposvár](https://haszno.com/hu/allasok/kulso/58857) – Kaposvár · **69**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

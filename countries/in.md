@@ -1,10 +1,10 @@
 # India
 
-144 open jobs · 112 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+144 open jobs · 112 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Datacolor – Mumbai, Maharashtra, India · remote · **73** · 🆕
 - [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – MomentText – Pune Division, Maharashtra, India · **75** · 🆕
@@ -31,7 +31,6 @@
 - [Software Engineer, AI Data - Hyderabad, India](https://haszno.com/hu/allasok/kulso/598537) – Speechify – India · **75** · 🆕
 - [Remote IT Service Desk Analyst - India (6 month contract)](https://haszno.com/hu/allasok/kulso/598543) – AmbaFlex – India · **70** · 🆕
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – GitLab – Bengaluru, Karnataka, India · remote · **81** · 🆕
-- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Cornerstone OnDemand – Hyderabad, Telangana, India · **71** · 🆕
 
 ## 30 Sundays (1)
 
@@ -154,7 +153,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **71**/100
 
-- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **71** · 🆕
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **71**
 
 ## Datacolor (1)
 

@@ -3457,10 +3457,11 @@ Haszno Score: **69**/100
 
 - [Testovací technik pre automotive vývoj](https://haszno.com/hu/allasok/kulso/575774) – Prievidza · **69**
 
-## BROTHER INDUSTRIES (SLOVAKIA) s.r.o. (2)
+## BROTHER INDUSTRIES (SLOVAKIA) s.r.o. (3)
 
 Haszno Score: **80**/100
 
+- [Samostaný účtovník/Samostatná účtovníčka](https://haszno.com/hu/allasok/kulso/619801) – Osloboditeľov 929/15, Krupina · **82** · 🆕
 - [Technický Manažér/Technická Manažérka](https://haszno.com/hu/allasok/kulso/615963) – Banskobystrický kraj, Nitriansky kraj · **82** · 🆕
 - [Operátor/ka výroby na jednu zmenu – spoľahlivá práca s možnosťou rastu a stabilným zamestnaním](https://haszno.com/hu/allasok/kulso/590453) – Osloboditeľov 929/15, Krupina · **77**
 
@@ -7325,10 +7326,3 @@ Haszno Score: **77**/100
 - [Stavbyvedúci/a - pozemné stavby, Bratislava](https://haszno.com/hu/allasok/kulso/592387) – Bratislava · **77**
 - [Majster/ka stavebnej výroby](https://haszno.com/hu/allasok/kulso/592386) – Bratislava · **77**
 - [Rozpočtár/ka stavebnej fakturácie v programe CENKROS](https://haszno.com/hu/allasok/kulso/588163) – Podunajská 23, Bratislava · **77**
-
-## EURO-VAT AUTODIELY, spol. s r.o. (2)
-
-Haszno Score: **72**/100
-
-- [Vodič/Vodička BA - rozvoz autodielov](https://haszno.com/hu/allasok/kulso/587095) – Ivanská cesta 15, Bratislava · **72**
-- [Vodič, vodička pre rozvoz autodielov - NR okolie](https://haszno.com/hu/allasok/kulso/565667) – Nitriansky kraj · **72**

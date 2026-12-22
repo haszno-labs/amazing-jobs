@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-38 open jobs · 29 companies · Haszno Score 76/100
+37 open jobs · 28 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,12 +52,6 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Étel- és Csomagfutár (Nyíregyháza, Debrecen)](https://haszno.com/hu/allasok/kulso/442424) – Nyíregyháza · **70**
-
-## Gof Hungary Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Key account manager assistant - Gluténments zab üzletág](https://haszno.com/hu/allasok/kulso/58882) – Nyíregyháza · **64**
 
 ## Hubner H Kft. (1)
 

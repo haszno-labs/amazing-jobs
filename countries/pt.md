@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-36 open jobs · 27 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+39 open jobs · 28 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,9 +77,9 @@ Haszno Score: **75**/100
 
 ## Critical Software (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **76**
+- [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **74**
 - [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **76**
 
 ## Decskill (1)
@@ -88,10 +88,12 @@ Haszno Score: **71**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71** · 🆕
 
-## EDP S.A. (4)
+## EDP S.A. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
+- [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
+- [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74** · 🆕
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **72**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/557719) – Portugalia · **72**
@@ -112,9 +114,9 @@ Haszno Score: **71**/100
 
 ## Five9 (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Staff Information Security Engineer](https://haszno.com/hu/allasok/kulso/422676) – Portugal · remote · **71**
+- [Staff Information Security Engineer](https://haszno.com/hu/allasok/kulso/422676) – Portugal · remote · **73**
 
 ## Fusion Consulting (1)
 
@@ -145,6 +147,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **77**
+
+## NOS (1)
+
+Haszno Score: **64**/100
+
+- [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
 
 ## SingleStore (1)
 

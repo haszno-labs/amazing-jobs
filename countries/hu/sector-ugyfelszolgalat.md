@@ -1,18 +1,17 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-167 open jobs · 114 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+167 open jobs · 114 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – The HEINEKEN Company – Sopron · **75** · 🆕
 - [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Grafton – Recruitment · **75** · 🆕
 - [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta – Budapest · **73** · 🆕
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Dreher Sorgyarak Zrt. – Budapest · **83** · 🆕
 - [IT Service Desk Agent with German](https://haszno.com/hu/allasok/kulso/601501) – Merck Life Science Kft. – Hungary · **70** · 🆕
 - [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82** · 🆕
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Concentrix – Pécs · **84** · 🆕
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Bio-Rad Laboratories, Inc. – Budapest · **73** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -95,7 +94,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **73** · 🆕
+- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **73**
 - [Customer Service Representative – Customer Relationship Management - English-speaking](https://haszno.com/hu/allasok/kulso/490346) – Hungary · **73**
 - [Customer Service Supervisor - French-speaking - Order Management](https://haszno.com/hu/allasok/kulso/462763) – Hungary · **71**
 - [Customer Service Representative - Portuguese-speaking](https://haszno.com/hu/allasok/kulso/462760) – Hungary · **71**
@@ -150,7 +149,7 @@ Haszno Score: **82**/100
 
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **84**
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **84**
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Pécs · **84** · 🆕
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/526802) – Hungary · remote · **80**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/508862) – Hungary · **76**
 
@@ -643,6 +642,12 @@ Haszno Score: **70**/100
 
 - [Customer Support Representative - Digitalization &amp; AI Focus](https://haszno.com/hu/allasok/kulso/316088) – Budapest · **70**
 
+## The HEINEKEN Company (1)
+
+Haszno Score: **75**/100
+
+- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – Sopron · **75** · 🆕
+
 ## Thermo Fisher Scientific (3)
 
 Haszno Score: **77**/100
@@ -732,12 +737,6 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **78**
-
-## Wallis British Motors Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Garanciális ügyintéző- és minőségellenőr (szerviz, vevőszolgálat)](https://haszno.com/hu/allasok/kulso/58756) – Budapest · **64**
 
 ## Wise (1)
 

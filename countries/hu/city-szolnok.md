@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-34 open jobs · 27 companies · Haszno Score 76/100
+32 open jobs · 25 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,12 +79,6 @@ Haszno Score: **74**/100
 - [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **73**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
-## Mav Palyamukodtetesi Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/292380) – Szolnok · **70**
-
 ## Mbh Bank Nyrt. (1)
 
 Haszno Score: **74**/100
@@ -97,12 +91,6 @@ Haszno Score: **76**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **76**
 - [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
-
-## Otp Bank Nyrt. (1)
-
-Haszno Score: **73**/100
-
-- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/218877) – Szolnok · **73**
 
 ## Ozirisz Kft. (1)
 

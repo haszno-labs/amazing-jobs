@@ -6,6 +6,34 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md)
 
+## Martinrea Slovakia Fluid Systems s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Konštruktér / Konštruktérka - Automotive](https://haszno.com/hu/allasok/kulso/585306) – Priemyselná 1, Svätý Jur · **77**
+- [PLC Programátor/Programátorka](https://haszno.com/hu/allasok/kulso/548778) – Priemyselná 1, Svätý Jur · **80**
+
+## Martur Slovakia Automotive Seating and Interiors s. r. o. (3)
+
+Haszno Score: **73**/100
+
+- [IT Špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/587102) – Prílohy, Zavar, Trnava · **74**
+- [Shiftleader logistiky - víkendová zmena (m/ž)](https://haszno.com/hu/allasok/kulso/576517) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **74**
+- [Skladník/čka s VZV](https://haszno.com/hu/allasok/kulso/575226) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **72**
+
+## MAS express s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [dispečer MKD](https://haszno.com/hu/allasok/kulso/565529) – Továrenská 60, Zlaté Moravce · **80**
+- [dispečer MKD](https://haszno.com/hu/allasok/kulso/547498) – Továrenská 60, Zlaté Moravce · **80**
+
+## MASADA s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **70**
+
 ## MASAM, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -1024,15 +1052,14 @@ Haszno Score: **65**/100
 
 - [Vodič a závozník](https://haszno.com/hu/allasok/kulso/585474) – Ivanka pri Dunaji · **65**
 
-## Mindrift (5)
+## Mindrift (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/578449) – Slovakia · remote · **78**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Slovakia · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Slovakia · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Slovakia · remote · **78**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/396721) – Slovakia · remote · **71**
 
 ## Minebea AccessSolutions Slovakia s. r. o. (14)
 
@@ -6924,23 +6951,3 @@ Haszno Score: **69**/100
 - [Knihár/ka- rezač/ka](https://haszno.com/hu/allasok/kulso/595090) – Pekná cesta 6, Bratislava · **69**
 - [Knihár/ka-zoraďovač/ka V1](https://haszno.com/hu/allasok/kulso/595089) – Pekná cesta 6, Bratislava · **69**
 - [Nastavovač/ka orezových liniek](https://haszno.com/hu/allasok/kulso/595088) – Pekná cesta 6, Bratislava · **69**
-
-## Slovenská Humanitná Rada (8)
-
-Haszno Score: **75**/100
-
-- [Terénny/a sociálny/a pracovník/čka](https://haszno.com/hu/allasok/kulso/575239) – Mestský úrad, Československej armády, Banská Bystrica · **72**
-- [Lektor/ka slovenského jazyka pre cudzincov v KE - zaujímavá práca pre ľudí s vášňou pre výučbu jazyka](https://haszno.com/hu/allasok/kulso/574704) – Hlavná 70, Košice · **74**
-- [Pracovník/čka prvého kontaktu pre cudzincov](https://haszno.com/hu/allasok/kulso/553428) – Budyšínska 1, Bratislava · **76**
-- [Sociálny/a pracovník/čka v nízkoprahovom Bode prvého kontaktu pre cudzincov](https://haszno.com/hu/allasok/kulso/553423) – Budyšínska 1, Bratislava · **76**
-- [Komunitný/á pracovník/čka v nízkoprahovom centre s cudzincami](https://haszno.com/hu/allasok/kulso/552749) – Budyšínska 1, Bratislava · **76**
-- [Sociálny/a pracovník/čka v integrácii osôb s medzinárodnou ochranou](https://haszno.com/hu/allasok/kulso/548943) – Budyšínska 1, Bratislava · **72**
-- [Marketingový a komunikačný pracovník](https://haszno.com/hu/allasok/kulso/546374) – Budyšínska 1, Bratislava · **76**
-- [Kultúrny/a mediátor/ka pre prácu so žiadateľmi o azyl](https://haszno.com/hu/allasok/kulso/546369) – Rohovce · **74**
-
-## Slovenská inovačná a energetická agentúra (2)
-
-Haszno Score: **69**/100
-
-- [Manažér/ka pre medzinárodnú spoluprácu vo výskume a inováciách](https://haszno.com/hu/allasok/kulso/579220) – Bajkalská, Ružinov · **69**
-- [Správca/správkyňa aplikácií](https://haszno.com/hu/allasok/kulso/579217) – Bajkalská, Ružinov · **69**

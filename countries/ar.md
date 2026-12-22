@@ -146,10 +146,10 @@ Haszno Score: **73**/100
 
 ## Newsweek (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **80**
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **78**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **75**
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **73**
 - [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/443379) – Argentina · remote · **73**
 - [Magazine Designer](https://haszno.com/hu/allasok/kulso/443377) – Argentina · remote · **75**
 - [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **71**
@@ -229,11 +229,11 @@ Haszno Score: **73**/100
 
 ## Welo Global (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **85**
 - [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **81**
-- [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **81**
+- [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **76**
 
 ## Welocalize (1)
 

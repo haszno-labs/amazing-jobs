@@ -6,6 +6,13 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md)
 
+## EURO-VAT AUTODIELY, spol. s r.o. (2)
+
+Haszno Score: **72**/100
+
+- [Vodič/Vodička BA - rozvoz autodielov](https://haszno.com/hu/allasok/kulso/587095) – Ivanská cesta 15, Bratislava · **72**
+- [Vodič, vodička pre rozvoz autodielov - NR okolie](https://haszno.com/hu/allasok/kulso/565667) – Nitriansky kraj · **72**
+
 ## EuroCoffee s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -1884,10 +1891,11 @@ Haszno Score: **71**/100
 - [Čašník / Čašníčka Šodronka- Ždiar](https://haszno.com/hu/allasok/kulso/588094) – Strednica, Ždiar · **71**
 - [Umývač / umývačka riadu, pomocná sila Ždiar](https://haszno.com/hu/allasok/kulso/587774) – Ždiar - Strednica, Ždiar · **71**
 
-## Grand Hotel Kempinski High Tatras (1)
+## Grand Hotel Kempinski High Tatras (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
+- [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/619802) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **74** · 🆕
 - [Chyžná / Chyžný pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/592686) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **69**
 
 ## Grand Hotel Permon, s.r.o. (4)
@@ -2289,10 +2297,12 @@ Haszno Score: **77**/100
 
 - [HR admin pre stabilnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/552746) – Dolný Lopašov · **77**
 
-## HEADSCOUT s.r.o. (14)
+## HEADSCOUT s.r.o. (16)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – Bratislavský kraj · **82** · 🆕
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **82** · 🆕
 - [Customer service manager](https://haszno.com/hu/allasok/kulso/609073) – Bratislava · **82**
 - [Business Partnering Manager](https://haszno.com/hu/allasok/kulso/608953) – Tomášikova, Bratislava · **86**
 - [Investment Manager \| Zaujímavá pracovná príležitosť](https://haszno.com/hu/allasok/kulso/594758) – Bratislava · **77**
@@ -6860,10 +6870,13 @@ Haszno Score: **80**/100
 - [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **86**
 - [Máte technické myslenie a obchodného ducha? Staňte sa Manažérom/Manžérkou MTZ](https://haszno.com/hu/allasok/kulso/546370) – Žilinský kraj · **86**
 
-## Manuvia, a. s. (91)
+## Manuvia, a. s. (94)
 
 Haszno Score: **71**/100
 
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **74** · 🆕
+- [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/619798) – Prešov · **74** · 🆕
+- [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Bratislava, Košický kraj · **74** · 🆕
 - [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76** · 🆕
 - [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **76** · 🆕
 - [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Lozorno · **76** · 🆕
@@ -7070,31 +7083,3 @@ Haszno Score: **71**/100
 - [Odborný Predajca – VOŇAVÝ DOMOV (kiosk)](https://haszno.com/hu/allasok/kulso/585289) – OC Galéria, Toryská, Košice - mestská časť Západ · **69**
 - [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/582331) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **69**
 - [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/549714) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **74**
-
-## Martinrea Slovakia Fluid Systems s.r.o. (2)
-
-Haszno Score: **79**/100
-
-- [Konštruktér / Konštruktérka - Automotive](https://haszno.com/hu/allasok/kulso/585306) – Priemyselná 1, Svätý Jur · **77**
-- [PLC Programátor/Programátorka](https://haszno.com/hu/allasok/kulso/548778) – Priemyselná 1, Svätý Jur · **80**
-
-## Martur Slovakia Automotive Seating and Interiors s. r. o. (3)
-
-Haszno Score: **73**/100
-
-- [IT Špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/587102) – Prílohy, Zavar, Trnava · **74**
-- [Shiftleader logistiky - víkendová zmena (m/ž)](https://haszno.com/hu/allasok/kulso/576517) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **74**
-- [Skladník/čka s VZV](https://haszno.com/hu/allasok/kulso/575226) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **72**
-
-## MAS express s.r.o. (2)
-
-Haszno Score: **80**/100
-
-- [dispečer MKD](https://haszno.com/hu/allasok/kulso/565529) – Továrenská 60, Zlaté Moravce · **80**
-- [dispečer MKD](https://haszno.com/hu/allasok/kulso/547498) – Továrenská 60, Zlaté Moravce · **80**
-
-## MASADA s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [Predavačka/Asistentka predaja - Petržalka](https://haszno.com/hu/allasok/kulso/592695) – OC Galéria, Panónska cesta 25, Petržalka · **70**

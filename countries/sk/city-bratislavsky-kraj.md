@@ -1,8 +1,12 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-137 open jobs · 85 companies · Haszno Score 73/100
+138 open jobs · 86 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – HEADSCOUT s.r.o. – Bratislavský kraj · **82** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -183,6 +187,12 @@ Haszno Score: **77**/100
 Haszno Score: **62**/100
 
 - [Operátor/ka kontaktného centra](https://haszno.com/hu/allasok/kulso/566017) – Bratislavský kraj · **62**
+
+## HEADSCOUT s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – Bratislavský kraj · **82** · 🆕
 
 ## Hilti Slovakia spol. s r.o. (1)
 

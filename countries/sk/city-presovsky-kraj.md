@@ -1,8 +1,12 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-38 open jobs · 24 companies · Haszno Score 76/100
+39 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Manuvia, a. s. – Prešovský kraj · **74** · 🆕
 
 ## Aduco, s. r. o. (1)
 
@@ -90,10 +94,11 @@ Haszno Score: **78**/100
 - [Technik kvality](https://haszno.com/hu/allasok/kulso/587162) – Prešovský kraj · **75**
 - [Konštruktér/ka](https://haszno.com/hu/allasok/kulso/585490) – Prešovský kraj · **79**
 
-## Manuvia, a. s. (2)
+## Manuvia, a. s. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **74** · 🆕
 - [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **69**
 - [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **69**
 

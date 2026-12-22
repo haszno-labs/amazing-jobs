@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 30 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+51 open jobs · 29 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -183,12 +183,6 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **75**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Gyógyszeripari raktárvezető](https://haszno.com/hu/allasok/kulso/409340) – Budaörs · **65**
 
 ## UPS (3)
 

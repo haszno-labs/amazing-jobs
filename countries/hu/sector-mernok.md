@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-208 open jobs · 135 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+203 open jobs · 131 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,12 +294,6 @@ Haszno Score: **75**/100
 
 - [Technikus (Molekuláris biológia)](https://haszno.com/hu/allasok/kulso/178550) – Budapest · **75**
 
-## Green Support Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Környezetvédelmi technikus](https://haszno.com/hu/allasok/kulso/409225) – Budapest · **68**
-
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
 Haszno Score: **65**/100
@@ -490,7 +484,7 @@ Haszno Score: **64**/100
 
 - [Üzemmérnök - Kameratechnika, akkumulátorösszeszerelő üzemben](https://haszno.com/hu/allasok/kulso/443604) – Hungary · **64**
 
-## Mind-Diák Iskolaszövetkezet (10)
+## Mind-Diák Iskolaszövetkezet (9)
 
 Haszno Score: **79**/100
 
@@ -502,7 +496,6 @@ Haszno Score: **79**/100
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **82**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Veresegyhaz · **80**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/434376) – Taksony · **78**
-- [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/409226) – Veresegyhaz · **73**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **88**
 
 ## MOL Group (3)
@@ -541,12 +534,6 @@ Haszno Score: **86**/100
 Haszno Score: **81**/100
 
 - [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **81**
-
-## Nemak Gyor Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/58817) – Győr · **67**
 
 ## Nemensis AG (2)
 
@@ -865,18 +852,6 @@ Haszno Score: **81**/100
 Haszno Score: **72**/100
 
 - [Junior Termékvizsgálati mérnök](https://haszno.com/hu/allasok/kulso/157068) – Hungary · **72**
-
-## W Facility Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Műszaki Üzemeltetési Főmunkatárs](https://haszno.com/hu/allasok/kulso/409318) – Budapest · **68**
-
-## Weinberg Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Munkahelyi mérnök](https://haszno.com/hu/allasok/kulso/409307) – Hungary · **60**
 
 ## Wise (2)
 

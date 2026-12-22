@@ -1,18 +1,19 @@
 # Estonia – Észtország
 
-1,208 open jobs · 408 companies · Haszno Score 57/100 · 🆕 64 new in 24 h
+1,209 open jobs · 408 companies · Haszno Score 57/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
 
+- [Meditsiinitehnoloogia teenistuse juht](https://haszno.com/hu/allasok/kulso/619792) – Aktsiaselts Tallinna Haigla – Estonia · **54** · 🆕
 - [Eesti keele õpetaja](https://haszno.com/hu/allasok/kulso/616051) – Tallinna Mahtra Põhikool – Estonia · **56** · 🆕
 - [Assistent-dokumendihaldur](https://haszno.com/hu/allasok/kulso/615972) – Elektrilevi OÜ – Estonia · **54** · 🆕
 - [Õigusosakonna peaspetsialist](https://haszno.com/hu/allasok/kulso/615971) – Regionaal- ja Põllumajandusministeerium – Tallinn · remote · **62** · 🆕
 - [(TeeTark) innovatsiooniprojekti juht](https://haszno.com/hu/allasok/kulso/615970) – Transpordiamet – Estonia · **54** · 🆕
 - [Tehnoloog-Eelarvestaja](https://haszno.com/hu/allasok/kulso/615969) – BLRT Grupp AS – Estonia · **64** · 🆕
 - [Mõõtetööde tehnik](https://haszno.com/hu/allasok/kulso/615968) – Elektrilevi OÜ – Estonia · **54** · 🆕
-- [Õigusteenistuse juht](https://haszno.com/hu/allasok/kulso/615967) – Aktsiaselts Tallinna Haigla – Estonia · **51** · 🆕
+- [Õigusteenistuse juht](https://haszno.com/hu/allasok/kulso/615967) – Aktsiaselts Tallinna Haigla – Estonia · **54** · 🆕
 - [Drillseersant](https://haszno.com/hu/allasok/kulso/613369) – Kaitseressursside Amet – Estonia · **56** · 🆕
 - [Seadmete hooldustehnik-tootmistöötaja](https://haszno.com/hu/allasok/kulso/613297) – CV-Online värbamisteenused – Estonia · **56** · 🆕
 - [Maakler SEB Marketsi osakonda \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/612254) – SEB – Estonia · **56** · 🆕
@@ -45,8 +46,7 @@
 - [Peadirektori asetäitja rahvatervise valdkonnas](https://haszno.com/hu/allasok/kulso/610944) – Terviseamet – Estonia · **51** · 🆕
 - [Senior Technology Specialist](https://haszno.com/hu/allasok/kulso/610943) – Elisa Eesti AS – Estonia · remote · **70** · 🆕
 - [Letimeister Viimsi Selveris](https://haszno.com/hu/allasok/kulso/610942) – Selver AS – Estonia · **64** · 🆕
-- [Puhastusteenindaja Viimsi Selveris](https://haszno.com/hu/allasok/kulso/610941) – Selver AS – Estonia · **64** · 🆕
-- … 24 more, marked 🆕 in the company list (all parts)
+- … 25 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -92,11 +92,12 @@ Haszno Score: **49**/100
 
 - [Kontserni pearaamatupidaja](https://haszno.com/hu/allasok/kulso/592089) – Estonia · **49**
 
-## Aktsiaselts Tallinna Haigla (1)
+## Aktsiaselts Tallinna Haigla (2)
 
-Haszno Score: **51**/100
+Haszno Score: **54**/100
 
-- [Õigusteenistuse juht](https://haszno.com/hu/allasok/kulso/615967) – Estonia · **51** · 🆕
+- [Meditsiinitehnoloogia teenistuse juht](https://haszno.com/hu/allasok/kulso/619792) – Estonia · **54** · 🆕
+- [Õigusteenistuse juht](https://haszno.com/hu/allasok/kulso/615967) – Estonia · **54** · 🆕
 
 ## Alasniidu lasteaed (2)
 

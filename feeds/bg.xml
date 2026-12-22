@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T17:11:44.367Z</updated>
+  <updated>2026-12-22T19:11:37.766Z</updated>
+  <entry>
+    <title>Site Reliability Engineer – GoDaddy</title>
+    <id>https://haszno.com/hu/allasok/kulso/620910</id>
+    <link href="https://haszno.com/hu/allasok/kulso/620910"/>
+    <published>2026-12-22T11:25:44.000Z</published>
+    <updated>2026-12-22T11:25:44.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Служител в автоморга – П.ГАНЧЕВ И СИН ЕООД</title>
+    <id>https://haszno.com/hu/allasok/kulso/619794</id>
+    <link href="https://haszno.com/hu/allasok/kulso/619794"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Лесново · Haszno Score 59/100</summary>
+  </entry>
+  <entry>
+    <title>Пътнически асистент – Тренквалдер ЕООД</title>
+    <id>https://haszno.com/hu/allasok/kulso/619793</id>
+    <link href="https://haszno.com/hu/allasok/kulso/619793"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>София · Haszno Score 64/100</summary>
+  </entry>
   <entry>
     <title>ЕЛЕКТРОТЕХНИК – Столичен електротранспорт ЕАД</title>
     <id>https://haszno.com/hu/allasok/kulso/614960</id>
@@ -381,29 +405,5 @@
     <published>2026-12-21T00:00:00.000Z</published>
     <updated>2026-12-21T00:00:00.000Z</updated>
     <summary>Шумен · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>СЛУЖИТЕЛ НА ЩАНД – Ейч енд Ар Къмпани България ЕООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/590114</id>
-    <link href="https://haszno.com/hu/allasok/kulso/590114"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 52/100</summary>
-  </entry>
-  <entry>
-    <title>Ръководител техническа част металообработка – Elevate/ Изи Консулт ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/590113</id>
-    <link href="https://haszno.com/hu/allasok/kulso/590113"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Пловдив · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>Медицинска сестра – СТОЛИЧНА ОБЩИНА РАЙОН СЛАТИНА</title>
-    <id>https://haszno.com/hu/allasok/kulso/590112</id>
-    <link href="https://haszno.com/hu/allasok/kulso/590112"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 59/100</summary>
   </entry>
 </feed>

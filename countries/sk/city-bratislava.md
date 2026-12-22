@@ -1,11 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,310 open jobs · 886 companies · Haszno Score 74/100 · 🆕 48 new in 24 h
+2,312 open jobs · 886 companies · Haszno Score 74/100 · 🆕 50 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (50)
 
+- [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **84** · 🆕
+- [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Manuvia, a. s. – Bratislava, Košický kraj · **74** · 🆕
 - [Senior Sales Controller](https://haszno.com/hu/allasok/kulso/616065) – SHP Group – Bratislava · **70** · 🆕
 - [Farmaceutický laborant/ka BA, 1300€ (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/616064) – OMEGA Lekáreň – Rača, Bratislava · **76** · 🆕
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/616063) – IstroSec s.r.o. – Nové Mesto, Bratislava · **82** · 🆕
@@ -44,9 +46,7 @@
 - [Špecialista akvizícií (m/ž) - segment SME Bratislava](https://haszno.com/hu/allasok/kulso/608720) – Západoslovenská energetika, a.s. – Bratislava · **82** · 🆕
 - [Key Account Manager/ka FMCG](https://haszno.com/hu/allasok/kulso/608719) – empea, s.r.o. – Bratislava · **81** · 🆕
 - [Pracovník/pracovníčka call centra](https://haszno.com/hu/allasok/kulso/608715) – ManpowerGroup Slovensko s.r.o. – Bratislava · **84** · 🆕
-- [Pracovník/pracovníčka back office](https://haszno.com/hu/allasok/kulso/608713) – ManpowerGroup Slovensko s.r.o. – Bratislava · **84** · 🆕
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – MEGGLE Slovakia s. r. o. – Studená 35, Bratislava · **74** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 10 more, marked 🆕 in the company list (all parts)
 
 ## 1 Click, s. r. o. (1)
 
@@ -3438,10 +3438,11 @@ Haszno Score: **82**/100
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/557048) – Bratislava · **84**
 - [Špecialista fakturácie / Billing Specialist](https://haszno.com/hu/allasok/kulso/554914) – Bratislava · **84**
 
-## Manuvia, a. s. (12)
+## Manuvia, a. s. (13)
 
 Haszno Score: **72**/100
 
+- [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Bratislava, Košický kraj · **74** · 🆕
 - [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/545785) – Bratislava · **71**
 - [Technical Lead (m/f) -JAVA 8-21, React, Azure/AWS -GLOBAL project](https://haszno.com/hu/allasok/kulso/545784) – Bratislava · **69**
 - [Produkčný a marketingový koordinátor pre reklamnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/545597) – Bratislava · **69**
@@ -6770,10 +6771,11 @@ Haszno Score: **69**/100
 - [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/595012) – ZOOM optika, s. r. o., Žitná, Bratislava · **69**
 - [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **69**
 
-## Zurich Insurance Company Ltd, organizačná zložka (13)
+## Zurich Insurance Company Ltd, organizačná zložka (14)
 
 Haszno Score: **83**/100
 
+- [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Bratislava · **84** · 🆕
 - [Pricing Analyst](https://haszno.com/hu/allasok/kulso/608733) – Bratislava · **84** · 🆕
 - [Pricing Analyst](https://haszno.com/hu/allasok/kulso/545778) – Bratislava · **79**
 - [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/545777) – Bratislava · **83**

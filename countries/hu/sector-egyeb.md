@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-85 open jobs · 60 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+86 open jobs · 61 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Sensirion AG – Hungary · **73** · 🆕
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Cégcsoport\: Bonafarm Csoport – Szentes · **76** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
@@ -171,6 +172,12 @@ Haszno Score: **76**/100
 Haszno Score: **80**/100
 
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
+
+## Howmet Aerospace (1)
+
+Haszno Score: **71**/100
+
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71** · 🆕
 
 ## Humán Centrum Kft. (2)
 

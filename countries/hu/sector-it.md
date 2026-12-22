@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-363 open jobs · 204 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+360 open jobs · 201 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -310,12 +310,6 @@ Haszno Score: **65**/100
 
 - [Big Data Tech Lead (EU Remote)](https://haszno.com/hu/allasok/kulso/489299) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **65**
 
-## Cloud Network Technology Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Global Security Analyst](https://haszno.com/hu/allasok/kulso/143212) – Komárom · **73**
-
 ## Club Tihany Zrt. (1)
 
 Haszno Score: **81**/100
@@ -590,12 +584,6 @@ Haszno Score: **70**/100
 
 - [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **70**
 
-## Humanfield Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Senior SAP Basis Administrator](https://haszno.com/hu/allasok/kulso/409253) – Hungary · **68**
-
 ## Hungarocontrol Zrt. (3)
 
 Haszno Score: **80**/100
@@ -689,12 +677,6 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/189291) – Hungary · remote · **72**
-
-## Kobe Kozep Europai Kolcsonos Biztosito Egyesulet (1)
-
-Haszno Score: **64**/100
-
-- [Rendszergazda](https://haszno.com/hu/allasok/kulso/100798) – Budapest · **64**
 
 ## Kong (2)
 
@@ -922,9 +904,9 @@ Haszno Score: **66**/100
 
 ## MP Solutions Ltd. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **84**
+- [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **81**
 
 ## Msci Kft. (1)
 

@@ -1,13 +1,17 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,420 open jobs · 2,024 companies · Haszno Score 73/100 · 🆕 79 new in 24 h
+4,424 open jobs · 2,024 companies · Haszno Score 73/100 · 🆕 83 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (83)
 
+- [Samostaný účtovník/Samostatná účtovníčka](https://haszno.com/hu/allasok/kulso/619801) – BROTHER INDUSTRIES (SLOVAKIA) s.r.o. – Osloboditeľov 929/15, Krupina · **82** · 🆕
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Manuvia, a. s. – Prešovský kraj · **74** · 🆕
+- [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/619798) – Manuvia, a. s. – Prešov · **74** · 🆕
+- [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Manuvia, a. s. – Bratislava, Košický kraj · **74** · 🆕
 - [Opatrovateľka, Opatrovateľ](https://haszno.com/hu/allasok/kulso/616067) – Senior klub STUDIENKA, o. z. – Studienka · **67** · 🆕
 - [Prevádzkar/ prevádzkarka reštaurácie](https://haszno.com/hu/allasok/kulso/616066) – MILÁ DEVA s. r. o. – Piaristická 2, Nitra · **71** · 🆕
 - [Farmaceutický laborant/ka BA, 1300€ (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/616064) – OMEGA Lekáreň – Rača, Bratislava · **76** · 🆕
@@ -44,11 +48,7 @@
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/610847) – SYNERGIE – Bratislava · **76** · 🆕
 - [Pomocný/á pracovník/čka v zdravotníctve / Sanitár/ka na centrálne operačné sály - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/609218) – Nemocnica BORY, a. s. – Bratislava · **76** · 🆕
 - [Skladník / Skladníčka (Obsluha RVZ, VZV)](https://haszno.com/hu/allasok/kulso/608901) – MOTOKOM SLOVAKIA s. r. o. – Veľký Meder · **76** · 🆕
-- [Údržbár/ka strojov a zariadení / elektrikár/ka](https://haszno.com/hu/allasok/kulso/608900) – MOTOKOM SLOVAKIA s. r. o. – Okočská 72, Veľký Meder · **76** · 🆕
-- [Montážny pracovník](https://haszno.com/hu/allasok/kulso/608898) – HOVAL, s.r.o. – Istebné · **80** · 🆕
-- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – DUKE s.r.o. – Prievidza · **77** · 🆕
-- [Posudzovateľ nehnuteľností - junior (M/Ž)](https://haszno.com/hu/allasok/kulso/608896) – Prima banka Slovensko, a.s. – Žilina · **84** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
+- … 43 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -1929,10 +1929,11 @@ Haszno Score: **67**/100
 - [Majster/ Majsterka výroby v strojárskej spoločnosti](https://haszno.com/hu/allasok/kulso/591811) – BROCH ADLER SLOVAKIA, s.r.o., Bytčianska, Považský Chlmec, Žilina · **67**
 - [Nástrojár / nástrojárka v kovárenskej výrobe](https://haszno.com/hu/allasok/kulso/590415) – BROCH ADLER SLOVAKIA, s.r.o., Bytčianska, Považský Chlmec, Žilina · **67**
 
-## BROTHER INDUSTRIES (SLOVAKIA) s.r.o. (1)
+## BROTHER INDUSTRIES (SLOVAKIA) s.r.o. (2)
 
 Haszno Score: **82**/100
 
+- [Samostaný účtovník/Samostatná účtovníčka](https://haszno.com/hu/allasok/kulso/619801) – Osloboditeľov 929/15, Krupina · **82** · 🆕
 - [Technický Manažér/Technická Manažérka](https://haszno.com/hu/allasok/kulso/615963) – Banskobystrický kraj, Nitriansky kraj · **82** · 🆕
 
 ## BTCS Slovakia s. r. o. (1)
@@ -7721,10 +7722,13 @@ Haszno Score: **80**/100
 - [Senior Nákupca/Nákupkyňa vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546373) – Veľký Krtíš · **82**
 - [Máte technické myslenie a obchodného ducha? Staňte sa Manažérom/Manžérkou MTZ](https://haszno.com/hu/allasok/kulso/546370) – Žilinský kraj · **86**
 
-## Manuvia, a. s. (21)
+## Manuvia, a. s. (24)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **74** · 🆕
+- [Zmenový majster (m/ž)](https://haszno.com/hu/allasok/kulso/619798) – Prešov · **74** · 🆕
+- [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Bratislava, Košický kraj · **74** · 🆕
 - [Zarábaj až do 1500€ ako vodič/ka VZV v Trnave. Volaj 0911 828 207.](https://haszno.com/hu/allasok/kulso/585285) – Trnavský kraj · **69**
 - [Balič/ka v Malackách! Doprava zo smerov - Skalica, Holíč, Senica, Gbely, Vysoká pri Morave...! Ref.č.\: (8763\*5.001)](https://haszno.com/hu/allasok/kulso/585284) – Malacky · **67**
 - [Zamestnaj sa ako balič/ka v Malackách so zabezpečenou dopravou zo smerov Skalica, Holíč!Plat do 1200 eur!](https://haszno.com/hu/allasok/kulso/576350) – Bratislavský kraj · **70**

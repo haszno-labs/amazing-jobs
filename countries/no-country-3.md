@@ -1,10 +1,49 @@
 # Country not given – Ország nincs megadva
 
-6,578 open jobs · 3,383 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
+6,593 open jobs · 3,386 companies · Haszno Score 71/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## Spectro Cloud (2)
+
+Haszno Score: **68**/100
+
+- [Sr. Commercial Account Executive, New York](https://haszno.com/hu/allasok/kulso/481382) – United States · **68**
+- [Account Executive DACH, EMEA Commercial](https://haszno.com/hu/allasok/kulso/473142) – Austria, Germany, Switzerland · **68**
+
+## SPECTRUM AG (1)
+
+Haszno Score: **72**/100
+
+- [HR Junior Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/460335) – Bonn · **72**
+
+## Sphera (1)
+
+Haszno Score: **73**/100
+
+- [Associate Data Analyst](https://haszno.com/hu/allasok/kulso/485527) – Poland · **73**
+
+## Spie batignolles (1)
+
+Haszno Score: **65**/100
+
+- [SB - ConstructionIDF - Chargé d'études de prix H/F - BOYER](https://haszno.com/hu/allasok/kulso/464624) – France · **65**
+
+## Spikeup AI (1)
+
+Haszno Score: **63**/100
+
+- [Volunteer Marketing Lead (Part-time)](https://haszno.com/hu/allasok/kulso/460516) – Netherlands · **63**
+
+## Spiralyze (3)
+
+Haszno Score: **73**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/521380) – Lebanon · **73**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/521373) – Morocco · **73**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/509170) – Malaysia · **73**
 
 ## SPIRIT/21 (2)
 
@@ -145,9 +184,9 @@ Haszno Score: **64**/100
 
 ## Stackgini GmbH (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [(Senior) Enterprise Engagement Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/464427) – Berlin · **75**
+- [(Senior) Enterprise Engagement Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/464427) – Berlin · **73**
 
 ## Stadtritter GmbH (1)
 
@@ -483,9 +522,9 @@ Haszno Score: **73**/100
 
 ## Sunday Gmbh (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Engineering Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/464418) – Hamburg · **78**
+- [Engineering Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/464418) – Hamburg · **76**
 
 ## Sunday Natural (2)
 
@@ -1136,10 +1175,10 @@ Haszno Score: **73**/100
 
 ## Telli (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Enterprise Account Executive \| DACH](https://haszno.com/hu/allasok/kulso/492239) – Berlin · **71**
-- [Enterprise BDR \| DACH](https://haszno.com/hu/allasok/kulso/464416) – Berlin · **73**
+- [Enterprise BDR \| DACH](https://haszno.com/hu/allasok/kulso/464416) – Berlin · **71**
 
 ## Telnyx (1)
 
@@ -1179,10 +1218,11 @@ Haszno Score: **77**/100
 - [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443618) – Berlin · **77**
 - [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443617) – Berlin · **77**
 
-## TenneT (47)
+## TenneT (48)
 
 Haszno Score: **65**/100
 
+- [Stage Meetmethodes geo-elektrische bodemeigenschappen](https://haszno.com/hu/allasok/kulso/620050) · **61**
 - [Senior Data Management Specialist](https://haszno.com/hu/allasok/kulso/617867) · **61**
 - [Teamlead Data &amp; BI](https://haszno.com/hu/allasok/kulso/617861) · **61**
 - [Electricity Market Modeller](https://haszno.com/hu/allasok/kulso/617707) · **64**
@@ -3659,9 +3699,9 @@ Haszno Score: **65**/100
 
 ## WTE Charkos GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Praktikum Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/464410) – Hamburg · **72**
+- [Praktikum Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/464410) – Hamburg · **70**
 
 ## Wunderkind (1)
 
@@ -3755,9 +3795,9 @@ Haszno Score: **80**/100
 
 ## Ygo (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/464415) – Potsdam, Brandenburg · **66**
+- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/464415) – Potsdam, Brandenburg · **64**
 
 ## Yorizon (1)
 

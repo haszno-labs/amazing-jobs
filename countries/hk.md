@@ -1,8 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-7 open jobs · 4 companies · Haszno Score 76/100
+8 open jobs · 4 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Binance – Hong Kong SAR China · remote · **82** · 🆕
 
 ## Animoca Brands Limited (1)
 
@@ -10,10 +14,11 @@ Haszno Score: **76**/100
 
 - [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **76**
 
-## Binance (4)
+## Binance (5)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **82** · 🆕
 - [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **82**
 - [Global Product Marketing Lead](https://haszno.com/hu/allasok/kulso/443395) – Hong Kong SAR China · remote · **73**
 - [Product Manager - Community Strategy](https://haszno.com/hu/allasok/kulso/443393) – Hong Kong SAR China · remote · **75**

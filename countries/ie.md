@@ -1,11 +1,18 @@
 # Ireland – Írország
 
-33 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+40 open jobs · 25 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Huntress – Ireland · remote · **78** · 🆕
+- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Huntress – Ireland · remote · **78** · 🆕
+- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – ClickUp – Ireland · remote · **78** · 🆕
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Huntress – Ireland · remote · **84** · 🆕
+- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – ClickUp – Ireland · remote · **78** · 🆕
+- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Huntress – Ireland · remote · **80** · 🆕
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Astronomer – Ireland · remote · **78** · 🆕
 - [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – AlphaSense – Ireland · remote · **81** · 🆕
 - [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Speechify – Ireland · **75** · 🆕
 
@@ -27,11 +34,24 @@ Haszno Score: **75**/100
 
 - [Manufacturing Operations Manager- Modular Data Centers](https://haszno.com/hu/allasok/kulso/426959) – Ireland · remote · **75**
 
+## Astronomer (1)
+
+Haszno Score: **78**/100
+
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **78** · 🆕
+
 ## Bjak (1)
 
 Haszno Score: **74**/100
 
 - [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **74**
+
+## ClickUp (2)
+
+Haszno Score: **78**/100
+
+- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **78** · 🆕
+- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **78** · 🆕
 
 ## Codec (1)
 
@@ -93,6 +113,15 @@ Haszno Score: **70**/100
 
 - [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **70**
 
+## Huntress (4)
+
+Haszno Score: **80**/100
+
+- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Ireland · remote · **80** · 🆕
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **84** · 🆕
+- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78** · 🆕
+- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78** · 🆕
+
 ## Ipsos (1)
 
 Haszno Score: **76**/100
@@ -108,9 +137,9 @@ Haszno Score: **70**/100
 
 ## Nearform (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **74**
+- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **69**
 - [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **74**
 
 ## OpenText (1)

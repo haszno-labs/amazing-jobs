@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-22 open jobs · 19 companies · Haszno Score 75/100
+19 open jobs · 16 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,23 +59,11 @@ Haszno Score: **70**/100
 
 - [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **70**
 
-## Mbh Bank Nyrt. (1)
-
-Haszno Score: **69**/100
-
-- [Univerzális tanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/58848) – Szombathely · **69**
-
 ## Pepco Hungary Kft. (1)
 
 Haszno Score: **78**/100
 
 - [Eladó-pénztáros (Szombathely)](https://haszno.com/hu/allasok/kulso/129200) – Szombathely · **78**
-
-## Raiffeisen Bank Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZOMBATHELY](https://haszno.com/hu/allasok/kulso/307914) – Szombathely · **70**
 
 ## Rapko Door Kft. (1)
 
@@ -96,12 +84,6 @@ Haszno Score: **76**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **76**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **76**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/409372) – Szombathely · **65**
 
 ## Villkasz Kft. (1)
 

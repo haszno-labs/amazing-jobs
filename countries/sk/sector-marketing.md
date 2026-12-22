@@ -1,12 +1,14 @@
 # Marketing · Slovakia – Szlovákia
 
-807 open jobs · 480 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+809 open jobs · 480 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – INFUSE – Slovakia · remote · **34** · 🆕
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – HEADSCOUT s.r.o. – Bratislavský kraj · **82** · 🆕
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – HEADSCOUT s.r.o. – Košický kraj · **82** · 🆕
 - [Práca len cez víkendy! Skladník vo výrobnom závode](https://haszno.com/hu/allasok/kulso/616060) – BOURBON AP Nitra, s.r.o. – Čab · **84** · 🆕
 - [Práca pre mäsiara / mäsiarku vo firemnej reštaurácie VOLVO, Valaliky – zaručená stabilita a férové podmienky!](https://haszno.com/hu/allasok/kulso/615961) – Delirest Slovakia s. r. o. – Valaliky · **76** · 🆕
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – ESET, spol. s r.o. – Bratislava · **64** · 🆕
@@ -1021,10 +1023,12 @@ Haszno Score: **74**/100
 
 - [Skladník/picker - práca v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588095) – Trebatice · **74**
 
-## HEADSCOUT s.r.o. (2)
+## HEADSCOUT s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – Bratislavský kraj · **82** · 🆕
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **82** · 🆕
 - [Investment Manager \| Zaujímavá pracovná príležitosť](https://haszno.com/hu/allasok/kulso/594758) – Bratislava · **77**
 - [Biznis analytik \| Zaujímavá pracovná príležitosť](https://haszno.com/hu/allasok/kulso/587889) – Bratislava · **79**
 

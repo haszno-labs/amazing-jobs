@@ -89,9 +89,9 @@ Haszno Score: **73**/100
 
 ## Észak-magyarországi Vízügyi Igazgatóság (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Villanyszerelő - Műszaki Biztonsági és Hajózási Szolgálat (Miskolc)](https://haszno.com/hu/allasok/kulso/382279) – Miskolc · **70**
+- [Villanyszerelő - Műszaki Biztonsági és Hajózási Szolgálat (Miskolc)](https://haszno.com/hu/allasok/kulso/382279) – Miskolc · **65**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -134,9 +134,9 @@ Haszno Score: **79**/100
 
 ## Közszolgállás (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Villanyszerelő (Miskolc)](https://haszno.com/hu/allasok/kulso/382273) – Miskolc · **73**
+- [Villanyszerelő (Miskolc)](https://haszno.com/hu/allasok/kulso/382273) – Miskolc · **68**
 
 ## Magyar Allamkincstar (2)
 

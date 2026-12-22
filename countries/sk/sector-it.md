@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-501 open jobs · 227 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+502 open jobs · 227 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **84** · 🆕
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/616063) – IstroSec s.r.o. – Nové Mesto, Bratislava · **82** · 🆕
 - [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – CODERAMA s. r. o. – Slovakia · remote · **74** · 🆕
 - [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Zebra Technologies Slovakia s.r.o. – Bratislava · **70** · 🆕
@@ -1648,8 +1649,9 @@ Haszno Score: **74**/100
 - [IT analytik/IT analytička pre ekonomické informačné systémy, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609023) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 - [IT analytik/ IT analytička pre digitálne riešenia, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/584240) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **74**
 
-## Zurich Insurance Company Ltd, organizačná zložka (1)
+## Zurich Insurance Company Ltd, organizačná zložka (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
+- [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Bratislava · **84** · 🆕
 - [Data Engineer with Python](https://haszno.com/hu/allasok/kulso/545216) – Bratislava · **81**

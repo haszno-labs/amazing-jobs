@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## Five9 (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **75**
+- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **77**
 
 ## Fortive (1)
 

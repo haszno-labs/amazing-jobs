@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T17:11:44.367Z</updated>
+  <updated>2026-12-22T19:11:37.766Z</updated>
   <entry>
     <title>M365 Platform Engineer – Accendra Health, Inc.</title>
     <id>https://haszno.com/hu/allasok/kulso/609468</id>
@@ -21,6 +21,22 @@
     <published>2026-12-22T11:51:21.000Z</published>
     <updated>2026-12-22T17:11:44.367Z</updated>
     <summary>Mexico · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Scrum Master – Lingaro</title>
+    <id>https://haszno.com/hu/allasok/kulso/621159</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621159"/>
+    <published>2026-12-22T08:08:15.000Z</published>
+    <updated>2026-12-22T08:08:15.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Enterprise Sales Director – Five9</title>
+    <id>https://haszno.com/hu/allasok/kulso/621161</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621161"/>
+    <published>2026-12-22T08:08:08.000Z</published>
+    <updated>2026-12-22T08:08:08.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Senior Manager, Customer Success – Turn</title>
@@ -379,31 +395,15 @@
     <id>https://haszno.com/hu/allasok/kulso/491972</id>
     <link href="https://haszno.com/hu/allasok/kulso/491972"/>
     <published>2026-12-17T11:40:02.000Z</published>
-    <updated>2026-12-17T11:40:02.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
+    <updated>2026-12-22T19:11:37.766Z</updated>
+    <summary>remote · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Senior Manager, Customer Expansion – Dandy</title>
     <id>https://haszno.com/hu/allasok/kulso/491977</id>
     <link href="https://haszno.com/hu/allasok/kulso/491977"/>
     <published>2026-12-17T11:39:49.000Z</published>
-    <updated>2026-12-17T11:39:49.000Z</updated>
-    <summary>remote · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Associate Quality Analyst - Generative AI Data Quality – Welo Global</title>
-    <id>https://haszno.com/hu/allasok/kulso/491980</id>
-    <link href="https://haszno.com/hu/allasok/kulso/491980"/>
-    <published>2026-12-17T11:06:03.000Z</published>
-    <updated>2026-12-17T11:06:03.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Support Engineer – Kinsta</title>
-    <id>https://haszno.com/hu/allasok/kulso/485006</id>
-    <link href="https://haszno.com/hu/allasok/kulso/485006"/>
-    <published>2026-12-17T02:43:55.000Z</published>
-    <updated>2026-12-22T07:55:44.694Z</updated>
-    <summary>remote · Haszno Score 71/100</summary>
+    <updated>2026-12-22T19:11:37.766Z</updated>
+    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

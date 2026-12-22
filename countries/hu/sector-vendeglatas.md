@@ -1,11 +1,12 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-196 open jobs · 84 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+195 open jobs · 83 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Randstad Hungary – Budapest · **76** · 🆕
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Onobar Kft. – Budapest · **78** · 🆕
 - [Diákmunka a Pizza Hut-ban - Self Store](https://haszno.com/hu/allasok/kulso/601421) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Liszt Ferenc Repülőtér](https://haszno.com/hu/allasok/kulso/601423) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -189,12 +190,6 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Recepciós, irodai asszisztens](https://haszno.com/hu/allasok/kulso/300158) – Hungary · **65**
-
-## Gast Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Szakács](https://haszno.com/hu/allasok/kulso/292485) – Veszprém · **65**
 
 ## Gasztvital Szolgáltató Kft. (1)
 
@@ -564,6 +559,12 @@ Haszno Score: **81**/100
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – Visegrad · **81** · 🆕
 - [Szobalány/szobai takarító](https://haszno.com/hu/allasok/kulso/601391) – Visegrad · **81** · 🆕
 
+## Randstad Hungary (1)
+
+Haszno Score: **76**/100
+
+- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **76** · 🆕
+
 ## Rmc Medical Zrt. (1)
 
 Haszno Score: **73**/100
@@ -627,9 +628,3 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Kürtőskalács készítő](https://haszno.com/hu/allasok/kulso/450763) – Hungary · **65**
-
-## Welstory Hungary Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **64**/100
-
-- [Éttermi adminisztrátor](https://haszno.com/hu/allasok/kulso/58835) – Göd · **64**

@@ -1,13 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-98 open jobs · 65 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+99 open jobs · 65 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Sonic Electronix – Philippines · **70** · 🆕
 - [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Boogie Consulting &amp; Projects – Philippines · **70** · 🆕
+- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – CrossCountry Consulting – Philippines · remote · **78** · 🆕
 - [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Clinch – Philippines · **70** · 🆕
 - [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Tecspal – Philippines · **75** · 🆕
 - [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Tecspal – Philippines · **75** · 🆕
@@ -94,10 +95,11 @@ Haszno Score: **77**/100
 
 - [Senior Quality Evaluator](https://haszno.com/hu/allasok/kulso/538028) – Philippines · **77**
 
-## CrossCountry Consulting (3)
+## CrossCountry Consulting (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **78** · 🆕
 - [Netsuite Functional Senior Consultant](https://haszno.com/hu/allasok/kulso/439183) – Philippines · remote · **73**
 - [Netsuite Support &amp; Optimization (PPS) Senior Consultant](https://haszno.com/hu/allasok/kulso/439181) – Philippines · remote · **71**
 - [Coupa Technical Integration Consultant](https://haszno.com/hu/allasok/kulso/439177) – Philippines · remote · **71**

@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-346 open jobs · 230 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+339 open jobs · 224 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Személyi asszisztens / Executive Assistant (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/619596) – Spa Operator Kft. – Budapest · **78** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Street Kitchen Kft. – Hungary · **75** · 🆕
@@ -16,7 +16,6 @@
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Tudatos Diak Iskolaszövetkezet – Miskolc · **81** · 🆕
 - [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Prizma Work Kft. – Budapest · **78** · 🆕
 - [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **74** · 🆕
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – wherewework Jobs – Vecsés · **80** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -559,12 +558,6 @@ Haszno Score: **70**/100
 
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/527307) – Hungary · **70**
 
-## Humanfield Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Bér- és munkaügyi vezető](https://haszno.com/hu/allasok/kulso/307960) – Hungary · **65**
-
 ## Humangest SpA Filiale di Bologna (1)
 
 Haszno Score: **64**/100
@@ -705,12 +698,6 @@ Haszno Score: **64**/100
 Haszno Score: **78**/100
 
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/157156) – Budapest · **78**
-
-## Korber Group (1)
-
-Haszno Score: **59**/100
-
-- [Business Analyst - HR Projects](https://haszno.com/hu/allasok/kulso/58902) – Pécs · **59**
 
 ## Kozbeszerzesi Hatosag (1)
 
@@ -1081,24 +1068,12 @@ Haszno Score: **75**/100
 
 - [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **75**
 
-## Petite Geneve Petrovic Kft. (1)
-
-Haszno Score: **71**/100
-
-- [HR Manager – part time or full time](https://haszno.com/hu/allasok/kulso/409387) – Budapest · **71**
-
 ## Petranyi Auto Kft. (2)
 
 Haszno Score: **77**/100
 
 - [Szerviz asszisztens (Budaörsi út)](https://haszno.com/hu/allasok/kulso/366700) – Budapest · **81**
 - [Szerviz asszisztens (Üllői út)](https://haszno.com/hu/allasok/kulso/316090) – Budapest · **73**
-
-## Pgc Group Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/409386) – Budapest · **71**
 
 ## Pipelife Hungaria Kft. (1)
 
@@ -1123,12 +1098,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [HR asszisztens](https://haszno.com/hu/allasok/kulso/324359) – Jakabszallas · **70**
-
-## Pro M Zrt. (1)
-
-Haszno Score: **67**/100
-
-- [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/58837) – Budapest · **67**
 
 ## Profession Services (1)
 
@@ -1360,12 +1329,6 @@ Haszno Score: **72**/100
 
 - [Packing tréning adminisztrátor](https://haszno.com/hu/allasok/kulso/494636) – Hungary · **72**
 
-## Top Service Hungaria Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Munkaügyi szakértő / HR munkatárs – részmunkaidőben is](https://haszno.com/hu/allasok/kulso/58903) – Budapest · **67**
-
 ## Transcom Hungary Kft. (2)
 
 Haszno Score: **64**/100
@@ -1462,7 +1425,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **80**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **80** · 🆕
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **80**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 
@@ -1494,11 +1457,10 @@ Haszno Score: **73**/100
 
 - [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **73**
 
-## Zebra Neo Kft. (2)
+## Zebra Neo Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Vám adminisztrátor](https://haszno.com/hu/allasok/kulso/409317) – Páty · **71**
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/307920) – Páty · **73**
 
 ## Zf Chassis Modules Hungary Kft. (1)

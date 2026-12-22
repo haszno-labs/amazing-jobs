@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-190 open jobs · 127 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+189 open jobs · 126 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -321,12 +321,6 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **75**
-
-## Hydro Extrusion Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/307816) – Székesfehérvár · **68**
 
 ## Intergal Development Kft. (1)
 

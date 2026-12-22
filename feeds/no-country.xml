@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T18:11:35.653Z</updated>
+  <updated>2026-12-22T19:11:37.766Z</updated>
+  <entry>
+    <title>AI Engineer I – Repligen Corporation</title>
+    <id>https://haszno.com/hu/allasok/kulso/622117</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622117"/>
+    <published>2026-12-22T18:41:51.982Z</published>
+    <updated>2026-12-22T18:41:51.982Z</updated>
+    <summary>Waltham, MA · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Associate, Azure AI Engineer – PwC</title>
+    <id>https://haszno.com/hu/allasok/kulso/622114</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622114"/>
+    <published>2026-12-22T18:41:51.982Z</published>
+    <updated>2026-12-22T18:41:51.982Z</updated>
+    <summary>Louisville, KY · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Manager of Enterprise Open Source Sales Team – Canonical</title>
     <id>https://haszno.com/hu/allasok/kulso/619578</id>
@@ -125,14 +141,6 @@
     <published>2026-12-22T12:22:15.000Z</published>
     <updated>2026-12-22T12:22:15.000Z</updated>
     <summary>Nepal · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Head of Engineering – DRC Search</title>
-    <id>https://haszno.com/hu/allasok/kulso/609550</id>
-    <link href="https://haszno.com/hu/allasok/kulso/609550"/>
-    <published>2026-12-22T12:12:22.000Z</published>
-    <updated>2026-12-22T12:12:22.000Z</updated>
-    <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Business Controller – Esko</title>
@@ -343,6 +351,14 @@
     <summary>Ditzingen · Haszno Score 79/100</summary>
   </entry>
   <entry>
+    <title>Senior Site Reliability Engineer – Monks</title>
+    <id>https://haszno.com/hu/allasok/kulso/621165</id>
+    <link href="https://haszno.com/hu/allasok/kulso/621165"/>
+    <published>2026-12-22T08:04:38.000Z</published>
+    <updated>2026-12-22T08:04:38.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
     <title>Head of Marketing (m/w/d) – sera Werke Heimtierbedarf J. Ravnak GmbH &amp; Co.KG</title>
     <id>https://haszno.com/hu/allasok/kulso/609346</id>
     <link href="https://haszno.com/hu/allasok/kulso/609346"/>
@@ -389,21 +405,5 @@
     <published>2026-12-22T06:30:47.000Z</published>
     <updated>2026-12-22T06:30:47.000Z</updated>
     <summary>Geretsried · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Product Manager – Firefox Enterprise – Mozilla</title>
-    <id>https://haszno.com/hu/allasok/kulso/602778</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602778"/>
-    <published>2026-12-22T05:40:36.000Z</published>
-    <updated>2026-12-22T05:40:36.000Z</updated>
-    <summary>France, Germany · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Umbundu Language Project Contributor – Productive Playhouse</title>
-    <id>https://haszno.com/hu/allasok/kulso/602780</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602780"/>
-    <published>2026-12-22T05:34:28.000Z</published>
-    <updated>2026-12-22T05:34:28.000Z</updated>
-    <summary>Angola · Haszno Score 77/100</summary>
   </entry>
 </feed>

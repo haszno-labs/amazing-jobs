@@ -1,11 +1,12 @@
 # Košický kraj · Slovakia – Szlovákia
 
-121 open jobs · 84 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+122 open jobs · 85 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – HEADSCOUT s.r.o. – Košický kraj · **82** · 🆕
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – SYNERGIE – Košický kraj · **78** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (1)
@@ -195,6 +196,12 @@ Haszno Score: **80**/100
 Haszno Score: **79**/100
 
 - [Stavebný majster/ka](https://haszno.com/hu/allasok/kulso/588302) – Prešovský kraj, Košický kraj · **79**
+
+## HEADSCOUT s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **82** · 🆕
 
 ## Heineken Slovensko, a.s. (1)
 

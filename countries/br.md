@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-167 open jobs · 107 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+169 open jobs · 108 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – Lefosse – São Paulo, Brazil · **71** · 🆕
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – CI&amp;T – Brazil · **77** · 🆕
@@ -12,6 +12,8 @@
 - [Analista de Infraestrutura Júnior](https://haszno.com/hu/allasok/kulso/609526) – V8 Tech – Brazil · **73** · 🆕
 - [Junior Support Analyst \| Customer Service](https://haszno.com/hu/allasok/kulso/609537) – TownSq – Brazil · **70** · 🆕
 - [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/609592) – Loadsmart – Brazil · **75** · 🆕
+- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brafton – Brazil · remote · **80** · 🆕
+- [Risk Operations Analyst, Americas](https://haszno.com/hu/allasok/kulso/621164) – Nivoda – Brazil · remote · **74** · 🆕
 - [Analista de Suporte Junior](https://haszno.com/hu/allasok/kulso/602789) – V360 – Brazil · **70** · 🆕
 - [Desenvolvedor Científico](https://haszno.com/hu/allasok/kulso/602802) – ESSS – Brazil · **70** · 🆕
 - [Marketing Operations Manager for Startup Accelerator](https://haszno.com/hu/allasok/kulso/602879) – Founder Institute – Brazil · **73** · 🆕
@@ -103,10 +105,11 @@ Haszno Score: **78**/100
 - [Community and Events Specialist](https://haszno.com/hu/allasok/kulso/525137) – Brazil · remote · **80**
 - [Backend (Java) Engineer - 1 Year Contract (Fully Remote)](https://haszno.com/hu/allasok/kulso/443397) – Brazil · remote · **75**
 
-## Brafton (2)
+## Brafton (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **80** · 🆕
 - [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **78**
 - [Paid Search Specialist (PPC) - Brazil](https://haszno.com/hu/allasok/kulso/468445) – Brazil · remote · **75**
 
@@ -482,9 +485,9 @@ Haszno Score: **72**/100
 
 ## Monks (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/443408) – Brazil · remote · **70**
+- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/443408) – Brazil · remote · **73**
 
 ## Nava (1)
 
@@ -497,6 +500,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Sr. Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/460065) – Brazil · remote · **77**
+
+## Nivoda (1)
+
+Haszno Score: **74**/100
+
+- [Risk Operations Analyst, Americas](https://haszno.com/hu/allasok/kulso/621164) – Brazil · remote · **74** · 🆕
 
 ## NTConsult (1)
 
@@ -709,12 +718,12 @@ Haszno Score: **77**/100
 
 ## Welo Global (7)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **80**
-- [Bellatrix\: English &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491979) – Brazil · remote · **81**
-- [Bellatrix\: Spanish &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491971) – Brazil · remote · **81**
-- [Brazilian Subject Matter Expert in Sports](https://haszno.com/hu/allasok/kulso/491969) – Brazil · remote · **85**
+- [Bellatrix\: English &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491979) – Brazil · remote · **76**
+- [Bellatrix\: Spanish &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491971) – Brazil · remote · **76**
+- [Brazilian Subject Matter Expert in Sports](https://haszno.com/hu/allasok/kulso/491969) – Brazil · remote · **80**
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/439158) – Brazil · remote · **74**
 - [English to Portuguese (Brazil) Linguist for Patent](https://haszno.com/hu/allasok/kulso/439156) – Brazil · remote · **76**
 - [Andromeda Delta - Audio Transcription Rater V2 - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/422908) – Brazil · remote · **74**

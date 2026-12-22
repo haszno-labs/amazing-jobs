@@ -1,11 +1,13 @@
 # Netherlands – Hollandia
 
-157 open jobs · 46 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+159 open jobs · 46 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – GitLab – Netherlands · remote · **83** · 🆕
+- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 - [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/608731) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
 - [CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené](https://haszno.com/hu/allasok/kulso/608730) – Fareon-Z Nederland B.V. – Holandsko · **74** · 🆕
 - [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/607507) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
@@ -140,10 +142,11 @@ Haszno Score: **74**/100
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **71**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **71**
 
-## GitLab (5)
+## GitLab (6)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83** · 🆕
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **80** · 🆕
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
@@ -164,10 +167,11 @@ Haszno Score: **59**/100
 
 - [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **59**
 
-## Horizon3.ai (2)
+## Horizon3.ai (3)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82** · 🆕
 - [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **75**
 - [Commercial Account Executive, DACH](https://haszno.com/hu/allasok/kulso/405810) – Netherlands · remote · **73**
 

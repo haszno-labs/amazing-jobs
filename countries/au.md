@@ -1,11 +1,16 @@
 # Australia – Ausztrália
 
-47 open jobs · 35 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+52 open jobs · 39 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – ActiveCampaign – Australia · remote · **69** · 🆕
+- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Talentful – Australia · remote · **78** · 🆕
+- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Jamf – Australia · remote · **76** · 🆕
+- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Talentful – Australia · remote · **78** · 🆕
+- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – infisical – Australia · remote · **78** · 🆕
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – St Trinity \| Liviti – Australia · **73** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Shura – Australia · **70** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – StackAdapt – Australia · remote · **76** · 🆕
@@ -15,6 +20,12 @@
 Haszno Score: **71**/100
 
 - [Ontologist \[gn\] \| Actian Ontology Lab APAG](https://haszno.com/hu/allasok/kulso/476772) – Australia · remote · **71**
+
+## ActiveCampaign (1)
+
+Haszno Score: **69**/100
+
+- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **69** · 🆕
 
 ## Alimentiv (1)
 
@@ -136,11 +147,23 @@ Haszno Score: **75**/100
 
 - [Security Operations Analyst](https://haszno.com/hu/allasok/kulso/393427) – Australia · remote · **75**
 
+## infisical (1)
+
+Haszno Score: **78**/100
+
+- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **78** · 🆕
+
 ## InstantScripts (1)
 
 Haszno Score: **65**/100
 
 - [Love General Practice? Lose the Waiting Room - GP or Registrar's Wanted for Tele](https://haszno.com/hu/allasok/kulso/410913) – Australia · **65**
+
+## Jamf (1)
+
+Haszno Score: **76**/100
+
+- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **76** · 🆕
 
 ## Kasada (1)
 
@@ -193,6 +216,13 @@ Haszno Score: **75**/100
 
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **76** · 🆕
 - [Senior Sales Manager, Victoria](https://haszno.com/hu/allasok/kulso/439149) – Australia · remote · **73**
+
+## Talentful (2)
+
+Haszno Score: **78**/100
+
+- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **78** · 🆕
+- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **78** · 🆕
 
 ## Temporal Technologies (1)
 

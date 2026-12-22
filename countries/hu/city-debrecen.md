@@ -1,13 +1,14 @@
 # Debrecen · Hungary – Magyarország
 
-96 open jobs · 62 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+95 open jobs · 61 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – University of Debrecen – Debrecen · **77** · 🆕
 
 ## Aldi (1)
 
@@ -106,12 +107,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **78**
-
-## Deufol Hungary Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/307947) – Debrecen · **65**
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
@@ -224,12 +219,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/417805) – Debrecen · **73**
-
-## Mav Palyamukodtetesi Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/292353) – Debrecen · **70**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -400,6 +389,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/442334) – Debrecen · **70**
+
+## University of Debrecen (1)
+
+Haszno Score: **77**/100
+
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **77** · 🆕
 
 ## Univill Trade Kft. (1)
 

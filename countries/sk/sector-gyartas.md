@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-453 open jobs · 261 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+454 open jobs · 262 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/619796) – Vendel s.r.o. – Čenkovce · **73** · 🆕
 - [Telefonický operátor \| prichádzajúce hovory / predaj \| home office](https://haszno.com/hu/allasok/kulso/610862) – ALTVEX SPÓŁKA – Slovakia · remote · **74** · 🆕
 - [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – PROPLUSCO spol. s r. o. – Žilina · **76** · 🆕
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – MEGGLE Slovakia s. r. o. – Studená 35, Bratislava · **74** · 🆕
@@ -1656,6 +1657,12 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/587966) – Pusté Úľany · **74**
+
+## Vendel s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/619796) – Čenkovce · **73** · 🆕
 
 ## Vitalo Slovakia s.r.o. (1)
 

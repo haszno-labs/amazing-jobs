@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T18:11:35.653Z</updated>
+  <updated>2026-12-22T19:11:37.766Z</updated>
   <entry>
     <title>JDE Technical Developer – Datacolor</title>
     <id>https://haszno.com/hu/allasok/kulso/619579</id>
@@ -207,14 +207,6 @@
     <summary>Bengaluru, Karnataka, India · remote · Haszno Score 81/100</summary>
   </entry>
   <entry>
-    <title>Associate AI Engineer – Cornerstone OnDemand</title>
-    <id>https://haszno.com/hu/allasok/kulso/592328</id>
-    <link href="https://haszno.com/hu/allasok/kulso/592328"/>
-    <published>2026-12-21T18:42:48.816Z</published>
-    <updated>2026-12-21T18:42:48.816Z</updated>
-    <summary>Hyderabad, Telangana, India · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
     <title>Google Dialogflow Engineer – Miratech</title>
     <id>https://haszno.com/hu/allasok/kulso/593039</id>
     <link href="https://haszno.com/hu/allasok/kulso/593039"/>
@@ -404,6 +396,14 @@
     <link href="https://haszno.com/hu/allasok/kulso/569225"/>
     <published>2026-12-20T22:02:19.000Z</published>
     <updated>2026-12-20T22:02:19.000Z</updated>
+    <summary>India · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Data Engineer – Miratech</title>
+    <id>https://haszno.com/hu/allasok/kulso/569227</id>
+    <link href="https://haszno.com/hu/allasok/kulso/569227"/>
+    <published>2026-12-20T22:00:05.000Z</published>
+    <updated>2026-12-20T22:00:05.000Z</updated>
     <summary>India · Haszno Score 77/100</summary>
   </entry>
 </feed>

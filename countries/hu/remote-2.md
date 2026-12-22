@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,983 open jobs · 1,335 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
+3,983 open jobs · 1,335 companies · Haszno Score 73/100 · 🆕 67 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -564,12 +564,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Regular/Senior Salesforce Developer – Agentforce (EMEA)](https://haszno.com/hu/allasok/kulso/2653) – remote · **78**
-
-## SSI (1)
-
-Haszno Score: **73**/100
-
-- [PLM Configuration Specialist](https://haszno.com/hu/allasok/kulso/2959) – remote · **73**
 
 ## Stack Overflow (1)
 
@@ -1469,10 +1463,11 @@ Haszno Score: **66**/100
 - [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **66**
 - [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **66**
 
-## TRM Labs (5)
+## TRM Labs (6)
 
 Haszno Score: **72**/100
 
+- [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76** · 🆕
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **78**
 - [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **74**
 - [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **69**

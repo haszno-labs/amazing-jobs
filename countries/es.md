@@ -1,14 +1,15 @@
 # Spain – Spanyolország
 
-154 open jobs · 63 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+157 open jobs · 64 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Job&amp;Talent – Spain · **75** · 🆕
 - [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Logicalis Spain – Spain · **70** · 🆕
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Airalo – Spain · **80** · 🆕
+- [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Hopper – Spain · remote · **78** · 🆕
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Welo Global – Spain · **80** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Mozilla – Spain · **77** · 🆕
 - [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Experience IT – Spain · **73** · 🆕
@@ -200,6 +201,12 @@ Haszno Score: **65**/100
 
 - [Key Account Manager Retail (Remote/sales - Spain, ES)](https://haszno.com/hu/allasok/kulso/415022) – Spain · **65**
 
+## Hopper (1)
+
+Haszno Score: **78**/100
+
+- [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **78** · 🆕
+
 ## IBER - CARGO, spol. s r.o. (1)
 
 Haszno Score: **63**/100
@@ -287,9 +294,9 @@ Haszno Score: **65**/100
 
 ## OpenAI (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Account Director, Large Enterprise](https://haszno.com/hu/allasok/kulso/459850) – Spain · remote · **74**
+- [Account Director, Large Enterprise](https://haszno.com/hu/allasok/kulso/459850) – Spain · remote · **76**
 
 ## Oyster (1)
 
@@ -354,10 +361,12 @@ Haszno Score: **83**/100
 
 - [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Spain · **83**
 
-## Skillbourg (46)
+## Skillbourg (48)
 
 Haszno Score: **73**/100
 
+- [Java Developer](https://haszno.com/hu/allasok/kulso/621468) – Spania · remote · **73**
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/621467) – Spania · remote · **73**
 - [Fractional SEO Specialist – Spain](https://haszno.com/hu/allasok/kulso/618329) – Spania · remote · **73**
 - [Junior Product Analyst – Spain](https://haszno.com/hu/allasok/kulso/618326) – Spania · remote · **73**
 - [Fractional Employment Law Advisor – Spain](https://haszno.com/hu/allasok/kulso/618324) – Spania · remote · **73**

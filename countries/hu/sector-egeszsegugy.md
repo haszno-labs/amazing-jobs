@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 101 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+164 open jobs · 101 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Teva – Hungary · **62** · 🆕
@@ -14,6 +14,7 @@
 - [Intézményi orvos](https://haszno.com/hu/allasok/kulso/619645) – Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona – Budapest · **83** · 🆕
 - [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Medicare Zrt. – Budapest · **85** · 🆕
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Medicare Zrt. – Budapest · **85** · 🆕
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – University of Debrecen – Debrecen · **77** · 🆕
 - [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Cogstate – Hungary · remote · **78** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
@@ -76,12 +77,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **70**
-
-## Bellissa Medical Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Orvosi asszisztens](https://haszno.com/hu/allasok/kulso/409353) – Budapest · **68**
 
 ## Bg Distribution Hungary Kft. (1)
 
@@ -239,6 +234,19 @@ Haszno Score: **83**/100
 
 - [Intézményi orvos](https://haszno.com/hu/allasok/kulso/619645) – Budapest · **83** · 🆕
 
+## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
+
+Haszno Score: **83**/100
+
+- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **83**
+
+## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
+
+Haszno Score: **88**/100
+
+- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **88**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **88**
+
 ## Glaxosmithkline Biologicals Kft. (1)
 
 Haszno Score: **70**/100
@@ -257,11 +265,10 @@ Haszno Score: **75**/100
 
 - [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **75**
 
-## Haema Plasma Kft. (2)
+## Haema Plasma Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/409352) – Pécs · **71**
 - [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **78**
 
 ## Humán Centrum Kft. (1)
@@ -351,12 +358,11 @@ Haszno Score: **78**/100
 
 - [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **78**
 
-## Krka Magyarország Kft. (2)
+## Krka Magyarország Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
 - [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Hungary · **70**
-- [Orvoslátogató (Budapest/Pest megye)](https://haszno.com/hu/allasok/kulso/248652) – Budapest · **60**
 
 ## Lajta Medical Kft. (1)
 
@@ -545,10 +551,11 @@ Haszno Score: **78**/100
 
 - [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **78** · 🆕
 
-## Semmelweis University (1)
+## Semmelweis University (2)
 
 Haszno Score: **80**/100
 
+- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **80**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **80**
 
 ## Skin + Me (1)
@@ -620,12 +627,6 @@ Haszno Score: **62**/100
 
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hungary · **62** · 🆕
 
-## Tokoli Orszagos Buntetes Vegrehajtasi Intézet (1)
-
-Haszno Score: **57**/100
-
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/307936) – Tokol · **57**
-
 ## Tovabb Elni Egyesulet (2)
 
 Haszno Score: **81**/100
@@ -640,17 +641,17 @@ Haszno Score: **75**/100
 - [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **76**
 - [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **73**
 
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Gyógyszeripari raktárvezető](https://haszno.com/hu/allasok/kulso/409340) – Budaörs · **65**
-
 ## Tundental Fogaszati Bt. (1)
 
 Haszno Score: **73**/100
 
 - [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **73**
+
+## University of Debrecen (1)
+
+Haszno Score: **77**/100
+
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **77** · 🆕
 
 ## Vakok Allami Intezete (1)
 
