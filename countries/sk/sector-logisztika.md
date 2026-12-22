@@ -1,8 +1,18 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-126 open jobs · 89 companies · Haszno Score 75/100
+130 open jobs · 93 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – MOTOKOM SLOVAKIA s. r. o. – Okočská 72, Veľký Meder · **78** · 🆕
+
+## 108 REAL ESTATE Slovakia s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Industrial konzultant/ka – Junior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/609174) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **71**
 
 ## adapa Slovakia Trebisov s.r.o. (1)
 
@@ -361,6 +371,12 @@ Haszno Score: **71**/100
 
 - [Supply Chain Scheduler (Logistik zásobovania) m/ž](https://haszno.com/hu/allasok/kulso/582242) – K letisku, Barca, Košice · **71**
 
+## MOTOKOM SLOVAKIA s. r. o. (1)
+
+Haszno Score: **78**/100
+
+- [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – Okočská 72, Veľký Meder · **78** · 🆕
+
 ## O.K. SHOOTING Security, s.r.o. (1)
 
 Haszno Score: **73**/100
@@ -510,11 +526,23 @@ Haszno Score: **77**/100
 
 - [Nákupca/Buyer](https://haszno.com/hu/allasok/kulso/557752) – Vinárska 26, Lužianky · **77**
 
+## TLS Logistics, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
+
 ## Unomedical s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **79**
+
+## VAILLANT GROUP Heat Pump Production s.r.o. (1)
+
+Haszno Score: **88**/100
+
+- [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 
 ## VEDOS, s.r.o. (1)
 

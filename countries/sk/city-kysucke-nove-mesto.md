@@ -1,6 +1,6 @@
 # Kysucké Nové Mesto · Slovakia – Szlovákia
 
-21 open jobs · 11 companies · Haszno Score 74/100
+22 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,6 +22,12 @@ Haszno Score: **67**/100
 Haszno Score: **77**/100
 
 - [Administratívny pracovník pre objednávky](https://haszno.com/hu/allasok/kulso/566351) – Belanského 2725, Kysucké Nové Mesto · **77**
+
+## Ellye s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Feeder/ka - Stabilná práca na pozícii zásobovania linky v Žiline a v Kysuckom Novom Meste](https://haszno.com/hu/allasok/kulso/609008) – Kysucké Nové Mesto · **78**
 
 ## Lidl Slovenská republika, s.r.o. (1)
 

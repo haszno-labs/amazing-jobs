@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-28 open jobs · 21 companies · Haszno Score 73/100
+29 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,9 +26,9 @@ Haszno Score: **79**/100
 
 ## Avonova Hälsa AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **77**
+- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **80**
 
 ## Bubulákovo s.r.o. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **71**/100
 
 ## Letmann, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Predavačka na TPP - Šaľa](https://haszno.com/hu/allasok/kulso/574568) – Staničná 1, Šaľa · **80**
+- [Predavačka na TPP - Šaľa](https://haszno.com/hu/allasok/kulso/574568) – Staničná 1, Šaľa · **82**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -124,6 +124,12 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **80**
+
+## Varexpres s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vodič MKD - (frigo, box, plachta, bdf - min.125€deň) (dvojosadka min.130€deň)](https://haszno.com/hu/allasok/kulso/609185) – Varexpres s.r.o., Staničná, Šaľa · **72**
 
 ## VIVA TAXI s.r.o. (1)
 

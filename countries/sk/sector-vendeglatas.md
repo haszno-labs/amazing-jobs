@@ -1,8 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-112 open jobs · 74 companies · Haszno Score 74/100
+115 open jobs · 77 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – MUDYS, s. r. o. – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -127,6 +131,12 @@ Haszno Score: **69**/100
 
 - [Recepčný/ Recepčná Hotel \*\*\* Strachan Family Jasná](https://haszno.com/hu/allasok/kulso/574683) – Demänovská Dolina 200, Demänovská Dolina · **69**
 
+## FLOREN, a.s. (1)
+
+Haszno Score: **72**/100
+
+- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – Jula Horvátha 910/50, Kremnica · **72**
+
 ## Gourmet Moments, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -249,6 +259,12 @@ Haszno Score: **74**/100
 
 - [Barista / čašník – čašníčka na TPP do NICO CAFFÉ Prešov, aj bez praxe](https://haszno.com/hu/allasok/kulso/588179) – 17. novembra 106, Prešov · **74**
 
+## Kidsfun s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **79**
+
 ## Kváskovo s. r. o. (1)
 
 Haszno Score: **65**/100
@@ -312,6 +328,12 @@ Haszno Score: **64**/100
 Haszno Score: **72**/100
 
 - [Čašník/čka v Šport Hotel Donovaly](https://haszno.com/hu/allasok/kulso/575442) – Donovaly · **72**
+
+## MUDYS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
 
 ## Nadácia Cvernovka (1)
 

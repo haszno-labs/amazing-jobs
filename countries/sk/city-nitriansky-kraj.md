@@ -1,8 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-131 open jobs · 85 companies · Haszno Score 74/100
+134 open jobs · 87 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný/á manažér/ka pre Južné Slovensko](https://haszno.com/hu/allasok/kulso/608870) – FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva – Trnavský kraj, Nitriansky kraj · **74** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
 
@@ -162,6 +166,12 @@ Haszno Score: **72**/100
 
 - [Vodič, vodička pre rozvoz autodielov - NR okolie](https://haszno.com/hu/allasok/kulso/565667) – Nitriansky kraj · **72**
 
+## FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva (1)
+
+Haszno Score: **74**/100
+
+- [Obchodný/á manažér/ka pre Južné Slovensko](https://haszno.com/hu/allasok/kulso/608870) – Trnavský kraj, Nitriansky kraj · **74** · 🆕
+
 ## Finanzpartner reality s.r.o. (1)
 
 Haszno Score: **64**/100
@@ -252,11 +262,18 @@ Haszno Score: **77**/100
 
 - [Regionálny obchodný manažér/ka s kariérnym rastom pre západné Slovensko (m/ž/n)](https://haszno.com/hu/allasok/kulso/574767) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77**
 
+## JEDEN RODIČ, n.o. (2)
+
+Haszno Score: **72**/100
+
+- [Asistent/ka pre podporu rodiny - terénna práca s rodičmi detí v ranom veku](https://haszno.com/hu/allasok/kulso/609166) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
+- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
+
 ## KAMI PROFIT, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Stavbyvedúci/stavbyvedúca - projekty stredné Slovensko -Pozemné stavby](https://haszno.com/hu/allasok/kulso/588497) – Banskobystrický kraj, Nitriansky kraj · **77**
+- [Stavbyvedúci/stavbyvedúca - projekty stredné Slovensko -Pozemné stavby](https://haszno.com/hu/allasok/kulso/588497) – Banskobystrický kraj, Nitriansky kraj · **79**
 
 ## Kofola a.s. (1)
 
@@ -279,9 +296,9 @@ Haszno Score: **71**/100
 
 ## Linde Material Handling Slovenská republika s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Regionálny predajca/kyňa manipulačnej techniky, Nitriansky kraj](https://haszno.com/hu/allasok/kulso/578345) – Nitriansky kraj · **79**
+- [Regionálny predajca/kyňa manipulačnej techniky, Nitriansky kraj](https://haszno.com/hu/allasok/kulso/578345) – Nitriansky kraj · **82**
 
 ## Lindström, s.r.o. (1)
 

@@ -1,8 +1,15 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-161 open jobs · 110 companies · Haszno Score 73/100
+169 open jobs · 116 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Finančné riaditeľstvo SR – Banská Bystrica · **72** · 🆕
+- [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu – skrátený úväzok](https://haszno.com/hu/allasok/kulso/608735) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
+- [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/608734) – Tatra banka, a.s. – Banská Bystrica · **82** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608467) – Lepšia Práca – Družby 14, Banská Bystrica · **76** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -212,6 +219,12 @@ Haszno Score: **66**/100
 
 - [Biomedicínsky inžinier/ka](https://haszno.com/hu/allasok/kulso/596060) – Fakultná nemocnica s poliklinikou F. D. Roosevelta Banská Bystrica, Námestie Ludvíka Svobodu, Banská Bystrica · **66**
 
+## Finančné riaditeľstvo SR (1)
+
+Haszno Score: **72**/100
+
+- [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Banská Bystrica · **72** · 🆕
+
 ## Fio banka, a. s., pobočka zahraničnej banky (1)
 
 Haszno Score: **78**/100
@@ -308,10 +321,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut/ka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/587956) – Banská Bystrica · **71**
 
-## Lepšia Práca (1)
+## Lepšia Práca (2)
 
 Haszno Score: **76**/100
 
+- [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608467) – Družby 14, Banská Bystrica · **76** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/545975) – Družby 14, Banská Bystrica · **76**
 
 ## LPP Slovakia, s.r.o. (1)
@@ -343,6 +357,12 @@ Haszno Score: **79**/100
 Haszno Score: **61**/100
 
 - [Manažér](https://haszno.com/hu/allasok/kulso/544602) – Bakossova 8, Banská Bystrica · **61**
+
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **79**/100
+
+- [Technik/kalkulant - práca vhodná pre absolventa (p929)](https://haszno.com/hu/allasok/kulso/609187) – Banská Bystrica · **79**
 
 ## MBB a.s. (1)
 
@@ -605,6 +625,13 @@ Haszno Score: **79**/100
 
 - [Lekár na oddelení funkčnej diagnostiky](https://haszno.com/hu/allasok/kulso/554655) – Cesta k nemocnici, Banská Bystrica · **79**
 
+## Tatra banka, a.s. (2)
+
+Haszno Score: **83**/100
+
+- [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu – skrátený úväzok](https://haszno.com/hu/allasok/kulso/608735) – Banská Bystrica · **84** · 🆕
+- [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu](https://haszno.com/hu/allasok/kulso/608734) – Banská Bystrica · **82** · 🆕
+
 ## TBB, a. s. (3)
 
 Haszno Score: **68**/100
@@ -632,6 +659,12 @@ Haszno Score: **77**/100
 
 - [Obchodno-technický predajca na pobočke v BB](https://haszno.com/hu/allasok/kulso/592099) – Zvolenská cesta, Banská Bystrica · **77**
 
+## TLS Logistics, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
+
 ## Tobby s.r.o. (1)
 
 Haszno Score: **68**/100
@@ -656,6 +689,12 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Lekár/lekárka na výkon dohľadu nad zdravotnou starostlivosťou (pobočka Banská Bystrica)](https://haszno.com/hu/allasok/kulso/585679) – Wolkerova 34, Banská Bystrica · **71**
+
+## URPINER GASTRO, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme skúseného čašníka/čku do príjemného tímu](https://haszno.com/hu/allasok/kulso/608940) – Sládkovičova 37, Banská Bystrica · **71**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (3)
 
@@ -714,3 +753,9 @@ Haszno Score: **61**/100
 Haszno Score: **74**/100
 
 - [Návestný majster / Návestná majsterka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575264) – Banská Bystrica · **74**
+
+## Zeppelin SK s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Technický komunikátor/-ka Caterpillar](https://haszno.com/hu/allasok/kulso/609018) – Zvolenská cesta 14605/50, Banská Bystrica · **79**

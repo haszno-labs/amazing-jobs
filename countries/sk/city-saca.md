@@ -1,13 +1,14 @@
 # Šaca · Slovakia – Szlovákia
 
-50 open jobs · 13 companies · Haszno Score 78/100
+51 open jobs · 13 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (28)
+## AGEL SK a.s. (29)
 
 Haszno Score: **79**/100
 
+- [Hľadáme skúseného lekára/lekárku so špecializáciou, alebo v špecializačnej príprave na Kliniku rádiológie](https://haszno.com/hu/allasok/kulso/609191) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **79**
 - [Sanitár/ka pre Kardiocentrum AGEL a.s.](https://haszno.com/hu/allasok/kulso/595282) – Kardiocentrum AGEL Košice-Šaca, a.s., Lúčna, Šaca · **79**
 - [Biomedicínsky inžinier / Biomedicínska inžinierka](https://haszno.com/hu/allasok/kulso/595262) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **79**
 - [Staňte sa súčasťou tímu ako Sestra (m/ž) pre ortopedickú ambulanciu urgentného príjmu - náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/595250) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **79**

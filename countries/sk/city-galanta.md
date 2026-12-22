@@ -1,8 +1,12 @@
 # Galanta · Slovakia – Szlovákia
 
-43 open jobs · 35 companies · Haszno Score 72/100
+45 open jobs · 35 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/608459) – Danucem Slovensko a.s. – Galanta · **84** · 🆕
 
 ## ARMOVŇA Galanta s. r. o. (1)
 
@@ -57,10 +61,11 @@ Haszno Score: **66**/100
 
 - [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **66**
 
-## Danucem Slovensko a.s. (2)
+## Danucem Slovensko a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/608459) – Galanta · **84** · 🆕
 - [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/590456) – Galanta · **79**
 - [Technik/čka BOZP a PO](https://haszno.com/hu/allasok/kulso/588482) – Galanta · **79**
 
@@ -76,11 +81,12 @@ Haszno Score: **66**/100
 
 - [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **66**
 
-## GEWE-TEC SK s.r.o. (1)
+## GEWE-TEC SK s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **79**
+- [Projektový manažér/Projektová manažérka](https://haszno.com/hu/allasok/kulso/609106) – Kolónia 3232/46, Galanta · **82**
+- [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **82**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 

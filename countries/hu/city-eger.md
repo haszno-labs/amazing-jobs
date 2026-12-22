@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Eger · **68**
+- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Eger · **70**
 
 ## Hesi Sutoipari Kft. (1)
 

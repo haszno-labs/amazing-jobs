@@ -1,21 +1,20 @@
 # Ukraine – Ukrajna
 
-14 open jobs · 11 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+18 open jobs · 14 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Fluent Trade Technologies – Ukraine · **78** · 🆕
 - [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Kyivstar – Ukraine · **70** · 🆕
-- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – EverAI – Ukraine · remote · **82** · 🆕
 
 ## Binance (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **84**
-- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **78**
+- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **73**
 
 ## Boosta (1)
 
@@ -23,11 +22,18 @@ Haszno Score: **80**/100
 
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **80**
 
-## CommIT (1)
+## BrainStack (1)
 
-Haszno Score: **77**/100
+Haszno Score: **65**/100
+
+- [Senior Data Engineer \[FinTech\]](https://haszno.com/hu/allasok/kulso/414876) – Ukraine · **65**
+
+## CommIT (2)
+
+Haszno Score: **74**/100
 
 - [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **77**
+- [Technical Customer Support Specialist](https://haszno.com/hu/allasok/kulso/406613) – Ukraine · **70**
 
 ## Description Ciklum (1)
 
@@ -39,7 +45,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82** · 🆕
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82**
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **82**
 
 ## Fluent Trade Technologies (1)
@@ -47,6 +53,18 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78** · 🆕
+
+## Genesis (1)
+
+Haszno Score: **65**/100
+
+- [Middle/Senior Product Analyst](https://haszno.com/hu/allasok/kulso/414863) – Ukraine · **65**
+
+## Inception-1 (1)
+
+Haszno Score: **65**/100
+
+- [Scriptwriter (Vertical Drama)](https://haszno.com/hu/allasok/kulso/406505) – Ukraine · **65**
 
 ## Kyivstar (1)
 

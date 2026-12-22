@@ -1,26 +1,25 @@
 # Other – Egyéb · Hungary – Magyarország
 
-81 open jobs · 56 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+81 open jobs · 56 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Grafton Recruitment – Budapest · **76** · 🆕
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – ABB – Kecskemét · **82** · 🆕
 
 ## ABB (1)
 
 Haszno Score: **82**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **82** · 🆕
+- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **82**
 
 ## Accenture Korlátolt Felelősségű Tarsasag (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **78**
+- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **76**
 
 ## Adecco Kft. (1)
 
@@ -114,9 +113,9 @@ Haszno Score: **58**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **65**
 
 ## DP World (1)
 

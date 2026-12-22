@@ -102,9 +102,9 @@ Haszno Score: **81**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Győr · **68**
+- [Étel- és Csomagfutár (Győr, Sopron, Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/442450) – Győr · **70**
 
 ## Grantool Kft. (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **79**/100
 
 ## Mkb Bank Nyrt (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **78**
+- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **80**
 
 ## Nemak Gyor Kft. (3)
 
@@ -285,9 +285,9 @@ Haszno Score: **69**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **76**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **71**
 
 ## Teya (2)
 

@@ -1,13 +1,18 @@
 # Zvolen · Slovakia – Szlovákia
 
-89 open jobs · 48 companies · Haszno Score 75/100
+93 open jobs · 49 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista / Špecialistka starostlivosti zákazníka - Partnerské Telekom centrum Zvolen](https://haszno.com/hu/allasok/kulso/608891) – Partneri Slovak Telekom – Telekom Doma a Telekom Centrum – Zvolen · **64** · 🆕
+
+## AGEL SK a.s. (17)
 
 Haszno Score: **81**/100
 
+- [Sestra (m/ž) - Nemocnica AGEL Krupina](https://haszno.com/hu/allasok/kulso/609025) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Rádiologický technik (m/ž) Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/596009) – Zvolen · **79**
 - [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/592803) – Zvolen · **77**
 - [Sestra/zdr. záchranár Urgentný príjem - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/592781) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **77**
@@ -207,6 +212,12 @@ Haszno Score: **67**/100
 
 - [Predavač oddelenie Stavba - OBI Zvolen (m/ž)](https://haszno.com/hu/allasok/kulso/582565) – Zvolen · **67**
 
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
+
+Haszno Score: **64**/100
+
+- [Špecialista / Špecialistka starostlivosti zákazníka - Partnerské Telekom centrum Zvolen](https://haszno.com/hu/allasok/kulso/608891) – Zvolen · **64** · 🆕
+
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (2)
 
 Haszno Score: **77**/100
@@ -214,10 +225,12 @@ Haszno Score: **77**/100
 - [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582030) – Zvolen · **77**
 - [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582028) – Zvolen · **77**
 
-## PLANEO (1)
+## PLANEO (3)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
+- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi PLANEO Zvolen](https://haszno.com/hu/allasok/kulso/609123) – Zvolen · **74**
+- [Predajca/ predajkyňa elektrospotrebičov v PLANEO Zvolen](https://haszno.com/hu/allasok/kulso/609118) – Zvolen · **74**
 - [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **65**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)

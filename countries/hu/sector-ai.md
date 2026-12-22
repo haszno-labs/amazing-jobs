@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-36 open jobs · 26 companies · Haszno Score 79/100
+37 open jobs · 27 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,6 +30,12 @@ Haszno Score: **65**/100
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **66**
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **64**
+
+## Cast AI (1)
+
+Haszno Score: **84**/100
+
+- [Senior Software Engineer \| Release Quality (AI-Native)](https://haszno.com/hu/allasok/kulso/603514) – Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine · **84**
 
 ## Cloudbeds (1)
 
@@ -72,9 +78,9 @@ Haszno Score: **87**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **80**
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **78**
 
 ## ICF Tech Hungary Kft. (1)
 

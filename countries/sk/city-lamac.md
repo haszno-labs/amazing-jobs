@@ -1,6 +1,6 @@
 # Lamač · Slovakia – Szlovákia
 
-16 open jobs · 8 companies · Haszno Score 75/100
+17 open jobs · 8 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,9 +53,10 @@ Haszno Score: **69**/100
 
 - [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **69**
 
-## Todos s.r.o. (2)
+## Todos s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **82**
 - [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **75**
 - [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **77**

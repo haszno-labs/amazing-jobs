@@ -1,16 +1,20 @@
 # Netherlands – Hollandia
 
-148 open jobs · 43 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+158 open jobs · 47 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/608731) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
+- [CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené](https://haszno.com/hu/allasok/kulso/608730) – Fareon-Z Nederland B.V. – Holandsko · **74** · 🆕
+- [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/607507) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
+- [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/606086) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
+- [CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené](https://haszno.com/hu/allasok/kulso/606085) – Fareon-Z Nederland B.V. – Holandsko · **74** · 🆕
+- [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/606079) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – GitLab – Netherlands · **80** · 🆕
-- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Speechify – Netherlands · **80** · 🆕
+- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Speechify – Netherlands · **75** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Mozilla – Netherlands · **77** · 🆕
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Grafana Labs – Netherlands · remote · **78** · 🆕
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Grafana Labs – Netherlands · **77** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -124,12 +128,18 @@ Haszno Score: **87**/100
 - [CNC miller Heidenhain or Fanuc Holland](https://haszno.com/hu/allasok/kulso/547289) – Middelburg, Netherlands · **88**
 - [CNC Press Brake Operators Holland](https://haszno.com/hu/allasok/kulso/547288) – Vaassen, Netherlands · **88**
 
-## Fareon-Z Nederland B.V. (2)
+## Fareon-Z Nederland B.V. (8)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
-- [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **69**
-- [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **69**
+- [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/608731) – Holandsko · **76** · 🆕
+- [CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené](https://haszno.com/hu/allasok/kulso/608730) – Holandsko · **74** · 🆕
+- [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/607507) – Holandsko · **76** · 🆕
+- [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/606086) – Holandsko · **76** · 🆕
+- [CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené](https://haszno.com/hu/allasok/kulso/606085) – Holandsko · **74** · 🆕
+- [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/606079) – Holandsko · **76** · 🆕
+- [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **71**
+- [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **71**
 
 ## GitLab (5)
 
@@ -145,8 +155,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78** · 🆕
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **77** · 🆕
+- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78**
+- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **77**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **80**
 
 ## Horizon3.ai (2)
@@ -181,6 +191,12 @@ Haszno Score: **73**/100
 - [Práca s kvetmi v Holandsku? \| Motivujúci zárobok + bonusy \| Viac info v popise](https://haszno.com/hu/allasok/kulso/575060) – Holandsko · **72**
 - [Práca Holandsko sklady? Motivujúci zárobok + Bonusy za zodpovednosť. Viac info v popise.](https://haszno.com/hu/allasok/kulso/552248) – Holandsko · **74**
 
+## Joulz B.V. (1)
+
+Haszno Score: **65**/100
+
+- [EUC &amp; Azure Service Delivery Manager](https://haszno.com/hu/allasok/kulso/415031) – Netherlands · **65**
+
 ## Joxfy s. r. o. (14)
 
 Haszno Score: **67**/100
@@ -199,6 +215,12 @@ Haszno Score: **67**/100
 - [Je čas zarobiť viac! Práca v sklade so sladkosťami, drogériou, potravinami a nápojmi. Pracuj na 3 zmeny a zarábaj bomby. Mzda až do 3550€ mesačne!](https://haszno.com/hu/allasok/kulso/548187) – Holandsko · **71**
 - [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/547671) – Netherlands · **66**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/547299) – Netherlands · **68**
+
+## Kenter Groendus (1)
+
+Haszno Score: **65**/100
+
+- [Uitvoerder Service](https://haszno.com/hu/allasok/kulso/406441) – Netherlands · **65**
 
 ## Lightspeed Commerce (2)
 
@@ -221,6 +243,12 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Hľadáme montéra alebo zemného robotníka do Holandska – výhodná mzda do 20 € za hodinu](https://haszno.com/hu/allasok/kulso/574684) – Holandsko · **69**
+
+## Mitek Systems (1)
+
+Haszno Score: **68**/100
+
+- [Accountant (6 Month Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/406434) – Netherlands · **68**
 
 ## Mora Montagebedrijf BV (1)
 
@@ -276,9 +304,9 @@ Haszno Score: **75**/100
 
 ## Speechify (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **80** · 🆕
+- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **75** · 🆕
 
 ## T.W.S Tig Welding Support B.V. (2)
 
@@ -361,6 +389,12 @@ Haszno Score: **71**/100
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **59**
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://haszno.com/hu/allasok/kulso/455594) – Netherlands · remote · **79**
 - [Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354663) – Netherlands · remote · **76**
+
+## Welocalize (1)
+
+Haszno Score: **73**/100
+
+- [Dutch Speaking Go Coding Evaluation Specialist](https://haszno.com/hu/allasok/kulso/419273) – Netherlands · **73**
 
 ## werken bij Careyn (1)
 

@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-74 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+75 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -224,10 +224,11 @@ Haszno Score: **67**/100
 - [Učiteľ / učiteľka SŠ - Informatika a výpočtová technika](https://haszno.com/hu/allasok/kulso/590265) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **67**
 - [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588261) – Stredná priemyselná škola, Obrancov mieru, Dubnica nad Váhom · **67**
 
-## STV Machinery a. s. (8)
+## STV Machinery a. s. (9)
 
 Haszno Score: **74**/100
 
+- [Ustavovač na zvarovni](https://haszno.com/hu/allasok/kulso/609080) – Továrenská 1, Dubnica nad Váhom · **76**
 - [IT špecialista / IT administrátor (m/ž) junior v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585458) – Továrenská 1, Dubnica nad Váhom · **71**
 - [Senior IT špecialista / IT administrátor (m/ž) v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585457) – Továrenská 1, Dubnica nad Váhom · **71**
 - [Viazač bremien / viazačka bremien (obslužné činnosti)](https://haszno.com/hu/allasok/kulso/575096) – Továrenská 1, Dubnica nad Váhom · **74**

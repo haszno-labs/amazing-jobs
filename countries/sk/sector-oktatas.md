@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-27 open jobs · 22 companies · Haszno Score 72/100
+29 open jobs · 24 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,11 +38,23 @@ Haszno Score: **72**/100
 
 - [Pedagogický asistent/pedagogická asistentka](https://haszno.com/hu/allasok/kulso/567191) – Bárdošova 33, Bratislava · **72**
 
+## DÔVERA zdravotná poisťovňa, a. s. (1)
+
+Haszno Score: **74**/100
+
+- [Learning&amp;Development Partner](https://haszno.com/hu/allasok/kulso/608909) – Bratislava · **74**
+
 ## Erste Digital GmbH (1)
 
 Haszno Score: **70**/100
 
 - [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **70**
+
+## JEDEN RODIČ, n.o. (1)
+
+Haszno Score: **72**/100
+
+- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
 
 ## Komunita Kráľovnej pokoja (1)
 

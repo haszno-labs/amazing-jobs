@@ -16,9 +16,9 @@ Haszno Score: **73**/100
 
 ## Bhg Asz Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **76**
+- [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **73**
 
 ## Cabtec Kft. (1)
 
@@ -34,9 +34,9 @@ Haszno Score: **75**/100
 
 ## Investrest Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **71**
+- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **73**
 
 ## Jysk Kft. (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **88**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **86**
+- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **83**
 - [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **78**
 
 ## Mikro Roll Kft. (1)
@@ -102,6 +102,6 @@ Haszno Score: **75**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **78**
+- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **73**

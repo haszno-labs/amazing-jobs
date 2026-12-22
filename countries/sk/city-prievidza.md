@@ -1,8 +1,12 @@
 # Prievidza · Slovakia – Szlovákia
 
-52 open jobs · 43 companies · Haszno Score 74/100
+54 open jobs · 45 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – DUKE s.r.o. – Prievidza · **77** · 🆕
 
 ## A.A.Service, spol. s r.o. (1)
 
@@ -21,6 +25,12 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Kuriér pre Bistro.sk v Prievidzi](https://haszno.com/hu/allasok/kulso/574796) – Prievidza · **74**
+
+## BOZPO, s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Asistent/Asistentka životného prostredia](https://haszno.com/hu/allasok/kulso/609138) – Prievidza · **81**
 
 ## Brose Prievidza, spol. s r.o. (1)
 
@@ -51,6 +61,12 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **70**
+
+## DUKE s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – Prievidza · **77** · 🆕
 
 ## Dustream production s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-133 open jobs · 81 companies · Haszno Score 73/100
+136 open jobs · 84 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -239,6 +239,12 @@ Haszno Score: **69**/100
 
 - [Pracovník na montáž optických sietí (Michal Varchola)](https://haszno.com/hu/allasok/kulso/588015) – Bratislavský kraj · **71**
 - [Obchodný zástupca / obchodná zástupkyňa (TESLA Energo Services s. r. o.)](https://haszno.com/hu/allasok/kulso/556704) – Bratislavský kraj · **66**
+
+## Liberum s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Senior sales and business manager](https://haszno.com/hu/allasok/kulso/609107) – Bratislavský kraj · **76**
 
 ## Lugera &amp; Maklér spol.s r.o. (10)
 
@@ -485,6 +491,12 @@ Haszno Score: **80**/100
 
 - [Servisný technik klimatizácie a vzduchotechniky M/Ž](https://haszno.com/hu/allasok/kulso/574825) – Bratislavský kraj · **80**
 
+## VALTEC spol.s r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodný a technický zástupca/zástupkyňa– Západné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609060) – Bratislavský kraj · **74**
+
 ## VENDING, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -496,6 +508,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Brigáda - Vodič/ Vodička](https://haszno.com/hu/allasok/kulso/575101) – Bratislavský kraj · **72**
+
+## Winners Investments o.c.p., a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Private Wealth Management Specialist](https://haszno.com/hu/allasok/kulso/608908) – Bratislavský kraj · **77**
 
 ## Wolters Kluwer SR s.r.o. (1)
 

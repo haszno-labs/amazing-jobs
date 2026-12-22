@@ -108,9 +108,9 @@ Haszno Score: **73**/100
 
 ## Istroseed Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **71**
+- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **73**
 
 ## Lidea Hungary Kft. (2)
 

@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-40 open jobs · 31 companies · Haszno Score 74/100
+43 open jobs · 33 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,16 +67,29 @@ Haszno Score: **77**/100
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **84**
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **71**
 
+## HEADSCOUT s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Customer service manager](https://haszno.com/hu/allasok/kulso/609073) – Bratislava · **82**
+
+## Herbal Life s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **74**
+
 ## iFix s. r. o. (1)
 
 Haszno Score: **67**/100
 
 - [Pomáhaj zákazníkom a staň sa súčasťou nášho Customer Support tímu](https://haszno.com/hu/allasok/kulso/575110) – Bratislava · **67**
 
-## ING Hubs Slovakia (1)
+## ING Hubs Slovakia (2)
 
 Haszno Score: **78**/100
 
+- [Intern for Client Services UK team (for students only)](https://haszno.com/hu/allasok/kulso/609006) – Plynárenská 7, Ružinov, Bratislava · **78**
 - [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78**
 
 ## KLARSTEIN (Berlin Brands Group) (2)

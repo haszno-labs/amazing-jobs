@@ -1,12 +1,18 @@
 # Estonia – Észtország
 
-599 open jobs · 278 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+608 open jobs · 280 companies · Haszno Score 58/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Mindrift – Estonia · **77** · 🆕
+- [Osakonna Vastutav - Viljandi (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/605772) – JYSK Linnen\`n Furniture OÜ – Estonia · **54** · 🆕
+- [Kaubakategooriajuht (kauba tellija) Merimetsa Selveris](https://haszno.com/hu/allasok/kulso/605771) – Selver AS – Estonia · **64** · 🆕
+- [Transporditööline Rocca al Mare Selveris](https://haszno.com/hu/allasok/kulso/605770) – Selver AS – Estonia · **64** · 🆕
+- [Vahetuse vanem (tellija) Arsenali Selveris](https://haszno.com/hu/allasok/kulso/605769) – Selver AS – Estonia · **64** · 🆕
+- [Sisejulgeoleku osakonna õigusnõunik](https://haszno.com/hu/allasok/kulso/605768) – Siseturvalisuse karjäärikeskus – Estonia · **56** · 🆕
+- [Arendusjuht](https://haszno.com/hu/allasok/kulso/605767) – Tallinna Kesklinna Vene Gümnaasium – Estonia · **54** · 🆕
+- [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/605766) – Laulasmaa kool – Estonia · **54** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -191,6 +197,12 @@ Haszno Score: **57**/100
 
 - [Tehnoloog - meister](https://haszno.com/hu/allasok/kulso/591832) – Märjamaa vald · **57**
 - [Laotööde spetsialist](https://haszno.com/hu/allasok/kulso/591686) – Märjamaa vald · **57**
+
+## CapsLock (1)
+
+Haszno Score: **73**/100
+
+- [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/410914) – Estonia · **73**
 
 ## CGI Eesti OÜ (1)
 
@@ -602,6 +614,12 @@ Haszno Score: **66**/100
 - [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/591688) – Estonia · remote · **65**
 - [Rootsi keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/591687) – Estonia · remote · **65**
 
+## iLogos Game Studios (1)
+
+Haszno Score: **68**/100
+
+- [2D Props Artist/Graphic Designer](https://haszno.com/hu/allasok/kulso/423320) – Estonia · **68**
+
 ## IMS Solutions OÜ (1)
 
 Haszno Score: **49**/100
@@ -690,10 +708,11 @@ Haszno Score: **57**/100
 
 - [Logopeed](https://haszno.com/hu/allasok/kulso/592310) – Rae vald · **57**
 
-## JYSK Linnen\`n Furniture OÜ (2)
+## JYSK Linnen\`n Furniture OÜ (3)
 
 Haszno Score: **54**/100
 
+- [Osakonna Vastutav - Viljandi (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/605772) – Estonia · **54** · 🆕
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **54**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **54**
 
@@ -806,10 +825,11 @@ Haszno Score: **49**/100
 
 - [Lasteaed Naeratuse abiõpetaja](https://haszno.com/hu/allasok/kulso/592303) – Estonia · **49**
 
-## Laulasmaa kool (2)
+## Laulasmaa kool (3)
 
-Haszno Score: **52**/100
+Haszno Score: **53**/100
 
+- [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/605766) – Estonia · **54** · 🆕
 - [Lasteaiaõpetaja](https://haszno.com/hu/allasok/kulso/592372) – Estonia · **52**
 - [Lasteaia abiõpetaja](https://haszno.com/hu/allasok/kulso/592370) – Estonia · **52**
 
@@ -947,7 +967,7 @@ Haszno Score: **54**/100
 Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **77**
 
 ## MONEMON AS (1)
@@ -1421,10 +1441,13 @@ Haszno Score: **56**/100
 - [Aktiivmüügi nõustaja \| SEB Life &amp; Pension, Tallinn](https://haszno.com/hu/allasok/kulso/591842) – Estonia · **56**
 - [Engineering Manager for IT Service Quality Management at Baltic IT Services \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/590273) – Estonia · **56**
 
-## Selver AS (19)
+## Selver AS (22)
 
 Haszno Score: **63**/100
 
+- [Kaubakategooriajuht (kauba tellija) Merimetsa Selveris](https://haszno.com/hu/allasok/kulso/605771) – Estonia · **64** · 🆕
+- [Transporditööline Rocca al Mare Selveris](https://haszno.com/hu/allasok/kulso/605770) – Estonia · **64** · 🆕
+- [Vahetuse vanem (tellija) Arsenali Selveris](https://haszno.com/hu/allasok/kulso/605769) – Estonia · **64** · 🆕
 - [Teenindaja Saku Selveris](https://haszno.com/hu/allasok/kulso/592178) – Estonia · **62**
 - [Teenindaja Tallinna Selverites (Kesklinna piirkond)](https://haszno.com/hu/allasok/kulso/592177) – Estonia · **62**
 - [Teenindaja Tartu Selverites](https://haszno.com/hu/allasok/kulso/592176) – Estonia · **62**
@@ -1474,10 +1497,11 @@ Haszno Score: **60**/100
 - [Tooteomanik (veebiplatvormide ja iseteenindusportaalide teenuse üksus)](https://haszno.com/hu/allasok/kulso/591562) – Estonia · remote · **64**
 - [Vanemarendaja (hädaabiteenuse üksus)](https://haszno.com/hu/allasok/kulso/590482) – Estonia · remote · **64**
 
-## Siseturvalisuse karjäärikeskus (12)
+## Siseturvalisuse karjäärikeskus (13)
 
 Haszno Score: **56**/100
 
+- [Sisejulgeoleku osakonna õigusnõunik](https://haszno.com/hu/allasok/kulso/605768) – Estonia · **56** · 🆕
 - [Siseaudiitor](https://haszno.com/hu/allasok/kulso/592505) – Estonia · **54**
 - [Viru-Nigula valla piirkonnapolitseinik](https://haszno.com/hu/allasok/kulso/592315) – Estonia · **54**
 - [Narko- ja organiseeritud kuritegude grupi juht](https://haszno.com/hu/allasok/kulso/592261) – Estonia · **56**
@@ -1637,11 +1661,12 @@ Haszno Score: **49**/100
 
 - [Inimeseõpetuse õpetaja](https://haszno.com/hu/allasok/kulso/592404) – Estonia · **49**
 
-## Tallinna Kesklinna Vene Gümnaasium (1)
+## Tallinna Kesklinna Vene Gümnaasium (2)
 
-Haszno Score: **51**/100
+Haszno Score: **54**/100
 
-- [Inglise keele õpetaja](https://haszno.com/hu/allasok/kulso/591734) – Estonia · **51**
+- [Arendusjuht](https://haszno.com/hu/allasok/kulso/605767) – Estonia · **54** · 🆕
+- [Inglise keele õpetaja](https://haszno.com/hu/allasok/kulso/591734) – Estonia · **54**
 
 ## Tallinna Kunstigümnaasium (2)
 

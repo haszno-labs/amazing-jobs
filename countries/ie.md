@@ -1,16 +1,13 @@
 # Ireland – Írország
 
-28 open jobs · 17 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+29 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – AlphaSense – Ireland · remote · **81** · 🆕
-- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Speechify – Ireland · **80** · 🆕
-- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Grafana Labs – Ireland · remote · **78** · 🆕
-- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – EverAI – Ireland · remote · **82** · 🆕
-- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/591159) – Fivetran – Ireland · remote · **80** · 🆕
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Speechify – Ireland · **75** · 🆕
 
 ## Ajax Systems (1)
 
@@ -49,6 +46,12 @@ Haszno Score: **72**/100
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **74**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/367585) – Ireland · remote · **69**
 
+## Corpay (1)
+
+Haszno Score: **68**/100
+
+- [Product Manager Fleet Growth](https://haszno.com/hu/allasok/kulso/419172) – Ireland · **68**
+
 ## Dropbox (2)
 
 Haszno Score: **78**/100
@@ -60,19 +63,19 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **82** · 🆕
+- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **82**
 
 ## Fivetran (1)
 
-Haszno Score: **80**/100
+Haszno Score: **93**/100
 
-- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/591159) – Ireland · remote · **80** · 🆕
+- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **93**
 
 ## Grafana Labs (5)
 
 Haszno Score: **77**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78** · 🆕
+- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **82**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **78**
 - [Product Marketing Operations Manager \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405823) – Ireland · remote · **73**
@@ -99,10 +102,10 @@ Haszno Score: **70**/100
 
 ## Nearform (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **74**
-- [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **76**
+- [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **74**
 
 ## OpenText (1)
 
@@ -112,9 +115,9 @@ Haszno Score: **69**/100
 
 ## Speechify (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **80** · 🆕
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **75** · 🆕
 
 ## Twilio (4)
 

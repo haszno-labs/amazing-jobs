@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-19 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 12 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,14 +21,13 @@ Haszno Score: **97**/100
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **97**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **97**
 
-## Bosch Group (4)
+## Bosch Group (3)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **71**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **66**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **66**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/403030) – Vecsés, , Hungary · **59**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
 
 ## Expeditors (2)
 
@@ -39,10 +38,10 @@ Haszno Score: **78**/100
 
 ## Fresh Corner Restaurants Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **79**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **79**
+- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **81**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **81**
 
 ## Kfc (1)
 

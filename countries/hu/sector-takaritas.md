@@ -79,9 +79,9 @@ Haszno Score: **77**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **79**
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **81**
 
 ## Flex (1)
 
@@ -121,9 +121,9 @@ Haszno Score: **51**/100
 
 ## Hp Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **71**
+- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **73**
 
 ## ITS Kft. (1)
 
@@ -164,9 +164,9 @@ Haszno Score: **78**/100
 
 ## Mezőkövesdi Tankerületi Központ (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **62**
+- [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **64**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -182,16 +182,16 @@ Haszno Score: **75**/100
 
 ## Nke Campus Xxi Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **76**
+- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **78**
 
 ## Obsitos Clean Team Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **74**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **74**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
 
 ## Profi Risk Consulting Kft. (1)
 
@@ -213,13 +213,13 @@ Haszno Score: **81**/100
 
 ## Securitas (5)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
-- [Személy- és vagyonőr (Rácalmás)](https://haszno.com/hu/allasok/kulso/563903) – Rácalmás · **88**
-- [Személy- és vagyonőr (Tata)](https://haszno.com/hu/allasok/kulso/563902) – Tata · **88**
-- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
-- [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **90**
-- [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **90**
+- [Személy- és vagyonőr (Rácalmás)](https://haszno.com/hu/allasok/kulso/563903) – Rácalmás · **86**
+- [Személy- és vagyonőr (Tata)](https://haszno.com/hu/allasok/kulso/563902) – Tata · **86**
+- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **86**
+- [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **88**
+- [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **88**
 
 ## Sun Palace Fitness Kft. (1)
 

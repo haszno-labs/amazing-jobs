@@ -1,15 +1,14 @@
 # China – Kína
 
-15 open jobs · 13 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+17 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – Welo Global – China · **80** · 🆕
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – Bausch Health – China · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – ABB – Xiamen, Fujian, China · **80** · 🆕
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – 立邦中国 – Shanghai, China · **69** · 🆕
 
 ## ABB (1)
 
@@ -17,11 +16,23 @@ Haszno Score: **80**/100
 
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **80** · 🆕
 
+## AbbVie (1)
+
+Haszno Score: **70**/100
+
+- [Multi-Channel Excellence Manager （DTP)](https://haszno.com/hu/allasok/kulso/419270) – China · **70**
+
 ## Bausch Health (1)
 
 Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75** · 🆕
+
+## Berachain (1)
+
+Haszno Score: **68**/100
+
+- [APAC BD](https://haszno.com/hu/allasok/kulso/410911) – China · **68**
 
 ## Binance (1)
 
@@ -89,4 +100,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **69** · 🆕
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **69**

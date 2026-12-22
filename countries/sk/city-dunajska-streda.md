@@ -1,8 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-82 open jobs · 45 companies · Haszno Score 76/100
+84 open jobs · 46 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Production Teamleader f/m](https://haszno.com/hu/allasok/kulso/608727) – SCHINDLER ESKALÁTORY, s.r.o. – Viedenska Cesta 1, Dunajská Streda · **82** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -165,6 +169,12 @@ Haszno Score: **69**/100
 
 - [Zástupca vedúceho pre obchodný reťazec - Dunajská Streda (M/Ž)](https://haszno.com/hu/allasok/kulso/545220) – Dunajská Streda · **69**
 
+## McCarter a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **77**
+
 ## McDonald's (1)
 
 Haszno Score: **59**/100
@@ -233,14 +243,15 @@ Haszno Score: **74**/100
 
 - [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **74**
 
-## SCHINDLER ESKALÁTORY, s.r.o. (4)
+## SCHINDLER ESKALÁTORY, s.r.o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Software Engineer- Sales f/m](https://haszno.com/hu/allasok/kulso/585701) – Dunajská Streda · **77**
-- [Manufacturing engineer- Mechanical f/m](https://haszno.com/hu/allasok/kulso/582457) – Viedenska Cesta 1, Dunajská Streda · **77**
-- [Manufacturing Engineer- Electrical f/m](https://haszno.com/hu/allasok/kulso/581962) – Dunajská Streda · **77**
-- [Incoming Inspection Specialist F/M](https://haszno.com/hu/allasok/kulso/575749) – Dunajská Streda · **80**
+- [Production Teamleader f/m](https://haszno.com/hu/allasok/kulso/608727) – Viedenska Cesta 1, Dunajská Streda · **82** · 🆕
+- [Software Engineer- Sales f/m](https://haszno.com/hu/allasok/kulso/585701) – Dunajská Streda · **79**
+- [Manufacturing engineer- Mechanical f/m](https://haszno.com/hu/allasok/kulso/582457) – Viedenska Cesta 1, Dunajská Streda · **79**
+- [Manufacturing Engineer- Electrical f/m](https://haszno.com/hu/allasok/kulso/581962) – Dunajská Streda · **79**
+- [Incoming Inspection Specialist F/M](https://haszno.com/hu/allasok/kulso/575749) – Dunajská Streda · **82**
 
 ## SPIRIT s.r.o. (1)
 

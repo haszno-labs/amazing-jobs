@@ -1,8 +1,13 @@
 # Trenčín · Slovakia – Szlovákia
 
-141 open jobs · 95 companies · Haszno Score 73/100
+146 open jobs · 98 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Špecialista akvizícií (m/ž) - segment SME Trenčín](https://haszno.com/hu/allasok/kulso/608714) – Západoslovenská energetika, a.s. – Trenčín · **82** · 🆕
+- [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608468) – Lepšia Práca – Vysokoškolákov 6, Trenčín · **76** · 🆕
 
 ## Akebono Brake Slovakia s. r. o. (1)
 
@@ -56,9 +61,9 @@ Haszno Score: **72**/100
 
 ## Chropynska Slovakia a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/579329) – Trenčín · **72**
+- [Inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/579329) – Trenčín · **74**
 
 ## City Realex SK s. r. o. (1)
 
@@ -137,6 +142,12 @@ Haszno Score: **79**/100
 Haszno Score: **84**/100
 
 - [Asistent/ Asistentka predaja - FOKUS očná optika, Trenčín](https://haszno.com/hu/allasok/kulso/556717) – Trenčín · **84**
+
+## Formel D Slovakia s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Hľadáme šikovných kontrolórov/kontrolórky kvality na 2 zmeny](https://haszno.com/hu/allasok/kulso/609012) – Trenčín · **82**
 
 ## FUTURUM, s.r.o. (1)
 
@@ -240,10 +251,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut/ka - Trenčín](https://haszno.com/hu/allasok/kulso/582065) – Trenčín · **71**
 
-## Lepšia Práca (2)
+## Lepšia Práca (3)
 
 Haszno Score: **74**/100
 
+- [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608468) – Vysokoškolákov 6, Trenčín · **76** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Trenčiansky kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/574748) – Bratislavská 31, Zlatovce, Trenčín · **71**
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/557045) – Vysokoškolákov 6, Trenčín · **76**
 
@@ -323,10 +335,11 @@ Haszno Score: **70**/100
 
 - [Asistent predaja Mr.Jeans](https://haszno.com/hu/allasok/kulso/582000) – OC Laugaricio, Belá, Trenčín · **70**
 
-## MSM LAND SYSTEMS s.r.o. (1)
+## MSM LAND SYSTEMS s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Čalúnnik (m/ž)](https://haszno.com/hu/allasok/kulso/609082) – MSM Land Systems, s.r.o., Kasárenská, Zlatovce, Trenčín · **80**
 - [Prevádzkový elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/587881) – Kasárenská 8, Zlatovce, Trenčín · **77**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
@@ -532,6 +545,12 @@ Haszno Score: **68**/100
 
 - [Upratovač](https://haszno.com/hu/allasok/kulso/564298) – Trenčín · **68**
 
+## TSEU SK, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vodič MKD](https://haszno.com/hu/allasok/kulso/609162) – Ľudovíta Stárka, Zlatovce, Trenčín · **77**
+
 ## Universal Consulting s.r.o. (2)
 
 Haszno Score: **80**/100
@@ -568,9 +587,9 @@ Haszno Score: **69**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **69**
+- [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **71**
 
 ## Virtual Reality Media, a.s. (4)
 
@@ -605,6 +624,12 @@ Haszno Score: **72**/100
 Haszno Score: **66**/100
 
 - [Učiteľ/učiteľka biológie](https://haszno.com/hu/allasok/kulso/585103) – Základná Škola Dlhé Hony, Dlhé Hony, Trenčín · **66**
+
+## Západoslovenská energetika, a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Špecialista akvizícií (m/ž) - segment SME Trenčín](https://haszno.com/hu/allasok/kulso/608714) – Trenčín · **82** · 🆕
 
 ## Zbor väzenskej a justičnej stráže (3)
 

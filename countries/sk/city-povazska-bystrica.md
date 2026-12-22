@@ -1,8 +1,14 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-108 open jobs · 41 companies · Haszno Score 75/100
+109 open jobs · 42 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Alpin Consulting s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Čašník/-čka - TPP, alebo brigádne. Možnosť ubytovania.](https://haszno.com/hu/allasok/kulso/608789) – Orlové 387, Orlové, Považská Bystrica · **75**
 
 ## ATENA (1)
 
@@ -56,9 +62,9 @@ Haszno Score: **80**/100
 
 ## Ellye s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Operátor/ka výroby Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/575221) – Považská Bystrica · **75**
+- [Operátor/ka výroby Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/575221) – Považská Bystrica · **78**
 
 ## GAJOS, s.r.o. (1)
 

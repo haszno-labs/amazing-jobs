@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-113 open jobs · 50 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
+129 open jobs · 63 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Welo Global – Spain · **80** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Mozilla – Spain · **77** · 🆕
@@ -13,13 +13,10 @@
 - [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Inetum – Spain · **77** · 🆕
 - [Analista Programador/a Natural](https://haszno.com/hu/allasok/kulso/602929) – Sopra Steria – Spain · **73** · 🆕
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – IRIUM – Spain · **77** · 🆕
-- [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – TECDATA ENGINEERING – Spain · **80** · 🆕
+- [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – TECDATA ENGINEERING – Spain · **78** · 🆕
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Tusclasesparticulares – Spain · **75** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – 011h – Barcelona, Catalonia, Spain · **69** · 🆕
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – TECDATA ENGINEERING – Spain · **80** · 🆕
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Fusion Consulting – Spain · **77** · 🆕
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Moniepoint – Spain · **73** · 🆕
-- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Grafana Labs – Spain · remote · **78** · 🆕
+- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – TECDATA ENGINEERING – Spain · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -32,6 +29,12 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **69** · 🆕
+
+## Actual Talent (1)
+
+Haszno Score: **65**/100
+
+- [Functional Consultant - Madrid](https://haszno.com/hu/allasok/kulso/406597) – Spain · **65**
 
 ## Agentúra PRO-STAFF s.r.o. (2)
 
@@ -64,6 +67,12 @@ Haszno Score: **76**/100
 
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **76**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **76**
+
+## Ayuda Efectiva (1)
+
+Haszno Score: **65**/100
+
+- [Responsable de growth marketing](https://haszno.com/hu/allasok/kulso/419227) – Spain · **65**
 
 ## Baufest (1)
 
@@ -116,6 +125,12 @@ Haszno Score: **80**/100
 
 - [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/455580) – Spain · remote · **80**
 
+## Exclusive Networks USA (1)
+
+Haszno Score: **65**/100
+
+- [Senior Network &amp; Cloud Engineer](https://haszno.com/hu/allasok/kulso/406521) – Spain · **65**
+
 ## Experience IT (1)
 
 Haszno Score: **73**/100
@@ -144,15 +159,15 @@ Haszno Score: **76**/100
 
 ## Fistrek (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **75**
+- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **73**
 
 ## Fusion Consulting (1)
 
 Haszno Score: **77**/100
 
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **77** · 🆕
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **77**
 
 ## GitLab (3)
 
@@ -166,10 +181,23 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78** · 🆕
+- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **78**
 - [Product Marketing Operations Manager \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405822) – Spain · remote · **73**
 - [Senior Product Manager, App o11y \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405814) – Spain · remote · **73**
+
+## Grupo NS (2)
+
+Haszno Score: **68**/100
+
+- [Arquitecto/a Databricks/Unity Catalog](https://haszno.com/hu/allasok/kulso/423409) – Spain · **68**
+- [Cloud Network Engineer (Teletrabajo)](https://haszno.com/hu/allasok/kulso/423283) – Spain · **68**
+
+## Hero Group (1)
+
+Haszno Score: **65**/100
+
+- [Key Account Manager Retail (Remote/sales - Spain, ES)](https://haszno.com/hu/allasok/kulso/415022) – Spain · **65**
 
 ## IBER - CARGO, spol. s r.o. (1)
 
@@ -189,11 +217,24 @@ Haszno Score: **80**/100
 
 - [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **80**
 
-## IRIUM (1)
+## IRIUM (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **77** · 🆕
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/419249) – Spain · **70**
+
+## KINEDRIK (1)
+
+Haszno Score: **65**/100
+
+- [Ingeniero Senior BIM en Carreteras e Infraestructura](https://haszno.com/hu/allasok/kulso/406514) – Spain · **65**
+
+## knowmad mood (1)
+
+Haszno Score: **70**/100
+
+- [Business Manager](https://haszno.com/hu/allasok/kulso/414996) – Spain · **70**
 
 ## Lightspeed Commerce (2)
 
@@ -208,20 +249,21 @@ Haszno Score: **75**/100
 
 - [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **75**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/414933) – Spain · **70**
 
 ## Moniepoint (1)
 
 Haszno Score: **73**/100
 
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **73** · 🆕
+- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **73**
 
 ## Mozilla (2)
 
@@ -272,6 +314,12 @@ Haszno Score: **82**/100
 
 - [Fractional Technical Writer – Spain](https://haszno.com/hu/allasok/kulso/557470) – Spania · remote · **82**
 - [Business Development Manager (Spain &amp; Portugal) – Spain](https://haszno.com/hu/allasok/kulso/557452) – Spania · remote · **82**
+
+## Saltech Consulting (1)
+
+Haszno Score: **68**/100
+
+- [Junior Software Engineer(ES) - Pega dev. career program](https://haszno.com/hu/allasok/kulso/419286) – Spain · **68**
 
 ## Santander (1)
 
@@ -331,6 +379,12 @@ Haszno Score: **73**/100
 
 - [Analista Programador/a Natural](https://haszno.com/hu/allasok/kulso/602929) – Spain · **73** · 🆕
 
+## START Center for Cancer Research (1)
+
+Haszno Score: **68**/100
+
+- [Regional Manager, Quality Assurance - Oncology Clinical Trials](https://haszno.com/hu/allasok/kulso/423335) – Spain · **68**
+
 ## Superside (1)
 
 Haszno Score: **79**/100
@@ -339,17 +393,29 @@ Haszno Score: **79**/100
 
 ## TECDATA ENGINEERING (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **80** · 🆕
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **80** · 🆕
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **80**
+- [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **78** · 🆕
+- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **78** · 🆕
+- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **78**
+
+## Technosylva (1)
+
+Haszno Score: **65**/100
+
+- [Staff Software Engineer (Spain Only)](https://haszno.com/hu/allasok/kulso/423347) – Spain · **65**
 
 ## Tremendous (1)
 
 Haszno Score: **73**/100
 
 - [Founding Sales Development Representative (Southern Europe)](https://haszno.com/hu/allasok/kulso/438913) – Spain · remote · **73**
+
+## Tria Strategy Partners S.L. (1)
+
+Haszno Score: **65**/100
+
+- [Senior Software Engineer (AI &amp; Enterprise)](https://haszno.com/hu/allasok/kulso/423449) – Spain · **65**
 
 ## Tusclasesparticulares (1)
 
@@ -362,6 +428,18 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Chemical Procurement Specialist](https://haszno.com/hu/allasok/kulso/455595) – Spain · remote · **78**
+
+## Valdyr (1)
+
+Haszno Score: **65**/100
+
+- [Senior Software Engineer (US Eastern Time)](https://haszno.com/hu/allasok/kulso/406463) – Spain · **65**
+
+## Veeva Systems (1)
+
+Haszno Score: **73**/100
+
+- [Vice President/Director - Quality Strategy - CPG](https://haszno.com/hu/allasok/kulso/419214) – Spain · **73**
 
 ## Wellhub (2)
 

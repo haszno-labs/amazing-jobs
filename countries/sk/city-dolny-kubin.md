@@ -1,8 +1,14 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-35 open jobs · 21 companies · Haszno Score 74/100
+38 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Product Marketing Manager (m/ž)](https://haszno.com/hu/allasok/kulso/608794) – SEZ DK a.s. – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **80** · 🆕
+- [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – B. Braun Medical s.r.o. – Dolný Kubín · **82** · 🆕
+- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – ČSOB Finančná skupina – Dolný Kubín · **76** · 🆕
 
 ## ARRIVA (1)
 
@@ -15,6 +21,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Rozvoz autodielov Dolný Kubín, Tvrdošín a okolie - regionálny zásobovač](https://haszno.com/hu/allasok/kulso/581758) – Dolný Kubín · **77**
+
+## B. Braun Medical s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – Dolný Kubín · **82** · 🆕
 
 ## Bourbon Automotive Plastics Dolný Kubín, s.r.o., v skratke Bourbon AP Dolný Kubín, s.r.o. (5)
 
@@ -33,10 +45,11 @@ Haszno Score: **62**/100
 - [Zástupca/kyňa vedúcej Supermarket COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567257) – Dolný Kubín · **62**
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567256) – Dolný Kubín · **62**
 
-## ČSOB Finančná skupina (2)
+## ČSOB Finančná skupina (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76** · 🆕
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/578981) – Dolný Kubín · **74**
 - [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **74**
 
@@ -107,11 +120,12 @@ Haszno Score: **82**/100
 
 - [Osobný bankár - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/576375) – Dolný Kubín · **82**
 
-## SEZ DK a.s. (1)
+## SEZ DK a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Nákupca / Nákupkyňa](https://haszno.com/hu/allasok/kulso/575418) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **79**
+- [Product Marketing Manager (m/ž)](https://haszno.com/hu/allasok/kulso/608794) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **80** · 🆕
+- [Nákupca / Nákupkyňa](https://haszno.com/hu/allasok/kulso/575418) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **82**
 
 ## Štátny veterinárny a potravinový ústav (1)
 

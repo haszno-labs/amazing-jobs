@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-89 open jobs · 46 companies · Haszno Score 74/100
+91 open jobs · 48 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **77**/100
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Lekár/ka dialyzačného strediska (Partizánske, Bánovce nad Bebravou)](https://haszno.com/hu/allasok/kulso/566013) – Trenčiansky kraj · **78**
+- [Lekár/ka dialyzačného strediska (Partizánske, Bánovce nad Bebravou)](https://haszno.com/hu/allasok/kulso/566013) – Trenčiansky kraj · **80**
 
 ## BILLA s.r.o. (1)
 
@@ -111,9 +111,9 @@ Haszno Score: **77**/100
 
 ## GEPARD FINANCE, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Hypotekárny a poistný špecialista/-tka - Trenčín](https://haszno.com/hu/allasok/kulso/581815) – Trenčiansky kraj · **74**
+- [Hypotekárny a poistný špecialista/-tka - Trenčín](https://haszno.com/hu/allasok/kulso/581815) – Trenčiansky kraj · **77**
 
 ## Greg Hamm, s. r. o. (1)
 
@@ -132,6 +132,12 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Technik procesnej kvality](https://haszno.com/hu/allasok/kulso/575737) – Trenčiansky kraj · **69**
+
+## Linde Material Handling Slovenská republika s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Servisný technik-čka Nové Mesto n/V a okolie – dynamická práca s profi výbavou a vlastnou dodávkou](https://haszno.com/hu/allasok/kulso/609156) – Trenčiansky kraj · **82**
 
 ## Lugera &amp; Maklér spol.s r.o. (37)
 
@@ -285,6 +291,12 @@ Haszno Score: **64**/100
 Haszno Score: **74**/100
 
 - [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **74**
+
+## TOPA STAV s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Stavbyvedúci - pozemné stavby (m/ž)](https://haszno.com/hu/allasok/kulso/609120) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **74**
 
 ## TSR Slovakia, s.r.o. (1)
 

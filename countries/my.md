@@ -1,14 +1,13 @@
 # Malaysia – Malajzia
 
-8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+9 open jobs · 7 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – TP-Link USA Corporation – Malaysia · **73** · 🆕
 - [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Akamai Technologies – Malaysia · **77** · 🆕
-- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Oppstar Berhad – Penang, Malaysia · **73** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -19,15 +18,21 @@ Haszno Score: **77**/100
 
 ## CoinGecko (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior Sales Associate, API (L3)](https://haszno.com/hu/allasok/kulso/439147) – Malaysia · remote · **64**
+- [Senior Sales Associate, API (L3)](https://haszno.com/hu/allasok/kulso/439147) – Malaysia · remote · **66**
+
+## Fusion Consulting (1)
+
+Haszno Score: **70**/100
+
+- [SAP Data Migration Consultant (BODS)](https://haszno.com/hu/allasok/kulso/414866) – Malaysia · **70**
 
 ## Oppstar Berhad (1)
 
 Haszno Score: **73**/100
 
-- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **73** · 🆕
+- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **73**
 
 ## Productive Playhouse (2)
 

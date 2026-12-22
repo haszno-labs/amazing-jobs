@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-69 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+66 open jobs · 33 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,16 +48,13 @@ Haszno Score: **89**/100
 - [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/599187) – Miskolc · **95**
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **95**
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **93**
-- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **95**
+- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **93**
 
-## Bosch Group (4)
+## Bosch Group (1)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **66**
-- [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/403029) – Miskolc, , Hungary · **59**
-- [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/403028) – Miskolc, , Hungary · **59**
-- [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/403027) – Miskolc, , Hungary · **59**
+- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **64**
 
 ## Boseg Trade Kft. (1)
 
@@ -169,9 +166,9 @@ Haszno Score: **72**/100
 
 ## Nivokerites Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **71**
+- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **73**
 
 ## Penny Market Kft. (1)
 

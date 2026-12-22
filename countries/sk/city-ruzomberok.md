@@ -1,8 +1,12 @@
 # Ružomberok · Slovakia – Szlovákia
 
-40 open jobs · 34 companies · Haszno Score 72/100
+41 open jobs · 35 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – JANAKA s. r. o. – Zarevúca, Ružomberok · **62** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -82,6 +86,12 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Predavač/predavačka, Pekár/pekárka](https://haszno.com/hu/allasok/kulso/556183) – Hlavná stanica, Ružomberok · **75**
+
+## JANAKA s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **62** · 🆕
 
 ## Jozef Badánik - BADAS (2)
 
@@ -210,6 +220,6 @@ Haszno Score: **76**/100
 
 ## Žilinský samosprávny kraj (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Riaditeľ/riaditeľka SOŠ polytechnickej, SOŠ obchodu a služieb, Obchodnej akadémie a Školy umeleckého priemyslu, Ružomberok](https://haszno.com/hu/allasok/kulso/576765) – Scota Viatora, Ružomberok · **72**
+- [Riaditeľ/riaditeľka SOŠ polytechnickej, SOŠ obchodu a služieb, Obchodnej akadémie a Školy umeleckého priemyslu, Ružomberok](https://haszno.com/hu/allasok/kulso/576765) – Scota Viatora, Ružomberok · **74**

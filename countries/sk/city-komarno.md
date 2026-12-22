@@ -1,14 +1,24 @@
 # Komárno · Slovakia – Szlovákia
 
-38 open jobs · 27 companies · Haszno Score 75/100
+40 open jobs · 29 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – AGEL SK a.s. – Nemocnica Komárno, Mederčská, Komárno · **84** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
 Haszno Score: **70**/100
 
 - [Zástupca/-kyňa vedúceho predajne - Action Komárno](https://haszno.com/hu/allasok/kulso/578946) – Komárno · **70**
+
+## AGEL SK a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – Nemocnica Komárno, Mederčská, Komárno · **84** · 🆕
 
 ## Armáda spásy na Slovensku (1)
 
@@ -61,6 +71,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Pomocný pracovník/pomocná pracovníčka v elektrovýrobe](https://haszno.com/hu/allasok/kulso/588249) – Elektrárenská cesta 10, Komárno · **70**
+
+## Herbal Life s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **74**
 
 ## Lekárne Dr.Max (2)
 

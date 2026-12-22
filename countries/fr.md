@@ -1,17 +1,31 @@
 # France – Franciaország
 
-225 open jobs · 51 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+242 open jobs · 54 companies · Haszno Score 78/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Stage - Chargé(e) de communication externe F/H](https://haszno.com/hu/allasok/kulso/608771) – Orange S.A. France – Franta · **74** · 🆕
+- [CDI -Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/608784) – Orange S.A. France – Franta · **74** · 🆕
+- [Stage - Chargé de Communication RSE F/H](https://haszno.com/hu/allasok/kulso/608787) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Ingénieur DevOps – Cloud et réseaux mobiles F/H](https://haszno.com/hu/allasok/kulso/608844) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Avant-Vente Réseaux Mobiles Indoor F/H](https://haszno.com/hu/allasok/kulso/608845) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Chef de projet senior réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/608846) – Orange S.A. France – Franta · **76** · 🆕
+- [Consultant Chef de projet junior réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/608848) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Ingénieur automatisation et scripting – CSON/SMO…](https://haszno.com/hu/allasok/kulso/608849) – Orange S.A. France – Franta · **74** · 🆕
+- [CDD - Product Owner fonctionnel – SI réseau mobile F/H](https://haszno.com/hu/allasok/kulso/608852) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Développeur Python – Automatisation du réseau…](https://haszno.com/hu/allasok/kulso/608854) – Orange S.A. France – Franta · **76** · 🆕
+- [Stage - Chargé.e de Marketing Produit/Service F/H](https://haszno.com/hu/allasok/kulso/608855) – Orange S.A. France – Franta · **74** · 🆕
+- [Architecte technique IA agentique](https://haszno.com/hu/allasok/kulso/608857) – Orange S.A. France – Franta · **74** · 🆕
+- [Stage - Développement et évolution d'outils F/H](https://haszno.com/hu/allasok/kulso/608858) – Orange S.A. France – Franta · **74** · 🆕
+- [Architecte IT IA Services Digitaux Grand Public F/H](https://haszno.com/hu/allasok/kulso/608859) – Orange S.A. France – Franta · **74** · 🆕
 - [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – MEDvidi – France · **77** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – Semperis – France · remote · **74** · 🆕
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – Grafana Labs – France · **77** · 🆕
 - [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – BioCatch – France · **73** · 🆕
-- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – Speechify – France · **80** · 🆕
-- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – Speechify – France · **80** · 🆕
+- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – Speechify – France · **75** · 🆕
+- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – Speechify – France · **75** · 🆕
 - [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – CODiLOG – Cesson-Sévigné, Brittany, France · **69** · 🆕
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Alan – Paris, Île-de-France, France · **78** · 🆕
 
@@ -49,15 +63,27 @@ Haszno Score: **76**/100
 
 ## Algolia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **73**
+- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **71**
+
+## Anaqua (1)
+
+Haszno Score: **65**/100
+
+- [Information Security &amp; ISO 27001 Officer](https://haszno.com/hu/allasok/kulso/414860) – France · **65**
 
 ## ASI ® (1)
 
 Haszno Score: **63**/100
 
 - [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **63**
+
+## B2L METAL (1)
+
+Haszno Score: **65**/100
+
+- [Chargée de clientèle H/F](https://haszno.com/hu/allasok/kulso/423310) – France · **65**
 
 ## BioCatch (1)
 
@@ -112,7 +138,7 @@ Haszno Score: **77**/100
 
 ## Dust (13)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **93**
 - [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **91**
@@ -126,7 +152,7 @@ Haszno Score: **83**/100
 - [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **72**
 - [IT Ops](https://haszno.com/hu/allasok/kulso/162188) – Paris · **81**
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/162187) – Paris · **76**
-- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **82**
+- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **79**
 
 ## Elevenlabs (1)
 
@@ -188,6 +214,12 @@ Haszno Score: **77**/100
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
 
+## Kare School (1)
+
+Haszno Score: **65**/100
+
+- [Customer Success Manager Senior (F/H)](https://haszno.com/hu/allasok/kulso/410730) – France · **65**
+
 ## Kolecto (1)
 
 Haszno Score: **53**/100
@@ -196,9 +228,9 @@ Haszno Score: **53**/100
 
 ## Kong Inc. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Staff Customer Success Manager](https://haszno.com/hu/allasok/kulso/476558) – France · remote · **84**
+- [Staff Customer Success Manager](https://haszno.com/hu/allasok/kulso/476558) – France · remote · **86**
 
 ## L'atelier des Chefs (1)
 
@@ -343,10 +375,24 @@ Haszno Score: **77**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77**
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77**
 
-## Orange S.A. France (37)
+## Orange S.A. France (51)
 
 Haszno Score: **74**/100
 
+- [Architecte IT IA Services Digitaux Grand Public F/H](https://haszno.com/hu/allasok/kulso/608859) – Franta · **74** · 🆕
+- [Stage - Développement et évolution d'outils F/H](https://haszno.com/hu/allasok/kulso/608858) – Franta · **74** · 🆕
+- [Architecte technique IA agentique](https://haszno.com/hu/allasok/kulso/608857) – Franta · **74** · 🆕
+- [Stage - Chargé.e de Marketing Produit/Service F/H](https://haszno.com/hu/allasok/kulso/608855) – Franta · **74** · 🆕
+- [Consultant Développeur Python – Automatisation du réseau…](https://haszno.com/hu/allasok/kulso/608854) – Franta · **76** · 🆕
+- [CDD - Product Owner fonctionnel – SI réseau mobile F/H](https://haszno.com/hu/allasok/kulso/608852) – Franta · **74** · 🆕
+- [Consultant Ingénieur automatisation et scripting – CSON/SMO…](https://haszno.com/hu/allasok/kulso/608849) – Franta · **74** · 🆕
+- [Consultant Chef de projet junior réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/608848) – Franta · **74** · 🆕
+- [Consultant Chef de projet senior réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/608846) – Franta · **76** · 🆕
+- [Consultant Avant-Vente Réseaux Mobiles Indoor F/H](https://haszno.com/hu/allasok/kulso/608845) – Franta · **74** · 🆕
+- [Consultant Ingénieur DevOps – Cloud et réseaux mobiles F/H](https://haszno.com/hu/allasok/kulso/608844) – Franta · **74** · 🆕
+- [Stage - Chargé de Communication RSE F/H](https://haszno.com/hu/allasok/kulso/608787) – Franta · **74** · 🆕
+- [CDI -Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/608784) – Franta · **74** · 🆕
+- [Stage - Chargé(e) de communication externe F/H](https://haszno.com/hu/allasok/kulso/608771) – Franta · **74** · 🆕
 - [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/557333) – Franta · **72**
 - [Stage Chef de projet événementiel technique F/H](https://haszno.com/hu/allasok/kulso/557323) – Franta · **72**
 - [Conseillère vendeuse / Conseiller vendeur](https://haszno.com/hu/allasok/kulso/557212) – Franta · **72**
@@ -398,12 +444,11 @@ Haszno Score: **70**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **70**
 
-## Pigment (3)
+## Pigment (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/405796) – France · remote · **76**
-- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/346204) – France · remote · **78**
 - [Senior GenAI Engineer - AI Backbone Community](https://haszno.com/hu/allasok/kulso/346202) – France · remote · **76**
 
 ## Salt Search (1)
@@ -412,12 +457,13 @@ Haszno Score: **73**/100
 
 - [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **73**
 
-## Samsara (2)
+## Samsara (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **78**
-- [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **78**
+- [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **76**
+- [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/406556) – France · **70**
 
 ## Semperis (1)
 
@@ -447,10 +493,10 @@ Haszno Score: **72**/100
 
 ## Speechify (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **80** · 🆕
-- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **80** · 🆕
+- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **75** · 🆕
+- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **75** · 🆕
 
 ## SproClub (1)
 

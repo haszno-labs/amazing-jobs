@@ -37,9 +37,9 @@ Haszno Score: **78**/100
 
 ## Faerch Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **83**
+- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **78**
 
 ## Interspar (1)
 
@@ -117,6 +117,6 @@ Haszno Score: **73**/100
 
 ## X Metal Sheet Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **76**
+- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **78**

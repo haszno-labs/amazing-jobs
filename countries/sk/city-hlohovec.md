@@ -1,6 +1,6 @@
 # Hlohovec · Slovakia – Szlovákia
 
-35 open jobs · 21 companies · Haszno Score 73/100
+40 open jobs · 21 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,11 +16,12 @@ Haszno Score: **74**/100
 
 - [Autolakovník/lakovač v autorizovanom servise](https://haszno.com/hu/allasok/kulso/595097) – Hlohovec · **74**
 
-## Bekaert (1)
+## Bekaert (2)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **71**
+- [Prevádzkový/á elektrikár/ka Junior/Senior](https://haszno.com/hu/allasok/kulso/609043) – Hlohovec · **78**
+- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **73**
 
 ## BENU / PHOENIX (1)
 
@@ -34,12 +35,16 @@ Haszno Score: **75**/100
 
 - [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **75**
 
-## GPV Austria Cable GmbH, organizačná zložka Slovensko (2)
+## GPV Austria Cable GmbH, organizačná zložka Slovensko (6)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **77**
-- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **77**
+- [Inžinier / Inžinierka výrobných zariadení](https://haszno.com/hu/allasok/kulso/609132) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **84**
+- [Junior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609129) – Priemyselná, Šulekovo, Hlohovec · **84**
+- [Pracovník/Pracovníčka v sklade](https://haszno.com/hu/allasok/kulso/609128) – Priemyselná, Šulekovo, Hlohovec · **84**
+- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609127) – Priemyselná, Šulekovo, Hlohovec · **84**
+- [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **79**
+- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **79**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -134,9 +139,9 @@ Haszno Score: **67**/100
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **80**
+- [Predavač/ka v predajni second hand textilu - Hlohovec](https://haszno.com/hu/allasok/kulso/567146) – Námestie svätého Michala 5, Hlohovec · **82**
 
 ## TRIGO Slovakia, s.r.o. (1)
 

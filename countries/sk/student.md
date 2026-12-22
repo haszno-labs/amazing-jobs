@@ -1,8 +1,13 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-329 open jobs · 200 companies · Haszno Score 73/100
+338 open jobs · 204 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – PROPLUSCO spol. s r. o. – Bratislava · **74** · 🆕
+- [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – INDEX NOSLUŠ s.r.o. – Levoča · **80** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -471,6 +476,12 @@ Haszno Score: **64**/100
 
 - [Brigáda čašník-dispečér-šofér univerzálny brigádnik zmeny Piatok, sobota, nedela](https://haszno.com/hu/allasok/kulso/595331) – Opletalova 94, Devínska Nová Ves · **64**
 
+## G1 MONITOR, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Brigáda SBS popri práci, motivujúci plat.](https://haszno.com/hu/allasok/kulso/609113) – Devínska Nová Ves · **80**
+
 ## GaMa Bratislava, s. r. o. (1)
 
 Haszno Score: **67**/100
@@ -537,10 +548,11 @@ Haszno Score: **66**/100
 
 - [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **66**
 
-## INDEX NOSLUŠ s.r.o. (12)
+## INDEX NOSLUŠ s.r.o. (13)
 
 Haszno Score: **76**/100
 
+- [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – Levoča · **80** · 🆕
 - [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/581874) – Levoča · **75**
 - [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **70**
 - [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **73**
@@ -618,6 +630,12 @@ Haszno Score: **73**/100
 
 - [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **73**
 
+## KOVOBEL, a.s. (1)
+
+Haszno Score: **65**/100
+
+- [Vodič dôchodca - nákladného motorového vozidla](https://haszno.com/hu/allasok/kulso/609168) – Slovakia · **65**
+
 ## KRONOSPAN, s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -630,10 +648,11 @@ Haszno Score: **65**/100
 
 - [Barista a predajca pekárskych výrobkov (brigáda)](https://haszno.com/hu/allasok/kulso/591945) – Vetvárska 9, Bratislava · **65**
 
-## LAMA SK a. s. (2)
+## LAMA SK a. s. (3)
 
 Haszno Score: **72**/100
 
+- [Údržbár Metro Nitra](https://haszno.com/hu/allasok/kulso/609052) – Nitra · **72**
 - [Bezpečnostný pracovník na obchodnú prevádzku v Leviciach](https://haszno.com/hu/allasok/kulso/576602) – Levice · **72**
 - [Upratovač/upratovačka v obchodnom reťazci Metro Nitra](https://haszno.com/hu/allasok/kulso/575180) – Nitra · **72**
 
@@ -828,10 +847,11 @@ Haszno Score: **67**/100
 
 - [Očná klinika NeoVízia hľadá nového kolegu na pozíciu asistenta lekára](https://haszno.com/hu/allasok/kulso/588053) – Röntgenova, Petržalka · **67**
 
-## NEW YORKER Slovakia, s.r.o. (1)
+## NEW YORKER Slovakia, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [VŠ študenti/tky - Brigádnici/čky - NEW Yorker - Nitra - OC Mlyny(predavač/ka)](https://haszno.com/hu/allasok/kulso/609119) – Nitra · **82**
 - [Študenti/tky - Brigádnici/čky - NEW YORKER - Martin - OC Galeria (Predavač/ka)](https://haszno.com/hu/allasok/kulso/576603) – Martin · **80**
 
 ## Newport Group, a.s. (2)
@@ -944,16 +964,23 @@ Haszno Score: **84**/100
 
 - [Dlhodobá brigáda pre študenta VŠ v banke na divízii IT a digitalizácie (M/Ž)](https://haszno.com/hu/allasok/kulso/549871) – Žilina · **84**
 
+## Pro – Stage, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Barman/Čašník WildThing Karaoke Bar](https://haszno.com/hu/allasok/kulso/609111) – Zelená 8, Bratislava · **69**
+
 ## PROGREE s.r.o. (1)
 
 Haszno Score: **73**/100
 
 - [Upratovač / upratovačka](https://haszno.com/hu/allasok/kulso/585412) – Trnavská cesta, Bratislava · **73**
 
-## PROPLUSCO spol. s r. o. (25)
+## PROPLUSCO spol. s r. o. (26)
 
 Haszno Score: **71**/100
 
+- [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **74** · 🆕
 - [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **67**
 - [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – Most pri Bratislave · **67**
 - [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **69**
@@ -1203,10 +1230,10 @@ Haszno Score: **70**/100
 
 ## Textile House for EURO TRADE, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Brigádnik/čka - predavač/ka (študent)Textile House/second hand textil - Poprad](https://haszno.com/hu/allasok/kulso/594504) – Námestie svätého Egídia 112, Poprad · **73**
-- [Brigádnik/čka (Predavač/ka) Textile House/second hand textil - Košice](https://haszno.com/hu/allasok/kulso/594492) – Parkovisko, Štúrova 50, Košice · **73**
+- [Brigádnik/čka - predavač/ka (študent)Textile House/second hand textil - Poprad](https://haszno.com/hu/allasok/kulso/594504) – Námestie svätého Egídia 112, Poprad · **75**
+- [Brigádnik/čka (Predavač/ka) Textile House/second hand textil - Košice](https://haszno.com/hu/allasok/kulso/594492) – Parkovisko, Štúrova 50, Košice · **75**
 
 ## TextilEco a. s., organizačná zložka (1)
 
@@ -1250,6 +1277,12 @@ Haszno Score: **77**/100
 
 - [Trainee Programme 2027\: Sales, Bratislava (Ref. č.\: 2001577789)](https://haszno.com/hu/allasok/kulso/580635) – Bratislava · **77**
 
+## URPINER GASTRO, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme skúseného čašníka/čku do príjemného tímu](https://haszno.com/hu/allasok/kulso/608940) – Sládkovičova 37, Banská Bystrica · **71**
+
 ## VALAKO s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -1268,13 +1301,14 @@ Haszno Score: **68**/100
 
 - [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/590452) – Bratislava · **68**
 
-## Veselá veda Slovensko o.z. (3)
+## Veselá veda Slovensko o.z. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **67**
-- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
-- [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **69**
+- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**
+- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **69**
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **71**
+- [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **71**
 
 ## VESELY Očná Klinika, s.r.o. (1)
 

@@ -61,9 +61,9 @@ Haszno Score: **73**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
-- [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **90**
+- [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **88**
 
 ## Butter Layers Kft. (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **71**/100
 
 ## Danubius Hotels Zrt. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/450787) – Hungary · **66**
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/450787) – Hungary · **68**
 
 ## Delirest Magyarország Kft. (1)
 
@@ -108,9 +108,9 @@ Haszno Score: **83**/100
 
 ## Derek Bt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **76**
+- [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **78**
 
 ## Dorothea Hotel Zrt. (1)
 
@@ -126,9 +126,9 @@ Haszno Score: **69**/100
 
 ## Ef Information Services Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Travel Coordinator](https://haszno.com/hu/allasok/kulso/450633) – Hungary · **63**
+- [Travel Coordinator](https://haszno.com/hu/allasok/kulso/450633) – Hungary · **65**
 
 ## Elevenpark Kft. (1)
 
@@ -170,17 +170,17 @@ Haszno Score: **73**/100
 
 ## Four Seasons Hotel (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Konyhai költség- és készletkoordinátor](https://haszno.com/hu/allasok/kulso/450614) – Budapest · **63**
+- [Konyhai költség- és készletkoordinátor](https://haszno.com/hu/allasok/kulso/450614) – Budapest · **65**
 
 ## Fresh Corner Restaurants Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **79**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **79**
-- [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Mosonmagyaróvár · **79**
+- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **81**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **81**
+- [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Mosonmagyaróvár · **81**
 
 ## Game Over Kft. (1)
 
@@ -228,9 +228,9 @@ Haszno Score: **65**/100
 
 ## HD Direkt Hungary Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Host/ Hostess/ Recepciós (Bp. XI.kerület)](https://haszno.com/hu/allasok/kulso/443586) – Hungary · **66**
+- [Host/ Hostess/ Recepciós (Bp. XI.kerület)](https://haszno.com/hu/allasok/kulso/443586) – Hungary · **68**
 
 ## Helita Idegenforgalmi és Szallodafenntarto Korlátolt Felelősségű (1)
 
@@ -280,9 +280,9 @@ Haszno Score: **81**/100
 
 ## Investrest Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **71**
+- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **73**
 
 ## ISS International Hungary Kft. (1)
 
@@ -413,9 +413,9 @@ Haszno Score: **68**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **88**
+- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **85**
 
 ## Mega Logistic Zrt. (1)
 
@@ -622,15 +622,15 @@ Haszno Score: **83**/100
 
 ## Vakok Allami Intezete (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/450759) – Budapest · **66**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/450759) – Budapest · **68**
 
 ## Waffel And Shake Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Kürtőskalács készítő](https://haszno.com/hu/allasok/kulso/450763) – Hungary · **63**
+- [Kürtőskalács készítő](https://haszno.com/hu/allasok/kulso/450763) – Hungary · **65**
 
 ## Welstory Hungary Korlátolt Felelősségű Társaság (1)
 

@@ -1,14 +1,14 @@
 # Denmark – Dánia
 
-9 open jobs · 9 companies · Haszno Score 75/100
+10 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Columbus (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **66**
+- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **68**
 
 ## Danaher (1)
 
@@ -27,6 +27,12 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **76**
+
+## Nagarro (1)
+
+Haszno Score: **73**/100
+
+- [Senior SAP Project Manager](https://haszno.com/hu/allasok/kulso/415001) – Denmark · **73**
 
 ## niederwieser (1)
 

@@ -18,9 +18,9 @@ Haszno Score: **83**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **78**
+- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **76**
 
 ## Daniella Kft. (2)
 
@@ -31,9 +31,9 @@ Haszno Score: **81**/100
 
 ## Gaal Auto Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **78**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **75**
 
 ## Jysk Kft. (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **75**/100
 
 ## Magyar Vagon Vasuti Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **78**
+- [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **76**
 - [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **73**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
@@ -93,10 +93,10 @@ Haszno Score: **74**/100
 
 ## Obsitos Clean Team Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **74**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **74**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
 
 ## Otp Bank Nyrt. (1)
 
@@ -106,9 +106,9 @@ Haszno Score: **78**/100
 
 ## Ozirisz Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/442358) – Szolnok · **71**
+- [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/442358) – Szolnok · **73**
 
 ## Penta Unio Zrt. (1)
 
@@ -124,9 +124,9 @@ Haszno Score: **78**/100
 
 ## Ryde Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442357) – Szolnok · **76**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442357) – Szolnok · **73**
 
 ## Stadler Magyarország Kft. (3)
 

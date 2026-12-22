@@ -1,14 +1,15 @@
 # Námestovo · Slovakia – Szlovákia
 
-20 open jobs · 11 companies · Haszno Score 76/100
+21 open jobs · 11 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## CRH services s.r.o. (1)
+## CRH services s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
-- [Kuchár](https://haszno.com/hu/allasok/kulso/592555) – CTPark Námestovo spol. s r.o., Námestovo · **72**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609158) – CTPark Námestovo spol. s r.o., Námestovo · **76**
+- [Kuchár](https://haszno.com/hu/allasok/kulso/592555) – CTPark Námestovo spol. s r.o., Námestovo · **75**
 
 ## DSI DATA, a. s. (1)
 
@@ -75,6 +76,6 @@ Haszno Score: **81**/100
 
 ## Žilinský samosprávny kraj (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Riaditeľ/riaditeľka Gymnázia Antona Bernoláka, Námestovo](https://haszno.com/hu/allasok/kulso/576767) – Ulica Mieru, Námestovo · **72**
+- [Riaditeľ/riaditeľka Gymnázia Antona Bernoláka, Námestovo](https://haszno.com/hu/allasok/kulso/576767) – Ulica Mieru, Námestovo · **74**

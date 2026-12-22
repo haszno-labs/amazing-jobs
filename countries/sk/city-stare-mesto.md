@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-27 open jobs · 23 companies · Haszno Score 72/100
+29 open jobs · 24 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,11 @@ Haszno Score: **60**/100
 
 - [Sales Team Leader Small Enterprises (Profesia.sk)](https://haszno.com/hu/allasok/kulso/587107) – Pribinova 7828/19, Staré Mesto · **60**
 
-## BAM - EKO a.s. (1)
+## BAM - EKO a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
+- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/609072) – Sedlárska, Staré Mesto · **80**
 - [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/590352) – Sedlárska, Staré Mesto · **75**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
@@ -139,6 +140,12 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Vedúci lekár ž/m oddelenia fyziatrie, balnelógie a liečebnej rehabilitácie, náborový príspevok 10 000€](https://haszno.com/hu/allasok/kulso/566133) – Satinského, Staré Mesto · **72**
+
+## Veľvyslanectvo Slovinskej republiky (1)
+
+Haszno Score: **74**/100
+
+- [Lokálny vodič/Lokálna vodička](https://haszno.com/hu/allasok/kulso/609108) – Ventúrska 5, Staré Mesto · **74**
 
 ## Zipser Balcanica (1)
 

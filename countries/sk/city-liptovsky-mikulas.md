@@ -82,9 +82,9 @@ Haszno Score: **64**/100
 
 ## Fareon-Z Nederland B.V. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Recruiter technical professions (English + PL/HU/RO/ES/CZ/SK)](https://haszno.com/hu/allasok/kulso/582574) – Liptovský Mikuláš · **69**
+- [Recruiter technical professions (English + PL/HU/RO/ES/CZ/SK)](https://haszno.com/hu/allasok/kulso/582574) – Liptovský Mikuláš · **71**
 
 ## GERGONNE SLOVENSKO s.r.o. (1)
 

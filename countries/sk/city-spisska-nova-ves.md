@@ -1,8 +1,12 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-42 open jobs · 27 companies · Haszno Score 72/100
+43 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný pracovník (ž/m) - Spišská Nová Ves, OC Madaras](https://haszno.com/hu/allasok/kulso/607513) – BILLA s.r.o. – Spišská Nová Ves · **82** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -10,10 +14,11 @@ Haszno Score: **79**/100
 
 - [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **79**
 
-## BILLA s.r.o. (1)
+## BILLA s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Obchodný pracovník (ž/m) - Spišská Nová Ves, OC Madaras](https://haszno.com/hu/allasok/kulso/607513) – Spišská Nová Ves · **82** · 🆕
 - [Obchodný pracovník (ž/m) - Spišská Nová Ves, OC Madaras](https://haszno.com/hu/allasok/kulso/595186) – Spišská Nová Ves · **77**
 
 ## Bonaparte s. r. o. (1)

@@ -6,9 +6,9 @@
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **80**
+- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **82**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 

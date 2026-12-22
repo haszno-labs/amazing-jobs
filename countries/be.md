@@ -1,11 +1,20 @@
 # Belgium
 
-130 open jobs · 22 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+140 open jobs · 23 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Jan De Nul Group – Belgia · **78** · 🆕
+- [Mechanical Designer](https://haszno.com/hu/allasok/kulso/608838) – Jan De Nul Group – Belgia · **78** · 🆕
+- [Engineer Vessel Maintenance](https://haszno.com/hu/allasok/kulso/608839) – Jan De Nul Group – Belgia · **78** · 🆕
+- [Civil Engineering Internship Belgium](https://haszno.com/hu/allasok/kulso/608840) – Jan De Nul Group – Belgia · **78** · 🆕
+- [Engineer Environmental Equipment](https://haszno.com/hu/allasok/kulso/608842) – Jan De Nul Group – Belgia · **78** · 🆕
+- [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Umicore – Belgia · **74** · 🆕
+- [Project Manager Soetaert Antwerpen](https://haszno.com/hu/allasok/kulso/608861) – Jan De Nul Group – Belgia · **78** · 🆕
+- [Senior Site Manager Injection Techniques Soetaert](https://haszno.com/hu/allasok/kulso/608913) – Jan De Nul Group – Belgia · **76** · 🆕
+- [Buyer Mechanical Components](https://haszno.com/hu/allasok/kulso/608914) – Jan De Nul Group – Belgia · **76** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Mozilla – Belgium · **77** · 🆕
 - [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Capyx – Brussels, Brussels Region, Belgium · **65** · 🆕
 
@@ -104,11 +113,19 @@ Haszno Score: **75**/100
 
 - [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **75**
 
-## Jan De Nul Group (1)
+## Jan De Nul Group (9)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **75**
+- [Buyer Mechanical Components](https://haszno.com/hu/allasok/kulso/608914) – Belgia · **76** · 🆕
+- [Senior Site Manager Injection Techniques Soetaert](https://haszno.com/hu/allasok/kulso/608913) – Belgia · **76** · 🆕
+- [Project Manager Soetaert Antwerpen](https://haszno.com/hu/allasok/kulso/608861) – Belgia · **78** · 🆕
+- [Engineer Environmental Equipment](https://haszno.com/hu/allasok/kulso/608842) – Belgia · **78** · 🆕
+- [Civil Engineering Internship Belgium](https://haszno.com/hu/allasok/kulso/608840) – Belgia · **78** · 🆕
+- [Engineer Vessel Maintenance](https://haszno.com/hu/allasok/kulso/608839) – Belgia · **78** · 🆕
+- [Mechanical Designer](https://haszno.com/hu/allasok/kulso/608838) – Belgia · **78** · 🆕
+- [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **78** · 🆕
+- [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **80**
 
 ## Janssen Pharmaceutica (20)
 
@@ -153,6 +170,12 @@ Haszno Score: **77**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77** · 🆕
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **77**
+
+## Scout (1)
+
+Haszno Score: **68**/100
+
+- [Manager, Site Strategy &amp; Engagement (Belgium) - English/Polish](https://haszno.com/hu/allasok/kulso/410912) – Belgium · **68**
 
 ## Skillbourg (40)
 
@@ -213,10 +236,11 @@ Haszno Score: **68**/100
 
 - [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **68**
 
-## Umicore (12)
+## Umicore (13)
 
 Haszno Score: **74**/100
 
+- [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74** · 🆕
 - [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **76**
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **74**
 - [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**

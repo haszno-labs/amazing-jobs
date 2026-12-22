@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## Euroleasing Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **76**
+- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **78**
 
 ## Exact Systems (1)
 
@@ -24,9 +24,9 @@ Haszno Score: **77**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Étel- és Csomagfutár (Zalaegerszeg, Veszprém, Pápa, Nagykanizsa,)](https://haszno.com/hu/allasok/kulso/442473) – Zalaegerszeg · **68**
+- [Étel- és Csomagfutár (Zalaegerszeg, Veszprém, Pápa, Nagykanizsa,)](https://haszno.com/hu/allasok/kulso/442473) – Zalaegerszeg · **70**
 
 ## Integrity Maganklinika Kft. (4)
 
@@ -86,9 +86,9 @@ Haszno Score: **76**/100
 
 ## Teya (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **86**
+- [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **81**
 
 ## Trend Phone Kft. (1)
 
@@ -108,9 +108,9 @@ Haszno Score: **74**/100
 
 ## Zala Pamaty Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Polcszervizes](https://haszno.com/hu/allasok/kulso/442476) – Zalaegerszeg · **71**
+- [Polcszervizes](https://haszno.com/hu/allasok/kulso/442476) – Zalaegerszeg · **73**
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 

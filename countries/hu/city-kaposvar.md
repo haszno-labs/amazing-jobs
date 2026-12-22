@@ -49,9 +49,9 @@ Haszno Score: **75**/100
 
 ## Kite Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Műhelyszerelő](https://haszno.com/hu/allasok/kulso/341206) – Kaposvár · **78**
+- [Műhelyszerelő](https://haszno.com/hu/allasok/kulso/341206) – Kaposvár · **75**
 
 ## Kometa Zrt. (1)
 
@@ -61,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Luckympex Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/442408) – Kaposvár · **71**
+- [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/442408) – Kaposvár · **73**
 
 ## Magyar Allamkincstar (2)
 
@@ -92,9 +92,9 @@ Haszno Score: **85**/100
 
 ## Spg Sportcikk Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Eladó-szaktanácsadó](https://haszno.com/hu/allasok/kulso/442413) – Kaposvár · **76**
+- [Eladó-szaktanácsadó](https://haszno.com/hu/allasok/kulso/442413) – Kaposvár · **73**
 
 ## Szigeti Co Kft. (1)
 

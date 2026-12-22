@@ -1,8 +1,14 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-23 open jobs · 13 companies · Haszno Score 76/100
+26 open jobs · 13 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Skladník / Skladníčka (Obsluha RVZ, VZV)](https://haszno.com/hu/allasok/kulso/608901) – MOTOKOM SLOVAKIA s. r. o. – Veľký Meder · **76** · 🆕
+- [Údržbár/ka strojov a zariadení / elektrikár/ka](https://haszno.com/hu/allasok/kulso/608900) – MOTOKOM SLOVAKIA s. r. o. – Okočská 72, Veľký Meder · **76** · 🆕
+- [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – MOTOKOM SLOVAKIA s. r. o. – Okočská 72, Veľký Meder · **78** · 🆕
 
 ## Amcor Containers &amp; Closures (1)
 
@@ -52,14 +58,17 @@ Haszno Score: **65**/100
 
 - [Recepčný/recepčná - administratíva](https://haszno.com/hu/allasok/kulso/575444) – Veľký Meder · **65**
 
-## MOTOKOM SLOVAKIA s. r. o. (4)
+## MOTOKOM SLOVAKIA s. r. o. (7)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
-- [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/582527) – Okočská, Veľký Meder · **69**
-- [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **67**
-- [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **72**
-- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **72**
+- [Skladník / Skladníčka (Obsluha RVZ, VZV)](https://haszno.com/hu/allasok/kulso/608901) – Veľký Meder · **76** · 🆕
+- [Údržbár/ka strojov a zariadení / elektrikár/ka](https://haszno.com/hu/allasok/kulso/608900) – Okočská 72, Veľký Meder · **76** · 🆕
+- [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – Okočská 72, Veľký Meder · **78** · 🆕
+- [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/582527) – Okočská, Veľký Meder · **71**
+- [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **69**
+- [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **74**
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **74**
 
 ## NonStop Consulting Ltd (1)
 

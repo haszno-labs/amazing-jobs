@@ -1,8 +1,13 @@
 # Nová Dubnica · Slovakia – Szlovákia
 
-18 open jobs · 12 companies · Haszno Score 75/100
+20 open jobs · 13 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Kaufland Slovenská republika v.o.s. – Nová Dubnica · **76** · 🆕
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607515) – Kaufland Slovenská republika v.o.s. – Nová Dubnica · **76** · 🆕
 
 ## ATALIAN SK s. r. o. (1)
 
@@ -42,6 +47,13 @@ Haszno Score: **65**/100
 
 - [Vývojový test inžinier](https://haszno.com/hu/allasok/kulso/588273) – Trenčianska 19, Nová Dubnica · **65**
 - [Test inžinier / Test inžinierka](https://haszno.com/hu/allasok/kulso/585484) – Trenčianska 19, Nová Dubnica · **65**
+
+## Kaufland Slovenská republika v.o.s. (2)
+
+Haszno Score: **76**/100
+
+- [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Nová Dubnica · **76** · 🆕
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607515) – Nová Dubnica · **76** · 🆕
 
 ## NES Nová Dubnica s.r.o. (1)
 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Moldova</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/md.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/md.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-22T13:11:50.447Z</updated>
+  <entry>
+    <title>(Fluent English and Ukrainian) Freelance Content Writer (Moldova, remote) – SupportYourApp</title>
+    <id>https://haszno.com/hu/allasok/kulso/419358</id>
+    <link href="https://haszno.com/hu/allasok/kulso/419358"/>
+    <published>2026-12-13T03:18:33.000Z</published>
+    <updated>2026-12-13T03:18:33.000Z</updated>
+    <summary>Moldova · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Software Engineer (Node.js, Angular) Career Opportunities at Dev.Pro – Dev.Pro</title>
+    <id>https://haszno.com/hu/allasok/kulso/406512</id>
+    <link href="https://haszno.com/hu/allasok/kulso/406512"/>
+    <published>2026-12-12T12:41:24.000Z</published>
+    <updated>2026-12-12T12:41:24.000Z</updated>
+    <summary>Moldova · Haszno Score 73/100</summary>
+  </entry>
+</feed>

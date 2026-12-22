@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-103 open jobs · 83 companies · Haszno Score 74/100
+108 open jobs · 86 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -158,10 +158,11 @@ Haszno Score: **67**/100
 
 - [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **67**
 
-## DSI DATA, a. s. (2)
+## DSI DATA, a. s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Servisný technik pre telekomunikácie v okrese Žilina](https://haszno.com/hu/allasok/kulso/608958) – Žilina · **72**
 - [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **70**
 - [Servisný technik pre telekomunikácie v okrese Námestovo](https://haszno.com/hu/allasok/kulso/576656) – Námestovo · **70**
 
@@ -188,6 +189,12 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [Servisný technik / Technik údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/556579) – Horné Saliby · **80**
+
+## Filtračné technológie spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Servisný technik/ technička \| nástup ihneď](https://haszno.com/hu/allasok/kulso/609142) – Jablonové · **71**
 
 ## FIRE PREVENTION s.r.o. (2)
 
@@ -313,9 +320,9 @@ Haszno Score: **68**/100
 
 ## Mubea (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **63**
+- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **58**
 
 ## Muehlbauer Technologies s.r.o. (1)
 
@@ -335,6 +342,12 @@ Haszno Score: **72**/100
 
 - [Servisný technik bicyklov vo Velocity](https://haszno.com/hu/allasok/kulso/545985) – Medveďovej 1A, Petržalka · **72**
 
+## NEW YORKER Slovakia, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Junior Bauleiter Filialbau (M/W) Slowakei und Tschechien](https://haszno.com/hu/allasok/kulso/609004) – Slowakische Republik, Tschechische Republik · **82**
+
 ## NEWAYS SLOVAKIA, a.s. (1)
 
 Haszno Score: **80**/100
@@ -349,9 +362,9 @@ Haszno Score: **72**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **64**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **59**
 
 ## POLYTEC Composites Slovakia s.r.o. (1)
 
@@ -447,10 +460,17 @@ Haszno Score: **72**/100
 
 - [Servisný technik vysokozdvižných vozíkov](https://haszno.com/hu/allasok/kulso/591860) – Banskobystrický kraj · **72**
 
-## Stores inSPORTline SK, s. r. o. (2)
+## Stellantis (Trnavská automobilka) (1)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Pracuj len 4 dni a ďalšie 4 dni máš voľno. Hľadáme novú posilu na pozíciu\: elektroúdržbár - montáž/zvarovňa (m/ž)](https://haszno.com/hu/allasok/kulso/609134) – Trnava · **76**
+
+## Stores inSPORTline SK, s. r. o. (3)
+
+Haszno Score: **71**/100
+
+- [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **69**
 - [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/592399) – Bratislavský kraj · **69**
 - [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/556699) – Bratislavský kraj · **74**
 

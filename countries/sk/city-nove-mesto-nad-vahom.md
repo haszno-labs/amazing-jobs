@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-89 open jobs · 34 companies · Haszno Score 74/100
+93 open jobs · 36 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,14 @@
 Haszno Score: **77**/100
 
 - [Pridajte sa k nám ako Vodič/skladník (m/ž) a pomôžte nám rozvíjať veľkoobchod so záhradkárskymi potrebami!](https://haszno.com/hu/allasok/kulso/584502) – Nové Mesto nad Váhom · **77**
+
+## Baker Hughes Slovakia, s.r.o. (3)
+
+Haszno Score: **82**/100
+
+- [Elektromontážnik/čka VN káblov- jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/609011) – Nové Mesto nad Váhom · **82**
+- [Technológ/technologička strojárskej výroby](https://haszno.com/hu/allasok/kulso/609001) – Nové Mesto nad Váhom · **82**
+- [Výrobný inžinier/výrobná inžinierka - výroba VN káblov](https://haszno.com/hu/allasok/kulso/608954) – Nové Mesto nad Váhom · **82**
 
 ## Bidfood Slovakia s. r. o. (4)
 
@@ -153,6 +161,12 @@ Haszno Score: **79**/100
 - [Pracovník/čka zákazníckeho servisu \| Buď hlasom našich zákazníkov!](https://haszno.com/hu/allasok/kulso/582066) – Piešťanská, Nové Mesto nad Váhom · **77**
 - [Produktový inžinier v kusovej strojárskej výrobe](https://haszno.com/hu/allasok/kulso/578916) – Piešťanská 1202, Nové Mesto nad Váhom · **80**
 - [Máš skúsenosti ako CNC operátor/ka? Pridaj sa k nám, za nástup dostaneš množstvo benefitov už od prvého mesiaca.](https://haszno.com/hu/allasok/kulso/566475) – Nové Mesto nad Váhom · **80**
+
+## REPROGAS s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Pripojte sa k nášmu tímu ako montér alebo montérka](https://haszno.com/hu/allasok/kulso/609087) – Nové Mesto nad Váhom · **79**
 
 ## RM Gastro - JAZ s.r.o. (2)
 

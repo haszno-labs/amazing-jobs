@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 76/100
+27 open jobs · 19 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,6 +76,12 @@ Haszno Score: **79**/100
 
 - [Property/facility manager s technickým záberom](https://haszno.com/hu/allasok/kulso/594918) – Bratislava · **79**
 - [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **79**
+
+## PERSONALITY, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Facility Manager pre medzinárodnú výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/609005) – Bratislava · **84**
 
 ## Sala kommun (1)
 

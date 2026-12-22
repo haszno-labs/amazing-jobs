@@ -1,6 +1,6 @@
 # Horná Streda · Slovakia – Szlovákia
 
-21 open jobs · 6 companies · Haszno Score 75/100
+24 open jobs · 6 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,13 @@ Haszno Score: **80**/100
 
 - [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
 
-## Porsche Werkzeugbau s. r. o. (15)
+## Porsche Werkzeugbau s. r. o. (18)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Projektový/á koordinátor/ka pre automatizáciu](https://haszno.com/hu/allasok/kulso/609078) – Horná Streda · **74**
+- [Technický/á manažér/ka pre automatizáciu](https://haszno.com/hu/allasok/kulso/609077) – Horná Streda · **76**
+- [Vedúci montáže automatizovaných liniek](https://haszno.com/hu/allasok/kulso/609076) – Horná Streda · **76**
 - [Manažér/ka Logistiky](https://haszno.com/hu/allasok/kulso/593892) – Horná Streda · **71**
 - [Logista/ka - operátor/ka skladu](https://haszno.com/hu/allasok/kulso/585396) – Horná Streda · **71**
 - [PLC Software Developer senior – vývoj automatizačných riešení pre Porsche](https://haszno.com/hu/allasok/kulso/584423) – Horná Streda · **76**

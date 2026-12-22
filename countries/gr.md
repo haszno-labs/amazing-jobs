@@ -1,12 +1,8 @@
 # Greece – Görögország
 
-7 open jobs · 5 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+8 open jobs · 6 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – EverAI – Greece · remote · **82** · 🆕
 
 ## 3Y Health (1)
 
@@ -18,8 +14,14 @@ Haszno Score: **80**/100
 
 Haszno Score: **81**/100
 
-- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **82** · 🆕
+- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **82**
 - [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **80**
+
+## Exciting Hellas M.E.P.E. (1)
+
+Haszno Score: **65**/100
+
+- [Mitarbeiter für den telefonischen und schriftlichen Kundenservice im Bereich Inf](https://haszno.com/hu/allasok/kulso/419210) – Greece · **65**
 
 ## IQVIA (1)
 

@@ -1,6 +1,6 @@
 # Púchov · Slovakia – Szlovákia
 
-18 open jobs · 10 companies · Haszno Score 75/100
+19 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,3 +71,9 @@ Haszno Score: **74**/100
 Haszno Score: **82**/100
 
 - [Osobný bankár - Púchov (M/Ž)](https://haszno.com/hu/allasok/kulso/576410) – Púchov · **82**
+
+## Veselá veda Slovensko o.z. (1)
+
+Haszno Score: **76**/100
+
+- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**

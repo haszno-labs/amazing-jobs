@@ -24,9 +24,9 @@ Haszno Score: **71**/100
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **80**
+- [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **82**
 
 ## Bauer Gear Motor Slovakia s.r.o. (1)
 

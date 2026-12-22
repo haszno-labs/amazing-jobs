@@ -1,8 +1,14 @@
 # Kechnec · Slovakia – Szlovákia
 
-41 open jobs · 14 companies · Haszno Score 74/100
+44 open jobs · 15 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Handtmann – Kechnec · **71** · 🆕
+- [Opravár/Opravárka plošných spojov](https://haszno.com/hu/allasok/kulso/608471) – Talent Solutions, s.r.o. – Kechnec · **82** · 🆕
+- [Inžinier/Inžinierka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/608469) – Talent Solutions, s.r.o. – Kechnec · **84** · 🆕
 
 ## Clean space s. r. o. (3)
 
@@ -35,6 +41,12 @@ Haszno Score: **78**/100
 - [Operátor/operátorka výroby v elektrovýrobe - 13.plat, mesačné bonusy](https://haszno.com/hu/allasok/kulso/592625) – Kechnec, okres Košice - okolie · **77**
 - [Inžinier/ka kvality pre zákazníkov](https://haszno.com/hu/allasok/kulso/579080) – Kechnec, okres Košice - okolie · **80**
 - [Líder/ka do výroby](https://haszno.com/hu/allasok/kulso/579000) – Kechnec, okres Košice - okolie · **78**
+
+## Handtmann (1)
+
+Haszno Score: **71**/100
+
+- [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **71** · 🆕
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
@@ -109,8 +121,10 @@ Haszno Score: **72**/100
 
 - [Vodič/ka vysokozdvižného vozíka \| Práca na TPP \| Mzda až 8,67€hod.](https://haszno.com/hu/allasok/kulso/588271) – Kechnec · **72**
 
-## Talent Solutions, s.r.o. (1)
+## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Opravár/Opravárka plošných spojov](https://haszno.com/hu/allasok/kulso/608471) – Kechnec · **82** · 🆕
+- [Inžinier/Inžinierka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/608469) – Kechnec · **84** · 🆕
 - [Pracuj v elektro výrobe senzorov pre autonómne vozidlá! Práca na 12tky a mesačné bonusy!](https://haszno.com/hu/allasok/kulso/594862) – Kechnec · **79**

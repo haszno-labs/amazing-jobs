@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-841 open jobs · 234 companies · Haszno Score 59/100
+842 open jobs · 235 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -587,12 +587,12 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 40900040015 (4)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Kultūras pasākumu organizators](https://haszno.com/hu/allasok/kulso/589543) – Dekšāres · **62**
-- [Kultūras metodiķis](https://haszno.com/hu/allasok/kulso/589542) – Balbiši · **62**
-- [Producents (kultūras jomā)](https://haszno.com/hu/allasok/kulso/589342) – Balbiši · **64**
-- [Bibliotēkas struktūrvienības VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589282) – Ozolmuiža · **64**
+- [Kultūras pasākumu organizators](https://haszno.com/hu/allasok/kulso/589543) – Dekšāres · **60**
+- [Kultūras metodiķis](https://haszno.com/hu/allasok/kulso/589542) – Balbiši · **60**
+- [Producents (kultūras jomā)](https://haszno.com/hu/allasok/kulso/589342) – Balbiši · **62**
+- [Bibliotēkas struktūrvienības VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589282) – Ozolmuiža · **62**
 
 ## Reģ. Nr. 40900040161 (1)
 
@@ -913,9 +913,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000025446 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589594) – Rēzekne · **60**
+- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589594) – Rēzekne · **57**
 
 ## Reģ. Nr. 90000027165 (10)
 
@@ -941,9 +941,9 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 90000030574 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Aprūpētājs](https://haszno.com/hu/allasok/kulso/589986) – Cēsis · **57**
+- [Aprūpētājs](https://haszno.com/hu/allasok/kulso/589986) – Cēsis · **54**
 
 ## Reģ. Nr. 90000031917 (2)
 
@@ -1052,9 +1052,9 @@ Haszno Score: **61**/100
 
 ## Reģ. Nr. 90000048364 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (pilngadīgo sociālās aprūpes un sociālās rehabilitācijas jomā)](https://haszno.com/hu/allasok/kulso/589960) – Rēzekne · **57**
+- [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (pilngadīgo sociālās aprūpes un sociālās rehabilitācijas jomā)](https://haszno.com/hu/allasok/kulso/589960) – Rēzekne · **54**
 
 ## Reģ. Nr. 90000048472 (5)
 
@@ -2014,3 +2014,9 @@ Haszno Score: **61**/100
 Haszno Score: **57**/100
 
 - [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/589428) – Rīga · **57**
+
+## Summa Linguae Technologies (1)
+
+Haszno Score: **68**/100
+
+- [Quality Control Specialist - Latvian](https://haszno.com/hu/allasok/kulso/423366) – Latvia · **68**

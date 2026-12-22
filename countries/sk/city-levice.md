@@ -1,8 +1,12 @@
 # Levice · Slovakia – Szlovákia
 
-89 open jobs · 35 companies · Haszno Score 75/100
+90 open jobs · 35 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – BENU / PHOENIX – Levice · **76** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
@@ -59,10 +63,11 @@ Haszno Score: **69**/100
 
 - [Opatrovateľ/ka v modernom domove seniorov s bezplatným ubytovaním](https://haszno.com/hu/allasok/kulso/595106) – Levice · **69**
 
-## BENU / PHOENIX (1)
+## BENU / PHOENIX (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **76** · 🆕
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/574790) – Levice · **67**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)

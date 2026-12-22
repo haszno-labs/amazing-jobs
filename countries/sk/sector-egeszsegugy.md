@@ -1,8 +1,13 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-216 open jobs · 141 companies · Haszno Score 72/100
+225 open jobs · 146 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – ADOS Partizánske, s.r.o. – Partizánske · **77** · 🆕
+- [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – B. Braun Medical s.r.o. – Dolný Kubín · **82** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
 
@@ -41,10 +46,17 @@ Haszno Score: **67**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **67**
 
-## AGEL SK a.s. (26)
+## ADOS Partizánske, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – Partizánske · **77** · 🆕
+
+## AGEL SK a.s. (27)
 
 Haszno Score: **80**/100
 
+- [Sestra (m/ž) - Nemocnica AGEL Krupina](https://haszno.com/hu/allasok/kulso/609025) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **79**
 - [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
 - [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/592803) – Zvolen · **77**
@@ -123,13 +135,14 @@ Haszno Score: **77**/100
 - [Dentálna hygienička/ Preventistka do ortodontickej ambulancie v Galante](https://haszno.com/hu/allasok/kulso/582374) – Galanta · **77**
 - [Dentálna hygienička / hygienik Dunajská Streda](https://haszno.com/hu/allasok/kulso/582182) – Dunajská Streda · **77**
 
-## B. Braun Medical s.r.o. (3)
+## B. Braun Medical s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **77**
-- [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **80**
-- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **80**
+- [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – Dolný Kubín · **82** · 🆕
+- [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **79**
+- [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **82**
+- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **82**
 
 ## Casa Dental, s. r. o. (1)
 
@@ -360,10 +373,11 @@ Haszno Score: **72**/100
 
 - [Zdravotná sestra / zdravotný brat - gastroenterologické centrum](https://haszno.com/hu/allasok/kulso/585837) – Starohájska, Trnava · **72**
 
-## GERION - Karlova Ves (1)
+## GERION - Karlova Ves (2)
 
 Haszno Score: **74**/100
 
+- [Zdravotná sestra v zariadení pre seniorov GERION - Karlova Ves](https://haszno.com/hu/allasok/kulso/609039) – Borská 2, Bratislava · **74**
 - [Sestra alebo praktická sestra v zariadení pre seniorov GERION - Karlova Ves](https://haszno.com/hu/allasok/kulso/556025) – Borská 2, Bratislava · **74**
 
 ## GPN s.r.o., Partizánska 27, 811 03 Bratislava (1)
@@ -426,6 +440,12 @@ Haszno Score: **70**/100
 
 - [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/584477) – Budovateľská 6, Stará Ľubovňa · **70**
 
+## KŘÍŽ DENTAL CLINIC, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Zubný asistent / asistentka/zdravotná sestra](https://haszno.com/hu/allasok/kulso/609164) – Východná 22, Záturčie, Martin · **79**
+
 ## LB PediaClinic s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -468,6 +488,12 @@ Haszno Score: **74**/100
 
 - [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **74**
 
+## Mazreku Medical s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Zdravotnícky asistent / Praktická sestra na súkromnej klinike](https://haszno.com/hu/allasok/kulso/609020) – Bratislava II · **71**
+
 ## Mdent, s.r.o. (2)
 
 Haszno Score: **79**/100
@@ -480,6 +506,12 @@ Haszno Score: **79**/100
 Haszno Score: **74**/100
 
 - [Sestra v ambulancii všeobecného lekára](https://haszno.com/hu/allasok/kulso/592161) – Galvaniho 19, Bratislava · **74**
+
+## MEDCENTRUM, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra - Žilina](https://haszno.com/hu/allasok/kulso/609053) – Jána Milca 33, Žilina · **77**
 
 ## Medicínske zariadenie Mlynská dolina s r.o. (1)
 
@@ -605,10 +637,11 @@ Haszno Score: **72**/100
 - [Sestra na interné oddelenie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576535) – Trebišov · **72**
 - [Sestra na ambulancii - Pediatria - PLK ProCare Bory - Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/576326) – Bratislava · **74**
 
-## Persona Grata HR s.r.o. (1)
+## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **82**
 - [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/588407) – Nitra · **77**
 
 ## Pokoj a zdravie, n.o. (1)
@@ -727,6 +760,12 @@ Haszno Score: **72**/100
 
 - [Zdravotná sestra / zdravotnícky asistent v zubnej ambulancii](https://haszno.com/hu/allasok/kulso/584478) – Veľký Meder · **72**
 
+## Slovenské liečebné kúpele Rajecké Teplice, a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/609088) – Rajecké Teplice · **77**
+
 ## Smart Dental Clinic s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -832,10 +871,10 @@ Haszno Score: **74**/100
 
 ## Unilabs Slovensko, s. r. o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/556573) – Bratislava · **74**
-- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **61**
+- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **56**
 
 ## UNIQA Group Services (1)
 

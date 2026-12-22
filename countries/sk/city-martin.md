@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-61 open jobs · 48 companies · Haszno Score 73/100
+62 open jobs · 49 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -119,6 +119,12 @@ Haszno Score: **74**/100
 Haszno Score: **64**/100
 
 - [Ekonomicko-administratívny pracovník](https://haszno.com/hu/allasok/kulso/566423) – Kollárova, Martin · **64**
+
+## KŘÍŽ DENTAL CLINIC, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Zubný asistent / asistentka/zdravotná sestra](https://haszno.com/hu/allasok/kulso/609164) – Východná 22, Záturčie, Martin · **79**
 
 ## Lekárne Dr.Max (1)
 
@@ -256,9 +262,9 @@ Haszno Score: **65**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **69**
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **71**
 
 ## Via sano, s. r. o. (1)
 

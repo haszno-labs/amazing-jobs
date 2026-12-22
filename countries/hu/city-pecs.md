@@ -47,9 +47,9 @@ Haszno Score: **80**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **81**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **83**
 
 ## Filmex Kft. (1)
 
@@ -59,9 +59,9 @@ Haszno Score: **78**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Pécs · **68**
+- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Pécs · **70**
 
 ## H Penta Kft. (1)
 
@@ -201,12 +201,12 @@ Haszno Score: **70**/100
 
 ## Tundental Fogaszati Bt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **71**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **73**
 
 ## Veolia (1)
 
-Haszno Score: **93**/100
+Haszno Score: **91**/100
 
-- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **93**
+- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**

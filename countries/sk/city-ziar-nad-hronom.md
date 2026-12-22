@@ -1,6 +1,6 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-36 open jobs · 17 companies · Haszno Score 77/100
+37 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,6 +88,12 @@ Haszno Score: **71**/100
 
 - [Farmaceutický/á laborant/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/587977) – Žiar nad Hronom · **71**
 - [Farmaceut/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/584486) – Žiar nad Hronom · **71**
+
+## PLANEO (1)
+
+Haszno Score: **74**/100
+
+- [Predajca/ predajkyňa elektrospotrebičov v PLANEO v Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/609150) – PLANEO Elektro, Doktor Janského, Žiar nad Hronom · **74**
 
 ## Remeslo strojal, s.r.o. (1)
 

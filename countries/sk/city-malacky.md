@@ -1,8 +1,12 @@
 # Malacky · Slovakia – Szlovákia
 
-63 open jobs · 40 companies · Haszno Score 72/100
+65 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Danucem Slovensko a.s. – Malacky · **84** · 🆕
 
 ## A-Centrum (1)
 
@@ -61,10 +65,11 @@ Haszno Score: **62**/100
 
 - [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **62**
 
-## Danucem Slovensko a.s. (1)
+## Danucem Slovensko a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Malacky · **84** · 🆕
 - [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/590457) – Malacky · **79**
 
 ## DentLife Malacky s.r.o (1)
@@ -113,14 +118,15 @@ Haszno Score: **80**/100
 - [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576580) – Malacky · **80**
 - [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576577) – Malacky · **80**
 
-## IDEAL Automotive Malacky, s. r. o. (4)
+## IDEAL Automotive Malacky, s. r. o. (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **69**
-- [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **69**
-- [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **72**
-- [Hľadáme skúseného nástrojára / nástrojárku foriem a prípravkov](https://haszno.com/hu/allasok/kulso/565788) – Malacky · **72**
+- [Leader disponentov](https://haszno.com/hu/allasok/kulso/608948) – Malacky · **76**
+- [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **71**
+- [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **71**
+- [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **74**
+- [Hľadáme skúseného nástrojára / nástrojárku foriem a prípravkov](https://haszno.com/hu/allasok/kulso/565788) – Malacky · **74**
 
 ## IKEA Industry Slovakia s. r. o. (1)
 
@@ -244,10 +250,10 @@ Haszno Score: **68**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **70**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **64**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **59**
 
 ## TOMECOLLECTION SK s.r.o. (1)
 

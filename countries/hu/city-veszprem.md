@@ -80,9 +80,9 @@ Haszno Score: **85**/100
 
 ## Mav Szemelyszallitasi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **78**
+- [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **76**
 
 ## Modivo Hungary Kft. (1)
 

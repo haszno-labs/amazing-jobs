@@ -1,8 +1,13 @@
 # Ružinov · Slovakia – Szlovákia
 
-81 open jobs · 65 companies · Haszno Score 73/100
+88 open jobs · 70 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – M Concept s. r. o. – Eurovea, Pribinova, Ružinov · **71** · 🆕
+- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – XXXLutz – Galvaniho 11, Ružinov · **74** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -60,10 +65,11 @@ Haszno Score: **64**/100
 
 - [právnik/čka - referent/ka Odbor majetku a vnútornej správy](https://haszno.com/hu/allasok/kulso/585158) – Ružinov · **64**
 
-## Brightpick s. r. o. (1)
+## Brightpick s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Strategic HR &amp; Organization Partner](https://haszno.com/hu/allasok/kulso/574629) – Plynárenská 4937/6, Ružinov · **74**
 
 ## CALZEDONIA SLOVAK s.r.o. (1)
@@ -203,15 +209,21 @@ Haszno Score: **79**/100
 
 ## Letové prevádzkové služby Slovenskej republiky, štátny podnik (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **69**
+- [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **72**
 
 ## LMT Group s.r.o. (1)
 
 Haszno Score: **72**/100
 
 - [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **72**
+
+## M Concept s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **71** · 🆕
 
 ## MARTINA MK s. r. o. (1)
 
@@ -225,6 +237,12 @@ Haszno Score: **67**/100
 
 - [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **67**
 - [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **67**
+
+## MOVYS, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **79**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
@@ -253,10 +271,11 @@ Haszno Score: **75**/100
 - [Konzultant/ Vizážista (Ž/M) na plný úväzok - NIVY Bratislava](https://haszno.com/hu/allasok/kulso/584500) – Mlynské nivy 19034/5A, Ružinov · **75**
 - [Konzultant/ Vizážista (Ž/M) na plný úväzok - Eurovea Bratislava](https://haszno.com/hu/allasok/kulso/581921) – Pribinova 17191/8, Ružinov · **75**
 
-## Persona Grata HR s.r.o. (3)
+## Persona Grata HR s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/609042) – Ružinov · **84**
 - [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/592680) – Ružinov · **79**
 - [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/585589) – Ružinov · **79**
 - [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/582324) – Ružinov · **79**
@@ -266,6 +285,12 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Asistent / Asistentka predaja - Bratislava](https://haszno.com/hu/allasok/kulso/579212) – Metodova 6, Ružinov · **72**
+
+## ProPark Slovensko s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **72**
 
 ## ProSmile Clinic, s. r. o. (3)
 
@@ -329,6 +354,12 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **72**
+
+## Storge SK s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Pracovník veľkoobchodu a pokladník Storge SK](https://haszno.com/hu/allasok/kulso/609177) – Ružinov · **74**
 
 ## Stredná priemyselná škola dopravná (1)
 
@@ -396,6 +427,12 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **69**
+
+## XXXLutz (1)
+
+Haszno Score: **74**/100
+
+- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – Galvaniho 11, Ružinov · **74** · 🆕
 
 ## Základná škola, Medzilaborecká 11, Bratislava (2)
 

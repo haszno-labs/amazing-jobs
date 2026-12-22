@@ -1,12 +1,8 @@
 # Hong Kong SAR China – Hongkong KKT
 
-7 open jobs · 4 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+7 open jobs · 4 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Madison Pearl – Hong Kong, Hong Kong SAR · **71** · 🆕
 
 ## Animoca Brands Limited (1)
 
@@ -27,7 +23,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **71** · 🆕
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **71**
 
 ## Zscaler (1)
 

@@ -1,8 +1,13 @@
 # Senec · Slovakia – Szlovákia
 
-73 open jobs · 55 companies · Haszno Score 74/100
+77 open jobs · 56 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Administratívny/a pracovník/čka- Fakturant/ka 12h 1000€ netto](https://haszno.com/hu/allasok/kulso/608811) – Vita-zel &amp; company s.r.o. – Senec · **78** · 🆕
+- [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – DHL Group – Senec · **76** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -74,10 +79,11 @@ Haszno Score: **78**/100
 - [Stavbyvedúci - Pozemné stavby](https://haszno.com/hu/allasok/kulso/595306) – Senec · **75**
 - [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **80**
 
-## DHL Group (1)
+## DHL Group (2)
 
 Haszno Score: **76**/100
 
+- [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – Senec · **76** · 🆕
 - [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **76**
 
 ## Dokument Logistik, s.r.o. (1)
@@ -253,10 +259,11 @@ Haszno Score: **80**/100
 - [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/579432) – Senec · **79**
 - [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/579143) – Senec · **82**
 
-## SCANIA SLOVAKIA s.r.o. (2)
+## SCANIA SLOVAKIA s.r.o. (3)
 
 Haszno Score: **80**/100
 
+- [Autolakovník / Autolakovníčka Scania](https://haszno.com/hu/allasok/kulso/609017) – Diaľničná cesta, Senec · **82**
 - [Správca / Správkyňa budov a vozového parku](https://haszno.com/hu/allasok/kulso/581753) – Diaľničná cesta, Senec · **77**
 - [Assistance Center Coordinator - Polish team (Scania Senec)](https://haszno.com/hu/allasok/kulso/565794) – Senec · **82**
 
@@ -298,6 +305,12 @@ Haszno Score: **79**/100
 
 - [Zástupca vedúceho predajne (M/Ž) Terno - Senec](https://haszno.com/hu/allasok/kulso/585057) – Senec · **79**
 
+## Textile House for EURO TRADE, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Predavačka v predajni second hand textilu na skrátený úväzok (20 hodín) - Senec](https://haszno.com/hu/allasok/kulso/609021) – Námestie 1. mája, Senec · **84**
+
 ## Tomra (1)
 
 Haszno Score: **66**/100
@@ -322,11 +335,12 @@ Haszno Score: **79**/100
 
 - [Vodič/ka skupiny C \| Výplata od 1800 € v čistom \| Každý deň doma \| Víkend voľný](https://haszno.com/hu/allasok/kulso/595304) – Senec · **79**
 
-## Vita-zel &amp; company s.r.o. (1)
+## Vita-zel &amp; company s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Administratívny/a pracovník/čka oddelenia kvality 1000€ netto 12h](https://haszno.com/hu/allasok/kulso/574614) – Senec · **73**
+- [Administratívny/a pracovník/čka- Fakturant/ka 12h 1000€ netto](https://haszno.com/hu/allasok/kulso/608811) – Senec · **78** · 🆕
+- [Administratívny/a pracovník/čka oddelenia kvality 1000€ netto 12h](https://haszno.com/hu/allasok/kulso/574614) – Senec · **76**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

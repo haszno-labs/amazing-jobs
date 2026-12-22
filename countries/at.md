@@ -1,20 +1,36 @@
 # Austria – Ausztria
 
-172 open jobs · 37 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+181 open jobs · 38 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – A1 Telekom Austria – Austria · **76** · 🆕
+- [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – A1 Telekom Austria – Austria · **78** · 🆕
+- [Senior Security Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608925) – A1 Telekom Austria – Austria · **76** · 🆕
+- [Senior Technical Security Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/608928) – A1 Telekom Austria – Austria · **78** · 🆕
+- [Produktmanager\:in Cloud Communication (w/m/d)](https://haszno.com/hu/allasok/kulso/608930) – A1 Telekom Austria – Austria · **74** · 🆕
+- [Senior Splunk Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608931) – A1 Telekom Austria – Austria · **80** · 🆕
+- [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – A1 Telekom Austria – Austria · **76** · 🆕
+- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/606817) – Greisinger GmbH – Klamer Straße 10, Münzbach, Rakúsko · **82** · 🆕
+- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/606815) – Greisinger GmbH – Münzbach, 4323, Rakousko · **80** · 🆕
 - [Field Application Engineer (m/w/d) - Energietechnik - Remote - Bayern &amp; Österre](https://haszno.com/hu/allasok/kulso/598489) – TE Connectivity – Austria · **80** · 🆕
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Welo Global – Austria · **80** · 🆕
 
-## A1 Telekom Austria (2)
+## A1 Telekom Austria (9)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **74**
-- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **72**
+- [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – Austria · **76** · 🆕
+- [Senior Splunk Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608931) – Austria · **80** · 🆕
+- [Produktmanager\:in Cloud Communication (w/m/d)](https://haszno.com/hu/allasok/kulso/608930) – Austria · **74** · 🆕
+- [Senior Technical Security Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/608928) – Austria · **78** · 🆕
+- [Senior Security Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608925) – Austria · **76** · 🆕
+- [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – Austria · **78** · 🆕
+- [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – Austria · **76** · 🆕
+- [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **76**
+- [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **74**
 
 ## AMEOS (2)
 
@@ -107,6 +123,13 @@ Haszno Score: **77**/100
 - [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **77**
 - [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **77**
 
+## Greisinger GmbH (2)
+
+Haszno Score: **81**/100
+
+- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/606817) – Klamer Straße 10, Münzbach, Rakúsko · **82** · 🆕
+- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/606815) – Münzbach, 4323, Rakousko · **80** · 🆕
+
 ## HCMS s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -172,9 +195,9 @@ Haszno Score: **69**/100
 
 ## MYFLEXBOX Austria GmbH (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **83**
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **81**
 
 ## ÖBB (15)
 
@@ -232,9 +255,9 @@ Haszno Score: **83**/100
 
 ## SALESIANER MIETTEX s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **74**
+- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **76**
 
 ## SEPS, a.s. (1)
 

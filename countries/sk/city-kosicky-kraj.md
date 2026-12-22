@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-114 open jobs · 80 companies · Haszno Score 75/100
+120 open jobs · 84 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -253,6 +253,12 @@ Haszno Score: **73**/100
 - [Manažér/ka predaja](https://haszno.com/hu/allasok/kulso/543937) – Prešovský kraj, Košický kraj · **71**
 - [Obchodný/á zástupca/kyňa pre východné Slovensko](https://haszno.com/hu/allasok/kulso/543309) – Prešovský kraj, Košický kraj · **74**
 
+## LUKA - MON s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Staňte sa súčasťou nášho tímu ako vodár kurenár](https://haszno.com/hu/allasok/kulso/609014) – Košický kraj · **75**
+
 ## LUTO Group SK, s.r.o. (3)
 
 Haszno Score: **83**/100
@@ -314,6 +320,13 @@ Haszno Score: **82**/100
 Haszno Score: **74**/100
 
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/578995) – Košický kraj · **74**
+
+## O2 Slovakia, s.r.o. (2)
+
+Haszno Score: **72**/100
+
+- [O2 Biznis špecialista/špecialistka pre firemných klientov – Košice a okolie](https://haszno.com/hu/allasok/kulso/609091) – Košický kraj · **72**
+- [O2 Biznis špecialista/špecialistka pre firemných klientov – Michalovce a okolie](https://haszno.com/hu/allasok/kulso/609090) – Košický kraj · **72**
 
 ## ONDO pekáreň (1)
 
@@ -447,6 +460,12 @@ Haszno Score: **75**/100
 
 - [Obchodný zástupca pre východné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/585709) – Prešovský kraj, Košický kraj · **75**
 
+## Stores inSPORTline SK, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **69**
+
 ## SYNERGIE (2)
 
 Haszno Score: **72**/100
@@ -496,10 +515,17 @@ Haszno Score: **80**/100
 - [Technická podpora servisu (After sales engineer) M/Ž](https://haszno.com/hu/allasok/kulso/575090) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **80**
 - [Obchodný zástupca pre východné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567209) – Prešovský kraj, Košický kraj · **80**
 
-## VEDOS, s.r.o. (5)
+## VALTEC spol.s r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Obchodný a technický zástupca/zástupkyňa – Východné Slovensko (predaj zváracej techniky, príslušenstva a ručného elektrického náradia)](https://haszno.com/hu/allasok/kulso/609059) – Prešovský kraj, Košický kraj · **74**
+
+## VEDOS, s.r.o. (6)
 
 Haszno Score: **83**/100
 
+- [Geodet/ka](https://haszno.com/hu/allasok/kulso/609003) – Prešovský kraj, Košický kraj · **84**
 - [Údržbár/Údržbárka - Elektrikár/Elektrikárka strojných zariadení](https://haszno.com/hu/allasok/kulso/587218) – Prešovský kraj, Košický kraj · **79**
 - [Strojník - dispečer betonárky v Košiciach](https://haszno.com/hu/allasok/kulso/553891) – Košický kraj · **84**
 - [Vodič/Vodička - strojník/strojníčka betón pumpa 47-56](https://haszno.com/hu/allasok/kulso/553889) – Prešovský kraj, Košický kraj · **84**

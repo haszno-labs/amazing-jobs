@@ -1,17 +1,15 @@
 # Debrecen · Hungary – Magyarország
 
-96 open jobs · 62 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+96 open jobs · 62 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 - [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debreceni Vizmu Zrt. – Debrecen · **81** · 🆕
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – K H Bank Zrt. – Debrecen · **88** · 🆕
-- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Pharma Print Kft. – Debrecen · **78** · 🆕
-- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Hun Ren Magyar Kutatasi Halozat – Debrecen · **73** · 🆕
 
 ## ALDI (1)
 
@@ -33,9 +31,9 @@ Haszno Score: **73**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **78**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **76**
 
 ## Bds Sport Hu Kft. (1)
 
@@ -94,10 +92,10 @@ Haszno Score: **77**/100
 
 ## Debreceni Vizmu Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81** · 🆕
-- [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **81**
+- [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **79**
 
 ## Delirest Magyarország Kft. (1)
 
@@ -107,9 +105,9 @@ Haszno Score: **78**/100
 
 ## Derek Bt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **76**
+- [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **78**
 
 ## Deufol Hungary Kft. (1)
 
@@ -138,9 +136,9 @@ Haszno Score: **82**/100
 
 ## Dr Kiss Miklos Ugyvedi Iroda (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/442335) – Debrecen · **71**
+- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/442335) – Debrecen · **73**
 
 ## Dr Laurik Laszlo Miklos Vegrehajtoi Irodaja (1)
 
@@ -200,7 +198,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73** · 🆕
+- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73**
 
 ## Interspar (2)
 
@@ -243,11 +241,11 @@ Haszno Score: **83**/100
 
 ## Medicare Zrt. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Fogászati asszisztens (Debrecen)](https://haszno.com/hu/allasok/kulso/546188) – Debrecen · **88**
-- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **81**
-- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **75**
+- [Fogászati asszisztens (Debrecen)](https://haszno.com/hu/allasok/kulso/546188) – Debrecen · **85**
+- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **78**
+- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **72**
 
 ## Menton Jobs Kft. (2)
 
@@ -302,7 +300,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **78** · 🆕
+- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **78**
 
 ## Pipelife Hungaria Kft. (1)
 
@@ -312,9 +310,9 @@ Haszno Score: **75**/100
 
 ## Pizza D Oro Foods Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/459177) – Debrecen · **73**
+- [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/459177) – Debrecen · **71**
 
 ## Postaflotta Kft. (2)
 
@@ -357,9 +355,9 @@ Haszno Score: **78**/100
 
 ## Smoking Acc International Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **76**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **78**
 
 ## Szigno Team Kereskedelmi és Szolgáltató Kft. (2)
 
@@ -383,9 +381,9 @@ Haszno Score: **65**/100
 
 ## Tarcsai Transport Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Lakatos](https://haszno.com/hu/allasok/kulso/442336) – Debrecen · **71**
+- [Lakatos](https://haszno.com/hu/allasok/kulso/442336) – Debrecen · **73**
 
 ## Trans Sped Kft. (1)
 

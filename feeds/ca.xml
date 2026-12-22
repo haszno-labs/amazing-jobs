@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T07:55:44.694Z</updated>
+  <updated>2026-12-22T13:11:50.447Z</updated>
+  <entry>
+    <title>Senior AI Engineer – Manulife</title>
+    <id>https://haszno.com/hu/allasok/kulso/605757</id>
+    <link href="https://haszno.com/hu/allasok/kulso/605757"/>
+    <published>2026-12-22T12:44:32.160Z</published>
+    <updated>2026-12-22T12:44:32.160Z</updated>
+    <summary>Toronto, Ontario, Canada · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Event Manager (Canada) – PointClickCare</title>
     <id>https://haszno.com/hu/allasok/kulso/602781</id>
@@ -267,8 +275,8 @@
     <id>https://haszno.com/hu/allasok/kulso/551533</id>
     <link href="https://haszno.com/hu/allasok/kulso/551533"/>
     <published>2026-12-20T18:31:56.000Z</published>
-    <updated>2026-12-20T18:31:56.000Z</updated>
-    <summary>Canada · Haszno Score 73/100</summary>
+    <updated>2026-12-22T13:11:50.447Z</updated>
+    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Program Assistant, Online Communities (Independent Contractor) – Ipsos</title>
@@ -397,13 +405,5 @@
     <published>2026-12-20T02:46:48.000Z</published>
     <updated>2026-12-20T02:46:48.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Bilingual Quebec Licensed Insurance Advisor – PolicyMe</title>
-    <id>https://haszno.com/hu/allasok/kulso/533477</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533477"/>
-    <published>2026-12-20T02:46:08.000Z</published>
-    <updated>2026-12-21T16:26:16.064Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
   </entry>
 </feed>

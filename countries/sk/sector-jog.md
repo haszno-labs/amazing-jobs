@@ -1,8 +1,14 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-21 open jobs · 18 companies · Haszno Score 71/100
+23 open jobs · 20 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## ALEX PETERSON s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **79**
 
 ## Alternex s. r. o. (1)
 
@@ -46,6 +52,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **78**
+
+## Kyndryl Services Slovensko, spol. s r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Senior Associate, Contract Management](https://haszno.com/hu/allasok/kulso/609013) – Petržalka, Bratislava · **71**
 
 ## MagnaPharm SK s.r.o. (1)
 

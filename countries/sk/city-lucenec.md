@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-25 open jobs · 24 companies · Haszno Score 72/100
+27 open jobs · 26 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Sociálny pedagóg/špeciálny pedagóg sociálna pedagogička/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/594756) – Železničná 1213/26, Lučenec · **69**
+
+## Čerpacie stanice OMV Slovensko (1)
+
+Haszno Score: **64**/100
+
+- [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
 
 ## Člen koncernu AGROFERT (1)
 
@@ -106,6 +112,12 @@ Haszno Score: **71**/100
 Haszno Score: **59**/100
 
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Lučenec](https://haszno.com/hu/allasok/kulso/585726) – Lučenec · **59**
+
+## PLANEO (1)
+
+Haszno Score: **74**/100
+
+- [Predajca/predajkyňa elektrospotrebičov v PLANEO Lučenec](https://haszno.com/hu/allasok/kulso/609155) – PLANEO Elektro, Námestie Republiky, Lučenec · **74**
 
 ## Prima banka Slovensko, a.s. (1)
 

@@ -1,8 +1,13 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-67 open jobs · 35 companies · Haszno Score 74/100
+72 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Obchodný zástupca/Obchodná zástupkyňa pre Banskú Bystricu a okolie](https://haszno.com/hu/allasok/kulso/608807) – RAMIRENT spol. s r. o. – Banskobystrický kraj · **71** · 🆕
+- [Obchodně - projektový specialista](https://haszno.com/hu/allasok/kulso/607518) – Rawlplug CZ s.r.o. – Banskobystrický kraj · **79** · 🆕
 
 ## ADOS MEDICUS, s.r.o. (1)
 
@@ -81,9 +86,9 @@ Haszno Score: **77**/100
 
 ## JEDEN RODIČ, n.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Senior sociálna/y pracovníčka/ík, Case manažér/ka oblasť BB, BŠ, BR, DT, KA, LC, PT, RA, RS, VK, ZV, ZC, ZH](https://haszno.com/hu/allasok/kulso/574925) – Banskobystrický kraj · **67**
+- [Senior sociálna/y pracovníčka/ík, Case manažér/ka oblasť BB, BŠ, BR, DT, KA, LC, PT, RA, RS, VK, ZV, ZC, ZH](https://haszno.com/hu/allasok/kulso/574925) – Banskobystrický kraj · **70**
 
 ## JOBPOINT, spol. s r.o. (1)
 
@@ -141,10 +146,11 @@ Haszno Score: **72**/100
 
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **72**
 
-## Persona Grata HR s.r.o. (4)
+## Persona Grata HR s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/609048) – Banskobystrický kraj · **84**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **79**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/585071) – Banskobystrický kraj · **79**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/582326) – Banskobystrický kraj · **79**
@@ -155,6 +161,24 @@ Haszno Score: **80**/100
 Haszno Score: **64**/100
 
 - [Medicínský reprezentant](https://haszno.com/hu/allasok/kulso/585078) – Banskobystrický kraj · **64**
+
+## RAMIRENT spol. s r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodný zástupca/Obchodná zástupkyňa pre Banskú Bystricu a okolie](https://haszno.com/hu/allasok/kulso/608807) – Banskobystrický kraj · **71** · 🆕
+
+## Rawlplug CZ s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Obchodně - projektový specialista](https://haszno.com/hu/allasok/kulso/607518) – Banskobystrický kraj · **79** · 🆕
+
+## Red Bull Slovensko s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/609190) – Banskobystrický kraj · **72**
 
 ## SDS - Smart Delivery Service SK, s.r.o. (1)
 
@@ -239,6 +263,12 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **71**
+
+## Z - TRADE SK s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **71**
 
 ## Záchranná zdravotná služba Bratislava (1)
 

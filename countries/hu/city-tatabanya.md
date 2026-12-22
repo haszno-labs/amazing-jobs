@@ -1,13 +1,12 @@
 # Tatabánya · Hungary – Magyarország
 
-18 open jobs · 18 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+18 open jobs · 18 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – K H Bank Zrt. – Tatabánya · **88** · 🆕
-- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Coloplast Hungary Kft. Tatabanya – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -19,7 +18,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **78** · 🆕
+- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **78**
 
 ## Delego Szemelyzeti Szolgáltató Kft. (1)
 
@@ -41,9 +40,9 @@ Haszno Score: **78**/100
 
 ## Hr Fix Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **78**
+- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **73**
 
 ## K H Bank Zrt. (1)
 
@@ -59,9 +58,9 @@ Haszno Score: **83**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **83**
+- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **80**
 
 ## Menton Jobs Kft. (1)
 
@@ -113,6 +112,6 @@ Haszno Score: **76**/100
 
 ## Versigent (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **63**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **65**

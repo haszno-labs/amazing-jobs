@@ -1,6 +1,6 @@
 # Maklár · Hungary – Magyarország
 
-22 open jobs · 3 companies · Haszno Score 82/100
+17 open jobs · 2 companies · Haszno Score 88/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,16 +23,6 @@ Haszno Score: **90**/100
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **93**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **93**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **95**
-
-## Bosch Group (5)
-
-Haszno Score: **59**/100
-
-- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/403014) – Maklár, , Hungary · **59**
-- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/403013) – Maklár, , Hungary · **59**
-- [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/403012) – Maklár, , Hungary · **59**
-- [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/403011) – Maklár, , Hungary · **59**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/403010) – Maklár, , Hungary · **59**
 
 ## Humán Centrum Kft. (2)
 

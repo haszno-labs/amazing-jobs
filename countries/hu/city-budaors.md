@@ -51,9 +51,9 @@ Haszno Score: **75**/100
 
 ## Lagermax Autotranszport Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **78**
+- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **76**
 
 ## Lagermax Hungaria Kft. (1)
 
@@ -159,25 +159,25 @@ Haszno Score: **70**/100
 
 - [Gyógyszeripari raktárvezető](https://haszno.com/hu/allasok/kulso/409340) – Budaörs · **70**
 
-## Ups (3)
+## UPS (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **75**
-- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **77**
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **72**
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **78**
+- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **73**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **68**
 
 ## Veolia (3)
 
-Haszno Score: **95**/100
+Haszno Score: **94**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **95**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **95**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **95**
 
 ## Veolia Energia Magyarország Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **79**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **83**

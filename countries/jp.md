@@ -1,18 +1,17 @@
 # Japan – Japán
 
-30 open jobs · 15 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+32 open jobs · 15 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – GitLab – Japan · remote · **81** · 🆕
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Cohere – Tokyo, Japan · remote · **76** · 🆕
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Welo Global – Japan · **80** · 🆕
 
-## Akamai Technologies (9)
+## Akamai Technologies (10)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **77**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **77**
@@ -23,6 +22,7 @@ Haszno Score: **77**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **77**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **77**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **77**
+- [Major Account Executive](https://haszno.com/hu/allasok/kulso/419197) – Japan · **70**
 
 ## Canonical (2)
 
@@ -100,17 +100,18 @@ Haszno Score: **69**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/410335) – Japan · remote · **69**
 
-## Twilio (4)
+## Twilio (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **80**
 - [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
 - [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
 - [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**
+- [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/415039) – Japan · **70**
 
 ## Welo Global (1)
 
 Haszno Score: **80**/100
 
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **80** · 🆕
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **80**

@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-36 open jobs · 23 companies · Haszno Score 76/100
+37 open jobs · 23 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,10 +103,11 @@ Haszno Score: **77**/100
 
 - [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
 
-## Persona Grata HR s.r.o. (4)
+## Persona Grata HR s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/609047) – Prešovský kraj · **84**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/585072) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/582325) – Prešovský kraj · **79**

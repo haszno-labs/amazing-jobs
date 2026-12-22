@@ -1,8 +1,12 @@
 # Šurany · Slovakia – Szlovákia
 
-24 open jobs · 11 companies · Haszno Score 77/100
+25 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – BILLA s.r.o. – Šurany · **82** · 🆕
 
 ## 1.day s.r.o. (1)
 
@@ -15,6 +19,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Automechanik/čka](https://haszno.com/hu/allasok/kulso/594880) – Družstevná 5, Šurany · **72**
+
+## BILLA s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – Šurany · **82** · 🆕
 
 ## GIB EnergyX Slovakia s.r.o. (12)
 

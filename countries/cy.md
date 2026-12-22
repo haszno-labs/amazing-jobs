@@ -1,13 +1,12 @@
 # Cyprus – Ciprus
 
-21 open jobs · 7 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+22 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Citrus Systems – Cyprus · **70** · 🆕
-- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – HyperHug – Cyprus · remote · **78** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -27,11 +26,17 @@ Haszno Score: **80**/100
 
 - [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **80**
 
+## HandwerksManufaktur (1)
+
+Haszno Score: **65**/100
+
+- [Opener / Terminierer (m/w/d) \| 100% Remote](https://haszno.com/hu/allasok/kulso/419250) – Cyprus · **65**
+
 ## HyperHug (11)
 
 Haszno Score: **74**/100
 
-- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **78** · 🆕
+- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **78**
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **80**
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **80**
 - [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **73**

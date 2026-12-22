@@ -1,16 +1,15 @@
 # Australia – Ausztrália
 
-42 open jobs · 30 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+47 open jobs · 35 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – St Trinity \| Liviti – Australia · **73** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Shura – Australia · **70** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – StackAdapt – Australia · remote · **76** · 🆕
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Datacom – Golden Grove, South Australia, Australia · **78** · 🆕
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – St Trinity \| Liviti – Australia · **73** · 🆕
 
 ## Actian (1)
 
@@ -55,6 +54,18 @@ Haszno Score: **63**/100
 Haszno Score: **73**/100
 
 - [Strategic Solutions Engineer](https://haszno.com/hu/allasok/kulso/435414) – Australia · remote · **73**
+
+## Cloudflare (1)
+
+Haszno Score: **68**/100
+
+- [Customer Engineer (based in Brisbane)](https://haszno.com/hu/allasok/kulso/419267) – Australia · **68**
+
+## Coalition (1)
+
+Haszno Score: **68**/100
+
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/419185) – Australia · **68**
 
 ## Collibra (2)
 
@@ -126,11 +137,17 @@ Haszno Score: **75**/100
 
 - [Security Operations Analyst](https://haszno.com/hu/allasok/kulso/393427) – Australia · remote · **75**
 
+## InstantScripts (1)
+
+Haszno Score: **65**/100
+
+- [Love General Practice? Lose the Waiting Room - GP or Registrar's Wanted for Tele](https://haszno.com/hu/allasok/kulso/410913) – Australia · **65**
+
 ## Kasada (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **74**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **69**
 
 ## Kinsta (1)
 
@@ -147,10 +164,10 @@ Haszno Score: **73**/100
 
 ## Scale-X Solutions (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **75**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **75**
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **73**
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **73**
 
 ## Shura (1)
 
@@ -169,7 +186,7 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **73** · 🆕
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **73** · 🆕
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **73**
 
 ## StackAdapt (2)
 
@@ -184,6 +201,12 @@ Haszno Score: **82**/100
 
 - [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **82**
 
+## TSMG (1)
+
+Haszno Score: **73**/100
+
+- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410862) – Australia · **73**
+
 ## UpGuard (3)
 
 Haszno Score: **72**/100
@@ -197,6 +220,12 @@ Haszno Score: **72**/100
 Haszno Score: **83**/100
 
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **83**
+
+## Zepto (1)
+
+Haszno Score: **65**/100
+
+- [Financial Accountant](https://haszno.com/hu/allasok/kulso/414952) – Australia · **65**
 
 ## Zscaler (1)
 

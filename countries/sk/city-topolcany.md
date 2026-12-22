@@ -156,9 +156,9 @@ Haszno Score: **71**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **67**
+- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **69**
 
 ## Volvo Group Slovakia, s.r.o. (1)
 

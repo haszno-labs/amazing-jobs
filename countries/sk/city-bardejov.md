@@ -1,8 +1,12 @@
 # Bardejov · Slovakia – Szlovákia
 
-28 open jobs · 24 companies · Haszno Score 72/100
+29 open jobs · 25 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – BILLA s.r.o. – Bardejov · **82** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -15,6 +19,12 @@ Haszno Score: **82**/100
 Haszno Score: **64**/100
 
 - [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **64**
+
+## BILLA s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82** · 🆕
 
 ## cafe de france s. r. o. (1)
 

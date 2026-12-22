@@ -94,9 +94,9 @@ Haszno Score: **83**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **83**
+- [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **81**
 - [Jelzálog tanácsadó - Szeged (Kölcsey Fiók)](https://haszno.com/hu/allasok/kulso/72677) – Szeged · **74**
 
 ## Mercarius Kft. (2)
@@ -140,9 +140,9 @@ Haszno Score: **81**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **73**
 
 ## Rackhost Zrt. (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **75**/100
 
 ## Securitas (1)
 
-Haszno Score: **92**/100
+Haszno Score: **90**/100
 
-- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **92**
+- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **90**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 

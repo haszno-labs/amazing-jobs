@@ -1,6 +1,6 @@
 # Senica · Slovakia – Szlovákia
 
-41 open jobs · 22 companies · Haszno Score 75/100
+43 open jobs · 23 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,6 +65,12 @@ Haszno Score: **80**/100
 
 - [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576576) – Senica · **80**
 - [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576575) – Senica · **80**
+
+## KOVOBEL, a.s. (1)
+
+Haszno Score: **80**/100
+
+- [Skladník](https://haszno.com/hu/allasok/kulso/609173) – Železničná 1418/164, Senica · **80**
 
 ## Lekárne Dr.Max (1)
 
@@ -138,10 +144,11 @@ Haszno Score: **75**/100
 
 - [Asistentka konateľa](https://haszno.com/hu/allasok/kulso/579061) – Senica · **75**
 
-## VAILLANT GROUP Heat Pump Production s.r.o. (6)
+## VAILLANT GROUP Heat Pump Production s.r.o. (7)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **79**

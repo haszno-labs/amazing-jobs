@@ -1,17 +1,16 @@
 # Singapore – Szingapúr
 
-36 open jobs · 29 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+36 open jobs · 29 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – User Experience Researchers Pte Ltd – Singapore · **78** · 🆕
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – GitLab – Singapore · remote · **83** · 🆕
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Relativity – Singapore · **70** · 🆕
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
 - [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Orca-AI – Singapore · **70** · 🆕
 
 ## Airalo (1)
 
@@ -45,9 +44,9 @@ Haszno Score: **71**/100
 
 ## D2L (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **73**
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **71**
 
 ## EY (1)
 
@@ -134,7 +133,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **70** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **70**
 
 ## Ping Identity (1)
 
@@ -162,12 +161,6 @@ Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70** · 🆕
 
-## Roboflow (1)
-
-Haszno Score: **71**/100
-
-- [Forward Deployed Engineer - Singapore](https://haszno.com/hu/allasok/kulso/389199) – Singapore · remote · **71**
-
 ## Sea (1)
 
 Haszno Score: **63**/100
@@ -179,6 +172,12 @@ Haszno Score: **63**/100
 Haszno Score: **80**/100
 
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **80**
+
+## TSMG (1)
+
+Haszno Score: **73**/100
+
+- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410886) – Singapore · **73**
 
 ## Twilio (3)
 

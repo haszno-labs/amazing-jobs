@@ -1,8 +1,12 @@
 # Pezinok · Slovakia – Szlovákia
 
-45 open jobs · 35 companies · Haszno Score 73/100
+46 open jobs · 35 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – SOLUZIONA s. r. o. – Pezinok · **74** · 🆕
 
 ## ALEGO - Záhrady a závlahy, s.r.o. (1)
 
@@ -186,11 +190,12 @@ Haszno Score: **66**/100
 
 - [Koordinátor/ka koncertov a eventov](https://haszno.com/hu/allasok/kulso/588222) – Šimák Zámok Pezinok, Mladoboleslavská, Pezinok · **66**
 
-## SOLUZIONA s. r. o. (1)
+## SOLUZIONA s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **66**
+- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – Pezinok · **74** · 🆕
+- [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **69**
 
 ## Spojená škola, Myslenická 1, Pezinok (1)
 
