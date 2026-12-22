@@ -1,14 +1,24 @@
 # Türkiye – Törökország
 
-8 open jobs · 5 companies · Haszno Score 79/100
+9 open jobs · 6 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Conduent – Turkey · **77** · 🆕
 
 ## Concentrix (1)
 
 Haszno Score: **77**/100
 
 - [Cloud Solution Architect (.Net)](https://haszno.com/hu/allasok/kulso/573404) – Turkey · **77**
+
+## Conduent (1)
+
+Haszno Score: **77**/100
+
+- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **77** · 🆕
 
 ## EverAI (2)
 

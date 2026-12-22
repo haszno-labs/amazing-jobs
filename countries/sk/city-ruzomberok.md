@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-41 open jobs · 35 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+43 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -175,6 +175,12 @@ Haszno Score: **71**/100
 
 - [Farmaceut/ka RK, 1.900€ (po-pia 8 hod zmeny), nástupný bonus 3000 €](https://haszno.com/hu/allasok/kulso/582053) – Ružomberok · **71**
 
+## Performia s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **67**
+
 ## PK Metrostav a. s. (1)
 
 Haszno Score: **67**/100
@@ -204,6 +210,12 @@ Haszno Score: **70**/100
 Haszno Score: **64**/100
 
 - [Obchodný zástupca/obchodná zástupkyňa v stavebninách](https://haszno.com/hu/allasok/kulso/588099) – Bystrická cesta 68, Ružomberok · **64**
+
+## STOLAMED PLUS,s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **70**
 
 ## TRANSFER \| Personálna agentúra (1)
 

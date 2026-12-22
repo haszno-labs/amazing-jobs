@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-994 open jobs · 504 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
+996 open jobs · 506 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -213,6 +213,12 @@ Haszno Score: **75**/100
 Haszno Score: **64**/100
 
 - [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **64**
+
+## ARBET - WORKS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **69**
 
 ## Architektonická kancelária Csanda-Piterka, s.r.o. (1)
 
@@ -2292,6 +2298,12 @@ Haszno Score: **70**/100
 Haszno Score: **64**/100
 
 - [Projektový manažér/manažérka technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/581761) – Kalinčiakova, Bratislava · **64**
+
+## Orot Bratislava s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **66**
 
 ## OTIS Výťahy s.r.o. (2)
 

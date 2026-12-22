@@ -827,9 +827,9 @@ Haszno Score: **77**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Toborzási szakember](https://haszno.com/hu/allasok/kulso/459192) – Budapest · **85**
+- [Toborzási szakember](https://haszno.com/hu/allasok/kulso/459192) – Budapest · **83**
 
 ## Mbm Auto Kft. (1)
 
@@ -965,7 +965,7 @@ Haszno Score: **84**/100
 
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Budapest · **85** · 🆕
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **83**
-- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **85**
+- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **83**
 
 ## Nemzeti Kulturalis Tamogataskezelo (1)
 
@@ -1292,9 +1292,9 @@ Haszno Score: **85**/100
 
 ## Tempus Kozalapitvany (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Fejlesztési és hálózatépítési koordinációs csoportvezető](https://haszno.com/hu/allasok/kulso/459188) – Budapest · **73**
+- [Fejlesztési és hálózatépítési koordinációs csoportvezető](https://haszno.com/hu/allasok/kulso/459188) – Budapest · **71**
 
 ## Tesco Global Zrt. (1)
 

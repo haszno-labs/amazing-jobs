@@ -315,10 +315,11 @@ Haszno Score: **59**/100
 
 - [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **59**
 
-## Crystal Call, a.s. (1)
+## Crystal Call, a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
+- [Pracujte z domu v zákazníckom servise s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/609213) – Slovakia · remote · **75**
 - [Pracujte z domu v Back Office s nemeckým jazykom (bez telefonovania)](https://haszno.com/hu/allasok/kulso/592096) – Slovakia · remote · **77**
 
 ## Danfoss (2)

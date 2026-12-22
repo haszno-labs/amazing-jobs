@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-93 open jobs · 36 companies · Haszno Score 75/100
+95 open jobs · 36 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,13 +193,15 @@ Haszno Score: **72**/100
 
 - [Nastavovač/nastavovačka vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/595270) – Trenčianska, Nové Mesto nad Váhom · **72**
 
-## STAJAN Slovakia, s.r.o. (3)
+## STAJAN Slovakia, s.r.o. (5)
 
 Haszno Score: **76**/100
 
-- [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **75**
-- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **75**
-- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/576374) – Nové Mesto nad Váhom · **78**
+- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **73**
+- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **73**
+- [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **77**
+- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **77**
+- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/576374) – Nové Mesto nad Váhom · **80**
 
 ## Tatra banka, a.s. (1)
 

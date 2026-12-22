@@ -1,14 +1,14 @@
 # Indonesia – Indonézia
 
-9 open jobs · 9 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+10 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Shippit – Indonesia · **70** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Codekeeper – Indonesia · **75** · 🆕
 - [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – DECA – Indonesia · **70** · 🆕
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Travelodge Hotels - Asia – Indonesia · **70** · 🆕
 
 ## Codekeeper (1)
 
@@ -52,11 +52,17 @@ Haszno Score: **70**/100
 
 - [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **70**
 
+## Shippit (1)
+
+Haszno Score: **70**/100
+
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **70** · 🆕
+
 ## Travelodge Hotels - Asia (1)
 
 Haszno Score: **70**/100
 
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **70** · 🆕
+- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **70**
 
 ## Wego Pte Ltd (1)
 

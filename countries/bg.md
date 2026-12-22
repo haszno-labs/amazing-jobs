@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,413 open jobs · 489 companies · Haszno Score 59/100 · 🆕 37 new in 24 h
+1,412 open jobs · 488 companies · Haszno Score 59/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -461,12 +461,6 @@ Haszno Score: **54**/100
 Haszno Score: **77**/100
 
 - [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **77**
-
-## Sutherland (1)
-
-Haszno Score: **68**/100
-
-- [Network Engineer \| Bulgaria \| Remote \| USA EST or CST working hours](https://haszno.com/hu/allasok/kulso/406502) – Bulgaria · **68**
 
 ## Swissport International AG (1)
 

@@ -1,11 +1,12 @@
 # Peru
 
-27 open jobs · 12 companies · Haszno Score 69/100 · 🆕 8 new in 24 h
+25 open jobs · 12 companies · Haszno Score 70/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Marketeros Agencia – Peru · **73** · 🆕
 - [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Publicis Groupe – Peru · **75** · 🆕
 - [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Publicis Groupe – Peru · **75** · 🆕
 - [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Publicis Groupe – Peru · **75** · 🆕
@@ -31,19 +32,23 @@ Haszno Score: **70**/100
 - [Asesor portabilidad movistar Perú / Teletrabajo/ Todo Lima / Capacitación corta/](https://haszno.com/hu/allasok/kulso/414926) – Peru · **70**
 - [Oportunidad laboral desde casa gestion remoto de lunes a sabado de 9am a 6pm/pla](https://haszno.com/hu/allasok/kulso/410733) – Peru · **70**
 
-## GEA Internacional (2)
+## GEA Internacional (1)
 
 Haszno Score: **70**/100
 
 - [Trabajo Remoto/ Recepcionista de llamadas Postpago Chile/ Asesor Comercial Claro](https://haszno.com/hu/allasok/kulso/414908) – Peru · **70**
-- [Trabaja desde casa y gana más de S/ 1800/ FULL TIME Turno PM - Lima y Provincia](https://haszno.com/hu/allasok/kulso/406458) – Peru · **70**
 
-## Konecta Brasil (2)
+## Konecta Brasil (1)
 
 Haszno Score: **60**/100
 
 - [Piura/ Trabaja Remoto!!/ Full time 10am a 7pm/Asesor al comercial/Planilla Compl](https://haszno.com/hu/allasok/kulso/414850) – Peru · **60**
-- [Asesor comercial Teletrabajo en casa TE damos PC !!! /Turno de 1 a 10 / capa 5 d](https://haszno.com/hu/allasok/kulso/406475) – Peru · **60**
+
+## Marketeros Agencia (1)
+
+Haszno Score: **73**/100
+
+- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73** · 🆕
 
 ## MDY (3)
 
@@ -89,12 +94,6 @@ Haszno Score: **75**/100
 - [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **75** · 🆕
 - [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **75** · 🆕
 - [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **75** · 🆕
-
-## QIMA (1)
-
-Haszno Score: **68**/100
-
-- [Auditor GLOBALG.A.P](https://haszno.com/hu/allasok/kulso/406478) – Peru · **68**
 
 ## TSMG (1)
 

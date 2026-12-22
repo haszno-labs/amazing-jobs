@@ -1,8 +1,13 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-35 open jobs · 18 companies · Haszno Score 76/100
+37 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/610274) – Delivery Hero – Budapest · **97** · 🆕
+- [Vendor Operations Coordinator - Hungarian Speaker](https://haszno.com/hu/allasok/kulso/610259) – Delivery Hero – Budapest · **97** · 🆕
 
 ## ASC Global (1)
 
@@ -10,11 +15,13 @@ Haszno Score: **70**/100
 
 - [Strategic Sourcing Specialist (Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/267577) – Hungary · remote · **70**
 
-## Delivery Hero (6)
+## Delivery Hero (8)
 
-Haszno Score: **82**/100
+Haszno Score: **86**/100
 
-- [Vendor Operations Team Lead - Czech speaker](https://haszno.com/hu/allasok/kulso/563887) – Budapest · **93**
+- [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/610274) – Budapest · **97** · 🆕
+- [Vendor Operations Coordinator - Hungarian Speaker](https://haszno.com/hu/allasok/kulso/610259) – Budapest · **97** · 🆕
+- [Vendor Operations Team Lead - Czech speaker](https://haszno.com/hu/allasok/kulso/563887) – Budapest · **90**
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/563860) – Budapest · **97**
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/563858) – Budapest · **97**
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/517790) – Budapest, , Hungary · **71**

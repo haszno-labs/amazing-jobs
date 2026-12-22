@@ -1,11 +1,13 @@
 # Colombia – Kolumbia
 
-45 open jobs · 24 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+45 open jobs · 24 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Marketeros Agencia – Colombia · **73** · 🆕
+- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Ualá – Colombia · **70** · 🆕
 - [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
 - [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
 - [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Happy Agencies – Colombia · **73** · 🆕
@@ -27,12 +29,6 @@
 Haszno Score: **75**/100
 
 - [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **75**
-
-## BRM S.A.S (1)
-
-Haszno Score: **73**/100
-
-- [Spark Next Talent Lab](https://haszno.com/hu/allasok/kulso/406623) – Colombia · **73**
 
 ## Equisoft (1)
 
@@ -101,6 +97,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **73** · 🆕
+
+## Marketeros Agencia (1)
+
+Haszno Score: **73**/100
+
+- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **73** · 🆕
 
 ## Mindrift (3)
 
@@ -175,14 +177,14 @@ Haszno Score: **70**/100
 
 - [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **70**
 
-## Tech Education Colombia S.A.S (1)
-
-Haszno Score: **73**/100
-
-- [Docente de Italiano](https://haszno.com/hu/allasok/kulso/406603) – Colombia · **73**
-
 ## teleperformance.com (1)
 
 Haszno Score: **68**/100
 
 - [Buscamos desde bachiller, con experiencia en servicio al cliente Medellin ZP - I](https://haszno.com/hu/allasok/kulso/419341) – Colombia · **68**
+
+## Ualá (1)
+
+Haszno Score: **70**/100
+
+- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **70** · 🆕

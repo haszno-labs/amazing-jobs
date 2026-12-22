@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-301 open jobs · 214 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+301 open jobs · 214 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Prohuman Zrt. – Gödöllő · **81** · 🆕
 - [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság – Pécs · **78** · 🆕
@@ -17,7 +17,6 @@
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Mvm Emasz Aramhalozati Kft. – Eger · **86** · 🆕
 - [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/589201) – L P Magyarország Kft. – Tarjan · **78** · 🆕
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Rossmann Magyarország Kft. – Üllő · **88** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -662,9 +661,9 @@ Haszno Score: **73**/100
 
 ## Ko Va Gep Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Villamos vezérléstechnikai szakember (tervezés és kivitelezés)](https://haszno.com/hu/allasok/kulso/459173) – Dorog · **73**
+- [Villamos vezérléstechnikai szakember (tervezés és kivitelezés)](https://haszno.com/hu/allasok/kulso/459173) – Dorog · **71**
 
 ## Koka Kft. (1)
 
@@ -842,9 +841,9 @@ Haszno Score: **76**/100
 
 ## Mohu Budapest Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **78**
+- [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **76**
 
 ## Molnar (1)
 
@@ -1086,7 +1085,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **88**/100
 
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **88** · 🆕
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **88**
 
 ## Rwi Zrt. (1)
 

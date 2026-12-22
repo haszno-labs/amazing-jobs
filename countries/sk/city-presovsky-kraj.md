@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-37 open jobs · 23 companies · Haszno Score 76/100
+38 open jobs · 24 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **72**/100
 
 - [Production Manager\_non-automotive\_m/w](https://haszno.com/hu/allasok/kulso/557510) – Prešovský kraj · **72**
+
+## ARBET - WORKS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **69**
 
 ## Asseco Solutions, a.s. (2)
 

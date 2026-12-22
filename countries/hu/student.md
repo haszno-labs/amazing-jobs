@@ -481,8 +481,8 @@ Haszno Score: **79**/100
 - [Gyorséttermi diákmunka a KFC-ben - Király utca](https://haszno.com/hu/allasok/kulso/467481) – Budapest · **80**
 - [KFC Junior Műszakvezető diákmunka - Campona](https://haszno.com/hu/allasok/kulso/467480) – Budapest · **80**
 - [Gyorséttermi diákmunka a KFC-ben - GOBUDA Mall](https://haszno.com/hu/allasok/kulso/467479) – Budapest · **80**
-- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **72**
-- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/459139) – Budapest · **80**
+- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **70**
+- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/459139) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Budaörs Tesco](https://haszno.com/hu/allasok/kulso/450796) – Budaörs · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Gödöllő Stop Shop DT.](https://haszno.com/hu/allasok/kulso/450795) – Gödöllő · **78**
 - [Pizza Hut diákmunka – forró pizzák, laza hangulat - Dunakeszi Auchan](https://haszno.com/hu/allasok/kulso/450794) – Dunakeszi · **78**
@@ -685,7 +685,7 @@ Haszno Score: **78**/100
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **80**
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **70**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **70**
-- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **80**
+- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **78**
 - [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **70**
 - [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **70**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/434376) – Taksony · **78**

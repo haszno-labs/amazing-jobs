@@ -329,9 +329,9 @@ Haszno Score: **75**/100
 
 ## Saubermacher Kristaly Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **81**
+- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **79**
 - [Gépkezelő, karbantartó](https://haszno.com/hu/allasok/kulso/87533) – Debrecen · **72**
 
 ## Schaeffler Debrecen Kft. (2)

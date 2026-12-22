@@ -1,8 +1,12 @@
 # Denmark – Dánia
 
-10 open jobs · 10 companies · Haszno Score 75/100
+11 open jobs · 11 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610165) – Tryg – Ballerup, Capital Region of Denmark, Denmark · **74** · 🆕
 
 ## Columbus (1)
 
@@ -45,6 +49,12 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Solutions Consultant 2](https://haszno.com/hu/allasok/kulso/525608) – Denmark · **80**
+
+## Tryg (1)
+
+Haszno Score: **74**/100
+
+- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610165) – Ballerup, Capital Region of Denmark, Denmark · **74** · 🆕
 
 ## TSMG (1)
 

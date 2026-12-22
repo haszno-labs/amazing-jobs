@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-72 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+73 open jobs · 40 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -139,6 +139,12 @@ Haszno Score: **78**/100
 - [Vedúci údržby výrobných zariadení \| Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/585553) – Banskobystrický kraj · **79**
 - [CNC zoraďovač/zoraďovačka - sústruhy a frézy](https://haszno.com/hu/allasok/kulso/585547) – Banskobystrický kraj · **77**
 - [Vedúci/Vedúca laboratória \| Príležitosť pre skúseného lídra/líderku v oblasti analytickej chémie](https://haszno.com/hu/allasok/kulso/549345) – Banskobystrický kraj · **79**
+
+## MOVYS, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Technik TELCO zariadení (medior) - BB - (M/Ž)](https://haszno.com/hu/allasok/kulso/609217) – Banskobystrický kraj · **79**
 
 ## O2 Slovakia, s.r.o. (1)
 

@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-129 open jobs · 63 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+128 open jobs · 62 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Job&amp;Talent – Spain · **75** · 🆕
+- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Logicalis Spain – Spain · **70** · 🆕
+- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Airalo – Spain · **80** · 🆕
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Welo Global – Spain · **80** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Mozilla – Spain · **77** · 🆕
 - [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Experience IT – Spain · **73** · 🆕
@@ -16,7 +19,6 @@
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – TECDATA ENGINEERING – Spain · **78** · 🆕
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Tusclasesparticulares – Spain · **75** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – 011h – Barcelona, Catalonia, Spain · **69** · 🆕
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – TECDATA ENGINEERING – Spain · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -30,18 +32,18 @@ Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **69** · 🆕
 
-## Actual Talent (1)
-
-Haszno Score: **65**/100
-
-- [Functional Consultant - Madrid](https://haszno.com/hu/allasok/kulso/406597) – Spain · **65**
-
 ## Agentúra PRO-STAFF s.r.o. (2)
 
 Haszno Score: **81**/100
 
 - [Animátor v hoteli - Španielsko - strava a ubytovanie zabezpečené - vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582295) – Španielsko · **79**
 - [Čašníci, barmani v 4-hviezdičkovom kemping rezorte v Španielsku - strava a ubytovanie zabezpečené, vhodné pre páry a študentov](https://haszno.com/hu/allasok/kulso/576691) – Španielsko · **82**
+
+## Airalo (1)
+
+Haszno Score: **80**/100
+
+- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **80** · 🆕
 
 ## Aitana (1)
 
@@ -106,10 +108,10 @@ Haszno Score: **73**/100
 
 ## Docplanner (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **78**
-- [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **80**
+- [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **78**
 - [Global Sales Project Manager](https://haszno.com/hu/allasok/kulso/359058) – Spain · remote · **71**
 - [Global Sales Enablement Specialist](https://haszno.com/hu/allasok/kulso/359054) – Spain · remote · **69**
 
@@ -124,12 +126,6 @@ Haszno Score: **69**/100
 Haszno Score: **80**/100
 
 - [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/455580) – Spain · remote · **80**
-
-## Exclusive Networks USA (1)
-
-Haszno Score: **65**/100
-
-- [Senior Network &amp; Cloud Engineer](https://haszno.com/hu/allasok/kulso/406521) – Spain · **65**
 
 ## Experience IT (1)
 
@@ -224,11 +220,11 @@ Haszno Score: **74**/100
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **77** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/419249) – Spain · **70**
 
-## KINEDRIK (1)
+## Job&amp;Talent (1)
 
-Haszno Score: **65**/100
+Haszno Score: **75**/100
 
-- [Ingeniero Senior BIM en Carreteras e Infraestructura](https://haszno.com/hu/allasok/kulso/406514) – Spain · **65**
+- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **75** · 🆕
 
 ## knowmad mood (1)
 
@@ -242,6 +238,12 @@ Haszno Score: **73**/100
 
 - [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/426977) – Spain · remote · **71**
 - [Senior Partner Development Manager - Hospitality Partnerships](https://haszno.com/hu/allasok/kulso/304612) – Spain · remote · **75**
+
+## Logicalis Spain (1)
+
+Haszno Score: **70**/100
+
+- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **70** · 🆕
 
 ## Magnific (1)
 
@@ -280,9 +282,9 @@ Haszno Score: **65**/100
 
 ## OpenAI (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Account Director, Large Enterprise](https://haszno.com/hu/allasok/kulso/459850) – Spain · remote · **76**
+- [Account Director, Large Enterprise](https://haszno.com/hu/allasok/kulso/459850) – Spain · remote · **74**
 
 ## Oyster (1)
 
@@ -396,7 +398,7 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **78** · 🆕
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **78** · 🆕
+- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **78**
 - [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **78**
 
 ## Technosylva (1)
@@ -429,12 +431,6 @@ Haszno Score: **78**/100
 
 - [Chemical Procurement Specialist](https://haszno.com/hu/allasok/kulso/455595) – Spain · remote · **78**
 
-## Valdyr (1)
-
-Haszno Score: **65**/100
-
-- [Senior Software Engineer (US Eastern Time)](https://haszno.com/hu/allasok/kulso/406463) – Spain · **65**
-
 ## Veeva Systems (1)
 
 Haszno Score: **73**/100
@@ -443,10 +439,10 @@ Haszno Score: **73**/100
 
 ## Wellhub (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **76**
-- [Legal Counsel (German-Speaking)](https://haszno.com/hu/allasok/kulso/459846) – Spain · remote · **82**
+- [Legal Counsel (German-Speaking)](https://haszno.com/hu/allasok/kulso/459846) – Spain · remote · **80**
 
 ## Welo Global (9)
 

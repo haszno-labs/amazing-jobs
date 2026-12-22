@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-225 open jobs · 146 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+226 open jobs · 147 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -463,6 +463,12 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Staňte sa súčasťou nášho tímu – pozícia zdravotná sestra/zdravotný brat](https://haszno.com/hu/allasok/kulso/595189) – Trenčín · **77**
+
+## Lienka DD, n.o. (1)
+
+Haszno Score: **62**/100
+
+- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **62**
 
 ## LIKAVA - centrum sociálnych služieb (1)
 

@@ -1,6 +1,6 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-134 open jobs · 87 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+135 open jobs · 88 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,6 +68,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Stavbyvedúci / Projektový manažér](https://haszno.com/hu/allasok/kulso/567014) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **70**
+
+## BARTFAY,s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Technik zameriavania a prípravy do výroby - interiérové prvky z kameňa a keramiky](https://haszno.com/hu/allasok/kulso/609225) – Bratislavský kraj, Banskobystrický kraj, Nitriansky kraj · **68**
 
 ## BELEVIS Construction, s.r.o. (2)
 

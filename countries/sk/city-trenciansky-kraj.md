@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-91 open jobs · 48 companies · Haszno Score 74/100
+92 open jobs · 49 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -273,6 +273,12 @@ Haszno Score: **77**/100
 Haszno Score: **79**/100
 
 - [Obchodný zástupca - HORECA - M/Ž (Trenčiansky kraj)](https://haszno.com/hu/allasok/kulso/549526) – Trenčiansky kraj · **79**
+
+## STES spol.s r.o. (1)
+
+Haszno Score: **53**/100
+
+- [Inštalatér](https://haszno.com/hu/allasok/kulso/609244) – Trenčiansky kraj · **53**
 
 ## SYNERGIE (1)
 

@@ -19,10 +19,10 @@ Haszno Score: **71**/100
 
 ## Accelleron (2)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Senior Manager Indirect Taxes](https://haszno.com/hu/allasok/kulso/507674) – Hungary · **65**
-- [R&amp;D Engineer - Materials](https://haszno.com/hu/allasok/kulso/459175) – Hungary · **60**
+- [R&amp;D Engineer - Materials](https://haszno.com/hu/allasok/kulso/459175) – Hungary · **58**
 
 ## Accenture Korlátolt Felelősségű Tarsasag (4)
 
@@ -73,14 +73,14 @@ Haszno Score: **65**/100
 
 ## AetherCore (6)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [French Service Desk Analyst Work from Home in Hungary!](https://haszno.com/hu/allasok/kulso/293848) – Hungary · remote · **76**
-- [Customer Care Specialist (Dutch), Hungary](https://haszno.com/hu/allasok/kulso/283353) – Hungary · remote · **80**
-- [Customer Care Specialist (German), Hungary](https://haszno.com/hu/allasok/kulso/283343) – Hungary · remote · **78**
-- [Customer Care Specialist (French), Hungary](https://haszno.com/hu/allasok/kulso/279967) – Hungary · remote · **78**
-- [Remote Outbound Sales Representative – Hospitality Platform (Freelancer))](https://haszno.com/hu/allasok/kulso/207027) – Hungary · remote · **80**
-- [Hungarian Speaker customer support agent FULL REMOTE freelance](https://haszno.com/hu/allasok/kulso/203737) – Hungary · remote · **76**
+- [French Service Desk Analyst Work from Home in Hungary!](https://haszno.com/hu/allasok/kulso/293848) – Hungary · remote · **73**
+- [Customer Care Specialist (Dutch), Hungary](https://haszno.com/hu/allasok/kulso/283353) – Hungary · remote · **77**
+- [Customer Care Specialist (German), Hungary](https://haszno.com/hu/allasok/kulso/283343) – Hungary · remote · **75**
+- [Customer Care Specialist (French), Hungary](https://haszno.com/hu/allasok/kulso/279967) – Hungary · remote · **75**
+- [Remote Outbound Sales Representative – Hospitality Platform (Freelancer))](https://haszno.com/hu/allasok/kulso/207027) – Hungary · remote · **77**
+- [Hungarian Speaker customer support agent FULL REMOTE freelance](https://haszno.com/hu/allasok/kulso/203737) – Hungary · remote · **73**
 
 ## Affidea Group Kft. (1)
 
@@ -369,7 +369,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **73**
-- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **73** · 🆕
+- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **73**
 
 ## Bitmist Consulting Kft. (2)
 
@@ -2388,7 +2388,7 @@ Haszno Score: **69**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **69**
 
-## Mol Group (2)
+## MOL Group (2)
 
 Haszno Score: **63**/100
 
@@ -2467,10 +2467,17 @@ Haszno Score: **62**/100
 
 - [LNG ship operator](https://haszno.com/hu/allasok/kulso/261400) – Hungary · **62**
 
-## Nagarro (9)
+## n8n (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **78**
+
+## Nagarro (10)
+
+Haszno Score: **74**/100
+
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83** · 🆕
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **83**
 - [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**
 - [Senior SAP SD Consultant with German](https://haszno.com/hu/allasok/kulso/228295) – Hungary · remote · **78**
@@ -3261,9 +3268,9 @@ Haszno Score: **73**/100
 
 ## Sobi (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **72**
+- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **74**
 
 ## Sodexo Services Kft. (1)
 

@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-444 open jobs · 264 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+445 open jobs · 265 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/604720) – Fusion Consulting – Hungary · remote · **80** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/601461) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
@@ -16,8 +16,6 @@
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Primark – Budapest · **89** · 🆕
 - [Ruházati eladó](https://haszno.com/hu/allasok/kulso/589072) – Parizsi Kft. – Budapest · **78** · 🆕
 - [Kereskedelmi koordinátor](https://haszno.com/hu/allasok/kulso/589144) – Bellis Egeszsegtar Kft. – Budapest · **78** · 🆕
-- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Teya – Nagykanizsa District · **85** · 🆕
-- [Junior termékmenedzser](https://haszno.com/hu/allasok/kulso/601359) – Magyar Eremkibocsato Kft. – Budapest · **78** · 🆕
 
 ## ABB (2)
 
@@ -40,9 +38,9 @@ Haszno Score: **72**/100
 
 ## AetherCore (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Remote Outbound Sales Representative – Hospitality Platform (Freelancer))](https://haszno.com/hu/allasok/kulso/207027) – Hungary · remote · **80**
+- [Remote Outbound Sales Representative – Hospitality Platform (Freelancer))](https://haszno.com/hu/allasok/kulso/207027) – Hungary · remote · **77**
 
 ## Agrovario Kft. (1)
 
@@ -944,7 +942,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Junior termékmenedzser](https://haszno.com/hu/allasok/kulso/601359) – Budapest · **78** · 🆕
+- [Junior termékmenedzser](https://haszno.com/hu/allasok/kulso/601359) – Budapest · **78**
 
 ## Mandi Bt. (1)
 
@@ -992,6 +990,12 @@ Haszno Score: **87**/100
 Haszno Score: **83**/100
 
 - [Kereskedelmi igazgató](https://haszno.com/hu/allasok/kulso/499289) – Érd · **83**
+
+## Medison Pharma (1)
+
+Haszno Score: **75**/100
+
+- [Manager, Market Research &amp; Business Development, European Partner Markets](https://haszno.com/hu/allasok/kulso/610151) – Budapest · **75**
 
 ## Melinda Steel Kft. (1)
 
@@ -1621,7 +1625,7 @@ Haszno Score: **78**/100
 Haszno Score: **86**/100
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **98**
-- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Nagykanizsa District · **85** · 🆕
+- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Nagykanizsa District · **85**
 - [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **93**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 - [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **81**

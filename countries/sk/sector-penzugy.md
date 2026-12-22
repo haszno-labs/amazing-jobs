@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-265 open jobs · 123 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+267 open jobs · 124 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -260,6 +260,12 @@ Haszno Score: **71**/100
 
 - [Low-code Workflow Engineer (Banking &amp; Capital Markets) (all humans)](https://haszno.com/hu/allasok/kulso/575242) – Bratislava, Bratislavský kraj · **70**
 - [Senior Software Developer – Investment &amp; Insurance Experience (all humans)](https://haszno.com/hu/allasok/kulso/547327) – Bratislava · **72**
+
+## EuroView s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Java / React Fullstack Developer – Banking Applications](https://haszno.com/hu/allasok/kulso/609231) – Bratislava · **73**
 
 ## Ewals Cargo Care Shared Services Centre s.r.o. (1)
 
@@ -704,10 +710,11 @@ Haszno Score: **81**/100
 
 - [Payroll Specialist / Mzdový špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/588250) – Bratislava · **81**
 
-## Slovenská sporiteľňa, a.s. (2)
+## Slovenská sporiteľňa, a.s. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
+- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **63**
 - [Junior Corporate Finance Analyst – Veľkí firemní klienti a štruktúrované financovanie](https://haszno.com/hu/allasok/kulso/592608) – Bratislava · **67**
 - [LAB Lead – Daily Banking pre podnikateľov a firmy](https://haszno.com/hu/allasok/kulso/588260) – Bratislava · **67**
 

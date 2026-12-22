@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-483 open jobs · 231 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+485 open jobs · 233 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -576,6 +576,12 @@ Haszno Score: **70**/100
 - [Grafik / grafický dizajnér](https://haszno.com/hu/allasok/kulso/585725) – Košice · **69**
 - [Video Creator / Tvorca video obsahu pre sociálne siete](https://haszno.com/hu/allasok/kulso/584528) – Košice · **69**
 - [Marketingová Asistentka](https://haszno.com/hu/allasok/kulso/574561) – Košice · **72**
+
+## GIUPA group s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **60**
 
 ## GOLDEN ROYAL Group, s.r.o. (1)
 
@@ -1210,6 +1216,12 @@ Haszno Score: **70**/100
 - [Zástupca/zástupkyňa vedúceho na úseku mäsa a mäsových výrobkov](https://haszno.com/hu/allasok/kulso/578901) – Košice · **76**
 - [Zástupca/zástupkyňa vedúcej predajne - Potraviny Klas](https://haszno.com/hu/allasok/kulso/565785) – Košice · **72**
 - [Predavač/predavačka na úseku mäsa a mäsových výrobkov,Potraviny KLAS](https://haszno.com/hu/allasok/kulso/565784) – Košice · **70**
+
+## Praktická Ambulancia, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Všeobecný praktický lekár pre dospelých 6 hod/denne (ž/m) - Košice](https://haszno.com/hu/allasok/kulso/609215) – Murgašova 3, Košice · **77**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 

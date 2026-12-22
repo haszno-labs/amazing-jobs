@@ -1,16 +1,15 @@
 # Győr · Hungary – Magyarország
 
-61 open jobs · 47 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+61 open jobs · 47 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Matusz Vad Zrt. – Győr · **85** · 🆕
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Bardon Bardon Kft. – Győr · **78** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -47,7 +46,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78** · 🆕
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
 
 ## Beck And Partners Kft. (2)
 

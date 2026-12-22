@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-295 open jobs · 201 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+295 open jobs · 201 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Trenkwalder – Hungary · **69** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -17,8 +17,6 @@
 - [Operátor (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589195) – Schott Hungary Kft. – Lukacshaza · **85** · 🆕
 - [Gépkezelő (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589196) – Schott Hungary Kft. – Lukacshaza · **85** · 🆕
 - [Operátor-gépkezelő (Extrakció)](https://haszno.com/hu/allasok/kulso/589197) – Bunge Zrt. – Martfu · **83** · 🆕
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Medi Radiopharma Kft. – Érd · **88** · 🆕
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Medi Radiopharma Kft. – Érd · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -348,9 +346,9 @@ Haszno Score: **78**/100
 
 ## Ecseri Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Minőségügyi vezető](https://haszno.com/hu/allasok/kulso/459174) – Cegléd · **73**
+- [Minőségügyi vezető](https://haszno.com/hu/allasok/kulso/459174) – Cegléd · **71**
 
 ## Egis Gyogyszergyar Zrt. (3)
 
@@ -772,8 +770,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **88**/100
 
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **88** · 🆕
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **88** · 🆕
+- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **88**
+- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **88**
 
 ## Mektec Manufacturing Corporation Europe Hu Kft. (1)
 
@@ -828,7 +826,7 @@ Haszno Score: **77**/100
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **78**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Budapest X. · **78**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **70**
-- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **80**
+- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **78**
 
 ## Mirelite Mirsa Zrt. (1)
 
@@ -1044,10 +1042,10 @@ Haszno Score: **82**/100
 
 ## Rosenberger Magyarország Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Ellenőr](https://haszno.com/hu/allasok/kulso/459168) – Nyirbator · **80**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/459167) – Nyirbator · **80**
+- [Ellenőr](https://haszno.com/hu/allasok/kulso/459168) – Nyirbator · **78**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/459167) – Nyirbator · **78**
 
 ## Ryde Hungary Kft. (1)
 

@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-88 open jobs · 70 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+90 open jobs · 72 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,6 +58,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Nájsť MB2 je niekedy jednoduchšie než dobrého kolegu. Tak skúšame aj inzerát. Hľadáme zubnú lekárku / lekára – BO DENT, Bratislava](https://haszno.com/hu/allasok/kulso/591015) – Ivanská cesta 32G, Ružinov · **74**
+
+## Bombay Express Bratislava, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **66**
 
 ## Bratislavský samosprávny kraj (1)
 
@@ -263,6 +269,12 @@ Haszno Score: **79**/100
 - [Redaktor domáceho spravodajstva pre Nový Čas](https://haszno.com/hu/allasok/kulso/591768) – ROSUM, Bajkalská, Ružinov · **79**
 - [Video Sales Manager pre novú TV platformu FLOMI](https://haszno.com/hu/allasok/kulso/587199) – ROSUM, Bajkalská, Ružinov · **77**
 - [Redaktor šoubizu pre denník Nový Čas](https://haszno.com/hu/allasok/kulso/574892) – ROSUM, Bajkalská, Ružinov · **82**
+
+## Orot Bratislava s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **66**
 
 ## Parfumerie Douglas Slovensko, s.r.o. (2)
 

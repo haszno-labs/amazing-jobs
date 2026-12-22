@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-158 open jobs · 47 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+156 open jobs · 45 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -216,12 +216,6 @@ Haszno Score: **67**/100
 - [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/547671) – Netherlands · **66**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/547299) – Netherlands · **68**
 
-## Kenter Groendus (1)
-
-Haszno Score: **65**/100
-
-- [Uitvoerder Service](https://haszno.com/hu/allasok/kulso/406441) – Netherlands · **65**
-
 ## Lightspeed Commerce (2)
 
 Haszno Score: **73**/100
@@ -243,12 +237,6 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Hľadáme montéra alebo zemného robotníka do Holandska – výhodná mzda do 20 € za hodinu](https://haszno.com/hu/allasok/kulso/574684) – Holandsko · **69**
-
-## Mitek Systems (1)
-
-Haszno Score: **68**/100
-
-- [Accountant (6 Month Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/406434) – Netherlands · **68**
 
 ## Mora Montagebedrijf BV (1)
 

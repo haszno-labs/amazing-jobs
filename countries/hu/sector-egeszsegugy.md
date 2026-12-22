@@ -529,9 +529,9 @@ Haszno Score: **76**/100
 
 ## Sobi (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **72**
+- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **74**
 
 ## Suvoda (1)
 
@@ -599,9 +599,9 @@ Haszno Score: **81**/100
 
 ## Tpa Hu Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **78**
+- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **76**
 - [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **73**
 
 ## Trenkwalder (1)

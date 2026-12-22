@@ -1,24 +1,10 @@
 # Czechia – Csehország
 
-7,002 open jobs · 4,087 companies · Haszno Score 68/100 · 🆕 30 new in 24 h
+7,001 open jobs · 4,086 companies · Haszno Score 68/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## JECH CZ s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Pracovník/pracovnice čalounění a montáže nábytku](https://haszno.com/hu/allasok/kulso/563437) – Dobruška · **65**
-- [Údržbář](https://haszno.com/hu/allasok/kulso/563429) – Dobruška · **65**
-
-## Jedličkův ústav a Mateřská škola a Základní škola a Střední škola (2)
-
-Haszno Score: **68**/100
-
-- [Uklízeč/uklízečka](https://haszno.com/hu/allasok/kulso/564478) – Praha · **65**
-- [Učitel odborného výcviku](https://haszno.com/hu/allasok/kulso/560081) – Praha · **70**
 
 ## JEDNIČKY s.r.o. (3)
 
@@ -2639,9 +2625,9 @@ Haszno Score: **65**/100
 
 ## Logmanager a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Full Stack Developer – Agentic AI &amp; UI (Go / TypeScript)](https://haszno.com/hu/allasok/kulso/543507) – Praha · **75**
+- [Full Stack Developer – Agentic AI &amp; UI (Go / TypeScript)](https://haszno.com/hu/allasok/kulso/543507) – Praha · **72**
 
 ## LOGSPEED CZ s.r.o. (2)
 
@@ -8451,9 +8437,9 @@ Haszno Score: **68**/100
 
 ## Qest technologies s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Software QA Tester](https://haszno.com/hu/allasok/kulso/542138) – Praha · **80**
+- [Software QA Tester](https://haszno.com/hu/allasok/kulso/542138) – Praha · **78**
 - [Senior AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/540874) – Praha · **80**
 
 ## QING DAO YU YANG s.r.o. (1)

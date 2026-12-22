@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-29 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+30 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,6 +58,12 @@ Haszno Score: **78**/100
 
 - [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **80**
 - [Global Collections Analyst Intern](https://haszno.com/hu/allasok/kulso/393219) – Ireland · remote · **75**
+
+## Dun &amp; Bradstreet (1)
+
+Haszno Score: **75**/100
+
+- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **75**
 
 ## EverAI (1)
 

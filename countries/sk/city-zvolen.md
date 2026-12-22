@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-93 open jobs · 49 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+94 open jobs · 50 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -262,6 +262,12 @@ Haszno Score: **64**/100
 Haszno Score: **79**/100
 
 - [Elektrikár technologických zariadení](https://haszno.com/hu/allasok/kulso/556326) – Zvolen · **79**
+
+## RR Slovakia a.s. (1)
+
+Haszno Score: **70**/100
+
+- [CNC obrábač/obrábačka kovov](https://haszno.com/hu/allasok/kulso/609220) – Zvolen · **70**
 
 ## SERVIS s.r.o. (1)
 

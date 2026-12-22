@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-338 open jobs · 204 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+340 open jobs · 206 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,6 +68,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Asistent/ka účtovníka](https://haszno.com/hu/allasok/kulso/579039) – Belanského, Kysucké Nové Mesto · **77**
+
+## Amrop Partners v.o.s. (1)
+
+Haszno Score: **62**/100
+
+- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **62**
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -1202,6 +1208,12 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Dokladanie a picking tovaru](https://haszno.com/hu/allasok/kulso/585053) – Košice · **75**
+
+## TANGO TRANS s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **60**
 
 ## Tatry mountain resorts, a.s. (8)
 

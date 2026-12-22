@@ -150,9 +150,9 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **85**
+- [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **83**
 - [TELEFONOS HITELTANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/316091) – Nyíregyháza · **80**
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **75**
 
@@ -170,9 +170,9 @@ Haszno Score: **78**/100
 
 ## Tpa Hu Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **78**
+- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **76**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

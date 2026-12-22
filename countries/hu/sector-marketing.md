@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-197 open jobs · 132 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+197 open jobs · 132 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Pannon Work Iskolaszövetkezet – Kaposvár · **85** · 🆕
 - [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/602020) – LastPass – Hungary · remote · **73** · 🆕
@@ -13,8 +13,6 @@
 - [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – MOBILFOX – Budapest · **73** · 🆕
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – ADAMA Ltd. – Budapest · **85** · 🆕
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – AsiaLocalize – Hungary · remote · **78** · 🆕
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Bardon Bardon Kft. – Győr · **78** · 🆕
-- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Unione Hotel Management Kft. – Budapest · **78** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -69,7 +67,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78** · 🆕
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
 
 ## Beck And Partners Kft. (2)
 
@@ -816,7 +814,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **78** · 🆕
+- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **78**
 
 ## Vois (1)
 

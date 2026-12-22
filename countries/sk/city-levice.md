@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-90 open jobs · 35 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+91 open jobs · 35 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,14 +106,15 @@ Haszno Score: **64**/100
 
 - [Administratívny pracovník vo výrobnej prevádzke - referent](https://haszno.com/hu/allasok/kulso/592727) – Levice · **64**
 
-## FARMOL SLOVAKIA, s.r.o. (4)
+## FARMOL SLOVAKIA, s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Technik / Technička údržby s vyhláškou (m/ž)](https://haszno.com/hu/allasok/kulso/595140) – Levice · **77**
-- [Technik - údržbár](https://haszno.com/hu/allasok/kulso/595139) – Levice · **77**
-- [Manufacturing Process Engineer](https://haszno.com/hu/allasok/kulso/592601) – Levice · **75**
-- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/579373) – Levice · **80**
+- [Linkový technik / technička](https://haszno.com/hu/allasok/kulso/609219) – Levice · **79**
+- [Technik / Technička údržby s vyhláškou (m/ž)](https://haszno.com/hu/allasok/kulso/595140) – Levice · **79**
+- [Technik - údržbár](https://haszno.com/hu/allasok/kulso/595139) – Levice · **79**
+- [Manufacturing Process Engineer](https://haszno.com/hu/allasok/kulso/592601) – Levice · **77**
+- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/579373) – Levice · **82**
 
 ## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)
 

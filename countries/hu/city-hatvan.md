@@ -6,9 +6,9 @@
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **80**
+- [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **78**
 
 ## Bosch (16)
 

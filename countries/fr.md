@@ -1,6 +1,6 @@
 # France – Franciaország
 
-242 open jobs · 54 companies · Haszno Score 78/100 · 🆕 22 new in 24 h
+241 open jobs · 54 companies · Haszno Score 78/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -118,9 +118,9 @@ Haszno Score: **82**/100
 
 ## Dataiku (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **80**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **78**
 - [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **75**
 
 ## Deloitte (1)
@@ -457,13 +457,12 @@ Haszno Score: **73**/100
 
 - [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **73**
 
-## Samsara (3)
+## Samsara (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **78**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **76**
-- [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/406556) – France · **70**
 
 ## Semperis (1)
 

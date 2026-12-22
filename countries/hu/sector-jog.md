@@ -1,12 +1,8 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 60 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+65 open jobs · 60 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Gls General Logistics Systems Hungary Kft. – Alsónémedi · **83** · 🆕
 
 ## ABBYY (1)
 
@@ -114,9 +110,9 @@ Haszno Score: **75**/100
 
 ## Elektronika Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **73**
+- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **71**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -134,7 +130,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Alsónémedi · **83** · 🆕
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Alsónémedi · **83**
 
 ## Howmet Kofem Kft. Shared Services (1)
 
@@ -284,9 +280,9 @@ Haszno Score: **75**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **78**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **75**
 
 ## SEON (1)
 

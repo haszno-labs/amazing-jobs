@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-314 open jobs · 66 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+314 open jobs · 66 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – ContactLink Solutions – Poland · **77** · 🆕
 - [Senior Project Specialist](https://haszno.com/hu/allasok/kulso/608782) – Allegro – Polonia · **78** · 🆕
 - [Engineering Manager - Allegro Finance (Partner Network)](https://haszno.com/hu/allasok/kulso/608847) – Allegro – Polonia · **74** · 🆕
 - [Software Engineer 2 - Allegro Finance (Partner Network)](https://haszno.com/hu/allasok/kulso/608853) – Allegro – Polonia · **74** · 🆕
@@ -155,6 +156,12 @@ Haszno Score: **77**/100
 
 - [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **77**
 
+## ContactLink Solutions (1)
+
+Haszno Score: **77**/100
+
+- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **77** · 🆕
+
 ## Coupa Software, Inc. (1)
 
 Haszno Score: **81**/100
@@ -169,9 +176,9 @@ Haszno Score: **73**/100
 
 ## Docplanner (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Engineering Manager – Payments (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/459842) – Poland · remote · **80**
+- [Senior Engineering Manager – Payments (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/459842) – Poland · remote · **78**
 
 ## Dropbox (1)
 
@@ -620,12 +627,6 @@ Haszno Score: **77**/100
 
 - [Regional Sales Manager – Export Hub West](https://haszno.com/hu/allasok/kulso/579228) – Poland · **77**
 - [Regional Sales Manager – Export Hub West](https://haszno.com/hu/allasok/kulso/547881) – Poland · **77**
-
-## Tenthpin (1)
-
-Haszno Score: **68**/100
-
-- [SAP Deployment Lead (all genders) (Any location in Poland)](https://haszno.com/hu/allasok/kulso/406593) – Poland · **68**
 
 ## TFS HealthScience (1)
 

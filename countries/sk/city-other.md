@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,612 open jobs
+1,619 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,12 +136,13 @@
 - [Bloomreach Developer / Technical Specialist - Technická správa, integrácie a rozvoj Bloomreach Engagement](https://haszno.com/hu/allasok/kulso/575415) – UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť – Bojnice · **70**
 - [Manažér dennej zmeny na Centrálnej sterilizácii](https://haszno.com/hu/allasok/kulso/592162) – Nemocnica s poliklinikou Prievidza so sídlom v Bojniciach – Nemocnica s poliklinikou Bojnice, Nemocničná, Bojnice · **66**
 
-## Boleráz (4)
+## Boleráz (5)
 
-- [Pracovník laboratória príjmu kukurice](https://haszno.com/hu/allasok/kulso/578903) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **82**
-- [Raw Material Admin officer (m/f)](https://haszno.com/hu/allasok/kulso/579145) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **84**
-- [Rušňovodič/ka (pracovník skladu) - náborový bonus 900 eur](https://haszno.com/hu/allasok/kulso/584488) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **77**
-- [Operátor/ka škrobárne - náborový príspevok 900 EUR](https://haszno.com/hu/allasok/kulso/594460) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **77**
+- [Pracovník laboratória príjmu kukurice](https://haszno.com/hu/allasok/kulso/578903) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **84**
+- [Raw Material Admin officer (m/f)](https://haszno.com/hu/allasok/kulso/579145) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **86**
+- [Rušňovodič/ka (pracovník skladu) - náborový bonus 900 eur](https://haszno.com/hu/allasok/kulso/584488) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **79**
+- [Operátor/ka škrobárne - náborový príspevok 900 EUR](https://haszno.com/hu/allasok/kulso/594460) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **79**
+- [Process Safety Engineer/Analyst (m/f)](https://haszno.com/hu/allasok/kulso/609221) – Tate &amp; Lyle Boleraz, s.r.o. – Boleráz · **81**
 
 ## Bor (1)
 
@@ -729,10 +730,11 @@
 - [Do nášho tímu hľadáme jedného elektrikára a jedného montážneho pracovníka](https://haszno.com/hu/allasok/kulso/587186) – Fotovoltika KIRSCHNER s.r.o. – Handlová · **77**
 - [NOVÉ MIESTA. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/549346) – Greg Hamm, s. r. o. – Handlová · **69**
 
-## Haniska (2)
+## Haniska (3)
 
 - [Majster zmeny / majsterka zmeny v pekárenskom závode](https://haszno.com/hu/allasok/kulso/576527) – FROST a.s. Prešov – Haniska · **80**
 - [Zmenový majster / líder výroby](https://haszno.com/hu/allasok/kulso/594640) – Gi Group HR Services Slovakia s.r.o. – Haniska 190/, Haniska · **75**
+- [Zmenový majster/ zmenová majsterka](https://haszno.com/hu/allasok/kulso/609211) – SPINEA, s.r.o. – SPINEA by TIMKEN, Ku Magašu, Haniska · **74**
 
 ## Haniska I (1)
 
@@ -1155,11 +1157,12 @@
 - [Obkladač - stavebné a dokončovacie práce](https://haszno.com/hu/allasok/kulso/592654) – KODIMA s.r.o. – Kračúnovce · **75**
 - [Klampiar- Montážnik](https://haszno.com/hu/allasok/kulso/592653) – KODIMA s.r.o. – Kračúnovce · **73**
 
-## Krajné (5)
+## Krajné (6)
 
 - [Účtovník/ účtovníčka - nezisková organizácia](https://haszno.com/hu/allasok/kulso/608866) – ZOS Krajné, n.o. – Krajné · **74** · 🆕
 - [Manipulačný pracovník / Operátor lisu / Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/548256) – TextilEco a. s., organizačná zložka – Krajné · **72**
 - [Údržbár, obsluha strojů](https://haszno.com/hu/allasok/kulso/548255) – TextilEco a. s., organizačná zložka – Krajné · **72**
+- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **65**
 - [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – ZOS Krajné, n.o. – Krajné 292, Krajné · **65**
 - [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **65**
 
@@ -2158,7 +2161,7 @@
 
 - [Nočný skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585345) – Hossa family, s. r. o. – Družstevná 38, Prešov-Nižná Šebastová · **67**
 
-## Prešov-Priemyselný obvod Nižná Šebastová (7)
+## Prešov-Priemyselný obvod Nižná Šebastová (10)
 
 - [Programátor zváracích robotov (m/ž)](https://haszno.com/hu/allasok/kulso/574976) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **80**
 - [Zvárač CO2 (m/ž)](https://haszno.com/hu/allasok/kulso/584444) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
@@ -2167,6 +2170,9 @@
 - [Zvárací praktik (m/ž)](https://haszno.com/hu/allasok/kulso/582588) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
 - [Zváranie TIG (letecká výroba)](https://haszno.com/hu/allasok/kulso/582585) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
 - [Vodič a skladník v sklade sladkostí](https://haszno.com/hu/allasok/kulso/567015) – AKORD distribučná s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **74**
+- [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **73**
+- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **73**
+- [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – TOMARK, s.r.o. – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **73**
 
 ## Prešov-Šarišské Lúky (1)
 
@@ -2416,7 +2422,7 @@
 
 - [Referent/ka skladového hospodárstva](https://haszno.com/hu/allasok/kulso/585176) – Liečebné termálne kúpele, a.s. – Sklené Teplice - kúpele 100, Sklené Teplice · **74**
 
-## Sládkovičovo (12)
+## Sládkovičovo (13)
 
 - [Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/608952) – POLYTEC Composites Slovakia s.r.o. – Veľkoúľanská cesta 1051, Sládkovičovo · **82**
 - [Pracovník vlastnej ochrany](https://haszno.com/hu/allasok/kulso/548240) – Pierre Baguette s.r.o – Sládkovičovo · **82**
@@ -2430,6 +2436,7 @@
 - [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Bekaert – Sládkovičovo · **73**
 - [Obsluha elektrického ťahača / Vodič - ka VZV – Práca len v sobotu](https://haszno.com/hu/allasok/kulso/592771) – Pierre Baguette s.r.o – Sládkovičovo · **79**
 - [Logistický inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/594825) – POLYTEC Composites Slovakia s.r.o. – POLYTEC COMPOSITES Slovakia s.r.o., Veľkoúľanská, Sládkovičovo · **77**
+- [Zubný lekár/ zubná lekárka](https://haszno.com/hu/allasok/kulso/609235) – ASCENDENS s. r. o. – J. Dalloša 1354/30, Sládkovičovo · **62**
 
 ## Slatina (3)
 

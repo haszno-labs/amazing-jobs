@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-94 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+95 open jobs · 41 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -223,6 +223,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **77**
+
+## SlavicGastro s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **60**
 
 ## Slovenská sporiteľňa, a.s. (1)
 

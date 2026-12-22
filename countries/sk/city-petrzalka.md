@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-120 open jobs · 78 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+121 open jobs · 78 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -270,11 +270,12 @@ Haszno Score: **75**/100
 
 - [Senior Product &amp; System Coordinator Bratislava](https://haszno.com/hu/allasok/kulso/579027) – Digital Park II, Einsteinova, Petržalka · **75**
 
-## KRAVKY, s.r.o. (1)
+## KRAVKY, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **75**
+- [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/609238) – Kutlíkova 17, Petržalka · **73**
+- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **78**
 
 ## M a H, spol. s r. o. (3)
 

@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-339 open jobs · 212 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+340 open jobs · 212 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Trenkwalder – Dunaharaszti · **77** · 🆕
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Mads Marton Aron Iskolaszövetkezet – Tata · **77** · 🆕
@@ -21,7 +21,6 @@
 - [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Precipart SA – Hungary · **70** · 🆕
 - [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Lidl Magyarország Bt. – Kiskunfélegyháza · **78** · 🆕
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Beck And Partners Kft. – Alsónémedi · **85** · 🆕
-- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -49,11 +48,11 @@ Haszno Score: **70**/100
 
 ## Adecco Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/524222) – Mosonszolnok · **85**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/490926) – Turkeve · **80**
-- [Material planner](https://haszno.com/hu/allasok/kulso/459138) – Fót · **80**
+- [Material planner](https://haszno.com/hu/allasok/kulso/459138) – Fót · **78**
 
 ## Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság (1)
 
@@ -125,7 +124,7 @@ Haszno Score: **83**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Alsónémedi · **85** · 🆕
 - [Raktáros - Gépkocsivezető (Budapest XXII.kerület)](https://haszno.com/hu/allasok/kulso/507739) – Kalocsa · **85**
-- [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **80**
+- [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **78**
 
 ## Bio-Rad Laboratories, Inc. (1)
 
@@ -448,7 +447,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **81**/100
 
-- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Dunakeszi · **81** · 🆕
+- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Dunakeszi · **81**
 
 ## Granit Bank Nyrt. (1)
 
@@ -767,13 +766,13 @@ Haszno Score: **81**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Hungary · **77** · 🆕
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **77** · 🆕
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Tata · **77** · 🆕
-- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **72**
-- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/459139) – Budapest · **80**
+- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **70**
+- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/459139) – Budapest · **78**
 - [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **70**
 - [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **70**
 
@@ -903,10 +902,11 @@ Haszno Score: **77**/100
 
 - [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **77**
 
-## Mol Group (1)
+## MOL Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **78**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **76**
 
 ## Momax (2)

@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,180 open jobs · 216 companies · Haszno Score 75/100 · 🆕 95 new in 24 h
+1,181 open jobs · 216 companies · Haszno Score 75/100 · 🆕 96 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (96)
 
+- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – LEONI – Romania · **81** · 🆕
 - [Asistent Medical Generalist – Chirurgie Generala și Ortopedie](https://haszno.com/hu/allasok/kulso/607162) – MEMORIAL HEALTHCARE INTERNATIONAL S.R.L. – București · **69** · 🆕
 - [Customer Representative with German – Bucharest](https://haszno.com/hu/allasok/kulso/607163) – Concentrix Romania – București · **69** · 🆕
 - [Secretar Asistent Director](https://haszno.com/hu/allasok/kulso/607164) – IAR SA – Ghimbav · **77** · 🆕
@@ -45,8 +46,7 @@
 - [Agent Telesales - Voluntari](https://haszno.com/hu/allasok/kulso/608083) – LUGERA &amp; MAKLER SRL – București · **82** · 🆕
 - [Electromecanic mentenanta echipamente industriale](https://haszno.com/hu/allasok/kulso/608085) – Flexibil SRL – Baia Mare · **80** · 🆕
 - [Consultant Financiar NN](https://haszno.com/hu/allasok/kulso/608086) – NN Romania – Romania · **62** · 🆕
-- [Operator productie piese din cauciuc-metal la prese](https://haszno.com/hu/allasok/kulso/608087) – Flexibil SRL – Baia Mare · **80** · 🆕
-- … 55 more, marked 🆕 in the company list (all parts)
+- … 56 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -435,17 +435,17 @@ Haszno Score: **71**/100
 - [Inginer ofertare-tehnician in constructii (Sf.Gheorghe)](https://haszno.com/hu/allasok/kulso/556552) – Brașov · **72**
 - [Sef santier-constructii (Sf.Gheorghe)](https://haszno.com/hu/allasok/kulso/556551) – Brașov · **70**
 - [Electrician - In Brasov](https://haszno.com/hu/allasok/kulso/556550) – Brașov · **72**
-- [Sef de santier (constructii)](https://haszno.com/hu/allasok/kulso/556547) – Brașov · **76**
-- [Manager de proiect (constructii)](https://haszno.com/hu/allasok/kulso/556546) – Brașov · **74**
-- [Instalator (constructii)](https://haszno.com/hu/allasok/kulso/556545) – Brașov · **74**
-- [Sudor (constructii)](https://haszno.com/hu/allasok/kulso/556544) – Brașov · **74**
-- [Zidar (constructii)](https://haszno.com/hu/allasok/kulso/556443) – Brașov · **74**
-- [Inginer de Santier (constructii)](https://haszno.com/hu/allasok/kulso/556442) – Brașov · **76**
-- [Operator utilaje-constructii](https://haszno.com/hu/allasok/kulso/556441) – Brașov · **74**
-- [Electrician (constructii)](https://haszno.com/hu/allasok/kulso/556440) – Brașov · **64**
-- [Sef de echipa-maistru (constructii)](https://haszno.com/hu/allasok/kulso/556439) – Brașov · **72**
-- [Fierari-betonisti(constructii)](https://haszno.com/hu/allasok/kulso/556438) – Brașov · **74**
-- [Dulgheri-constructii](https://haszno.com/hu/allasok/kulso/556437) – Brașov · **74**
+- [Sef de santier (constructii)](https://haszno.com/hu/allasok/kulso/556547) – Brașov · **74**
+- [Manager de proiect (constructii)](https://haszno.com/hu/allasok/kulso/556546) – Brașov · **72**
+- [Instalator (constructii)](https://haszno.com/hu/allasok/kulso/556545) – Brașov · **72**
+- [Sudor (constructii)](https://haszno.com/hu/allasok/kulso/556544) – Brașov · **72**
+- [Zidar (constructii)](https://haszno.com/hu/allasok/kulso/556443) – Brașov · **72**
+- [Inginer de Santier (constructii)](https://haszno.com/hu/allasok/kulso/556442) – Brașov · **74**
+- [Operator utilaje-constructii](https://haszno.com/hu/allasok/kulso/556441) – Brașov · **72**
+- [Electrician (constructii)](https://haszno.com/hu/allasok/kulso/556440) – Brașov · **62**
+- [Sef de echipa-maistru (constructii)](https://haszno.com/hu/allasok/kulso/556439) – Brașov · **70**
+- [Fierari-betonisti(constructii)](https://haszno.com/hu/allasok/kulso/556438) – Brașov · **72**
+- [Dulgheri-constructii](https://haszno.com/hu/allasok/kulso/556437) – Brașov · **72**
 - [Operator MUSA (fabrica)](https://haszno.com/hu/allasok/kulso/548057) – Brașov · **74**
 - [Stivuitorist fabrica- Brasov](https://haszno.com/hu/allasok/kulso/547852) – Brașov · **72**
 - [Process Engineer – PUR Injection](https://haszno.com/hu/allasok/kulso/547851) – Brașov · **72**
@@ -1165,10 +1165,11 @@ Haszno Score: **77**/100
 
 - [Sef serviciu privat situatii de urgenta](https://haszno.com/hu/allasok/kulso/607184) – Ploiești · **77** · 🆕
 
-## LEONI (8)
+## LEONI (9)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **81** · 🆕
 - [Lead Specialist Production Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/566151) – Beiu · **72**
 - [Segment Leader (m/f/d)](https://haszno.com/hu/allasok/kulso/566150) – Arad · **72**
 - [Operator cablaje auto (m/f/d)](https://haszno.com/hu/allasok/kulso/566149) – Beiu · **74**
@@ -1323,9 +1324,9 @@ Haszno Score: **76**/100
 
 ## MedLife (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Asistent Medical Generalist - Clinicile MedLife](https://haszno.com/hu/allasok/kulso/556436) – București · **69**
+- [Asistent Medical Generalist - Clinicile MedLife](https://haszno.com/hu/allasok/kulso/556436) – București · **67**
 
 ## MEMORIAL HEALTHCARE INTERNATIONAL S.R.L. (1)
 
@@ -2029,10 +2030,10 @@ Haszno Score: **69**/100
 
 ## SOLARPRO S.R.L. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Inginer/Tehnician electric – Operare și Mentenanță Centrale Fotovoltaice, Saceni proiect](https://haszno.com/hu/allasok/kulso/556549) – Alexandria · **72**
-- [Inginer/Tehnician electric – Operare și Mentenanță Centrale Fotovoltaice, DAMA proiect](https://haszno.com/hu/allasok/kulso/556548) – Arad · **72**
+- [Inginer/Tehnician electric – Operare și Mentenanță Centrale Fotovoltaice, Saceni proiect](https://haszno.com/hu/allasok/kulso/556549) – Alexandria · **70**
+- [Inginer/Tehnician electric – Operare și Mentenanță Centrale Fotovoltaice, DAMA proiect](https://haszno.com/hu/allasok/kulso/556548) – Arad · **70**
 
 ## Speechify (2)
 

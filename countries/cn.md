@@ -1,11 +1,12 @@
 # China – Kína
 
-17 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+17 open jobs · 15 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – Cummins – China · **78** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – Welo Global – China · **80** · 🆕
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – Bausch Health – China · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – ABB – Xiamen, Fujian, China · **80** · 🆕
@@ -40,6 +41,12 @@ Haszno Score: **77**/100
 
 - [Binance Accelerator Program - Affiliate BD (Greater China)](https://haszno.com/hu/allasok/kulso/435408) – China · remote · **77**
 
+## Cummins (1)
+
+Haszno Score: **78**/100
+
+- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **78** · 🆕
+
 ## Danaher (1)
 
 Haszno Score: **77**/100
@@ -69,12 +76,6 @@ Haszno Score: **61**/100
 Haszno Score: **75**/100
 
 - [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **75**
-
-## Repligen (1)
-
-Haszno Score: **68**/100
-
-- [Bioprocessing Account Manager](https://haszno.com/hu/allasok/kulso/368373) – China · **68**
 
 ## Traveloka (1)
 

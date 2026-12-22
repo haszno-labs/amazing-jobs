@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-259 open jobs · 142 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+262 open jobs · 144 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -377,6 +377,12 @@ Haszno Score: **85**/100
 - [Global Business Controller](https://haszno.com/hu/allasok/kulso/578312) – Trnava · **82**
 - [IT Engineering - Application Engineer](https://haszno.com/hu/allasok/kulso/578308) – Trnava · **88**
 
+## Green pig, s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609245) – Poštová 10, Trnava · **64**
+
 ## HKS Forge, s.r.o. (8)
 
 Haszno Score: **81**/100
@@ -708,10 +714,11 @@ Haszno Score: **82**/100
 - [Technik NDT – VT/PT/MT/UT - m/ž](https://haszno.com/hu/allasok/kulso/557637) – Vlárska 28, Trnava · **80**
 - [CNC sustružník/čka](https://haszno.com/hu/allasok/kulso/547129) – Vlárska 28, Trnava · **84**
 
-## Róbert Gašparík s.r.o. (2)
+## Róbert Gašparík s.r.o. (3)
 
 Haszno Score: **77**/100
 
+- [Upratovač/ka výrobných priestorov](https://haszno.com/hu/allasok/kulso/609216) – Mikovíniho, Trnava · **77**
 - [Technicko - hospodársky pracovník](https://haszno.com/hu/allasok/kulso/591858) – Mikovíniho, Trnava · **77**
 - [Údržbár/ka](https://haszno.com/hu/allasok/kulso/585757) – Trnava · **77**
 
@@ -858,6 +865,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Vedúci/a oddelenia vnútornej prevádzky](https://haszno.com/hu/allasok/kulso/584415) – Hornopotočná 23, Trnava · **71**
+
+## Trnavská viecha (1)
+
+Haszno Score: **64**/100
+
+- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **64**
 
 ## Trnavský samosprávny kraj (2)
 

@@ -6,6 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Areti Bank – Argentina · **78** · 🆕
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Mize – Argentina · **70** · 🆕
 - [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Mitto – Argentina · **78** · 🆕
 - [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Halter – Argentina · remote · **78** · 🆕
@@ -13,7 +14,6 @@
 - [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Halter – Argentina · remote · **78** · 🆕
 - [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Halter – Argentina · remote · **78** · 🆕
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Happy Agencies – Argentina · **73** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Mindrift – Argentina · **77** · 🆕
 
 ## 3Y Health (5)
 
@@ -30,6 +30,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **77**
+
+## Areti Bank (1)
+
+Haszno Score: **78**/100
+
+- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78** · 🆕
 
 ## Asspa Sarl (1)
 
@@ -116,7 +122,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **77**
 
@@ -171,9 +177,9 @@ Haszno Score: **73**/100
 
 ## Silver.dev (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **75**
+- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **73**
 - [Stardex - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/443383) – Argentina · remote · **75**
 
 ## Software Mind (1)
@@ -202,12 +208,6 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [CRA II or Sr CRA (Sponsor dedicated) - Buenos Aires only, home based](https://haszno.com/hu/allasok/kulso/410745) – Argentina · **81**
-
-## tbo (1)
-
-Haszno Score: **65**/100
-
-- [Partner Lead Experience](https://haszno.com/hu/allasok/kulso/406497) – Argentina · **65**
 
 ## The Ward Law Group (1)
 

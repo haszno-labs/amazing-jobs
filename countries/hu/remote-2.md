@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,991 open jobs · 1,334 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+3,992 open jobs · 1,334 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -115,12 +115,11 @@ Haszno Score: **81**/100
 - [Customer Success Associate](https://haszno.com/hu/allasok/kulso/41197) – remote · **82**
 - [Sales Development Representative (US market)](https://haszno.com/hu/allasok/kulso/1647) – remote · **80**
 
-## Search Atlas (3)
+## Search Atlas (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [SEO Automation Engineer](https://haszno.com/hu/allasok/kulso/185238) – remote · **78**
-- [Agentic SDR - Enterprise](https://haszno.com/hu/allasok/kulso/111700) – remote · **69**
 - [SEO Customer Success Manager – Enterprise Accounts](https://haszno.com/hu/allasok/kulso/92639) – remote · **74**
 
 ## SECFORCE (1)
@@ -375,11 +374,11 @@ Haszno Score: **67**/100
 
 ## Sobi (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [AI Project Manager](https://haszno.com/hu/allasok/kulso/305333) – remote · **74**
-- [Senior Toxicologist, Non-Clinical Pharmacology Scientist](https://haszno.com/hu/allasok/kulso/2670) – remote · **72**
-- [Senior Toxicologist, Non-Clinical Pharmacology Scientist](https://haszno.com/hu/allasok/kulso/2669) – remote · **72**
+- [AI Project Manager](https://haszno.com/hu/allasok/kulso/305333) – remote · **76**
+- [Senior Toxicologist, Non-Clinical Pharmacology Scientist](https://haszno.com/hu/allasok/kulso/2670) – remote · **74**
+- [Senior Toxicologist, Non-Clinical Pharmacology Scientist](https://haszno.com/hu/allasok/kulso/2669) – remote · **74**
 
 ## Social Links (1)
 
@@ -1846,6 +1845,12 @@ Haszno Score: **66**/100
 Haszno Score: **70**/100
 
 - [Key Account Manager - Central and Northeastern Europe](https://haszno.com/hu/allasok/kulso/243408) – remote · **70**
+
+## Vendasta (1)
+
+Haszno Score: **76**/100
+
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76** · 🆕
 
 ## VendueTech (3)
 

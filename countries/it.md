@@ -1,11 +1,12 @@
 # Italy – Olaszország
 
-2,073 open jobs · 687 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
+2,074 open jobs · 688 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Sysdig – Italy · **77** · 🆕
 - [Operaio carrellista - Cat. Protette L. 68/99 (m/f/nb)](https://haszno.com/hu/allasok/kulso/606015) – Randstad Filiale di Moncalieri 1 – provincia di Torino · **67** · 🆕
 - [ADDETTO TRANCE E PRESSE - STTORE PLASTICA](https://haszno.com/hu/allasok/kulso/606014) – Etjca SpA Brescia – Vestone (BS) · **62** · 🆕
 - [operaio/a junior conduzione impianti](https://haszno.com/hu/allasok/kulso/606013) – Eurointerim Casalmaggiore – Casalmaggiore (CR) · **69** · 🆕
@@ -5428,6 +5429,12 @@ Haszno Score: **61**/100
 - [ADDETTI ALLA FORATURA E LAVORAZIONE MANUALE METALLI](https://haszno.com/hu/allasok/kulso/547045) – Lusigliè (TO) · **60**
 - [IMPIEGATO/A LOGISTICO CON LINGUA INGLESE](https://haszno.com/hu/allasok/kulso/545830) – Lusigliè (TO) · **62**
 
+## Sysdig (1)
+
+Haszno Score: **77**/100
+
+- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **77** · 🆕
+
 ## TECHNOALPIN EAST EUROPE, s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -5484,9 +5491,9 @@ Haszno Score: **67**/100
 
 ## Wellhub (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Legal Counsel- (German-Speaking)](https://haszno.com/hu/allasok/kulso/459843) – Italy · remote · **82**
+- [Legal Counsel- (German-Speaking)](https://haszno.com/hu/allasok/kulso/459843) – Italy · remote · **80**
 
 ## Welo Global (3)
 

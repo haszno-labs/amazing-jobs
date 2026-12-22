@@ -1,11 +1,13 @@
 # Japan – Japán
 
-32 open jobs · 15 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+34 open jobs · 17 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Hyred – Japan · **70** · 🆕
+- [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Whistle – Japan · **75** · 🆕
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – GitLab – Japan · remote · **81** · 🆕
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Cohere – Tokyo, Japan · remote · **76** · 🆕
 
@@ -58,11 +60,17 @@ Haszno Score: **82**/100
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **83**
 
+## Hyred (1)
+
+Haszno Score: **70**/100
+
+- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **70** · 🆕
+
 ## Instructure (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Marketing Manager, Japan](https://haszno.com/hu/allasok/kulso/460061) – Japan · remote · **74**
+- [Senior Marketing Manager, Japan](https://haszno.com/hu/allasok/kulso/460061) – Japan · remote · **72**
 
 ## NVIDIA (1)
 
@@ -115,3 +123,9 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **80**
+
+## Whistle (1)
+
+Haszno Score: **75**/100
+
+- [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **75** · 🆕

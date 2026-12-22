@@ -1,11 +1,13 @@
 # Switzerland – Svájc
 
-122 open jobs · 23 companies · Haszno Score 75/100 · 🆕 24 new in 24 h
+124 open jobs · 25 companies · Haszno Score 75/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – TEAM PARTNERS – Switzerland · **70** · 🆕
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Sobi – Switzerland · **80** · 🆕
 - [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Sika – Elvetia · **72** · 🆕
 - [Logistiker\:in EFZ](https://haszno.com/hu/allasok/kulso/608926) – Nestlé – Elvetia · **74** · 🆕
 - [NeStep Talent in Legal R&amp;D](https://haszno.com/hu/allasok/kulso/608927) – Nestlé – Elvetia · **74** · 🆕
@@ -196,7 +198,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **86**/100
 
-- [Internship Teleoperation &amp; Data Labeling - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **86**
+- [Internship Teleoperation - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **86**
 
 ## Sika (2)
 
@@ -204,6 +206,12 @@ Haszno Score: **72**/100
 
 - [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **72** · 🆕
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **72**
+
+## Sobi (1)
+
+Haszno Score: **80**/100
+
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **80** · 🆕
 
 ## Speechify (1)
 
@@ -216,6 +224,12 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [SAP PP-PI / MES Integration Expert (5 month contract / REMOTE)](https://haszno.com/hu/allasok/kulso/410923) – Switzerland · **68**
+
+## TEAM PARTNERS (1)
+
+Haszno Score: **70**/100
+
+- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **70** · 🆕
 
 ## Tenable (1)
 

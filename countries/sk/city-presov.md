@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-168 open jobs · 97 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+170 open jobs · 99 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -424,6 +424,12 @@ Haszno Score: **69**/100
 
 - [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
 
+## Ňakat, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **70**
+
 ## NEOTECHNOLOGY, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -564,6 +570,12 @@ Haszno Score: **79**/100
 - [Operátor/operátorka výroby s priemernou mzdou 1650 € nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/594955) – Prešov · **77**
 - [Manažér / Manažérka kvality](https://haszno.com/hu/allasok/kulso/594932) – Prešov · **79**
 - [Operátor/operátorka výroby v Prešove. Práca vhodná aj pre absolventa/absolventku.](https://haszno.com/hu/allasok/kulso/588180) – Prešov · **79**
+
+## TANGO TRANS s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **60**
 
 ## Tatra banka, a.s. (3)
 

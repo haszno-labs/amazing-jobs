@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-450 open jobs · 260 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+451 open jobs · 261 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1354,6 +1354,12 @@ Haszno Score: **74**/100
 Haszno Score: **84**/100
 
 - [CNC sustružník/čka](https://haszno.com/hu/allasok/kulso/547129) – Vlárska 28, Trnava · **84**
+
+## RR Slovakia a.s. (1)
+
+Haszno Score: **70**/100
+
+- [CNC obrábač/obrábačka kovov](https://haszno.com/hu/allasok/kulso/609220) – Zvolen · **70**
 
 ## Saneca Pharmaceuticals a. s. (1)
 

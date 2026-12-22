@@ -1,11 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-102 open jobs · 68 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+99 open jobs · 66 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Sonic Electronix – Philippines · **70** · 🆕
+- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Boogie Consulting &amp; Projects – Philippines · **70** · 🆕
+- [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/609627) – TubeScience – Philippines · **73** · 🆕
 - [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Clinch – Philippines · **70** · 🆕
 - [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Tecspal – Philippines · **75** · 🆕
 - [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Tecspal – Philippines · **75** · 🆕
@@ -23,12 +26,6 @@
 Haszno Score: **81**/100
 
 - [Sales Representative (Philippines)](https://haszno.com/hu/allasok/kulso/533930) – Philippines · **81**
-
-## Arboreal Management (1)
-
-Haszno Score: **68**/100
-
-- [Remote Leasing &amp; Sales Specialist](https://haszno.com/hu/allasok/kulso/406443) – Philippines · **68**
 
 ## Babel Audio (1)
 
@@ -49,6 +46,12 @@ Haszno Score: **77**/100
 - [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **82**
 - [Binance Accelerator Program - Social &amp; Content](https://haszno.com/hu/allasok/kulso/443396) – Philippines · remote · **75**
 - [Binance Accelerator Program - Global Affiliate BD](https://haszno.com/hu/allasok/kulso/435407) – Philippines · remote · **73**
+
+## Boogie Consulting &amp; Projects (1)
+
+Haszno Score: **70**/100
+
+- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **70** · 🆕
 
 ## Branders (1)
 
@@ -76,9 +79,9 @@ Haszno Score: **70**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Accounting Specialist - Philippines](https://haszno.com/hu/allasok/kulso/460069) – Philippines · remote · **73**
+- [Accounting Specialist - Philippines](https://haszno.com/hu/allasok/kulso/460069) – Philippines · remote · **71**
 
 ## Comcast (1)
 
@@ -194,10 +197,10 @@ Haszno Score: **73**/100
 
 ## Inizio Medical (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Medical Information Specialist - Team Lead (Licensed) -](https://haszno.com/hu/allasok/kulso/460068) – Philippines · remote · **71**
-- [Quality Analyst -](https://haszno.com/hu/allasok/kulso/460064) – Philippines · remote · **71**
+- [Medical Information Specialist - Team Lead (Licensed) -](https://haszno.com/hu/allasok/kulso/460068) – Philippines · remote · **69**
+- [Quality Analyst -](https://haszno.com/hu/allasok/kulso/460064) – Philippines · remote · **69**
 
 ## Innovative Restorations (1)
 
@@ -207,10 +210,10 @@ Haszno Score: **70**/100
 
 ## Instructure (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **85**
-- [Procurement Ops Manager](https://haszno.com/hu/allasok/kulso/460063) – Philippines · remote · **80**
+- [Procurement Ops Manager](https://haszno.com/hu/allasok/kulso/460063) – Philippines · remote · **78**
 
 ## InteLogix (1)
 
@@ -256,12 +259,6 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/410331) – Philippines · remote · **75**
-
-## Liveops (1)
-
-Haszno Score: **65**/100
-
-- [HR Operations Coordinator](https://haszno.com/hu/allasok/kulso/406460) – Philippines · **65**
 
 ## Luxury Presence (1)
 
@@ -318,18 +315,6 @@ Haszno Score: **70**/100
 
 - [Engagement Coordinator - US Hours (MSP Operations)](https://haszno.com/hu/allasok/kulso/305249) – Philippines · **70**
 
-## Qualfon (1)
-
-Haszno Score: **58**/100
-
-- [ACCOUNTANT I](https://haszno.com/hu/allasok/kulso/406569) – Philippines · **58**
-
-## RCM Staff LLC (1)
-
-Haszno Score: **73**/100
-
-- [Patient Care Coordinator (athenahealth, Neurology)](https://haszno.com/hu/allasok/kulso/406493) – Philippines · **73**
-
 ## RecruitGo (1)
 
 Haszno Score: **70**/100
@@ -371,17 +356,17 @@ Haszno Score: **70**/100
 
 - [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Philippines · **70**
 
+## Sonic Electronix (1)
+
+Haszno Score: **70**/100
+
+- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **70** · 🆕
+
 ## Sourcefit (1)
 
 Haszno Score: **68**/100
 
 - [Customer Experience &amp; Operations Coordinator](https://haszno.com/hu/allasok/kulso/410889) – Philippines · **68**
-
-## SPS Commerce (1)
-
-Haszno Score: **68**/100
-
-- [Associate Software Engineer I](https://haszno.com/hu/allasok/kulso/406546) – Philippines · **68**
 
 ## St Trinity Property Group (2)
 
@@ -426,18 +411,23 @@ Haszno Score: **82**/100
 
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **82**
 
+## TubeScience (1)
+
+Haszno Score: **73**/100
+
+- [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/609627) – Philippines · **73** · 🆕
+
 ## UpGuard (1)
 
 Haszno Score: **75**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/476833) – Philippines · remote · **75**
 
-## Vector Outsourcing Solutions Phils. Inc. (2)
+## Vector Outsourcing Solutions Phils. Inc. (1)
 
 Haszno Score: **76**/100
 
 - [Dental Insurance Eligibility Verifier \| Work from Home](https://haszno.com/hu/allasok/kulso/414985) – Philippines · **76**
-- [Medical Billing Specialist \| Work from Home](https://haszno.com/hu/allasok/kulso/406466) – Philippines · **76**
 
 ## Who Gives A Crap (3)
 

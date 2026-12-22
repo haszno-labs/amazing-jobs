@@ -88,9 +88,9 @@ Haszno Score: **71**/100
 
 ## Higgsfield (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **69**
+- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **67**
 
 ## HubSpot (1)
 

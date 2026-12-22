@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-38 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 - [Product Marketing Manager (m/ž)](https://haszno.com/hu/allasok/kulso/608794) – SEZ DK a.s. – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **80** · 🆕
 - [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – B. Braun Medical s.r.o. – Dolný Kubín · **82** · 🆕
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – ČSOB Finančná skupina – Dolný Kubín · **76** · 🆕
+
+## ARBET - WORKS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **69**
 
 ## ARRIVA (1)
 

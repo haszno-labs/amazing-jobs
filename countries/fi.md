@@ -1,6 +1,6 @@
 # Finland – Finnország
 
-6 open jobs · 5 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+5 open jobs · 4 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,12 +26,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Senior Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/551557) – Finland · **70**
-
-## Webbing (1)
-
-Haszno Score: **65**/100
-
-- [Workflow &amp; Provisioning Lead](https://haszno.com/hu/allasok/kulso/406576) – Finland · **65**
 
 ## Welo Global (1)
 

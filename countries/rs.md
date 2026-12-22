@@ -1,14 +1,13 @@
 # Serbia – Szerbia
 
-2,015 open jobs · 1,228 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+2,015 open jobs · 1,228 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Točilac goriva](https://haszno.com/hu/allasok/kulso/605980) – Coral Srb – Shell Licensee – Beograd · **62** · 🆕
 - [Sales Consultant - English language](https://haszno.com/hu/allasok/kulso/605979) – Leading Edge Corporation d.o.o. – Beograd · **62** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Mindrift – Serbia · **77** · 🆕
 
 ## 3M STR (1)
 
@@ -4346,7 +4345,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **75**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/419347) – Serbia · **70**
 

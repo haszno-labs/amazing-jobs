@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-146 open jobs · 98 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+147 open jobs · 99 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,12 @@
 
 - [Špecialista akvizícií (m/ž) - segment SME Trenčín](https://haszno.com/hu/allasok/kulso/608714) – Západoslovenská energetika, a.s. – Trenčín · **82** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608468) – Lepšia Práca – Vysokoškolákov 6, Trenčín · **76** · 🆕
+
+## Advokátska kancelária JUDr. Andrej Opet, s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **62**
 
 ## Akebono Brake Slovakia s. r. o. (1)
 
