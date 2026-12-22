@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-41 open jobs · 26 companies · Haszno Score 73/100
+42 open jobs · 27 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,7 +89,7 @@ Haszno Score: **71**/100
 - [Lekár (špecialista) - Ortopéd - Traumatológ/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585351) – Spišská Nová Ves · **71**
 - [Lekár (špecialista) - Pediater/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585350) – Spišská Nová Ves · **71**
 - [Sestra anestéziológia/náborový príspevok 4000eur/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/581927) – Spišská Nová Ves · **71**
-- [Lekár/Lekárka gynekológia a pôrodníctvo - špecialista/Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/580675) – Spišská Nová Ves · **74**
+- [Lekár/Lekárka gynekológia a pôrodníctvo - špecialista/Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/580675) – Spišská Nová Ves · **71**
 - [Sanitár/Sanitárka na operačné sály - bonus až do 300eur/Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/579094) – Spišská Nová Ves · **74**
 - [Sestra - Intenzívna starostlivosť v neonatológii/Náborový príspevok 4000eur/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/579037) – Spišská Nová Ves · **72**
 - [Lekár/Lekárka absolventi pre Spišskú Novú Nemocnicu](https://haszno.com/hu/allasok/kulso/574763) – Spišská Nová Ves · **69**
@@ -135,15 +135,15 @@ Haszno Score: **75**/100
 
 ## SLOVNORMAL, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **78**
+- [Predavač(ka) v predajni "Pekárová žena" Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/581769) – Štefánikovo námestie, Spišská Nová Ves · **75**
 
 ## Spišská katolícka charita (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **69**
+- [PR manažér / PR manažérka](https://haszno.com/hu/allasok/kulso/580640) – Spišská Nová Ves · **66**
 
 ## TAURIS, a.s. (1)
 
@@ -168,6 +168,12 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **69**
+
+## VanDrack SK s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **68**
 
 ## VMD Consulting s.r.o. (1)
 

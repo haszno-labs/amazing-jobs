@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+26 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Facility Coordinator \| Správa priemyselných budov a technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/587075) – Talent Solutions, s.r.o. – Bratislavský kraj · **82** · 🆕
 
 ## ALPHA Slovakia s. r. o. (1)
 
@@ -28,9 +24,9 @@ Haszno Score: **71**/100
 
 ## BANCO CASINO SLOVAKIA a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Krupiér/ka, Inšpektor/ka s praxou na živú hru](https://haszno.com/hu/allasok/kulso/566271) – Košice · **80**
+- [Krupiér/ka, Inšpektor/ka s praxou na živú hru](https://haszno.com/hu/allasok/kulso/566271) – Košice · **78**
 
 ## CASINO RESPECT s.r.o. (1)
 
@@ -52,15 +48,15 @@ Haszno Score: **80**/100
 
 ## eliastech s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/567075) – Krásno nad Kysucou · **82**
+- [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/567075) – Krásno nad Kysucou · **80**
 
 ## IKEA Bratislava, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **70**
+- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **68**
 
 ## JOB FARM s.r.o. (1)
 
@@ -114,7 +110,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Facility Coordinator \| Správa priemyselných budov a technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/587075) – Bratislavský kraj · **82** · 🆕
+- [Facility Coordinator \| Správa priemyselných budov a technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/587075) – Bratislavský kraj · **82**
 
 ## TECHNICKÁ INŠPEKCIA (3)
 

@@ -1,26 +1,19 @@
 # Malaysia – Malajzia
 
-7 open jobs · 6 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+6 open jobs · 5 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Oppstar Berhad – Penang, Malaysia · **73** · 🆕
 - [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Akamai Technologies – Malaysia · **77** · 🆕
-- [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Respond.io – Malaysia · **80** · 🆕
 
 ## Akamai Technologies (1)
 
 Haszno Score: **77**/100
 
 - [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **77** · 🆕
-
-## Bybit (1)
-
-Haszno Score: **67**/100
-
-- [Wallet and Custody Expert](https://haszno.com/hu/allasok/kulso/452797) – Abu Dhabi, UAE; APAC - Remote; Europe - Remote; Kuala Lumpur, Malaysia · **67**
 
 ## CoinGecko (1)
 
@@ -45,4 +38,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Malaysia · **80** · 🆕
+- [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Malaysia · **80**

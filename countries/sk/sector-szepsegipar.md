@@ -1,15 +1,15 @@
 # Beauty – Szépségipar · Slovakia – Szlovákia
 
-7 open jobs · 6 companies · Haszno Score 71/100
+7 open jobs · 6 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Dobre a zdravo a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Barman/barmanka vo Wellness Hoteli Jason\*\*\*\*](https://haszno.com/hu/allasok/kulso/566265) – Vršatské Podhradie · **82**
-- [Chyžná/chyžný vo Wellness Hoteli Jason \*\*\*\*](https://haszno.com/hu/allasok/kulso/566261) – Vršatské Podhradie · **82**
+- [Barman/barmanka vo Wellness Hoteli Jason\*\*\*\*](https://haszno.com/hu/allasok/kulso/566265) – Vršatské Podhradie · **80**
+- [Chyžná/chyžný vo Wellness Hoteli Jason \*\*\*\*](https://haszno.com/hu/allasok/kulso/566261) – Vršatské Podhradie · **80**
 
 ## Ferrata s. r. o. (1)
 
@@ -25,9 +25,9 @@ Haszno Score: **64**/100
 
 ## SKI&amp;WELLNESS RESIDENCE DRUŽBA \*\*\*\*, Demänovská Dolina - Jasná (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Zástupca / zástupkyňa manažéra vo wellness centre](https://haszno.com/hu/allasok/kulso/582082) – Demänovská Dolina · **70**
+- [Zástupca / zástupkyňa manažéra vo wellness centre](https://haszno.com/hu/allasok/kulso/582082) – Demänovská Dolina · **67**
 
 ## Slovenské liečebné kúpele Turčianske Teplice, a. s. (1)
 

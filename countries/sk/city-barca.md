@@ -48,19 +48,19 @@ Haszno Score: **77**/100
 
 ## Uniconn Technology Slovakia s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **72**
 - [Operátor / Operátorka výroby pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/574943) – Bahýľova, Barca · **70**
-- [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **74**
-- [Project Quality Lead](https://haszno.com/hu/allasok/kulso/567096) – Bahýľova 1658, Barca · **74**
+- [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **72**
+- [Project Quality Lead](https://haszno.com/hu/allasok/kulso/567096) – Bahýľova 1658, Barca · **72**
 
 ## Xinquan Slovakia Automotive Trim s. r. o. (7)
 
 Haszno Score: **72**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/574945) – K letisku, Barca · **71**
-- [Nástrojár/Nástrojárka](https://haszno.com/hu/allasok/kulso/574941) – K letisku, Barca · **69**
+- [Nástrojár/Nástrojárka](https://haszno.com/hu/allasok/kulso/574941) – K letisku, Barca · **65**
 - [Materiálový plánovač/Materiálová plánovačka](https://haszno.com/hu/allasok/kulso/574927) – K letisku, Barca · **74**
 - [Technik/Technička kvality](https://haszno.com/hu/allasok/kulso/574919) – K letisku, Barca · **72**
 - [Supervízor/Supervízorka výroby](https://haszno.com/hu/allasok/kulso/574907) – K letisku, Barca · **74**

@@ -1,24 +1,20 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+35 open jobs · 21 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Železnice Slovenskej republiky – Dolný Kubín · **76** · 🆕
-
 ## ARRIVA (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Opravár motorových vozidiel - Autoelektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/566024) – Dolný Kubín · **76**
+- [Opravár motorových vozidiel - Autoelektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/566024) – Dolný Kubín · **74**
 
 ## AZ CAR, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Rozvoz autodielov Dolný Kubín, Tvrdošín a okolie - regionálny zásobovač](https://haszno.com/hu/allasok/kulso/581758) – Dolný Kubín · **80**
+- [Rozvoz autodielov Dolný Kubín, Tvrdošín a okolie - regionálny zásobovač](https://haszno.com/hu/allasok/kulso/581758) – Dolný Kubín · **77**
 
 ## Bourbon Automotive Plastics Dolný Kubín, s.r.o., v skratke Bourbon AP Dolný Kubín, s.r.o. (5)
 
@@ -66,11 +62,11 @@ Haszno Score: **71**/100
 
 ## KOVOHUTY Dolný Kubín, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Práškový/-á metalurg/-ička](https://haszno.com/hu/allasok/kulso/566311) – Nábrežie Oravy, Mokraď, Dolný Kubín · **80**
-- [Prevádzkový/á zámočník/čka](https://haszno.com/hu/allasok/kulso/566300) – Kovohuty Dolný Kubín, Dolný Kubín · **82**
-- [Prevádzkový/-á elektrikár/-ka](https://haszno.com/hu/allasok/kulso/566296) – Dolný Kubín · **80**
+- [Práškový/-á metalurg/-ička](https://haszno.com/hu/allasok/kulso/566311) – Nábrežie Oravy, Mokraď, Dolný Kubín · **78**
+- [Prevádzkový/á zámočník/čka](https://haszno.com/hu/allasok/kulso/566300) – Kovohuty Dolný Kubín, Dolný Kubín · **80**
+- [Prevádzkový/-á elektrikár/-ka](https://haszno.com/hu/allasok/kulso/566296) – Dolný Kubín · **78**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -138,12 +134,12 @@ Haszno Score: **70**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Osobný poradca/poradkyňa klienta Dolný Kubín](https://haszno.com/hu/allasok/kulso/581946) – Dolný Kubín · **76**
+- [Osobný poradca/poradkyňa klienta Dolný Kubín](https://haszno.com/hu/allasok/kulso/581946) – Dolný Kubín · **73**
 
 ## Železnice Slovenskej republiky (1)
 
 Haszno Score: **76**/100
 
-- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Dolný Kubín · **76** · 🆕
+- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Dolný Kubín · **76**

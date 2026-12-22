@@ -1,25 +1,20 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-36 open jobs · 23 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+36 open jobs · 23 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Vodič/ka - Kuriér/ka (C) - pobočka Poprad](https://haszno.com/hu/allasok/kulso/574494) – Geis SK s.r.o. – Prešovský kraj · **78** · 🆕
-- [Dopravca/kyňa s vlastným vozidlom pre pobočku Poprad](https://haszno.com/hu/allasok/kulso/574493) – Geis SK s.r.o. – Prešovský kraj · **78** · 🆕
-
 ## Aduco, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Production Manager\_non-automotive\_m/w](https://haszno.com/hu/allasok/kulso/557510) – Prešovský kraj · **74**
+- [Production Manager\_non-automotive\_m/w](https://haszno.com/hu/allasok/kulso/557510) – Prešovský kraj · **72**
 
 ## Asseco Solutions, a.s. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Konzultant účtovného softvéru / ERP konzultant (m/ž)](https://haszno.com/hu/allasok/kulso/581975) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **78**
+- [Konzultant účtovného softvéru / ERP konzultant (m/ž)](https://haszno.com/hu/allasok/kulso/581975) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **75**
 - [Akvizičný obchodník pre ERP riešenia v HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/574765) – Banskobystrický kraj, Prešovský kraj · **78**
 
 ## Autorro Operations s. r. o. (1)
@@ -70,8 +65,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Vodič/ka - Kuriér/ka (C) - pobočka Poprad](https://haszno.com/hu/allasok/kulso/574494) – Prešovský kraj · **78** · 🆕
-- [Dopravca/kyňa s vlastným vozidlom pre pobočku Poprad](https://haszno.com/hu/allasok/kulso/574493) – Prešovský kraj · **78** · 🆕
+- [Vodič/ka - Kuriér/ka (C) - pobočka Poprad](https://haszno.com/hu/allasok/kulso/574494) – Prešovský kraj · **78**
+- [Dopravca/kyňa s vlastným vozidlom pre pobočku Poprad](https://haszno.com/hu/allasok/kulso/574493) – Prešovský kraj · **78**
 - [Vodič/ka - Kuriér/ka (C) - pobočka Prešov (Petrovany)](https://haszno.com/hu/allasok/kulso/554070) – Prešovský kraj · **78**
 
 ## IMEnergy, s.r.o. (1)
@@ -104,9 +99,9 @@ Haszno Score: **61**/100
 
 ## Mušla eu s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
+- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
 
 ## Persona Grata HR s.r.o. (4)
 
@@ -119,10 +114,10 @@ Haszno Score: **80**/100
 
 ## Pharmonia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/592660) – Žilinský kraj, Prešovský kraj · **79**
-- [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **82**
+- [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **79**
 
 ## PRO Business Solutions s.r.o. (1)
 

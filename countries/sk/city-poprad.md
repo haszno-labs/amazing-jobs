@@ -1,12 +1,8 @@
 # Poprad · Slovakia – Szlovákia
 
-88 open jobs · 65 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+89 open jobs · 66 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Údržbár/Údržbárka](https://haszno.com/hu/allasok/kulso/578886) – Hossa family, s. r. o. – Priemyselná 4947, Matejovce, Poprad · **74** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -26,6 +22,12 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Staň sa súčasťou nášho tímu ako prijímací technik v autoservise](https://haszno.com/hu/allasok/kulso/582102) – Boženy Němcovej 4579, Spišská Sobota, Poprad · **74**
+
+## BENARD GROUP, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Staňte sa úspešným realitným maklérom\: Pracujte s nami a ovládnite trh s nehnuteľnosťami!](https://haszno.com/hu/allasok/kulso/596085) – Karpatská 50, Poprad · **70**
 
 ## BENU / PHOENIX (1)
 
@@ -105,9 +107,9 @@ Haszno Score: **80**/100
 
 ## Greg Hamm, s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Sales Promotér/ Hostesska \| Baví ťa šoférovanie a komunikácia s ľudmi? (Poprad)](https://haszno.com/hu/allasok/kulso/548782) – Poprad · **76**
+- [Sales Promotér/ Hostesska \| Baví ťa šoférovanie a komunikácia s ľudmi? (Poprad)](https://haszno.com/hu/allasok/kulso/548782) – Poprad · **74**
 
 ## HeyPay s.r.o. (1)
 
@@ -119,7 +121,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Údržbár/Údržbárka](https://haszno.com/hu/allasok/kulso/578886) – Priemyselná 4947, Matejovce, Poprad · **74** · 🆕
+- [Údržbár/Údržbárka](https://haszno.com/hu/allasok/kulso/578886) – Priemyselná 4947, Matejovce, Poprad · **74**
 
 ## Hotel Mamut s. r. o. (1)
 
@@ -207,10 +209,10 @@ Haszno Score: **75**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [VZV vodič – naskoč hneď do práce a užívaj si stabilitu aj benefity! (p801)](https://haszno.com/hu/allasok/kulso/594651) – Poprad · **79**
-- [Hľadáme vodiča na VZV Poprad - nástup IHNEĎ + príspevok na dopravu (p801)](https://haszno.com/hu/allasok/kulso/579224) – Poprad · **82**
+- [Hľadáme vodiča na VZV Poprad - nástup IHNEĎ + príspevok na dopravu (p801)](https://haszno.com/hu/allasok/kulso/579224) – Poprad · **79**
 
 ## Meetpoint s.r.o. (1)
 
@@ -220,11 +222,11 @@ Haszno Score: **70**/100
 
 ## Mesto Poprad (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Referent/referentka oddelenia stavebného poriadku](https://haszno.com/hu/allasok/kulso/588194) – Mestský úrad Poprad, Nábrežie Jána Pavla II, Poprad · **67**
 - [Vedúca/i odboru organizačného](https://haszno.com/hu/allasok/kulso/581916) – Nábrežie Jána Pavla II, Poprad · **69**
-- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **68**
+- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
 
 ## Minipivovar TATRAS, s. r. o. (1)
 
@@ -259,9 +261,9 @@ Haszno Score: **80**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/567008) – Poprad · **64**
+- [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/567008) – Poprad · **62**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/562266) – Poprad · **64**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/555882) – Poprad · **64**
 
@@ -274,10 +276,10 @@ Haszno Score: **80**/100
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582029) – Poprad · **80**
-- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/580643) – Poprad · **80**
+- [Senior dispečer/ka,Špeditér/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/582029) – Poprad · **77**
+- [Junior dispečer/ka medzinárodnej kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/580643) – Poprad · **77**
 
 ## PLASTOBAL SK s. r. o. (1)
 
@@ -329,18 +331,18 @@ Haszno Score: **74**/100
 
 ## TATRAVAGÓNKA a.s. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Strojný zámočník - ložiskové komory (M/Ž)](https://haszno.com/hu/allasok/kulso/587221) – Poprad · **77**
 - [Group leader (M/Ž)](https://haszno.com/hu/allasok/kulso/576591) – Poprad · **80**
-- [Frézar horizontkár (M/Ž)](https://haszno.com/hu/allasok/kulso/566307) – Poprad · **82**
-- [Zváranie zváracím robotom - zvárač operátor (M/Ž)](https://haszno.com/hu/allasok/kulso/566306) – Poprad · **82**
+- [Frézar horizontkár (M/Ž)](https://haszno.com/hu/allasok/kulso/566307) – Poprad · **80**
+- [Zváranie zváracím robotom - zvárač operátor (M/Ž)](https://haszno.com/hu/allasok/kulso/566306) – Poprad · **80**
 
 ## TEDi Betriebs s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Poprad (Tatry Shopping Centre)](https://haszno.com/hu/allasok/kulso/565669) – Poprad · **82**
+- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Poprad (Tatry Shopping Centre)](https://haszno.com/hu/allasok/kulso/565669) – Poprad · **80**
 
 ## TESCO STORES SR, a.s. (1)
 
@@ -381,9 +383,9 @@ Haszno Score: **75**/100
 
 ## VisionX by FASHIONOPTIC (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Práca v exkluzívnej očnej optike Poprad](https://haszno.com/hu/allasok/kulso/579410) – Forum Poprad, Námestie svätého Egídia, Poprad · **72**
+- [Práca v exkluzívnej očnej optike Poprad](https://haszno.com/hu/allasok/kulso/579410) – Forum Poprad, Námestie svätého Egídia, Poprad · **69**
 
 ## Voňavučko s. r. o. (1)
 

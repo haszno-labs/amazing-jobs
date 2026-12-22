@@ -28,9 +28,9 @@ Haszno Score: **76**/100
 
 ## ATENA (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **76**
+- [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **74**
 
 ## Capyx (1)
 

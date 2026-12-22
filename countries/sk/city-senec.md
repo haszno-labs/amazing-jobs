@@ -1,15 +1,8 @@
 # Senec · Slovakia – Szlovákia
 
-72 open jobs · 54 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+73 open jobs · 55 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Farmaceut/ka, farmaceutický laborant, Senec, vhodné aj pre absolventa, Lekáreň Centrum, Senec/pobočka verejnej lekárne Veľký Biel.](https://haszno.com/hu/allasok/kulso/578896) – CENTRUM PHARMACIA I. s.r.o. – Senec · **77** · 🆕
-- [Skladník](https://haszno.com/hu/allasok/kulso/578895) – ADHEX TECHNOLOGIES SLOVAKIA s. r. o. – Senec · **71** · 🆕
-- [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – INDEX NOSLUŠ s.r.o. – Senec · **80** · 🆕
-- [Špecialista/Kvalitár pre ovocie a zeleninu (m/ž)](https://haszno.com/hu/allasok/kulso/575725) – METRO Cash &amp; Carry SR s. r. o. – Senec · **64** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -21,7 +14,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Skladník](https://haszno.com/hu/allasok/kulso/578895) – Senec · **71** · 🆕
+- [Skladník](https://haszno.com/hu/allasok/kulso/578895) – Senec · **71**
 
 ## Alžbetin Dom, o.z. (2)
 
@@ -54,7 +47,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Farmaceut/ka, farmaceutický laborant, Senec, vhodné aj pre absolventa, Lekáreň Centrum, Senec/pobočka verejnej lekárne Veľký Biel.](https://haszno.com/hu/allasok/kulso/578896) – Senec · **77** · 🆕
+- [Farmaceut/ka, farmaceutický laborant, Senec, vhodné aj pre absolventa, Lekáreň Centrum, Senec/pobočka verejnej lekárne Veľký Biel.](https://haszno.com/hu/allasok/kulso/578896) – Senec · **77**
 
 ## DEICHMANN-OBUV SK s.r.o. (1)
 
@@ -148,7 +141,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80** · 🆕
+- [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80**
 
 ## isklad (FREE Company s.r.o.) (1)
 
@@ -177,9 +170,9 @@ Haszno Score: **71**/100
 
 ## LAMA SK a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Upratovač/upratovačka v priemyselnom parku v Senci](https://haszno.com/hu/allasok/kulso/581850) – Senec · **72**
+- [Upratovač/upratovačka v priemyselnom parku v Senci](https://haszno.com/hu/allasok/kulso/581850) – Senec · **69**
 - [Bezpečnostný pracovník - objekt DHL Senec](https://haszno.com/hu/allasok/kulso/557168) – Senec · **74**
 
 ## Lekárne Dr.Max (1)
@@ -237,7 +230,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **64**/100
 
-- [Špecialista/Kvalitár pre ovocie a zeleninu (m/ž)](https://haszno.com/hu/allasok/kulso/575725) – Senec · **64** · 🆕
+- [Špecialista/Kvalitár pre ovocie a zeleninu (m/ž)](https://haszno.com/hu/allasok/kulso/575725) – Senec · **64**
 
 ## Mimera Europe s.r.o. (1)
 
@@ -253,25 +246,25 @@ Haszno Score: **79**/100
 
 ## NAY a.s. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Vedúci/a zmeny NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/587770) – Senec · **79**
 - [Koordinátor/ka expedície NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/582308) – Senec · **79**
-- [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/579432) – Senec · **82**
+- [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/579432) – Senec · **79**
 - [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/579143) – Senec · **82**
 
 ## SCANIA SLOVAKIA s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Správca / Správkyňa budov a vozového parku](https://haszno.com/hu/allasok/kulso/581753) – Diaľničná cesta, Senec · **80**
-- [Assistance Center Coordinator - Polish team (Scania Senec)](https://haszno.com/hu/allasok/kulso/565794) – Senec · **84**
+- [Správca / Správkyňa budov a vozového parku](https://haszno.com/hu/allasok/kulso/581753) – Diaľničná cesta, Senec · **77**
+- [Assistance Center Coordinator - Polish team (Scania Senec)](https://haszno.com/hu/allasok/kulso/565794) – Senec · **82**
 
 ## SIMMONS Slovakia, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Hľadáme skúseného predajcu IT a technika registračných pokladní](https://haszno.com/hu/allasok/kulso/566168) – Námestie 1. mája 25, Senec · **69**
+- [Hľadáme skúseného predajcu IT a technika registračných pokladní](https://haszno.com/hu/allasok/kulso/566168) – Námestie 1. mája 25, Senec · **67**
 
 ## Smart Packing Services, s. r. o. (1)
 
@@ -307,15 +300,21 @@ Haszno Score: **79**/100
 
 ## Tomra (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **69**
+- [Elektrotechnička/Elektrotechnik na jednu zmenu - príležitosť pre skúsených aj začínajúcich](https://haszno.com/hu/allasok/kulso/582026) – Senec · **66**
 
 ## TRANSFER \| Personálna agentúra (1)
 
 Haszno Score: **69**/100
 
 - [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **69**
+
+## TVM Transport &amp; Logistics s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/596103) – Diaľničná cesta, Senec · **67**
 
 ## VEDOS, s.r.o. (1)
 

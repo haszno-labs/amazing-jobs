@@ -1,18 +1,14 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-23 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Amcor Containers &amp; Closures – Veľký Meder · **71** · 🆕
 
 ## Amcor Containers &amp; Closures (1)
 
 Haszno Score: **71**/100
 
-- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Veľký Meder · **71** · 🆕
+- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Veľký Meder · **71**
 
 ## BILLA s.r.o. (1)
 
@@ -58,10 +54,10 @@ Haszno Score: **65**/100
 
 ## MOTOKOM SLOVAKIA s. r. o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/582527) – Okočská, Veľký Meder · **69**
-- [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **70**
+- [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **67**
 - [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **72**
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **72**
 

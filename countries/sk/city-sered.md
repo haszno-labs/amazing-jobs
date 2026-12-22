@@ -1,13 +1,8 @@
 # Sereď · Slovakia – Szlovákia
 
-54 open jobs · 26 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+55 open jobs · 27 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – I.D.C. Holding, a.s. – Sereď · **84** · 🆕
-- [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Veolia Energia Slovensko, a. s. – Sereď · **76** · 🆕
 
 ## Amazon Europe (1)
 
@@ -30,10 +25,10 @@ Haszno Score: **80**/100
 
 ## Centrum pre deti a rodiny Sereď (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Pomocný vychovávateľ / vychovávateľka](https://haszno.com/hu/allasok/kulso/580622) – Kasárenská, Sereď · **72**
-- [Vychovávateľ /vychovávateľka samostatnej usporiadanej skupiny](https://haszno.com/hu/allasok/kulso/579443) – Andreja Hlinku 1139/11, Sereď · **72**
+- [Pomocný vychovávateľ / vychovávateľka](https://haszno.com/hu/allasok/kulso/580622) – Kasárenská, Sereď · **69**
+- [Vychovávateľ /vychovávateľka samostatnej usporiadanej skupiny](https://haszno.com/hu/allasok/kulso/579443) – Andreja Hlinku 1139/11, Sereď · **69**
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
@@ -56,7 +51,7 @@ Haszno Score: **81**/100
 - [Hľadáme koordinátora dopravy pre efektívne sledovanie zásielok](https://haszno.com/hu/allasok/kulso/594577) – Sereď · **79**
 - [Pridajte sa k nám ako Koordinátor výroby](https://haszno.com/hu/allasok/kulso/582299) – Sereď · **79**
 - [Zaujíma ťa optimalizácia procesov v sklade? Rozširujeme tím! (m/ž/x)](https://haszno.com/hu/allasok/kulso/579053) – Priemyselná 1, Sereď · **84**
-- [Supervízor kvality (m/ž/x)](https://haszno.com/hu/allasok/kulso/565896) – Sereď · **86**
+- [Supervízor kvality (m/ž/x)](https://haszno.com/hu/allasok/kulso/565896) – Sereď · **84**
 
 ## I.D.C. Holding, a.s. (9)
 
@@ -64,13 +59,19 @@ Haszno Score: **81**/100
 
 - [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **79**
 - [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **79**
-- [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **84** · 🆕
+- [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **84**
 - [Vedúci/a Zákazníckeho servisu Sedita Sereď](https://haszno.com/hu/allasok/kulso/581893) – Sereď · **79**
 - [Technik dopravy, Sedita Sereď](https://haszno.com/hu/allasok/kulso/579087) – Sereď · **82**
 - [Master data specialist](https://haszno.com/hu/allasok/kulso/579067) – Sereď · **82**
 - [Mechanik/čka - údržbár, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576418) – Trnavská cesta, Sereď · **82**
 - [Elektronik/čka s §22, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576397) – Sereď · **82**
 - [Pracuj v sklade plnom sladkostí !Pracovník kompletizácie a balenia](https://haszno.com/hu/allasok/kulso/576329) – Sereď · **82**
+
+## I2M, s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Vodič nákladného vozidla skupiny C](https://haszno.com/hu/allasok/kulso/596107) – Sereď · **60**
 
 ## JUDr. Oľga Melišíková PhD., notár (1)
 
@@ -120,10 +121,10 @@ Haszno Score: **81**/100
 
 ## Penta Hospitals SK, a. s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Lekár (špecialista) - Neurológ - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567070) – Sereď · **76**
-- [Lekár (špecialista) - Ortopéd - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567053) – Sereď · **76**
+- [Lekár (špecialista) - Neurológ - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567070) – Sereď · **74**
+- [Lekár (špecialista) - Ortopéd - PLK ProCare Sereď (m/ž)](https://haszno.com/hu/allasok/kulso/567053) – Sereď · **74**
 
 ## SLOVATYS, spol. s r. o. (2)
 
@@ -134,9 +135,9 @@ Haszno Score: **69**/100
 
 ## SLOVCLEAN a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Vykonny pracovník/čka exteriérista](https://haszno.com/hu/allasok/kulso/566009) – Sereď · **82**
+- [Vykonny pracovník/čka exteriérista](https://haszno.com/hu/allasok/kulso/566009) – Sereď · **80**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -153,12 +154,12 @@ Haszno Score: **79**/100
 
 ## STRABAG (5)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Majster výroby prefabrikátov m/ž](https://haszno.com/hu/allasok/kulso/565799) – Sereď · **74**
-- [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **76**
-- [Žeriavnik - obsluha žeriavu s diaľkovým ovládaním m/ž](https://haszno.com/hu/allasok/kulso/565775) – Sereď · **76**
-- [Kalkulant - rozpočtár m/ž](https://haszno.com/hu/allasok/kulso/565665) – Sereď · **74**
+- [Majster výroby prefabrikátov m/ž](https://haszno.com/hu/allasok/kulso/565799) – Sereď · **72**
+- [Betonár m/ž](https://haszno.com/hu/allasok/kulso/565780) – Sereď · **74**
+- [Žeriavnik - obsluha žeriavu s diaľkovým ovládaním m/ž](https://haszno.com/hu/allasok/kulso/565775) – Sereď · **74**
+- [Kalkulant - rozpočtár m/ž](https://haszno.com/hu/allasok/kulso/565665) – Sereď · **72**
 - [Stavebný technik - projektový manažér m/ž](https://haszno.com/hu/allasok/kulso/549533) – Sereď · **74**
 
 ## Talent Solutions, s.r.o. (1)
@@ -178,7 +179,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76** · 🆕
+- [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76**
 
 ## Wangjin Europe s. r. o. (2)
 

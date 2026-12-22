@@ -1,24 +1,20 @@
 # Myjava · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+26 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – SYNERGIE – Myjava · **76** · 🆕
-
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **82**
+- [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **80**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/567106) – Myjava · **74**
+- [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/567106) – Myjava · **72**
 
 ## BILLA s.r.o. (2)
 
@@ -104,7 +100,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – Myjava · **76** · 🆕
+- [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – Myjava · **76**
 
 ## Talent Solutions, s.r.o. (1)
 

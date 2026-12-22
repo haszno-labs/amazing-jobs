@@ -16,9 +16,9 @@
 
 ## Actian (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Ontologist \[gn\] \| Actian Ontology Lab APAG](https://haszno.com/hu/allasok/kulso/476772) – Australia · remote · **76**
+- [Ontologist \[gn\] \| Actian Ontology Lab APAG](https://haszno.com/hu/allasok/kulso/476772) – Australia · remote · **71**
 
 ## Alimentiv (1)
 
@@ -86,9 +86,9 @@ Haszno Score: **72**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Public Sector Partnerships - Australia](https://haszno.com/hu/allasok/kulso/476768) – Australia · remote · **82**
+- [Public Sector Partnerships - Australia](https://haszno.com/hu/allasok/kulso/476768) – Australia · remote · **77**
 
 ## EXL (1)
 

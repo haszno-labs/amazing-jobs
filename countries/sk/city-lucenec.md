@@ -1,12 +1,8 @@
 # Lučenec · Slovakia – Szlovákia
 
-25 open jobs · 24 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+25 open jobs · 24 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Úrad pre dohľad nad zdravotnou starostlivosťou – Lučenec · **76** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -125,21 +121,21 @@ Haszno Score: **74**/100
 
 ## Stredná zdravotnícka škola Lučenec (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [učiteľ/ka informatiky](https://haszno.com/hu/allasok/kulso/581777) – Lúčna 2, Lučenec · **67**
+- [učiteľ/ka informatiky](https://haszno.com/hu/allasok/kulso/581777) – Lúčna 2, Lučenec · **64**
 
 ## Tretia vlna (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Terénny sociálny pracovník/pracovníčka - Lučenec](https://haszno.com/hu/allasok/kulso/580670) – Lučenec · **67**
+- [Terénny sociálny pracovník/pracovníčka - Lučenec](https://haszno.com/hu/allasok/kulso/580670) – Lučenec · **64**
 
 ## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
 
 Haszno Score: **76**/100
 
-- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Lučenec · **76** · 🆕
+- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Lučenec · **76**
 
 ## Veolia Energia Slovensko, a. s. (1)
 

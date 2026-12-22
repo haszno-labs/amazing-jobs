@@ -1,12 +1,8 @@
 # Peru
 
-6 open jobs · 5 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Perform – Lima, Peru · remote · **76** · 🆕
 
 ## G&amp;K INTERNATIONAL GROUP (1)
 
@@ -31,7 +27,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **76** · 🆕
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **76**
 
 ## Universidad Continental (1)
 

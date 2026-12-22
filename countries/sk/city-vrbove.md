@@ -1,14 +1,14 @@
 # Vrbové · Slovakia – Szlovákia
 
-19 open jobs · 3 companies · Haszno Score 80/100
+19 open jobs · 3 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## MAML trade s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **76**
+- [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **73**
 
 ## MTspol s.r.o. (1)
 

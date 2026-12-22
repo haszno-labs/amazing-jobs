@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-88 open jobs · 35 companies · Haszno Score 76/100
+89 open jobs · 35 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,7 +27,7 @@ Haszno Score: **79**/100
 - [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie dlhodobo chorých (ODCH) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588343) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Hľadáme praktickú sestru – asistenta (m/ž) do Domu ošetrovateľskej starostlivosti – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588342) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Špecialista/tka marketingu a komunikácie v nemocnici Levice - zástup počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/585090) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Hľadáme Sestru (m/ž) pri lôžku – Oddelenie vnútorného lekárstva (OVL), Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/582077) – Nemocnica AGEL Levice, SNP, Levice · **82**
+- [Hľadáme Sestru (m/ž) pri lôžku – Oddelenie vnútorného lekárstva (OVL), Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/582077) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Fyzioterapeut (m/ž) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/576432) – Nemocnica AGEL Levice, SNP, Levice · **80**
 - [Hľadáme Sestru (m/ž) na rehabilitačné oddelenie – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/556035) – Nemocnica AGEL Levice, SNP, Levice · **84**
 
@@ -61,9 +61,9 @@ Haszno Score: **69**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/574790) – Levice · **71**
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/574790) – Levice · **67**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
@@ -71,10 +71,11 @@ Haszno Score: **67**/100
 
 - [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/587969) – Levice · **67**
 
-## Constellium Extrusions Levice s.r.o. (3)
+## Constellium Extrusions Levice s.r.o. (4)
 
 Haszno Score: **78**/100
 
+- [Manipulant / Manipulantka](https://haszno.com/hu/allasok/kulso/596092) – Levice · **77**
 - [Robotník / Robotníčka hutnej druhovýroby](https://haszno.com/hu/allasok/kulso/587780) – Géňa, Levice · **75**
 - [Mechanik/Mechanička údržby - elektro a MaR](https://haszno.com/hu/allasok/kulso/576352) – Levice · **80**
 - [Technológ obrábania / Technologička obrábania](https://haszno.com/hu/allasok/kulso/575227) – Levice · **80**
@@ -111,9 +112,9 @@ Haszno Score: **77**/100
 
 ## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Učiteľ/učiteľka anglického jazyka - zastupovanie počas rodičovskej dovolenky](https://haszno.com/hu/allasok/kulso/579422) – Mierová 5, Levice · **67**
+- [Učiteľ/učiteľka anglického jazyka - zastupovanie počas rodičovskej dovolenky](https://haszno.com/hu/allasok/kulso/579422) – Mierová 5, Levice · **64**
 
 ## Haleon (5)
 
@@ -146,7 +147,7 @@ Haszno Score: **79**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (12)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **81**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **81**
@@ -156,8 +157,8 @@ Haszno Score: **82**/100
 - [Spare Parts Coordinator](https://haszno.com/hu/allasok/kulso/588225) – Levice · **81**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588009) – Levice · **81**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582183) – Levice · **81**
-- [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582036) – Levice · **82**
-- [Group Leader Supplier Quality Expeditors](https://haszno.com/hu/allasok/kulso/580676) – Levice · **82**
+- [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582036) – Levice · **79**
+- [Group Leader Supplier Quality Expeditors](https://haszno.com/hu/allasok/kulso/580676) – Levice · **79**
 - [Business Process Excellence Partner](https://haszno.com/hu/allasok/kulso/575436) – Levice · **82**
 - [Construction Support &amp; Resource Coordinator](https://haszno.com/hu/allasok/kulso/554496) – Levice · **86**
 

@@ -1,52 +1,8 @@
 # Bulgaria – Bulgária
 
-1,477 open jobs · 508 companies · Haszno Score 59/100 · 🆕 48 new in 24 h
+1,376 open jobs · 477 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
-
-- [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
-- [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – НелиВанес ЕООД – София · **62** · 🆕
-- [Асистент на Лекаря по Дентална Медицина](https://haszno.com/hu/allasok/kulso/590115) – АГППМПДМ МиР Дент ООД – Шумен · **59** · 🆕
-- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/590114) – Ейч енд Ар Къмпани България ЕООД – София · **52** · 🆕
-- [Ръководител техническа част металообработка](https://haszno.com/hu/allasok/kulso/590113) – Elevate/ Изи Консулт ООД – Пловдив · **64** · 🆕
-- [Медицинска сестра](https://haszno.com/hu/allasok/kulso/590112) – СТОЛИЧНА ОБЩИНА РАЙОН СЛАТИНА – София · **59** · 🆕
-- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" – София · **62** · 🆕
-- [Куриер/Доставчик на храна София](https://haszno.com/hu/allasok/kulso/590110) – СИТИ ФЛОУ ООД – София · **49** · 🆕
-- [Сътрудник маркетинг и продажби на туристически пакети](https://haszno.com/hu/allasok/kulso/586405) – ТУЗАРИ 7 ЕООД – София · **59** · 🆕
-- [Детегледач/ка, кв. Лозенец](https://haszno.com/hu/allasok/kulso/586404) – АБЕЦЕ Комюникейшън ЕООД – София · **64** · 🆕
-- [Служител - Основно почистване](https://haszno.com/hu/allasok/kulso/583708) – БЛИТЦ ЕР ООД – Bulgaria · **54** · 🆕
-- [Шофьор - Доставчик с личен автомобил](https://haszno.com/hu/allasok/kulso/583707) – ФЪРСИ 21 ООД – София · **64** · 🆕
-- [Customer support with german- without experience](https://haszno.com/hu/allasok/kulso/583706) – Elevate/ Изи Консулт ООД – София · **64** · 🆕
-- [Продавач-касиер/ка в заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/583705) – ЕТ ЕЛТЕХ – Пловдив · **64** · 🆕
-- [Касиер/ка във ведомствен стол](https://haszno.com/hu/allasok/kulso/583704) – ЕТ ЕЛТЕХ – Пловдив · **64** · 🆕
-- [Финансов контрольор- анализатор](https://haszno.com/hu/allasok/kulso/583703) – ЕТ ЕЛТЕХ – Пловдив · **64** · 🆕
-- [🚛 Международен шофьор кат. С – 2700 евро нето](https://haszno.com/hu/allasok/kulso/583702) – Ге Ес Трейд ЕООД – Bulgaria · **51** · 🆕
-- [Домашна помощница/домашен помощник за кв. Лозенец](https://haszno.com/hu/allasok/kulso/583701) – Пърфект Хаус Кеър ЕООД – София · **64** · 🆕
-- [WFM Platform &amp; Automation Specialist - Remote or Hybrid](https://haszno.com/hu/allasok/kulso/583700) – Elevate/ Изи Консулт ООД – София · **66** · 🆕
-- [CUSTOMER EXPERIENCE ADVISOR WITH GERMAN FOR TV PLATFORM &amp; TRAVEL PROJECTS](https://haszno.com/hu/allasok/kulso/583699) – Elevate/ Изи Консулт ООД – София · **54** · 🆕
-- [INTERNATIONAL CONNECTIONS SPECIALIST WITH FRENCH/ GERMAN/ POLISH/ DUTCH](https://haszno.com/hu/allasok/kulso/583698) – Elevate/ Изи Консулт ООД – София · **54** · 🆕
-- [Работник, поддръжка](https://haszno.com/hu/allasok/kulso/580001) – ДОГУШ ЕООД – София · **59** · 🆕
-- [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – Столична община – София · **64** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/579999) – HMG LINKS Ltd – София · **72** · 🆕
-- [Електромонтажник](https://haszno.com/hu/allasok/kulso/578195) – МИД-Н-Строй ООД – Варна · **59** · 🆕
-- [Председател или член на комисия в пункт за ГТП](https://haszno.com/hu/allasok/kulso/578194) – ИТЕРКАР-ГТП ЕООД – София · **59** · 🆕
-- [Консултант недвижими имоти отдел продажби](https://haszno.com/hu/allasok/kulso/578193) – Перфект Консулт 2009 – Пловдив · **62** · 🆕
-- [АГЕНТИ НА НЕДВИЖИМИ ИМОТИ ЗА ОТДЕЛ НАЕМИ](https://haszno.com/hu/allasok/kulso/578192) – Феникс 2016 Имота ЕООД – Пловдив · **52** · 🆕
-- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/578191) – Di Es Market – Пловдив · **59** · 🆕
-- [Хигиенист/ка за сервиз за гуми Медина Мед, кв. Левски](https://haszno.com/hu/allasok/kulso/578190) – ЕКСТРА КЛИЙН ЕООД – София · **64** · 🆕
-- [Заварчик CO₂ - Пловдив](https://haszno.com/hu/allasok/kulso/578189) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Пловдив · **64** · 🆕
-- [Заварчик](https://haszno.com/hu/allasok/kulso/578188) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Русе · **64** · 🆕
-- [Машинен оператор – Бяла](https://haszno.com/hu/allasok/kulso/578187) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Бяла · **64** · 🆕
-- [Техник-механик – климатична и хладилна техника – Русе](https://haszno.com/hu/allasok/kulso/578186) – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД – Русе · **64** · 🆕
-- [ХИГИЕНИСТ/КА – БОЖУРИЩЕ](https://haszno.com/hu/allasok/kulso/578185) – ЕКСТРА КЛИЙН ЕООД – Божурище · **54** · 🆕
-- [Продавач-касиер](https://haszno.com/hu/allasok/kulso/578184) – ЕТ ФРАНЧЕСКА - БОГОМИЛ ГАНЕВ – София · **59** · 🆕
-- [Хигиенист/ка](https://haszno.com/hu/allasok/kulso/578183) – ЕКСТРА КЛИЙН ЕООД – София · **64** · 🆕
-- [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578182) – Н и Н Транспорт Логистика АД – София · **62** · 🆕
-- [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578181) – Н и Н Транспорт Логистика АД – Пловдив · **62** · 🆕
-- [Служител в магазин за дрехи втора употреба](https://haszno.com/hu/allasok/kulso/578180) – Илюжън 2026 ЕООД – София · **59** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -63,13 +19,13 @@ Haszno Score: **77**/100
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Заварчици MIG / MAG 135, WIG 141,Е -111 - Германия](https://haszno.com/hu/allasok/kulso/556351) – Bulgaria · **64**
-- [Автомонтьори на Леки автомобили/ Германия](https://haszno.com/hu/allasok/kulso/556216) – Bulgaria · **64**
+- [Автомонтьори на Леки автомобили/ Германия](https://haszno.com/hu/allasok/kulso/556216) – Bulgaria · **62**
 - [Автомонтьори на Товарни автомобили / Германия](https://haszno.com/hu/allasok/kulso/556053) – Bulgaria · **64**
 - [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
-- [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **64**
+- [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
 
 ## BAM WORKS B.V. (1)
 
@@ -87,7 +43,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **58**/100
 
-- [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64** · 🆕
+- [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64**
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/553974) – София · **51**
 - [Junior Digital Payments &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/553833) – София · **61**
 - [ОПЕРАТОР НА CNC АБКАНТ МАШИНА](https://haszno.com/hu/allasok/kulso/553810) – София · **49**
@@ -133,12 +89,6 @@ Haszno Score: **62**/100
 
 - [Aвтокозметик-Мияч](https://haszno.com/hu/allasok/kulso/554724) – София · **62**
 
-## Castle Marketing Strategies EOOD (1)
-
-Haszno Score: **51**/100
-
-- [Видео редактор - TikTok, Reels &amp; YouTube Shorts (Дистанционно)](https://haszno.com/hu/allasok/kulso/549071) – Bulgaria · **51**
-
 ## Cision (1)
 
 Haszno Score: **75**/100
@@ -153,9 +103,9 @@ Haszno Score: **49**/100
 
 ## Dekra Arbeit Bulgaria (3)
 
-Haszno Score: **57**/100
+Haszno Score: **56**/100
 
-- [ОПЕРАТОР КРАЕН ТЕСТ](https://haszno.com/hu/allasok/kulso/552327) – София · **50**
+- [ОПЕРАТОР КРАЕН ТЕСТ](https://haszno.com/hu/allasok/kulso/552327) – София · **47**
 - [Складов служител](https://haszno.com/hu/allasok/kulso/544657) – София · **60**
 - [Складов служител - редовна смяна](https://haszno.com/hu/allasok/kulso/544656) – София · **60**
 
@@ -175,7 +125,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **59**/100
 
-- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/578191) – Пловдив · **59** · 🆕
+- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/578191) – Пловдив · **59**
 
 ## Direktmarketing Kusche GmbH (1)
 
@@ -197,30 +147,29 @@ Haszno Score: **57**/100
 
 - [Медицински представител](https://haszno.com/hu/allasok/kulso/544265) – София · **57**
 
-## Elevate/ Изи Консулт ООД (7)
+## Elevate/ Изи Консулт ООД (6)
 
 Haszno Score: **60**/100
 
-- [Ръководител техническа част металообработка](https://haszno.com/hu/allasok/kulso/590113) – Пловдив · **64** · 🆕
-- [Customer support with german- without experience](https://haszno.com/hu/allasok/kulso/583706) – София · **64** · 🆕
-- [WFM Platform &amp; Automation Specialist - Remote or Hybrid](https://haszno.com/hu/allasok/kulso/583700) – София · **66** · 🆕
-- [CUSTOMER EXPERIENCE ADVISOR WITH GERMAN FOR TV PLATFORM &amp; TRAVEL PROJECTS](https://haszno.com/hu/allasok/kulso/583699) – София · **54** · 🆕
-- [INTERNATIONAL CONNECTIONS SPECIALIST WITH FRENCH/ GERMAN/ POLISH/ DUTCH](https://haszno.com/hu/allasok/kulso/583698) – София · **54** · 🆕
-- [Back Office Специалист с Нидерландски език](https://haszno.com/hu/allasok/kulso/549427) – София · **59**
+- [Ръководител техническа част металообработка](https://haszno.com/hu/allasok/kulso/590113) – Пловдив · **64**
+- [Customer support with german- without experience](https://haszno.com/hu/allasok/kulso/583706) – София · **64**
+- [WFM Platform &amp; Automation Specialist - Remote or Hybrid](https://haszno.com/hu/allasok/kulso/583700) – София · **66**
+- [CUSTOMER EXPERIENCE ADVISOR WITH GERMAN FOR TV PLATFORM &amp; TRAVEL PROJECTS](https://haszno.com/hu/allasok/kulso/583699) – София · **54**
+- [INTERNATIONAL CONNECTIONS SPECIALIST WITH FRENCH/ GERMAN/ POLISH/ DUTCH](https://haszno.com/hu/allasok/kulso/583698) – София · **54**
 - [German-Speaking Customer Support Specialist](https://haszno.com/hu/allasok/kulso/547756) – София · **59**
 
 ## ellioCX (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Helpdesk Advisor with German (m/f/d) / Kundenberater (m/f/d)](https://haszno.com/hu/allasok/kulso/552315) – Пловдив · **62**
-- [Sales Performance Manager &amp; Coach mit Deutsch](https://haszno.com/hu/allasok/kulso/544651) – Пловдив · **62**
+- [Sales Performance Manager &amp; Coach mit Deutsch](https://haszno.com/hu/allasok/kulso/544651) – Пловдив · **60**
 
 ## Empire Expedited Inc (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [USA Truck Dispatcher/Coordinator](https://haszno.com/hu/allasok/kulso/544248) – София · **63**
+- [USA Truck Dispatcher/Coordinator](https://haszno.com/hu/allasok/kulso/544248) – София · **61**
 
 ## EverAI (1)
 
@@ -230,15 +179,15 @@ Haszno Score: **82**/100
 
 ## felmo Operations GmbH &amp; Co. KG (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Mobile Veterinarian (m/f/d) – Relocation to Germany!](https://haszno.com/hu/allasok/kulso/550165) – Bulgaria · **63**
+- [Mobile Veterinarian (m/f/d) – Relocation to Germany!](https://haszno.com/hu/allasok/kulso/550165) – Bulgaria · **61**
 
 ## Galera Plants S.R.L. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Supplier Sourcing Manager (remote/hybrid)](https://haszno.com/hu/allasok/kulso/547941) – София · **61**
+- [Supplier Sourcing Manager (remote/hybrid)](https://haszno.com/hu/allasok/kulso/547941) – София · **59**
 
 ## GOLDEN FIRST LINE LLC (1)
 
@@ -256,7 +205,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **70**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/579999) – София · **72** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/579999) – София · **72**
 - [Junior B2B Sales Representative](https://haszno.com/hu/allasok/kulso/546495) – София · **73**
 - [PCB (Printed Circuit Boards) Design Engineer](https://haszno.com/hu/allasok/kulso/546494) – София · **69**
 - [Linux C++/QT Developer](https://haszno.com/hu/allasok/kulso/546493) – София · **75**
@@ -264,13 +213,12 @@ Haszno Score: **70**/100
 - [Experinced Data Engineer](https://haszno.com/hu/allasok/kulso/546489) – София · **67**
 - [Младши Търговски Представител](https://haszno.com/hu/allasok/kulso/545938) – София · **67**
 
-## HUMAN POWER BG LTD (14)
+## HUMAN POWER BG LTD (13)
 
 Haszno Score: **71**/100
 
-- [СКЛАДОВ РАБОТНИК](https://haszno.com/hu/allasok/kulso/549076) – София · **72**
-- [СЛУЖИТЕЛИ В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/547940) – Пловдив · **72**
-- [ОПЕРАТОР КАЧЕСТВЕН КОНТРОЛ](https://haszno.com/hu/allasok/kulso/547938) – Пловдив · **72**
+- [СЛУЖИТЕЛИ В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/547940) – Пловдив · **70**
+- [ОПЕРАТОР КАЧЕСТВЕН КОНТРОЛ](https://haszno.com/hu/allasok/kulso/547938) – Пловдив · **70**
 - [Търговски представител – B2B продажби](https://haszno.com/hu/allasok/kulso/545322) – София · **72**
 - [Кинезитерапевт](https://haszno.com/hu/allasok/kulso/544867) – Павел баня · **70**
 - [Кинезитерапевт](https://haszno.com/hu/allasok/kulso/544866) – Казанлък · **70**
@@ -394,18 +342,15 @@ Haszno Score: **49**/100
 
 - [Плочкаджии, ВиК монтажници и строителни майстори – Испания, с настаняване](https://haszno.com/hu/allasok/kulso/548120) – Bulgaria · **49**
 
-## Personalbüro U. Herrmann (15)
+## Personalbüro U. Herrmann (12)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
 - [Deutschsprachiger Inbound Verkaufsberater (m,f)\: Teilzeit möglich](https://haszno.com/hu/allasok/kulso/555182) – Бургас · **61**
 - [Business Travel Consultant (m,f) with German or Dutch](https://haszno.com/hu/allasok/kulso/555023) – София · **63**
 - [Customer Advisor – Dutch Speaker (m,f)](https://haszno.com/hu/allasok/kulso/554863) – София · **63**
 - [German-Speaking Customer Support Advisor \| Telecommunications (m,f)](https://haszno.com/hu/allasok/kulso/554565) – Аязмото · **66**
 - [Polish-speaking Technical Support Advisor anywhere in Bulgaria](https://haszno.com/hu/allasok/kulso/552502) – София · **65**
-- [French speaking Digital Trust and Safety Specialist (m,f)](https://haszno.com/hu/allasok/kulso/549428) – София · **63**
-- [Solutions Consultant with German and English](https://haszno.com/hu/allasok/kulso/549253) – София · **61**
-- [Player Support for Games Account with Polish / English](https://haszno.com/hu/allasok/kulso/549252) – София · **61**
 - [Dutch or German-Speaking Customer Support Specialist – TV &amp; Streaming Services \| Hybrid](https://haszno.com/hu/allasok/kulso/547557) – Сокол · **63**
 - [French-Speaking Senior Customer Success Specialist – B2B SaaS &amp; Recruitment Technology](https://haszno.com/hu/allasok/kulso/546946) – София · **59**
 - [Polish- speaking Senior Customer Success Specialist – B2B SaaS &amp; Recruitment Technology](https://haszno.com/hu/allasok/kulso/546945) – София · **59**
@@ -414,17 +359,11 @@ Haszno Score: **63**/100
 - [French-speaking Digital Trust &amp; Safety specialist\: welcome bonus](https://haszno.com/hu/allasok/kulso/543195) – София · **70**
 - [Arabic Digital Trust &amp; Safety specialists](https://haszno.com/hu/allasok/kulso/543194) – София · **68**
 
-## Reneta Vangelova Kleintransporte (1)
-
-Haszno Score: **51**/100
-
-- [Куриер](https://haszno.com/hu/allasok/kulso/555781) – Bulgaria · **51**
-
 ## Roso OG (1)
 
-Haszno Score: **51**/100
+Haszno Score: **49**/100
 
-- [Камериер/ка](https://haszno.com/hu/allasok/kulso/544038) – Bulgaria · **51**
+- [Камериер/ка](https://haszno.com/hu/allasok/kulso/544038) – Bulgaria · **49**
 
 ## Sanmina Bulgaria EOOD (1)
 
@@ -434,15 +373,15 @@ Haszno Score: **54**/100
 
 ## SAP (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **68**
+- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **66**
 
 ## SCT-LTD (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [ШОФЬОР ТЕЖКОТОВАРЕН АВТОМОБИЛ НАД 12Т.МЕЖДУНАРОДНИ ПРЕВОЗИ](https://haszno.com/hu/allasok/kulso/553473) – Плевен · **65**
+- [ШОФЬОР ТЕЖКОТОВАРЕН АВТОМОБИЛ НАД 12Т.МЕЖДУНАРОДНИ ПРЕВОЗИ](https://haszno.com/hu/allasok/kulso/553473) – Плевен · **62**
 
 ## SG-sonnenschutztechnik (1)
 
@@ -483,9 +422,9 @@ Haszno Score: **54**/100
 
 ## Taxi König &amp; Transporte GmbH (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Таксиметров шофьор за Швейцария](https://haszno.com/hu/allasok/kulso/545522) – Bulgaria · **59**
+- [Таксиметров шофьор за Швейцария](https://haszno.com/hu/allasok/kulso/545522) – Bulgaria · **57**
 
 ## TBP GmbH (1)
 
@@ -520,23 +459,17 @@ Haszno Score: **80**/100
 
 ## YD Express GmbH (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Куриер/шофьор](https://haszno.com/hu/allasok/kulso/554273) – Bulgaria · **59**
-
-## YUGSTROI-SU-1 TOV (1)
-
-Haszno Score: **54**/100
-
-- [Руководитель отдела маркетинга](https://haszno.com/hu/allasok/kulso/549075) – Аязмото · **54**
+- [Куриер/шофьор](https://haszno.com/hu/allasok/kulso/554273) – Bulgaria · **57**
 
 ## АБЕЦЕ Комюникейшън ЕООД (6)
 
 Haszno Score: **63**/100
 
-- [Детегледач/ка, кв. Лозенец](https://haszno.com/hu/allasok/kulso/586404) – София · **64** · 🆕
+- [Детегледач/ка, кв. Лозенец](https://haszno.com/hu/allasok/kulso/586404) – София · **64**
 - [Електротехник](https://haszno.com/hu/allasok/kulso/548720) – София · **59**
-- [Домашен/на помощник/ца, кв. Драгалевци](https://haszno.com/hu/allasok/kulso/544022) – София · **64**
+- [Домашен/на помощник/ца, кв. Драгалевци](https://haszno.com/hu/allasok/kulso/544022) – София · **62**
 - [Детегледач/ка за новородено бебе](https://haszno.com/hu/allasok/kulso/543402) – София · **64**
 - [Детегледач/ка, почасово, кв. Кръстова вада](https://haszno.com/hu/allasok/kulso/543401) – София · **64**
 - [Детегледач/ка](https://haszno.com/hu/allasok/kulso/543400) – Елин Пелин · **64**
@@ -549,17 +482,17 @@ Haszno Score: **57**/100
 
 ## Ави холд ООД (16)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Оператор на автоматичен нож в печатница](https://haszno.com/hu/allasok/kulso/555013) – Пловдив · **59**
 - [Технически ръководител](https://haszno.com/hu/allasok/kulso/555012) – Пловдив · **59**
-- [Продавач/консултант рибарски принадлежности](https://haszno.com/hu/allasok/kulso/554873) – Пловдив · **64**
+- [Продавач/консултант рибарски принадлежности](https://haszno.com/hu/allasok/kulso/554873) – Пловдив · **62**
 - [Оператор в метан станция](https://haszno.com/hu/allasok/kulso/554871) – Пловдив · **59**
 - [Механик поддръжка на машини](https://haszno.com/hu/allasok/kulso/554718) – Хисаря · **59**
-- [Работник/чка в печатница](https://haszno.com/hu/allasok/kulso/554136) – Пловдив · **64**
+- [Работник/чка в печатница](https://haszno.com/hu/allasok/kulso/554136) – Пловдив · **62**
 - [Продавач/консултант рибарски принадлежности](https://haszno.com/hu/allasok/kulso/553645) – Пловдив · **59**
 - [Специалист маркетинг и продажби за хотелска верига](https://haszno.com/hu/allasok/kulso/553639) – Пловдив · **59**
-- [Комплексен управител](https://haszno.com/hu/allasok/kulso/553481) – Смолян · **62**
+- [Комплексен управител](https://haszno.com/hu/allasok/kulso/553481) – Смолян · **59**
 - [Фронт офис мениджър за хотел](https://haszno.com/hu/allasok/kulso/553478) – Смолян · **62**
 - [Продавач- касиер/ка в заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/552641) – Пловдив · **59**
 - [ДОМАШЕН ПОМОЩНИК/ЦА](https://haszno.com/hu/allasok/kulso/552507) – Пловдив · **49**
@@ -574,33 +507,27 @@ Haszno Score: **54**/100
 
 - [Общ работник](https://haszno.com/hu/allasok/kulso/547535) – София · **54**
 
-## АВТОКЛУБ 77 ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Автоинструктор за кат.В](https://haszno.com/hu/allasok/kulso/549230) – София · **54**
-
 ## АВТОМОБИЛЕН СЪЮЗ ЕООД (11)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555635) – Габрово · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555630) – Разлог · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555629) – Кюстендил · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555627) – Русе · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555626) – Кърджали · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555625) – Стара Загора · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555176) – София · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555173) – Бургас · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/554154) – Видин · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/554151) – Варна · **54**
-- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/554150) – Пловдив · **54**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555635) – Габрово · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555630) – Разлог · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555629) – Кюстендил · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555627) – Русе · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555626) – Кърджали · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555625) – Стара Загора · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555176) – София · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/555173) – Бургас · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/554154) – Видин · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/554151) – Варна · **52**
+- [МЕЖДУНАРОДЕН ШОФЬОР (КАТ.С)](https://haszno.com/hu/allasok/kulso/554150) – Пловдив · **52**
 
 ## Агенция за качеството на социалните услуги (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Главен специалист](https://haszno.com/hu/allasok/kulso/544033) – София · **59**
+- [Главен специалист](https://haszno.com/hu/allasok/kulso/544033) – София · **57**
 
 ## Агенция за недвижими имоти Хоби имоти (1)
 
@@ -656,7 +583,7 @@ Haszno Score: **47**/100
 
 Haszno Score: **59**/100
 
-- [Асистент на Лекаря по Дентална Медицина](https://haszno.com/hu/allasok/kulso/590115) – Шумен · **59** · 🆕
+- [Асистент на Лекаря по Дентална Медицина](https://haszno.com/hu/allasok/kulso/590115) – Шумен · **59**
 
 ## АГРАБГ ООД (1)
 
@@ -703,12 +630,6 @@ Haszno Score: **54**/100
 - [ОПЕРАТОР НА ПАКЕТЕН ЦИРКУЛЯР](https://haszno.com/hu/allasok/kulso/554147) – София · **47**
 - [Монтажник на мебели](https://haszno.com/hu/allasok/kulso/554146) – София · **57**
 
-## АЙ ЕМ ПИ ЕС УЕЛДИНГ СЪРВИС ЕООД (1)
-
-Haszno Score: **51**/100
-
-- [Монтьори за монтаж на метални конструкции](https://haszno.com/hu/allasok/kulso/549243) – Bulgaria · **51**
-
 ## АЙДЖИГРУП ЕООД (1)
 
 Haszno Score: **57**/100
@@ -719,17 +640,17 @@ Haszno Score: **57**/100
 
 Haszno Score: **64**/100
 
-- [Продавач - консултант нощна смяна на летище София](https://haszno.com/hu/allasok/kulso/578179) – София · **64** · 🆕
-- [Обслужващ, бюфет/ лавка на летище София](https://haszno.com/hu/allasok/kulso/578178) – София · **64** · 🆕
-- [Продавач-консултант - летище София](https://haszno.com/hu/allasok/kulso/578177) – София · **64** · 🆕
-- [Служител търговски обекти на Летище София](https://haszno.com/hu/allasok/kulso/578176) – София · **64** · 🆕
-- [Служител в обекти за бързо хранене на Летище София](https://haszno.com/hu/allasok/kulso/578175) – София · **64** · 🆕
+- [Продавач - консултант нощна смяна на летище София](https://haszno.com/hu/allasok/kulso/578179) – София · **64**
+- [Обслужващ, бюфет/ лавка на летище София](https://haszno.com/hu/allasok/kulso/578178) – София · **64**
+- [Продавач-консултант - летище София](https://haszno.com/hu/allasok/kulso/578177) – София · **64**
+- [Служител търговски обекти на Летище София](https://haszno.com/hu/allasok/kulso/578176) – София · **64**
+- [Служител в обекти за бързо хранене на Летище София](https://haszno.com/hu/allasok/kulso/578175) – София · **64**
 
 ## АКТОН ЕЛЕКТРОНИКС ООД (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Технически ръководител ОВК](https://haszno.com/hu/allasok/kulso/555035) – София · **62**
+- [Технически ръководител ОВК](https://haszno.com/hu/allasok/kulso/555035) – София · **60**
 - [Монтажник на климатична техника](https://haszno.com/hu/allasok/kulso/553468) – София · **62**
 
 ## Алекс Ойл 2019 ЕООД (1)
@@ -738,17 +659,11 @@ Haszno Score: **57**/100
 
 - [Касиер-консултант на бензиностанция OMV](https://haszno.com/hu/allasok/kulso/544440) – София · **57**
 
-## Алкомет АД (1)
-
-Haszno Score: **54**/100
-
-- [Лаборант - Металографска лаборатория](https://haszno.com/hu/allasok/kulso/549073) – Шумен · **54**
-
 ## алл-ю-ре.ком ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Style &amp; Sales Assistant - ALL U RE](https://haszno.com/hu/allasok/kulso/544250) – София · **59**
+- [Style &amp; Sales Assistant - ALL U RE](https://haszno.com/hu/allasok/kulso/544250) – София · **57**
 
 ## АЛРА 22 ЕООД (1)
 
@@ -756,16 +671,21 @@ Haszno Score: **49**/100
 
 - [Соларен техник](https://haszno.com/hu/allasok/kulso/544441) – Bulgaria · **49**
 
-## АЛФА КОНСУЛТ БЪЛГАРИЯ ООД (146)
+## АЛФА КОНСУЛТ БЪЛГАРИЯ ООД (151)
 
 Haszno Score: **60**/100
 
-- [Заварчик CO₂ - Пловдив](https://haszno.com/hu/allasok/kulso/578189) – Пловдив · **64** · 🆕
-- [Заварчик](https://haszno.com/hu/allasok/kulso/578188) – Русе · **64** · 🆕
-- [Машинен оператор – Бяла](https://haszno.com/hu/allasok/kulso/578187) – Бяла · **64** · 🆕
-- [Техник-механик – климатична и хладилна техника – Русе](https://haszno.com/hu/allasok/kulso/578186) – Русе · **64** · 🆕
-- [Монтажник на метални конструкции – Пловдив](https://haszno.com/hu/allasok/kulso/578173) – Пловдив · **64** · 🆕
-- [Оператор на CNC машина – София](https://haszno.com/hu/allasok/kulso/578172) – София · **64** · 🆕
+- [Бояджия – София](https://haszno.com/hu/allasok/kulso/595976) – София · **64**
+- [Помощник-бояджия – София](https://haszno.com/hu/allasok/kulso/595975) – София · **64**
+- [Водач на мотокар](https://haszno.com/hu/allasok/kulso/595974) – Русе · **64**
+- [Механик – София](https://haszno.com/hu/allasok/kulso/595973) – София · **64**
+- [Сервизен техник – София](https://haszno.com/hu/allasok/kulso/595972) – София · **64**
+- [Заварчик CO₂ - Пловдив](https://haszno.com/hu/allasok/kulso/578189) – Пловдив · **64**
+- [Заварчик](https://haszno.com/hu/allasok/kulso/578188) – Русе · **64**
+- [Машинен оператор – Бяла](https://haszno.com/hu/allasok/kulso/578187) – Бяла · **64**
+- [Техник-механик – климатична и хладилна техника – Русе](https://haszno.com/hu/allasok/kulso/578186) – Русе · **64**
+- [Монтажник на метални конструкции – Пловдив](https://haszno.com/hu/allasok/kulso/578173) – Пловдив · **64**
+- [Оператор на CNC машина – София](https://haszno.com/hu/allasok/kulso/578172) – София · **64**
 - [Оператор на разкройна машина – Русе](https://haszno.com/hu/allasok/kulso/555777) – Русе · **59**
 - [Електромонтьор – Разград](https://haszno.com/hu/allasok/kulso/555622) – Разград · **59**
 - [Монтажник на мебели – Русе](https://haszno.com/hu/allasok/kulso/555616) – Русе · **59**
@@ -977,11 +897,11 @@ Haszno Score: **59**/100
 
 ## Б.М БОРИСОВИ ЕООД (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
 - [Продавач- консултант](https://haszno.com/hu/allasok/kulso/555909) – София · **62**
-- [Общ работник](https://haszno.com/hu/allasok/kulso/555768) – София · **60**
-- [Складов работник](https://haszno.com/hu/allasok/kulso/554726) – София · **60**
+- [Общ работник](https://haszno.com/hu/allasok/kulso/555768) – София · **57**
+- [Складов работник](https://haszno.com/hu/allasok/kulso/554726) – София · **57**
 
 ## Б2 Дизайн ЕООД (1)
 
@@ -991,16 +911,16 @@ Haszno Score: **57**/100
 
 ## БАБ КОНСУЛТ ЕООД (9)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Специалист обслужване на клиенти САМО С НЕМСКИ \| Хибрид\| Релокация в София](https://haszno.com/hu/allasok/kulso/548718) – София · **59**
 - [Консултант на клиенти (Корпоративни Пътувания) с Немски и Английски език (БЕЗ ОПИТ)](https://haszno.com/hu/allasok/kulso/547544) – София · **62**
 - [Customer Support Specialist with DUTCH for TV &amp; streaming platform \| NEW PROJECT\|HYBRID\| Relocation](https://haszno.com/hu/allasok/kulso/547144) – София · **65**
-- [Отговорник изходящ контрол (понеделник-петък 09\:00-18\:00 ч)](https://haszno.com/hu/allasok/kulso/544246) – София · **64**
-- [ОНЛАЙН ТЪРГОВЕЦ - КОНСУЛТАНТ КЛИЕНТИ](https://haszno.com/hu/allasok/kulso/544245) – София · **54**
-- [Механик в хранително-вкусова промишленост (3 сменен режим на работа)](https://haszno.com/hu/allasok/kulso/544037) – Велико Търново · **64**
-- [Електротехник в хранително-вкусовата промишленост (3-сменен режим)](https://haszno.com/hu/allasok/kulso/544036) – Шумен · **64**
-- [Електрокарист (3 сменен режим)](https://haszno.com/hu/allasok/kulso/544035) – Велико Търново · **64**
+- [Отговорник изходящ контрол (понеделник-петък 09\:00-18\:00 ч)](https://haszno.com/hu/allasok/kulso/544246) – София · **62**
+- [ОНЛАЙН ТЪРГОВЕЦ - КОНСУЛТАНТ КЛИЕНТИ](https://haszno.com/hu/allasok/kulso/544245) – София · **52**
+- [Механик в хранително-вкусова промишленост (3 сменен режим на работа)](https://haszno.com/hu/allasok/kulso/544037) – Велико Търново · **62**
+- [Електротехник в хранително-вкусовата промишленост (3-сменен режим)](https://haszno.com/hu/allasok/kulso/544036) – Шумен · **62**
+- [Електрокарист (3 сменен режим)](https://haszno.com/hu/allasok/kulso/544035) – Велико Търново · **62**
 - [Business Travel Advisor with GERMAN or DUTCH \| Day Shifts\| Relocation to Sofia](https://haszno.com/hu/allasok/kulso/541896) – София · **70**
 
 ## Барок 2012 ЕООД (2)
@@ -1035,18 +955,6 @@ Haszno Score: **54**/100
 
 - [Сервизен техник](https://haszno.com/hu/allasok/kulso/547536) – София · **54**
 
-## БГ ХИТ ООД (7)
-
-Haszno Score: **49**/100
-
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/555177) – Стара Загора · **49**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/555175) – Бяла Слатина · **49**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/552815) – Бургас · **49**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/552814) – София · **49**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/552663) – Варна · **49**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/552662) – Велико Търново · **49**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - КАТ.С](https://haszno.com/hu/allasok/kulso/552661) – Видин · **49**
-
 ## БГ ХОУМ ИНВЕСТ ЕООД (2)
 
 Haszno Score: **47**/100
@@ -1054,23 +962,11 @@ Haszno Score: **47**/100
 - [Брокер/ка недвижими имоти в Бургас - може и без опит](https://haszno.com/hu/allasok/kulso/555763) – Бургас · **47**
 - [Брокер/ка недвижими имоти в София - може и без опит](https://haszno.com/hu/allasok/kulso/546138) – София · **47**
 
-## БГХендиМен ЕООД (7)
-
-Haszno Score: **61**/100
-
-- [Шофьор - доставчик на материали (товаро - разтоварна дейност)](https://haszno.com/hu/allasok/kulso/549445) – София · **64**
-- [Продавач / Консултант в магазин за обзавеждане на баня и строителни материали](https://haszno.com/hu/allasok/kulso/549444) – София · **59**
-- [Офис сътрудник](https://haszno.com/hu/allasok/kulso/549443) – София · **59**
-- [ВиК специалист / Водопроводчик](https://haszno.com/hu/allasok/kulso/549442) – София · **64**
-- [Електротехник](https://haszno.com/hu/allasok/kulso/549441) – София · **64**
-- [Технически ръководител - строителен обект](https://haszno.com/hu/allasok/kulso/549440) – София · **59**
-- [Строителен инженер](https://haszno.com/hu/allasok/kulso/549439) – София · **59**
-
 ## БИОМАР КОЗМЕТИКС ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Офис сътрудник – онлайн търговия](https://haszno.com/hu/allasok/kulso/545544) – Пловдив · **57**
+- [Офис сътрудник – онлайн търговия](https://haszno.com/hu/allasok/kulso/545544) – Пловдив · **54**
 
 ## БКИ БРОКЕР ЕООД (1)
 
@@ -1082,7 +978,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **57**/100
 
-- [Служител - Основно почистване](https://haszno.com/hu/allasok/kulso/583708) – Bulgaria · **54** · 🆕
+- [Служител - Основно почистване](https://haszno.com/hu/allasok/kulso/583708) – Bulgaria · **54**
 - [ЮРИСКОНСУЛТ](https://haszno.com/hu/allasok/kulso/547952) – Варна · **60**
 
 ## БЛИЦ КЛИЙН ЕООД (2)
@@ -1092,28 +988,20 @@ Haszno Score: **59**/100
 - [Супервайзор / Мениджър абонаментни почиствания](https://haszno.com/hu/allasok/kulso/555025) – София · **60**
 - [Шофьор - разнос на килими](https://haszno.com/hu/allasok/kulso/547743) – София · **57**
 
-## БМД ИНЖЕНЕРИНГ ЕООД (1)
+## БОДУ ЕООД (4)
 
 Haszno Score: **54**/100
 
-- [Стругаро- фрезист](https://haszno.com/hu/allasok/kulso/556070) – Лясковец · **54**
-
-## БОДУ ЕООД (6)
-
-Haszno Score: **55**/100
-
 - [ОХРАНИТЕЛИ В ИНКАСОВ ЕКИП](https://haszno.com/hu/allasok/kulso/555914) – София · **52**
-- [ОХРАНИТЕЛИ ЗА ОБЕКТ „ХИПЕРМАРКЕТ „КАУФЛАНД“](https://haszno.com/hu/allasok/kulso/550167) – София · **49**
-- [ОХРАНИТЕЛИ](https://haszno.com/hu/allasok/kulso/550166) – София · **59**
-- [ОХРАНИТЕЛИ/ШОФЬОРИ В ИНКАСОВ ЕКИП](https://haszno.com/hu/allasok/kulso/547734) – Бургас · **54**
+- [ОХРАНИТЕЛИ/ШОФЬОРИ В ИНКАСОВ ЕКИП](https://haszno.com/hu/allasok/kulso/547734) – Бургас · **52**
 - [Шофьор в Охранителна Фирма](https://haszno.com/hu/allasok/kulso/545923) – София · **62**
-- [ОХРАНИТЕЛИ/КИ ЗА ОБЕКТ ХИПЕРМАРКЕТ](https://haszno.com/hu/allasok/kulso/545732) – София · **52**
+- [ОХРАНИТЕЛИ/КИ ЗА ОБЕКТ ХИПЕРМАРКЕТ](https://haszno.com/hu/allasok/kulso/545732) – София · **49**
 
 ## Божур 23 ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/544028) – Русе · **59**
+- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/544028) – Русе · **57**
 
 ## БРАДЪРС ЕСТЕЙТ ЕООД (30)
 
@@ -1206,9 +1094,9 @@ Haszno Score: **54**/100
 
 ## Български институт по метрология (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Главен специалист](https://haszno.com/hu/allasok/kulso/544030) – София · **59**
+- [Главен специалист](https://haszno.com/hu/allasok/kulso/544030) – София · **57**
 
 ## ВАЛДЕС 2017 СООД (1)
 
@@ -1255,7 +1143,7 @@ Haszno Score: **59**/100
 - [МАШИНЕН ОПЕРАТОР](https://haszno.com/hu/allasok/kulso/545094) – Пловдив · **52**
 - [Сервизен техник гр Бургас](https://haszno.com/hu/allasok/kulso/544667) – Бургас · **62**
 
-## ВИ ЕС КЪМПАНИ ЕООД (22)
+## ВИ ЕС КЪМПАНИ ЕООД (20)
 
 Haszno Score: **62**/100
 
@@ -1279,8 +1167,6 @@ Haszno Score: **62**/100
 - [Международен шофьор - кат. С](https://haszno.com/hu/allasok/kulso/552825) – Шумен · **62**
 - [Международен шофьор - кат. С](https://haszno.com/hu/allasok/kulso/552824) – Ямбол · **62**
 - [Международен шофьор - кат. С](https://haszno.com/hu/allasok/kulso/552823) – Елин Пелин · **62**
-- [Международен шофьор - кат. С](https://haszno.com/hu/allasok/kulso/552822) – Банкя · **59**
-- [Международен шофьор - кат. С](https://haszno.com/hu/allasok/kulso/552821) – Смолян · **59**
 
 ## Ви имоти ЕООД (1)
 
@@ -1290,10 +1176,10 @@ Haszno Score: **54**/100
 
 ## ВИ ПИ ЕС ФУУД ЕООД (2)
 
-Haszno Score: **55**/100
+Haszno Score: **54**/100
 
 - [Сервитьор/ка](https://haszno.com/hu/allasok/kulso/547547) – София · **57**
-- [ГОТВАЧ - СТУДЕНА КУХНЯ](https://haszno.com/hu/allasok/kulso/544032) – София · **52**
+- [ГОТВАЧ - СТУДЕНА КУХНЯ](https://haszno.com/hu/allasok/kulso/544032) – София · **50**
 
 ## ВИДПАК ООД (1)
 
@@ -1347,12 +1233,6 @@ Haszno Score: **54**/100
 
 - [Чистач/хигенист](https://haszno.com/hu/allasok/kulso/555298) – София · **54**
 
-## ГАЛВАНОТЕХ ЕООД (1)
-
-Haszno Score: **44**/100
-
-- [ГУМАДЖИЯ / СЛУЖИТЕЛ В ГУМЕН ЦЕНТЪР](https://haszno.com/hu/allasok/kulso/549244) – Пловдив · **44**
-
 ## Гамитреид 2 ЕООД (1)
 
 Haszno Score: **59**/100
@@ -1363,7 +1243,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **51**/100
 
-- [🚛 Международен шофьор кат. С – 2700 евро нето](https://haszno.com/hu/allasok/kulso/583702) – Bulgaria · **51** · 🆕
+- [🚛 Международен шофьор кат. С – 2700 евро нето](https://haszno.com/hu/allasok/kulso/583702) – Bulgaria · **51**
 
 ## ГЕРТМАР ЕООД (1)
 
@@ -1376,12 +1256,6 @@ Haszno Score: **49**/100
 Haszno Score: **54**/100
 
 - [Продавач-консултант](https://haszno.com/hu/allasok/kulso/552660) – Сливен · **54**
-
-## ГИФТ БГ 2018 ЕООД (1)
-
-Haszno Score: **44**/100
-
-- [СКЛАДОВ СЛУЖИТЕЛ В СКЛАД ЗА СУВЕНИРИ](https://haszno.com/hu/allasok/kulso/549438) – Варна · **44**
 
 ## Главна дирекция гранична полиция- МВР (1)
 
@@ -1397,16 +1271,16 @@ Haszno Score: **57**/100
 
 ## Глобалис Сървисис България ЕАД (10)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Работник производство](https://haszno.com/hu/allasok/kulso/553467) – Бургас · **62**
 - [Служител монтаж на гуми](https://haszno.com/hu/allasok/kulso/553466) – Стара Загора · **62**
-- [Служител монтаж на гуми](https://haszno.com/hu/allasok/kulso/550164) – Стара Загора · **64**
+- [Служител монтаж на гуми](https://haszno.com/hu/allasok/kulso/550164) – Стара Загора · **62**
 - [Шофьор доставки](https://haszno.com/hu/allasok/kulso/545082) – Стара Загора · **62**
-- [Шофьор-доставки](https://haszno.com/hu/allasok/kulso/544027) – София · **64**
-- [Работник производство](https://haszno.com/hu/allasok/kulso/544026) – Бургас · **64**
-- [Шофьор-доставки](https://haszno.com/hu/allasok/kulso/544025) – София · **64**
-- [Машинен оператор в арматурен двор](https://haszno.com/hu/allasok/kulso/544024) – Бургас · **64**
+- [Шофьор-доставки](https://haszno.com/hu/allasok/kulso/544027) – София · **62**
+- [Работник производство](https://haszno.com/hu/allasok/kulso/544026) – Бургас · **62**
+- [Шофьор-доставки](https://haszno.com/hu/allasok/kulso/544025) – София · **62**
+- [Машинен оператор в арматурен двор](https://haszno.com/hu/allasok/kulso/544024) – Бургас · **62**
 - [Химик](https://haszno.com/hu/allasok/kulso/543828) – Стара Загора · **64**
 - [Работник демонтажни дейности - м/ж (Rückbauwerker)](https://haszno.com/hu/allasok/kulso/543175) – Bulgaria · **56**
 
@@ -1437,16 +1311,16 @@ Haszno Score: **60**/100
 - [Проектант, конструктор](https://haszno.com/hu/allasok/kulso/556215) – Елин Пелин · **60**
 - [Мебелист](https://haszno.com/hu/allasok/kulso/556064) – Елин Пелин · **60**
 
-## Даймънд Консулт ЕООД (55)
+## Даймънд Консулт ЕООД (34)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [Служител склад – Мотокарист](https://haszno.com/hu/allasok/kulso/555290) – София · **62**
-- [Електромеханик](https://haszno.com/hu/allasok/kulso/554266) – Ветово · **62**
-- [Електромеханик](https://haszno.com/hu/allasok/kulso/554263) – Попово · **62**
-- [Монтажник](https://haszno.com/hu/allasok/kulso/554158) – Попово · **62**
-- [Шлосер-монтьор](https://haszno.com/hu/allasok/kulso/554157) – Попово · **62**
-- [Инженер КИП и А](https://haszno.com/hu/allasok/kulso/554156) – Попово · **62**
+- [Електромеханик](https://haszno.com/hu/allasok/kulso/554266) – Ветово · **59**
+- [Електромеханик](https://haszno.com/hu/allasok/kulso/554263) – Попово · **59**
+- [Монтажник](https://haszno.com/hu/allasok/kulso/554158) – Попово · **59**
+- [Шлосер-монтьор](https://haszno.com/hu/allasok/kulso/554157) – Попово · **59**
+- [Инженер КИП и А](https://haszno.com/hu/allasok/kulso/554156) – Попово · **59**
 - [Работник поддръжка и благоустройство](https://haszno.com/hu/allasok/kulso/554142) – Царацово · **59**
 - [Монтажник, електронни елементи](https://haszno.com/hu/allasok/kulso/554141) – Царацово · **59**
 - [Машинен оператор, линия за насищане на печатни платки (SMT)](https://haszno.com/hu/allasok/kulso/554140) – Царацово · **59**
@@ -1456,17 +1330,17 @@ Haszno Score: **59**/100
 - [Работник поддръжка и благоустройство](https://haszno.com/hu/allasok/kulso/553975) – Пловдив · **59**
 - [QUALITY ENGINEER](https://haszno.com/hu/allasok/kulso/553972) – Пловдив · **55**
 - [Началник Смяна Склад](https://haszno.com/hu/allasok/kulso/553971) – Пловдив · **59**
-- [ЛАБОРАНТ МИКРОБИОЛОГИЯ](https://haszno.com/hu/allasok/kulso/553963) – София · **52**
-- [Електроинженер](https://haszno.com/hu/allasok/kulso/553824) – Благоевград · **62**
-- [Оператор парни и водогрейни съоръжения и хладилни системи](https://haszno.com/hu/allasok/kulso/553823) – София · **62**
-- [Инженер -конструктор](https://haszno.com/hu/allasok/kulso/553822) – Пловдив · **62**
-- [Специалист Експедиция на стоки](https://haszno.com/hu/allasok/kulso/553821) – Пловдив · **62**
-- [Монтьор, електронно оборудване](https://haszno.com/hu/allasok/kulso/553820) – София · **62**
-- [Работник склад](https://haszno.com/hu/allasok/kulso/553819) – Пловдив · **62**
-- [Junior Quality Engineer](https://haszno.com/hu/allasok/kulso/553817) – София · **66**
-- [ОРГАНИЗАТОР ДЕЙНОСТИ](https://haszno.com/hu/allasok/kulso/553816) – Пловдив · **52**
-- [Шлосер-монтьор](https://haszno.com/hu/allasok/kulso/553814) – Русе · **62**
-- [Инженер КИП и А](https://haszno.com/hu/allasok/kulso/553813) – Русе · **62**
+- [ЛАБОРАНТ МИКРОБИОЛОГИЯ](https://haszno.com/hu/allasok/kulso/553963) – София · **49**
+- [Електроинженер](https://haszno.com/hu/allasok/kulso/553824) – Благоевград · **59**
+- [Оператор парни и водогрейни съоръжения и хладилни системи](https://haszno.com/hu/allasok/kulso/553823) – София · **59**
+- [Инженер -конструктор](https://haszno.com/hu/allasok/kulso/553822) – Пловдив · **59**
+- [Специалист Експедиция на стоки](https://haszno.com/hu/allasok/kulso/553821) – Пловдив · **59**
+- [Монтьор, електронно оборудване](https://haszno.com/hu/allasok/kulso/553820) – София · **59**
+- [Работник склад](https://haszno.com/hu/allasok/kulso/553819) – Пловдив · **59**
+- [Junior Quality Engineer](https://haszno.com/hu/allasok/kulso/553817) – София · **63**
+- [ОРГАНИЗАТОР ДЕЙНОСТИ](https://haszno.com/hu/allasok/kulso/553816) – Пловдив · **49**
+- [Шлосер-монтьор](https://haszno.com/hu/allasok/kulso/553814) – Русе · **59**
+- [Инженер КИП и А](https://haszno.com/hu/allasok/kulso/553813) – Русе · **59**
 - [СПЕЦИАЛИСТ ПО КОНТРОЛ НА ПРОИЗВОДСТВЕНИТЕ РАЗХОДИ](https://haszno.com/hu/allasok/kulso/552657) – София · **49**
 - [Машинен оператор, металообработващи машини - абкант и лазер](https://haszno.com/hu/allasok/kulso/552656) – Пловдив · **59**
 - [Машинен оператор, металообработващи машини - абкант и лазер](https://haszno.com/hu/allasok/kulso/552655) – Асеновград · **59**
@@ -1474,34 +1348,12 @@ Haszno Score: **59**/100
 - [РАБОТНИК, СГЛОБЯВАНЕ НА МЕТАЛНИ ДЕТАЙЛИ](https://haszno.com/hu/allasok/kulso/552653) – Пловдив · **49**
 - [Обслужващ работник, промишлено производство](https://haszno.com/hu/allasok/kulso/552652) – Асеновград · **59**
 - [Обслужващ работник, промишлено производство](https://haszno.com/hu/allasok/kulso/552651) – Пловдив · **59**
-- [Складов работник](https://haszno.com/hu/allasok/kulso/549649) – София · **59**
-- [Машинен оператор, металообработващи машини - абкант и лазер](https://haszno.com/hu/allasok/kulso/549648) – Асеновград · **59**
-- [СПЕЦИАЛИСТ ПО КОНТРОЛ НА ПРОИЗВОДСТВЕНИТЕ РАЗХОДИ](https://haszno.com/hu/allasok/kulso/549646) – София · **49**
-- [Складов работник](https://haszno.com/hu/allasok/kulso/549645) – Пазарджик · **59**
-- [МЕХАНИК](https://haszno.com/hu/allasok/kulso/549644) – Пазарджик · **59**
-- [Монтажник](https://haszno.com/hu/allasok/kulso/549643) – Кубрат · **59**
-- [Електромеханик](https://haszno.com/hu/allasok/kulso/549642) – Кубрат · **59**
-- [Шофьор доставчик](https://haszno.com/hu/allasok/kulso/549641) – София · **59**
-- [Машинен оператор](https://haszno.com/hu/allasok/kulso/549640) – Пазарджик · **59**
-- [Машинен оператор](https://haszno.com/hu/allasok/kulso/549639) – Пловдив · **59**
-- [Оператор на CNC машина](https://haszno.com/hu/allasok/kulso/549638) – Пловдив · **59**
-- [Мотокарист](https://haszno.com/hu/allasok/kulso/549637) – София · **59**
-- [Електроинженер](https://haszno.com/hu/allasok/kulso/549636) – Благоевград · **59**
-- [Design Engineer](https://haszno.com/hu/allasok/kulso/549635) – Пловдив · **63**
-- [ОТГОВОРНИК СМЯНА СКЛАД И ЛОГИСТИКА](https://haszno.com/hu/allasok/kulso/549451) – София · **49**
-- [Електромеханик](https://haszno.com/hu/allasok/kulso/549450) – Пазарджик · **59**
-- [Монтажник, електронни елементи](https://haszno.com/hu/allasok/kulso/549449) – Пловдив · **59**
-- [Mechanical Maintenance Team leader](https://haszno.com/hu/allasok/kulso/549431) – Пловдив · **63**
-- [Шлайфист](https://haszno.com/hu/allasok/kulso/549249) – Пловдив · **59**
-- [Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/549247) – Пловдив · **61**
-- [Electrical/ Application Engineer](https://haszno.com/hu/allasok/kulso/549246) – Пловдив · **63**
 - [QUALITY SUPERVISOR](https://haszno.com/hu/allasok/kulso/541883) – Пловдив · **60**
 
-## Дарис Комерс ЕООД (2)
+## Дарис Комерс ЕООД (1)
 
 Haszno Score: **57**/100
 
-- [Готвач - обедно меню](https://haszno.com/hu/allasok/kulso/549446) – София · **57**
 - [Работник заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/548887) – София · **57**
 
 ## ДГ № 18 Детски свят (1)
@@ -1510,13 +1362,10 @@ Haszno Score: **54**/100
 
 - [Медицинска сестра в яслена група в детска градина](https://haszno.com/hu/allasok/kulso/548730) – София · **54**
 
-## ДГ №37 Вълшебство (4)
+## ДГ №37 Вълшебство (1)
 
-Haszno Score: **58**/100
+Haszno Score: **62**/100
 
-- [Работник в кухня](https://haszno.com/hu/allasok/kulso/549437) – София · **57**
-- [Технически секретар](https://haszno.com/hu/allasok/kulso/549436) – София · **57**
-- [Общ работник](https://haszno.com/hu/allasok/kulso/549435) – София · **57**
 - [Учител](https://haszno.com/hu/allasok/kulso/543176) – София · **62**
 
 ## ДГ №127 Слънце (2)
@@ -1563,16 +1412,16 @@ Haszno Score: **60**/100
 
 ## ДЖАМБО ЕС.Б ЕООД (8)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [ПРОДАВАЧ-КОНСУЛТАНТИ/ МАГАЗИН СТАРА ЗАГОРА](https://haszno.com/hu/allasok/kulso/556212) – Стара Загора · **54**
 - [Хигиенисти/ки за магазин РУСЕ](https://haszno.com/hu/allasok/kulso/556207) – Мартен · **64**
 - [КАСИЕРИ / БУРГАС](https://haszno.com/hu/allasok/kulso/555918) – Бургас · **54**
-- [СКЛАДОВИ РАБОТНИЦИ / Пловдив - Околовръстен път /](https://haszno.com/hu/allasok/kulso/555913) – Пловдив · **64**
+- [СКЛАДОВИ РАБОТНИЦИ / Пловдив - Околовръстен път /](https://haszno.com/hu/allasok/kulso/555913) – Пловдив · **62**
 - [РЕЦЕПЦИОНИСТ ЗА МАГАЗИН ЦАРИГРАДСКО ШОСЕ](https://haszno.com/hu/allasok/kulso/555784) – София · **54**
-- [ПРОДАВАЧ-КОНСУЛТАНТИ / Пловдив - Околовръстен път /](https://haszno.com/hu/allasok/kulso/555168) – Пловдив · **64**
+- [ПРОДАВАЧ-КОНСУЛТАНТИ / Пловдив - Околовръстен път /](https://haszno.com/hu/allasok/kulso/555168) – Пловдив · **62**
 - [КАСИЕР / СРОЧЕН ДОГОВОР - КОЛЕДНА КАМПАНИЯ / ЛЮЛИН](https://haszno.com/hu/allasok/kulso/552816) – София · **54**
-- [ИНСПЕКТОР ЗАДКАСОВ КОНТРОЛ / Пловдив - Околовръстен път /](https://haszno.com/hu/allasok/kulso/544040) – Пловдив · **64**
+- [ИНСПЕКТОР ЗАДКАСОВ КОНТРОЛ / Пловдив - Околовръстен път /](https://haszno.com/hu/allasok/kulso/544040) – Пловдив · **62**
 
 ## Джи Брокерс Груп ООД (1)
 
@@ -1580,16 +1429,15 @@ Haszno Score: **59**/100
 
 - [Преподавател по биология](https://haszno.com/hu/allasok/kulso/555296) – Бургас · **59**
 
-## ДЖОБ ДЖЪНГЪЛ ЕООД (6)
+## ДЖОБ ДЖЪНГЪЛ ЕООД (5)
 
 Haszno Score: **53**/100
 
-- [ОФИС СЪТРУДНИК – КАСИЕР](https://haszno.com/hu/allasok/kulso/549236) – София · **49**
 - [ПРОДАВАЧ-КОНСУЛТАНТ – МАГАЗИН ЗА ДОМАШНИ ПОТРЕБИ - ЦЕНТЪР](https://haszno.com/hu/allasok/kulso/548889) – София · **49**
 - [МАШИНЕН ОПЕРАТОР В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544424) – София · **52**
 - [ОПАКОВЧИК НА КЛИЕНТСКИ ПОРЪЧКИ](https://haszno.com/hu/allasok/kulso/544423) – София · **52**
 - [Шофьор-снабдител на пожарогасители](https://haszno.com/hu/allasok/kulso/544421) – София · **62**
-- [ОБЩ РАБОТНИК В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544039) – София · **54**
+- [ОБЩ РАБОТНИК В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544039) – София · **52**
 
 ## Ди Ар Ен ЕООД (2)
 
@@ -1616,12 +1464,6 @@ Haszno Score: **57**/100
 
 - [Оператор на линия за лакиране](https://haszno.com/hu/allasok/kulso/549070) – Пловдив · **57**
 - [Оператор на Профилираща машина в паркетно производство](https://haszno.com/hu/allasok/kulso/546508) – Пловдив · **57**
-
-## Димитров Петролиум ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Обслужващ метанстация](https://haszno.com/hu/allasok/kulso/553485) – Пловдив · **54**
 
 ## ДИНИ ОТС ООД (1)
 
@@ -1656,16 +1498,16 @@ Haszno Score: **59**/100
 
 ## Доверие Имоти ЕООД (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [Брокер на Недвижими имоти Наеми](https://haszno.com/hu/allasok/kulso/555310) – Пловдив · **57**
-- [Брокер на Недвижими имоти Продажби](https://haszno.com/hu/allasok/kulso/555163) – Пловдив · **60**
+- [Брокер на Недвижими имоти Продажби](https://haszno.com/hu/allasok/kulso/555163) – Пловдив · **57**
 
 ## ДОГУШ ЕООД (1)
 
 Haszno Score: **59**/100
 
-- [Работник, поддръжка](https://haszno.com/hu/allasok/kulso/580001) – София · **59** · 🆕
+- [Работник, поддръжка](https://haszno.com/hu/allasok/kulso/580001) – София · **59**
 
 ## ДОМАШЕН СОЦИАЛЕН ПАТРОНАЖ - ВАРНА (4)
 
@@ -1675,12 +1517,6 @@ Haszno Score: **60**/100
 - [Работник кухня](https://haszno.com/hu/allasok/kulso/545098) – Варна · **60**
 - [Помощник готвач](https://haszno.com/hu/allasok/kulso/545097) – Варна · **60**
 - [Готвач](https://haszno.com/hu/allasok/kulso/545096) – Варна · **60**
-
-## ДОМБИ РАЙДЪРС ЕООД (1)
-
-Haszno Score: **47**/100
-
-- [КУРИЕРИ ЗА BOLT FOOD – АВТОМОБИЛ, ВЕЛОСИПЕД, СКУТЕР ИЛИ ЕЛЕКТРИЧЕСКИ ВЕЛОСИПЕД \| ВАРНА](https://haszno.com/hu/allasok/kulso/549239) – Варна · **47**
 
 ## ДОМИ ЛУКС ООД (1)
 
@@ -1694,7 +1530,7 @@ Haszno Score: **64**/100
 
 - [Служители за магазини Фантастико гр. София](https://haszno.com/hu/allasok/kulso/556219) – Перник · **64**
 - [Персонал за магазини в гр. София](https://haszno.com/hu/allasok/kulso/556048) – Благоевград · **64**
-- [Хранителена верига кв. Люлин, Овча купел, Надежда](https://haszno.com/hu/allasok/kulso/555912) – София · **64**
+- [Хранителена верига кв. Люлин, Овча купел, Надежда](https://haszno.com/hu/allasok/kulso/555912) – София · **62**
 - [Търговска верига в кв. Младост, Студентски град, Драгалевци](https://haszno.com/hu/allasok/kulso/555899) – София · **64**
 - [Хранителни магазини кв. Орландовци, Хаджи Димитър, Левски Г](https://haszno.com/hu/allasok/kulso/555776) – София · **64**
 - [Служител в пицария гр. Сливница](https://haszno.com/hu/allasok/kulso/555443) – Сливница · **64**
@@ -1763,9 +1599,9 @@ Haszno Score: **59**/100
 
 ## Ей енд Ей Мото ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Мияч на чинии - dishwasher](https://haszno.com/hu/allasok/kulso/545733) – София · **57**
+- [Мияч на чинии - dishwasher](https://haszno.com/hu/allasok/kulso/545733) – София · **54**
 
 ## Ей Ти Ейч Ар ЕООД (5)
 
@@ -1777,14 +1613,10 @@ Haszno Score: **60**/100
 - [Педиатър](https://haszno.com/hu/allasok/kulso/545316) – Пловдив · **62**
 - [Педиатър](https://haszno.com/hu/allasok/kulso/545315) – София · **62**
 
-## ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД (33)
+## ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД (29)
 
 Haszno Score: **60**/100
 
-- [Механик – поддръжка на пакетиращи машини](https://haszno.com/hu/allasok/kulso/549658) – София · **59**
-- [Техник – автоматика и производствени машини](https://haszno.com/hu/allasok/kulso/549657) – София · **59**
-- [Юрисконсулт](https://haszno.com/hu/allasok/kulso/549432) – София · **59**
-- [Специалист оферти – електроинсталации](https://haszno.com/hu/allasok/kulso/549078) – Пловдив · **59**
 - [Сервизен техник – термопомпи и отоплителна техника](https://haszno.com/hu/allasok/kulso/549058) – София · **59**
 - [Шофьор четириос самосвал](https://haszno.com/hu/allasok/kulso/548327) – София · **59**
 - [БАГЕРИСТ – КОМБИНИРАН И ВЕРИЖЕН БАГЕР](https://haszno.com/hu/allasok/kulso/548326) – София · **49**
@@ -1801,7 +1633,7 @@ Haszno Score: **60**/100
 - [Специалист ОТК – механична обработка](https://haszno.com/hu/allasok/kulso/546145) – Пловдив · **59**
 - [Метролог – CMM специалист](https://haszno.com/hu/allasok/kulso/546144) – Пловдив · **59**
 - [Оператор CNC машина ( струг, фреза)](https://haszno.com/hu/allasok/kulso/546143) – Пловдив · **59**
-- [Складов работник с ричтрак](https://haszno.com/hu/allasok/kulso/545540) – София · **62**
+- [Складов работник с ричтрак](https://haszno.com/hu/allasok/kulso/545540) – София · **59**
 - [Технически ръководител на строителни обекти](https://haszno.com/hu/allasok/kulso/545090) – Пловдив · **62**
 - [Продавач-консултант в магазин за дамски дрехи](https://haszno.com/hu/allasok/kulso/544666) – София · **62**
 - [Служител производство на рекламни материали](https://haszno.com/hu/allasok/kulso/544432) – Пловдив · **62**
@@ -1809,7 +1641,7 @@ Haszno Score: **60**/100
 - [Търговски представител на ел. материали](https://haszno.com/hu/allasok/kulso/544430) – Сливен · **62**
 - [Търговски представител на ел. материали](https://haszno.com/hu/allasok/kulso/544429) – Бургас · **62**
 - [Търговски представител на електроматериали](https://haszno.com/hu/allasok/kulso/544428) – Пловдив · **62**
-- [Електротехници](https://haszno.com/hu/allasok/kulso/544041) – Сливен · **64**
+- [Електротехници](https://haszno.com/hu/allasok/kulso/544041) – Сливен · **62**
 - [Шофьор – пласьор с Б категория](https://haszno.com/hu/allasok/kulso/543821) – София · **64**
 - [ШОФЬОР-ДОСТАВЧИК – КАТЕГОРИЯ „С“](https://haszno.com/hu/allasok/kulso/543397) – София · **54**
 - [Електротехник](https://haszno.com/hu/allasok/kulso/543174) – Стара Загора · **64**
@@ -1855,7 +1687,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **52**/100
 
-- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/590114) – София · **52** · 🆕
+- [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/590114) – София · **52**
 - [СЛУЖИТЕЛ НА ЩАНД](https://haszno.com/hu/allasok/kulso/543189) – София · **52**
 
 ## ЕКО РЕСУРС - Р ООД (1)
@@ -1875,18 +1707,18 @@ Haszno Score: **49**/100
 
 Haszno Score: **58**/100
 
-- [Хигиенист/ка за сервиз за гуми Медина Мед, кв. Левски](https://haszno.com/hu/allasok/kulso/578190) – София · **64** · 🆕
-- [ХИГИЕНИСТ/КА – БОЖУРИЩЕ](https://haszno.com/hu/allasok/kulso/578185) – Божурище · **54** · 🆕
-- [Хигиенист/ка](https://haszno.com/hu/allasok/kulso/578183) – София · **64** · 🆕
+- [Хигиенист/ка за сервиз за гуми Медина Мед, кв. Левски](https://haszno.com/hu/allasok/kulso/578190) – София · **64**
+- [ХИГИЕНИСТ/КА – БОЖУРИЩЕ](https://haszno.com/hu/allasok/kulso/578185) – Божурище · **54**
+- [Хигиенист/ка](https://haszno.com/hu/allasok/kulso/578183) – София · **64**
 - [Хигиенист/ка - Първа Българска Армия 18а](https://haszno.com/hu/allasok/kulso/553964) – София · **59**
 - [ХИГИЕНИСТ/КА – БОЖУРИЩЕ](https://haszno.com/hu/allasok/kulso/546127) – Божурище · **49**
 - [Хигиенист/ка - Беловодски път №20](https://haszno.com/hu/allasok/kulso/546126) – София · **59**
 
 ## ЕЛ ПРО БГ ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Електротехници без опит](https://haszno.com/hu/allasok/kulso/545744) – София · **57**
+- [Електротехници без опит](https://haszno.com/hu/allasok/kulso/545744) – София · **54**
 
 ## ЕЛЕВЕЙТ ЧЕЙНДЖ СТАФИНГ СЪРВИСИС ЕООД (4)
 
@@ -1905,9 +1737,9 @@ Haszno Score: **44**/100
 
 ## ЕЛЕКТРОСТРОЙМОНТАЖ-ЕСМ ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Електромонтажник](https://haszno.com/hu/allasok/kulso/552323) – София · **59**
+- [Електромонтажник](https://haszno.com/hu/allasok/kulso/552323) – София · **57**
 
 ## ЕЛИЗИУМ МАРКЕТ ЕООД (1)
 
@@ -1915,13 +1747,11 @@ Haszno Score: **54**/100
 
 - [Продавач - консултант](https://haszno.com/hu/allasok/kulso/548116) – София · **54**
 
-## Елкабел АД (3)
+## Елкабел АД (1)
 
 Haszno Score: **57**/100
 
 - [Водач на мотокар](https://haszno.com/hu/allasok/kulso/555459) – Бургас · **57**
-- [Механик / монтьор](https://haszno.com/hu/allasok/kulso/555299) – Бургас · **57**
-- [Ел.техник - монтьор на ел.съоръжения](https://haszno.com/hu/allasok/kulso/554417) – Бургас · **57**
 
 ## ЕМ ЕНД ЕЙЧ БЪЛГАРИЯ ЕООД (2)
 
@@ -1968,13 +1798,13 @@ Haszno Score: **59**/100
 
 ## ЕС ПИ ОДИТ ЕООД (5)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
 - [Домашен/на помощник/ца](https://haszno.com/hu/allasok/kulso/555455) – Пловдив · **59**
 - [Монтажник - сглобяване на велосипедни рамки](https://haszno.com/hu/allasok/kulso/547736) – Пловдив · **59**
-- [Оператор в печатница БЕЗ ОПИТ](https://haszno.com/hu/allasok/kulso/545739) – Пловдив · **62**
-- [Оператор на металорежещи машини](https://haszno.com/hu/allasok/kulso/545738) – Пловдив · **62**
-- [Оператор на шприц машина](https://haszno.com/hu/allasok/kulso/545737) – Пловдив · **62**
+- [Оператор в печатница БЕЗ ОПИТ](https://haszno.com/hu/allasok/kulso/545739) – Пловдив · **59**
+- [Оператор на металорежещи машини](https://haszno.com/hu/allasok/kulso/545738) – Пловдив · **59**
+- [Оператор на шприц машина](https://haszno.com/hu/allasok/kulso/545737) – Пловдив · **59**
 
 ## ЕСДЖИ ТРАНС 2019 ЕООД (1)
 
@@ -1990,21 +1820,21 @@ Haszno Score: **54**/100
 
 ## ЕТ ВЕСТА-С - ВЕСЕЛИН ВЪЛЕВ (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Автомонтьор](https://haszno.com/hu/allasok/kulso/553658) – Бургас · **57**
+- [Автомонтьор](https://haszno.com/hu/allasok/kulso/553658) – Бургас · **54**
 
 ## ЕТ ЕЛТЕХ (13)
 
 Haszno Score: **61**/100
 
-- [Продавач-касиер/ка в заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/583705) – Пловдив · **64** · 🆕
-- [Касиер/ка във ведомствен стол](https://haszno.com/hu/allasok/kulso/583704) – Пловдив · **64** · 🆕
-- [Финансов контрольор- анализатор](https://haszno.com/hu/allasok/kulso/583703) – Пловдив · **64** · 🆕
+- [Продавач-касиер/ка в заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/583705) – Пловдив · **64**
+- [Касиер/ка във ведомствен стол](https://haszno.com/hu/allasok/kulso/583704) – Пловдив · **64**
+- [Финансов контрольор- анализатор](https://haszno.com/hu/allasok/kulso/583703) – Пловдив · **64**
 - [Служител/ка в шоурум за спортни стоки](https://haszno.com/hu/allasok/kulso/554155) – Пловдив · **59**
 - [Оператор на машина в печатница](https://haszno.com/hu/allasok/kulso/553648) – Пловдив · **59**
 - [Управител хотелска част](https://haszno.com/hu/allasok/kulso/553647) – Смолян · **59**
-- [Работник в склад](https://haszno.com/hu/allasok/kulso/553477) – Пловдив · **62**
+- [Работник в склад](https://haszno.com/hu/allasok/kulso/553477) – Пловдив · **59**
 - [Продуктов специалист покупки](https://haszno.com/hu/allasok/kulso/552649) – Пловдив · **59**
 - [Домашен/а помощник/ца](https://haszno.com/hu/allasok/kulso/552642) – Пловдив · **59**
 - [Оператор на машина в печатница](https://haszno.com/hu/allasok/kulso/550179) – Пловдив · **62**
@@ -2028,7 +1858,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **59**/100
 
-- [Продавач-касиер](https://haszno.com/hu/allasok/kulso/578184) – София · **59** · 🆕
+- [Продавач-касиер](https://haszno.com/hu/allasok/kulso/578184) – София · **59**
 
 ## ЕТА ТРЕЙДИНГ ЕООД (1)
 
@@ -2044,9 +1874,9 @@ Haszno Score: **54**/100
 
 ## ЗАД Алианц България Живот АД (1)
 
-Haszno Score: **39**/100
+Haszno Score: **37**/100
 
-- [СПЕЦИАЛИСТ ПРОДАЖБИ](https://haszno.com/hu/allasok/kulso/544249) – София · **39**
+- [СПЕЦИАЛИСТ ПРОДАЖБИ](https://haszno.com/hu/allasok/kulso/544249) – София · **37**
 
 ## ЗАЛОЖНА КЪЩА ПТ ФИНАНС ЕООД (1)
 
@@ -2062,16 +1892,16 @@ Haszno Score: **54**/100
 
 ## Зелени Дел Петров исие СД (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Шофьор](https://haszno.com/hu/allasok/kulso/555766) – Дупница · **62**
-- [Шофьор](https://haszno.com/hu/allasok/kulso/552640) – Враца · **62**
+- [Шофьор](https://haszno.com/hu/allasok/kulso/555766) – Дупница · **60**
+- [Шофьор](https://haszno.com/hu/allasok/kulso/552640) – Враца · **60**
 
 ## Зенит глобал груп ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Търговски представител продажби на резервни части](https://haszno.com/hu/allasok/kulso/544259) – София · **59**
+- [Търговски представител продажби на резервни части](https://haszno.com/hu/allasok/kulso/544259) – София · **57**
 
 ## Зесткамп ЕООД (1)
 
@@ -2104,9 +1934,9 @@ Haszno Score: **59**/100
 
 ## ИВЕНТАС ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Продавач](https://haszno.com/hu/allasok/kulso/544023) – София · **59**
+- [Продавач](https://haszno.com/hu/allasok/kulso/544023) – София · **57**
 
 ## Идеал имоти ЕООД (2)
 
@@ -2117,7 +1947,7 @@ Haszno Score: **61**/100
 
 ## ИЗИ АСЕТ МЕНИДЖМЪНТ АД (51)
 
-Haszno Score: **54**/100
+Haszno Score: **53**/100
 
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/549067) – Шумен · **49**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/548896) – Карнобат · **49**
@@ -2127,17 +1957,17 @@ Haszno Score: **54**/100
 - [ТЪРГОВСКИ СЪТРУДНИК - 4-ЧАСОВ РАБОТЕН ДЕН](https://haszno.com/hu/allasok/kulso/547143) – Несебър · **49**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545926) – Своге · **49**
 - [КАСИЕР](https://haszno.com/hu/allasok/kulso/545925) – Своге · **59**
-- [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545727) – Исперих · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545726) – Сливен · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545725) – Бургас · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545724) – Камено · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545723) – Стара Загора · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545546) – Поморие · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545545) – Казанлък · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545543) – Карлово · **52**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545542) – Ямбол · **52**
-- [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/545538) – София · **52**
-- [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545537) – София · **52**
+- [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545727) – Исперих · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545726) – Сливен · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545725) – Бургас · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545724) – Камено · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545723) – Стара Загора · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545546) – Поморие · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545545) – Казанлък · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545543) – Карлово · **49**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545542) – Ямбол · **49**
+- [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/545538) – София · **49**
+- [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545537) – София · **49**
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/545534) – Ямбол · **52**
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/545533) – Котел · **52**
 - [ТЪРГОВСКИ СЪТРУДНИК - 4-ЧАСОВ РАБОТЕН ДЕН](https://haszno.com/hu/allasok/kulso/545532) – Котел · **52**
@@ -2154,9 +1984,9 @@ Haszno Score: **54**/100
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/544266) – Трявна · **52**
 - [МЕНИДЖЪР РАЗВИТИЕ - София, ж.к. Витоша](https://haszno.com/hu/allasok/kulso/544261) – София · **62**
 - [МЕНИДЖЪР РАЗВИТИЕ - София, ж.к. Младост 3](https://haszno.com/hu/allasok/kulso/544260) – София · **62**
-- [ТЪРГОВСКИ СЪТРУДНИК - София, ж.к. Витоша](https://haszno.com/hu/allasok/kulso/544258) – София · **64**
-- [ТЪРГОВСКИ СЪТРУДНИК - София, ж.к. Младост 3](https://haszno.com/hu/allasok/kulso/544257) – София · **64**
-- [КРЕДИТЕН КОНСУЛТАНТ - София, ж.к. Красна поляна](https://haszno.com/hu/allasok/kulso/544256) – София · **64**
+- [ТЪРГОВСКИ СЪТРУДНИК - София, ж.к. Витоша](https://haszno.com/hu/allasok/kulso/544258) – София · **62**
+- [ТЪРГОВСКИ СЪТРУДНИК - София, ж.к. Младост 3](https://haszno.com/hu/allasok/kulso/544257) – София · **62**
+- [КРЕДИТЕН КОНСУЛТАНТ - София, ж.к. Красна поляна](https://haszno.com/hu/allasok/kulso/544256) – София · **62**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/543599) – Стара Загора · **54**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/543415) – Севлиево · **54**
 - [ТЪРГОВСКИ СЪТРУДНИК](https://haszno.com/hu/allasok/kulso/543414) – Севлиево · **54**
@@ -2171,12 +2001,6 @@ Haszno Score: **54**/100
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/541905) – Пещера · **54**
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/541897) – Севлиево · **54**
 
-## Изпълнителна агенция "Морска администрация" (1)
-
-Haszno Score: **54**/100
-
-- [Младши експерт](https://haszno.com/hu/allasok/kulso/549245) – Бургас · **54**
-
 ## Изпълнителна агенция Автомобилна администрация (1)
 
 Haszno Score: **54**/100
@@ -2185,15 +2009,15 @@ Haszno Score: **54**/100
 
 ## Илчеви Крепежи ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Офис асистент-Оперативен счетоводител](https://haszno.com/hu/allasok/kulso/547753) – Пловдив · **59**
+- [Офис асистент-Оперативен счетоводител](https://haszno.com/hu/allasok/kulso/547753) – Пловдив · **57**
 
 ## Илюжън 2026 ЕООД (1)
 
 Haszno Score: **59**/100
 
-- [Служител в магазин за дрехи втора употреба](https://haszno.com/hu/allasok/kulso/578180) – София · **59** · 🆕
+- [Служител в магазин за дрехи втора употреба](https://haszno.com/hu/allasok/kulso/578180) – София · **59**
 
 ## Имотен Център Пловдив ЕООД (1)
 
@@ -2214,12 +2038,6 @@ Haszno Score: **59**/100
 
 - [IT специалист – системна поддръжка](https://haszno.com/hu/allasok/kulso/547546) – Свиленград · **59**
 
-## ИНВЕСТ 2 ЕООД (1)
-
-Haszno Score: **44**/100
-
-- [ОБЩ РАБОТНИК](https://haszno.com/hu/allasok/kulso/549234) – Казанлък · **44**
-
 ## ИНКОМС -ИНСТРУМЕНТИ И МЕХАНИКА АД (1)
 
 Haszno Score: **54**/100
@@ -2232,12 +2050,6 @@ Haszno Score: **54**/100
 
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/548109) – София · **54**
 
-## Интерспийд ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [КАСИЕР/КА](https://haszno.com/hu/allasok/kulso/549250) – София · **54**
-
 ## Инфосайт ЕООД (17)
 
 Haszno Score: **60**/100
@@ -2246,7 +2058,7 @@ Haszno Score: **60**/100
 - [Мениджър/Супервайзер на фитнес обект](https://haszno.com/hu/allasok/kulso/555034) – София · **62**
 - [Ръководител Кол център](https://haszno.com/hu/allasok/kulso/554877) – София · **59**
 - [Експерт дигитален маркетинг](https://haszno.com/hu/allasok/kulso/554734) – София · **59**
-- [Оценител в отдел "Анализ и оценка на обезпеченията", дирекция "Управление на риска"](https://haszno.com/hu/allasok/kulso/554586) – София · **65**
+- [Оценител в отдел "Анализ и оценка на обезпеченията", дирекция "Управление на риска"](https://haszno.com/hu/allasok/kulso/554586) – София · **62**
 - [Автотенекеджия](https://haszno.com/hu/allasok/kulso/553474) – София · **62**
 - [Продавач-консултант на авточасти](https://haszno.com/hu/allasok/kulso/552494) – София · **59**
 - [Senior Performance/Growth Specialist](https://haszno.com/hu/allasok/kulso/552493) – София · **59**
@@ -2259,12 +2071,6 @@ Haszno Score: **60**/100
 - [Детегледач/ка в Частна детска ясла](https://haszno.com/hu/allasok/kulso/552336) – София · **59**
 - [Монтажник на климатична и отоплителна техника](https://haszno.com/hu/allasok/kulso/552335) – София · **59**
 - [Рецепционист/ка в СПА център](https://haszno.com/hu/allasok/kulso/545083) – София · **62**
-
-## ИР ЕСКЕЙП ООД (1)
-
-Haszno Score: **54**/100
-
-- [Продавач-консултант](https://haszno.com/hu/allasok/kulso/549651) – София · **54**
 
 ## ИРИГЕЙТ ЕООД (1)
 
@@ -2287,19 +2093,13 @@ Haszno Score: **52**/100
 
 Haszno Score: **59**/100
 
-- [Председател или член на комисия в пункт за ГТП](https://haszno.com/hu/allasok/kulso/578194) – София · **59** · 🆕
+- [Председател или член на комисия в пункт за ГТП](https://haszno.com/hu/allasok/kulso/578194) – София · **59**
 
 ## Йерусалим 72 ЕООД (1)
 
 Haszno Score: **59**/100
 
 - [Помощник кухня, заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/555769) – Асеновград · **59**
-
-## К енд П Комерс ООД (1)
-
-Haszno Score: **46**/100
-
-- [ПРОДАВАЧ-КОНСУЛТАНТ В МАГАЗИН ЗА ХРАНИТЕЛНИ СТОКИ](https://haszno.com/hu/allasok/kulso/553825) – София · **46**
 
 ## К З Т - ЗЛАТАНОВИ ООД (3)
 
@@ -2341,11 +2141,10 @@ Haszno Score: **57**/100
 
 - [Помощник-гумаджия (сваляне/качване)](https://haszno.com/hu/allasok/kulso/544658) – София · **57**
 
-## КАРТЕЛ 97 ООД (2)
+## КАРТЕЛ 97 ООД (1)
 
 Haszno Score: **57**/100
 
-- [ОХРАНИТЕЛ гр. Нови Искър - дневни смени - събота и неделя](https://haszno.com/hu/allasok/kulso/549248) – Нови Искър · **57**
 - [ОХРАНИТЕЛ ОБЕКТ - кв. Младост 4](https://haszno.com/hu/allasok/kulso/545936) – София · **57**
 
 ## Каталия ЕООД (1)
@@ -2419,15 +2218,21 @@ Haszno Score: **54**/100
 
 ## КРАСИ СИРАКОВ ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Международен шофьор прави курсове С+Е](https://haszno.com/hu/allasok/kulso/547939) – Пловдив · **59**
+- [Международен шофьор прави курсове С+Е](https://haszno.com/hu/allasok/kulso/547939) – Пловдив · **57**
 
 ## КРАФТ ООД (1)
 
 Haszno Score: **47**/100
 
 - [СЛУЖИТЕЛ В СЕРИЗ ЗА ГУМИ](https://haszno.com/hu/allasok/kulso/556066) – Видин · **47**
+
+## Крипс 5 ООД (1)
+
+Haszno Score: **59**/100
+
+- [Шофьор с категория С с правоспособност за кран до 16 тона](https://haszno.com/hu/allasok/kulso/595977) – София · **59**
 
 ## Криста Петрол ЕООД (2)
 
@@ -2441,12 +2246,6 @@ Haszno Score: **57**/100
 Haszno Score: **54**/100
 
 - [Продавач на пица](https://haszno.com/hu/allasok/kulso/556198) – Враца · **54**
-
-## Критекс Груп ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Работник - общ](https://haszno.com/hu/allasok/kulso/555907) – София · **54**
 
 ## Крос соурс ЕООД (72)
 
@@ -2510,7 +2309,7 @@ Haszno Score: **62**/100
 - [Регионален Мениджър](https://haszno.com/hu/allasok/kulso/554880) – Благоевград · **59**
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/554867) – Шумен · **70**
 - [КОНТРОЛЬОР КАЧЕСТВО](https://haszno.com/hu/allasok/kulso/554866) – София · **54**
-- [Embedded Linux Software Engineer](https://haszno.com/hu/allasok/kulso/554728) – София · **68**
+- [Embedded Linux Software Engineer](https://haszno.com/hu/allasok/kulso/554728) – София · **66**
 - [Procurement Professional](https://haszno.com/hu/allasok/kulso/554716) – Шумен · **65**
 - [ПРОДУКТОВ ИНЖЕНЕР](https://haszno.com/hu/allasok/kulso/554285) – Ботевград · **54**
 - [Инженер анализ на отказите и автоматизирани линии](https://haszno.com/hu/allasok/kulso/554135) – София · **62**
@@ -2520,16 +2319,10 @@ Haszno Score: **62**/100
 - [R&amp;D Assistant](https://haszno.com/hu/allasok/kulso/552817) – Шумен · **64**
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/552506) – София · **61**
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/552322) – София · **63**
-- [Key Account Manager](https://haszno.com/hu/allasok/kulso/549967) – София · **66**
+- [Key Account Manager](https://haszno.com/hu/allasok/kulso/549967) – София · **64**
 - [R&amp;D Specialist](https://haszno.com/hu/allasok/kulso/546953) – София · **61**
 - [СЕРВИЗЕН ТЕХНИК](https://haszno.com/hu/allasok/kulso/545527) – Бургас · **52**
 - [PURCHASING SPECIALIST /BUYER/](https://haszno.com/hu/allasok/kulso/543172) – Ботевград · **60**
-
-## Кулвер и си ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Електротехник](https://haszno.com/hu/allasok/kulso/555921) – София · **54**
 
 ## Куминяно Фрут ООД (1)
 
@@ -2569,45 +2362,39 @@ Haszno Score: **47**/100
 
 ## М - ДЕНТ - САМОСТОЯТЕЛНА МЕДИКО - ТЕХНИЧЕСКА ЛАБОРАТОРИЯ ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Зъботехник](https://haszno.com/hu/allasok/kulso/544247) – Стара Загора · **59**
+- [Зъботехник](https://haszno.com/hu/allasok/kulso/544247) – Стара Загора · **57**
 
 ## М М ЗАСТРАХОВАТЕЛЕН БРОКЕР ООД (2)
 
-Haszno Score: **56**/100
+Haszno Score: **55**/100
 
 - [ПОРТИЕР ЗА НОЩНА СМЯН](https://haszno.com/hu/allasok/kulso/554870) – София · **50**
-- [Иконом/ домашен помощник за луксозна къща](https://haszno.com/hu/allasok/kulso/545735) – Бистрица · **62**
+- [Иконом/ домашен помощник за луксозна къща](https://haszno.com/hu/allasok/kulso/545735) – Бистрица · **60**
 
 ## МАГЕКС–В ЕООД (3)
 
-Haszno Score: **51**/100
+Haszno Score: **50**/100
 
 - [ЕКСПЕРТ ПРОДАЖБИ И ЛОГИСТИКА](https://haszno.com/hu/allasok/kulso/544264) – Казичене · **50**
 - [РАБОТНИК В СКЛАД, ШОФЬОР-ПЛАСЬОР](https://haszno.com/hu/allasok/kulso/544263) – Казичене · **50**
-- [НАЧАЛНИК СКЛАД](https://haszno.com/hu/allasok/kulso/544043) – Казичене · **52**
+- [НАЧАЛНИК СКЛАД](https://haszno.com/hu/allasok/kulso/544043) – Казичене · **50**
 
-## Магимекс ООД (7)
+## Магимекс ООД (5)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
 - [Работници за производство на палачинки](https://haszno.com/hu/allasok/kulso/555908) – София · **59**
-- [Търговски сътрудник](https://haszno.com/hu/allasok/kulso/555292) – София · **59**
-- [ТЕХНИЧЕСКИ СЪТРУДНИК - РАБОТА С КЛИЕНТИ](https://haszno.com/hu/allasok/kulso/555291) – София · **49**
 - [Служител за ръчно източване на кори](https://haszno.com/hu/allasok/kulso/555021) – София · **62**
 - [Служител в цех за тестени изделия](https://haszno.com/hu/allasok/kulso/555020) – София · **62**
 - [Майстор производство на тесто](https://haszno.com/hu/allasok/kulso/554268) – София · **59**
 - [Служител за производство на тесто](https://haszno.com/hu/allasok/kulso/554267) – София · **59**
 
-## МАГНЕТИК ХЕД ТЕКНОЛОДЖИС БЪЛГАРИЯ АД (5)
+## МАГНЕТИК ХЕД ТЕКНОЛОДЖИС БЪЛГАРИЯ АД (1)
 
 Haszno Score: **59**/100
 
-- [CNC оператор](https://haszno.com/hu/allasok/kulso/555617) – Разлог · **59**
-- [Работа в Разлог- Служител- Поддръжка](https://haszno.com/hu/allasok/kulso/555305) – Разлог · **59**
-- [Работа в Разлог- Електромонтажници](https://haszno.com/hu/allasok/kulso/553984) – Разлог · **59**
-- [Служители за производство](https://haszno.com/hu/allasok/kulso/553475) – Разлог · **59**
 - [Монтажник на елементи](https://haszno.com/hu/allasok/kulso/546129) – Разлог · **59**
 
 ## Мака-В Чобанова ЕООД (1)
@@ -2672,10 +2459,10 @@ Haszno Score: **57**/100
 
 ## МЕДИЦИНСКИ ЦЕНТЪР ОРТО ПУНКТ ЕООД (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [ЛЕКАР АКУШЕР-ГИНЕКОЛОГ](https://haszno.com/hu/allasok/kulso/545734) – София · **56**
-- [ЛЕКАР ДЕРМАТОЛОГ](https://haszno.com/hu/allasok/kulso/545729) – София · **56**
+- [ЛЕКАР АКУШЕР-ГИНЕКОЛОГ](https://haszno.com/hu/allasok/kulso/545734) – София · **53**
+- [ЛЕКАР ДЕРМАТОЛОГ](https://haszno.com/hu/allasok/kulso/545729) – София · **53**
 - [Медицински лаборант](https://haszno.com/hu/allasok/kulso/545539) – София · **66**
 
 ## МЕЛЕКСИС БЪЛГАРИЯ ЕООД (2)
@@ -2687,9 +2474,9 @@ Haszno Score: **47**/100
 
 ## Мелон България ЕАД (1)
 
-Haszno Score: **49**/100
+Haszno Score: **47**/100
 
-- [МЛАДШИ, ХАРДУЕРЕН ТЕХНИК, ТЕХНИЧЕСКА ПОДДРЪЖКА](https://haszno.com/hu/allasok/kulso/544255) – София · **49**
+- [МЛАДШИ, ХАРДУЕРЕН ТЕХНИК, ТЕХНИЧЕСКА ПОДДРЪЖКА](https://haszno.com/hu/allasok/kulso/544255) – София · **47**
 
 ## МЕМТЕКС ЕООД (2)
 
@@ -2720,12 +2507,6 @@ Haszno Score: **54**/100
 
 - [Механик гараж за транспортни средства](https://haszno.com/hu/allasok/kulso/547534) – Петрич · **54**
 
-## Мефъни ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Продавач-консултант в магазин за вино и деликатеси - само събота и неделя](https://haszno.com/hu/allasok/kulso/549235) – София · **54**
-
 ## Механа Хера ООД (1)
 
 Haszno Score: **59**/100
@@ -2744,7 +2525,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **59**/100
 
-- [Електромонтажник](https://haszno.com/hu/allasok/kulso/578195) – Варна · **59** · 🆕
+- [Електромонтажник](https://haszno.com/hu/allasok/kulso/578195) – Варна · **59**
 
 ## Милано 8 ООД (1)
 
@@ -2760,9 +2541,9 @@ Haszno Score: **59**/100
 
 ## Министерство на финансите (3)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [ГЛАВЕН ЕКСПЕРТ в отдел „Процесуално законодателство“ на дирекция „Данъчна политика“](https://haszno.com/hu/allasok/kulso/545731) – София · **63**
+- [ГЛАВЕН ЕКСПЕРТ в отдел „Процесуално законодателство“ на дирекция „Данъчна политика“](https://haszno.com/hu/allasok/kulso/545731) – София · **60**
 - [ГЛАВЕН ЕКСПЕРТ в отдел „Макроикономически анализи и прогнози“, дирекция „Европейски въпроси и политики”](https://haszno.com/hu/allasok/kulso/543617) – София · **65**
 - [ГЛАВЕН ЕКСПЕРТ в отдел „Стопански дейности“, дирекция „Финанси и управление на собствеността“](https://haszno.com/hu/allasok/kulso/543182) – София · **65**
 
@@ -2798,11 +2579,11 @@ Haszno Score: **54**/100
 
 ## Н и Н Транспорт Логистика АД (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578182) – София · **62** · 🆕
-- [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578181) – Пловдив · **62** · 🆕
-- [Шофьори С+Е за тежкотоварен автомобил 12 и повече тона (за България и ЕС ), код по НКПД\: 83322005](https://haszno.com/hu/allasok/kulso/554719) – Пловдив · **63**
+- [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578182) – София · **62**
+- [ОБЩ РАБОТНИК, код по НКПД\: 96220001](https://haszno.com/hu/allasok/kulso/578181) – Пловдив · **62**
+- [Шофьори С+Е за тежкотоварен автомобил 12 и повече тона (за България и ЕС ), код по НКПД\: 83322005](https://haszno.com/hu/allasok/kulso/554719) – Пловдив · **60**
 
 ## НАРВЕНА ЕЛ ЕООД (1)
 
@@ -2839,7 +2620,7 @@ Haszno Score: **64**/100
 
 - [Работник, облицовки и настилки](https://haszno.com/hu/allasok/kulso/549965) – София · **64**
 - [Работник поддръжка на отопление, вентилация и климатизация](https://haszno.com/hu/allasok/kulso/549964) – София · **64**
-- [Работник, озеленяване](https://haszno.com/hu/allasok/kulso/544042) – София · **64**
+- [Работник, озеленяване](https://haszno.com/hu/allasok/kulso/544042) – София · **62**
 - [Работник поддръжка на сгради](https://haszno.com/hu/allasok/kulso/543185) – София · **64**
 - [Водопроводчик, поддръжка](https://haszno.com/hu/allasok/kulso/543184) – София · **64**
 - [Електротехник, поддръжка на сгради](https://haszno.com/hu/allasok/kulso/543183) – София · **64**
@@ -2848,17 +2629,17 @@ Haszno Score: **64**/100
 
 Haszno Score: **59**/100
 
-- [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – София · **62** · 🆕
+- [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – София · **62**
 - [Продавач-консултант за магазин за вино и био храни – пазар „Младост 1“](https://haszno.com/hu/allasok/kulso/555767) – София · **57**
 - [Продавач-консултант – мобилни аксесоари - Пазар Димитър Петков](https://haszno.com/hu/allasok/kulso/553978) – София · **57**
 
 ## НЕС-Нови Енергийни Системи ООД (3)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Служител поддръжка и ремонт](https://haszno.com/hu/allasok/kulso/545742) – Шумен · **60**
-- [Тeхнолог производствени процеси](https://haszno.com/hu/allasok/kulso/545740) – Шумен · **60**
-- [Началник смяна](https://haszno.com/hu/allasok/kulso/545728) – Шумен · **60**
+- [Служител поддръжка и ремонт](https://haszno.com/hu/allasok/kulso/545742) – Шумен · **57**
+- [Тeхнолог производствени процеси](https://haszno.com/hu/allasok/kulso/545740) – Шумен · **57**
+- [Началник смяна](https://haszno.com/hu/allasok/kulso/545728) – Шумен · **57**
 
 ## НИГЕС БГ ООД (1)
 
@@ -2874,9 +2655,9 @@ Haszno Score: **54**/100
 
 ## НИКОМ ГРУП ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Служител в склад за 5-дневна редовна смяна](https://haszno.com/hu/allasok/kulso/556051) – Пловдив · **59**
+- [Служител в склад за 5-дневна редовна смяна](https://haszno.com/hu/allasok/kulso/556051) – Пловдив · **57**
 
 ## Ником-65 ЕООД (1)
 
@@ -2939,7 +2720,7 @@ Haszno Score: **47**/100
 
 - [Електромонтьори и технически ръководители – Хърватия и Северна Европа](https://haszno.com/hu/allasok/kulso/548316) – Bulgaria · **49**
 - [РАБОТНИЦИ АВТОМОБИЛНО ПРОИЗВОДСТВО ГЕРМАНИЯ](https://haszno.com/hu/allasok/kulso/548315) – Bulgaria · **39**
-- [Електромонтьори и технически ръководители за далекопроводи](https://haszno.com/hu/allasok/kulso/545746) – Bulgaria · **54**
+- [Електромонтьори и технически ръководители за далекопроводи](https://haszno.com/hu/allasok/kulso/545746) – Bulgaria · **52**
 
 ## ОБЕРОН-Х ООД (1)
 
@@ -2959,12 +2740,10 @@ Haszno Score: **57**/100
 
 - [„Секретар на община“ - 1 /една/ щатна бройка в общинската администрация Борован по служебно правоотношение](https://haszno.com/hu/allasok/kulso/549066) – Борован · **57**
 
-## Община Варна (14)
+## Община Варна (12)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
-- [Медицински сестри за ДЯ № 9,,Детелина'' - по заместване](https://haszno.com/hu/allasok/kulso/549434) – Варна · **59**
-- [Медицинска сестра за ДГ № 19 ,,Славейче'' - яслена група - по заместване](https://haszno.com/hu/allasok/kulso/549433) – Варна · **59**
 - [Медицинска сестра за ДГ № 18 ,,Чайка'' - Яслена група](https://haszno.com/hu/allasok/kulso/543842) – Варна · **64**
 - [Медицинска сестра за ДГ № 19 ,,Славейче'' - яслена група - по заместване](https://haszno.com/hu/allasok/kulso/543841) – Варна · **64**
 - [Медицинска сестра за ДГ № 23 ,,Иглика'' - кв.Виница- здравен кабинет](https://haszno.com/hu/allasok/kulso/543840) – Варна · **64**
@@ -2998,7 +2777,7 @@ Haszno Score: **60**/100
 - [Младши експерт „Транспорт, организация на движението и пътна безопасност“](https://haszno.com/hu/allasok/kulso/547946) – Шумен · **59**
 - [Младши експерт "Кадастър и регулация"](https://haszno.com/hu/allasok/kulso/547755) – Шумен · **59**
 - [Главен експерт “Пътна инфраструктура”](https://haszno.com/hu/allasok/kulso/547754) – Шумен · **59**
-- [Главен експерт "Екология"](https://haszno.com/hu/allasok/kulso/544252) – Шумен · **64**
+- [Главен експерт "Екология"](https://haszno.com/hu/allasok/kulso/544252) – Шумен · **62**
 
 ## ОЛИМПИЯ ИНДУСТРИЯ ЕООД (1)
 
@@ -3030,12 +2809,6 @@ Haszno Score: **54**/100
 
 - [МЕЖДУНАРОДЕН ШОФЬОР - категория С+Е за прави курсове](https://haszno.com/hu/allasok/kulso/545930) – Русе · **54**
 
-## П.ГАНЧЕВ И СИН ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Служител в автоморга](https://haszno.com/hu/allasok/kulso/549237) – Лесново · **54**
-
 ## ПАКТРА ГЛОБАЛ ЕООД (1)
 
 Haszno Score: **44**/100
@@ -3044,16 +2817,10 @@ Haszno Score: **44**/100
 
 ## Паладиум ЕООД (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Товарач](https://haszno.com/hu/allasok/kulso/544034) – София · **62**
-- [Хигиенист](https://haszno.com/hu/allasok/kulso/544031) – София · **62**
-
-## ПАЛЕТЕН 24 - БАЛКАН ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Ковач-палети](https://haszno.com/hu/allasok/kulso/549231) – Гоце Делчев · **54**
+- [Товарач](https://haszno.com/hu/allasok/kulso/544034) – София · **60**
+- [Хигиенист](https://haszno.com/hu/allasok/kulso/544031) – София · **60**
 
 ## Палмс Меркюр Казино.БГ ЕООД (1)
 
@@ -3096,15 +2863,15 @@ Haszno Score: **59**/100
 
 ## Пегасус Транспорт ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Международен шофьор лекотоварен автомобил до 3,5 т](https://haszno.com/hu/allasok/kulso/545730) – Плевен · **57**
+- [Международен шофьор лекотоварен автомобил до 3,5 т](https://haszno.com/hu/allasok/kulso/545730) – Плевен · **54**
 
 ## ПЕПИ 55 ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Продавач-консултант/ка](https://haszno.com/hu/allasok/kulso/547738) – Плевен · **59**
+- [Продавач-консултант/ка](https://haszno.com/hu/allasok/kulso/547738) – Плевен · **57**
 
 ## ПЕРСОНАЛ СЪРВИСИС ЕООД (1)
 
@@ -3114,10 +2881,10 @@ Haszno Score: **51**/100
 
 ## Перфект Консулт 2009 (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Консултант недвижими имоти отдел продажби](https://haszno.com/hu/allasok/kulso/578193) – Пловдив · **62** · 🆕
-- [Брокер на Недвижими имоти Наеми](https://haszno.com/hu/allasok/kulso/555304) – Пловдив · **60**
+- [Консултант недвижими имоти отдел продажби](https://haszno.com/hu/allasok/kulso/578193) – Пловдив · **62**
+- [Брокер на Недвижими имоти Наеми](https://haszno.com/hu/allasok/kulso/555304) – Пловдив · **57**
 
 ## ПЕТКО АНГЕЛОВ БГ ЕООД (6)
 
@@ -3176,12 +2943,6 @@ Haszno Score: **54**/100
 
 - [Изработка на реклама и обработка на онлайн поръчки](https://haszno.com/hu/allasok/kulso/546952) – Варна · **54**
 
-## ПРО361 ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Специалист дигитален печат, дизайн и обслужване на клиенти](https://haszno.com/hu/allasok/kulso/549447) – София · **54**
-
 ## ПРОДЕКС-КОМЕРС ООД (1)
 
 Haszno Score: **59**/100
@@ -3200,15 +2961,14 @@ Haszno Score: **54**/100
 
 - [Настройчик - оператор на SMD машина – производство на електроника](https://haszno.com/hu/allasok/kulso/548321) – Труд · **54**
 
-## Пърфект Хаус Кеър ЕООД (5)
+## Пърфект Хаус Кеър ЕООД (4)
 
 Haszno Score: **62**/100
 
-- [Домашна помощница/домашен помощник за кв. Лозенец](https://haszno.com/hu/allasok/kulso/583701) – София · **64** · 🆕
-- [Иконом](https://haszno.com/hu/allasok/kulso/549242) – София · **59**
-- [Домашна помощница/домашен помощник за кв. Симеоново](https://haszno.com/hu/allasok/kulso/545747) – София · **62**
+- [Домашна помощница/домашен помощник за кв. Лозенец](https://haszno.com/hu/allasok/kulso/583701) – София · **64**
+- [Домашна помощница/домашен помощник за кв. Симеоново](https://haszno.com/hu/allasok/kulso/545747) – София · **59**
 - [Домашна помощница/домашен помощник за кв. Света Троица](https://haszno.com/hu/allasok/kulso/545093) – София · **62**
-- [Домашна помощница/домашен помощник за Център](https://haszno.com/hu/allasok/kulso/544251) – София · **64**
+- [Домашна помощница/домашен помощник за Център](https://haszno.com/hu/allasok/kulso/544251) – София · **62**
 
 ## Радар Хоумс ЕООД (1)
 
@@ -3256,20 +3016,13 @@ Haszno Score: **58**/100
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/556210) – Берковица · **57**
 - [Горски инспектор](https://haszno.com/hu/allasok/kulso/544848) – Берковица · **60**
 
-## Регионална здравна инспекция - Благоевград (2)
-
-Haszno Score: **57**/100
-
-- [Държавен здравен инспектор IV степен](https://haszno.com/hu/allasok/kulso/549077) – Сандански · **57**
-- [Държавен здравен инспектор IV степен](https://haszno.com/hu/allasok/kulso/549074) – Благоевград · **57**
-
 ## Рейл Солюшънс ЕООД (3)
 
 Haszno Score: **55**/100
 
 - [Домашна помощница / Домашен помощник](https://haszno.com/hu/allasok/kulso/546948) – София · **57**
 - [ЛИЧЕН АСИСТЕНТ-ШОФЬОР](https://haszno.com/hu/allasok/kulso/546947) – София · **47**
-- [Административен асистент](https://haszno.com/hu/allasok/kulso/544253) – София · **62**
+- [Административен асистент](https://haszno.com/hu/allasok/kulso/544253) – София · **60**
 
 ## Рекрутмънт солюшънс ЕООД (1)
 
@@ -3282,12 +3035,6 @@ Haszno Score: **54**/100
 Haszno Score: **60**/100
 
 - [„ДЪРЖАВЕН ЗДРАВЕН ИНСПЕКТОР IV степен“ в дирекция „Надзор на заразните болести“ в Регионална здравна инспекция Габрово](https://haszno.com/hu/allasok/kulso/545529) – Габрово · **60**
-
-## РИВО БГ ЕООД (1)
-
-Haszno Score: **59**/100
-
-- [Куриер за доставка на храна – София](https://haszno.com/hu/allasok/kulso/549430) – София · **59**
 
 ## Ригана АД (1)
 
@@ -3303,16 +3050,10 @@ Haszno Score: **66**/100
 - [Customer Service Representative with English (Hybrid)](https://haszno.com/hu/allasok/kulso/547347) – София · **63**
 - [Консултант продажби и техническо обслужване с английски език (без опит, от вкъщи или офис)](https://haszno.com/hu/allasok/kulso/547346) – Пловдив · **62**
 - [Специалист обслужване на клиенти с английски език (без опит - от офис или от вкъщи)](https://haszno.com/hu/allasok/kulso/547345) – София · **59**
-- [Кол център оператор с английски език (без опит, от вкъщи)](https://haszno.com/hu/allasok/kulso/545743) – Варна · **62**
+- [Кол център оператор с английски език (без опит, от вкъщи)](https://haszno.com/hu/allasok/kulso/545743) – Варна · **59**
 - [Customer Service Representative with German and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541900) – Варна · **72**
 - [Customer Service Representative with Italian and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541899) – Варна · **72**
 - [Customer Service Representative with French and English (Part-time or Full-time)](https://haszno.com/hu/allasok/kulso/541898) – Варна · **72**
-
-## РИЪЛ ФУУД ДЕЛИВЪРИ ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Куриер с личен автомобил](https://haszno.com/hu/allasok/kulso/554865) – София · **54**
 
 ## РИЪЛНЕТ ООД (1)
 
@@ -3322,18 +3063,15 @@ Haszno Score: **57**/100
 
 ## Роста Балкани Ейч Ар ООД (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Оперативен счетоводител](https://haszno.com/hu/allasok/kulso/547751) – София · **57**
-- [Accountant Junior](https://haszno.com/hu/allasok/kulso/544262) – София · **66**
+- [Accountant Junior](https://haszno.com/hu/allasok/kulso/544262) – София · **64**
 
-## Руво ЕООД (8)
+## Руво ЕООД (5)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - кат.С](https://haszno.com/hu/allasok/kulso/555624) – Стара Загора · **59**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - кат.С](https://haszno.com/hu/allasok/kulso/555293) – Плевен · **59**
-- [МЕЖДУНАРОДНИ ШОФЬОРИ - кат.С](https://haszno.com/hu/allasok/kulso/555172) – София · **59**
 - [Спедитор с английски или немски](https://haszno.com/hu/allasok/kulso/554283) – София · **62**
 - [МЕЖДУНАРОДНИ ШОФЬОРИ - кат.С](https://haszno.com/hu/allasok/kulso/554282) – Асеновград · **64**
 - [МЕЖДУНАРОДНИ ШОФЬОРИ - кат.С](https://haszno.com/hu/allasok/kulso/554281) – Стара Загора · **64**
@@ -3355,9 +3093,9 @@ Haszno Score: **60**/100
 
 ## С и Л Логистик ЕООД (1)
 
-Haszno Score: **49**/100
+Haszno Score: **47**/100
 
-- [🚛 ТЪРСИМ МЕЖДУНАРОДНИ ШОФЬОРИ НА ТЕЖКОТОВАРНИ АВТОМОБИЛИ!](https://haszno.com/hu/allasok/kulso/550162) – София · **49**
+- [🚛 ТЪРСИМ МЕЖДУНАРОДНИ ШОФЬОРИ НА ТЕЖКОТОВАРНИ АВТОМОБИЛИ!](https://haszno.com/hu/allasok/kulso/550162) – София · **47**
 
 ## САЛОН ЕООД (1)
 
@@ -3373,13 +3111,13 @@ Haszno Score: **54**/100
 
 ## СБА ГРУП ЕООД (5)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Международни шофьори /СОЛО КАМИОНИ/ - кат.С](https://haszno.com/hu/allasok/kulso/555174) – София · **64**
-- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550173) – Кърджали · **54**
-- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550172) – София · **54**
-- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550171) – Варна · **54**
-- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550170) – Бургас · **54**
+- [Международни шофьори /СОЛО КАМИОНИ/ - кат.С](https://haszno.com/hu/allasok/kulso/555174) – София · **62**
+- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550173) – Кърджали · **52**
+- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550172) – София · **52**
+- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550171) – Варна · **52**
+- [ШОФЬОР НА ТОВАРЕН АВТОМОБИЛ](https://haszno.com/hu/allasok/kulso/550170) – Бургас · **52**
 
 ## Свинекомплекс Голямо Враново Инвест АД (1)
 
@@ -3402,22 +3140,9 @@ Haszno Score: **59**/100
 
 ## СиАрСедем ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Доставчик на храна](https://haszno.com/hu/allasok/kulso/553962) – София · **59**
-
-## СИГМАРЕФ ЕООД (2)
-
-Haszno Score: **63**/100
-
-- [International Sales Representative](https://haszno.com/hu/allasok/kulso/556355) – Пловдив · **63**
-- [Office assistant – Sales &amp; Production Departments](https://haszno.com/hu/allasok/kulso/556052) – Пловдив · **63**
-
-## Сиго-транс ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Професионален шофьор](https://haszno.com/hu/allasok/kulso/549448) – Шумен · **54**
+- [Доставчик на храна](https://haszno.com/hu/allasok/kulso/553962) – София · **57**
 
 ## СИЕН 99 ЕООД (3)
 
@@ -3431,7 +3156,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **49**/100
 
-- [Куриер/Доставчик на храна София](https://haszno.com/hu/allasok/kulso/590110) – София · **49** · 🆕
+- [Куриер/Доставчик на храна София](https://haszno.com/hu/allasok/kulso/590110) – София · **49**
 
 ## СК ТРАНС - 24 ЕООД (1)
 
@@ -3441,9 +3166,9 @@ Haszno Score: **57**/100
 
 ## СК+ ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Международен шофьор за Европа прави курсове](https://haszno.com/hu/allasok/kulso/544044) – София · **59**
+- [Международен шофьор за Европа прави курсове](https://haszno.com/hu/allasok/kulso/544044) – София · **57**
 
 ## СМЕТНА ПАЛАТА НА РБ (18)
 
@@ -3525,12 +3250,12 @@ Haszno Score: **59**/100
 
 ## СТАНТОР ЕООД (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Общ работник в рекламна агенция с възможност за командировки в страната](https://haszno.com/hu/allasok/kulso/554737) – София · **57**
 - [Теренен оператор „Външна реклама“](https://haszno.com/hu/allasok/kulso/554144) – Пловдив · **60**
 - [Разпространител на плакати за гр. Варна](https://haszno.com/hu/allasok/kulso/553482) – Варна · **60**
-- [Оператор широкоформатна машина и ксерокс](https://haszno.com/hu/allasok/kulso/549966) – Варна · **62**
+- [Оператор широкоформатна машина и ксерокс](https://haszno.com/hu/allasok/kulso/549966) – Варна · **60**
 
 ## Стекри Ауреа ЕООД (1)
 
@@ -3540,9 +3265,9 @@ Haszno Score: **57**/100
 
 ## СТОБИС ООД (1)
 
-Haszno Score: **49**/100
+Haszno Score: **47**/100
 
-- [РАБОТНИК ЗАРЕЖДАЩ РАФТОВE](https://haszno.com/hu/allasok/kulso/553484) – София · **49**
+- [РАБОТНИК ЗАРЕЖДАЩ РАФТОВE](https://haszno.com/hu/allasok/kulso/553484) – София · **47**
 
 ## Стобот ЕйчАр ЕООД (2)
 
@@ -3568,13 +3293,13 @@ Haszno Score: **57**/100
 
 Haszno Score: **56**/100
 
-- [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – София · **64** · 🆕
+- [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – София · **64**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/548715) – София · **59**
 - [Директор на дирекция](https://haszno.com/hu/allasok/kulso/548714) – София · **49**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/547948) – София · **59**
 - [Директор](https://haszno.com/hu/allasok/kulso/545939) – София · **49**
 - [Директор](https://haszno.com/hu/allasok/kulso/545929) – София · **49**
-- [Директор на „Център за подкрепа на личностно развитие КОК-София“](https://haszno.com/hu/allasok/kulso/544254) – София · **54**
+- [Директор на „Център за подкрепа на личностно развитие КОК-София“](https://haszno.com/hu/allasok/kulso/544254) – София · **52**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/543171) – София · **64**
 
 ## Столична община - район Красна Поляна (1)
@@ -3587,20 +3312,14 @@ Haszno Score: **54**/100
 
 Haszno Score: **59**/100
 
-- [Медицинска сестра](https://haszno.com/hu/allasok/kulso/590112) – София · **59** · 🆕
+- [Медицинска сестра](https://haszno.com/hu/allasok/kulso/590112) – София · **59**
 
 ## Столична община-Район Студентски (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [КУРИЕР](https://haszno.com/hu/allasok/kulso/544029) – София · **62**
+- [КУРИЕР](https://haszno.com/hu/allasok/kulso/544029) – София · **60**
 - [СЕКРЕТАР](https://haszno.com/hu/allasok/kulso/541893) – София · **62**
-
-## СТОНЕКС НЮ Р ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Шофьор, Снабдител](https://haszno.com/hu/allasok/kulso/554153) – София · **54**
 
 ## СТРИВИНГ СТРОЙ 96 ЕООД (1)
 
@@ -3620,12 +3339,10 @@ Haszno Score: **59**/100
 
 - [Счетоводител](https://haszno.com/hu/allasok/kulso/543823) – София · **59**
 
-## Талънт Бридж ЕООД (3)
+## Талънт Бридж ЕООД (1)
 
 Haszno Score: **57**/100
 
-- [Оператор производство / спояване (електроника) – САМО ДНЕВНИ СМЕНИ](https://haszno.com/hu/allasok/kulso/549241) – София · **57**
-- [Оператор производство / спояване (електроника) – САМО ДНЕВНИ СМЕНИ](https://haszno.com/hu/allasok/kulso/549240) – Ботевград · **57**
 - [Помощник-готвач](https://haszno.com/hu/allasok/kulso/547156) – София · **57**
 
 ## Талънт Фактор ООД (4)
@@ -3645,12 +3362,11 @@ Haszno Score: **55**/100
 - [Опаковчик](https://haszno.com/hu/allasok/kulso/555183) – Труд · **62**
 - [Оператор на пакетираща машина](https://haszno.com/hu/allasok/kulso/553637) – Труд · **57**
 
-## Тананд ЕООД (2)
+## Тананд ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Склададжия](https://haszno.com/hu/allasok/kulso/549429) – София · **57**
-- [Продавач поръчки по телефона](https://haszno.com/hu/allasok/kulso/545745) – София · **60**
+- [Продавач поръчки по телефона](https://haszno.com/hu/allasok/kulso/545745) – София · **57**
 
 ## Тандем В+С ЕООД (1)
 
@@ -3660,9 +3376,9 @@ Haszno Score: **54**/100
 
 ## Таримекс ООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Служител -TARITA каса](https://haszno.com/hu/allasok/kulso/555631) – Пазарджик · **59**
+- [Служител -TARITA каса](https://haszno.com/hu/allasok/kulso/555631) – Пазарджик · **57**
 
 ## ТВ-НЕТ ООД (1)
 
@@ -3695,12 +3411,6 @@ Haszno Score: **52**/100
 
 - [МОНТАЖНИК ПРОМИШЛЕНО ОБОРУДВАНЕ И КОНСТРУКЦИИ](https://haszno.com/hu/allasok/kulso/555621) – Пирдоп · **52**
 - [МЕХАНО-ШЛОСЕР](https://haszno.com/hu/allasok/kulso/555451) – Перник · **52**
-
-## ТЕХНОТОН ТЕЛЕМАТИКС ЕООД (1)
-
-Haszno Score: **54**/100
-
-- [Монтажник електронно оборудване-ЗАПОЙЧИК](https://haszno.com/hu/allasok/kulso/549232) – Пловдив · **54**
 
 ## ТИЕНТ БЪЛГАРИЯ ООД (1)
 
@@ -3739,12 +3449,6 @@ Haszno Score: **59**/100
 - [Брокер на Недвижими имоти Наеми](https://haszno.com/hu/allasok/kulso/555442) – Пловдив · **57**
 - [Брокер на недвижими имоти продажби](https://haszno.com/hu/allasok/kulso/555439) – Пловдив · **60**
 
-## ТОСПАШ ТРАНСПОРТ ЕООД (1)
-
-Haszno Score: **44**/100
-
-- [ШОФЬОР ТЕЖКОТОВАРЕН АВРОМОБИЛ](https://haszno.com/hu/allasok/kulso/549238) – Петрич · **44**
-
 ## Тошо Видев ЕТ (2)
 
 Haszno Score: **57**/100
@@ -3758,29 +3462,27 @@ Haszno Score: **47**/100
 
 - [МЕЖДУНАРОДЕН ШОФЬОР C+Е ИСПАНИЯ - ЗАПАДНА ЕВРОПА](https://haszno.com/hu/allasok/kulso/554275) – Пловдив · **47**
 
-## Тренквалдер ЕООД (7)
+## Тренквалдер ЕООД (5)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [Машинен оператор](https://haszno.com/hu/allasok/kulso/549251) – Стряма · **59**
-- [Настройчик в производство](https://haszno.com/hu/allasok/kulso/549233) – Пловдив · **64**
-- [КУРИЕР – ШОФЬОР](https://haszno.com/hu/allasok/kulso/545541) – София · **52**
+- [КУРИЕР – ШОФЬОР](https://haszno.com/hu/allasok/kulso/545541) – София · **49**
 - [Електрокарист / Оператор склад](https://haszno.com/hu/allasok/kulso/545099) – Пловдив · **62**
 - [Опаковчик - козметика](https://haszno.com/hu/allasok/kulso/544655) – София · **62**
-- [Служител в хранителен магазин](https://haszno.com/hu/allasok/kulso/544021) – София · **64**
+- [Служител в хранителен магазин](https://haszno.com/hu/allasok/kulso/544021) – София · **62**
 - [Шофьор кат. C](https://haszno.com/hu/allasok/kulso/541887) – София · **64**
 
 ## ТРИЙ ПАРТНЪРС ЕООД (1)
 
-Haszno Score: **49**/100
+Haszno Score: **47**/100
 
-- [МЕХАНИК – РЕМОНТ И ПОДДРЪЖКА НА СПЕЦИАЛИЗИРАНА ТЕХНИКА](https://haszno.com/hu/allasok/kulso/545736) – София · **49**
+- [МЕХАНИК – РЕМОНТ И ПОДДРЪЖКА НА СПЕЦИАЛИЗИРАНА ТЕХНИКА](https://haszno.com/hu/allasok/kulso/545736) – София · **47**
 
 ## ТУЗАРИ 7 ЕООД (1)
 
 Haszno Score: **59**/100
 
-- [Сътрудник маркетинг и продажби на туристически пакети](https://haszno.com/hu/allasok/kulso/586405) – София · **59** · 🆕
+- [Сътрудник маркетинг и продажби на туристически пакети](https://haszno.com/hu/allasok/kulso/586405) – София · **59**
 
 ## УОТЪРДРОП БГ ООД (1)
 
@@ -3828,14 +3530,14 @@ Haszno Score: **54**/100
 
 Haszno Score: **52**/100
 
-- [АГЕНТИ НА НЕДВИЖИМИ ИМОТИ ЗА ОТДЕЛ НАЕМИ](https://haszno.com/hu/allasok/kulso/578192) – Пловдив · **52** · 🆕
+- [АГЕНТИ НА НЕДВИЖИМИ ИМОТИ ЗА ОТДЕЛ НАЕМИ](https://haszno.com/hu/allasok/kulso/578192) – Пловдив · **52**
 - [АГЕНТИ НА НЕДВИЖИМИ ИМОТИ ЗА ОТДЕЛ ПРОДАЖБИ](https://haszno.com/hu/allasok/kulso/555438) – Пловдив · **52**
 
 ## ФЕРАНО ЕООД (1)
 
 Haszno Score: **59**/100
 
-- [CNC оператор / компютърна подготовка на проекти](https://haszno.com/hu/allasok/kulso/578174) – Несебър · **59** · 🆕
+- [CNC оператор / компютърна подготовка на проекти](https://haszno.com/hu/allasok/kulso/578174) – Несебър · **59**
 
 ## Фортуна Консулт СН 45 ЕООД (1)
 
@@ -3861,7 +3563,7 @@ Haszno Score: **58**/100
 
 - [Продавач-консултант на Щанд - гр.СОФИЯ - кв.ОБОРИЩЕ](https://haszno.com/hu/allasok/kulso/556368) – София · **59**
 - [ПРОДАВАЧ-КОНСУЛТАНТ- с.КАЗИЧЕНЕ](https://haszno.com/hu/allasok/kulso/556367) – София · **59**
-- [ПРОДАВАЧ - КОНСУЛТАНТ НА ЩАНД - с.ПЕТЪРЧ](https://haszno.com/hu/allasok/kulso/556366) – Сапарева баня · **64**
+- [ПРОДАВАЧ - КОНСУЛТАНТ НА ЩАНД - с.ПЕТЪРЧ](https://haszno.com/hu/allasok/kulso/556366) – Сапарева баня · **62**
 - [Персонал за супермаркет в с.КАЗИЧЕНЕ](https://haszno.com/hu/allasok/kulso/556365) – Дупница · **59**
 - [Продавач-консултант - с.ПЕТЪРЧ](https://haszno.com/hu/allasok/kulso/556364) – Казичене · **59**
 - [ПРОДАВАЧ - КОНСУЛТАНТ - кв.БЕНКОВСКИ](https://haszno.com/hu/allasok/kulso/556363) – София · **59**
@@ -3898,7 +3600,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **61**/100
 
-- [Шофьор - Доставчик с личен автомобил](https://haszno.com/hu/allasok/kulso/583707) – София · **64** · 🆕
+- [Шофьор - Доставчик с личен автомобил](https://haszno.com/hu/allasok/kulso/583707) – София · **64**
 - [Доставчик на храна с личен автомобил - BOLT](https://haszno.com/hu/allasok/kulso/556049) – София · **64**
 - [Шофьор - Доставчик с личен автомобил](https://haszno.com/hu/allasok/kulso/553480) – София · **59**
 - [Шофьор - Доставчик с личен автомобил](https://haszno.com/hu/allasok/kulso/552645) – София · **59**
@@ -3921,11 +3623,10 @@ Haszno Score: **54**/100
 
 - [Монтажник ОВК](https://haszno.com/hu/allasok/kulso/547344) – Пловдив · **54**
 
-## ХЕРБАМЕДИКА ЕООД (2)
+## ХЕРБАМЕДИКА ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
-- [Опаковач](https://haszno.com/hu/allasok/kulso/549647) – София · **57**
 - [Опаковач](https://haszno.com/hu/allasok/kulso/544653) – София · **60**
 
 ## Хербс Комерс ЕООД (1)
@@ -4009,7 +3710,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **61**/100
 
-- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **62** · 🆕
+- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **62**
 - [Помощник-възпитател - непедагогически персонал](https://haszno.com/hu/allasok/kulso/554587) – София · **62**
 - [Работник поддръжка](https://haszno.com/hu/allasok/kulso/553479) – София · **60**
 
@@ -4049,11 +3750,10 @@ Haszno Score: **57**/100
 
 - [Складов работник в онлайн магазин за оригинални маратонки](https://haszno.com/hu/allasok/kulso/544425) – София · **57**
 
-## Юнион-Ивкони ООД (5)
+## Юнион-Ивкони ООД (4)
 
 Haszno Score: **59**/100
 
-- [Пазач-портиер](https://haszno.com/hu/allasok/kulso/549229) – София · **59**
 - [Мияч, превозни средства](https://haszno.com/hu/allasok/kulso/548903) – София · **59**
 - [Техник-механик, експлоатация на автомобилния транспорт](https://haszno.com/hu/allasok/kulso/548893) – София · **59**
 - [Автомонтьор](https://haszno.com/hu/allasok/kulso/548892) – София · **59**

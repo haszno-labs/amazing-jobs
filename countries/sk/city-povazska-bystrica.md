@@ -1,12 +1,8 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-105 open jobs · 40 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+108 open jobs · 41 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Operátor/operátorka výroby - delenie materiálu](https://haszno.com/hu/allasok/kulso/578868) – Metal Service Centre - IMC Slovakia, s.r.o. – Považské Podhradie, Považská Bystrica · **79** · 🆕
 
 ## ATENA (1)
 
@@ -22,14 +18,14 @@ Haszno Score: **72**/100
 
 ## Danfoss Power Solutions a.s. (10)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Vývojový konštruktér/ Vývojová konštruktérka](https://haszno.com/hu/allasok/kulso/581774) – Považská Bystrica · **82**
-- [Strategic Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/581767) – Považská Bystrica · **84**
+- [Vývojový konštruktér/ Vývojová konštruktérka](https://haszno.com/hu/allasok/kulso/581774) – Považská Bystrica · **79**
+- [Strategic Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/581767) – Považská Bystrica · **81**
 - [Procesný technik/-čka](https://haszno.com/hu/allasok/kulso/579297) – Považská Bystrica · **82**
 - [Manager, Assembly Cell (m/f/d)](https://haszno.com/hu/allasok/kulso/576584) – Považská Bystrica · **86**
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/567039) – Považská Bystrica · **84**
-- [Global Travel &amp; Expense Consultant (m/f/d)](https://haszno.com/hu/allasok/kulso/565876) – Považská Bystrica · **86**
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/567039) – Považská Bystrica · **82**
+- [Global Travel &amp; Expense Consultant (m/f/d)](https://haszno.com/hu/allasok/kulso/565876) – Považská Bystrica · **84**
 - [Smart Manufacturing &amp; Digitization Specialist (m/f/d) (Ref. č. 49585)](https://haszno.com/hu/allasok/kulso/556036) – Považská Bystrica · **84**
 - [Sourcing Project Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/555891) – Považská Bystrica · **86**
 - [Senior Engineer System Application (m/f/d)](https://haszno.com/hu/allasok/kulso/555729) – Považská Bystrica · **86**
@@ -84,9 +80,9 @@ Haszno Score: **71**/100
 
 ## ICS ice cleaning systems s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Team leader/ka elektromechanik/ elektromechanička](https://haszno.com/hu/allasok/kulso/565663) – Robotnícka 2192, Považská Bystrica · **71**
+- [Team leader/ka elektromechanik/ elektromechanička](https://haszno.com/hu/allasok/kulso/565663) – Robotnícka 2192, Považská Bystrica · **69**
 
 ## IMAO electric, s. r. o. (1)
 
@@ -113,9 +109,9 @@ Haszno Score: **75**/100
 
 ## K.M.O. Slovakia s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/566294) – Robotnícka, Považská Bystrica · **75**
+- [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/566294) – Robotnícka, Považská Bystrica · **73**
 
 ## KMT Group, s. r. o. (1)
 
@@ -136,7 +132,13 @@ Haszno Score: **75**/100
 - [CNC frézar - nastavovač 5-osových CNC fréz m/ž](https://haszno.com/hu/allasok/kulso/588478) – Robotnícka, Považská Bystrica · **75**
 - [CNC sústružník - nastavovač m/ž](https://haszno.com/hu/allasok/kulso/588476) – Robotnícka, Považská Bystrica · **75**
 - [Servisný technik CNC strojov m/ž](https://haszno.com/hu/allasok/kulso/588473) – Robotnícka, Považská Bystrica · **75**
-- [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **76**
+- [Majster strojárskej výroby / vedúci dielne (m/ž)](https://haszno.com/hu/allasok/kulso/566251) – Robotnícka 4537, Považská Bystrica · **74**
+
+## Lekáreň Tília (1)
+
+Haszno Score: **64**/100
+
+- [Hľadáme farmaceutického laboranta s vášňou pre dermoporadenstvo](https://haszno.com/hu/allasok/kulso/596054) – Centrum 14/19, Považská Bystrica · **64**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -180,7 +182,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Operátor/operátorka výroby - delenie materiálu](https://haszno.com/hu/allasok/kulso/578868) – Považské Podhradie, Považská Bystrica · **79** · 🆕
+- [Operátor/operátorka výroby - delenie materiálu](https://haszno.com/hu/allasok/kulso/578868) – Považské Podhradie, Považská Bystrica · **79**
 
 ## NIJA s.r.o. (1)
 
@@ -202,17 +204,17 @@ Haszno Score: **67**/100
 
 ## PRIMA ZDROJ Považská Bystrica, spol. s r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Asistent/asistentka riadiaceho pracovníka](https://haszno.com/hu/allasok/kulso/567127) – Považská Bystrica · **72**
-- [Regionálny správca/správkyňa majetku Stredné Považie](https://haszno.com/hu/allasok/kulso/567125) – Považská Bystrica · **72**
+- [Asistent/asistentka riadiaceho pracovníka](https://haszno.com/hu/allasok/kulso/567127) – Považská Bystrica · **70**
+- [Regionálny správca/správkyňa majetku Stredné Považie](https://haszno.com/hu/allasok/kulso/567125) – Považská Bystrica · **70**
 
 ## PRO Business Solutions s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Lesník (m/ž)](https://haszno.com/hu/allasok/kulso/581807) – Považská Bystrica · **82**
-- [Vedúci farmy hovädzieho dobytka/Zootechnik (m/ž)](https://haszno.com/hu/allasok/kulso/581785) – Považská Bystrica · **82**
+- [Lesník (m/ž)](https://haszno.com/hu/allasok/kulso/581807) – Považská Bystrica · **79**
+- [Vedúci farmy hovädzieho dobytka/Zootechnik (m/ž)](https://haszno.com/hu/allasok/kulso/581785) – Považská Bystrica · **79**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -222,18 +224,18 @@ Haszno Score: **74**/100
 
 ## RAVEN a. s. (26)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Koordinátor administratívnych činností (m/ž)](https://haszno.com/hu/allasok/kulso/590414) – Šoltésovej 420/2, Považská Bystrica · **71**
 - [Elektromechanik strojov s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590413) – Robotnícka 1, Považská Bystrica · **71**
 - [Strojný zámočník - údržbár s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590411) – Robotnícka 1, Považská Bystrica · **71**
 - [CNC frézar s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590410) – Robotnícka 1, Považská Bystrica · **69**
 - [Pracovník ohybárne betonárskej ocele - operátor s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/585613) – Robotnícka 1, Považská Bystrica · **69**
-- [Autolakýrnik pre nákladné autá (m/ž)](https://haszno.com/hu/allasok/kulso/581825) – Robotnícka 1, Považská Bystrica · **72**
-- [Autoklampiar (m/ž)](https://haszno.com/hu/allasok/kulso/581824) – Robotnícka 1, Považská Bystrica · **72**
-- [Automechanik pre osobné a nákladné vozidlá s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/581823) – Robotnícka 1, Považská Bystrica · **72**
-- [Zvárač/zámočník - oprava a údržba nákladných vozidiel s nástupným bonusom až do výšky 1000 Eur (m/ž)Зварювальник/слюсар зі стартовим бонусом 1000є](https://haszno.com/hu/allasok/kulso/581818) – Robotnícka 1, Považská Bystrica · **74**
-- [Autoelektrikár pre nákladné vozidlá s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/581816) – Robotnícka 1, Považská Bystrica · **72**
+- [Autolakýrnik pre nákladné autá (m/ž)](https://haszno.com/hu/allasok/kulso/581825) – Robotnícka 1, Považská Bystrica · **69**
+- [Autoklampiar (m/ž)](https://haszno.com/hu/allasok/kulso/581824) – Robotnícka 1, Považská Bystrica · **69**
+- [Automechanik pre osobné a nákladné vozidlá s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/581823) – Robotnícka 1, Považská Bystrica · **69**
+- [Zvárač/zámočník - oprava a údržba nákladných vozidiel s nástupným bonusom až do výšky 1000 Eur (m/ž)Зварювальник/слюсар зі стартовим бонусом 1000є](https://haszno.com/hu/allasok/kulso/581818) – Robotnícka 1, Považská Bystrica · **71**
+- [Autoelektrikár pre nákladné vozidlá s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/581816) – Robotnícka 1, Považská Bystrica · **69**
 - [Palič (laserový páliaci stroj) s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/576549) – Robotnícka 1, Považská Bystrica · **72**
 - [Majster autodielne s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/576540) – Robotnícka 1, Považská Bystrica · **74**
 - [Zvárač s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/576534) – Robotnícka 1, Považská Bystrica · **74**
@@ -243,7 +245,7 @@ Haszno Score: **73**/100
 - [Operátor pre automatizované deliace centrum s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/575261) – Robotnícka 1, Považská Bystrica · **74**
 - [Manažér farmy (možnosť ubytovania zdarma) s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/567295) – Považská Bystrica · **74**
 - [Controller (m/ž)](https://haszno.com/hu/allasok/kulso/567254) – Považská Bystrica · **74**
-- [Traktorista s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/566298) – Považská Bystrica · **74**
+- [Traktorista s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/566298) – Považská Bystrica · **72**
 - [Recruiter (m/ž)](https://haszno.com/hu/allasok/kulso/557272) – Šoltésovej 420/2, Považská Bystrica · **76**
 - [Autoelektrikár pre osobné vozidlá s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/556927) – Robotnícka 1, Považská Bystrica · **74**
 - [Obchodník pre predaj výpalkov (m/ž)](https://haszno.com/hu/allasok/kulso/549338) – Robotnícka 1, Považská Bystrica · **71**
@@ -251,10 +253,12 @@ Haszno Score: **73**/100
 - [Manažér pre techniku a logistiku (m/ž)](https://haszno.com/hu/allasok/kulso/548950) – Považská Bystrica · **74**
 - [Obchodný manažér so strojárskym vzdelaním (m/ž)](https://haszno.com/hu/allasok/kulso/548948) – Robotnícka 1, Považská Bystrica · **74**
 
-## ŠČOTKA, a.s. (5)
+## ŠČOTKA, a.s. (7)
 
 Haszno Score: **80**/100
 
+- [Mechanik/montér (m/ž)](https://haszno.com/hu/allasok/kulso/596036) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **79**
+- [Elekromechanik/elektromontér (m/ž)](https://haszno.com/hu/allasok/kulso/596035) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **79**
 - [Údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/595092) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **79**
 - [Prevádzkový a obchodný riaditeľ/Prevádzková a obchodná riaditeľka](https://haszno.com/hu/allasok/kulso/595057) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **77**
 - [Vedúci stavebného oddelenia/Vedúca stavebného oddelenia](https://haszno.com/hu/allasok/kulso/579136) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **82**
@@ -295,9 +299,9 @@ Haszno Score: **75**/100
 
 ## TOPA STAV s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Nákupca v stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/581795) – Považská Bystrica · **70**
+- [Nákupca v stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/581795) – Považská Bystrica · **67**
 
 ## ÚSMEV s. r. o. (3)
 
@@ -309,6 +313,6 @@ Haszno Score: **69**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Osobný poradca/poradkyňa klienta Považská Bystrica](https://haszno.com/hu/allasok/kulso/579412) – Považská Bystrica · **76**
+- [Osobný poradca/poradkyňa klienta Považská Bystrica](https://haszno.com/hu/allasok/kulso/579412) – Považská Bystrica · **73**

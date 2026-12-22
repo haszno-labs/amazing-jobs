@@ -1,6 +1,6 @@
 # Kechnec · Slovakia – Szlovákia
 
-41 open jobs · 14 companies · Haszno Score 75/100
+41 open jobs · 14 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,11 +38,11 @@ Haszno Score: **78**/100
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Máš preukaz na VZV? Pridaj sa k nám! Stabilná práca v Kechneci priamo do kmeňa! (m,ž)](https://haszno.com/hu/allasok/kulso/581786) – Kechnec · **82**
+- [Máš preukaz na VZV? Pridaj sa k nám! Stabilná práca v Kechneci priamo do kmeňa! (m,ž)](https://haszno.com/hu/allasok/kulso/581786) – Kechnec · **79**
 - [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **82**
-- [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **82**
+- [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **80**
 
 ## LEGRO Slovakia s.r.o. (1)
 
@@ -62,7 +62,7 @@ Haszno Score: **72**/100
 
 - [Inžinier kvality pre Dodávateľov](https://haszno.com/hu/allasok/kulso/588367) – Kechnec · **71**
 - [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **69**
-- [Tímlíder/tímlíderka vo výrobe elektro-komponentov pre automobilový priemysel - 12 hodinové zmeny (nepretržitá prevádzka)](https://haszno.com/hu/allasok/kulso/579216) – Kechnec · **72**
+- [Tímlíder/tímlíderka vo výrobe elektro-komponentov pre automobilový priemysel - 12 hodinové zmeny (nepretržitá prevádzka)](https://haszno.com/hu/allasok/kulso/579216) – Kechnec · **69**
 - [Warranty Engineer - Inžinier/ka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/576372) – Kechnec · **71**
 - [Technik/technička kvality vo výrobe](https://haszno.com/hu/allasok/kulso/576287) – Kechnec · **71**
 - [Procesný/á technik/technička (12-hodinové zmeny) - oddelenie údržby výrobných zariadení v spoločnosti Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574774) – Kechnec 265, Kechnec · **71**
@@ -86,7 +86,7 @@ Haszno Score: **79**/100
 Haszno Score: **74**/100
 
 - [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **71**
-- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **76**
+- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **74**
 - [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Kechnec, okres Košice - okolie · **76**
 
 ## Marelli Kechnec Slovakia s.r.o. (2)
@@ -98,10 +98,10 @@ Haszno Score: **76**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Hľadáme šikovných operátorov na testovanie výrobkov v Kechneci (P1049)](https://haszno.com/hu/allasok/kulso/567202) – Kechnec · **80**
-- [Hľadáme pickerov do skladu- Kechnec - (P1090)](https://haszno.com/hu/allasok/kulso/566269) – Kechnec · **82**
+- [Hľadáme pickerov do skladu- Kechnec - (P1090)](https://haszno.com/hu/allasok/kulso/566269) – Kechnec · **80**
 
 ## MC POWER, s.r.o. (1)
 

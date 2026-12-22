@@ -1,17 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-187 open jobs · 84 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+187 open jobs · 84 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Padthaiwokbar Kft. – Budapest · **83** · 🆕
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Hotel Garam Kft. – Budapest · **78** · 🆕
-- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **81** · 🆕
-- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Plazs Nyar Kft. – Siófok · **81** · 🆕
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Mind-Diák Iskolaszövetkezet – Budapest VII. · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -129,9 +126,9 @@ Haszno Score: **69**/100
 
 ## Ef Information Services Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Travel Coordinator](https://haszno.com/hu/allasok/kulso/450633) – Hungary · **65**
+- [Travel Coordinator](https://haszno.com/hu/allasok/kulso/450633) – Hungary · **63**
 
 ## Elevenpark Kft. (1)
 
@@ -436,14 +433,14 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (10)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **78** · 🆕
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **78**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **77**
-- [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **78**
+- [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **75**
 - [Pultos](https://haszno.com/hu/allasok/kulso/565132) – Malom Központ · **73**
 - [Recepciós és iroda koordinátor](https://haszno.com/hu/allasok/kulso/564985) – Budapest XI. · **79**
-- [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **82**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **80**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Budapest VI. · **80**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/559939) – Budapest VI. · **80**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515928) – Hungary · **75**
@@ -532,8 +529,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Siófok · **81** · 🆕
-- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Siófok · **81** · 🆕
+- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Siófok · **81**
+- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Siófok · **81**
 
 ## Predor Systems Kft. (1)
 

@@ -1,12 +1,8 @@
 # Ilava · Slovakia – Szlovákia
 
-19 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+19 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Špecialista zákazníckeho servisu (m/ž)](https://haszno.com/hu/allasok/kulso/584432) – Torsus Slovakia, s. r. o. – Ľ. Štúra, Ilava · **76** · 🆕
 
 ## BizLink Industry Slovakia spol. s r. o. (1)
 
@@ -53,11 +49,11 @@ Haszno Score: **57**/100
 
 ## MSM GROUP s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Skladník/skladníčka špeciál s nástupným bonusom 1000€!](https://haszno.com/hu/allasok/kulso/555207) – Ilava · **77**
-- [Inžinier/ Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/555194) – Ilava · **80**
-- [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/554782) – Ilava · **82**
+- [Inžinier/ Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/555194) – Ilava · **77**
+- [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/554782) – Ilava · **80**
 - [Elektrikár/Elektrikárka](https://haszno.com/hu/allasok/kulso/554502) – Ilava · **80**
 
 ## PEOPABLE, s. r. o. (1)
@@ -68,11 +64,11 @@ Haszno Score: **65**/100
 
 ## Torsus Slovakia, s. r. o. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Elektrotechnik s vyhláškou §21](https://haszno.com/hu/allasok/kulso/591650) – Ľ. Štúra, Ilava · **71**
 - [Project manager (m/f)](https://haszno.com/hu/allasok/kulso/585767) – Ľ. Štúra, Ilava · **73**
 - [Junior Projektový manažér](https://haszno.com/hu/allasok/kulso/585062) – Ľ. Štúra, Ilava · **71**
-- [Špecialista zákazníckeho servisu (m/ž)](https://haszno.com/hu/allasok/kulso/584432) – Ľ. Štúra, Ilava · **76** · 🆕
-- [Hľadáme skúseného Team leadera do dynamického skladového tímu. Práca na 2 zmeny. (m/ž)](https://haszno.com/hu/allasok/kulso/580664) – Ľ. Štúra, Ilava · **74**
+- [Špecialista zákazníckeho servisu (m/ž)](https://haszno.com/hu/allasok/kulso/584432) – Ľ. Štúra, Ilava · **76**
+- [Hľadáme skúseného Team leadera do dynamického skladového tímu. Práca na 2 zmeny. (m/ž)](https://haszno.com/hu/allasok/kulso/580664) – Ľ. Štúra, Ilava · **71**
 - [Konštruktér/R&amp;D Inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/555879) – Ľ. Štúra, Ilava · **76**

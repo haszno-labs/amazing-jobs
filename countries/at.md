@@ -1,14 +1,12 @@
 # Austria – Ausztria
 
-170 open jobs · 35 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+171 open jobs · 36 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Welo Global – Austria · **80** · 🆕
-- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – SALESIANER MIETTEX s. r. o. – Bratislavský kraj, Rakúsko · **74** · 🆕
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – MYFLEXBOX Austria GmbH – Austria · **83** · 🆕
 
 ## A1 Telekom Austria (2)
 
@@ -175,7 +173,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **83**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **83** · 🆕
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **83**
 
 ## ÖBB (15)
 
@@ -235,7 +233,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **74**/100
 
-- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **74** · 🆕
+- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **74**
 
 ## SEPS, a.s. (1)
 
@@ -298,6 +296,12 @@ Haszno Score: **75**/100
 - [Mitarbeiter Lager (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546463) – Austria · **76**
 - [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **74**
 - [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **76**
+
+## Sport &amp; Mode-Treff GmbH (1)
+
+Haszno Score: **64**/100
+
+- [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **64**
 
 ## Trummer kadrovska agencija d.o.o. (3)
 

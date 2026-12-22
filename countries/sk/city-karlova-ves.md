@@ -1,12 +1,8 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-33 open jobs · 23 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+33 open jobs · 23 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Špecialistka/Špecialista Zákazníckej podpory (nie aktívny predaj produktov)](https://haszno.com/hu/allasok/kulso/584429) – N I K É , spol. s r.o. – Ilkovičova, Karlova Ves · **72** · 🆕
 
 ## ant s.r.o. (2)
 
@@ -23,10 +19,10 @@ Haszno Score: **67**/100
 
 ## Centrum spoločných činností Slovenskej akadémie vied (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Projektová asistentka / Projektový asistent v CSČ SAV (na dohodu)](https://haszno.com/hu/allasok/kulso/585300) – Dúbravská cesta, Karlova Ves · **67**
-- [Rozpočtár/ka v CSČ SAV](https://haszno.com/hu/allasok/kulso/566463) – Dúbravská cesta 9, Karlova Ves · **74**
+- [Rozpočtár/ka v CSČ SAV](https://haszno.com/hu/allasok/kulso/566463) – Dúbravská cesta 9, Karlova Ves · **72**
 
 ## Chemický ústav Slovenskej akadémie vied, verejná výskumná inštitúcia (1)
 
@@ -36,11 +32,11 @@ Haszno Score: **66**/100
 
 ## CVTI SR (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **67**
 - [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **69**
-- [Zamestnanec / Zamestnankyňa registratúrneho strediska](https://haszno.com/hu/allasok/kulso/566317) – Staré Grunty, Karlova Ves · **76**
+- [Zamestnanec / Zamestnankyňa registratúrneho strediska](https://haszno.com/hu/allasok/kulso/566317) – Staré Grunty, Karlova Ves · **74**
 
 ## DELTA med, spol. s r.o. (1)
 
@@ -50,9 +46,9 @@ Haszno Score: **67**/100
 
 ## Depaul Slovensko, n.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Terénny sociálny pracovník/sociálna pracovníčka v terénnej službe krízovej intervencie](https://haszno.com/hu/allasok/kulso/567115) – Mokrohájska cesta 6, Karlova Ves · **72**
+- [Terénny sociálny pracovník/sociálna pracovníčka v terénnej službe krízovej intervencie](https://haszno.com/hu/allasok/kulso/567115) – Mokrohájska cesta 6, Karlova Ves · **70**
 
 ## FIBI TMS s.r.o. (1)
 
@@ -85,7 +81,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **72**/100
 
-- [Špecialistka/Špecialista Zákazníckej podpory (nie aktívny predaj produktov)](https://haszno.com/hu/allasok/kulso/584429) – Ilkovičova, Karlova Ves · **72** · 🆕
+- [Špecialistka/Špecialista Zákazníckej podpory (nie aktívny predaj produktov)](https://haszno.com/hu/allasok/kulso/584429) – Ilkovičova, Karlova Ves · **72**
 
 ## NEW VELO s. r. o. (1)
 
@@ -108,9 +104,9 @@ Haszno Score: **66**/100
 
 ## Slovenská technická univerzita - Fakulta elektrotechniky a informatiky (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Vrátnik/vrátnička - plavčík/plavčíčka na Technologický inštitút športu FEI STU](https://haszno.com/hu/allasok/kulso/557631) – Ilkovičova 3, Karlova Ves · **69**
+- [Vrátnik/vrátnička - plavčík/plavčíčka na Technologický inštitút športu FEI STU](https://haszno.com/hu/allasok/kulso/557631) – Ilkovičova 3, Karlova Ves · **67**
 
 ## Slovenská televízia a rozhlas (2)
 

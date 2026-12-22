@@ -1,13 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-26 open jobs · 23 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+26 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
-- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Europe Tanacsado Kft. – Hungary · **73** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -55,7 +54,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **73** · 🆕
+- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **73**
 
 ## Evo Farming Kft. (1)
 

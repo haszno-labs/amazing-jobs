@@ -1,15 +1,14 @@
 # Ukraine – Ukrajna
 
-15 open jobs · 11 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+15 open jobs · 11 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Kyivstar – Ukraine · **70** · 🆕
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – EverAI – Ukraine · remote · **82** · 🆕
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Nextiva – Ukraine · remote · **80** · 🆕
-- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – CommIT – Ukraine · **77** · 🆕
 
 ## Binance (2)
 
@@ -28,7 +27,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **77** · 🆕
+- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **77**
 
 ## Description Ciklum (1)
 

@@ -1,8 +1,15 @@
 # Šaľa · Slovakia – Szlovákia
 
-26 open jobs · 20 companies · Haszno Score 74/100
+28 open jobs · 21 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## ANJ Nutrition Group s. r. o. (2)
+
+Haszno Score: **65**/100
+
+- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **65**
+- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **65**
 
 ## Annsam AB (1)
 
@@ -25,9 +32,9 @@ Haszno Score: **77**/100
 
 ## Bubulákovo s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pracovník internetového predaja](https://haszno.com/hu/allasok/kulso/567091) – Diakovská cesta 14, Tešedíkovo, Šaľa · **73**
+- [Pracovník internetového predaja](https://haszno.com/hu/allasok/kulso/567091) – Diakovská cesta 14, Tešedíkovo, Šaľa · **71**
 
 ## CITY STONE DESIGN s.r.o. (1)
 
@@ -65,9 +72,9 @@ Haszno Score: **67**/100
 
 ## JYSK s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Asistent/ka predaja v predajni JYSK Šaľa 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/565544) – Šaľa · **84**
+- [Asistent/ka predaja v predajni JYSK Šaľa 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/565544) – Šaľa · **82**
 
 ## Lekárne Dr.Max (1)
 

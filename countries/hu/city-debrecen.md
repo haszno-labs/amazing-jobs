@@ -1,16 +1,14 @@
 # Debrecen · Hungary – Magyarország
 
-94 open jobs · 61 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+94 open jobs · 61 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debreceni Vizmu Zrt. – Debrecen · **81** · 🆕
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – K H Bank Zrt. – Debrecen · **88** · 🆕
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/571978) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **85** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – BlackBelt Technology – Debrecen · **78** · 🆕
-- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Dtg Cement Kft. – Debrecen · **78** · 🆕
 
 ## ALDI (1)
 
@@ -55,7 +53,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **78** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **78**
 
 ## Bmw AG (1)
 
@@ -151,7 +149,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78** · 🆕
+- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78**
 
 ## Ecopro Bm Hungary Zrt. (5)
 

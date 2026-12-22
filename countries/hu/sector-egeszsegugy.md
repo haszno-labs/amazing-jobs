@@ -1,16 +1,8 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-167 open jobs · 99 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+167 open jobs · 99 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
-
-- [Barber](https://haszno.com/hu/allasok/kulso/571951) – Bar And Barber Kft. – Hungary · **70** · 🆕
-- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Tovabb Elni Egyesulet – Perbal · **81** · 🆕
-- [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **70** · 🆕
-- [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest Fovaros Kormanyhivatala – Budapest · **83** · 🆕
-- [German-Speaking Lead / Founding Doctor - Hungary based](https://haszno.com/hu/allasok/kulso/589016) – Skin + Me – Hungary · remote · **81** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -65,7 +57,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Barber](https://haszno.com/hu/allasok/kulso/571951) – Hungary · **70** · 🆕
+- [Barber](https://haszno.com/hu/allasok/kulso/571951) – Hungary · **70**
 
 ## Beck And Partners Kft. (1)
 
@@ -117,7 +109,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **82**/100
 
-- [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **83** · 🆕
+- [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **83**
 - [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **81**
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (2)
@@ -223,7 +215,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Budapest · **70** · 🆕
+- [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Budapest · **70**
 
 ## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
 
@@ -365,9 +357,9 @@ Haszno Score: **70**/100
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **58**
+- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **56**
 
 ## Lifelancer (1)
 
@@ -544,7 +536,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [German-Speaking Lead / Founding Doctor - Hungary based](https://haszno.com/hu/allasok/kulso/589016) – Hungary · remote · **81** · 🆕
+- [German-Speaking Lead / Founding Doctor - Hungary based](https://haszno.com/hu/allasok/kulso/589016) – Hungary · remote · **81**
 
 ## Sobi (1)
 
@@ -613,7 +605,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **81**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **81** · 🆕
+- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **81**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **81**
 
 ## Tpa Hu Kft. (2)

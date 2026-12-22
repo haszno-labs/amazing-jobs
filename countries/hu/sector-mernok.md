@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-193 open jobs · 129 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+192 open jobs · 129 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – SOLARKIT – Budapest · **75** · 🆕
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Muki Labor Kft. – Budapest · **78** · 🆕
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Menton Jobs Kft. – Komárom · **85** · 🆕
 - [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Ten Pao Electronics Hungary Kft. – Miskolc · **78** · 🆕
@@ -13,11 +14,6 @@
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Control X Medical Zrt. – Dunakeszi · **78** · 🆕
 - [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/589056) – Semmelweis Egyetem Biztonsagtechnikai Igazgatosag – Budapest · **78** · 🆕
 - [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Bardi Auto Zrt. – Budapest · **88** · 🆕
-- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Villmotorok Drive Kereskedelmi és Szolgáltató Kft. – Békéscsaba · **81** · 🆕
-- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Villmotorok Drive Kereskedelmi és Szolgáltató Kft. – Békéscsaba · **81** · 🆕
-- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Ipackchem Kft. – Hungary · **77** · 🆕
-- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Dtg Cement Kft. – Debrecen · **78** · 🆕
-- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Faurecia – Pecs Metropolitan Area · **73** · 🆕
 
 ## Accelleron (1)
 
@@ -157,9 +153,9 @@ Haszno Score: **78**/100
 
 ## Diehl Gruppe (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Projekt Mérnök (Nyírbátor)](https://haszno.com/hu/allasok/kulso/485202) – Nyirbator · **64**
+- [Projekt Mérnök (Nyírbátor)](https://haszno.com/hu/allasok/kulso/485202) – Nyirbator · **62**
 
 ## Dr Oetker Kft. (1)
 
@@ -171,7 +167,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78** · 🆕
+- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78**
 
 ## Dunastyr Zrt. (1)
 
@@ -185,13 +181,6 @@ Haszno Score: **82**/100
 
 - [Tűzvédelmi specialista](https://haszno.com/hu/allasok/kulso/426145) – Debrecen · **83**
 - [Környezetvédelmi specialista](https://haszno.com/hu/allasok/kulso/332692) – Debrecen · **80**
-
-## ecosio (2)
-
-Haszno Score: **82**/100
-
-- [Test Automation Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/504613) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85**
-- [Test Automation Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/410520) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **78**
 
 ## Egis Gyogyszergyar Zrt. (1)
 
@@ -234,7 +223,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **73** · 🆕
+- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **73**
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
@@ -345,7 +334,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **77** · 🆕
+- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **77**
 - [Project Engineer, Electrical](https://haszno.com/hu/allasok/kulso/484084) – Hungary · **72**
 
 ## Jost Hungaria Kft. (1)
@@ -447,9 +436,9 @@ Haszno Score: **85**/100
 
 ## Mercedes-Benz Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Üzemmérnök - Kameratechnika, akkumulátorösszeszerelő üzemben](https://haszno.com/hu/allasok/kulso/443604) – Hungary · **67**
+- [Üzemmérnök - Kameratechnika, akkumulátorösszeszerelő üzemben](https://haszno.com/hu/allasok/kulso/443604) – Hungary · **64**
 - [Méréstechnikus](https://haszno.com/hu/allasok/kulso/373716) – Hungary · **67**
 
 ## Mind-Diák Iskolaszövetkezet (10)
@@ -488,13 +477,13 @@ Haszno Score: **78**/100
 
 ## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **85**
-- [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **92**
+- [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **86**
 - [Projektmenedzsment épületvillamossági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/362436) – Budapest 11. ker. · **87**
-- [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **88**
+- [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
 
 ## Mvm Emasz Aramhalozati Kft. (1)
 
@@ -535,9 +524,9 @@ Haszno Score: **73**/100
 
 ## PPA CONTROLL, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Technik OTK elektro – revízny technik s maďarským osvedčením (m/ž)](https://haszno.com/hu/allasok/kulso/566433) – Maďarsko · **82**
+- [Technik OTK elektro – revízny technik s maďarským osvedčením (m/ž)](https://haszno.com/hu/allasok/kulso/566433) – Maďarsko · **80**
 
 ## Procter Gamble Hyginett Kft. Csomor (1)
 
@@ -653,6 +642,12 @@ Haszno Score: **70**/100
 
 - [Mobil klíma- és hűtéstechnikai szerviztechnikus](https://haszno.com/hu/allasok/kulso/248589) – Hungary · **70**
 
+## SOLARKIT (1)
+
+Haszno Score: **75**/100
+
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **75** · 🆕
+
 ## Spektrum (1)
 
 Haszno Score: **86**/100
@@ -698,9 +693,9 @@ Haszno Score: **65**/100
 
 ## thyssenkrupp (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **72**
+- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **70**
 
 ## Tipographic Kft. (1)
 
@@ -784,8 +779,8 @@ Haszno Score: **85**/100
 - [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/583613) – Oroszlány · **97**
 - [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **97**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **87**
-- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **63**
-- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **71**
+- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **61**
+- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **69**
 - [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/464368) – Hungary · **71**
 
 ## Veolia Water Hungary Kft. (1)
@@ -811,8 +806,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **81**/100
 
-- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **81** · 🆕
-- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **81** · 🆕
+- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **81**
+- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **81**
 
 ## Vision Recruitment Kft. (1)
 

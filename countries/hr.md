@@ -1,14 +1,13 @@
 # Croatia – Horvátország
 
-9 open jobs · 8 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+9 open jobs · 8 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Mindrift – Croatia · **77** · 🆕
 - [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Welo Global – Croatia · remote · **63** · 🆕
-- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – SALAX, D.O.O. – Zagreb, Hrvaška · **64** · 🆕
 
 ## EverAI (1)
 
@@ -44,7 +43,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **64**/100
 
-- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **64** · 🆕
+- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **64**
 
 ## Welo Global (2)
 

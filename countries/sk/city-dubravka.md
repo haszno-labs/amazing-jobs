@@ -1,19 +1,15 @@
 # Dúbravka · Slovakia – Szlovákia
 
-30 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+30 open jobs · 15 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Inštruktor/ka sociálnej rehabilitácie v Domove seniorov GERION](https://haszno.com/hu/allasok/kulso/578890) – Domov seniorov GERION – Kpt. Jána Rašu, Dúbravka · **74** · 🆕
-
 ## British International School Bratislava (5)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **76**
-- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **76**
+- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **73**
+- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **73**
 - [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
@@ -32,9 +28,9 @@ Haszno Score: **74**/100
 
 ## CSSpKM pre deti a dospelých (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Opatrovateľ /ka v nepretržitej prevádzke](https://haszno.com/hu/allasok/kulso/565670) – Ľuda Zúbka, Dúbravka · **67**
+- [Opatrovateľ /ka v nepretržitej prevádzke](https://haszno.com/hu/allasok/kulso/565670) – Ľuda Zúbka, Dúbravka · **65**
 
 ## Domov pri kríži (1)
 
@@ -44,12 +40,12 @@ Haszno Score: **74**/100
 
 ## Domov seniorov GERION (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Fyzioterapeut/ka v zariadení pre seniorov GERION Dúbravka](https://haszno.com/hu/allasok/kulso/585712) – Kpt. Jána Rašu, Dúbravka · **69**
 - [Vedúca sestra v úplne novom Zariadení pre seniorov GERION Dúbravka](https://haszno.com/hu/allasok/kulso/582340) – Kpt. Jána Rašu 2, Dúbravka · **69**
-- [Inštruktor/ka sociálnej rehabilitácie v Domove seniorov GERION](https://haszno.com/hu/allasok/kulso/578890) – Kpt. Jána Rašu, Dúbravka · **74** · 🆕
-- [Opatrovateľ/ ka v Domove pre seniorov GERION - Dúbravka](https://haszno.com/hu/allasok/kulso/567079) – Kapitána Jána Rašu, Dúbravka · **74**
+- [Inštruktor/ka sociálnej rehabilitácie v Domove seniorov GERION](https://haszno.com/hu/allasok/kulso/578890) – Kpt. Jána Rašu, Dúbravka · **74**
+- [Opatrovateľ/ ka v Domove pre seniorov GERION - Dúbravka](https://haszno.com/hu/allasok/kulso/567079) – Kapitána Jána Rašu, Dúbravka · **72**
 
 ## Dúbravská oáza pokoja a oddychu n.o. (2)
 
@@ -60,9 +56,9 @@ Haszno Score: **72**/100
 
 ## HardWood VetCare j. s. a. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **72**
+- [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **69**
 - [Hľadáme parťáka/parťáčku so srdcom pre zvieratá. Je to Tvoja práca snov? Sibra Bratislava](https://haszno.com/hu/allasok/kulso/557386) – Na vrátkach, Dúbravka · **72**
 
 ## MEDICAL GLASS, a.s. (4)
@@ -72,7 +68,7 @@ Haszno Score: **78**/100
 - [Pracovník/čka chemického laboratória](https://haszno.com/hu/allasok/kulso/591897) – Agátová 22, Dúbravka · **77**
 - [Nastavovač/ka výrobných liniek so zaujímavou zmennosťou](https://haszno.com/hu/allasok/kulso/591868) – Agátová 22, Dúbravka · **77**
 - [Stabilná práca pre farmaceutickú výrobnú spoločnosť (balenie a kontrolovanie kvality výrobkov)](https://haszno.com/hu/allasok/kulso/591796) – Agátová 22, Dúbravka · **77**
-- [Údržbár/ka - výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/566121) – Agátová, Dúbravka · **82**
+- [Údržbár/ka - výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/566121) – Agátová, Dúbravka · **80**
 
 ## Micro-Epsilon Inspection s.r.o. (4)
 
@@ -80,7 +76,7 @@ Haszno Score: **81**/100
 
 - [Mechanik / Mechanička ( Mechanická montáž automatizačných liniek )](https://haszno.com/hu/allasok/kulso/579357) – Drobného 25A, Dúbravka · **80**
 - [Konštruktér/ Konštruktérka (medior)](https://haszno.com/hu/allasok/kulso/579241) – Drobného 25A, Dúbravka · **80**
-- [Programátor/Programátorka riadiacich systémov PLC (medior)](https://haszno.com/hu/allasok/kulso/566274) – Drobného, Dúbravka · **82**
+- [Programátor/Programátorka riadiacich systémov PLC (medior)](https://haszno.com/hu/allasok/kulso/566274) – Drobného, Dúbravka · **80**
 - [Programátor/Programátorka riadiacich systémov PLC (junior)](https://haszno.com/hu/allasok/kulso/554207) – Drobného, Dúbravka · **82**
 
 ## Miestny úrad mestská časť Bratislava-Dúbravka (1)

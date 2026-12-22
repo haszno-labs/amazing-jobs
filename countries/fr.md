@@ -1,20 +1,15 @@
 # France – Franciaország
 
-218 open jobs · 47 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+219 open jobs · 47 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – CODiLOG – Cesson-Sévigné, Brittany, France · **69** · 🆕
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Alan – Paris, Île-de-France, France · **78** · 🆕
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – Pentera – France · **70** · 🆕
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – Welo Global – France · remote · **63** · 🆕
-- [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – L'atelier des Chefs – France · **70** · 🆕
-- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – NVIDIA – France · **77** · 🆕
-- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – NVIDIA – France · **77** · 🆕
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – Dougs – France · **77** · 🆕
-- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – Septeo – France · **70** · 🆕
 
 ## Accenture France (1)
 
@@ -102,7 +97,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77** · 🆕
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77**
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **77**
 
 ## Dust (13)
@@ -171,9 +166,9 @@ Haszno Score: **73**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/438909) – France · remote · **80**
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/438909) – France · remote · **75**
 
 ## Inato (2)
 
@@ -198,13 +193,13 @@ Haszno Score: **84**/100
 
 Haszno Score: **70**/100
 
-- [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – France · **70** · 🆕
+- [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – France · **70**
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **80**
+- [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
 - [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (79)
@@ -214,7 +209,7 @@ Haszno Score: **83**/100
 - [Stage - Assistant Recrutement &amp; Projets RH](https://haszno.com/hu/allasok/kulso/557697) – Franta · **80**
 - [Assistant Supply Chain – Cycle de fin de vie (F/H) – Stage](https://haszno.com/hu/allasok/kulso/557696) – Franta · **80**
 - [CDI - FORMATEUR REGION (F/H/X)](https://haszno.com/hu/allasok/kulso/557595) – Franta · **80**
-- [Berluti Stage - Assistant(e) Sourcing Matières &amp; Composants…](https://haszno.com/hu/allasok/kulso/557336) – Franta · **84**
+- [Berluti Stage - Assistant(e) Sourcing Matières &amp; Composants…](https://haszno.com/hu/allasok/kulso/557336) – Franta · **82**
 - [RESPONSABLE RH (H/F/X)](https://haszno.com/hu/allasok/kulso/555957) – Franta · **82**
 - [E-MERCHANDISING CATEGORY MANAGER (F/M/X)](https://haszno.com/hu/allasok/kulso/555956) – Franta · **84**
 - [CDD - Visual Merchandiser – Paris (F/H)](https://haszno.com/hu/allasok/kulso/555955) – Franta · **84**
@@ -297,10 +292,11 @@ Haszno Score: **67**/100
 
 - [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **67**
 
-## Mirakl (2)
+## Mirakl (3)
 
 Haszno Score: **73**/100
 
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **74**
 - [AI Engineer, Agentic Software Development](https://haszno.com/hu/allasok/kulso/558385) – Bordeaux, Nouvelle-Aquitaine, France · **72**
 - [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **74**
 
@@ -327,8 +323,8 @@ Haszno Score: **85**/100
 
 Haszno Score: **77**/100
 
-- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77** · 🆕
-- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77** · 🆕
+- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77**
+- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77**
 
 ## Orange S.A. France (37)
 
@@ -410,7 +406,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **70** · 🆕
+- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **70**
 
 ## Skillbourg (9)
 
@@ -465,6 +461,6 @@ Haszno Score: **71**/100
 
 ## Zip (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Strategic Account Executive - France](https://haszno.com/hu/allasok/kulso/435184) – France · remote · **78**
+- [Strategic Account Executive - France](https://haszno.com/hu/allasok/kulso/435184) – France · remote · **73**

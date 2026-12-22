@@ -1,15 +1,8 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-62 open jobs · 41 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+62 open jobs · 41 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Servisný technik / technička](https://haszno.com/hu/allasok/kulso/587092) – BRC Slovakia s.r.o. – Žilinský kraj · **82** · 🆕
-- [Obchodný zástupca / zástupkyňa (pneumatické systémy a priemyselné chladenie)](https://haszno.com/hu/allasok/kulso/587091) – BRC Slovakia s.r.o. – Žilinský kraj · **82** · 🆕
-- [Vodič / vodička autobusu](https://haszno.com/hu/allasok/kulso/584413) – Slovenská autobusová doprava Žilina , akciová spoločnosť – Žilinský kraj · **71** · 🆕
-- [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/575727) – Lugera &amp; Maklér spol.s r.o. – Žilinský kraj · **72** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -32,9 +25,9 @@ Haszno Score: **59**/100
 
 ## Auxilium - ADOS s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Zdravotnícky pracovník pre ADOS](https://haszno.com/hu/allasok/kulso/579377) – Žilinský kraj · **75**
+- [Zdravotnícky pracovník pre ADOS](https://haszno.com/hu/allasok/kulso/579377) – Žilinský kraj · **72**
 
 ## AZ CAR, s.r.o. (1)
 
@@ -52,8 +45,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Servisný technik / technička](https://haszno.com/hu/allasok/kulso/587092) – Žilinský kraj · **82** · 🆕
-- [Obchodný zástupca / zástupkyňa (pneumatické systémy a priemyselné chladenie)](https://haszno.com/hu/allasok/kulso/587091) – Žilinský kraj · **82** · 🆕
+- [Servisný technik / technička](https://haszno.com/hu/allasok/kulso/587092) – Žilinský kraj · **82**
+- [Obchodný zástupca / zástupkyňa (pneumatické systémy a priemyselné chladenie)](https://haszno.com/hu/allasok/kulso/587091) – Žilinský kraj · **82**
 
 ## ČSOB Finančná skupina (3)
 
@@ -65,9 +58,9 @@ Haszno Score: **69**/100
 
 ## Dental group, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Zubný lekár/Zubná lekárka](https://haszno.com/hu/allasok/kulso/581771) – Žilinský kraj · **80**
+- [Zubný lekár/Zubná lekárka](https://haszno.com/hu/allasok/kulso/581771) – Žilinský kraj · **77**
 
 ## DOBIAŠOVÁ │ law firm s.r.o. (1)
 
@@ -108,9 +101,9 @@ Haszno Score: **79**/100
 
 ## Greg Hamm, s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Poď do nášho tímu ako IQOS Sales Expert/ka v trafikách (Tvrdošín, Martin) a nové pozícia v novom roku - Bytča/Žilina](https://haszno.com/hu/allasok/kulso/548780) – Žilinský kraj · **76**
+- [Poď do nášho tímu ako IQOS Sales Expert/ka v trafikách (Tvrdošín, Martin) a nové pozícia v novom roku - Bytča/Žilina](https://haszno.com/hu/allasok/kulso/548780) – Žilinský kraj · **74**
 
 ## GURLEX, s.r.o. - distribúcia liehovín (1)
 
@@ -146,16 +139,16 @@ Haszno Score: **80**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Farmaceut/ka (Lietač/ka) - Martin a okolie](https://haszno.com/hu/allasok/kulso/594453) – Žilinský kraj · **71**
-- [Farmaceut/ka (Lietač/ka) - Žilina](https://haszno.com/hu/allasok/kulso/582079) – Žilinský kraj · **74**
+- [Farmaceut/ka (Lietač/ka) - Žilina](https://haszno.com/hu/allasok/kulso/582079) – Žilinský kraj · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (6)
 
 Haszno Score: **69**/100
 
-- [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/575727) – Žilinský kraj · **72** · 🆕
+- [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/575727) – Žilinský kraj · **72**
 - [Nástrojár/ Nástrojárka](https://haszno.com/hu/allasok/kulso/544415) – Žilinský kraj · **63**
 - [Obchodný manažér/Obchodná manažérka (B2B)](https://haszno.com/hu/allasok/kulso/544173) – Žilinský kraj · **69**
 - [Koordinátor/koordinátorka lakovne](https://haszno.com/hu/allasok/kulso/543934) – Žilinský kraj · **67**
@@ -172,9 +165,9 @@ Haszno Score: **83**/100
 
 ## Milan Šmahajčík (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Kuriér DPD- Čadca a Okolie](https://haszno.com/hu/allasok/kulso/582039) – Žilinský kraj · **67**
+- [Kuriér DPD- Čadca a Okolie](https://haszno.com/hu/allasok/kulso/582039) – Žilinský kraj · **64**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -214,13 +207,13 @@ Haszno Score: **74**/100
 
 Haszno Score: **71**/100
 
-- [Vodič / vodička autobusu](https://haszno.com/hu/allasok/kulso/584413) – Žilinský kraj · **71** · 🆕
+- [Vodič / vodička autobusu](https://haszno.com/hu/allasok/kulso/584413) – Žilinský kraj · **71**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Manažér/Manažérka pobočky Ružomberok](https://haszno.com/hu/allasok/kulso/579223) – Žilinský kraj · **70**
+- [Manažér/Manažérka pobočky Ružomberok](https://haszno.com/hu/allasok/kulso/579223) – Žilinský kraj · **67**
 
 ## Sociálna poisťovňa, ústredie (1)
 

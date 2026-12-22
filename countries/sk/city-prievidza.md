@@ -1,14 +1,8 @@
 # Prievidza · Slovakia – Szlovákia
 
-52 open jobs · 43 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+52 open jobs · 43 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – HILKA Point, a. s. – Nedožerská cesta 44, Močidlá, Prievidza · **76** · 🆕
-- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Kaufland Slovenská republika v.o.s. – Prievidza · **76** · 🆕
-- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Nestlé Slovensko s.r.o. – Prievidza · **70** · 🆕
 
 ## A.A.Service, spol. s r.o. (1)
 
@@ -87,7 +81,7 @@ Haszno Score: **64**/100
 Haszno Score: **73**/100
 
 - [Predajca náhradných dielov- skladník v autorizovanom servise](https://haszno.com/hu/allasok/kulso/591862) – Nedožerská cesta 46, Močidlá, Prievidza · **69**
-- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76** · 🆕
+- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76**
 
 ## HRman s.r.o. (1)
 
@@ -117,7 +111,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **71**/100
 
-- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76** · 🆕
+- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545781) – Prievidza · **67**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **71**
 
@@ -162,7 +156,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **70** · 🆕
+- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **70**
 
 ## PARADIGMA, s.r.o. (1)
 
@@ -184,17 +178,17 @@ Haszno Score: **77**/100
 
 ## PIPE CONTROL s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **77**
+- [Technik lokalizácie únikov vody (aj bez praxe v odbore – zaškolíme)](https://haszno.com/hu/allasok/kulso/581809) – Prievidza · **74**
 
 ## PLANEO (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Predajca/ predajkyňa elektrospotrebičov v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566177) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **74**
-- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566170) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **74**
-- [Skladník/skladníčka na predajni v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/554783) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **72**
+- [Predajca/ predajkyňa elektrospotrebičov v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566177) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **72**
+- [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566170) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **72**
+- [Skladník/skladníčka na predajni v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/554783) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **70**
 
 ## PROPLUSCO spol. s r. o. (1)
 

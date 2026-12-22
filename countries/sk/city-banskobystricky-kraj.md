@@ -1,14 +1,14 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-66 open jobs · 34 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+67 open jobs · 35 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## ADOS MEDICUS, s.r.o. (1)
 
-- [Zvárač 141-8](https://haszno.com/hu/allasok/kulso/590242) – SYNERGIE – Banskobystrický kraj · **72** · 🆕
-- [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – SYNERGIE – Banskobystrický kraj · **72** · 🆕
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578243) – ČSOB Finančná skupina – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
+Haszno Score: **74**/100
+
+- [Zdravotná sestra ( m/ž) Koordinátor/ka ADOS Rimavská Sobota](https://haszno.com/hu/allasok/kulso/596044) – Banskobystrický kraj · **74**
 
 ## Aduco, s. r. o. (1)
 
@@ -45,7 +45,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578243) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
+- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578243) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76**
 - [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/575388) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **74**
 
 ## Förch Slovensko s.r.o. (1)
@@ -68,9 +68,9 @@ Haszno Score: **78**/100
 
 ## INCAR, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **82**
+- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **80**
 
 ## ISMONT, s.r.o. (2)
 
@@ -197,8 +197,8 @@ Haszno Score: **62**/100
 
 Haszno Score: **72**/100
 
-- [Zvárač 141-8](https://haszno.com/hu/allasok/kulso/590242) – Banskobystrický kraj · **72** · 🆕
-- [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – Banskobystrický kraj · **72** · 🆕
+- [Zvárač 141-8](https://haszno.com/hu/allasok/kulso/590242) – Banskobystrický kraj · **72**
+- [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – Banskobystrický kraj · **72**
 
 ## TEAM 4 YOU SK s.r.o. (1)
 

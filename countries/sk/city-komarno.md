@@ -1,13 +1,8 @@
 # Komárno · Slovakia – Szlovákia
 
-37 open jobs · 26 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+38 open jobs · 27 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – CONFED SLOVAKIA s.r.o. – Hadovská cesta, Komárno · **80** · 🆕
-- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – RIEKER OBUV s.r.o. – Roľníckej Školy 1, Komárno · **78** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -38,7 +33,7 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Kvalitár](https://haszno.com/hu/allasok/kulso/591855) – Hadovská cesta 4175, Komárno · **75**
-- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80** · 🆕
+- [Operátor/ka vo výrobe](https://haszno.com/hu/allasok/kulso/580601) – Hadovská cesta, Komárno · **80**
 
 ## ČSOB Finančná skupina (2)
 
@@ -49,10 +44,10 @@ Haszno Score: **74**/100
 
 ## Duna Electronics, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Key Account Manager / Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/587976) – Komárno · **79**
-- [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **82**
+- [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **79**
 
 ## EC Pharmacies s. r. o. (2)
 
@@ -88,11 +83,11 @@ Haszno Score: **72**/100
 
 ## MERKURY SHOP s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Pokladník/Pokladníčka - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/581997) – Komárno · **82**
+- [Pokladník/Pokladníčka - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/581997) – Komárno · **79**
 - [Predajca/Predajkyňa - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/576417) – Komárno · **80**
-- [Hlavný sklad - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/567118) – Komárno · **82**
+- [Hlavný sklad - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/567118) – Komárno · **80**
 
 ## PLANT B, s.r.o. (1)
 
@@ -118,7 +113,7 @@ Haszno Score: **75**/100
 
 - [Skladník v sklade hotovej obuvi - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/594672) – Roľníckej Školy, Komárno · **73**
 - [Skladníčka v sklade hotovej obuvi - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/594671) – Roľníckej Školy, Komárno · **73**
-- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – Roľníckej Školy 1, Komárno · **78** · 🆕
+- [Skladník - RD Slowakei s.r.o.](https://haszno.com/hu/allasok/kulso/578884) – Roľníckej Školy 1, Komárno · **78**
 
 ## Silcotec Europe (SK) s. r. o. (2)
 
@@ -129,9 +124,15 @@ Haszno Score: **71**/100
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Komárno - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1000 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/579379) – Komárno · **82**
+- [Komárno - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1000 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/579379) – Komárno · **79**
+
+## STEELTEC s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **75**
 
 ## Tatra banka, a.s. (2)
 
@@ -154,9 +155,9 @@ Haszno Score: **79**/100
 
 ## TERNO real estate s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Zástupca vedúceho predajne (M/Ž) TERNO - Komárno](https://haszno.com/hu/allasok/kulso/555200) – Komárno · **82**
+- [Zástupca vedúceho predajne (M/Ž) TERNO - Komárno](https://haszno.com/hu/allasok/kulso/555200) – Komárno · **79**
 
 ## UNIQA Mgr. Erich Makai (1)
 

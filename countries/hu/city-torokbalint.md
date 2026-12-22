@@ -30,10 +30,10 @@ Haszno Score: **73**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **85** · 🆕
-- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **80**
+- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **78**
 
 ## Plantart Kft. (1)
 

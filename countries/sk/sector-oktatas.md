@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-27 open jobs · 22 companies · Haszno Score 73/100
+27 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,10 +18,10 @@ Haszno Score: **75**/100
 
 ## British International School Bratislava (5)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **76**
-- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **76**
+- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **73**
+- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **73**
 - [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
@@ -40,15 +40,15 @@ Haszno Score: **72**/100
 
 ## Erste Digital GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **72**
+- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **70**
 
 ## Komunita Kráľovnej pokoja (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **69**
+- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **67**
 
 ## Mestská časť Bratislava-Petržalka (1)
 
@@ -70,21 +70,21 @@ Haszno Score: **64**/100
 
 ## Mušla eu s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
+- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
 
 ## SPEAK International School of Slovakia s. r. o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **75**
+- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **73**
 
 ## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **72**
+- [Hľadáme nadšeného pedagogického asistenta/vychovávateľa do súkromnej materskej školy v Petržalke!](https://haszno.com/hu/allasok/kulso/580646) – Vyšehradská 12, Petržalka · **69**
 
 ## Súkromná základná škola BESST (1)
 
@@ -112,9 +112,9 @@ Haszno Score: **72**/100
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **80**
+- [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **77**
 
 ## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (1)
 

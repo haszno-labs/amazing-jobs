@@ -1,12 +1,8 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-35 open jobs · 16 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+36 open jobs · 17 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Ponúkame pozíciu pre Prakticku sestru-asistenta (m/ž) na oddelenie vnútorného lekárstva alebo JIS chirurgiu v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/574508) – AGEL SK a.s. – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **84** · 🆕
 
 ## AGEL SK a.s. (11)
 
@@ -19,10 +15,16 @@ Haszno Score: **80**/100
 - [Po dlhom čase robíme nábor Opatrovateľov/ Pomocných pracovníkov (m/ž) na OAMIS - Nemocnica AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/575378) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **82**
 - [Pracujte ako Sanitár (m/ž) na odd OAMIS v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/575377) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **80**
 - [Ponúkame náborový príspevok 3000€ pre pozíciu Sestra m/ž na internom oddelení v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/574964) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **80**
-- [Ponúkame pozíciu pre Prakticku sestru-asistenta (m/ž) na oddelenie vnútorného lekárstva alebo JIS chirurgiu v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/574508) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **84** · 🆕
+- [Ponúkame pozíciu pre Prakticku sestru-asistenta (m/ž) na oddelenie vnútorného lekárstva alebo JIS chirurgiu v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/574508) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **84**
 - [Hľadáme Internistu (m/ž) s novými náborovými príspevkami 5000€ na oddelení vnútorného lekárstva v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/556332) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **82**
 - [Hľadáme talentovaného Chirurga (m/ž) s 5000€ náborovým príspevkom na oddelenie chirurgie aby sa pridal (m/ž) k nám do Nemocnice AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/556331) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **82**
 - [Prijímame absolventov(m/ž) s 3000€ príspevkom, ale aj atestovaných lekárov (m/ž) s 5000€ náborovým príspevkom na OAIM v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/556187) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **82**
+
+## Alumeco CZ s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodný referent / obchodná referentka](https://haszno.com/hu/allasok/kulso/596063) – Žiar nad Hronom · **72**
 
 ## ATENA (1)
 
@@ -32,9 +34,9 @@ Haszno Score: **71**/100
 
 ## AZ CAR, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Rozvoz autodielov Žiar nad Hronom, Žarnovica a okolie - regionálny zásobovač](https://haszno.com/hu/allasok/kulso/581757) – Žiar nad Hronom · **80**
+- [Rozvoz autodielov Žiar nad Hronom, Žarnovica a okolie - regionálny zásobovač](https://haszno.com/hu/allasok/kulso/581757) – Žiar nad Hronom · **77**
 
 ## BENU / PHOENIX (1)
 
@@ -56,10 +58,10 @@ Haszno Score: **66**/100
 
 ## Fagor Ederlan Slovensko, a.s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Elektrikár (muž/žena)](https://haszno.com/hu/allasok/kulso/590254) – Priemyselná 12, Žiar nad Hronom · **75**
-- [Robotník v zlievarni - odlievač (muž/žena)](https://haszno.com/hu/allasok/kulso/579405) – Priemyselná 12, Žiar nad Hronom · **78**
+- [Robotník v zlievarni - odlievač (muž/žena)](https://haszno.com/hu/allasok/kulso/579405) – Priemyselná 12, Žiar nad Hronom · **75**
 - [Operátor strojárskej výroby (muž/žena)](https://haszno.com/hu/allasok/kulso/575195) – Priemyselná 12, Žiar nad Hronom · **78**
 
 ## FaxCopy a.s. (1)

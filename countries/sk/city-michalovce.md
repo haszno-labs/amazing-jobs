@@ -1,12 +1,8 @@
 # Michalovce · Slovakia – Szlovákia
 
-36 open jobs · 27 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+36 open jobs · 27 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Manuvia, a. s. – Michalovce, okres Michalovce · **76** · 🆕
 
 ## Arimex Bratislava spol. s r.o. (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **66**/100
 
 ## Chemkostav, a.s. Michalovce (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/581878) – Michalovce · **77**
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/581878) – Michalovce · **74**
 
 ## ELEKTROCONNECT, s.r.o. (1)
 
@@ -71,9 +67,9 @@ Haszno Score: **66**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Technik / Technička údržby](https://haszno.com/hu/allasok/kulso/543531) – Michalovce · **72**
+- [Technik / Technička údržby](https://haszno.com/hu/allasok/kulso/543531) – Michalovce · **69**
 
 ## MALKI s.r.o. (1)
 
@@ -86,7 +82,7 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Michalovce \: Pracuj ako operátor/ka výroby zdravotníckych pomôcok - možná mzda až 1250 eur mesačne brutto (4790\*5.003)](https://haszno.com/hu/allasok/kulso/585443) – Michalovce · **71**
-- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Michalovce, okres Michalovce · **76** · 🆕
+- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Michalovce, okres Michalovce · **76**
 - [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **72**
 
 ## ORION TRANS EUROPE s.r.o. (1)
@@ -104,9 +100,9 @@ Haszno Score: **72**/100
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Konzultant/ Konzultantka Michalovce](https://haszno.com/hu/allasok/kulso/579383) – Michalovce · **70**
+- [Konzultant/ Konzultantka Michalovce](https://haszno.com/hu/allasok/kulso/579383) – Michalovce · **67**
 
 ## StoneR s.r.o. (1)
 
@@ -150,9 +146,9 @@ Haszno Score: **74**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **80**
+- [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **78**
 - [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **78**
 
 ## WESTech, spol. s r.o. (1)

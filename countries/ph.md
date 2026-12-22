@@ -1,17 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-77 open jobs · 45 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+77 open jobs · 45 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – C9 Staff – Philippines · **70** · 🆕
 - [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Sharesource Australia BPO Corporation – Philippines · **70** · 🆕
 - [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Binance – Philippines · remote · **82** · 🆕
-- [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Dexcom – Philippines · **77** · 🆕
-- [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – RecruitGo – Philippines · **70** · 🆕
-- [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Innovative Restorations – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -69,7 +66,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Philippines · **77** · 🆕
+- [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Philippines · **77**
 
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 
@@ -118,9 +115,9 @@ Haszno Score: **75**/100
 
 ## Gloss (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sr. "Rock Star" Web Developer For U.S. Digital Marketing Agency](https://haszno.com/hu/allasok/kulso/447928) – Philippines · **70**
+- [Sr. "Rock Star" Web Developer For U.S. Digital Marketing Agency](https://haszno.com/hu/allasok/kulso/447928) – Philippines · **68**
 
 ## Inizio Medical (2)
 
@@ -133,7 +130,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Philippines · **70** · 🆕
+- [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Philippines · **70**
 
 ## Instructure (2)
 
@@ -201,9 +198,9 @@ Haszno Score: **80**/100
 
 ## Okta (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Deal Operations Support](https://haszno.com/hu/allasok/kulso/476771) – Philippines · remote · **80**
+- [Deal Operations Support](https://haszno.com/hu/allasok/kulso/476771) – Philippines · remote · **75**
 
 ## Palmetto Clean Technology (3)
 
@@ -230,7 +227,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **70** · 🆕
+- [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **70**
 
 ## RFA (4)
 

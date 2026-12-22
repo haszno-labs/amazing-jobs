@@ -1,6 +1,6 @@
 # Veľký Šariš · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 73/100
+15 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,10 +27,10 @@ Haszno Score: **69**/100
 
 ## Občianske združenie Barlička (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584418) – Hlavná 56, Veľký Šariš · **67**
-- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **66**
+- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **63**
 
 ## Plzeňský Prazdroj Slovensko, a.s. (2)
 
@@ -41,9 +41,9 @@ Haszno Score: **70**/100
 
 ## Plzeňský Prazdroj, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Prevádzkový elektronik (M/Ž) \| nástupný bonus 2 500 € \| príjem až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/581846) – Veľký Šariš · **77**
+- [Prevádzkový elektronik (M/Ž) \| nástupný bonus 2 500 € \| príjem až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/581846) – Veľký Šariš · **74**
 
 ## SERVIS s.r.o. (1)
 

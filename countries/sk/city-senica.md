@@ -1,13 +1,8 @@
 # Senica · Slovakia – Szlovákia
 
-41 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+41 open jobs · 22 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **88** · 🆕
-- [Poradca/Poradkyňa podnikateľa Senica](https://haszno.com/hu/allasok/kulso/574490) – Všeobecná úverová banka, a.s., Intesa Sanpaolo – Senica · **80** · 🆕
 
 ## 1.day s.r.o. (1)
 
@@ -107,9 +102,9 @@ Haszno Score: **77**/100
 
 ## MARRS, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Skladník](https://haszno.com/hu/allasok/kulso/566378) – Senica · **75**
+- [Skladník](https://haszno.com/hu/allasok/kulso/566378) – Senica · **73**
 
 ## MGS PLUS SK, s.r.o. (1)
 
@@ -125,11 +120,11 @@ Haszno Score: **59**/100
 
 ## Syráreň Havran, a.s. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Operátor/operátorka baliacej linky](https://haszno.com/hu/allasok/kulso/588096) – Priemyselná 1339, Senica · **75**
 - [Referent výroby / predák (m/ž)](https://haszno.com/hu/allasok/kulso/588073) – Priemyselná, Senica · **75**
-- [Operátor/operátorka velínu v syrárni – syrár/syrárka](https://haszno.com/hu/allasok/kulso/581844) – Priemyselná, Senica · **78**
+- [Operátor/operátorka velínu v syrárni – syrár/syrárka](https://haszno.com/hu/allasok/kulso/581844) – Priemyselná, Senica · **75**
 
 ## Travelon, s. r. o. (1)
 
@@ -147,8 +142,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **82**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88** · 🆕
+- [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
+- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **79**
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **79**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**
@@ -158,4 +153,4 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Poradca/Poradkyňa podnikateľa Senica](https://haszno.com/hu/allasok/kulso/574490) – Senica · **80** · 🆕
+- [Poradca/Poradkyňa podnikateľa Senica](https://haszno.com/hu/allasok/kulso/574490) – Senica · **80**

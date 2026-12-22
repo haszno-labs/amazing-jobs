@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,093 open jobs · 153 companies · Haszno Score 75/100 · 🆕 24 new in 24 h
+1,093 open jobs · 153 companies · Haszno Score 75/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Senior-Software-Development-Manager](https://haszno.com/hu/allasok/kulso/593896) – LSEG – București · **76** · 🆕
 - [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/593898) – LSEG – București · **76** · 🆕
@@ -28,14 +28,12 @@
 - [SEF SANTIER pentru lucrari de apa, canal](https://haszno.com/hu/allasok/kulso/574516) – RECON SI DOJE SRL – București · **77** · 🆕
 - [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/573434) – WorkMotion – Romania · **73** · 🆕
 - [Consilier vanzari (5000 – 11380 lei brut)](https://haszno.com/hu/allasok/kulso/574517) – UNIX Auto – București · **62** · 🆕
-- [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Accenture – Romania · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Mindrift – Romania · **77** · 🆕
 
 ## Accenture (1)
 
 Haszno Score: **77**/100
 
-- [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Romania · **77** · 🆕
+- [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Romania · **77**
 
 ## ADECCO RESURSE UMANE SRL (3)
 
@@ -572,12 +570,12 @@ Haszno Score: **77**/100
 
 ## Ericsson (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Integration Engineer](https://haszno.com/hu/allasok/kulso/566208) – Timișoara · **74**
-- [Payroll/Accounting Specialist](https://haszno.com/hu/allasok/kulso/566207) – București · **76**
-- [Sourcing Manager – Transactional Sourcing (BSS+SSC) with…](https://haszno.com/hu/allasok/kulso/566206) – București · **72**
-- [Procurement Services Agent](https://haszno.com/hu/allasok/kulso/552429) – București · **72**
+- [Integration Engineer](https://haszno.com/hu/allasok/kulso/566208) – Timișoara · **76**
+- [Payroll/Accounting Specialist](https://haszno.com/hu/allasok/kulso/566207) – București · **78**
+- [Sourcing Manager – Transactional Sourcing (BSS+SSC) with…](https://haszno.com/hu/allasok/kulso/566206) – București · **74**
+- [Procurement Services Agent](https://haszno.com/hu/allasok/kulso/552429) – București · **74**
 
 ## EverAI (3)
 
@@ -1122,7 +1120,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **77**
 
 ## MODIVO ROMANIA S.A. (2)
 

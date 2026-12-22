@@ -1,13 +1,8 @@
 # Ružinov · Slovakia – Szlovákia
 
-80 open jobs · 64 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+81 open jobs · 65 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – LEGRAND Slovensko, s.r.o. – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
-- [Obchodný manažér pre divíziu GPS monitoringu v Bratislave](https://haszno.com/hu/allasok/kulso/578260) – TSS Group a. s. – Mlynské nivy 58, Ružinov · **76** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -115,9 +110,9 @@ Haszno Score: **70**/100
 
 ## D66 s.r.o (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Predavač/ka v klenotníctve TOLLINI Eurovea](https://haszno.com/hu/allasok/kulso/557502) – Eurovea, Pribinova, Ružinov · **79**
+- [Predavač/ka v klenotníctve TOLLINI Eurovea](https://haszno.com/hu/allasok/kulso/557502) – Eurovea, Pribinova, Ružinov · **77**
 
 ## DALNO kuchyne (1)
 
@@ -136,6 +131,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Technik / Technička STK a EK - Bratislava](https://haszno.com/hu/allasok/kulso/552580) – Rožňavská 2, Ružinov · **69**
+
+## EUROHOTEL a.s. (1)
+
+Haszno Score: **74**/100
+
+- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **74**
 
 ## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
 
@@ -190,9 +191,9 @@ Haszno Score: **80**/100
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
+- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **82**
 
 ## Letisko M.R.Štefánika - Airport Bratislava, a.s. (BTS) (1)
 
@@ -202,9 +203,9 @@ Haszno Score: **79**/100
 
 ## Letové prevádzkové služby Slovenskej republiky, štátny podnik (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **71**
+- [Riadiaci/riadiaca letovej prevádzky - ATCO Bratislava](https://haszno.com/hu/allasok/kulso/567041) – Ivanská cesta 93, Ružinov · **69**
 
 ## LMT Group s.r.o. (1)
 
@@ -262,9 +263,9 @@ Haszno Score: **79**/100
 
 ## PROFIMED s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Asistent / Asistentka predaja - Bratislava](https://haszno.com/hu/allasok/kulso/579212) – Metodova 6, Ružinov · **75**
+- [Asistent / Asistentka predaja - Bratislava](https://haszno.com/hu/allasok/kulso/579212) – Metodova 6, Ružinov · **72**
 
 ## ProSmile Clinic, s. r. o. (3)
 
@@ -312,10 +313,10 @@ Haszno Score: **64**/100
 
 ## Slovenská inovačná a energetická agentúra (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Manažér/ka pre medzinárodnú spoluprácu vo výskume a inováciách](https://haszno.com/hu/allasok/kulso/579220) – Bajkalská, Ružinov · **72**
-- [Správca/správkyňa aplikácií](https://haszno.com/hu/allasok/kulso/579217) – Bajkalská, Ružinov · **72**
+- [Manažér/ka pre medzinárodnú spoluprácu vo výskume a inováciách](https://haszno.com/hu/allasok/kulso/579220) – Bajkalská, Ružinov · **69**
+- [Správca/správkyňa aplikácií](https://haszno.com/hu/allasok/kulso/579217) – Bajkalská, Ružinov · **69**
 
 ## SPIRIT s.r.o. (1)
 
@@ -352,7 +353,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **76**/100
 
-- [Obchodný manažér pre divíziu GPS monitoringu v Bratislave](https://haszno.com/hu/allasok/kulso/578260) – Mlynské nivy 58, Ružinov · **76** · 🆕
+- [Obchodný manažér pre divíziu GPS monitoringu v Bratislave](https://haszno.com/hu/allasok/kulso/578260) – Mlynské nivy 58, Ružinov · **76**
 
 ## Turbo 3000 s. r. o. (1)
 
@@ -386,9 +387,9 @@ Haszno Score: **64**/100
 
 ## WELL IN s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **82**
+- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Bratislava](https://haszno.com/hu/allasok/kulso/581778) – Trenčianska 56, Ružinov · **79**
 
 ## WESTech, spol. s r.o. (1)
 

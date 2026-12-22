@@ -1,10 +1,10 @@
 # Japan – Japán
 
-32 open jobs · 18 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+32 open jobs · 18 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Cohere – Tokyo, Japan · remote · **76** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Welo Global – Japan · **80** · 🆕
@@ -20,7 +20,6 @@
 - [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Akamai Technologies – Japan · **77** · 🆕
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Akamai Technologies – Japan · **77** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Akamai Technologies – Japan · **77** · 🆕
-- [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – NVIDIA – Japan · **77** · 🆕
 
 ## Akamai Technologies (9)
 
@@ -97,7 +96,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – Japan · **77** · 🆕
+- [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – Japan · **77**
 
 ## Precision Medicine Group (1)
 

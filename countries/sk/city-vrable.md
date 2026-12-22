@@ -1,6 +1,6 @@
 # Vráble · Slovakia – Szlovákia
 
-36 open jobs · 17 companies · Haszno Score 77/100
+37 open jobs · 17 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,19 +10,20 @@ Haszno Score: **71**/100
 
 - [Operátor výroby v stabilnej automobilke s vianočným bonusom a prechodom do kmeňa](https://haszno.com/hu/allasok/kulso/584511) – Vráble · **71**
 
-## Auria Solutions Slovakia s. r. o. (2)
+## Auria Solutions Slovakia s. r. o. (3)
 
 Haszno Score: **69**/100
 
+- [Staňte sa súčasťou nášho tímu ako technik údržby (m/ž) na 4 zmeny](https://haszno.com/hu/allasok/kulso/596089) – Vráble · **69**
 - [Inžinier kvality (automotive)](https://haszno.com/hu/allasok/kulso/585459) – Hlavná, Vráble · **69**
 - [Senior Procesný Inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/585156) – Hlavná 1792, Vráble · **69**
 
 ## CESAM, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Hľadáme montážneho operátora/operátorku protipožiarnej techniky](https://haszno.com/hu/allasok/kulso/594814) – Vráble · **77**
-- [Pridaj sa medzi šikovných operátorov/operátorky strojov](https://haszno.com/hu/allasok/kulso/581865) – Hlavná 1795/58, Vráble · **80**
+- [Pridaj sa medzi šikovných operátorov/operátorky strojov](https://haszno.com/hu/allasok/kulso/581865) – Hlavná 1795/58, Vráble · **77**
 
 ## ČSOB Finančná skupina (1)
 
@@ -76,7 +77,7 @@ Haszno Score: **77**/100
 
 ## MATADOR Automotive Vráble, a.s. (16)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **79**
 - [Expedient/ka](https://haszno.com/hu/allasok/kulso/595179) – Vráble · **79**
@@ -90,7 +91,7 @@ Haszno Score: **80**/100
 - [Nástrojár/ka - brúsič/ka na guľato](https://haszno.com/hu/allasok/kulso/582354) – Vráble · **79**
 - [Finančný kontrolér / Dátový analytik (FI/CO &amp; Power BI)](https://haszno.com/hu/allasok/kulso/582353) – Vráble · **79**
 - [Operátor/ka zoraďovania](https://haszno.com/hu/allasok/kulso/582350) – Vráble · **77**
-- [Operátor/ka výroby v strojárskom priemysle](https://haszno.com/hu/allasok/kulso/580634) – Vráble · **80**
+- [Operátor/ka výroby v strojárskom priemysle](https://haszno.com/hu/allasok/kulso/580634) – Vráble · **77**
 - [Technik(čka) kvality - deštrukčné skúšky](https://haszno.com/hu/allasok/kulso/575201) – Vráble · **82**
 - [Resident Buyer - Interný nákupca(m/ž)](https://haszno.com/hu/allasok/kulso/566354) – Vráble · **82**
 - [Tímlíder(ka) dodávateľského a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/545994) – Vráble · **84**

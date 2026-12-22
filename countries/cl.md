@@ -1,16 +1,15 @@
 # Chile
 
-8 open jobs · 6 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+8 open jobs · 6 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – BairesDev – Chile · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Mindrift – Chile · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Mindrift – Chile · **77** · 🆕
 - [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – BCI – Chile · **70** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Mindrift – Chile · **77** · 🆕
 
 ## BairesDev (1)
 
@@ -36,7 +35,7 @@ Haszno Score: **77**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **77**
 
 ## Salfa Rent (1)
 

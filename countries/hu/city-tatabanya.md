@@ -1,22 +1,20 @@
 # Tatabánya · Hungary – Magyarország
 
-19 open jobs · 19 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+19 open jobs · 19 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – K H Bank Zrt. – Tatabánya · **88** · 🆕
 - [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Coloplast Hungary Kft. Tatabanya – Tatabánya · **78** · 🆕
 - [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Pannon Work Iskolaszövetkezet – Tatabánya · **85** · 🆕
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Bardi Auto Zrt. – Tatabánya · **82** · 🆕
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Delego Szemelyzeti Szolgáltató Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
 Haszno Score: **82**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -28,7 +26,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **78** · 🆕
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **78**
 
 ## Graboplast Zrt. (1)
 

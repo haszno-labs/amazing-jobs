@@ -1,13 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-44 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+44 open jobs · 32 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Lpp Hungary Kft. – Szeged · **85** · 🆕
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged Megyei Jogu Varos Polgarmesteri Hivatala – Szeged · **81** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -192,7 +191,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81** · 🆕
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81**
 - [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **76**
 
 ## Szegedi Vizmu Zrt. (1)

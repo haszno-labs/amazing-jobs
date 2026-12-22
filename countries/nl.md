@@ -1,18 +1,16 @@
 # Netherlands – Hollandia
 
-147 open jobs · 42 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+147 open jobs · 42 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Mozilla – Netherlands · **77** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Grafana Labs – Netherlands · remote · **78** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Grafana Labs – Netherlands · **77** · 🆕
 - [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Akamai Technologies – Netherlands · **77** · 🆕
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Welo Global – Netherlands · remote · **59** · 🆕
-- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – ATENA – Holandsko · **76** · 🆕
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Chainguard – Netherlands · **77** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -34,7 +32,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Práca vo výrobe v Holandsku](https://haszno.com/hu/allasok/kulso/585794) – Holandsko · **69**
-- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – Holandsko · **76** · 🆕
+- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – Holandsko · **76**
 
 ## Axon (2)
 
@@ -67,7 +65,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **79**/100
 
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **77** · 🆕
+- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **77**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **77**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **80**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **82**
@@ -118,9 +116,9 @@ Haszno Score: **75**/100
 Haszno Score: **87**/100
 
 - [Workshop Carpenter](https://haszno.com/hu/allasok/kulso/581945) – Eindhoven, Netherlands · **85**
-- [Welder TIG stainless steel](https://haszno.com/hu/allasok/kulso/581789) – Vaassen, Netherlands · **88**
+- [Welder TIG stainless steel](https://haszno.com/hu/allasok/kulso/581789) – Vaassen, Netherlands · **85**
 - [Workshop Carpenter](https://haszno.com/hu/allasok/kulso/548020) – Eindhoven, Netherlands · **85**
-- [Welder TIG stainless steel](https://haszno.com/hu/allasok/kulso/548017) – Vaassen, Netherlands · **88**
+- [Welder TIG stainless steel](https://haszno.com/hu/allasok/kulso/548017) – Vaassen, Netherlands · **85**
 - [CNC miller Heidenhain or Fanuc Holland](https://haszno.com/hu/allasok/kulso/547893) – Middelburg, Netherlands · **88**
 - [CNC Press Brake Operators Holland](https://haszno.com/hu/allasok/kulso/547884) – Vaassen, Netherlands · **88**
 - [CNC miller Heidenhain or Fanuc Holland](https://haszno.com/hu/allasok/kulso/547289) – Middelburg, Netherlands · **88**
@@ -135,12 +133,12 @@ Haszno Score: **69**/100
 
 ## GitLab (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **83**
-- [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **81**
+- [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **76**
 - [Senior Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/337744) – Netherlands · remote · **78**
 
 ## Grafana Labs (3)

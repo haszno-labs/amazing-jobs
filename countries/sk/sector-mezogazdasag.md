@@ -12,11 +12,11 @@ Haszno Score: **80**/100
 
 ## EXATA GROUP, a.s. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Agronóm/agronómka pre zavlažované plochy](https://haszno.com/hu/allasok/kulso/582002) – Orechová Potôň · **82**
-- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581987) – Bracovce · **82**
-- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581969) – Urmince · **82**
+- [Agronóm/agronómka pre zavlažované plochy](https://haszno.com/hu/allasok/kulso/582002) – Orechová Potôň · **79**
+- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581987) – Bracovce · **79**
+- [Agronóm/ka](https://haszno.com/hu/allasok/kulso/581969) – Urmince · **79**
 
 ## FARMA INVEST, s. r. o. (1)
 
@@ -26,9 +26,9 @@ Haszno Score: **61**/100
 
 ## HardWood VetCare j. s. a. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **72**
+- [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **69**
 
 ## JAKOS a.s. (1)
 

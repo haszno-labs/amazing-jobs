@@ -1,13 +1,8 @@
 # Galanta · Slovakia – Szlovákia
 
-42 open jobs · 34 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+43 open jobs · 35 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – BILLA s.r.o. – Galanta · **82** · 🆕
-- [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – GEWE-TEC SK s.r.o. – Kolónia 3232/46, Galanta · **79** · 🆕
 
 ## ARMOVŇA Galanta s. r. o. (1)
 
@@ -40,15 +35,15 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – Galanta · **82** · 🆕
+- [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – Galanta · **82**
 - [Špecialista oddelenia (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/584540) – Galanta · **77**
 - [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **82**
 
 ## Black Swan Investment Fund 1, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Recepčná/ý, klientský poradca](https://haszno.com/hu/allasok/kulso/566235) – Galanta · **71**
+- [Recepčná/ý, klientský poradca](https://haszno.com/hu/allasok/kulso/566235) – Galanta · **69**
 
 ## ČSOB Finančná skupina (1)
 
@@ -85,13 +80,19 @@ Haszno Score: **66**/100
 
 Haszno Score: **79**/100
 
-- [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **79** · 🆕
+- [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **79**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
 Haszno Score: **78**/100
 
 - [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **78**
+
+## Ivan Pikulík (1)
+
+Haszno Score: **60**/100
+
+- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **60**
 
 ## KL Logistic Service spol. s r.o. (1)
 
@@ -113,9 +114,9 @@ Haszno Score: **74**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Zástupca/kyňa obchodného riaditeľa](https://haszno.com/hu/allasok/kulso/579437) – Galanta · **78**
+- [Zástupca/kyňa obchodného riaditeľa](https://haszno.com/hu/allasok/kulso/579437) – Galanta · **75**
 
 ## McDonald's (1)
 
@@ -155,9 +156,9 @@ Haszno Score: **69**/100
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Odborný konzultant/odborná konzultantka pre Galantu](https://haszno.com/hu/allasok/kulso/581868) – Galanta · **82**
+- [Odborný konzultant/odborná konzultantka pre Galantu](https://haszno.com/hu/allasok/kulso/581868) – Galanta · **79**
 
 ## REMAX Centrum (1)
 
@@ -174,16 +175,16 @@ Haszno Score: **69**/100
 
 ## Senior Care Galanta, n.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [HR koordinátor pre zariadenia sociálnych služieb Senevida (m/ž)](https://haszno.com/hu/allasok/kulso/579407) – Hodská, Galanta · **72**
+- [HR koordinátor pre zariadenia sociálnych služieb Senevida (m/ž)](https://haszno.com/hu/allasok/kulso/579407) – Hodská, Galanta · **69**
 - [Zdravotná sestra (m/ž) v Galante – bez nočných zmien](https://haszno.com/hu/allasok/kulso/556581) – Galanta · **74**
 
 ## Talent Solutions, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Operátor/operátorka obrábacích strojov](https://haszno.com/hu/allasok/kulso/581845) – Galanta · **80**
+- [Operátor/operátorka obrábacích strojov](https://haszno.com/hu/allasok/kulso/581845) – Galanta · **77**
 
 ## TRANSFER \| Personálna agentúra (1)
 
@@ -193,9 +194,9 @@ Haszno Score: **69**/100
 
 ## Travel Alvaro s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Marketingový špecialista](https://haszno.com/hu/allasok/kulso/565879) – Vajanského, Galanta · **71**
+- [Marketingový špecialista](https://haszno.com/hu/allasok/kulso/565879) – Vajanského, Galanta · **69**
 
 ## TSR Slovakia, s.r.o. (1)
 
@@ -211,9 +212,9 @@ Haszno Score: **69**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **82**
+- [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **80**
 
 ## ZUBGA s.r.o. (1)
 

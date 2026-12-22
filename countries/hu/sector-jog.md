@@ -1,12 +1,8 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 59 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+65 open jobs · 59 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Bosch – Budapest · **84** · 🆕
 
 ## ABBYY (1)
 
@@ -43,13 +39,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **84**/100
 
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Budapest · **84** · 🆕
+- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Budapest · **84**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **83**
+- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **81**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 

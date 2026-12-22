@@ -1,32 +1,20 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-439 open jobs · 263 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+439 open jobs · 263 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Trenkwalder – Iharosbereny · **77** · 🆕
 - [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – DHL Supply Chain – Üllő · **75** · 🆕
 - [Renewal Sales &amp; Customer Success Specialist](https://haszno.com/hu/allasok/kulso/589121) – Sciengineer Kft. – Budapest · **78** · 🆕
+- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Primark – Budapest · **89** · 🆕
 - [Ruházati eladó](https://haszno.com/hu/allasok/kulso/589072) – Parizsi Kft. – Budapest · **78** · 🆕
 - [Kereskedelmi koordinátor](https://haszno.com/hu/allasok/kulso/589144) – Bellis Egeszsegtar Kft. – Budapest · **78** · 🆕
 - [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Teya – Nagykanizsa District · **85** · 🆕
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Teya – Budapest · remote · **98** · 🆕
 - [Area Sales Manager (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/571969) – Humanfield Kft. – Hungary · **80** · 🆕
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Sunsitive Kft. – Fót · **78** · 🆕
-- [Öskü-i élelmiszer boltunkba 5 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/592760) – Mecsek Füszért Zrt. – Öskü · **90** · 🆕
-- [KÖKI Könyvesbolti eladó határozott időre](https://haszno.com/hu/allasok/kulso/592758) – Libri – Budapest · **78** · 🆕
-- [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – ALDI – Budapest · **84** · 🆕
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/592756) – Mecsek Füszért Zrt. – Nagykanizsa · **90** · 🆕
-- [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Zalaco Zrt – Marcali · **85** · 🆕
-- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Deichmann – Miskolc · **76** · 🆕
-- [ELADÓ-PÉNZTÁROS (SZÉCSÉNY)](https://haszno.com/hu/allasok/kulso/592753) – PENNY – Szécsény · **70** · 🆕
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Bardi Auto Zrt. – Tatabánya · **82** · 🆕
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Bardi Auto Zrt. – Győr · **82** · 🆕
-- [Ete-i élelmiszer boltunkba 8 órás boltvezető helyettest felveszünk.](https://haszno.com/hu/allasok/kulso/575267) – Mecsek Füszért Zrt. – Ete · **90** · 🆕
-- [Köveskáli élelmiszer boltunkba 6 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/575266) – Mecsek Füszért Zrt. – Köveskál · **90** · 🆕
-- [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Profession Services – Budapest · **77** · 🆕
 
 ## ABB (2)
 
@@ -69,7 +57,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **79**/100
 
-- [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **84** · 🆕
+- [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **84**
 - [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – Pápa · **76**
 - [Bolti eladó (Gyula)](https://haszno.com/hu/allasok/kulso/387657) – Gyula · **77**
 
@@ -109,8 +97,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82** · 🆕
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **76**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **84**
 - [Értékesítő(Kecskemét)](https://haszno.com/hu/allasok/kulso/254372) – Kecskemét · **83**
@@ -274,9 +262,9 @@ Haszno Score: **80**/100
 
 ## Coca-Cola HBC (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **72**
+- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **70**
 
 ## Comnica Kft. (1)
 
@@ -329,7 +317,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76** · 🆕
+- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76**
 - [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **74**
 - [Eladó](https://haszno.com/hu/allasok/kulso/536684) – Kazincbarcika · **76**
 
@@ -384,9 +372,9 @@ Haszno Score: **73**/100
 
 ## Dziugas Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Key account manager](https://haszno.com/hu/allasok/kulso/450668) – Budapest · **73**
+- [Key account manager](https://haszno.com/hu/allasok/kulso/450668) – Budapest · **71**
 
 ## Eaton (1)
 
@@ -445,9 +433,9 @@ Haszno Score: **66**/100
 
 ## Esense (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Bejövő hívást fogadó értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/497716) – Hungary · **69**
+- [Bejövő hívást fogadó értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/497716) – Hungary · **67**
 
 ## Euroleasing Zrt. (1)
 
@@ -505,10 +493,10 @@ Haszno Score: **78**/100
 
 ## Finance Sales Hungary Kft. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Kiemelt értékesítő](https://haszno.com/hu/allasok/kulso/475723) – Hungary · **70**
-- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **72**
+- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **70**
 
 ## Flexlink Systems Kft. (2)
 
@@ -562,15 +550,15 @@ Haszno Score: **76**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Service Sales Apprentice](https://haszno.com/hu/allasok/kulso/462744) – Hungary · **72**
+- [Service Sales Apprentice](https://haszno.com/hu/allasok/kulso/462744) – Hungary · **70**
 
 ## Generali (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Értékesítésirányítási koordinátor](https://haszno.com/hu/allasok/kulso/476959) – Hungary · **70**
+- [Értékesítésirányítási koordinátor](https://haszno.com/hu/allasok/kulso/476959) – Hungary · **68**
 
 ## Gof Hungary Kft. (1)
 
@@ -690,11 +678,11 @@ Haszno Score: **82**/100
 
 ## Humán Centrum Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560341) – Vác · **79**
+- [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560341) – Vác · **76**
 - [Nyugdíjas pénztáros](https://haszno.com/hu/allasok/kulso/560337) – Budapest 11. kerület · **76**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/559976) – Országos · **75**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/559976) – Országos · **72**
 
 ## Human Telex Advertising Kft. (1)
 
@@ -908,7 +896,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **78**/100
 
-- [KÖKI Könyvesbolti eladó határozott időre](https://haszno.com/hu/allasok/kulso/592758) – Budapest · **78** · 🆕
+- [KÖKI Könyvesbolti eladó határozott időre](https://haszno.com/hu/allasok/kulso/592758) – Budapest · **78**
 
 ## Lidl (3)
 
@@ -983,10 +971,10 @@ Haszno Score: **78**/100
 
 Haszno Score: **87**/100
 
-- [Öskü-i élelmiszer boltunkba 5 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/592760) – Öskü · **90** · 🆕
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/592756) – Nagykanizsa · **90** · 🆕
-- [Ete-i élelmiszer boltunkba 8 órás boltvezető helyettest felveszünk.](https://haszno.com/hu/allasok/kulso/575267) – Ete · **90** · 🆕
-- [Köveskáli élelmiszer boltunkba 6 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/575266) – Köveskál · **90** · 🆕
+- [Öskü-i élelmiszer boltunkba 5 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/592760) – Öskü · **90**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/592756) – Nagykanizsa · **90**
+- [Ete-i élelmiszer boltunkba 8 órás boltvezető helyettest felveszünk.](https://haszno.com/hu/allasok/kulso/575267) – Ete · **90**
+- [Köveskáli élelmiszer boltunkba 6 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/575266) – Köveskál · **90**
 - [Veszprémi élelmiszer boltunkba 8 órás boltvezetőt felveszünk.](https://haszno.com/hu/allasok/kulso/387655) – Hungary · **73**
 
 ## Medi Radiopharma Kft. (1)
@@ -1038,7 +1026,7 @@ Haszno Score: **78**/100
 
 - [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **78**
 
-## Mind-Diák Iskolaszövetkezet (15)
+## Mind-Diák Iskolaszövetkezet (14)
 
 Haszno Score: **77**/100
 
@@ -1046,11 +1034,10 @@ Haszno Score: **77**/100
 - [Értékesítési szaktanácsadó](https://haszno.com/hu/allasok/kulso/565144) – Budaörs · **77**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/564996) – Budapest XVIII. · **73**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/564995) – Budaörs · **73**
-- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/564994) – Budapest XIII. · **73**
 - [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Budapest XVIII. · **78**
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Budapest IX. · **78**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Budapest IX. · **75**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562064) – Budapest XVII. · **75**
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Eger · **80**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Eger · **78**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **82**
 - [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **75**
 - [Sales Excellence Intern - Italian Speaker](https://haszno.com/hu/allasok/kulso/559959) – Budapest XIII. · **82**
@@ -1198,7 +1185,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [ELADÓ-PÉNZTÁROS (SZÉCSÉNY)](https://haszno.com/hu/allasok/kulso/592753) – Szécsény · **70** · 🆕
+- [ELADÓ-PÉNZTÁROS (SZÉCSÉNY)](https://haszno.com/hu/allasok/kulso/592753) – Szécsény · **70**
 - [ÜZLETVEZETŐ (BALASSAGYARMAT)](https://haszno.com/hu/allasok/kulso/575316) – Balassagyarmat · **70**
 - [ELADÓ-PÉNZTÁROS (SARKAD)](https://haszno.com/hu/allasok/kulso/497697) – Hungary · **70**
 
@@ -1304,10 +1291,11 @@ Haszno Score: **75**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/234149) – Budapest · **75**
 
-## Primark (2)
+## Primark (3)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89** · 🆕
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **89**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
@@ -1345,7 +1333,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **77** · 🆕
+- [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **77**
 - [Műszaki értékesítő (Műanyagipar)](https://haszno.com/hu/allasok/kulso/507767) – Hungary · **80**
 - [Sales Excellence munkatárs](https://haszno.com/hu/allasok/kulso/442461) – Hungary · **73**
 
@@ -1375,9 +1363,9 @@ Haszno Score: **73**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **78**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **76**
 
 ## Raiffeisen Bank Zrt. (10)
 
@@ -1534,15 +1522,15 @@ Haszno Score: **73**/100
 
 ## Straumann Group (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **58**
+- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **56**
 
 ## Sunsitive Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **78** · 🆕
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **78**
 
 ## SZENTKIRÁLYI MAGYARORSZÁG (1)
 
@@ -1605,9 +1593,9 @@ Haszno Score: **83**/100
 
 ## Tej Hunnia 2024 Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/471153) – Hungary · **68**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/471153) – Hungary · **66**
 
 ## Tesco Global Zrt. (1)
 
@@ -1712,10 +1700,10 @@ Haszno Score: **78**/100
 
 ## Veolia (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **95**
-- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **67**
+- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **65**
 
 ## Vois (1)
 
@@ -1780,4 +1768,4 @@ Haszno Score: **67**/100
 
 Haszno Score: **85**/100
 
-- [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Marcali · **85** · 🆕
+- [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Marcali · **85**

@@ -1,18 +1,12 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-73 open jobs · 37 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+74 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Danfoss – Dubnica nad Váhom · **78** · 🆕
-- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – HILKA Point, a. s. – Dubnica nad Váhom · **74** · 🆕
-- [Cyber SecOps Leader](https://haszno.com/hu/allasok/kulso/584414) – Bel Power Solutions, s.r.o. – Dubnica nad Váhom · **82** · 🆕
-- [IT technik/čka – junior](https://haszno.com/hu/allasok/kulso/580604) – TSS Group a. s. – Továrenská 4201/50, Dubnica nad Váhom · **76** · 🆕
-- [IT technik/čka – medior](https://haszno.com/hu/allasok/kulso/580594) – TSS Group a. s. – Továrenská 4201/50, Dubnica nad Váhom · **74** · 🆕
-- [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – P&amp;P Construction s.r.o. – Dubnica nad Váhom · **72** · 🆕
-- [Finančný Riaditeľ / Riaditeľka - Chief Financial Officer (CFO)](https://haszno.com/hu/allasok/kulso/578251) – WHC Slovakia s.r.o. – Dubnica nad Váhom · **82** · 🆕
 
 ## APIS Plastic Slovakia s.r.o. (3)
 
@@ -36,12 +30,12 @@ Haszno Score: **72**/100
 
 ## Bel Power Solutions, s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Vývojový technik (m/ž)](https://haszno.com/hu/allasok/kulso/585356) – Dubnica nad Váhom · **77**
-- [Cyber SecOps Leader](https://haszno.com/hu/allasok/kulso/584414) – Dubnica nad Váhom · **82** · 🆕
-- [Manažér nákupu (m/ž)](https://haszno.com/hu/allasok/kulso/581923) – Dubnica nad Váhom · **80**
-- [Personálny špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/581915) – Dubnica nad Váhom · **80**
+- [Cyber SecOps Leader](https://haszno.com/hu/allasok/kulso/584414) – Dubnica nad Váhom · **82**
+- [Manažér nákupu (m/ž)](https://haszno.com/hu/allasok/kulso/581923) – Dubnica nad Váhom · **77**
+- [Personálny špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/581915) – Dubnica nad Váhom · **77**
 
 ## COUNTRIA KPD s.r.o. (1)
 
@@ -51,15 +45,15 @@ Haszno Score: **72**/100
 
 ## Daejung Europe s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/566326) – Dubnica nad Váhom · **82**
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/566326) – Dubnica nad Váhom · **80**
 
 ## DALITRANS, s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Kuchár/kuchárka so zápalom pre gastronómiu - staňte sa súčasťou nášho profesionálneho tímu a rozvíjajte svoje zručnosti](https://haszno.com/hu/allasok/kulso/567114) – Dubnica nad Váhom · **72**
+- [Kuchár/kuchárka so zápalom pre gastronómiu - staňte sa súčasťou nášho profesionálneho tímu a rozvíjajte svoje zručnosti](https://haszno.com/hu/allasok/kulso/567114) – Dubnica nad Váhom · **70**
 
 ## Danfoss (1)
 
@@ -93,6 +87,12 @@ Haszno Score: **77**/100
 - [Strojný/a mechanik/čka](https://haszno.com/hu/allasok/kulso/591700) – Dubnica nad Váhom · **77**
 - [Inšpektor/ka kvality](https://haszno.com/hu/allasok/kulso/582500) – Dubnica nad Váhom · **77**
 
+## EVPÚ a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Technický pracovník / technická pracovníčka lakovne (aj bez predchádzajúcich skúseností)](https://haszno.com/hu/allasok/kulso/596019) – Dubnica nad Váhom · **77**
+
 ## GRAFID, s.r.o. (2)
 
 Haszno Score: **77**/100
@@ -116,7 +116,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **74** · 🆕
+- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **74**
 - [Prijímací technik v autorizovanom servise Škoda, Citroen, Hongqi](https://haszno.com/hu/allasok/kulso/582582) – Dubnica nad Váhom · **69**
 
 ## KONŠTRUKTA - Defence, a. s. (1)
@@ -154,10 +154,10 @@ Haszno Score: **69**/100
 
 ## Matador Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Sieťový/á špecialista/ka](https://haszno.com/hu/allasok/kulso/588305) – Dubnica nad Váhom · **67**
-- [Aplikačný/á inžinier/ka - Koncepčný/á pláner/ka](https://haszno.com/hu/allasok/kulso/581892) – Dubnica nad Váhom · **70**
+- [Aplikačný/á inžinier/ka - Koncepčný/á pláner/ka](https://haszno.com/hu/allasok/kulso/581892) – Dubnica nad Váhom · **67**
 
 ## Mesto Dubnica nad Váhom (3)
 
@@ -180,7 +180,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – Dubnica nad Váhom · **72** · 🆕
+- [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – Dubnica nad Váhom · **72**
 - [Hľadáme šikovného lakovníka – Dubnica nad Váhom/HPP/IČO/3 zmeny !](https://haszno.com/hu/allasok/kulso/549539) – Dubnica nad Váhom · **80**
 
 ## PEOPABLE, s. r. o. (1)
@@ -197,10 +197,10 @@ Haszno Score: **67**/100
 
 ## Porsche Werkzeugbau s. r. o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Vedúci/vedúca technických oddelení a projektového riadenia](https://haszno.com/hu/allasok/kulso/579284) – Dubnica nad Váhom · **72**
-- [Pracovník/čka inžinieringu pre nástrojáreň (CAD dizajnér)](https://haszno.com/hu/allasok/kulso/566353) – Dubnica nad Váhom · **76**
+- [Pracovník/čka inžinieringu pre nástrojáreň (CAD dizajnér)](https://haszno.com/hu/allasok/kulso/566353) – Dubnica nad Váhom · **74**
 - [Obsluha CNC obrábacieho centra](https://haszno.com/hu/allasok/kulso/552390) – Dubnica nad Váhom · **76**
 
 ## PROPLUSCO spol. s r. o. (1)
@@ -252,12 +252,12 @@ Haszno Score: **83**/100
 
 ## TSS Group a. s. (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [IT technik/čka – junior](https://haszno.com/hu/allasok/kulso/580604) – Továrenská 4201/50, Dubnica nad Váhom · **76** · 🆕
-- [IT technik/čka – medior](https://haszno.com/hu/allasok/kulso/580594) – Továrenská 4201/50, Dubnica nad Váhom · **74** · 🆕
+- [IT technik/čka – junior](https://haszno.com/hu/allasok/kulso/580604) – Továrenská 4201/50, Dubnica nad Váhom · **76**
+- [IT technik/čka – medior](https://haszno.com/hu/allasok/kulso/580594) – Továrenská 4201/50, Dubnica nad Váhom · **74**
 - [Telemarketingový pracovník/čka - divízia GPS monitoring](https://haszno.com/hu/allasok/kulso/578979) – Továrenská 4201/50, Dubnica nad Váhom · **72**
-- [Nákupca/nákupkyňa - zabezpečovacie technológie](https://haszno.com/hu/allasok/kulso/566472) – Továrenská 4201/50, Dubnica nad Váhom · **76**
+- [Nákupca/nákupkyňa - zabezpečovacie technológie](https://haszno.com/hu/allasok/kulso/566472) – Továrenská 4201/50, Dubnica nad Váhom · **74**
 - [Predajca/kyňa bezpečnostných technológií](https://haszno.com/hu/allasok/kulso/549715) – Továrenská 4201/50, Dubnica nad Váhom · **76**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
@@ -270,4 +270,4 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Finančný Riaditeľ / Riaditeľka - Chief Financial Officer (CFO)](https://haszno.com/hu/allasok/kulso/578251) – Dubnica nad Váhom · **82** · 🆕
+- [Finančný Riaditeľ / Riaditeľka - Chief Financial Officer (CFO)](https://haszno.com/hu/allasok/kulso/578251) – Dubnica nad Váhom · **82**

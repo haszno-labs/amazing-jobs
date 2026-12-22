@@ -1,13 +1,8 @@
 # Győr · Hungary – Magyarország
 
-58 open jobs · 45 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+58 open jobs · 45 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Bardi Auto Zrt. – Győr · **82** · 🆕
-- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -38,7 +33,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
 
 ## Beck And Partners Kft. (2)
 
@@ -58,7 +53,7 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73**
-- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **73** · 🆕
+- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **73**
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
@@ -269,9 +264,9 @@ Haszno Score: **69**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **78**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **76**
 
 ## Teya (2)
 

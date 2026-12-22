@@ -1,6 +1,6 @@
 # Demänovská Dolina · Slovakia – Szlovákia
 
-23 open jobs · 8 companies · Haszno Score 76/100
+24 open jobs · 8 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,16 +37,17 @@ Haszno Score: **74**/100
 
 ## SKI&amp;WELLNESS RESIDENCE DRUŽBA \*\*\*\*, Demänovská Dolina - Jasná (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Zástupca / zástupkyňa manažéra vo wellness centre](https://haszno.com/hu/allasok/kulso/582082) – Demänovská Dolina · **70**
+- [Zástupca / zástupkyňa manažéra vo wellness centre](https://haszno.com/hu/allasok/kulso/582082) – Demänovská Dolina · **67**
 - [Nočný recepčný / recepčná](https://haszno.com/hu/allasok/kulso/578939) – Demänovská Dolina · **70**
 - [recepčný /recepčná](https://haszno.com/hu/allasok/kulso/576870) – Demänovská Dolina · **72**
 
-## SLOV INN JASNÁ a. s. (2)
+## SLOV INN JASNÁ a. s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
+- [Chyžná / chyžný v rezorte Hotel Bjornson &amp; Bjornson Tree houses Jasná, mzda od 8,50€ / v čistom](https://haszno.com/hu/allasok/kulso/596097) – Hotel Björnson, Demänovská Dolina · **65**
 - [Kuchár / kuchárka v rezorte Hotel Bjornson &amp; Bjornson Tree Houses 13,00 - 13,50€ / hodina netto](https://haszno.com/hu/allasok/kulso/595086) – Jasná Nízke Tatry, Demänovská Dolina · **67**
 - [Prevádzkový a &amp; FB manažér / manažérka hotelového rezortu Bjornson &amp; Bjornson Tree houses Jasná](https://haszno.com/hu/allasok/kulso/548428) – Jasna, Demänovská Dolina · **72**
 

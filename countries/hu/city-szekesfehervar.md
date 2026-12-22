@@ -1,15 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-63 open jobs · 43 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+63 open jobs · 43 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – A Credit Kft. – Székesfehérvár · **84** · 🆕
 - [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – K H Bank Zrt. – Székesfehérvár · **88** · 🆕
 - [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház – Székesfehérvár · **78** · 🆕
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Denso Gyártó Magyarország Korlátolt Felelősségű Társaság – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -46,7 +45,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **78** · 🆕
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **78**
 
 ## Emerson Process Management Mo Kft. (3)
 

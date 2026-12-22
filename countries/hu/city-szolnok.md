@@ -1,12 +1,8 @@
 # Szolnok · Hungary – Magyarország
 
-35 open jobs · 27 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+35 open jobs · 27 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – B+N Referencia Zrt. – Szolnok · **83** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83** · 🆕
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83**
 
 ## Cib Bank Zrt. (1)
 

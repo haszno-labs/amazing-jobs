@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-92 open jobs · 40 companies · Haszno Score 73/100
+93 open jobs · 40 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,15 +46,16 @@ Haszno Score: **77**/100
 
 ## Bytový podnik Piešťany, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Hlavný účtovník / ekonóm (m/ž)](https://haszno.com/hu/allasok/kulso/575175) – Školská 19, Piešťany · **78**
-- [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **82**
+- [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **80**
 
-## DIPLOMAT DENTAL s.r.o. (5)
+## DIPLOMAT DENTAL s.r.o. (6)
 
 Haszno Score: **77**/100
 
+- [Elektrotechnický inžinier/ inžinierka pre oblasť kvality](https://haszno.com/hu/allasok/kulso/596030) – Piešťany · **79**
 - [Skladník/ skladníčka s VZV na jednu zmenu](https://haszno.com/hu/allasok/kulso/594997) – Piešťany · **79**
 - [Zvárač / zváračka](https://haszno.com/hu/allasok/kulso/594996) – Piešťany · **77**
 - [Údržbár/údržbárka na jednu zmenu](https://haszno.com/hu/allasok/kulso/592777) – Piešťany · **77**
@@ -124,9 +125,9 @@ Haszno Score: **74**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Farmaceut/ka - Piešťany](https://haszno.com/hu/allasok/kulso/582052) – Piešťany · **74**
+- [Farmaceut/ka - Piešťany](https://haszno.com/hu/allasok/kulso/582052) – Piešťany · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
@@ -183,9 +184,9 @@ Haszno Score: **69**/100
 
 ## ON Semiconductor Slovakia, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566424) – Piešťany · **84**
+- [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566424) – Piešťany · **82**
 
 ## P&amp;P Construction s.r.o. (2)
 

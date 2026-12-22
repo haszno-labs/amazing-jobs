@@ -1,12 +1,8 @@
 # Rožňava · Slovakia – Szlovákia
 
-23 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+23 open jobs · 19 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/578324) – Rímskokatolícka cirkev Biskupstvo Rožňava – Námestie baníkov, Rožňava · **69** · 🆕
 
 ## BILLA s.r.o. (2)
 
@@ -29,9 +25,9 @@ Haszno Score: **74**/100
 
 ## DarKA Medic s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Všeobecný lekár pre dospelých - Rožňava](https://haszno.com/hu/allasok/kulso/579384) – Rožňava · **75**
+- [Všeobecný lekár pre dospelých - Rožňava](https://haszno.com/hu/allasok/kulso/579384) – Rožňava · **72**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -77,10 +73,10 @@ Haszno Score: **71**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Referent/ka zákazníckej podpory do Rožňavy](https://haszno.com/hu/allasok/kulso/581784) – Rožňava · **82**
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/579444) – Rožňava · **80**
+- [Referent/ka zákazníckej podpory do Rožňavy](https://haszno.com/hu/allasok/kulso/581784) – Rožňava · **79**
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/579444) – Rožňava · **77**
 
 ## MAYSER Slovakia s. r. o. (3)
 
@@ -106,7 +102,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **69**/100
 
-- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/578324) – Námestie baníkov, Rožňava · **69** · 🆕
+- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/578324) – Námestie baníkov, Rožňava · **69**
 
 ## Záložňa Breva (1)
 

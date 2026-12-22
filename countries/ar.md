@@ -1,15 +1,13 @@
 # Argentina – Argentína
 
-44 open jobs · 27 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+44 open jobs · 27 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Mindrift – Argentina · **77** · 🆕
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Grow UP HR – Argentina · **70** · 🆕
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – The Ward Law Group – Argentina · **75** · 🆕
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Halker Consulting – Argentina · **75** · 🆕
 
 ## 3Y Health (5)
 
@@ -86,7 +84,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **75** · 🆕
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **75**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -168,7 +166,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **75** · 🆕
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **75**
 
 ## Welo Global (3)
 

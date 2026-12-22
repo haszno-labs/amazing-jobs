@@ -58,6 +58,6 @@ Haszno Score: **76**/100
 
 ## Zip (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Strategic Account Executive - Denmark](https://haszno.com/hu/allasok/kulso/438912) – Denmark · remote · **80**
+- [Strategic Account Executive - Denmark](https://haszno.com/hu/allasok/kulso/438912) – Denmark · remote · **75**

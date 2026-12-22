@@ -1,12 +1,8 @@
 # Martin · Slovakia – Szlovákia
 
-61 open jobs · 48 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+61 open jobs · 48 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – ČSOB Finančná skupina – Martin · **76** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -43,9 +39,9 @@ Haszno Score: **79**/100
 
 ## Centrum sociálnych služieb Ľadoveň (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Praktická sestra / Sestra](https://haszno.com/hu/allasok/kulso/566308) – J. Mazúra, Martin · **69**
+- [Praktická sestra / Sestra](https://haszno.com/hu/allasok/kulso/566308) – J. Mazúra, Martin · **67**
 
 ## CORADO - SOAT, spol. s r.o. (1)
 
@@ -57,7 +53,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – Martin · **76** · 🆕
+- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – Martin · **76**
 - [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/575391) – Martin · **74**
 
 ## Daffer spol. s r.o. (1)
@@ -108,15 +104,15 @@ Haszno Score: **81**/100
 
 ## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [PLC programátor](https://haszno.com/hu/allasok/kulso/580638) – Martin · **80**
+- [PLC programátor](https://haszno.com/hu/allasok/kulso/580638) – Martin · **77**
 
 ## HBM Pharma s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Zriaďovač/zriaďovačka vo farmaceutickej výrobe](https://haszno.com/hu/allasok/kulso/582010) – Sklabinská, Martin · **77**
+- [Zriaďovač/zriaďovačka vo farmaceutickej výrobe](https://haszno.com/hu/allasok/kulso/582010) – Sklabinská, Martin · **74**
 
 ## J.M.MARTIN, spol. s r.o. (1)
 
@@ -180,9 +176,9 @@ Haszno Score: **68**/100
 
 ## Národná transfúzna služba SR (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Lekár/ka v odbernom centre Martin](https://haszno.com/hu/allasok/kulso/581888) – Martin · **70**
+- [Lekár/ka v odbernom centre Martin](https://haszno.com/hu/allasok/kulso/581888) – Martin · **67**
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
@@ -272,10 +268,10 @@ Haszno Score: **69**/100
 
 ## VOLZ Filters SK s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **67**
-- [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **70**
+- [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **67**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

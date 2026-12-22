@@ -1,15 +1,13 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 38 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+48 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
 - [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Langved Kft. – Pilisszentivan · **78** · 🆕
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – B+N Referencia Zrt. – Szolnok · **83** · 🆕
-- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Garazs Varazs Kft. – Budapest · **78** · 🆕
 
 ## Accor (1)
 
@@ -31,15 +29,15 @@ Haszno Score: **73**/100
 
 ## Atalian (1)
 
-Haszno Score: **52**/100
+Haszno Score: **50**/100
 
-- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **52**
+- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **50**
 
 ## B+N Referencia Zrt. (1)
 
 Haszno Score: **83**/100
 
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83** · 🆕
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **83**
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
@@ -97,11 +95,17 @@ Haszno Score: **77**/100
 
 - [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Hungary · **77**
 
+## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
+
+Haszno Score: **85**/100
+
+- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **85**
+
 ## Garazs Varazs Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **78** · 🆕
+- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **78**
 
 ## Green Comfort Clean Szolgáltató Kft. (1)
 
@@ -117,9 +121,9 @@ Haszno Score: **68**/100
 
 ## Guardians (1)
 
-Haszno Score: **53**/100
+Haszno Score: **51**/100
 
-- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
+- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **51**
 
 ## Hp Kft. (1)
 

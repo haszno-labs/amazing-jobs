@@ -1,12 +1,8 @@
 # Ružomberok · Slovakia – Szlovákia
 
-40 open jobs · 34 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+40 open jobs · 34 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vodič \_ mechanik /vodička \_ mechanička (B+E)](https://haszno.com/hu/allasok/kulso/584403) – BESTRENT s. r. o. – Ružomberok · **69** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **69**/100
 
-- [Vodič \_ mechanik /vodička \_ mechanička (B+E)](https://haszno.com/hu/allasok/kulso/584403) – Ružomberok · **69** · 🆕
+- [Vodič \_ mechanik /vodička \_ mechanička (B+E)](https://haszno.com/hu/allasok/kulso/584403) – Ružomberok · **69**
 
 ## Bonsai s.r.o. (1)
 
@@ -89,16 +85,16 @@ Haszno Score: **75**/100
 
 ## Jozef Badánik - BADAS (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/578958) – Mostová 1, Ružomberok · **63**
-- [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **68**
+- [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **66**
 
 ## Kallis, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Náborár/ka + administratívna práca](https://haszno.com/hu/allasok/kulso/588290) – Sládkovičova, Ružomberok · **79**
+- [Náborár/ka + administratívna práca](https://haszno.com/hu/allasok/kulso/588290) – Sládkovičova, Ružomberok · **75**
 - [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **79**
 
 ## Kaufland Slovenská republika v.o.s. (1)
@@ -165,9 +161,9 @@ Haszno Score: **74**/100
 
 ## OMEGA Lekáreň (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Farmaceut/ka RK, 1.900€ (po-pia 8 hod zmeny), nástupný bonus 3000 €](https://haszno.com/hu/allasok/kulso/582053) – Ružomberok · **74**
+- [Farmaceut/ka RK, 1.900€ (po-pia 8 hod zmeny), nástupný bonus 3000 €](https://haszno.com/hu/allasok/kulso/582053) – Ružomberok · **71**
 
 ## PK Metrostav a. s. (1)
 

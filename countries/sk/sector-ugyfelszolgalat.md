@@ -1,13 +1,8 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-40 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+40 open jobs · 31 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – ING Hubs Slovakia – Plynárenská, Bratislava · **78** · 🆕
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – LEGRAND Slovensko, s.r.o. – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
 
 ## Aktiia SA (1)
 
@@ -29,9 +24,9 @@ Haszno Score: **76**/100
 
 ## Customer Service World k. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **69**
+- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **66**
 
 ## DanubePay, a. s. (1)
 
@@ -82,20 +77,20 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78** · 🆕
+- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78**
 
 ## KLARSTEIN (Berlin Brands Group) (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **76**
+- [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **74**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **79** · 🆕
+- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **82**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -127,9 +122,9 @@ Haszno Score: **78**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **72**
+- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **70**
 
 ## Persona Grata HR s.r.o. (2)
 
@@ -140,9 +135,9 @@ Haszno Score: **81**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/560005) – Prešov · **78**
+- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/560005) – Prešov · **76**
 
 ## Roche (1)
 
@@ -164,21 +159,21 @@ Haszno Score: **74**/100
 
 ## SLOVNAFT, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Head of Unit – IT Customer Service (Linka Pomoci)](https://haszno.com/hu/allasok/kulso/581788) – Bratislava · **70**
+- [Head of Unit – IT Customer Service (Linka Pomoci)](https://haszno.com/hu/allasok/kulso/581788) – Bratislava · **67**
 
 ## SlovShore, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Globálny Service Desk](https://haszno.com/hu/allasok/kulso/579419) – Bratislava · **75**
+- [Globálny Service Desk](https://haszno.com/hu/allasok/kulso/579419) – Bratislava · **72**
 
 ## Swiss Re (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Business Analyst with AI Expertise, Customer Service](https://haszno.com/hu/allasok/kulso/580650) – Twin City B, Mlynské nivy, Bratislava · **74**
+- [Business Analyst with AI Expertise, Customer Service](https://haszno.com/hu/allasok/kulso/580650) – Twin City B, Mlynské nivy, Bratislava · **71**
 
 ## Torsus (1)
 
@@ -194,12 +189,12 @@ Haszno Score: **64**/100
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Ansible Tower/AWX Support Specialist - m/ž](https://haszno.com/hu/allasok/kulso/555195) – Slovakia · remote · **82**
+- [Ansible Tower/AWX Support Specialist - m/ž](https://haszno.com/hu/allasok/kulso/555195) – Slovakia · remote · **79**
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **80**
+- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **77**

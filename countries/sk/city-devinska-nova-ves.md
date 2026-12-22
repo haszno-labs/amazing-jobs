@@ -1,15 +1,8 @@
 # Devínska Nová Ves · Slovakia – Szlovákia
 
-28 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+28 open jobs · 19 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Školský psychológ](https://haszno.com/hu/allasok/kulso/584426) – Súkromná stredná odborná škola automobilová Duálna akadémia, Jána Jonáša 5, Bratislava – Jána Jonáša 5, Devínska Nová Ves · **74** · 🆕
-- [Učiteľ/ka SŠ - Chémia, Anglický jazyk](https://haszno.com/hu/allasok/kulso/584421) – Súkromná stredná odborná škola automobilová Duálna akadémia, Jána Jonáša 5, Bratislava – Jána Jonáša 5, Devínska Nová Ves · **74** · 🆕
-- [Práca v strážnej službe priemyselný areál](https://haszno.com/hu/allasok/kulso/578888) – G1 MONITOR, s.r.o. – Devínska Nová Ves · **79** · 🆕
-- [Vodič VZV - 2 zmeny](https://haszno.com/hu/allasok/kulso/578864) – XXL Servis Slovakia, s. r. o. – Devínska Nová Ves · **69** · 🆕
 
 ## Across Finance, a.s. (1)
 
@@ -65,7 +58,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **79**/100
 
-- [Práca v strážnej službe priemyselný areál](https://haszno.com/hu/allasok/kulso/578888) – Devínska Nová Ves · **79** · 🆕
+- [Práca v strážnej službe priemyselný areál](https://haszno.com/hu/allasok/kulso/578888) – Devínska Nová Ves · **79**
 
 ## GARAY SLOVAKIA, s.r.o. (1)
 
@@ -125,11 +118,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Školský psychológ](https://haszno.com/hu/allasok/kulso/584426) – Jána Jonáša 5, Devínska Nová Ves · **74** · 🆕
-- [Učiteľ/ka SŠ - Chémia, Anglický jazyk](https://haszno.com/hu/allasok/kulso/584421) – Jána Jonáša 5, Devínska Nová Ves · **74** · 🆕
+- [Školský psychológ](https://haszno.com/hu/allasok/kulso/584426) – Jána Jonáša 5, Devínska Nová Ves · **74**
+- [Učiteľ/ka SŠ - Chémia, Anglický jazyk](https://haszno.com/hu/allasok/kulso/584421) – Jána Jonáša 5, Devínska Nová Ves · **74**
 
 ## XXL Servis Slovakia, s. r. o. (1)
 
 Haszno Score: **69**/100
 
-- [Vodič VZV - 2 zmeny](https://haszno.com/hu/allasok/kulso/578864) – Devínska Nová Ves · **69** · 🆕
+- [Vodič VZV - 2 zmeny](https://haszno.com/hu/allasok/kulso/578864) – Devínska Nová Ves · **69**

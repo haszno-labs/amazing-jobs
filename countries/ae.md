@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-18 open jobs · 16 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+18 open jobs · 16 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Brain Co. – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
-- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – NVIDIA – United Arab Emirates · **77** · 🆕
 
 ## 115 Ventures (2)
 
@@ -73,9 +72,9 @@ Haszno Score: **71**/100
 
 ## EverAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **82**
+- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **77**
 
 ## Help AG (1)
 
@@ -99,7 +98,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **77** · 🆕
+- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **77**
 
 ## Sayari (1)
 

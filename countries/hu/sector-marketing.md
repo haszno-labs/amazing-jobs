@@ -1,18 +1,17 @@
 # Marketing · Hungary – Magyarország
 
-183 open jobs · 132 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+183 open jobs · 133 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – MOBILFOX – Budapest · **73** · 🆕
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – ADAMA Ltd. – Budapest · **85** · 🆕
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Sandoz Hungária – Budapest · **75** · 🆕
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Mind-Diák Iskolaszövetkezet – Törökbálint · **85** · 🆕
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Lpp Hungary Kft. – Szeged · **85** · 🆕
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Rossmann Magyarország Kft. – Üllő · **84** · 🆕
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – MailerLite – Budapest · remote · **85** · 🆕
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – BioTech Usa Kft – Budapest · **83** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -46,9 +45,9 @@ Haszno Score: **70**/100
 
 ## Ao (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Project Coordinator Event Specialist &amp; Regional Research](https://haszno.com/hu/allasok/kulso/450728) – Foundation · **65**
+- [Project Coordinator Event Specialist &amp; Regional Research](https://haszno.com/hu/allasok/kulso/450728) – Foundation · **63**
 
 ## Arteus Invest Zrt. (1)
 
@@ -86,7 +85,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **83** · 🆕
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **83**
 
 ## Blackrock Hungary Kft. (1)
 
@@ -146,9 +145,9 @@ Haszno Score: **78**/100
 
 ## Clario (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Imaging Research Associate I](https://haszno.com/hu/allasok/kulso/103598) – Hungary · remote · **80**
+- [Imaging Research Associate I](https://haszno.com/hu/allasok/kulso/103598) – Hungary · remote · **76**
 
 ## Coca Cola Hbc Magyarország Kft. (3)
 
@@ -287,9 +286,9 @@ Haszno Score: **76**/100
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **67**
+- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **65**
 
 ## Hankook Tire Magyarország Kft. (1)
 
@@ -390,10 +389,10 @@ Haszno Score: **78**/100
 
 ## LastPass (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Senior Manager, Product Design](https://haszno.com/hu/allasok/kulso/584492) – Remote - Hungary · **80**
-- [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/103947) – Hungary · remote · **69**
+- [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/103947) – Hungary · remote · **65**
 
 ## Longevity Property Group Limited (1)
 
@@ -431,7 +430,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **85**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – Budapest · remote · **85** · 🆕
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – Budapest · remote · **85**
 
 ## Makoi Szolgáltató Nonprofit Zrt. (1)
 
@@ -475,13 +474,12 @@ Haszno Score: **73**/100
 
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **73**
 
-## Mind-Diák Iskolaszövetkezet (9)
+## Mind-Diák Iskolaszövetkezet (8)
 
 Haszno Score: **79**/100
 
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **85** · 🆕
-- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **80**
-- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/564999) – Budapest XIII. · **75**
+- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
 - [Reklamációkezelő gyakornok](https://haszno.com/hu/allasok/kulso/559958) – Budaörs · **75**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **82**
@@ -494,6 +492,12 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/389755) – Hungary · remote · **76**
+
+## MOBILFOX (1)
+
+Haszno Score: **73**/100
+
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **73** · 🆕
 
 ## Mobilredfox Kft. (1)
 
@@ -521,10 +525,10 @@ Haszno Score: **51**/100
 
 ## MŰISZ Iskolaszövetkezet (6)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Diákmunka - Communications &amp; Brand Operations Intern](https://haszno.com/hu/allasok/kulso/515923) – Budapest · **85**
-- [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **85**
+- [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **83**
 - [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **84**
 - [Diákmunka - Marketing gyakornok](https://haszno.com/hu/allasok/kulso/400919) – Gyál · **78**
 - [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **86**
@@ -719,9 +723,9 @@ Haszno Score: **74**/100
 
 ## Sports Direct (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **60**
+- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **58**
 
 ## Sunco.com (1)
 

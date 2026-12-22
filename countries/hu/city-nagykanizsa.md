@@ -1,13 +1,12 @@
 # Nagykanizsa · Hungary – Magyarország
 
-18 open jobs · 9 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+18 open jobs · 9 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Schneider Autohaz Kft. – Nagykanizsa · **86** · 🆕
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/592756) – Mecsek Füszért Zrt. – Nagykanizsa · **90** · 🆕
 
 ## Dreher Sorgyarak Zrt. (1)
 
@@ -39,7 +38,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **90**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/592756) – Nagykanizsa · **90** · 🆕
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/592756) – Nagykanizsa · **90**
 
 ## Melon Hr Technology Kft. (1)
 

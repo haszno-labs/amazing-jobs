@@ -1,18 +1,8 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-89 open jobs · 46 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+89 open jobs · 46 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
-
-- [Manažér / manažérka prevádzky](https://haszno.com/hu/allasok/kulso/587063) – Lugera &amp; Maklér spol.s r.o. – Trenčiansky kraj · **74** · 🆕
-- [Manažér/Manažérka kvality](https://haszno.com/hu/allasok/kulso/587062) – Lugera &amp; Maklér spol.s r.o. – Trenčiansky kraj · **78** · 🆕
-- [Simulation &amp; Software Development Engineer (FEM)](https://haszno.com/hu/allasok/kulso/584246) – ManpowerGroup Slovensko s.r.o. – Trenčiansky kraj · **86** · 🆕
-- [Ekonóm / ekonómka](https://haszno.com/hu/allasok/kulso/584237) – Lugera &amp; Maklér spol.s r.o. – Trenčiansky kraj · **74** · 🆕
-- [Náborový bonus 2 000 € pre operátora výroby v Myjave – mzda 1 390 € + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580588) – SYNERGIE – Trenčiansky kraj · **76** · 🆕
-- [Obchodný zástupca D2D – energetika](https://haszno.com/hu/allasok/kulso/578320) – PARADIGMA, s.r.o. – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **82** · 🆕
-- [Konateľ / Konateľka - člen predstavenstva](https://haszno.com/hu/allasok/kulso/578259) – WHC Slovakia s.r.o. – Trenčiansky kraj · **82** · 🆕
 
 ## 3zone s. r. o. (2)
 
@@ -47,9 +37,9 @@ Haszno Score: **77**/100
 
 ## B. Braun Medical s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Lekár/ka dialyzačného strediska (Partizánske, Bánovce nad Bebravou)](https://haszno.com/hu/allasok/kulso/566013) – Trenčiansky kraj · **80**
+- [Lekár/ka dialyzačného strediska (Partizánske, Bánovce nad Bebravou)](https://haszno.com/hu/allasok/kulso/566013) – Trenčiansky kraj · **78**
 
 ## BILLA s.r.o. (1)
 
@@ -121,9 +111,9 @@ Haszno Score: **77**/100
 
 ## GEPARD FINANCE, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Hypotekárny a poistný špecialista/-tka - Trenčín](https://haszno.com/hu/allasok/kulso/581815) – Trenčiansky kraj · **77**
+- [Hypotekárny a poistný špecialista/-tka - Trenčín](https://haszno.com/hu/allasok/kulso/581815) – Trenčiansky kraj · **74**
 
 ## Greg Hamm, s. r. o. (1)
 
@@ -139,17 +129,17 @@ Haszno Score: **71**/100
 
 ## KUK COILS Slovakia s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Technik procesnej kvality](https://haszno.com/hu/allasok/kulso/575737) – Trenčiansky kraj · **72**
+- [Technik procesnej kvality](https://haszno.com/hu/allasok/kulso/575737) – Trenčiansky kraj · **69**
 
 ## Lugera &amp; Maklér spol.s r.o. (37)
 
 Haszno Score: **71**/100
 
-- [Manažér / manažérka prevádzky](https://haszno.com/hu/allasok/kulso/587063) – Trenčiansky kraj · **74** · 🆕
-- [Manažér/Manažérka kvality](https://haszno.com/hu/allasok/kulso/587062) – Trenčiansky kraj · **78** · 🆕
-- [Ekonóm / ekonómka](https://haszno.com/hu/allasok/kulso/584237) – Trenčiansky kraj · **74** · 🆕
+- [Manažér / manažérka prevádzky](https://haszno.com/hu/allasok/kulso/587063) – Trenčiansky kraj · **74**
+- [Manažér/Manažérka kvality](https://haszno.com/hu/allasok/kulso/587062) – Trenčiansky kraj · **78**
+- [Ekonóm / ekonómka](https://haszno.com/hu/allasok/kulso/584237) – Trenčiansky kraj · **74**
 - [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544410) – Trenčiansky kraj · **69**
 - [Vedúci/ Vedúca oddelenia kvality](https://haszno.com/hu/allasok/kulso/544406) – Trenčiansky kraj · **69**
 - [Recruiter / Recruiterka](https://haszno.com/hu/allasok/kulso/544402) – Trenčiansky kraj · **69**
@@ -189,7 +179,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **84**/100
 
-- [Simulation &amp; Software Development Engineer (FEM)](https://haszno.com/hu/allasok/kulso/584246) – Trenčiansky kraj · **86** · 🆕
+- [Simulation &amp; Software Development Engineer (FEM)](https://haszno.com/hu/allasok/kulso/584246) – Trenčiansky kraj · **86**
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/574597) – Trenčiansky kraj · **82**
 
 ## Manuvia, a. s. (1)
@@ -214,7 +204,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Obchodný zástupca D2D – energetika](https://haszno.com/hu/allasok/kulso/578320) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **82** · 🆕
+- [Obchodný zástupca D2D – energetika](https://haszno.com/hu/allasok/kulso/578320) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **82**
 
 ## PRIMACLIMA, a.s. (1)
 
@@ -236,11 +226,11 @@ Haszno Score: **77**/100
 
 ## REWA-TECH, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Servisný technik, elektro-mechanika](https://haszno.com/hu/allasok/kulso/585678) – Trenčiansky kraj · **77**
-- [Servisný technik - hydraulika](https://haszno.com/hu/allasok/kulso/585677) – Trenčiansky kraj · **77**
-- [Projektový manažér/ manažérka](https://haszno.com/hu/allasok/kulso/585293) – Trenčiansky kraj · **77**
+- [Servisný technik, elektro-mechanika](https://haszno.com/hu/allasok/kulso/585678) – Trenčiansky kraj · **79**
+- [Servisný technik - hydraulika](https://haszno.com/hu/allasok/kulso/585677) – Trenčiansky kraj · **79**
+- [Projektový manažér/ manažérka](https://haszno.com/hu/allasok/kulso/585293) – Trenčiansky kraj · **79**
 
 ## SANAS, a.s. (1)
 
@@ -282,7 +272,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Náborový bonus 2 000 € pre operátora výroby v Myjave – mzda 1 390 € + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580588) – Trenčiansky kraj · **76** · 🆕
+- [Náborový bonus 2 000 € pre operátora výroby v Myjave – mzda 1 390 € + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580588) – Trenčiansky kraj · **76**
 
 ## SynergyKids s. r. o. (1)
 
@@ -310,10 +300,10 @@ Haszno Score: **77**/100
 
 ## Vertiv Slovakia, a. s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **76**
-- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **76**
+- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **74**
+- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **74**
 
 ## Výťahy H&amp;M lifts s. r. o. (1)
 
@@ -325,7 +315,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **82**/100
 
-- [Konateľ / Konateľka - člen predstavenstva](https://haszno.com/hu/allasok/kulso/578259) – Trenčiansky kraj · **82** · 🆕
+- [Konateľ / Konateľka - člen predstavenstva](https://haszno.com/hu/allasok/kulso/578259) – Trenčiansky kraj · **82**
 
 ## Workcontrol s.r.o. (1)
 

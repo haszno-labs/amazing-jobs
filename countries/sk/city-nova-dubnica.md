@@ -26,9 +26,9 @@ Haszno Score: **80**/100
 
 ## EVPÚ a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Tímlíder/ka výrobných kooperácií](https://haszno.com/hu/allasok/kulso/587125) – Nová Dubnica · **74**
+- [Tímlíder/ka výrobných kooperácií](https://haszno.com/hu/allasok/kulso/587125) – Nová Dubnica · **77**
 
 ## Exact Forestall s.r.o. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **79**/100
 
 ## Sassalbo SK, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Administratívny pracovník/čka](https://haszno.com/hu/allasok/kulso/579219) – Na Hlinách 1, Nová Dubnica · **75**
+- [Administratívny pracovník/čka](https://haszno.com/hu/allasok/kulso/579219) – Na Hlinách 1, Nová Dubnica · **72**
 
 ## SAVYZA, s. r. o. (1)
 

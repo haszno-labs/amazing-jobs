@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-292 open jobs · 52 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+292 open jobs · 52 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Fusion Consulting – Poland · **77** · 🆕
 - [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Codest Ltd. Company No. 12590542, VAT number\: GB363431020 – Poland · **78** · 🆕
@@ -34,7 +34,6 @@
 - [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Akamai Technologies – Poland · **77** · 🆕
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Akamai Technologies – Costa Rica, Poland · **77** · 🆕
 - [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Welo Global – Poland · remote · **81** · 🆕
-- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Intuition Machines – Poland · **70** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -202,11 +201,11 @@ Haszno Score: **77**/100
 
 ## GitLab (6)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **81**
+- [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **76**
 - [Intermediate Backend Engineer](https://haszno.com/hu/allasok/kulso/426952) – Poland · remote · **74**
-- [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **79**
+- [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **74**
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/398040) – Poland · **73**
 - [Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/337746) – Poland · remote · **74**
 - [Senior Solutions Architect - PL](https://haszno.com/hu/allasok/kulso/337743) – Poland · remote · **78**
@@ -239,7 +238,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **70** · 🆕
+- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **70**
 
 ## KGHM Polska Miedz (12)
 

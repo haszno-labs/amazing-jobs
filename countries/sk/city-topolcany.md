@@ -1,13 +1,12 @@
 # Topoľčany · Slovakia – Szlovákia
 
-50 open jobs · 27 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+50 open jobs · 27 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – ZKW – Topoľčany · **69** · 🆕
-- [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – TOPDENT, s. r. o. – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **71** · 🆕
 
 ## AB-COM, s.r.o. (1)
 
@@ -17,9 +16,9 @@ Haszno Score: **74**/100
 
 ## ALW, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Zdravotná sestra - ambulancia PZS](https://haszno.com/hu/allasok/kulso/582012) – Topoľčany · **75**
+- [Zdravotná sestra - ambulancia PZS](https://haszno.com/hu/allasok/kulso/582012) – Topoľčany · **72**
 
 ## BENU / PHOENIX (1)
 
@@ -78,9 +77,9 @@ Haszno Score: **75**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Farmaceut/ka - Topoľčany](https://haszno.com/hu/allasok/kulso/582087) – Topoľčany · **74**
+- [Farmaceut/ka - Topoľčany](https://haszno.com/hu/allasok/kulso/582087) – Topoľčany · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (12)
 
@@ -141,7 +140,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **71** · 🆕
+- [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **71**
 
 ## TRANSFER \| Personálna agentúra (1)
 

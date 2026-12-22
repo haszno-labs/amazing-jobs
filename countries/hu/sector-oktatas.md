@@ -1,13 +1,8 @@
 # Education – Oktatás · Hungary – Magyarország
 
-73 open jobs · 56 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+75 open jobs · 58 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Bernath Kalman Reformatus Gimnazium – Vác · **85** · 🆕
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Kucko – Maganovoda · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -31,7 +26,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **82**/100
 
-- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **85** · 🆕
+- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **85**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **85**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/499363) – Vác · **85**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
@@ -82,10 +77,16 @@ Haszno Score: **67**/100
 
 ## Ceglédi Tankerületi Központ (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **74**
+- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **72**
 - [7 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/424545) – Hungary · **67**
+
+## Cloudbeds (1)
+
+Haszno Score: **87**/100
+
+- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598212) – Croatia; Czech Republic; Hungary; Poland; Romania; Slovenia · **87**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
@@ -187,9 +188,9 @@ Haszno Score: **76**/100
 
 ## Kecskemeti Szakkepzesi Centrum (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **78**
+- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **76**
 - [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **76**
 
 ## Közép-Pesti Tankerületi Központ (2)
@@ -209,7 +210,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **70** · 🆕
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **70**
 
 ## Kurt Alternativ Gimnazium (1)
 
@@ -341,6 +342,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Matematika-bármely szakos oktató](https://haszno.com/hu/allasok/kulso/572057) – Budapest · **70**
+
+## Third-Party Job Posts (1)
+
+Haszno Score: **75**/100
+
+- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **75**
 
 ## Uj Suli Alapitvanyi Altalanos (3)
 

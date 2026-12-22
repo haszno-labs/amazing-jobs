@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-15 open jobs · 11 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,10 +54,10 @@ Haszno Score: **69**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Eger · **80**
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562049) – Eger · **80**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Eger · **78**
+- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562049) – Eger · **78**
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 

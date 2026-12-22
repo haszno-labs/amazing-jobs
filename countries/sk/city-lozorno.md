@@ -1,12 +1,8 @@
 # Lozorno · Slovakia – Szlovákia
 
-25 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+25 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – SYNERGIE – Lozorno · **76** · 🆕
 
 ## Confidential Company (1)
 
@@ -49,9 +45,9 @@ Haszno Score: **64**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **77**
+- [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **75**
 
 ## Jobteq Solutions, s.r.o. (1)
 
@@ -61,9 +57,9 @@ Haszno Score: **72**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **76**
+- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **73**
 
 ## MUZIKER a.s. (1)
 
@@ -73,9 +69,9 @@ Haszno Score: **77**/100
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **76**
+- [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
 
 ## OPmobility (5)
 
@@ -110,7 +106,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – Lozorno · **76** · 🆕
+- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – Lozorno · **76**
 
 ## Webasto Convertibles Slovakia s.r.o. (1)
 

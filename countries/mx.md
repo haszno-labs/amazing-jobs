@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-75 open jobs · 42 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+75 open jobs · 42 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mindrift – Mexico · **77** · 🆕
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Lingaro – Mexico · remote · **82** · 🆕
@@ -13,8 +13,6 @@
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mindrift – Mexico · **77** · 🆕
 - [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Fortive – Mexico · **80** · 🆕
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Twilio – Mexico · **77** · 🆕
-- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Orb Group – Mexico · **70** · 🆕
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – SupportYourApp – Mexico · **77** · 🆕
 
 ## AlertMedia (2)
 
@@ -212,7 +210,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **70** · 🆕
+- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **70**
 
 ## Palmstreet (2)
 
@@ -274,7 +272,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **77** · 🆕
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **77**
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **77**
 
 ## Truelogic (4)

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-289 open jobs · 209 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+290 open jobs · 210 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Mvm Emasz Aramhalozati Kft. – Eger · **86** · 🆕
 - [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Beck And Partners Kft. – Hungary · **77** · 🆕
@@ -13,9 +13,6 @@
 - [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Fressnapf Deutschland – Budapest · **80** · 🆕
 - [Gépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/571976) – Trenkwalder – Dunaharaszti · **77** · 🆕
 - [Vezetőgépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/572060) – Trenkwalder – Dunaharaszti · **77** · 🆕
-- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Czinkoczi Team Kft. – Gyöngyös · **81** · 🆕
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged Megyei Jogu Varos Polgarmesteri Hivatala – Szeged · **81** · 🆕
-- [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Hungary · **92** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -233,7 +230,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **81** · 🆕
+- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **81**
 
 ## Csm Architect Szolgáltató és Tanacsado Kft. (1)
 
@@ -740,7 +737,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **92** · 🆕
+- [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **92**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/437707) – Hungary · **77**
 
 ## Mav Palyamukodtetesi Zrt. (5)
@@ -1163,13 +1160,19 @@ Haszno Score: **68**/100
 
 Haszno Score: **81**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81** · 🆕
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81**
 
 ## Szegedi Vizmu Zrt. (1)
 
 Haszno Score: **78**/100
 
 - [Vízmérő szerelő](https://haszno.com/hu/allasok/kulso/532556) – Szeged · **78**
+
+## Szigetszentmiklósi Tankerületi Központ (1)
+
+Haszno Score: **75**/100
+
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **75**
 
 ## Szigetvari Autohaz Kft. (1)
 
@@ -1302,12 +1305,12 @@ Haszno Score: **73**/100
 
 ## Veolia (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **97**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **97**
-- [TMK karbantartó](https://haszno.com/hu/allasok/kulso/482531) – Hungary · **71**
-- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/479452) – Hungary · **71**
+- [TMK karbantartó](https://haszno.com/hu/allasok/kulso/482531) – Hungary · **69**
+- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/479452) – Hungary · **69**
 
 ## Veolia \| Water Tech (1)
 
