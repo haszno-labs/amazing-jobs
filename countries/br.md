@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-166 open jobs · 106 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+167 open jobs · 107 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – Lefosse – São Paulo, Brazil · **71** · 🆕
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – CI&amp;T – Brazil · **77** · 🆕
 - [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – GSK – Brazil · **75** · 🆕
 - [Analista de Infraestrutura Júnior](https://haszno.com/hu/allasok/kulso/609526) – V8 Tech – Brazil · **73** · 🆕
@@ -433,6 +434,12 @@ Haszno Score: **87**/100
 Haszno Score: **70**/100
 
 - [Advogado(a) de Controladoria Jurídica e Indicadores](https://haszno.com/hu/allasok/kulso/533836) – Brazil · **70**
+
+## Lefosse (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – São Paulo, Brazil · **71** · 🆕
 
 ## Libbs Farmacêutica (Oficial) (1)
 

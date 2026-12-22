@@ -1,14 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-99 open jobs · 66 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+98 open jobs · 65 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Sonic Electronix – Philippines · **70** · 🆕
 - [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Boogie Consulting &amp; Projects – Philippines · **70** · 🆕
-- [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/609627) – TubeScience – Philippines · **73** · 🆕
 - [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Clinch – Philippines · **70** · 🆕
 - [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Tecspal – Philippines · **75** · 🆕
 - [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Tecspal – Philippines · **75** · 🆕
@@ -410,12 +409,6 @@ Haszno Score: **69**/100
 Haszno Score: **82**/100
 
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **82**
-
-## TubeScience (1)
-
-Haszno Score: **73**/100
-
-- [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/609627) – Philippines · **73** · 🆕
 
 ## UpGuard (1)
 

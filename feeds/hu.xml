@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T14:12:01.919Z</updated>
+  <updated>2026-12-22T15:11:36.223Z</updated>
+  <entry>
+    <title>Key Account Manager (Oncology) – Sandoz Hungária</title>
+    <id>https://haszno.com/hu/allasok/kulso/611985</id>
+    <link href="https://haszno.com/hu/allasok/kulso/611985"/>
+    <published>2026-12-22T14:24:12.010Z</published>
+    <updated>2026-12-22T14:24:12.010Z</updated>
+    <summary>Budapest · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Sales Support Specialist – SOLARKIT</title>
+    <id>https://haszno.com/hu/allasok/kulso/611984</id>
+    <link href="https://haszno.com/hu/allasok/kulso/611984"/>
+    <published>2026-12-22T14:24:12.009Z</published>
+    <updated>2026-12-22T14:24:12.009Z</updated>
+    <summary>Budapest · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Raktári csoportvezető – Sika</title>
+    <id>https://haszno.com/hu/allasok/kulso/611983</id>
+    <link href="https://haszno.com/hu/allasok/kulso/611983"/>
+    <published>2026-12-22T14:24:12.009Z</published>
+    <updated>2026-12-22T14:24:12.009Z</updated>
+    <summary>Biatorbágy · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Instrumentation &amp; Automation Discipline Engineer – MOL Group</title>
     <id>https://haszno.com/hu/allasok/kulso/610156</id>
@@ -53,6 +77,14 @@
     <published>2026-12-22T08:48:30.000Z</published>
     <updated>2026-12-22T08:48:30.000Z</updated>
     <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Software Engineer, AI Data - Budapest, Hungary – Speechify</title>
+    <id>https://haszno.com/hu/allasok/kulso/611756</id>
+    <link href="https://haszno.com/hu/allasok/kulso/611756"/>
+    <published>2026-12-22T07:24:22.000Z</published>
+    <updated>2026-12-22T07:24:22.000Z</updated>
+    <summary>Budapest · remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Gépkezelő operátor – Trenkwalder</title>
@@ -373,37 +405,5 @@
     <published>2026-12-22T00:45:06.000Z</published>
     <updated>2026-12-22T00:45:06.000Z</updated>
     <summary>Győr · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Szenior process mining implementációs tanácsadó – Vialto Consulting Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/601396</id>
-    <link href="https://haszno.com/hu/allasok/kulso/601396"/>
-    <published>2026-12-22T00:44:14.000Z</published>
-    <updated>2026-12-22T00:44:14.000Z</updated>
-    <summary>Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Üzletfejlesztési specialista – Vialto Consulting Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/601500</id>
-    <link href="https://haszno.com/hu/allasok/kulso/601500"/>
-    <published>2026-12-22T00:43:07.000Z</published>
-    <updated>2026-12-22T00:43:07.000Z</updated>
-    <summary>Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Pultos kolléga – Szmore Burger Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/601429</id>
-    <link href="https://haszno.com/hu/allasok/kulso/601429"/>
-    <published>2026-12-22T00:42:57.000Z</published>
-    <updated>2026-12-22T00:42:57.000Z</updated>
-    <summary>Debrecen · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Építésvezető – Szebb Otthon Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/601434</id>
-    <link href="https://haszno.com/hu/allasok/kulso/601434"/>
-    <published>2026-12-22T00:42:14.000Z</published>
-    <updated>2026-12-22T00:42:14.000Z</updated>
-    <summary>Haszno Score 73/100</summary>
   </entry>
 </feed>

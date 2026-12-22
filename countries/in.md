@@ -1,10 +1,10 @@
 # India
 
-142 open jobs · 110 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+142 open jobs · 110 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – MomentText – Pune Division, Maharashtra, India · **75** · 🆕
 - [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – TP – Gurugram, Haryana, India · **73** · 🆕
@@ -31,7 +31,6 @@
 - [Remote IT Service Desk Analyst - India (6 month contract)](https://haszno.com/hu/allasok/kulso/598543) – AmbaFlex – India · **70** · 🆕
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – GitLab – Bengaluru, Karnataka, India · remote · **81** · 🆕
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Cornerstone OnDemand – Hyderabad, Telangana, India · **71** · 🆕
-- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – Miratech – India · **77** · 🆕
 
 ## 30 Sundays (1)
 
@@ -401,7 +400,7 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Amazon Connect Developer](https://haszno.com/hu/allasok/kulso/598437) – India · **77** · 🆕
-- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **77** · 🆕
+- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **77**
 - [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/573387) – India · **77**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – India · **77**
 

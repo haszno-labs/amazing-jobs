@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,619 open jobs
+1,624 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,8 +196,9 @@
 
 - [Obchodný zástupca / Obchodná zástupkyňa okuliarové rámy](https://haszno.com/hu/allasok/kulso/567837) – KODANO S.A. – Bratislava Metropolitan Area · **69**
 
-## Bratislava region (3)
+## Bratislava region (4)
 
+- [Purchasing Manager - Retail / FMCG](https://haszno.com/hu/allasok/kulso/610870) – Arthur Hunt s.r.o. – Bratislava Region · **88** · 🆕
 - [Senior Backup Consultant](https://haszno.com/hu/allasok/kulso/607499) – SOITRON, s.r.o. – Bratislava region · **88** · 🆕
 - [Engineering Leadership Development Program](https://haszno.com/hu/allasok/kulso/585144) – Hilti Slovakia spol. s r.o. – Bratislava region · **73**
 - [Outperformer - Global Management Program for Graduates - Business Track](https://haszno.com/hu/allasok/kulso/585141) – Hilti Slovakia spol. s r.o. – Bratislava region · **71**
@@ -424,6 +425,10 @@
 
 - [Asistent/ka predaja zákazníkom pre Tesco Supermatket Chorvátsky Grob](https://haszno.com/hu/allasok/kulso/574627) – TESCO STORES SR, a.s. – Chorvátsky Grob · **70**
 - [Farmaceut/ka - Chorvátsky Grob](https://haszno.com/hu/allasok/kulso/576407) – Lekárne Dr.Max – Chorvátsky Grob · **74**
+
+## Čierna nad Tisou (1)
+
+- [Montér / Montérka oceľových konštrukcií pre Mostný obvod Košice - Čierna nad Tisou](https://haszno.com/hu/allasok/kulso/610855) – Železnice Slovenskej republiky – Čierna nad Tisou · **76** · 🆕
 
 ## Čierny Brod (1)
 
@@ -1180,6 +1185,10 @@
 - [Elektromechanik údržbár / údržbárka (M/Ž)](https://haszno.com/hu/allasok/kulso/574861) – Peikko Slovakia s.r.o. – Kráľová nad Váhom · **80**
 - [Pracovník údržby - Zámočník (M/Ž)](https://haszno.com/hu/allasok/kulso/574832) – Peikko Slovakia s.r.o. – Kráľová nad Váhom 660, Kráľová nad Váhom · **80**
 
+## Kraľovany (1)
+
+- [Kuchár do motorestu RIEKA – 2 000 € brutto + odmeny navyše!](https://haszno.com/hu/allasok/kulso/610861) – NESTRESUJ, s.r.o. – Motorest Rieka, Kraľovany · **79** · 🆕
+
 ## Kráľovský Chlmec (5)
 
 - [Pracovník vo výrobe mäsa a mäsových výrobkov – nástup možný ihneď](https://haszno.com/hu/allasok/kulso/574573) – FBR s. r. o. – Kráľovský Chlmec · **69**
@@ -1553,6 +1562,10 @@
 - [Všeobecný operátor v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/585147) – DEKRA kvalifikácia a poradenstvo s.r.o. – Malý Krtíš · **77**
 - [Všeobecný operátor v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/596013) – DEKRA kvalifikácia a poradenstvo s.r.o. – Malý Krtíš · **77**
 - [Zvárač v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/595278) – DEKRA kvalifikácia a poradenstvo s.r.o. – Malý Krtíš · **77**
+
+## Malý Slavkov (1)
+
+- [Recepčná/čašník v golfovom resorte v Malom Slavkove](https://haszno.com/hu/allasok/kulso/610869) – Aventia, s.r.o. – Malý Slavkov · **80** · 🆕
 
 ## Martin-Záturčie (3)
 
@@ -3010,6 +3023,10 @@
 
 - [Opatrovateľka/Opatrovateľ](https://haszno.com/hu/allasok/kulso/556491) – Domov pre seniorov Golden Age – Veľké Kostoľany · **72**
 - [Špecialista oddelenia (ž/m) - Veľké Kostoľany](https://haszno.com/hu/allasok/kulso/592796) – BILLA s.r.o. – Veľké Kostoľany · **77**
+
+## Veľké Kozmálovce (1)
+
+- [Referent / Špecialista pre BOZP a správu majetku](https://haszno.com/hu/allasok/kulso/610865) – Impera s.r.o. – Veľké Kozmálovce · **79** · 🆕
 
 ## Veľké Leváre (1)
 

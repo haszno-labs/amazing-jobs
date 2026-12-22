@@ -1,11 +1,12 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-73 open jobs · 40 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+74 open jobs · 41 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Zeppelin SK s.r.o. – Bratislavský kraj, Banskobystrický kraj · **82** · 🆕
 - [Obchodný zástupca/Obchodná zástupkyňa pre Banskú Bystricu a okolie](https://haszno.com/hu/allasok/kulso/608807) – RAMIRENT spol. s r. o. – Banskobystrický kraj · **71** · 🆕
 - [Obchodně - projektový specialista](https://haszno.com/hu/allasok/kulso/607518) – Rawlplug CZ s.r.o. – Banskobystrický kraj · **79** · 🆕
 
@@ -281,3 +282,9 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Lekár záchrannej zdravotnej služby](https://haszno.com/hu/allasok/kulso/595147) – Banskobystrický kraj · **71**
+
+## Zeppelin SK s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Bratislavský kraj, Banskobystrický kraj · **82** · 🆕

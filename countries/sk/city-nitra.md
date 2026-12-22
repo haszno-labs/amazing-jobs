@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-346 open jobs · 178 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+347 open jobs · 179 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Učiteľ/ka matematiky](https://haszno.com/hu/allasok/kulso/610864) – Základná škola - Škultétyho 1, Nitra – Nitra · **64** · 🆕
 - [Hľadáme šikovných skladníkov závodu v Nitre - 3 zmeny, víkendy voľné!](https://haszno.com/hu/allasok/kulso/608722) – INDEX NOSLUŠ s.r.o. – Novozámocká 185A, Dolné Krškany, Nitra · **80** · 🆕
 - [Realitný maklér/ka – začni podnikať s najúspešnejšou kanceláriou REMAX na Slovensku](https://haszno.com/hu/allasok/kulso/608454) – ELDY s.r.o. – Nitra · **80** · 🆕
 - [Technický školiteľ (m/ž)](https://haszno.com/hu/allasok/kulso/608449) – Foxconn Slovakia, spol. s r.o. – Nitra · **64** · 🆕
@@ -1228,6 +1229,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Yeme pekár/ka - Nitra](https://haszno.com/hu/allasok/kulso/592740) – Nitra · **69**
+
+## Základná škola - Škultétyho 1, Nitra (1)
+
+Haszno Score: **64**/100
+
+- [Učiteľ/ka matematiky](https://haszno.com/hu/allasok/kulso/610864) – Nitra · **64** · 🆕
 
 ## Základná škola s materskou školou, Na Hôrke 30, Nitra (1)
 

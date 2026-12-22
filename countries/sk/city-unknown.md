@@ -121,10 +121,11 @@ Haszno Score: **66**/100
 
 - [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **66**
 
-## ALTVEX SPÓŁKA (2)
+## ALTVEX SPÓŁKA (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Telefonický operátor \| prichádzajúce hovory / predaj \| home office](https://haszno.com/hu/allasok/kulso/610862) – Slovakia · remote · **74** · 🆕
 - [Telefonický operátor / Odchádzajúca linka / 100 % Home office](https://haszno.com/hu/allasok/kulso/585121) – Slovakia · remote · **71**
 - [Telefonický operátor - zákaznícky servis a predaj \| Home Office](https://haszno.com/hu/allasok/kulso/582448) – Slovakia · remote · **69**
 

@@ -1152,10 +1152,11 @@ Haszno Score: **70**/100
 - [Receptionist (m/f)](https://haszno.com/hu/allasok/kulso/594822) – Jurkovičova Tepláreň, Bratislava · **67**
 - [Development Manager Associate (m/f)](https://haszno.com/hu/allasok/kulso/556489) – Bratislava · **72**
 
-## ALTVEX SPÓŁKA (2)
+## ALTVEX SPÓŁKA (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Telefonický operátor \| prichádzajúce hovory / predaj \| home office](https://haszno.com/hu/allasok/kulso/610862) – Slovakia · remote · **74** · 🆕
 - [Telefonický operátor / Odchádzajúca linka / 100 % Home office](https://haszno.com/hu/allasok/kulso/585121) – Slovakia · remote · **71**
 - [Telefonický operátor - zákaznícky servis a predaj \| Home Office](https://haszno.com/hu/allasok/kulso/582448) – Slovakia · remote · **69**
 
@@ -1606,10 +1607,11 @@ Haszno Score: **74**/100
 - [Vodič autobusu \| Novú kariéru začnite s nami VP sk. D zabezpečíme (M/Ž)](https://haszno.com/hu/allasok/kulso/556576) – Bratislavský kraj · **76**
 - [Vodič/ka autobusu \| Novú kariéru začnite s nami (VP sk. D zabezpečíme)](https://haszno.com/hu/allasok/kulso/556572) – Nitra · **76**
 
-## Arthur Hunt s.r.o. (7)
+## Arthur Hunt s.r.o. (8)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Purchasing Manager - Retail / FMCG](https://haszno.com/hu/allasok/kulso/610870) – Bratislava Region · **88** · 🆕
 - [Sales Manager - Construction/Mechanical Engineering](https://haszno.com/hu/allasok/kulso/608878) – Žilina Region · **88** · 🆕
 - [Vedúci právneho oddelenia](https://haszno.com/hu/allasok/kulso/608871) – Bratislava · **84** · 🆕
 - [Špecialista/ka nákupu/logistiky s nemčinou](https://haszno.com/hu/allasok/kulso/592118) – Okres Prievidza · **79**
@@ -2168,10 +2170,11 @@ Haszno Score: **77**/100
 
 - [Zvárač / zámočník a zváračka / zámočníčka](https://haszno.com/hu/allasok/kulso/576880) – Bratislava-Vajnory · **77**
 
-## Aventia, s.r.o. (2)
+## Aventia, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Recepčná/čašník v golfovom resorte v Malom Slavkove](https://haszno.com/hu/allasok/kulso/610869) – Malý Slavkov · **80** · 🆕
 - [Šéfkuchár / Sous chef / Kuchár do Rock Farm Restaurant (aj s ubytovaním)](https://haszno.com/hu/allasok/kulso/592433) – Veľká Lomnica · **77**
 - [Hlavná chyžná / upratovačka v apartmánovom resorte](https://haszno.com/hu/allasok/kulso/587157) – Veľká Lomnica · **75**
 
@@ -7335,15 +7338,3 @@ Haszno Score: **66**/100
 Haszno Score: **64**/100
 
 - [Administratívny pracovník vo výrobnej prevádzke - referent](https://haszno.com/hu/allasok/kulso/592727) – Levice · **64**
-
-## European Alliance for Innovation n.o. (7)
-
-Haszno Score: **76**/100
-
-- [General Manager](https://haszno.com/hu/allasok/kulso/608960) – Bratislava · **78**
-- [Senior Conference Manager](https://haszno.com/hu/allasok/kulso/608956) – Bratislava · **80**
-- [General Manager](https://haszno.com/hu/allasok/kulso/606820) – Bratislava · **78**
-- [Senior Conference Manager](https://haszno.com/hu/allasok/kulso/606819) – Bratislava · **80**
-- [Publications Intern](https://haszno.com/hu/allasok/kulso/595288) – Bratislava · **73**
-- [Head of Journals Development](https://haszno.com/hu/allasok/kulso/595273) – Bratislava · **73**
-- [Head of Journals Development](https://haszno.com/hu/allasok/kulso/549564) – Bratislava · **73**

@@ -1,11 +1,17 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,291 open jobs · 883 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+2,297 open jobs · 884 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
+- [Farmaceut/ka BA, 1900€ (po-pia 8 hod zmeny), 2000 € nástupný bonus](https://haszno.com/hu/allasok/kulso/610871) – OMEGA Lekáreň – Rača, Bratislava · **76** · 🆕
+- [Vedúci Zmeny (m/ž) \| SINSAY \| EUROVEA \| TPP](https://haszno.com/hu/allasok/kulso/610863) – LPP Slovakia, s.r.o. – Bratislava · **84** · 🆕
+- [kontrolór/kontrolórka - Úrad pre vybrané hospodárske subjekty ODK 5, č. VK/1/2027/ÚVHS](https://haszno.com/hu/allasok/kulso/610857) – Finančné riaditeľstvo SR – Bratislava · **74** · 🆕
+- [Zdravotnícky/ka laborant/ka do 2-zmennej prevádzky, UN Ružinov, Bratislava](https://haszno.com/hu/allasok/kulso/610856) – Medirex Group – Ružinovská 6, Bratislava · **76** · 🆕
+- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/610852) – SYNERGIE – Bratislava · **72** · 🆕
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/610847) – SYNERGIE – Bratislava · **76** · 🆕
 - [Pomocný/á pracovník/čka v zdravotníctve / Sanitár/ka na centrálne operačné sály - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/609218) – Nemocnica BORY, a. s. – Bratislava · **76** · 🆕
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – ESET, spol. s r.o. – Bratislava · **64** · 🆕
 - [Mzdový účtovník/mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/608883) – STRABAG – Bratislava · **74** · 🆕
@@ -2092,10 +2098,11 @@ Haszno Score: **69**/100
 
 - [Vodič/ka / interné zásobovanie medzi prevádzkami skupiny FINAL-CD (ponuka pre dôchodcov)](https://haszno.com/hu/allasok/kulso/547323) – Bratislava · **69**
 
-## Finančné riaditeľstvo SR (1)
+## Finančné riaditeľstvo SR (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [kontrolór/kontrolórka - Úrad pre vybrané hospodárske subjekty ODK 5, č. VK/1/2027/ÚVHS](https://haszno.com/hu/allasok/kulso/610857) – Bratislava · **74** · 🆕
 - [Špecialista pre pracovnú psychológiu, Centrum akademickej a odbornej spolupráce, oddelenie manažmentu poradenstva a rozvoja vonkajších vzťahov](https://haszno.com/hu/allasok/kulso/608732) – Bratislava · **72** · 🆕
 
 ## finby (Trust Pay, a. s.) (1)
@@ -3314,10 +3321,11 @@ Haszno Score: **67**/100
 
 - [Помічник кухаря Bistro Zepen House українська та грузинська кухня](https://haszno.com/hu/allasok/kulso/576322) – Bistro Zepen House, Mickiewiczova, Bratislava · **67**
 
-## LPP Slovakia, s.r.o. (3)
+## LPP Slovakia, s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Vedúci Zmeny (m/ž) \| SINSAY \| EUROVEA \| TPP](https://haszno.com/hu/allasok/kulso/610863) – Bratislava · **84** · 🆕
 - [Asistent Predaja (m/ž) \| SINSAY \| POLUS \| TPP](https://haszno.com/hu/allasok/kulso/579426) – Bratislava · **79**
 - [Vedúci Zmeny (m/ž) \| SINSAY \| VAJNORIA \| TPP](https://haszno.com/hu/allasok/kulso/578252) – Bratislava · **84**
 - [Študentská Brigáda \| SINSAY \| VAJNORIA](https://haszno.com/hu/allasok/kulso/578241) – Bratislava · **84**
@@ -3568,10 +3576,11 @@ Haszno Score: **66**/100
 
 - [Pediater–Skvelá príležitosť pre atestovaných aj lekárov v príprave](https://haszno.com/hu/allasok/kulso/594620) – Bratislava · **66**
 
-## Medirex Group (5)
+## Medirex Group (6)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Zdravotnícky/ka laborant/ka do 2-zmennej prevádzky, UN Ružinov, Bratislava](https://haszno.com/hu/allasok/kulso/610856) – Ružinovská 6, Bratislava · **76** · 🆕
 - [Právnik/právnička](https://haszno.com/hu/allasok/kulso/588224) – Galvaniho 17c, Bratislava · **71**
 - [Zdravotnícky/ka laborant/ka do 2-zmennej prevádzky - UN Mickiewiczova, Bratislava](https://haszno.com/hu/allasok/kulso/588004) – Mickiewiczova 13, Bratislava · **71**
 - [Špecialista/špecialistka IT infraštruktúry Senior – Bratislava](https://haszno.com/hu/allasok/kulso/585455) – Galvaniho 17c, Bratislava · **69**
@@ -4150,6 +4159,12 @@ Haszno Score: **81**/100
 Haszno Score: **77**/100
 
 - [Údržbár/údržbárka, elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/574923) – Bratislava · **77**
+
+## OMEGA Lekáreň (1)
+
+Haszno Score: **76**/100
+
+- [Farmaceut/ka BA, 1900€ (po-pia 8 hod zmeny), 2000 € nástupný bonus](https://haszno.com/hu/allasok/kulso/610871) – Rača, Bratislava · **76** · 🆕
 
 ## Omnicom Media Group, s.r.o. (4)
 
@@ -5860,10 +5875,12 @@ Haszno Score: **64**/100
 
 - [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **64**
 
-## SYNERGIE (8)
+## SYNERGIE (10)
 
 Haszno Score: **71**/100
 
+- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/610852) – Bratislava · **72** · 🆕
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/610847) – Bratislava · **76** · 🆕
 - [Neurológ/Neurologička – súkromná ambulancia bez časového tlaku](https://haszno.com/hu/allasok/kulso/590306) – Bratislava · **69**
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/588034) – Bratislava · **67**
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/588030) – Bratislava · **71**

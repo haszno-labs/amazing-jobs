@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md)
 
+## European Alliance for Innovation n.o. (7)
+
+Haszno Score: **76**/100
+
+- [General Manager](https://haszno.com/hu/allasok/kulso/608960) – Bratislava · **78**
+- [Senior Conference Manager](https://haszno.com/hu/allasok/kulso/608956) – Bratislava · **80**
+- [General Manager](https://haszno.com/hu/allasok/kulso/606820) – Bratislava · **78**
+- [Senior Conference Manager](https://haszno.com/hu/allasok/kulso/606819) – Bratislava · **80**
+- [Publications Intern](https://haszno.com/hu/allasok/kulso/595288) – Bratislava · **73**
+- [Head of Journals Development](https://haszno.com/hu/allasok/kulso/595273) – Bratislava · **73**
+- [Head of Journals Development](https://haszno.com/hu/allasok/kulso/549564) – Bratislava · **73**
+
 ## EUROPERSONAL (4)
 
 Haszno Score: **69**/100
@@ -583,10 +595,11 @@ Haszno Score: **77**/100
 - [Obsluha CNC stroja/zoraďovač/ka](https://haszno.com/hu/allasok/kulso/609169) – FINALCAST, s.r.o., Žiar nad Hronom-Horné Opatovce · **78**
 - [Operátor/Operátorka 3D merania](https://haszno.com/hu/allasok/kulso/594993) – FINALCAST, s.r.o., Žiar nad Hronom-Horné Opatovce · **75**
 
-## Finančné riaditeľstvo SR (2)
+## Finančné riaditeľstvo SR (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [kontrolór/kontrolórka - Úrad pre vybrané hospodárske subjekty ODK 5, č. VK/1/2027/ÚVHS](https://haszno.com/hu/allasok/kulso/610857) – Bratislava · **74** · 🆕
 - [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Banská Bystrica · **72** · 🆕
 - [Špecialista pre pracovnú psychológiu, Centrum akademickej a odbornej spolupráce, oddelenie manažmentu poradenstva a rozvoja vonkajších vzťahov](https://haszno.com/hu/allasok/kulso/608732) – Bratislava · **72** · 🆕
 
@@ -2598,10 +2611,11 @@ Haszno Score: **66**/100
 
 - [Hľadáme posilu do nášho servisného tímu v Košiciach](https://haszno.com/hu/allasok/kulso/587829) – Rampová 4, Košice · **66**
 
-## Honeywell Technologies (8)
+## Honeywell Technologies (9)
 
 Haszno Score: **73**/100
 
+- [Stážista/ka - podpora pre technické oddelenie](https://haszno.com/hu/allasok/kulso/610867) – Nám. Dr. A. Schweitzera, Stará Turá · **74** · 🆕
 - [Senior inžinier vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/595103) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
 - [Nastavovač vstrekolisov / Technik ISC](https://haszno.com/hu/allasok/kulso/592565) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Manipulačný pracovník/čka](https://haszno.com/hu/allasok/kulso/592561) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
@@ -3141,6 +3155,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **74**
+
+## Impera s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Referent / Špecialista pre BOZP a správu majetku](https://haszno.com/hu/allasok/kulso/610865) – Veľké Kozmálovce · **79** · 🆕
 
 ## Imperial Brands PLC (1)
 
@@ -5603,10 +5623,11 @@ Haszno Score: **79**/100
 - [Montážní dělník ve společnosti Bosch Powertrain s.r.o. Jihlava • mzda 46.100 Kč • možnost ubytování • týdenní zálohy na mzdu 2.000 Kč](https://haszno.com/hu/allasok/kulso/555595) – Jihlava · **77**
 - [Bosch Powertrain s.r.o. Jihlava • montážní dělník • mzda 46.100 Kč • možnost ubytování](https://haszno.com/hu/allasok/kulso/554659) – Jihlava · **82**
 
-## Lepšia Práca (31)
+## Lepšia Práca (32)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/610866) – Trnavská 11, Senec · **76**
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608468) – Vysokoškolákov 6, Trenčín · **76** · 🆕
 - [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608467) – Družby 14, Banská Bystrica · **76** · 🆕
 - [Chyžná (Pantei, s.r.o.)](https://haszno.com/hu/allasok/kulso/595166) – Prešov · **69**
@@ -5992,10 +6013,11 @@ Haszno Score: **57**/100
 
 - [Vodič vnútroštátnej kontajnerovej prepravy / C+E / denná dochádzka od 1600 € netto](https://haszno.com/hu/allasok/kulso/565279) – Slovakia · **57**
 
-## LPP Slovakia, s.r.o. (20)
+## LPP Slovakia, s.r.o. (21)
 
 Haszno Score: **81**/100
 
+- [Vedúci Zmeny (m/ž) \| SINSAY \| EUROVEA \| TPP](https://haszno.com/hu/allasok/kulso/610863) – Bratislava · **84** · 🆕
 - [Študentská Brigáda \| SINSAY \| OC GELNICA](https://haszno.com/hu/allasok/kulso/588484) – Gelnica · **79**
 - [Manažér Prevádzky (m/ž) \| SINSAY\| OC \| TPP](https://haszno.com/hu/allasok/kulso/588293) – Veľký Meder · **79**
 - [Vedúci Zmeny (m/ž) \| SINSAY\| OC \| TPP](https://haszno.com/hu/allasok/kulso/588292) – Veľký Meder · **79**
@@ -7060,34 +7082,3 @@ Haszno Score: **79**/100
 
 - [Skladník / Skladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/585675) – Rybárska 2165/3, Nové Mesto nad Váhom · **77**
 - [Baví ťa elektroúdržba strojov? Hľadáme posilu do tímu elektroúdržby na pozíciu Elektrikár/Elektrikárka - Údržbár/Údržbárka (m/ž)](https://haszno.com/hu/allasok/kulso/567263) – Rybárska 2165/3, Nové Mesto nad Váhom · **80**
-
-## MATADOR Automotive Vráble, a.s. (26)
-
-Haszno Score: **80**/100
-
-- [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **79**
-- [Expedient/ka](https://haszno.com/hu/allasok/kulso/595179) – Vráble · **79**
-- [Tlmočník(čka)/Koordinátor(ka) nových pracovníkov - práca v nepretržitej prevádzke 2x denná 2 x nočná a 4 dni voľno !](https://haszno.com/hu/allasok/kulso/595178) – Vráble · **79**
-- [Zoraďovač lisov](https://haszno.com/hu/allasok/kulso/594619) – Vráble · **79**
-- [Zoraďovač - automatizácia (zváracie a bodovacie automaty)](https://haszno.com/hu/allasok/kulso/594613) – Vráble · **79**
-- [Majster/Majsterka výroby - Automotive](https://haszno.com/hu/allasok/kulso/588176) – Nitra · **79**
-- [Nástrojár/ka - práca na 2 zmeny !](https://haszno.com/hu/allasok/kulso/587810) – Vráble · **79**
-- [Technológ / Technologička lisovania](https://haszno.com/hu/allasok/kulso/587809) – Vráble · **79**
-- [Výrobný skladník - vodič VZV](https://haszno.com/hu/allasok/kulso/587808) – Vráble · **79**
-- [Expedient/ka v strojárskom priemysle v Automotive](https://haszno.com/hu/allasok/kulso/585536) – Nitra · **77**
-- [Dokladač/ka / Zásobovač/ka výroby](https://haszno.com/hu/allasok/kulso/585253) – Nitra · **79**
-- [Technik kvality](https://haszno.com/hu/allasok/kulso/585123) – Nitra · **79**
-- [Prevádzkový zámočník - údržbár nástrojov](https://haszno.com/hu/allasok/kulso/582357) – Vráble · **79**
-- [Nástrojár/ka - brúsič/ka na guľato](https://haszno.com/hu/allasok/kulso/582354) – Vráble · **79**
-- [Finančný kontrolér / Dátový analytik (FI/CO &amp; Power BI)](https://haszno.com/hu/allasok/kulso/582353) – Vráble · **79**
-- [Operátor/ka zoraďovania](https://haszno.com/hu/allasok/kulso/582350) – Vráble · **77**
-- [Zoraďovač/Zoraďovačka](https://haszno.com/hu/allasok/kulso/580677) – Nitra · **77**
-- [Operátor/ka výroby v strojárskom priemysle](https://haszno.com/hu/allasok/kulso/580634) – Vráble · **77**
-- [Inžinier/ka kvality v AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/575403) – Nitra · **82**
-- [Nástrojár/ka](https://haszno.com/hu/allasok/kulso/575395) – Nitra · **82**
-- [Technik(čka) kvality - deštrukčné skúšky](https://haszno.com/hu/allasok/kulso/575201) – Vráble · **82**
-- [Resident Buyer - Interný nákupca(m/ž)](https://haszno.com/hu/allasok/kulso/566354) – Vráble · **82**
-- [Výrobný skladník/skladníčka](https://haszno.com/hu/allasok/kulso/557392) – Nitra · **84**
-- [Operátor/Operátorka zoraďovania - Hotforming](https://haszno.com/hu/allasok/kulso/548252) – Nitra · **84**
-- [Technik BOZP a PO](https://haszno.com/hu/allasok/kulso/548106) – Vráble, Nitra, Vráble · **82**
-- [Tímlíder(ka) dodávateľského a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/545994) – Vráble · **84**

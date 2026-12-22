@@ -77,9 +77,9 @@ Haszno Score: **81**/100
 
 ## Medi Radiopharma Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **88**
+- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
 - [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **74**
 
 ## Mercarius Kft. (1)

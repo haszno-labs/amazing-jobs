@@ -1,8 +1,12 @@
 # Ilava · Slovakia – Szlovákia
 
-20 open jobs · 10 companies · Haszno Score 75/100
+21 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Quality Manager (m/f)](https://haszno.com/hu/allasok/kulso/610868) – Torsus Slovakia, s. r. o. – Ilava · **78** · 🆕
 
 ## BizLink Industry Slovakia spol. s r. o. (1)
 
@@ -62,10 +66,11 @@ Haszno Score: **65**/100
 
 - [Pomocný pracovník v sklade - Ilava. Doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/595308) – Ľ. Štúra, Ilava · **65**
 
-## Torsus Slovakia, s. r. o. (7)
+## Torsus Slovakia, s. r. o. (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Quality Manager (m/f)](https://haszno.com/hu/allasok/kulso/610868) – Ilava · **78** · 🆕
 - [Senior účtovník / Zástupca hlavného účtovníka (m/ž)](https://haszno.com/hu/allasok/kulso/609075) – Ľ. Štúra, Ilava · **76**
 - [Elektrotechnik s vyhláškou §21](https://haszno.com/hu/allasok/kulso/591650) – Ľ. Štúra, Ilava · **71**
 - [Project manager (m/f)](https://haszno.com/hu/allasok/kulso/585767) – Ľ. Štúra, Ilava · **73**

@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-181 open jobs · 38 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+222 open jobs · 39 companies · Haszno Score 76/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
 - [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – A1 Telekom Austria – Austria · **76** · 🆕
 - [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – A1 Telekom Austria – Austria · **78** · 🆕
@@ -13,10 +13,40 @@
 - [Produktmanager\:in Cloud Communication (w/m/d)](https://haszno.com/hu/allasok/kulso/608930) – A1 Telekom Austria – Austria · **74** · 🆕
 - [Senior Splunk Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608931) – A1 Telekom Austria – Austria · **80** · 🆕
 - [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – A1 Telekom Austria – Austria · **76** · 🆕
+- [Vertriebsunterstützung Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611053) – Erste Group – Austria · **74** · 🆕
+- [KundenberaterIn Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611058) – Erste Group – Austria · **74** · 🆕
+- [Techniker\:in mit Schwerpunkt Baustellenkoordination - MIKO](https://haszno.com/hu/allasok/kulso/611144) – ÖBB – Austria · **74** · 🆕
+- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/610873) – Greisinger GmbH – Klamer Straße 10, Münzbach, Rakúsko · **82** · 🆕
+- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/610872) – Greisinger GmbH – Münzbach, 4323, Rakousko · **80** · 🆕
+- [Mitarbeiter Gastronomie &amp; Verkauf (m/w/d) – Flughafen Wien](https://haszno.com/hu/allasok/kulso/610860) – SSP Österreich GmbH – Flughafen Wien, Schwechat, Österreich · **80** · 🆕
+- [Koch / Köchin (m/w/d) - Vollzeit am Flughafen Wien](https://haszno.com/hu/allasok/kulso/610858) – SSP Österreich GmbH – Flughafen Wien, Schwechat, Österreich · **80** · 🆕
 - [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/606817) – Greisinger GmbH – Klamer Straße 10, Münzbach, Rakúsko · **82** · 🆕
 - [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/606815) – Greisinger GmbH – Münzbach, 4323, Rakousko · **80** · 🆕
+- [Verkäufer Getränkeabteilung (m/w/d) 38,5 Std./Wo - 1210…](https://haszno.com/hu/allasok/kulso/611269) – SPAR Österreich – Austria · **76** · 🆕
+- [Grillkoch / Buffetkraft (m/w/d), 30 Std./Woche, IM27G](https://haszno.com/hu/allasok/kulso/611879) – SPAR Österreich – Austria · **74** · 🆕
+- [Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/611888) – SPAR Österreich – Austria · **76** · 🆕
+- [Projektmanager - Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/611889) – SPAR Österreich – Austria · **74** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/611890) – SPAR Österreich – Austria · **76** · 🆕
 - [Field Application Engineer (m/w/d) - Energietechnik - Remote - Bayern &amp; Österre](https://haszno.com/hu/allasok/kulso/598489) – TE Connectivity – Austria · **80** · 🆕
-- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Welo Global – Austria · **80** · 🆕
+- [Mitarbeiter Kassa (m/w/d) 15-20 Std./Wo](https://haszno.com/hu/allasok/kulso/611891) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/611892) – SPAR Österreich – Austria · **76** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/612014) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 35 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612016) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 2524 Teesdorf, Wr.…](https://haszno.com/hu/allasok/kulso/612017) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1030 Wien,…](https://haszno.com/hu/allasok/kulso/612018) – SPAR Österreich – Austria · **76** · 🆕
+- [Experte Bestandscontrolling und ERP-Prozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/612019) – SPAR Österreich – Austria · **74** · 🆕
+- [Stellvertretende Filialleitung in Ausbildung (m/w/d) 38,5…](https://haszno.com/hu/allasok/kulso/612020) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3071 Böheimkirchen,…](https://haszno.com/hu/allasok/kulso/612021) – SPAR Österreich – Austria · **76** · 🆕
+- [Mitarbeiter Büro mit Kassenaufsichtstätigkeiten (m/w/d), 30…](https://haszno.com/hu/allasok/kulso/612022) – SPAR Österreich – Austria · **76** · 🆕
+- [LKW Fahrer (m/w/d), 20 - 40 Std./Woche, IM71B](https://haszno.com/hu/allasok/kulso/612023) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612024) – SPAR Österreich – Austria · **76** · 🆕
+- [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Red Bull GmbH – Austria · **84** · 🆕
+- [Senior Talent Acquisition Operations Specialist](https://haszno.com/hu/allasok/kulso/612224) – Red Bull GmbH – Austria · **84** · 🆕
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Red Bull GmbH – Austria · **84** · 🆕
+- [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Red Bull GmbH – Austria · **86** · 🆕
+- [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Red Bull GmbH – Austria · **80** · 🆕
+- [Project Manager (m/w/d) für Infrastruktur, Maschinen und…](https://haszno.com/hu/allasok/kulso/612343) – Andritz Group – Austria · **74** · 🆕
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## A1 Telekom Austria (9)
 
@@ -39,10 +69,15 @@ Haszno Score: **72**/100
 - [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **72**
 - [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **72**
 
-## Andritz Group (7)
+## Andritz Group (12)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **72**
+- [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **74** · 🆕
+- [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **74** · 🆕
+- [Instandhaltungstechniker - Infrastruktur (m/w/d)](https://haszno.com/hu/allasok/kulso/612346) – Austria · **74** · 🆕
+- [Project Manager (m/w/d) für Infrastruktur, Maschinen und…](https://haszno.com/hu/allasok/kulso/612343) – Austria · **74** · 🆕
 - [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **74**
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **74**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **76**
@@ -67,10 +102,17 @@ Haszno Score: **83**/100
 - [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **80**
 - [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **85**
 
-## Erste Group (20)
+## Erste Group (27)
 
 Haszno Score: **74**/100
 
+- [Summer Analyst 2027 Risk Management - Operational &amp;…](https://haszno.com/hu/allasok/kulso/614131) – Austria · **72**
+- [Summer Analyst 2027 - Communications &amp; Digital Marketing…](https://haszno.com/hu/allasok/kulso/614129) – Austria · **72**
+- [Spezialist\:in ICT Security Operations](https://haszno.com/hu/allasok/kulso/614128) – Austria · **72**
+- [Spezialist\:in Operatives Accounting &amp; Jahresabschluss](https://haszno.com/hu/allasok/kulso/612355) – Austria · **74** · 🆕
+- [Digital Corporate Officer (all genders)](https://haszno.com/hu/allasok/kulso/612354) – Austria · **74** · 🆕
+- [KundenberaterIn Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611058) – Austria · **74** · 🆕
+- [Vertriebsunterstützung Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611053) – Austria · **74** · 🆕
 - [Expert\:in Conduct Compliance](https://haszno.com/hu/allasok/kulso/557070) – Austria · **72**
 - [Assistent\:in Kommerzcenter](https://haszno.com/hu/allasok/kulso/557069) – Austria · **72**
 - [FH-/Uni-Praktikant\:in IT Strategy und Transformation](https://haszno.com/hu/allasok/kulso/556968) – Austria · **72**
@@ -123,10 +165,12 @@ Haszno Score: **77**/100
 - [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **77**
 - [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **77**
 
-## Greisinger GmbH (2)
+## Greisinger GmbH (4)
 
 Haszno Score: **81**/100
 
+- [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/610873) – Klamer Straße 10, Münzbach, Rakúsko · **82** · 🆕
+- [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/610872) – Münzbach, 4323, Rakousko · **80** · 🆕
 - [Pomocný\:á pracovník / ce do výroby (spracovanie mäsa)](https://haszno.com/hu/allasok/kulso/606817) – Klamer Straße 10, Münzbach, Rakúsko · **82** · 🆕
 - [Vyučený\:á Řezník\:cka na zpracování - jakož i zjemnění masa (ne bitýnek) - Vyučený\:á Mäsiar\:ka na spracovanie - ako aj zjemnenie mäsa (nie bitúnok)](https://haszno.com/hu/allasok/kulso/606815) – Münzbach, 4323, Rakousko · **80** · 🆕
 
@@ -199,10 +243,11 @@ Haszno Score: **81**/100
 
 - [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **81**
 
-## ÖBB (15)
+## ÖBB (16)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Techniker\:in mit Schwerpunkt Baustellenkoordination - MIKO](https://haszno.com/hu/allasok/kulso/611144) – Austria · **74** · 🆕
 - [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **72**
 - [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **72**
 - [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **72**
@@ -240,10 +285,17 @@ Haszno Score: **76**/100
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **77**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **75**
 
-## Red Bull GmbH (8)
+## Red Bull GmbH (15)
 
 Haszno Score: **83**/100
 
+- [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **80**
+- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **82**
+- [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **80** · 🆕
+- [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **86** · 🆕
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **84** · 🆕
+- [Senior Talent Acquisition Operations Specialist](https://haszno.com/hu/allasok/kulso/612224) – Austria · **84** · 🆕
+- [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Austria · **84** · 🆕
 - [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **80**
 - [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **82**
 - [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **84**
@@ -265,10 +317,27 @@ Haszno Score: **74**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **74**
 
-## SPAR Österreich (51)
+## SPAR Österreich (68)
 
 Haszno Score: **75**/100
 
+- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612024) – Austria · **76** · 🆕
+- [LKW Fahrer (m/w/d), 20 - 40 Std./Woche, IM71B](https://haszno.com/hu/allasok/kulso/612023) – Austria · **76** · 🆕
+- [Mitarbeiter Büro mit Kassenaufsichtstätigkeiten (m/w/d), 30…](https://haszno.com/hu/allasok/kulso/612022) – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3071 Böheimkirchen,…](https://haszno.com/hu/allasok/kulso/612021) – Austria · **76** · 🆕
+- [Stellvertretende Filialleitung in Ausbildung (m/w/d) 38,5…](https://haszno.com/hu/allasok/kulso/612020) – Austria · **76** · 🆕
+- [Experte Bestandscontrolling und ERP-Prozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/612019) – Austria · **74** · 🆕
+- [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1030 Wien,…](https://haszno.com/hu/allasok/kulso/612018) – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 2524 Teesdorf, Wr.…](https://haszno.com/hu/allasok/kulso/612017) – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 35 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612016) – Austria · **76** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/612014) – Austria · **76** · 🆕
+- [Verkäufer Feinkost (m/w/d) 20-38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/611892) – Austria · **76** · 🆕
+- [Mitarbeiter Kassa (m/w/d) 15-20 Std./Wo](https://haszno.com/hu/allasok/kulso/611891) – Austria · **76** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/611890) – Austria · **76** · 🆕
+- [Projektmanager - Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/611889) – Austria · **74** · 🆕
+- [Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/611888) – Austria · **76** · 🆕
+- [Grillkoch / Buffetkraft (m/w/d), 30 Std./Woche, IM27G](https://haszno.com/hu/allasok/kulso/611879) – Austria · **74** · 🆕
+- [Verkäufer Getränkeabteilung (m/w/d) 38,5 Std./Wo - 1210…](https://haszno.com/hu/allasok/kulso/611269) – Austria · **76** · 🆕
 - [Mitarbeiter Verkauf Feinkost (m/w/d) 30 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/549998) – Austria · **74**
 - [Abwäscher (m/w/d), 30 - 40 Std./Woche, IM83G](https://haszno.com/hu/allasok/kulso/549993) – Austria · **76**
 - [Mitarbeiter Kassa (m/w/d), 38,5 Std./Woche, IM53](https://haszno.com/hu/allasok/kulso/549853) – Austria · **76**
@@ -327,6 +396,13 @@ Haszno Score: **64**/100
 
 - [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **64**
 
+## SSP Österreich GmbH (2)
+
+Haszno Score: **80**/100
+
+- [Mitarbeiter Gastronomie &amp; Verkauf (m/w/d) – Flughafen Wien](https://haszno.com/hu/allasok/kulso/610860) – Flughafen Wien, Schwechat, Österreich · **80** · 🆕
+- [Koch / Köchin (m/w/d) - Vollzeit am Flughafen Wien](https://haszno.com/hu/allasok/kulso/610858) – Flughafen Wien, Schwechat, Österreich · **80** · 🆕
+
 ## TE Connectivity (1)
 
 Haszno Score: **80**/100
@@ -374,7 +450,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **80** · 🆕
+- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **80**
 - [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **59**
 
 ## Wesconi s.r.o. (1)

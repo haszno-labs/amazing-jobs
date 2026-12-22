@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,001 open jobs · 4,086 companies · Haszno Score 68/100 · 🆕 29 new in 24 h
+7,005 open jobs · 4,087 companies · Haszno Score 68/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

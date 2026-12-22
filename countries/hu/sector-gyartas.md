@@ -222,10 +222,10 @@ Haszno Score: **80**/100
 
 ## Cloud Network Technology Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **81**
-- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **86**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **83**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (6)
 
@@ -434,9 +434,9 @@ Haszno Score: **81**/100
 
 ## Ford Motor Company (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [German-speaking Warranty Administrator](https://haszno.com/hu/allasok/kulso/407675) – Hungary · **63**
+- [German-speaking Warranty Administrator](https://haszno.com/hu/allasok/kulso/407675) – Hungary · **58**
 
 ## Freudenberg Sealing Technologies Kft. (1)
 

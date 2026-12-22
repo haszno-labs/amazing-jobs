@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-124 open jobs · 25 companies · Haszno Score 75/100 · 🆕 26 new in 24 h
+149 open jobs · 25 companies · Haszno Score 75/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – TEAM PARTNERS – Switzerland · **70** · 🆕
 - [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Sobi – Switzerland · **80** · 🆕
@@ -31,6 +31,7 @@
 - [Process Quality Specialist (80-100%)](https://haszno.com/hu/allasok/kulso/608974) – ABB – Elvetia · **78** · 🆕
 - [Strategic technology project manager – Autonomous Operations](https://haszno.com/hu/allasok/kulso/608979) – ABB – Elvetia · **80** · 🆕
 - [Customer Quality Electronics Specialist (80 - 100%)](https://haszno.com/hu/allasok/kulso/608984) – ABB – Elvetia · **80** · 🆕
+- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Nestlé – Elvetia · **78** · 🆕
 - [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Speechify – Switzerland · **75** · 🆕
 
 ## ABB (11)
@@ -107,10 +108,16 @@ Haszno Score: **76**/100
 
 - [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
 
-## Nestlé (20)
+## Nestlé (26)
 
 Haszno Score: **75**/100
 
+- [Z-EUR Real Estate Lead](https://haszno.com/hu/allasok/kulso/614321) – Elvetia · **72**
+- [Spatial Intelligence Intern](https://haszno.com/hu/allasok/kulso/614320) – Elvetia · **74**
+- [Digital Asset Coordinator (Librarian)](https://haszno.com/hu/allasok/kulso/614319) – Elvetia · **74**
+- [Building Information Modeler](https://haszno.com/hu/allasok/kulso/614318) – Elvetia · **72**
+- [Senior Key Account Manager](https://haszno.com/hu/allasok/kulso/614317) – Elvetia · **72**
+- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Elvetia · **78** · 🆕
 - [Associate specialist - Advanced Cell Models](https://haszno.com/hu/allasok/kulso/608934) – Elvetia · **76** · 🆕
 - [Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1)](https://haszno.com/hu/allasok/kulso/608932) – Elvetia · **74** · 🆕
 - [Global Business Planning Transformation Lead](https://haszno.com/hu/allasok/kulso/608929) – Elvetia · **76** · 🆕
@@ -132,10 +139,24 @@ Haszno Score: **75**/100
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **74**
 
-## Roche (35)
+## Roche (49)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Head of Data Products &amp; Management, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614337) – Elvetia · **72**
+- [Head of Data Science &amp; ML Engineering](https://haszno.com/hu/allasok/kulso/614335) – Elvetia · **72**
+- [Head of EvGen, Access, Pricing &amp; Portfolio Insights Product…](https://haszno.com/hu/allasok/kulso/614334) – Elvetia · **72**
+- [Head of Omnichannel Product Suite](https://haszno.com/hu/allasok/kulso/614333) – Elvetia · **72**
+- [Head of Data Strategy &amp; Governance](https://haszno.com/hu/allasok/kulso/614332) – Elvetia · **72**
+- [Head of Content Product Suite](https://haszno.com/hu/allasok/kulso/614330) – Elvetia · **72**
+- [Head of AI Governance &amp; Compliance](https://haszno.com/hu/allasok/kulso/614329) – Elvetia · **72**
+- [Head of Advanced Analytics &amp; AI, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614328) – Elvetia · **72**
+- [Head of E2E Data Capability](https://haszno.com/hu/allasok/kulso/614327) – Elvetia · **72**
+- [Head of Applied AI](https://haszno.com/hu/allasok/kulso/614326) – Elvetia · **72**
+- [Head of Insights &amp; Analytics Products, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614325) – Elvetia · **72**
+- [Head of Customer Engagement Products, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614323) – Elvetia · **72**
+- [Qualification and CSV Project Lead](https://haszno.com/hu/allasok/kulso/614322) – Elvetia · **74**
+- [Global Insights Solution Manager - Marketing Performance…](https://haszno.com/hu/allasok/kulso/612845) – Elvetia · **76**
 - [Mechaniker/ Mechatroniker (unbefristet, Kaiseraugst)](https://haszno.com/hu/allasok/kulso/608968) – Elvetia · **74** · 🆕
 - [Allrounder\:in Office (Abwaschküche) (w/m/d), 100% -…](https://haszno.com/hu/allasok/kulso/608967) – Elvetia · **74** · 🆕
 - [Quality Systems Specialist – ITOT BSL Quality Equipment &amp;…](https://haszno.com/hu/allasok/kulso/608966) – Elvetia · **74** · 🆕
@@ -172,10 +193,13 @@ Haszno Score: **75**/100
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
 - [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **74**
 
-## SBB CFF FFS (17)
+## SBB CFF FFS (20)
 
 Haszno Score: **74**/100
 
+- [Automatiker\:in oder Elektroinstallateur\:in Bahnstrom](https://haszno.com/hu/allasok/kulso/614331) – Elvetia · **70**
+- [Montatore\:trice specialista linea di contatto (m/f/d)](https://haszno.com/hu/allasok/kulso/612847) – Elvetia · **72**
+- [Quereinstieg Lokführer\:in Rangier](https://haszno.com/hu/allasok/kulso/612846) – Elvetia · **76**
 - [Responsable du management de la qualité](https://haszno.com/hu/allasok/kulso/608973) – Elvetia · **74** · 🆕
 - [Leiter\:in Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/608972) – Elvetia · **74** · 🆕
 - [Responsabile del management della qualità](https://haszno.com/hu/allasok/kulso/608971) – Elvetia · **74** · 🆕
@@ -243,10 +267,12 @@ Haszno Score: **72**/100
 
 - [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **72**
 
-## UBS (13)
+## UBS (15)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Emerging Markets Portfolio Manager – Fixed Income](https://haszno.com/hu/allasok/kulso/614336) – Elvetia · **72**
+- [Real Estate Portfolio Management Support (12-month contract)](https://haszno.com/hu/allasok/kulso/614324) – Elvetia · **74**
 - [Client Manager Digital Banking Support Basel, 60-100%](https://haszno.com/hu/allasok/kulso/608969) – Elvetia · **74** · 🆕
 - [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/555512) – Elvetia · **74**
 - [Client Service Advisor Affluent, Bern, Basel oder Brugg 80…](https://haszno.com/hu/allasok/kulso/549279) – Elvetia · **74**

@@ -1,8 +1,12 @@
 # Košický kraj · Slovakia – Szlovákia
 
-120 open jobs · 84 companies · Haszno Score 75/100
+121 open jobs · 84 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – SYNERGIE – Košický kraj · **78** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (1)
 
@@ -466,10 +470,11 @@ Haszno Score: **69**/100
 
 - [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **69**
 
-## SYNERGIE (2)
+## SYNERGIE (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
+- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78** · 🆕
 - [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **73**
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **71**
 

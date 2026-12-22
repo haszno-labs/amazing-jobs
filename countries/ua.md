@@ -1,14 +1,13 @@
 # Ukraine – Ukrajna
 
-17 open jobs · 14 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+17 open jobs · 14 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Centro.team – Ukraine · **70** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Fluent Trade Technologies – Ukraine · **78** · 🆕
-- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Kyivstar – Ukraine · **70** · 🆕
 
 ## Binance (2)
 
@@ -70,7 +69,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **70** · 🆕
+- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **70**
 
 ## Mindrift (1)
 

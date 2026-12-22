@@ -22,7 +22,7 @@ Haszno Score: **82**/100
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **86**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **81**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **81**
-- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **86**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
 - [Global Security Analyst](https://haszno.com/hu/allasok/kulso/143212) – Komárom · **78**
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **83**

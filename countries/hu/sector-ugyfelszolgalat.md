@@ -277,9 +277,9 @@ Haszno Score: **81**/100
 
 ## INFUSE (1)
 
-Haszno Score: **21**/100
+Haszno Score: **16**/100
 
-- [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/379068) – Hungary · **21**
+- [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/379068) – Hungary · **16**
 
 ## Instructure (1)
 

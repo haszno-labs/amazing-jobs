@@ -1,12 +1,8 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+19 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Brain Co. – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
 
 ## 115 Ventures (2)
 
@@ -38,7 +34,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
+- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74**
 
 ## Collibra (1)
 

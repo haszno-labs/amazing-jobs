@@ -130,10 +130,10 @@ Haszno Score: **65**/100
 
 ## Magyar Allamkincstar (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [MFP pályázati referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/375256) – Kecskemét · **81**
-- [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/358131) – Kecskemét · **81**
+- [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/358131) – Kecskemét · **78**
 
 ## Mbh Bank Nyrt. (1)
 

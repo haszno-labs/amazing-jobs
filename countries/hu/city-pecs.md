@@ -47,9 +47,9 @@ Haszno Score: **80**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **83**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **81**
 
 ## Filmex Kft. (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **78**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/358130) – Pécs · **81**
+- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/358130) – Pécs · **78**
 
 ## Novochem Agro Kft. (1)
 

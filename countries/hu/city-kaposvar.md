@@ -73,9 +73,9 @@ Haszno Score: **86**/100
 
 ## Mega Logistic Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **76**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **74**
 
 ## Otp Bank Nyrt. (1)
 

@@ -239,10 +239,10 @@ Haszno Score: **75**/100
 
 ## Haema Plasma Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/409352) – Pécs · **76**
-- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **81**
+- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **78**
 
 ## Humán Centrum Kft. (1)
 

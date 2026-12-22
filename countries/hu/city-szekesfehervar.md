@@ -1,13 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-62 open jobs · 43 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+62 open jobs · 43 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – A Credit Kft. – Székesfehérvár · **81** · 🆕
-- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – K H Bank Zrt. – Székesfehérvár · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -116,7 +115,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **88**/100
 
-- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **88** · 🆕
+- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **88**
 
 ## Kfc (1)
 
@@ -168,9 +167,9 @@ Haszno Score: **75**/100
 
 ## Pannondiak Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **73**
+- [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **71**
 
 ## Pannonjob Kft. (8)
 

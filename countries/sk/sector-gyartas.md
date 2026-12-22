@@ -1,11 +1,13 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-451 open jobs · 261 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+453 open jobs · 261 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Telefonický operátor \| prichádzajúce hovory / predaj \| home office](https://haszno.com/hu/allasok/kulso/610862) – ALTVEX SPÓŁKA – Slovakia · remote · **74** · 🆕
+- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – PROPLUSCO spol. s r. o. – Žilina · **76** · 🆕
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – MEGGLE Slovakia s. r. o. – Studená 35, Bratislava · **74** · 🆕
 - [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – LONGLEGS s. r. o. – Košice · **71** · 🆕
 - [Operátor/ka výroby plastových obalov v Hornom Hričove s nástupom od januára 2027](https://haszno.com/hu/allasok/kulso/607521) – PROPLUSCO spol. s r. o. – Horný Hričov · **76** · 🆕
@@ -48,10 +50,11 @@ Haszno Score: **74**/100
 
 - [CNC frézar/ka / operátor/ka CNC frézy – možnosť odborného rastu](https://haszno.com/hu/allasok/kulso/591659) – Tomanoczyho 377, Nižná · **74**
 
-## ALTVEX SPÓŁKA (2)
+## ALTVEX SPÓŁKA (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Telefonický operátor \| prichádzajúce hovory / predaj \| home office](https://haszno.com/hu/allasok/kulso/610862) – Slovakia · remote · **74** · 🆕
 - [Telefonický operátor / Odchádzajúca linka / 100 % Home office](https://haszno.com/hu/allasok/kulso/585121) – Slovakia · remote · **71**
 - [Telefonický operátor - zákaznícky servis a predaj \| Home Office](https://haszno.com/hu/allasok/kulso/582448) – Slovakia · remote · **69**
 
@@ -1237,10 +1240,11 @@ Haszno Score: **68**/100
 
 - [Špecialista/špecialistka klientskeho centra – telefonický operátor/operátorka](https://haszno.com/hu/allasok/kulso/588067) – Rožňavská 24, Bratislava · **68**
 
-## PROPLUSCO spol. s r. o. (6)
+## PROPLUSCO spol. s r. o. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **76** · 🆕
 - [Operátor/ka výroby plastových obalov v Hornom Hričove s nástupom od januára 2027](https://haszno.com/hu/allasok/kulso/607521) – Horný Hričov · **76** · 🆕
 - [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – Terchová · **71**
 - [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/587215) – Nitra · **71**

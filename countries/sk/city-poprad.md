@@ -1,11 +1,12 @@
 # Poprad · Slovakia – Szlovákia
 
-93 open jobs · 68 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+94 open jobs · 68 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Predajca nových áut](https://haszno.com/hu/allasok/kulso/610848) – SYNERGIE – Poprad · **76** · 🆕
 - [Riadiaci/riadiaca letovej prevádzky - ATCO (stanovište TWR Poprad)](https://haszno.com/hu/allasok/kulso/608721) – Letové prevádzkové služby Slovenskej republiky, štátny podnik – Letisko Poprad-Tatry, Airport, Na letisko, Poprad · **74** · 🆕
 - [Práca na oddelení lakovne – spolupráca na živnosť. Dlhodobé zákazky.](https://haszno.com/hu/allasok/kulso/608465) – TRANSFER \| Personálna agentúra – Poprad · **74** · 🆕
 
@@ -335,10 +336,11 @@ Haszno Score: **69**/100
 
 - [Vodič/cestár, vodička/cestárka](https://haszno.com/hu/allasok/kulso/547685) – Poprad · **69**
 
-## SYNERGIE (1)
+## SYNERGIE (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Predajca nových áut](https://haszno.com/hu/allasok/kulso/610848) – Poprad · **76** · 🆕
 - [Predajca nových áut](https://haszno.com/hu/allasok/kulso/588014) – Poprad · **71**
 
 ## Tatra Clima, s.r.o. (1)

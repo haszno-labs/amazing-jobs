@@ -1,10 +1,37 @@
 # Czechia – Csehország
 
-7,001 open jobs · 4,086 companies · Haszno Score 68/100 · 🆕 29 new in 24 h
+7,005 open jobs · 4,087 companies · Haszno Score 68/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## JC Zemní práce Most s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [ŘIDIČ/-KA MEZINÁRODNÍ NÁKLADNÍ DOPRAVY](https://haszno.com/hu/allasok/kulso/562853) – Obrnice · **62**
+
+## JD autodoprava, s.r.o. (2)
+
+Haszno Score: **71**/100
+
+- [SKLADNÍK](https://haszno.com/hu/allasok/kulso/559822) – Klatovy · **71**
+- [Řidič / kurýr](https://haszno.com/hu/allasok/kulso/559587) – Klatovy · **71**
+
+## JECH CZ s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Pracovník/pracovnice čalounění a montáže nábytku](https://haszno.com/hu/allasok/kulso/563437) – Dobruška · **65**
+- [Údržbář](https://haszno.com/hu/allasok/kulso/563429) – Dobruška · **65**
+
+## Jedličkův ústav a Mateřská škola a Základní škola a Střední škola (2)
+
+Haszno Score: **68**/100
+
+- [Uklízeč/uklízečka](https://haszno.com/hu/allasok/kulso/564478) – Praha · **65**
+- [Učitel odborného výcviku](https://haszno.com/hu/allasok/kulso/560081) – Praha · **70**
 
 ## JEDNIČKY s.r.o. (3)
 

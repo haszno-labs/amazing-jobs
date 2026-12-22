@@ -1,13 +1,12 @@
 # South Korea – Dél-Korea
 
-16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – GitLab – South Korea · remote · **83** · 🆕
-- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – Welo Global – South Korea · **80** · 🆕
 
 ## Berachain (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **80** · 🆕
+- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **80**
 - [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/508678) – South Korea · remote · **83**
 - [MSR Project - Korean Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508676) – South Korea · remote · **81**
 

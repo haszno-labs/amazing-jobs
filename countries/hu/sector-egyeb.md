@@ -137,9 +137,9 @@ Haszno Score: **80**/100
 
 ## Etjca SpA Bologna (1)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [ADDETTO / A RICERCA E SVILUPPO IN STAGE](https://haszno.com/hu/allasok/kulso/544515) – Zola Predosa (BO) · **59**
+- [ADDETTO / A RICERCA E SVILUPPO IN STAGE](https://haszno.com/hu/allasok/kulso/544515) – Zola Predosa (BO) · **62**
 
 ## Generali (1)
 

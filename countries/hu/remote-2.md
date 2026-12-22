@@ -1,31 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,992 open jobs · 1,334 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+3,987 open jobs · 1,333 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## SaaStorm (2)
-
-Haszno Score: **75**/100
-
-- [Organic Growth Strategist (B2B SaaS, Remote - EU/UK)](https://haszno.com/hu/allasok/kulso/307768) – remote · **75**
-- [Content Writer (B2B SaaS, Remote - EU/UK)](https://haszno.com/hu/allasok/kulso/307765) – remote · **75**
-
-## SalesCaptain (1)
-
-Haszno Score: **70**/100
-
-- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/150621) – remote · **70**
-
-## SALESDOCk (1)
-
-Haszno Score: **69**/100
-
-- [Outbound Sales Development Representative with German](https://haszno.com/hu/allasok/kulso/1934) – remote · **69**
 
 ## Salute (1)
 
@@ -1208,9 +1189,9 @@ Haszno Score: **66**/100
 
 ## The Emmes Company, LLC (4)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **88**
+- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **86**
 - [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **86**
 - [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **86**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **86**
@@ -1468,9 +1449,9 @@ Haszno Score: **70**/100
 
 ## Tricentis (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Lead Customer Value Consultant - Germany](https://haszno.com/hu/allasok/kulso/486511) – Europe · remote · **71**
+- [Lead Customer Value Consultant - Germany](https://haszno.com/hu/allasok/kulso/486511) – Europe · remote · **69**
 
 ## Trimble (3)
 
@@ -2080,11 +2061,11 @@ Haszno Score: **86**/100
 
 ## water IT Security GmbH (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **86**
 - [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **86**
-- [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **84**
+- [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
 - [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
 

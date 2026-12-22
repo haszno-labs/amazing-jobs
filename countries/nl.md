@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-156 open jobs · 45 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+156 open jobs · 45 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/608731) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
 - [CNC frézar (Heidenhain/Fanuc/G-code), Holandsko, od 3400 Eur netto mesačne, ubytovanie hradené](https://haszno.com/hu/allasok/kulso/608730) – Fareon-Z Nederland B.V. – Holandsko · **74** · 🆕
@@ -14,7 +14,6 @@
 - [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/606079) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – GitLab – Netherlands · **80** · 🆕
 - [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Speechify – Netherlands · **75** · 🆕
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Mozilla – Netherlands · **77** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -248,7 +247,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **77** · 🆕
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **77**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **77**
 

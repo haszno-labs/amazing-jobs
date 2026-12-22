@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-197 open jobs · 132 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+197 open jobs · 132 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -206,9 +206,9 @@ Haszno Score: **70**/100
 
 ## E.ON Ügyfélszolgálati Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Külső kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/379070) – Hungary · **77**
+- [Külső kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/379070) – Hungary · **72**
 
 ## Eli Lilly (1)
 
@@ -260,7 +260,7 @@ Haszno Score: **68**/100
 Haszno Score: **82**/100
 
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Budapest, Hungary · **98** · 🆕
-- [Email Content Specialist](https://haszno.com/hu/allasok/kulso/379067) – Hungary · **68**
+- [Email Content Specialist](https://haszno.com/hu/allasok/kulso/379067) – Hungary · **63**
 - [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **96**
 - [Digital Community &amp; Growth Specialist](https://haszno.com/hu/allasok/kulso/191154) – Budapest, Hungary · **84**
 - [Events Logistics Intern (EMEA)](https://haszno.com/hu/allasok/kulso/166608) – Budapest, Hungary · **82**
@@ -570,10 +570,10 @@ Haszno Score: **66**/100
 
 ## Opella. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **51**
-- [Shopper Marketing Manager (all genders)](https://haszno.com/hu/allasok/kulso/379071) – Hungary · **62**
+- [Shopper Marketing Manager (all genders)](https://haszno.com/hu/allasok/kulso/379071) – Hungary · **57**
 
 ## OPSWAT (1)
 
@@ -607,9 +607,9 @@ Haszno Score: **81**/100
 
 ## PPG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Digital marketing manager HU/CZ/SK](https://haszno.com/hu/allasok/kulso/379066) – Hungary · remote · **68**
+- [Digital marketing manager HU/CZ/SK](https://haszno.com/hu/allasok/kulso/379066) – Hungary · remote · **63**
 
 ## Profession Hu Kft. (1)
 
@@ -684,15 +684,15 @@ Haszno Score: **75**/100
 
 ## Sandoz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/379073) – Hungary · **70**
+- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/379073) – Hungary · **65**
 
 ## Sandoz Hungária (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **75**
+- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **78**
 
 ## Semilab Zrt. (1)
 
@@ -708,9 +708,9 @@ Haszno Score: **61**/100
 
 ## Siemens (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Kommunikációs és marketing munkatárs](https://haszno.com/hu/allasok/kulso/407669) – Hungary · **72**
+- [Kommunikációs és marketing munkatárs](https://haszno.com/hu/allasok/kulso/407669) – Hungary · **67**
 
 ## Simillair Promotions Sro (1)
 
@@ -745,9 +745,9 @@ Haszno Score: **78**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Employer Brand Campaigns &amp; Paid Media Intern](https://haszno.com/hu/allasok/kulso/379065) – Hungary · **63**
+- [Employer Brand Campaigns &amp; Paid Media Intern](https://haszno.com/hu/allasok/kulso/379065) – Hungary · **58**
 
 ## Szerencsejatek Zrt. (1)
 

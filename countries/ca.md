@@ -618,9 +618,9 @@ Haszno Score: **69**/100
 
 ## Sadie (1)
 
-Haszno Score: **63**/100
+Haszno Score: **71**/100
 
-- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Canada · **63**
+- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **71**
 
 ## Samsara (2)
 

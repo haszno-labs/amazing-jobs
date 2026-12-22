@@ -1,10 +1,10 @@
 # United States – Egyesült Államok
 
-2,624 open jobs · 1,256 companies · Haszno Score 74/100 · 🆕 354 new in 24 h
+2,624 open jobs · 1,256 companies · Haszno Score 74/100 · 🆕 353 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (354)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (353)
 
 - [BCS Business Card Consultant - Las Vegas](https://haszno.com/hu/allasok/kulso/609436) – U.S. Bank – United States · **78** · 🆕
 - [Partnerships Lead, Channel &amp; Resellers](https://haszno.com/hu/allasok/kulso/609439) – Ketch – United States · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Specialist, Quality Improvement](https://haszno.com/hu/allasok/kulso/609505) – Vibrant Emotional Health – United States · **73** · 🆕
 - [Import/Export Analyst](https://haszno.com/hu/allasok/kulso/609507) – Stryker – United States · **73** · 🆕
 - [Grants Financial Analyst II - Department of Medicine](https://haszno.com/hu/allasok/kulso/609509) – Washington University in St. Louis – United States · **75** · 🆕
-- … 314 more, marked 🆕 in the company list (all parts)
+- … 313 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -6276,7 +6276,7 @@ Haszno Score: **68**/100
 Haszno Score: **81**/100
 
 - [Front-End Software Engineer &amp; UI/UX Designer (Mobile &amp; Web)](https://haszno.com/hu/allasok/kulso/602819) – United States · **81** · 🆕
-- [Back-End Software and Database Engineer](https://haszno.com/hu/allasok/kulso/593040) – United States · **81** · 🆕
+- [Back-End Software and Database Engineer](https://haszno.com/hu/allasok/kulso/593040) – United States · **81**
 
 ## Prime Therapeutics (1)
 

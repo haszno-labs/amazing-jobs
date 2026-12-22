@@ -298,9 +298,9 @@ Haszno Score: **65**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Data Privacy &amp; AI Compliance Support Consultant](https://haszno.com/hu/allasok/kulso/407678) – Hungary · **63**
+- [Data Privacy &amp; AI Compliance Support Consultant](https://haszno.com/hu/allasok/kulso/407678) – Hungary · **58**
 
 ## Szerencsejatek Zrt. (1)
 

@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-130 open jobs · 93 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+131 open jobs · 94 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Purchasing Manager - Retail / FMCG](https://haszno.com/hu/allasok/kulso/610870) – Arthur Hunt s.r.o. – Bratislava Region · **88** · 🆕
 - [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – MOTOKOM SLOVAKIA s. r. o. – Okočská 72, Veľký Meder · **78** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (1)
@@ -25,6 +26,12 @@ Haszno Score: **81**/100
 Haszno Score: **68**/100
 
 - [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **68**
+
+## Arthur Hunt s.r.o. (1)
+
+Haszno Score: **88**/100
+
+- [Purchasing Manager - Retail / FMCG](https://haszno.com/hu/allasok/kulso/610870) – Bratislava Region · **88** · 🆕
 
 ## ARVAL SLOVAKIA, s.r.o. (1)
 

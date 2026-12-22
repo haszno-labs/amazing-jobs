@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-340 open jobs · 212 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+341 open jobs · 213 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Sika – Biatorbágy · **78** · 🆕
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Trenkwalder – Dunaharaszti · **77** · 🆕
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Mads Marton Aron Iskolaszövetkezet – Tata · **77** · 🆕
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Mads Marton Aron Iskolaszövetkezet – Hungary · **77** · 🆕
@@ -20,7 +21,6 @@
 - [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Huniroyal Kft. – Szigetszentmiklós · **78** · 🆕
 - [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Precipart SA – Hungary · **70** · 🆕
 - [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Lidl Magyarország Bt. – Kiskunfélegyháza · **78** · 🆕
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Beck And Partners Kft. – Alsónémedi · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -114,7 +114,7 @@ Haszno Score: **76**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **84**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **76**
-- [Kiszállító(Gödöllő)](https://haszno.com/hu/allasok/kulso/459133) – Gödöllő · **85**
+- [Kiszállító(Gödöllő)](https://haszno.com/hu/allasok/kulso/459133) – Gödöllő · **83**
 - [Éjszakai kiszállító (B kategóriás)](https://haszno.com/hu/allasok/kulso/416129) – Hungary · **67**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/416124) – Hungary · **69**
 
@@ -122,7 +122,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Alsónémedi · **85** · 🆕
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Alsónémedi · **85**
 - [Raktáros - Gépkocsivezető (Budapest XXII.kerület)](https://haszno.com/hu/allasok/kulso/507739) – Kalocsa · **85**
 - [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **78**
 
@@ -331,9 +331,9 @@ Haszno Score: **73**/100
 
 ## Etjca SpA Treviglio (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [ADDETTI/E AL RICEVIMENTO MERCI – MAGAZZINO ANZOLA DELL'EMILIA](https://haszno.com/hu/allasok/kulso/546035) – Anzola dell'Emilia (BO) · **60**
+- [ADDETTI/E AL RICEVIMENTO MERCI – MAGAZZINO ANZOLA DELL'EMILIA](https://haszno.com/hu/allasok/kulso/546035) – Anzola dell'Emilia (BO) · **62**
 
 ## Euronics Vorosko Kft. (1)
 
@@ -1149,6 +1149,12 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Csatornatisztító gépkezelő - sofőr](https://haszno.com/hu/allasok/kulso/608808) – Szlovák Köztársaság, Magyarország · **83** · 🆕
+
+## Sika (1)
+
+Haszno Score: **78**/100
+
+- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Biatorbágy · **78** · 🆕
 
 ## Smoking Acc International Kft. (1)
 

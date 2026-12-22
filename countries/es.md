@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-128 open jobs · 62 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+129 open jobs · 63 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,6 +93,12 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Freelance SEO Content Writer - Spanish](https://haszno.com/hu/allasok/kulso/367605) – Spain · remote · **71**
+
+## Client Server (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **73**
 
 ## Cross River (1)
 

@@ -1,17 +1,21 @@
 # Czechia – Csehország
 
-7,001 open jobs · 4,086 companies · Haszno Score 68/100 · 🆕 29 new in 24 h
+7,005 open jobs · 4,087 companies · Haszno Score 68/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – 3DDen s.r.o. – Praha · **79** · 🆕
+- [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Epico International .s.r.o. – Praha · **80** · 🆕
 - [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Expandeo.com – Czechia · remote · **69** · 🆕
 - [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – ADMASYS CZ s.r.o. – Brno · **77** · 🆕
 - [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – CDN77 – Praha · **69** · 🆕
 - [Business Development](https://haszno.com/hu/allasok/kulso/605765) – Praktik – Czechia · remote · **69** · 🆕
+- [Hlavní konstruktér / Vedoucí konstrukce](https://haszno.com/hu/allasok/kulso/610289) – HOFMANN WIZARD s.r.o. – Pardubice · **82** · 🆕
+- [Strojní konstruktér/ka](https://haszno.com/hu/allasok/kulso/610288) – HOFMANN WIZARD s.r.o. – Pardubice · **82** · 🆕
 - [Gastroenterológ / Gastroenterologička - s ubytovaním](https://haszno.com/hu/allasok/kulso/608805) – Persona Grata HR s.r.o. – Praha · **84** · 🆕
 - [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/606102) – ManpowerGroup s.r.o. – Královéhradecký kraj · **84** · 🆕
 - [Rozpočtář pozemních staveb](https://haszno.com/hu/allasok/kulso/606101) – ManpowerGroup s.r.o. – Královéhradecký kraj · **84** · 🆕
@@ -36,7 +40,6 @@
 - [Operátor/ka NC, Brno - Heršpice až 43 000 Kč/měs.](https://haszno.com/hu/allasok/kulso/606080) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Esko – Prague, Czech Republic · remote · **80** · 🆕
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Oddin.gg – Czechia · remote · **72** · 🆕
-- [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – ACOMWARE s.r.o. – Praha · **80** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -111,6 +114,12 @@ Haszno Score: **64**/100
 Haszno Score: **65**/100
 
 - [ZÁMEČNÍK - SVÁŘEČ (M/Ž)](https://haszno.com/hu/allasok/kulso/560697) – Třebíč · **65**
+
+## 3DDen s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – Praha · **79** · 🆕
 
 ## 3K - PROFIL s.r.o. (2)
 
@@ -362,7 +371,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **78**/100
 
-- [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – Praha · **80** · 🆕
+- [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – Praha · **80**
 - [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – Praha · **80**
 - [Marketing Consultant \| Full-funnel strategie a rozvoj lídrů trhu](https://haszno.com/hu/allasok/kulso/543796) – Praha · **75**
 - [Konzultant pro CDP Bloomreach\: ovládni marketingovou „formuli 1“](https://haszno.com/hu/allasok/kulso/542146) – Praha · **78**
@@ -1668,9 +1677,9 @@ Haszno Score: **62**/100
 
 ## AristoTelos (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [UX/UI Product Designer – AI &amp; Design Systems](https://haszno.com/hu/allasok/kulso/542147) – Praha · **71**
+- [UX/UI Product Designer – AI &amp; Design Systems](https://haszno.com/hu/allasok/kulso/542147) – Praha · **69**
 
 ## Arityna 11, spol. s r.o. (2)
 
@@ -2934,9 +2943,9 @@ Haszno Score: **54**/100
 
 ## Bolt (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Senior Operations Manager, Ride-Hailing](https://haszno.com/hu/allasok/kulso/544134) – Praha · **67**
+- [Senior Operations Manager, Ride-Hailing](https://haszno.com/hu/allasok/kulso/544134) – Praha · **69**
 
 ## Bomba nebo nic s.r.o. (1)
 
@@ -4900,9 +4909,9 @@ Haszno Score: **65**/100
 
 ## Dentsu Czech Republic s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Junior Account Manager](https://haszno.com/hu/allasok/kulso/543503) – Praha · **75**
+- [Junior Account Manager](https://haszno.com/hu/allasok/kulso/543503) – Praha · **72**
 
 ## Depotstock s.r.o. (3)
 
@@ -6751,11 +6760,12 @@ Haszno Score: **73**/100
 - [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/562682) – Praha · **71**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/559364) – Praha · **74**
 
-## Epico International .s.r.o. (1)
+## Epico International .s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
-- [Production &amp; Sourcing Specialist - Apple Accessories](https://haszno.com/hu/allasok/kulso/545230) – Praha · **72**
+- [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Praha · **80** · 🆕
+- [Production &amp; Sourcing Specialist - Apple Accessories](https://haszno.com/hu/allasok/kulso/545230) – Praha · **75**
 
 ## Epifany s.r.o. (2)
 
@@ -7120,10 +7130,10 @@ Haszno Score: **65**/100
 
 ## EY (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Junior Consultant - Statistical Modeling &amp; Credit Risk](https://haszno.com/hu/allasok/kulso/544121) – Praha · **71**
-- [Senior konzultant / konzultantka – Cyber Security Governance](https://haszno.com/hu/allasok/kulso/543504) – Praha · **74**
+- [Senior konzultant / konzultantka – Cyber Security Governance](https://haszno.com/hu/allasok/kulso/543504) – Praha · **71**
 - [SAP HCM Konzultant/Konzultantka](https://haszno.com/hu/allasok/kulso/543285) – Praha · **74**
 
 ## Eyüp Ergin (2)
@@ -9121,10 +9131,12 @@ Haszno Score: **67**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **67**
 
-## HOFMANN WIZARD s.r.o. (221)
+## HOFMANN WIZARD s.r.o. (223)
 
 Haszno Score: **80**/100
 
+- [Hlavní konstruktér / Vedoucí konstrukce](https://haszno.com/hu/allasok/kulso/610289) – Pardubice · **82** · 🆕
+- [Strojní konstruktér/ka](https://haszno.com/hu/allasok/kulso/610288) – Pardubice · **82** · 🆕
 - [Operátor/ka strojů](https://haszno.com/hu/allasok/kulso/606810) – Brno · **77**
 - [Montážní pracovník - dvě směny (m/ž) - Náborový bonus 35.000 Kč](https://haszno.com/hu/allasok/kulso/606809) – Brno · **77**
 - [Skladník v logistice (M/Ž) - náborový bonus 35.000 Kč](https://haszno.com/hu/allasok/kulso/606806) – Brno · **77**
@@ -10765,30 +10777,3 @@ Haszno Score: **62**/100
 Haszno Score: **65**/100
 
 - [Pomocní kuchaři](https://haszno.com/hu/allasok/kulso/560189) – Brno · **65**
-
-## JC Zemní práce Most s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [ŘIDIČ/-KA MEZINÁRODNÍ NÁKLADNÍ DOPRAVY](https://haszno.com/hu/allasok/kulso/562853) – Obrnice · **62**
-
-## JD autodoprava, s.r.o. (2)
-
-Haszno Score: **71**/100
-
-- [SKLADNÍK](https://haszno.com/hu/allasok/kulso/559822) – Klatovy · **71**
-- [Řidič / kurýr](https://haszno.com/hu/allasok/kulso/559587) – Klatovy · **71**
-
-## JECH CZ s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Pracovník/pracovnice čalounění a montáže nábytku](https://haszno.com/hu/allasok/kulso/563437) – Dobruška · **65**
-- [Údržbář](https://haszno.com/hu/allasok/kulso/563429) – Dobruška · **65**
-
-## Jedličkův ústav a Mateřská škola a Základní škola a Střední škola (2)
-
-Haszno Score: **68**/100
-
-- [Uklízeč/uklízečka](https://haszno.com/hu/allasok/kulso/564478) – Praha · **65**
-- [Učitel odborného výcviku](https://haszno.com/hu/allasok/kulso/560081) – Praha · **70**

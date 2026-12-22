@@ -1,14 +1,13 @@
 # Üllő · Hungary – Magyarország
 
-16 open jobs · 7 companies · Haszno Score 82/100 · 🆕 3 new in 24 h
+16 open jobs · 7 companies · Haszno Score 82/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Rossmann Magyarország Kft. – Üllő · **88** · 🆕
 - [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – DHL Supply Chain – Üllő · **75** · 🆕
-- [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Rossmann Magyarország Kft. – Üllő · **88** · 🆕
 
 ## Civil Ertek Egyesulet (1)
 
@@ -45,7 +44,7 @@ Haszno Score: **84**/100
 Haszno Score: **83**/100
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **88** · 🆕
-- [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **88** · 🆕
+- [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **88**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **88**
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **84**
 - [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **88**

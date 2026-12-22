@@ -1,66 +1,10 @@
 # Country not given – Ország nincs megadva
 
-6,443 open jobs · 3,382 companies · Haszno Score 71/100 · 🆕 110 new in 24 h
+6,448 open jobs · 3,380 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
-
-## Steward Web Development (1)
-
-Haszno Score: **66**/100
-
-- [WordPress Theme &amp; Plugin Developer](https://haszno.com/hu/allasok/kulso/158345) – Americas, LATAM, Canada, USA timezones · **66**
-
-## Stockerandwatts (1)
-
-Haszno Score: **63**/100
-
-- [Customer service Representative /support](https://haszno.com/hu/allasok/kulso/456366) – Canada · **63**
-
-## Stord (1)
-
-Haszno Score: **65**/100
-
-- [Director of Business Development](https://haszno.com/hu/allasok/kulso/443864) – United States · **65**
-
-## Storesight (1)
-
-Haszno Score: **65**/100
-
-- [Account Executive](https://haszno.com/hu/allasok/kulso/460604) – United States · **65**
-
-## Stormont Vail Health (1)
-
-Haszno Score: **65**/100
-
-- [Ambulatory Registered Nurse - Carbondale General - FT - Day](https://haszno.com/hu/allasok/kulso/496551) – United States · **65**
-
-## Strada (1)
-
-Haszno Score: **75**/100
-
-- [Chief Information Security Officer (CISO)](https://haszno.com/hu/allasok/kulso/504977) – United States · **75**
-
-## Stranger Soccer (2)
-
-Haszno Score: **73**/100
-
-- [Specialist, Operations](https://haszno.com/hu/allasok/kulso/569113) – Mexico, Philippines · **73**
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **73**
-
-## Strategic Education, Inc. (2)
-
-Haszno Score: **76**/100
-
-- [Sr. Solutions Consultant](https://haszno.com/hu/allasok/kulso/439561) – United States · **76**
-- [Assistant Faculty (Part-Time), Accounting](https://haszno.com/hu/allasok/kulso/431731) – United States · **76**
-
-## Strategic Financial Reporting, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Bookkeeper for Remote Accounting Firm](https://haszno.com/hu/allasok/kulso/443901) – United States · **73**
 
 ## StreamPrime (1)
 
@@ -866,10 +810,12 @@ Haszno Score: **77**/100
 - [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443618) – Berlin · **77**
 - [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443617) – Berlin · **77**
 
-## TenneT (42)
+## TenneT (44)
 
 Haszno Score: **65**/100
 
+- [Operational Maintenance Engineer](https://haszno.com/hu/allasok/kulso/614158) · **64**
+- [Adviseur Grondzaken regio Noord-Holland](https://haszno.com/hu/allasok/kulso/614155) · **64**
 - [Project Lead Data- en Control Centers (IPM)](https://haszno.com/hu/allasok/kulso/608786) · **66** · 🆕
 - [Omgevingsmanager Noord-Oost Brabant](https://haszno.com/hu/allasok/kulso/608785) · **66** · 🆕
 - [Senior Power BI Developer](https://haszno.com/hu/allasok/kulso/608783) · **66** · 🆕
@@ -2016,8 +1962,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Co-Leitung Marketing &amp; Digitalisierung](https://haszno.com/hu/allasok/kulso/592889) – Neu-Ulm · **80** · 🆕
-- [MACHER\:IN gesucht! (m/w/d)](https://haszno.com/hu/allasok/kulso/592888) – Neu-Ulm · **80** · 🆕
+- [Co-Leitung Marketing &amp; Digitalisierung](https://haszno.com/hu/allasok/kulso/592889) – Neu-Ulm · **80**
+- [MACHER\:IN gesucht! (m/w/d)](https://haszno.com/hu/allasok/kulso/592888) – Neu-Ulm · **80**
 
 ## Uniti (1)
 
@@ -2301,12 +2247,6 @@ Haszno Score: **79**/100
 
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **81**
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/489216) – India · **76**
-
-## Vendasta (1)
-
-Haszno Score: **73**/100
-
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609471) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **73** · 🆕
 
 ## Venice.ai (1)
 
