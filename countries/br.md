@@ -98,9 +98,9 @@ Haszno Score: **73**/100
 
 ## BairesDev (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Brazil · remote · **80**
+- [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Brazil · remote · **75**
 
 ## Berlitz (1)
 

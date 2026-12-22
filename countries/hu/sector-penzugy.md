@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-335 open jobs · 196 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
+336 open jobs · 197 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -113,9 +113,9 @@ Haszno Score: **70**/100
 
 ## Bank J Safra Sarasin AG (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Investment Strategist](https://haszno.com/hu/allasok/kulso/467462) – Hungary · **70**
+- [Investment Strategist](https://haszno.com/hu/allasok/kulso/467462) – Hungary · **68**
 - [Treasury Operations Specialist](https://haszno.com/hu/allasok/kulso/450616) – Hungary · **68**
 
 ## Bav Zrt. (1)
@@ -253,6 +253,12 @@ Haszno Score: **83**/100
 Haszno Score: **72**/100
 
 - [Country Commercial Analytics Specialist](https://haszno.com/hu/allasok/kulso/319234) – Hungary · remote · **72**
+
+## Computacenter (1)
+
+Haszno Score: **80**/100
+
+- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Budapest Metropolitan Area · **80**
 
 ## Computacenter Services Kft. (5)
 

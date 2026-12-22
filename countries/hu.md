@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,179 open jobs · 1,739 companies · Haszno Score 77/100 · 🆕 170 new in 24 h
+4,187 open jobs · 1,741 companies · Haszno Score 77/100 · 🆕 171 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,227 | 55 |
+| [Budapest](hu/city-budapest.md) | 1,232 | 54 |
 | [Debrecen](hu/city-debrecen.md) | 95 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 66 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 65 | 4 |
@@ -19,7 +19,7 @@
 | [Budaörs](hu/city-budaors.md) | 51 | 4 |
 | [Kecskemét](hu/city-kecskemet.md) | 48 | 3 |
 | [Szeged](hu/city-szeged.md) | 44 | 1 |
-| [Pécs](hu/city-pecs.md) | 38 | 1 |
+| [Pécs](hu/city-pecs.md) | 40 | 3 |
 | [Nyíregyháza](hu/city-nyiregyhaza.md) | 37 |  |
 | [Szolnok](hu/city-szolnok.md) | 32 |  |
 | [Hatvan](hu/city-hatvan.md) | 28 |  |
@@ -39,7 +39,7 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Eger](hu/city-eger.md) | 16 |  |
 | [Kisvarda](hu/city-kisvarda.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 945 | 41 |
+| [Other places – Többi település](hu/city-other.md) | 946 | 41 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,142 | 44 |
 
 ## By sector – Szakterület szerint
@@ -48,17 +48,17 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 477 | 15 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 466 | 17 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 438 | 10 |
-| [IT](hu/sector-it.md) | 361 | 19 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 439 | 11 |
+| [IT](hu/sector-it.md) | 361 | 18 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 345 | 15 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 339 | 9 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 335 | 13 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 336 | 13 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 298 | 14 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 296 | 14 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 204 | 13 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 204 | 12 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 195 | 12 |
-| [Marketing](hu/sector-marketing.md) | 189 | 9 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 166 | 6 |
+| [Marketing](hu/sector-marketing.md) | 190 | 8 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 9 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 164 | 9 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 87 | 4 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 74 | 2 |
@@ -69,8 +69,12 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 28 | 2 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (170)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (171)
 
+- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – INNIO Group – Budapest · **77** · 🆕
+- [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Thermo Fisher Scientific – Budapest · **82** · 🆕
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
 - [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – The HEINEKEN Company – Sopron · **75** · 🆕
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Randstad Hungary – Budapest · **76** · 🆕
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Wizz Air – Budapest · **78** · 🆕
@@ -107,8 +111,4 @@
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Hovany Csoport – Kecskemét · **75** · 🆕
 - [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Adecco Kft. – Hungary · **77** · 🆕
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Beck And Partners Kft. – Miskolc · **85** · 🆕
-- [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Top Estate Kft. – Telki · **78** · 🆕
-- [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Job Szemelyzeti Tanacsado Kft. – Hungary · **73** · 🆕
-- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Grafton – Recruitment · **75** · 🆕
-- … 130 more, marked 🆕 in [the company list](hu/companies.md)
+- … 131 more, marked 🆕 in [the company list](hu/companies.md)

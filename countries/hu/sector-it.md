@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-361 open jobs · 201 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+361 open jobs · 201 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Fusion Consulting – Hungary · remote · **82** · 🆕
 - [Senior Software Engineer AI Services](https://haszno.com/hu/allasok/kulso/619693) – Luware AG – Hungary · **75** · 🆕
@@ -24,7 +24,6 @@
 - [IT projektvezető partner](https://haszno.com/hu/allasok/kulso/601499) – Vialto Consulting Kft. – Hungary · **73** · 🆕
 - [OpenShift Platform Engineer](https://haszno.com/hu/allasok/kulso/601470) – Pont Systems Zrt. – Hungary · **75** · 🆕
 - [IT Szerviz mérnök / Szerviztechnikus](https://haszno.com/hu/allasok/kulso/614889) – MONTANA Tudásmenedzsment Kft. – Budapest · **85** · 🆕
-- [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Ericsson – Budapest · **72** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -411,7 +410,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Budapest · **72** · 🆕
+- [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Budapest · **72**
 
 ## Ernst Young Kft. (1)
 

@@ -257,9 +257,9 @@ Haszno Score: **71**/100
 
 ## Bank J Safra Sarasin AG (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Investment Strategist](https://haszno.com/hu/allasok/kulso/467462) – Hungary · **70**
+- [Investment Strategist](https://haszno.com/hu/allasok/kulso/467462) – Hungary · **68**
 - [Controlling Data Analyst](https://haszno.com/hu/allasok/kulso/450700) – Hungary · **68**
 - [Senior End-User Computing Developer](https://haszno.com/hu/allasok/kulso/450617) – Hungary · **68**
 - [Treasury Operations Specialist](https://haszno.com/hu/allasok/kulso/450616) – Hungary · **68**
@@ -1241,9 +1241,9 @@ Haszno Score: **65**/100
 
 ## GE Aerospace (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **75**
+- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **73**
 
 ## GE HealthCare (2)
 

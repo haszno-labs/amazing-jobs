@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-438 open jobs · 260 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+439 open jobs · 261 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – INNIO Group – Budapest · **77** · 🆕
 - [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Emauzer Kft. – Budapest · **78** · 🆕
 - [Promóter - Budapest](https://haszno.com/hu/allasok/kulso/619724) – Trenkwalder – Budapest · **77** · 🆕
 - [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Sandoz Hungária – Budapest · **78** · 🆕
@@ -724,6 +725,12 @@ Haszno Score: **83**/100
 Haszno Score: **77**/100
 
 - [Termékmenedzser és Értékesítési Specialista](https://haszno.com/hu/allasok/kulso/558378) – Budapest · **77**
+
+## INNIO Group (1)
+
+Haszno Score: **77**/100
+
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **77** · 🆕
 
 ## Interspar (4)
 

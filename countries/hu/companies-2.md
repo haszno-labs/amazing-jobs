@@ -6,6 +6,35 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Pos Partner Payment Zrt. (4)
+
+Haszno Score: **72**/100
+
+- [Telesales értékesítő](https://haszno.com/hu/allasok/kulso/507769) – Budapest · **81**
+- [POS Terminálcsere - Egyéni vállalkózó - Nyugat-Magyarország](https://haszno.com/hu/allasok/kulso/58807) – Tolna · **72**
+- [POS Terminálcsere - Egyéni vállalkózó - Kelet-Magyarország](https://haszno.com/hu/allasok/kulso/58806) – Bekes · **72**
+- [POS Terminálcsere - Egyéni vállalkózó - Közép-Magyarország](https://haszno.com/hu/allasok/kulso/58805) – Hungary · **64**
+
+## POSTAAUTÓ DUNA ZRT. (2)
+
+Haszno Score: **70**/100
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **71**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/471162) – Hungary · **69**
+
+## Postaflotta Kft. (2)
+
+Haszno Score: **78**/100
+
+- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **78**
+- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **78**
+
+## Power Cool Kft. (1)
+
+Haszno Score: **67**/100
+
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/341208) – Hungary · **67**
+
 ## PPA CONTROLL, a.s. (2)
 
 Haszno Score: **81**/100
@@ -1272,7 +1301,7 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **78** · 🆕
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **78** · 🆕
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **78**
 
 ## Sole Mizo Zrt. (1)
 
@@ -2155,10 +2184,11 @@ Haszno Score: **72**/100
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **73**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
-## Thermo Fisher Scientific (7)
+## Thermo Fisher Scientific (8)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82** · 🆕
 - [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **80**
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **72**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **72**
@@ -2818,10 +2848,11 @@ Haszno Score: **73**/100
 
 - [Autószerelők, autóvillamossági szerelők](https://haszno.com/hu/allasok/kulso/484020) – Vertesszolos · **73**
 
-## VELUX (2)
+## VELUX (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **80**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **78**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **78**
 

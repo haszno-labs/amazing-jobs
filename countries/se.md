@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-8,809 open jobs · 2,158 companies · Haszno Score 77/100 · 🆕 3,316 new in 24 h
+8,809 open jobs · 2,158 companies · Haszno Score 77/100 · 🆕 3,308 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,316)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,308)
 
 - [Kock (ambulerande) till Måltidsservice](https://haszno.com/hu/allasok/kulso/623099) – Uppsala kommun – Uppsala · **74** · 🆕
 - [Postdoktor inom radarsignalbehandling och rymdlägesbild](https://haszno.com/hu/allasok/kulso/623098) – INSTITUTET FÖR RYMDFYSIK – Kiruna · **69** · 🆕
@@ -48,7 +48,7 @@
 - [Experienced Consultant, Org &amp; Workforce \| People Consulting \| Gothenburg](https://haszno.com/hu/allasok/kulso/623120) – Ernst &amp; Young Aktiebolag – Göteborg · **76** · 🆕
 - [Order- och inköpskoordinator till AO Hydraulik](https://haszno.com/hu/allasok/kulso/619840) – Bravura Sverige AB – Sundsvall · **82** · 🆕
 - [Anläggare inom finplanering sökes!](https://haszno.com/hu/allasok/kulso/619839) – Prowork Göteborg AB – Göteborg · **80** · 🆕
-- … 3,276 more, marked 🆕 in the company list (all parts)
+- … 3,268 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -3736,7 +3736,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Grundskolelärare 7-9 SV och ENG](https://haszno.com/hu/allasok/kulso/596002) – Haninge · **80** · 🆕
+- [Grundskolelärare 7-9 SV och ENG](https://haszno.com/hu/allasok/kulso/596002) – Haninge · **80**
 - [Grundskolelärare 7-9 Matematik](https://haszno.com/hu/allasok/kulso/593811) – Haninge · **80**
 - [Grundskolelärare 7-9 Teknik o Slöjd](https://haszno.com/hu/allasok/kulso/593795) – Haninge · **80**
 - [Grundskolelärare 7-9 MUSIK](https://haszno.com/hu/allasok/kulso/593793) – Haninge · **80**
@@ -5408,8 +5408,8 @@ Haszno Score: **74**/100
 - [Bevakningssoldater till F 16, FM-anläggning Hästveda](https://haszno.com/hu/allasok/kulso/607036) – Hässleholm · **74** · 🆕
 - [Teknisk systemledare Samband](https://haszno.com/hu/allasok/kulso/606520) – Haninge · **74** · 🆕
 - [Sektionschef - telekrig och antidrönare](https://haszno.com/hu/allasok/kulso/606195) – Enköping · **74** · 🆕
-- [Sambandstroppchef till F 16 - 165.specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/596004) – Uppsala · **74** · 🆕
-- [Underrättelsebefäl till F 16 – 165. Specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/596001) – Uppsala · **74** · 🆕
+- [Sambandstroppchef till F 16 - 165.specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/596004) – Uppsala · **74**
+- [Underrättelsebefäl till F 16 – 165. Specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/596001) – Uppsala · **74**
 - [Logistikbefäl S4 till F 16 - 165.specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/595994) – Uppsala · **74** · 🆕
 - [Systemtekniker IT till F 16 - 165. specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/595993) – Uppsala · **74** · 🆕
 - [Materieltekniker till F 16 - 165. specialflygskvadron](https://haszno.com/hu/allasok/kulso/593803) – Uppsala · **74**

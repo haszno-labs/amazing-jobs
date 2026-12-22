@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-204 open jobs · 132 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+204 open jobs · 132 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Adecco Kft. – Hungary · **77** · 🆕
 - [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Adecco Kft. – Hungary · **77** · 🆕
@@ -18,7 +18,6 @@
 - [Termékfejlesztési és portfóliómenedzser](https://haszno.com/hu/allasok/kulso/619621) – Perfect Nails Kft. – Budapest · **78** · 🆕
 - [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Eco Energy Group Kft. – Budapest XIII. kerület · **85** · 🆕
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – SOLARKIT – Budapest · **78** · 🆕
 
 ## Accelleron (1)
 
@@ -684,7 +683,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **78** · 🆕
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **78**
 
 ## Spektrum (1)
 

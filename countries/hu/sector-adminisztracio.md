@@ -478,9 +478,9 @@ Haszno Score: **80**/100
 
 ## GE Aerospace (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **75**
+- [HR Case Management Product Manager](https://haszno.com/hu/allasok/kulso/290007) – Hungary · remote · **73**
 
 ## GE Vernova (1)
 

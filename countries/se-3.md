@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,809 open jobs · 2,158 companies · Haszno Score 77/100 · 🆕 3,316 new in 24 h
+8,809 open jobs · 2,158 companies · Haszno Score 77/100 · 🆕 3,308 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4492,9 +4492,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **67**/100
 
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **68** · 🆕
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **68** · 🆕
-- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **65** · 🆕
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **68**
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **68**
+- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **65**
 
 ## Uppsala Stift (1)
 
@@ -5236,7 +5236,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **65**/100
 
-- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **65** · 🆕
+- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **65**
 
 ## Vilhelmina kommun (1)
 

@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,926 open jobs · 1,774 companies · Haszno Score 73/100 · 🆕 105 new in 24 h
+5,927 open jobs · 1,774 companies · Haszno Score 73/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,8 +22,8 @@ Haszno Score: **66**/100
 - [Financial Analyst - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/513815) – remote · **68**
 - [AI Safety Expert - Adversarial ML](https://haszno.com/hu/allasok/kulso/513814) – remote · **83**
 - [Accounting Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510791) – remote · **68**
-- [Investment Finance Expert - Valuation](https://haszno.com/hu/allasok/kulso/510787) – remote · **83**
-- [Financial Compliance Specialist - AML](https://haszno.com/hu/allasok/kulso/510780) – remote · **83**
+- [Investment Finance Expert - Valuation](https://haszno.com/hu/allasok/kulso/510787) – remote · **78**
+- [Financial Compliance Specialist - AML](https://haszno.com/hu/allasok/kulso/510780) – remote · **78**
 - [Competitive Intelligence Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510770) – remote · **68**
 - [3D Artist - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/510766) – remote · **66**
 - [Fraud Engineer - AI Specialist](https://haszno.com/hu/allasok/kulso/499720) – remote · **83**
@@ -35,7 +35,7 @@ Haszno Score: **66**/100
 - [Equity Analyst - Fully Remote \| Upto $250/hr](https://haszno.com/hu/allasok/kulso/494050) – remote · **63**
 - [Gastroenterology Physician - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/494022) – remote · **68**
 - [Finance Operations Expert - Evaluator](https://haszno.com/hu/allasok/kulso/494018) – remote · **81**
-- [FP&amp;A Expert - Corporate Finance](https://haszno.com/hu/allasok/kulso/494015) – remote · **83**
+- [FP&amp;A Expert - Corporate Finance](https://haszno.com/hu/allasok/kulso/494015) – remote · **78**
 - [Clinical Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494014) – remote · **83**
 - [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/484456) – remote · **68**
 - [Business Consultant - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/484455) – remote · **68**
@@ -2186,9 +2186,9 @@ Haszno Score: **72**/100
 
 ## Pennylane (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Projektmanager\:in Kanzlei-Digitalisierung &amp; Software-Einführung (m/w/d)](https://haszno.com/hu/allasok/kulso/461599) – remote · **72**
+- [Projektmanager\:in Kanzlei-Digitalisierung &amp; Software-Einführung (m/w/d)](https://haszno.com/hu/allasok/kulso/461599) – remote · **74**
 
 ## People Can Fly (2)
 
@@ -3930,7 +3930,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Head of Growth](https://haszno.com/hu/allasok/kulso/596110) – remote · **73** · 🆕
+- [Head of Growth](https://haszno.com/hu/allasok/kulso/596110) – remote · **73**
 
 ## SNV (2)
 
@@ -4005,12 +4005,12 @@ Haszno Score: **64**/100
 
 ## Software Mind (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **82**
 - [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **77**
 - [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **77**
-- [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **77**
+- [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **72**
 
 ## SoftwareONE Deutschland GmbH (1)
 
@@ -4385,9 +4385,9 @@ Haszno Score: **59**/100
 
 ## Strike (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **73**
+- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **68**
 
 ## Stripe (2)
 
@@ -4771,11 +4771,11 @@ Haszno Score: **60**/100
 
 ## Talentuch (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in](https://haszno.com/hu/allasok/kulso/463274) – remote · **71**
 - [Head of User Acquisition - Europe-based candidate only](https://haszno.com/hu/allasok/kulso/233137) – remote · **68**
-- [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **71**
+- [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **66**
 
 ## Talogy (2)
 
@@ -6329,10 +6329,10 @@ Haszno Score: **73**/100
 
 ## WebPros (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **75**
-- [Head of Group Reporting](https://haszno.com/hu/allasok/kulso/227972) – remote · **75**
+- [Head of Group Reporting](https://haszno.com/hu/allasok/kulso/227972) – remote · **70**
 - [Sales Hunter, EMEA](https://haszno.com/hu/allasok/kulso/225200) – remote · **70**
 
 ## WeCookIT (1)

@@ -96,9 +96,9 @@ Haszno Score: **59**/100
 
 ## Strike (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **73**
+- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **68**
 
 ## Stripe (1)
 
@@ -371,11 +371,11 @@ Haszno Score: **60**/100
 
 ## Talentuch (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in](https://haszno.com/hu/allasok/kulso/463274) – remote · **71**
 - [Head of User Acquisition - Europe-based candidate only](https://haszno.com/hu/allasok/kulso/233137) – remote · **68**
-- [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **71**
+- [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **66**
 
 ## Talogy (2)
 
@@ -1424,10 +1424,10 @@ Haszno Score: **73**/100
 
 ## WebPros (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **75**
-- [Head of Group Reporting](https://haszno.com/hu/allasok/kulso/227972) – remote · **75**
+- [Head of Group Reporting](https://haszno.com/hu/allasok/kulso/227972) – remote · **70**
 - [Sales Hunter, EMEA](https://haszno.com/hu/allasok/kulso/225200) – remote · **70**
 
 ## WeCookIT (1)

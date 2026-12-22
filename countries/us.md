@@ -3423,11 +3423,11 @@ Haszno Score: **70**/100
 
 ## GE Aerospace (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Utility Manager](https://haszno.com/hu/allasok/kulso/419201) – United States · **70**
-- [Industrial Edge / IIoT Engineer](https://haszno.com/hu/allasok/kulso/414909) – United States · **70**
-- [Manufacturing Digital Apps Developer](https://haszno.com/hu/allasok/kulso/414861) – United States · **70**
+- [Senior Utility Manager](https://haszno.com/hu/allasok/kulso/419201) – United States · **68**
+- [Industrial Edge / IIoT Engineer](https://haszno.com/hu/allasok/kulso/414909) – United States · **68**
+- [Manufacturing Digital Apps Developer](https://haszno.com/hu/allasok/kulso/414861) – United States · **68**
 
 ## GE Vernova (6)
 

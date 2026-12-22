@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,504 open jobs · 582 companies · Haszno Score 76/100 · 🆕 256 new in 24 h
+1,504 open jobs · 582 companies · Haszno Score 76/100 · 🆕 249 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (256)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (249)
 
 - [Werkstudent Risikomanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/623136) – STACKIT – Germania · **74** · 🆕
 - [Sicherheitsmitarbeiter Notruf- und Serviceleitstelle (m/w/d)](https://haszno.com/hu/allasok/kulso/623137) – STACKIT – Germania · **74** · 🆕
@@ -46,7 +46,7 @@
 - [HANNOVER - Fahrzeugaufbereiter (m/w/d)](https://haszno.com/hu/allasok/kulso/622181) – Roadsurfer – Hannover · **78** · 🆕
 - [HANNOVER - Car Cleaner Tourism Industry (m/f/d)](https://haszno.com/hu/allasok/kulso/622180) – Roadsurfer – Hannover · **78** · 🆕
 - [Senior iOS Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/622179) – adjoe – Hamburg · **76** · 🆕
-- … 216 more, marked 🆕 in the company list (all parts)
+- … 209 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (4)
 
@@ -339,7 +339,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **88**/100
 
-- [Lead Architekt &amp; Platform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/598227) – Homeoffice, Remote · **88** · 🆕
+- [Lead Architekt &amp; Platform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/598227) – Homeoffice, Remote · **88**
 - [Lead Architekt &amp; Platform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/592918) – Frankfurt am Main · **88**
 
 ## ANGEHEUERT GmbH Personalberatung (1)
@@ -1419,7 +1419,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive - Southern Germany](https://haszno.com/hu/allasok/kulso/598224) – München, Bayern, Germany · **73** · 🆕
+- [Account Executive - Southern Germany](https://haszno.com/hu/allasok/kulso/598224) – München, Bayern, Germany · **73**
 
 ## Eye Security (2)
 
@@ -2097,7 +2097,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)](https://haszno.com/hu/allasok/kulso/598223) – Homeoffice, Remote · **76** · 🆕
+- [Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)](https://haszno.com/hu/allasok/kulso/598223) – Homeoffice, Remote · **76**
 - [Werkstudent (m/w/d) – Finance &amp; Beratung (unternehmerisch, leistungsbasiert)](https://haszno.com/hu/allasok/kulso/582640) – Hamburg · **76**
 
 ## Keyfactorinc (1)
@@ -2588,7 +2588,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Wirtschaftsinformatiker/in (m/w/d) - Vollzeit](https://haszno.com/hu/allasok/kulso/598222) – Bielefeld, Nordrhein-Westfalen, Deutschland · **82** · 🆕
+- [Wirtschaftsinformatiker/in (m/w/d) - Vollzeit](https://haszno.com/hu/allasok/kulso/598222) – Bielefeld, Nordrhein-Westfalen, Deutschland · **82**
 - [Wirtschaftsinformatiker/in (m/w/d) - Vollzeit](https://haszno.com/hu/allasok/kulso/410578) – Bielefeld, Nordrhein-Westfalen, Deutschland · **75**
 
 ## Moneybox (1)
@@ -3013,12 +3013,12 @@ Haszno Score: **73**/100
 
 ## Pennylane (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [SDR – Sales Development Representative (m/w/d) – SME / KMU \| Berlin (Hybrid)](https://haszno.com/hu/allasok/kulso/609323) – Berlin Office · **76** · 🆕
-- [Junior SDR – Sales Development Representative (m/w/d) – SME / KMU \| Berlin (Hybrid)](https://haszno.com/hu/allasok/kulso/551301) – Berlin Office · **76**
-- [Paid Marketing Manager (m/w/d) - Germany](https://haszno.com/hu/allasok/kulso/551300) – Berlin Office · **74**
-- [Junior Sales Manager (m/w/d) – 100 % Inbound, SaaS \| Berlin (Hybrid)](https://haszno.com/hu/allasok/kulso/551299) – Berlin Office · **76**
+- [SDR – Sales Development Representative (m/w/d) – SME / KMU \| Berlin (Hybrid)](https://haszno.com/hu/allasok/kulso/609323) – Berlin Office · **78** · 🆕
+- [Junior SDR – Sales Development Representative (m/w/d) – SME / KMU \| Berlin (Hybrid)](https://haszno.com/hu/allasok/kulso/551301) – Berlin Office · **78**
+- [Paid Marketing Manager (m/w/d) - Germany](https://haszno.com/hu/allasok/kulso/551300) – Berlin Office · **76**
+- [Junior Sales Manager (m/w/d) – 100 % Inbound, SaaS \| Berlin (Hybrid)](https://haszno.com/hu/allasok/kulso/551299) – Berlin Office · **78**
 
 ## Perk (1)
 
@@ -3294,7 +3294,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Team Lead Talent Acquisition (m/f/d)](https://haszno.com/hu/allasok/kulso/598226) – Remote job, Remote · **90** · 🆕
+- [Team Lead Talent Acquisition (m/f/d)](https://haszno.com/hu/allasok/kulso/598226) – Remote job, Remote · **90**
 - [Site Reliability Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/406245) – Remote job, Remote · **79**
 
 ## Recorded Future, Inc. (1)
@@ -3417,7 +3417,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Senior Buchhalter (m/w/x)](https://haszno.com/hu/allasok/kulso/598228) – Waiblingen, Baden-Württemberg, Deutschland · **74** · 🆕
+- [Senior Buchhalter (m/w/x)](https://haszno.com/hu/allasok/kulso/598228) – Waiblingen, Baden-Württemberg, Deutschland · **74**
 
 ## samedi GmbH (2)
 
@@ -4088,7 +4088,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Senior Partner, Germany](https://haszno.com/hu/allasok/kulso/598221) – Berlin · **80** · 🆕
+- [Senior Partner, Germany](https://haszno.com/hu/allasok/kulso/598221) – Berlin · **80**
 
 ## Turnover Recruitment GmbH (1)
 

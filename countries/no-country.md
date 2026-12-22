@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-6,633 open jobs · 3,400 companies · Haszno Score 71/100 · 🆕 150 new in 24 h
+6,633 open jobs · 3,400 companies · Haszno Score 71/100 · 🆕 149 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (149)
 
 - [Principal Software Engineer (AI Platform) - Parametric](https://haszno.com/hu/allasok/kulso/623728) – Morgan Stanley – Minneapolis, MN · remote · **78** · 🆕
 - [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Cercina Studio – Tunis, Tunisia · **69** · 🆕
@@ -48,7 +48,7 @@
 - [IT Support Engineer](https://haszno.com/hu/allasok/kulso/622174) – Nsc Global – DE-Penzberg · **76** · 🆕
 - [Lab IT and Equipment Support Specialist](https://haszno.com/hu/allasok/kulso/622173) – Nsc Global – DE-Penzberg · **76** · 🆕
 - [OT Infrastructure Specialist](https://haszno.com/hu/allasok/kulso/622172) – Nsc Global – DE-Penzberg · **76** · 🆕
-- … 110 more, marked 🆕 in the company list (all parts)
+- … 109 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -2559,11 +2559,11 @@ Haszno Score: **70**/100
 
 ## Bayer (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Associate Director, US Medical Affairs, C3C Team TA Lead, Stroke &amp;Thrombosis, Sp](https://haszno.com/hu/allasok/kulso/504867) – United States · **70**
 - [Crop System Agronomist](https://haszno.com/hu/allasok/kulso/473103) – Tanzania · **70**
-- [Laborintos TA Norla](https://haszno.com/hu/allasok/kulso/346948) – Costa Rica · **68**
+- [Laborintos TA Norla](https://haszno.com/hu/allasok/kulso/346948) – Costa Rica · **65**
 
 ## BayRock Labs (2)
 
@@ -4032,7 +4032,7 @@ Haszno Score: **80**/100
 
 - [Architect SAP S/4HANA Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/492227) – Heidelberg, Baden-Württemberg, Deutschland · **79**
 - [Manager/ Architect SAP Business Intelligence (m/w/d) im Application Management Support](https://haszno.com/hu/allasok/kulso/472806) – Raunheim · **81**
-- [Solution Architect (m/w/d) – Databricks Data + AI Platform](https://haszno.com/hu/allasok/kulso/464401) – Heidelberg, Baden-Württemberg, Deutschland · **81**
+- [Solution Architect (m/w/d) – Databricks Data + AI Platform](https://haszno.com/hu/allasok/kulso/464401) – Heidelberg, Baden-Württemberg, Deutschland · **79**
 
 ## CCOF (1)
 
@@ -5080,9 +5080,9 @@ Haszno Score: **65**/100
 
 ## Computacenter (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Data Infrastructure Consultant (Remote, ENG, GB, Remote)](https://haszno.com/hu/allasok/kulso/513209) – United Kingdom · **70**
+- [Data Infrastructure Consultant (Remote, ENG, GB, Remote)](https://haszno.com/hu/allasok/kulso/513209) – United Kingdom · **73**
 
 ## Computrition, Inc. (2)
 
@@ -6583,10 +6583,10 @@ Haszno Score: **70**/100
 
 ## DocCheck AG (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Teamleiter\:in Digital &amp; Online Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/485247) – Köln, Nordrhein-Westfalen, Deutschland · **77**
-- [Medical Data Analyst (m/w/d) – medizinische Interpretation von Real-World-Daten](https://haszno.com/hu/allasok/kulso/464404) – Köln, Nordrhein-Westfalen, Deutschland · **77**
+- [Medical Data Analyst (m/w/d) – medizinische Interpretation von Real-World-Daten](https://haszno.com/hu/allasok/kulso/464404) – Köln, Nordrhein-Westfalen, Deutschland · **75**
 
 ## Doctario GmbH (4)
 
