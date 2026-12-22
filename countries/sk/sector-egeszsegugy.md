@@ -1,11 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-226 open jobs · 147 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+227 open jobs · 148 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Riadiaci zdravotnícky pracovník - vrchná sestra](https://haszno.com/hu/allasok/kulso/616052) – DOM SENIOROV CENTRUM ODDYCHU – Slnečné jazerá - juh 2769, Senec · **71** · 🆕
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – ADOS Partizánske, s.r.o. – Partizánske · **77** · 🆕
 - [Sestra dialyzačného strediska (m/ž) - Dolný Kubín](https://haszno.com/hu/allasok/kulso/607506) – B. Braun Medical s.r.o. – Dolný Kubín · **82** · 🆕
 
@@ -242,6 +243,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [zdravotná sestra do Mobilného hospicu](https://haszno.com/hu/allasok/kulso/584496) – Nitriansky kraj · **69**
+
+## DOM SENIOROV CENTRUM ODDYCHU (1)
+
+Haszno Score: **71**/100
+
+- [Riadiaci zdravotnícky pracovník - vrchná sestra](https://haszno.com/hu/allasok/kulso/616052) – Slnečné jazerá - juh 2769, Senec · **71** · 🆕
 
 ## DOM SENIOROV Tatranská Štrba, n.o. (1)
 

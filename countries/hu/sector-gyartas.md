@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-294 open jobs · 200 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+294 open jobs · 200 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Trenkwalder – Hungary · **69** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -12,13 +12,12 @@
 - [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/601385) – Prohuman Zrt. – Budapest · **81** · 🆕
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/601386) – Prohuman Zrt. – Budapest · **81** · 🆕
 - [Hentes](https://haszno.com/hu/allasok/kulso/601468) – Pellerdi Kozuzemi és Vagyonkezelo Nonprofit Kft. – Pellerd · **78** · 🆕
-- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – A Credit Kft. – Mór · **81** · 🆕
 
 ## A Credit Kft. (1)
 
 Haszno Score: **81**/100
 
-- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – Mór · **81** · 🆕
+- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – Mór · **81**
 
 ## Adecco Kft. (1)
 
@@ -692,9 +691,9 @@ Haszno Score: **80**/100
 
 ## Lanzs Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **78**
+- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **76**
 
 ## Lear Corporation Hungary Kft. Kecskemet (1)
 
@@ -1096,9 +1095,9 @@ Haszno Score: **63**/100
 
 ## Sharp Invest Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Projektmérnök / Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/459000) – Budapest · **81**
+- [Projektmérnök / Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/459000) – Budapest · **79**
 
 ## Sopron Holding Vagyonkezelo Zrt. (1)
 
@@ -1237,9 +1236,9 @@ Haszno Score: **81**/100
 
 ## Varga Vasuti és Kozuti Jarmujavito és Gyártó Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Autófényező munkatárs](https://haszno.com/hu/allasok/kulso/341126) – Nyiradony · **73**
+- [Autófényező munkatárs](https://haszno.com/hu/allasok/kulso/341126) – Nyiradony · **70**
 
 ## Vasalat Depo Kft. (1)
 

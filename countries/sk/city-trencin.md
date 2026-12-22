@@ -1,11 +1,12 @@
 # Trenčín · Slovakia – Szlovákia
 
-149 open jobs · 99 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+150 open jobs · 99 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Finančný kontrolór/ kontrolórka](https://haszno.com/hu/allasok/kulso/615946) – ManpowerGroup Slovensko s.r.o. – Trenčín · **86** · 🆕
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/610853) – SYNERGIE – Trenčín · **72** · 🆕
 - [Fyzioterapeut (na skrátený úväzok)](https://haszno.com/hu/allasok/kulso/610851) – SYNERGIE – Trenčín · **72** · 🆕
 - [Špecialista akvizícií (m/ž) - segment SME Trenčín](https://haszno.com/hu/allasok/kulso/608714) – Západoslovenská energetika, a.s. – Trenčín · **82** · 🆕
@@ -293,10 +294,11 @@ Haszno Score: **74**/100
 
 - [Hľadáme spoľahlivého pracovníka na triedenie a kontrolu dielov m/ž](https://haszno.com/hu/allasok/kulso/547686) – Trenčín · **74**
 
-## ManpowerGroup Slovensko s.r.o. (1)
+## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
+- [Finančný kontrolór/ kontrolórka](https://haszno.com/hu/allasok/kulso/615946) – Trenčín · **86** · 🆕
 - [Procesný inžinier/ka \| Znalosť strojárskych technológii](https://haszno.com/hu/allasok/kulso/590315) – Trenčín · **77**
 
 ## Manuvia, a. s. (1)

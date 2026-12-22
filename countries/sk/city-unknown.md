@@ -278,10 +278,11 @@ Haszno Score: **76**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **76**
 
-## CODERAMA s. r. o. (1)
+## CODERAMA s. r. o. (2)
 
 Haszno Score: **74**/100
 
+- [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – Slovakia · remote · **74** · 🆕
 - [Medior Manuálno/Automatizovaný/á Tester/ka](https://haszno.com/hu/allasok/kulso/546539) – Slovakia · remote · **74**
 
 ## COLAS Slovakia, a.s. (1)
@@ -427,6 +428,12 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Projektový manažér / stavbyvedúci – fotovoltické elektrárne pre firmy M/Ž](https://haszno.com/hu/allasok/kulso/548235) – Slovakia · remote · **76**
+
+## EGE GLOBAL s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [THRONE-GARD - Manažér/ka predaja a rozvoja obchodu pre Európu](https://haszno.com/hu/allasok/kulso/615959) – Slovakia · **63** · 🆕
 
 ## EKOfarma Salatín s. r. o. (1)
 
@@ -679,9 +686,9 @@ Haszno Score: **71**/100
 
 ## INFUSE (1)
 
-Haszno Score: **36**/100
+Haszno Score: **34**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **36** · 🆕
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **34** · 🆕
 
 ## Inphinity s. r. o. (1)
 

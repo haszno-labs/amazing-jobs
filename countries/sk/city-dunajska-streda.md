@@ -1,11 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-84 open jobs · 46 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+85 open jobs · 46 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – ManpowerGroup Slovensko s.r.o. – Dunajská Streda · **86** · 🆕
 - [Production Teamleader f/m](https://haszno.com/hu/allasok/kulso/608727) – SCHINDLER ESKALÁTORY, s.r.o. – Viedenska Cesta 1, Dunajská Streda · **82** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
@@ -157,10 +158,11 @@ Haszno Score: **75**/100
 
 - [Vedúci / vedúca očnej optiky – DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/591711) – Dunajská Streda · **75**
 
-## ManpowerGroup Slovensko s.r.o. (1)
+## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
+- [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – Dunajská Streda · **86** · 🆕
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/556705) – Dunajská Streda · **84**
 
 ## Manuvia, a. s. (1)

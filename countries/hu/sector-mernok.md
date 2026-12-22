@@ -1,17 +1,16 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-200 open jobs · 129 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+200 open jobs · 129 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **80** · 🆕
 - [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80** · 🆕
 - [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – MOL Group – Budapest · **82** · 🆕
 - [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
 - [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – SOLARKIT – Budapest · **78** · 🆕
-- [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Muki Labor Kft. – Budapest · **78** · 🆕
 
 ## Accelleron (1)
 
@@ -35,9 +34,9 @@ Haszno Score: **73**/100
 
 ## Ball Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/349565) – Makó · **68**
+- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/349565) – Makó · **65**
 
 ## Bardi Auto Zrt. (1)
 
@@ -392,9 +391,9 @@ Haszno Score: **71**/100
 
 ## Lanzs Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **78**
+- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **76**
 
 ## Leicon Kft. (1)
 
@@ -485,7 +484,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Budapest · **78** · 🆕
+- [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Budapest · **78**
 
 ## MŰISZ Iskolaszövetkezet (5)
 
@@ -580,9 +579,9 @@ Haszno Score: **80**/100
 
 ## Reform Robotics Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Robot Szerviztechnikus](https://haszno.com/hu/allasok/kulso/459093) – Budapest · **73**
+- [Robot Szerviztechnikus](https://haszno.com/hu/allasok/kulso/459093) – Budapest · **71**
 
 ## Richter Gedeon Nyrt. (2)
 
@@ -772,9 +771,9 @@ Haszno Score: **70**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **78**
+- [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **75**
 
 ## Veolia (8)
 

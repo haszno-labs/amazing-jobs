@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-353 open jobs · 197 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
+353 open jobs · 197 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Nagarro – Hungary · remote · **83** · 🆕
 - [Software Engineer, AI Data - Budapest, Hungary](https://haszno.com/hu/allasok/kulso/611756) – Speechify – Budapest · remote · **76** · 🆕
@@ -16,7 +16,6 @@
 - [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Ericsson – Budapest · **72** · 🆕
 - [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Fliff – Hungary · remote · **78** · 🆕
 - [Senior DevOps Engineer – Kafka, Kubernetes &amp; Elasticsearch - English](https://haszno.com/hu/allasok/kulso/589074) – Swisslinx AG – Hungary · **75** · 🆕
-- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Autowallis Nyrt. – Hungary · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -123,7 +122,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **70** · 🆕
+- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **70**
 
 ## BairesDev (1)
 
@@ -334,9 +333,9 @@ Haszno Score: **78**/100
 
 ## DATAPAO (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Senior Data Engineer (Databricks)](https://haszno.com/hu/allasok/kulso/563753) – Budapest · **87**
+- [Senior Data Engineer (Databricks)](https://haszno.com/hu/allasok/kulso/563753) – Budapest · **84**
 
 ## Deloitte AG (1)
 
@@ -535,9 +534,9 @@ Haszno Score: **81**/100
 
 ## Groupama (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **77**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **80**
 
 ## Groupama Biztosito Zrt. (1)
 
@@ -853,7 +852,7 @@ Haszno Score: **81**/100
 
 - [Szoftverfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/565000) – Budapest IV. · **81**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Budapest XIII. · **79**
-- [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **70**
+- [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **68**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Budapest XIII. kerület · **88**
 - [Adatelemző gyakornok](https://haszno.com/hu/allasok/kulso/405083) – Budapest VIII. kerület · **88**
 
@@ -1272,12 +1271,12 @@ Haszno Score: **70**/100
 
 ## Veeva Systems (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/351676) – Hungary · remote · **78**
-- [IT Consultant - Solutions Architect - Veeva Promomats](https://haszno.com/hu/allasok/kulso/351669) – Hungary · remote · **78**
+- [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/351676) – Hungary · remote · **75**
+- [IT Consultant - Solutions Architect - Veeva Promomats](https://haszno.com/hu/allasok/kulso/351669) – Hungary · remote · **75**
 - [Lead Consultant / Project Manager - Quality Cloud](https://haszno.com/hu/allasok/kulso/351645) – Hungary · remote · **83**
-- [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **83**
+- [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **80**
 - [IT Lead Consultant / Service Delivery Lead - Cloud CRM](https://haszno.com/hu/allasok/kulso/324207) – Hungary · remote · **75**
 
 ## Veolia Energia Magyarország Zrt. (1)

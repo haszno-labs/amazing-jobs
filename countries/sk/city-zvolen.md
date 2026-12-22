@@ -1,11 +1,12 @@
 # Zvolen · Slovakia – Szlovákia
 
-94 open jobs · 50 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+95 open jobs · 51 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Elektromontér/Elektromontérka pevných trakčných a silnoprúdových zariadení - Zvolen](https://haszno.com/hu/allasok/kulso/615949) – Železnice Slovenskej republiky – Zvolen · **76** · 🆕
 - [Špecialista / Špecialistka starostlivosti zákazníka - Partnerské Telekom centrum Zvolen](https://haszno.com/hu/allasok/kulso/608891) – Partneri Slovak Telekom – Telekom Doma a Telekom Centrum – Zvolen · **64** · 🆕
 
 ## AGEL SK a.s. (17)
@@ -329,6 +330,12 @@ Haszno Score: **77**/100
 Haszno Score: **80**/100
 
 - [Poradca/Poradkyňa podnikateľa Zvolen](https://haszno.com/hu/allasok/kulso/556194) – Zvolen · **80**
+
+## Železnice Slovenskej republiky (1)
+
+Haszno Score: **76**/100
+
+- [Elektromontér/Elektromontérka pevných trakčných a silnoprúdových zariadení - Zvolen](https://haszno.com/hu/allasok/kulso/615949) – Zvolen · **76** · 🆕
 
 ## Železničné opravovne a strojárne Zvolen, a.s. (1)
 

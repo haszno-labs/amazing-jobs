@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-495 open jobs · 379 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+496 open jobs · 380 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – TAURIS, a.s. – Potravinárska 6, Rimavská Sobota · **84** · 🆕
 - [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Voderady · **72** · 🆕
 - [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – M Concept s. r. o. – Eurovea, Pribinova, Ružinov · **71** · 🆕
 - [Administratívny/a pracovník/čka- Fakturant/ka 12h 1000€ netto](https://haszno.com/hu/allasok/kulso/608811) – Vita-zel &amp; company s.r.o. – Senec · **78** · 🆕
@@ -2077,6 +2078,12 @@ Haszno Score: **60**/100
 Haszno Score: **86**/100
 
 - [Raw Material Admin officer (m/f)](https://haszno.com/hu/allasok/kulso/579145) – Boleráz · **86**
+
+## TAURIS, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – Potravinárska 6, Rimavská Sobota · **84** · 🆕
 
 ## teamative Slovakia s. r. o. (1)
 

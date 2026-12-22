@@ -1,8 +1,12 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-65 open jobs · 43 companies · Haszno Score 75/100
+66 open jobs · 44 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Manuvia, a. s. – Žilinský kraj · **76** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -162,6 +166,12 @@ Haszno Score: **83**/100
 - [Obchodná zástupca/kyňa](https://haszno.com/hu/allasok/kulso/546557) – Žilinský kraj · **82**
 - [Obchodná zástupca/kyňa](https://haszno.com/hu/allasok/kulso/546556) – Žilinský kraj · **82**
 - [Máte technické myslenie a obchodného ducha? Staňte sa Manažérom/Manžérkou MTZ](https://haszno.com/hu/allasok/kulso/546370) – Žilinský kraj · **86**
+
+## Manuvia, a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76** · 🆕
 
 ## Milan Šmahajčík (1)
 

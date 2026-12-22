@@ -1,14 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-84 open jobs · 59 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+84 open jobs · 59 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Cégcsoport\: Bonafarm Csoport – Szentes · **76** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Decathlon – Pécs · **80** · 🆕
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Grafton Recruitment – Budapest · **76** · 🆕
 
 ## ABB (1)
 
@@ -30,12 +29,12 @@ Haszno Score: **85**/100
 
 ## ADHR GROUP Cento (4)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548866) – Castello d'Argile (BO) · **60**
-- [ADDETTO ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/548659) – Castello d'Argile (BO) · **62**
-- [OPERAIO METALMECCANICO](https://haszno.com/hu/allasok/kulso/548482) – Pieve di Cento (BO) · **60**
-- [MAGAZZINIERE JUNIOR](https://haszno.com/hu/allasok/kulso/548050) – San Giovanni in Persiceto (BO) · **60**
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548866) – Castello d'Argile (BO) · **62**
+- [ADDETTO ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/548659) – Castello d'Argile (BO) · **64**
+- [OPERAIO METALMECCANICO](https://haszno.com/hu/allasok/kulso/548482) – Pieve di Cento (BO) · **62**
+- [MAGAZZINIERE JUNIOR](https://haszno.com/hu/allasok/kulso/548050) – San Giovanni in Persiceto (BO) · **62**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -101,9 +100,9 @@ Haszno Score: **62**/100
 
 ## Commsignia (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **68**
+- [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **64**
 
 ## Decathlon (2)
 
@@ -164,7 +163,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **76** · 🆕
+- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **76**
 
 ## Győri Tankerületi Központ (1)
 
@@ -293,9 +292,9 @@ Haszno Score: **62**/100
 
 ## Orienta Filiale di Roma Labicana (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **68**
+- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **70**
 
 ## Pokorny industries s.r.o. (2)
 

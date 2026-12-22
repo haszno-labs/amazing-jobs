@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,412 open jobs · 488 companies · Haszno Score 59/100 · 🆕 37 new in 24 h
+1,413 open jobs · 488 companies · Haszno Score 59/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
+- [ЕЛЕКТРОТЕХНИК](https://haszno.com/hu/allasok/kulso/614960) – Столичен електротранспорт ЕАД – София · **52** · 🆕
 - [Шофьор международни превози с категория C+E](https://haszno.com/hu/allasok/kulso/607722) – САНДИЛА ЕООД – София · **59** · 🆕
 - [Медицинска сестра](https://haszno.com/hu/allasok/kulso/607721) – СБАЛ Йоан Павел ЕООД – София · **59** · 🆕
 - [Професионален шофьор](https://haszno.com/hu/allasok/kulso/607396) – Сиго-транс ЕООД – Шумен · **59** · 🆕
@@ -3396,11 +3397,12 @@ Haszno Score: **57**/100
 - [Складов служител](https://haszno.com/hu/allasok/kulso/543825) – София · **62**
 - [ШОФЬОР НА ХЛАДИЛЕН БУС – КАТЕГОРИЯ B](https://haszno.com/hu/allasok/kulso/543824) – София · **52**
 
-## Столичен електротранспорт ЕАД (1)
+## Столичен електротранспорт ЕАД (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Шофьори за тролейбуси и електробуси](https://haszno.com/hu/allasok/kulso/555770) – София · **59**
+- [ЕЛЕКТРОТЕХНИК](https://haszno.com/hu/allasok/kulso/614960) – София · **52** · 🆕
+- [Шофьори за тролейбуси и електробуси](https://haszno.com/hu/allasok/kulso/555770) – София · **62**
 
 ## Столичен електротранспорт ЕАД поделение Трамкар (2)
 

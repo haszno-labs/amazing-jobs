@@ -286,9 +286,9 @@ Haszno Score: **74**/100
 
 ## Groupama (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **77**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **80**
 
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
@@ -684,8 +684,8 @@ Haszno Score: **78**/100
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **70**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **70**
 - [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **78**
-- [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **70**
-- [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **70**
+- [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **68**
+- [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **68**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/434376) – Taksony · **78**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/409226) – Veresegyhaz · **78**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **86**
@@ -732,7 +732,7 @@ Haszno Score: **84**/100
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
 - [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – Budapest XI. kerület · **90**
 - [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **83**
-- [Diákmunka - MŰISZ Toborzó/ HR adminisztrátor](https://haszno.com/hu/allasok/kulso/459181) – Budapest · **80**
+- [Diákmunka - MŰISZ Toborzó/ HR adminisztrátor](https://haszno.com/hu/allasok/kulso/459181) – Budapest · **78**
 - [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **78**
 - [Diákmunka - Villamosmérnök gyakornok (Napelemes területen)](https://haszno.com/hu/allasok/kulso/442398) – Szodliget · **78**
 - [Diákmunka - Adminisztrációs gyakornok (légi szállítmányozás)](https://haszno.com/hu/allasok/kulso/409319) – Vecsés · **78**

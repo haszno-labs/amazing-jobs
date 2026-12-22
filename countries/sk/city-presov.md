@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-170 open jobs · 99 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+171 open jobs · 100 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Manažér verejného obstarávania](https://haszno.com/hu/allasok/kulso/615966) – MEDIINVEST Consulting, s.r.o. – Bezručova 10, Prešov · **77** · 🆕
 - [Lekár špecialista – Internista – Poliklinika ProCare Prešov (m/ž)](https://haszno.com/hu/allasok/kulso/608899) – Penta Hospitals SK, a. s. – Prešov · **74** · 🆕
 - [Lekár špecialista – ortopéd – Poliklinika ProCare Prešov (m/ž)](https://haszno.com/hu/allasok/kulso/608885) – Penta Hospitals SK, a. s. – Prešov · **76** · 🆕
 - [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – MUDYS, s. r. o. – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
@@ -389,6 +390,12 @@ Haszno Score: **69**/100
 Haszno Score: **79**/100
 
 - [Projektový manažér – technik v stavebníctve (p1076)](https://haszno.com/hu/allasok/kulso/576296) – Prešov · **79**
+
+## MEDIINVEST Consulting, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Manažér verejného obstarávania](https://haszno.com/hu/allasok/kulso/615966) – Bezručova 10, Prešov · **77** · 🆕
 
 ## MERKURY SHOP s.r.o. (4)
 

@@ -1,12 +1,8 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 16 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 16 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Kek Madar Alapítvány – Szekszárd · **78** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -48,7 +44,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **78** · 🆕
+- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **78**
 
 ## Lidl (1)
 

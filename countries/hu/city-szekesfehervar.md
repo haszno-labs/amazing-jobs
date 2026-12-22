@@ -1,18 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-62 open jobs · 43 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+62 open jobs · 43 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – A Credit Kft. – Székesfehérvár · **81** · 🆕
 
 ## A Credit Kft. (1)
 
 Haszno Score: **81**/100
 
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81** · 🆕
+- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
 
 ## Adecco Kft. (2)
 

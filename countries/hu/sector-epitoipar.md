@@ -715,11 +715,11 @@ Haszno Score: **78**/100
 
 ## Lanzs Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/459041) – Budapest · **78**
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **78**
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **78**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/459041) – Budapest · **76**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **76**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **76**
 
 ## Leadec Kft. (2)
 
@@ -833,10 +833,10 @@ Haszno Score: **70**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Építésvezető gyakornok](https://haszno.com/hu/allasok/kulso/562065) – Budapest és vonzáskörzete · **82**
-- [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **70**
+- [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **68**
 
 ## Mohu Budapest Zrt. (1)
 
@@ -1136,9 +1136,9 @@ Haszno Score: **80**/100
 
 ## Sharp Invest Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Építésvezető / Munkahelyi mérnök (magasépítés)](https://haszno.com/hu/allasok/kulso/458999) – Budapest · **81**
+- [Építésvezető / Munkahelyi mérnök (magasépítés)](https://haszno.com/hu/allasok/kulso/458999) – Budapest · **79**
 
 ## Shell Hungary Kereskedelmi Zrt. (8)
 

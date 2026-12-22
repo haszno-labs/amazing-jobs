@@ -1,11 +1,12 @@
 # Komárno · Slovakia – Szlovákia
 
-40 open jobs · 29 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+41 open jobs · 30 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – AGROSERVIS spol. s r.o. – Komárno · **69** · 🆕
 - [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – AGEL SK a.s. – Nemocnica Komárno, Mederčská, Komárno · **84** · 🆕
 
 ## Action Slovakia s.r.o. (1)
@@ -19,6 +20,12 @@ Haszno Score: **70**/100
 Haszno Score: **84**/100
 
 - [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – Nemocnica Komárno, Mederčská, Komárno · **84** · 🆕
+
+## AGROSERVIS spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – Komárno · **69** · 🆕
 
 ## Armáda spásy na Slovensku (1)
 

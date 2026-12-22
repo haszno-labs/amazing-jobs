@@ -1,10 +1,10 @@
 # United States – Egyesült Államok
 
-2,624 open jobs · 1,256 companies · Haszno Score 74/100 · 🆕 351 new in 24 h
+2,624 open jobs · 1,256 companies · Haszno Score 74/100 · 🆕 349 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (351)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (349)
 
 - [BCS Business Card Consultant - Las Vegas](https://haszno.com/hu/allasok/kulso/609436) – U.S. Bank – United States · **78** · 🆕
 - [Partnerships Lead, Channel &amp; Resellers](https://haszno.com/hu/allasok/kulso/609439) – Ketch – United States · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Specialist, Quality Improvement](https://haszno.com/hu/allasok/kulso/609505) – Vibrant Emotional Health – United States · **73** · 🆕
 - [Import/Export Analyst](https://haszno.com/hu/allasok/kulso/609507) – Stryker – United States · **73** · 🆕
 - [Grants Financial Analyst II - Department of Medicine](https://haszno.com/hu/allasok/kulso/609509) – Washington University in St. Louis – United States · **75** · 🆕
-- … 311 more, marked 🆕 in the company list (all parts)
+- … 309 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1943,7 +1943,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/605227) – Remote - US or Europe (including the UK) · **91**
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/605227) – Remote - US or Europe (including the UK) · **89**
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/591375) – United States · remote · **76**
 - [Sr. Demand Generation Manager](https://haszno.com/hu/allasok/kulso/591371) – United States · remote · **76**
 - [Revenue Operations Leader, Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/414453) – United States · remote · **69**
@@ -7056,7 +7056,7 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [VP of Channels and Alliances](https://haszno.com/hu/allasok/kulso/602915) – United States · **73** · 🆕
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/593024) – United States · **73** · 🆕
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/593024) – United States · **73**
 
 ## Scholars Strategy Network (1)
 
@@ -7134,7 +7134,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – United States · **77** · 🆕
+- [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – United States · **77**
 
 ## Sharecare (1)
 

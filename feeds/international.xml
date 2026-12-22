@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T16:07:46.265Z</updated>
+  <updated>2026-12-22T17:11:44.367Z</updated>
   <entry>
     <title>Sales Rep -- Logistics – Spotter Labs</title>
     <id>https://haszno.com/hu/allasok/kulso/609638</id>
@@ -95,12 +95,28 @@
     <summary>remote · Haszno Score 83/100</summary>
   </entry>
   <entry>
+    <title>Senior Staff Software Engineer – Brandwatch</title>
+    <id>https://haszno.com/hu/allasok/kulso/617028</id>
+    <link href="https://haszno.com/hu/allasok/kulso/617028"/>
+    <published>2026-12-22T08:38:12.000Z</published>
+    <updated>2026-12-22T08:38:12.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
     <title>Senior Java Engineer - remote, within EU – IESF AG</title>
     <id>https://haszno.com/hu/allasok/kulso/604408</id>
     <link href="https://haszno.com/hu/allasok/kulso/604408"/>
     <published>2026-12-22T07:24:55.000Z</published>
     <updated>2026-12-22T07:24:55.000Z</updated>
     <summary>remote · Haszno Score 84/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Content Marketer, SEO – Animalz</title>
+    <id>https://haszno.com/hu/allasok/kulso/617004</id>
+    <link href="https://haszno.com/hu/allasok/kulso/617004"/>
+    <published>2026-12-22T07:24:54.000Z</published>
+    <updated>2026-12-22T07:24:54.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Partner Solutions Architect – Nebius</title>
@@ -141,6 +157,14 @@
     <published>2026-12-22T07:23:59.000Z</published>
     <updated>2026-12-22T07:23:59.000Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>[NON-LATAM] Disposition Specialist – HYPR Service</title>
+    <id>https://haszno.com/hu/allasok/kulso/616655</id>
+    <link href="https://haszno.com/hu/allasok/kulso/616655"/>
+    <published>2026-12-22T07:23:28.000Z</published>
+    <updated>2026-12-22T07:23:28.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Desarrollador/a Full Stack Angular y .NET – Seidor Gesein</title>
@@ -381,29 +405,5 @@
     <published>2026-12-22T02:36:45.000Z</published>
     <updated>2026-12-22T02:36:45.000Z</updated>
     <summary>remote · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Finnish Tech Linguistic Tester – Welo Global</title>
-    <id>https://haszno.com/hu/allasok/kulso/602030</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602030"/>
-    <published>2026-12-22T02:36:42.000Z</published>
-    <updated>2026-12-22T02:36:42.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Program Manager – Phaidra</title>
-    <id>https://haszno.com/hu/allasok/kulso/602418</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602418"/>
-    <published>2026-12-22T02:36:39.000Z</published>
-    <updated>2026-12-22T02:36:39.000Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Security Engineer – Roboflow</title>
-    <id>https://haszno.com/hu/allasok/kulso/602031</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602031"/>
-    <published>2026-12-22T02:36:30.000Z</published>
-    <updated>2026-12-22T02:36:30.000Z</updated>
-    <summary>remote · Haszno Score 80/100</summary>
   </entry>
 </feed>

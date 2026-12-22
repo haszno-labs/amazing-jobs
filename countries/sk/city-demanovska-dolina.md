@@ -1,8 +1,12 @@
 # Demänovská Dolina · Slovakia – Szlovákia
 
-25 open jobs · 8 companies · Haszno Score 76/100
+26 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Mikulášska chata s.r.o. – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (8)
 
@@ -22,6 +26,12 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Recepčný/ Recepčná Hotel \*\*\* Strachan Family Jasná](https://haszno.com/hu/allasok/kulso/574683) – Demänovská Dolina 200, Demänovská Dolina · **69**
+
+## Mikulášska chata s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
 
 ## PROPERTY HOLDING, a.s. (2)
 

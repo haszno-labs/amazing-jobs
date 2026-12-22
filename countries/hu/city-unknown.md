@@ -99,7 +99,7 @@ Haszno Score: **85**/100
 
 - [Raktáros, csomagoló azonnali kezdéssel](https://haszno.com/hu/allasok/kulso/500492) – Hungary · **85**
 
-## ALDI (1)
+## Aldi (1)
 
 Haszno Score: **77**/100
 
@@ -202,7 +202,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **70** · 🆕
+- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **70**
 
 ## Avantor (1)
 
@@ -299,7 +299,7 @@ Haszno Score: **73**/100
 - [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/475802) – Hungary · **72**
 - [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **72**
 - [Értékesítő és üzletfejlesztő – egészségügy](https://haszno.com/hu/allasok/kulso/459152) – Hungary · **70**
-- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **72**
+- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **70**
 - [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **70**
 - [Customer experience specialist](https://haszno.com/hu/allasok/kulso/409311) – Hungary · **70**
 
@@ -481,7 +481,7 @@ Haszno Score: **74**/100
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/392325) – Hungary · **70**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/392324) – Hungary · **70**
 
-## BrandWatch (1)
+## Brandwatch (1)
 
 Haszno Score: **63**/100
 
@@ -657,9 +657,9 @@ Haszno Score: **65**/100
 
 ## Commsignia (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **68**
+- [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **64**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (12)
 
@@ -1719,9 +1719,9 @@ Haszno Score: **70**/100
 
 ## Jonas Software UK &amp; Europe (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Group Leader](https://haszno.com/hu/allasok/kulso/460829) – Hungary · remote · **71**
+- [Group Leader](https://haszno.com/hu/allasok/kulso/460829) – Hungary · remote · **69**
 
 ## Jysk Kft. (2)
 
@@ -1768,9 +1768,9 @@ Haszno Score: **64**/100
 
 ## Keller Executive Search (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **78**
+- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **76**
 
 ## Keller Melyepito Kft. (2)
 
@@ -2304,7 +2304,7 @@ Haszno Score: **65**/100
 
 ## Mind-Diák Iskolaszövetkezet (13)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **75**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515928) – Hungary · **75**
@@ -2317,8 +2317,8 @@ Haszno Score: **73**/100
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/499312) – Hungary · **70**
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **70**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **70**
-- [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **70**
-- [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **70**
+- [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **68**
+- [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **68**
 
 ## Mindrift (8)
 
@@ -3427,9 +3427,9 @@ Haszno Score: **70**/100
 
 ## Tbl Solutions GmbH (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/349653) – Hungary · **73**
+- [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/349653) – Hungary · **70**
 - [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/200351) – Hungary · **65**
 
 ## Tchibo Budapest Kft. (1)
@@ -3719,20 +3719,20 @@ Haszno Score: **70**/100
 
 ## Veeva Systems (16)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **81**
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **83**
-- [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/351676) – Hungary · remote · **78**
-- [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **83**
-- [IT Consultant - Solutions Architect - Veeva Promomats](https://haszno.com/hu/allasok/kulso/351669) – Hungary · remote · **78**
-- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/351660) – Hungary · remote · **78**
-- [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **83**
-- [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **83**
-- [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/351651) – Hungary · remote · **78**
+- [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/351676) – Hungary · remote · **75**
+- [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **80**
+- [IT Consultant - Solutions Architect - Veeva Promomats](https://haszno.com/hu/allasok/kulso/351669) – Hungary · remote · **75**
+- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/351660) – Hungary · remote · **75**
+- [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **80**
+- [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **80**
+- [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/351651) – Hungary · remote · **75**
 - [Lead Consultant / Project Manager - Quality Cloud](https://haszno.com/hu/allasok/kulso/351645) – Hungary · remote · **83**
-- [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **78**
-- [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **83**
+- [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **75**
+- [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **80**
 - [IT Consultant - System Analyst - Veeva Promomats](https://haszno.com/hu/allasok/kulso/334829) – Hungary · remote · **75**
 - [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/324209) – Hungary · remote · **80**
 - [IT Lead Consultant / Service Delivery Lead - Cloud CRM](https://haszno.com/hu/allasok/kulso/324207) – Hungary · remote · **75**

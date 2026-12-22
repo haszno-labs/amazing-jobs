@@ -30,7 +30,7 @@
 
 ## Ales (OR) (1)
 
-- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Orienta Filiale di Roma Labicana – Ales (OR) · **68**
+- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Orienta Filiale di Roma Labicana – Ales (OR) · **70**
 
 ## Algyo (3)
 
@@ -200,7 +200,7 @@
 
 ## Bosa (OR) (1)
 
-- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Orienta Filiale di Roma Labicana – Bosa (OR) · **68**
+- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Orienta Filiale di Roma Labicana – Bosa (OR) · **70**
 
 ## Böhönye (2)
 
@@ -377,8 +377,8 @@
 
 ## Castello d'Argile (BO) (2)
 
-- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548866) – ADHR GROUP Cento – Castello d'Argile (BO) · **60**
-- [ADDETTO ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/548659) – ADHR GROUP Cento – Castello d'Argile (BO) · **62**
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548866) – ADHR GROUP Cento – Castello d'Argile (BO) · **62**
+- [ADDETTO ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/548659) – ADHR GROUP Cento – Castello d'Argile (BO) · **64**
 
 ## Castenaso (BO) (1)
 
@@ -724,7 +724,7 @@
 - [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Hoforras Udulo és Lakasszovetkezet – Gyula · **83**
 - [Bérszámfejtő, tagi adminisztrátor](https://haszno.com/hu/allasok/kulso/450699) – Hoforras Udulo és Lakasszovetkezet – Gyula · **81**
 - [Head Of Supply Chain and Flow](https://haszno.com/hu/allasok/kulso/383951) – Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság – Gyula · **73**
-- [Bolti eladó (Gyula)](https://haszno.com/hu/allasok/kulso/387657) – ALDI – Gyula · **77**
+- [Bolti eladó (Gyula)](https://haszno.com/hu/allasok/kulso/387657) – Aldi – Gyula · **77**
 - [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Bone Teaching Kft. – Gyula · **78**
 - [Business unit manager](https://haszno.com/hu/allasok/kulso/284352) – Eurofins Food And Feed Testing Gyula Kft. – Gyula · **70**
 - [Business Unit Manager](https://haszno.com/hu/allasok/kulso/599244) – Eurofins – Gyula · **86**
@@ -812,7 +812,7 @@
 
 ## Iharosbereny (1)
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Trenkwalder – Iharosbereny · **77** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Trenkwalder – Iharosbereny · **77**
 
 ## Imola (BO) (2)
 
@@ -1140,7 +1140,7 @@
 ## Makó (2)
 
 - [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makoi Szolgáltató Nonprofit Zrt. – Makó · **73**
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/349565) – Ball Corporation – Makó · **68**
+- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/349565) – Ball Corporation – Makó · **65**
 
 ## Malom Központ (1)
 
@@ -1207,8 +1207,8 @@
 
 ## Mór (3)
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – A Credit Kft. – Mór · **81** · 🆕
-- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – A Credit Kft. – Mór · **81** · 🆕
+- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – A Credit Kft. – Mór · **81**
+- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – A Credit Kft. – Mór · **81**
 - [Operátor](https://haszno.com/hu/allasok/kulso/467455) – Beraman Hungary Ipari Szolgáltató Kft. – Mór · **73**
 
 ## Mosonmagyaróvár (9)
@@ -1266,7 +1266,7 @@
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/417806) – Bestpallet Kft. – Nyiradony · **76**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/417727) – Bestpallet Kft. – Nyiradony · **76**
 - [Fa feldolgozó](https://haszno.com/hu/allasok/kulso/417731) – Bestpallet Kft. – Nyiradony · **76**
-- [Autófényező munkatárs](https://haszno.com/hu/allasok/kulso/341126) – Varga Vasuti és Kozuti Jarmujavito és Gyártó Kft. – Nyiradony · **73**
+- [Autófényező munkatárs](https://haszno.com/hu/allasok/kulso/341126) – Varga Vasuti és Kozuti Jarmujavito és Gyártó Kft. – Nyiradony · **70**
 
 ## Nyirbator (10)
 
@@ -1381,7 +1381,7 @@
 ## Pápa (4)
 
 - [Titkársági és földügyi ügyintéző](https://haszno.com/hu/allasok/kulso/546310) – Agromnia Holding Szövetkezet – Pápa · **78**
-- [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – ALDI – Pápa · **71**
+- [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – Aldi – Pápa · **71**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/442458) – Sulco Magyarország Kft. – Pápa · **73**
 - [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Papai Vizmu Zrt. – Pápa · **78**
 
@@ -1429,7 +1429,7 @@
 
 ## Pieve di Cento (BO) (1)
 
-- [OPERAIO METALMECCANICO](https://haszno.com/hu/allasok/kulso/548482) – ADHR GROUP Cento – Pieve di Cento (BO) · **60**
+- [OPERAIO METALMECCANICO](https://haszno.com/hu/allasok/kulso/548482) – ADHR GROUP Cento – Pieve di Cento (BO) · **62**
 
 ## Pilisjaszfalu (1)
 
@@ -1551,7 +1551,7 @@
 
 ## San Giovanni in Persiceto (BO) (1)
 
-- [MAGAZZINIERE JUNIOR](https://haszno.com/hu/allasok/kulso/548050) – ADHR GROUP Cento – San Giovanni in Persiceto (BO) · **60**
+- [MAGAZZINIERE JUNIOR](https://haszno.com/hu/allasok/kulso/548050) – ADHR GROUP Cento – San Giovanni in Persiceto (BO) · **62**
 
 ## Sandorfalva (1)
 
@@ -1816,8 +1816,8 @@
 ## Törökbálint (14)
 
 - [Pályaorientációs tanácsadó](https://haszno.com/hu/allasok/kulso/601368) – Pest Varmegyei és Erdi Kereskedelmi és Iparkamara – Törökbálint · **70** · 🆕
-- [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Yettel Hungary – Törökbálint · **80** · 🆕
-- [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Yettel Hungary – Törökbálint · **76** · 🆕
+- [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Yettel Hungary – Törökbálint · **80**
+- [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Yettel Hungary – Törökbálint · **76**
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Mind-Diák Iskolaszövetkezet – Törökbálint · **85**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Yettel Hungary – Törökbálint · **77**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Yettel Hungary – Törökbálint · **72**

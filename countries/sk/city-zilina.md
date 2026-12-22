@@ -1,11 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-240 open jobs · 145 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+241 open jobs · 146 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/615945) – ManpowerGroup Slovensko s.r.o. – Žilina · **84** · 🆕
 - [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – PROPLUSCO spol. s r. o. – Žilina · **76** · 🆕
 - [Hlavný fyzioterapeut](https://haszno.com/hu/allasok/kulso/610850) – SYNERGIE – Žilina · **72** · 🆕
 - [Posudzovateľ nehnuteľností - junior (M/Ž)](https://haszno.com/hu/allasok/kulso/608896) – Prima banka Slovensko, a.s. – Žilina · **84** · 🆕
@@ -429,6 +430,12 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Profesionálny(a) asistent(ka) predaja / Vedúci(a) novej módnej predajne MAGNIFIQUE FASHION Studio Žilina](https://haszno.com/hu/allasok/kulso/574988) – Mariánske námestie, Žilina · **77**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/615945) – Žilina · **84** · 🆕
 
 ## Manuvia, a. s. (2)
 

@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-445 open jobs · 265 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+445 open jobs · 265 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Sandoz Hungária – Budapest · **78** · 🆕
 - [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – SOLARKIT – Budapest · **78** · 🆕
@@ -12,8 +12,6 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/601461) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 - [Bakonyszombathelyi élelmiszer boltunkba 8 órás eladó-pénztárost felveszünk.](https://haszno.com/hu/allasok/kulso/614174) – Mecsek Füszért Zrt. – Bakonyszombathely · **88** · 🆕
 - [Üzletkötő-területi képviselő](https://haszno.com/hu/allasok/kulso/601437) – Melinda Steel Kft. – Hungary · **70** · 🆕
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Trenkwalder – Iharosbereny · **77** · 🆕
-- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – DHL Supply Chain – Üllő · **75** · 🆕
 
 ## ABB (2)
 
@@ -52,7 +50,7 @@ Haszno Score: **78**/100
 
 - [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
 
-## ALDI (3)
+## Aldi (3)
 
 Haszno Score: **77**/100
 
@@ -209,7 +207,7 @@ Haszno Score: **73**/100
 
 - [Inside Sales Representative (German and English speaking)](https://haszno.com/hu/allasok/kulso/426210) – Veszprém · **73**
 
-## BrandWatch (1)
+## Brandwatch (1)
 
 Haszno Score: **63**/100
 
@@ -353,7 +351,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **75** · 🆕
+- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **75**
 
 ## Doktor Domus Kft. (1)
 
@@ -516,10 +514,10 @@ Haszno Score: **70**/100
 
 ## Flexlink Systems Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Customer Service Sales Engineer](https://haszno.com/hu/allasok/kulso/475754) – Budapest · **76**
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/459163) – Budapest · **81**
+- [Sales Engineer](https://haszno.com/hu/allasok/kulso/459163) – Budapest · **79**
 
 ## Foodnet Zrt. (1)
 
@@ -781,16 +779,16 @@ Haszno Score: **78**/100
 
 ## Jonas Software UK &amp; Europe (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Group Leader](https://haszno.com/hu/allasok/kulso/460829) – Hungary · remote · **71**
+- [Group Leader](https://haszno.com/hu/allasok/kulso/460829) – Hungary · remote · **69**
 
 ## Juszt Optika Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Látszerész/ Eladó](https://haszno.com/hu/allasok/kulso/490969) – Maglod · **76**
-- [Látszerész/eladó](https://haszno.com/hu/allasok/kulso/459038) – Budapest · **76**
+- [Látszerész/eladó](https://haszno.com/hu/allasok/kulso/459038) – Budapest · **74**
 
 ## Jysk Kft. (2)
 
@@ -813,9 +811,9 @@ Haszno Score: **81**/100
 
 ## Keller Executive Search (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **78**
+- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **76**
 
 ## Ketoil BT (1)
 
@@ -1668,7 +1666,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Iharosbereny · **77** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/589184) – Iharosbereny · **77**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
@@ -1703,9 +1701,9 @@ Haszno Score: **78**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/351651) – Hungary · remote · **78**
+- [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/351651) – Hungary · remote · **75**
 
 ## Vents Hungary Bodorvent Kft. (1)
 

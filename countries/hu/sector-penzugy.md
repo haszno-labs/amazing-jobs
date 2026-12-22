@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-330 open jobs · 194 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+331 open jobs · 194 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – MOL Group – Budapest · **80** · 🆕
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Blackrock Hungary Kft. – Hungary · **77** · 🆕
@@ -16,7 +16,6 @@
 - [German Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/589115) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [English Speaking Accounts Payable Senior Associate](https://haszno.com/hu/allasok/kulso/589116) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/589117) – Computacenter Services Kft. – Budapest · **88** · 🆕
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – DS Smith – Budapest · **71** · 🆕
 
 ## ABBYY (13)
 
@@ -62,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Alpha Financial Markets Consulting (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/599770) – Budapest · **87**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/599770) – Budapest · **84**
 
 ## Alpok Audit Bt. (1)
 
@@ -325,7 +324,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **71** · 🆕
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **71**
 
 ## Duna Aszfalt Zrt. (2)
 
@@ -1149,10 +1148,11 @@ Haszno Score: **70**/100
 - [CZ/SK Speaking Finance Associate (fixed-term 6 months)](https://haszno.com/hu/allasok/kulso/574598) – Budapest · **70**
 - [Czech or Slovak Speaking Accounts Receivable Lead](https://haszno.com/hu/allasok/kulso/557054) – Budapest · **72**
 
-## Tessero (1)
+## Tessero (2)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
+- [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **82**
 - [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **72**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (2)
@@ -1221,11 +1221,11 @@ Haszno Score: **70**/100
 
 ## Veeva Systems (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **83**
-- [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **83**
-- [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **83**
+- [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **80**
+- [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **80**
 
 ## Veolia (1)
 

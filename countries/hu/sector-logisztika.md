@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-342 open jobs · 213 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+342 open jobs · 213 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Sika – Biatorbágy · **78** · 🆕
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Trenkwalder – Dunaharaszti · **77** · 🆕
@@ -15,14 +15,12 @@
 - [Csatornatisztító gépkezelő - sofőr](https://haszno.com/hu/allasok/kulso/608808) – Sezako Hungary Kft. – Szlovák Köztársaság, Magyarország · **83** · 🆕
 - [Digital Procurement Project Manager](https://haszno.com/hu/allasok/kulso/589118) – Itech Consult AG – Hungary · **77** · 🆕
 - [Beszerzési gyakornok (olasz nyelvtudással)](https://haszno.com/hu/allasok/kulso/589161) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – A Credit Kft. – Mór · **81** · 🆕
-- [Sofőr, gépjárművezető](https://haszno.com/hu/allasok/kulso/589066) – Burgonya és Mas Zrt. – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
 Haszno Score: **81**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – Mór · **81** · 🆕
+- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – Mór · **81**
 
 ## ABBYY (1)
 
@@ -62,7 +60,7 @@ Haszno Score: **85**/100
 
 - [Raktáros, csomagoló azonnali kezdéssel](https://haszno.com/hu/allasok/kulso/500492) – Hungary · **85**
 
-## ALDI (1)
+## Aldi (1)
 
 Haszno Score: **77**/100
 
@@ -177,7 +175,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Sofőr, gépjárművezető](https://haszno.com/hu/allasok/kulso/589066) – Budapest · **78** · 🆕
+- [Sofőr, gépjárművezető](https://haszno.com/hu/allasok/kulso/589066) – Budapest · **78**
 
 ## Cabtec Kft. (2)
 
@@ -1219,9 +1217,9 @@ Haszno Score: **57**/100
 
 ## Tbl Solutions GmbH (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/349653) – Hungary · **73**
+- [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/349653) – Hungary · **70**
 - [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/200351) – Hungary · **65**
 
 ## Tech People Hungary Kft. (1)

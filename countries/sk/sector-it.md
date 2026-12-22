@@ -1,11 +1,16 @@
 # IT · Slovakia – Szlovákia
 
-496 open jobs · 226 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+501 open jobs · 227 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/616063) – IstroSec s.r.o. – Nové Mesto, Bratislava · **82** · 🆕
+- [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – CODERAMA s. r. o. – Slovakia · remote · **74** · 🆕
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Zebra Technologies Slovakia s.r.o. – Bratislava · **70** · 🆕
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Zebra Technologies Slovakia s.r.o. – Bratislava · **70** · 🆕
+- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Brightpick s. r. o. – Plynárenská 4937/6, Ružinov · **74** · 🆕
 - [Senior Development Manager - rezidenčný developer](https://haszno.com/hu/allasok/kulso/608865) – BEGARD - Real Estate HR – Bratislava · **74** · 🆕
 - [Business konzultant/ka – implementácia ERP systému ONIX](https://haszno.com/hu/allasok/kulso/608862) – KROS a.s. – Bytčická, Žilina · **82** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – UNIQA Group Services – Remote work · **64** · 🆕
@@ -211,6 +216,12 @@ Haszno Score: **72**/100
 
 - [IT špecialista\*ka/ školiteľ\*ka pre mestské organizácie](https://haszno.com/hu/allasok/kulso/548605) – Miletičova 21, Bratislava · **72**
 
+## Brightpick s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74** · 🆕
+
 ## BTCS Slovakia s. r. o. (3)
 
 Haszno Score: **71**/100
@@ -282,10 +293,11 @@ Haszno Score: **72**/100
 
 - [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **72**
 
-## CODERAMA s. r. o. (1)
+## CODERAMA s. r. o. (2)
 
 Haszno Score: **74**/100
 
+- [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – Slovakia · remote · **74** · 🆕
 - [Medior Manuálno/Automatizovaný/á Tester/ka](https://haszno.com/hu/allasok/kulso/546539) – Slovakia · remote · **74**
 
 ## codium, s.r.o. (2)
@@ -716,10 +728,11 @@ Haszno Score: **73**/100
 
 - [IT Administrátor / administrátorka / IT Site Coordinator (male/female)](https://haszno.com/hu/allasok/kulso/592349) – Kriváň · **73**
 
-## IstroSec s.r.o. (2)
+## IstroSec s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/616063) – Nové Mesto, Bratislava · **82** · 🆕
 - [Junior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/581986) – Vajnorská 100/B, Bratislava · **77**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/576325) – Nové Mesto, Bratislava · **80**
 
@@ -1599,11 +1612,13 @@ Haszno Score: **65**/100
 
 - [IT Integračný analytik/ Integračná analytička](https://haszno.com/hu/allasok/kulso/594602) – Bratislava · **65**
 
-## Zebra Technologies Slovakia s.r.o. (1)
+## Zebra Technologies Slovakia s.r.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **68**/100
 
-- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **62**
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70** · 🆕
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70** · 🆕
+- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **65**
 
 ## Železnice Slovenskej republiky (2)
 

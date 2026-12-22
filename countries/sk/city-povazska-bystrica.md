@@ -1,8 +1,12 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-109 open jobs · 42 companies · Haszno Score 75/100
+110 open jobs · 42 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Administratíva - projekťáčka /projekťák](https://haszno.com/hu/allasok/kulso/616059) – Spanner SK, k.s. – Robotnícka 4352, Považská Bystrica · **76** · 🆕
 
 ## Alpin Consulting s.r.o. (1)
 
@@ -277,10 +281,11 @@ Haszno Score: **73**/100
 
 - [Pracovník/pracovníčka bezpečnostnej služby v Považskej Bystrici](https://haszno.com/hu/allasok/kulso/592697) – Považská Bystrica · **73**
 
-## Spanner SK, k.s. (7)
+## Spanner SK, k.s. (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Administratíva - projekťáčka /projekťák](https://haszno.com/hu/allasok/kulso/616059) – Robotnícka 4352, Považská Bystrica · **76** · 🆕
 - [Kontrolór/ka kvality v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/587978) – Robotnícka 4352, Považská Bystrica · **71**
 - [Moderné technológie máme. Skvelý tím tiež a rozvíjame ho ďalej. Hľadáme Majstra výrobného oddelenia, ktorý dokáže premeniť plány na výsledky! (m/ž)](https://haszno.com/hu/allasok/kulso/587930) – Robotnícka 4352, Považská Bystrica · **71**
 - [Technik BOZP a OPP v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582261) – Robotnícka 4352, Považská Bystrica · **71**

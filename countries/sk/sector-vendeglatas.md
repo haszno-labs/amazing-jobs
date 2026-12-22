@@ -1,11 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-116 open jobs · 78 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+117 open jobs · 79 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Mikulášska chata s.r.o. – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
 - [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – MUDYS, s. r. o. – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
 
 ## Accenture, s.r.o. (1)
@@ -157,9 +158,9 @@ Haszno Score: **71**/100
 
 ## Grand Hotel Kempinski High Tatras (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Chyžná / Chyžný pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/592686) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **66**
+- [Chyžná / Chyžný pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/592686) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **69**
 
 ## Grand Hotel Permon, s.r.o. (1)
 
@@ -322,6 +323,12 @@ Haszno Score: **81**/100
 Haszno Score: **64**/100
 
 - [Kuchár I Kuchárka pre legendárne Rio Restaurant &amp; Bar](https://haszno.com/hu/allasok/kulso/556182) – Bratislava · **64**
+
+## Mikulášska chata s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
 
 ## MOUNTAIN GATE Suites &amp; Spa, s. r. o. (1)
 

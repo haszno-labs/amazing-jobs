@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-693 open jobs · 350 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+694 open jobs · 350 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – SLOVNAFT, a.s. – Bratislava · **72** · 🆕
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – SOLUZIONA s. r. o. – Pezinok · **74** · 🆕
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – OPmobility – Plastic Omnium Technical Center, Lozorno · **80** · 🆕
 - [Prijímací technik / prijímacia technička – bežné opravy](https://haszno.com/hu/allasok/kulso/608889) – Bavaria TT s.r.o. – Trnava · **79** · 🆕
@@ -1937,10 +1938,11 @@ Haszno Score: **80**/100
 - [Technik/ Technička pre obhliadky motorových vozidiel Čadca](https://haszno.com/hu/allasok/kulso/566471) – Čadca · **80**
 - [Technik/ Technička pre obhliadky motorových vozidiel Žilina](https://haszno.com/hu/allasok/kulso/557624) – Žilina · **80**
 
-## SLOVNAFT, a.s. (2)
+## SLOVNAFT, a.s. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
+- [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72** · 🆕
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/566314) – Bratislava · **70**
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
 

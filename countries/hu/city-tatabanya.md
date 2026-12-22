@@ -1,12 +1,8 @@
 # Tatabánya · Hungary – Magyarország
 
-18 open jobs · 18 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 18 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – K H Bank Zrt. – Tatabánya · **88** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -48,7 +44,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **88**/100
 
-- [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – Tatabánya · **88** · 🆕
+- [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – Tatabánya · **88**
 
 ## Magyar Allamkincstar (1)
 

@@ -1,8 +1,12 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-109 open jobs · 87 companies · Haszno Score 74/100
+110 open jobs · 87 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Manuvia, a. s. – Žilinský kraj · **76** · 🆕
 
 ## A3 Soft s.r.o. (2)
 
@@ -299,10 +303,11 @@ Haszno Score: **80**/100
 - [Elektroúdržbár/ka vstrekolisov (s dopravou)](https://haszno.com/hu/allasok/kulso/588126) – Čab · **79**
 - [Servisný technik/Servisná technička (§22) \| Bratislava](https://haszno.com/hu/allasok/kulso/576605) – Bratislava · **80**
 
-## Manuvia, a. s. (2)
+## Manuvia, a. s. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76** · 🆕
 - [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
 - [Elektroúdržbár m,ž – údržba a opravy zariadení až po 2000 Eur](https://haszno.com/hu/allasok/kulso/545384) – Košice · **71**
 

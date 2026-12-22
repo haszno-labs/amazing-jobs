@@ -1,11 +1,14 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-267 open jobs · 124 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+270 open jobs · 125 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Manuvia, a. s. – Veľký Meder · **76** · 🆕
+- [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – ManpowerGroup Slovensko s.r.o. – Dunajská Streda · **86** · 🆕
+- [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – ManpowerGroup Slovensko s.r.o. – Rimavská Sobota · **84** · 🆕
 - [Osobný bankár - Žarnovica (M/Ž)](https://haszno.com/hu/allasok/kulso/608875) – Prima banka Slovensko, a.s. – Žarnovica · **84** · 🆕
 - [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Hengstler, s.r.o. – Remote work · **86** · 🆕
 - [Poradca Raiffeisen banky (M/Ž) pre Banskú Bystricu – skrátený úväzok](https://haszno.com/hu/allasok/kulso/608735) – Tatra banka, a.s. – Banská Bystrica · **84** · 🆕
@@ -451,10 +454,18 @@ Haszno Score: **71**/100
 
 - [Výrobkový auditor (m/ž) Q/HR](https://haszno.com/hu/allasok/kulso/585365) – Čáčovská cesta, Senica · **71**
 
-## Manuvia, a. s. (2)
+## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **85**/100
 
+- [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – Dunajská Streda · **86** · 🆕
+- [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – Rimavská Sobota · **84** · 🆕
+
+## Manuvia, a. s. (3)
+
+Haszno Score: **74**/100
+
+- [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **76** · 🆕
 - [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **71**
 - [Finance controller (m/f)](https://haszno.com/hu/allasok/kulso/545060) – Stará Turá · **74**
 

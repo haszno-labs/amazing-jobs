@@ -65,9 +65,9 @@ Haszno Score: **70**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **72**
+- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **70**
 
 ## Bellissa Medical Kft. (1)
 
@@ -431,9 +431,9 @@ Haszno Score: **73**/100
 
 ## Orienta Filiale di Roma Labicana (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **68**
+- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **70**
 
 ## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (5)
 
@@ -624,9 +624,9 @@ Haszno Score: **70**/100
 
 ## Veeva Systems (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **83**
+- [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **80**
 
 ## Veolia (1)
 

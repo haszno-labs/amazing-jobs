@@ -9,7 +9,7 @@
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 
-## ALDI (1)
+## Aldi (1)
 
 Haszno Score: **84**/100
 

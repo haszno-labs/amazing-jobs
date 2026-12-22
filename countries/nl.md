@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-156 open jobs · 45 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+157 open jobs · 46 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,6 +157,12 @@ Haszno Score: **78**/100
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **77**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **80**
+
+## Heineken (1)
+
+Haszno Score: **59**/100
+
+- [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **59**
 
 ## Horizon3.ai (2)
 

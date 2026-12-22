@@ -1,21 +1,21 @@
 # China – Kína
 
-17 open jobs · 15 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+18 open jobs · 16 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Deloitte – Chongqing, China · **78** · 🆕
 - [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – Cummins – China · **78** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – Welo Global – China · **80** · 🆕
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – Bausch Health – China · **75** · 🆕
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – ABB – Xiamen, Fujian, China · **80** · 🆕
 
 ## ABB (1)
 
 Haszno Score: **80**/100
 
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **80** · 🆕
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **80**
 
 ## AbbVie (1)
 
@@ -52,6 +52,12 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **77**
+
+## Deloitte (1)
+
+Haszno Score: **78**/100
+
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **78** · 🆕
 
 ## HSBC (1)
 

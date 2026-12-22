@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-112 open jobs · 13 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+131 open jobs · 15 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,10 +17,11 @@
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 
-## Amazon (21)
+## Amazon (22)
 
 Haszno Score: **76**/100
 
+- [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **73**
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **78**
 - [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **76**
 - [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **74**
@@ -43,6 +44,13 @@ Haszno Score: **76**/100
 - [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/545880) – Luxemburg · **76**
 - [Sr. Vendor Manager Kindle (French speaker) - Fixed Term…](https://haszno.com/hu/allasok/kulso/545685) – Luxemburg · **76**
 
+## ArcelorMittal (2)
+
+Haszno Score: **69**/100
+
+- [Business Analyst (391728)](https://haszno.com/hu/allasok/kulso/617958) – Luxemburg · **71**
+- [Electricien Industriel Maintenance (H/F)](https://haszno.com/hu/allasok/kulso/617957) – Luxemburg · **67**
+
 ## Artec Europe SARL (2)
 
 Haszno Score: **78**/100
@@ -50,18 +58,21 @@ Haszno Score: **78**/100
 - [Research Engineer (3D scanning and calibration algorithms)](https://haszno.com/hu/allasok/kulso/613977) – Luxemburg · **78**
 - [Machine Learning Scientist](https://haszno.com/hu/allasok/kulso/613976) – Luxemburg · **78**
 
-## CACEIS Bank (3)
+## CACEIS Bank (5)
 
 Haszno Score: **81**/100
 
-- [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **78**
+- [STAGE - Chargé de développement IT H/F](https://haszno.com/hu/allasok/kulso/618086) – Luxemburg · **77**
+- [VIE - Collateral Management Officer H/F](https://haszno.com/hu/allasok/kulso/616157) – Luxemburg · **80**
+- [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **80**
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **80**
-- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **84**
+- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
 
-## Cactus (6)
+## Cactus (7)
 
 Haszno Score: **72**/100
 
+- [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **69**
 - [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **72**
 - [Opérateur logistique (H/F)](https://haszno.com/hu/allasok/kulso/549080) – Luxemburg · **70**
 - [Gestionnaire Applications Informatiques Caisses &amp; Magasins…](https://haszno.com/hu/allasok/kulso/549079) – Luxemburg · **74**
@@ -81,10 +92,14 @@ Haszno Score: **68**/100
 
 - [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **68**
 
-## Ferrero International S.A. (32)
+## Ferrero International S.A. (36)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
+- [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **71**
+- [Region Africa &amp; Levante Administration Specialist (12…](https://haszno.com/hu/allasok/kulso/617698) – Luxemburg · **76**
+- [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **74**
+- [IT Project Manager](https://haszno.com/hu/allasok/kulso/617612) – Luxemburg · **76**
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **74**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76** · 🆕
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **76** · 🆕
@@ -140,11 +155,14 @@ Haszno Score: **71**/100
 
 - [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **71**
 
-## RMT Labs (20)
+## RMT Labs (23)
 
 Haszno Score: **75**/100
 
-- [Microsoft 365 &amp; Windows Administrator](https://haszno.com/hu/allasok/kulso/556130) – Luxemburg · remote · **74**
+- [Fractional Financial Controller](https://haszno.com/hu/allasok/kulso/617543) – Luxemburg · remote · **74**
+- [Fractional Chief Revenue Officer](https://haszno.com/hu/allasok/kulso/617478) – Luxemburg · remote · **72**
+- [Fractional Head of Public Sector Sales (EU institutions)](https://haszno.com/hu/allasok/kulso/617296) – Luxemburg · remote · **74**
+- [Microsoft 365 &amp; Windows Administrator](https://haszno.com/hu/allasok/kulso/556130) – Luxemburg · remote · **72**
 - [HR &amp; Payroll Specialist (Luxembourg)](https://haszno.com/hu/allasok/kulso/556123) – Luxemburg · **74**
 - [Senior Business Analyst / Requirements Engineer](https://haszno.com/hu/allasok/kulso/555960) – Luxemburg · **76**
 - [Bid &amp; Tender Manager (EU public procurement)](https://haszno.com/hu/allasok/kulso/555959) – Luxemburg · remote · **76**
@@ -193,3 +211,14 @@ Haszno Score: **82**/100
 - [Senior AI Data Analyst – Luxembourg](https://haszno.com/hu/allasok/kulso/547472) – Luxemburg · **82**
 - [Customer Success Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547471) – Luxemburg · **82**
 - [Business Development Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547470) – Luxemburg · **82**
+
+## Talent Quanta (6)
+
+Haszno Score: **76**/100
+
+- [.NET Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616464) – Luxemburg · remote · **76**
+- [Customer Support Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/616462) – Luxemburg · remote · **76**
+- [Java Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616459) – Luxemburg · remote · **76**
+- [Data Engineer – Luxembourg](https://haszno.com/hu/allasok/kulso/616457) – Luxemburg · remote · **76**
+- [Back-Office Migration Specialist (Operations)](https://haszno.com/hu/allasok/kulso/616162) – Luxemburg · **74**
+- [QA Kondor+ Automation Test Engineer](https://haszno.com/hu/allasok/kulso/616158) – Luxemburg · remote · **76**

@@ -1,15 +1,13 @@
 # Ireland – Írország
 
-32 open jobs · 21 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+33 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – AlphaSense – Ireland · remote · **81** · 🆕
 - [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Speechify – Ireland · **75** · 🆕
-- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – The Portfolio Group – Dublin · **76** · 🆕
-- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Rise Technical Recruitment Limited – Dublin · **86** · 🆕
 
 ## Ajax Systems (1)
 
@@ -125,7 +123,13 @@ Haszno Score: **69**/100
 
 Haszno Score: **86**/100
 
-- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86** · 🆕
+- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86**
+
+## Schindler UK (1)
+
+Haszno Score: **69**/100
+
+- [New Installations Sales Executive](https://haszno.com/hu/allasok/kulso/618598) – Dublin · **69**
 
 ## Speechify (1)
 
@@ -137,7 +141,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76** · 🆕
+- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76**
 
 ## Twilio (4)
 

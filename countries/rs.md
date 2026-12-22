@@ -3208,9 +3208,9 @@ Haszno Score: **54**/100
 
 ## Inditex (1)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [Sales Assistant (25 ili 30 sati nedeljno)](https://haszno.com/hu/allasok/kulso/557862) – Beograd · **54**
+- [Sales Assistant (25 ili 30 sati nedeljno)](https://haszno.com/hu/allasok/kulso/557862) – Beograd · **57**
 
 ## Industrija skroba Jabuka d.o.o. (1)
 

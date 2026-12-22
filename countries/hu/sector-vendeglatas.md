@@ -180,9 +180,9 @@ Haszno Score: **81**/100
 
 ## Game Over Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Játékmester](https://haszno.com/hu/allasok/kulso/459040) – Budapest · **73**
+- [Játékmester](https://haszno.com/hu/allasok/kulso/459040) – Budapest · **71**
 
 ## Ganz Transzformator és Villamos Forgogepgyarto Zrt. (1)
 

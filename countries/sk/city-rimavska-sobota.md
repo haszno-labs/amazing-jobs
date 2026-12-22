@@ -1,8 +1,13 @@
 # Rimavská Sobota · Slovakia – Szlovákia
 
-32 open jobs · 22 companies · Haszno Score 73/100
+34 open jobs · 23 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – TAURIS, a.s. – Potravinárska 6, Rimavská Sobota · **84** · 🆕
+- [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – ManpowerGroup Slovensko s.r.o. – Rimavská Sobota · **84** · 🆕
 
 ## ALS SK, s. r. o. (1)
 
@@ -53,6 +58,12 @@ Haszno Score: **71**/100
 
 - [Farmaceutický/á laborant/ka - Rimavská Sobota](https://haszno.com/hu/allasok/kulso/595136) – Rimavská Sobota · **71**
 - [Farmaceut/ka - Rimavská Sobota](https://haszno.com/hu/allasok/kulso/584483) – Rimavská Sobota · **71**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – Rimavská Sobota · **84** · 🆕
 
 ## MIMESIS NÁBYTOK, s.r.o. (1)
 
@@ -114,10 +125,11 @@ Haszno Score: **80**/100
 
 - [Promotér/ka pre Raiffeisen banku v Rimavskej Sobote](https://haszno.com/hu/allasok/kulso/556028) – Rimavská Sobota · **80**
 
-## TAURIS, a.s. (1)
+## TAURIS, a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – Potravinárska 6, Rimavská Sobota · **84** · 🆕
 - [Pomocný kuchár /ka](https://haszno.com/hu/allasok/kulso/567187) – Potravinárska 6, Rimavská Sobota · **82**
 
 ## TE Connectivity Slovakia s.r.o (2)

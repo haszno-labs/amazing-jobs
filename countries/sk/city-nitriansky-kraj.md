@@ -1,11 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-135 open jobs · 88 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+136 open jobs · 89 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Technický Manažér/Technická Manažérka](https://haszno.com/hu/allasok/kulso/615963) – BROTHER INDUSTRIES (SLOVAKIA) s.r.o. – Banskobystrický kraj, Nitriansky kraj · **82** · 🆕
 - [Obchodný/á manažér/ka pre Južné Slovensko](https://haszno.com/hu/allasok/kulso/608870) – FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva – Trnavský kraj, Nitriansky kraj · **74** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
@@ -93,6 +94,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Obchodný zástupca / obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/575155) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **77**
+
+## BROTHER INDUSTRIES (SLOVAKIA) s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Technický Manažér/Technická Manažérka](https://haszno.com/hu/allasok/kulso/615963) – Banskobystrický kraj, Nitriansky kraj · **82** · 🆕
 
 ## BUSINESS ESSENTIALS spol. s r.o. (1)
 

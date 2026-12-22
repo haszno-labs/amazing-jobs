@@ -321,9 +321,9 @@ Haszno Score: **68**/100
 
 ## Lanzs Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Munkafelvevő](https://haszno.com/hu/allasok/kulso/459039) – Budapest · **78**
+- [Munkafelvevő](https://haszno.com/hu/allasok/kulso/459039) – Budapest · **76**
 
 ## Lindstrom Kft. (1)
 
@@ -669,9 +669,9 @@ Haszno Score: **76**/100
 
 ## Veeva Systems (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/351660) – Hungary · remote · **78**
+- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/351660) – Hungary · remote · **75**
 - [IT Consultant - System Analyst - Veeva Promomats](https://haszno.com/hu/allasok/kulso/334829) – Hungary · remote · **75**
 
 ## VELUX (2)

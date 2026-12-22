@@ -1,11 +1,12 @@
 # Malacky · Slovakia – Szlovákia
 
-65 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+66 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Teamleader/Teamleaderka nákupcov](https://haszno.com/hu/allasok/kulso/615943) – ManpowerGroup Slovensko s.r.o. – Malacky · **86** · 🆕
 - [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Danucem Slovensko a.s. – Malacky · **84** · 🆕
 
 ## A-Centrum (1)
@@ -152,6 +153,12 @@ Haszno Score: **70**/100
 
 - [Hľadáme Operátora-ku výroby v Malackách s platovým ohodnotením 1300 - 1800 € Pridajte sa k nášmu tímu a získať skvelé benefity!](https://haszno.com/hu/allasok/kulso/567100) – Malacky · **70**
 - [Hľadáme šikovných vodičov VZV - m/ž s platným VZV preukazom\: Práca v stabilnej spoločnosti s atraktívnym platom a bonusmi!](https://haszno.com/hu/allasok/kulso/567086) – Malacky · **70**
+
+## ManpowerGroup Slovensko s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Teamleader/Teamleaderka nákupcov](https://haszno.com/hu/allasok/kulso/615943) – Malacky · **86** · 🆕
 
 ## Manuvia, a. s. (1)
 

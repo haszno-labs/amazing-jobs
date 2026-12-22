@@ -163,9 +163,9 @@ Haszno Score: **82**/100
 
 ## Dana Limited (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **78**
+- [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **75**
 
 ## Danone Kft. (1)
 

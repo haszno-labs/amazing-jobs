@@ -1,11 +1,12 @@
 # Lozorno · Slovakia – Szlovákia
 
-26 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Manuvia, a. s. – Lozorno · **76** · 🆕
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – OPmobility – Plastic Omnium Technical Center, Lozorno · **80** · 🆕
 
 ## Confidential Company (1)
@@ -59,10 +60,11 @@ Haszno Score: **72**/100
 
 - [Finančný manager/ka](https://haszno.com/hu/allasok/kulso/594450) – Lozorno · **72**
 
-## Manuvia, a. s. (1)
+## Manuvia, a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Lozorno · **76** · 🆕
 - [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **73**
 
 ## MUZIKER a.s. (1)
