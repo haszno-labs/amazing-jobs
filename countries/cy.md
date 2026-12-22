@@ -1,11 +1,12 @@
 # Cyprus – Ciprus
 
-22 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+23 open jobs · 9 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Mayflower – Cyprus · **70** · 🆕
 - [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Citrus Systems – Cyprus · **70** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
@@ -47,6 +48,12 @@ Haszno Score: **74**/100
 - [Senior 3D Animator](https://haszno.com/hu/allasok/kulso/367592) – Cyprus · remote · **71**
 - [Senior Unity Developer](https://haszno.com/hu/allasok/kulso/367590) – Cyprus · remote · **71**
 - [3D Artist (weapon skins)](https://haszno.com/hu/allasok/kulso/367589) – Cyprus · remote · **73**
+
+## Mayflower (1)
+
+Haszno Score: **70**/100
+
+- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **70** · 🆕
 
 ## SATUR TRAVEL a.s. (5)
 

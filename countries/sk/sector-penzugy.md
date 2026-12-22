@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-271 open jobs · 126 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
+271 open jobs · 126 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Head of Plant Controlling (VCK)](https://haszno.com/hu/allasok/kulso/619795) – Volvo Car Slovakia s. r. o. – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76** · 🆕
 - [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Manuvia, a. s. – Veľký Meder · **76** · 🆕
@@ -18,7 +18,6 @@
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – ČSOB Finančná skupina – Dolný Kubín · **76** · 🆕
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – ČSOB Finančná skupina – Žilina · **76** · 🆕
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – ČSOB Finančná skupina – Čadca · **76** · 🆕
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – PwC Slovakia – Bratislava · **80** · 🆕
 
 ## Adient (1)
 
@@ -657,15 +656,15 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80** · 🆕
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80**
 - [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **82**
 - [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **82**
 
 ## Ralliant (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **73**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **76**
 
 ## Rastislav Sojka (2)
 

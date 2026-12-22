@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-8,771 open jobs · 2,147 companies · Haszno Score 77/100 · 🆕 3,357 new in 24 h
+8,771 open jobs · 2,147 companies · Haszno Score 77/100 · 🆕 3,314 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,357)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3,314)
 
 - [Order- och inköpskoordinator till AO Hydraulik](https://haszno.com/hu/allasok/kulso/619840) – Bravura Sverige AB – Sundsvall · **82** · 🆕
 - [Anläggare inom finplanering sökes!](https://haszno.com/hu/allasok/kulso/619839) – Prowork Göteborg AB – Göteborg · **80** · 🆕
@@ -48,7 +48,7 @@
 - [Transportledare](https://haszno.com/hu/allasok/kulso/619842) – Bravura Sverige AB – Sundsvall · **82** · 🆕
 - [McDonald's Partille söker nya glada heltidare](https://haszno.com/hu/allasok/kulso/619843) – Food Folk Sverige AB – Partille · **80** · 🆕
 - [Hydraultekniker](https://haszno.com/hu/allasok/kulso/619844) – Bravura Sverige AB – Sundsvall · **82** · 🆕
-- … 3,317 more, marked 🆕 in the company list (all parts)
+- … 3,274 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1892,9 +1892,9 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [Servicetekniker ATV, park- skog- och grönytemaskiner](https://haszno.com/hu/allasok/kulso/619830) – Flen · **80** · 🆕
-- [Verkmästare Axima Högsby](https://haszno.com/hu/allasok/kulso/593857) – Högsby · **80** · 🆕
-- [Säljare lantbruksmaskiner Axima Högsby](https://haszno.com/hu/allasok/kulso/593854) – Högsby · **80** · 🆕
-- [Servicetekniker Axima Högsby](https://haszno.com/hu/allasok/kulso/593851) – Högsby · **80** · 🆕
+- [Verkmästare Axima Högsby](https://haszno.com/hu/allasok/kulso/593857) – Högsby · **80**
+- [Säljare lantbruksmaskiner Axima Högsby](https://haszno.com/hu/allasok/kulso/593854) – Högsby · **80**
+- [Servicetekniker Axima Högsby](https://haszno.com/hu/allasok/kulso/593851) – Högsby · **80**
 
 ## Axis Communications Aktiebolag (10)
 
@@ -4271,7 +4271,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Nu söker vi en MÖTESBOKARE till EC HEALTH CLUB Kristianstad](https://haszno.com/hu/allasok/kulso/593834) – Kristianstad · **80** · 🆕
+- [Nu söker vi en MÖTESBOKARE till EC HEALTH CLUB Kristianstad](https://haszno.com/hu/allasok/kulso/593834) – Kristianstad · **80**
 - [Platsansvarig EC HEALTH CLUB Tomelilla](https://haszno.com/hu/allasok/kulso/586418) – Tomelilla · **80**
 
 ## Energikontor Norr AB (2)
@@ -4621,8 +4621,8 @@ Haszno Score: **82**/100
 - [Informations- och säkerhetsansvarig](https://haszno.com/hu/allasok/kulso/606429) – Katrineholm · **82** · 🆕
 - [Hydraultekniker \| Olsbergs Hydraulics \| Eksjö](https://haszno.com/hu/allasok/kulso/605924) – Eksjö · **82** · 🆕
 - [Logistics Project Professional \| Finspång](https://haszno.com/hu/allasok/kulso/605799) – Finspång · **82** · 🆕
-- [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593849) – Borås · **82** · 🆕
-- [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593846) – Borås · **82** · 🆕
+- [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593849) – Borås · **82**
+- [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593846) – Borås · **82**
 - [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/590117) – Borås · **82**
 - [Driftchef till Prezero](https://haszno.com/hu/allasok/kulso/587021) – Nacka · **82**
 - [Projektsupport \| Karlskoga \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/584208) – Karlskoga · **82**
@@ -4882,7 +4882,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Hotell Fängelset söker receptionist i Västervik!](https://haszno.com/hu/allasok/kulso/593861) – Västervik · **77** · 🆕
+- [Hotell Fängelset söker receptionist i Västervik!](https://haszno.com/hu/allasok/kulso/593861) – Västervik · **77**
 
 ## Finnlines Ship Management Aktiebolag (1)
 
@@ -5335,7 +5335,7 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Enhetschef till Cyberavdelningen](https://haszno.com/hu/allasok/kulso/608336) – Stockholm · **74** · 🆕
-- [Systemutvecklare för Cyberoperationer](https://haszno.com/hu/allasok/kulso/593859) – Stockholm · **74** · 🆕
+- [Systemutvecklare för Cyberoperationer](https://haszno.com/hu/allasok/kulso/593859) – Stockholm · **74**
 - [Säkerhetsskyddschef och Kontorschef](https://haszno.com/hu/allasok/kulso/590144) – Stockholm · **74**
 - [Systemekonom med förvaltningsansvar](https://haszno.com/hu/allasok/kulso/586678) – Stockholm · **74**
 - [Enhetschef till Verksamhetsnära HR-Enhet](https://haszno.com/hu/allasok/kulso/586534) – Stockholm · **74**
@@ -5710,7 +5710,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [BUTIKS BITRÄDE / GASOL BITRÄDE](https://haszno.com/hu/allasok/kulso/593864) – Örkelljunga · **77** · 🆕
+- [BUTIKS BITRÄDE / GASOL BITRÄDE](https://haszno.com/hu/allasok/kulso/593864) – Örkelljunga · **77**
 
 ## gastrolink AB (1)
 
@@ -6342,7 +6342,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Butikssäljare 70%](https://haszno.com/hu/allasok/kulso/593868) – Nynäshamn · **77** · 🆕
+- [Butikssäljare 70%](https://haszno.com/hu/allasok/kulso/593868) – Nynäshamn · **77**
 
 ## Gymnastik- och Idrottshögskolan (Gih) (1)
 
@@ -6358,10 +6358,10 @@ Haszno Score: **85**/100
 - [Commercial Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/615628) – Stockholm · **84** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/615614) – Stockholm · **84** · 🆕
 - [Solution Architect - People](https://haszno.com/hu/allasok/kulso/615597) – Stockholm · **86** · 🆕
-- [Store Manager in Malmö - Permanent contract](https://haszno.com/hu/allasok/kulso/593841) – Malmö · **84** · 🆕
-- [Commercial Space Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/593836) – Stockholm · **86** · 🆕
-- [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/593833) – Stockholm · **84** · 🆕
-- [Project Manager, Campaign parental leave cover from February 1st](https://haszno.com/hu/allasok/kulso/593828) – Stockholm · **84** · 🆕
+- [Store Manager in Malmö - Permanent contract](https://haszno.com/hu/allasok/kulso/593841) – Malmö · **84**
+- [Commercial Space Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/593836) – Stockholm · **86**
+- [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/593833) – Stockholm · **84**
+- [Project Manager, Campaign parental leave cover from February 1st](https://haszno.com/hu/allasok/kulso/593828) – Stockholm · **84**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/593827) – Stockholm · **84** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/590240) – Stockholm · **86**
 - [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/586794) – Stockholm · **84**
@@ -6869,3 +6869,18 @@ Haszno Score: **77**/100
 Haszno Score: **82**/100
 
 - [Senior Sales Engineer, Nordics](https://haszno.com/hu/allasok/kulso/468223) – Sweden · remote · **82**
+
+## Hornbach Byggmarknad AB (10)
+
+Haszno Score: **82**/100
+
+- [Visstid. Butiksmedarbetare Drive-In, 30h/veckan](https://haszno.com/hu/allasok/kulso/615874) – Sundbyberg · **82** · 🆕
+- [Butiksmedarbetare Kakel och Bygg 30 h/vecka](https://haszno.com/hu/allasok/kulso/606040) – Borås · **82** · 🆕
+- [Visstis. Butiksmedarbetare Godsmottagning 30 tim/veckan 4 mån](https://haszno.com/hu/allasok/kulso/606039) – Sundbyberg · **82** · 🆕
+- [Visstid. Kundtjänstmedarbetare HORNBACH Huvudkontor](https://haszno.com/hu/allasok/kulso/590196) – Göteborg · **82**
+- [Visstis. Butiksmedarbetare Godsmottagning 30 tim/veckan 5 mån](https://haszno.com/hu/allasok/kulso/583942) – Sundbyberg · **82**
+- [Gruppledare Trädgårdsavdelningen](https://haszno.com/hu/allasok/kulso/580543) – Göteborg · **82**
+- [Gruppledare Trädgårdsavdelningen](https://haszno.com/hu/allasok/kulso/578154) – Göteborg · **82**
+- [Butiksmedarbetare Projekt-och servicecenter/Varuutlämning 30h/veckan](https://haszno.com/hu/allasok/kulso/578153) – Trollhättan · **80**
+- [PSC/Varuutlämning Heltid](https://haszno.com/hu/allasok/kulso/542432) – Jönköping · **82**
+- [Vikariat. Butiksmedarbetare Golv och Kakel 30 h/vecka](https://haszno.com/hu/allasok/kulso/541935) – Malmö · **82**

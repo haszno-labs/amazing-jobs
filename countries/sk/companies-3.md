@@ -5014,8 +5014,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80** · 🆕
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78** · 🆕
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80**
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
 - [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **82**
 - [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **80**
@@ -5171,9 +5171,9 @@ Haszno Score: **80**/100
 
 ## Ralliant (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **73**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **76**
 
 ## RALU, s.r.o. (1)
 

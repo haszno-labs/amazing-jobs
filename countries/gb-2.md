@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,471 open jobs · 982 companies · Haszno Score 77/100 · 🆕 58 new in 24 h
+4,469 open jobs · 980 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -524,6 +524,12 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Partnerships Manager](https://haszno.com/hu/allasok/kulso/565204) – London · **71**
+
+## Sport Alliance GmbH (1)
+
+Haszno Score: **81**/100
+
+- [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – United Kingdom · **81** · 🆕
 
 ## SRG (3)
 
@@ -1264,12 +1270,6 @@ Haszno Score: **77**/100
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **77**
 
-## TKO Group Holdings, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Project Coordinator, Infrastructure](https://haszno.com/hu/allasok/kulso/410747) – United Kingdom · **73**
-
 ## TLTP Education (7)
 
 Haszno Score: **73**/100
@@ -1580,12 +1580,6 @@ Haszno Score: **78**/100
 
 - [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **78**
 - [Senior Counsel, EMEA Employment](https://haszno.com/hu/allasok/kulso/468243) – United Kingdom · remote · **78**
-
-## Veeva Systems (1)
-
-Haszno Score: **73**/100
-
-- [Services Engagement Manager - ClinData](https://haszno.com/hu/allasok/kulso/410871) – United Kingdom · **73**
 
 ## Venn Group (4)
 

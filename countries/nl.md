@@ -1,11 +1,13 @@
 # Netherlands – Hollandia
 
-159 open jobs · 46 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+161 open jobs · 48 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – VluchtelingenWerk \| Vrijwilligers – Netherlands · **70** · 🆕
+- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – ReliaQuest – Netherlands · **70** · 🆕
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – GitLab – Netherlands · remote · **83** · 🆕
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 - [MIG/MAG zvárač-zámočník Holandsko, od 3300Eur mesačne, resp od 33Eur/h SZČO](https://haszno.com/hu/allasok/kulso/608731) – Fareon-Z Nederland B.V. – Holandsko · **76** · 🆕
@@ -291,6 +293,12 @@ Haszno Score: **78**/100
 
 - [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78**
 
+## ReliaQuest (1)
+
+Haszno Score: **70**/100
+
+- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **70** · 🆕
+
 ## Sagius Uitzenders BV (3)
 
 Haszno Score: **75**/100
@@ -367,6 +375,12 @@ Haszno Score: **79**/100
 
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77**
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **80**
+
+## VluchtelingenWerk \| Vrijwilligers (1)
+
+Haszno Score: **70**/100
+
+- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **70** · 🆕
 
 ## VM Recruitment s.r.o. (6)
 

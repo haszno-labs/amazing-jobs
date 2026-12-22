@@ -1,11 +1,13 @@
 # Ukraine – Ukrajna
 
-17 open jobs · 14 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+19 open jobs · 15 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **75** · 🆕
+- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Valtech – Ukraine · **73** · 🆕
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Centro.team – Ukraine · **70** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Fluent Trade Technologies – Ukraine · **78** · 🆕
 
@@ -22,11 +24,12 @@ Haszno Score: **80**/100
 
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **80**
 
-## BrainStack (1)
+## BrainStack (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Senior Data Engineer \[FinTech\]](https://haszno.com/hu/allasok/kulso/414876) – Ukraine · **65**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **75** · 🆕
+- [Senior Data Engineer \[FinTech\]](https://haszno.com/hu/allasok/kulso/414876) – Ukraine · **68**
 
 ## Centro.team (1)
 
@@ -95,3 +98,9 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **77**
+
+## Valtech (1)
+
+Haszno Score: **73**/100
+
+- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **73** · 🆕

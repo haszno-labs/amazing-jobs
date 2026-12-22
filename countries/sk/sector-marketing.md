@@ -559,9 +559,9 @@ Haszno Score: **73**/100
 
 ## Deloitte (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **72**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **67**
 - [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **72**
 
 ## Demeters s.r.o. (1)

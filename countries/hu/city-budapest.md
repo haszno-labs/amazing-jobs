@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,225 open jobs · 574 companies · Haszno Score 80/100 · 🆕 56 new in 24 h
+1,224 open jobs · 573 companies · Haszno Score 80/100 · 🆕 55 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
 
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Randstad Hungary – Budapest · **76** · 🆕
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Wizz Air – Budapest · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Beck And Partners Kft. – Budapest · **85** · 🆕
 - [Software Engineer, AI Data - Budapest, Hungary](https://haszno.com/hu/allasok/kulso/611756) – Speechify – Budapest · remote · **76** · 🆕
 - [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/601385) – Prohuman Zrt. – Budapest · **81** · 🆕
-- … 16 more, marked 🆕 in the company list (all parts)
+- … 15 more, marked 🆕 in the company list (all parts)
 
 ## ABBYY (20)
 
@@ -2451,12 +2451,12 @@ Haszno Score: **75**/100
 
 ## Marshmallow (4)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Customer Care Executive (25th January start)](https://haszno.com/hu/allasok/kulso/462227) – Budapest · **91**
 - [Claims Customer Service Specialist](https://haszno.com/hu/allasok/kulso/407148) – Budapest · **89**
 - [Supplier Payments Associate (Claims Finance)](https://haszno.com/hu/allasok/kulso/378553) – Budapest · remote · **87**
-- [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **91**
+- [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **88**
 
 ## Masped Logisztika Kft. (1)
 
@@ -3183,12 +3183,6 @@ Haszno Score: **77**/100
 - [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **77**
 - [Bérszámfejtő és tb ügyintéző](https://haszno.com/hu/allasok/kulso/524158) – Budapest · **77**
 
-## PROFIRENT Gépkölcsönző (1)
-
-Haszno Score: **63**/100
-
-- [Villanyszerelő (Budapest)](https://haszno.com/hu/allasok/kulso/382272) – Budapest · **63**
-
 ## Prohuman Zrt. (7)
 
 Haszno Score: **80**/100
@@ -3600,7 +3594,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70** · 🆕
+- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70**
 
 ## Swietelsky Magyarország Kft. (1)
 

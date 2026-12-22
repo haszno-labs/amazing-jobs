@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-52 open jobs · 39 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -153,12 +153,6 @@ Haszno Score: **78**/100
 
 - [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **78** · 🆕
 
-## InstantScripts (1)
-
-Haszno Score: **65**/100
-
-- [Love General Practice? Lose the Waiting Room - GP or Registrar's Wanted for Tele](https://haszno.com/hu/allasok/kulso/410913) – Australia · **65**
-
 ## Jamf (1)
 
 Haszno Score: **76**/100
@@ -229,12 +223,6 @@ Haszno Score: **78**/100
 Haszno Score: **82**/100
 
 - [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **82**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410862) – Australia · **73**
 
 ## UpGuard (3)
 

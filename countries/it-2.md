@@ -1,10 +1,22 @@
 # Italy – Olaszország
 
-4,097 open jobs · 1,047 companies · Haszno Score 67/100 · 🆕 2,038 new in 24 h
+4,100 open jobs · 1,050 companies · Haszno Score 67/100 · 🆕 2,041 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–Z**
+
+## Orienta Filiale di Verona (7)
+
+Haszno Score: **66**/100
+
+- [ADDETTO/A ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/617441) – Villafranca di Verona (VR) · **66** · 🆕
+- [ADDETTO/A ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/613639) – Villafranca di Verona (VR) · **66** · 🆕
+- [TORNITORE](https://haszno.com/hu/allasok/kulso/545622) – San Giovanni Lupatoto (VR) · **74**
+- [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/545165) – Villafranca di Verona (VR) · **64**
+- [OPERATORE CNC JUNIOR](https://haszno.com/hu/allasok/kulso/545161) – Verona (VR) · **64**
+- [MAGAZZINIERE CARRELLISTA](https://haszno.com/hu/allasok/kulso/545160) – Verona (VR) · **64**
+- [REFERENTE OPERATIVO DI COMMESSA](https://haszno.com/hu/allasok/kulso/544930) – San Giovanni Lupatoto (VR) · **66**
 
 ## Orienta Filiale di Vimercate (7)
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T19:11:37.766Z</updated>
+  <updated>2026-12-22T20:11:51.891Z</updated>
   <entry>
     <title>Vevőszolgálati menedzser – The HEINEKEN Company</title>
     <id>https://haszno.com/hu/allasok/kulso/620218</id>
@@ -45,6 +45,14 @@
     <published>2026-12-22T18:20:53.030Z</published>
     <updated>2026-12-22T18:20:53.030Z</updated>
     <summary>Budapest · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Senior SAP Supply Chain Project Manager in Pharma – Fusion Consulting</title>
+    <id>https://haszno.com/hu/allasok/kulso/622536</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622536"/>
+    <published>2026-12-22T17:56:01.000Z</published>
+    <updated>2026-12-22T17:56:01.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
   </entry>
   <entry>
     <title>Személyi asszisztens / Executive Assistant (angol nyelvtudással) – Spa Operator Kft.</title>
@@ -117,6 +125,14 @@
     <published>2026-12-22T16:10:12.000Z</published>
     <updated>2026-12-22T16:10:12.000Z</updated>
     <summary>Kerekegyhaza · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Head of Product Design – MailerLite</title>
+    <id>https://haszno.com/hu/allasok/kulso/622415</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622415"/>
+    <published>2026-12-22T16:07:44.000Z</published>
+    <updated>2026-12-22T16:07:44.000Z</updated>
+    <summary>Armenia, Austria, Bulgaria, Croatia, Cyprus, Czechia, Estonia, France, Georgia, Greece, Hungary, Italy, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, North Macedonia, Poland, Portugal, Romania, Serbia, S · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület – Street Kitchen Kft.</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T14:33:56.000Z</published>
     <updated>2026-12-22T14:33:56.000Z</updated>
     <summary>Budapest · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Minőségbiztosítási igazgató (QA Director) – Melon Hr Technology Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/619639</id>
-    <link href="https://haszno.com/hu/allasok/kulso/619639"/>
-    <published>2026-12-22T14:29:05.000Z</published>
-    <updated>2026-12-22T14:29:05.000Z</updated>
-    <summary>Budaörs · Haszno Score 88/100</summary>
-  </entry>
-  <entry>
-    <title>Szenior Légi fuvarszervező – Geodis Hungary Logistics Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/619632</id>
-    <link href="https://haszno.com/hu/allasok/kulso/619632"/>
-    <published>2026-12-22T14:27:36.000Z</published>
-    <updated>2026-12-22T14:27:36.000Z</updated>
-    <summary>Budapest · Haszno Score 83/100</summary>
   </entry>
 </feed>

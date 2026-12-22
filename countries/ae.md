@@ -1,8 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-19 open jobs · 17 companies · Haszno Score 73/100
+19 open jobs · 16 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – myAlfred – Dubai, United Arab Emirates · **76** · 🆕
 
 ## 115 Ventures (2)
 
@@ -84,11 +88,12 @@ Haszno Score: **65**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **65**
 
-## myAlfred (1)
+## myAlfred (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/552211) – Dubai, United Arab Emirates · **73**
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **76** · 🆕
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/552211) – Dubai, United Arab Emirates · **76**
 
 ## NVIDIA (1)
 
@@ -101,9 +106,3 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **73**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410917) – United Arab Emirates · **73**

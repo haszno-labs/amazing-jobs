@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-212 open jobs · 25 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
+211 open jobs · 24 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -301,12 +301,6 @@ Haszno Score: **80**/100
 Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **75** · 🆕
-
-## TalentCloud Group (1)
-
-Haszno Score: **68**/100
-
-- [SAP PP-PI / MES Integration Expert (5 month contract / REMOTE)](https://haszno.com/hu/allasok/kulso/410923) – Switzerland · **68**
 
 ## TEAM PARTNERS (1)
 

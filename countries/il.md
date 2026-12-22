@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-12 open jobs · 8 companies · Haszno Score 74/100
+10 open jobs · 7 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,13 +36,6 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **77**
-
-## Team8 (2)
-
-Haszno Score: **68**/100
-
-- [Sawmills.ai- Full Stack Engineer, Fully Remote Position](https://haszno.com/hu/allasok/kulso/410830) – Israel · **68**
-- [Sawmills.ai- BE Engineer, Fully Remote Position](https://haszno.com/hu/allasok/kulso/410819) – Israel · **68**
 
 ## TSMG (1)
 

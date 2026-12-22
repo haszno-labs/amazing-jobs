@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 38 new in 24 h
+7,361 open jobs · 4,269 companies · Haszno Score 68/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Deloitte – Brno, South Moravia, Czech Republic · **80** · 🆕
 - [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – TangibleCodes – Czechia · remote · **69** · 🆕
@@ -45,7 +45,6 @@
 - [Lakýrník/ce - náborový bonus 50.000 Kč](https://haszno.com/hu/allasok/kulso/606082) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
 - [Skladník v Brně - dvě směny (m/ž), mzda až 40 000 Kč/měs. (Ref. č.\: A12692)](https://haszno.com/hu/allasok/kulso/606081) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
 - [Operátor/ka NC, Brno - Heršpice až 43 000 Kč/měs.](https://haszno.com/hu/allasok/kulso/606080) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Esko – Prague, Czech Republic · remote · **80** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -3501,12 +3500,6 @@ Haszno Score: **65**/100
 - [Uklízeči výrobních prostor](https://haszno.com/hu/allasok/kulso/562112) – Zdíkov · **65**
 - [pomocní pracovníci ve výrobě](https://haszno.com/hu/allasok/kulso/561795) – Zdíkov · **65**
 
-## CapsLock (1)
-
-Haszno Score: **73**/100
-
-- [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/410863) – Czechia · **73**
-
 ## Care Complex s.r.o. (1)
 
 Haszno Score: **62**/100
@@ -4548,9 +4541,9 @@ Haszno Score: **68**/100
 
 ## CreativeDock Czech s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Senior UX / Product Designer – Liiiv, Prague](https://haszno.com/hu/allasok/kulso/543502) – Praha · **80**
+- [Senior UX / Product Designer – Liiiv, Prague](https://haszno.com/hu/allasok/kulso/543502) – Praha · **77**
 - [Head of Growth – Liiiv, Prague](https://haszno.com/hu/allasok/kulso/543501) – Praha · **78**
 
 ## CreativitySwap s.r.o. (1)
@@ -7199,7 +7192,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **80**/100
 
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **80** · 🆕
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **80**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **80**
 
 ## ESM INVEST s.r.o. (1)
@@ -10634,3 +10627,9 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [ADMINISTRATIVNÍ PRACOVNÍK PRO INSOLVENČNÍ TÝM (m/ž)](https://haszno.com/hu/allasok/kulso/558981) – Hradec Králové · **69**
+
+## INSTA euro s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [stolař - mistr výroby (m/ž)](https://haszno.com/hu/allasok/kulso/564975) – Ivanovice na Hané · **65**

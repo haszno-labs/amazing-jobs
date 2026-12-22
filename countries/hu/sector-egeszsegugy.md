@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 101 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+164 open jobs · 101 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Teva – Hungary · **62** · 🆕
@@ -15,7 +15,6 @@
 - [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Medicare Zrt. – Budapest · **85** · 🆕
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Medicare Zrt. – Budapest · **85** · 🆕
 - [ápoló](https://haszno.com/hu/allasok/kulso/622143) – University of Debrecen – Debrecen · **77** · 🆕
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Cogstate – Hungary · remote · **78** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -159,7 +158,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78** · 🆕
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
 
 ## Delirest Magyarország Kft. (1)
 

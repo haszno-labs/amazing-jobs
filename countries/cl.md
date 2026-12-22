@@ -1,6 +1,6 @@
 # Chile
 
-35 open jobs · 7 companies · Haszno Score 71/100
+33 open jobs · 6 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,7 +31,7 @@ Haszno Score: **75**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/414920) – Chile · **70**
 
-## Prosegur (26)
+## Prosegur (25)
 
 Haszno Score: **70**/100
 
@@ -60,16 +60,9 @@ Haszno Score: **70**/100
 - [Desarrollador de Soluciones Digitales 2 - Desarrollador de Soluciones Digitales](https://haszno.com/hu/allasok/kulso/419177) – Chile · **70**
 - [Qa Sap - Qa SAP](https://haszno.com/hu/allasok/kulso/415033) – Chile · **70**
 - [Desarrollador fullstack ASP.Net con Angular](https://haszno.com/hu/allasok/kulso/414899) – Chile · **70**
-- [Desarrollador Fullstack - Desarrollador Fullstack](https://haszno.com/hu/allasok/kulso/410728) – Chile · **70**
 
 ## Salfa Rent (1)
 
 Haszno Score: **61**/100
 
 - [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **61**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410899) – Chile · **73**

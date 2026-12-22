@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-475 open jobs · 105 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+473 open jobs · 104 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -107,12 +107,6 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [HR Intern](https://haszno.com/hu/allasok/kulso/416134) – Hungary · remote · **73**
-
-## Borsod-Abaúj-Zemplén Megyei Központi Kórház és Egyetemi Oktatókórház (1)
-
-Haszno Score: **65**/100
-
-- [technológiai karbantartó](https://haszno.com/hu/allasok/kulso/382275) – Hungary · **65**
 
 ## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
 
@@ -792,12 +786,11 @@ Haszno Score: **84**/100
 - [Front office adminisztrátor](https://haszno.com/hu/allasok/kulso/311902) – Budapest 5. ker. · **81**
 - [Beszállítás fejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/311901) – Budapest 10. ker. · **85**
 
-## MVM Csoport (2)
+## MVM Csoport (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **67**
-- [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/382276) – Sarospatak · **70**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 

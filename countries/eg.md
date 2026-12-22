@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-6 open jobs · 5 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+5 open jobs · 4 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,12 +8,6 @@
 
 - [Renewal Coordinator - English Speaking - Upcoming Opportunities](https://haszno.com/hu/allasok/kulso/598546) – Docusign – Egypt · **73** · 🆕
 - [Renewal Specialist - German Speaking](https://haszno.com/hu/allasok/kulso/598560) – Docusign – Egypt · **73** · 🆕
-
-## BlackStone eIT (1)
-
-Haszno Score: **68**/100
-
-- [Bidding Specialist](https://haszno.com/hu/allasok/kulso/410765) – Egypt · **68**
 
 ## Dardha (1)
 

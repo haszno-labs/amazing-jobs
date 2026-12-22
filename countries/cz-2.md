@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 38 new in 24 h
+7,361 open jobs · 4,269 companies · Haszno Score 68/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## INSTA euro s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [stolař - mistr výroby (m/ž)](https://haszno.com/hu/allasok/kulso/564975) – Ivanovice na Hané · **65**
 
 ## Instal Hanousek s.r.o. (3)
 
@@ -2671,9 +2665,9 @@ Haszno Score: **76**/100
 
 ## Laba Czech (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [🚀 Obchodní zástupce \| Laba Czech \| Bez cold callů](https://haszno.com/hu/allasok/kulso/545517) – Praha · **60**
+- [🚀 Obchodní zástupce \| Laba Czech \| Bez cold callů](https://haszno.com/hu/allasok/kulso/545517) – Praha · **57**
 
 ## LACIS s.r.o. (1)
 
@@ -10345,3 +10339,15 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [řidič B+C](https://haszno.com/hu/allasok/kulso/564375) – Kroměříž · **68**
+
+## ROSE COMPANY s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [brusiči nástrojů a kovů](https://haszno.com/hu/allasok/kulso/562969) – Lomnice nad Popelkou · **62**
+
+## Rosenberg s. r. o. (1)
+
+Haszno Score: **57**/100
+
+- [skladník](https://haszno.com/hu/allasok/kulso/563515) – Klenčí pod Čerchovem · **57**

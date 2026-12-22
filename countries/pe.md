@@ -1,6 +1,6 @@
 # Peru
 
-25 open jobs · 12 companies · Haszno Score 70/100 · 🆕 9 new in 24 h
+23 open jobs · 11 companies · Haszno Score 70/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,7 +22,7 @@ Haszno Score: **55**/100
 
 - [PROYECTISTA A - MECÁNICA PIPING](https://haszno.com/hu/allasok/kulso/423448) – Peru · **55**
 
-## Atento (5)
+## Atento (4)
 
 Haszno Score: **70**/100
 
@@ -30,7 +30,6 @@ Haszno Score: **70**/100
 - [Todo Trujillo / Asesores de portabilidad movistar Perú / Teletrabajo - Comisione](https://haszno.com/hu/allasok/kulso/419289) – Peru · **70**
 - [Trabajo Remoto a nivel Nacional / Asesor de Ventas (Con o Sin experiencia) / Pla](https://haszno.com/hu/allasok/kulso/414955) – Peru · **70**
 - [Asesor portabilidad movistar Perú / Teletrabajo/ Todo Lima / Capacitación corta/](https://haszno.com/hu/allasok/kulso/414926) – Peru · **70**
-- [Oportunidad laboral desde casa gestion remoto de lunes a sabado de 9am a 6pm/pla](https://haszno.com/hu/allasok/kulso/410733) – Peru · **70**
 
 ## GEA Internacional (1)
 
@@ -94,9 +93,3 @@ Haszno Score: **75**/100
 - [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **75** · 🆕
 - [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **75** · 🆕
 - [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **75** · 🆕
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410919) – Peru · **73**

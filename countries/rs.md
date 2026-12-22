@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-2,015 open jobs · 1,228 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
+2,013 open jobs · 1,226 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1382,12 +1382,6 @@ Haszno Score: **62**/100
 - [Customer Care Advisor (French Speaking,...](https://haszno.com/hu/allasok/kulso/574300) – Beograd · **62**
 - [Associate Trademark Search Analyst -...](https://haszno.com/hu/allasok/kulso/548447) – Beograd · **62**
 - [Associate Trademark Watch Analyst...](https://haszno.com/hu/allasok/kulso/544081) – Beograd · **62**
-
-## Clay (1)
-
-Haszno Score: **71**/100
-
-- [Brand Designer](https://haszno.com/hu/allasok/kulso/410816) – Serbia · **71**
 
 ## Cleanmate d.o.o. (1)
 
@@ -3444,12 +3438,6 @@ Haszno Score: **54**/100
 Haszno Score: **59**/100
 
 - [Asistent prodaje](https://haszno.com/hu/allasok/kulso/545856) – Beograd · **59**
-
-## JobRack (1)
-
-Haszno Score: **71**/100
-
-- [Nonsensical - Affiliate Executive (TikTok Shop)](https://haszno.com/hu/allasok/kulso/410768) – Serbia · **71**
 
 ## Joy 5 Hotel and Spa - City Joy (1)
 

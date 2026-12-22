@@ -1,11 +1,15 @@
 # Brazil – Brazília
 
-169 open jobs · 108 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+171 open jobs · 110 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Emiteai Solucoes em Tecnologia Ltda – Brazil · **70** · 🆕
+- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Berlitz – Brazil · **73** · 🆕
+- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Samsung Electronics – Brazil · **70** · 🆕
+- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – EVT – Brazil · **73** · 🆕
 - [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – Lefosse – São Paulo, Brazil · **71** · 🆕
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – CI&amp;T – Brazil · **77** · 🆕
 - [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – GSK – Brazil · **75** · 🆕
@@ -97,6 +101,12 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Brazil · remote · **80**
+
+## Berlitz (1)
+
+Haszno Score: **73**/100
+
+- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **73** · 🆕
 
 ## Binance (2)
 
@@ -250,6 +260,12 @@ Haszno Score: **65**/100
 
 - [Assistente Editorial](https://haszno.com/hu/allasok/kulso/423291) – Brazil · **65**
 
+## Emiteai Solucoes em Tecnologia Ltda (1)
+
+Haszno Score: **70**/100
+
+- [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **70** · 🆕
+
 ## EPI-USE (1)
 
 Haszno Score: **73**/100
@@ -267,6 +283,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Desenvolvedor Científico](https://haszno.com/hu/allasok/kulso/602802) – Brazil · **70** · 🆕
+
+## EVT (1)
+
+Haszno Score: **73**/100
+
+- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – Brazil · **73** · 🆕
 
 ## EY (1)
 
@@ -312,12 +334,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **73**
-
-## GECI Int. (1)
-
-Haszno Score: **65**/100
-
-- [🇧🇷 Datacenter Hardware &amp; Network Support Technician (Remote, from Brazil)](https://haszno.com/hu/allasok/kulso/410766) – Brazil · **65**
 
 ## Genesys (1)
 
@@ -411,12 +427,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **75**
-
-## Jeeves (1)
-
-Haszno Score: **70**/100
-
-- [Senior Designer](https://haszno.com/hu/allasok/kulso/410920) – Brazil · **70**
 
 ## KeyNest (1)
 
@@ -590,6 +600,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Brazilian Portuguese - Politics Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/529591) – Brazil · **77**
+
+## Samsung Electronics (1)
+
+Haszno Score: **70**/100
+
+- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **70** · 🆕
 
 ## SGS (1)
 

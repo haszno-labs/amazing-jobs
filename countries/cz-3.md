@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 38 new in 24 h
+7,361 open jobs · 4,269 companies · Haszno Score 68/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## ROSE COMPANY s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [brusiči nástrojů a kovů](https://haszno.com/hu/allasok/kulso/562969) – Lomnice nad Popelkou · **62**
-
-## Rosenberg s. r. o. (1)
-
-Haszno Score: **57**/100
-
-- [skladník](https://haszno.com/hu/allasok/kulso/563515) – Klenčí pod Čerchovem · **57**
 
 ## ROSH a.s. (1)
 
@@ -4492,10 +4480,10 @@ Haszno Score: **71**/100
 
 ## UD4D (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Business / Data analytik – vyber si projekt, který ti sedí 💫](https://haszno.com/hu/allasok/kulso/543278) – Praha · **70**
-- [Power BI specialista/ka 🎓](https://haszno.com/hu/allasok/kulso/542135) – Praha · **72**
+- [Power BI specialista/ka 🎓](https://haszno.com/hu/allasok/kulso/542135) – Praha · **70**
 
 ## UDOL - uctodane.online (1)
 

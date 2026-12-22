@@ -1,13 +1,16 @@
 # Italy – Olaszország
 
-4,097 open jobs · 1,047 companies · Haszno Score 67/100 · 🆕 2,038 new in 24 h
+4,100 open jobs · 1,050 companies · Haszno Score 67/100 · 🆕 2,041 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,038)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,041)
 
+- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – La Rosée – Italy · **70** · 🆕
+- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – B&amp;A Consulting – Italy · **73** · 🆕
+- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Evonik Industries AG – Italy · **83** · 🆕
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Sysdig – Italy · **77** · 🆕
 - [Consulente Commerciale \| Pisa](https://haszno.com/hu/allasok/kulso/621912) – Culligan spa – Pisa Provincia · **74** · 🆕
 - [Consulente Commerciale \| Bari](https://haszno.com/hu/allasok/kulso/621911) – Culligan spa – Bari (BA) · **74** · 🆕
@@ -45,10 +48,7 @@
 - [Consulente Commerciale \| La Spezia](https://haszno.com/hu/allasok/kulso/621854) – Culligan spa – La Spezia Provincia · **74** · 🆕
 - [Consulente Commerciale \| Pisa](https://haszno.com/hu/allasok/kulso/621853) – Culligan spa – Pisa Provincia · **74** · 🆕
 - [Consulente Commerciale \| Lucca](https://haszno.com/hu/allasok/kulso/621852) – Culligan spa – Lucca (LU) · **74** · 🆕
-- [Consulente Commerciale \| Ravenna](https://haszno.com/hu/allasok/kulso/621851) – Culligan spa – Ravenna (RA) · **74** · 🆕
-- [Team Leader Distribuzione\| Toscana](https://haszno.com/hu/allasok/kulso/621850) – Culligan spa – Montemurlo (PO) · **74** · 🆕
-- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/621849) – Culligan spa – Bologna (BO) · **74** · 🆕
-- … 1,998 more, marked 🆕 in the company list (all parts)
+- … 2,001 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -1721,6 +1721,12 @@ Haszno Score: **71**/100
 - [Assemblatore](https://haszno.com/hu/allasok/kulso/548039) – Corsico (MI) · **72**
 - [Facchino](https://haszno.com/hu/allasok/kulso/547813) – Settimo Milanese (MI) · **70**
 
+## B&amp;A Consulting (1)
+
+Haszno Score: **73**/100
+
+- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **73** · 🆕
+
 ## Brafton (1)
 
 Haszno Score: **71**/100
@@ -2806,6 +2812,12 @@ Haszno Score: **77**/100
 
 - [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **82**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Italy)](https://haszno.com/hu/allasok/kulso/405800) – Italy · remote · **71**
+
+## Evonik Industries AG (1)
+
+Haszno Score: **83**/100
+
+- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Italy · **83** · 🆕
 
 ## Evosolution Srl – Unipersonale Filiale di Mantova (2)
 
@@ -4385,6 +4397,12 @@ Haszno Score: **77**/100
 Haszno Score: **57**/100
 
 - [ADDETTI/ADDETTE ALL'IMBOTTIGLIAMENTO](https://haszno.com/hu/allasok/kulso/614108) – provincia di Modena · **57** · 🆕
+
+## La Rosée (1)
+
+Haszno Score: **70**/100
+
+- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **70** · 🆕
 
 ## La Soluzione spa (1)
 
@@ -6598,15 +6616,3 @@ Haszno Score: **64**/100
 - [TECNICO/A JUNIOR GESTIONE RIFIUTI](https://haszno.com/hu/allasok/kulso/556639) – Pasian di Prato (UD) · **66**
 - [ELETTRICISTA](https://haszno.com/hu/allasok/kulso/552877) – Padova (PD) · **64**
 - [TERMOIDRAULICO](https://haszno.com/hu/allasok/kulso/552699) – Padova (PD) · **64**
-
-## Orienta Filiale di Verona (7)
-
-Haszno Score: **66**/100
-
-- [ADDETTO/A ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/617441) – Villafranca di Verona (VR) · **66** · 🆕
-- [ADDETTO/A ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/613639) – Villafranca di Verona (VR) · **66** · 🆕
-- [TORNITORE](https://haszno.com/hu/allasok/kulso/545622) – San Giovanni Lupatoto (VR) · **74**
-- [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/545165) – Villafranca di Verona (VR) · **64**
-- [OPERATORE CNC JUNIOR](https://haszno.com/hu/allasok/kulso/545161) – Verona (VR) · **64**
-- [MAGAZZINIERE CARRELLISTA](https://haszno.com/hu/allasok/kulso/545160) – Verona (VR) · **64**
-- [REFERENTE OPERATIVO DI COMMESSA](https://haszno.com/hu/allasok/kulso/544930) – San Giovanni Lupatoto (VR) · **66**

@@ -1,11 +1,13 @@
 # France – Franciaország
 
-542 open jobs · 59 companies · Haszno Score 75/100 · 🆕 66 new in 24 h
+543 open jobs · 60 companies · Haszno Score 75/100 · 🆕 68 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (66)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (68)
 
+- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – Golden Hire – France · **75** · 🆕
+- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – Waat – France · **70** · 🆕
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – Grafana Labs – France · remote · **80** · 🆕
 - [Stage - Chargé(e) de communication externe F/H](https://haszno.com/hu/allasok/kulso/608771) – Orange S.A. France – Franta · **74** · 🆕
 - [CDI -Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/608784) – Orange S.A. France – Franta · **74** · 🆕
@@ -44,9 +46,7 @@
 - [Agent logistique F/H Samaritaine](https://haszno.com/hu/allasok/kulso/611273) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Repsonsable Ressources Humaines Retail - Paris (F/H)](https://haszno.com/hu/allasok/kulso/611274) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [Stage - Assistant.e Collection Merchandising PAP Femme…](https://haszno.com/hu/allasok/kulso/611275) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [Stage - Assistant.e Collection Merchandising Maroquinerie…](https://haszno.com/hu/allasok/kulso/611276) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [Responsable Développement Produits HQ (F/H) – Pôle Exotique](https://haszno.com/hu/allasok/kulso/611277) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- … 26 more, marked 🆕 in the company list (all parts)
+- … 28 more, marked 🆕 in the company list (all parts)
 
 ## Accenture France (1)
 
@@ -248,6 +248,12 @@ Haszno Score: **79**/100
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **81**
 - [Senior Professional Services Project Manager, Paris](https://haszno.com/hu/allasok/kulso/405801) – France · remote · **76**
 
+## Golden Hire (1)
+
+Haszno Score: **75**/100
+
+- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **75** · 🆕
+
 ## Grafana Labs (3)
 
 Haszno Score: **78**/100
@@ -274,12 +280,6 @@ Haszno Score: **77**/100
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
-
-## Kare School (1)
-
-Haszno Score: **65**/100
-
-- [Customer Success Manager Senior (F/H)](https://haszno.com/hu/allasok/kulso/410730) – France · **65**
 
 ## Kolecto (1)
 
@@ -430,9 +430,9 @@ Haszno Score: **81**/100
 - [Responsable de Boutique](https://haszno.com/hu/allasok/kulso/554760) – Franta · **82**
 - [Ouvrier Vigneron Saisonnier F/H](https://haszno.com/hu/allasok/kulso/553959) – Franta · **82**
 - [Stage - Automatisation montée de version OS - 1er semestre…](https://haszno.com/hu/allasok/kulso/553958) – Franta · **82**
-- [Responsable Pédagogique Innovations 3 Axes (F/H/X)](https://haszno.com/hu/allasok/kulso/552766) – Franta · **84**
-- [CDI - Conseiller.e Relation Clientèle (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/552765) – Franta · **82**
-- [Sous Chef Pâtissier F/H](https://haszno.com/hu/allasok/kulso/552606) – Franta · **82**
+- [Responsable Pédagogique Innovations 3 Axes (F/H/X)](https://haszno.com/hu/allasok/kulso/552766) – Franta · **82**
+- [CDI - Conseiller.e Relation Clientèle (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/552765) – Franta · **80**
+- [Sous Chef Pâtissier F/H](https://haszno.com/hu/allasok/kulso/552606) – Franta · **80**
 - [CDI - Forecast Analyst (F/H/X)](https://haszno.com/hu/allasok/kulso/549830) – Franta · **82**
 - [CHEF DE PROJET MERCHANDISING SENIOR (MAQUILLAGE)](https://haszno.com/hu/allasok/kulso/549829) – Franta · **82**
 - [Stage - Ingénieur Méthodes &amp; Amélioration Continue Vignoble…](https://haszno.com/hu/allasok/kulso/549684) – Franta · **84**
@@ -681,7 +681,7 @@ Haszno Score: **71**/100
 - [Stage - Sciences humaines et sociales pour l'innovation…](https://haszno.com/hu/allasok/kulso/555648) – Franta · **72**
 - [Stage Assistant.e Conduite du Changement et Communications…](https://haszno.com/hu/allasok/kulso/555057) – Franta · **72**
 - [Senior Data &amp; IA Engineer F/H](https://haszno.com/hu/allasok/kulso/553956) – Franta · **72**
-- [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/552610) – Franta · **74**
+- [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/552610) – Franta · **72**
 - [Technicien d'Intervention boucle locale F/H](https://haszno.com/hu/allasok/kulso/548700) – Franta · **74**
 - [Project Manager Officer GEO (LLM/IAO) – Orange et Sosh F/H](https://haszno.com/hu/allasok/kulso/548699) – Franta · **74**
 - [Ingénieur cybersécurité Endpoint F/H](https://haszno.com/hu/allasok/kulso/548698) – Franta · **74**
@@ -854,6 +854,12 @@ Haszno Score: **80**/100
 
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **80**
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **80**
+
+## Waat (1)
+
+Haszno Score: **70**/100
+
+- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **70** · 🆕
 
 ## Welo Global (7)
 

@@ -1,10 +1,10 @@
 # Luxembourg – Luxemburg
 
-156 open jobs · 15 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+156 open jobs · 15 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Post Luxembourg – Luxemburg · **74** · 🆕
 - [Software Development Engineer – 2027](https://haszno.com/hu/allasok/kulso/610973) – Amazon – Luxemburg · **74** · 🆕
@@ -14,8 +14,6 @@
 - [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – SES Satellites – Luxemburg · **73** · 🆕
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Ferrero International S.A. – Luxemburg · **76** · 🆕
-- [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Ferrero International S.A. – Luxemburg · **76** · 🆕
-- [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 
 ## Amazon (22)
 
@@ -118,8 +116,8 @@ Haszno Score: **75**/100
 - [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **74**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/617612) – Luxemburg · **76**
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **74**
-- [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76** · 🆕
-- [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **76** · 🆕
+- [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76**
+- [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **76**
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76** · 🆕
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78** · 🆕
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **78**
@@ -169,9 +167,9 @@ Haszno Score: **73**/100
 
 ## R3 Robotics (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **71**
+- [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **69**
 
 ## RMT Labs (25)
 

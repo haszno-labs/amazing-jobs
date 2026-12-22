@@ -1,10 +1,10 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,004 open jobs · 508 companies · Haszno Score 74/100 · 🆕 34 new in 24 h
+1,004 open jobs · 508 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – SLOVNAFT, a.s. – Bratislava · **72** · 🆕
 - [Administratíva - projekťáčka /projekťák](https://haszno.com/hu/allasok/kulso/616059) – Spanner SK, k.s. – Robotnícka 4352, Považská Bystrica · **76** · 🆕
@@ -39,7 +39,6 @@
 - [Technický koordinátor montáže (m/ž)](https://haszno.com/hu/allasok/kulso/607503) – Foxconn Slovakia, spol. s r.o. – Nitra · **64** · 🆕
 - [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – BILLA s.r.o. – Šurany · **82** · 🆕
 - [Senior Backup Consultant](https://haszno.com/hu/allasok/kulso/607499) – SOITRON, s.r.o. – Bratislava region · **88** · 🆕
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – PwC Slovakia – Bratislava · **78** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -2585,7 +2584,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78** · 🆕
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
 - [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **82**
 - [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **80**

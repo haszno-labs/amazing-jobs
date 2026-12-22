@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,209 open jobs · 408 companies · Haszno Score 57/100 · 🆕 65 new in 24 h
+1,208 open jobs · 407 companies · Haszno Score 57/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -368,12 +368,6 @@ Haszno Score: **57**/100
 
 - [Tehnoloog - meister](https://haszno.com/hu/allasok/kulso/591832) – Märjamaa vald · **57**
 - [Laotööde spetsialist](https://haszno.com/hu/allasok/kulso/591686) – Märjamaa vald · **57**
-
-## CapsLock (1)
-
-Haszno Score: **73**/100
-
-- [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/410914) – Estonia · **73**
 
 ## Centalion Estonia AS (1)
 

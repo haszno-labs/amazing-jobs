@@ -1,11 +1,12 @@
 # New Zealand – Új-Zéland
 
-12 open jobs · 6 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+12 open jobs · 6 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – Livestock Improvement Corporation (LIC) – New Zealand · **70** · 🆕
 - [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – Productive Playhouse – New Zealand · **77** · 🆕
 
 ## Cloudflare (1)
@@ -38,14 +39,14 @@ Haszno Score: **72**/100
 - [Territory Manager (Matamata-Taupō)](https://haszno.com/hu/allasok/kulso/439175) – New Zealand · remote · **69**
 - [Business Development Executive (Coastal Taranaki)](https://haszno.com/hu/allasok/kulso/435413) – New Zealand · remote · **75**
 
+## Livestock Improvement Corporation (LIC) (1)
+
+Haszno Score: **70**/100
+
+- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **70** · 🆕
+
 ## Productive Playhouse (1)
 
 Haszno Score: **77**/100
 
 - [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **77** · 🆕
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410879) – New Zealand · **73**

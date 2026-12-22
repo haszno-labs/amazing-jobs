@@ -1,18 +1,18 @@
 # Portugal – Portugália
 
-39 open jobs · 28 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+40 open jobs · 28 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Decskill – Lisbon, Portugal · **71** · 🆕
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Körber – Portugal · **73** · 🆕
 - [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Inetum – Portugal · **77** · 🆕
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – TAP Air Portugal – Portugalia · **72** · 🆕
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Fusion Consulting – Portugal · **77** · 🆕
 - [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Speechify – Portugal · **75** · 🆕
-- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – EDP S.A. – Portugalia · **74** · 🆕
 
 ## Accenture (1)
 
@@ -77,10 +77,10 @@ Haszno Score: **75**/100
 
 ## Critical Software (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **74**
-- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **76**
+- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **74**
 
 ## Decskill (1)
 
@@ -94,7 +94,7 @@ Haszno Score: **72**/100
 
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
-- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74** · 🆕
+- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **72**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/557719) – Portugalia · **72**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
@@ -118,10 +118,11 @@ Haszno Score: **73**/100
 
 - [Staff Information Security Engineer](https://haszno.com/hu/allasok/kulso/422676) – Portugal · remote · **73**
 
-## Fusion Consulting (1)
+## Fusion Consulting (2)
 
 Haszno Score: **77**/100
 
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **77** · 🆕
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **77** · 🆕
 
 ## HAVI (1)

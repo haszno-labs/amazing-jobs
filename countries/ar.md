@@ -1,11 +1,14 @@
 # Argentina – Argentína
 
-57 open jobs · 35 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+57 open jobs · 33 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **77** · 🆕
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **77** · 🆕
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Softtek – Argentina · **77** · 🆕
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Areti Bank – Argentina · **78** · 🆕
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Mize – Argentina · **70** · 🆕
 - [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Mitto – Argentina · **78** · 🆕
@@ -100,12 +103,6 @@ Haszno Score: **73**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73** · 🆕
 
-## Jeeves (1)
-
-Haszno Score: **70**/100
-
-- [Senior Designer](https://haszno.com/hu/allasok/kulso/410918) – Argentina · **70**
-
 ## Kenny Habetz Injury Law (1)
 
 Haszno Score: **73**/100
@@ -182,6 +179,14 @@ Haszno Score: **74**/100
 - [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **73**
 - [Stardex - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/443383) – Argentina · remote · **75**
 
+## Softtek (3)
+
+Haszno Score: **77**/100
+
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **77** · 🆕
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **77** · 🆕
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **77** · 🆕
+
 ## Software Mind (1)
 
 Haszno Score: **70**/100
@@ -203,12 +208,6 @@ Haszno Score: **70**/100
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/419365) – Argentina · **70**
 - [BI Engineer](https://haszno.com/hu/allasok/kulso/414979) – Argentina · **70**
 
-## Syneos Health India Private Limited (1)
-
-Haszno Score: **81**/100
-
-- [CRA II or Sr CRA (Sponsor dedicated) - Buenos Aires only, home based](https://haszno.com/hu/allasok/kulso/410745) – Argentina · **81**
-
 ## The Ward Law Group (1)
 
 Haszno Score: **75**/100
@@ -220,12 +219,6 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Customer Service Representative (English &amp; Spanish Speaking) - Remote, Argentina](https://haszno.com/hu/allasok/kulso/423341) – Argentina · **68**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Team Coordinator](https://haszno.com/hu/allasok/kulso/410902) – Argentina · **73**
 
 ## Welo Global (3)
 

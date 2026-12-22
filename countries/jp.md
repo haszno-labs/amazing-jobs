@@ -1,15 +1,14 @@
 # Japan – Japán
 
-34 open jobs · 17 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+34 open jobs · 17 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Hyred – Japan · **70** · 🆕
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Whistle – Japan · **75** · 🆕
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – GitLab – Japan · remote · **81** · 🆕
-- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Cohere – Tokyo, Japan · remote · **76** · 🆕
 
 ## Akamai Technologies (10)
 
@@ -37,7 +36,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **76** · 🆕
+- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **76**
 
 ## Filigran (1)
 

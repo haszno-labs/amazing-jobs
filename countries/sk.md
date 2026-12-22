@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-9,911 open jobs · 3,434 companies · Haszno Score 74/100 · 🆕 198 new in 24 h
+9,911 open jobs · 3,434 companies · Haszno Score 74/100 · 🆕 196 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,746)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,724)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,312 | 50 |
+| [Bratislava](sk/city-bratislava.md) | 2,312 | 48 |
 | [Košice](sk/city-kosice.md) | 485 | 4 |
 | [Nitra](sk/city-nitra.md) | 348 | 7 |
 | [Trnava](sk/city-trnava.md) | 263 | 3 |
@@ -110,14 +110,14 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 341 | 3 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,424 | 83 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,004 | 34 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,004 | 33 |
 | [Marketing](sk/sector-marketing.md) | 809 | 17 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 694 | 7 |
 | [IT](sk/sector-it.md) | 502 | 12 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 496 | 8 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 454 | 7 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 440 | 8 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 271 | 13 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 271 | 12 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 227 | 3 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 131 | 2 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 118 | 3 |
@@ -131,7 +131,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (198)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (196)
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – INFUSE – Slovakia · remote · **34** · 🆕
 - [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – HEADSCOUT s.r.o. – Bratislavský kraj · **82** · 🆕
@@ -173,4 +173,4 @@
 - [Výkupca automobilov](https://haszno.com/hu/allasok/kulso/615955) – Autocentrum AAA Auto a. s. – Trnava · **76** · 🆕
 - [Výkupca automobilov (Bratislava)](https://haszno.com/hu/allasok/kulso/615954) – Autocentrum AAA Auto a. s. – Bratislava · **76** · 🆕
 - [Senior personalista / Senior personalistka](https://haszno.com/hu/allasok/kulso/615953) – Všeobecná zdravotná poisťovňa, a. s. – Bratislava · **74** · 🆕
-- … 158 more, marked 🆕 in [the company list](sk/companies.md)
+- … 156 more, marked 🆕 in [the company list](sk/companies.md)

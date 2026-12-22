@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-45 open jobs · 24 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+45 open jobs · 24 companies · Haszno Score 75/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Softtek – Colombia · **77** · 🆕
 - [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Marketeros Agencia – Colombia · **73** · 🆕
 - [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Ualá – Colombia · **70** · 🆕
 - [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
@@ -85,12 +86,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Técnico Junior Sistemas Middleware](https://haszno.com/hu/allasok/kulso/423432) – Colombia · **70**
-
-## Jeeves (1)
-
-Haszno Score: **70**/100
-
-- [Senior Designer](https://haszno.com/hu/allasok/kulso/410828) – Colombia · **70**
 
 ## Localpayment (1)
 
@@ -176,6 +171,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **70**
+
+## Softtek (1)
+
+Haszno Score: **77**/100
+
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **77** · 🆕
 
 ## teleperformance.com (1)
 

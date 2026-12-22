@@ -1,12 +1,14 @@
 # China – Kína
 
-19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+20 open jobs · 18 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – Abbott – China · **77** · 🆕
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Deloitte – Chongqing, China · **78** · 🆕
+- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – Agilent Technologies – China · **77** · 🆕
 - [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – Cummins – China · **78** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – Welo Global – China · **80** · 🆕
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – Bausch Health – China · **75** · 🆕
@@ -17,23 +19,29 @@ Haszno Score: **80**/100
 
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **80**
 
+## Abbott (1)
+
+Haszno Score: **77**/100
+
+- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **77** · 🆕
+
 ## AbbVie (1)
 
 Haszno Score: **70**/100
 
 - [Multi-Channel Excellence Manager （DTP)](https://haszno.com/hu/allasok/kulso/419270) – China · **70**
 
+## Agilent Technologies (1)
+
+Haszno Score: **77**/100
+
+- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77** · 🆕
+
 ## Bausch Health (1)
 
 Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75** · 🆕
-
-## Berachain (1)
-
-Haszno Score: **68**/100
-
-- [APAC BD](https://haszno.com/hu/allasok/kulso/410911) – China · **68**
 
 ## Binance (1)
 

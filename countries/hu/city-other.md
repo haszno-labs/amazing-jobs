@@ -1515,8 +1515,9 @@
 
 - [Fűrészüzemi készletkezelő és FSC/PEFC referens](https://haszno.com/hu/allasok/kulso/248694) – Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság – Ronok · **75**
 
-## S (2)
+## S (3)
 
+- [Head of Product Design](https://haszno.com/hu/allasok/kulso/622415) – MailerLite – Armenia, Austria, Bulgaria, Croatia, Cyprus, Czechia, Estonia, France, Georgia, Greece, Hungary, Italy, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, North Macedonia, Poland, Portugal, Romania, Serbia, S · **80** · 🆕
 - [Épületkarbantartási (Facility) Csoportvezető](https://haszno.com/hu/allasok/kulso/248549) – Grundfos Holding A – S · **70**
 - [Termelési Csoportvezető](https://haszno.com/hu/allasok/kulso/248552) – Grundfos Holding A – S · **70**
 
@@ -1562,13 +1563,12 @@
 
 - [Épületgépész](https://haszno.com/hu/allasok/kulso/467498) – Jenei Epuletgepeszet Kereskedelmi és Szolgáltató Kft. – Sandorfalva · **73**
 
-## Sarospatak (5)
+## Sarospatak (4)
 
 - [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – K H Bank Zrt. – Sarospatak · **88**
 - [Villanyszerelő elektrotechnikus](https://haszno.com/hu/allasok/kulso/516028) – Boss Hungaria Kft. – Sarospatak · **78**
 - [Tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/499256) – Mixi Log Szolgáltató Kft. – Sarospatak · **76**
 - [Gépjárművezető](https://haszno.com/hu/allasok/kulso/499257) – Mixi Log Szolgáltató Kft. – Sarospatak · **76**
-- [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/382276) – MVM Csoport – Sarospatak · **70**
 
 ## Sárvár (3)
 

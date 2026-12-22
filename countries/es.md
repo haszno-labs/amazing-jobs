@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-157 open jobs · 64 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
+158 open jobs · 65 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Description Ciklum – Spain · **77** · 🆕
 - [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Job&amp;Talent – Spain · **75** · 🆕
 - [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Logicalis Spain – Spain · **70** · 🆕
 - [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Airalo – Spain · **80** · 🆕
@@ -105,6 +106,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **73**
+
+## Description Ciklum (1)
+
+Haszno Score: **77**/100
+
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **77** · 🆕
 
 ## Distro (1)
 

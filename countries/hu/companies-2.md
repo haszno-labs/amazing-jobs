@@ -6,13 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## PPA CONTROLL, a.s. (2)
-
-Haszno Score: **81**/100
-
-- [Vedúci realizácie/Site manager s priemernou mzdou až 3610 EUR a nástupným bonusom až 3000 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/578932) – Maďarsko · **82**
-- [Technik OTK elektro – revízny technik s maďarským osvedčením (m/ž)](https://haszno.com/hu/allasok/kulso/566433) – Maďarsko · **80**
-
 ## Praktiker Zrt. (2)
 
 Haszno Score: **71**/100
@@ -67,12 +60,6 @@ Haszno Score: **75**/100
 Haszno Score: **62**/100
 
 - [Üzletfejlesztési tanácsadó - Balaton, Délnyugat-Magyarország](https://haszno.com/hu/allasok/kulso/129167) – Hungary · **62**
-
-## Prezi (1)
-
-Haszno Score: **67**/100
-
-- [Intern position](https://haszno.com/hu/allasok/kulso/2955) – Hungary · remote · **67**
 
 ## Primark (4)
 
@@ -189,12 +176,6 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Épülettakarító munkatárs](https://haszno.com/hu/allasok/kulso/417726) – Hungary · **65**
-
-## PROFIRENT Gépkölcsönző (1)
-
-Haszno Score: **63**/100
-
-- [Villanyszerelő (Budapest)](https://haszno.com/hu/allasok/kulso/382272) – Budapest · **63**
 
 ## Prohuman Zrt. (23)
 
@@ -1583,7 +1564,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70** · 🆕
+- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70**
 
 ## Svip Sajobabonyi Vegyipari Park Nonprofit Kft. (1)
 
@@ -2812,7 +2793,7 @@ Haszno Score: **78**/100
 - [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **80**
 - [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **80**
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/351651) – Hungary · remote · **75**
-- [Lead Consultant / Project Manager - Quality Cloud](https://haszno.com/hu/allasok/kulso/351645) – Hungary · remote · **83**
+- [Lead Consultant / Project Manager - Quality Cloud](https://haszno.com/hu/allasok/kulso/351645) – Hungary · remote · **80**
 - [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **75**
 - [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **80**
 - [IT Consultant - System Analyst - Veeva Promomats](https://haszno.com/hu/allasok/kulso/334829) – Hungary · remote · **75**

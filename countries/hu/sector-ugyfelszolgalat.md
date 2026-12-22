@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-167 open jobs · 114 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+166 open jobs · 113 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -372,11 +372,11 @@ Haszno Score: **78**/100
 
 ## Marshmallow (3)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Customer Care Executive (25th January start)](https://haszno.com/hu/allasok/kulso/462227) – Budapest · **91**
 - [Claims Customer Service Specialist](https://haszno.com/hu/allasok/kulso/407148) – Budapest · **89**
-- [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **91**
+- [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **88**
 
 ## Mbh Bank Nyrt. (2)
 
@@ -533,12 +533,6 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Senior Director Customer Support](https://haszno.com/hu/allasok/kulso/484068) – Hungary · **65**
-
-## Prezi (1)
-
-Haszno Score: **67**/100
-
-- [Intern position](https://haszno.com/hu/allasok/kulso/2955) – Hungary · remote · **67**
 
 ## Prodiák Iskolaszövetkezet (1)
 

@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-13 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+14 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – INFUSE – South Africa · **73** · 🆕
 - [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – Productive Playhouse – South Africa · **77** · 🆕
 
 ## Affinity International (1)
@@ -13,6 +14,12 @@
 Haszno Score: **70**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **70**
+
+## INFUSE (1)
+
+Haszno Score: **73**/100
+
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **73** · 🆕
 
 ## ISTA Personnel Solutions (1)
 

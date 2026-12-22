@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-12 open jobs · 11 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,6 @@ Haszno Score: **72**/100
 
 - [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **75**
 - [Applied AI Engineer - US CPA Firm](https://haszno.com/hu/allasok/kulso/423374) – Pakistan · **68**
-
-## Creative Chaos (1)
-
-Haszno Score: **68**/100
-
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/410823) – Pakistan · **68**
 
 ## Founder Institute (1)
 

@@ -1,11 +1,12 @@
 # Indonesia – Indonézia
 
-10 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+10 open jobs · 10 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Tether Operations Limited – Indonesia · **88** · 🆕
 - [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Shippit – Indonesia · **70** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Codekeeper – Indonesia · **75** · 🆕
 - [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – DECA – Indonesia · **70** · 🆕
@@ -40,12 +41,6 @@ Haszno Score: **68**/100
 
 - [Project Manager (Creative &amp; Social)](https://haszno.com/hu/allasok/kulso/423312) – Indonesia · **68**
 
-## PointStar (1)
-
-Haszno Score: **68**/100
-
-- [Project Manager](https://haszno.com/hu/allasok/kulso/410848) – Indonesia · **68**
-
 ## PT.Bina Kompetisi Indonesia (1)
 
 Haszno Score: **70**/100
@@ -57,6 +52,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **70** · 🆕
+
+## Tether Operations Limited (1)
+
+Haszno Score: **88**/100
+
+- [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Indonesia · **88** · 🆕
 
 ## Travelodge Hotels - Asia (1)
 

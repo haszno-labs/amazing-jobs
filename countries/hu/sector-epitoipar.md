@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-301 open jobs · 214 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+294 open jobs · 208 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -184,12 +184,6 @@ Haszno Score: **63**/100
 
 - [Karbantartási csoportvezető (Nyíregyháza-Nyírszőlős)](https://haszno.com/hu/allasok/kulso/459180) – Nyíregyháza · **63**
 
-## Borsod-Abaúj-Zemplén Megyei Központi Kórház és Egyetemi Oktatókórház (1)
-
-Haszno Score: **65**/100
-
-- [technológiai karbantartó](https://haszno.com/hu/allasok/kulso/382275) – Hungary · **65**
-
 ## Bosch (7)
 
 Haszno Score: **91**/100
@@ -329,11 +323,10 @@ Haszno Score: **81**/100
 
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **81**
 
-## E.ON Ügyfélszolgálati Kft. (2)
+## E.ON Ügyfélszolgálati Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **85**/100
 
-- [Létesítési szerelő (Dél-Pest)](https://haszno.com/hu/allasok/kulso/410511) – Hungary · **70**
 - [Villanyszerelő (Péterfy terület)](https://haszno.com/hu/allasok/kulso/410504) – Hungary · **85**
 
 ## Edil Komszer Szerkezetgyarto Szolgáltató és Kereskedelmi Kft. (2)
@@ -373,12 +366,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **78**
-
-## Észak-magyarországi Vízügyi Igazgatóság (1)
-
-Haszno Score: **65**/100
-
-- [Villanyszerelő - Műszaki Biztonsági és Hajózási Szolgálat (Miskolc)](https://haszno.com/hu/allasok/kulso/382279) – Miskolc · **65**
 
 ## Eve Power Hungary Kft. (2)
 
@@ -680,12 +667,6 @@ Haszno Score: **75**/100
 
 - [Bányamester](https://haszno.com/hu/allasok/kulso/276578) – Otteveny · **75**
 
-## Közszolgállás (1)
-
-Haszno Score: **68**/100
-
-- [Villanyszerelő (Miskolc)](https://haszno.com/hu/allasok/kulso/382273) – Miskolc · **68**
-
 ## Kronospan (1)
 
 Haszno Score: **78**/100
@@ -835,12 +816,6 @@ Haszno Score: **85**/100
 
 - [Élelmiszeripari karbantartó technikus](https://haszno.com/hu/allasok/kulso/532491) – Gyál · **85**
 
-## Mercedes-Benz Group (1)
-
-Haszno Score: **64**/100
-
-- [Elektromos Karbantartó munkatárs a központi műhely területén (DLZ)](https://haszno.com/hu/allasok/kulso/382274) – Hungary · **64**
-
 ## Minczer Laszlo Ferenc (1)
 
 Haszno Score: **70**/100
@@ -890,12 +865,6 @@ Haszno Score: **82**/100
 - [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – Szentendre · **83**
 - [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
 - [Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/353869) – Budapest X. kerület · **87**
-
-## MVM Csoport (1)
-
-Haszno Score: **70**/100
-
-- [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/382276) – Sarospatak · **70**
 
 ## Mvm Emasz Aramhalozati Kft. (1)
 
@@ -1005,12 +974,6 @@ Haszno Score: **76**/100
 - [Villamos biztonsági felülvizsgáló](https://haszno.com/hu/allasok/kulso/532545) – Tiszaújváros · **77**
 - [Karbantartási munkatárs - Vas megye keleti régió](https://haszno.com/hu/allasok/kulso/491027) – Hungary · **75**
 - [Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/442449) – Hungary · **73**
-
-## PROFIRENT Gépkölcsönző (1)
-
-Haszno Score: **63**/100
-
-- [Villanyszerelő (Budapest)](https://haszno.com/hu/allasok/kulso/382272) – Budapest · **63**
 
 ## Prohuman Zrt. (5)
 

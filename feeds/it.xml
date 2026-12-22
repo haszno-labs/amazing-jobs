@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T19:11:37.766Z</updated>
+  <updated>2026-12-22T20:11:51.891Z</updated>
+  <entry>
+    <title>Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun – La Rosée</title>
+    <id>https://haszno.com/hu/allasok/kulso/622441</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622441"/>
+    <published>2026-12-22T15:53:31.000Z</published>
+    <updated>2026-12-22T15:53:31.000Z</updated>
+    <summary>Italy · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Java Developer – Backend &amp; Full Stack – B&amp;A Consulting</title>
+    <id>https://haszno.com/hu/allasok/kulso/622446</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622446"/>
+    <published>2026-12-22T15:52:34.000Z</published>
+    <updated>2026-12-22T15:52:34.000Z</updated>
+    <summary>Italy · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Business Manager – Evonik Industries AG</title>
+    <id>https://haszno.com/hu/allasok/kulso/622477</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622477"/>
+    <published>2026-12-22T15:32:06.000Z</published>
+    <updated>2026-12-22T15:32:06.000Z</updated>
+    <summary>Italy · Haszno Score 83/100</summary>
+  </entry>
   <entry>
     <title>Senior Infrastructure Engineer – Sysdig</title>
     <id>https://haszno.com/hu/allasok/kulso/609521</id>
@@ -381,29 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-22T00:00:00.000Z</updated>
     <summary>Vercelli (VC) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Pavia – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621841</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621841"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Pavia (PV) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Novara – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621840</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621840"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Novara (NO) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Monza e Brianza – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621839</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621839"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>provincia di Monza e della Brianza · Haszno Score 74/100</summary>
   </entry>
 </feed>

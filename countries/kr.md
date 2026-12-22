@@ -1,18 +1,12 @@
 # South Korea – Dél-Korea
 
-16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – GitLab – South Korea · remote · **83** · 🆕
-
-## Berachain (1)
-
-Haszno Score: **68**/100
-
-- [Korea Lead](https://haszno.com/hu/allasok/kulso/410892) – South Korea · **68**
 
 ## Cohere (1)
 
