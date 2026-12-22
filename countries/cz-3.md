@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 39 new in 24 h
+7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## ROOS KROMĚŘÍŽ, s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [řidič B+C](https://haszno.com/hu/allasok/kulso/564375) – Kroměříž · **68**
 
 ## ROSE COMPANY s.r.o. (1)
 

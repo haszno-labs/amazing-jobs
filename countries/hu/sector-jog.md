@@ -188,16 +188,16 @@ Haszno Score: **70**/100
 
 ## Magyar Allami Operahaz (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **65**
+- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **70**
 
 ## Magyar Kozut Nonprofit Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **76**
-- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **76**
+- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **81**
+- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **81**
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 
@@ -304,10 +304,10 @@ Haszno Score: **74**/100
 
 ## Tmf Magyarország Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **81**
-- [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **76**
+- [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **81**
 
 ## Unicredit Bank Zrt. (1)
 
@@ -359,6 +359,6 @@ Haszno Score: **84**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **70**
+- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **75**

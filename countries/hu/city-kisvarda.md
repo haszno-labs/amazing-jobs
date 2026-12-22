@@ -1,6 +1,6 @@
 # Kisvarda · Hungary – Magyarország
 
-15 open jobs · 4 companies · Haszno Score 80/100
+15 open jobs · 4 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,11 +12,11 @@ Haszno Score: **73**/100
 
 ## K H Bank Zrt. (3)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/575322) – Kisvárda · **88**
-- [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – Kisvarda · **88**
-- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – Kisvarda · **88**
+- [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – Kisvarda · **83**
+- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – Kisvarda · **83**
 
 ## Master Good Kft. (1)
 

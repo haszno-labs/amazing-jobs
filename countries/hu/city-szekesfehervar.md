@@ -1,8 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-62 open jobs · 43 companies · Haszno Score 78/100
+65 open jobs · 44 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
+- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Medicare Zrt. – Székesfehérvár · **85** · 🆕
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Pannonjob Kft. – Székesfehérvár · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -31,9 +37,9 @@ Haszno Score: **83**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **85**
+- [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **80**
 
 ## Denso Gyártó Magyarország Korlátolt Felelősségű Társaság (1)
 
@@ -43,10 +49,10 @@ Haszno Score: **78**/100
 
 ## Emerson Process Management Mo Kft. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **83**
-- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **83**
+- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **78**
+- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **78**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **78**
 
 ## Fabian Kft. (1)
@@ -54,6 +60,12 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **78**
+
+## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
+
+Haszno Score: **70**/100
+
+- [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Székesfehérvár · **70** · 🆕
 
 ## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
 
@@ -75,9 +87,9 @@ Haszno Score: **68**/100
 
 ## Hanon Systems Hungary Kft. Szekesfehervar (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **75**
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **70**
 
 ## Harman Becker Kft. (2)
 
@@ -94,18 +106,18 @@ Haszno Score: **73**/100
 
 ## Howmet Kofem Kft. Shared Services (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **78**
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
-- [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **78**
+- [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **73**
 
 ## Hydro Extrusion Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **83**
-- [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/307816) – Székesfehérvár · **73**
+- [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/307816) – Székesfehérvár · **68**
 
 ## K H Bank Zrt. (1)
 
@@ -143,10 +155,11 @@ Haszno Score: **88**/100
 
 - [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88**
 
-## Medicare Zrt. (1)
+## Medicare Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **85** · 🆕
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **80**
 
 ## Norsk Hydro (1)
@@ -167,10 +180,11 @@ Haszno Score: **71**/100
 
 - [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **71**
 
-## Pannonjob Kft. (8)
+## Pannonjob Kft. (9)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **85** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **85**
 - [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **80**
 - [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475734) – Székesfehérvár · **80**
@@ -195,9 +209,9 @@ Haszno Score: **76**/100
 
 ## Rack Auto Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/507638) – Székesfehérvár · **78**
+- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/507638) – Székesfehérvár · **73**
 
 ## Raiffeisen Bank Zrt. (2)
 
@@ -252,9 +266,9 @@ Haszno Score: **79**/100
 
 ## Vertes Ker Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **78**
+- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **73**
 
 ## Videoton Eas Kft. (1)
 

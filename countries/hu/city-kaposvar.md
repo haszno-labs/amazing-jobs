@@ -66,10 +66,10 @@ Haszno Score: **73**/100
 
 ## Magyar Allamkincstar (2)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
 - [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **83**
-- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **88**
+- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **83**
 
 ## Mega Logistic Zrt. (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **74**/100
 
 ## Otp Bank Nyrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Régiós gépjárművezető Kaposvár](https://haszno.com/hu/allasok/kulso/58857) – Kaposvár · **74**
+- [Régiós gépjárművezető Kaposvár](https://haszno.com/hu/allasok/kulso/58857) – Kaposvár · **69**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

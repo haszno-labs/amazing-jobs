@@ -1,8 +1,13 @@
 # Miskolc · Hungary – Magyarország
 
-66 open jobs · 33 companies · Haszno Score 80/100
+68 open jobs · 35 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Beck And Partners Kft. – Miskolc · **85** · 🆕
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Tudatos Diak Iskolaszövetkezet – Miskolc · **81** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -21,6 +26,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
+
+## Beck And Partners Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **85** · 🆕
 
 ## Bosch (19)
 
@@ -109,10 +120,10 @@ Haszno Score: **78**/100
 
 ## Joyson Safety Systems Hungary Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **86**
-- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **79**
+- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **84**
 - [Minőségellenőrzési mérnök](https://haszno.com/hu/allasok/kulso/72644) – Miskolc · **72**
 
 ## Ketoil BT (1)
@@ -174,9 +185,9 @@ Haszno Score: **74**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **78**
+- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **83**
 
 ## Pizzavas Kft. (1)
 
@@ -234,3 +245,9 @@ Haszno Score: **71**/100
 
 - [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **72**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **70**
+
+## Tudatos Diak Iskolaszövetkezet (1)
+
+Haszno Score: **81**/100
+
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81** · 🆕

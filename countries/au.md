@@ -1,15 +1,14 @@
 # Australia – Ausztrália
 
-47 open jobs · 35 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+47 open jobs · 35 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – St Trinity \| Liviti – Australia · **73** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Shura – Australia · **70** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – StackAdapt – Australia · remote · **76** · 🆕
-- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Datacom – Golden Grove, South Australia, Australia · **78** · 🆕
 
 ## Actian (1)
 
@@ -85,7 +84,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **78** · 🆕
+- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **78**
 
 ## Deccan AI (1)
 

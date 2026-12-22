@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 39 new in 24 h
+7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Deloitte – Brno, South Moravia, Czech Republic · **80** · 🆕
 - [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – TangibleCodes – Czechia · remote · **69** · 🆕
@@ -46,7 +46,6 @@
 - [Skladník v Brně - dvě směny (m/ž), mzda až 40 000 Kč/měs. (Ref. č.\: A12692)](https://haszno.com/hu/allasok/kulso/606081) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
 - [Operátor/ka NC, Brno - Heršpice až 43 000 Kč/měs.](https://haszno.com/hu/allasok/kulso/606080) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Esko – Prague, Czech Republic · remote · **80** · 🆕
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Oddin.gg – Czechia · remote · **72** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -10629,3 +10628,9 @@ Haszno Score: **62**/100
 Haszno Score: **73**/100
 
 - [dělník/ce ve výrobě - kartonáž - OZP](https://haszno.com/hu/allasok/kulso/559506) – Kroměříž · **73**
+
+## Insolvency Project v.o.s. (1)
+
+Haszno Score: **69**/100
+
+- [ADMINISTRATIVNÍ PRACOVNÍK PRO INSOLVENČNÍ TÝM (m/ž)](https://haszno.com/hu/allasok/kulso/558981) – Hradec Králové · **69**

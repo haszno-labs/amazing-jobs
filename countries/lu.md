@@ -157,22 +157,22 @@ Haszno Score: **71**/100
 
 ## RMT Labs (23)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Fractional Financial Controller](https://haszno.com/hu/allasok/kulso/617543) – Luxemburg · remote · **74**
 - [Fractional Chief Revenue Officer](https://haszno.com/hu/allasok/kulso/617478) – Luxemburg · remote · **72**
 - [Fractional Head of Public Sector Sales (EU institutions)](https://haszno.com/hu/allasok/kulso/617296) – Luxemburg · remote · **74**
 - [Microsoft 365 &amp; Windows Administrator](https://haszno.com/hu/allasok/kulso/556130) – Luxemburg · remote · **72**
-- [HR &amp; Payroll Specialist (Luxembourg)](https://haszno.com/hu/allasok/kulso/556123) – Luxemburg · **74**
-- [Senior Business Analyst / Requirements Engineer](https://haszno.com/hu/allasok/kulso/555960) – Luxemburg · **76**
-- [Bid &amp; Tender Manager (EU public procurement)](https://haszno.com/hu/allasok/kulso/555959) – Luxemburg · remote · **76**
-- [Office Manager](https://haszno.com/hu/allasok/kulso/555958) – Luxemburg · **76**
-- [Scrum Master / Agile Coach](https://haszno.com/hu/allasok/kulso/555535) – Luxemburg · **74**
-- [Mainframe / COBOL Developer](https://haszno.com/hu/allasok/kulso/555534) – Luxemburg · remote · **76**
-- [Cybersecurity Analyst (SOC)](https://haszno.com/hu/allasok/kulso/555532) – Luxemburg · remote · **74**
-- [Finance &amp; Accounting Officer](https://haszno.com/hu/allasok/kulso/555528) – Luxemburg · remote · **78**
-- [Banking IT Consultant (Payments / SEPA)](https://haszno.com/hu/allasok/kulso/555525) – Luxemburg · remote · **76**
-- [Business Analyst (EU institutions)](https://haszno.com/hu/allasok/kulso/555516) – Luxemburg · **76**
+- [HR &amp; Payroll Specialist (Luxembourg)](https://haszno.com/hu/allasok/kulso/556123) – Luxemburg · **72**
+- [Senior Business Analyst / Requirements Engineer](https://haszno.com/hu/allasok/kulso/555960) – Luxemburg · **74**
+- [Bid &amp; Tender Manager (EU public procurement)](https://haszno.com/hu/allasok/kulso/555959) – Luxemburg · remote · **74**
+- [Office Manager](https://haszno.com/hu/allasok/kulso/555958) – Luxemburg · **74**
+- [Scrum Master / Agile Coach](https://haszno.com/hu/allasok/kulso/555535) – Luxemburg · **72**
+- [Mainframe / COBOL Developer](https://haszno.com/hu/allasok/kulso/555534) – Luxemburg · remote · **74**
+- [Cybersecurity Analyst (SOC)](https://haszno.com/hu/allasok/kulso/555532) – Luxemburg · remote · **72**
+- [Finance &amp; Accounting Officer](https://haszno.com/hu/allasok/kulso/555528) – Luxemburg · remote · **76**
+- [Banking IT Consultant (Payments / SEPA)](https://haszno.com/hu/allasok/kulso/555525) – Luxemburg · remote · **74**
+- [Business Analyst (EU institutions)](https://haszno.com/hu/allasok/kulso/555516) – Luxemburg · **74**
 - [Service Delivery Manager](https://haszno.com/hu/allasok/kulso/555038) – Luxemburg · **74**
 - [Network Engineer](https://haszno.com/hu/allasok/kulso/554911) – Luxemburg · **76**
 - [Business Development Manager (Benelux)](https://haszno.com/hu/allasok/kulso/554909) – Luxemburg · remote · **74**

@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-75 open jobs · 58 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+74 open jobs · 57 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -130,9 +130,9 @@ Haszno Score: **75**/100
 
 ## Edupark Nonprofit Kft. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **67**
+- [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **62**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -313,9 +313,9 @@ Haszno Score: **72**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **80**
+- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **85**
 
 ## Semmelweis Egyetem Szak és Tovabbkepzesi Központ (1)
 
@@ -367,9 +367,3 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **77**
-
-## Zenit Altalanos Iskola (1)
-
-Haszno Score: **70**/100
-
-- [Igazgató, alapítványi általános iskola](https://haszno.com/hu/allasok/kulso/276641) – Göd · **70**

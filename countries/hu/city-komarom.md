@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-20 open jobs · 11 companies · Haszno Score 79/100
+20 open jobs · 11 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,15 +12,15 @@ Haszno Score: **83**/100
 
 ## Cloud Network Technology Kft. (9)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **86**
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **86**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **81**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **81**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
-- [Global Security Analyst](https://haszno.com/hu/allasok/kulso/143212) – Komárom · **78**
+- [Global Security Analyst](https://haszno.com/hu/allasok/kulso/143212) – Komárom · **73**
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **83**
 - [EHS Mérnök](https://haszno.com/hu/allasok/kulso/58739) – Komárom · **74**
 
@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/292392) – Komárom · **75**
+- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/292392) – Komárom · **70**
 
 ## McDonald's (1)
 

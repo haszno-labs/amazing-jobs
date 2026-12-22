@@ -1,8 +1,12 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-18 open jobs · 14 companies · Haszno Score 78/100
+19 open jobs · 15 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Trenkwalder – Szigetszentmiklós · **77** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -33,9 +37,9 @@ Haszno Score: **77**/100
 
 ## Fiege (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **65**
+- [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **70**
 
 ## Filtrona Filters Kft. (1)
 
@@ -51,9 +55,9 @@ Haszno Score: **78**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Univerzális tanácsadó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/171063) – Szigetszentmiklós · **78**
+- [Univerzális tanácsadó - Szigetszentmiklós](https://haszno.com/hu/allasok/kulso/171063) – Szigetszentmiklós · **73**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -63,10 +67,10 @@ Haszno Score: **78**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **85**
-- [Diákmunka - Supply Chain Intern](https://haszno.com/hu/allasok/kulso/507691) – Szigetszentmiklós · **85**
+- [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **80**
+- [Diákmunka - Supply Chain Intern](https://haszno.com/hu/allasok/kulso/507691) – Szigetszentmiklós · **80**
 
 ## Pepco Hungary Kft. (1)
 
@@ -82,12 +86,18 @@ Haszno Score: **80**/100
 
 ## Sport Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **75**
+- [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **70**
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 
 Haszno Score: **75**/100
 
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **75**
+
+## Trenkwalder (1)
+
+Haszno Score: **77**/100
+
+- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **77** · 🆕

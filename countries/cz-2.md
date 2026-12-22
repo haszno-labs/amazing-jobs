@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 39 new in 24 h
+7,362 open jobs · 4,270 companies · Haszno Score 68/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Insolvency Project v.o.s. (1)
-
-Haszno Score: **69**/100
-
-- [ADMINISTRATIVNÍ PRACOVNÍK PRO INSOLVENČNÍ TÝM (m/ž)](https://haszno.com/hu/allasok/kulso/558981) – Hradec Králové · **69**
 
 ## INSTA euro s.r.o. (1)
 
@@ -7282,7 +7276,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Czechia · remote · **72** · 🆕
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Czechia · remote · **72**
 - [Junior BI Analyst (Finance Data)](https://haszno.com/hu/allasok/kulso/543805) – Czechia · remote · **67**
 
 ## Odpadové centrum Lověšice s.r.o. (1)
@@ -10345,3 +10339,9 @@ Haszno Score: **62**/100
 Haszno Score: **65**/100
 
 - [kuchaři](https://haszno.com/hu/allasok/kulso/559794) – Praha · **65**
+
+## ROOS KROMĚŘÍŽ, s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [řidič B+C](https://haszno.com/hu/allasok/kulso/564375) – Kroměříž · **68**

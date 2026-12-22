@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-22 open jobs · 19 companies · Haszno Score 76/100
+22 open jobs · 19 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **78**/100
 
 ## Faerch Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **78**
+- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **73**
 
 ## Interspar (1)
 
@@ -61,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Univerzális tanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/58848) – Szombathely · **74**
+- [Univerzális tanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/58848) – Szombathely · **69**
 
 ## Pepco Hungary Kft. (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZOMBATHELY](https://haszno.com/hu/allasok/kulso/307914) – Szombathely · **75**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZOMBATHELY](https://haszno.com/hu/allasok/kulso/307914) – Szombathely · **70**
 
 ## Rapko Door Kft. (1)
 
@@ -92,16 +92,16 @@ Haszno Score: **81**/100
 
 ## Tdk Hungary Components Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **81**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **76**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **76**
 
 ## Trenkwalder (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/409372) – Szombathely · **70**
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/409372) – Szombathely · **65**
 
 ## Villkasz Kft. (1)
 

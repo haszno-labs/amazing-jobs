@@ -161,9 +161,9 @@ Haszno Score: **77**/100
 
 ## Codex (1)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [Desenvolvedor(a) Back-end Sênior](https://haszno.com/hu/allasok/kulso/524059) – Brazil · **61**
+- [Desenvolvedor(a) Back-end Sênior](https://haszno.com/hu/allasok/kulso/524059) – Brazil · **64**
 
 ## CONDE E SICILIANO ADVOGADOS (1)
 

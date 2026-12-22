@@ -1,11 +1,12 @@
 # Kecskemét · Hungary – Magyarország
 
-46 open jobs · 33 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+47 open jobs · 34 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Hovany Csoport – Kecskemét · **75** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – D B Z Vill Kereskedelmi és Szolgáltató Kft. – Kecskemét · **78** · 🆕
 
@@ -17,9 +18,9 @@ Haszno Score: **82**/100
 
 ## Acps Automotive Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **73**
+- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **78**
 
 ## Bács-Kiskun Megyei Kormányhivatal (1)
 
@@ -48,11 +49,11 @@ Haszno Score: **78**/100
 
 ## Duvenbeck Immo Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **81**
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **78**
-- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **78**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **73**
+- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **73**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -89,6 +90,12 @@ Haszno Score: **85**/100
 Haszno Score: **78**/100
 
 - [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **78**
+
+## Hovany Csoport (1)
+
+Haszno Score: **75**/100
+
+- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **75** · 🆕
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
@@ -149,9 +156,9 @@ Haszno Score: **84**/100
 
 ## Meta Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **73**
+- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
 ## Mobis Hungary Kft. (1)
 

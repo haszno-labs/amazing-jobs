@@ -1,6 +1,6 @@
 # China – Kína
 
-18 open jobs · 16 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,6 +40,12 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [Binance Accelerator Program - Affiliate BD (Greater China)](https://haszno.com/hu/allasok/kulso/435408) – China · remote · **77**
+
+## ChinaNetCenter - The leading CDN &amp; IDC provider in China (1)
+
+Haszno Score: **67**/100
+
+- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **67**
 
 ## Cummins (1)
 

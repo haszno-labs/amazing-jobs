@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 39 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+48 open jobs · 39 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
 
 ## Accor (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **73** · 🆕
+- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **73**
 
 ## Atalian (1)
 
@@ -163,9 +159,9 @@ Haszno Score: **86**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/409234) – Budapest · **78**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/409234) – Budapest · **73**
 
 ## Mezőkövesdi Tankerületi Központ (1)
 
@@ -238,11 +234,12 @@ Haszno Score: **65**/100
 
 - [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **65**
 
-## The St Regis Budapest Hotel (1)
+## The St Regis Budapest Hotel (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **73**
+- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
 ## Tovabb Elni Egyesulet (1)
 

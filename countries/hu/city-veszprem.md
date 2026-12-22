@@ -1,8 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-27 open jobs · 22 companies · Haszno Score 77/100
+28 open jobs · 23 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Cib Bank Zrt. – Veszprém · **85** · 🆕
 
 ## Balluff Elektronika Kft. (1)
 
@@ -22,6 +26,12 @@ Haszno Score: **73**/100
 
 - [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **73**
 
+## Cib Bank Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **85** · 🆕
+
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
 Haszno Score: **81**/100
@@ -30,15 +40,15 @@ Haszno Score: **81**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Területi vezető](https://haszno.com/hu/allasok/kulso/307913) – Veszprém · **73**
+- [Területi vezető](https://haszno.com/hu/allasok/kulso/307913) – Veszprém · **68**
 
 ## Gast Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/292485) – Veszprém · **70**
+- [Szakács](https://haszno.com/hu/allasok/kulso/292485) – Veszprém · **65**
 
 ## Jost Hungaria Kft. (2)
 
@@ -131,9 +141,9 @@ Haszno Score: **80**/100
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **65**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **70**
 
 ## Veszpremi Foegyhazmegye (1)
 

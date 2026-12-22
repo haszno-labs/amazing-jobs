@@ -39,9 +39,9 @@ Haszno Score: **81**/100
 
 ## Inter Cars Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **73**
+- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **76**
 
 ## Otp Bank Nyrt. (1)
 
@@ -98,13 +98,13 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/524150) – Zalaegerszeg · **77**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **77**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **77**
-- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/409371) – Zalaegerszeg · **70**
-- [Lakatos](https://haszno.com/hu/allasok/kulso/409314) – Zalaegerszeg · **70**
+- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/409371) – Zalaegerszeg · **65**
+- [Lakatos](https://haszno.com/hu/allasok/kulso/409314) – Zalaegerszeg · **65**
 
 ## Zala Pamaty Kft. (1)
 

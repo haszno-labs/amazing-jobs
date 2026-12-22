@@ -1,11 +1,14 @@
 # Vecsés · Hungary – Magyarország
 
-18 open jobs · 12 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+21 open jobs · 13 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Trenkwalder – Vecsés · **77** · 🆕
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Trenkwalder – Vecsés · **77** · 🆕
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Trenkwalder – Vecsés · **77** · 🆕
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – wherewework Jobs – Vecsés · **80** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
@@ -69,9 +72,9 @@ Haszno Score: **73**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Diákmunka - Adminisztrációs gyakornok (légi szállítmányozás)](https://haszno.com/hu/allasok/kulso/409319) – Vecsés · **78**
+- [Diákmunka - Adminisztrációs gyakornok (légi szállítmányozás)](https://haszno.com/hu/allasok/kulso/409319) – Vecsés · **73**
 - [Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/371034) – Vecsés · **90**
 
 ## Prohuman Zrt. (1)
@@ -79,6 +82,14 @@ Haszno Score: **84**/100
 Haszno Score: **78**/100
 
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **78**
+
+## Trenkwalder (3)
+
+Haszno Score: **77**/100
+
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **77** · 🆕
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **77** · 🆕
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **77** · 🆕
 
 ## wherewework Jobs (1)
 

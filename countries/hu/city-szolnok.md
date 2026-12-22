@@ -18,9 +18,9 @@ Haszno Score: **83**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **76**
+- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **78**
 
 ## Daniella Kft. (2)
 
@@ -81,9 +81,9 @@ Haszno Score: **74**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/292380) – Szolnok · **75**
+- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/292380) – Szolnok · **70**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -100,9 +100,9 @@ Haszno Score: **76**/100
 
 ## Otp Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/218877) – Szolnok · **78**
+- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/218877) – Szolnok · **73**
 
 ## Ozirisz Kft. (1)
 

@@ -1,8 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 78/100
+44 open jobs · 34 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Cib Bank Zrt. – Szeged · **85** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -27,6 +31,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
+
+## Cib Bank Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **85** · 🆕
 
 ## Divian Mega Kft. (1)
 
@@ -146,9 +156,9 @@ Haszno Score: **81**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **73**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
 
 ## Rackhost Zrt. (1)
 

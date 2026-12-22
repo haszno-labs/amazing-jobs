@@ -1,13 +1,14 @@
 # Country not given – Ország nincs megadva
 
-6,577 open jobs · 3,383 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,578 open jobs · 3,383 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
 
+- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/619578) – Canonical – Belize City, Belize · **75** · 🆕
 - [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618218) – Deloitte – Greater Ceske Budejovice Area · **80** · 🆕
 - [Software Engineer Fullstack AI-Modernisation - CDI Paris - Theodo](https://haszno.com/hu/allasok/kulso/618216) – Theodo – Greater Paris Metropolitan Region · **69** · 🆕
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618215) – Deloitte – Nashville, TN · **80** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Databricks Consulting Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/609318) – Ultratendency – Magdeburg, Saxony-Anhalt · **78** · 🆕
 - [Sachbearbeiterin (m/w/d) Service mit guten Englischkenntnissen](https://haszno.com/hu/allasok/kulso/609329) – conceptAS GmbH Ludwigsburg – Besigheim · **76** · 🆕
 - [Sachbearbeiter (m/w/d) Fakturierung](https://haszno.com/hu/allasok/kulso/609328) – conceptAS GmbH Ludwigsburg – Gerlingen · **76** · 🆕
-- [Digital Designer / Content Creator (m/w/d) mit Schwerpunkt Video, Motion Design &amp; AI](https://haszno.com/hu/allasok/kulso/609334) – sera Werke Heimtierbedarf J. Ravnak GmbH &amp; Co.KG – Heinsberg · **80** · 🆕
-- … 63 more, marked 🆕 in the company list (all parts)
+- … 62 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -3665,10 +3665,11 @@ Haszno Score: **65**/100
 
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/500747) – United States · **65**
 
-## Canonical (5)
+## Canonical (6)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
+- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/619578) – Belize City, Belize · **75** · 🆕
 - [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://haszno.com/hu/allasok/kulso/510875) – Home based - Worldwide · remote · **94**
 - [Golang Engineering Manager, Commercial Systems](https://haszno.com/hu/allasok/kulso/509141) – Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur · **80**
 - [Senior Site Reliability Engineer - Public Cloud](https://haszno.com/hu/allasok/kulso/415612) – Home Based - Americas; Home based - EMEA · remote · **92**
@@ -6302,7 +6303,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **73** · 🆕
+- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **73**
 
 ## Digiinfotek (1)
 

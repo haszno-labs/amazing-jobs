@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T14:12:01.919Z</updated>
+  <updated>2026-12-22T18:11:35.653Z</updated>
+  <entry>
+    <title>JDE Technical Developer – Datacolor</title>
+    <id>https://haszno.com/hu/allasok/kulso/619579</id>
+    <link href="https://haszno.com/hu/allasok/kulso/619579"/>
+    <published>2026-12-22T17:41:23.356Z</published>
+    <updated>2026-12-22T17:41:23.356Z</updated>
+    <summary>Mumbai, Maharashtra, India · remote · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Senior Gen AI Engineer – MomentText</title>
     <id>https://haszno.com/hu/allasok/kulso/605761</id>
@@ -343,6 +351,14 @@
     <summary>India · Haszno Score 77/100</summary>
   </entry>
   <entry>
+    <title>Senior Software Engineer - Python – Codal</title>
+    <id>https://haszno.com/hu/allasok/kulso/619570</id>
+    <link href="https://haszno.com/hu/allasok/kulso/619570"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Ahmedabad, Gujarat, India · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
     <title>Junior Instructional Designer – TransPerfect</title>
     <id>https://haszno.com/hu/allasok/kulso/569125</id>
     <link href="https://haszno.com/hu/allasok/kulso/569125"/>
@@ -388,22 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/569225"/>
     <published>2026-12-20T22:02:19.000Z</published>
     <updated>2026-12-20T22:02:19.000Z</updated>
-    <summary>India · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Data Engineer – Miratech</title>
-    <id>https://haszno.com/hu/allasok/kulso/569227</id>
-    <link href="https://haszno.com/hu/allasok/kulso/569227"/>
-    <published>2026-12-20T22:00:05.000Z</published>
-    <updated>2026-12-20T22:00:05.000Z</updated>
-    <summary>India · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Software Engineer – Harris</title>
-    <id>https://haszno.com/hu/allasok/kulso/569282</id>
-    <link href="https://haszno.com/hu/allasok/kulso/569282"/>
-    <published>2026-12-20T21:37:31.000Z</published>
-    <updated>2026-12-20T21:37:31.000Z</updated>
     <summary>India · Haszno Score 77/100</summary>
   </entry>
 </feed>

@@ -1,14 +1,13 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 25 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+28 open jobs · 25 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Drpg Kereskedemi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
-- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Amerikai Egyesult Allamok Nagykovetsege – Budapest · **73** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -32,7 +31,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Budapest · **73** · 🆕
+- [Kertész](https://haszno.com/hu/allasok/kulso/589063) – Budapest · **73**
 
 ## Axial Kft. (1)
 
@@ -72,9 +71,9 @@ Haszno Score: **69**/100
 
 ## Faber Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **75**
+- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **70**
 
 ## Flex (1)
 

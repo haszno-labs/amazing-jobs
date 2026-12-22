@@ -1,6 +1,6 @@
 # Germany – Németország
 
-1,442 open jobs · 572 companies · Haszno Score 76/100 · 🆕 182 new in 24 h
+1,443 open jobs · 573 companies · Haszno Score 76/100 · 🆕 182 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -210,7 +210,7 @@ Haszno Score: **74**/100
 - [Strategy and Leadership Support Intern - CPO Office (m/f/d)](https://haszno.com/hu/allasok/kulso/556291) – Germania · **74**
 - [Consultant (m/f/d) - Allianz Consulting - Video Producer…](https://haszno.com/hu/allasok/kulso/556289) – Germania · **74**
 - [Compliance Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/556279) – Germania · **74**
-- [Ausbildung 2027 - Duales Studium Betriebswirtschaftslehre…](https://haszno.com/hu/allasok/kulso/555970) – Germania · **74**
+- [Ausbildung 2027 - Duales Studium Betriebswirtschaftslehre…](https://haszno.com/hu/allasok/kulso/555970) – Germania · **72**
 - [Jurist als Trainee im Versicherungsmanagement am Standort…](https://haszno.com/hu/allasok/kulso/549661) – Germania · **74**
 - [Werkstudent - Projektassistenz und Öffentlichkeitsarbeit im…](https://haszno.com/hu/allasok/kulso/548495) – Germania · **74**
 - [Intern (m/f/d) Investment Strategy Team](https://haszno.com/hu/allasok/kulso/548494) – Germania · **78**
@@ -710,6 +710,12 @@ Haszno Score: **76**/100
 - [Account Executive - Public Sector Germany - Police (Polizei)](https://haszno.com/hu/allasok/kulso/410527) – Munich · **71**
 - [Account Executive - Public Sector Germany - Police (Polizei)](https://haszno.com/hu/allasok/kulso/410526) – Remote, Remote · **71**
 - [Working Student - Master's Thesis in Process Intelligence](https://haszno.com/hu/allasok/kulso/410525) – Aachen · **71**
+
+## CELUS (1)
+
+Haszno Score: **77**/100
+
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/619573) – Munich, Bavaria, Germany · **77**
 
 ## CesiumAstro (3)
 
@@ -1964,7 +1970,7 @@ Haszno Score: **73**/100
 - [Mitarbeiter Vertriebsinnendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/611052) – Germania · **74** · 🆕
 - [AI Platform &amp; Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/610963) – Germania · **74** · 🆕
 - [Global Portfolio Manager Digital Products (m/w/d) -…](https://haszno.com/hu/allasok/kulso/608998) – Germania · **74** · 🆕
-- [Systemingenieur / Systems Engineer (m/w/d) –…](https://haszno.com/hu/allasok/kulso/555049) – Germania · **74**
+- [Systemingenieur / Systems Engineer (m/w/d) –…](https://haszno.com/hu/allasok/kulso/555049) – Germania · **72**
 - [Praktikum Trainings- &amp; Eventmanagement in der Jungheinrich…](https://haszno.com/hu/allasok/kulso/549297) – Germania · **74**
 - [Team Lead Engineering (d/f/m)](https://haszno.com/hu/allasok/kulso/549295) – Germania · **74**
 - [Produktionsplaner/-steuerer (m/w/d)](https://haszno.com/hu/allasok/kulso/549294) – Germania · **74**
@@ -3948,8 +3954,8 @@ Haszno Score: **75**/100
 - [Teamleitung Triebfahrzeugführer (m/w/d) in Vollzeit](https://haszno.com/hu/allasok/kulso/610967) – Germania · **74** · 🆕
 - [Kundenberater (m/w/d) Bad Hersfeld und Kassel in Teilzeit](https://haszno.com/hu/allasok/kulso/609000) – Germania · **76** · 🆕
 - [Kundenberater (m/w/d) Augsburg Hbf in Teilzeit](https://haszno.com/hu/allasok/kulso/608999) – Germania · **74** · 🆕
-- [Personalsachbearbeiter (w/m/d)](https://haszno.com/hu/allasok/kulso/555531) – Germania · **76**
-- [Disponent in der Betriebssteuerung (w/m/d)](https://haszno.com/hu/allasok/kulso/555048) – Germania · **76**
+- [Personalsachbearbeiter (w/m/d)](https://haszno.com/hu/allasok/kulso/555531) – Germania · **74**
+- [Disponent in der Betriebssteuerung (w/m/d)](https://haszno.com/hu/allasok/kulso/555048) – Germania · **74**
 - [Triebfahrzeugführer\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/552613) – Germania · **76**
 - [Kundenberater (m/w/d) mit Springerfunktion in Vollzeit](https://haszno.com/hu/allasok/kulso/549291) – Germania · **76**
 - [Gruppenleiter Werkstatt Dorsten (m/w/d)](https://haszno.com/hu/allasok/kulso/545479) – Germania · **76**

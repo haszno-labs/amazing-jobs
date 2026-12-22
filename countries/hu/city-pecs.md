@@ -71,9 +71,9 @@ Haszno Score: **73**/100
 
 ## Haema Plasma Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/409352) – Pécs · **76**
+- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/409352) – Pécs · **71**
 
 ## Harman (1)
 
@@ -108,10 +108,10 @@ Haszno Score: **81**/100
 
 ## Korber Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **78**
-- [Business Analyst - HR Projects](https://haszno.com/hu/allasok/kulso/58902) – Pécs · **64**
+- [Business Analyst - HR Projects](https://haszno.com/hu/allasok/kulso/58902) – Pécs · **59**
 
 ## Lpp Hungary Kft. (1)
 
@@ -145,9 +145,9 @@ Haszno Score: **83**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/218873) – Pécs · **75**
+- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/218873) – Pécs · **70**
 
 ## Schneider Autohaz Kft. (1)
 
@@ -176,9 +176,9 @@ Haszno Score: **75**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **88**
+- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **83**
 
 ## Szermann Kft. (1)
 

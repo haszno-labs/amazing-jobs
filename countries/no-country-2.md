@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,577 open jobs · 3,383 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,578 open jobs · 3,383 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2351,7 +2351,7 @@ Haszno Score: **68**/100
 
 ## KLM Royal Dutch Airlines (24)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Technical Sales Manager](https://haszno.com/hu/allasok/kulso/618999) · **65**
 - [Stagiair(e) Communicatie](https://haszno.com/hu/allasok/kulso/617556) · **64**
@@ -2373,7 +2373,7 @@ Haszno Score: **65**/100
 - [Stage Platform IP&amp;C - Data &amp; Technology](https://haszno.com/hu/allasok/kulso/556419) · **64**
 - [business product analyst level 3](https://haszno.com/hu/allasok/kulso/556287) · **64**
 - [Production Preparation Engineer (PPE)](https://haszno.com/hu/allasok/kulso/556286) · **64**
-- [Adviseur Compliance](https://haszno.com/hu/allasok/kulso/555533) · **66**
+- [Adviseur Compliance](https://haszno.com/hu/allasok/kulso/555533) · **64**
 - [Fuel Operator C-module – KLM Tankdienst Schiphol](https://haszno.com/hu/allasok/kulso/547277) · **68**
 - [Business Product Analyst](https://haszno.com/hu/allasok/kulso/547276) · **66**
 - [Employee Operational Assignment PS](https://haszno.com/hu/allasok/kulso/547275) · **66**
@@ -2549,10 +2549,10 @@ Haszno Score: **73**/100
 
 ## KRALLMANN AG (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Data Engineer - Azure Cloud - german speaking (m/w/d)](https://haszno.com/hu/allasok/kulso/477058) – Berlin · **77**
-- [Senior Data Engineer - Azure Cloud - german speaking (m/w/d)](https://haszno.com/hu/allasok/kulso/460283) – Berlin · **77**
+- [Senior Data Engineer - Azure Cloud - german speaking (m/w/d)](https://haszno.com/hu/allasok/kulso/460283) – Berlin · **75**
 
 ## Kratzert Gruppe (1)
 
@@ -6767,7 +6767,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Data Scientist (Sales)](https://haszno.com/hu/allasok/kulso/599131) – Remote · **82** · 🆕
+- [Data Scientist (Sales)](https://haszno.com/hu/allasok/kulso/599131) – Remote · **82**
 
 ## Postscript (1)
 

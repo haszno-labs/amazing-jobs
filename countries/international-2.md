@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,957 open jobs · 1,775 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
+5,957 open jobs · 1,776 companies · Haszno Score 73/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -558,7 +558,7 @@ Haszno Score: **66**/100
 - [AI Safety Expert - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228455) – remote · **63**
 - [Financial Compliance Specialist - AML](https://haszno.com/hu/allasok/kulso/228451) – remote · **73**
 - [Adversarial AI Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228449) – remote · **63**
-- [AI Safety Expert - Adversarial ML](https://haszno.com/hu/allasok/kulso/228444) – remote · **78**
+- [AI Safety Expert - Adversarial ML](https://haszno.com/hu/allasok/kulso/228444) – remote · **73**
 - [Actuarial Analyst - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/228374) – remote · **63**
 - [Biology Expert - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/228372) – remote · **63**
 - [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/228349) – remote · **65**
@@ -674,7 +674,7 @@ Haszno Score: **74**/100
 - [Hands-on Engineering Manager (C\#/Vue)](https://haszno.com/hu/allasok/kulso/132268) – remote · **76**
 - [Hands-on Engineering Manager DevOps (GCP/Kubernetes)](https://haszno.com/hu/allasok/kulso/56502) – remote · **72**
 
-## micro1 (278)
+## micro1 (277)
 
 Haszno Score: **75**/100
 
@@ -877,8 +877,7 @@ Haszno Score: **75**/100
 - [Applied Scientists — Machine Learning](https://haszno.com/hu/allasok/kulso/28468) – remote · **74**
 - [E-commerce Data &amp; Catalog Specialist](https://haszno.com/hu/allasok/kulso/24704) – remote · **74**
 - [E-commerce Simulation Expert](https://haszno.com/hu/allasok/kulso/24703) – remote · **74**
-- [Simulation Expert — Real-to-Sim 3D Environments &amp; Assets](https://haszno.com/hu/allasok/kulso/6899) – remote · **74**
-- [Senior Insurance Claims Expert (Liability, Property, Contents)](https://haszno.com/hu/allasok/kulso/2963) – remote · **72**
+- [Simulation Expert — Real-to-Sim 3D Environments &amp; Assets](https://haszno.com/hu/allasok/kulso/6899) – remote · **69**
 - [Mathematics Expert (MSc./PhD)](https://haszno.com/hu/allasok/kulso/2956) – remote · **74**
 - [Senior Cargo and Parcel Claims Examiner](https://haszno.com/hu/allasok/kulso/2948) – remote · **74**
 - [Military Legal Advisor](https://haszno.com/hu/allasok/kulso/2906) – remote · **72**
@@ -1004,10 +1003,10 @@ Haszno Score: **75**/100
 
 ## Mindrift (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Record Videos at Home with Your iPhone - Get $70](https://haszno.com/hu/allasok/kulso/358272) – remote · **71**
-- [Earn $70 Recording Videos at Home for AI](https://haszno.com/hu/allasok/kulso/344913) – remote · **56**
+- [Earn $70 Recording Videos at Home for AI](https://haszno.com/hu/allasok/kulso/344913) – remote · **53**
 - [iPhone Video Data Collection - Paid Task ($70)](https://haszno.com/hu/allasok/kulso/344906) – remote · **71**
 - [Record Videos at Home for AI - $70 One-Time Task](https://haszno.com/hu/allasok/kulso/338503) – remote · **68**
 
@@ -1581,6 +1580,12 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/369411) – remote · **72**
+
+## Novotech (1)
+
+Haszno Score: **73**/100
+
+- [Head of Project Management - CNS/Neuroscience (US/EU)](https://haszno.com/hu/allasok/kulso/619348) – remote · **73** · 🆕
 
 ## Novra (3)
 
@@ -4443,7 +4448,7 @@ Haszno Score: **69**/100
 Haszno Score: **80**/100
 
 - [Database Support Engineer (Japanese Speaking)](https://haszno.com/hu/allasok/kulso/602395) – remote · **78** · 🆕
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/595919) – Remote, Global · **93** · 🆕
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/595919) – Remote, Global · **93**
 - [Customer Solution Architect (AMER)](https://haszno.com/hu/allasok/kulso/573057) – remote · **80**
 - [Talent Operations Coordinator](https://haszno.com/hu/allasok/kulso/569862) – Remote, EMEA · **91**
 - [Detection &amp; Response Lead](https://haszno.com/hu/allasok/kulso/569861) – Remote, Global · **88**
@@ -6971,9 +6976,9 @@ Haszno Score: **67**/100
 
 ## Zazz (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **71**
+- [Senior Security &amp; Infrastructure Engineer – AWS, Terraform &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/458918) – remote · **73**
 
 ## ZBD (1)
 

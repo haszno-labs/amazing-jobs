@@ -37,9 +37,9 @@ Haszno Score: **76**/100
 
 ## Hovany Csoport (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **70**
+- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **68**
 
 ## JAN-KER 2001 Kft. (1)
 

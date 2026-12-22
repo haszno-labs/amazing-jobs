@@ -1,11 +1,12 @@
 # India
 
-142 open jobs · 110 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+144 open jobs · 112 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Datacolor – Mumbai, Maharashtra, India · remote · **73** · 🆕
 - [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – MomentText – Pune Division, Maharashtra, India · **75** · 🆕
 - [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – TP – Gurugram, Haryana, India · **73** · 🆕
 - [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Sapiens – Bengaluru, Karnataka, India · **76** · 🆕
@@ -119,6 +120,12 @@ Haszno Score: **73**/100
 
 - [Senior AI scientist](https://haszno.com/hu/allasok/kulso/609609) – India · **73** · 🆕
 
+## Codal (1)
+
+Haszno Score: **71**/100
+
+- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **71**
+
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
 Haszno Score: **75**/100
@@ -148,6 +155,12 @@ Haszno Score: **63**/100
 Haszno Score: **71**/100
 
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **71** · 🆕
+
+## Datacolor (1)
+
+Haszno Score: **73**/100
+
+- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **73** · 🆕
 
 ## Datavail (1)
 
@@ -431,9 +444,9 @@ Haszno Score: **77**/100
 
 ## Mphasis (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior ML Engineer](https://haszno.com/hu/allasok/kulso/507585) – India · **63**
+- [Senior ML Engineer](https://haszno.com/hu/allasok/kulso/507585) – India · **58**
 
 ## MSD (3)
 
@@ -451,9 +464,9 @@ Haszno Score: **65**/100
 
 ## NTT DATA North America (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **71**
+- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **66**
 
 ## Nurdsoft (1)
 

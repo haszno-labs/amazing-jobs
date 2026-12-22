@@ -1,13 +1,14 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,957 open jobs · 1,775 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
+5,957 open jobs · 1,776 companies · Haszno Score 73/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
 
+- [Dell OEM Alliance Manager](https://haszno.com/hu/allasok/kulso/619577) – Canonical – Belize City, Belize · remote · **81** · 🆕
 - [Sales Rep -- Logistics](https://haszno.com/hu/allasok/kulso/609638) – Spotter Labs – remote · **82** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/609640) – MetalBear – remote · **78** · 🆕
 - [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – Vendasta – remote · **76** · 🆕
@@ -16,6 +17,7 @@
 - [Global Account Manager (UK, Virtual, EUROPE)](https://haszno.com/hu/allasok/kulso/609642) – BCD Travel – remote · **80** · 🆕
 - [T4M Program Manager (UK, London, Virtual, EUROPE)](https://haszno.com/hu/allasok/kulso/609643) – BCD Travel – remote · **82** · 🆕
 - [Europe Director](https://haszno.com/hu/allasok/kulso/605231) – Meliore Foundation – remote · **76** · 🆕
+- [Head of Project Management - CNS/Neuroscience (US/EU)](https://haszno.com/hu/allasok/kulso/619348) – Novotech – remote · **73** · 🆕
 - [Regional Network Management Intern – Middle East &amp; North Africa (MENA)](https://haszno.com/hu/allasok/kulso/604719) – Aflatoun International – remote · **71** · 🆕
 - [Customer Onboarding Specialist (EU - Spanish/Italian speaker)](https://haszno.com/hu/allasok/kulso/611608) – Respond.io – remote · **83** · 🆕
 - [Manager of Project Management &amp; Digital Solutions - Remote EMEA (M/F/D) (COLLEGN](https://haszno.com/hu/allasok/kulso/605697) – TE Connectivity – remote · **83** · 🆕
@@ -46,9 +48,7 @@
 - [Enterprise Solutions Consultant, ANZ](https://haszno.com/hu/allasok/kulso/602397) – Nash – Australia, New Zealand · remote · **80** · 🆕
 - [Senior Web Engineer - Subscriptions](https://haszno.com/hu/allasok/kulso/602023) – Spotify – remote · **82** · 🆕
 - [Senior Product Manager - Audiobooks Format Foundations](https://haszno.com/hu/allasok/kulso/602146) – Spotify – Sweden, United Kingdom · remote · **82** · 🆕
-- [Localisation Project Manager](https://haszno.com/hu/allasok/kulso/602147) – Smartling – Ireland, United Kingdom · remote · **74** · 🆕
-- [Creator Marketing Lead](https://haszno.com/hu/allasok/kulso/602404) – Envato – Australia, New Zealand · remote · **73** · 🆕
-- … 63 more, marked 🆕 in the company list (all parts)
+- … 64 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (2)
 
@@ -750,7 +750,7 @@ Haszno Score: **81**/100
 - [DevOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/464408) – Munich, Remote · **79**
 - [DevOps Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/464407) – Munich, Remote · **85**
 - [Senior Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/464406) – Munich, Remote · **81**
-- [Senior Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/460284) – Munich, Remote · **81**
+- [Senior Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/460284) – Munich, Remote · **79**
 
 ## AlphaSense (4)
 
@@ -1796,10 +1796,10 @@ Haszno Score: **76**/100
 
 ## Boring.legal GmbH (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Growth Manager - AI Online Marketing (m/w/d) für Tax SaaS Startup](https://haszno.com/hu/allasok/kulso/460286) – Berlin, Remote · **75**
-- [AI Online Growth Marketing Manager (m/w/d) für Tax SaaS Startup](https://haszno.com/hu/allasok/kulso/460285) – Berlin, Remote · **75**
+- [Growth Manager - AI Online Marketing (m/w/d) für Tax SaaS Startup](https://haszno.com/hu/allasok/kulso/460286) – Berlin, Remote · **73**
+- [AI Online Growth Marketing Manager (m/w/d) für Tax SaaS Startup](https://haszno.com/hu/allasok/kulso/460285) – Berlin, Remote · **73**
 
 ## Boundless Life (2)
 
@@ -1959,10 +1959,11 @@ Haszno Score: **80**/100
 
 - [Commercial Risk Manager, EPC &amp; Contracts](https://haszno.com/hu/allasok/kulso/243456) – remote · **80**
 
-## Canonical (292)
+## Canonical (293)
 
 Haszno Score: **72**/100
 
+- [Dell OEM Alliance Manager](https://haszno.com/hu/allasok/kulso/619577) – Belize City, Belize · remote · **81** · 🆕
 - [Devices &amp; IOT Field Engineering Manager (Americas)](https://haszno.com/hu/allasok/kulso/602426) – remote · **81** · 🆕
 - [Distributed Systems Testing Software Engineer, Python / Go](https://haszno.com/hu/allasok/kulso/602035) – remote · **81** · 🆕
 - [Alliances &amp; Channels Leader](https://haszno.com/hu/allasok/kulso/602034) – remote · **79** · 🆕
@@ -4077,11 +4078,10 @@ Haszno Score: **70**/100
 - [Klaviyo Account Manager (d/w/m) \| E-Mail &amp; SMS Retention](https://haszno.com/hu/allasok/kulso/492147) – Berlin, Remote · **71**
 - [Klaviyo Account Manager (d/w/m) \| E-Mail &amp; SMS Retention](https://haszno.com/hu/allasok/kulso/431414) – Berlin, Remote · **69**
 
-## EMCD (2)
+## EMCD (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Go Developer (fintech/crypto)](https://haszno.com/hu/allasok/kulso/392010) – remote · **78**
 - [Head of Compliance](https://haszno.com/hu/allasok/kulso/2627) – remote · **74**
 
 ## Emerald Zebra (1)
