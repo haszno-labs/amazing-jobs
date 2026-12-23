@@ -16,10 +16,10 @@ Haszno Score: **78**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Önkiszolgáló kasszákhoz segítő Szigetszentmiklóson](https://haszno.com/hu/allasok/kulso/499401) – Szigetszentmiklós · **80**
-- [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **78**
+- [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **75**
 
 ## Eco Tech Vision Kft. (1)
 
@@ -74,9 +74,9 @@ Haszno Score: **78**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467524) – Szigetszentmiklós · **80**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467524) – Szigetszentmiklós · **78**
 
 ## Sport Hungary Kft. (1)
 

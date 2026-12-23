@@ -1,18 +1,20 @@
 # Ecuador
 
-4 open jobs · 3 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+5 open jobs · 4 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## BairesDev (1)
 
-- [Customer Support Analyst](https://haszno.com/hu/allasok/kulso/598510) – Localpayment – Ecuador · **73** · 🆕
+Haszno Score: **78**/100
+
+- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/625551) – Ecuador · remote · **78**
 
 ## Localpayment (1)
 
 Haszno Score: **73**/100
 
-- [Customer Support Analyst](https://haszno.com/hu/allasok/kulso/598510) – Ecuador · **73** · 🆕
+- [Customer Support Analyst](https://haszno.com/hu/allasok/kulso/598510) – Ecuador · **73**
 
 ## Mindrift (2)
 

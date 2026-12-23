@@ -1,12 +1,8 @@
 # Bardejov · Slovakia – Szlovákia
 
-29 open jobs · 25 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+29 open jobs · 25 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – BILLA s.r.o. – Bardejov · **82** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **82**/100
 
-- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82**
 
 ## cafe de france s. r. o. (1)
 
@@ -34,18 +30,18 @@ Haszno Score: **60**/100
 
 ## CIMBAĽÁK s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Obchodný asistent/asistentka](https://haszno.com/hu/allasok/kulso/582352) – Duklianska 17, Bardejov · **77**
-- [Skladník mraziarenského skladu – stabilná práca s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/579004) – Duklianska 17, Bardejov · **82**
-- [Skladník nočnej expedície](https://haszno.com/hu/allasok/kulso/578997) – Duklianska 17, Bardejov · **82**
+- [Skladník mraziarenského skladu – stabilná práca s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/579004) – Duklianska 17, Bardejov · **79**
+- [Skladník nočnej expedície](https://haszno.com/hu/allasok/kulso/578997) – Duklianska 17, Bardejov · **79**
 - [Pracovník SBS – vrátnik / vrátnička](https://haszno.com/hu/allasok/kulso/565530) – Duklianska 17, Bardejov · **82**
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Klientsky pracovník pre Poštovú banku - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/557151) – Bardejov · **76**
+- [Klientsky pracovník pre Poštovú banku - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/557151) – Bardejov · **74**
 
 ## EKOMAX s.r.o. (1)
 
@@ -79,9 +75,9 @@ Haszno Score: **69**/100
 
 ## Management Solutions, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **80**
+- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **78**
 
 ## Newport Group, a.s. (1)
 
@@ -121,9 +117,9 @@ Haszno Score: **64**/100
 
 ## RIKOMA s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Manažér s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/578961) – Bardejov · **70**
+- [Manažér s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/578961) – Bardejov · **67**
 
 ## Smile Care, s. r. o. (1)
 
@@ -152,9 +148,9 @@ Haszno Score: **74**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Osobný poradca/poradkyňa klienta Bardejov](https://haszno.com/hu/allasok/kulso/562246) – Bardejov · **80**
+- [Osobný poradca/poradkyňa klienta Bardejov](https://haszno.com/hu/allasok/kulso/562246) – Bardejov · **78**
 
 ## woodbard s. r. o. (1)
 

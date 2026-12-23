@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-63 open jobs · 50 companies · Haszno Score 73/100
+63 open jobs · 50 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **77**/100
 
 ## AVEC trade SK, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Pracuj ako operátor/ka výroby v Strečne so zabezpečenou dopravou](https://haszno.com/hu/allasok/kulso/576718) – Martin · **75**
+- [Pracuj ako operátor/ka výroby v Strečne so zabezpečenou dopravou](https://haszno.com/hu/allasok/kulso/576718) – Martin · **72**
 
 ## BENU / PHOENIX (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **75**/100
 
 ## Daffer spol. s r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **76**
+- [Predavač/ka v papiernictve Daffer, Martin](https://haszno.com/hu/allasok/kulso/565159) – Martin · **74**
 
 ## Danucem Slovensko a.s. (1)
 
@@ -90,23 +90,23 @@ Haszno Score: **73**/100
 
 ## Ferrata s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **59**
+- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **55**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Rezač/Obsluha rezacieho stroja Polar 115](https://haszno.com/hu/allasok/kulso/556836) – Martin · **77**
+- [Rezač/Obsluha rezacieho stroja Polar 115](https://haszno.com/hu/allasok/kulso/556836) – Martin · **75**
 
 ## FreshBox s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Kuchár/kuchárka a zástupca/zástupkyňa šéfkuchára](https://haszno.com/hu/allasok/kulso/554638) – Martin · **80**
-- [Výdajca/výdajkyňa stravy – kasárne Martin](https://haszno.com/hu/allasok/kulso/554512) – Martin · **82**
-- [Pracovník/pracovníčka na umývanie riadu](https://haszno.com/hu/allasok/kulso/554511) – Martin · **82**
+- [Kuchár/kuchárka a zástupca/zástupkyňa šéfkuchára](https://haszno.com/hu/allasok/kulso/554638) – Martin · **78**
+- [Výdajca/výdajkyňa stravy – kasárne Martin](https://haszno.com/hu/allasok/kulso/554512) – Martin · **80**
+- [Pracovník/pracovníčka na umývanie riadu](https://haszno.com/hu/allasok/kulso/554511) – Martin · **80**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -182,9 +182,9 @@ Haszno Score: **70**/100
 
 ## Mountfield SK, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Montážny technik - pre bazény, Martin; Mzda 1 850 Eur](https://haszno.com/hu/allasok/kulso/579173) – Martin · **68**
+- [Montážny technik - pre bazény, Martin; Mzda 1 850 Eur](https://haszno.com/hu/allasok/kulso/579173) – Martin · **65**
 
 ## Národná transfúzna služba SR (1)
 
@@ -232,9 +232,9 @@ Haszno Score: **78**/100
 
 ## Trend Technologies Slovakia, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Skúsený údržbár - mechanik (m/ž)](https://haszno.com/hu/allasok/kulso/555188) – Sučianska 50, Priekopa, Martin · **69**
+- [Skúsený údržbár - mechanik (m/ž)](https://haszno.com/hu/allasok/kulso/555188) – Sučianska 50, Priekopa, Martin · **66**
 
 ## Turčianske kultúrne stredisko v Martine (1)
 
@@ -250,9 +250,9 @@ Haszno Score: **72**/100
 
 ## Univerzitná nemocnica Martin (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **66**
+- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **62**
 
 ## Útvar hlavného architekta mesta Martin (1)
 

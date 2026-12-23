@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## FragolinoCuisine (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Brigáda čašník-dispečér-šofér univerzálny brigádnik zmeny Piatok, sobota, nedela](https://haszno.com/hu/allasok/kulso/595331) – Opletalova 94, Devínska Nová Ves · **64**
+- [Brigáda čašník-dispečér-šofér univerzálny brigádnik zmeny Piatok, sobota, nedela](https://haszno.com/hu/allasok/kulso/595331) – Opletalova 94, Devínska Nová Ves · **60**
 
 ## FreshBox s.r.o. (1)
 

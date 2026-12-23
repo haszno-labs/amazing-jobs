@@ -20,9 +20,9 @@ Haszno Score: **64**/100
 
 ## DENTONET s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [AI špecialista / špecialistka](https://haszno.com/hu/allasok/kulso/556570) – Nová Polianka, Vysoké Tatry · **80**
+- [AI špecialista / špecialistka](https://haszno.com/hu/allasok/kulso/556570) – Nová Polianka, Vysoké Tatry · **78**
 
 ## GASTRO INTERNATIONAL, s.r.o. (1)
 
@@ -76,11 +76,11 @@ Haszno Score: **69**/100
 
 ## SOREA, spol. s r.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Pomocná sila v kuchyni m/ž hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588048) – Tatranská Lomnica, Vysoké Tatry · **69**
 - [Kuchár/kuchárka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588047) – Tatranská Lomnica, Vysoké Tatry · **69**
-- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **74**
+- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **72**
 
 ## Tatry mountain resorts, a.s. (2)
 
@@ -91,9 +91,9 @@ Haszno Score: **82**/100
 
 ## TRINITY HOTELS, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **77**
+- [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **73**
 - [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **82**
 
 ## VPS Vysoké Tatry, s.r.o. (1)

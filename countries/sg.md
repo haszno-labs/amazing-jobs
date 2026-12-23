@@ -1,18 +1,17 @@
 # Singapore – Szingapúr
 
-38 open jobs · 30 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+40 open jobs · 32 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – PayPal – Singapore · **67** · 🆕
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – ByteDance – Singapore · **65** · 🆕
 - [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Michael Page – Singapore · **66** · 🆕
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – GitLab – Singapore · remote · **83** · 🆕
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – User Experience Researchers Pte Ltd – Singapore · **78** · 🆕
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – GitLab – Singapore · remote · **83** · 🆕
-- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Relativity – Singapore · **70** · 🆕
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
-- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – FPT Asia Pacific Pte Ltd – Singapore · **83** · 🆕
 
 ## Airalo (1)
 
@@ -25,6 +24,12 @@ Haszno Score: **83**/100
 Haszno Score: **75**/100
 
 - [Techical Support Engineer](https://haszno.com/hu/allasok/kulso/443385) – Singapore · remote · **75**
+
+## ByteDance (1)
+
+Haszno Score: **65**/100
+
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **65** · 🆕
 
 ## CertiK (1)
 
@@ -66,8 +71,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **83**/100
 
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **83** · 🆕
-- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **83** · 🆕
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **83**
+- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **83**
 
 ## GitLab (3)
 
@@ -150,6 +155,12 @@ Haszno Score: **70**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **70**
 
+## PayPal (1)
+
+Haszno Score: **67**/100
+
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **67** · 🆕
+
 ## Ping Identity (1)
 
 Haszno Score: **82**/100
@@ -174,7 +185,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70** · 🆕
+- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
 
 ## Sea (1)
 

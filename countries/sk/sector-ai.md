@@ -95,9 +95,9 @@ Haszno Score: **81**/100
 
 ## ING Hubs Slovakia (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **78**
+- [AI Developer (Copilot Studio)](https://haszno.com/hu/allasok/kulso/557158) – Plynárenská, Bratislava · **76**
 
 ## KONE Business Services (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **73**/100
 
 ## Lenovo (Slovakia) s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Staff Data &amp; AI Solutions Architect](https://haszno.com/hu/allasok/kulso/585729) – Bratislava · **79**
+- [Staff Data &amp; AI Solutions Architect](https://haszno.com/hu/allasok/kulso/585729) – Bratislava · **75**
 
 ## OHPEN Technology Slovakia, s.r.o. (2)
 
@@ -166,9 +166,9 @@ Haszno Score: **71**/100
 
 ## Synpulse Slovakia s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Junior Data&amp; AI Engineer](https://haszno.com/hu/allasok/kulso/579286) – Bottova 2a, Bratislava · **82**
+- [Junior Data&amp; AI Engineer](https://haszno.com/hu/allasok/kulso/579286) – Bottova 2a, Bratislava · **79**
 
 ## Takeda (1)
 

@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-14 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+12 open jobs · 10 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,12 +20,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **73** · 🆕
-
-## ISTA Personnel Solutions (1)
-
-Haszno Score: **65**/100
-
-- [Business Operations Coordinator (Finance, AI &amp; Process Improvement) \| US Hours](https://haszno.com/hu/allasok/kulso/414917) – South Africa · **65**
 
 ## JobRack (1)
 
@@ -70,12 +64,6 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **70**
-
-## ReWorks Solutions (1)
-
-Haszno Score: **68**/100
-
-- [Onboarding Coordinator](https://haszno.com/hu/allasok/kulso/414904) – South Africa · **68**
 
 ## TMA Proactive Partners (1)
 

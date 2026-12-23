@@ -1,14 +1,14 @@
 # Hlohovec · Slovakia – Szlovákia
 
-40 open jobs · 21 companies · Haszno Score 75/100
+40 open jobs · 21 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AGEL SK a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Junior špecialista aplikačnej podpory pre medicínske informačné systémy na západnom Slovensku (m/ž)](https://haszno.com/hu/allasok/kulso/579014) – Hlohovec · **82**
+- [Junior špecialista aplikačnej podpory pre medicínske informačné systémy na západnom Slovensku (m/ž)](https://haszno.com/hu/allasok/kulso/579014) – Hlohovec · **79**
 
 ## BAYERN CENTER HC, s.r.o. (1)
 
@@ -31,9 +31,9 @@ Haszno Score: **74**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **75**
+- [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **71**
 
 ## GPV Austria Cable GmbH, organizačná zložka Slovensko (6)
 
@@ -80,11 +80,11 @@ Haszno Score: **70**/100
 
 ## Mesto Hlohovec (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Riaditeľ/Riaditeľka príspevkovej organizácie Mestské kultúrne centrum Hlohovec](https://haszno.com/hu/allasok/kulso/588388) – Hlohovec · **67**
-- [Referent/Referentka pre zeleň, ochranu prírody a krajiny (zástup počas rodičovskej dovolenky)](https://haszno.com/hu/allasok/kulso/578970) – M. R. Štefánika 1, Hlohovec · **72**
-- [Príslušník/Príslušníčka mestskej polície Mesta Hlohovec](https://haszno.com/hu/allasok/kulso/556587) – Hlohovec · **74**
+- [Referent/Referentka pre zeleň, ochranu prírody a krajiny (zástup počas rodičovskej dovolenky)](https://haszno.com/hu/allasok/kulso/578970) – M. R. Štefánika 1, Hlohovec · **69**
+- [Príslušník/Príslušníčka mestskej polície Mesta Hlohovec](https://haszno.com/hu/allasok/kulso/556587) – Hlohovec · **72**
 
 ## OPmobility (7)
 
@@ -106,9 +106,9 @@ Haszno Score: **75**/100
 
 ## Psychopulz, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Psychológ](https://haszno.com/hu/allasok/kulso/579081) – Hlohovec · **73**
+- [Psychológ](https://haszno.com/hu/allasok/kulso/579081) – Hlohovec · **70**
 
 ## SANAGRO a.s. (1)
 
@@ -145,6 +145,6 @@ Haszno Score: **82**/100
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Staňte sa súčasťou nášho tímu na kontrole kvality v Hlohovci](https://haszno.com/hu/allasok/kulso/576360) – Hlohovec · **79**
+- [Staňte sa súčasťou nášho tímu na kontrole kvality v Hlohovci](https://haszno.com/hu/allasok/kulso/576360) – Hlohovec · **75**

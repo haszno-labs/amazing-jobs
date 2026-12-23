@@ -19,10 +19,10 @@ Haszno Score: **70**/100
 
 ## ELMAR - SK, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **75**
-- [Upratovačka - Cez víkendy - Brigáda](https://haszno.com/hu/allasok/kulso/578956) – Námestovo · **80**
+- [Upratovačka - Cez víkendy - Brigáda](https://haszno.com/hu/allasok/kulso/578956) – Námestovo · **77**
 
 ## ELSPOL - SK, s. r. o. (1)
 
@@ -56,16 +56,16 @@ Haszno Score: **71**/100
 
 ## MAHLE Thermal and Fluid Systems Slovakia s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Administratívny asistent/ka - Trainee](https://haszno.com/hu/allasok/kulso/578960) – Námestovo · **72**
+- [Administratívny asistent/ka - Trainee](https://haszno.com/hu/allasok/kulso/578960) – Námestovo · **69**
 - [Trainee na oddelení kvality](https://haszno.com/hu/allasok/kulso/567153) – MAHLE Thermal and Fluid Systems Slovakia s.r.o., Námestovo · **72**
 
 ## PRIMAWOOD s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Samostatná účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/595266) – Námestovo · **72**
+- [Samostatná účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/595266) – Námestovo · **68**
 
 ## Yanfeng International Automotive Technology Slovakia s.r.o. (2)
 

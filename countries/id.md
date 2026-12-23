@@ -1,15 +1,22 @@
 # Indonesia – Indonézia
 
-10 open jobs · 10 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+12 open jobs · 11 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Bjak – Indonesia · **80** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Shippit – Indonesia · **73** · 🆕
 - [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Tether Operations Limited – Indonesia · **88** · 🆕
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Shippit – Indonesia · **70** · 🆕
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Shippit – Indonesia · **73** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Codekeeper – Indonesia · **75** · 🆕
-- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – DECA – Indonesia · **70** · 🆕
+
+## Bjak (1)
+
+Haszno Score: **80**/100
+
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **80** · 🆕
 
 ## Codekeeper (1)
 
@@ -27,7 +34,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **70** · 🆕
+- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **70**
 
 ## Game5Mobile (1)
 
@@ -47,11 +54,12 @@ Haszno Score: **70**/100
 
 - [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **70**
 
-## Shippit (1)
+## Shippit (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **70** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **73** · 🆕
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **73** · 🆕
 
 ## Tether Operations Limited (1)
 

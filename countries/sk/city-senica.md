@@ -36,9 +36,9 @@ Haszno Score: **74**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **74**
+- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **71**
 
 ## Di Pietro Trans Slovakia, s.r.o. (1)
 
@@ -140,13 +140,13 @@ Haszno Score: **62**/100
 
 ## UNIEKO s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Asistentka konateľa](https://haszno.com/hu/allasok/kulso/579061) – Senica · **75**
+- [Asistentka konateľa](https://haszno.com/hu/allasok/kulso/579061) – Senica · **72**
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (7)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
@@ -154,7 +154,7 @@ Haszno Score: **83**/100
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **79**
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **79**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**
-- [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **86**
+- [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **83**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

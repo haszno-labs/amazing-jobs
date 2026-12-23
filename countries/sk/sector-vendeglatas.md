@@ -1,15 +1,8 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-119 open jobs · 80 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+119 open jobs · 80 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – ALIEN RESORT s. r. o. – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
-- [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/619802) – Grand Hotel Kempinski High Tatras – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **74** · 🆕
-- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Mikulášska chata s.r.o. – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
-- [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – MUDYS, s. r. o. – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -27,7 +20,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **71**/100
 
-- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71**
 
 ## Alto Real Estate j.s.a. (1)
 
@@ -73,17 +66,17 @@ Haszno Score: **72**/100
 
 ## BONISPOL, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Kuchař / kuchařka \| Wellness &amp; Spa Hotel Horal](https://haszno.com/hu/allasok/kulso/579142) – Radhošťská 1691, Rožnov pod Radhoštěm 1 · **78**
+- [Kuchař / kuchařka \| Wellness &amp; Spa Hotel Horal](https://haszno.com/hu/allasok/kulso/579142) – Radhošťská 1691, Rožnov pod Radhoštěm 1 · **75**
 
 ## Burger King (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Burger King Aupark hľadá nové posily na plný úväzok (TPP)](https://haszno.com/hu/allasok/kulso/585694) – Bratislava · **60**
 - [Vedúci zmeny v Burger King Bory Mall](https://haszno.com/hu/allasok/kulso/566285) – Stupava · **60**
-- [Burger King Bratislava Aupark hľadá nových kolegov na brigádu!](https://haszno.com/hu/allasok/kulso/556821) – Bratislava · **62**
+- [Burger King Bratislava Aupark hľadá nových kolegov na brigádu!](https://haszno.com/hu/allasok/kulso/556821) – Bratislava · **60**
 
 ## COCO juice s. r. o. (1)
 
@@ -117,21 +110,21 @@ Haszno Score: **69**/100
 
 ## DHL Express (1)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **63**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **66**
 
 ## EUROHOTEL a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **74**
+- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **70**
 
 ## Exkluzívny Wellness &amp; Spa Hotel Zochova chata\*\*\*\* (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Chyžná/ upratovačka v Hoteli Zochova chata\* - Zabezpečíte kvalitný pobyt našich hostí](https://haszno.com/hu/allasok/kulso/595214) – Modra-Piesok · **69**
+- [Chyžná/ upratovačka v Hoteli Zochova chata\* - Zabezpečíte kvalitný pobyt našich hostí](https://haszno.com/hu/allasok/kulso/595214) – Modra-Piesok · **65**
 - [Hľadáme skúseného kuchára pre Hotel Zochova chata\*\*\*\*](https://haszno.com/hu/allasok/kulso/590360) – Modra-Piesok, Okres Pezinok · **69**
 
 ## FBS-SK s. r. o. (1)
@@ -142,9 +135,9 @@ Haszno Score: **69**/100
 
 ## FLOREN, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – Jula Horvátha 910/50, Kremnica · **72**
+- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – Jula Horvátha 910/50, Kremnica · **68**
 
 ## Gourmet Moments, s.r.o. (1)
 
@@ -160,15 +153,15 @@ Haszno Score: **69**/100
 
 ## Grand Hotel Bachledka\*\*\*\*Strachan (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Masér/masérka v Grand Hotel \*\*\*\* Bachledka Strachan a Penzión Strachan](https://haszno.com/hu/allasok/kulso/595279) – Ždiar-Bachledova dolina · **71**
+- [Masér/masérka v Grand Hotel \*\*\*\* Bachledka Strachan a Penzión Strachan](https://haszno.com/hu/allasok/kulso/595279) – Ždiar-Bachledova dolina · **67**
 
 ## Grand Hotel Kempinski High Tatras (2)
 
 Haszno Score: **72**/100
 
-- [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/619802) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **74** · 🆕
+- [Barman / Barmanka pre Lobby Lounge v Grand Hotel Kempinski High Tatras s ubytovaním](https://haszno.com/hu/allasok/kulso/619802) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **74**
 - [Chyžná / Chyžný pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/592686) – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **69**
 
 ## Grand Hotel Permon, s.r.o. (1)
@@ -240,22 +233,22 @@ Haszno Score: **77**/100
 
 ## K 13 - Košické kultúrne centrá (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Barista/baristka](https://haszno.com/hu/allasok/kulso/557500) – Kasárne/Kulturpark, Kukučínova, Košice · **74**
+- [Barista/baristka](https://haszno.com/hu/allasok/kulso/557500) – Kasárne/Kulturpark, Kukučínova, Košice · **72**
 
 ## KAISAR, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Recepčná/Recepčný v novom hoteli](https://haszno.com/hu/allasok/kulso/594699) – Staré Grunty, Karlova Ves · **75**
-- [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **80**
+- [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **77**
 
 ## Kanal1 Group s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Animátor/ka v detskej televízii TV Rik](https://haszno.com/hu/allasok/kulso/565297) – Gagarinova, Bratislava · **72**
+- [Animátor/ka v detskej televízii TV Rik](https://haszno.com/hu/allasok/kulso/565297) – Gagarinova, Bratislava · **70**
 
 ## KAVALAS, s.r.o. (1)
 
@@ -283,9 +276,9 @@ Haszno Score: **65**/100
 
 ## Legendhotels Slovakia, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior účtovník/čka pre 4\* AC Hotel by Marriott Bratislava Old Town](https://haszno.com/hu/allasok/kulso/595197) – AC Hotel Bratislava Old Town, Vysoká 2/A, Bratislava · **77**
+- [Senior účtovník/čka pre 4\* AC Hotel by Marriott Bratislava Old Town](https://haszno.com/hu/allasok/kulso/595197) – AC Hotel Bratislava Old Town, Vysoká 2/A, Bratislava · **73**
 - [Brigáda recepčná/ý pre AC Hotel by Marriott Bratislava Old Town](https://haszno.com/hu/allasok/kulso/594618) – Bratislava · **77**
 
 ## Lepšia Práca (1)
@@ -296,15 +289,15 @@ Haszno Score: **71**/100
 
 ## Lipa Rezort s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Kuchár-Hotel Lipa](https://haszno.com/hu/allasok/kulso/579038) – Lipa Rezort, Námestie sv. Martina, Lipany · **63**
+- [Kuchár-Hotel Lipa](https://haszno.com/hu/allasok/kulso/579038) – Lipa Rezort, Námestie sv. Martina, Lipany · **60**
 
 ## localhost s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Front Desk &amp; Office Assistant](https://haszno.com/hu/allasok/kulso/579007) – Košice · **82**
+- [Front Desk &amp; Office Assistant](https://haszno.com/hu/allasok/kulso/579007) – Košice · **79**
 
 ## localhost.company (1)
 
@@ -337,7 +330,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Demänovská Dolina 75, Demänovská Dolina · **77** · 🆕
+- [Kuchár/kuchárka v hoteli](https://haszno.com/hu/allasok/kulso/615964) – Demänovská Dolina 75, Demänovská Dolina · **77**
 
 ## MOUNTAIN GATE Suites &amp; Spa, s. r. o. (1)
 
@@ -349,7 +342,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69** · 🆕
+- [Barman, barmanka, barista v kaviarni](https://haszno.com/hu/allasok/kulso/608876) – Muddy's sweet &amp; coffee, Námestie legionárov, Prešov · **69**
 
 ## Nadácia Cvernovka (1)
 
@@ -359,9 +352,9 @@ Haszno Score: **64**/100
 
 ## Navigea Hospitality s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Kuchár/Kuchárka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/595268) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **67**
+- [Kuchár/Kuchárka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/595268) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **63**
 - [Čašník/Čašníčka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/548248) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **72**
 
 ## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
@@ -405,16 +398,16 @@ Haszno Score: **74**/100
 
 ## PROPERTY HOLDING, a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Kuchár/kuchárka - Wellness Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/579111) – Wellness Hotel Chopok, Demänovská Dolina · **80**
-- [Čašník/čašníčka - Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/565277) – Hotel Chopok, Demänovská Dolina · **82**
+- [Kuchár/kuchárka - Wellness Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/579111) – Wellness Hotel Chopok, Demänovská Dolina · **77**
+- [Čašník/čašníčka - Hotel Chopok \*\*\*\*](https://haszno.com/hu/allasok/kulso/565277) – Hotel Chopok, Demänovská Dolina · **80**
 
 ## Simon's Burger BA s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Vedúci zmeny / Supervisor – Simon’s Burger Bratislava](https://haszno.com/hu/allasok/kulso/579202) – Eurovea Bratislava, Pribinova, Ružinov · **69**
+- [Vedúci zmeny / Supervisor – Simon’s Burger Bratislava](https://haszno.com/hu/allasok/kulso/579202) – Eurovea Bratislava, Pribinova, Ružinov · **66**
 
 ## SKI Koliesko, s.r.o. (1)
 
@@ -424,31 +417,31 @@ Haszno Score: **74**/100
 
 ## SLOV INN JASNÁ a. s. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Chyžná / chyžný v rezorte Hotel Bjornson &amp; Bjornson Tree houses Jasná, mzda od 8,50€ / v čistom](https://haszno.com/hu/allasok/kulso/596097) – Hotel Björnson, Demänovská Dolina · **65**
+- [Chyžná / chyžný v rezorte Hotel Bjornson &amp; Bjornson Tree houses Jasná, mzda od 8,50€ / v čistom](https://haszno.com/hu/allasok/kulso/596097) – Hotel Björnson, Demänovská Dolina · **61**
 - [Kuchár / kuchárka v rezorte Hotel Bjornson &amp; Bjornson Tree Houses 13,00 - 13,50€ / hodina netto](https://haszno.com/hu/allasok/kulso/595086) – Jasná Nízke Tatry, Demänovská Dolina · **67**
 - [Prevádzkový a &amp; FB manažér / manažérka hotelového rezortu Bjornson &amp; Bjornson Tree houses Jasná](https://haszno.com/hu/allasok/kulso/548428) – Jasna, Demänovská Dolina · **72**
 
 ## SLOVATYS, spol. s r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Barista/baristka, Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/579127) – Bratislava · **72**
+- [Barista/baristka, Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/579127) – Bratislava · **69**
 
 ## SOREA, spol. s r.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Pomocná sila v kuchyni m/ž hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588048) – Tatranská Lomnica, Vysoké Tatry · **69**
 - [Kuchár/kuchárka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588047) – Tatranská Lomnica, Vysoké Tatry · **69**
-- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **74**
+- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **72**
 
 ## Starbucks (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **72**
+- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **69**
 - [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **74**
 
 ## Tatry mountain resorts, a.s. (12)
@@ -476,9 +469,9 @@ Haszno Score: **74**/100
 
 ## TRINITY HOTELS, s.r.o. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **77**
+- [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **73**
 - [Rozdávaj úsmevy s nami! Hľadáme animátora/animátorku do MiniMe, detského kútika v Hoteli SITNO \*\*\*\*](https://haszno.com/hu/allasok/kulso/584249) – Hotel Sitno, Vyhne · **84**
 - [À la carte kuchár / kuchárka v hoteli Sitno\*\*\*\* vo Vyhniach](https://haszno.com/hu/allasok/kulso/584245) – Hotel Sitno, Vyhne · **84**
 - [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **82**
@@ -486,9 +479,9 @@ Haszno Score: **81**/100
 
 ## Trnavská viecha (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **64**
+- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **60**
 
 ## Vrátna Dolina, s.r.o. (1)
 
@@ -522,7 +515,7 @@ Haszno Score: **80**/100
 - [Manažér/ka reštaurácie pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592804) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
 - [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **79**
 - [Interný školiteľ / Lektor pre gastro a hospitality](https://haszno.com/hu/allasok/kulso/574687) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **80**
-- [Chef de Partie - Kuchár pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/557162) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **84**
+- [Chef de Partie - Kuchár pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/557162) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **82**
 
 ## Zerrenpach s.r.o. (1)
 

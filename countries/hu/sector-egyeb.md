@@ -1,15 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-87 open jobs · 61 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+87 open jobs · 61 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Sensirion AG – Hungary · **73** · 🆕
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Budapest · **92** · 🆕
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Cégcsoport\: Bonafarm Csoport – Szentes · **76** · 🆕
 
 ## ABB (1)
 
@@ -53,9 +51,9 @@ Haszno Score: **85**/100
 
 ## Banab s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **72**
+- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **68**
 
 ## Birjáni Önkormányzat (1)
 
@@ -92,7 +90,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **76** · 🆕
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **76**
 
 ## Ceva Santé Animale (1)
 
@@ -133,9 +131,9 @@ Haszno Score: **80**/100
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **50**/100
 
-- [Obsluha dřevoobráběcích strojů](https://haszno.com/hu/allasok/kulso/564674) – Buk · **54**
+- [Obsluha dřevoobráběcích strojů](https://haszno.com/hu/allasok/kulso/564674) – Buk · **50**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -229,15 +227,15 @@ Haszno Score: **69**/100
 
 ## MATERASSO Slovakia s.r.o (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **77**
+- [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **73**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (3)
 
 Haszno Score: **92**/100
 
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92** · 🆕
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 
@@ -320,15 +318,15 @@ Haszno Score: **76**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **80**
+- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **78**
 
 ## Rail clinic s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **74**
+- [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **70**
 
 ## Rudi Transport Kft. (1)
 

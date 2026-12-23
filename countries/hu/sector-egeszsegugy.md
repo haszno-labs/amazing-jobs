@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 101 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+164 open jobs · 101 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Teva – Hungary · **62** · 🆕
@@ -14,7 +14,6 @@
 - [Intézményi orvos](https://haszno.com/hu/allasok/kulso/619645) – Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona – Budapest · **83** · 🆕
 - [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Medicare Zrt. – Budapest · **85** · 🆕
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Medicare Zrt. – Budapest · **85** · 🆕
-- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – University of Debrecen – Debrecen · **77** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -138,10 +137,10 @@ Haszno Score: **73**/100
 
 ## Clario (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Project Manager, eCOA](https://haszno.com/hu/allasok/kulso/399287) – Hungary · remote · **78**
-- [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **76**
+- [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **71**
 - [Cardiac Specialist I](https://haszno.com/hu/allasok/kulso/1628) – Hungary · remote · **71**
 
 ## Cognizant (5)
@@ -320,9 +319,9 @@ Haszno Score: **76**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **61**
+- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **59**
 
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 
@@ -466,13 +465,13 @@ Haszno Score: **70**/100
 
 ## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (5)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/484142) – Orosháza · **78**
-- [SBO orvos, szakorvos](https://haszno.com/hu/allasok/kulso/484141) – Orosháza · **78**
-- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/484140) – Orosháza · **78**
-- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/484139) – Orosháza · **78**
-- [Neurológus szakorvos](https://haszno.com/hu/allasok/kulso/484138) – Orosháza · **78**
+- [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/484142) – Orosháza · **76**
+- [SBO orvos, szakorvos](https://haszno.com/hu/allasok/kulso/484141) – Orosháza · **76**
+- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/484140) – Orosháza · **76**
+- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/484139) – Orosháza · **76**
+- [Neurológus szakorvos](https://haszno.com/hu/allasok/kulso/484138) – Orosháza · **76**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
@@ -650,7 +649,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **77** · 🆕
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **77**
 
 ## Vakok Allami Intezete (1)
 

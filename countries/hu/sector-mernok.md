@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-204 open jobs · 132 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+206 open jobs · 133 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Quantum Machines – Budapest · remote · **74** · 🆕
 - [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Adecco Kft. – Hungary · **77** · 🆕
 - [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Adecco Kft. – Hungary · **77** · 🆕
 - [Levegőtisztaság-védelmi mérnök és projektkoordinátor](https://haszno.com/hu/allasok/kulso/619587) – Fonor Kft. – Budapest · **78** · 🆕
@@ -16,8 +17,6 @@
 - [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80** · 🆕
 - [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – MOL Group – Budapest · **82** · 🆕
 - [Termékfejlesztési és portfóliómenedzser](https://haszno.com/hu/allasok/kulso/619621) – Perfect Nails Kft. – Budapest · **78** · 🆕
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
-- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Eco Energy Group Kft. – Budapest XIII. kerület · **85** · 🆕
 
 ## Accelleron (1)
 
@@ -114,9 +113,9 @@ Haszno Score: **77**/100
 
 ## BYD Hungary (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Termékminőségi mérnök (Product Quality Engineer)](https://haszno.com/hu/allasok/kulso/500500) – Hungary · **61**
+- [Termékminőségi mérnök (Product Quality Engineer)](https://haszno.com/hu/allasok/kulso/500500) – Hungary · **59**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -153,9 +152,9 @@ Haszno Score: **78**/100
 
 ## Csm Architect Szolgáltató és Tanacsado Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **76**
+- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **74**
 
 ## Del Copy Bt. (1)
 
@@ -204,7 +203,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **85** · 🆕
+- [Energetikai Tanúsítvány készítéséhez - helyszíni felmérő kolléga](https://haszno.com/hu/allasok/kulso/619567) – Budapest XIII. kerület · **85**
 
 ## Ecopro Bm Hungary Zrt. (2)
 
@@ -260,7 +259,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **81** · 🆕
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **81**
 
 ## Fonor Kft. (1)
 
@@ -489,7 +488,7 @@ Haszno Score: **79**/100
 
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **77**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **77**
-- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **82**
+- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **79**
 - [Üzemi műszaki gyakornok](https://haszno.com/hu/allasok/kulso/559957) – Budapest · **75**
 - [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **76**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **82**
@@ -603,10 +602,11 @@ Haszno Score: **68**/100
 
 - [Endpoint Engineer](https://haszno.com/hu/allasok/kulso/538693) – Hungary · **68**
 
-## Quantum Machines (1)
+## Quantum Machines (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **74** · 🆕
 - [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **80**
 
 ## Reform Robotics Kft. (1)
@@ -778,6 +778,12 @@ Haszno Score: **81**/100
 
 - [Risk Engineer](https://haszno.com/hu/allasok/kulso/450620) – Budapest · **81**
 
+## Utopia Design (1)
+
+Haszno Score: **65**/100
+
+- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **65**
+
 ## Valeo Auto Electric Magyarország Kft. (2)
 
 Haszno Score: **79**/100
@@ -818,7 +824,7 @@ Haszno Score: **83**/100
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **85**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **61**
 - [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **69**
-- [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/464368) – Hungary · **71**
+- [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/464368) – Hungary · **69**
 
 ## Veolia Water Hungary Kft. (1)
 
@@ -834,10 +840,10 @@ Haszno Score: **73**/100
 
 ## Vidoukin Group (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Battery Engineer](https://haszno.com/hu/allasok/kulso/464380) – Hungary · **65**
-- [Production / Process Engineer](https://haszno.com/hu/allasok/kulso/464377) – Hungary · **63**
+- [Battery Engineer](https://haszno.com/hu/allasok/kulso/464380) – Hungary · **63**
+- [Production / Process Engineer](https://haszno.com/hu/allasok/kulso/464377) – Hungary · **61**
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 
@@ -854,9 +860,9 @@ Haszno Score: **72**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **80**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **82**
 
 ## Wise (2)
 
@@ -879,6 +885,6 @@ Haszno Score: **75**/100
 
 ## ZEISS Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [PLM Module Owner](https://haszno.com/hu/allasok/kulso/464376) – Hungary · **63**
+- [PLM Module Owner](https://haszno.com/hu/allasok/kulso/464376) – Hungary · **61**

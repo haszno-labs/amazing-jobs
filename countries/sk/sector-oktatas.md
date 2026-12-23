@@ -12,9 +12,9 @@ Haszno Score: **77**/100
 
 ## Bowling Academy, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Pozícia Čašník/Barman v Bowling Academy s.r.o.](https://haszno.com/hu/allasok/kulso/579082) – Žilina · **75**
+- [Pozícia Čašník/Barman v Bowling Academy s.r.o.](https://haszno.com/hu/allasok/kulso/579082) – Žilina · **72**
 
 ## British International School Bratislava (5)
 
@@ -100,15 +100,15 @@ Haszno Score: **69**/100
 
 ## Súkromná základná škola BESST (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Primary and Secondary Teacher - Native English Speaker (Cambridge Curriculum)](https://haszno.com/hu/allasok/kulso/579141) – Trnava · **72**
+- [Primary and Secondary Teacher - Native English Speaker (Cambridge Curriculum)](https://haszno.com/hu/allasok/kulso/579141) – Trnava · **69**
 
 ## Súkromná základná škola FELIX (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Pedagogický asistent / asistentka (2. stupeň ZŠ)](https://haszno.com/hu/allasok/kulso/579036) – Petržalka · **67**
+- [Pedagogický asistent / asistentka (2. stupeň ZŠ)](https://haszno.com/hu/allasok/kulso/579036) – Petržalka · **64**
 
 ## Súkromná základná škola s materskou školou Marie Montessori (1)
 
@@ -118,9 +118,9 @@ Haszno Score: **69**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **72**
+- [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **70**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 
@@ -149,6 +149,6 @@ Haszno Score: **81**/100
 
 ## Zbor väzenskej a justičnej stráže (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **62**
+- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **58**

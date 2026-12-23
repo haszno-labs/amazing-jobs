@@ -6,22 +6,22 @@
 
 ## Amazon Europe (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Bezpečnostný špecialista , WHS](https://haszno.com/hu/allasok/kulso/579001) – Sereď · **62**
+- [Bezpečnostný špecialista , WHS](https://haszno.com/hu/allasok/kulso/579001) – Sereď · **59**
 
 ## BeMi realitná kancelária happy s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Staň sa súčasťou tímu realitnej kancelárie BeMi ako jej maklér/ka.](https://haszno.com/hu/allasok/kulso/595164) – Sereď, Sereď · **64**
+- [Staň sa súčasťou tímu realitnej kancelárie BeMi ako jej maklér/ka.](https://haszno.com/hu/allasok/kulso/595164) – Sereď, Sereď · **60**
 
 ## BIC Slovakia, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Copacking Logistic Coordinator](https://haszno.com/hu/allasok/kulso/566426) – Sereď · **77**
-- [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **82**
+- [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **80**
 
 ## Centrum pre deti a rodiny Sereď (2)
 
@@ -32,25 +32,25 @@ Haszno Score: **69**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Brigádnik/čka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/566456) – Sereď · **67**
+- [Brigádnik/čka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/566456) – Sereď · **63**
 - [Predavač/ka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/557767) – Sereď · **67**
 
 ## DUBLEZ, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Operátor/ka výroby na laserových zariadeniach](https://haszno.com/hu/allasok/kulso/557050) – Niklová 2190, Sereď · **77**
+- [Operátor/ka výroby na laserových zariadeniach](https://haszno.com/hu/allasok/kulso/557050) – Niklová 2190, Sereď · **75**
 
 ## FM SLOVENSKÁ, s.r.o. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Plánovač - junior v logistike (Sereď) - Pracujte pre medzinárodnú spoločnosť so stabilnými zázemím. (m/ž/x)](https://haszno.com/hu/allasok/kulso/595267) – Priemyselná 1, Sereď · **79**
+- [Plánovač - junior v logistike (Sereď) - Pracujte pre medzinárodnú spoločnosť so stabilnými zázemím. (m/ž/x)](https://haszno.com/hu/allasok/kulso/595267) – Priemyselná 1, Sereď · **75**
 - [Hľadáme koordinátora dopravy pre efektívne sledovanie zásielok](https://haszno.com/hu/allasok/kulso/594577) – Sereď · **79**
 - [Pridajte sa k nám ako Koordinátor výroby](https://haszno.com/hu/allasok/kulso/582299) – Sereď · **79**
-- [Zaujíma ťa optimalizácia procesov v sklade? Rozširujeme tím! (m/ž/x)](https://haszno.com/hu/allasok/kulso/579053) – Priemyselná 1, Sereď · **84**
+- [Zaujíma ťa optimalizácia procesov v sklade? Rozširujeme tím! (m/ž/x)](https://haszno.com/hu/allasok/kulso/579053) – Priemyselná 1, Sereď · **81**
 - [Supervízor kvality (m/ž/x)](https://haszno.com/hu/allasok/kulso/565896) – Sereď · **84**
 
 ## I.D.C. Holding, a.s. (9)
@@ -61,8 +61,8 @@ Haszno Score: **81**/100
 - [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **79**
 - [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **84**
 - [Vedúci/a Zákazníckeho servisu Sedita Sereď](https://haszno.com/hu/allasok/kulso/581893) – Sereď · **79**
-- [Technik dopravy, Sedita Sereď](https://haszno.com/hu/allasok/kulso/579087) – Sereď · **82**
-- [Master data specialist](https://haszno.com/hu/allasok/kulso/579067) – Sereď · **82**
+- [Technik dopravy, Sedita Sereď](https://haszno.com/hu/allasok/kulso/579087) – Sereď · **79**
+- [Master data specialist](https://haszno.com/hu/allasok/kulso/579067) – Sereď · **79**
 - [Mechanik/čka - údržbár, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576418) – Trnavská cesta, Sereď · **82**
 - [Elektronik/čka s §22, Sedita Sereď](https://haszno.com/hu/allasok/kulso/576397) – Sereď · **82**
 - [Pracuj v sklade plnom sladkostí !Pracovník kompletizácie a balenia](https://haszno.com/hu/allasok/kulso/576329) – Sereď · **82**
@@ -75,9 +75,9 @@ Haszno Score: **60**/100
 
 ## JUDr. Oľga Melišíková PhD., notár (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Hľadáme nového kolegu do kolektívu](https://haszno.com/hu/allasok/kulso/585703) – Cukrovarská 4326/1A, Sereď · **66**
+- [Hľadáme nového kolegu do kolektívu](https://haszno.com/hu/allasok/kulso/585703) – Cukrovarská 4326/1A, Sereď · **62**
 
 ## JYSK s.r.o. (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **82**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Bezpečnostný pracovník - objekt DHL Sereď](https://haszno.com/hu/allasok/kulso/557273) – Sereď · **74**
+- [Bezpečnostný pracovník - objekt DHL Sereď](https://haszno.com/hu/allasok/kulso/557273) – Sereď · **72**
 
 ## Lekárne Dr.Max (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **74**/100
 
 ## SLOVATYS, spol. s r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Pracovník/pracovníčka vo výrobe](https://haszno.com/hu/allasok/kulso/595325) – Sereď · **67**
+- [Pracovník/pracovníčka vo výrobe](https://haszno.com/hu/allasok/kulso/595325) – Sereď · **63**
 - [Vodič/vodička na rozvoz tovaru](https://haszno.com/hu/allasok/kulso/574655) – Niklová 55, Sereď · **70**
 
 ## SLOVCLEAN a.s. (1)
@@ -147,9 +147,9 @@ Haszno Score: **67**/100
 
 ## SLOVENSKÉ CUKROVARY, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **80**
+- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **77**
 - [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **78**
 
 ## STRABAG (5)
@@ -190,6 +190,6 @@ Haszno Score: **67**/100
 
 ## ZAPA beton a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Dispečer/ka betonárne, strojník/strojníčka - Sereď](https://haszno.com/hu/allasok/kulso/549525) – Vonkajší rad 789/14, Sereď · **72**
+- [Dispečer/ka betonárne, strojník/strojníčka - Sereď](https://haszno.com/hu/allasok/kulso/549525) – Vonkajší rad 789/14, Sereď · **68**

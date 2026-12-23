@@ -38,9 +38,9 @@ Haszno Score: **71**/100
 
 ## CITY STONE DESIGN s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/595309) – IN VEST s.r.o. - Výrobný závod\: Zámková dlažba, Hlavný závod, Šaľa · **72**
+- [účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/595309) – IN VEST s.r.o. - Výrobný závod\: Zámková dlažba, Hlavný závod, Šaľa · **68**
 
 ## Člen koncernu AGROFERT (4)
 
@@ -102,9 +102,9 @@ Haszno Score: **60**/100
 
 ## POLLÁK ŠAĽA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/565293) – Diakovská 6245/9C, Šaľa · **79**
+- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/565293) – Diakovská 6245/9C, Šaľa · **77**
 
 ## Sala kommun (2)
 
@@ -121,15 +121,15 @@ Haszno Score: **68**/100
 
 ## Tatra banka, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **80**
+- [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **78**
 
 ## Varexpres s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Vodič MKD - (frigo, box, plachta, bdf - min.125€deň) (dvojosadka min.130€deň)](https://haszno.com/hu/allasok/kulso/609185) – Varexpres s.r.o., Staničná, Šaľa · **72**
+- [Vodič MKD - (frigo, box, plachta, bdf - min.125€deň) (dvojosadka min.130€deň)](https://haszno.com/hu/allasok/kulso/609185) – Varexpres s.r.o., Staničná, Šaľa · **68**
 
 ## VIVA TAXI s.r.o. (1)
 

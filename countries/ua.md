@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-19 open jobs · 15 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+17 open jobs · 14 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,12 +24,11 @@ Haszno Score: **80**/100
 
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **80**
 
-## BrainStack (2)
+## BrainStack (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **75** · 🆕
-- [Senior Data Engineer \[FinTech\]](https://haszno.com/hu/allasok/kulso/414876) – Ukraine · **68**
 
 ## Centro.team (1)
 
@@ -61,12 +60,6 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78** · 🆕
-
-## Genesis (1)
-
-Haszno Score: **65**/100
-
-- [Middle/Senior Product Analyst](https://haszno.com/hu/allasok/kulso/414863) – Ukraine · **65**
 
 ## Kyivstar (1)
 

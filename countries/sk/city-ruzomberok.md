@@ -1,12 +1,8 @@
 # Ružomberok · Slovakia – Szlovákia
 
-43 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+43 open jobs · 37 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – JANAKA s. r. o. – Zarevúca, Ružomberok · **62** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -28,9 +24,9 @@ Haszno Score: **69**/100
 
 ## Bonsai s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Časníčka/čašník](https://haszno.com/hu/allasok/kulso/579365) – Mostová 16, Ružomberok · **71**
+- [Časníčka/čašník](https://haszno.com/hu/allasok/kulso/579365) – Mostová 16, Ružomberok · **68**
 
 ## BVK-PRO, s.r.o. (1)
 
@@ -77,9 +73,9 @@ Haszno Score: **66**/100
 
 ## ENERGA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **77**
+- [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **75**
 
 ## J.Ch. real invest s.r.o. (1)
 
@@ -91,13 +87,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **62**/100
 
-- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **62** · 🆕
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/608880) – Zarevúca, Ružomberok · **62**
 
 ## Jozef Badánik - BADAS (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/578958) – Mostová 1, Ružomberok · **63**
+- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/578958) – Mostová 1, Ružomberok · **60**
 - [Pracovník v administratíve](https://haszno.com/hu/allasok/kulso/565798) – Mostová 1, Ružomberok · **66**
 
 ## Kallis, s.r.o. (2)
@@ -183,9 +179,9 @@ Haszno Score: **67**/100
 
 ## PK Metrostav a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Strojník - obsluha nakladača / bágra](https://haszno.com/hu/allasok/kulso/556829) – Ružomberok · **67**
+- [Strojník - obsluha nakladača / bágra](https://haszno.com/hu/allasok/kulso/556829) – Ružomberok · **65**
 
 ## RK Ademma s.r.o. (1)
 
@@ -219,9 +215,9 @@ Haszno Score: **70**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **70**
+- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **67**
 
 ## YELL cuisine, s.r.o. (2)
 

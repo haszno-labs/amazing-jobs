@@ -1,23 +1,20 @@
 # Luxembourg – Luxemburg
 
-156 open jobs · 15 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+156 open jobs · 15 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Post Luxembourg – Luxemburg · **74** · 🆕
 - [Software Development Engineer – 2027](https://haszno.com/hu/allasok/kulso/610973) – Amazon – Luxemburg · **74** · 🆕
 - [Risk Manager, EU Air &amp; Energy, EAP](https://haszno.com/hu/allasok/kulso/611045) – Amazon – Luxemburg · **76** · 🆕
 - [Supply Chain Manager, Global Procurement Launch and…](https://haszno.com/hu/allasok/kulso/611046) – Amazon – Luxemburg · **78** · 🆕
 - [Process Improvement Specialist, Reporting &amp; Analytics, EU…](https://haszno.com/hu/allasok/kulso/611048) – Amazon – Luxemburg · **74** · 🆕
-- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – SES Satellites – Luxemburg · **73** · 🆕
-- [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Ferrero International S.A. – Luxemburg · **78** · 🆕
-- [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 
 ## Amazon (22)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **73**
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **78**
@@ -30,10 +27,10 @@ Haszno Score: **76**/100
 - [Risk Manager, EU Air &amp; Energy, EAP](https://haszno.com/hu/allasok/kulso/611045) – Luxemburg · **76** · 🆕
 - [Software Development Engineer – 2027](https://haszno.com/hu/allasok/kulso/610973) – Luxemburg · **74** · 🆕
 - [Sr Engr Design Mgr, MEP, GBDR](https://haszno.com/hu/allasok/kulso/554109) – Luxemburg · **74**
-- [Content Policy Counsel](https://haszno.com/hu/allasok/kulso/549473) – Luxemburg · **78**
-- [Legal Counsel, EU Real Estate and Construction](https://haszno.com/hu/allasok/kulso/549472) – Luxemburg · **76**
-- [Sr Partner Co-Sell Program Lead, EMEA Core](https://haszno.com/hu/allasok/kulso/549463) – Luxemburg · **76**
-- [Business Optimization Specialist, EU STEP Inbound and…](https://haszno.com/hu/allasok/kulso/549462) – Luxemburg · **76**
+- [Content Policy Counsel](https://haszno.com/hu/allasok/kulso/549473) – Luxemburg · **76**
+- [Legal Counsel, EU Real Estate and Construction](https://haszno.com/hu/allasok/kulso/549472) – Luxemburg · **74**
+- [Sr Partner Co-Sell Program Lead, EMEA Core](https://haszno.com/hu/allasok/kulso/549463) – Luxemburg · **74**
+- [Business Optimization Specialist, EU STEP Inbound and…](https://haszno.com/hu/allasok/kulso/549462) – Luxemburg · **74**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/549456) – Luxemburg · **76**
 - [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **78**
 - [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/545884) – Luxemburg · **76**
@@ -118,8 +115,8 @@ Haszno Score: **75**/100
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **74**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76**
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **76**
-- [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76** · 🆕
-- [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78** · 🆕
+- [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76**
+- [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **78**
 - [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **74**
 - [Consumer and Shopper Understanding Specialist Africa-Levant](https://haszno.com/hu/allasok/kulso/557823) – Luxemburg · **74**
@@ -205,7 +202,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **73** · 🆕
+- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **73**
 
 ## Skillbourg (18)
 

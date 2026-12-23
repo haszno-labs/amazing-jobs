@@ -12,9 +12,9 @@ Haszno Score: **69**/100
 
 ## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Osobný bankár/ka](https://haszno.com/hu/allasok/kulso/579084) – Brezno · **80**
+- [Osobný bankár/ka](https://haszno.com/hu/allasok/kulso/579084) – Brezno · **77**
 
 ## JKM ŽERIAVY s.r.o. (1)
 

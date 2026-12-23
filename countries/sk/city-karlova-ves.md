@@ -6,16 +6,16 @@
 
 ## ant s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Obchodný manažér/ka - stroje pre potrubné systémy v Bratislave](https://haszno.com/hu/allasok/kulso/595184) – Staré Grunty, Karlova Ves · **77**
+- [Obchodný manažér/ka - stroje pre potrubné systémy v Bratislave](https://haszno.com/hu/allasok/kulso/595184) – Staré Grunty, Karlova Ves · **73**
 - [Servisný technik / čka– stabilný pracovný čas 7\:30–16\:30, piatky skrátené!](https://haszno.com/hu/allasok/kulso/574806) – Staré Grunty, Karlova Ves · **80**
 
 ## BAUPOINT, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Asistent/ka projektového manažéra – stavebníctvo a development](https://haszno.com/hu/allasok/kulso/579079) – Mokrohájska cesta, Karlova Ves · **67**
+- [Asistent/ka projektového manažéra – stavebníctvo a development](https://haszno.com/hu/allasok/kulso/579079) – Mokrohájska cesta, Karlova Ves · **64**
 
 ## Centrum spoločných činností Slovenskej akadémie vied (2)
 
@@ -66,10 +66,10 @@ Haszno Score: **68**/100
 
 ## KAISAR, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Recepčná/Recepčný v novom hoteli](https://haszno.com/hu/allasok/kulso/594699) – Staré Grunty, Karlova Ves · **75**
-- [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **80**
+- [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **77**
 
 ## Medicínske zariadenie Mlynská dolina s r.o. (1)
 
@@ -123,9 +123,9 @@ Haszno Score: **79**/100
 
 ## Spojená škola s organizačnými zložkami\: ZÁKLADNÁ ŠKOLA a Gymnázium (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Učiteľ/učiteľka nemeckého jazyka](https://haszno.com/hu/allasok/kulso/579048) – United School Tilgnerova, Tilgnerova, Karlova Ves · **65**
+- [Učiteľ/učiteľka nemeckého jazyka](https://haszno.com/hu/allasok/kulso/579048) – United School Tilgnerova, Tilgnerova, Karlova Ves · **62**
 
 ## ŠVPS SR (1)
 
@@ -154,6 +154,6 @@ Haszno Score: **71**/100
 
 ## WHC Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Pracovník / pracovníčka v zdravotníctve – reumatológia](https://haszno.com/hu/allasok/kulso/592488) – Karlova Ves · **79**
+- [Pracovník / pracovníčka v zdravotníctve – reumatológia](https://haszno.com/hu/allasok/kulso/592488) – Karlova Ves · **75**

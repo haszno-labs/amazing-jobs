@@ -1,23 +1,18 @@
 # Győr · Hungary – Magyarország
 
-61 open jobs · 48 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+60 open jobs · 48 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Medicare Zrt. – Győr · **85** · 🆕
-- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Flowtrio Kft. – Győr · **81** · 🆕
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Flowtrio Kft. – Győr · **81** · 🆕
-- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Mateco Hungary Kft. – Győr · **83** · 🆕
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Matusz Vad Zrt. – Győr · **85** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **81**
+- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **78**
 - [Junior Product Manager (Weller)](https://haszno.com/hu/allasok/kulso/316031) – Győr · **78**
 
 ## Arrabona Burger Kft. (1)
@@ -98,8 +93,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **81** · 🆕
-- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **81** · 🆕
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **81**
+- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **81**
 
 ## Futar Hr Kft. (1)
 
@@ -123,7 +118,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78** · 🆕
+- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78**
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
@@ -204,14 +199,14 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **83** · 🆕
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **83**
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **73**
 
 ## Matusz Vad Zrt. (2)
 
 Haszno Score: **83**/100
 
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **85** · 🆕
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **85**
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **80**
 
 ## Medicare Zrt. (1)
@@ -232,11 +227,10 @@ Haszno Score: **80**/100
 
 - [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **80**
 
-## Mind-Diák Iskolaszövetkezet (3)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Középvállalati ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564992) – Győr · **75**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
 - [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **80**
 

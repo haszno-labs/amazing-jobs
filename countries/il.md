@@ -45,6 +45,6 @@ Haszno Score: **80**/100
 
 ## Welo Global (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Ads Quality Rater - Hebrew (Israel)](https://haszno.com/hu/allasok/kulso/500351) – Israel · remote · **59**
+- [Ads Quality Rater - Hebrew (Israel)](https://haszno.com/hu/allasok/kulso/500351) – Israel · remote · **54**

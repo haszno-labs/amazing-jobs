@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-57 open jobs · 33 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+56 open jobs · 33 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **77** · 🆕
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **77** · 🆕
@@ -16,7 +16,6 @@
 - [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Halter – Argentina · remote · **78** · 🆕
 - [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Halter – Argentina · remote · **78** · 🆕
 - [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Halter – Argentina · remote · **78** · 🆕
-- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Happy Agencies – Argentina · **73** · 🆕
 
 ## 3Y Health (5)
 
@@ -101,7 +100,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73** · 🆕
+- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -189,9 +188,9 @@ Haszno Score: **77**/100
 
 ## Software Mind (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **70**
+- [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **68**
 
 ## Spines (3)
 
@@ -201,12 +200,11 @@ Haszno Score: **68**/100
 - [Finance Customer Support Specialist](https://haszno.com/hu/allasok/kulso/419220) – Argentina · **68**
 - [AI Video Trailer Creator / Multimedia Content Specialist](https://haszno.com/hu/allasok/kulso/419184) – Argentina · **68**
 
-## Stefanini (2)
+## Stefanini (1)
 
 Haszno Score: **70**/100
 
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/419365) – Argentina · **70**
-- [BI Engineer](https://haszno.com/hu/allasok/kulso/414979) – Argentina · **70**
 
 ## The Ward Law Group (1)
 
@@ -222,10 +220,10 @@ Haszno Score: **68**/100
 
 ## Welo Global (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **85**
-- [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **81**
+- [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **76**
 - [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **76**
 
 ## Welocalize (1)

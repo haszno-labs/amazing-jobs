@@ -1,11 +1,13 @@
 # Australia – Ausztrália
 
-50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+51 open jobs · 38 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – One World Global Services – Australia · **77** · 🆕
+- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – LINC Education – Australia · **70** · 🆕
 - [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – ActiveCampaign – Australia · remote · **69** · 🆕
 - [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Talentful – Australia · remote · **78** · 🆕
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Jamf – Australia · remote · **76** · 🆕
@@ -171,12 +173,24 @@ Haszno Score: **73**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **73**
 
+## LINC Education (1)
+
+Haszno Score: **70**/100
+
+- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **70** · 🆕
+
 ## Nash (2)
 
 Haszno Score: **73**/100
 
 - [Technical Support Specialist, AU](https://haszno.com/hu/allasok/kulso/455869) – Australia · remote · **73**
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/406107) – Australia · remote · **73**
+
+## One World Global Services (1)
+
+Haszno Score: **77**/100
+
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77** · 🆕
 
 ## Scale-X Solutions (2)
 
@@ -237,12 +251,6 @@ Haszno Score: **72**/100
 Haszno Score: **83**/100
 
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **83**
-
-## Zepto (1)
-
-Haszno Score: **65**/100
-
-- [Financial Accountant](https://haszno.com/hu/allasok/kulso/414952) – Australia · **65**
 
 ## Zscaler (1)
 

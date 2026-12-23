@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-211 open jobs · 24 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
+211 open jobs · 24 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – TEAM PARTNERS – Switzerland · **70** · 🆕
 - [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Sobi – Switzerland · **80** · 🆕
@@ -31,8 +31,6 @@
 - [Process Quality Specialist (80-100%)](https://haszno.com/hu/allasok/kulso/608974) – ABB – Elvetia · **78** · 🆕
 - [Strategic technology project manager – Autonomous Operations](https://haszno.com/hu/allasok/kulso/608979) – ABB – Elvetia · **80** · 🆕
 - [Customer Quality Electronics Specialist (80 - 100%)](https://haszno.com/hu/allasok/kulso/608984) – ABB – Elvetia · **80** · 🆕
-- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Nestlé – Elvetia · **78** · 🆕
-- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Speechify – Switzerland · **75** · 🆕
 
 ## ABB (18)
 
@@ -99,9 +97,9 @@ Haszno Score: **78**/100
 
 ## FOXJOBS AG (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Elektrikári do Švajčiarska](https://haszno.com/hu/allasok/kulso/579335) – Švajčiarsko · **77**
+- [Elektrikári do Švajčiarska](https://haszno.com/hu/allasok/kulso/579335) – Švajčiarsko · **74**
 
 ## Honeywell International Inc. (1)
 
@@ -131,7 +129,7 @@ Haszno Score: **73**/100
 - [Digital Asset Coordinator (Librarian)](https://haszno.com/hu/allasok/kulso/614319) – Elvetia · **74**
 - [Building Information Modeler](https://haszno.com/hu/allasok/kulso/614318) – Elvetia · **72**
 - [Senior Key Account Manager](https://haszno.com/hu/allasok/kulso/614317) – Elvetia · **72**
-- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Elvetia · **78** · 🆕
+- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Elvetia · **78**
 - [Associate specialist - Advanced Cell Models](https://haszno.com/hu/allasok/kulso/608934) – Elvetia · **76** · 🆕
 - [Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1)](https://haszno.com/hu/allasok/kulso/608932) – Elvetia · **74** · 🆕
 - [Global Business Planning Transformation Lead](https://haszno.com/hu/allasok/kulso/608929) – Elvetia · **76** · 🆕
@@ -300,7 +298,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **75** · 🆕
+- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **75**
 
 ## TEAM PARTNERS (1)
 
@@ -360,7 +358,7 @@ Haszno Score: **74**/100
 
 ## yellowshark AG (2)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/609198) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **75**
-- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/549577) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **75**
+- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/609198) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **71**
+- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/549577) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **71**

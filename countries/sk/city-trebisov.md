@@ -6,18 +6,18 @@
 
 ## adapa Slovakia Trebisov s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Pomocný/á operátor/ka hĺbkotlače na potlač obalového materiálu](https://haszno.com/hu/allasok/kulso/595104) – Cukrovarská 8/32, Trebišov · **77**
 - [Operátor/ka laminovacieho stroja](https://haszno.com/hu/allasok/kulso/595100) – Cukrovarská 8/32, Trebišov · **77**
 - [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/582043) – Cukrovarská 8/32, Trebišov · **77**
-- [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **81**
+- [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **77**
 
 ## ATALIAN SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **72**
+- [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **70**
 
 ## CHIRAMAX, s.r.o. (1)
 

@@ -1,12 +1,8 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+11 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Global App Testing – Croatia · **75** · 🆕
 
 ## Ergomed (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **75** · 🆕
+- [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **75**
 
 ## Lifted (an Upwork Company) (1)
 

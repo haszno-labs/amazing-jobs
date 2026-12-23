@@ -1,12 +1,8 @@
 # Šurany · Slovakia – Szlovákia
 
-25 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+25 open jobs · 12 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – BILLA s.r.o. – Šurany · **82** · 🆕
 
 ## 1.day s.r.o. (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – Šurany · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – Šurany · **82**
 
 ## GIB EnergyX Slovakia s.r.o. (12)
 
@@ -63,15 +59,15 @@ Haszno Score: **77**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Electrical Engineer - Power Equipment](https://haszno.com/hu/allasok/kulso/596079) – Šurany · **79**
+- [Electrical Engineer - Power Equipment](https://haszno.com/hu/allasok/kulso/596079) – Šurany · **75**
 
 ## NEXPLUS SK s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Teamleader oddelenia kvality - Process Quality Leader (m/ž)](https://haszno.com/hu/allasok/kulso/595222) – Nitrianska 16, Šurany · **72**
+- [Teamleader oddelenia kvality - Process Quality Leader (m/ž)](https://haszno.com/hu/allasok/kulso/595222) – Nitrianska 16, Šurany · **68**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

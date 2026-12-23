@@ -12,10 +12,10 @@ Haszno Score: **66**/100
 
 ## CELPO a.s. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Technický riaditeľ/Technická riaditeľka](https://haszno.com/hu/allasok/kulso/591759) – Celpo a.s., Areál PPS, Detva · **77**
-- [Mechatronik/mechatronička baliacich liniek](https://haszno.com/hu/allasok/kulso/565015) – Celpo a.s., Areál PPS, Detva · **82**
+- [Mechatronik/mechatronička baliacich liniek](https://haszno.com/hu/allasok/kulso/565015) – Celpo a.s., Areál PPS, Detva · **80**
 - [Pracovník baliacej linky/Pracovníčka baliacej linky](https://haszno.com/hu/allasok/kulso/564300) – Celpo a.s., Areál PPS, Detva · **75**
 
 ## Chropynska Slovakia a. s. (5)

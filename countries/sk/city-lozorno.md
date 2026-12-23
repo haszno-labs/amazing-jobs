@@ -1,13 +1,8 @@
 # Lozorno · Slovakia – Szlovákia
 
-27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Manuvia, a. s. – Lozorno · **76** · 🆕
-- [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – OPmobility – Plastic Omnium Technical Center, Lozorno · **80** · 🆕
 
 ## Confidential Company (1)
 
@@ -17,10 +12,10 @@ Haszno Score: **61**/100
 
 ## DACHSER Slovakia a. s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **69**
-- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **72**
+- [Špecialista/ disponent pre prímestskú prepravu tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/579370) – Dachser Slovakia a.s., 1105, Lozorno · **69**
 
 ## EF Logistic Services s.r.o. (3)
 
@@ -64,7 +59,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Lozorno · **76** · 🆕
+- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Lozorno · **76**
 - [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **73**
 
 ## MUZIKER a.s. (1)
@@ -83,7 +78,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80** · 🆕
+- [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Process Paint Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/587935) – Lozorno · **71**
 - [Junior Paint Process Engineer (Suitable for Graduates) (m/ž)](https://haszno.com/hu/allasok/kulso/587924) – Lozorno · **73**
 - [Vedúci / vedúca skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/585424) – Lozorno · **69**

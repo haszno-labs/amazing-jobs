@@ -31,13 +31,13 @@ Haszno Score: **75**/100
 
 ## Člen koncernu AGROFERT (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Hyza Spracovateľ/ka mäsa, kostí - navešovanie, 1.800 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565414) – Odbojárov 2279/37, Topoľčany · **74**
-- [Hyza Obsluha ESPERY - obsluha vážiacich a etiketovacích zariadení - 1.500 Eur pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565413) – Odbojárov 2279/37, Topoľčany · **76**
-- [Hyza Spracovateľ/ka mäsa, kostí - Ukrajina - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565412) – Hyza a.s., Odbojárov, Topoľčany · **76**
-- [Hyza Pracovník/čka do výroby - trojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565401) – Odbojárov 2279/37, Topoľčany · **74**
-- [Hyza Pracovník/čka do výroby - dvojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565400) – Odbojárov 2279/37, Topoľčany · **74**
+- [Hyza Spracovateľ/ka mäsa, kostí - navešovanie, 1.800 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565414) – Odbojárov 2279/37, Topoľčany · **72**
+- [Hyza Obsluha ESPERY - obsluha vážiacich a etiketovacích zariadení - 1.500 Eur pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565413) – Odbojárov 2279/37, Topoľčany · **74**
+- [Hyza Spracovateľ/ka mäsa, kostí - Ukrajina - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565412) – Hyza a.s., Odbojárov, Topoľčany · **74**
+- [Hyza Pracovník/čka do výroby - trojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565401) – Odbojárov 2279/37, Topoľčany · **72**
+- [Hyza Pracovník/čka do výroby - dvojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565400) – Odbojárov 2279/37, Topoľčany · **72**
 - [Mechanik / Mechanička osobných a nákladných vozidiel, Topoľčany](https://haszno.com/hu/allasok/kulso/556031) – Topoľčany · **74**
 
 ## Diamo SK s.r.o. (1)
@@ -60,9 +60,9 @@ Haszno Score: **74**/100
 
 ## FOKUS očná optika, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Asistent/ Asistentka predaja - FOKUS očná optika, Topoľčany](https://haszno.com/hu/allasok/kulso/556707) – Topoľčany · **84**
+- [Asistent/ Asistentka predaja - FOKUS očná optika, Topoľčany](https://haszno.com/hu/allasok/kulso/556707) – Topoľčany · **82**
 
 ## KOMPOZITUM s.r.o. (2)
 
@@ -89,7 +89,7 @@ Haszno Score: **73**/100
 - [Inžinier/ka elektroniky ovládacích programov](https://haszno.com/hu/allasok/kulso/543522) – Topolčany · **72**
 - [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **74**
 - [Expert/ka na architektúru elektronických systémov](https://haszno.com/hu/allasok/kulso/543520) – Topolčany · **74**
-- [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **76**
+- [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **74**
 - [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **76**
 - [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **74**
 - [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **76**
@@ -104,9 +104,9 @@ Haszno Score: **79**/100
 
 ## ProSmart s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Vodič / Vodička taxi Topoľčany (plný úväzok, alebo záskoky) Fix + Bonusy + Percentá od tržby](https://haszno.com/hu/allasok/kulso/595160) – Topoľčany · **72**
+- [Vodič / Vodička taxi Topoľčany (plný úväzok, alebo záskoky) Fix + Bonusy + Percentá od tržby](https://haszno.com/hu/allasok/kulso/595160) – Topoľčany · **68**
 
 ## Slovenský Červený kríž, územný spolok Topoľčany (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **71**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **69**
+- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **65**
 
 ## TRIO LEKÁRNE družstvo (1)
 
@@ -171,11 +171,11 @@ Haszno Score: **79**/100
 
 ## Welding, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Zvárač kovov (m/ž), náborový príspevok 1500, EUR](https://haszno.com/hu/allasok/kulso/588347) – Topoľčany · **77**
-- [CNC obrábač kovov - horizontkár (m/ž), náborový príspevok 1500 €](https://haszno.com/hu/allasok/kulso/554645) – Pod Kalváriou 1278, Topoľčany · **82**
-- [CNC obrábač kovov - karusel, sústružník väčších priemerov, náborový príspevok 1500,- €](https://haszno.com/hu/allasok/kulso/554643) – Pod Kalváriou 8, Topoľčany · **82**
+- [CNC obrábač kovov - horizontkár (m/ž), náborový príspevok 1500 €](https://haszno.com/hu/allasok/kulso/554645) – Pod Kalváriou 1278, Topoľčany · **80**
+- [CNC obrábač kovov - karusel, sústružník väčších priemerov, náborový príspevok 1500,- €](https://haszno.com/hu/allasok/kulso/554643) – Pod Kalváriou 8, Topoľčany · **80**
 
 ## XBY s. r. o. (1)
 

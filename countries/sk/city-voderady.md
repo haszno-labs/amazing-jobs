@@ -1,18 +1,14 @@
 # Voderady · Slovakia – Szlovákia
 
-21 open jobs · 11 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+21 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Voderady · **72** · 🆕
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
 Haszno Score: **71**/100
 
-- [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Voderady · **72** · 🆕
+- [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Voderady · **72**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/594452) – Voderady · **69**
 
 ## DRAFTCOM s.r.o. (1)
@@ -59,9 +55,9 @@ Haszno Score: **75**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Maintenance technician](https://haszno.com/hu/allasok/kulso/595345) – Voderady · **79**
+- [Maintenance technician](https://haszno.com/hu/allasok/kulso/595345) – Voderady · **75**
 
 ## Nagel Slovensko s.r.o. (1)
 
@@ -71,9 +67,9 @@ Haszno Score: **80**/100
 
 ## POSS-SLPC s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **75**
+- [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **71**
 - [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **82**
 
 ## WaterRows s.r.o. (3)

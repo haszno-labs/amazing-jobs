@@ -1,21 +1,22 @@
 # Malaysia – Malajzia
 
-11 open jobs · 9 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+12 open jobs · 10 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Pavebank – Malaysia · **81** · 🆕
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Bjak – Malaysia · **80** · 🆕
 - [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Parexel – Malaysia · **80** · 🆕
 - [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Berlitz – Malaysia · **73** · 🆕
 - [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – TP-Link USA Corporation – Malaysia · **73** · 🆕
-- [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Akamai Technologies – Malaysia · **77** · 🆕
 
 ## Akamai Technologies (2)
 
 Haszno Score: **77**/100
 
-- [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **77** · 🆕
+- [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **77**
 - [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **77**
 
 ## Berlitz (1)
@@ -24,17 +25,17 @@ Haszno Score: **73**/100
 
 - [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **73** · 🆕
 
+## Bjak (1)
+
+Haszno Score: **80**/100
+
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **80** · 🆕
+
 ## CoinGecko (1)
 
 Haszno Score: **66**/100
 
 - [Senior Sales Associate, API (L3)](https://haszno.com/hu/allasok/kulso/439147) – Malaysia · remote · **66**
-
-## Fusion Consulting (1)
-
-Haszno Score: **70**/100
-
-- [SAP Data Migration Consultant (BODS)](https://haszno.com/hu/allasok/kulso/414866) – Malaysia · **70**
 
 ## Oppstar Berhad (1)
 
@@ -47,6 +48,12 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **80** · 🆕
+
+## Pavebank (1)
+
+Haszno Score: **81**/100
+
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **81** · 🆕
 
 ## Productive Playhouse (2)
 

@@ -1,31 +1,26 @@
 # Komárno · Slovakia – Szlovákia
 
-41 open jobs · 30 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+41 open jobs · 30 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – AGROSERVIS spol. s r.o. – Komárno · **69** · 🆕
-- [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – AGEL SK a.s. – Nemocnica Komárno, Mederčská, Komárno · **84** · 🆕
-
 ## Action Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Zástupca/-kyňa vedúceho predajne - Action Komárno](https://haszno.com/hu/allasok/kulso/578946) – Komárno · **70**
+- [Zástupca/-kyňa vedúceho predajne - Action Komárno](https://haszno.com/hu/allasok/kulso/578946) – Komárno · **67**
 
 ## AGEL SK a.s. (1)
 
 Haszno Score: **84**/100
 
-- [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – Nemocnica Komárno, Mederčská, Komárno · **84** · 🆕
+- [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – Nemocnica Komárno, Mederčská, Komárno · **84**
 
 ## AGROSERVIS spol. s r.o. (1)
 
 Haszno Score: **69**/100
 
-- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – Komárno · **69** · 🆕
+- [Vodič/ka C+E Slovensko](https://haszno.com/hu/allasok/kulso/616054) – Komárno · **69**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -54,10 +49,10 @@ Haszno Score: **78**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **72**
-- [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **76**
+- [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **74**
 
 ## Duna Electronics, s.r.o. (2)
 
@@ -81,9 +76,9 @@ Haszno Score: **70**/100
 
 ## Herbal Life s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **74**
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **70**
 
 ## Lekárne Dr.Max (2)
 
@@ -114,9 +109,9 @@ Haszno Score: **80**/100
 
 ## PLANT B, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/575450) – Komárno · **75**
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/575450) – Komárno · **72**
 
 ## Prima banka Slovensko, a.s. (1)
 
@@ -140,10 +135,10 @@ Haszno Score: **75**/100
 
 ## Silcotec Europe (SK) s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Skúsený/á operátor/ka pre zodpovednú prácu v stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/587217) – Družstevná 14, Komárno · **69**
-- [Customer Account Specialist (Správa zákazníckych objednávok)](https://haszno.com/hu/allasok/kulso/579052) – Družstevná 14, Komárno · **72**
+- [Customer Account Specialist (Správa zákazníckych objednávok)](https://haszno.com/hu/allasok/kulso/579052) – Družstevná 14, Komárno · **69**
 
 ## SPIRIT s.r.o. (1)
 
@@ -153,16 +148,16 @@ Haszno Score: **79**/100
 
 ## STEELTEC s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **75**
+- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **71**
 
 ## Tatra banka, a.s. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Poradca Raiffeisen banky (M/Ž) pre Komárno](https://haszno.com/hu/allasok/kulso/584534) – Komárno · **77**
-- [Hľadáme pohodového človeka (M/Ž) do Raiffeisen banky v Komárne](https://haszno.com/hu/allasok/kulso/579195) – Komárno · **82**
+- [Hľadáme pohodového človeka (M/Ž) do Raiffeisen banky v Komárne](https://haszno.com/hu/allasok/kulso/579195) – Komárno · **79**
 
 ## TAURIS, a.s. (1)
 
@@ -184,9 +179,9 @@ Haszno Score: **79**/100
 
 ## UNIQA Mgr. Erich Makai (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Obchodníkov je veľa. Budúcich lídrov len pár.](https://haszno.com/hu/allasok/kulso/595324) – Komárno · **66**
+- [Obchodníkov je veľa. Budúcich lídrov len pár.](https://haszno.com/hu/allasok/kulso/595324) – Komárno · **62**
 
 ## ZaMED, s.r.o. (1)
 

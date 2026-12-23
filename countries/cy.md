@@ -1,13 +1,12 @@
 # Cyprus – Ciprus
 
-23 open jobs · 9 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+23 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Mayflower – Cyprus · **70** · 🆕
-- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Citrus Systems – Cyprus · **70** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -19,13 +18,13 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **70** · 🆕
+- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **70**
 
 ## EverAI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **80**
+- [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **75**
 
 ## HandwerksManufaktur (1)
 

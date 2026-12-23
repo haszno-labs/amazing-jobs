@@ -41,9 +41,9 @@ Haszno Score: **64**/100
 
 ## Orange Slovensko, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **72**
+- [Brigáda - Pomocné práce v sklade](https://haszno.com/hu/allasok/kulso/548764) – Ivanka pri Dunaji · **70**
 
 ## PRO Business Solutions s.r.o. (1)
 

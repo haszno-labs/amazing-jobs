@@ -112,9 +112,9 @@ Haszno Score: **74**/100
 
 ## Zariadenie pre seniorov FOR REGION, n.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **56**/100
 
-- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/594678) – Nadabula 256, Rožňava · **60**
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/594678) – Nadabula 256, Rožňava · **56**
 
 ## Železnice Slovenskej republiky (1)
 

@@ -1,12 +1,8 @@
 # Ilava · Slovakia – Szlovákia
 
-21 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+21 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Quality Manager (m/f)](https://haszno.com/hu/allasok/kulso/610868) – Torsus Slovakia, s. r. o. – Ilava · **78** · 🆕
 
 ## BizLink Industry Slovakia spol. s r. o. (1)
 
@@ -35,9 +31,9 @@ Haszno Score: **76**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Pracovník skladu - upratovanie (m/ž)](https://haszno.com/hu/allasok/kulso/544839) – Ilava · **76**
+- [Pracovník skladu - upratovanie (m/ž)](https://haszno.com/hu/allasok/kulso/544839) – Ilava · **74**
 
 ## KlotinkFit s.r.o. (1)
 
@@ -62,17 +58,17 @@ Haszno Score: **79**/100
 
 ## PEOPABLE, s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Pomocný pracovník v sklade - Ilava. Doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/595308) – Ľ. Štúra, Ilava · **65**
+- [Pomocný pracovník v sklade - Ilava. Doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/595308) – Ľ. Štúra, Ilava · **61**
 
 ## Torsus Slovakia, s. r. o. (8)
 
 Haszno Score: **74**/100
 
-- [Quality Manager (m/f)](https://haszno.com/hu/allasok/kulso/610868) – Ilava · **78** · 🆕
+- [Quality Manager (m/f)](https://haszno.com/hu/allasok/kulso/610868) – Ilava · **78**
 - [Senior účtovník / Zástupca hlavného účtovníka (m/ž)](https://haszno.com/hu/allasok/kulso/609075) – Ľ. Štúra, Ilava · **76**
-- [Elektrotechnik s vyhláškou §21](https://haszno.com/hu/allasok/kulso/591650) – Ľ. Štúra, Ilava · **71**
+- [Elektrotechnik s vyhláškou §21](https://haszno.com/hu/allasok/kulso/591650) – Ľ. Štúra, Ilava · **67**
 - [Project manager (m/f)](https://haszno.com/hu/allasok/kulso/585767) – Ľ. Štúra, Ilava · **73**
 - [Junior Projektový manažér](https://haszno.com/hu/allasok/kulso/585062) – Ľ. Štúra, Ilava · **71**
 - [Špecialista zákazníckeho servisu (m/ž)](https://haszno.com/hu/allasok/kulso/584432) – Ľ. Štúra, Ilava · **76**

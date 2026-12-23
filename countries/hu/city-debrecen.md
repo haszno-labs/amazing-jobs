@@ -1,14 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-95 open jobs · 61 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+96 open jobs · 61 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Szmore Burger Kft. – Debrecen · **81** · 🆕
-- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
-- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – University of Debrecen – Debrecen · **77** · 🆕
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
 
 ## Aldi (1)
 
@@ -61,11 +59,12 @@ Haszno Score: **70**/100
 
 - [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **70**
 
-## CATL Debrecen (1)
+## CATL Debrecen (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **73**
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76** · 🆕
+- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **76**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (5)
 
@@ -249,10 +248,10 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
-- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **78**
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **75**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **80**
 
 ## MŰISZ Iskolaszövetkezet (5)
@@ -357,8 +356,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81** · 🆕
-- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81** · 🆕
+- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81**
+- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81**
 
 ## T-Mobile (1)
 
@@ -394,7 +393,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **77** · 🆕
+- [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **77**
 
 ## Univill Trade Kft. (1)
 

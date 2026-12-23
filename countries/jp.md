@@ -1,11 +1,12 @@
 # Japan – Japán
 
-34 open jobs · 17 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+34 open jobs · 18 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – One World Global Services – Japan · **77** · 🆕
 - [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Hyred – Japan · **70** · 🆕
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Whistle – Japan · **75** · 🆕
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – GitLab – Japan · remote · **81** · 🆕
@@ -77,6 +78,12 @@ Haszno Score: **77**/100
 
 - [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – Japan · **77**
 
+## One World Global Services (1)
+
+Haszno Score: **77**/100
+
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **77** · 🆕
+
 ## Precision Medicine Group (1)
 
 Haszno Score: **83**/100
@@ -97,9 +104,9 @@ Haszno Score: **73**/100
 
 ## Sonatus (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **75**
+- [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **70**
 
 ## StackAdapt (1)
 
@@ -107,15 +114,14 @@ Haszno Score: **69**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/410335) – Japan · remote · **69**
 
-## Twilio (5)
+## Twilio (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **80**
 - [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
 - [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
 - [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**
-- [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/415039) – Japan · **70**
 
 ## Welo Global (1)
 

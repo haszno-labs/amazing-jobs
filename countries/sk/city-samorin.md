@@ -1,21 +1,21 @@
 # Šamorín · Slovakia – Szlovákia
 
-25 open jobs · 16 companies · Haszno Score 74/100
+25 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Action Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Brigáda pre študentov aj DPČ (popri inej práci) - Action Šamorín](https://haszno.com/hu/allasok/kulso/578944) – Šamorín · **70**
+- [Brigáda pre študentov aj DPČ (popri inej práci) - Action Šamorín](https://haszno.com/hu/allasok/kulso/578944) – Šamorín · **67**
 
 ## BVK-PRO, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Konštruktér - projektant nosných konštrukcií stavieb](https://haszno.com/hu/allasok/kulso/565292) – Senecká cesta 1A, Šamorín · **82**
-- [Pridajte sa k nášmu tímu ako expert na Tekla Structures a navrhujte s nami budúcnosť](https://haszno.com/hu/allasok/kulso/565153) – Šamorín · **80**
+- [Konštruktér - projektant nosných konštrukcií stavieb](https://haszno.com/hu/allasok/kulso/565292) – Senecká cesta 1A, Šamorín · **80**
+- [Pridajte sa k nášmu tímu ako expert na Tekla Structures a navrhujte s nami budúcnosť](https://haszno.com/hu/allasok/kulso/565153) – Šamorín · **78**
 
 ## CARD CASINO s.r.o. (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **72**/100
 
 ## Coca-Cola HBC Česko a Slovensko, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **72**
+- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **68**
 
 ## Domäsko s.r.o. (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **74**/100
 
 ## SPIRIT s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/595159) – Šamorín · **79**
+- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/595159) – Šamorín · **75**
 - [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/591907) – Šamorín · **79**
 
 ## TERNO real estate s.r.o. (2)

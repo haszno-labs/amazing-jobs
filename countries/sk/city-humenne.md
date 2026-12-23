@@ -1,14 +1,14 @@
 # Humenné · Slovakia – Szlovákia
 
-19 open jobs · 15 companies · Haszno Score 75/100
+19 open jobs · 15 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ANDRITZ Slovakia s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **79**
+- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **75**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **79**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/582211) – Humenné · **79**
 
@@ -20,9 +20,9 @@ Haszno Score: **74**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Klientsky pracovník pre Poštovú banku - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/576709) – Humenné · **74**
+- [Klientsky pracovník pre Poštovú banku - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/576709) – Humenné · **71**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **84**/100
 
 ## Reinter s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Zvárač](https://haszno.com/hu/allasok/kulso/579364) – Humenné · **76**
+- [Zvárač](https://haszno.com/hu/allasok/kulso/579364) – Humenné · **73**
 
 ## Tytex Slovakia s.r.o. (1)
 

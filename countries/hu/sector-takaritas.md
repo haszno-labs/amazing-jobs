@@ -37,9 +37,9 @@ Haszno Score: **86**/100
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **73**
+- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **71**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **73**/100
 
 ## ITS Kft. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **61**
+- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **59**
 
 ## Kelet-Őr Plusz Kft. (1)
 

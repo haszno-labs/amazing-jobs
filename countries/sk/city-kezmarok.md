@@ -1,6 +1,6 @@
 # Kežmarok · Slovakia – Szlovákia
 
-16 open jobs · 7 companies · Haszno Score 76/100
+16 open jobs · 7 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,10 +25,10 @@ Haszno Score: **66**/100
 
 ## Hengstler, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **75**
-- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **75**
+- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **71**
+- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **71**
 - [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **82**
 
 ## INDEX NOSLUŠ s.r.o. (1)
@@ -45,9 +45,9 @@ Haszno Score: **69**/100
 
 ## Lepšia Práca (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Pracovník do výroby (MK - INTERIÉR, s.r.o.)](https://haszno.com/hu/allasok/kulso/545068) – Michalská 92, Kežmarok · **74**
+- [Pracovník do výroby (MK - INTERIÉR, s.r.o.)](https://haszno.com/hu/allasok/kulso/545068) – Michalská 92, Kežmarok · **71**
 
 ## TRANSFER \| Personálna agentúra (1)
 

@@ -1,52 +1,8 @@
 # Slovenia – Szlovénia
 
-1,028 open jobs · 152 companies · Haszno Score 61/100 · 🆕 79 new in 24 h
+974 open jobs · 147 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
-
-- [Blagajnik - prodajalec (m/ž) za oddelek pijač - Interspar Maribor II.](https://haszno.com/hu/allasok/kulso/615752) – Spar Slovenija d.o.o. – Maribor · **64** · 🆕
-- [Proizvodni delavec (m/ž) Jugovzhodna regija](https://haszno.com/hu/allasok/kulso/615751) – Trenkwalder kadrovske storitve d.o.o. – Ribnica · **64** · 🆕
-- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/615750) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Kontrolor kakovosti v proizvodnji (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/615749) – Trenkwalder kadrovske storitve d.o.o. – Novo Mesto · **64** · 🆕
-- [Prodajni svetovalec za notranjo opremo (m/ž)](https://haszno.com/hu/allasok/kulso/615748) – Sint - sodobni interieri d.o.o. – Škofja Loka · **59** · 🆕
-- [Upravljalec proizvodne linije (m/ž) v Gradišču pri Materiji](https://haszno.com/hu/allasok/kulso/615747) – Trenkwalder kadrovske storitve d.o.o. – Gradišče pri Materiji · **64** · 🆕
-- [Strojnik - dvoizmensko (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615746) – Trenkwalder kadrovske storitve d.o.o. – Logatec · **64** · 🆕
-- [Serviser v proizvodnji (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/615745) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Skladišče - komisionar (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/615744) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Sodelavec v proizvodnji (m/ž) na Rakeku](https://haszno.com/hu/allasok/kulso/615743) – Trenkwalder kadrovske storitve d.o.o. – Logatec · **64** · 🆕
-- [Vzdrževalec (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615742) – Trenkwalder kadrovske storitve d.o.o. – Logatec · **64** · 🆕
-- [Operater/strugar na klasični stružnici (m/ž)](https://haszno.com/hu/allasok/kulso/610846) – INES d.o.o. – Škofja Loka · **59** · 🆕
-- [Operater v proizvodnji na avtomatiziranih linijah (m/ž)](https://haszno.com/hu/allasok/kulso/610845) – RLS d.o.o. – Komenda · **62** · 🆕
-- [Zdr. administrativni sodelavec - delo v urgentni dejavnosti (m/ž) Kirurška klinika, urgentni kirurški blok](https://haszno.com/hu/allasok/kulso/610844) – UKCLJ – Ljubljana · **64** · 🆕
-- [Varuh v Varstveno delovnem centru (m/ž)](https://haszno.com/hu/allasok/kulso/610843) – Želva d.o.o. – Preserje - Braslovče · **62** · 🆕
-- [CNC operater (m/ž) v Ivančni Gorici](https://haszno.com/hu/allasok/kulso/610842) – Trenkwalder kadrovske storitve d.o.o. – Ivančna Gorica · **64** · 🆕
-- [Tehnolog v živilski proizvodnji (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610841) – Trenkwalder kadrovske storitve d.o.o. – Logatec · **64** · 🆕
-- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610840) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/610839) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Programer CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/610838) – LP Mycron d.o.o. – Ptuj · **62** · 🆕
-- [Pridruži se naši ekipi kot VILIČARIST (m/ž) v Naklem](https://haszno.com/hu/allasok/kulso/610837) – Poslovni sistem Mercator d.o.o. – Naklo · **64** · 🆕
-- [Tehnolog proizvodnje (m/ž)](https://haszno.com/hu/allasok/kulso/610836) – LP Mycron d.o.o. – Ptuj · **62** · 🆕
-- [Proizvodni delavec (m/ž) v Ljubljani - Stegne](https://haszno.com/hu/allasok/kulso/610835) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Prodajalec v pekarni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610834) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Viličarist - enoizmensko (m/ž) v okolici Ljubljane](https://haszno.com/hu/allasok/kulso/610833) – Trenkwalder kadrovske storitve d.o.o. – Dol pri Ljubljani · **64** · 🆕
-- [Lažja dela v proizvodnji (m/ž) v Komendi](https://haszno.com/hu/allasok/kulso/610832) – Trenkwalder kadrovske storitve d.o.o. – Komenda · **64** · 🆕
-- [Lažja proizvodna dela (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610831) – Trenkwalder kadrovske storitve d.o.o. – Logatec · **64** · 🆕
-- [Poslovodja v pekarni (m/ž) v centru Ljubljane](https://haszno.com/hu/allasok/kulso/610830) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Sodelavec v proizvodnji (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/610829) – Trenkwalder kadrovske storitve d.o.o. – Ljubljana · **64** · 🆕
-- [Izmenski vzdrževalec – elektrotehnik m/ž/d](https://haszno.com/hu/allasok/kulso/607620) – Kariera d.o.o. – Savinjska · **64** · 🆕
-- [Čistilka v proizvodnji v 1 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/607619) – Kariera d.o.o. – Osrednjeslovenska · **64** · 🆕
-- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/607618) – Kariera d.o.o. – Jugovzhodna Slovenija · **64** · 🆕
-- [Razvojni inženir strojništva (m/ž)](https://haszno.com/hu/allasok/kulso/607617) – GEM Motors d.o.o. – Kamnik · **62** · 🆕
-- [Organizator informatik (m/ž)](https://haszno.com/hu/allasok/kulso/607616) – Tosama d.o.o. – Vir, Domžale · **64** · 🆕
-- [Laser operater (m/ž)](https://haszno.com/hu/allasok/kulso/607615) – K-PRINT d.o.o. – Kranj · **59** · 🆕
-- [Delavec v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/607614) – DOBRODEJ d.o.o. – Skoke · **59** · 🆕
-- [Vodja skupine (m/ž)](https://haszno.com/hu/allasok/kulso/607613) – Isokon, d.o.o., Slovenske Konjice – Slovenske Konjice · **64** · 🆕
-- [Linijski operater (m/ž)](https://haszno.com/hu/allasok/kulso/607612) – Isokon, d.o.o., Slovenske Konjice – Slovenske Konjice · **64** · 🆕
-- [Proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/607611) – Isokon, d.o.o., Slovenske Konjice – Slovenske Konjice · **64** · 🆕
-- [Operater robotske linije (m/ž)](https://haszno.com/hu/allasok/kulso/607610) – Isokon, d.o.o., Slovenske Konjice – Slovenske Konjice · **64** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -67,16 +23,14 @@ Haszno Score: **61**/100
 - [Programski inženir (m/ž) PC Komenda](https://haszno.com/hu/allasok/kulso/546100) – Komenda · **62**
 - [Svetovalec za podporo uporabnikom (m/ž)](https://haszno.com/hu/allasok/kulso/545918) – Komenda · **62**
 
-## AGADO d.o.o. (6)
+## AGADO d.o.o. (4)
 
 Haszno Score: **61**/100
 
-- [Projektni inženir (m/ž) – Ljubljana](https://haszno.com/hu/allasok/kulso/554024) – Ljubljaa · **59**
-- [Pravnik – pravno in poslovno svetovanje (m/ž) Ljubljana m/ž](https://haszno.com/hu/allasok/kulso/554023) – Ljubljana · **59**
 - [Operater v silosu - Brežice (m/ž)](https://haszno.com/hu/allasok/kulso/552714) – BREŽICE · **59**
-- [Delavec v pakirnici / skladišču (m/ž) - Slovenske Konjice](https://haszno.com/hu/allasok/kulso/547731) – Slovenske Konjice · **62**
-- [Kontrolor kakovosti v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/545263) – Novo Mesto · **64**
-- [Delo v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/544967) – Moravče · **64**
+- [Delavec v pakirnici / skladišču (m/ž) - Slovenske Konjice](https://haszno.com/hu/allasok/kulso/547731) – Slovenske Konjice · **59**
+- [Kontrolor kakovosti v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/545263) – Novo Mesto · **62**
+- [Delo v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/544967) – Moravče · **62**
 
 ## Agencija I.Q. d.o.o. (1)
 
@@ -100,9 +54,9 @@ Haszno Score: **60**/100
 
 ## Avtotransporti Kastelec, d.o.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Disponent - organizator transporta (m/ž)](https://haszno.com/hu/allasok/kulso/547719) – Grosuplje · **60**
+- [Disponent - organizator transporta (m/ž)](https://haszno.com/hu/allasok/kulso/547719) – Grosuplje · **57**
 - [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/545500) – Grosuplje · **60**
 
 ## B+N SL Facility Services, storitve in trgovina, d.o.o. (2)
@@ -122,10 +76,10 @@ Haszno Score: **57**/100
 
 ## BAUHAUS d.o.o., k.d. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Sodelavec v logistiki II - oddelek prevzem blaga (m/ž)](https://haszno.com/hu/allasok/kulso/545260) – Koper · **62**
-- [Svetovalec pri prodaji BAUHAUS Koper (m/ž)](https://haszno.com/hu/allasok/kulso/545259) – Koper · **62**
+- [Sodelavec v logistiki II - oddelek prevzem blaga (m/ž)](https://haszno.com/hu/allasok/kulso/545260) – Koper · **60**
+- [Svetovalec pri prodaji BAUHAUS Koper (m/ž)](https://haszno.com/hu/allasok/kulso/545259) – Koper · **60**
 
 ## BE HEALTHY (9)
 
@@ -136,10 +90,10 @@ Haszno Score: **61**/100
 - [Podpora kupcem za grški trg (m/ž)](https://haszno.com/hu/allasok/kulso/549494) – Šenčur · **59**
 - [PHP Backend programer (m/ž)](https://haszno.com/hu/allasok/kulso/547730) – Šenčur · **62**
 - [Podpora kupcem za slovenski trg (m/ž)](https://haszno.com/hu/allasok/kulso/547729) – Šenčur · **62**
-- [Vodja operativne proizvodnje - prehranska dopolnila / živilska industrija (m/ž)](https://haszno.com/hu/allasok/kulso/547718) – Kranj · **62**
+- [Vodja operativne proizvodnje - prehranska dopolnila / živilska industrija (m/ž)](https://haszno.com/hu/allasok/kulso/547718) – Kranj · **59**
 - [Kreator oglasnih vsebin / Video Editor (m/ž)](https://haszno.com/hu/allasok/kulso/546575) – Šenčur · **62**
-- [Nabavni specialist (m/ž)](https://haszno.com/hu/allasok/kulso/543991) – Šenčur · **64**
-- [Operater kapsulirnega stroja (prehranska dopolnila) (m/ž)](https://haszno.com/hu/allasok/kulso/543990) – Kranj · **64**
+- [Nabavni specialist (m/ž)](https://haszno.com/hu/allasok/kulso/543991) – Šenčur · **62**
+- [Operater kapsulirnega stroja (prehranska dopolnila) (m/ž)](https://haszno.com/hu/allasok/kulso/543990) – Kranj · **62**
 
 ## BTC d.d. (5)
 
@@ -157,9 +111,9 @@ Haszno Score: **54**/100
 
 - [Proizvodni delavec I (m/ž)](https://haszno.com/hu/allasok/kulso/552736) – Tržič · **54**
 
-## Cinkarna Celje d.d. (12)
+## Cinkarna Celje d.d. (8)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
 - [Strojnik energetskih naprav 1 (m/ž)](https://haszno.com/hu/allasok/kulso/578274) – Celje · **64**
 - [Strojni vzdrževalec - Ključavničar 2 (m/ž)](https://haszno.com/hu/allasok/kulso/578273) – Celje · **64**
@@ -167,19 +121,8 @@ Haszno Score: **63**/100
 - [Elektro vzdrževalec - Elektrikar elektronik (m/ž)](https://haszno.com/hu/allasok/kulso/578271) – Celje · **64**
 - [Delavec v proizvodnji 1 (m/ž)](https://haszno.com/hu/allasok/kulso/578269) – Celje · **64**
 - [Vzdrževalec merilno-regulacijske opreme (m/ž) v oddelku za avtomatiko in regulacijo](https://haszno.com/hu/allasok/kulso/578267) – Celje · **64**
-- [Strojnik energetskih naprav 1 (m/ž)](https://haszno.com/hu/allasok/kulso/547717) – Celje · **62**
-- [Strojni vzdrževalec - Ključavničar 2 (m/ž)](https://haszno.com/hu/allasok/kulso/547716) – Celje · **62**
-- [Elektro vzdrževalec - Elektrikar (m/ž)](https://haszno.com/hu/allasok/kulso/547715) – Celje · **62**
-- [Elektro vzdrževalec - Elektrikar elektronik (m/ž)](https://haszno.com/hu/allasok/kulso/547714) – Celje · **62**
-- [Delavec v proizvodnji 1 (m/ž)](https://haszno.com/hu/allasok/kulso/545258) – Celje · **64**
-- [Vzdrževalec merilno-regulacijske opreme (m/ž) v oddelku za avtomatiko in regulacijo](https://haszno.com/hu/allasok/kulso/545257) – Celje · **64**
-
-## Čokoladni atelje Dobnik d.o.o. (2)
-
-Haszno Score: **57**/100
-
-- [Barist / Natakar (m/ž) - Ljubljana](https://haszno.com/hu/allasok/kulso/554012) – Ljubljana · **57**
-- [Pomoč v strežbi (m/ž)](https://haszno.com/hu/allasok/kulso/554011) – Ljubljana · **57**
+- [Delavec v proizvodnji 1 (m/ž)](https://haszno.com/hu/allasok/kulso/545258) – Celje · **62**
+- [Vzdrževalec merilno-regulacijske opreme (m/ž) v oddelku za avtomatiko in regulacijo](https://haszno.com/hu/allasok/kulso/545257) – Celje · **62**
 
 ## Comtron d.o.o. (2)
 
@@ -198,19 +141,19 @@ Haszno Score: **59**/100
 
 Haszno Score: **76**/100
 
-- [AI Developer, Agents](https://haszno.com/hu/allasok/kulso/595893) – Ljubljana, Slovenia · **76** · 🆕
+- [AI Developer, Agents](https://haszno.com/hu/allasok/kulso/595893) – Ljubljana, Slovenia · **76**
 
 ## DOBRODEJ d.o.o. (1)
 
 Haszno Score: **59**/100
 
-- [Delavec v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/607614) – Skoke · **59** · 🆕
+- [Delavec v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/607614) – Skoke · **59**
 
 ## Dobrovita d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pooblaščeni inženir geodezije (m/ž)](https://haszno.com/hu/allasok/kulso/547721) – Ljubljana, Terensko delo po Sloveniji · **57**
+- [Pooblaščeni inženir geodezije (m/ž)](https://haszno.com/hu/allasok/kulso/547721) – Ljubljana, Terensko delo po Sloveniji · **54**
 
 ## DOKTOR 24 d.o.o. (2)
 
@@ -264,11 +207,11 @@ Haszno Score: **54**/100
 
 ## Europapier Alpe d.o.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/546770) – Ljubljana · **60**
 - [Referent logistike in skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/546769) – Ljubljana · **60**
-- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/544703) – Ljubljana · **62**
+- [Skladiščnik - viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/544703) – Ljubljana · **60**
 
 ## Eurosender d.o.o. (3)
 
@@ -276,7 +219,7 @@ Haszno Score: **61**/100
 
 - [Specialist za plačano oglaševanje (PPC) (m/ž)](https://haszno.com/hu/allasok/kulso/584388) – Ljubljana · **62**
 - [Vodja kadrovske službe (m/ž)](https://haszno.com/hu/allasok/kulso/546765) – Ljubljana · **60**
-- [Svetovalec za podporo pri pošiljanju (Ljubljana/Maribor) (m/ž)](https://haszno.com/hu/allasok/kulso/544968) – Ljubljana, Maribor · **62**
+- [Svetovalec za podporo pri pošiljanju (Ljubljana/Maribor) (m/ž)](https://haszno.com/hu/allasok/kulso/544968) – Ljubljana, Maribor · **60**
 
 ## EUTRIP, d.o.o. (1)
 
@@ -330,12 +273,12 @@ Haszno Score: **57**/100
 
 ## Fotona d.o.o. (4)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [Strokovni sodelavec v računovodstvu (m/ž)](https://haszno.com/hu/allasok/kulso/574352) – Ljubljana · **62**
 - [Kadrovski analitik (m/ž)](https://haszno.com/hu/allasok/kulso/541914) – Ljubljana · **57**
 - [Planer proizvodnje (m/ž)](https://haszno.com/hu/allasok/kulso/541913) – Ljubljana, Ljubljana · **57**
-- [Tehnični sodelavec v proizvodnji medicinskih naprav (m/ž)](https://haszno.com/hu/allasok/kulso/541912) – Ljubljana · **60**
+- [Tehnični sodelavec v proizvodnji medicinskih naprav (m/ž)](https://haszno.com/hu/allasok/kulso/541912) – Ljubljana · **57**
 
 ## FREY WILLE Ljubljana d.o.o. (1)
 
@@ -349,19 +292,17 @@ Haszno Score: **54**/100
 
 - [Sodelavec za delo v skladišču in na terenu (m/ž)](https://haszno.com/hu/allasok/kulso/548792) – Radlje ob Dravi, Koroška regija · **54**
 
-## GATOM d.o.o. (2)
-
-Haszno Score: **59**/100
-
-- [Komercialist (m/ž) za prodajo prezračevanja in toplotnih črpalk](https://haszno.com/hu/allasok/kulso/552339) – Ljubljana, Trzin in teren · **57**
-- [Komercialist – povpraševanja zagotovljena (m/ž)](https://haszno.com/hu/allasok/kulso/546578) – Ljubljana, Trzin in teren · **60**
-
-## GEM Motors d.o.o. (2)
+## GATOM d.o.o. (1)
 
 Haszno Score: **60**/100
 
-- [Razvojni inženir strojništva (m/ž)](https://haszno.com/hu/allasok/kulso/607617) – Kamnik · **62** · 🆕
-- [Razvojni inženir elektronike (m/ž)](https://haszno.com/hu/allasok/kulso/554030) – Kamnik · **57**
+- [Komercialist – povpraševanja zagotovljena (m/ž)](https://haszno.com/hu/allasok/kulso/546578) – Ljubljana, Trzin in teren · **60**
+
+## GEM Motors d.o.o. (1)
+
+Haszno Score: **62**/100
+
+- [Razvojni inženir strojništva (m/ž)](https://haszno.com/hu/allasok/kulso/607617) – Kamnik · **62**
 
 ## Global Fast Food S d.o.o. (8)
 
@@ -376,12 +317,11 @@ Haszno Score: **62**/100
 - [Namestnik upravitelja restavracije KFC Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/545272) – Ljubljana · **62**
 - [Upravitelj restavracije KFC Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/545271) – Ljubljana · **62**
 
-## Goričane, tovarna papirja Medvode, d.d. (5)
+## Goričane, tovarna papirja Medvode, d.d. (4)
 
 Haszno Score: **61**/100
 
-- [Elektronik (m/ž)](https://haszno.com/hu/allasok/kulso/554021) – Medvode · **59**
-- [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/547723) – Medvode · **62**
+- [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/547723) – Medvode · **59**
 - [Stikalničar (m/ž)](https://haszno.com/hu/allasok/kulso/546559) – Medvode · **62**
 - [Delavec v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/546122) – Medvode · **62**
 - [Strugar (m/ž)](https://haszno.com/hu/allasok/kulso/546120) – Medvode · **62**
@@ -392,13 +332,10 @@ Haszno Score: **54**/100
 
 - [Samostojni svetovalec (m/ž) v Stalni arbitraži pri GZS in v Pravni službi GZS za področje gospodarskega prava](https://haszno.com/hu/allasok/kulso/548135) – Ljubljana, Gospodarska zbornica Slovenije · **54**
 
-## HELLA Saturnus Slovenija d.o.o. (9)
+## HELLA Saturnus Slovenija d.o.o. (6)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
-- [Specialist za brizganje plastike m/ž](https://haszno.com/hu/allasok/kulso/554028) – Ljubljana · **59**
-- [Strokovni sodelavec za interno logistiko m/ž](https://haszno.com/hu/allasok/kulso/554027) – Ljubljana · **59**
-- [Specialist za proizvodno testirno opremo m/ž](https://haszno.com/hu/allasok/kulso/554014) – Ljubljana · **59**
 - [Vzdrževalec-mehatronik (m/ž)](https://haszno.com/hu/allasok/kulso/548341) – Ljubljana · **59**
 - [IT/OT specialist (m/ž)](https://haszno.com/hu/allasok/kulso/548340) – Ljubljana · **59**
 - [Operativni tehnolog na SMT oddelku (m/ž)](https://haszno.com/hu/allasok/kulso/548339) – Ljubljana · **59**
@@ -460,16 +397,16 @@ Haszno Score: **57**/100
 
 ## INEL d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/545493) – Celje · **62**
-- [CNC operater - strugar (m/ž)](https://haszno.com/hu/allasok/kulso/545480) – Celje · **62**
+- [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/545493) – Celje · **60**
+- [CNC operater - strugar (m/ž)](https://haszno.com/hu/allasok/kulso/545480) – Celje · **60**
 
 ## INES d.o.o. (1)
 
 Haszno Score: **59**/100
 
-- [Operater/strugar na klasični stružnici (m/ž)](https://haszno.com/hu/allasok/kulso/610846) – Škofja Loka · **59** · 🆕
+- [Operater/strugar na klasični stružnici (m/ž)](https://haszno.com/hu/allasok/kulso/610846) – Škofja Loka · **59**
 
 ## INTECTIV d.o.o. (2)
 
@@ -483,14 +420,13 @@ Haszno Score: **57**/100
 Haszno Score: **60**/100
 
 - [Prodajalec - Idrija m/ž](https://haszno.com/hu/allasok/kulso/553768) – Idrija · **57**
-- [Komisionar - skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/543985) – Naklo, Naklo pri Kranju · **62**
+- [Komisionar - skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/543985) – Naklo, Naklo pri Kranju · **60**
 - [Prodajalec - Slovenj Gradec (m/ž)](https://haszno.com/hu/allasok/kulso/543983) – Slovenj Gradec · **62**
 
-## Iskra d.o.o. (18)
+## Iskra d.o.o. (17)
 
 Haszno Score: **62**/100
 
-- [Samostojni komercialist/ka (m/ž)](https://haszno.com/hu/allasok/kulso/554017) – Semič · **59**
 - [Skladiščnik - PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/553603) – Kranj · **59**
 - [Urejevalec v proizvodnji PE Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/548996) – Kranj · **59**
 - [Vzdrževalec - tehnik - Kranj (m/ž)](https://haszno.com/hu/allasok/kulso/547000) – Kranj · **62**
@@ -513,24 +449,18 @@ Haszno Score: **62**/100
 
 Haszno Score: **64**/100
 
-- [Vodja skupine (m/ž)](https://haszno.com/hu/allasok/kulso/607613) – Slovenske Konjice · **64** · 🆕
-- [Linijski operater (m/ž)](https://haszno.com/hu/allasok/kulso/607612) – Slovenske Konjice · **64** · 🆕
-- [Proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/607611) – Slovenske Konjice · **64** · 🆕
-- [Operater robotske linije (m/ž)](https://haszno.com/hu/allasok/kulso/607610) – Slovenske Konjice · **64** · 🆕
-- [Delavec na lesnoobdelovalnem stroju (m/ž)](https://haszno.com/hu/allasok/kulso/607608) – Velenje · **64** · 🆕
+- [Vodja skupine (m/ž)](https://haszno.com/hu/allasok/kulso/607613) – Slovenske Konjice · **64**
+- [Linijski operater (m/ž)](https://haszno.com/hu/allasok/kulso/607612) – Slovenske Konjice · **64**
+- [Proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/607611) – Slovenske Konjice · **64**
+- [Operater robotske linije (m/ž)](https://haszno.com/hu/allasok/kulso/607610) – Slovenske Konjice · **64**
+- [Delavec na lesnoobdelovalnem stroju (m/ž)](https://haszno.com/hu/allasok/kulso/607608) – Velenje · **64**
 
 ## Jamnik d.o.o. (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Pomočnik na lepilni liniji (m/ž)](https://haszno.com/hu/allasok/kulso/547456) – Medvode, na sedežu podjetja · **60**
-- [Operater na lepilnem stroju v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/544711) – Medvode, na sedežu podjetja · **62**
-
-## JATA EMONA d.o.o. (1)
-
-Haszno Score: **54**/100
-
-- [Proizvodni delavec na farmi ali v sortirnici na Duplici pri Kamniku (m/ž)](https://haszno.com/hu/allasok/kulso/554026) – Bela - Kamnik, Duplica pri Kamniku · **54**
+- [Operater na lepilnem stroju v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/544711) – Medvode, na sedežu podjetja · **60**
 
 ## JAZMP (2)
 
@@ -558,7 +488,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **61**/100
 
-- [Peskanje in barvanje avto delov - Domžale (m/ž)](https://haszno.com/hu/allasok/kulso/607607) – Domžale, Kamnik, Trzin · **64** · 🆕
+- [Peskanje in barvanje avto delov - Domžale (m/ž)](https://haszno.com/hu/allasok/kulso/607607) – Domžale, Kamnik, Trzin · **64**
 - [Tehnolog kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/578294) – Savinjska · **64**
 - [Operater krivilnega stroja - Škofja Loka (m/ž)](https://haszno.com/hu/allasok/kulso/553597) – Škofja Loka · **59**
 - [Varilec / monter - gorenjska regija (m/ž)](https://haszno.com/hu/allasok/kulso/553596) – Škofja Loka, Gorenjska regija · **59**
@@ -575,12 +505,6 @@ Haszno Score: **57**/100
 
 - [Projektant (m/ž)](https://haszno.com/hu/allasok/kulso/546776) – Ljubljana · **57**
 
-## JŠRIPS RS (1)
-
-Haszno Score: **54**/100
-
-- [Višji svetovalec področja III - DM 9315 (m/ž)](https://haszno.com/hu/allasok/kulso/548139) – Ljubljana · **54**
-
 ## Juteks d.o.o. (1)
 
 Haszno Score: **57**/100
@@ -589,22 +513,22 @@ Haszno Score: **57**/100
 
 ## K-NORMA d.o.o. (8)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Tajnica/skrbnik kupcev (m/ž)](https://haszno.com/hu/allasok/kulso/552734) – Ljubljana · **59**
 - [Enostavna dela v kuhinji (m/ž)](https://haszno.com/hu/allasok/kulso/549904) – Ljubljana, Industrijska cona Šiška · **59**
 - [Pomočnik vodje proizvodnega obrata (m/ž)](https://haszno.com/hu/allasok/kulso/549698) – Ljubljana, Ljubljana-Šiška · **59**
 - [Delavec na pakirni liniji (m/ž)](https://haszno.com/hu/allasok/kulso/549694) – Ljubljana, Industrijska cona Šiška · **59**
 - [Skrbnik ključnih kupcev (m/ž)](https://haszno.com/hu/allasok/kulso/548352) – Ljubljana · **59**
-- [Samostojni živilski tehnolog za proizvodne procese (m/ž)](https://haszno.com/hu/allasok/kulso/544716) – Ljubljana, Šiška · **64**
-- [Kuhar/vodja priprave živil (m/ž)](https://haszno.com/hu/allasok/kulso/544714) – Ljubljana, Industrijska cona šiška · **64**
-- [Pomočnik v kuhinji (m/ž)](https://haszno.com/hu/allasok/kulso/544710) – Ljubljana, Industrijska cona Šiška · **64**
+- [Samostojni živilski tehnolog za proizvodne procese (m/ž)](https://haszno.com/hu/allasok/kulso/544716) – Ljubljana, Šiška · **62**
+- [Kuhar/vodja priprave živil (m/ž)](https://haszno.com/hu/allasok/kulso/544714) – Ljubljana, Industrijska cona šiška · **62**
+- [Pomočnik v kuhinji (m/ž)](https://haszno.com/hu/allasok/kulso/544710) – Ljubljana, Industrijska cona Šiška · **62**
 
 ## K-PRINT d.o.o. (1)
 
 Haszno Score: **59**/100
 
-- [Laser operater (m/ž)](https://haszno.com/hu/allasok/kulso/607615) – Kranj · **59** · 🆕
+- [Laser operater (m/ž)](https://haszno.com/hu/allasok/kulso/607615) – Kranj · **59**
 
 ## Kadring d.o.o. (2)
 
@@ -613,20 +537,17 @@ Haszno Score: **57**/100
 - [Galvanizer II - proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/549487) – Dragonja vas, Kidričevo · **57**
 - [Specialist za spletno prodajo (m/ž)](https://haszno.com/hu/allasok/kulso/549264) – Slovenska Bistrica · **57**
 
-## Kariera d.o.o. (89)
+## Kariera d.o.o. (83)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Izmenski vzdrževalec – elektrotehnik m/ž/d](https://haszno.com/hu/allasok/kulso/607620) – Savinjska · **64** · 🆕
-- [Čistilka v proizvodnji v 1 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/607619) – Osrednjeslovenska · **64** · 🆕
-- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/607618) – Jugovzhodna Slovenija · **64** · 🆕
+- [Izmenski vzdrževalec – elektrotehnik m/ž/d](https://haszno.com/hu/allasok/kulso/607620) – Savinjska · **64**
+- [Čistilka v proizvodnji v 1 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/607619) – Osrednjeslovenska · **64**
+- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/607618) – Jugovzhodna Slovenija · **64**
 - [Delavec v proizvodnji na stroju m/ž/d](https://haszno.com/hu/allasok/kulso/578276) – Osrednjeslovenska · **64**
-- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/550126) – Jugovzhodna Slovenija · **59**
-- [Izmenovodja v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/550098) – Osrednjeslovenska · **59**
 - [Skladiščnik m/ž/d](https://haszno.com/hu/allasok/kulso/549906) – Gorenjska · **59**
 - [Storitveni delavec I m/ž/d](https://haszno.com/hu/allasok/kulso/549704) – Obalno-kraška · **59**
 - [Skladiščnik m/ž/d](https://haszno.com/hu/allasok/kulso/549498) – Podravska · **59**
-- [Skladiščnik v 1 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/549497) – Osrednjeslovenska · **59**
 - [Čistilka v proizvodnji v 1 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/549496) – Osrednjeslovenska · **59**
 - [Proizvodni delavec m/ž/d](https://haszno.com/hu/allasok/kulso/549489) – Savinjska · **59**
 - [Tehnik v farmacevtskem podjetju na oddelku tehtanja surovin m/ž/d](https://haszno.com/hu/allasok/kulso/549488) – Osrednjeslovenska · **59**
@@ -649,12 +570,11 @@ Haszno Score: **62**/100
 - [Operater v farmacevtski industriji - proizvodnja farmacevtskih učinkovin m/ž/d](https://haszno.com/hu/allasok/kulso/548136) – Osrednjeslovenska · **59**
 - [Sestavljalec v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/548132) – Jugovzhodna Slovenija · **59**
 - [Projektni vodja za energetiko m/ž/d](https://haszno.com/hu/allasok/kulso/547917) – Osrednjeslovenska · **59**
-- [Vzdrževalec strojev in opreme v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547724) – Gorenjska · **62**
-- [Kuharski pomočnik m/ž/d](https://haszno.com/hu/allasok/kulso/547722) – Gorenjska · **62**
-- [CNC operater m/ž/d](https://haszno.com/hu/allasok/kulso/547720) – Jugovzhodna Slovenija · **62**
-- [Prodajnik – vodja prodajne ekipe m/ž/d](https://haszno.com/hu/allasok/kulso/547713) – Osrednjeslovenska · **62**
+- [Vzdrževalec strojev in opreme v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547724) – Gorenjska · **59**
+- [Kuharski pomočnik m/ž/d](https://haszno.com/hu/allasok/kulso/547722) – Gorenjska · **59**
+- [CNC operater m/ž/d](https://haszno.com/hu/allasok/kulso/547720) – Jugovzhodna Slovenija · **59**
+- [Prodajnik – vodja prodajne ekipe m/ž/d](https://haszno.com/hu/allasok/kulso/547713) – Osrednjeslovenska · **59**
 - [Komisionar m/ž/d](https://haszno.com/hu/allasok/kulso/547457) – Osrednjeslovenska · **62**
-- [Vodja financ in računovodstva v manjši mednarodni šoli m/ž/d](https://haszno.com/hu/allasok/kulso/547454) – Osrednjeslovenska · **62**
 - [Proizvodni specialist – energetika in procesna tehnologija m/ž/d](https://haszno.com/hu/allasok/kulso/547447) – Osrednjeslovenska · **62**
 - [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547444) – Gorenjska · **62**
 - [Vodja investicije m/ž/d](https://haszno.com/hu/allasok/kulso/547441) – Osrednjeslovenska · **62**
@@ -675,7 +595,6 @@ Haszno Score: **62**/100
 - [Proizvodni delavec m/ž/d](https://haszno.com/hu/allasok/kulso/547197) – Savinjska · **62**
 - [Delavec v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547196) – Savinjska · **62**
 - [Komisionar v HLADILNICI m/ž/d](https://haszno.com/hu/allasok/kulso/547195) – Savinjska · **62**
-- [Skladiščnik v mlečni industriji m/ž/d](https://haszno.com/hu/allasok/kulso/547003) – Osrednjeslovenska · **62**
 - [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547002) – Osrednjeslovenska · **62**
 - [Komisionar v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547001) – Osrednjeslovenska · **62**
 - [Transporter m/ž/d](https://haszno.com/hu/allasok/kulso/546565) – Savinjska · **62**
@@ -685,12 +604,12 @@ Haszno Score: **62**/100
 - [IŠČEMO NOVE SODELAVCE ZA DELO V PROIZVODNJI – SESTAVLJANJE IZDELKOV m/ž/d](https://haszno.com/hu/allasok/kulso/546561) – Gorenjska · **62**
 - [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/545909) – Jugovzhodna Slovenija · **62**
 - [Elektro vzdrževalec m/ž/d](https://haszno.com/hu/allasok/kulso/545908) – Jugovzhodna Slovenija · **62**
-- [Operater visoko regalnih skladišč m/ž/d](https://haszno.com/hu/allasok/kulso/545255) – Jugovzhodna Slovenija · **64**
-- [Operater - montažer v proizvodnji na gorenjskem m/ž/d](https://haszno.com/hu/allasok/kulso/544969) – Gorenjska · **64**
-- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/544715) – Savinjska · **64**
-- [Operater v farmacevtskem podjetju m/ž/d](https://haszno.com/hu/allasok/kulso/544709) – Osrednjeslovenska · **64**
-- [Postanite del ekipe, ki skrbi za hitro razporejanje pošiljk m/ž/d](https://haszno.com/hu/allasok/kulso/544708) – Osrednjeslovenska · **64**
-- [Operater tehnološkega procesa m/ž/d](https://haszno.com/hu/allasok/kulso/543984) – Podravska · **64**
+- [Operater visoko regalnih skladišč m/ž/d](https://haszno.com/hu/allasok/kulso/545255) – Jugovzhodna Slovenija · **62**
+- [Operater - montažer v proizvodnji na gorenjskem m/ž/d](https://haszno.com/hu/allasok/kulso/544969) – Gorenjska · **62**
+- [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/544715) – Savinjska · **62**
+- [Operater v farmacevtskem podjetju m/ž/d](https://haszno.com/hu/allasok/kulso/544709) – Osrednjeslovenska · **62**
+- [Postanite del ekipe, ki skrbi za hitro razporejanje pošiljk m/ž/d](https://haszno.com/hu/allasok/kulso/544708) – Osrednjeslovenska · **62**
+- [Operater tehnološkega procesa m/ž/d](https://haszno.com/hu/allasok/kulso/543984) – Podravska · **62**
 - [Delavec v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/543709) – Gorenjska · **64**
 - [Pomožni delavec v skladišču m/ž/d](https://haszno.com/hu/allasok/kulso/543708) – Jugovzhodna Slovenija · **64**
 - [Ličar m/ž/d](https://haszno.com/hu/allasok/kulso/543251) – Gorenjska · **64**
@@ -702,7 +621,6 @@ Haszno Score: **62**/100
 - [OPERATER V PROIZVODNJI m/ž/d](https://haszno.com/hu/allasok/kulso/541931) – Gorenjska · **64**
 - [Nastavljavec strojev m/ž/d](https://haszno.com/hu/allasok/kulso/541930) – Primorsko-notranjska · **64**
 - [Delo s stroji v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/541928) – Gorenjska · **64**
-- [Izmenski vzdrževalec – elektrotehnik m/ž/d](https://haszno.com/hu/allasok/kulso/541924) – Savinjska · **64**
 - [Operater v polnilnici m/ž/d](https://haszno.com/hu/allasok/kulso/541923) – Savinjska · **64**
 - [Operater stroja v 2 izmenah m/ž/d](https://haszno.com/hu/allasok/kulso/541922) – Gorenjska · **64**
 - [Skladiščnik - Viličarist m/ž/d](https://haszno.com/hu/allasok/kulso/541921) – Pomurska · **64**
@@ -713,12 +631,6 @@ Haszno Score: **57**/100
 
 - [Receptor (m/ž)](https://haszno.com/hu/allasok/kulso/548543) – Ljubljana · **57**
 - [Medicinska sestra / Zdravstvenik (m/ž)](https://haszno.com/hu/allasok/kulso/547925) – Ljubljana · **57**
-
-## KMAG, Kia Motors Adria Group (1)
-
-Haszno Score: **54**/100
-
-- [Prodajni in produktni trener (m/ž)](https://haszno.com/hu/allasok/kulso/553602) – Ljubljana · **54**
 
 ## Kobal Transporti d.o.o. (11)
 
@@ -759,7 +671,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **60**/100
 
-- [LABORANT PROCESNIČAR v Laboratorijski kontroli, Upravljanje kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/607600) – Novo mesto · **64** · 🆕
+- [LABORANT PROCESNIČAR v Laboratorijski kontroli, Upravljanje kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/607600) – Novo mesto · **64**
 - [VODJA ODDELKA v Obratu Pakiranje, Proizvodnja zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/584373) – Novo mesto · **64**
 - [UPRAVLJALEC STROJEV v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554186) – Novo mesto · **55**
 - [FARMACEVTSKI DELAVEC v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554185) – Novo mesto · **55**
@@ -795,7 +707,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **62**/100
 
-- [Komercialno administrativni referent (m/ž)](https://haszno.com/hu/allasok/kulso/607605) – Ig · **64** · 🆕
+- [Komercialno administrativni referent (m/ž)](https://haszno.com/hu/allasok/kulso/607605) – Ig · **64**
 - [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/548149) – Ig · **59**
 - [Skladiščnik - polni ali krajši delovni čas (m/ž)](https://haszno.com/hu/allasok/kulso/548148) – Ljubljana · **59**
 - [Prodajalec pohištva (m/ž) - polni ali krajši delovni čas](https://haszno.com/hu/allasok/kulso/546109) – Ljubljana · **64**
@@ -818,8 +730,8 @@ Haszno Score: **59**/100
 
 Haszno Score: **60**/100
 
-- [Programer CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/610838) – Ptuj · **62** · 🆕
-- [Tehnolog proizvodnje (m/ž)](https://haszno.com/hu/allasok/kulso/610836) – Ptuj · **62** · 🆕
+- [Programer CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/610838) – Ptuj · **62**
+- [Tehnolog proizvodnje (m/ž)](https://haszno.com/hu/allasok/kulso/610836) – Ptuj · **62**
 - [Posluževalec CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/548992) – Ptuj · **57**
 - [Operater CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/548989) – Ptuj · **57**
 
@@ -839,7 +751,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **59**/100
 
-- [Vodja prodaje (m/ž)](https://haszno.com/hu/allasok/kulso/606292) – Logatec, IOC Zapolje I, Logatec · **59** · 🆕
+- [Vodja prodaje (m/ž)](https://haszno.com/hu/allasok/kulso/606292) – Logatec, IOC Zapolje I, Logatec · **59**
 
 ## MIKLOSIC 3 HOTEL d.o.o. (2)
 
@@ -856,10 +768,10 @@ Haszno Score: **54**/100
 
 ## Morela Okulisti, d.o.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Administrator (m/ž)](https://haszno.com/hu/allasok/kulso/544466) – Ljubljana, Tehnološki park · **62**
-- [Diplomirana medicinska sestra (m/ž)](https://haszno.com/hu/allasok/kulso/544465) – Ljubljana, Tehnološki park · **62**
+- [Administrator (m/ž)](https://haszno.com/hu/allasok/kulso/544466) – Ljubljana, Tehnološki park · **60**
+- [Diplomirana medicinska sestra (m/ž)](https://haszno.com/hu/allasok/kulso/544465) – Ljubljana, Tehnološki park · **60**
 
 ## MTD BIO d.o.o. (1)
 
@@ -896,18 +808,13 @@ Haszno Score: **61**/100
 - [Komercialist (m/ž) Ljubljana](https://haszno.com/hu/allasok/kulso/541910) – Ljubljana · **62**
 - [Skladiščnik in Skladiščnik/Voznik (m/ž) Ljubljana](https://haszno.com/hu/allasok/kulso/541909) – Ljubljana · **62**
 
-## OTP banka d.d. (8)
+## OTP banka d.d. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Strokovnjak podpore poslovanju in nadzora (m/ž)](https://haszno.com/hu/allasok/kulso/549486) – Ljubljana ali Maribor, v kombinaciji z delom od doma (hibridno) · **67**
-- [Data Scientist – Machine Learning &amp; Advanced Analytics (Specialist podatkovne znanosti) (m/ž)](https://haszno.com/hu/allasok/kulso/547448) – Ljubljana ali Maribor, v kombinaciji z delom od doma (hibridno) · **70**
-- [Data Engineer / Data &amp; AI Platform Specialist (Sistemski inženir specialist) (m/ž)](https://haszno.com/hu/allasok/kulso/547443) – Maribor ali Ljubljana, v kombinaciji z delom od doma (hibridno) · **70**
-- [Data Engineer / Data Architecture Specialist (Arhitekt digitalnih podatkov) (m/ž)](https://haszno.com/hu/allasok/kulso/547442) – Maribor ali Ljubljana, v kombinaciji z delom od doma (hibridno) · **70**
-- [Data Engineer / FinOps Specialist (Specialist upravljanja proračuna in dobaviteljev za digitalno področje) (m/ž)](https://haszno.com/hu/allasok/kulso/547437) – Maribor ali Ljubljana, v kombinaciji z delom od doma (hibridno) · **70**
 - [Strokovnjak za prodajno učinkovitost (m/ž)](https://haszno.com/hu/allasok/kulso/546764) – Maribor ali Ljubljana, v kombinaciji z delom od doma (hibridno) · **70**
-- [Strokovnjak za faktoring (m/ž)](https://haszno.com/hu/allasok/kulso/546583) – Ljubljana, v kombinaciji z delom od doma (hibridno) · **70**
-- [Strokovnjak za poslovno analitiko (m/ž)](https://haszno.com/hu/allasok/kulso/545269) – Maribor ali Ljubljana, v kombinaciji z delom od doma (hibridno) · **72**
+- [Strokovnjak za poslovno analitiko (m/ž)](https://haszno.com/hu/allasok/kulso/545269) – Maribor ali Ljubljana, v kombinaciji z delom od doma (hibridno) · **70**
 
 ## Personal center d.o.o. (7)
 
@@ -921,19 +828,16 @@ Haszno Score: **60**/100
 - [Pomočnik operaterja laserskega razreza - kovinar (m/ž)](https://haszno.com/hu/allasok/kulso/552721) – Savinjska - CE , Slovenija · **59**
 - [Monter (m/ž)](https://haszno.com/hu/allasok/kulso/552720) – Savinjska - CE , Slovenija · **59**
 
-## Perutnina Ptuj d.o.o. (9)
+## Perutnina Ptuj d.o.o. (6)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
-- [Skladiščnik (m/ž) Murska Sobota](https://haszno.com/hu/allasok/kulso/553762) – Murska Sobota · **59**
-- [Vzdrževalec strojnih naprav (m/ž) Ljubljana](https://haszno.com/hu/allasok/kulso/553761) – Ljubljana · **59**
 - [Vzdrževalec / energetik (m/ž) Ljubljana](https://haszno.com/hu/allasok/kulso/553760) – Ljubljana · **59**
-- [Vzdrževalec elektronskih naprav (m/ž)](https://haszno.com/hu/allasok/kulso/553610) – Ljubljana · **59**
 - [Samostojni kuhar (m/ž)](https://haszno.com/hu/allasok/kulso/546761) – Ptuj · **62**
 - [Operater tehnološkega procesa (m/ž)](https://haszno.com/hu/allasok/kulso/546760) – Ptuj · **62**
 - [Perutninar v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/546759) – Ptuj · **62**
 - [Mrežni inženir (m/ž)](https://haszno.com/hu/allasok/kulso/545701) – Ptuj · **62**
-- [Kontrolor kakovosti krmil (m/ž)](https://haszno.com/hu/allasok/kulso/544195) – Ptuj · **64**
+- [Kontrolor kakovosti krmil (m/ž)](https://haszno.com/hu/allasok/kulso/544195) – Ptuj · **62**
 
 ## Petal Pečnik d.o.o. (1)
 
@@ -951,11 +855,11 @@ Haszno Score: **54**/100
 
 Haszno Score: **62**/100
 
-- [Pridruži se naši ekipi kot VILIČARIST (m/ž) v Naklem](https://haszno.com/hu/allasok/kulso/610837) – Naklo · **64** · 🆕
-- [PRODAJALCI (m/ž) na delikatesi v Hipermarketu Ljubljana Šiška](https://haszno.com/hu/allasok/kulso/606302) – Ljubljana · **64** · 🆕
-- [PRODAJALCI (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/606300) – Ljubljana · **64** · 🆕
-- [PRODAJALCI (m/ž) v Tržiču](https://haszno.com/hu/allasok/kulso/606299) – Tržič · **64** · 🆕
-- [PRODAJALCI (m/ž) v Bovcu](https://haszno.com/hu/allasok/kulso/606296) – Bovec · **64** · 🆕
+- [Pridruži se naši ekipi kot VILIČARIST (m/ž) v Naklem](https://haszno.com/hu/allasok/kulso/610837) – Naklo · **64**
+- [PRODAJALCI (m/ž) na delikatesi v Hipermarketu Ljubljana Šiška](https://haszno.com/hu/allasok/kulso/606302) – Ljubljana · **64**
+- [PRODAJALCI (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/606300) – Ljubljana · **64**
+- [PRODAJALCI (m/ž) v Tržiču](https://haszno.com/hu/allasok/kulso/606299) – Tržič · **64**
+- [PRODAJALCI (m/ž) v Bovcu](https://haszno.com/hu/allasok/kulso/606296) – Bovec · **64**
 - [PRODAJALCI (m/ž) v Hipermarketu Šmartinska](https://haszno.com/hu/allasok/kulso/584372) – Ljubljana · **64**
 - [SAMOSTOJNI MESAR (m/ž) v Supermarketu Ivančna Gorica](https://haszno.com/hu/allasok/kulso/584371) – Ivančna Gorica · **64**
 - [POSTANI VOZNIK PRI NAJBOLJŠEMU SOSEDU!](https://haszno.com/hu/allasok/kulso/553766) – Koper, Ljubljana, Maribor, Naklo, Ptuj, Sežana · **49**
@@ -989,52 +893,40 @@ Haszno Score: **62**/100
 - [SAMOSTOJNI MESAR (m/ž) v v različnih koncih po Sloveniji](https://haszno.com/hu/allasok/kulso/543484) – Jesenice, Kočevje, Kranj, Ljubljana · **64**
 - [BLAGOVNI MANIPULANT (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/543471) – Ljubljana · **64**
 
-## POŠTA SLOVENIJE d.o.o. (35)
+## POŠTA SLOVENIJE d.o.o. (24)
 
 Haszno Score: **64**/100
 
-- [Pismonoša Slovenske Konjice z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607609) – Slovenske Konjice, Slovenske Konjice z okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Bled z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607604) – Bled, Bled z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Brezovica pri Ljubljani z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607603) – Brezovica pri Ljubljani, Brezovica pri Ljubljaniz okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Kočevje z okoliškimi poštami m/ž](https://haszno.com/hu/allasok/kulso/607602) – Kočevje z okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Medvode z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607601) – Medvode, Medvode z okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Škofja Loka z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607599) – Škofja Loka, Škofja Loka z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Notranje Gorice z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607597) – Notranje Gorice, Notranje Gorice z okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Kranj z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606315) – Kranj, Kranj z okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Ribnica z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606314) – Ribnica z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Ivančna Gorica z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606313) – Ivančna Gorica, Ivančna Gorica z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Ig z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606312) – Ig, Ig z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Kamnik z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606311) – Kamnik z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Mengeš z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606310) – Mengeš z okoliškimi poštami · **64** · 🆕
-- [Pismonoša - Ljubljana z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606309) – Ljubljana, Ljubljana z okoliškimi poštami · **64** · 🆕
-- [Sodelavec na pošti II, 1102 Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606308) – Ljubljana · **64** · 🆕
-- [Usmerjevalec pošiljk III - Predelava in izmenjava logističnih tovorkov LJ (m/ž)](https://haszno.com/hu/allasok/kulso/606307) – Ljubljana · **64** · 🆕
-- [Usmerjevalec pošiljk III - Predelava in izmenjava pošiljk LJ (m/ž)](https://haszno.com/hu/allasok/kulso/606306) – Ljubljana · **64** · 🆕
-- [Dostavljalec - 1102 Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606305) – Ljubljana · **64** · 🆕
-- [Voznik - Transport Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606304) – Ljubljana · **64** · 🆕
-- [Vzdrževalec in serviser strojnih naprav - Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606303) – Ljubljana · **64** · 🆕
-- [Pismonoša - Jesenice z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606298) – Jesenice , Jesenice z okoliškimi poštami · **64** · 🆕
-- [Pismonoša, Tržič z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606297) – Tržič , Tržič z okoliškimi poštami · **64** · 🆕
-- [Sodelavec na pošti I, Domžale z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/547728) – Domžale, Domžale z okoliškimi poštami · **62**
-- [Sodelavec na pošti I, Škofja Loka z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/547727) – Škofja Loka, Škofja Loka z okoliškimi poštami · **62**
-- [Sodelavec na pošti I, Trzin z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/547726) – Trzin, Trzin z okoliškimi poštami · **62**
-- [Sodelavec na pošti I, Ljubljana z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/547725) – Ljubljana, Ljubljana z okoliškimi poštami · **62**
-- [Dostavljalec - 2102 Maribor (m/ž)](https://haszno.com/hu/allasok/kulso/545265) – Maribor · **64**
-- [Usmerjevalec pošiljk II, 2102 Maribor (m/ž)](https://haszno.com/hu/allasok/kulso/545264) – Maribor · **64**
-- [Voznik - Transport MB (m/ž)](https://haszno.com/hu/allasok/kulso/545262) – Maribor · **64**
-- [Vzdrževalec in serviser strojnih naprav - PLC Maribor (m/ž)](https://haszno.com/hu/allasok/kulso/545261) – Maribor · **64**
-- [Pismonoša Krško z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/544966) – Krško, Krško z okoliškimi poštami · **64**
-- [Pismonoša Trebnje z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/544965) – Trebnje, Trebnje z okoliškimi poštami · **64**
-- [Pismonoša Nazarje z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/544964) – Nazarje, Nazarje z okoliškimi poštami · **64**
+- [Pismonoša Slovenske Konjice z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607609) – Slovenske Konjice, Slovenske Konjice z okoliškimi poštami · **64**
+- [Pismonoša, Bled z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607604) – Bled, Bled z okoliškimi poštami · **64**
+- [Pismonoša - Brezovica pri Ljubljani z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607603) – Brezovica pri Ljubljani, Brezovica pri Ljubljaniz okoliškimi poštami · **64**
+- [Pismonoša, Kočevje z okoliškimi poštami m/ž](https://haszno.com/hu/allasok/kulso/607602) – Kočevje z okoliškimi poštami · **64**
+- [Pismonoša, Medvode z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607601) – Medvode, Medvode z okoliškimi poštami · **64**
+- [Pismonoša, Škofja Loka z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607599) – Škofja Loka, Škofja Loka z okoliškimi poštami · **64**
+- [Pismonoša - Notranje Gorice z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/607597) – Notranje Gorice, Notranje Gorice z okoliškimi poštami · **64**
+- [Pismonoša, Kranj z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606315) – Kranj, Kranj z okoliškimi poštami · **64**
+- [Pismonoša, Ribnica z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606314) – Ribnica z okoliškimi poštami · **64**
+- [Pismonoša - Ivančna Gorica z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606313) – Ivančna Gorica, Ivančna Gorica z okoliškimi poštami · **64**
+- [Pismonoša - Ig z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606312) – Ig, Ig z okoliškimi poštami · **64**
+- [Pismonoša - Kamnik z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606311) – Kamnik z okoliškimi poštami · **64**
+- [Pismonoša - Mengeš z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606310) – Mengeš z okoliškimi poštami · **64**
+- [Pismonoša - Ljubljana z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606309) – Ljubljana, Ljubljana z okoliškimi poštami · **64**
+- [Sodelavec na pošti II, 1102 Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606308) – Ljubljana · **64**
+- [Usmerjevalec pošiljk III - Predelava in izmenjava logističnih tovorkov LJ (m/ž)](https://haszno.com/hu/allasok/kulso/606307) – Ljubljana · **64**
+- [Usmerjevalec pošiljk III - Predelava in izmenjava pošiljk LJ (m/ž)](https://haszno.com/hu/allasok/kulso/606306) – Ljubljana · **64**
+- [Dostavljalec - 1102 Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606305) – Ljubljana · **64**
+- [Voznik - Transport Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606304) – Ljubljana · **64**
+- [Vzdrževalec in serviser strojnih naprav - Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/606303) – Ljubljana · **64**
+- [Pismonoša - Jesenice z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606298) – Jesenice , Jesenice z okoliškimi poštami · **64**
+- [Pismonoša, Tržič z okoliškimi poštami (m/ž)](https://haszno.com/hu/allasok/kulso/606297) – Tržič , Tržič z okoliškimi poštami · **64**
 - [Voznik, Celje (m/ž)](https://haszno.com/hu/allasok/kulso/543992) – Celje · **64**
 - [Voznik, Nova Gorica (m/ž)](https://haszno.com/hu/allasok/kulso/543707) – Nova Gorica · **64**
 
-## Prigo, d.o.o., Brezovica (6)
+## Prigo, d.o.o., Brezovica (5)
 
 Haszno Score: **62**/100
 
-- [Servisni svetovalec m/ž](https://haszno.com/hu/allasok/kulso/554019) – Čreta - Hoče - Slivnica, Hoče · **59**
-- [Voznik tovornega vozila (m/ž)](https://haszno.com/hu/allasok/kulso/547712) – Ljubljana, Vrhnika · **62**
+- [Voznik tovornega vozila (m/ž)](https://haszno.com/hu/allasok/kulso/547712) – Ljubljana, Vrhnika · **59**
 - [Vodja računovodstva (m/ž)](https://haszno.com/hu/allasok/kulso/547436) – Ljubljana, Brezovica pri Ljubljani · **62**
 - [Transportni komercialist (m/ž)](https://haszno.com/hu/allasok/kulso/546103) – Vrhnika · **62**
 - [Programer (m/ž)](https://haszno.com/hu/allasok/kulso/546102) – Ljubljana, Brdo pri Ljubljani · **62**
@@ -1044,19 +936,19 @@ Haszno Score: **62**/100
 
 Haszno Score: **59**/100
 
-- [Vodja ekipe (m/ž)](https://haszno.com/hu/allasok/kulso/607606) – Ljubljana, Citypark, Moskovska ulica 4 · **59** · 🆕
+- [Vodja ekipe (m/ž)](https://haszno.com/hu/allasok/kulso/607606) – Ljubljana, Citypark, Moskovska ulica 4 · **59**
 
 ## PRO-BIT programska oprema d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Svetovalec za poslovno programsko opremo za področje obračuna plač (m/ž)](https://haszno.com/hu/allasok/kulso/547907) – Slovenske Konjice, tudi od doma · **57**
+- [Svetovalec za poslovno programsko opremo za področje obračuna plač (m/ž)](https://haszno.com/hu/allasok/kulso/547907) – Slovenske Konjice, tudi od doma · **54**
 
 ## PS Logistika d.o.o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Samostojni referent specialist (m/ž)](https://haszno.com/hu/allasok/kulso/544704) – Ljubljana · **59**
+- [Samostojni referent specialist (m/ž)](https://haszno.com/hu/allasok/kulso/544704) – Ljubljana · **57**
 
 ## PURFLUX FILTRATION d.o.o. (3)
 
@@ -1084,7 +976,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **60**/100
 
-- [Operater v proizvodnji na avtomatiziranih linijah (m/ž)](https://haszno.com/hu/allasok/kulso/610845) – Komenda · **62** · 🆕
+- [Operater v proizvodnji na avtomatiziranih linijah (m/ž)](https://haszno.com/hu/allasok/kulso/610845) – Komenda · **62**
 - [Referent v planiranju proizvodnje (m/ž)](https://haszno.com/hu/allasok/kulso/549477) – Komenda · **57**
 
 ## ROX d.o.o. (1)
@@ -1093,7 +985,7 @@ Haszno Score: **54**/100
 
 - [Skrbnik ključnih kupcev - key account manager (m/ž)](https://haszno.com/hu/allasok/kulso/549480) – Ljubljana · **54**
 
-## SALAX, D.O.O. (45)
+## SALAX, D.O.O. (44)
 
 Haszno Score: **62**/100
 
@@ -1124,7 +1016,6 @@ Haszno Score: **62**/100
 - [Prodajalec m/ž](https://haszno.com/hu/allasok/kulso/578265) – Sežana · **64**
 - [Prodajalec m/ž](https://haszno.com/hu/allasok/kulso/578264) – Bled · **64**
 - [Vzdrževalec m/ž](https://haszno.com/hu/allasok/kulso/578263) – Koper · **64**
-- [Avtoličar m/ž](https://haszno.com/hu/allasok/kulso/554022) – Kamnik pod Krimom · **59**
 - [Delavec v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/553604) – Zgornji Brnik · **59**
 - [Posluževalec na CNC strojih m/ž](https://haszno.com/hu/allasok/kulso/552718) – Kamnik · **59**
 - [Voznik C kategorije m/ž](https://haszno.com/hu/allasok/kulso/552717) – Ljubljana · **59**
@@ -1164,18 +1055,17 @@ Haszno Score: **60**/100
 
 ## Samal d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Serviser hladilne tehnike (m/ž)](https://haszno.com/hu/allasok/kulso/575456) – Žalec · **62**
 - [Organizator servisnih storitev (m/ž)](https://haszno.com/hu/allasok/kulso/553605) – Žalec · **57**
-- [Vodja projektov – hladilna tehnika (m/ž)](https://haszno.com/hu/allasok/kulso/549700) – Žalec · **62**
-- [Projektant hladilne tehnike (m/ž)](https://haszno.com/hu/allasok/kulso/549699) – Žalec · **62**
+- [Vodja projektov – hladilna tehnika (m/ž)](https://haszno.com/hu/allasok/kulso/549700) – Žalec · **60**
+- [Projektant hladilne tehnike (m/ž)](https://haszno.com/hu/allasok/kulso/549699) – Žalec · **60**
 
-## Sava Turizem d.d. (9)
+## Sava Turizem d.d. (8)
 
 Haszno Score: **61**/100
 
-- [Reševalec iz vode (m/ž)](https://haszno.com/hu/allasok/kulso/549478) – Bled, Sava Hoteli Bled · **59**
 - [Pooblaščenec sistema kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/548995) – Bled, Terensko delo · **59**
 - [Natakar 1 v Termah 3000 (m/ž)](https://haszno.com/hu/allasok/kulso/548146) – Moravske Toplice, Terme 3000, Moravske Toplice · **59**
 - [Vzdrževalec v Moravskih Toplicah, T3000 (m/ž)](https://haszno.com/hu/allasok/kulso/546577) – Moravske Toplice, Terme 3000 · **62**
@@ -1183,7 +1073,7 @@ Haszno Score: **61**/100
 - [Pomočnik vodje strežb v PE Zdravilišče Radenci (m/ž)](https://haszno.com/hu/allasok/kulso/545498) – Radenci, Zdravilišče Radenci · **62**
 - [Kuhar 1 v Zdravilišču Radenci (m/ž)](https://haszno.com/hu/allasok/kulso/545497) – Radenci, Zdravilišče Radenci · **62**
 - [Kozmetičar v PE Terme Ptuj (m/ž)](https://haszno.com/hu/allasok/kulso/545496) – Ptuj · **62**
-- [Diplomirana medicinska sestra (m/ž)](https://haszno.com/hu/allasok/kulso/544457) – Radenci · **64**
+- [Diplomirana medicinska sestra (m/ž)](https://haszno.com/hu/allasok/kulso/544457) – Radenci · **62**
 
 ## Semenarna Ljubljana d.o.o. (7)
 
@@ -1213,7 +1103,7 @@ Haszno Score: **56**/100
 
 Haszno Score: **59**/100
 
-- [Prodajni svetovalec za notranjo opremo (m/ž)](https://haszno.com/hu/allasok/kulso/615748) – Škofja Loka · **59** · 🆕
+- [Prodajni svetovalec za notranjo opremo (m/ž)](https://haszno.com/hu/allasok/kulso/615748) – Škofja Loka · **59**
 
 ## Skupina Impol (1)
 
@@ -1223,14 +1113,14 @@ Haszno Score: **57**/100
 
 ## Skupina KOVIS (4)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [Skrbnik IT aplikacij m/ž](https://haszno.com/hu/allasok/kulso/578278) – Brežice, Štore · **62**
 - [Brusilec ulitkov m/ž](https://haszno.com/hu/allasok/kulso/548356) – Štore · **57**
 - [Operater CNC strojev m/ž](https://haszno.com/hu/allasok/kulso/548355) – Brežice · **57**
-- [Mizar - izdelovalec lesenih modelov m/ž](https://haszno.com/hu/allasok/kulso/547709) – Štore · **60**
+- [Mizar - izdelovalec lesenih modelov m/ž](https://haszno.com/hu/allasok/kulso/547709) – Štore · **57**
 
-## Slorest d.o.o. (22)
+## Slorest d.o.o. (21)
 
 Haszno Score: **62**/100
 
@@ -1240,7 +1130,6 @@ Haszno Score: **62**/100
 - [Pomivalec posode (m/ž) polni delovni čas - Podskrajnik](https://haszno.com/hu/allasok/kulso/580365) – Podskrajnik · **64**
 - [Samostojni kuhar (m/ž) - Ljubljana](https://haszno.com/hu/allasok/kulso/580364) – Ljubljana · **64**
 - [Samostojni kuhar (m/ž) - Koper](https://haszno.com/hu/allasok/kulso/580363) – Koper · **64**
-- [Pomočnik kuharja (m/ž) - Ljubljana](https://haszno.com/hu/allasok/kulso/554013) – Ljubljana, Cesta Ljubljanske brigade · **59**
 - [Kuhar ali pomočnik kuharja (m/ž) Dobrunje](https://haszno.com/hu/allasok/kulso/553784) – Ljubljana, Dobrunje · **59**
 - [Delilec / blagajnik (m/ž) - Celje (Ljubečna)](https://haszno.com/hu/allasok/kulso/552554) – Ljubečna, Celje · **59**
 - [Delilec/Blagajnik (m/ž) - Postojna (upokojensko delo)](https://haszno.com/hu/allasok/kulso/549001) – Postojna · **59**
@@ -1254,23 +1143,23 @@ Haszno Score: **62**/100
 - [Delilec / blagajnik (m/ž) - Celje (Nazarje)](https://haszno.com/hu/allasok/kulso/547204) – Celje · **62**
 - [Pomočnik vodje gostinskega obrata (m/ž) - Celje](https://haszno.com/hu/allasok/kulso/547194) – Celje · **62**
 - [Delilec / blagajnik (m/ž) - Ljubljana - 20 ur tedensko popoldan (Hella)](https://haszno.com/hu/allasok/kulso/546576) – Ljubljana · **62**
-- [Samostojni kuhar (m/ž) Celje na Ljubečni](https://haszno.com/hu/allasok/kulso/545256) – Celje, Ljubečna · **64**
+- [Samostojni kuhar (m/ž) Celje na Ljubečni](https://haszno.com/hu/allasok/kulso/545256) – Celje, Ljubečna · **62**
 - [Pomivalec posode (m/ž) Ljubljana - 20 ur tedensko](https://haszno.com/hu/allasok/kulso/543480) – Ljubljana, Šiška · **64**
 
 ## SOLVERA LYNX d.o.o. (3)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Prodajnik elektrotehničnih, energetskih in digitalnih rešitev (m/ž)](https://haszno.com/hu/allasok/kulso/553783) – Ljubljana · **57**
-- [Razvijalec/-ka programske opreme - Java/ sistemi za upravljanje z energijo (m/ž)](https://haszno.com/hu/allasok/kulso/544957) – Ljubljana · **62**
-- [Strokovni sodelavec za tehnično podporo (m/ž)](https://haszno.com/hu/allasok/kulso/544713) – Ljubljana · **62**
+- [Razvijalec/-ka programske opreme - Java/ sistemi za upravljanje z energijo (m/ž)](https://haszno.com/hu/allasok/kulso/544957) – Ljubljana · **60**
+- [Strokovni sodelavec za tehnično podporo (m/ž)](https://haszno.com/hu/allasok/kulso/544713) – Ljubljana · **60**
 
 ## Spar Slovenija d.o.o. (45)
 
 Haszno Score: **62**/100
 
-- [Blagajnik - prodajalec (m/ž) za oddelek pijač - Interspar Maribor II.](https://haszno.com/hu/allasok/kulso/615752) – Maribor · **64** · 🆕
-- [Prevzemalec (m/ž) SPAR Škofja Loka](https://haszno.com/hu/allasok/kulso/607598) – Škofja Loka · **64** · 🆕
+- [Blagajnik - prodajalec (m/ž) za oddelek pijač - Interspar Maribor II.](https://haszno.com/hu/allasok/kulso/615752) – Maribor · **64**
+- [Prevzemalec (m/ž) SPAR Škofja Loka](https://haszno.com/hu/allasok/kulso/607598) – Škofja Loka · **64**
 - [Prodajalec (m/ž) SPAR Slovenske Konjice](https://haszno.com/hu/allasok/kulso/584377) – Slovenske Konjice · **64**
 - [Vodja izmene (m/ž) SPAR Črnomelj](https://haszno.com/hu/allasok/kulso/575457) – Črnomelj · **64**
 - [Mesar - prodajalec (m/ž) SPAR Brežice TC](https://haszno.com/hu/allasok/kulso/552725) – Brežice · **59**
@@ -1323,22 +1212,22 @@ Haszno Score: **54**/100
 
 ## STEKLARNA ROGAŠKA d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/544707) – Rogaška Slatina · **62**
-- [Steklobrusilec (m/ž)](https://haszno.com/hu/allasok/kulso/544706) – Rogaška Slatina · **62**
+- [Proizvodni delavec (m/ž)](https://haszno.com/hu/allasok/kulso/544707) – Rogaška Slatina · **60**
+- [Steklobrusilec (m/ž)](https://haszno.com/hu/allasok/kulso/544706) – Rogaška Slatina · **60**
 - [Kontrolor kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/543472) – Rogaška Slatina · **62**
 
 ## Štore Steel d.o.o. (6)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Laborant v kemijskem laboratoriju (m/ž)](https://haszno.com/hu/allasok/kulso/547918) – Štore, Železarska cesta 3, 3220 Štore · **59**
-- [Strojni mehanik v vzdrževanju (m/ž)](https://haszno.com/hu/allasok/kulso/544702) – Štore, Železarska cesta 3, 3220 Štore · **64**
-- [Livar v jeklarni - odlivanje jekla (m/ž)](https://haszno.com/hu/allasok/kulso/544699) – Štore, Železarska cesta 3, 3220 Štore · **64**
-- [Adjuster - Kontrolor 1 (m/ž) v OE Valjarna](https://haszno.com/hu/allasok/kulso/544696) – Štore, Železarska cesta 3, 3220 Štore · **64**
-- [Adjuster - Kontrolor (m/ž) v OE Valjarna](https://haszno.com/hu/allasok/kulso/544695) – Štore, Železarska cesta 3, 3220 Štore · **64**
-- [Pomočnik operaterja EOP (elektroobločne peči) (m/ž) v Jeklarni](https://haszno.com/hu/allasok/kulso/544467) – Štore, Železarska cesta 3, 3220 Štore · **64**
+- [Strojni mehanik v vzdrževanju (m/ž)](https://haszno.com/hu/allasok/kulso/544702) – Štore, Železarska cesta 3, 3220 Štore · **62**
+- [Livar v jeklarni - odlivanje jekla (m/ž)](https://haszno.com/hu/allasok/kulso/544699) – Štore, Železarska cesta 3, 3220 Štore · **62**
+- [Adjuster - Kontrolor 1 (m/ž) v OE Valjarna](https://haszno.com/hu/allasok/kulso/544696) – Štore, Železarska cesta 3, 3220 Štore · **62**
+- [Adjuster - Kontrolor (m/ž) v OE Valjarna](https://haszno.com/hu/allasok/kulso/544695) – Štore, Železarska cesta 3, 3220 Štore · **62**
+- [Pomočnik operaterja EOP (elektroobločne peči) (m/ž) v Jeklarni](https://haszno.com/hu/allasok/kulso/544467) – Štore, Železarska cesta 3, 3220 Štore · **62**
 
 ## Šumer d.o.o. (2)
 
@@ -1346,12 +1235,6 @@ Haszno Score: **57**/100
 
 - [Key account manager (m/ž)](https://haszno.com/hu/allasok/kulso/552560) – Ljubečna · **57**
 - [Orodjar (m/ž)](https://haszno.com/hu/allasok/kulso/552559) – Ljubečna - Celje · **57**
-
-## Takko Fashion d.o.o. (1)
-
-Haszno Score: **54**/100
-
-- [Prodajalka / Prodajalec (m/ž) Škofja Loka - 30 ur](https://haszno.com/hu/allasok/kulso/554018) – Škofja Loka · **54**
 
 ## Tastepoint d.o.o. (1)
 
@@ -1413,7 +1296,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **62**/100
 
-- [Organizator informatik (m/ž)](https://haszno.com/hu/allasok/kulso/607616) – Vir, Domžale · **64** · 🆕
+- [Organizator informatik (m/ž)](https://haszno.com/hu/allasok/kulso/607616) – Vir, Domžale · **64**
 - [Vzdrževalec strojev (m/ž)](https://haszno.com/hu/allasok/kulso/545490) – Vir, Domžale · **62**
 - [Strojnik (m/ž)](https://haszno.com/hu/allasok/kulso/545487) – Vir, Domžale · **62**
 - [Upravljalec linije (m/ž)](https://haszno.com/hu/allasok/kulso/545484) – Vir, Domžale · **62**
@@ -1422,33 +1305,33 @@ Haszno Score: **62**/100
 
 ## Trenkwalder kadrovske storitve d.o.o. (120)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
-- [Proizvodni delavec (m/ž) Jugovzhodna regija](https://haszno.com/hu/allasok/kulso/615751) – Ribnica · **64** · 🆕
-- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/615750) – Ljubljana · **64** · 🆕
-- [Kontrolor kakovosti v proizvodnji (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/615749) – Novo Mesto · **64** · 🆕
-- [Upravljalec proizvodne linije (m/ž) v Gradišču pri Materiji](https://haszno.com/hu/allasok/kulso/615747) – Gradišče pri Materiji · **64** · 🆕
-- [Strojnik - dvoizmensko (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615746) – Logatec · **64** · 🆕
-- [Serviser v proizvodnji (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/615745) – Ljubljana · **64** · 🆕
-- [Skladišče - komisionar (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/615744) – Ljubljana · **64** · 🆕
-- [Sodelavec v proizvodnji (m/ž) na Rakeku](https://haszno.com/hu/allasok/kulso/615743) – Logatec · **64** · 🆕
-- [Vzdrževalec (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615742) – Logatec · **64** · 🆕
-- [CNC operater (m/ž) v Ivančni Gorici](https://haszno.com/hu/allasok/kulso/610842) – Ivančna Gorica · **64** · 🆕
-- [Tehnolog v živilski proizvodnji (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610841) – Logatec · **64** · 🆕
-- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610840) – Ljubljana · **64** · 🆕
-- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/610839) – Ljubljana · **64** · 🆕
-- [Proizvodni delavec (m/ž) v Ljubljani - Stegne](https://haszno.com/hu/allasok/kulso/610835) – Ljubljana · **64** · 🆕
-- [Prodajalec v pekarni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610834) – Ljubljana · **64** · 🆕
-- [Viličarist - enoizmensko (m/ž) v okolici Ljubljane](https://haszno.com/hu/allasok/kulso/610833) – Dol pri Ljubljani · **64** · 🆕
-- [Lažja dela v proizvodnji (m/ž) v Komendi](https://haszno.com/hu/allasok/kulso/610832) – Komenda · **64** · 🆕
-- [Lažja proizvodna dela (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610831) – Logatec · **64** · 🆕
-- [Poslovodja v pekarni (m/ž) v centru Ljubljane](https://haszno.com/hu/allasok/kulso/610830) – Ljubljana · **64** · 🆕
-- [Sodelavec v proizvodnji (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/610829) – Ljubljana · **64** · 🆕
-- [Tehnični specialist za podporo servisni mreži (m/ž) – hibridno delo](https://haszno.com/hu/allasok/kulso/606301) – Ljubljana · **64** · 🆕
-- [Upravljalec skladiščnih procesov (m/ž) v Trebnjem](https://haszno.com/hu/allasok/kulso/606295) – Trebnje · **64** · 🆕
-- [Voznik viličarja (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/606294) – Novo Mesto · **64** · 🆕
-- [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/606293) – Ljubljana · **64** · 🆕
-- [Viličarist (m/ž) v okolici Logatca](https://haszno.com/hu/allasok/kulso/606291) – Logatec · **64** · 🆕
+- [Proizvodni delavec (m/ž) Jugovzhodna regija](https://haszno.com/hu/allasok/kulso/615751) – Ribnica · **64**
+- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/615750) – Ljubljana · **64**
+- [Kontrolor kakovosti v proizvodnji (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/615749) – Novo Mesto · **64**
+- [Upravljalec proizvodne linije (m/ž) v Gradišču pri Materiji](https://haszno.com/hu/allasok/kulso/615747) – Gradišče pri Materiji · **64**
+- [Strojnik - dvoizmensko (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615746) – Logatec · **64**
+- [Serviser v proizvodnji (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/615745) – Ljubljana · **64**
+- [Skladišče - komisionar (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/615744) – Ljubljana · **64**
+- [Sodelavec v proizvodnji (m/ž) na Rakeku](https://haszno.com/hu/allasok/kulso/615743) – Logatec · **64**
+- [Vzdrževalec (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615742) – Logatec · **64**
+- [CNC operater (m/ž) v Ivančni Gorici](https://haszno.com/hu/allasok/kulso/610842) – Ivančna Gorica · **64**
+- [Tehnolog v živilski proizvodnji (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610841) – Logatec · **64**
+- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610840) – Ljubljana · **64**
+- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/610839) – Ljubljana · **64**
+- [Proizvodni delavec (m/ž) v Ljubljani - Stegne](https://haszno.com/hu/allasok/kulso/610835) – Ljubljana · **64**
+- [Prodajalec v pekarni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610834) – Ljubljana · **64**
+- [Viličarist - enoizmensko (m/ž) v okolici Ljubljane](https://haszno.com/hu/allasok/kulso/610833) – Dol pri Ljubljani · **64**
+- [Lažja dela v proizvodnji (m/ž) v Komendi](https://haszno.com/hu/allasok/kulso/610832) – Komenda · **64**
+- [Lažja proizvodna dela (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610831) – Logatec · **64**
+- [Poslovodja v pekarni (m/ž) v centru Ljubljane](https://haszno.com/hu/allasok/kulso/610830) – Ljubljana · **64**
+- [Sodelavec v proizvodnji (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/610829) – Ljubljana · **64**
+- [Tehnični specialist za podporo servisni mreži (m/ž) – hibridno delo](https://haszno.com/hu/allasok/kulso/606301) – Ljubljana · **64**
+- [Upravljalec skladiščnih procesov (m/ž) v Trebnjem](https://haszno.com/hu/allasok/kulso/606295) – Trebnje · **64**
+- [Voznik viličarja (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/606294) – Novo Mesto · **64**
+- [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/606293) – Ljubljana · **64**
+- [Viličarist (m/ž) v okolici Logatca](https://haszno.com/hu/allasok/kulso/606291) – Logatec · **64**
 - [MIG/MAG varilec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/548345) – Slovenske Konjice · **59**
 - [Delavec v proizvodnji – mizar](https://haszno.com/hu/allasok/kulso/547193) – Bled · **62**
 - [Elektrikar - elektronik specialist (m/ž) na Bledu](https://haszno.com/hu/allasok/kulso/547192) – Bled · **62**
@@ -1489,58 +1372,58 @@ Haszno Score: **63**/100
 - [Viličarist (m/ž) v okolici Logatca](https://haszno.com/hu/allasok/kulso/545705) – Logatec · **62**
 - [Voznik viličarja (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/545704) – Novo Mesto · **62**
 - [Elektromonter (m/ž) v podjetju Sol Navitas, d.o.o.](https://haszno.com/hu/allasok/kulso/545703) – Celje · **62**
-- [Tehnik elektro sistemov (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544701) – Celje · **64**
-- [Strojni tehnik (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544700) – Celje · **64**
-- [Pripravljalec orodij - enoizmensko delo (m/ž)](https://haszno.com/hu/allasok/kulso/544698) – Celje · **64**
-- [Obdelovalec kovin na CNC stroju (m/ž)](https://haszno.com/hu/allasok/kulso/544697) – Celje · **64**
-- [Varilec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544469) – Celje · **64**
-- [Monter v proizvodnji (m/ž) v Savinjski regiji](https://haszno.com/hu/allasok/kulso/544468) – Celje · **64**
-- [Interni logist (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544464) – Celje · **64**
-- [Upravljalec avtodvigal (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544463) – Maribor · **64**
-- [Varilec (m/ž) v Nemčiji](https://haszno.com/hu/allasok/kulso/544462) – Kassel · **64**
-- [Sodelavec v proizvodnji (m/ž) v Šoštanju](https://haszno.com/hu/allasok/kulso/544461) – Šoštanj · **64**
-- [Proizvodni delavec (m/ž) v Trbovljah](https://haszno.com/hu/allasok/kulso/544460) – Trbovlje · **64**
-- [CNC operater laserskega razreza (m/ž) v Savinjski regiji](https://haszno.com/hu/allasok/kulso/544459) – Savinjska regija · **64**
-- [CNC operater krivilnega stroja (m/ž) v Savinjski regiji](https://haszno.com/hu/allasok/kulso/544458) – Savinjska regija · **64**
-- [Sodelavec za pripravo in oskrbo proizvodnje (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544456) – Celje · **64**
-- [Varilci, CNC operaterji in ključavničarji (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/544455) – Vorarlberg · **64**
-- [Mizarji in monterji, krovski kleparji (m/ž) - Avstrija / Švica / Leichtenstein](https://haszno.com/hu/allasok/kulso/544454) – Vorarlberg · **64**
-- [Električarji (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/544453) – Vorarlberg · **64**
-- [Strojne instalacije, prezračevanje in klimatizacija (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/544452) – Vorarlberg · **64**
-- [CNC rezkalec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544451) – Slovenske Konjice · **64**
-- [Monter - ključavničar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544450) – Slovenske Konjice · **64**
-- [Ličar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544449) – Slovenske Konjice · **64**
-- [Proizvodni delavec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544448) – Celje · **64**
-- [Skladiščnik (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544447) – Celje · **64**
-- [CNC operater (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544446) – Slovenske Konjice · **64**
-- [Izmenovodja (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544445) – Slovenske Konjice · **64**
-- [Upravljavec strojev za obdelavo lesa (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544219) – Celje · **64**
-- [Linijski operater (m/ž) v podjetju Isokon, d.o.o.](https://haszno.com/hu/allasok/kulso/544218) – Slovenske Konjice · **64**
-- [Elektro vzdrževalec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544217) – Celje · **64**
-- [Strojni vzdrževalec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544216) – Slovenske Konjice · **64**
-- [Operater na robotski liniji (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544215) – Slovenske Konjice · **64**
-- [Skladiščnik (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544214) – Celje · **64**
-- [Vodja tehničnega oddelka (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544213) – Maribor · **64**
-- [Poslovodja (m/ž) v Murski Soboti](https://haszno.com/hu/allasok/kulso/544212) – Murska Sobota · **64**
-- [Prodajalec rezervnih delov (m/ž) na Ptuju](https://haszno.com/hu/allasok/kulso/544211) – Ptuj · **64**
-- [Tehtalec surovin (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544210) – Maribor · **64**
-- [Tehnični operater (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544209) – Maribor · **64**
-- [Tehnik infrastrukture (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544208) – Maribor · **64**
-- [Vzdrževalec industrijske opreme v eni izmeni (m/ž) v Murski Soboti](https://haszno.com/hu/allasok/kulso/544207) – Murska Sobota · **64**
-- [Vzdrževalec (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/544206) – Zagorje ob Savi · **64**
-- [Skladiščno transportni delavec (m/ž) v Eti Elektroelement, d.o.o. na Izlakah](https://haszno.com/hu/allasok/kulso/544205) – Izlake · **64**
-- [Sodelavec v proizvodnji (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/544204) – Izlake · **64**
-- [Orodjar (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/544203) – Izlake · **64**
-- [Tiskar (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544202) – Celje · **64**
-- [Operater strojev (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544201) – Celje · **64**
-- [Elektromonter-vezalec industrijskih omar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544200) – Slovenske Konjice · **64**
-- [MIG/MAG varilec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544199) – Slovenske Konjice · **64**
-- [Sodelavec v proizvodnji (m/ž) v Zgornji Savinjski regiji](https://haszno.com/hu/allasok/kulso/544198) – okolica Celja · **64**
-- [Obdelovalec kovin (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544197) – Celje · **64**
-- [Strojnik energetskih naprav (m/ž)](https://haszno.com/hu/allasok/kulso/544196) – Celje · **64**
-- [Delavec v proizvodnji (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/543994) – Celje · **64**
-- [Proizvodni delavec v Mozirju (m/ž)](https://haszno.com/hu/allasok/kulso/543993) – Mozirje · **64**
-- [Vodja proizvodnje (m/ž) v okolici Maribora](https://haszno.com/hu/allasok/kulso/543989) – Bistrica ob Dravi · **64**
+- [Tehnik elektro sistemov (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544701) – Celje · **62**
+- [Strojni tehnik (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544700) – Celje · **62**
+- [Pripravljalec orodij - enoizmensko delo (m/ž)](https://haszno.com/hu/allasok/kulso/544698) – Celje · **62**
+- [Obdelovalec kovin na CNC stroju (m/ž)](https://haszno.com/hu/allasok/kulso/544697) – Celje · **62**
+- [Varilec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544469) – Celje · **62**
+- [Monter v proizvodnji (m/ž) v Savinjski regiji](https://haszno.com/hu/allasok/kulso/544468) – Celje · **62**
+- [Interni logist (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544464) – Celje · **62**
+- [Upravljalec avtodvigal (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544463) – Maribor · **62**
+- [Varilec (m/ž) v Nemčiji](https://haszno.com/hu/allasok/kulso/544462) – Kassel · **62**
+- [Sodelavec v proizvodnji (m/ž) v Šoštanju](https://haszno.com/hu/allasok/kulso/544461) – Šoštanj · **62**
+- [Proizvodni delavec (m/ž) v Trbovljah](https://haszno.com/hu/allasok/kulso/544460) – Trbovlje · **62**
+- [CNC operater laserskega razreza (m/ž) v Savinjski regiji](https://haszno.com/hu/allasok/kulso/544459) – Savinjska regija · **62**
+- [CNC operater krivilnega stroja (m/ž) v Savinjski regiji](https://haszno.com/hu/allasok/kulso/544458) – Savinjska regija · **62**
+- [Sodelavec za pripravo in oskrbo proizvodnje (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544456) – Celje · **62**
+- [Varilci, CNC operaterji in ključavničarji (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/544455) – Vorarlberg · **62**
+- [Mizarji in monterji, krovski kleparji (m/ž) - Avstrija / Švica / Leichtenstein](https://haszno.com/hu/allasok/kulso/544454) – Vorarlberg · **62**
+- [Električarji (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/544453) – Vorarlberg · **62**
+- [Strojne instalacije, prezračevanje in klimatizacija (m/ž) - Avstrija](https://haszno.com/hu/allasok/kulso/544452) – Vorarlberg · **62**
+- [CNC rezkalec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544451) – Slovenske Konjice · **62**
+- [Monter - ključavničar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544450) – Slovenske Konjice · **62**
+- [Ličar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544449) – Slovenske Konjice · **62**
+- [Proizvodni delavec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544448) – Celje · **62**
+- [Skladiščnik (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544447) – Celje · **62**
+- [CNC operater (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544446) – Slovenske Konjice · **62**
+- [Izmenovodja (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544445) – Slovenske Konjice · **62**
+- [Upravljavec strojev za obdelavo lesa (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544219) – Celje · **62**
+- [Linijski operater (m/ž) v podjetju Isokon, d.o.o.](https://haszno.com/hu/allasok/kulso/544218) – Slovenske Konjice · **62**
+- [Elektro vzdrževalec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544217) – Celje · **62**
+- [Strojni vzdrževalec (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544216) – Slovenske Konjice · **62**
+- [Operater na robotski liniji (m/ž) v okolici Celja](https://haszno.com/hu/allasok/kulso/544215) – Slovenske Konjice · **62**
+- [Skladiščnik (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544214) – Celje · **62**
+- [Vodja tehničnega oddelka (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544213) – Maribor · **62**
+- [Poslovodja (m/ž) v Murski Soboti](https://haszno.com/hu/allasok/kulso/544212) – Murska Sobota · **62**
+- [Prodajalec rezervnih delov (m/ž) na Ptuju](https://haszno.com/hu/allasok/kulso/544211) – Ptuj · **62**
+- [Tehtalec surovin (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544210) – Maribor · **62**
+- [Tehnični operater (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544209) – Maribor · **62**
+- [Tehnik infrastrukture (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/544208) – Maribor · **62**
+- [Vzdrževalec industrijske opreme v eni izmeni (m/ž) v Murski Soboti](https://haszno.com/hu/allasok/kulso/544207) – Murska Sobota · **62**
+- [Vzdrževalec (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/544206) – Zagorje ob Savi · **62**
+- [Skladiščno transportni delavec (m/ž) v Eti Elektroelement, d.o.o. na Izlakah](https://haszno.com/hu/allasok/kulso/544205) – Izlake · **62**
+- [Sodelavec v proizvodnji (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/544204) – Izlake · **62**
+- [Orodjar (m/ž) v Zasavju](https://haszno.com/hu/allasok/kulso/544203) – Izlake · **62**
+- [Tiskar (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544202) – Celje · **62**
+- [Operater strojev (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544201) – Celje · **62**
+- [Elektromonter-vezalec industrijskih omar (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544200) – Slovenske Konjice · **62**
+- [MIG/MAG varilec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/544199) – Slovenske Konjice · **62**
+- [Sodelavec v proizvodnji (m/ž) v Zgornji Savinjski regiji](https://haszno.com/hu/allasok/kulso/544198) – okolica Celja · **62**
+- [Obdelovalec kovin (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/544197) – Celje · **62**
+- [Strojnik energetskih naprav (m/ž)](https://haszno.com/hu/allasok/kulso/544196) – Celje · **62**
+- [Delavec v proizvodnji (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/543994) – Celje · **62**
+- [Proizvodni delavec v Mozirju (m/ž)](https://haszno.com/hu/allasok/kulso/543993) – Mozirje · **62**
+- [Vodja proizvodnje (m/ž) v okolici Maribora](https://haszno.com/hu/allasok/kulso/543989) – Bistrica ob Dravi · **62**
 - [Nabavni specialist elektro stroke (m/ž) na Dolenjskem](https://haszno.com/hu/allasok/kulso/543493) – Novo Mesto · **64**
 - [Sodelavec v proizvodnji (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/543470) – Ljubljana · **64**
 - [Voznik viličarja (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/543269) – LJUBLJANA · **64**
@@ -1613,11 +1496,11 @@ Haszno Score: **57**/100
 
 - [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **57**
 
-## UKCLJ (40)
+## UKCLJ (36)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
-- [Zdr. administrativni sodelavec - delo v urgentni dejavnosti (m/ž) Kirurška klinika, urgentni kirurški blok](https://haszno.com/hu/allasok/kulso/610844) – Ljubljana · **64** · 🆕
+- [Zdr. administrativni sodelavec - delo v urgentni dejavnosti (m/ž) Kirurška klinika, urgentni kirurški blok](https://haszno.com/hu/allasok/kulso/610844) – Ljubljana · **64**
 - [Zdravnik brez specializacije z osnovno licenco (m/ž) Interna klinika - KO za revmatologijo](https://haszno.com/hu/allasok/kulso/578292) – Ljubljana · **64**
 - [Srednja medicinska sestra v intenzivni negi (m/ž) Interna klinika - KO za endokrinologijo, diabetes in presnovne bolezni](https://haszno.com/hu/allasok/kulso/578291) – Ljubljana · **64**
 - [Zdravnik specialist PPD3 (m/ž) Interna klinika - Internistična prva pomoč](https://haszno.com/hu/allasok/kulso/578290) – Ljubljana · **64**
@@ -1625,22 +1508,18 @@ Haszno Score: **62**/100
 - [Srednja medicinska sestra v urgentni dejavnosti (m/ž) Interna klinika - Internistična prva pomoč](https://haszno.com/hu/allasok/kulso/578288) – Ljubljana · **64**
 - [Dipl. medicinska sestra v triaži urgentne dejavnosti (UC) (m/ž) Interna klinika, Internistična prva pomoč](https://haszno.com/hu/allasok/kulso/578287) – Ljubljana · **64**
 - [Srednja medicinska sestra v negovalni enoti v bolnišnični dejavnosti (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/549481) – Ljubljana · **59**
-- [Srednja medicinska sestra v intenzivni negi (m/ž) Klinika za infekcijske bolezni in vročinska stanja](https://haszno.com/hu/allasok/kulso/548808) – Ljubljana · **59**
 - [Dipl. medicinska sestra v sterilizaciji v bolnišnični dejavnosti (m/ž) Oskrbovalne službe, Centralna sterilizacija](https://haszno.com/hu/allasok/kulso/548798) – Ljubljana · **59**
 - [Zdravnik specialist PPD3 (m/ž) Interna klinika - KO za revmatologijo](https://haszno.com/hu/allasok/kulso/548547) – Ljubljana · **59**
 - [Dipl. medicinska sestra v intenzivni negi (m/ž) Klinika za otorinolaringologijo in cervikofacialno kirurgijo](https://haszno.com/hu/allasok/kulso/548546) – Ljubljana · **59**
 - [Bolničar v urgentni in operativni dejavnosti ter intenzivni terapiji (m/ž) Klinika za otorinolaringologijo in cervikofacialno kirurgijo](https://haszno.com/hu/allasok/kulso/548545) – Ljubljana · **59**
 - [Srednja medicinska sestra v intenzivni negi (m/ž) Klinika za otorinolaringologijo in cervikofacialno kirurgijo](https://haszno.com/hu/allasok/kulso/548544) – Ljubljana · **59**
-- [Diplomirana medicinska sestra v negovalni enoti (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/547916) – Ljubljana · **59**
-- [Diplomirana medicinska sestra v intenzivni terapiji (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/547915) – Ljubljana · **59**
-- [Diplomirana sestra v intenzivni terapiji I, II (m/ž) Kirurška klinika, Klinični oddelek za torakalno kirurgijo](https://haszno.com/hu/allasok/kulso/547914) – Ljubljana · **59**
 - [Laboratorijski tehnik I (m/ž) Interna klinika - KO za endokrinologijo, diabetes in presnovne bolezni](https://haszno.com/hu/allasok/kulso/547913) – Ljubljana · **59**
 - [Srednja medicinska sestra v intenzivni negi (m/ž) Interna klinika - KO za revmatologijo](https://haszno.com/hu/allasok/kulso/547912) – Ljubljana · **59**
 - [Višji zdravnik - Specialist PPD1 - patologija (m/ž) Supas, Strokovni direktor, Center za tkivno diagnostiko in celično terapijo](https://haszno.com/hu/allasok/kulso/547708) – Ljubljana · **62**
-- [Inženir tehničnih strok VII/2 (I) (m/ž) organizacijska enota SUPAS](https://haszno.com/hu/allasok/kulso/544705) – Ljubljana · **64**
-- [Socialni delavec II (m/ž) Supas, služba za socialne zadeve](https://haszno.com/hu/allasok/kulso/543988) – Ljubljana · **64**
-- [Socialni delavec III (m/ž) Supas, služba za socialne zadeva](https://haszno.com/hu/allasok/kulso/543987) – Ljubljana · **64**
-- [Višji zdravnik specialist (E018022) (m/ž) Klinični inštitut za medicino dela, prometa in športa, center za medicino dela in prometa](https://haszno.com/hu/allasok/kulso/543986) – Ljubljana · **64**
+- [Inženir tehničnih strok VII/2 (I) (m/ž) organizacijska enota SUPAS](https://haszno.com/hu/allasok/kulso/544705) – Ljubljana · **62**
+- [Socialni delavec II (m/ž) Supas, služba za socialne zadeve](https://haszno.com/hu/allasok/kulso/543988) – Ljubljana · **62**
+- [Socialni delavec III (m/ž) Supas, služba za socialne zadeva](https://haszno.com/hu/allasok/kulso/543987) – Ljubljana · **62**
+- [Višji zdravnik specialist (E018022) (m/ž) Klinični inštitut za medicino dela, prometa in športa, center za medicino dela in prometa](https://haszno.com/hu/allasok/kulso/543986) – Ljubljana · **62**
 - [Strežnica v zdravstvu s posebnimi znanji (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543975) – Ljubljana · **64**
 - [Srednja medicinska sestra v negovalni enoti v bolnišnični dejavnosti (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543974) – Ljubljana · **64**
 - [Dipl. medicinska sestra v negovalni enoti (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543973) – Ljubljana · **64**
@@ -1660,10 +1539,10 @@ Haszno Score: **62**/100
 
 ## Unconditional (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [ZOOCITY Prodajni svetovalec (m/ž) Kranj](https://haszno.com/hu/allasok/kulso/549702) – Kranj · **57**
-- [ZOOCITY Prodajni svetovalec (m/ž) Koper](https://haszno.com/hu/allasok/kulso/547711) – Koper · **60**
+- [ZOOCITY Prodajni svetovalec (m/ž) Koper](https://haszno.com/hu/allasok/kulso/547711) – Koper · **57**
 
 ## UNITUR d.o.o. (1)
 
@@ -1814,12 +1693,10 @@ Haszno Score: **54**/100
 
 - [Računovodja (m/ž)](https://haszno.com/hu/allasok/kulso/548145) – Ložnica pri Žalcu · **54**
 
-## Zavod Brez ovir so.p. (4)
+## Zavod Brez ovir so.p. (2)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Osebni asistent / socialni oskrbovalec - Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/554032) – Ljubljana · **57**
-- [Osebni asistent / socialni oskrbovalec - Laško (m/ž)](https://haszno.com/hu/allasok/kulso/554031) – Laško · **57**
 - [Osebni asistent / socialni oskrbovalec - Radovljica (m/ž)](https://haszno.com/hu/allasok/kulso/548346) – Radovljica · **57**
 - [Osebni asistent / socialni oskrbovalec - Radomlje (m/ž)](https://haszno.com/hu/allasok/kulso/543260) – Radomlje · **62**
 
@@ -1827,7 +1704,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **61**/100
 
-- [Varuh v Varstveno delovnem centru (m/ž)](https://haszno.com/hu/allasok/kulso/610843) – Preserje - Braslovče · **62** · 🆕
+- [Varuh v Varstveno delovnem centru (m/ž)](https://haszno.com/hu/allasok/kulso/610843) – Preserje - Braslovče · **62**
 - [Strokovni delavec v zaposlitveni rehabilitaciji (m/ž)](https://haszno.com/hu/allasok/kulso/547453) – Ljubljana · **60**
 
 ## ZPIZ (1)

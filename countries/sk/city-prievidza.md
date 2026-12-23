@@ -1,12 +1,8 @@
 # Prievidza · Slovakia – Szlovákia
 
-54 open jobs · 45 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+54 open jobs · 45 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – DUKE s.r.o. – Prievidza · **77** · 🆕
 
 ## A.A.Service, spol. s r.o. (1)
 
@@ -66,13 +62,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – Prievidza · **77** · 🆕
+- [Predavač / Predavačka](https://haszno.com/hu/allasok/kulso/608897) – Prievidza · **77**
 
 ## Dustream production s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Odborný predajca I Prievidza I OC Korzo](https://haszno.com/hu/allasok/kulso/557157) – Prievidza · **82**
+- [Odborný predajca I Prievidza I OC Korzo](https://haszno.com/hu/allasok/kulso/557157) – Prievidza · **80**
 
 ## ECO PRODUKT s. r. o. (1)
 
@@ -82,9 +78,9 @@ Haszno Score: **76**/100
 
 ## FOKUS očná optika, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Práca v optike na 6 hodín denne – Prievidza Korzo](https://haszno.com/hu/allasok/kulso/556712) – Prievidza · **82**
+- [Práca v optike na 6 hodín denne – Prievidza Korzo](https://haszno.com/hu/allasok/kulso/556712) – Prievidza · **80**
 
 ## Gymnázium V. B. Nedožerského (1)
 
@@ -107,9 +103,9 @@ Haszno Score: **75**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Predvianočná brigáda\: Balenie a predaj vianočných stromčekov v Prievidzi s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556824) – Prievidza · **78**
+- [Predvianočná brigáda\: Balenie a predaj vianočných stromčekov v Prievidzi s nástupom ihneď](https://haszno.com/hu/allasok/kulso/556824) – Prievidza · **76**
 
 ## Ing. Dušan Baranec N.B.D. (1)
 
@@ -226,9 +222,9 @@ Haszno Score: **66**/100
 
 ## Scheuch s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **80**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **77**
 - [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **80**
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
 
@@ -270,9 +266,9 @@ Haszno Score: **74**/100
 
 ## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [učiteľ](https://haszno.com/hu/allasok/kulso/556841) – P. Dobšinského 746/5, Prievidza · **71**
+- [učiteľ](https://haszno.com/hu/allasok/kulso/556841) – P. Dobšinského 746/5, Prievidza · **69**
 
 ## Záložňa Breva (1)
 

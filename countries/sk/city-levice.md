@@ -1,14 +1,8 @@
 # Levice · Slovakia – Szlovákia
 
-93 open jobs · 35 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+93 open jobs · 35 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Kanadevia Inova Slovensko s.r.o. – Levice · **86** · 🆕
-- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Kanadevia Inova Slovensko s.r.o. – Levice · **84** · 🆕
-- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – BENU / PHOENIX – Levice · **76** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
@@ -45,13 +39,13 @@ Haszno Score: **74**/100
 
 ## ANDRITZ Slovakia s.r.o. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Hľadáme skúsenú šičku/šiča do stabilnej spoločnosti s dlhoročnou tradíciou](https://haszno.com/hu/allasok/kulso/588205) – Géňa, Levice · **79**
 - [Poďte si k nám privyrobiť pred Vianocami ako šič/šička.](https://haszno.com/hu/allasok/kulso/585060) – Švédska 1, Géňa, Levice · **77**
-- [Pracovník/pracovníčka pre výpočet sít](https://haszno.com/hu/allasok/kulso/556938) – Ku Bratke 5, Levice · **82**
-- [Tkáč/ tkáčka na automatických zotkávacích strojoch](https://haszno.com/hu/allasok/kulso/556937) – Ku Bratke 5, Levice · **84**
-- [Mechanik/Mechatronik (m/ž)](https://haszno.com/hu/allasok/kulso/556934) – Ku Bratke 5, Levice · **84**
+- [Pracovník/pracovníčka pre výpočet sít](https://haszno.com/hu/allasok/kulso/556938) – Ku Bratke 5, Levice · **80**
+- [Tkáč/ tkáčka na automatických zotkávacích strojoch](https://haszno.com/hu/allasok/kulso/556937) – Ku Bratke 5, Levice · **82**
+- [Mechanik/Mechatronik (m/ž)](https://haszno.com/hu/allasok/kulso/556934) – Ku Bratke 5, Levice · **82**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -69,7 +63,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **76** · 🆕
+- [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **76**
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/574790) – Levice · **67**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
@@ -80,9 +74,9 @@ Haszno Score: **67**/100
 
 ## Constellium Extrusions Levice s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Manipulant / Manipulantka](https://haszno.com/hu/allasok/kulso/596092) – Levice · **77**
+- [Manipulant / Manipulantka](https://haszno.com/hu/allasok/kulso/596092) – Levice · **73**
 - [Robotník / Robotníčka hutnej druhovýroby](https://haszno.com/hu/allasok/kulso/587780) – Géňa, Levice · **75**
 - [Mechanik/Mechanička údržby - elektro a MaR](https://haszno.com/hu/allasok/kulso/576352) – Levice · **80**
 - [Technológ obrábania / Technologička obrábania](https://haszno.com/hu/allasok/kulso/575227) – Levice · **80**
@@ -95,11 +89,11 @@ Haszno Score: **69**/100
 
 ## EKOFLUID, s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Elektrikár/ka junior/ka](https://haszno.com/hu/allasok/kulso/588071) – Ku Bratke, Levice · **77**
 - [Pracovník/čka povrchovej úpravy](https://haszno.com/hu/allasok/kulso/587762) – Ku Bratke, Levice · **77**
-- [Technický/á manažér/ka - náhradné diely a zákaznícky servis](https://haszno.com/hu/allasok/kulso/579011) – Ku Bratke 5189, Levice · **78**
+- [Technický/á manažér/ka - náhradné diely a zákaznícky servis](https://haszno.com/hu/allasok/kulso/579011) – Ku Bratke 5189, Levice · **75**
 - [Delivery Lead Onsite Service (m/ž)](https://haszno.com/hu/allasok/kulso/576648) – Ku Bratke, Levice · **78**
 
 ## EUROPALT, spol. s r.o. (1)
@@ -110,13 +104,13 @@ Haszno Score: **64**/100
 
 ## FARMOL SLOVAKIA, s.r.o. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Linkový technik / technička](https://haszno.com/hu/allasok/kulso/609219) – Levice · **79**
+- [Linkový technik / technička](https://haszno.com/hu/allasok/kulso/609219) – Levice · **75**
 - [Technik / Technička údržby s vyhláškou (m/ž)](https://haszno.com/hu/allasok/kulso/595140) – Levice · **79**
 - [Technik - údržbár](https://haszno.com/hu/allasok/kulso/595139) – Levice · **79**
 - [Manufacturing Process Engineer](https://haszno.com/hu/allasok/kulso/592601) – Levice · **77**
-- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/579373) – Levice · **82**
+- [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/579373) – Levice · **79**
 
 ## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)
 
@@ -143,22 +137,22 @@ Haszno Score: **80**/100
 
 ## IT - svet mladých, o.z. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **74**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **71**
 
 ## JYSK s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **79**
+- [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 
 Haszno Score: **82**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86** · 🆕
-- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
+- [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84**
 - [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **81**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **81**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **81**
@@ -224,9 +218,9 @@ Haszno Score: **72**/100
 
 ## SLOVAK FINANCE s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Automechanik – autoelektrikár](https://haszno.com/hu/allasok/kulso/579101) – Levice · **75**
+- [Automechanik – autoelektrikár](https://haszno.com/hu/allasok/kulso/579101) – Levice · **72**
 
 ## Spilatex, s.r.o. (1)
 
@@ -248,9 +242,9 @@ Haszno Score: **74**/100
 
 ## Víno Levice s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Vodič vozidla nad 3,5 t](https://haszno.com/hu/allasok/kulso/595256) – VÍNO LEVICE s. r. o, Kalnická cesta, Levice · **72**
+- [Vodič vozidla nad 3,5 t](https://haszno.com/hu/allasok/kulso/595256) – VÍNO LEVICE s. r. o, Kalnická cesta, Levice · **68**
 
 ## WEST BUSSINES, s.r.o. (1)
 
@@ -266,10 +260,10 @@ Haszno Score: **82**/100
 
 ## ZF (9)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Vedúci tímu logistiky (m/f/d)](https://haszno.com/hu/allasok/kulso/595343) – Levice · **73**
-- [Core Process Expert Assembly (m/f/d)](https://haszno.com/hu/allasok/kulso/595296) – Levice · **71**
+- [Vedúci tímu logistiky (m/f/d)](https://haszno.com/hu/allasok/kulso/595343) – Levice · **69**
+- [Core Process Expert Assembly (m/f/d)](https://haszno.com/hu/allasok/kulso/595296) – Levice · **67**
 - [Supervisor of Production (m/f/d)](https://haszno.com/hu/allasok/kulso/585748) – Levice · **71**
 - [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **73**
 - [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **75**

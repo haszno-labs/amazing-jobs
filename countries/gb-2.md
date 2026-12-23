@@ -1,40 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,473 open jobs · 981 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
+4,454 open jobs · 975 companies · Haszno Score 77/100 · 🆕 50 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Riverside Group (13)
-
-Haszno Score: **74**/100
-
-- [Income &amp; Admin Officer](https://haszno.com/hu/allasok/kulso/618760) – London · **74**
-- [Technical Coordinator](https://haszno.com/hu/allasok/kulso/618759) – Liverpool · **74**
-- [Housing Coordinator](https://haszno.com/hu/allasok/kulso/618758) – Workington · **74**
-- [Support Assistant](https://haszno.com/hu/allasok/kulso/618757) – Middlesbrough · **76**
-- [Support Assistant](https://haszno.com/hu/allasok/kulso/618756) – Middlesbrough · **76**
-- [Specialist Support Worker](https://haszno.com/hu/allasok/kulso/610881) – Hackney · **74**
-- [Support Worker](https://haszno.com/hu/allasok/kulso/610880) – Liverpool · **76**
-- [Support Worker](https://haszno.com/hu/allasok/kulso/610879) – Middlesbrough · **76**
-- [Divisional Community Engagement Officer](https://haszno.com/hu/allasok/kulso/564499) – West Bromwich · **72**
-- [Relief Worker](https://haszno.com/hu/allasok/kulso/564498) – Bedford · **74**
-- [Concierge &amp; Security Assistant](https://haszno.com/hu/allasok/kulso/554548) – Middlesbrough · **74**
-- [Floating Support Worker](https://haszno.com/hu/allasok/kulso/554547) – Manchester · **74**
-- [Relief Worker](https://haszno.com/hu/allasok/kulso/554546) – Bromley · **74**
-
-## RMK Talent Solutions (1)
-
-Haszno Score: **73**/100
-
-- [Head of Customer Success](https://haszno.com/hu/allasok/kulso/612587) – London · **73**
-
-## RNLI (1)
-
-Haszno Score: **73**/100
-
-- [Site Reliability Engineer - Temporary (up to 12 months)](https://haszno.com/hu/allasok/kulso/621944) – Poole · **73**
 
 ## Robert Half (20)
 
@@ -206,7 +176,7 @@ Haszno Score: **78**/100
 - [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **78**
 - [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **78**
 - [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **76**
-- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/455567) – United Kingdom · remote · **78**
+- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/455567) – United Kingdom · remote · **73**
 
 ## Sanderson (2)
 
@@ -236,7 +206,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/598597) – United Kingdom · **70** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/598597) – United Kingdom · **70**
 
 ## Schindler UK &amp; Ireland (9)
 
@@ -410,9 +380,9 @@ Haszno Score: **85**/100
 
 ## Skillsoft (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Acquisition Account Executive](https://haszno.com/hu/allasok/kulso/459852) – United Kingdom · remote · **78**
+- [Acquisition Account Executive](https://haszno.com/hu/allasok/kulso/459852) – United Kingdom · remote · **73**
 
 ## Skyblue Solutions (2)
 
@@ -510,8 +480,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer, AI Data - London, United Kingdom](https://haszno.com/hu/allasok/kulso/598519) – United Kingdom · **75** · 🆕
-- [Software Engineer, AI Data - Belfast, United Kingdom](https://haszno.com/hu/allasok/kulso/598496) – United Kingdom · **75** · 🆕
+- [Software Engineer, AI Data - London, United Kingdom](https://haszno.com/hu/allasok/kulso/598519) – United Kingdom · **75**
+- [Software Engineer, AI Data - Belfast, United Kingdom](https://haszno.com/hu/allasok/kulso/598496) – United Kingdom · **75**
 
 ## Spencer Clarke Group (1)
 
@@ -769,6 +739,12 @@ Haszno Score: **73**/100
 
 - [Parts Advisor &amp; Service Reception](https://haszno.com/hu/allasok/kulso/552298) – Crawley · remote · **73**
 
+## Suvoda (1)
+
+Haszno Score: **75**/100
+
+- [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **75** · 🆕
+
 ## Synergy Plus Recruitment Ltd (1)
 
 Haszno Score: **83**/100
@@ -802,7 +778,7 @@ Haszno Score: **79**/100
 
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **82** · 🆕
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **80** · 🆕
-- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **77** · 🆕
+- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **77**
 - [Partner Sales Manager, EMEA](https://haszno.com/hu/allasok/kulso/476573) – United Kingdom · remote · **80**
 - [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/468239) – United Kingdom · remote · **78**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/371829) – United Kingdom · remote · **75**
@@ -1025,7 +1001,7 @@ Haszno Score: **75**/100
 - [Registered Veterinary Nurse (RVN) - Heathfield](https://haszno.com/hu/allasok/kulso/619954) – Heathfield · **74**
 - [Veterinary Surgeon - Willett House - Addlestone/Staines](https://haszno.com/hu/allasok/kulso/617929) – Addlestone · **76**
 
-## The Education Network Birmingham (10)
+## The Education Network Birmingham (9)
 
 Haszno Score: **74**/100
 
@@ -1036,7 +1012,6 @@ Haszno Score: **74**/100
 - [Teaching Assistant](https://haszno.com/hu/allasok/kulso/620107) – Birmingham · **74**
 - [SEND Teacher](https://haszno.com/hu/allasok/kulso/620106) – Birmingham · **74**
 - [Science Teacher](https://haszno.com/hu/allasok/kulso/620105) – Dudley · **76**
-- [History Teacher](https://haszno.com/hu/allasok/kulso/565959) – Wolverhampton · **72**
 - [SEMH Teacher](https://haszno.com/hu/allasok/kulso/565958) – Walsall · **72**
 - [English Teacher](https://haszno.com/hu/allasok/kulso/565348) – Birmingham · **72**
 
@@ -1511,12 +1486,6 @@ Haszno Score: **73**/100
 
 - [E-commerce Partnership Manager](https://haszno.com/hu/allasok/kulso/614254) – Fareham · **73**
 
-## Understanding Recruitment (1)
-
-Haszno Score: **69**/100
-
-- [CRM Manager](https://haszno.com/hu/allasok/kulso/557557) – London · **69**
-
 ## UnderwriteMe (1)
 
 Haszno Score: **75**/100
@@ -1565,7 +1534,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **80** · 🆕
+- [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **80**
 
 ## Varicent (2)
 
@@ -1786,12 +1755,11 @@ Haszno Score: **70**/100
 
 - [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – United Kingdom · **70**
 
-## VOX Consultants (2)
+## VOX Consultants (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Asset Management Officer](https://haszno.com/hu/allasok/kulso/613621) – Maidstone · **78**
-- [Carpenter](https://haszno.com/hu/allasok/kulso/557810) – North East London · **74**
 
 ## VRS Recruitment (4)
 
@@ -1875,12 +1843,6 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Air Conditioning Service Engineer](https://haszno.com/hu/allasok/kulso/562729) – Stevenage · **77**
-
-## West Midlands &amp; Worcestershire Perm Hub (1)
-
-Haszno Score: **59**/100
-
-- [CUSTOMER SERVICE ADVISOR](https://haszno.com/hu/allasok/kulso/565332) – Bromsgrove · **59**
 
 ## WHITAKER SMITH RECRUITMENT LTD (1)
 
@@ -2012,9 +1974,9 @@ Haszno Score: **68**/100
 
 ## Workera AI (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **67**
+- [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **62**
 
 ## Workstreet (1)
 
@@ -2038,12 +2000,6 @@ Haszno Score: **78**/100
 - [Senior Sales Negotiator](https://haszno.com/hu/allasok/kulso/618675) – Bracknell · **78**
 - [Senior Sales Negotiator / Lister](https://haszno.com/hu/allasok/kulso/618597) – London · **78**
 - [Senior Sales Negotiator](https://haszno.com/hu/allasok/kulso/618456) – Harrow · **78**
-
-## Wrangu (1)
-
-Haszno Score: **65**/100
-
-- [Senior Project Manager - ServiceNow (SecOps/GRC)](https://haszno.com/hu/allasok/kulso/414937) – United Kingdom · **65**
 
 ## WSH Group (7)
 

@@ -1,13 +1,8 @@
 # Malacky · Slovakia – Szlovákia
 
-66 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+66 open jobs · 41 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Teamleader/Teamleaderka nákupcov](https://haszno.com/hu/allasok/kulso/615943) – ManpowerGroup Slovensko s.r.o. – Malacky · **86** · 🆕
-- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Danucem Slovensko a.s. – Malacky · **84** · 🆕
 
 ## A-Centrum (1)
 
@@ -44,9 +39,9 @@ Haszno Score: **69**/100
 
 ## BAU PROJEKT, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Špeditér/disponent](https://haszno.com/hu/allasok/kulso/557053) – Malacky · **78**
+- [Špeditér/disponent](https://haszno.com/hu/allasok/kulso/557053) – Malacky · **76**
 
 ## CASINO RESPECT s.r.o. (1)
 
@@ -56,9 +51,9 @@ Haszno Score: **80**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Poradca senior - ČSOB Malacky (M/Ž)](https://haszno.com/hu/allasok/kulso/578968) – Malacky · **72**
+- [Poradca senior - ČSOB Malacky (M/Ž)](https://haszno.com/hu/allasok/kulso/578968) – Malacky · **69**
 
 ## D.A. PRESS, spol. s r.o. (1)
 
@@ -70,7 +65,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **82**/100
 
-- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Malacky · **84** · 🆕
+- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Malacky · **84**
 - [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/590457) – Malacky · **79**
 
 ## DentLife Malacky s.r.o (1)
@@ -131,9 +126,9 @@ Haszno Score: **73**/100
 
 ## IKEA Industry Slovakia s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Technical Manager](https://haszno.com/hu/allasok/kulso/556701) – Malacky · **74**
+- [Technical Manager](https://haszno.com/hu/allasok/kulso/556701) – Malacky · **72**
 
 ## Lepšia Práca (1)
 
@@ -158,7 +153,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **86**/100
 
-- [Teamleader/Teamleaderka nákupcov](https://haszno.com/hu/allasok/kulso/615943) – Malacky · **86** · 🆕
+- [Teamleader/Teamleaderka nákupcov](https://haszno.com/hu/allasok/kulso/615943) – Malacky · **86**
 
 ## Manuvia, a. s. (1)
 
@@ -244,10 +239,10 @@ Haszno Score: **79**/100
 
 ## SYNERGIE (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/579176) – Malacky · **74**
-- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/579174) – Malacky · **74**
+- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/579176) – Malacky · **71**
+- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/579174) – Malacky · **71**
 
 ## Takko Fashion Slovakia s. r. o. (1)
 

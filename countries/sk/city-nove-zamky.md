@@ -1,25 +1,20 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-58 open jobs · 47 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+58 open jobs · 47 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Posilni náš tím! (Freelance)](https://haszno.com/hu/allasok/kulso/608795) – S.R.WELDINGSTEEL – Nové Zámky · **72** · 🆕
-- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Pridaj sa k nám! (Full time)](https://haszno.com/hu/allasok/kulso/608793) – S.R.WELDINGSTEEL – Nové Zámky · **72** · 🆕
-
 ## A&amp;V design, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Konštruktér, Rozpočtár- zámočníctvo](https://haszno.com/hu/allasok/kulso/557499) – Nové Zámky · **77**
+- [Konštruktér, Rozpočtár- zámočníctvo](https://haszno.com/hu/allasok/kulso/557499) – Nové Zámky · **75**
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **67**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **63**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -48,15 +43,15 @@ Haszno Score: **73**/100
 
 ## CASTRUM INVEST s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Skladník/Skladníčka pre e-shop](https://haszno.com/hu/allasok/kulso/556843) – Nové Zámky · **79**
+- [Skladník/Skladníčka pre e-shop](https://haszno.com/hu/allasok/kulso/556843) – Nové Zámky · **77**
 
 ## Centrum oka, V-VISION, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **68**
+- [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **64**
 
 ## CIKAUTXO SK s.r.o. (1)
 
@@ -111,9 +106,9 @@ Haszno Score: **62**/100
 
 ## Hanak Contract, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Technik, konštruktér](https://haszno.com/hu/allasok/kulso/579348) – Nové Zámky · **75**
+- [Technik, konštruktér](https://haszno.com/hu/allasok/kulso/579348) – Nové Zámky · **72**
 
 ## JOHNNY SERVIS s.r.o. (1)
 
@@ -159,9 +154,9 @@ Haszno Score: **64**/100
 
 ## MERKURY SHOP s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **80**
+- [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **77**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **82**
 
 ## Mgr. Katarína Muchová (1)
@@ -216,9 +211,9 @@ Haszno Score: **72**/100
 
 ## PEMAZ Slovakia s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/595347) – Nové Zámky · **62**
+- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/595347) – Nové Zámky · **58**
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (2)
 
@@ -243,8 +238,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Posilni náš tím! (Freelance)](https://haszno.com/hu/allasok/kulso/608795) – Nové Zámky · **72** · 🆕
-- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Pridaj sa k nám! (Full time)](https://haszno.com/hu/allasok/kulso/608793) – Nové Zámky · **72** · 🆕
+- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Posilni náš tím! (Freelance)](https://haszno.com/hu/allasok/kulso/608795) – Nové Zámky · **72**
+- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Pridaj sa k nám! (Full time)](https://haszno.com/hu/allasok/kulso/608793) – Nové Zámky · **72**
 
 ## SLOVCLEAN a.s. (1)
 
@@ -268,9 +263,9 @@ Haszno Score: **80**/100
 
 ## TEDi Betriebs s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Nové Zámky (OC Castinomia) - skrátený úväzok 20 hod/týž.](https://haszno.com/hu/allasok/kulso/596015) – Nové Zámky · **77**
+- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Nové Zámky (OC Castinomia) - skrátený úväzok 20 hod/týž.](https://haszno.com/hu/allasok/kulso/596015) – Nové Zámky · **73**
 
 ## TERNO real estate s.r.o. (1)
 
@@ -298,6 +293,6 @@ Haszno Score: **71**/100
 
 ## Železničná spoločnosť Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **84**
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/557393) – Nové Zámky · **82**

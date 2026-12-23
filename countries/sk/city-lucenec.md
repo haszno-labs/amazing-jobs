@@ -1,12 +1,8 @@
 # Lučenec · Slovakia – Szlovákia
 
-28 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+28 open jobs · 27 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Mela-Feed Group Kft. – Lučenec · **79** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -85,7 +81,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Lučenec · **79** · 🆕
+- [Marketingový a logistický koordinátor/ka](https://haszno.com/hu/allasok/kulso/623063) – Lučenec · **79**
 
 ## MERKURY SHOP s.r.o. (1)
 

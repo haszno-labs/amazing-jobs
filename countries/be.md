@@ -1,10 +1,10 @@
 # Belgium
 
-203 open jobs · 25 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+203 open jobs · 25 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Jan De Nul Group – Belgia · **78** · 🆕
 - [Mechanical Designer](https://haszno.com/hu/allasok/kulso/608838) – Jan De Nul Group – Belgia · **78** · 🆕
@@ -21,14 +21,6 @@
 - [Maintenance](https://haszno.com/hu/allasok/kulso/610971) – Syensqo – Belgia · **78** · 🆕
 - [6 month-internship in Virtual Engineering](https://haszno.com/hu/allasok/kulso/610972) – Syensqo – Belgia · **76** · 🆕
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Elia Group – Belgia · **78** · 🆕
-- [Incident Advisor](https://haszno.com/hu/allasok/kulso/611060) – Jan De Nul Group – Belgia · **76** · 🆕
-- [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – RMT Labs – Belgia · remote · **72** · 🆕
-- [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – AB InBev – Belgia · **84** · 🆕
-- [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – RMT Labs – Belgia · remote · **72** · 🆕
-- [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Elia Group – Belgia · **74** · 🆕
-- [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – RMT Labs – Belgia · **74** · 🆕
-- [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/611154) – RMT Labs – Belgia · remote · **72** · 🆕
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Mozilla – Belgium · **77** · 🆕
 
 ## AB InBev (11)
 
@@ -40,7 +32,7 @@ Haszno Score: **83**/100
 - [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **84**
 - [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **84**
 - [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **84**
-- [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **84** · 🆕
+- [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **84**
 - [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **82**
 - [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **82**
 - [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **84**
@@ -74,7 +66,7 @@ Haszno Score: **74**/100
 
 ## Colruyt Group (29)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **69**
 - [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **69**
@@ -92,14 +84,14 @@ Haszno Score: **73**/100
 - [Service Engineer Ghislenghien](https://haszno.com/hu/allasok/kulso/552609) – Belgia · **72**
 - [Boucher Kalmthout](https://haszno.com/hu/allasok/kulso/552608) – Belgia · **72**
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **72**
-- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **74**
-- [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **74**
-- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **74**
-- [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **74**
-- [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **74**
-- [Collaborateur en magasin Vorst-Laakdal](https://haszno.com/hu/allasok/kulso/549469) – Belgia · **74**
-- [Vendeur en boucherie St-Trond](https://haszno.com/hu/allasok/kulso/549467) – Belgia · **74**
-- [Collaborateur en magasin Tongres](https://haszno.com/hu/allasok/kulso/549461) – Belgia · **74**
+- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **72**
+- [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **72**
+- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **72**
+- [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **72**
+- [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **72**
+- [Collaborateur en magasin Vorst-Laakdal](https://haszno.com/hu/allasok/kulso/549469) – Belgia · **72**
+- [Vendeur en boucherie St-Trond](https://haszno.com/hu/allasok/kulso/549467) – Belgia · **72**
+- [Collaborateur en magasin Tongres](https://haszno.com/hu/allasok/kulso/549461) – Belgia · **72**
 - [Business Developer Franchising Flandre](https://haszno.com/hu/allasok/kulso/549460) – Belgia · **74**
 - [Patissier](https://haszno.com/hu/allasok/kulso/549457) – Belgia · **74**
 - [Technicien bâtiment](https://haszno.com/hu/allasok/kulso/549455) – Belgia · **74**
@@ -120,20 +112,20 @@ Haszno Score: **70**/100
 
 ## Elia Group (13)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/622089) – Belgia · **71**
 - [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/622037) – Belgia · **69**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **73**
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **72**
-- [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **74** · 🆕
+- [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **74**
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Belgia · **78** · 🆕
 - [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **74**
 - [Stage - Business Intern, Standards &amp; Methods](https://haszno.com/hu/allasok/kulso/554906) – Belgia · **74**
-- [Product Owner Infra Project Portfolio](https://haszno.com/hu/allasok/kulso/549468) – Belgia · **74**
-- [Domain Architect Corporate IT &amp; AI](https://haszno.com/hu/allasok/kulso/549466) – Belgia · **78**
-- [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **76**
-- [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **76**
+- [Product Owner Infra Project Portfolio](https://haszno.com/hu/allasok/kulso/549468) – Belgia · **72**
+- [Domain Architect Corporate IT &amp; AI](https://haszno.com/hu/allasok/kulso/549466) – Belgia · **76**
+- [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **74**
+- [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **74**
 - [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Belgia · **74**
 
 ## Horizon3.ai (1)
@@ -148,7 +140,7 @@ Haszno Score: **77**/100
 
 - [Site Manager Foundations](https://haszno.com/hu/allasok/kulso/617799) – Belgia · **74**
 - [Trainer Dredging &amp; Offshore](https://haszno.com/hu/allasok/kulso/612938) – Belgia · **76**
-- [Incident Advisor](https://haszno.com/hu/allasok/kulso/611060) – Belgia · **76** · 🆕
+- [Incident Advisor](https://haszno.com/hu/allasok/kulso/611060) – Belgia · **76**
 - [Buyer Mechanical Components](https://haszno.com/hu/allasok/kulso/608914) – Belgia · **76** · 🆕
 - [Senior Site Manager Injection Techniques Soetaert](https://haszno.com/hu/allasok/kulso/608913) – Belgia · **76** · 🆕
 - [Project Manager Soetaert Antwerpen](https://haszno.com/hu/allasok/kulso/608861) – Belgia · **78** · 🆕
@@ -193,9 +185,9 @@ Haszno Score: **74**/100
 
 ## MMbau SK, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Pripojte sa k nášmu tímu ako mechanik a zámočník v Belgicku](https://haszno.com/hu/allasok/kulso/565151) – Rijkevorsel, Belgicko · **69**
+- [Pripojte sa k nášmu tímu ako mechanik a zámočník v Belgicku](https://haszno.com/hu/allasok/kulso/565151) – Rijkevorsel, Belgicko · **67**
 
 ## MOOSE PROJECTS BV (1)
 
@@ -207,7 +199,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77** · 🆕
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **77**
 
 ## Proximus (3)
@@ -231,10 +223,10 @@ Haszno Score: **70**/100
 - [Junior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617040) – Belgia · remote · **70**
 - [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/617039) – Belgia · **74**
 - [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617033) – Belgia · remote · **70**
-- [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/611154) – Belgia · remote · **72** · 🆕
-- [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – Belgia · **74** · 🆕
-- [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72** · 🆕
-- [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72** · 🆕
+- [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/611154) – Belgia · remote · **72**
+- [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – Belgia · **74**
+- [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
+- [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
 
 ## Skillbourg (43)
 

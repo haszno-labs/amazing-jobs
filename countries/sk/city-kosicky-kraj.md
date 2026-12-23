@@ -1,13 +1,8 @@
 # Košický kraj · Slovakia – Szlovákia
 
-122 open jobs · 85 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+122 open jobs · 85 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – HEADSCOUT s.r.o. – Košický kraj · **82** · 🆕
-- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – SYNERGIE – Košický kraj · **78** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (1)
 
@@ -17,16 +12,16 @@ Haszno Score: **75**/100
 
 ## Aduco, s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Analyzér kvality - PCB, elektrokomponentov (m/ž)](https://haszno.com/hu/allasok/kulso/582430) – Košický kraj · **71**
-- [Projektový manažér\_Obalové hospodárstvo \_ nie automotive (m/ž)](https://haszno.com/hu/allasok/kulso/578962) – Košický kraj · **74**
+- [Projektový manažér\_Obalové hospodárstvo \_ nie automotive (m/ž)](https://haszno.com/hu/allasok/kulso/578962) – Košický kraj · **71**
 
 ## ALEX PETERSON s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Business Development Manager(m/ž) – Eurofondové projekty](https://haszno.com/hu/allasok/kulso/549548) – Prešovský kraj, Košický kraj · **82**
+- [Business Development Manager(m/ž) – Eurofondové projekty](https://haszno.com/hu/allasok/kulso/549548) – Prešovský kraj, Košický kraj · **79**
 
 ## ALTHAN, s.r.o. (1)
 
@@ -79,11 +74,11 @@ Haszno Score: **66**/100
 
 ## ČSOB Finančná skupina (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región východ (M/Ž)](https://haszno.com/hu/allasok/kulso/585166) – Prešovský kraj, Košický kraj · **69**
-- [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **72**
+- [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **69**
 - [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578247) – Prešovský kraj, Košický kraj · **76**
 - [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/575390) – Prešovský kraj, Košický kraj · **74**
 
@@ -137,10 +132,10 @@ Haszno Score: **80**/100
 
 ## EUROtruck, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588376) – Banskobystrický kraj, Košický kraj · **77**
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **82**
+- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **80**
 
 ## EZ-ELEKTROSYSTÉMY Košice s.r.o. (1)
 
@@ -156,9 +151,9 @@ Haszno Score: **56**/100
 
 ## FIPEK s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Manažér obchodu a predaja / Obchodný zástupca M/Ž](https://haszno.com/hu/allasok/kulso/585704) – Košický kraj · **74**
+- [Manažér obchodu a predaja / Obchodný zástupca M/Ž](https://haszno.com/hu/allasok/kulso/585704) – Košický kraj · **70**
 
 ## FOXXX GROUP, s. r. o. (1)
 
@@ -174,9 +169,9 @@ Haszno Score: **77**/100
 
 ## Fresenius Kabi s.r.o., organizačná zložka (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Regional hospital coordinator](https://haszno.com/hu/allasok/kulso/579072) – Košický kraj · **77**
+- [Regional hospital coordinator](https://haszno.com/hu/allasok/kulso/579072) – Košický kraj · **74**
 
 ## Goldrein Plus s.r.o. (1)
 
@@ -201,7 +196,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **82** · 🆕
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619803) – Košický kraj · **82**
 
 ## Heineken Slovensko, a.s. (1)
 
@@ -211,9 +206,9 @@ Haszno Score: **70**/100
 
 ## Hörmann Slovenská republika s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Obchodný-á zástupca/zástupkyňa - SK Východ](https://haszno.com/hu/allasok/kulso/579086) – Prešovský kraj, Košický kraj · **77**
+- [Obchodný-á zástupca/zástupkyňa - SK Východ](https://haszno.com/hu/allasok/kulso/579086) – Prešovský kraj, Košický kraj · **74**
 
 ## Hycory, s. r. o. (1)
 
@@ -280,9 +275,9 @@ Haszno Score: **83**/100
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Prípravár/Prípravárka stavieb (CZT / TZB) \| Junior](https://haszno.com/hu/allasok/kulso/595234) – Košický kraj · **77**
+- [Prípravár/Prípravárka stavieb (CZT / TZB) \| Junior](https://haszno.com/hu/allasok/kulso/595234) – Košický kraj · **73**
 - [Obchodno - technický zástupca/zástupkyňa](https://haszno.com/hu/allasok/kulso/588181) – Košický kraj · **79**
 - [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **79**
 - [Stavbyvedúci / Stavbyvedúca – inžinierske stavby (SKSI)](https://haszno.com/hu/allasok/kulso/585066) – Košický kraj · **79**
@@ -315,10 +310,10 @@ Haszno Score: **69**/100
 
 ## MULLDEX s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Stavbyvedúci pozemných, a/alebo líniových, a/alebo dopravných stavieb](https://haszno.com/hu/allasok/kulso/556819) – Košický kraj · **80**
-- [Projektový manažér pre oblasť pozemných stavieb](https://haszno.com/hu/allasok/kulso/556718) – Košický kraj · **82**
+- [Stavbyvedúci pozemných, a/alebo líniových, a/alebo dopravných stavieb](https://haszno.com/hu/allasok/kulso/556819) – Košický kraj · **78**
+- [Projektový manažér pre oblasť pozemných stavieb](https://haszno.com/hu/allasok/kulso/556718) – Košický kraj · **80**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -328,9 +323,9 @@ Haszno Score: **82**/100
 
 ## NN Životná poisťovňa, a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/578995) – Košický kraj · **74**
+- [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/578995) – Košický kraj · **71**
 
 ## O2 Slovakia, s.r.o. (2)
 
@@ -353,9 +348,9 @@ Haszno Score: **77**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [Koordinátor predajní Slovak Telekom (obchodný partner - STAVENA Mobile s.r.o.](https://haszno.com/hu/allasok/kulso/595312) – Prešovský kraj, Košický kraj · **59**
+- [Koordinátor predajní Slovak Telekom (obchodný partner - STAVENA Mobile s.r.o.](https://haszno.com/hu/allasok/kulso/595312) – Prešovský kraj, Košický kraj · **55**
 
 ## PERKINS, a.s. (1)
 
@@ -371,14 +366,14 @@ Haszno Score: **77**/100
 
 ## PETROSTAV SK s.r.o. (6)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Hľadáme skúseného zvárača plastov (elektrotvarovka, na tupo) kombinácia PLAST - TIG (m+ž)](https://haszno.com/hu/allasok/kulso/579309) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
+- [Hľadáme skúseného zvárača plastov (elektrotvarovka, na tupo) kombinácia PLAST - TIG (m+ž)](https://haszno.com/hu/allasok/kulso/579309) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **77**
 - [Geodet/tka](https://haszno.com/hu/allasok/kulso/576400) – Trnavský kraj, Nitriansky kraj, Košický kraj · **78**
-- [Pozor vodič/ka C a E – pripoj sa k NÁM!](https://haszno.com/hu/allasok/kulso/574905) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
+- [Pozor vodič/ka C a E – pripoj sa k NÁM!](https://haszno.com/hu/allasok/kulso/574905) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **77**
 - [Strojník/strojníčka pásového rýpadla](https://haszno.com/hu/allasok/kulso/574902) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
-- [Majster STL/VTL plynovodov (m+ž)](https://haszno.com/hu/allasok/kulso/574888) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
-- [Stavbyvedúci plynárenských stavieb (STL / VTL)](https://haszno.com/hu/allasok/kulso/574876) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **80**
+- [Majster STL/VTL plynovodov (m+ž)](https://haszno.com/hu/allasok/kulso/574888) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **77**
+- [Stavbyvedúci plynárenských stavieb (STL / VTL)](https://haszno.com/hu/allasok/kulso/574876) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **77**
 
 ## Pharmonia s.r.o. (2)
 
@@ -401,9 +396,9 @@ Haszno Score: **74**/100
 
 ## PŘEDVÝBĚR.CZ a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obchodný zástupca – východoslovenský región](https://haszno.com/hu/allasok/kulso/595257) – Košický kraj · **79**
+- [Obchodný zástupca – východoslovenský región](https://haszno.com/hu/allasok/kulso/595257) – Košický kraj · **75**
 
 ## Prima banka Slovensko, a.s. (1)
 
@@ -437,9 +432,9 @@ Haszno Score: **72**/100
 
 ## SADEX Green Solutions, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Projektový manažér / projektová manažérka](https://haszno.com/hu/allasok/kulso/565154) – Prešovský kraj, Košický kraj · **79**
+- [Projektový manažér / projektová manažérka](https://haszno.com/hu/allasok/kulso/565154) – Prešovský kraj, Košický kraj · **77**
 
 ## Salvena, s.r.o. (1)
 
@@ -461,9 +456,9 @@ Haszno Score: **80**/100
 
 ## Sociálna poisťovňa, ústredie (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565410) – Košický kraj · **76**
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565410) – Košický kraj · **74**
 
 ## SOLIDWAY, s.r.o. (1)
 
@@ -473,16 +468,16 @@ Haszno Score: **75**/100
 
 ## Stores inSPORTline SK, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **69**
+- [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **65**
 
 ## SYNERGIE (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78** · 🆕
-- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **73**
+- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/610849) – Košický kraj · **78**
+- [Obchodný manažér - Laboratórna technika a spotrebný materiál](https://haszno.com/hu/allasok/kulso/595201) – Prešovský kraj, Košický kraj · **69**
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590311) – Bratislavský kraj, Banskobystrický kraj, Košický kraj · **71**
 
 ## Talent Solutions, s.r.o. (1)
@@ -507,12 +502,12 @@ Haszno Score: **69**/100
 
 ## TRANSFER \| Personálna agentúra (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **71**
 - [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **69**
 - [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **69**
-- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **74**
+- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **71**
 
 ## Trenkwalder, a. s. (1)
 

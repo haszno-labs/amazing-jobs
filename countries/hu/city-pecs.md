@@ -1,14 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-40 open jobs · 30 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+40 open jobs · 30 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
-- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság – Pécs · **78** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -21,7 +20,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **78** · 🆕
+- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **78**
 
 ## Concentrix (5)
 
@@ -35,10 +34,10 @@ Haszno Score: **83**/100
 
 ## Csm Architect Szolgáltató és Tanacsado Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **76**
-- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **76**
+- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **74**
+- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **74**
 
 ## Decathlon (2)
 
@@ -67,9 +66,9 @@ Haszno Score: **70**/100
 
 ## H Penta Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **73**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **71**
 
 ## Harman (1)
 

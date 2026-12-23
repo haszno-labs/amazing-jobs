@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-12 open jobs · 8 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+12 open jobs · 8 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Atlas Taxi AS (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **79**
+- [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **76**
 
 ## Cognite (1)
 

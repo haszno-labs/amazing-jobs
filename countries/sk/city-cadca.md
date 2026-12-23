@@ -1,12 +1,8 @@
 # Čadca · Slovakia – Szlovákia
 
-15 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+15 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – ČSOB Finančná skupina – Čadca · **76** · 🆕
 
 ## APIS Plastic Slovakia s.r.o. (2)
 
@@ -17,10 +13,10 @@ Haszno Score: **83**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76** · 🆕
-- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/578978) – Čadca · **74**
+- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
+- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/578978) – Čadca · **71**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -37,9 +33,9 @@ Haszno Score: **59**/100
 
 ## MKP Trade, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Farmaceut/ka vo verejnej lekárni](https://haszno.com/hu/allasok/kulso/596059) – Čadca · **74**
+- [Farmaceut/ka vo verejnej lekárni](https://haszno.com/hu/allasok/kulso/596059) – Čadca · **70**
 
 ## PETRAMED s.r.o. (1)
 
@@ -61,9 +57,9 @@ Haszno Score: **82**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **74**
+- [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **72**
 
 ## Slovexperta, s.r.o. (1)
 

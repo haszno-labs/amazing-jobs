@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-22T21:11:33.717Z</updated>
+  <updated>2026-12-23T01:44:33.277Z</updated>
   <entry>
     <title>Site Reliability Engineer – GoDaddy</title>
     <id>https://haszno.com/hu/allasok/kulso/620910</id>
@@ -13,6 +13,22 @@
     <published>2026-12-22T11:25:44.000Z</published>
     <updated>2026-12-22T11:25:44.000Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Иконом – Пърфект Хаус Кеър ЕООД</title>
+    <id>https://haszno.com/hu/allasok/kulso/624410</id>
+    <link href="https://haszno.com/hu/allasok/kulso/624410"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>София · Haszno Score 64/100</summary>
+  </entry>
+  <entry>
+    <title>МЕНИДЖЪР РАЗВИТИЕ – ИЗИ АСЕТ МЕНИДЖМЪНТ АД</title>
+    <id>https://haszno.com/hu/allasok/kulso/624409</id>
+    <link href="https://haszno.com/hu/allasok/kulso/624409"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Разлог · Haszno Score 54/100</summary>
   </entry>
   <entry>
     <title>Оператор, център за обаждания с арабски език – TELUS Digital Bulgaria</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-22T00:00:00.000Z</updated>
     <summary>София · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>Шофьор с категория С с правоспособност за кран до 16 тона – Крипс 5 ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/595977</id>
-    <link href="https://haszno.com/hu/allasok/kulso/595977"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>Бояджия – София – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/595976</id>
-    <link href="https://haszno.com/hu/allasok/kulso/595976"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 64/100</summary>
   </entry>
 </feed>

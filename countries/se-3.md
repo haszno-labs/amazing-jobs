@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,809 open jobs · 2,158 companies · Haszno Score 77/100 · 🆕 3,308 new in 24 h
+8,829 open jobs · 2,165 companies · Haszno Score 77/100 · 🆕 3,314 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1045,7 +1045,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **79**/100
 
-- [Sales &amp; Partnership Manager, SwedenBIO](https://haszno.com/hu/allasok/kulso/595997) – Stockholm · **79** · 🆕
+- [Sales &amp; Partnership Manager, SwedenBIO](https://haszno.com/hu/allasok/kulso/595997) – Stockholm · **79**
 
 ## Samhall Aktiebolag (11)
 
@@ -1411,7 +1411,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **59**/100
 
-- [Restaurangpersonal](https://haszno.com/hu/allasok/kulso/595998) – Sweden · **59** · 🆕
+- [Restaurangpersonal](https://haszno.com/hu/allasok/kulso/595998) – Sweden · **59**
 
 ## Sibe Construction AB (1)
 
@@ -2403,6 +2403,12 @@ Haszno Score: **69**/100
 
 - [Grundskollärare årskurserna F-1](https://haszno.com/hu/allasok/kulso/615932) – Stenungsund · **69** · 🆕
 
+## Stewarts Kylservice Aktiebolag (1)
+
+Haszno Score: **62**/100
+
+- [Kyltekniker](https://haszno.com/hu/allasok/kulso/624413) – Ale · **62** · 🆕
+
 ## Stift Årsta Gård (1)
 
 Haszno Score: **69**/100
@@ -2819,7 +2825,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Medarbetare sökes till snickeri och eventproduktion](https://haszno.com/hu/allasok/kulso/595995) – Haninge · **75** · 🆕
+- [Medarbetare sökes till snickeri och eventproduktion](https://haszno.com/hu/allasok/kulso/595995) – Haninge · **75**
 
 ## Subcom Sweden AB (1)
 
@@ -4377,10 +4383,12 @@ Haszno Score: **82**/100
 - [Senior verksamhetsarkitekt till vår kund i Södertälje](https://haszno.com/hu/allasok/kulso/541526) – Stockholm · **82**
 - [Senior objektledare till vår kund i Södertälje](https://haszno.com/hu/allasok/kulso/541519) – Stockholm · **82**
 
-## UNIK Resurs i Sverige AB (14)
+## UNIK Resurs i Sverige AB (16)
 
 Haszno Score: **82**/100
 
+- [Kockar för extraarbete till Kårservice](https://haszno.com/hu/allasok/kulso/624420) – Linköping · **82** · 🆕
+- [Köksmästare till Kårservice](https://haszno.com/hu/allasok/kulso/624419) – Linköping · **82** · 🆕
 - [Area manager](https://haszno.com/hu/allasok/kulso/615564) – Vimmerby · **82** · 🆕
 - [Kvalitetsledare till internationellt industriföretag](https://haszno.com/hu/allasok/kulso/615556) – Vimmerby · **82** · 🆕
 - [Avdelningschef](https://haszno.com/hu/allasok/kulso/615516) – Kinda · **82** · 🆕
@@ -4574,12 +4582,12 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Jönköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595989) – Jönköping · **82** · 🆕
-- [Sjuksköterskor/läkarstudenter till VaccinDirekt Karlstad-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595986) – Karlstad · **82** · 🆕
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Linköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595984) – Linköping · **82** · 🆕
-- [Sjuksköterskor och läkarstudenter till VaccinDirekt Umeå-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595983) – Umeå · **82** · 🆕
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Uddevalla-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595980) – Uddevalla · **82** · 🆕
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Sundsvall-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595978) – Sundsvall · **82** · 🆕
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Jönköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595989) – Jönköping · **82**
+- [Sjuksköterskor/läkarstudenter till VaccinDirekt Karlstad-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595986) – Karlstad · **82**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Linköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595984) – Linköping · **82**
+- [Sjuksköterskor och läkarstudenter till VaccinDirekt Umeå-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595983) – Umeå · **82**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Uddevalla-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595980) – Uddevalla · **82**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Sundsvall-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595978) – Sundsvall · **82**
 - [Sjuksköterska på 80-100% till VaccinDirekt Falkenberg](https://haszno.com/hu/allasok/kulso/593832) – Falkenberg · **82**
 - [Sjuksköterska på 80-100% till VaccinDirekt Stockholm - Huddinge](https://haszno.com/hu/allasok/kulso/593825) – Stockholm · **82**
 - [Sjuksköterska på 80-100% till VaccinDirekt Uppsala](https://haszno.com/hu/allasok/kulso/593819) – Uppsala · **82**

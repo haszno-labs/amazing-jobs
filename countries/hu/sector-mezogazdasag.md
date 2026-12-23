@@ -1,13 +1,8 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 25 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+28 open jobs · 25 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Drpg Kereskedemi és Szolgáltató Kft. – Hungary · **70** · 🆕
-- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Gyhg Nonprofit Kft. – Győr · **78** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -43,7 +38,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **70** · 🆕
+- [Állatpatikai állatorvos munkatárs](https://haszno.com/hu/allasok/kulso/601447) – Hungary · **70**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -91,7 +86,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78** · 🆕
+- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78**
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -101,9 +96,9 @@ Haszno Score: **76**/100
 
 ## Hevizi Szent Andras Reumakorhaz és Gyogyfurdo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **73**
+- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **71**
 
 ## Istroseed Zrt. (1)
 
@@ -134,9 +129,9 @@ Haszno Score: **83**/100
 
 ## Pusztavami Tejszovetkezet Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavam · **76**
+- [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavam · **74**
 
 ## Sasdi Agro Zrt. (1)
 

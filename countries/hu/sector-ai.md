@@ -57,9 +57,9 @@ Haszno Score: **74**/100
 
 ## Diligent Governance Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **63**
 
 ## Hawk-Eye Innovations (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **85**/100
 
 ## SerlinoLab (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **70**
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **68**
 
 ## SnapSoft (1)
 

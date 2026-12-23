@@ -1,13 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-74 open jobs · 57 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+75 open jobs · 58 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ii Janos Pal Katolikus Altalanos Iskola és Ovoda – Ózd · **78** · 🆕
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Kucko – Maganovoda · **73** · 🆕
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -78,6 +77,12 @@ Haszno Score: **63**/100
 Haszno Score: **67**/100
 
 - [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **67**
+
+## CATL Debrecen (1)
+
+Haszno Score: **76**/100
+
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76** · 🆕
 
 ## Ceglédi Tankerületi Központ (2)
 
@@ -169,7 +174,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **78**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **78** · 🆕
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **78**
 
 ## intellect (1)
 
@@ -185,16 +190,16 @@ Haszno Score: **78**/100
 
 ## Jozsefvarosi (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **65**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **63**
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **80**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **72**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **70**
 
 ## Kecskemeti Szakkepzesi Centrum (2)
 
@@ -220,7 +225,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **73** · 🆕
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **73**
 - [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **73**
 
 ## Kurt Alternativ Gimnazium (1)
@@ -264,9 +269,9 @@ Haszno Score: **55**/100
 
 ## Obudai Hetpettyes (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **65**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **63**
 
 ## Pannon Kincstar Kft. (1)
 

@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,010 open jobs · 488 companies · Haszno Score 74/100 · 🆕 172 new in 24 h
+2,008 open jobs · 486 companies · Haszno Score 74/100 · 🆕 157 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (172)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (157)
 
 - [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/623121) – DXC Luxoft – Romania · remote · **78** · 🆕
 - [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/623122) – Celestica – Oradea · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Inginer agronom](https://haszno.com/hu/allasok/kulso/619981) – Teamland – Călărași (Călărași) · **74** · 🆕
 - [Pricing Specialist](https://haszno.com/hu/allasok/kulso/619982) – Teamland – București · **74** · 🆕
 - [Inginer Calitate](https://haszno.com/hu/allasok/kulso/619983) – Teamland – București · **74** · 🆕
-- … 132 more, marked 🆕 in the company list (all parts)
+- … 117 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -175,7 +175,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **59**/100
 
-- [REPREZENTANT TEHNIC ZONAL BANAT](https://haszno.com/hu/allasok/kulso/611266) – Arad · **59** · 🆕
+- [REPREZENTANT TEHNIC ZONAL BANAT](https://haszno.com/hu/allasok/kulso/611266) – Arad · **59**
 
 ## AGROPARTNERS S.R.L. (1)
 
@@ -500,14 +500,14 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Inginer devize daune auto](https://haszno.com/hu/allasok/kulso/612013) – București · **78** · 🆕
-- [Mecanic auto](https://haszno.com/hu/allasok/kulso/612012) – București · **75** · 🆕
-- [Ucenici service auto](https://haszno.com/hu/allasok/kulso/611900) – București · **72** · 🆕
-- [Vopsitor auto](https://haszno.com/hu/allasok/kulso/611899) – București · **75** · 🆕
-- [Electromecanic auto](https://haszno.com/hu/allasok/kulso/611898) – București · **75** · 🆕
-- [Tinichigiu auto](https://haszno.com/hu/allasok/kulso/611896) – București · **75** · 🆕
-- [Casier / Recepționer service](https://haszno.com/hu/allasok/kulso/611895) – București · **75** · 🆕
-- [Inspector ITP](https://haszno.com/hu/allasok/kulso/611893) – București · **75** · 🆕
+- [Inginer devize daune auto](https://haszno.com/hu/allasok/kulso/612013) – București · **78**
+- [Mecanic auto](https://haszno.com/hu/allasok/kulso/612012) – București · **75**
+- [Ucenici service auto](https://haszno.com/hu/allasok/kulso/611900) – București · **72**
+- [Vopsitor auto](https://haszno.com/hu/allasok/kulso/611899) – București · **75**
+- [Electromecanic auto](https://haszno.com/hu/allasok/kulso/611898) – București · **75**
+- [Tinichigiu auto](https://haszno.com/hu/allasok/kulso/611896) – București · **75**
+- [Casier / Recepționer service](https://haszno.com/hu/allasok/kulso/611895) – București · **75**
+- [Inspector ITP](https://haszno.com/hu/allasok/kulso/611893) – București · **75**
 
 ## Auto Cobalcescu SRL (3)
 
@@ -712,7 +712,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/612011) – Romania · remote · **79** · 🆕
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/612011) – Romania · remote · **79**
 
 ## C&amp;A COMPANY IMPEX SRL (1)
 
@@ -904,12 +904,6 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Tehnician electronist/Tehnician reparatii smartphone](https://haszno.com/hu/allasok/kulso/612449) – Iași (Iași) · **71**
-
-## Conduent (1)
-
-Haszno Score: **70**/100
-
-- [Tactical Buyer with Turkish and English](https://haszno.com/hu/allasok/kulso/415024) – Romania · **70**
 
 ## CONDUENT BUSINESS SERVICES ROMANIA SRL (2)
 
@@ -1643,10 +1637,10 @@ Haszno Score: **77**/100
 
 ## EverAI (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **82**
-- [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **80**
+- [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Romania)](https://haszno.com/hu/allasok/kulso/405802) – Romania · remote · **71**
 
 ## EVNOA TECH S.R.L. (1)
@@ -2898,7 +2892,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Ajutor Ospătar](https://haszno.com/hu/allasok/kulso/611897) – Constanța · **70** · 🆕
+- [Ajutor Ospătar](https://haszno.com/hu/allasok/kulso/611897) – Constanța · **70**
 
 ## MONZA-ARES S.R.L. (2)
 
@@ -3036,7 +3030,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Lucrător comercial](https://haszno.com/hu/allasok/kulso/611894) – Ghiroda · **73** · 🆕
+- [Lucrător comercial](https://haszno.com/hu/allasok/kulso/611894) – Ghiroda · **73**
 
 ## NOVASERVIS FERRO GROUP (1)
 
@@ -3383,7 +3377,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [Coordonator echipa contabilitate](https://haszno.com/hu/allasok/kulso/612015) – București · **69** · 🆕
+- [Coordonator echipa contabilitate](https://haszno.com/hu/allasok/kulso/612015) – București · **69**
 
 ## RECON SI DOJE SRL (1)
 
@@ -3989,8 +3983,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **75** · 🆕
-- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **75** · 🆕
+- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **75**
+- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **75**
 
 ## STABILUS ROMANIA S.R.L (1)
 
@@ -4028,12 +4022,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Mecanic Auto – Utilaje Grele / Autospeciale](https://haszno.com/hu/allasok/kulso/612749) – București · **77**
-
-## Suvoda (1)
-
-Haszno Score: **68**/100
-
-- [Technical Consultant I](https://haszno.com/hu/allasok/kulso/414950) – Romania · **68**
 
 ## TARŢA DARIS-MARK PERSOANĂ FIZICĂ AUTORIZATĂ (1)
 

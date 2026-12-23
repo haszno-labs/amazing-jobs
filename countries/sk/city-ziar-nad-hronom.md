@@ -1,6 +1,6 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-37 open jobs · 18 companies · Haszno Score 77/100
+37 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **80**/100
 
 ## Alumeco CZ s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Obchodný referent / obchodná referentka](https://haszno.com/hu/allasok/kulso/596063) – Žiar nad Hronom · **72**
+- [Obchodný referent / obchodná referentka](https://haszno.com/hu/allasok/kulso/596063) – Žiar nad Hronom · **68**
 
 ## ATENA (1)
 
@@ -78,9 +78,9 @@ Haszno Score: **74**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Bezpečnostný pracovník v obchodnej prevádzke v Žiari nad Hronom.](https://haszno.com/hu/allasok/kulso/557292) – Žiar nad Hronom · **76**
+- [Bezpečnostný pracovník v obchodnej prevádzke v Žiari nad Hronom.](https://haszno.com/hu/allasok/kulso/557292) – Žiar nad Hronom · **74**
 
 ## Lekárne Dr.Max (2)
 
@@ -109,12 +109,12 @@ Haszno Score: **65**/100
 
 ## TRIGON Consulting s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Konštruktér pre úspešnú výrobnú spoločnosť Senior (m/ž)](https://haszno.com/hu/allasok/kulso/579307) – Žiar nad Hronom · **80**
-- [Údržbár - PLC programátor pre úspešnú výrobnú spoločnosť Senior (m/ž)](https://haszno.com/hu/allasok/kulso/579305) – Žiar nad Hronom · **80**
-- [Konštruktér pre úspešnú výrobnú spoločnosť Junior (m/ž)](https://haszno.com/hu/allasok/kulso/579303) – Žiar nad Hronom · **80**
-- [Údržbár - PLC programátor pre úspešnú výrobnú spoločnosť Junior (m/ž)](https://haszno.com/hu/allasok/kulso/579302) – Žiar nad Hronom · **80**
+- [Konštruktér pre úspešnú výrobnú spoločnosť Senior (m/ž)](https://haszno.com/hu/allasok/kulso/579307) – Žiar nad Hronom · **77**
+- [Údržbár - PLC programátor pre úspešnú výrobnú spoločnosť Senior (m/ž)](https://haszno.com/hu/allasok/kulso/579305) – Žiar nad Hronom · **77**
+- [Konštruktér pre úspešnú výrobnú spoločnosť Junior (m/ž)](https://haszno.com/hu/allasok/kulso/579303) – Žiar nad Hronom · **77**
+- [Údržbár - PLC programátor pre úspešnú výrobnú spoločnosť Junior (m/ž)](https://haszno.com/hu/allasok/kulso/579302) – Žiar nad Hronom · **77**
 
 ## TUBAPACK, a.s. (4)
 

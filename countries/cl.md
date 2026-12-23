@@ -1,6 +1,6 @@
 # Chile
 
-33 open jobs · 6 companies · Haszno Score 71/100
+30 open jobs · 6 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,16 +22,15 @@ Haszno Score: **68**/100
 
 - [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **68**
 
-## Mindrift (4)
+## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/414920) – Chile · **70**
 
-## Prosegur (25)
+## Prosegur (23)
 
 Haszno Score: **70**/100
 
@@ -58,8 +57,6 @@ Haszno Score: **70**/100
 - [Coordinador Comercio Exterior](https://haszno.com/hu/allasok/kulso/419215) – Chile · **70**
 - [Jefe de Proyectos Cloud](https://haszno.com/hu/allasok/kulso/419209) – Chile · **70**
 - [Desarrollador de Soluciones Digitales 2 - Desarrollador de Soluciones Digitales](https://haszno.com/hu/allasok/kulso/419177) – Chile · **70**
-- [Qa Sap - Qa SAP](https://haszno.com/hu/allasok/kulso/415033) – Chile · **70**
-- [Desarrollador fullstack ASP.Net con Angular](https://haszno.com/hu/allasok/kulso/414899) – Chile · **70**
 
 ## Salfa Rent (1)
 

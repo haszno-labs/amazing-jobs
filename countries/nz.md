@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-12 open jobs · 6 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+11 open jobs · 5 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,12 +14,6 @@
 Haszno Score: **68**/100
 
 - [Senior Customer Engineer (based in New Zealand)](https://haszno.com/hu/allasok/kulso/419336) – New Zealand · **68**
-
-## Crimson Education (1)
-
-Haszno Score: **73**/100
-
-- [Full-time Online English Teachers - Aotearoa Infinite Academy](https://haszno.com/hu/allasok/kulso/415020) – New Zealand · **73**
 
 ## Datacom (4)
 

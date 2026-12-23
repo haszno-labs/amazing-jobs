@@ -1,14 +1,8 @@
 # Ružinov · Slovakia – Szlovákia
 
-91 open jobs · 72 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+91 open jobs · 72 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Brightpick s. r. o. – Plynárenská 4937/6, Ružinov · **74** · 🆕
-- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – M Concept s. r. o. – Eurovea, Pribinova, Ružinov · **71** · 🆕
-- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – XXXLutz – Galvaniho 11, Ružinov · **74** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -19,9 +13,9 @@ Haszno Score: **80**/100
 
 ## ATOPS Development Services s. r. o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **67**
+- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **63**
 - [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **69**
 
 ## AUTO - IMPEX spol. s r.o. (1)
@@ -38,15 +32,15 @@ Haszno Score: **75**/100
 
 ## BEAUTEX s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Junior špecialista importu (ukrajinský jazyk)](https://haszno.com/hu/allasok/kulso/579165) – Svätoplukova 31, Ružinov · **77**
+- [Junior špecialista importu (ukrajinský jazyk)](https://haszno.com/hu/allasok/kulso/579165) – Svätoplukova 31, Ružinov · **74**
 
 ## Beija Flor s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Asistent manažéra v gastroprevádzke](https://haszno.com/hu/allasok/kulso/579123) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **69**
+- [Asistent manažéra v gastroprevádzke](https://haszno.com/hu/allasok/kulso/579123) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **66**
 
 ## Bittner print s.r.o. (1)
 
@@ -62,9 +56,9 @@ Haszno Score: **74**/100
 
 ## Bombay Express Bratislava, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **66**
+- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **62**
 
 ## Bratislavský samosprávny kraj (1)
 
@@ -76,7 +70,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74** · 🆕
+- [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 - [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Strategic HR &amp; Organization Partner](https://haszno.com/hu/allasok/kulso/574629) – Plynárenská 4937/6, Ružinov · **74**
 
@@ -148,9 +142,9 @@ Haszno Score: **69**/100
 
 ## EUROHOTEL a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **74**
+- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **70**
 
 ## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
 
@@ -231,7 +225,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **71** · 🆕
+- [Asistent/ka predaja pre luxusnú módnu značku Weekend Max Mara](https://haszno.com/hu/allasok/kulso/608874) – Eurovea, Pribinova, Ružinov · **71**
 
 ## MARTINA MK s. r. o. (1)
 
@@ -248,9 +242,9 @@ Haszno Score: **67**/100
 
 ## MOVYS, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **79**
+- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **75**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
@@ -274,9 +268,9 @@ Haszno Score: **79**/100
 
 ## Orot Bratislava s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **66**
+- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **62**
 
 ## Parfumerie Douglas Slovensko, s.r.o. (2)
 
@@ -302,9 +296,9 @@ Haszno Score: **72**/100
 
 ## ProPark Slovensko s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **72**
+- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **68**
 
 ## ProSmile Clinic, s. r. o. (3)
 
@@ -316,9 +310,9 @@ Haszno Score: **69**/100
 
 ## PUELLAvone s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **77**
+- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **73**
 
 ## SCHNEIDER ELECTRIC SLOVAKIA, spol. s r.o. (1)
 
@@ -340,9 +334,9 @@ Haszno Score: **59**/100
 
 ## Simon's Burger BA s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Vedúci zmeny / Supervisor – Simon’s Burger Bratislava](https://haszno.com/hu/allasok/kulso/579202) – Eurovea Bratislava, Pribinova, Ružinov · **69**
+- [Vedúci zmeny / Supervisor – Simon’s Burger Bratislava](https://haszno.com/hu/allasok/kulso/579202) – Eurovea Bratislava, Pribinova, Ružinov · **66**
 
 ## Slavonia CEE (1)
 
@@ -365,9 +359,9 @@ Haszno Score: **79**/100
 
 ## Starbucks (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **72**
+- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **69**
 
 ## Storge SK s. r. o. (1)
 
@@ -408,9 +402,9 @@ Haszno Score: **71**/100
 
 ## ÚJV Řež, a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Vedúci projektant/ka a Projektant/ka – stavebné odbory](https://haszno.com/hu/allasok/kulso/549350) – Plynárenská 5944/7A, Ružinov · **67**
+- [Vedúci projektant/ka a Projektant/ka – stavebné odbory](https://haszno.com/hu/allasok/kulso/549350) – Plynárenská 5944/7A, Ružinov · **63**
 
 ## Univerzitná nemocnica Bratislava (1)
 
@@ -420,9 +414,9 @@ Haszno Score: **69**/100
 
 ## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Lekár/lekárka na výkon dohľadu nad zdravotnou starostlivosťou](https://haszno.com/hu/allasok/kulso/579308) – Úrad pre dohľad nad zdravotnou starostlivosťou, Žellova, Ružinov · **76**
+- [Lekár/lekárka na výkon dohľadu nad zdravotnou starostlivosťou](https://haszno.com/hu/allasok/kulso/579308) – Úrad pre dohľad nad zdravotnou starostlivosťou, Žellova, Ružinov · **73**
 
 ## Úrad verejného zdravotníctva SR (1)
 
@@ -446,7 +440,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – Galvaniho 11, Ružinov · **74** · 🆕
+- [SK - Skladník](https://haszno.com/hu/allasok/kulso/607510) – Galvaniho 11, Ružinov · **74**
 
 ## Základná škola, Medzilaborecká 11, Bratislava (2)
 

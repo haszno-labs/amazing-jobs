@@ -1,12 +1,8 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-66 open jobs · 44 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+66 open jobs · 44 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Manuvia, a. s. – Žilinský kraj · **76** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **74**/100
 
 ## ALEX PETERSON s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Regionálny obchodný zástupca (Klimatizačná technika)](https://haszno.com/hu/allasok/kulso/552394) – Žilinský kraj · **82**
+- [Regionálny obchodný zástupca (Klimatizačná technika)](https://haszno.com/hu/allasok/kulso/552394) – Žilinský kraj · **79**
 - [Regionálny obchodný zástupca (m/ž) - meracia a regulačná technika](https://haszno.com/hu/allasok/kulso/549872) – Žilinský kraj · **79**
 
 ## Autorro Operations s. r. o. (1)
@@ -68,9 +64,9 @@ Haszno Score: **77**/100
 
 ## DOBIAŠOVÁ │ law firm s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Advokátsky/a koncipient/ka](https://haszno.com/hu/allasok/kulso/595275) – Žilinský kraj · **76**
+- [Advokátsky/a koncipient/ka](https://haszno.com/hu/allasok/kulso/595275) – Žilinský kraj · **72**
 
 ## EDYMAX Job Management a.s. (2)
 
@@ -171,7 +167,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76** · 🆕
+- [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76**
 
 ## Milan Šmahajčík (1)
 
@@ -228,9 +224,9 @@ Haszno Score: **67**/100
 
 ## Sociálna poisťovňa, ústredie (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565407) – Žilinský kraj · **76**
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565407) – Žilinský kraj · **74**
 
 ## TAURIS, a.s. (1)
 

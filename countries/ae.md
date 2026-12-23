@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-19 open jobs · 16 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+20 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – Tufin – United Arab Emirates · **73** · 🆕
 - [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – myAlfred – Dubai, United Arab Emirates · **76** · 🆕
 
 ## 115 Ventures (2)
@@ -106,3 +107,9 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **73**
+
+## Tufin (1)
+
+Haszno Score: **73**/100
+
+- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **73** · 🆕

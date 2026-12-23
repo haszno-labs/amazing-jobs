@@ -1,29 +1,16 @@
 # Colombia – Kolumbia
 
-45 open jobs · 24 companies · Haszno Score 75/100 · 🆕 18 new in 24 h
+42 open jobs · 22 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Softtek – Colombia · **77** · 🆕
 - [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Marketeros Agencia – Colombia · **73** · 🆕
 - [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Ualá – Colombia · **70** · 🆕
 - [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
 - [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
-- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Happy Agencies – Colombia · **73** · 🆕
-- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Happy Agencies – Colombia · **73** · 🆕
-- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Localpayment – Colombia · **73** · 🆕
-- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Publicis Groupe – Colombia · **75** · 🆕
-- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Publicis Groupe – Colombia · **75** · 🆕
-- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Publicis Groupe – Colombia · **75** · 🆕
-- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Publicis Groupe – Colombia · **75** · 🆕
-- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Publicis Groupe – Colombia · **75** · 🆕
-- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Publicis Groupe – Colombia · **75** · 🆕
-- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Publicis Groupe – Colombia · **75** · 🆕
-- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Publicis Groupe – Colombia · **75** · 🆕
-- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Publicis Groupe – Colombia · **75** · 🆕
-- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – NetPartners International – Colombia · **75** · 🆕
 
 ## Aprende Institute (1)
 
@@ -78,8 +65,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **73** · 🆕
-- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **73** · 🆕
+- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **73**
+- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **73**
 
 ## Inetum (1)
 
@@ -91,7 +78,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **73** · 🆕
+- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **73**
 
 ## Marketeros Agencia (1)
 
@@ -111,13 +98,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **75** · 🆕
-
-## NeuraFlash (1)
-
-Haszno Score: **65**/100
-
-- [AWS Solution Architect](https://haszno.com/hu/allasok/kulso/415014) – Colombia · **65**
+- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **75**
 
 ## New Frontier Immigration Law (1)
 
@@ -131,7 +112,7 @@ Haszno Score: **70**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **70**
 
-## PERCEPTIO S.A.S (10)
+## PERCEPTIO S.A.S (9)
 
 Haszno Score: **78**/100
 
@@ -144,27 +125,20 @@ Haszno Score: **78**/100
 - [CONSULTOR TRM JUNIOR](https://haszno.com/hu/allasok/kulso/419277) – Colombia · **78**
 - [CONSULTOR SAP CPI](https://haszno.com/hu/allasok/kulso/419246) – Colombia · **78**
 - [CONSULTOR SAP FM](https://haszno.com/hu/allasok/kulso/419232) – Colombia · **78**
-- [CONSULTOR SIGNAVIO](https://haszno.com/hu/allasok/kulso/414858) – Colombia · **78**
 
 ## Publicis Groupe (9)
 
 Haszno Score: **75**/100
 
-- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **75** · 🆕
-- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **75** · 🆕
-- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **75** · 🆕
-- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **75** · 🆕
-- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **75** · 🆕
-- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **75** · 🆕
-- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **75** · 🆕
-- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **75** · 🆕
-- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **75** · 🆕
-
-## RMG Talent (1)
-
-Haszno Score: **73**/100
-
-- [IB &amp; Affiliate Business Development Specialist - Colombia - Remote - FX](https://haszno.com/hu/allasok/kulso/414998) – Colombia · **73**
+- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **75**
+- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **75**
+- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **75**
+- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **75**
+- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **75**
+- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **75**
+- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **75**
+- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **75**
+- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **75**
 
 ## Siigo (1)
 

@@ -1,14 +1,13 @@
 # Kecskemét · Hungary – Magyarország
 
-48 open jobs · 34 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+48 open jobs · 34 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Hovany Csoport – Kecskemét · **75** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Trenkwalder – Kecskemét · **77** · 🆕
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – D B Z Vill Kereskedelmi és Szolgáltató Kft. – Kecskemét · **78** · 🆕
 
 ## ABB (1)
 
@@ -45,7 +44,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **78** · 🆕
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **78**
 
 ## Duvenbeck Immo Kft. (3)
 

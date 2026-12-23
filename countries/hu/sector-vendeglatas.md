@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-195 open jobs · 83 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+196 open jobs · 84 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Randstad Hungary – Budapest · **76** · 🆕
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Onobar Kft. – Budapest · **78** · 🆕
@@ -13,11 +13,6 @@
 - [Gyorséttermi munkatárs a KFC-ben! - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/601422) – Mads Marton Aron Iskolaszövetkezet – Solymar · **85** · 🆕
 - [Csatlakozz a Pizza Hut csapatához – diákmunka a belvárosban! - Arany János utca](https://haszno.com/hu/allasok/kulso/601424) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Mosogató - nyugdíjas](https://haszno.com/hu/allasok/kulso/601425) – Global Workforce Solutions Zrt. – Hungary · **70** · 🆕
-- [Szobalány/szobai takarító](https://haszno.com/hu/allasok/kulso/601391) – R Ing Kft. – Visegrad · **81** · 🆕
-- [Pincér](https://haszno.com/hu/allasok/kulso/601462) – R Ing Kft. – Visegrad · **81** · 🆕
-- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Szmore Burger Kft. – Debrecen · **81** · 🆕
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – R Ing Kft. – Visegrad · **81** · 🆕
-- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Szmore Burger Kft. – Debrecen · **81** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -83,13 +78,13 @@ Haszno Score: **85**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Konyhai mosogató a város felett](https://haszno.com/hu/allasok/kulso/499379) – Hungary · **72**
 - [Éttermi Host / Hostess](https://haszno.com/hu/allasok/kulso/499354) – Hungary · **72**
 - [Kasszás, előkészítő - gyorsétterem](https://haszno.com/hu/allasok/kulso/383804) – Hungary · **70**
-- [Éttermi kisegítő diákmunka a Király Utcában](https://haszno.com/hu/allasok/kulso/349679) – Hungary · **70**
-- [Konyhai kisegítő - Food Truck](https://haszno.com/hu/allasok/kulso/349648) – Hungary · **70**
+- [Éttermi kisegítő diákmunka a Király Utcában](https://haszno.com/hu/allasok/kulso/349679) – Hungary · **67**
+- [Konyhai kisegítő - Food Truck](https://haszno.com/hu/allasok/kulso/349648) – Hungary · **67**
 
 ## Danubius Hotels Zrt. (1)
 
@@ -199,9 +194,9 @@ Haszno Score: **73**/100
 
 ## Geotherm Udulo Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/349491) – Hajdúszoboszló · **81**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/349491) – Hajdúszoboszló · **78**
 - [Vendéglátó Manager](https://haszno.com/hu/allasok/kulso/300342) – Hajdúszoboszló · **78**
 - [Étterem vezető/Teremfőnök](https://haszno.com/hu/allasok/kulso/284190) – Hajdúszoboszló · **78**
 
@@ -461,10 +456,10 @@ Haszno Score: **73**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Recepciós (december 3., 8., és az ünnepek között)](https://haszno.com/hu/allasok/kulso/362437) – Budapest XI. kerület · **81**
-- [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – Budapest X. kerület · **88**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – Budapest X. kerület · **85**
 
 ## Novotel Budapest City Budapest Congress Center (1)
 
@@ -555,9 +550,9 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Pincér](https://haszno.com/hu/allasok/kulso/601462) – Visegrad · **81** · 🆕
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – Visegrad · **81** · 🆕
-- [Szobalány/szobai takarító](https://haszno.com/hu/allasok/kulso/601391) – Visegrad · **81** · 🆕
+- [Pincér](https://haszno.com/hu/allasok/kulso/601462) – Visegrad · **81**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – Visegrad · **81**
+- [Szobalány/szobai takarító](https://haszno.com/hu/allasok/kulso/601391) – Visegrad · **81**
 
 ## Randstad Hungary (1)
 
@@ -570,6 +565,12 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Ellátásszervezési (recepciós) munkatárs](https://haszno.com/hu/allasok/kulso/499409) – Budapest · **73**
+
+## St Trinity Property Group (1)
+
+Haszno Score: **76**/100
+
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **76**
 
 ## Stag Hotels Hungary Kft. (1)
 
@@ -587,8 +588,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81** · 🆕
-- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81** · 🆕
+- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81**
+- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81**
 
 ## Tele Direct Bpo Kft. (1)
 

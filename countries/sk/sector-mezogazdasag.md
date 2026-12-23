@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Slovakia – Szlovákia
 
-15 open jobs · 12 companies · Haszno Score 74/100
+15 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **69**/100
 
 ## JAKOS a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Agronóm](https://haszno.com/hu/allasok/kulso/557049) – Kostolište · **77**
+- [Agronóm](https://haszno.com/hu/allasok/kulso/557049) – Kostolište · **75**
 
 ## KKRE prvá správcovská, s.r.o. (1)
 
@@ -44,9 +44,9 @@ Haszno Score: **77**/100
 
 ## PD Uhrovec (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **72**
+- [Agronóm/Agronómka](https://haszno.com/hu/allasok/kulso/557274) – Bánovce nad Bebravou · **70**
 
 ## Roľnícke podielnícke družstvo Zuberec (1)
 
@@ -75,6 +75,6 @@ Haszno Score: **67**/100
 
 ## WHC Slovakia s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Regionálny obchodný zástupca/zástupkyňa- veterinárny sortiment](https://haszno.com/hu/allasok/kulso/579133) – Slovakia · **74**
+- [Regionálny obchodný zástupca/zástupkyňa- veterinárny sortiment](https://haszno.com/hu/allasok/kulso/579133) – Slovakia · **71**

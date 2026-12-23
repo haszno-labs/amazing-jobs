@@ -1,13 +1,8 @@
 # Nová Dubnica · Slovakia – Szlovákia
 
-20 open jobs · 13 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+20 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Kaufland Slovenská republika v.o.s. – Nová Dubnica · **76** · 🆕
-- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607515) – Kaufland Slovenská republika v.o.s. – Nová Dubnica · **76** · 🆕
 
 ## ATALIAN SK s. r. o. (1)
 
@@ -23,11 +18,11 @@ Haszno Score: **77**/100
 
 ## Daejung Europe s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/579299) – Nová Dubnica · **80**
-- [Operátor/ka kvality](https://haszno.com/hu/allasok/kulso/579298) – Priemyselná, Nová Dubnica · **80**
-- [Expedient s nástupom ihneď (m/ž)](https://haszno.com/hu/allasok/kulso/579292) – Priemyselná, Nová Dubnica · **80**
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/579299) – Nová Dubnica · **77**
+- [Operátor/ka kvality](https://haszno.com/hu/allasok/kulso/579298) – Priemyselná, Nová Dubnica · **77**
+- [Expedient s nástupom ihneď (m/ž)](https://haszno.com/hu/allasok/kulso/579292) – Priemyselná, Nová Dubnica · **77**
 
 ## EVPÚ a.s. (1)
 
@@ -52,8 +47,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Nová Dubnica · **76** · 🆕
-- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607515) – Nová Dubnica · **76** · 🆕
+- [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Nová Dubnica · **76**
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607515) – Nová Dubnica · **76**
 
 ## NES Nová Dubnica s.r.o. (1)
 
@@ -78,9 +73,9 @@ Haszno Score: **72**/100
 
 ## SAVYZA, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Výroba káblových zväzkov 11€ - 11,50€ Len v ranných a poobedných hodinách !](https://haszno.com/hu/allasok/kulso/557059) – Nová Dubnica · **74**
+- [Výroba káblových zväzkov 11€ - 11,50€ Len v ranných a poobedných hodinách !](https://haszno.com/hu/allasok/kulso/557059) – Nová Dubnica · **72**
 
 ## SPIRIT s.r.o. (1)
 

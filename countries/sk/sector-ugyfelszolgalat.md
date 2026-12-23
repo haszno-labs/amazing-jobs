@@ -1,8 +1,12 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-43 open jobs · 33 companies · Haszno Score 74/100
+44 open jobs · 34 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – DHL Express – Bratislava · **74** · 🆕
 
 ## Aktiia SA (1)
 
@@ -18,9 +22,9 @@ Haszno Score: **79**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **76**
+- [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **74**
 
 ## Customer Service World k. s. (1)
 
@@ -36,9 +40,15 @@ Haszno Score: **54**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Metodik podpory digitálnych služieb (Customer Enablement &amp; Training Specialist)](https://haszno.com/hu/allasok/kulso/556575) – Bratislava · **84**
+- [Metodik podpory digitálnych služieb (Customer Enablement &amp; Training Specialist)](https://haszno.com/hu/allasok/kulso/556575) – Bratislava · **82**
+
+## DHL Express (1)
+
+Haszno Score: **74**/100
+
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74** · 🆕
 
 ## Doklado s.r.o. (1)
 
@@ -48,10 +58,10 @@ Haszno Score: **77**/100
 
 ## ESET, spol. s r.o. (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Junior/Medior Customer Care Specialist with Danish language (m/f/n)](https://haszno.com/hu/allasok/kulso/587958) – Bratislava · **59**
-- [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **64**
+- [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **62**
 
 ## FixIS s.r.o. (1)
 
@@ -75,9 +85,9 @@ Haszno Score: **82**/100
 
 ## Herbal Life s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **74**
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **70**
 
 ## iFix s. r. o. (1)
 
@@ -125,9 +135,9 @@ Haszno Score: **79**/100
 
 ## Netzon Slovakia s. r. o. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Customer Support Agent - Flemish Speaker](https://haszno.com/hu/allasok/kulso/579147) – Remote work · **74**
+- [Customer Support Agent - Flemish Speaker](https://haszno.com/hu/allasok/kulso/579147) – Remote work · **71**
 - [Customer Service Specialist - Fluent English](https://haszno.com/hu/allasok/kulso/552755) – Bratislava · **76**
 - [New Balance EMEA / Customer Service Agent (Full-Time) - German Speaker](https://haszno.com/hu/allasok/kulso/546546) – Bratislava · **80**
 - [New Balance EMEA / Customer Service Agent (Full-Time) - French Speaker](https://haszno.com/hu/allasok/kulso/546535) – Bratislava · **80**
@@ -160,15 +170,15 @@ Haszno Score: **76**/100
 
 ## Silcotec Europe (SK) s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Customer Account Specialist (Správa zákazníckych objednávok)](https://haszno.com/hu/allasok/kulso/579052) – Družstevná 14, Komárno · **72**
+- [Customer Account Specialist (Správa zákazníckych objednávok)](https://haszno.com/hu/allasok/kulso/579052) – Družstevná 14, Komárno · **69**
 
 ## SLKJ, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Part-Time Administration &amp; Customer Support Assistant – Púchov Area](https://haszno.com/hu/allasok/kulso/595276) – Remote work · **74**
+- [Part-Time Administration &amp; Customer Support Assistant – Púchov Area](https://haszno.com/hu/allasok/kulso/595276) – Remote work · **70**
 
 ## SLOVNAFT, a.s. (1)
 
@@ -196,9 +206,9 @@ Haszno Score: **61**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **64**
+- [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **62**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (1)
 

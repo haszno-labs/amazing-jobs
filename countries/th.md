@@ -6,13 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Recruitment CoSourcing – Thailand · **70** · 🆕
-
-## AbbVie (1)
-
-Haszno Score: **70**/100
-
-- [Key Account Manager - Pharmaceuticals (Hospital Channel)](https://haszno.com/hu/allasok/kulso/415027) – Thailand · **70**
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Osotspa – Thailand · **73** · 🆕
 
 ## Cartrack (2)
 
@@ -40,11 +34,17 @@ Haszno Score: **78**/100
 
 - [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **78**
 
+## Osotspa (1)
+
+Haszno Score: **73**/100
+
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **73** · 🆕
+
 ## Recruitment CoSourcing (1)
 
 Haszno Score: **70**/100
 
-- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **70** · 🆕
+- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **70**
 
 ## Rippling (1)
 

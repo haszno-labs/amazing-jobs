@@ -36,9 +36,9 @@ Haszno Score: **73**/100
 
 ## Humán Centrum Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/559973) – Eger · **82**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/559973) – Eger · **79**
 - [HR Gyakornok (Eger)](https://haszno.com/hu/allasok/kulso/405078) – Eger · **90**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)

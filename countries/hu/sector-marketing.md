@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-190 open jobs · 127 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+189 open jobs · 127 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Trenkwalder – Vecsés · **77** · 🆕
 - [Store Visual Merchandiser](https://haszno.com/hu/allasok/kulso/619725) – Lc Waikiki Retail Hu Kft. – Budapest · **78** · 🆕
@@ -13,7 +13,6 @@
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Pannon Work Iskolaszövetkezet – Kaposvár · **85** · 🆕
 - [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/602020) – LastPass – Hungary · remote · **73** · 🆕
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Formlabs – Budapest, Hungary · **98** · 🆕
-- [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Superz Perfume Kft. – Budapest · **78** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -195,9 +194,9 @@ Haszno Score: **70**/100
 
 ## Eli Lilly (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Consumer Marketing Manager Hungary](https://haszno.com/hu/allasok/kulso/490349) – Hungary · **58**
+- [Consumer Marketing Manager Hungary](https://haszno.com/hu/allasok/kulso/490349) – Hungary · **56**
 
 ## Emerson (1)
 
@@ -240,7 +239,7 @@ Haszno Score: **68**/100
 
 ## Formlabs (9)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Budapest, Hungary · **98** · 🆕
 - [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **96**
@@ -249,7 +248,7 @@ Haszno Score: **84**/100
 - [Trade Show Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44043) – Budapest, Hungary · **75**
 - [Social Media and Community Operations Specialist](https://haszno.com/hu/allasok/kulso/44035) – Budapest, Hungary · **80**
 - [Senior Events Marketing Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44034) – Budapest, Hungary · **83**
-- [Field Marketing Specialist (Events)](https://haszno.com/hu/allasok/kulso/44028) – Budapest, Hungary · **80**
+- [Field Marketing Specialist (Events)](https://haszno.com/hu/allasok/kulso/44028) – Budapest, Hungary · **75**
 - [Event Marketing Manager (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44027) – Budapest, Hungary · **75**
 
 ## Four Creation Kft. (1)
@@ -467,15 +466,14 @@ Haszno Score: **78**/100
 
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
-## Mind-Diák Iskolaszövetkezet (8)
+## Mind-Diák Iskolaszövetkezet (7)
 
 Haszno Score: **79**/100
 
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **85**
 - [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
-- [Reklamációkezelő gyakornok](https://haszno.com/hu/allasok/kulso/559958) – Budaörs · **75**
-- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **82**
+- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **80**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559945) – Budapest XII. · **80**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **85**
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **72**
@@ -612,18 +610,18 @@ Haszno Score: **73**/100
 
 ## Puppetworks Budapest Produkcios Kft. (10)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Lead Environment Artist](https://haszno.com/hu/allasok/kulso/467426) – Hungary · **70**
-- [Asset Generalist](https://haszno.com/hu/allasok/kulso/467425) – Hungary · **70**
-- [Matte Painter](https://haszno.com/hu/allasok/kulso/467424) – Hungary · **70**
-- [Shot TD](https://haszno.com/hu/allasok/kulso/467423) – Hungary · **70**
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/467421) – Hungary · **70**
-- [Production Manager](https://haszno.com/hu/allasok/kulso/467420) – Hungary · **70**
-- [Layout and Shot TD](https://haszno.com/hu/allasok/kulso/467418) – Hungary · **70**
-- [Production Assistant](https://haszno.com/hu/allasok/kulso/467417) – Hungary · **70**
-- [Illustrator](https://haszno.com/hu/allasok/kulso/467416) – Hungary · **70**
-- [Rigging Artist](https://haszno.com/hu/allasok/kulso/467415) – Hungary · **70**
+- [Lead Environment Artist](https://haszno.com/hu/allasok/kulso/467426) – Hungary · **68**
+- [Asset Generalist](https://haszno.com/hu/allasok/kulso/467425) – Hungary · **68**
+- [Matte Painter](https://haszno.com/hu/allasok/kulso/467424) – Hungary · **68**
+- [Shot TD](https://haszno.com/hu/allasok/kulso/467423) – Hungary · **68**
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/467421) – Hungary · **68**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/467420) – Hungary · **68**
+- [Layout and Shot TD](https://haszno.com/hu/allasok/kulso/467418) – Hungary · **68**
+- [Production Assistant](https://haszno.com/hu/allasok/kulso/467417) – Hungary · **68**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/467416) – Hungary · **68**
+- [Rigging Artist](https://haszno.com/hu/allasok/kulso/467415) – Hungary · **68**
 
 ## Radelit Kft. (1)
 
@@ -710,7 +708,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Budapest · **78** · 🆕
+- [Grafikus](https://haszno.com/hu/allasok/kulso/601351) – Budapest · **78**
 
 ## Szerencsejatek Zrt. (1)
 
@@ -793,9 +791,9 @@ Haszno Score: **70**/100
 
 ## Volare Vitae ApS (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **81**
+- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **79**
 
 ## Voodoo (1)
 

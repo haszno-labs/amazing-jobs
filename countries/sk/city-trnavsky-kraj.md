@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-70 open jobs · 57 companies · Haszno Score 74/100
+70 open jobs · 57 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,9 +55,9 @@ Haszno Score: **71**/100
 
 ## Dolphin Central Europe, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Distribútor s vodičským preukazom skupiny C](https://haszno.com/hu/allasok/kulso/579128) – Bratislavský kraj, Trnavský kraj · **77**
+- [Distribútor s vodičským preukazom skupiny C](https://haszno.com/hu/allasok/kulso/579128) – Bratislavský kraj, Trnavský kraj · **74**
 
 ## EKOPLAST RA s.r.o. (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **69**/100
 
 ## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **82**
+- [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **80**
 
 ## KON - RAD spol. s r.o. (1)
 
@@ -189,9 +189,9 @@ Haszno Score: **76**/100
 
 ## LiftTechnik s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **74**
+- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **70**
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 
@@ -205,9 +205,9 @@ Haszno Score: **70**/100
 
 ## LUMAR parts s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **56**/100
 
-- [Vodič /skladník autodielov Trnava, Piešťany](https://haszno.com/hu/allasok/kulso/595295) – Trnavský kraj · **60**
+- [Vodič /skladník autodielov Trnava, Piešťany](https://haszno.com/hu/allasok/kulso/595295) – Trnavský kraj · **56**
 
 ## ManpowerGroup Slovensko s.r.o. (5)
 
@@ -307,9 +307,9 @@ Haszno Score: **72**/100
 
 ## Sanita a technika, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Šofér/ka servisného vozidla](https://haszno.com/hu/allasok/kulso/595258) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **72**
+- [Šofér/ka servisného vozidla](https://haszno.com/hu/allasok/kulso/595258) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **68**
 
 ## SKELETON, a. s. (1)
 
@@ -337,9 +337,9 @@ Haszno Score: **67**/100
 
 ## Sociálna poisťovňa, ústredie (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565404) – Trnavský kraj · **76**
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565404) – Trnavský kraj · **74**
 
 ## SOLIDWAY, s.r.o. (1)
 

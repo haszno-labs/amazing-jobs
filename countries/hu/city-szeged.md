@@ -130,10 +130,10 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **77**
-- [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **78**
+- [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **75**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **85**
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)

@@ -1,14 +1,18 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-23 open jobs · 20 companies · Haszno Score 71/100
+24 open jobs · 21 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Johnson &amp; Johnson MedTech – Bratislava · **73** · 🆕
+
 ## ALEX PETERSON s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **79**
+- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **75**
 
 ## Alternex s. r. o. (1)
 
@@ -18,9 +22,9 @@ Haszno Score: **66**/100
 
 ## Amazon Europe (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Senior VAT Analyst , EMEA VAT compliance](https://haszno.com/hu/allasok/kulso/576707) – Bratislava · **62**
+- [Senior VAT Analyst , EMEA VAT compliance](https://haszno.com/hu/allasok/kulso/576707) – Bratislava · **59**
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -43,15 +47,21 @@ Haszno Score: **74**/100
 
 ## exe, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **75**
+- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **71**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **78**
+- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **76**
+
+## Johnson &amp; Johnson MedTech (1)
+
+Haszno Score: **73**/100
+
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **73** · 🆕
 
 ## Kyndryl Services Slovensko, spol. s r.o. (1)
 

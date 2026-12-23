@@ -1,12 +1,8 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – ALIEN RESORT s. r. o. – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **71**/100
 
-- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71** · 🆕
+- [Hotelový nočný recepčný/á](https://haszno.com/hu/allasok/kulso/623070) – Hotel Gracia Bratislava, Rázusovo nábrežie, Staré Mesto · **71**
 
 ## Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) (1)
 
@@ -41,9 +37,9 @@ Haszno Score: **77**/100
 
 ## CONCEPT CLINIC (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Dermatológ/Dermatologička (Atestovaný/á alebo v Atestačnej príprave)](https://haszno.com/hu/allasok/kulso/579015) – Zuckermandel, Staré Mesto · **69**
+- [Dermatológ/Dermatologička (Atestovaný/á alebo v Atestačnej príprave)](https://haszno.com/hu/allasok/kulso/579015) – Zuckermandel, Staré Mesto · **66**
 
 ## Danube Hotel Operations s. r. o. (1)
 
@@ -96,9 +92,9 @@ Haszno Score: **76**/100
 
 ## Magistrát hlavného mesta SR Bratislavy (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Administratívno-ekonomická podpora](https://haszno.com/hu/allasok/kulso/557165) – Magistrát hlavného mesta Slovenskej republiky Bratislavy, Primaciálne námestie, Staré Mesto · **76**
+- [Administratívno-ekonomická podpora](https://haszno.com/hu/allasok/kulso/557165) – Magistrát hlavného mesta Slovenskej republiky Bratislavy, Primaciálne námestie, Staré Mesto · **74**
 
 ## Mediale s. r. o. (1)
 
@@ -108,9 +104,9 @@ Haszno Score: **67**/100
 
 ## Múzeum mesta Bratislavy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Manažér/manažérka aplikácií a digitálnych riešení](https://haszno.com/hu/allasok/kulso/555187) – Radničná 577/1, Staré Mesto · **70**
+- [Manažér/manažérka aplikácií a digitálnych riešení](https://haszno.com/hu/allasok/kulso/555187) – Radničná 577/1, Staré Mesto · **67**
 
 ## NELIRENT, s. r. o. (3)
 

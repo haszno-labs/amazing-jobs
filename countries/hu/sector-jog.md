@@ -170,9 +170,9 @@ Haszno Score: **81**/100
 
 ## L'Oréal (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **62**
+- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **60**
 
 ## Lgt Capital Partners AG (1)
 
@@ -329,9 +329,9 @@ Haszno Score: **93**/100
 
 ## Veolia ￨ Hungary (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **65**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **63**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

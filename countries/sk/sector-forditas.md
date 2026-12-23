@@ -48,12 +48,12 @@ Haszno Score: **80**/100
 
 ## IT - svet mladých, o.z. (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579148) – Piešťany · **74**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **74**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **74**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579017) – Nitra · **74**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579148) – Piešťany · **71**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **71**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **71**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579017) – Nitra · **71**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **76**
 
 ## Jazyková škola LUKRA (1)
@@ -64,9 +64,9 @@ Haszno Score: **66**/100
 
 ## Krúžky v škole o.z. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **71**
+- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **69**
 
 ## Mindrift (4)
 

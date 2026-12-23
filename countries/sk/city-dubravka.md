@@ -1,6 +1,6 @@
 # Dúbravka · Slovakia – Szlovákia
 
-30 open jobs · 15 companies · Haszno Score 74/100
+30 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,10 +56,10 @@ Haszno Score: **72**/100
 
 ## HardWood VetCare j. s. a. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Veterinárny/a lekár/ka so zameraním na neurológiu](https://haszno.com/hu/allasok/kulso/580632) – Na vrátkach, Dúbravka · **69**
-- [Hľadáme parťáka/parťáčku so srdcom pre zvieratá. Je to Tvoja práca snov? Sibra Bratislava](https://haszno.com/hu/allasok/kulso/557386) – Na vrátkach, Dúbravka · **72**
+- [Hľadáme parťáka/parťáčku so srdcom pre zvieratá. Je to Tvoja práca snov? Sibra Bratislava](https://haszno.com/hu/allasok/kulso/557386) – Na vrátkach, Dúbravka · **70**
 
 ## MEDICAL GLASS, a.s. (4)
 
@@ -72,10 +72,10 @@ Haszno Score: **78**/100
 
 ## Micro-Epsilon Inspection s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Mechanik / Mechanička ( Mechanická montáž automatizačných liniek )](https://haszno.com/hu/allasok/kulso/579357) – Drobného 25A, Dúbravka · **80**
-- [Konštruktér/ Konštruktérka (medior)](https://haszno.com/hu/allasok/kulso/579241) – Drobného 25A, Dúbravka · **80**
+- [Mechanik / Mechanička ( Mechanická montáž automatizačných liniek )](https://haszno.com/hu/allasok/kulso/579357) – Drobného 25A, Dúbravka · **77**
+- [Konštruktér/ Konštruktérka (medior)](https://haszno.com/hu/allasok/kulso/579241) – Drobného 25A, Dúbravka · **77**
 - [Programátor/Programátorka riadiacich systémov PLC (medior)](https://haszno.com/hu/allasok/kulso/566274) – Drobného, Dúbravka · **80**
 - [Programátor/Programátorka riadiacich systémov PLC (junior)](https://haszno.com/hu/allasok/kulso/554207) – Drobného, Dúbravka · **82**
 
@@ -93,9 +93,9 @@ Haszno Score: **62**/100
 
 ## NÁRUČ Senior &amp; Junior (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Sestra](https://haszno.com/hu/allasok/kulso/579066) – Fedákova, Dúbravka · **72**
+- [Sestra](https://haszno.com/hu/allasok/kulso/579066) – Fedákova, Dúbravka · **69**
 
 ## PAUL GREGORY s. r. o. (1)
 
