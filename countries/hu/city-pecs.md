@@ -1,13 +1,20 @@
 # Pécs · Hungary – Magyarország
 
-40 open jobs · 30 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+45 open jobs · 33 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
+- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Raben Trans European Hungary Kft. – Pécs · **78** · 🆕
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Seiren Hungary Kft. – Pécs · **81** · 🆕
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629856) – Seiren Hungary Kft. – Pécs · **81** · 🆕
+- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Padthaiwokbar Kft. – Pécs · **85** · 🆕
+- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Padthaiwokbar Kft. – Pécs · **85** · 🆕
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Prec Tech Kft. – Pécs · **78** · 🆕
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Cnc Partner Kft. – Pécs · **78** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -21,6 +28,12 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **78**
+
+## Cnc Partner Kft. (1)
+
+Haszno Score: **78**/100
+
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **78** · 🆕
 
 ## Concentrix (5)
 
@@ -113,18 +126,6 @@ Haszno Score: **80**/100
 
 - [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **80**
 
-## Mads Marton Aron Iskolaszövetkezet (1)
-
-Haszno Score: **78**/100
-
-- [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/400971) – Pécs · **78**
-
-## Magyar Allamkincstar (1)
-
-Haszno Score: **78**/100
-
-- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/358130) – Pécs · **78**
-
 ## Novochem Agro Kft. (1)
 
 Haszno Score: **75**/100
@@ -137,11 +138,37 @@ Haszno Score: **83**/100
 
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **83**
 
+## Padthaiwokbar Kft. (2)
+
+Haszno Score: **85**/100
+
+- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **85** · 🆕
+- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **85** · 🆕
+
+## Prec Tech Kft. (1)
+
+Haszno Score: **78**/100
+
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **78** · 🆕
+
+## Raben Trans European Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **78** · 🆕
+
 ## Schneider Autohaz Kft. (1)
 
 Haszno Score: **72**/100
 
 - [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **72**
+
+## Seiren Hungary Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629856) – Pécs · **81** · 🆕
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **81** · 🆕
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
@@ -176,9 +203,9 @@ Haszno Score: **69**/100
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **73**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **78**
 
 ## Trenkwalder (2)
 

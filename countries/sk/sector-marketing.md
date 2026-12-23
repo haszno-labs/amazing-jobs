@@ -1,12 +1,8 @@
 # Marketing · Slovakia – Szlovákia
 
-810 open jobs · 481 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+810 open jobs · 481 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – INFUSE – Slovakia · remote · **34** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -1153,9 +1149,9 @@ Haszno Score: **72**/100
 
 ## INFUSE (1)
 
-Haszno Score: **34**/100
+Haszno Score: **36**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **34** · 🆕
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **36**
 
 ## Inšpektorát práce Banská Bystrica (1)
 

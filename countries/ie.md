@@ -1,19 +1,12 @@
 # Ireland – Írország
 
-42 open jobs · 26 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+43 open jobs · 27 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Huntress – Ireland · remote · **78** · 🆕
-- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Huntress – Ireland · remote · **78** · 🆕
-- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – ClickUp – Ireland · remote · **78** · 🆕
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Huntress – Ireland · remote · **84** · 🆕
-- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – ClickUp – Ireland · remote · **78** · 🆕
-- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Huntress – Ireland · remote · **80** · 🆕
-- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Astronomer – Ireland · remote · **78** · 🆕
-- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – AlphaSense – Ireland · remote · **81** · 🆕
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Wrike – Ireland · **80** · 🆕
 
 ## Ajax Systems (1)
 
@@ -25,7 +18,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – Ireland · remote · **81** · 🆕
+- [Senior Product Security Engineer](https://haszno.com/hu/allasok/kulso/602154) – Ireland · remote · **81**
 
 ## Armada (1)
 
@@ -37,7 +30,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **78** · 🆕
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **78**
 
 ## Bjak (1)
 
@@ -49,8 +42,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **78** · 🆕
-- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **78** · 🆕
+- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **78**
+- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **78**
 
 ## Codec (1)
 
@@ -65,11 +58,11 @@ Haszno Score: **72**/100
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **74**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/367585) – Ireland · remote · **69**
 
-## Corpay (1)
+## Dr.Shane Cadden (1)
 
 Haszno Score: **68**/100
 
-- [Product Manager Fleet Growth](https://haszno.com/hu/allasok/kulso/419172) – Ireland · **68**
+- [Dentist](https://haszno.com/hu/allasok/kulso/632462) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **68**
 
 ## Dropbox (2)
 
@@ -116,10 +109,10 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Ireland · remote · **80** · 🆕
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **84** · 🆕
-- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78** · 🆕
-- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78** · 🆕
+- [Principal Threat Intel Incident Commander](https://haszno.com/hu/allasok/kulso/620929) – Ireland · remote · **80**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **84**
+- [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78**
+- [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78**
 
 ## Ipsos (1)
 
@@ -186,3 +179,9 @@ Haszno Score: **76**/100
 - [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
 - [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **75**
 - [DevOps Engineer (Observability)](https://haszno.com/hu/allasok/kulso/367612) – Ireland · remote · **75**
+
+## Wrike (1)
+
+Haszno Score: **80**/100
+
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **80** · 🆕

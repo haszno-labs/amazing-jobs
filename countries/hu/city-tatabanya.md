@@ -6,9 +6,9 @@
 
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **80**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Grundfos Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **78**
+- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **76**
 
 ## Hr Fix Kft. (1)
 

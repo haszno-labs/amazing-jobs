@@ -5196,11 +5196,11 @@ Haszno Score: **76**/100
 
 ## Danfoss (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78**
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **68**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **72**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
 
 ## Danfoss Power Solutions a.s. (12)
 
@@ -5640,10 +5640,10 @@ Haszno Score: **61**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
 
 ## Desma Slovakia s.r.o. (1)
 
@@ -7044,12 +7044,6 @@ Haszno Score: **70**/100
 - [CNC programátor/ka plechových dielov](https://haszno.com/hu/allasok/kulso/588097) – Nymburk · **65**
 - [AI Software Development Moveworks / ServiceNow](https://haszno.com/hu/allasok/kulso/574793) – Remote work · **74**
 - [Zvárač/-ka](https://haszno.com/hu/allasok/kulso/553581) – Nymburk · **70**
-
-## Enjoy Gaming LLC (1)
-
-Haszno Score: **83**/100
-
-- [Senior Product Analyst (iGaming)](https://haszno.com/hu/allasok/kulso/406734) – Slovakia · remote · **83**
 
 ## ENPECO a.s. (1)
 

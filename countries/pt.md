@@ -1,30 +1,22 @@
 # Portugal – Portugália
 
-42 open jobs · 30 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+40 open jobs · 28 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Tether Operations Limited – Portugal · **88** · 🆕
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Gopuff – Portugal · **73** · 🆕
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Decskill – Lisbon, Portugal · **71** · 🆕
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Körber – Portugal · **73** · 🆕
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Inetum – Portugal · **77** · 🆕
-- [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – TAP Air Portugal – Portugalia · **72** · 🆕
 
 ## Accenture (1)
 
 Haszno Score: **82**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **82**
-
-## ADVANS Group (1)
-
-Haszno Score: **65**/100
-
-- [Senior Full Stack Engineer (.NET / C\#)](https://haszno.com/hu/allasok/kulso/419291) – Portugal · **65**
 
 ## Air Apps (1)
 
@@ -141,7 +133,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **77** · 🆕
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **77**
 
 ## Körber (1)
 
@@ -177,7 +169,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **68**/100
 
-- [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **72** · 🆕
+- [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **72**
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/557334) – Portugalia · **60**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **70**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **68**
@@ -199,9 +191,3 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Technical Manager - Platform Services Mobile Foundations](https://haszno.com/hu/allasok/kulso/367581) – Portugal · remote · **71**
-
-## Welo Global (1)
-
-Haszno Score: **76**/100
-
-- [Project Lion - Senior Prompt Engineer - Portugal (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354662) – Portugal · remote · **76**

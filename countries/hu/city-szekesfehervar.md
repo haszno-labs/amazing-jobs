@@ -1,14 +1,15 @@
 # Székesfehérvár · Hungary – Magyarország
 
-66 open jobs · 46 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+66 open jobs · 45 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **74** · 🆕
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Medicare Zrt. – Székesfehérvár · **85** · 🆕
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Pannonjob Kft. – Székesfehérvár · **85** · 🆕
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Pannonjob Kft. – Székesfehérvár · **85** · 🆕
 
 ## A Credit Kft. (1)
@@ -26,9 +27,9 @@ Haszno Score: **80**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **73**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
 
 ## Axial Kft. (1)
 
@@ -80,12 +81,6 @@ Haszno Score: **75**/100
 
 - [Projektcsoport vezető – Export projektek (belsőépítészeti terület)](https://haszno.com/hu/allasok/kulso/284205) – Székesfehérvár · **75**
 
-## Grundfos Pumps (1)
-
-Haszno Score: **68**/100
-
-- [Gyártósori operátor - Székesfehérvár](https://haszno.com/hu/allasok/kulso/416126) – Székesfehérvár · **68**
-
 ## Hanon Systems Hungary Kft. Szekesfehervar (1)
 
 Haszno Score: **70**/100
@@ -101,9 +96,9 @@ Haszno Score: **81**/100
 
 ## Howmet Aerospace (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71** · 🆕
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74** · 🆕
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
@@ -113,10 +108,10 @@ Haszno Score: **73**/100
 
 ## Howmet Kofem Kft. Shared Services (3)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **78**
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
+- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **73**
+- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **73**
 - [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **73**
 
 ## Hydro Extrusion Hungary Kft. (1)
@@ -186,10 +181,11 @@ Haszno Score: **71**/100
 
 - [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **71**
 
-## Pannonjob Kft. (9)
+## Pannonjob Kft. (10)
 
 Haszno Score: **81**/100
 
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **85** · 🆕
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **85** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **85**
 - [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **80**
@@ -234,9 +230,9 @@ Haszno Score: **85**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **85**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **80**
 
 ## Spektrum (1)
 

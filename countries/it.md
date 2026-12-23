@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,103 open jobs · 1,052 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+4,099 open jobs · 1,051 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4468,14 +4468,13 @@ Haszno Score: **52**/100
 
 - [OSS CLINICA BRA](https://haszno.com/hu/allasok/kulso/557268) – Bra,in Provincia di Cuneo · **52**
 
-## LeTueLezioni (4)
+## LeTueLezioni (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **77**
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **77**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **77**
-- [Insegnante di Fisica- Part Time](https://haszno.com/hu/allasok/kulso/419236) – Italy · **70**
 
 ## Lexroom (5)
 
@@ -6623,12 +6622,6 @@ Haszno Score: **59**/100
 Haszno Score: **73**/100
 
 - [Software / Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/510821) – Italy · remote · **73**
-
-## PSI CRO (1)
-
-Haszno Score: **73**/100
-
-- [Senior/Lead SAS Developer (SDTM)](https://haszno.com/hu/allasok/kulso/419364) – Italy · **73**
 
 ## Quince (1)
 

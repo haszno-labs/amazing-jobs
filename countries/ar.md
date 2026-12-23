@@ -1,21 +1,15 @@
 # Argentina – Argentína
 
-56 open jobs · 33 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+52 open jobs · 32 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **77** · 🆕
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **77** · 🆕
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Softtek – Argentina · **77** · 🆕
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Areti Bank – Argentina · **78** · 🆕
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Mize – Argentina · **70** · 🆕
-- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Mitto – Argentina · **78** · 🆕
-- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Halter – Argentina · remote · **78** · 🆕
-- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Halter – Argentina · remote · **78** · 🆕
-- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Halter – Argentina · remote · **78** · 🆕
-- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Halter – Argentina · remote · **78** · 🆕
 
 ## 3Y Health (5)
 
@@ -91,10 +85,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **78** · 🆕
-- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **78** · 🆕
-- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **78** · 🆕
-- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **78** · 🆕
+- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **78**
+- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **78**
+- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **78**
+- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **78**
 
 ## Happy Agencies (1)
 
@@ -126,13 +120,13 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **78** · 🆕
+- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **78**
 
 ## Mize (1)
 
 Haszno Score: **70**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **70** · 🆕
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **70**
 
 ## Mural (1)
 
@@ -151,12 +145,11 @@ Haszno Score: **73**/100
 - [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **71**
 - [Director of Technology, Ad Tech](https://haszno.com/hu/allasok/kulso/410328) – Argentina · remote · **71**
 
-## On City (2)
+## On City (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75**
-- [On City selecciona Desarrollador RPA](https://haszno.com/hu/allasok/kulso/419178) – Argentina · **68**
 
 ## Particle41 (2)
 
@@ -192,19 +185,11 @@ Haszno Score: **68**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **68**
 
-## Spines (3)
+## Spines (1)
 
 Haszno Score: **68**/100
 
 - [Book Production Editor](https://haszno.com/hu/allasok/kulso/423309) – Argentina · **68**
-- [Finance Customer Support Specialist](https://haszno.com/hu/allasok/kulso/419220) – Argentina · **68**
-- [AI Video Trailer Creator / Multimedia Content Specialist](https://haszno.com/hu/allasok/kulso/419184) – Argentina · **68**
-
-## Stefanini (1)
-
-Haszno Score: **70**/100
-
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/419365) – Argentina · **70**
 
 ## The Ward Law Group (1)
 

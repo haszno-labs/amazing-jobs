@@ -1,12 +1,19 @@
 # Hong Kong SAR China – Hongkong KKT
 
-8 open jobs · 4 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+9 open jobs · 5 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Agilent Technologies – Hong Kong · **67** · 🆕
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Binance – Hong Kong SAR China · remote · **82** · 🆕
+
+## Agilent Technologies (1)
+
+Haszno Score: **67**/100
+
+- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **67** · 🆕
 
 ## Animoca Brands Limited (1)
 

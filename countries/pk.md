@@ -1,11 +1,12 @@
 # Pakistan – Pakisztán
 
-11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+11 open jobs · 10 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Motive – Pakistan · **77** · 🆕
 - [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – We Are Working – Pakistan · **70** · 🆕
 - [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Taent Sphere 360 – Pakistan · **70** · 🆕
 - [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – HR Ways – Pakistan · **70** · 🆕
@@ -35,17 +36,17 @@ Haszno Score: **85**/100
 
 - [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **85**
 
-## Lux Decor Collection (1)
-
-Haszno Score: **65**/100
-
-- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/419287) – Pakistan · **65**
-
 ## Mashreq (1)
 
 Haszno Score: **75**/100
 
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **75**
+
+## Motive (1)
+
+Haszno Score: **77**/100
+
+- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **77** · 🆕
 
 ## Productive Playhouse (1)
 

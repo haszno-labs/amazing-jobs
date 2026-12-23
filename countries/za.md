@@ -1,13 +1,19 @@
 # South Africa – Dél-afrikai Köztársaság
 
-12 open jobs · 10 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+12 open jobs · 10 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – INFUSE – South Africa · **73** · 🆕
-- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – Productive Playhouse – South Africa · **77** · 🆕
+- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – South Africa · **85** · 🆕
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – INFUSE – South Africa · **75** · 🆕
+
+## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
+
+Haszno Score: **85**/100
+
+- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **85** · 🆕
 
 ## Affinity International (1)
 
@@ -17,15 +23,9 @@ Haszno Score: **70**/100
 
 ## INFUSE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **73** · 🆕
-
-## JobRack (1)
-
-Haszno Score: **71**/100
-
-- [MaidThis - Senior Support &amp; Systems Specialist (GoHighLevel, Zapier, AI)](https://haszno.com/hu/allasok/kulso/419340) – South Africa · **71**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **75** · 🆕
 
 ## JWC Distribution Inc. (1)
 
@@ -56,7 +56,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **77** · 🆕
+- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **77**
 - [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **77**
 
 ## QuickTeam (1)

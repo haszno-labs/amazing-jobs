@@ -53,9 +53,9 @@ Haszno Score: **70**/100
 
 ## Danfoss (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
 
 ## Danfoss Power Solutions a.s. (2)
 

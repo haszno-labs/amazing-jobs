@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,007 open jobs · 509 companies · Haszno Score 74/100
+1,006 open jobs · 508 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -696,9 +696,9 @@ Haszno Score: **76**/100
 
 ## Danfoss (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **68**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
 
 ## Danfoss Power Solutions a.s. (3)
 
@@ -934,12 +934,6 @@ Haszno Score: **64**/100
 Haszno Score: **82**/100
 
 - [NOC/SOC Team Leader / Vedúci/a tímu dohľadového centra (m/ž)](https://haszno.com/hu/allasok/kulso/565548) – Miletičova 7, Bratislava · **82**
-
-## Enjoy Gaming LLC (1)
-
-Haszno Score: **83**/100
-
-- [Senior Product Analyst (iGaming)](https://haszno.com/hu/allasok/kulso/406734) – Slovakia · remote · **83**
 
 ## ENPECO a.s. (1)
 

@@ -1,18 +1,27 @@
 # South Korea – Dél-Korea
 
-16 open jobs · 12 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+21 open jobs · 12 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – Bjak – South Korea · **80** · 🆕
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – Bjak – South Korea · **80** · 🆕
+- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – Bjak – South Korea · **80** · 🆕
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – Bjak – South Korea · **80** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – Bjak – South Korea · **80** · 🆕
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – Bjak – South Korea · **80** · 🆕
-- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – GitLab – South Korea · remote · **83** · 🆕
 
-## Bjak (1)
+## Bjak (6)
 
 Haszno Score: **80**/100
 
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **80** · 🆕
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **80** · 🆕
+- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80** · 🆕
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **80** · 🆕
+- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **80** · 🆕
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **80** · 🆕
 
 ## Cohere (1)
@@ -31,7 +40,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **83** · 🆕
+- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **83**
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **83**
 
 ## Harper (1)

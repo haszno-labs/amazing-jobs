@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-13 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+12 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,12 +68,6 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – Denmark · **80**
-
-## Welo Global (1)
-
-Haszno Score: **76**/100
-
-- [Language Content Reviewer – Danish](https://haszno.com/hu/allasok/kulso/354677) – Denmark · remote · **76**
 
 ## Zip (1)
 

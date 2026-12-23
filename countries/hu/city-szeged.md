@@ -1,24 +1,34 @@
 # Szeged · Hungary – Magyarország
 
-44 open jobs · 34 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+43 open jobs · 36 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Bafu Kft. – Szeged · **78** · 🆕
 - [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Cib Bank Zrt. – Szeged · **85** · 🆕
+- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Metrans Szeged Kft. – Szeged · **78** · 🆕
+- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szegedi Kornyezetgazdalkodasi Nonprofit Kft. – Szeged · **78** · 🆕
+- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Pc Trade Systems Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **73**
+- [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **78**
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
 Haszno Score: **75**/100
 
 - [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **75**
+
+## Bafu Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **78** · 🆕
 
 ## Bonafarm Zrt. (1)
 
@@ -50,12 +60,6 @@ Haszno Score: **83**/100
 
 - [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **83**
 
-## Four Creation Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Lead Designer](https://haszno.com/hu/allasok/kulso/417693) – Szeged · **73**
-
 ## Furge Diak Iskolaszövetkezet (1)
 
 Haszno Score: **80**/100
@@ -80,20 +84,11 @@ Haszno Score: **73**/100
 
 - [Büfé eladó](https://haszno.com/hu/allasok/kulso/434508) – Szeged · **73**
 
-## Hungarosun Bt. (4)
-
-Haszno Score: **76**/100
-
-- [Napelemes kiserőmű és akkumulátoros energiatároló rendszer üzemeltető / monitoring szakember](https://haszno.com/hu/allasok/kulso/417815) – Szeged · **76**
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/417807) – Szeged · **76**
-- [Építésvezető építészeti területen](https://haszno.com/hu/allasok/kulso/417775) – Szeged · **76**
-- [Segédmunkás](https://haszno.com/hu/allasok/kulso/417734) – Szeged · **76**
-
 ## Kovacs Autoalkatresz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **78**
+- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **73**
 
 ## Linartech Autoszalon Kft. (1)
 
@@ -103,10 +98,10 @@ Haszno Score: **78**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85**
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **80**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **85**
 
 ## Mbh Bank Nyrt. (2)
 
@@ -121,6 +116,12 @@ Haszno Score: **82**/100
 
 - [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **83**
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
+
+## Metrans Szeged Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **78** · 🆕
 
 ## METRO Magyarország (1)
 
@@ -160,6 +161,12 @@ Haszno Score: **78**/100
 
 - [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
 
+## Pc Trade Systems Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **78** · 🆕
+
 ## Rackhost Zrt. (1)
 
 Haszno Score: **75**/100
@@ -180,16 +187,16 @@ Haszno Score: **90**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **85**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434505) – Szeged · **78**
 
 ## Sherry Tavasz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **73**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **78**
 
 ## Sole Mizo Zrt. (1)
 
@@ -204,6 +211,12 @@ Haszno Score: **79**/100
 - [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81**
 - [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **76**
 
+## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **78** · 🆕
+
 ## Szegedi Vizmu Zrt. (1)
 
 Haszno Score: **78**/100
@@ -212,9 +225,9 @@ Haszno Score: **78**/100
 
 ## Szent Gyorgyi Albert Agora (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **70**
+- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **65**
 
 ## Xeronext Kft. (1)
 

@@ -1,13 +1,14 @@
 # Kecskemét · Hungary – Magyarország
 
-48 open jobs · 34 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+49 open jobs · 35 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Trenkwalder – Kecskemét · **77** · 🆕
+- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Padthaiwokbar Kft. – Kecskemét · **85** · 🆕
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Hovany Csoport – Kecskemét · **75** · 🆕
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Trenkwalder – Kecskemét · **77** · 🆕
 
 ## ABB (1)
 
@@ -87,9 +88,9 @@ Haszno Score: **88**/100
 
 ## Hora Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **78**
+- [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **73**
 
 ## Hovany Csoport (1)
 
@@ -135,12 +136,11 @@ Haszno Score: **65**/100
 
 - [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/434486) – Kecskemét · **65**
 
-## Magyar Allamkincstar (2)
+## Magyar Allamkincstar (1)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [MFP pályázati referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/375256) – Kecskemét · **81**
-- [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/358131) – Kecskemét · **78**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -165,6 +165,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [HR specialista](https://haszno.com/hu/allasok/kulso/234164) – Kecskemét · **75**
+
+## Padthaiwokbar Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **85** · 🆕
 
 ## Pizza Forte Kft. (1)
 
@@ -203,11 +209,12 @@ Haszno Score: **65**/100
 
 - [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **65**
 
-## Trenkwalder (5)
+## Trenkwalder (6)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **77** · 🆕
+- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **77** · 🆕
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **77**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **72**
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/434428) – Kecskemét · **70**
 - [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/434374) – Kecskemét · **70**

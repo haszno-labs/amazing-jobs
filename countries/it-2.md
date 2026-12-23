@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,103 open jobs · 1,052 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+4,099 open jobs · 1,051 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2662,13 +2662,11 @@ Haszno Score: **75**/100
 
 - [Legal Counsel- (German-Speaking)](https://haszno.com/hu/allasok/kulso/459843) – Italy · remote · **75**
 
-## Welo Global (3)
+## Welo Global (1)
 
-Haszno Score: **71**/100
+Haszno Score: **63**/100
 
 - [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Italy · remote · **63**
-- [Maps Personalization Relevance Rater - Italian (Milan - Italy)](https://haszno.com/hu/allasok/kulso/354672) – Italy · remote · **74**
-- [Project Lion - Senior Prompt Engineer - Italy (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354664) – Italy · remote · **76**
 
 ## Work &amp; Work SA (2)
 

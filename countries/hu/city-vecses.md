@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-20 open jobs · 13 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+20 open jobs · 13 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,23 +12,23 @@
 
 ## Airmax Cargo Budapest Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
+- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **73**
 
 ## Bosch (2)
 
-Haszno Score: **97**/100
+Haszno Score: **96**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **97**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **97**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **95**
 
 ## Bosch Group (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **71**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **66**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
 
 ## Expeditors (2)

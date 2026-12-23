@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 59 companies · Haszno Score 77/100
+62 open jobs · 57 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **95**/100
 
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
-
-## Allamadossag Kezelo Központ Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/65475) – Budapest · **69**
 
 ## Atlas HXM (1)
 
@@ -120,12 +114,6 @@ Haszno Score: **76**/100
 
 - [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **76**
 
-## Euronics Vorosko Kft. (1)
-
-Haszno Score: **72**/100
-
-- [VÁLLALATI JOGÁSZ](https://haszno.com/hu/allasok/kulso/65467) – Budapest · **72**
-
 ## Gls General Logistics Systems Hungary Kft. (1)
 
 Haszno Score: **83**/100
@@ -134,9 +122,9 @@ Haszno Score: **83**/100
 
 ## Howmet Kofem Kft. Shared Services (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **78**
+- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **73**
 
 ## HSP Group (1)
 
@@ -158,9 +146,9 @@ Haszno Score: **81**/100
 
 ## Kav Nonprofit Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **75**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **70**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
@@ -225,9 +213,9 @@ Haszno Score: **83**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **73**
 
 ## Millenaris Nonprofit Kft. (1)
 
@@ -317,9 +305,9 @@ Haszno Score: **80**/100
 
 ## Vbu Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogász (közbeszerzési terület)](https://haszno.com/hu/allasok/kulso/226405) – Budapest · **75**
+- [Jogász (közbeszerzési terület)](https://haszno.com/hu/allasok/kulso/226405) – Budapest · **70**
 
 ## Veolia (1)
 
@@ -335,9 +323,9 @@ Haszno Score: **63**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **83**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **78**
 
 ## Vodafone (1)
 
@@ -347,9 +335,9 @@ Haszno Score: **68**/100
 
 ## Vois (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **65**
 
 ## Yadimen Consulting Limited (1)
 

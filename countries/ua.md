@@ -1,15 +1,15 @@
 # Ukraine – Ukrajna
 
-17 open jobs · 14 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+18 open jobs · 14 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Boosta – Ukraine · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **75** · 🆕
 - [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Valtech – Ukraine · **73** · 🆕
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Centro.team – Ukraine · **70** · 🆕
-- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Fluent Trade Technologies – Ukraine · **78** · 🆕
 
 ## Binance (2)
 
@@ -18,10 +18,11 @@ Haszno Score: **79**/100
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **84**
 - [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **73**
 
-## Boosta (1)
+## Boosta (2)
 
 Haszno Score: **80**/100
 
+- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **80** · 🆕
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **80**
 
 ## BrainStack (1)
@@ -44,9 +45,9 @@ Haszno Score: **77**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **77**
+- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **75**
 
 ## EverAI (2)
 
@@ -59,7 +60,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78**
 
 ## Kyivstar (1)
 

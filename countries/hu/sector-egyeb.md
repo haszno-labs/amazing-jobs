@@ -1,12 +1,16 @@
 # Other – Egyéb · Hungary – Magyarország
 
-87 open jobs · 61 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+90 open jobs · 60 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Bkk Zrt. – Hungary · **77** · 🆕
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Bkk Zrt. – Hungary · **77** · 🆕
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Bkk Zrt. – Hungary · **77** · 🆕
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Bkk Zrt. – Hungary · **77** · 🆕
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **74** · 🆕
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Sensirion AG – Hungary · **73** · 🆕
 
 ## ABB (1)
@@ -23,9 +27,9 @@ Haszno Score: **76**/100
 
 ## Adecco Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **85**
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **80**
 
 ## ADHR GROUP Cento (4)
 
@@ -61,10 +65,14 @@ Haszno Score: **83**/100
 
 - [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **83**
 
-## Bkk Zrt. (1)
+## Bkk Zrt. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **77** · 🆕
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **77** · 🆕
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **77** · 🆕
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **77** · 🆕
 - [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80**
 
 ## BlackBelt (2)
@@ -100,9 +108,9 @@ Haszno Score: **62**/100
 
 ## Commsignia (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **64**
+- [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **67**
 
 ## Decathlon (2)
 
@@ -173,9 +181,9 @@ Haszno Score: **80**/100
 
 ## Howmet Aerospace (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71** · 🆕
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74** · 🆕
 
 ## Humán Centrum Kft. (2)
 
@@ -238,12 +246,6 @@ Haszno Score: **92**/100
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
-
-## Mckinsey Magyarországi (1)
-
-Haszno Score: **62**/100
-
-- [Associate](https://haszno.com/hu/allasok/kulso/400953) – Hungary · **62**
 
 ## Mind-Diák Iskolaszövetkezet (11)
 

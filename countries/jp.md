@@ -1,19 +1,18 @@
 # Japan – Japán
 
-34 open jobs · 18 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+33 open jobs · 18 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – One World Global Services – Japan · **77** · 🆕
 - [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Hyred – Japan · **70** · 🆕
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Whistle – Japan · **75** · 🆕
-- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – GitLab – Japan · remote · **81** · 🆕
 
-## Akamai Technologies (10)
+## Akamai Technologies (9)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **77**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **77**
@@ -24,7 +23,6 @@ Haszno Score: **76**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **77**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **77**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **77**
-- [Major Account Executive](https://haszno.com/hu/allasok/kulso/419197) – Japan · **70**
 
 ## Canonical (2)
 
@@ -56,7 +54,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **81** · 🆕
+- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **81**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **83**
 

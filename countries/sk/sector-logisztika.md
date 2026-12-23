@@ -98,9 +98,9 @@ Haszno Score: **69**/100
 
 ## Danfoss (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **72**
 
 ## Danfoss Power Solutions a.s. (1)
 

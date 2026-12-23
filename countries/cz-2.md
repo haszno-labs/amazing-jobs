@@ -1,10 +1,23 @@
 # Czechia – Csehország
 
-7,358 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## INVESSALES, spol. s r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**
+
+## Invity (2)
+
+Haszno Score: **67**/100
+
+- [Social Media Lead](https://haszno.com/hu/allasok/kulso/545519) – Praha · **62**
+- [Head of Financial Crime (AML &amp; Fraud)](https://haszno.com/hu/allasok/kulso/543516) – Praha · **71**
 
 ## INZEP CENTRUM, s.r.o. (1)
 
@@ -3776,10 +3789,11 @@ Haszno Score: **62**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **62**
 
-## ManpowerGroup s.r.o. (337)
+## ManpowerGroup s.r.o. (338)
 
 Haszno Score: **79**/100
 
+- [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – Olomoucký kraj · **82** · 🆕
 - [Servisní technik elektro – budoucí Team Leader](https://haszno.com/hu/allasok/kulso/614962) – Královéhradecký kraj · **84**
 - [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/606102) – Královéhradecký kraj · **84**
 - [Rozpočtář pozemních staveb](https://haszno.com/hu/allasok/kulso/606101) – Královéhradecký kraj · **84**
@@ -6023,9 +6037,9 @@ Haszno Score: **70**/100
 
 ## MSD (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **76**
+- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **73**
 
 ## MSD Czech Republic s.r.o. (1)
 
@@ -7677,6 +7691,12 @@ Haszno Score: **54**/100
 Haszno Score: **62**/100
 
 - [Pomocná síla do kuchyně](https://haszno.com/hu/allasok/kulso/560945) – Pomezí nad Ohří · **62**
+
+## Parexel (1)
+
+Haszno Score: **80**/100
+
+- [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Czechia · **80** · 🆕
 
 ## PARK Milín a.s. (1)
 
@@ -10334,28 +10354,3 @@ Haszno Score: **62**/100
 Haszno Score: **60**/100
 
 - [masér/ka](https://haszno.com/hu/allasok/kulso/615283) – Praha · **60**
-
-## RUSUMET s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Montér kovových konstrukcí (m/ž)](https://haszno.com/hu/allasok/kulso/563369) – Rosice · **65**
-
-## RUTSTAV s.r.o. (1)
-
-Haszno Score: **57**/100
-
-- [ZEDNÍK BEZ VZDĚLÁNÍ](https://haszno.com/hu/allasok/kulso/559461) – Czechia · **57**
-
-## RV Styl s. r. o. (1)
-
-Haszno Score: **52**/100
-
-- [Stavební dělník (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/558845) – Czechia · **52**
-
-## RYKA, s.r.o. (2)
-
-Haszno Score: **70**/100
-
-- [Zedníci (kromě zedníků ohnivzdorného zdiva)](https://haszno.com/hu/allasok/kulso/563393) – Praha · **68**
-- [Zedníci (kromě zedníků ohnivzdorného zdiva)](https://haszno.com/hu/allasok/kulso/559316) – Praha · **71**

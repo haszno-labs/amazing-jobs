@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,008 open jobs · 486 companies · Haszno Score 74/100 · 🆕 157 new in 24 h
+2,007 open jobs · 485 companies · Haszno Score 74/100 · 🆕 127 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (157)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (127)
 
 - [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/623121) – DXC Luxoft – Romania · remote · **78** · 🆕
 - [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/623122) – Celestica – Oradea · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Inginer agronom](https://haszno.com/hu/allasok/kulso/619981) – Teamland – Călărași (Călărași) · **74** · 🆕
 - [Pricing Specialist](https://haszno.com/hu/allasok/kulso/619982) – Teamland – București · **74** · 🆕
 - [Inginer Calitate](https://haszno.com/hu/allasok/kulso/619983) – Teamland – București · **74** · 🆕
-- … 117 more, marked 🆕 in the company list (all parts)
+- … 87 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -106,7 +106,7 @@ Haszno Score: **82**/100
 - [Lucrator Comercial - Casier](https://haszno.com/hu/allasok/kulso/618625) – București · **77**
 - [Grid Electrical Engineer](https://haszno.com/hu/allasok/kulso/618624) – București · **81**
 - [Senior Cash Collector - Bucharest (Hybrid)](https://haszno.com/hu/allasok/kulso/618621) – București · **83**
-- [Reprezentant vanzari industria Pharma](https://haszno.com/hu/allasok/kulso/617289) – Cluj-Napoca · **80**
+- [Reprezentant vanzari industria Pharma](https://haszno.com/hu/allasok/kulso/617289) – Cluj-Napoca · **77**
 - [Customer Support Service Assistant - Dutch](https://haszno.com/hu/allasok/kulso/616239) – București · **82**
 - [Data entry specialist](https://haszno.com/hu/allasok/kulso/613981) – București · **80**
 - [Operator alocare plăți](https://haszno.com/hu/allasok/kulso/613974) – București · **80**
@@ -536,9 +536,9 @@ Haszno Score: **71**/100
 
 ## Autonom (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Inginer Software Piatra Neamt](https://haszno.com/hu/allasok/kulso/612939) – Piatra-Neamț · **59**
+- [Inginer Software Piatra Neamt](https://haszno.com/hu/allasok/kulso/612939) – Piatra-Neamț · **57**
 
 ## AUTOWORLD SRL (1)
 
@@ -576,15 +576,15 @@ Haszno Score: **74**/100
 
 - [Sef Agentie](https://haszno.com/hu/allasok/kulso/616235) – Timișoara · **72**
 - [Area Sales Manager (Buzau-Vrancea-Bacau) \@BT Direct IFN SA](https://haszno.com/hu/allasok/kulso/612432) – Bacău · **74**
-- [Sef agentie](https://haszno.com/hu/allasok/kulso/608765) – Comănești (Bacău) · **74** · 🆕
-- [Manager Relatii Clienti Agribusiness](https://haszno.com/hu/allasok/kulso/608711) – Galați (Galați) · **74** · 🆕
+- [Sef agentie](https://haszno.com/hu/allasok/kulso/608765) – Comănești (Bacău) · **74**
+- [Manager Relatii Clienti Agribusiness](https://haszno.com/hu/allasok/kulso/608711) – Galați (Galați) · **74**
 - [Analist Credite Corporate](https://haszno.com/hu/allasok/kulso/608096) – Craiova · **74** · 🆕
 
 ## BANCA TRANSILVANIA SA (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Sef Agentie - Agentia Adjud](https://haszno.com/hu/allasok/kulso/617298) – Adjud · **78**
+- [Sef Agentie - Agentia Adjud](https://haszno.com/hu/allasok/kulso/617298) – Adjud · **75**
 - [Manager Relatii Clienti Microbusiness, Sucursala Bucuresti Vest](https://haszno.com/hu/allasok/kulso/616297) – București · **78**
 - [Asistent Manager Receptionist/a](https://haszno.com/hu/allasok/kulso/613907) – Cluj-Napoca · **78**
 
@@ -642,8 +642,8 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [MANIPULANT MARFURI](https://haszno.com/hu/allasok/kulso/608710) – Constanța · **78** · 🆕
-- [AGENT COMERCIAL/REPREZENTANT TEHNIC](https://haszno.com/hu/allasok/kulso/608709) – Constanța · **78** · 🆕
+- [MANIPULANT MARFURI](https://haszno.com/hu/allasok/kulso/608710) – Constanța · **78**
+- [AGENT COMERCIAL/REPREZENTANT TEHNIC](https://haszno.com/hu/allasok/kulso/608709) – Constanța · **78**
 
 ## BLITZ NETWORK S.A. (2)
 
@@ -662,7 +662,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Senior Graphic Designer \| Brand Identity &amp; Creative Design](https://haszno.com/hu/allasok/kulso/608708) – Brașov · **71** · 🆕
+- [Senior Graphic Designer \| Brand Identity &amp; Creative Design](https://haszno.com/hu/allasok/kulso/608708) – Brașov · **71**
 
 ## BRITISH AMERICAN TOBACCO (ROMANIA) TRADING SRL (2)
 
@@ -847,7 +847,7 @@ Haszno Score: **78**/100
 - [Financial Accountant - German Speaking](https://haszno.com/hu/allasok/kulso/622100) – București · **73**
 - [Financial Accountant - French Speaking](https://haszno.com/hu/allasok/kulso/622099) – București · **77**
 - [Client Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/618097) – București · **79**
-- [Customer Support - German Speaker](https://haszno.com/hu/allasok/kulso/608767) – București · **82** · 🆕
+- [Customer Support - German Speaker](https://haszno.com/hu/allasok/kulso/608767) – București · **82**
 
 ## COLIN'S (1)
 
@@ -867,7 +867,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Specialist îmbunătățire procese - Serviciul Transmisiuni și IT](https://haszno.com/hu/allasok/kulso/608768) – București · **77** · 🆕
+- [Specialist îmbunătățire procese - Serviciul Transmisiuni și IT](https://haszno.com/hu/allasok/kulso/608768) – București · **77**
 
 ## COMPUTER SERVICE NET SRL (1)
 
@@ -944,7 +944,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Consultant vânzări B2B – servicii și echipamente de printare](https://haszno.com/hu/allasok/kulso/608703) – Iași (Iași) · **77** · 🆕
+- [Consultant vânzări B2B – servicii și echipamente de printare](https://haszno.com/hu/allasok/kulso/608703) – Iași (Iași) · **77**
 
 ## CREPERIA FOOD S.R.L. (1)
 
@@ -1088,7 +1088,7 @@ Haszno Score: **80**/100
 - [Operator Distribuție Gaze Naturale (1752)](https://haszno.com/hu/allasok/kulso/612640) – Timișoara · **82**
 - [Buldoexcavatorist (1753)](https://haszno.com/hu/allasok/kulso/612539) – Deva · **82**
 - [Operator Echipamente Speciale Gaz (1751)](https://haszno.com/hu/allasok/kulso/612538) – Sibiu · **82**
-- [Inginer Exploatare Sisteme de Măsurare Inteligentă (670)](https://haszno.com/hu/allasok/kulso/608704) – Iași (Iași) · **82** · 🆕
+- [Inginer Exploatare Sisteme de Măsurare Inteligentă (670)](https://haszno.com/hu/allasok/kulso/608704) – Iași (Iași) · **82**
 
 ## DELIVERY SOLUTIONS (1)
 
@@ -1188,7 +1188,7 @@ Haszno Score: **72**/100
 - [Farmacist Depozit Bacau](https://haszno.com/hu/allasok/kulso/621631) – Bacău · **69**
 - [Sofer distributie medicamente Targu Mures](https://haszno.com/hu/allasok/kulso/621559) – Târgu Mureș · **69**
 - [Lucrator depozit medicamente Bacau](https://haszno.com/hu/allasok/kulso/618855) – Bacău · **71**
-- [Farmacist Diriginte in Vaslui](https://haszno.com/hu/allasok/kulso/617392) – Vaslui · **72**
+- [Farmacist Diriginte in Vaslui](https://haszno.com/hu/allasok/kulso/617392) – Vaslui · **69**
 - [Farmacist Diriginte in Bistrita](https://haszno.com/hu/allasok/kulso/616451) – Bistrița (Bistrița-Năsăud) · **72**
 - [Junior Buyer – Retail Farmaceutic (Emerging Talent Program)](https://haszno.com/hu/allasok/kulso/612742) – București · **74**
 - [Lucrator depozit (Chitila)](https://haszno.com/hu/allasok/kulso/612737) – Ilfov · **74**
@@ -1380,9 +1380,9 @@ Haszno Score: **76**/100
 
 ## EDIT STRUCTURAL SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [INGINER PROIECTANT REZISTENTA](https://haszno.com/hu/allasok/kulso/617304) – București · **77**
+- [INGINER PROIECTANT REZISTENTA](https://haszno.com/hu/allasok/kulso/617304) – București · **74**
 
 ## eJobs Group (6)
 
@@ -1839,7 +1839,7 @@ Haszno Score: **79**/100
 
 - [Operator productie](https://haszno.com/hu/allasok/kulso/613053) – Târgu Mureș · **80**
 - [Specialist Sănătate și Securitate în Muncă](https://haszno.com/hu/allasok/kulso/612954) – Târgu Mureș · **78**
-- [Consilier juridic](https://haszno.com/hu/allasok/kulso/608712) – Târgu Mureș · **80** · 🆕
+- [Consilier juridic](https://haszno.com/hu/allasok/kulso/608712) – Târgu Mureș · **80**
 
 ## GEIGER TRANSILVANIA SRL (1)
 
@@ -2044,9 +2044,9 @@ Haszno Score: **69**/100
 
 ## GoDaddy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/556673) – Romania · remote · **70**
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/556673) – Romania · remote · **72**
 
 ## GOOD WINDS MARINE SERVICES SRL (5)
 
@@ -2060,9 +2060,9 @@ Haszno Score: **83**/100
 
 ## GOODYEAR OPERATIONS ROMANIA S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Senior Agent Solutions Operations Customer Support - French Speaker](https://haszno.com/hu/allasok/kulso/617302) – București · **69**
+- [Senior Agent Solutions Operations Customer Support - French Speaker](https://haszno.com/hu/allasok/kulso/617302) – București · **66**
 
 ## GRADINARIU IMPORT EXPORT SRL (1)
 
@@ -2130,7 +2130,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [Farmacist Bacau, Tarnaveni, Dej, Reghin, Medias, Targu Mures](https://haszno.com/hu/allasok/kulso/608693) – Bacău · **71** · 🆕
+- [Farmacist Bacau, Tarnaveni, Dej, Reghin, Medias, Targu Mures](https://haszno.com/hu/allasok/kulso/608693) – Bacău · **71**
 
 ## HENDI ROMANIA S.R.L. (1)
 
@@ -2220,7 +2220,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **73** · 🆕
+- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **73**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **81**
 
 ## IKEA (1)
@@ -2289,7 +2289,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Reprezentant vanzari](https://haszno.com/hu/allasok/kulso/608694) – Bacău · **75** · 🆕
+- [Reprezentant vanzari](https://haszno.com/hu/allasok/kulso/608694) – Bacău · **75**
 
 ## Interbrands Orbico (1)
 
@@ -2380,8 +2380,8 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Asistent Vanzari JYSK Cosmopolis, Ștefăneștii de Jos](https://haszno.com/hu/allasok/kulso/618339) – București · **71**
-- [Director Adjunct de Magazin Turda](https://haszno.com/hu/allasok/kulso/608697) – Turda (Cluj) · **76** · 🆕
-- [Asistent Vanzari JYSK Hunedoara](https://haszno.com/hu/allasok/kulso/608696) – Hunedoara · **76** · 🆕
+- [Director Adjunct de Magazin Turda](https://haszno.com/hu/allasok/kulso/608697) – Turda (Cluj) · **76**
+- [Asistent Vanzari JYSK Hunedoara](https://haszno.com/hu/allasok/kulso/608696) – Hunedoara · **76**
 
 ## Kärcher (1)
 
@@ -2397,13 +2397,13 @@ Haszno Score: **69**/100
 
 ## Kaufland (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Șef Raion Satu Mare-Carpați (f/m)](https://haszno.com/hu/allasok/kulso/621829) – Satu Mare (Satu Mare) · **69**
-- [Tehnician Veterinar Iași C.U.G (f/m)](https://haszno.com/hu/allasok/kulso/617288) – Iași (Iași) · **72**
+- [Tehnician Veterinar Iași C.U.G (f/m)](https://haszno.com/hu/allasok/kulso/617288) – Iași (Iași) · **69**
 - [Farmacist Șef Otopeni (f/m)](https://haszno.com/hu/allasok/kulso/612740) – București · **74**
 - [Asistent Farmacist Otopeni (f/m)](https://haszno.com/hu/allasok/kulso/612632) – București · **74**
-- [Cadru Tehnic PSI part-time Deva (f/m)](https://haszno.com/hu/allasok/kulso/608695) – Deva · **74** · 🆕
+- [Cadru Tehnic PSI part-time Deva (f/m)](https://haszno.com/hu/allasok/kulso/608695) – Deva · **74**
 
 ## KiK (11)
 
@@ -2468,7 +2468,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Operatori sali de jocuri Petrosani](https://haszno.com/hu/allasok/kulso/608707) – Petroșani (Hunedoara) · **71** · 🆕
+- [Operatori sali de jocuri Petrosani](https://haszno.com/hu/allasok/kulso/608707) – Petroșani (Hunedoara) · **71**
 
 ## LEDMAX ELECTRONICS (1)
 
@@ -2530,7 +2530,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **67**/100
 
-- [Traducator autorizat limba engleza in Cluj-Napoca (la fata locului)](https://haszno.com/hu/allasok/kulso/608701) – Cluj-Napoca · **67** · 🆕
+- [Traducator autorizat limba engleza in Cluj-Napoca (la fata locului)](https://haszno.com/hu/allasok/kulso/608701) – Cluj-Napoca · **67**
 
 ## LIZY (1)
 
@@ -2656,15 +2656,15 @@ Haszno Score: **73**/100
 
 ## MANPOWER ROMANIA SRL (10)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Sef de schimb Mentenanta-Clucereasa](https://haszno.com/hu/allasok/kulso/618848) – Mioveni · **79**
 - [Specialist Suport Clienți cu Limba Germană – București \| Program Hibrid](https://haszno.com/hu/allasok/kulso/618549) – București · **77**
-- [Tehnician control calitate Timisoara (2 schimburi)](https://haszno.com/hu/allasok/kulso/617395) – Timișoara · **78**
-- [Operator mase plastice Timisoara ( 3 schimburi)](https://haszno.com/hu/allasok/kulso/617387) – Timișoara · **78**
-- [Manipulant marfa - Aricesti(Ploiesti)](https://haszno.com/hu/allasok/kulso/617294) – Ploiești · **80**
-- [Strungar](https://haszno.com/hu/allasok/kulso/617293) – Pitești · **76**
-- [Tehnician Control Calitate Produs si Proces](https://haszno.com/hu/allasok/kulso/617290) – Timișoara · **78**
+- [Tehnician control calitate Timisoara (2 schimburi)](https://haszno.com/hu/allasok/kulso/617395) – Timișoara · **75**
+- [Operator mase plastice Timisoara ( 3 schimburi)](https://haszno.com/hu/allasok/kulso/617387) – Timișoara · **75**
+- [Manipulant marfa - Aricesti(Ploiesti)](https://haszno.com/hu/allasok/kulso/617294) – Ploiești · **77**
+- [Strungar](https://haszno.com/hu/allasok/kulso/617293) – Pitești · **73**
+- [Tehnician Control Calitate Produs si Proces](https://haszno.com/hu/allasok/kulso/617290) – Timișoara · **75**
 - [Strungar](https://haszno.com/hu/allasok/kulso/617205) – Pitești · **76**
 - [Mecanic auto-Ploiesti](https://haszno.com/hu/allasok/kulso/614074) – Ploiești · **76**
 - [Mecanic auto service Iveco - Ploiesti](https://haszno.com/hu/allasok/kulso/613990) – Ploiești · **78**
@@ -3012,7 +3012,7 @@ Haszno Score: **52**/100
 
 Haszno Score: **69**/100
 
-- [Asistent Manager - NORWEKO MEDICAL (Teleradiologie) - București](https://haszno.com/hu/allasok/kulso/612118) – București · **69** · 🆕
+- [Asistent Manager - NORWEKO MEDICAL (Teleradiologie) - București](https://haszno.com/hu/allasok/kulso/612118) – București · **69**
 
 ## NOTINO LOGISTICS ROMANIA S.R.L. (1)
 
@@ -3036,13 +3036,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/608764) – Cluj-Napoca · **71** · 🆕
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/608764) – Cluj-Napoca · **71**
 
 ## NOVASERVIS FERRO GROUP SRL (1)
 
 Haszno Score: **77**/100
 
-- [Technical Support/ Field Service Specialist](https://haszno.com/hu/allasok/kulso/608763) – Bistrița (Bistrița-Năsăud) · **77** · 🆕
+- [Technical Support/ Field Service Specialist](https://haszno.com/hu/allasok/kulso/608763) – Bistrița (Bistrița-Năsăud) · **77**
 
 ## NX CARGO-PARTNER ROMANIA S.R.L. (1)
 
@@ -3248,13 +3248,13 @@ Haszno Score: **74**/100
 
 Haszno Score: **59**/100
 
-- [SALES ASSISTANT PINKO PROMENADA](https://haszno.com/hu/allasok/kulso/608699) – București · **59** · 🆕
+- [SALES ASSISTANT PINKO PROMENADA](https://haszno.com/hu/allasok/kulso/608699) – București · **59**
 
 ## POLICLINICA DE DIAGNOSTIC RAPID SA (1)
 
 Haszno Score: **77**/100
 
-- [Account manager](https://haszno.com/hu/allasok/kulso/608700) – Brașov · **77** · 🆕
+- [Account manager](https://haszno.com/hu/allasok/kulso/608700) – Brașov · **77**
 
 ## Precision Medicine Group (1)
 
@@ -3346,13 +3346,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [Analist tehnic de business](https://haszno.com/hu/allasok/kulso/608692) – Craiova · **69** · 🆕
+- [Analist tehnic de business](https://haszno.com/hu/allasok/kulso/608692) – Craiova · **69**
 
 ## QSOUND SOFT SRL (1)
 
 Haszno Score: **77**/100
 
-- [BUSINESS DEVELOPMENT SPECIALIST](https://haszno.com/hu/allasok/kulso/612451) – București · **77** · 🆕
+- [BUSINESS DEVELOPMENT SPECIALIST](https://haszno.com/hu/allasok/kulso/612451) – București · **77**
 
 ## RABEN LOGISTICS ROMANIA S.R.L. (1)
 
@@ -3556,7 +3556,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Agent Vânzări](https://haszno.com/hu/allasok/kulso/608702) – Bacău · **75** · 🆕
+- [Agent Vânzări](https://haszno.com/hu/allasok/kulso/608702) – Bacău · **75**
 
 ## S.C. Autoklass Center S.R.L. - Sucursala Pipera (2)
 
@@ -3657,10 +3657,10 @@ Haszno Score: **75**/100
 
 ## SC TIN LAVIR SERV SRL (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Inginer Proiectare / Ofertare Instalatii HVAC](https://haszno.com/hu/allasok/kulso/617389) – București · **78**
-- [Montator / Tehnician in instalatii HVAC](https://haszno.com/hu/allasok/kulso/617386) – București · **80**
+- [Inginer Proiectare / Ofertare Instalatii HVAC](https://haszno.com/hu/allasok/kulso/617389) – București · **75**
+- [Montator / Tehnician in instalatii HVAC](https://haszno.com/hu/allasok/kulso/617386) – București · **77**
 
 ## SCC (1)
 
@@ -3675,7 +3675,7 @@ Haszno Score: **76**/100
 - [Technicien d'assistance informatique - Bacau](https://haszno.com/hu/allasok/kulso/621835) – Bacău · **69**
 - [Technicien d'assistance informatique Bilingue/ sur site IASI](https://haszno.com/hu/allasok/kulso/621834) – Iași (Iași) · **69**
 - [Service Desk Analyst with German &amp; English - Remote](https://haszno.com/hu/allasok/kulso/616236) – Romania · remote · **78**
-- [Service Desk Analyst with Spanish &amp; English (Iasi - Hybrid)](https://haszno.com/hu/allasok/kulso/608706) – Iași (Iași) · **82** · 🆕
+- [Service Desk Analyst with Spanish &amp; English (Iasi - Hybrid)](https://haszno.com/hu/allasok/kulso/608706) – Iași (Iași) · **82**
 - [IT Support Technician with French&amp;English - Remote](https://haszno.com/hu/allasok/kulso/556680) – Romania · remote · **80**
 
 ## Schaeffler (37)
@@ -4157,7 +4157,7 @@ Haszno Score: **67**/100
 Haszno Score: **76**/100
 
 - [Content Moderator - Italian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/621634) – Brașov · **71**
-- [Content Moderator - Hungarian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/608698) – Brașov · **78** · 🆕
+- [Content Moderator - Hungarian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/608698) – Brașov · **78**
 - [Internal- Operations Manager with Mandarin &amp; English-Brașov or Bucharest, Romania \| Work from Office](https://haszno.com/hu/allasok/kulso/556420) – București · **74**
 - [FRENCH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547847) – Brașov · **78**
 - [SPANISH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547846) – Brașov · **78**
@@ -4189,17 +4189,17 @@ Haszno Score: **71**/100
 
 ## TRI FARM SRL (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [FARMACIST](https://haszno.com/hu/allasok/kulso/617396) – Buzău · **73**
+- [FARMACIST](https://haszno.com/hu/allasok/kulso/617396) – Buzău · **70**
 
 ## TRK PROFESSIONAL SRL (15)
 
 Haszno Score: **80**/100
 
 - [Data Protection &amp; Privacy Consultant \| Hibrid](https://haszno.com/hu/allasok/kulso/621625) – București · **77**
-- [Field Service Engineer / Inginer Planificare Proiecte Industriale](https://haszno.com/hu/allasok/kulso/617287) – București · **80**
-- [Accountant AP &amp; AR](https://haszno.com/hu/allasok/kulso/617286) – București · **82**
+- [Field Service Engineer / Inginer Planificare Proiecte Industriale](https://haszno.com/hu/allasok/kulso/617287) – București · **77**
+- [Accountant AP &amp; AR](https://haszno.com/hu/allasok/kulso/617286) – București · **79**
 - [JUNIOR CONSILIER JURIDIC/ ALBA](https://haszno.com/hu/allasok/kulso/617285) – Alba Iulia · **80**
 - [Mecanic Întreținere și Reparații Utilaje – Pantelimon, Ilfov](https://haszno.com/hu/allasok/kulso/617207) – Ilfov · **80**
 - [Inginer Automatist Senior- Brașov](https://haszno.com/hu/allasok/kulso/617206) – Brașov · **80**
@@ -4267,7 +4267,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Trade Marketing &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/608705) – București · **69** · 🆕
+- [Trade Marketing &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/608705) – București · **69**
 
 ## Veeam (15)
 
@@ -4295,7 +4295,7 @@ Haszno Score: **73**/100
 
 - [Internal Auditor - Vel Pitar (Grupo Bimbo)](https://haszno.com/hu/allasok/kulso/612443) – București · **74**
 - [Coordonator Zonă – Food Service (Horeca) – Vel Pitar - Cluj / Sibiu](https://haszno.com/hu/allasok/kulso/610955) – Cluj-Napoca · **74** · 🆕
-- [Inginer Mentenanta - Vel Pitar - Dumbravita](https://haszno.com/hu/allasok/kulso/608766) – Timișoara · **72** · 🆕
+- [Inginer Mentenanta - Vel Pitar - Dumbravita](https://haszno.com/hu/allasok/kulso/608766) – Timișoara · **72**
 
 ## VEO (1)
 
@@ -4339,12 +4339,6 @@ Haszno Score: **67**/100
 Haszno Score: **77**/100
 
 - [Inginer Tehnico-Administrativ Construcții (Coordonare birou)](https://haszno.com/hu/allasok/kulso/544534) – Cluj-Napoca · **77**
-
-## Welo Global (1)
-
-Haszno Score: **80**/100
-
-- [Entry-Level AI Data Rater - Swedish (Romania)](https://haszno.com/hu/allasok/kulso/354659) – Romania · remote · **80**
 
 ## Wipro (59)
 

@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,844 open jobs · 1,140 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
+1,841 open jobs · 1,139 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2026,12 +2026,6 @@ Haszno Score: **57**/100
 
 - [Sales Administrator](https://haszno.com/hu/allasok/kulso/546069) – Merošina · **57**
 
-## Ergomed (1)
-
-Haszno Score: **73**/100
-
-- [Senior Associate, Regulatory &amp; PV Network](https://haszno.com/hu/allasok/kulso/419329) – Serbia · **73**
-
 ## Es Energo - Servis d.o.o. (6)
 
 Haszno Score: **63**/100
@@ -2552,9 +2546,9 @@ Haszno Score: **60**/100
 
 ## GoDaddy (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [WordPress Advanced Support Guide](https://haszno.com/hu/allasok/kulso/560242) – Serbia · remote · **57**
+- [WordPress Advanced Support Guide](https://haszno.com/hu/allasok/kulso/560242) – Serbia · remote · **59**
 
 ## Gold drink d.o.o. (1)
 
@@ -4036,13 +4030,12 @@ Haszno Score: **60**/100
 - [Krojač](https://haszno.com/hu/allasok/kulso/552637) – Beograd · **60**
 - [Šivač](https://haszno.com/hu/allasok/kulso/547408) – Beograd · **60**
 
-## Mindrift (3)
+## Mindrift (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/419347) – Serbia · **70**
 
 ## Minox d.o.o. (1)
 
@@ -6567,12 +6560,11 @@ Haszno Score: **59**/100
 
 - [Bravar - zavarivač](https://haszno.com/hu/allasok/kulso/544778) – Alibunar · **59**
 
-## Syneos Health India Private Limited (2)
+## Syneos Health India Private Limited (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
 - [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **88** · 🆕
-- [Sponsor Dedicated Regulatory Portfolio Snr. Manager (GRO RPSM)](https://haszno.com/hu/allasok/kulso/419294) – Serbia · **81**
 
 ## SZ Student Novi Sad (5)
 

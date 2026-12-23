@@ -1,6 +1,6 @@
 # Ecuador
 
-5 open jobs · 4 companies · Haszno Score 75/100
+4 open jobs · 3 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,3 @@ Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582891) – Ecuador · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582838) – Ecuador · **77**
-
-## TripleTen (1)
-
-Haszno Score: **70**/100
-
-- [Lead Retention Manager](https://haszno.com/hu/allasok/kulso/419206) – Ecuador · **70**

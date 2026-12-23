@@ -1,12 +1,8 @@
 # Norway – Norvégia
 
-12 open jobs · 8 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+11 open jobs · 8 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Enterprise Account Executive, Sweden](https://haszno.com/hu/allasok/kulso/620933) – Horizon3.ai – Norway · remote · **82** · 🆕
 
 ## Atlas Taxi AS (1)
 
@@ -30,7 +26,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Enterprise Account Executive, Sweden](https://haszno.com/hu/allasok/kulso/620933) – Norway · remote · **82** · 🆕
+- [Enterprise Account Executive, Sweden](https://haszno.com/hu/allasok/kulso/620933) – Norway · remote · **82**
 
 ## Posten Bring AS (1)
 
@@ -47,15 +43,14 @@ Haszno Score: **71**/100
 - [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **71**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/548576) – Norway · **71**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **70**/100
+Haszno Score: **63**/100
 
 - [Ads Quality Rater - Norwegian (Norway)](https://haszno.com/hu/allasok/kulso/516733) – Norway · remote · **63**
-- [Norwegian Linguist Reviewer](https://haszno.com/hu/allasok/kulso/354669) – Norway · remote · **76**
 
 ## Zscaler (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **85**
+- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **83**

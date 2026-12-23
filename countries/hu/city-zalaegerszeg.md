@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-27 open jobs · 17 companies · Haszno Score 77/100
+25 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,11 +55,11 @@ Haszno Score: **73**/100
 
 - [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **73**
 
-## Praktiker Zrt. (1)
+## Praktiker (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **75**
+- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **78**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
@@ -76,13 +76,6 @@ Haszno Score: **73**/100
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **75**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **75**
 - [IMS Manager](https://haszno.com/hu/allasok/kulso/87669) – Zalaegerszeg · **66**
-
-## Spiller Kft. (2)
-
-Haszno Score: **76**/100
-
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/417733) – Zalaegerszeg · **76**
-- [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/417732) – Zalaegerszeg · **76**
 
 ## Teya (1)
 

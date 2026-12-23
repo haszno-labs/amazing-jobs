@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-66 open jobs · 33 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+65 open jobs · 32 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,9 +65,9 @@ Haszno Score: **64**/100
 
 ## Boseg Trade Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **70**
+- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **75**
 
 ## Dauch (1)
 
@@ -189,12 +189,6 @@ Haszno Score: **83**/100
 
 - [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **85**
 - [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **80**
-
-## Rapko Door Kft. (1)
-
-Haszno Score: **78**/100
-
-- [Miskolc - homlokzati és beltéri nyílászáró beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/417774) – Miskolc · **78**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 

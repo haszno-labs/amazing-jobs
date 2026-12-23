@@ -597,9 +597,9 @@ Haszno Score: **66**/100
 
 ## Solenis (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **55**
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
 
 ## SOLID LIGAS s.r.o. (2)
 
@@ -4738,11 +4738,11 @@ Haszno Score: **72**/100
 
 ## Welo Global (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
-- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **76**
+- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
 
 ## WERCHEM, spol. s r.o. (2)
 

@@ -1,20 +1,20 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-8 open jobs · 7 companies · Haszno Score 72/100
+7 open jobs · 6 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Club Tihany Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **81**
+- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **76**
 
 ## Dorothea Hotel Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Spa Recepciós](https://haszno.com/hu/allasok/kulso/284201) – Budapest · **78**
+- [Spa Recepciós](https://haszno.com/hu/allasok/kulso/284201) – Budapest · **73**
 
 ## EUTALENTS (1)
 
@@ -31,18 +31,12 @@ Haszno Score: **70**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **80**
+- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **75**
 
 ## Kempinski Hotels (1)
 
 Haszno Score: **69**/100
 
 - [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **69**
-
-## Pancsiezs Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Baby Spa instruktor](https://haszno.com/hu/allasok/kulso/65504) – Budapest · **69**

@@ -1,14 +1,8 @@
 # Egypt – Egyiptom
 
-5 open jobs · 4 companies · Haszno Score 73/100
+4 open jobs · 3 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Dardha (1)
-
-Haszno Score: **65**/100
-
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/419257) – Egypt · **65**
 
 ## Dentsply Sirona (1)
 

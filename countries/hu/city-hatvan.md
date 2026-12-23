@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-28 open jobs · 9 companies · Haszno Score 82/100
+26 open jobs · 8 companies · Haszno Score 83/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,13 +51,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **70**
-
-## Medical Egeszsegcentrum Kft. (2)
-
-Haszno Score: **76**/100
-
-- [Ápoló](https://haszno.com/hu/allasok/kulso/417812) – Hatvan · **76**
-- [Diplomás ápoló](https://haszno.com/hu/allasok/kulso/417810) – Hatvan · **76**
 
 ## Pepco Hungary Kft. (1)
 

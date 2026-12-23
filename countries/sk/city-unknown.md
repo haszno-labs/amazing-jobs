@@ -326,10 +326,10 @@ Haszno Score: **74**/100
 
 ## Danfoss (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **68**
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **72**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
 
 ## DANTEM Slovensko s. r. o. (3)
 
@@ -360,10 +360,10 @@ Haszno Score: **77**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
 
 ## Deutsche Telekom IT Solutions Slovakia (3)
 
@@ -458,12 +458,6 @@ Haszno Score: **64**/100
 Haszno Score: **74**/100
 
 - [AI Software Development Moveworks / ServiceNow](https://haszno.com/hu/allasok/kulso/574793) – Remote work · **74**
-
-## Enjoy Gaming LLC (1)
-
-Haszno Score: **83**/100
-
-- [Senior Product Analyst (iGaming)](https://haszno.com/hu/allasok/kulso/406734) – Slovakia · remote · **83**
 
 ## eSense s.r.o. (1)
 
@@ -686,9 +680,9 @@ Haszno Score: **71**/100
 
 ## INFUSE (1)
 
-Haszno Score: **34**/100
+Haszno Score: **36**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **34** · 🆕
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **36**
 
 ## Inphinity s. r. o. (1)
 
@@ -1318,9 +1312,9 @@ Haszno Score: **61**/100
 
 ## Solenis (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **55**
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
 
 ## SOR SLOVAKIA, s.r.o. (1)
 
@@ -1561,11 +1555,11 @@ Haszno Score: **69**/100
 
 ## Welo Global (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
-- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **76**
+- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
 
 ## WHC Slovakia s.r.o. (1)
 

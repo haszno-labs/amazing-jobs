@@ -1,12 +1,13 @@
 # Bulgaria – Bulgária
 
-1,358 open jobs · 472 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
+1,358 open jobs · 472 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – GoDaddy – Bulgaria · remote · **76** · 🆕
+- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – GoDaddy – Bulgaria · remote · **78** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -105,12 +106,6 @@ Haszno Score: **62**/100
 
 - [Aвтокозметик-Мияч](https://haszno.com/hu/allasok/kulso/554724) – София · **62**
 
-## Cision (1)
-
-Haszno Score: **75**/100
-
-- [Analyst - Weekend - ENGLISH &amp; GERMAN speaking](https://haszno.com/hu/allasok/kulso/354657) – Bulgaria · remote · **75**
-
 ## Coast Lodge (1)
 
 Haszno Score: **49**/100
@@ -201,9 +196,9 @@ Haszno Score: **59**/100
 
 ## GoDaddy (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **76** · 🆕
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **78** · 🆕
 
 ## GOLDEN FIRST LINE LLC (1)
 
@@ -222,6 +217,12 @@ Haszno Score: **70**/100
 - [Platform Engineer - AI &amp; Python](https://haszno.com/hu/allasok/kulso/546491) – София · **67**
 - [Experinced Data Engineer](https://haszno.com/hu/allasok/kulso/546489) – София · **67**
 - [Младши Търговски Представител](https://haszno.com/hu/allasok/kulso/545938) – София · **67**
+
+## Hopper (1)
+
+Haszno Score: **76**/100
+
+- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **76** · 🆕
 
 ## HUMAN POWER BG LTD (15)
 

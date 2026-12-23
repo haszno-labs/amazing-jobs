@@ -1,12 +1,12 @@
 # Kaposvár · Hungary – Magyarország
 
-18 open jobs · 15 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+19 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Pannon Work Iskolaszövetkezet – Kaposvár · **85** · 🆕
+- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Koto Autohaz Kft. – Kaposvár · **78** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -58,6 +58,12 @@ Haszno Score: **70**/100
 
 - [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **70**
 
+## Koto Autohaz Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **78** · 🆕
+
 ## Luckympex Kft. (1)
 
 Haszno Score: **73**/100
@@ -81,7 +87,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **85**/100
 
-- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **85** · 🆕
+- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **85**
 
 ## Spg Sportcikk Kft. (1)
 

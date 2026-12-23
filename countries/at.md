@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-304 open jobs · 40 companies · Haszno Score 74/100 · 🆕 40 new in 24 h
+304 open jobs · 40 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/626991) – Fusion Consulting – Austria · **77** · 🆕
 - [Traineeprogramm Filialleitung - 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/624438) – SPAR Österreich – Austria · **74** · 🆕
@@ -39,26 +39,19 @@
 - [Lehrling Feinkostfachverkauf mit Schwerpunkt Brot, Käse &amp;…](https://haszno.com/hu/allasok/kulso/624467) – SPAR Österreich – Austria · **74** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/624468) – SPAR Österreich – Austria · **74** · 🆕
 - [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Erste Group – Austria · **76** · 🆕
-- [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – A1 Telekom Austria – Austria · **76** · 🆕
-- [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – A1 Telekom Austria – Austria · **78** · 🆕
-- [Senior Security Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608925) – A1 Telekom Austria – Austria · **76** · 🆕
-- [Senior Technical Security Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/608928) – A1 Telekom Austria – Austria · **78** · 🆕
-- [Produktmanager\:in Cloud Communication (w/m/d)](https://haszno.com/hu/allasok/kulso/608930) – A1 Telekom Austria – Austria · **74** · 🆕
-- [Senior Splunk Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608931) – A1 Telekom Austria – Austria · **80** · 🆕
-- [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – A1 Telekom Austria – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (10)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Lehre im A1 Shop Wels max.center –…](https://haszno.com/hu/allasok/kulso/617550) – Austria · **70**
-- [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – Austria · **76** · 🆕
-- [Senior Splunk Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608931) – Austria · **80** · 🆕
-- [Produktmanager\:in Cloud Communication (w/m/d)](https://haszno.com/hu/allasok/kulso/608930) – Austria · **74** · 🆕
-- [Senior Technical Security Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/608928) – Austria · **78** · 🆕
-- [Senior Security Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608925) – Austria · **76** · 🆕
-- [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – Austria · **78** · 🆕
-- [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – Austria · **76** · 🆕
+- [Lehre im A1 Shop Wels max.center –…](https://haszno.com/hu/allasok/kulso/617550) – Austria · **67**
+- [A1 Shop B2B Consultant \@ A1 Shop SCS (w/m/d)](https://haszno.com/hu/allasok/kulso/608933) – Austria · **76**
+- [Senior Splunk Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608931) – Austria · **80**
+- [Produktmanager\:in Cloud Communication (w/m/d)](https://haszno.com/hu/allasok/kulso/608930) – Austria · **74**
+- [Senior Technical Security Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/608928) – Austria · **78**
+- [Senior Security Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/608925) – Austria · **76**
+- [Senior Vulnerability Management Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/608924) – Austria · **78**
+- [Senior CTI Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/608923) – Austria · **76**
 - [Verkaufsmitarbeiter\:in A1 Shop Villach SC ATRIO (w/m/d)](https://haszno.com/hu/allasok/kulso/555643) – Austria · **74**
 - [ICT Lead IT Services \@ Large Enterprise Nord (w/m/d)](https://haszno.com/hu/allasok/kulso/543367) – Austria · **74**
 
@@ -71,13 +64,13 @@ Haszno Score: **72**/100
 
 ## Andritz Group (17)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/622019) – Austria · **69**
 - [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/622014) – Austria · **69**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **69**
-- [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **72**
-- [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **72**
+- [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **69**
+- [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **69**
 - [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **72**
 - [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **74**
 - [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **74**
@@ -265,19 +258,19 @@ Haszno Score: **81**/100
 
 ## ÖBB (27)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Servicefacharbeiter\:innen Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/622124) – Austria · **69**
 - [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/622095) – Austria · **69**
 - [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **69**
 - [Zugvorbereiter\:in Quereinstieg, Oberösterreich (Voll- und…](https://haszno.com/hu/allasok/kulso/618933) – Austria · **69**
-- [Spezialist\:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS](https://haszno.com/hu/allasok/kulso/617786) – Austria · **72**
-- [Buslenker\:in, Knittelfeld (Vollzeit)](https://haszno.com/hu/allasok/kulso/617534) – Austria · **72**
-- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Steiermark…](https://haszno.com/hu/allasok/kulso/617480) – Austria · **72**
-- [Mitarbeiter\:in Fahrradverladung](https://haszno.com/hu/allasok/kulso/617406) – Austria · **72**
-- [Montagemitarbeiter\:in für Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/617398) – Austria · **72**
-- [Product Owner BI &amp; Analytics (m/w/x)](https://haszno.com/hu/allasok/kulso/617391) – Austria · **74**
-- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Kärnten…](https://haszno.com/hu/allasok/kulso/617291) – Austria · **72**
+- [Spezialist\:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS](https://haszno.com/hu/allasok/kulso/617786) – Austria · **69**
+- [Buslenker\:in, Knittelfeld (Vollzeit)](https://haszno.com/hu/allasok/kulso/617534) – Austria · **69**
+- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Steiermark…](https://haszno.com/hu/allasok/kulso/617480) – Austria · **69**
+- [Mitarbeiter\:in Fahrradverladung](https://haszno.com/hu/allasok/kulso/617406) – Austria · **69**
+- [Montagemitarbeiter\:in für Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/617398) – Austria · **69**
+- [Product Owner BI &amp; Analytics (m/w/x)](https://haszno.com/hu/allasok/kulso/617391) – Austria · **71**
+- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Kärnten…](https://haszno.com/hu/allasok/kulso/617291) – Austria · **69**
 - [Techniker\:in mit Schwerpunkt Baustellenkoordination - MIKO](https://haszno.com/hu/allasok/kulso/611144) – Austria · **74**
 - [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **72**
 - [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **72**
@@ -522,7 +515,7 @@ Haszno Score: **72**/100
 - [Prozess- und IT-Berater\:in](https://haszno.com/hu/allasok/kulso/617942) – Austria · **71**
 - [Elektrobetriebs- und Steuerungstechniker\:in](https://haszno.com/hu/allasok/kulso/555646) – Austria · **72**
 - [SAP SuccessFactors Learning (LMS) Support Specialist 2nd…](https://haszno.com/hu/allasok/kulso/555645) – Austria · **72**
-- [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **74**
+- [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **72**
 - [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **74**
 - [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **74**
 - [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **74**
@@ -547,6 +540,6 @@ Haszno Score: **81**/100
 
 ## Zscaler (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **85**
+- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **83**

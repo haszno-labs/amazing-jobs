@@ -1,10 +1,35 @@
 # Czechia – Csehország
 
-7,358 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RUSUMET s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Montér kovových konstrukcí (m/ž)](https://haszno.com/hu/allasok/kulso/563369) – Rosice · **65**
+
+## RUTSTAV s.r.o. (1)
+
+Haszno Score: **57**/100
+
+- [ZEDNÍK BEZ VZDĚLÁNÍ](https://haszno.com/hu/allasok/kulso/559461) – Czechia · **57**
+
+## RV Styl s. r. o. (1)
+
+Haszno Score: **52**/100
+
+- [Stavební dělník (ZamK, m/ž)](https://haszno.com/hu/allasok/kulso/558845) – Czechia · **52**
+
+## RYKA, s.r.o. (2)
+
+Haszno Score: **70**/100
+
+- [Zedníci (kromě zedníků ohnivzdorného zdiva)](https://haszno.com/hu/allasok/kulso/563393) – Praha · **68**
+- [Zedníci (kromě zedníků ohnivzdorného zdiva)](https://haszno.com/hu/allasok/kulso/559316) – Praha · **71**
 
 ## RYNOSTAV s.r.o. (7)
 
@@ -4389,9 +4414,9 @@ Haszno Score: **62**/100
 
 ## uLékaře.cz s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **77**
+- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **73**
 - [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **80**
 
 ## ULTRA MARINE EUROPE s.r.o. (1)
@@ -5811,12 +5836,6 @@ Haszno Score: **65**/100
 Haszno Score: **64**/100
 
 - [Usměvavá-vý Servírka/číšník](https://haszno.com/hu/allasok/kulso/548982) – Dolní Bušínov, Zábřeh · **64**
-
-## Welo Global (1)
-
-Haszno Score: **76**/100
-
-- [Language Content Reviewer – Czech](https://haszno.com/hu/allasok/kulso/354678) – Czechia · remote · **76**
 
 ## Wenming Hou (1)
 

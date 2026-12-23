@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-37 open jobs · 28 companies · Haszno Score 76/100
+36 open jobs · 27 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **70**/100
 
 - [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **70**
-
-## Aman Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Épületgépészeti műszaki előkészítő](https://haszno.com/hu/allasok/kulso/58718) – Nyíregyháza · **69**
 
 ## Axpel Composite Hungary Kft. (1)
 
@@ -144,10 +138,10 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **83**
-- [TELEFONOS HITELTANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/316091) – Nyíregyháza · **80**
+- [TELEFONOS HITELTANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/316091) – Nyíregyháza · **75**
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **75**
 
 ## Randstad Hungary (1)

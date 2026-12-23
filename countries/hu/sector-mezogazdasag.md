@@ -1,8 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 25 companies · Haszno Score 75/100
+28 open jobs · 25 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Tranzit Ker Zrt. – Debrecen · **83** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -12,15 +16,15 @@ Haszno Score: **73**/100
 
 ## Agroprodukt Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Marcalto · **78**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Marcalto · **73**
 
 ## Agroradoc Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **78**
+- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **73**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -58,12 +62,6 @@ Haszno Score: **73**/100
 
 - [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **73**
 
-## Evo Farming Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Mezőgazdasági gépértékesítő](https://haszno.com/hu/allasok/kulso/58734) – Tiszakecske · **69**
-
 ## Faber Kft. (1)
 
 Haszno Score: **70**/100
@@ -86,7 +84,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Hulladékudvar felügyelő Rábaszentandrás és Mórichida környékéről](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78**
+- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78**
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -108,9 +106,9 @@ Haszno Score: **73**/100
 
 ## Lidea Hungary Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **73**
+- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **68**
 - [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/261235) – Hungary · **70**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
@@ -123,9 +121,9 @@ Haszno Score: **80**/100
 
 ## Nova Human Resources Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **83**
+- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **78**
 
 ## Pusztavami Tejszovetkezet Zrt. (1)
 
@@ -135,9 +133,9 @@ Haszno Score: **74**/100
 
 ## Sasdi Agro Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Mezőgazdasági gépszerelő](https://haszno.com/hu/allasok/kulso/484129) – Sasd · **73**
+- [Mezőgazdasági gépszerelő](https://haszno.com/hu/allasok/kulso/484129) – Sasd · **71**
 
 ## Staphyt Hungary Kft. (1)
 
@@ -156,3 +154,9 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **70**
+
+## Tranzit Ker Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83** · 🆕

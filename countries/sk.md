@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-9,929 open jobs · 3,442 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+9,928 open jobs · 3,441 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,701)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,687)
 
 ## By city – Települések szerint
 
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,633 |  |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 370 | 1 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 369 |  |
 
 ## By sector – Szakterület szerint
 
@@ -110,8 +110,8 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 341 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,427 | 2 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,007 |  |
-| [Marketing](sk/sector-marketing.md) | 810 | 1 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,006 |  |
+| [Marketing](sk/sector-marketing.md) | 810 |  |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 694 |  |
 | [IT](sk/sector-it.md) | 505 |  |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 498 |  |
@@ -131,11 +131,10 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Almo Group Transport – Piešťany · **69** · 🆕
 - [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – TMF Group – Bratislava · **73** · 🆕
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Johnson &amp; Johnson MedTech – Bratislava · **73** · 🆕
 - [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – DHL Express – Bratislava · **74** · 🆕
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – INFUSE – Slovakia · remote · **34** · 🆕

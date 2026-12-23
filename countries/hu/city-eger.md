@@ -6,9 +6,9 @@
 
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **84**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **82**
 
 ## Egri Tankerületi Központ (1)
 

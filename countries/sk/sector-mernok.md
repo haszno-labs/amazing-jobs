@@ -394,9 +394,9 @@ Haszno Score: **68**/100
 
 ## Danfoss (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **78**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
 
 ## Danfoss Power Solutions a.s. (4)
 
@@ -1957,9 +1957,9 @@ Haszno Score: **67**/100
 
 ## Solenis (1)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **55**
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
 
 ## SOLID SECURITY SLOVENSKO, s.r.o. (1)
 

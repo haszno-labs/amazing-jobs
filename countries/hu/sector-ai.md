@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-37 open jobs · 27 companies · Haszno Score 79/100
+37 open jobs · 27 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,17 +18,17 @@ Haszno Score: **92**/100
 
 ## Bosch (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [Senior/Lead Software Developer – Agentic Orchestrator](https://haszno.com/hu/allasok/kulso/599225) – Budapest · **82**
-- [Senior Software Developer – Agentic Coder (Java)](https://haszno.com/hu/allasok/kulso/599210) – Budapest · **88**
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/599166) – Budapest · **95**
+- [Senior Software Developer – Agentic Coder (Java)](https://haszno.com/hu/allasok/kulso/599210) – Budapest · **84**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/599166) – Budapest · **93**
 
 ## Bosch Group (2)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **66**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **64**
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **64**
 
 ## Cast AI (1)
@@ -141,9 +141,9 @@ Haszno Score: **79**/100
 
 ## Snapsoft Informatikai és Szolgáltató Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **77**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **72**
 
 ## Sogelink Group (1)
 

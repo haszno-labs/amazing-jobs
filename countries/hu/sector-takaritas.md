@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-48 open jobs · 38 companies · Haszno Score 76/100
+45 open jobs · 35 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,12 +103,6 @@ Haszno Score: **78**/100
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **78**
 
-## Green Comfort Clean Szolgáltató Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/417722) – Hungary · **65**
-
 ## Green Shield Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **68**/100
@@ -132,12 +126,6 @@ Haszno Score: **73**/100
 Haszno Score: **59**/100
 
 - [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **59**
-
-## Kelet-Őr Plusz Kft. (1)
-
-Haszno Score: **52**/100
-
-- [Személy- és Vagyonőr](https://haszno.com/hu/allasok/kulso/416127) – Hungary · **52**
 
 ## Langved Kft. (1)
 
@@ -172,9 +160,9 @@ Haszno Score: **73**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **75**
+- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **80**
 
 ## Nke Campus Xxi Nonprofit Kft. (1)
 
@@ -188,12 +176,6 @@ Haszno Score: **76**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **76**
 - [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
-
-## Profi Risk Consulting Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Épülettakarító munkatárs](https://haszno.com/hu/allasok/kulso/417726) – Hungary · **65**
 
 ## Prohuman Zrt. (1)
 

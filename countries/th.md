@@ -1,12 +1,21 @@
 # Thailand – Thaiföld
 
-10 open jobs · 8 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+13 open jobs · 9 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Bjak – Thailand · remote · **74** · 🆕
+- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Cloudbeds – Thailand · remote · **78** · 🆕
+- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Cloudbeds – Thailand · remote · **76** · 🆕
 - [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Osotspa – Thailand · **73** · 🆕
+
+## Bjak (1)
+
+Haszno Score: **74**/100
+
+- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **74** · 🆕
 
 ## Cartrack (2)
 
@@ -15,10 +24,12 @@ Haszno Score: **73**/100
 - [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **73**
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **73**
 
-## Cloudbeds (1)
+## Cloudbeds (3)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
+- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **76** · 🆕
+- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78** · 🆕
 - [Customer Support Coach – Integrations](https://haszno.com/hu/allasok/kulso/439148) – Thailand · remote · **69**
 
 ## Datadog (2)

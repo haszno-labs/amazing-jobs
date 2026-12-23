@@ -1,6 +1,6 @@
 # Peru
 
-17 open jobs · 8 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+15 open jobs · 8 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,12 +14,11 @@ Haszno Score: **55**/100
 
 - [PROYECTISTA A - MECÁNICA PIPING](https://haszno.com/hu/allasok/kulso/423448) – Peru · **55**
 
-## Atento (2)
+## Atento (1)
 
 Haszno Score: **70**/100
 
 - [Todo Chiclayo/ Asesores de ventas integratel/ Teletrabajo - Comisiones ilimitada](https://haszno.com/hu/allasok/kulso/423413) – Peru · **70**
-- [Todo Trujillo / Asesores de portabilidad movistar Perú / Teletrabajo - Comisione](https://haszno.com/hu/allasok/kulso/419289) – Peru · **70**
 
 ## Marketeros Agencia (1)
 
@@ -27,12 +26,11 @@ Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73** · 🆕
 
-## MDY (2)
+## MDY (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
 - [Trabaja desde casa!! Atención al cliente Claro /Con o sin exp/Todas las provinci](https://haszno.com/hu/allasok/kulso/423353) – Peru · **60**
-- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/419269) – Peru · **70**
 
 ## Mindrift (2)
 

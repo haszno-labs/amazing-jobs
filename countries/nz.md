@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-11 open jobs · 5 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+10 open jobs · 4 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,12 +8,6 @@
 
 - [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – Livestock Improvement Corporation (LIC) – New Zealand · **70** · 🆕
 - [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – Productive Playhouse – New Zealand · **77** · 🆕
-
-## Cloudflare (1)
-
-Haszno Score: **68**/100
-
-- [Senior Customer Engineer (based in New Zealand)](https://haszno.com/hu/allasok/kulso/419336) – New Zealand · **68**
 
 ## Datacom (4)
 

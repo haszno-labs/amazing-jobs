@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-26 open jobs · 21 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+24 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,16 +53,9 @@ Haszno Score: **75**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **75**
-
-## Kuti és Fia Kft. (2)
-
-Haszno Score: **76**/100
-
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/417773) – Veszprém · **76**
-- [Építőipari segédmunkás](https://haszno.com/hu/allasok/kulso/417730) – Veszprém · **76**
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **70**
 
 ## Lpp Hungary Kft. (1)
 
@@ -72,9 +65,9 @@ Haszno Score: **80**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **85**
+- [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **80**
 
 ## Mav Szemelyszallitasi Zrt. (1)
 
@@ -120,11 +113,11 @@ Haszno Score: **83**/100
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **81**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
-- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **81**
+- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **76**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)

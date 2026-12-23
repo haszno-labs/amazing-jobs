@@ -1,14 +1,14 @@
 # Szolnok · Hungary – Magyarország
 
-32 open jobs · 25 companies · Haszno Score 76/100
+30 open jobs · 24 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Aranyablak Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **81**
+- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **76**
 
 ## B+N Referencia Zrt. (1)
 
@@ -35,7 +35,7 @@ Haszno Score: **75**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **75**
 
-## Jysk Kft. (1)
+## JYSK (1)
 
 Haszno Score: **78**/100
 
@@ -55,9 +55,9 @@ Haszno Score: **73**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **80**
+- [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **78**
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
@@ -67,16 +67,15 @@ Haszno Score: **77**/100
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
+Haszno Score: **70**/100
+
+- [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **70**
+
+## Magyar Vagon Vasuti Kft. (2)
+
 Haszno Score: **75**/100
 
-- [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **75**
-
-## Magyar Vagon Vasuti Kft. (3)
-
-Haszno Score: **74**/100
-
 - [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **76**
-- [Dízelmotor szerelő](https://haszno.com/hu/allasok/kulso/316056) – Szolnok · **73**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
 ## Mbh Bank Nyrt. (1)
@@ -97,12 +96,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/442358) – Szolnok · **73**
-
-## Penta Unio Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Képzésmenedzser és vizsgaszervező](https://haszno.com/hu/allasok/kulso/157207) – Szolnok · **70**
 
 ## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Tarsasag (1)
 

@@ -1,11 +1,14 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 101 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+161 open jobs · 100 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. – Torokkoppany · **78** · 🆕
+- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Szent Borbala Otthon Nonprofit Kozhasznu Kft. – Komlo · **78** · 🆕
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Lsm Empatia Kft. – Hungary · **70** · 🆕
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Teva – Hungary · **62** · 🆕
 - [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Semmelweis Egyetem Neurologiai Klinika – Budapest · **78** · 🆕
@@ -35,27 +38,21 @@ Haszno Score: **65**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **83**
+- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **81**
 
 ## Aranyalma Integralt Szocialis Intezmeny Fejer Varmegye (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **65**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **63**
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
-
-## Az Udvhadsereg Szabadegyhaz (1)
-
-Haszno Score: **65**/100
-
-- [Szociális munkás és mentálhigiénés munkakör](https://haszno.com/hu/allasok/kulso/400845) – Magyarorszag · **65**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **73**
 
 ## Baptista Tevekeny Szeretet Misszio (2)
 
@@ -310,13 +307,6 @@ Haszno Score: **69**/100
 - [Pszichiátriai szakorvos](https://haszno.com/hu/allasok/kulso/450653) – Kozpont · **68**
 - [Addiktológiai szakorvos](https://haszno.com/hu/allasok/kulso/450649) – Kozpont · **68**
 
-## Kanizsai Dorottya Kórház (2)
-
-Haszno Score: **76**/100
-
-- [Osztályvezető főorvos](https://haszno.com/hu/allasok/kulso/409276) – Nagykanizsa · **76**
-- [Osztályvezető főorvos](https://haszno.com/hu/allasok/kulso/400842) – Nagykanizsa · **76**
-
 ## Katholische Kirche in Oberösterreich (1)
 
 Haszno Score: **59**/100
@@ -350,6 +340,12 @@ Haszno Score: **78**/100
 
 - [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **78**
 
+## Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Torokkoppany · **78** · 🆕
+
 ## Koros Plazma Kft. (1)
 
 Haszno Score: **78**/100
@@ -361,12 +357,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Hungary · **70**
-
-## Lajta Medical Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Ügyfélszolgálati és raktári munkatárs (Egészségügyi termékek)](https://haszno.com/hu/allasok/kulso/316093) – Budapest · **70**
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 
@@ -380,6 +370,12 @@ Haszno Score: **76**/100
 
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **76**
 
+## Lsm Empatia Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **70** · 🆕
+
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
 Haszno Score: **77**/100
@@ -391,13 +387,6 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **74**
-
-## Medical Egeszsegcentrum Kft. (2)
-
-Haszno Score: **76**/100
-
-- [Ápoló](https://haszno.com/hu/allasok/kulso/417812) – Hatvan · **76**
-- [Diplomás ápoló](https://haszno.com/hu/allasok/kulso/417810) – Hatvan · **76**
 
 ## Medicare Zrt. (11)
 
@@ -441,9 +430,9 @@ Haszno Score: **70**/100
 
 ## Nemzeti Dializis (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/484128) – Kozpont · **65**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/484128) – Kozpont · **63**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
@@ -580,6 +569,12 @@ Haszno Score: **80**/100
 
 - [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/2683) – Hungary · remote · **80**
 
+## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **78** · 🆕
+
 ## Szent Damjan Gorogkatolikus Kórház (10)
 
 Haszno Score: **78**/100
@@ -627,10 +622,10 @@ Haszno Score: **62**/100
 
 ## Tovabb Elni Egyesulet (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **81**
-- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **81**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **76**
 
 ## Tpa Hu Kft. (2)
 
@@ -653,9 +648,9 @@ Haszno Score: **77**/100
 
 ## Vakok Allami Intezete (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Szakápoló /ápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **70**
+- [Szakápoló /ápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **68**
 
 ## Veeva Systems (1)
 

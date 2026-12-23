@@ -3408,9 +3408,9 @@ Haszno Score: **78**/100
 
 ## INFUSE (1)
 
-Haszno Score: **34**/100
+Haszno Score: **36**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **34** · 🆕
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **36**
 
 ## ING Hubs Slovakia (8)
 

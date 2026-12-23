@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-20 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+21 open jobs · 18 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – ExtraHop Networks – United Arab Emirates · **75** · 🆕
 - [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – Tufin – United Arab Emirates · **73** · 🆕
 - [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – myAlfred – Dubai, United Arab Emirates · **76** · 🆕
 
@@ -24,9 +25,9 @@ Haszno Score: **65**/100
 
 ## Armada (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Customer Engineer Middle East, Oil &amp; Gas](https://haszno.com/hu/allasok/kulso/468478) – United Arab Emirates · remote · **75**
+- [Senior Customer Engineer Middle East, Oil &amp; Gas](https://haszno.com/hu/allasok/kulso/468478) – United Arab Emirates · remote · **73**
 
 ## Binance (2)
 
@@ -76,6 +77,12 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **77**
+
+## ExtraHop Networks (1)
+
+Haszno Score: **75**/100
+
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **75** · 🆕
 
 ## Help AG (1)
 

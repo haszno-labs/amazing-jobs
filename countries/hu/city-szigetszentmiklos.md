@@ -31,8 +31,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **78**
-- [Operátor](https://haszno.com/hu/allasok/kulso/400946) – Szigetszentmiklós · **81**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **83**
+- [Operátor](https://haszno.com/hu/allasok/kulso/400946) – Szigetszentmiklós · **76**
 - [Sales assistant](https://haszno.com/hu/allasok/kulso/324286) – Szigetszentmiklós · **73**
 
 ## Fiege (1)

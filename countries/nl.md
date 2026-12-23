@@ -1,16 +1,15 @@
 # Netherlands – Hollandia
 
-161 open jobs · 48 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+160 open jobs · 47 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 - [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Arkipel – Netherlands · **70** · 🆕
 - [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – VluchtelingenWerk \| Vrijwilligers – Netherlands · **70** · 🆕
 - [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – ReliaQuest – Netherlands · **73** · 🆕
-- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – GitLab – Netherlands · remote · **83** · 🆕
-- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -147,7 +146,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83** · 🆕
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **80**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
@@ -168,11 +167,12 @@ Haszno Score: **59**/100
 
 - [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **59**
 
-## Horizon3.ai (3)
+## Horizon3.ai (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82** · 🆕
+- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82** · 🆕
+- [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82**
 - [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **75**
 - [Commercial Account Executive, DACH](https://haszno.com/hu/allasok/kulso/405810) – Netherlands · remote · **73**
 
@@ -386,19 +386,12 @@ Haszno Score: **77**/100
 - [Práca v skladoch, produkcii \| Holandsko \| mzda od 16.51€ brutto do 26.21€ \| možnosť samostatnej izby \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547506) – Holandsko · **77**
 - [Práca v dovolenkových rezortoch \| Holandsko \| od 2 774 € brutto, mesačne \| samostatná izba \| bez poplatkov za sprostredkovanie](https://haszno.com/hu/allasok/kulso/547496) – Holandsko · **77**
 
-## Welo Global (3)
+## Welo Global (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **59**
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://haszno.com/hu/allasok/kulso/455594) – Netherlands · remote · **74**
-- [Project Lion - Senior Prompt Engineer - Netherland (Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/354663) – Netherlands · remote · **76**
-
-## Welocalize (1)
-
-Haszno Score: **73**/100
-
-- [Dutch Speaking Go Coding Evaluation Specialist](https://haszno.com/hu/allasok/kulso/419273) – Netherlands · **73**
 
 ## werken bij Careyn (1)
 

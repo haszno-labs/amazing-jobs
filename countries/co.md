@@ -1,22 +1,35 @@
 # Colombia – Kolumbia
 
-42 open jobs · 22 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+38 open jobs · 23 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Stefanini – Colombia · **77** · 🆕
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Check Point Software – Colombia · **75** · 🆕
+- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Applaudo – Colombia · **73** · 🆕
 - [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Softtek – Colombia · **77** · 🆕
 - [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Marketeros Agencia – Colombia · **73** · 🆕
 - [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Ualá – Colombia · **70** · 🆕
-- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
-- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Gorilla Logic – Colombia, Costa Rica · **73** · 🆕
+
+## Applaudo (1)
+
+Haszno Score: **73**/100
+
+- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **73** · 🆕
 
 ## Aprende Institute (1)
 
 Haszno Score: **75**/100
 
 - [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **75**
+
+## Check Point Software (1)
+
+Haszno Score: **75**/100
+
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **75** · 🆕
 
 ## Equisoft (1)
 
@@ -58,8 +71,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **73** · 🆕
-- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **73** · 🆕
+- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **73**
+- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **73**
 
 ## Happy Agencies (2)
 
@@ -100,19 +113,13 @@ Haszno Score: **75**/100
 
 - [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **75**
 
-## New Frontier Immigration Law (1)
-
-Haszno Score: **65**/100
-
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/419333) – Colombia · **65**
-
 ## Peak Support (1)
 
 Haszno Score: **70**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **70**
 
-## PERCEPTIO S.A.S (9)
+## PERCEPTIO S.A.S (4)
 
 Haszno Score: **78**/100
 
@@ -120,11 +127,6 @@ Haszno Score: **78**/100
 - [CONSULTOR REAL STATE](https://haszno.com/hu/allasok/kulso/423430) – Colombia · **78**
 - [CONSULTOR SAP DRC](https://haszno.com/hu/allasok/kulso/423423) – Colombia · **78**
 - [CONSULTOR SAP MM MIGRATION COCKPIT](https://haszno.com/hu/allasok/kulso/423408) – Colombia · **78**
-- [CONSULTOR SAP EWM](https://haszno.com/hu/allasok/kulso/419345) – Colombia · **78**
-- [CONSULTORES DISPONIBLES SAP](https://haszno.com/hu/allasok/kulso/419322) – Colombia · **78**
-- [CONSULTOR TRM JUNIOR](https://haszno.com/hu/allasok/kulso/419277) – Colombia · **78**
-- [CONSULTOR SAP CPI](https://haszno.com/hu/allasok/kulso/419246) – Colombia · **78**
-- [CONSULTOR SAP FM](https://haszno.com/hu/allasok/kulso/419232) – Colombia · **78**
 
 ## Publicis Groupe (9)
 
@@ -152,11 +154,11 @@ Haszno Score: **77**/100
 
 - [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **77** · 🆕
 
-## teleperformance.com (1)
+## Stefanini (1)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
-- [Buscamos desde bachiller, con experiencia en servicio al cliente Medellin ZP - I](https://haszno.com/hu/allasok/kulso/419341) – Colombia · **68**
+- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77** · 🆕
 
 ## Ualá (1)
 

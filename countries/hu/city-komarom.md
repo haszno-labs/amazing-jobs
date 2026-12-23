@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-18 open jobs · 10 companies · Haszno Score 79/100
+17 open jobs · 10 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,7 +10,7 @@ Haszno Score: **83**/100
 
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 
-## Cloud Network Technology Kft. (8)
+## Cloud Network Technology Kft. (7)
 
 Haszno Score: **82**/100
 
@@ -20,8 +20,7 @@ Haszno Score: **82**/100
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **81**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **83**
-- [EHS Mérnök](https://haszno.com/hu/allasok/kulso/58739) – Komárom · **74**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **78**
 
 ## Grafton Recruitment (1)
 

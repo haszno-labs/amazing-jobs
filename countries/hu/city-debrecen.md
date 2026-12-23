@@ -1,12 +1,14 @@
 # Debrecen · Hungary – Magyarország
 
-96 open jobs · 61 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+96 open jobs · 60 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Tranzit Ker Zrt. – Debrecen · **83** · 🆕
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Lvc Diamond Kft. – Debrecen · **83** · 🆕
 
 ## Aldi (1)
 
@@ -16,9 +18,9 @@ Haszno Score: **84**/100
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **73**
 
 ## Avand Invest Kft. (1)
 
@@ -146,9 +148,9 @@ Haszno Score: **78**/100
 
 ## Ecopro Bm Hungary Zrt. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **85**
+- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **80**
 - [Logisztikai specialista](https://haszno.com/hu/allasok/kulso/442329) – Debrecen · **83**
 - [Tűzvédelmi specialista](https://haszno.com/hu/allasok/kulso/426145) – Debrecen · **83**
 - [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **78**
@@ -213,11 +215,11 @@ Haszno Score: **75**/100
 
 - [Üzemeltetési és Flotta Koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/241723) – Debrecen · **75**
 
-## Kujbusvill Kft. (1)
+## Lvc Diamond Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **83**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/417805) – Debrecen · **73**
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **83** · 🆕
 
 ## Mbh Bank Nyrt. (1)
 
@@ -302,10 +304,10 @@ Haszno Score: **71**/100
 
 ## Postaflotta Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **78**
-- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **78**
+- [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **73**
+- [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **73**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -359,12 +361,6 @@ Haszno Score: **81**/100
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81**
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81**
 
-## T-Mobile (1)
-
-Haszno Score: **65**/100
-
-- [Store Network Salesman (m/f/d) Debrecen Forum TÜ](https://haszno.com/hu/allasok/kulso/416131) – Debrecen · **65**
-
 ## Tarcsai Transport Kft. (1)
 
 Haszno Score: **73**/100
@@ -373,14 +369,15 @@ Haszno Score: **73**/100
 
 ## Trans Sped Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **70**
+- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **66**
 
-## Tranzit Ker Zrt. (1)
+## Tranzit Ker Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83** · 🆕
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **78**
 
 ## Trenkwalder (1)
@@ -397,9 +394,9 @@ Haszno Score: **77**/100
 
 ## Univill Trade Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **73**
+- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **78**
 
 ## Zf Chassis Modules Hungary Kft. (3)
 
