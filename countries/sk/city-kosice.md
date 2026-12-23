@@ -1171,9 +1171,9 @@ Haszno Score: **71**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **59**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **61**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 

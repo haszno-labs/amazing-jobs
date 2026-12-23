@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-9 open jobs · 6 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+10 open jobs · 7 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,10 +22,10 @@ Haszno Score: **77**/100
 
 ## EverAI (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **82**
-- [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **77**
+- [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **75**
 
 ## Mindrift (3)
 
@@ -34,6 +34,12 @@ Haszno Score: **77**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **77**
+
+## Sezzle (1)
+
+Haszno Score: **70**/100
+
+- [Senior Software Engineer, Security Platform](https://haszno.com/hu/allasok/kulso/427709) – Turkey · **70**
 
 ## Simplyright GmbH (1)
 

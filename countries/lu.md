@@ -80,9 +80,9 @@ Haszno Score: **65**/100
 
 ## Deloitte (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **68**
+- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **66**
 
 ## Ferrero International S.A. (48)
 
@@ -221,16 +221,16 @@ Haszno Score: **82**/100
 
 ## Talent Quanta (11)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/622138) – Luxemburg · **71**
 - [Lead Senior Backend Software Engineer](https://haszno.com/hu/allasok/kulso/622135) – Luxemburg · **71**
 - [Applied AI Engineer (Consulting Manager)](https://haszno.com/hu/allasok/kulso/622133) – Luxemburg · **73**
 - [AI &amp; Data Solution Architect](https://haszno.com/hu/allasok/kulso/622132) – Luxemburg · **71**
 - [Senior Accounting and Consolidation Consultant](https://haszno.com/hu/allasok/kulso/622130) – Luxemburg · **71**
-- [.NET Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616464) – Luxemburg · remote · **76**
-- [Customer Support Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/616462) – Luxemburg · remote · **76**
-- [Java Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616459) – Luxemburg · remote · **76**
-- [Data Engineer – Luxembourg](https://haszno.com/hu/allasok/kulso/616457) – Luxemburg · remote · **76**
+- [.NET Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616464) – Luxemburg · remote · **73**
+- [Customer Support Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/616462) – Luxemburg · remote · **73**
+- [Java Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616459) – Luxemburg · remote · **73**
+- [Data Engineer – Luxembourg](https://haszno.com/hu/allasok/kulso/616457) – Luxemburg · remote · **73**
 - [Back-Office Migration Specialist (Operations)](https://haszno.com/hu/allasok/kulso/616162) – Luxemburg · **74**
 - [QA Kondor+ Automation Test Engineer](https://haszno.com/hu/allasok/kulso/616158) – Luxemburg · remote · **76**

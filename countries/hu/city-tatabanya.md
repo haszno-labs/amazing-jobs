@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Grundfos Magyarország Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **76**
+- [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **78**
 
 ## Hr Fix Kft. (1)
 

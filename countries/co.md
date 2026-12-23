@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-38 open jobs · 23 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+39 open jobs · 23 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,7 +9,7 @@
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Stefanini – Colombia · **77** · 🆕
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Check Point Software – Colombia · **75** · 🆕
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Applaudo – Colombia · **73** · 🆕
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Softtek – Colombia · **77** · 🆕
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Softtek – Colombia · **75** · 🆕
 - [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Marketeros Agencia – Colombia · **73** · 🆕
 - [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Ualá – Colombia · **70** · 🆕
 
@@ -19,11 +19,12 @@ Haszno Score: **73**/100
 
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **73** · 🆕
 
-## Aprende Institute (1)
+## Aprende Institute (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **75**
+- [Docente Diseño de Cejas Remoto](https://haszno.com/hu/allasok/kulso/427612) – Colombia · **68**
 
 ## Check Point Software (1)
 
@@ -150,9 +151,9 @@ Haszno Score: **70**/100
 
 ## Softtek (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **77** · 🆕
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **75** · 🆕
 
 ## Stefanini (1)
 

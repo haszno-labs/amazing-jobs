@@ -374,9 +374,9 @@ Haszno Score: **76**/100
 
 ## Deloitte (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **64**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **62**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)
 
@@ -479,10 +479,10 @@ Haszno Score: **77**/100
 
 ## Foxelli Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **75**
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **75**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **73**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 

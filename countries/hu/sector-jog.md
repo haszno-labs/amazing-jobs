@@ -6,9 +6,9 @@
 
 ## ABBYY (1)
 
-Haszno Score: **95**/100
+Haszno Score: **92**/100
 
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **92**
 
 ## Atlas HXM (1)
 
@@ -24,9 +24,9 @@ Haszno Score: **76**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **80**
+- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **78**
 - [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **70**
 
 ## Bkk Zrt. (1)
@@ -104,9 +104,9 @@ Haszno Score: **75**/100
 
 ## Elektronika Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **71**
+- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **73**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -317,9 +317,9 @@ Haszno Score: **93**/100
 
 ## Veolia ￨ Hungary (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **63**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **65**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

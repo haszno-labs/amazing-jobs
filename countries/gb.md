@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,530 open jobs · 982 companies · Haszno Score 77/100 · 🆕 117 new in 24 h
+4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (119)
 
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/635316) – Kuehne+Nagel – Birmingham, England, UK · **71** · 🆕
 - [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – The Growth Foundation – United Kingdom · **70** · 🆕
 - [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – Terac – United Kingdom · **75** · 🆕
 - [CRM &amp; Marketing Automation COE Lead - United Kingdom](https://haszno.com/hu/allasok/kulso/631306) – Dexcom – United Kingdom · **77** · 🆕
@@ -47,8 +48,7 @@
 - [Early Years (KG Teacher) WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633277) – Step 2 Recruitment LTD – Doha · **84** · 🆕
 - [Senior Customer Communications Manager - 9-12 Month FTC](https://haszno.com/hu/allasok/kulso/633396) – South West Water – Bristol · **72** · 🆕
 - [Healthcare Assistant - Complex Physical Care](https://haszno.com/hu/allasok/kulso/633397) – Randstad Care – Penrith · **80** · 🆕
-- [Care Worker](https://haszno.com/hu/allasok/kulso/633398) – Randstad Care – Carlisle · **80** · 🆕
-- … 77 more, marked 🆕 in the company list (all parts)
+- … 79 more, marked 🆕 in the company list (all parts)
 
 ## 2i Recruit Ltd (2)
 
@@ -203,12 +203,12 @@ Haszno Score: **67**/100
 
 ## ACS Recruitment Solutions Ltd (4)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Purchasing &amp; Inventory Co-ordinator](https://haszno.com/hu/allasok/kulso/618152) – Oakham · **88**
-- [Auditor](https://haszno.com/hu/allasok/kulso/617721) – Whitehaven · **86**
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/565465) – New Works · **86**
-- [Production Manager](https://haszno.com/hu/allasok/kulso/556112) – Peterborough · **82**
+- [Purchasing &amp; Inventory Co-ordinator](https://haszno.com/hu/allasok/kulso/618152) – Oakham · **86**
+- [Auditor](https://haszno.com/hu/allasok/kulso/617721) – Whitehaven · **84**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/565465) – New Works · **84**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/556112) – Peterborough · **80**
 
 ## AD Finance (1)
 
@@ -345,11 +345,12 @@ Haszno Score: **78**/100
 - [Client Account Director and Relationship Lead (Transmission &amp; Distribution)](https://haszno.com/hu/allasok/kulso/544678) – London · **76**
 - [Client Account Director and Relationship Lead (Transmission &amp; Distribution)](https://haszno.com/hu/allasok/kulso/544676) – Newcastle Upon Tyne · **76**
 
-## Affirm (1)
+## Affirm (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
 - [Analytics Lead, Full Stack](https://haszno.com/hu/allasok/kulso/484798) – United Kingdom · remote · **80**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/431665) – United Kingdom · **70**
 
 ## Age Uk (2)
 
@@ -426,9 +427,9 @@ Haszno Score: **77**/100
 
 ## Akkodis (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Embedded Software C, DSP, Datalinks](https://haszno.com/hu/allasok/kulso/556535) – Stevenage · **72**
+- [Embedded Software C, DSP, Datalinks](https://haszno.com/hu/allasok/kulso/556535) – Stevenage · **69**
 
 ## Alban Recruitment Solutions (4)
 
@@ -520,13 +521,13 @@ Haszno Score: **71**/100
 
 ## Allica Bank (5)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Invoice Finance Lead](https://haszno.com/hu/allasok/kulso/491728) – United Kingdom · remote · **86**
-- [Senior Relationship Manager](https://haszno.com/hu/allasok/kulso/476574) – United Kingdom · remote · **84**
-- [Relationship Manager - Oxford](https://haszno.com/hu/allasok/kulso/476564) – United Kingdom · remote · **84**
-- [New Business Relationship Manager - Bristol](https://haszno.com/hu/allasok/kulso/476559) – United Kingdom · remote · **84**
-- [Business Development Associate - Growth Finance](https://haszno.com/hu/allasok/kulso/476556) – United Kingdom · remote · **88**
+- [Invoice Finance Lead](https://haszno.com/hu/allasok/kulso/491728) – United Kingdom · remote · **84**
+- [Senior Relationship Manager](https://haszno.com/hu/allasok/kulso/476574) – United Kingdom · remote · **82**
+- [Relationship Manager - Oxford](https://haszno.com/hu/allasok/kulso/476564) – United Kingdom · remote · **82**
+- [New Business Relationship Manager - Bristol](https://haszno.com/hu/allasok/kulso/476559) – United Kingdom · remote · **82**
+- [Business Development Associate - Growth Finance](https://haszno.com/hu/allasok/kulso/476556) – United Kingdom · remote · **86**
 
 ## Allstaff Recruitment (2)
 
@@ -619,12 +620,12 @@ Haszno Score: **65**/100
 
 ## Anima (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/455598) – United Kingdom · remote · **67**
-- [Product Engineer (all levels)](https://haszno.com/hu/allasok/kulso/455591) – United Kingdom · remote · **65**
-- [Assurance Lead](https://haszno.com/hu/allasok/kulso/455590) – United Kingdom · remote · **71**
-- [Customer Support Operations](https://haszno.com/hu/allasok/kulso/455589) – United Kingdom · remote · **69**
+- [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/455598) – United Kingdom · remote · **69**
+- [Product Engineer (all levels)](https://haszno.com/hu/allasok/kulso/455591) – United Kingdom · remote · **67**
+- [Assurance Lead](https://haszno.com/hu/allasok/kulso/455590) – United Kingdom · remote · **73**
+- [Customer Support Operations](https://haszno.com/hu/allasok/kulso/455589) – United Kingdom · remote · **71**
 
 ## Appcastenterprise (50)
 
@@ -1085,6 +1086,12 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Head of Compliance and Risk (UK)](https://haszno.com/hu/allasok/kulso/626843) – United Kingdom · **80** · 🆕
+
+## Black Tree Gaming Limited (1)
+
+Haszno Score: **76**/100
+
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/427564) – United Kingdom · **76**
 
 ## Blockaid (1)
 
@@ -2141,11 +2148,12 @@ Haszno Score: **70**/100
 
 - [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – United Kingdom · **70**
 
-## Danaher (1)
+## Danaher (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior Clinical Data Manager](https://haszno.com/hu/allasok/kulso/525619) – United Kingdom · **77**
+- [Senior Manager, Channel Partners](https://haszno.com/hu/allasok/kulso/435820) – United Kingdom · **70**
 
 ## databricks (1)
 
@@ -2192,9 +2200,9 @@ Haszno Score: **75**/100
 
 ## Davies North America (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – United Kingdom · **75**
+- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – United Kingdom · **73**
 
 ## DCS Recruitment (3)
 
@@ -2231,9 +2239,9 @@ Haszno Score: **78**/100
 
 ## Deloitte (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Manager, AI and Prompting, Digital Procurement](https://haszno.com/hu/allasok/kulso/544905) – Manchester · **76**
+- [Manager, AI and Prompting, Digital Procurement](https://haszno.com/hu/allasok/kulso/544905) – Manchester · **74**
 
 ## Dennis and Robinson T/A Paula Rosa Manhattan (1)
 
@@ -2499,6 +2507,12 @@ Haszno Score: **77**/100
 - [Corporate Tax Senior Manager - Mid-tier firm](https://haszno.com/hu/allasok/kulso/541708) – London · **76**
 - [Corporate Tax Assistant Manager](https://haszno.com/hu/allasok/kulso/541707) – London · **76**
 - [Management Accountant - 6m Contract - Marks Sattin FS](https://haszno.com/hu/allasok/kulso/541685) – London · **78**
+
+## Ekco (1)
+
+Haszno Score: **65**/100
+
+- [Infrastructure Architect](https://haszno.com/hu/allasok/kulso/435796) – United Kingdom · **65**
 
 ## Elbrus Partners Limited (1)
 
@@ -3242,10 +3256,11 @@ Haszno Score: **83**/100
 
 - [Criminal Duty Solicitor](https://haszno.com/hu/allasok/kulso/621511) – Manchester · **83**
 
-## Harnham - Data &amp; Analytics Recruitment (20)
+## Harnham - Data &amp; Analytics Recruitment (21)
 
 Haszno Score: **76**/100
 
+- [Project Manager](https://haszno.com/hu/allasok/kulso/634373) – London · **78** · 🆕
 - [Senior Product Analyst](https://haszno.com/hu/allasok/kulso/618684) – London · **74**
 - [Director of Data](https://haszno.com/hu/allasok/kulso/618674) – London · **78**
 - [Head of Data Strategy - Investment Management](https://haszno.com/hu/allasok/kulso/618465) – London · **78**
@@ -3595,9 +3610,9 @@ Haszno Score: **81**/100
 
 ## Higgsfield (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Associate General Counsel, B2B Enterprise](https://haszno.com/hu/allasok/kulso/459845) – United Kingdom · remote · **67**
+- [Associate General Counsel, B2B Enterprise](https://haszno.com/hu/allasok/kulso/459845) – United Kingdom · remote · **69**
 
 ## High Finance (UK) Limited T/A HFG (1)
 
@@ -3799,9 +3814,9 @@ Haszno Score: **76**/100
 
 ## ICEYE (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Program Manager](https://haszno.com/hu/allasok/kulso/476554) – United Kingdom · remote · **78**
+- [Program Manager](https://haszno.com/hu/allasok/kulso/476554) – United Kingdom · remote · **76**
 
 ## ICON (1)
 
@@ -4163,6 +4178,13 @@ Haszno Score: **77**/100
 - [Account Manager / Senior (CPD &amp; Commercial Courses)](https://haszno.com/hu/allasok/kulso/612003) – London · **76**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/611901) – Leeds · **76**
 
+## Kasa Eshna Limited (2)
+
+Haszno Score: **76**/100
+
+- [Telesales Executive - Home Based!](https://haszno.com/hu/allasok/kulso/427579) – United Kingdom · **76**
+- [Commercial Finance Business Development Partner](https://haszno.com/hu/allasok/kulso/427565) – United Kingdom · **76**
+
 ## Kate+Co (3)
 
 Haszno Score: **73**/100
@@ -4314,6 +4336,12 @@ Haszno Score: **88**/100
 Haszno Score: **86**/100
 
 - [Forward Deployed Engineer, AI Adoption Acceleration](https://haszno.com/hu/allasok/kulso/476555) – United Kingdom · remote · **86**
+
+## Kuehne+Nagel (1)
+
+Haszno Score: **71**/100
+
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/635316) – Birmingham, England, UK · **71** · 🆕
 
 ## Kyra (3)
 
@@ -5357,13 +5385,16 @@ Haszno Score: **75**/100
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/422652) – United Kingdom · remote · **75**
 - [Senior Software Engineer - Golang](https://haszno.com/hu/allasok/kulso/422647) – United Kingdom · remote · **75**
 
-## NECSWS (5)
+## NECSWS (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Support Consultant- Health](https://haszno.com/hu/allasok/kulso/602933) – United Kingdom · **77**
 - [Head of Product Management - GIS and Spatial Solutions](https://haszno.com/hu/allasok/kulso/525659) – United Kingdom · **77**
 - [Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/525634) – United Kingdom · **77**
+- [Revenues and Benefits Assessors - 4months Contract](https://haszno.com/hu/allasok/kulso/435875) – United Kingdom · **70**
+- [Revenue Assurance Manager](https://haszno.com/hu/allasok/kulso/427599) – United Kingdom · **70**
+- [Technical Application Consultant (Oracle Database, Apache Tomcat, httpd)](https://haszno.com/hu/allasok/kulso/427589) – United Kingdom · **70**
 - [Support Consultant- Health](https://haszno.com/hu/allasok/kulso/423462) – United Kingdom · **70**
 - [Mid Lever User Researcher - 12 week contract](https://haszno.com/hu/allasok/kulso/386566) – UK Only · remote · **71**
 
@@ -5379,6 +5410,12 @@ Haszno Score: **74**/100
 
 - [Sales Development Representative- UK German Speaker](https://haszno.com/hu/allasok/kulso/537332) – United Kingdom · remote · **74**
 - [Channel Account Manager, EMEA](https://haszno.com/hu/allasok/kulso/537322) – United Kingdom · remote · **74**
+
+## NetEase Games (1)
+
+Haszno Score: **65**/100
+
+- [Marketing Campaign (IP/Branding)](https://haszno.com/hu/allasok/kulso/431808) – United Kingdom · **65**
 
 ## New Chapter Tuition Ltd (2)
 
@@ -5668,6 +5705,12 @@ Haszno Score: **82**/100
 - [Salesforce Business Analyst \| £400 – £450 \| Outside IR35 \| 6 Months \| Remote](https://haszno.com/hu/allasok/kulso/621993) – London · **80**
 - [HaloITSM Consultant \| Reading \| Hybrid](https://haszno.com/hu/allasok/kulso/557422) – Reading · **84**
 
+## Oralc (1)
+
+Haszno Score: **65**/100
+
+- [Managing Consultant - Life Sciences Strategy](https://haszno.com/hu/allasok/kulso/435815) – United Kingdom · **65**
+
 ## Orka Financial (1)
 
 Haszno Score: **73**/100
@@ -5751,9 +5794,9 @@ Haszno Score: **80**/100
 
 ## Panopto (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Sales Development Representative (EMEA)](https://haszno.com/hu/allasok/kulso/367582) – United Kingdom · remote · **74**
+- [Sales Development Representative (EMEA)](https://haszno.com/hu/allasok/kulso/367582) – United Kingdom · remote · **72**
 
 ## ParentPay Group (1)
 
@@ -5996,9 +6039,9 @@ Haszno Score: **88**/100
 
 ## Pertemps Basingstoke (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [HGV Class 2 Driver](https://haszno.com/hu/allasok/kulso/612588) – Andover · **76**
+- [HGV Class 2 Driver](https://haszno.com/hu/allasok/kulso/612588) – Andover · **73**
 
 ## Pertemps Crawley Perms 304 (1)
 
@@ -6432,9 +6475,9 @@ Haszno Score: **79**/100
 
 ## PSI CRO (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Clinical Lead Project Manager](https://haszno.com/hu/allasok/kulso/622414) – United Kingdom · **80** · 🆕
+- [Clinical Lead Project Manager](https://haszno.com/hu/allasok/kulso/622414) – United Kingdom · **78** · 🆕
 
 ## Purchasing Professionals Ltd (2)
 

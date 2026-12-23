@@ -125,9 +125,9 @@ Haszno Score: **78**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **78**
+- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **80**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 

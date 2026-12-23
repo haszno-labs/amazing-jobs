@@ -1,14 +1,14 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-25 open jobs · 16 companies · Haszno Score 77/100
+26 open jobs · 17 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/467453) – Zalaegerszeg · **71**
+- [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/467453) – Zalaegerszeg · **73**
 
 ## Euroleasing Zrt. (1)
 
@@ -96,6 +96,12 @@ Haszno Score: **77**/100
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/524150) – Zalaegerszeg · **77**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **77**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **77**
+
+## wherewework Jobs (1)
+
+Haszno Score: **78**/100
+
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **78**
 
 ## Zala Pamaty Kft. (1)
 

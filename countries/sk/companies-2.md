@@ -453,9 +453,9 @@ Haszno Score: **66**/100
 
 ## EY (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **82**
+- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **80**
 
 ## EY – Ernst &amp; Young (13)
 
@@ -1149,10 +1149,10 @@ Haszno Score: **62**/100
 
 ## Foxelli Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **75**
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **75**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/509800) – Slovakia · remote · **73**
 
 ## FOXXX GROUP, s. r. o. (1)
 
@@ -2378,15 +2378,15 @@ Haszno Score: **71**/100
 
 ## Haleon (7)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **59**
-- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **59**
-- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **62**
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **61**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **61**
+- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
+- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **61**
+- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **64**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **66**
+- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **63**
+- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **63**
 
 ## HALO reality s. r. o. (3)
 
@@ -4566,10 +4566,10 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **63**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **65**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **65**
+- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **67**
 
 ## Kanadevia Inova Slovensko s.r.o. (30)
 

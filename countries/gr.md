@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-7 open jobs · 5 companies · Haszno Score 78/100
+8 open jobs · 6 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **80**/100
 
 - [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **80**
+
+## EUROPEAN DYNAMICS (1)
+
+Haszno Score: **73**/100
+
+- [Junior QA Engineer](https://haszno.com/hu/allasok/kulso/431792) – Greece · **73**
 
 ## EverAI (2)
 

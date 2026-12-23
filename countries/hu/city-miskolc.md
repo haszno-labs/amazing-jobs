@@ -10,9 +10,9 @@
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/467529) – Miskolc · **71**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/467529) – Miskolc · **73**
 
 ## Aranyablak Kft. (1)
 
@@ -88,15 +88,15 @@ Haszno Score: **73**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **70**
+- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **72**
 
 ## Guardians (1)
 
-Haszno Score: **51**/100
+Haszno Score: **53**/100
 
-- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **51**
+- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
 
 ## Humán Centrum Kft. (2)
 
@@ -178,16 +178,16 @@ Haszno Score: **83**/100
 
 ## Pizzavas Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **73**
+- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **71**
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **85**
-- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **80**
+- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **88**
+- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **83**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
@@ -216,9 +216,9 @@ Haszno Score: **78**/100
 
 ## Thermo Silver Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Víz-, gáz,- és központifűtés szerelő](https://haszno.com/hu/allasok/kulso/467496) – Miskolc · **71**
+- [Víz-, gáz,- és központifűtés szerelő](https://haszno.com/hu/allasok/kulso/467496) – Miskolc · **73**
 
 ## Trenkwalder (2)
 

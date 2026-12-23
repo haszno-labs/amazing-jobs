@@ -1,6 +1,6 @@
 # France – Franciaország
 
-541 open jobs · 60 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+544 open jobs · 62 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,9 +101,9 @@ Haszno Score: **65**/100
 
 ## BioCatch (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **73**
+- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **75**
 
 ## BIOCODEX (2)
 
@@ -138,16 +138,16 @@ Haszno Score: **82**/100
 
 ## Dataiku (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **75**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **71**
+- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **73**
 
 ## Deloitte (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **68**
+- [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **66**
 
 ## Dougs (3)
 
@@ -178,9 +178,9 @@ Haszno Score: **83**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [B2B Marketing - France](https://haszno.com/hu/allasok/kulso/476553) – France · remote · **82**
+- [B2B Marketing - France](https://haszno.com/hu/allasok/kulso/476553) – France · remote · **80**
 
 ## Esker (1)
 
@@ -242,6 +242,12 @@ Haszno Score: **77**/100
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
+
+## Invisible Technologies (1)
+
+Haszno Score: **53**/100
+
+- [French Language Specialist (France) – AI Trainer](https://haszno.com/hu/allasok/kulso/431652) – France · **53**
 
 ## Kolecto (1)
 
@@ -456,9 +462,15 @@ Haszno Score: **67**/100
 
 ## MEDvidi (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – France · **77**
+- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – France · **75**
+
+## MERITIS (1)
+
+Haszno Score: **71**/100
+
+- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **71**
 
 ## Mirakl (3)
 
@@ -691,7 +703,7 @@ Haszno Score: **75**/100
 
 ## RMT Labs (61)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/622097) – Franta · **71**
 - [Coordinateur recrutement Junior (H/F)](https://haszno.com/hu/allasok/kulso/621551) – Franta · remote · **67**
@@ -739,11 +751,11 @@ Haszno Score: **69**/100
 - [Analyste risques Junior (H/F)](https://haszno.com/hu/allasok/kulso/618640) – Franta · remote · **67**
 - [Comptable confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618639) – Franta · remote · **67**
 - [Analyste financier Senior (H/F)](https://haszno.com/hu/allasok/kulso/618638) – Franta · remote · **67**
-- [Key Account Manager Junior (H/F)](https://haszno.com/hu/allasok/kulso/617038) – Franta · remote · **70**
-- [Ingénieur QA / Testeur Senior (H/F)](https://haszno.com/hu/allasok/kulso/617037) – Franta · remote · **70**
-- [Ingénieur QA / Testeur Junior (H/F)](https://haszno.com/hu/allasok/kulso/617036) – Franta · **72**
-- [Consultant avant-vente confirmé (H/F)](https://haszno.com/hu/allasok/kulso/616469) – Franta · remote · **70**
-- [Consultant avant-vente confirmé (H/F)](https://haszno.com/hu/allasok/kulso/616468) – Franta · remote · **70**
+- [Key Account Manager Junior (H/F)](https://haszno.com/hu/allasok/kulso/617038) – Franta · remote · **67**
+- [Ingénieur QA / Testeur Senior (H/F)](https://haszno.com/hu/allasok/kulso/617037) – Franta · remote · **67**
+- [Ingénieur QA / Testeur Junior (H/F)](https://haszno.com/hu/allasok/kulso/617036) – Franta · **69**
+- [Consultant avant-vente confirmé (H/F)](https://haszno.com/hu/allasok/kulso/616469) – Franta · remote · **67**
+- [Consultant avant-vente confirmé (H/F)](https://haszno.com/hu/allasok/kulso/616468) – Franta · remote · **67**
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/611265) – Franta · remote · **72**
 - [Consultant SEO/SEA Senior (H/F)](https://haszno.com/hu/allasok/kulso/611167) – Franta · remote · **72**
 - [Data Engineer confirmé (H/F)](https://haszno.com/hu/allasok/kulso/611161) – Franta · **74**
@@ -811,18 +823,19 @@ Haszno Score: **70**/100
 
 ## Talent Quanta (3)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [QA Automation Engineer – France](https://haszno.com/hu/allasok/kulso/616463) – Franta · remote · **76**
-- [Python Developer – France](https://haszno.com/hu/allasok/kulso/616460) – Franta · remote · **76**
-- [DevOps Engineer – France](https://haszno.com/hu/allasok/kulso/616458) – Franta · remote · **76**
+- [QA Automation Engineer – France](https://haszno.com/hu/allasok/kulso/616463) – Franta · remote · **73**
+- [Python Developer – France](https://haszno.com/hu/allasok/kulso/616460) – Franta · remote · **73**
+- [DevOps Engineer – France](https://haszno.com/hu/allasok/kulso/616458) – Franta · remote · **73**
 
-## TransPerfect (2)
+## TransPerfect (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **80**
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **80**
+- [Senior Medical Writer \| France](https://haszno.com/hu/allasok/kulso/431748) – France · **73**
 
 ## Waat (1)
 

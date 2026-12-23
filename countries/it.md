@@ -1,14 +1,18 @@
 # Italy – Olaszország
 
-4,110 open jobs · 1,054 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
+4,117 open jobs · 1,058 companies · Haszno Score 67/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Bitsight – Italy · **73** · 🆕
+- [PAYROLL SPECIALIST](https://haszno.com/hu/allasok/kulso/634381) – Randstad Talent Selection Lecco – provincia di Lecco · **62** · 🆕
+- [Addetto/a vendita - GDO PT- Dormelletto](https://haszno.com/hu/allasok/kulso/634380) – Adecco Talent Attraction – provincia di Novara · **76** · 🆕
+- [INFERMIERI/E CHIRURGIA GENERALE E SUB ACUTI](https://haszno.com/hu/allasok/kulso/634379) – Manpower MONZA (HUB) – provincia di Monza e della Brianza · **59** · 🆕
+- [Impiegato/a - Categorie Protette (L. 68/99) - Sarezzo](https://haszno.com/hu/allasok/kulso/634378) – Adecco Talent Attraction – provincia di Brescia · **74** · 🆕
 - [ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE)](https://haszno.com/hu/allasok/kulso/632573) – Synergie Sede – Quarto d'Altino (VE) · **62** · 🆕
 - [ELETTRICISTA SENIOR](https://haszno.com/hu/allasok/kulso/632572) – Synergie Filiale di Legnano – Legnano (MI) · **62** · 🆕
 - [OPERAIO/A METALMECCANICO - CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/632571) – Synergie Filiale di Rho – Cornaredo (MI) · **61** · 🆕
@@ -287,10 +291,12 @@ Haszno Score: **68**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (441)
+## Adecco Talent Attraction (443)
 
 Haszno Score: **73**/100
 
+- [Addetto/a vendita - GDO PT- Dormelletto](https://haszno.com/hu/allasok/kulso/634380) – provincia di Novara · **76** · 🆕
+- [Impiegato/a - Categorie Protette (L. 68/99) - Sarezzo](https://haszno.com/hu/allasok/kulso/634378) – provincia di Brescia · **74** · 🆕
 - [OSS - RSA - Forlì](https://haszno.com/hu/allasok/kulso/621515) – provincia di Forlì-Cesena · **72**
 - [Manutentore di impianti sportivi](https://haszno.com/hu/allasok/kulso/621513) – provincia di Cuneo · **74**
 - [Addetto/a alla reception (L. 68/99)](https://haszno.com/hu/allasok/kulso/621462) – provincia di Reggio Emilia · **74**
@@ -1077,6 +1083,12 @@ Haszno Score: **61**/100
 - [IMPIEGATO/A ADDETTO/A BACK OFFICE CON INGLESE](https://haszno.com/hu/allasok/kulso/616441) – Isola Vicentina (VI) · **60**
 - [FRESATORE CNC](https://haszno.com/hu/allasok/kulso/544763) – Monticello Conte Otto (VI) · **62**
 
+## Agile Lab (1)
+
+Haszno Score: **68**/100
+
+- [Junior Events &amp; Communication Specialist (Categorie Protette L. 68/99) - Remote](https://haszno.com/hu/allasok/kulso/431627) – Italy · **68**
+
 ## Ajax Systems (4)
 
 Haszno Score: **77**/100
@@ -1737,6 +1749,12 @@ Haszno Score: **69**/100
 
 - [VIDEO MAKER](https://haszno.com/hu/allasok/kulso/589023) – Milan, Lombardy, Italy · **69**
 
+## Companial Companial (1)
+
+Haszno Score: **68**/100
+
+- [Partner Success Manager Italy](https://haszno.com/hu/allasok/kulso/427715) – Italy · **68**
+
 ## CPL &amp; Taylor by Synergos Srl (2)
 
 Haszno Score: **80**/100
@@ -1949,9 +1967,9 @@ Haszno Score: **80**/100
 
 ## Deloitte (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **72**
+- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **70**
 
 ## Dinamica Jobs - Agenzia per il Lavoro 7 (1)
 
@@ -1988,6 +2006,12 @@ Haszno Score: **67**/100
 - [ADDETTA/O LINEE DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/549816) – Capriate San Gervasio (BG) · **64**
 - [ADDETTA/O MENSA RELIGIOSA](https://haszno.com/hu/allasok/kulso/549404) – Orta San Giulio (NO) · **62**
 - [Digital Marketing Assistant](https://haszno.com/hu/allasok/kulso/548045) – Genova (GE) · **74**
+
+## Doosan (1)
+
+Haszno Score: **68**/100
+
+- [District Manager (Remote, IT)](https://haszno.com/hu/allasok/kulso/427720) – Italy · **68**
 
 ## During S.p.A. Filiale di Alba (33)
 
@@ -2789,9 +2813,9 @@ Haszno Score: **69**/100
 
 ## EverAI (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **82**
+- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **80**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Italy)](https://haszno.com/hu/allasok/kulso/405800) – Italy · remote · **71**
 
 ## Evonik Industries AG (1)
@@ -4372,9 +4396,9 @@ Haszno Score: **62**/100
 
 ## knowmad mood (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **77**
+- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **75**
 
 ## La Risorsa Umana (1)
 
@@ -4483,18 +4507,18 @@ Haszno Score: **52**/100
 
 ## LeTueLezioni (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **77**
-- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **77**
-- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **77**
+- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **75**
+- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **75**
+- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **75**
 
 ## Lexroom (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **84**
-- [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **79**
+- [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Napoli)](https://haszno.com/hu/allasok/kulso/426944) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Torino)](https://haszno.com/hu/allasok/kulso/426943) – Italy · remote · **77**
@@ -4986,6 +5010,12 @@ Haszno Score: **63**/100
 Haszno Score: **65**/100
 
 - [Operaio Metalmeccanico](https://haszno.com/hu/allasok/kulso/544764) – provincia di Reggio Emilia · **65**
+
+## Manpower MONZA (HUB) (1)
+
+Haszno Score: **59**/100
+
+- [INFERMIERI/E CHIRURGIA GENERALE E SUB ACUTI](https://haszno.com/hu/allasok/kulso/634379) – provincia di Monza e della Brianza · **59** · 🆕
 
 ## Manpower MP PERM CONS CENTRO NORD (2)
 

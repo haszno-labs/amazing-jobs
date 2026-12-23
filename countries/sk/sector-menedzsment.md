@@ -761,13 +761,13 @@ Haszno Score: **66**/100
 
 ## Deloitte (5)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **61**
-- [Audit Senior \| Lead the Next Generation of Auditors](https://haszno.com/hu/allasok/kulso/576499) – Bratislava · **64**
-- [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **64**
-- [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **64**
-- [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **66**
+- [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **59**
+- [Audit Senior \| Lead the Next Generation of Auditors](https://haszno.com/hu/allasok/kulso/576499) – Bratislava · **62**
+- [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **62**
+- [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **62**
+- [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **64**
 
 ## DELTA Group SK s. r. o. (1)
 
@@ -1299,9 +1299,9 @@ Haszno Score: **66**/100
 
 ## Haleon (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **66**
 
 ## HEADSCOUT s.r.o. (2)
 

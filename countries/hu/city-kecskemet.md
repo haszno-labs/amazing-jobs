@@ -132,9 +132,9 @@ Haszno Score: **76**/100
 
 ## Lipoti Pekseg Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/434486) – Kecskemét · **65**
+- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/434486) – Kecskemét · **73**
 
 ## Magyar Allamkincstar (1)
 
@@ -150,9 +150,9 @@ Haszno Score: **74**/100
 
 ## Mercedes-Benz Group (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **84**
+- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **82**
 
 ## Meta Hungary Kft. (1)
 

@@ -1,16 +1,18 @@
 # Czechia – Csehország
 
-7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
+7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Parexel – Czechia · **80** · 🆕
+- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – RAVEN a. s. – Czechia · **68** · 🆕
+- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Deloitte – Brno, South Moravia, Czech Republic · **80** · 🆕
+- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Deloitte – Brno, South Moravia, Czech Republic · **78** · 🆕
 - [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – TangibleCodes – Czechia · remote · **69** · 🆕
 - [AI Product Builder](https://haszno.com/hu/allasok/kulso/615016) – Kinalisoft – Brno · **69** · 🆕
 - [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – evisions Advertising s.r.o. – Praha · **80** · 🆕
@@ -18,7 +20,6 @@
 - [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Epico International .s.r.o. – Praha · **80** · 🆕
 - [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Expandeo.com – Czechia · remote · **69** · 🆕
 - [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – ADMASYS CZ s.r.o. – Brno · **77** · 🆕
-- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – CDN77 – Praha · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -3558,7 +3559,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – Praha · **69** · 🆕
+- [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – Praha · **69**
 
 ## CDS holding s.r.o. (1)
 
@@ -5014,9 +5015,9 @@ Haszno Score: **67**/100
 
 ## Deloitte (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **80** · 🆕
+- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **78** · 🆕
 
 ## Deloitte Advisory s.r.o. (1)
 
@@ -7398,6 +7399,12 @@ Haszno Score: **75**/100
 
 - [Software Developer se znalostí Go a C++ - part-time](https://haszno.com/hu/allasok/kulso/542148) – Praha · **75**
 
+## Evotym (1)
+
+Haszno Score: **70**/100
+
+- [Business Account Manager](https://haszno.com/hu/allasok/kulso/431620) – Czechia · **70**
+
 ## EVROVAG s.r.o. (1)
 
 Haszno Score: **62**/100
@@ -7437,11 +7444,11 @@ Haszno Score: **61**/100
 
 ## EY (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Junior Consultant - Statistical Modeling &amp; Credit Risk](https://haszno.com/hu/allasok/kulso/544121) – Praha · **71**
-- [Senior konzultant / konzultantka – Cyber Security Governance](https://haszno.com/hu/allasok/kulso/543504) – Praha · **71**
-- [SAP HCM Konzultant/Konzultantka](https://haszno.com/hu/allasok/kulso/543285) – Praha · **74**
+- [Junior Consultant - Statistical Modeling &amp; Credit Risk](https://haszno.com/hu/allasok/kulso/544121) – Praha · **69**
+- [Senior konzultant / konzultantka – Cyber Security Governance](https://haszno.com/hu/allasok/kulso/543504) – Praha · **69**
+- [SAP HCM Konzultant/Konzultantka](https://haszno.com/hu/allasok/kulso/543285) – Praha · **72**
 
 ## Eyüp Ergin (2)
 
@@ -7921,6 +7928,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Účetní](https://haszno.com/hu/allasok/kulso/558490) – Široký Důl · **77**
+
+## Fliff (1)
+
+Haszno Score: **68**/100
+
+- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/427593) – Czechia · **68**
 
 ## Flight Design general aviation CZ s.r.o. (1)
 
@@ -10729,15 +10742,3 @@ Haszno Score: **61**/100
 Haszno Score: **71**/100
 
 - [Nákupčí (m/ž)](https://haszno.com/hu/allasok/kulso/558909) – Frýdek-Místek · **71**
-
-## INVALA, v.o.s. (1)
-
-Haszno Score: **60**/100
-
-- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/559143) – Loukov · **60**
-
-## INVESSALES, spol. s r. o. (1)
-
-Haszno Score: **63**/100
-
-- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**

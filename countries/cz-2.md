@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
+7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## INVALA, v.o.s. (1)
+
+Haszno Score: **60**/100
+
+- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/559143) – Loukov · **60**
+
+## INVESSALES, spol. s r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**
 
 ## Invity (2)
 
@@ -1524,9 +1536,9 @@ Haszno Score: **69**/100
 
 ## KENTINO s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Technik/technička AI serverů a infrastruktury (junior až medior)](https://haszno.com/hu/allasok/kulso/543294) – Praha · **75**
+- [Technik/technička AI serverů a infrastruktury (junior až medior)](https://haszno.com/hu/allasok/kulso/543294) – Praha · **72**
 
 ## KERAMA s.r.o. (1)
 
@@ -6031,9 +6043,9 @@ Haszno Score: **70**/100
 
 ## MSD (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **73**
+- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **69**
 
 ## MSD Czech Republic s.r.o. (1)
 
@@ -7849,9 +7861,9 @@ Haszno Score: **65**/100
 
 ## Pears Health Cyber Europe s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [HR Systems / IT Support Specialista (součást HR týmu)](https://haszno.com/hu/allasok/kulso/542134) – Chrudim · **77**
+- [HR Systems / IT Support Specialista (součást HR týmu)](https://haszno.com/hu/allasok/kulso/542134) – Chrudim · **75**
 
 ## Pears Health Cyber s.r.o. (1)
 
@@ -9600,6 +9612,13 @@ Haszno Score: **65**/100
 
 - [Pomocný technik v zubní laboratoři ( m/ž )](https://haszno.com/hu/allasok/kulso/561370) – Jihlava · **65**
 
+## RAVEN a. s. (2)
+
+Haszno Score: **68**/100
+
+- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – Czechia · **68** · 🆕
+- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – Czechia · **68** · 🆕
+
 ## Raylyst Solar s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -10099,9 +10118,9 @@ Haszno Score: **72**/100
 
 ## Roboauto s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Modern C++ Developer \| Brno](https://haszno.com/hu/allasok/kulso/545235) – Brno · **72**
+- [Modern C++ Developer \| Brno](https://haszno.com/hu/allasok/kulso/545235) – Brno · **68**
 
 ## RoboTwin (3)
 
@@ -10330,33 +10349,3 @@ Haszno Score: **62**/100
 Haszno Score: **62**/100
 
 - [OBSLUHA STROJŮ](https://haszno.com/hu/allasok/kulso/560872) – Náchod · **62**
-
-## Rudova Pekárna s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [Pizzař/Pizzařka](https://haszno.com/hu/allasok/kulso/562337) – Ostrava · **68**
-
-## RUKO s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Střihači textilu, kůží a podobných materiálů](https://haszno.com/hu/allasok/kulso/561247) – Suchdol · **62**
-
-## Rungrawan Kaewsrisai (1)
-
-Haszno Score: **60**/100
-
-- [masér/ka](https://haszno.com/hu/allasok/kulso/615283) – Praha · **60**
-
-## RUSUMET s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Montér kovových konstrukcí (m/ž)](https://haszno.com/hu/allasok/kulso/563369) – Rosice · **65**
-
-## RUTSTAV s.r.o. (1)
-
-Haszno Score: **57**/100
-
-- [ZEDNÍK BEZ VZDĚLÁNÍ](https://haszno.com/hu/allasok/kulso/559461) – Czechia · **57**

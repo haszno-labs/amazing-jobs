@@ -37,11 +37,11 @@ Haszno Score: **78**/100
 
 ## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Product manager](https://haszno.com/hu/allasok/kulso/467457) – Budaörs · **74**
-- [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/467390) – Budaörs · **74**
-- [Business analyst](https://haszno.com/hu/allasok/kulso/467388) – Budaörs · **74**
+- [Product manager](https://haszno.com/hu/allasok/kulso/467457) – Budaörs · **76**
+- [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/467390) – Budaörs · **76**
+- [Business analyst](https://haszno.com/hu/allasok/kulso/467388) – Budaörs · **76**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **75**/100
 
 ## Lagermax Autotranszport Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **71**
+- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **73**
 
 ## Lagermax Hungaria Kft. (1)
 
@@ -142,9 +142,9 @@ Haszno Score: **80**/100
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **71**
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **73**
 
 ## Obi Hungary Retail Kft. (2)
 

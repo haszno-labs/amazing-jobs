@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Atalian (1)
 
-Haszno Score: **50**/100
+Haszno Score: **52**/100
 
-- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **50**
+- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **52**
 
 ## B+N Referencia Zrt. (2)
 
@@ -37,9 +37,9 @@ Haszno Score: **86**/100
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **71**
+- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **73**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
@@ -111,9 +111,9 @@ Haszno Score: **68**/100
 
 ## Guardians (1)
 
-Haszno Score: **51**/100
+Haszno Score: **53**/100
 
-- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **51**
+- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
 
 ## Hp Kft. (1)
 
@@ -123,9 +123,9 @@ Haszno Score: **73**/100
 
 ## ITS Kft. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **59**
+- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **61**
 
 ## Langved Kft. (1)
 
@@ -179,9 +179,9 @@ Haszno Score: **76**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **80**
+- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **83**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 

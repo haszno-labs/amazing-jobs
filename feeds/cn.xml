@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T10:11:30.912Z</updated>
+  <updated>2026-12-23T11:11:58.666Z</updated>
+  <entry>
+    <title>Gen AI Engineer-Full Stack – 友邦科技</title>
+    <id>https://haszno.com/hu/allasok/kulso/635314</id>
+    <link href="https://haszno.com/hu/allasok/kulso/635314"/>
+    <published>2026-12-23T10:42:19.015Z</published>
+    <updated>2026-12-23T10:42:19.015Z</updated>
+    <summary>Chengdu, Sichuan, China · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>27届校招-后端开发工程师（C/C++/GO） – ChinaNetCenter - The leading CDN &amp; IDC provider in China</title>
     <id>https://haszno.com/hu/allasok/kulso/634241</id>
@@ -67,8 +75,8 @@
     <id>https://haszno.com/hu/allasok/kulso/618217</id>
     <link href="https://haszno.com/hu/allasok/kulso/618217"/>
     <published>2026-12-22T16:45:08.656Z</published>
-    <updated>2026-12-22T16:45:08.656Z</updated>
-    <summary>Chongqing, China · Haszno Score 78/100</summary>
+    <updated>2026-12-23T11:11:58.666Z</updated>
+    <summary>Chongqing, China · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Informatics service engineer – Agilent Technologies</title>
@@ -205,5 +213,21 @@
     <published>2026-12-14T03:19:51.000Z</published>
     <updated>2026-12-21T07:50:30.873Z</updated>
     <summary>remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Sourcing &amp; Supplier Manager – Panda Drum</title>
+    <id>https://haszno.com/hu/allasok/kulso/431622</id>
+    <link href="https://haszno.com/hu/allasok/kulso/431622"/>
+    <published>2026-12-14T01:04:45.000Z</published>
+    <updated>2026-12-14T01:04:45.000Z</updated>
+    <summary>China · Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Customer Success Manager, China – Appcharge</title>
+    <id>https://haszno.com/hu/allasok/kulso/427618</id>
+    <link href="https://haszno.com/hu/allasok/kulso/427618"/>
+    <published>2026-12-13T17:01:42.000Z</published>
+    <updated>2026-12-13T17:01:42.000Z</updated>
+    <summary>China · Haszno Score 65/100</summary>
   </entry>
 </feed>

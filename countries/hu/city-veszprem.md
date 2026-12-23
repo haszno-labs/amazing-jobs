@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-24 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+25 open jobs · 21 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **73**/100
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **71**
+- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **73**
 
 ## Cib Bank Zrt. (1)
 
@@ -53,9 +53,9 @@ Haszno Score: **75**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **70**
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
 
 ## Lpp Hungary Kft. (1)
 
@@ -95,9 +95,9 @@ Haszno Score: **78**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **85**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **83**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -110,6 +110,12 @@ Haszno Score: **80**/100
 Haszno Score: **83**/100
 
 - [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **83**
+
+## Valeo (1)
+
+Haszno Score: **78**/100
+
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **78**
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 

@@ -236,9 +236,9 @@ Haszno Score: **80**/100
 
 ## Nemak Gyor Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **73**/100
 
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/442321) – Győr · **79**
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/442321) – Győr · **73**
 
 ## Off Highway Hungary Kft. (2)
 
@@ -279,9 +279,9 @@ Haszno Score: **69**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **71**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **73**
 
 ## Teya (2)
 

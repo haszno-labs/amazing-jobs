@@ -6,9 +6,9 @@
 
 ## EverAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **82**
+- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **80**
 
 ## PHOENIX Business Services (1)
 

@@ -1,10 +1,40 @@
 # Czechia – Csehország
 
-7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
+7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Rudova Pekárna s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Pizzař/Pizzařka](https://haszno.com/hu/allasok/kulso/562337) – Ostrava · **68**
+
+## RUKO s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Střihači textilu, kůží a podobných materiálů](https://haszno.com/hu/allasok/kulso/561247) – Suchdol · **62**
+
+## Rungrawan Kaewsrisai (1)
+
+Haszno Score: **60**/100
+
+- [masér/ka](https://haszno.com/hu/allasok/kulso/615283) – Praha · **60**
+
+## RUSUMET s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Montér kovových konstrukcí (m/ž)](https://haszno.com/hu/allasok/kulso/563369) – Rosice · **65**
+
+## RUTSTAV s.r.o. (1)
+
+Haszno Score: **57**/100
+
+- [ZEDNÍK BEZ VZDĚLÁNÍ](https://haszno.com/hu/allasok/kulso/559461) – Czechia · **57**
 
 ## RV Styl s. r. o. (1)
 

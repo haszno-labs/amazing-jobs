@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-21 open jobs · 18 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,10 +12,10 @@
 
 ## 115 Ventures (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **71**
-- [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **69**
+- [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **73**
+- [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **71**
 
 ## Al-Futtaim (1)
 
@@ -54,11 +54,12 @@ Haszno Score: **80**/100
 
 - [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **80**
 
-## DataRobot (1)
+## DataRobot (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **78**
+- [Territory Account Manager - Renewals &amp; Expansion](https://haszno.com/hu/allasok/kulso/435812) – United Arab Emirates · **68**
 
 ## Emirates Airlines (1)
 
@@ -74,9 +75,9 @@ Haszno Score: **71**/100
 
 ## EverAI (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **77**
+- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **75**
 
 ## ExtraHop Networks (1)
 
@@ -115,8 +116,21 @@ Haszno Score: **73**/100
 
 - [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **73**
 
+## Sumara Technology (1)
+
+Haszno Score: **65**/100
+
+- [Backend Engineer - Java Spring Boot (Intermediate &amp; Senior)](https://haszno.com/hu/allasok/kulso/427662) – United Arab Emirates · **65**
+
 ## Tufin (1)
 
 Haszno Score: **73**/100
 
 - [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **73** · 🆕
+
+## Vurke Inc (2)
+
+Haszno Score: **78**/100
+
+- [MLOps Engineer](https://haszno.com/hu/allasok/kulso/431696) – United Arab Emirates · **78**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/427621) – United Arab Emirates · **78**

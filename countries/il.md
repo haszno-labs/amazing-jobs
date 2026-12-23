@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-10 open jobs · 7 companies · Haszno Score 75/100
+11 open jobs · 8 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,6 +36,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **77**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - Hebrew (Israel)](https://haszno.com/hu/allasok/kulso/427737) – Israel · **70**
 
 ## TSMG (1)
 

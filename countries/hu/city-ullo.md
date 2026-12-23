@@ -42,14 +42,14 @@ Haszno Score: **85**/100
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **88**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **88**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **88**
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **84**
+- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **88**
 - [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **86**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **86**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/122111) – Üllő · **74**
 
 ## Spar Magyarország Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **88**
-- [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **83**
+- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **85**
+- [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **80**

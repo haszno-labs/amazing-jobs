@@ -1,14 +1,14 @@
 # Argentina – Argentína
 
-52 open jobs · 32 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+54 open jobs · 34 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **77** · 🆕
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **77** · 🆕
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Softtek – Argentina · **77** · 🆕
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **75** · 🆕
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **75** · 🆕
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Softtek – Argentina · **75** · 🆕
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Areti Bank – Argentina · **78** · 🆕
 
 ## 3Y Health (5)
@@ -77,9 +77,9 @@ Haszno Score: **70**/100
 
 ## Halker Consulting (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **75**
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **73**
 
 ## Halter (4)
 
@@ -95,6 +95,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73**
+
+## Improvado (1)
+
+Haszno Score: **70**/100
+
+- [VP of Engineering](https://haszno.com/hu/allasok/kulso/435932) – Argentina · **70**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -147,9 +153,9 @@ Haszno Score: **73**/100
 
 ## On City (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **75**
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **70**
 
 ## Particle41 (2)
 
@@ -164,6 +170,12 @@ Haszno Score: **73**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73**
 
+## Sezzle (1)
+
+Haszno Score: **70**/100
+
+- [Senior Security Engineer, Detection &amp; Response](https://haszno.com/hu/allasok/kulso/427695) – Argentina · **70**
+
 ## Silver.dev (2)
 
 Haszno Score: **74**/100
@@ -173,11 +185,11 @@ Haszno Score: **74**/100
 
 ## Softtek (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **77** · 🆕
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **77** · 🆕
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **77** · 🆕
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **75** · 🆕
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **75** · 🆕
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **75** · 🆕
 
 ## Software Mind (1)
 
@@ -187,21 +199,21 @@ Haszno Score: **68**/100
 
 ## Spines (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Book Production Editor](https://haszno.com/hu/allasok/kulso/423309) – Argentina · **68**
+- [Book Production Editor](https://haszno.com/hu/allasok/kulso/423309) – Argentina · **65**
 
 ## The Ward Law Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **75**
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **73**
 
 ## Tires-Easy (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Customer Service Representative (English &amp; Spanish Speaking) - Remote, Argentina](https://haszno.com/hu/allasok/kulso/423341) – Argentina · **68**
+- [Customer Service Representative (English &amp; Spanish Speaking) - Remote, Argentina](https://haszno.com/hu/allasok/kulso/423341) – Argentina · **65**
 
 ## Welo Global (3)
 

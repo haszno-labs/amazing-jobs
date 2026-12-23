@@ -120,9 +120,9 @@ Haszno Score: **68**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **85**
+- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **83**
 
 ## A - STUDIO s.r.o. (1)
 
@@ -261,11 +261,11 @@ Haszno Score: **77**/100
 
 ## AbbVie (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Customer Excellence Strategy Manager CZ/SK](https://haszno.com/hu/allasok/kulso/581902) – Karadžičova 7243/10, Bratislava · **74**
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **67**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **67**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **65**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -4689,9 +4689,9 @@ Haszno Score: **77**/100
 
 ## Convatec (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **59**
+- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **61**
 
 ## CoolPeople s. r. o. (1)
 
@@ -5545,20 +5545,20 @@ Haszno Score: **63**/100
 
 ## Deloitte (12)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **61**
-- [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **61**
-- [Senior konzultant/ka - fúzie a akvizície](https://haszno.com/hu/allasok/kulso/582062) – Bratislava · **61**
-- [Audit Senior \| Lead the Next Generation of Auditors](https://haszno.com/hu/allasok/kulso/576499) – Bratislava · **64**
-- [Manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576366) – Bratislava · **64**
-- [Senior manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576354) – Bratislava · **64**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **64**
-- [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **64**
-- [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **64**
-- [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **66**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **65**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **65**
+- [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **59**
+- [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **59**
+- [Senior konzultant/ka - fúzie a akvizície](https://haszno.com/hu/allasok/kulso/582062) – Bratislava · **59**
+- [Audit Senior \| Lead the Next Generation of Auditors](https://haszno.com/hu/allasok/kulso/576499) – Bratislava · **62**
+- [Manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576366) – Bratislava · **62**
+- [Senior manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576354) – Bratislava · **62**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **62**
+- [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **62**
+- [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **62**
+- [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **64**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **63**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **63**
 
 ## Delta Electronics (Slovakia), s.r.o. (5)
 
@@ -5883,9 +5883,9 @@ Haszno Score: **73**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **76**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **71**
 
 ## DIECÉZNA CHARITA NITRA (3)
 

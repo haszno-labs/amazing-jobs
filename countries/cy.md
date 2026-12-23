@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-22 open jobs · 8 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+26 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,6 +25,15 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **75**
+
+## Evotym (4)
+
+Haszno Score: **70**/100
+
+- [Senior Account Manager (PSPs)](https://haszno.com/hu/allasok/kulso/435894) – Cyprus · **70**
+- [Senior Business Development Manager (Banking Partnerships)](https://haszno.com/hu/allasok/kulso/435887) – Cyprus · **70**
+- [Sales Manager (Crypto Payments)](https://haszno.com/hu/allasok/kulso/435870) – Cyprus · **70**
+- [Chief Information Security Officer (CISO)](https://haszno.com/hu/allasok/kulso/435814) – Cyprus · **70**
 
 ## HyperHug (11)
 

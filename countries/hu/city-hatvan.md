@@ -60,9 +60,9 @@ Haszno Score: **83**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **80**
+- [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **83**
 
 ## Tesco Global Zrt. (1)
 

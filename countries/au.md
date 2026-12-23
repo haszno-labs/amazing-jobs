@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-48 open jobs · 35 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+51 open jobs · 38 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## Actian (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Ontologist \[gn\] \| Actian Ontology Lab APAG](https://haszno.com/hu/allasok/kulso/476772) – Australia · remote · **71**
+- [Ontologist \[gn\] \| Actian Ontology Lab APAG](https://haszno.com/hu/allasok/kulso/476772) – Australia · remote · **69**
 
 ## ActiveCampaign (1)
 
@@ -28,6 +28,12 @@ Haszno Score: **69**/100
 Haszno Score: **83**/100
 
 - [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **83**
+
+## APM (1)
+
+Haszno Score: **65**/100
+
+- [Rehabilitation Consultant](https://haszno.com/hu/allasok/kulso/435860) – Australia · **65**
 
 ## Armada (3)
 
@@ -87,11 +93,17 @@ Haszno Score: **72**/100
 
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
 
+## Edge Lending Solutions (1)
+
+Haszno Score: **65**/100
+
+- [Financial Services Specialist - Cryptocurrency Division](https://haszno.com/hu/allasok/kulso/431760) – Australia · **65**
+
 ## Elevenlabs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Public Sector Partnerships - Australia](https://haszno.com/hu/allasok/kulso/476768) – Australia · remote · **77**
+- [Public Sector Partnerships - Australia](https://haszno.com/hu/allasok/kulso/476768) – Australia · remote · **75**
 
 ## EXL (1)
 
@@ -113,9 +125,9 @@ Haszno Score: **73**/100
 
 ## Geotab (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Solutions Engineer - Australia](https://haszno.com/hu/allasok/kulso/410322) – Australia · remote · **75**
+- [Solutions Engineer - Australia](https://haszno.com/hu/allasok/kulso/410322) – Australia · remote · **73**
 
 ## GitLab (3)
 
@@ -168,6 +180,12 @@ Haszno Score: **77**/100
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77** · 🆕
 
+## OutsourcedIn (1)
+
+Haszno Score: **68**/100
+
+- [Digital Marketing Manager – End-to-End Lead/Funnel](https://haszno.com/hu/allasok/kulso/431664) – Australia · **68**
+
 ## Scale-X Solutions (2)
 
 Haszno Score: **73**/100
@@ -183,9 +201,9 @@ Haszno Score: **70**/100
 
 ## Socket (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **74**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **76**
 
 ## St Trinity \| Liviti (2)
 

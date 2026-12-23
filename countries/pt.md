@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-40 open jobs · 28 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+46 open jobs · 33 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,6 +80,12 @@ Haszno Score: **71**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71** · 🆕
 
+## Devoteam (1)
+
+Haszno Score: **70**/100
+
+- [Creative Tech \| Solution Architect](https://haszno.com/hu/allasok/kulso/431809) – Portugal · **70**
+
 ## EDP S.A. (6)
 
 Haszno Score: **72**/100
@@ -97,6 +103,12 @@ Haszno Score: **73**/100
 
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
+
+## Evotym (1)
+
+Haszno Score: **70**/100
+
+- [Chief Operating Officer](https://haszno.com/hu/allasok/kulso/435908) – Portugal · **70**
 
 ## FARFETCH (1)
 
@@ -129,6 +141,12 @@ Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73**
 
+## HumanIT Digital Consulting (1)
+
+Haszno Score: **68**/100
+
+- [Senior iOS Developer (SwiftUI/Swift) - Portugal Full Remote](https://haszno.com/hu/allasok/kulso/427668) – Portugal · **68**
+
 ## Inetum (1)
 
 Haszno Score: **77**/100
@@ -141,6 +159,13 @@ Haszno Score: **73**/100
 
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **73** · 🆕
 
+## LUZA Group (2)
+
+Haszno Score: **73**/100
+
+- [Infrastructure Systems Administrator](https://haszno.com/hu/allasok/kulso/435906) – Portugal · **73**
+- [Senior Datacenter &amp; Private Cloud Engineer](https://haszno.com/hu/allasok/kulso/427585) – Portugal · **73**
+
 ## Mindrift (1)
 
 Haszno Score: **77**/100
@@ -152,6 +177,12 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
+
+## SDG Group (1)
+
+Haszno Score: **68**/100
+
+- [Big Data Architect](https://haszno.com/hu/allasok/kulso/435882) – Portugal · **68**
 
 ## SingleStore (1)
 

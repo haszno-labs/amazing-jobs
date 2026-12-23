@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T10:11:30.912Z</updated>
+  <updated>2026-12-23T11:11:58.666Z</updated>
   <entry>
     <title>Account Executive – Bitsight</title>
     <id>https://haszno.com/hu/allasok/kulso/626873</id>
@@ -13,6 +13,38 @@
     <published>2026-12-23T00:32:49.000Z</published>
     <updated>2026-12-23T00:32:49.000Z</updated>
     <summary>Italy · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>PAYROLL SPECIALIST – Randstad Talent Selection Lecco</title>
+    <id>https://haszno.com/hu/allasok/kulso/634381</id>
+    <link href="https://haszno.com/hu/allasok/kulso/634381"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>provincia di Lecco · Haszno Score 62/100</summary>
+  </entry>
+  <entry>
+    <title>Addetto/a vendita - GDO PT- Dormelletto – Adecco Talent Attraction</title>
+    <id>https://haszno.com/hu/allasok/kulso/634380</id>
+    <link href="https://haszno.com/hu/allasok/kulso/634380"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>provincia di Novara · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>INFERMIERI/E CHIRURGIA GENERALE E SUB ACUTI – Manpower MONZA (HUB)</title>
+    <id>https://haszno.com/hu/allasok/kulso/634379</id>
+    <link href="https://haszno.com/hu/allasok/kulso/634379"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>provincia di Monza e della Brianza · Haszno Score 59/100</summary>
+  </entry>
+  <entry>
+    <title>Impiegato/a - Categorie Protette (L. 68/99) - Sarezzo – Adecco Talent Attraction</title>
+    <id>https://haszno.com/hu/allasok/kulso/634378</id>
+    <link href="https://haszno.com/hu/allasok/kulso/634378"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>provincia di Brescia · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE) – Synergie Sede</title>
@@ -139,8 +171,8 @@
     <id>https://haszno.com/hu/allasok/kulso/623082</id>
     <link href="https://haszno.com/hu/allasok/kulso/623082"/>
     <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>provincia di Lecco · Haszno Score 69/100</summary>
+    <updated>2026-12-23T11:11:58.666Z</updated>
+    <summary>provincia di Lecco · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>MONTATORI MECCANICI/ELETTRICI – Gi Group SpA Filiale di San Bonifacio</title>
@@ -373,37 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-22T00:00:00.000Z</updated>
     <summary>Vercelli (VC) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Pavia – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621861</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621861"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Pavia (PV) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Novara – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621860</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621860"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Novara (NO) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Bergamo – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621859</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621859"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Bergamo (BG) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consulente Commerciale | Como – Culligan spa</title>
-    <id>https://haszno.com/hu/allasok/kulso/621858</id>
-    <link href="https://haszno.com/hu/allasok/kulso/621858"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Como (CO) · Haszno Score 74/100</summary>
   </entry>
 </feed>

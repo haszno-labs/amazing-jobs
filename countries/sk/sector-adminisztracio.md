@@ -819,9 +819,9 @@ Haszno Score: **71**/100
 
 ## Haleon (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **59**
+- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
 
 ## HEADMAP s.r.o. (1)
 

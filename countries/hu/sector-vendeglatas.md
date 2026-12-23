@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-196 open jobs · 82 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+196 open jobs · 82 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Mads Marton Aron Iskolaszövetkezet – Csomor · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -17,8 +17,6 @@
 - [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Padthaiwokbar Kft. – Kecskemét · **85** · 🆕
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Onobar Kft. – Budapest · **78** · 🆕
 - [Cukrász](https://haszno.com/hu/allasok/kulso/629714) – The St Regis Budapest Hotel – Budapest · **75** · 🆕
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Padthaiwokbar Kft. – Pécs · **85** · 🆕
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Padthaiwokbar Kft. – Pécs · **85** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -77,9 +75,9 @@ Haszno Score: **70**/100
 
 ## Cloud Network Technology Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **86**
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **83**
 
 ## Computacenter Services Kft. (2)
 
@@ -194,15 +192,15 @@ Haszno Score: **81**/100
 
 ## Game Over Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Játékmester](https://haszno.com/hu/allasok/kulso/459040) – Budapest · **71**
+- [Játékmester](https://haszno.com/hu/allasok/kulso/459040) – Budapest · **73**
 
 ## Ganz Transzformator és Villamos Forgogepgyarto Zrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Recepciós, irodai asszisztens](https://haszno.com/hu/allasok/kulso/300158) – Hungary · **65**
+- [Recepciós, irodai asszisztens](https://haszno.com/hu/allasok/kulso/300158) – Hungary · **62**
 
 ## Gasztvital Szolgáltató Kft. (1)
 
@@ -256,11 +254,11 @@ Haszno Score: **73**/100
 
 ## Ihi Magyarország Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **80**
-- [Cukrász Sous Chef](https://haszno.com/hu/allasok/kulso/434336) – Budapest · **78**
-- [Executive Sous Chef](https://haszno.com/hu/allasok/kulso/434334) – Budapest · **78**
+- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **78**
+- [Cukrász Sous Chef](https://haszno.com/hu/allasok/kulso/434336) – Budapest · **76**
+- [Executive Sous Chef](https://haszno.com/hu/allasok/kulso/434334) – Budapest · **76**
 
 ## Ik Hotels Kft. (1)
 
@@ -416,9 +414,9 @@ Haszno Score: **83**/100
 
 ## Mega Logistic Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **74**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **76**
 
 ## MEININGER Hotels (1)
 
@@ -468,15 +466,15 @@ Haszno Score: **83**/100
 
 ## Novotel Budapest City Budapest Congress Center (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/483982) – Budapest · **65**
+- [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/483982) – Budapest · **63**
 
 ## Old Eye Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/459108) – Buk · **71**
+- [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/459108) – Buk · **73**
 
 ## Onobar Kft. (1)
 
@@ -488,8 +486,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **85** · 🆕
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **85** · 🆕
+- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **85**
+- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **85**
 - [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **85** · 🆕
 - [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **85**
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **85**
@@ -500,7 +498,7 @@ Haszno Score: **85**/100
 Haszno Score: **75**/100
 
 - [Kazincbarcika könyvűrúsítás Hostess - Diákmunka](https://haszno.com/hu/allasok/kulso/483983) – Kazincbarcika · **78**
-- [Kávébolti kisegítő - diákmunka](https://haszno.com/hu/allasok/kulso/483981) – Hungary · **70**
+- [Kávébolti kisegítő - diákmunka](https://haszno.com/hu/allasok/kulso/483981) – Hungary · **68**
 - [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/450792) – Sárvár · **78**
 
 ## Parizs Property Kft. (1)
@@ -519,9 +517,9 @@ Haszno Score: **73**/100
 
 ## Pizzavas Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **73**
+- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **71**
 
 ## Plazs Nyar Kft. (2)
 
@@ -570,9 +568,9 @@ Haszno Score: **73**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **76**
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **78**
 
 ## Sun Palace Fitness Kft. (1)
 

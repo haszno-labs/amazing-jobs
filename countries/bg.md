@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,361 open jobs · 474 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
+1,363 open jobs · 476 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **63**/100
 - [Автомонтьори на Товарни автомобили / Германия](https://haszno.com/hu/allasok/kulso/556053) – Bulgaria · **64**
 - [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
 - [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
+
+## Avenga (1)
+
+Haszno Score: **70**/100
+
+- [Senior .NET Engineer](https://haszno.com/hu/allasok/kulso/435895) – Bulgaria · **70**
 
 ## Ay-Packing GmbH (1)
 
@@ -125,9 +131,9 @@ Haszno Score: **56**/100
 
 ## Deloitte (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Conversational AI developer \| Bulgaria](https://haszno.com/hu/allasok/kulso/523514) – Bulgaria · **74**
+- [Conversational AI developer \| Bulgaria](https://haszno.com/hu/allasok/kulso/523514) – Bulgaria · **72**
 
 ## Deye Neue Energie GmbH (1)
 
@@ -173,6 +179,12 @@ Haszno Score: **60**/100
 - [Helpdesk Advisor with German (m/f/d) / Kundenberater (m/f/d)](https://haszno.com/hu/allasok/kulso/552315) – Пловдив · **59**
 - [Sales Performance Manager &amp; Coach mit Deutsch](https://haszno.com/hu/allasok/kulso/544651) – Пловдив · **60**
 
+## emerchantpay (1)
+
+Haszno Score: **65**/100
+
+- [AI Tech Lead](https://haszno.com/hu/allasok/kulso/431807) – Bulgaria · **65**
+
 ## Empire Expedited Inc (1)
 
 Haszno Score: **61**/100
@@ -181,9 +193,9 @@ Haszno Score: **61**/100
 
 ## EverAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **82**
+- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **80**
 
 ## felmo Operations GmbH &amp; Co. KG (1)
 
@@ -663,9 +675,9 @@ Haszno Score: **64**/100
 
 ## АКТОН ЕЛЕКТРОНИКС ООД (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Технически ръководител ОВК](https://haszno.com/hu/allasok/kulso/555035) – София · **60**
+- [Технически ръководител ОВК](https://haszno.com/hu/allasok/kulso/555035) – София · **57**
 
 ## Алекс Ойл 2019 ЕООД (1)
 
@@ -1352,9 +1364,9 @@ Haszno Score: **59**/100
 
 ## ДГ №127 Слънце (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Учител със специалност предучилищна педагогика по чл.68, ал.1, т.3 от КТ - по заместване](https://haszno.com/hu/allasok/kulso/556361) – София · **63**
+- [Учител със специалност предучилищна педагогика по чл.68, ал.1, т.3 от КТ - по заместване](https://haszno.com/hu/allasok/kulso/556361) – София · **60**
 
 ## ДЕА ФАРМ ЕООД (1)
 
@@ -1440,9 +1452,9 @@ Haszno Score: **57**/100
 
 ## ДИКОМ БЪЛГАРИЯ ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Оператор на Профилираща машина в паркетно производство](https://haszno.com/hu/allasok/kulso/546508) – Пловдив · **57**
+- [Оператор на Профилираща машина в паркетно производство](https://haszno.com/hu/allasok/kulso/546508) – Пловдив · **54**
 
 ## ДИНИ ОТС ООД (1)
 
@@ -1678,9 +1690,9 @@ Haszno Score: **54**/100
 
 ## Експерт Хаус ЕООД (1)
 
-Haszno Score: **50**/100
+Haszno Score: **47**/100
 
-- [ТЕХНИЧЕСКИ СЪТРУДНИК, ОТДЕЛ ДОСТАВКИ](https://haszno.com/hu/allasok/kulso/545319) – София · **50**
+- [ТЕХНИЧЕСКИ СЪТРУДНИК, ОТДЕЛ ДОСТАВКИ](https://haszno.com/hu/allasok/kulso/545319) – София · **47**
 
 ## ЕКСТРА КЛИЙН ЕООД (6)
 
@@ -2032,9 +2044,9 @@ Haszno Score: **54**/100
 
 ## ИТД ЕООД (1)
 
-Haszno Score: **49**/100
+Haszno Score: **44**/100
 
-- [ТЕХНИК /НАСТРОЙЧИК/ - МАШИНИ ЗА РАЗДУВАНЕ НА БУТИЛКИ ОТ ПОЛИЕТИЛЕН](https://haszno.com/hu/allasok/kulso/548897) – Съединение · **49**
+- [ТЕХНИК /НАСТРОЙЧИК/ - МАШИНИ ЗА РАЗДУВАНЕ НА БУТИЛКИ ОТ ПОЛИЕТИЛЕН](https://haszno.com/hu/allasok/kulso/548897) – Съединение · **44**
 
 ## ИТЕРКАР-ГТП ЕООД (1)
 
@@ -2450,9 +2462,9 @@ Haszno Score: **57**/100
 
 ## МЕРИТРАНС - 2017 ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Шофьор на автобус](https://haszno.com/hu/allasok/kulso/555437) – Пловдив · **57**
+- [Шофьор на автобус](https://haszno.com/hu/allasok/kulso/555437) – Пловдив · **54**
 
 ## Меритранс 2002 ЕООД (3)
 
@@ -3106,9 +3118,9 @@ Haszno Score: **54**/100
 
 ## Селект Сървис Партнър България ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Помощник кухня/Летище София](https://haszno.com/hu/allasok/kulso/546139) – София · **57**
+- [Помощник кухня/Летище София](https://haszno.com/hu/allasok/kulso/546139) – София · **54**
 
 ## СИА 2022 ООД (1)
 

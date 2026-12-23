@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-44 open jobs · 27 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+48 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,6 +58,12 @@ Haszno Score: **72**/100
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **74**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/367585) – Ireland · remote · **69**
 
+## Dexcom (1)
+
+Haszno Score: **70**/100
+
+- [Distributor Manager - Channel Excellence (MedTech)](https://haszno.com/hu/allasok/kulso/435810) – Ireland · **70**
+
 ## Dr.Shane Cadden (2)
 
 Haszno Score: **71**/100
@@ -106,6 +112,12 @@ Haszno Score: **70**/100
 
 - [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **70**
 
+## HealthHero (1)
+
+Haszno Score: **65**/100
+
+- [Remote GP Republic of Ireland](https://haszno.com/hu/allasok/kulso/435797) – Ireland · **65**
+
 ## Huntress (4)
 
 Haszno Score: **80**/100
@@ -148,6 +160,12 @@ Haszno Score: **86**/100
 
 - [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86**
 
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - English (Ireland)](https://haszno.com/hu/allasok/kulso/427629) – Ireland · **70**
+
 ## Schindler UK (1)
 
 Haszno Score: **69**/100
@@ -159,6 +177,12 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **71**
+
+## SonicWall (1)
+
+Haszno Score: **65**/100
+
+- [Inside Territory Manager- Dutch Speaker](https://haszno.com/hu/allasok/kulso/427729) – Ireland · **65**
 
 ## Speechify (1)
 

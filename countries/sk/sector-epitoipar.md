@@ -148,9 +148,9 @@ Haszno Score: **73**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **76**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **71**
 
 ## DS Machines s. r. o. (1)
 
@@ -363,9 +363,9 @@ Haszno Score: **72**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **59**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **61**
 
 ## POLYTEC Composites Slovakia s.r.o. (1)
 

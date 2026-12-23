@@ -37,9 +37,9 @@ Haszno Score: **72**/100
 
 ## AbbVie (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **67**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
 
 ## Action Slovakia s.r.o. (1)
 
@@ -557,10 +557,10 @@ Haszno Score: **73**/100
 
 ## Deloitte (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **65**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **65**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **63**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **63**
 
 ## Demeters s.r.o. (1)
 
@@ -2308,9 +2308,9 @@ Haszno Score: **80**/100
 
 ## Quest Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **80**
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **75**
 
 ## R &amp; D MOLD MACHINING, s.r.o. (1)
 

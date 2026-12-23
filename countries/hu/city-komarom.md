@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-17 open jobs · 10 companies · Haszno Score 79/100
+18 open jobs · 10 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,15 +12,15 @@ Haszno Score: **83**/100
 
 ## Cloud Network Technology Kft. (7)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **86**
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
-- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **81**
-- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **81**
-- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **83**
-- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **78**
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **83**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **78**
+- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **78**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **78**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **80**
+- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **75**
 
 ## Grafton Recruitment (1)
 
@@ -65,8 +65,9 @@ Haszno Score: **86**/100
 
 - [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **86**
 
-## Viatris (1)
+## Viatris (2)
 
 Haszno Score: **83**/100
 
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **83**
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **83**

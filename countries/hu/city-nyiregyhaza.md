@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Bonduelle (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Karbantartási csoportvezető (Nyíregyháza-Nyírszőlős)](https://haszno.com/hu/allasok/kulso/459180) – Nyíregyháza · **63**
+- [Karbantartási csoportvezető (Nyíregyháza-Nyírszőlős)](https://haszno.com/hu/allasok/kulso/459180) – Nyíregyháza · **65**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (2)
 
@@ -68,12 +68,12 @@ Haszno Score: **77**/100
 
 ## Lanzs Kft. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **76**
-- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **76**
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **76**
-- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **76**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **78**
+- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **78**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **78**
+- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **78**
 
 ## Magyar Allamkincstar (1)
 
@@ -107,15 +107,15 @@ Haszno Score: **77**/100
 
 ## MVM Csoport (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **67**
+- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **64**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **78**/100
 
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **84**
+- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **78**
 
 ## Nyir Lift Kft. (1)
 

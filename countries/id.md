@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-13 open jobs · 11 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,6 +73,13 @@ Haszno Score: **88**/100
 Haszno Score: **70**/100
 
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **70**
+
+## Vurke Inc (2)
+
+Haszno Score: **78**/100
+
+- [LLM Engineer](https://haszno.com/hu/allasok/kulso/431666) – Indonesia · **78**
+- [Application Security Engineer](https://haszno.com/hu/allasok/kulso/431654) – Indonesia · **78**
 
 ## Wego Pte Ltd (1)
 

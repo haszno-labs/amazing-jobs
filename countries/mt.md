@@ -6,10 +6,10 @@
 
 ## APS Bank plc (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [APS.65.26 - Senior IT Systems Analyst](https://haszno.com/hu/allasok/kulso/602896) – Malta · **83**
-- [APS.43.25 - Senior Data Developer](https://haszno.com/hu/allasok/kulso/602888) – Malta · **83**
+- [APS.65.26 - Senior IT Systems Analyst](https://haszno.com/hu/allasok/kulso/602896) – Malta · **81**
+- [APS.43.25 - Senior Data Developer](https://haszno.com/hu/allasok/kulso/602888) – Malta · **81**
 
 ## PlayersBest (9)
 

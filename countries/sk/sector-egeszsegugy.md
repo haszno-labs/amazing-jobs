@@ -31,9 +31,9 @@ Haszno Score: **72**/100
 
 ## AbbVie (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **67**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **65**
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 

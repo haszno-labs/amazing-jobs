@@ -6,9 +6,9 @@
 
 ## Deloitte (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Senior Application Developer](https://haszno.com/hu/allasok/kulso/588154) – Tirana, Albania · **84**
+- [Senior Application Developer](https://haszno.com/hu/allasok/kulso/588154) – Tirana, Albania · **82**
 
 ## Mindrift (1)
 

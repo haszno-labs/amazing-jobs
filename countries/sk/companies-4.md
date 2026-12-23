@@ -835,8 +835,8 @@ Haszno Score: **70**/100
 - [Retail Fuel Analytik/Analytička Senior](https://haszno.com/hu/allasok/kulso/554059) – Bratislava · **72**
 - [Group Optimization Analyst](https://haszno.com/hu/allasok/kulso/549719) – Bratislava · **72**
 - [Credit Management – Global Process Owner](https://haszno.com/hu/allasok/kulso/547707) – Bratislava · **72**
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **68**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **59**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **70**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
 
 ## SLOVNORMAL, s.r.o. (4)
 
@@ -5618,9 +5618,9 @@ Haszno Score: **69**/100
 
 ## Yanfeng (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **58**
+- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **61**
 
 ## Yanfeng International Automotive Technology Slovakia s.r.o. (3)
 

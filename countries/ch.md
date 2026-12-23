@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-224 open jobs · 26 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+230 open jobs · 31 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,9 +72,9 @@ Haszno Score: **79**/100
 
 ## Cloudflare (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **75**
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **70**
 
 ## CXC (1)
 
@@ -88,6 +88,19 @@ Haszno Score: **78**/100
 
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/576857) – Schweiz · **78**
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **78**
+
+## EF Education First (1)
+
+Haszno Score: **65**/100
+
+- [Online Finnish Teacher](https://haszno.com/hu/allasok/kulso/431683) – Switzerland · **65**
+
+## Eth (2)
+
+Haszno Score: **68**/100
+
+- [Cleanroom Fabrication Engineer at the Quantum Device Lab](https://haszno.com/hu/allasok/kulso/434443) – Zurich · **68**
+- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/434431) – Zurich · **68**
 
 ## FOXJOBS AG (1)
 
@@ -112,6 +125,18 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
+
+## Klenico Health (1)
+
+Haszno Score: **65**/100
+
+- [Psychothérapeute indépendant(e) francophone pour la Suisse](https://haszno.com/hu/allasok/kulso/431709) – Switzerland · **65**
+
+## Nemensis AG (1)
+
+Haszno Score: **68**/100
+
+- [Senior Process Engineer Biotech Manufacturing](https://haszno.com/hu/allasok/kulso/434446) – Switzerland · **68**
 
 ## Nestlé (33)
 
@@ -226,6 +251,12 @@ Haszno Score: **73**/100
 - [Accelerated Rotational/Trainee Program - Strategy Portfolio…](https://haszno.com/hu/allasok/kulso/545291) – Elvetia · **76**
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
 - [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **74**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - French (Switzerland)](https://haszno.com/hu/allasok/kulso/427704) – Switzerland · **70**
 
 ## SBB CFF FFS (52)
 

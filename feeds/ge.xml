@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ge.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T09:02:55.638Z</updated>
+  <updated>2026-12-23T11:11:58.666Z</updated>
   <entry>
     <title>Client Operations Specialist – Pavebank</title>
     <id>https://haszno.com/hu/allasok/kulso/631200</id>
@@ -29,5 +29,13 @@
     <published>2026-12-20T21:39:52.000Z</published>
     <updated>2026-12-20T21:39:52.000Z</updated>
     <summary>Georgia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>AI Full-Stack Engineer (Platform team) – Improvado</title>
+    <id>https://haszno.com/hu/allasok/kulso/431649</id>
+    <link href="https://haszno.com/hu/allasok/kulso/431649"/>
+    <published>2026-12-14T00:53:18.000Z</published>
+    <updated>2026-12-14T00:53:18.000Z</updated>
+    <summary>Georgia · Haszno Score 70/100</summary>
   </entry>
 </feed>

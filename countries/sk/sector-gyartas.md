@@ -554,11 +554,11 @@ Haszno Score: **78**/100
 
 ## Haleon (3)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **61**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **61**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
+- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **63**
+- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **63**
 
 ## Hanjoo Light Metal s. r. o. (2)
 

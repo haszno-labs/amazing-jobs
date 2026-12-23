@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/th.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T09:02:55.638Z</updated>
+  <updated>2026-12-23T11:11:58.666Z</updated>
   <entry>
     <title>Lead, Strategy – Bjak</title>
     <id>https://haszno.com/hu/allasok/kulso/630781</id>
@@ -67,8 +67,8 @@
     <id>https://haszno.com/hu/allasok/kulso/538090</id>
     <link href="https://haszno.com/hu/allasok/kulso/538090"/>
     <published>2026-12-20T12:02:39.000Z</published>
-    <updated>2026-12-20T12:02:39.000Z</updated>
-    <summary>Thailand · Haszno Score 75/100</summary>
+    <updated>2026-12-23T11:11:58.666Z</updated>
+    <summary>Thailand · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Strategic Account Executive (Thailand Market) – Datadog</title>
@@ -109,5 +109,29 @@
     <published>2026-12-14T03:23:00.000Z</published>
     <updated>2026-12-21T07:50:30.873Z</updated>
     <summary>remote · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Account Manager – STelligence Co., Ltd.</title>
+    <id>https://haszno.com/hu/allasok/kulso/431677</id>
+    <link href="https://haszno.com/hu/allasok/kulso/431677"/>
+    <published>2026-12-14T00:52:35.000Z</published>
+    <updated>2026-12-14T00:52:35.000Z</updated>
+    <summary>Thailand · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Head of Data and AI – Talance</title>
+    <id>https://haszno.com/hu/allasok/kulso/431699</id>
+    <link href="https://haszno.com/hu/allasok/kulso/431699"/>
+    <published>2026-12-14T00:52:29.000Z</published>
+    <updated>2026-12-14T00:52:29.000Z</updated>
+    <summary>Thailand · Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>ML/AI Engineer – Gosoft(Thailand)Co.,Ltd.</title>
+    <id>https://haszno.com/hu/allasok/kulso/427616</id>
+    <link href="https://haszno.com/hu/allasok/kulso/427616"/>
+    <published>2026-12-13T17:01:54.000Z</published>
+    <updated>2026-12-13T17:01:54.000Z</updated>
+    <summary>Thailand · Haszno Score 73/100</summary>
   </entry>
 </feed>

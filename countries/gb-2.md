@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,530 open jobs · 982 companies · Haszno Score 77/100 · 🆕 117 new in 24 h
+4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -145,6 +145,12 @@ Haszno Score: **73**/100
 
 - [Kitchen Porter - live out](https://haszno.com/hu/allasok/kulso/614067) – Wrexham · **73**
 
+## Rockstar (1)
+
+Haszno Score: **65**/100
+
+- [Product Manager, Product Innovation](https://haszno.com/hu/allasok/kulso/431802) – United Kingdom · **65**
+
 ## ROSE &amp; YOUNG RECRUITMENT LTD (1)
 
 Haszno Score: **81**/100
@@ -238,9 +244,9 @@ Haszno Score: **71**/100
 
 ## SailPoint (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **77**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **73**
 
 ## Salt Search (4)
 
@@ -1561,11 +1567,11 @@ Haszno Score: **77**/100
 
 ## Turner &amp; Townsend (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **76**
-- [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **76**
-- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **77**
+- [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **74**
+- [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **74**
+- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **75**
 
 ## Turning Point (7)
 
@@ -1578,6 +1584,12 @@ Haszno Score: **77**/100
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **78**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **78**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
+
+## Turnitin, LLC (1)
+
+Haszno Score: **76**/100
+
+- [Enterprise Data Architect &amp; Governance Lead - 9-month engagement (UK Remote)](https://haszno.com/hu/allasok/kulso/427688) – United Kingdom · **76**
 
 ## TXP Technology x People (1)
 
@@ -1871,9 +1883,9 @@ Haszno Score: **70**/100
 
 ## VOX Consultants (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Asset Management Officer](https://haszno.com/hu/allasok/kulso/613621) – Maidstone · **78**
+- [Asset Management Officer](https://haszno.com/hu/allasok/kulso/613621) – Maidstone · **75**
 
 ## VRS Recruitment (4)
 
@@ -2092,9 +2104,9 @@ Haszno Score: **68**/100
 
 ## Workera AI (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **62**
+- [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **64**
 
 ## Workstreet (1)
 
@@ -2197,6 +2209,12 @@ Haszno Score: **81**/100
 
 - [Lettings Negotiator - Part-time](https://haszno.com/hu/allasok/kulso/612189) – Caterham · **81**
 
+## Youth4Youth Ltd (1)
+
+Haszno Score: **73**/100
+
+- [Peer Mentor (Volunteer)](https://haszno.com/hu/allasok/kulso/431747) – United Kingdom · **73**
+
 ## Zachary Daniels (24)
 
 Haszno Score: **76**/100
@@ -2225,6 +2243,12 @@ Haszno Score: **76**/100
 - [Store Manager](https://haszno.com/hu/allasok/kulso/557172) – Scarborough · **74**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/557022) – Weymouth · **74**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/554690) – Chester · **78**
+
+## Zenzero Solutions Ltd (1)
+
+Haszno Score: **73**/100
+
+- [Business Central Technical Sales](https://haszno.com/hu/allasok/kulso/435867) – United Kingdom · **73**
 
 ## Zenzo Digital (1)
 

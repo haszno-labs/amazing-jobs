@@ -607,9 +607,9 @@ Haszno Score: **56**/100
 
 ## Yanfeng (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **58**
+- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **61**
 
 ## ZF (2)
 

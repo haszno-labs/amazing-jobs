@@ -67,9 +67,9 @@ Haszno Score: **78**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **85**
+- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **83**
 
 ## Schaeffler Savaria Kft. (2)
 

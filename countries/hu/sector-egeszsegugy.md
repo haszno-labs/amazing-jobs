@@ -44,9 +44,9 @@ Haszno Score: **81**/100
 
 ## Aranyalma Integralt Szocialis Intezmeny Fejer Varmegye (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **63**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **65**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -262,9 +262,9 @@ Haszno Score: **75**/100
 
 ## Haema Plasma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **78**
+- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **75**
 
 ## Humán Centrum Kft. (1)
 
@@ -309,9 +309,9 @@ Haszno Score: **69**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **59**
+- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **61**
 
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 
@@ -354,15 +354,15 @@ Haszno Score: **78**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Hungary · **70**
+- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Hungary · **68**
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **56**
+- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **58**
 
 ## Lifelancer (1)
 
@@ -506,10 +506,10 @@ Haszno Score: **79**/100
 
 ## PSI CRO (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **70**
-- [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **68**
+- [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **72**
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)
 
@@ -540,10 +540,10 @@ Haszno Score: **78**/100
 
 ## Semmelweis University (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **80**
-- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **80**
+- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **82**
+- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **82**
 
 ## Skin + Me (1)
 

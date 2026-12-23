@@ -100,7 +100,7 @@ Haszno Score: **76**/100
 
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **76**
 
-## Ceva Santé Animale (1)
+## CEVA SANTE ANIMALE (1)
 
 Haszno Score: **62**/100
 

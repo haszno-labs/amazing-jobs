@@ -18,9 +18,9 @@ Haszno Score: **73**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Borbélyok a skandináv országokba](https://haszno.com/hu/allasok/kulso/464365) – Hungary · **58**
+- [Borbélyok a skandináv országokba](https://haszno.com/hu/allasok/kulso/464365) – Hungary · **60**
 
 ## Four Seasons (2)
 
@@ -31,9 +31,9 @@ Haszno Score: **70**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **75**
+- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **73**
 
 ## Kempinski Hotels (1)
 

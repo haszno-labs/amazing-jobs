@@ -72,9 +72,9 @@ Haszno Score: **68**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **85**
+- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **83**
 
 ## A - STUDIO s.r.o. (1)
 
@@ -3060,9 +3060,9 @@ Haszno Score: **73**/100
 
 ## Deloitte (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Senior konzultant/ka - fúzie a akvizície](https://haszno.com/hu/allasok/kulso/582062) – Bratislava · **61**
+- [Senior konzultant/ka - fúzie a akvizície](https://haszno.com/hu/allasok/kulso/582062) – Bratislava · **59**
 
 ## Delta Electronics (Slovakia), s.r.o. (2)
 
@@ -5168,10 +5168,10 @@ Haszno Score: **74**/100
 
 ## Haleon (2)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **59**
-- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **62**
+- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **61**
+- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **64**
 
 ## HALO reality s. r. o. (1)
 

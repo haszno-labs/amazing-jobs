@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-13 open jobs · 9 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+16 open jobs · 12 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,6 +39,12 @@ Haszno Score: **80**/100
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **77**
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **82**
 
+## Gosoft(Thailand)Co.,Ltd. (1)
+
+Haszno Score: **73**/100
+
+- [ML/AI Engineer](https://haszno.com/hu/allasok/kulso/427616) – Thailand · **73**
+
 ## Halter (1)
 
 Haszno Score: **78**/100
@@ -59,9 +65,21 @@ Haszno Score: **70**/100
 
 ## Rippling (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **75**
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **70**
+
+## STelligence Co., Ltd. (1)
+
+Haszno Score: **73**/100
+
+- [Account Manager](https://haszno.com/hu/allasok/kulso/431677) – Thailand · **73**
+
+## Talance (1)
+
+Haszno Score: **65**/100
+
+- [Head of Data and AI](https://haszno.com/hu/allasok/kulso/431699) – Thailand · **65**
 
 ## Welo Global (1)
 

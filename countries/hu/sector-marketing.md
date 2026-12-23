@@ -268,10 +268,10 @@ Haszno Score: **73**/100
 
 ## GoTo (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **72**
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **67**
+- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **69**
+- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **69**
 
 ## Grafton Recruitment (1)
 
@@ -596,18 +596,18 @@ Haszno Score: **73**/100
 
 ## Puppetworks Budapest Produkcios Kft. (10)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Lead Environment Artist](https://haszno.com/hu/allasok/kulso/467426) – Hungary · **68**
-- [Asset Generalist](https://haszno.com/hu/allasok/kulso/467425) – Hungary · **68**
-- [Matte Painter](https://haszno.com/hu/allasok/kulso/467424) – Hungary · **68**
-- [Shot TD](https://haszno.com/hu/allasok/kulso/467423) – Hungary · **68**
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/467421) – Hungary · **68**
-- [Production Manager](https://haszno.com/hu/allasok/kulso/467420) – Hungary · **68**
-- [Layout and Shot TD](https://haszno.com/hu/allasok/kulso/467418) – Hungary · **68**
-- [Production Assistant](https://haszno.com/hu/allasok/kulso/467417) – Hungary · **68**
-- [Illustrator](https://haszno.com/hu/allasok/kulso/467416) – Hungary · **68**
-- [Rigging Artist](https://haszno.com/hu/allasok/kulso/467415) – Hungary · **68**
+- [Lead Environment Artist](https://haszno.com/hu/allasok/kulso/467426) – Hungary · **70**
+- [Asset Generalist](https://haszno.com/hu/allasok/kulso/467425) – Hungary · **70**
+- [Matte Painter](https://haszno.com/hu/allasok/kulso/467424) – Hungary · **70**
+- [Shot TD](https://haszno.com/hu/allasok/kulso/467423) – Hungary · **70**
+- [Concept Artist](https://haszno.com/hu/allasok/kulso/467421) – Hungary · **70**
+- [Production Manager](https://haszno.com/hu/allasok/kulso/467420) – Hungary · **70**
+- [Layout and Shot TD](https://haszno.com/hu/allasok/kulso/467418) – Hungary · **70**
+- [Production Assistant](https://haszno.com/hu/allasok/kulso/467417) – Hungary · **70**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/467416) – Hungary · **70**
+- [Rigging Artist](https://haszno.com/hu/allasok/kulso/467415) – Hungary · **70**
 
 ## Radelit Kft. (1)
 
@@ -630,9 +630,9 @@ Haszno Score: **70**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **88**/100
 
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **84**
+- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **88**
 
 ## Royal Borhaz Europa Kft. (1)
 
@@ -673,9 +673,9 @@ Haszno Score: **61**/100
 
 ## Sports Direct (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **58**
+- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **60**
 
 ## Sunco.com (1)
 
@@ -740,9 +740,9 @@ Haszno Score: **77**/100
 
 ## Tresorit (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **66**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **68**
 
 ## Ttc Magyarországi Kozvetlen Kereskedelmi Kepviselet (1)
 
@@ -770,9 +770,9 @@ Haszno Score: **68**/100
 
 ## Volare Vitae ApS (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **79**
+- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **81**
 
 ## Voodoo (1)
 

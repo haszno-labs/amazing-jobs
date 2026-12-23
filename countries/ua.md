@@ -1,13 +1,13 @@
 # Ukraine – Ukrajna
 
-18 open jobs · 14 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+21 open jobs · 17 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Boosta – Ukraine · **80** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **75** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **70** · 🆕
 - [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Valtech – Ukraine · **73** · 🆕
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Centro.team – Ukraine · **70** · 🆕
 
@@ -27,9 +27,9 @@ Haszno Score: **80**/100
 
 ## BrainStack (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **75** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **70** · 🆕
 
 ## Centro.team (1)
 
@@ -51,16 +51,28 @@ Haszno Score: **75**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82**
-- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **82**
+- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **80**
+
+## Evotym (1)
+
+Haszno Score: **70**/100
+
+- [Key Account Manager (iGaming)](https://haszno.com/hu/allasok/kulso/435920) – Ukraine · **70**
 
 ## Fluent Trade Technologies (1)
 
 Haszno Score: **78**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78**
+
+## Hivestack (1)
+
+Haszno Score: **65**/100
+
+- [Junior Frontend Developer](https://haszno.com/hu/allasok/kulso/435854) – Ukraine · **65**
 
 ## Kyivstar (1)
 
@@ -86,6 +98,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **71**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - Ukrainian (Ukraine)](https://haszno.com/hu/allasok/kulso/427627) – Ukraine · **70**
 
 ## Solidgate (1)
 

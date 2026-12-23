@@ -1,6 +1,6 @@
 # Belgium
 
-206 open jobs · 27 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+208 open jobs · 28 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,19 +12,19 @@
 
 ## AB InBev (11)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
-- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **79**
-- [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **79**
-- [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **81**
-- [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **84**
-- [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **84**
-- [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **84**
-- [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **82**
-- [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **82**
-- [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **84**
-- [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **84**
+- [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **79**
+- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **77**
+- [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **77**
+- [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **79**
+- [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **82**
+- [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **82**
+- [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **82**
+- [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **80**
+- [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **80**
+- [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **82**
+- [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **82**
 
 ## Alan (2)
 
@@ -94,9 +94,9 @@ Haszno Score: **64**/100
 
 ## ELAN Languages (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **68**
+- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **70**
 
 ## Elia Group (13)
 
@@ -212,21 +212,28 @@ Haszno Score: **67**/100
 
 ## RMT Labs (13)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Juriste protection des données (RGPD) Senior (H/F)](https://haszno.com/hu/allasok/kulso/621554) – Belgia · remote · **67**
 - [Juriste protection des données (RGPD) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/621553) – Belgia · remote · **67**
 - [Medior Compliance Officer (m/v/x)](https://haszno.com/hu/allasok/kulso/621552) – Belgia · **69**
 - [Contrôleur de gestion Junior (H/F)](https://haszno.com/hu/allasok/kulso/621541) – Belgia · remote · **67**
 - [Medior Compliance Officer (m/v/x)](https://haszno.com/hu/allasok/kulso/621540) – Belgia · remote · **67**
-- [Medior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617043) – Belgia · **72**
-- [Junior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617040) – Belgia · remote · **70**
-- [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/617039) – Belgia · **74**
-- [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617033) – Belgia · remote · **70**
+- [Medior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617043) – Belgia · **69**
+- [Junior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617040) – Belgia · remote · **67**
+- [Ingénieur Machine Learning Senior (H/F)](https://haszno.com/hu/allasok/kulso/617039) – Belgia · **71**
+- [Junior Data Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617033) – Belgia · remote · **67**
 - [Medior Officemanager (m/v/x)](https://haszno.com/hu/allasok/kulso/611154) – Belgia · remote · **72**
 - [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – Belgia · **74**
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
+
+## RWS Group (2)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/431740) – Belgium · **70**
+- [Search Engine Evaluator - French (Belgium)](https://haszno.com/hu/allasok/kulso/427731) – Belgium · **70**
 
 ## Skillbourg (43)
 
@@ -289,12 +296,12 @@ Haszno Score: **76**/100
 
 ## Talent Quanta (4)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Mobile Developer (React Native) – Belgium](https://haszno.com/hu/allasok/kulso/616465) – Belgia · remote · **76**
-- [Fractional UX/UI Designer – Belgium](https://haszno.com/hu/allasok/kulso/616461) – Belgia · remote · **76**
-- [Frontend Developer (React) – Belgium](https://haszno.com/hu/allasok/kulso/616456) – Belgia · remote · **76**
-- [Fractional Business Analyst – Belgium](https://haszno.com/hu/allasok/kulso/616455) – Belgia · remote · **76**
+- [Mobile Developer (React Native) – Belgium](https://haszno.com/hu/allasok/kulso/616465) – Belgia · remote · **73**
+- [Fractional UX/UI Designer – Belgium](https://haszno.com/hu/allasok/kulso/616461) – Belgia · remote · **73**
+- [Frontend Developer (React) – Belgium](https://haszno.com/hu/allasok/kulso/616456) – Belgia · remote · **73**
+- [Fractional Business Analyst – Belgium](https://haszno.com/hu/allasok/kulso/616455) – Belgia · remote · **73**
 
 ## TEZA DROŻDŻ SPÓŁKA KOMANDYTOWA (1)
 

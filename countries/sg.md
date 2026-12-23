@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-42 open jobs · 33 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+45 open jobs · 35 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,15 +58,15 @@ Haszno Score: **71**/100
 
 ## D2L (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **71**
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **68**
 
 ## EY (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **74**
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **72**
 
 ## Filigran (1)
 
@@ -74,12 +74,13 @@ Haszno Score: **80**/100
 
 - [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **80**
 
-## FPT Asia Pacific Pte Ltd (2)
+## FPT Asia Pacific Pte Ltd (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **83**
 - [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **83**
+- [G45 - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/431662) – Singapore · **76**
 
 ## GitLab (3)
 
@@ -103,9 +104,9 @@ Haszno Score: **71**/100
 
 ## Higgsfield (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **67**
+- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **69**
 
 ## HubSpot (1)
 
@@ -174,6 +175,12 @@ Haszno Score: **82**/100
 
 - [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **82**
 
+## Quinnox Solutions (1)
+
+Haszno Score: **65**/100
+
+- [Senior System Engineer](https://haszno.com/hu/allasok/kulso/431743) – Singapore · **65**
+
 ## Reddit (3)
 
 Haszno Score: **77**/100
@@ -187,6 +194,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - English (Singapore)](https://haszno.com/hu/allasok/kulso/431723) – Singapore · **70**
 
 ## Sea (1)
 

@@ -68,9 +68,9 @@ Haszno Score: **65**/100
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **63**
+- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **65**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -190,9 +190,9 @@ Haszno Score: **73**/100
 
 ## Jozsefvarosi (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **63**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **65**
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
@@ -217,9 +217,9 @@ Haszno Score: **67**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **70**
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
 
 ## Kucko (2)
 
@@ -268,9 +268,9 @@ Haszno Score: **55**/100
 
 ## Obudai Hetpettyes (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **63**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **65**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
@@ -286,9 +286,9 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **85**
+- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **88**
 
 ## Reformatus Szeretetszolgalat (1)
 
@@ -323,9 +323,9 @@ Haszno Score: **81**/100
 
 ## Szaboky Adolf Altalanos és Szakkepzo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **71**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **73**
 
 ## Székesfehérvári Tankerületi Központ (2)
 

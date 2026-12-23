@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-307 open jobs · 40 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
+308 open jobs · 41 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -335,6 +335,12 @@ Haszno Score: **82**/100
 - [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **82**
 - [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **84**
 - [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - German (Austria)](https://haszno.com/hu/allasok/kulso/427740) – Austria · **70**
 
 ## SALESIANER MIETTEX s. r. o. (1)
 

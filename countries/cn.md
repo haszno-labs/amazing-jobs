@@ -1,11 +1,12 @@
 # China – Kína
 
-25 open jobs · 20 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+28 open jobs · 23 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – 友邦科技 – Chengdu, Sichuan, China · **73** · 🆕
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – ChinaNetCenter - The leading CDN &amp; IDC provider in China – Xiamen, Fujian, China · **58** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – STEMCELL Technologies Inc. – China · **78** · 🆕
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – Abbott – China · **77** · 🆕
@@ -13,7 +14,7 @@
 - [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – Watts Water Technologies – China · **75** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – Danaher – China · **77** · 🆕
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – Abbott – China · **77** · 🆕
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Deloitte – Chongqing, China · **78** · 🆕
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Deloitte – Chongqing, China · **76** · 🆕
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – Agilent Technologies – China · **77** · 🆕
 - [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – Cummins – China · **78** · 🆕
 
@@ -35,6 +36,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77** · 🆕
+
+## Appcharge (1)
+
+Haszno Score: **65**/100
+
+- [Customer Success Manager, China](https://haszno.com/hu/allasok/kulso/427618) – China · **65**
 
 ## Bausch Health (1)
 
@@ -76,9 +83,9 @@ Haszno Score: **77**/100
 
 ## Deloitte (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **78** · 🆕
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **76** · 🆕
 
 ## HSBC (1)
 
@@ -103,6 +110,12 @@ Haszno Score: **61**/100
 Haszno Score: **75**/100
 
 - [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **75**
+
+## Panda Drum (1)
+
+Haszno Score: **68**/100
+
+- [Sourcing &amp; Supplier Manager](https://haszno.com/hu/allasok/kulso/431622) – China · **68**
 
 ## STEMCELL Technologies Inc. (1)
 
@@ -135,6 +148,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **70**
+
+## 友邦科技 (1)
+
+Haszno Score: **73**/100
+
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **73** · 🆕
 
 ## 立邦中国 (1)
 

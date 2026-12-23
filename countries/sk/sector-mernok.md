@@ -384,9 +384,9 @@ Haszno Score: **78**/100
 
 ## Convatec (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **59**
+- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **61**
 
 ## Copo Slovakia s.r.o. (1)
 
@@ -1028,10 +1028,10 @@ Haszno Score: **71**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **63**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **65**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **65**
+- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **67**
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 
@@ -1813,10 +1813,10 @@ Haszno Score: **68**/100
 
 ## Schaeffler (2)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/547516) – Kysucké Nové Mesto · **76**
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **63**
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **65**
 
 ## Schindler Dunajská Streda a. s. (1)
 
@@ -1972,11 +1972,11 @@ Haszno Score: **80**/100
 
 ## SLOVNAFT, a.s. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72**
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/566314) – Bratislava · **70**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **59**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
 
 ## SLUŽBA NITRA, s.r.o. (1)
 

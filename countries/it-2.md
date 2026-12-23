@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,110 open jobs · 1,054 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
+4,117 open jobs · 1,058 companies · Haszno Score 67/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1209,11 +1209,12 @@ Haszno Score: **69**/100
 
 - [Impiegato/a Amministrativo Contabile](https://haszno.com/hu/allasok/kulso/554670) – provincia di Vicenza · **69**
 
-## Randstad Talent Selection Lecco (1)
+## Randstad Talent Selection Lecco (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Night Auditor / Portiere di Notte](https://haszno.com/hu/allasok/kulso/623082) – provincia di Lecco · **69**
+- [PAYROLL SPECIALIST](https://haszno.com/hu/allasok/kulso/634381) – provincia di Lecco · **62** · 🆕
+- [Night Auditor / Portiere di Notte](https://haszno.com/hu/allasok/kulso/623082) – provincia di Lecco · **72**
 
 ## Randstad Talent Selection Lucca (3)
 

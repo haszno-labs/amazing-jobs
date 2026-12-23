@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-9 open jobs · 5 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+11 open jobs · 7 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,6 +14,12 @@
 Haszno Score: **67**/100
 
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **67** · 🆕
+
+## Akamai Technologies (1)
+
+Haszno Score: **70**/100
+
+- [Senior Partner Solutions Engineer](https://haszno.com/hu/allasok/kulso/431651) – Hong Kong · **70**
 
 ## Animoca Brands Limited (1)
 
@@ -36,6 +42,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **71**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [Search Engine Evaluator - Chinese Traditional (Hong Kong)](https://haszno.com/hu/allasok/kulso/427630) – Hong Kong · **70**
 
 ## Zscaler (1)
 

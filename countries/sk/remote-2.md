@@ -1,12 +1,25 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,682 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 41 new in 24 h
+3,684 open jobs · 1,293 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Surfe (2)
+
+Haszno Score: **72**/100
+
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/334822) – remote · **71**
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/307771) – remote · **73**
+
+## Swapcard (1)
+
+Haszno Score: **80**/100
+
+- [Found no open roles? Apply here!](https://haszno.com/hu/allasok/kulso/450332) – remote · **80**
 
 ## Swish Analytics (1)
 
@@ -412,10 +425,10 @@ Haszno Score: **86**/100
 
 ## The Flex (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **76**
-- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **76**
+- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **74**
+- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **74**
 
 ## The Guestbook (1)
 
@@ -554,9 +567,9 @@ Haszno Score: **74**/100
 
 ## Tracklings (1)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE](https://haszno.com/hu/allasok/kulso/122743) – remote · **61**
+- [Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE](https://haszno.com/hu/allasok/kulso/122743) – remote · **64**
 
 ## TrackMan (1)
 
@@ -648,10 +661,10 @@ Haszno Score: **74**/100
 
 ## TripleTen (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **66**
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **66**
+- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **64**
+- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **64**
 
 ## TRM Labs (6)
 
@@ -1121,9 +1134,9 @@ Haszno Score: **73**/100
 
 ## Vimachem (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **76**
+- [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **78**
 
 ## Vira Games (2)
 
@@ -1339,9 +1352,9 @@ Haszno Score: **63**/100
 
 ## WEP Clinical (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Medical Director - All European Countries](https://haszno.com/hu/allasok/kulso/409023) – remote · **71**
+- [Medical Director - All European Countries](https://haszno.com/hu/allasok/kulso/409023) – remote · **68**
 
 ## WeRobot - Beyond digital (2)
 
@@ -1504,10 +1517,11 @@ Haszno Score: **73**/100
 
 - [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – remote · **73**
 
-## Worldwide Clinical Trials (5)
+## Worldwide Clinical Trials (6)
 
 Haszno Score: **78**/100
 
+- [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80** · 🆕
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **80**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **80**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
@@ -1719,9 +1733,9 @@ Haszno Score: **69**/100
 
 ## Zoom (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Account Executive, Commercial, KSA](https://haszno.com/hu/allasok/kulso/470066) – EMEA · remote · **66**
+- [Account Executive, Commercial, KSA](https://haszno.com/hu/allasok/kulso/470066) – EMEA · remote · **68**
 
 ## Zscaler (2)
 

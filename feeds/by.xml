@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Belarus</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/by.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/by.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-23T11:11:58.666Z</updated>
+  <entry>
+    <title>Language Alignment &amp; Resource Partner (Belarusian) - Freelance AI Trainer Projec – Invisible Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/427732</id>
+    <link href="https://haszno.com/hu/allasok/kulso/427732"/>
+    <published>2026-12-13T17:00:38.000Z</published>
+    <updated>2026-12-13T17:00:38.000Z</updated>
+    <summary>Belarus · Haszno Score 53/100</summary>
+  </entry>
+</feed>

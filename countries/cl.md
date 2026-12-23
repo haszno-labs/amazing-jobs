@@ -18,9 +18,9 @@ Haszno Score: **70**/100
 
 ## Deloitte (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **68**
+- [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **66**
 
 ## Mindrift (3)
 

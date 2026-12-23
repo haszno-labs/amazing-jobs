@@ -94,9 +94,9 @@ Haszno Score: **76**/100
 
 ## Hevizi Szent Andras Reumakorhaz és Gyogyfurdo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **71**
+- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **73**
 
 ## Istroseed Zrt. (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **78**/100
 
 ## Pusztavami Tejszovetkezet Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavam · **74**
+- [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavam · **76**
 
 ## Sasdi Agro Zrt. (1)
 
@@ -145,9 +145,9 @@ Haszno Score: **75**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **69**
+- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **67**
 
 ## Szoza Plusz Kft. (1)
 

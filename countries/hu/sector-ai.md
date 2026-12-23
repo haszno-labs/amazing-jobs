@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-37 open jobs · 27 companies · Haszno Score 78/100
+37 open jobs · 27 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **71**/100
 
 ## Betsson (1)
 
-Haszno Score: **92**/100
+Haszno Score: **89**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **92**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **89**
 
 ## Bosch (3)
 
@@ -51,15 +51,15 @@ Haszno Score: **84**/100
 
 ## Deloitte AG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74**
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **72**
 
 ## Diligent Governance Hungary Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **63**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
 
 ## Hawk-Eye Innovations (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **77**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **82**
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **84**
 
 ## SEON (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **85**/100
 
 ## SerlinoLab (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **68**
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **70**
 
 ## SnapSoft (1)
 

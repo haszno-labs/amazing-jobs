@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-12 open jobs · 11 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+12 open jobs · 11 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,9 +45,9 @@ Haszno Score: **85**/100
 
 ## Mashreq (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **75**
+- [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **77**
 
 ## Motive (1)
 

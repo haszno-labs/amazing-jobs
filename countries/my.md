@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-13 open jobs · 10 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,6 +18,12 @@ Haszno Score: **77**/100
 
 - [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **77**
 - [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **77**
+
+## Arvion Services (1)
+
+Haszno Score: **65**/100
+
+- [Client Retention Specialist \| FX &amp; CFDs Industry \| Work From Home](https://haszno.com/hu/allasok/kulso/431691) – Malaysia · **65**
 
 ## Berlitz (1)
 

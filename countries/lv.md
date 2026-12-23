@@ -1,8 +1,14 @@
 # Latvia – Lettország
 
-836 open jobs · 230 companies · Haszno Score 59/100
+837 open jobs · 231 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Evotym (1)
+
+Haszno Score: **70**/100
+
+- [Technical Support Engineer (B2B Fintech / Payments)](https://haszno.com/hu/allasok/kulso/431650) – Latvia · **70**
 
 ## Productive Playhouse (1)
 
@@ -236,9 +242,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 40003482021 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Profesionālās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589993) – Jūrmala · **57**
+- [Profesionālās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589993) – Jūrmala · **54**
 
 ## Reģ. Nr. 40003619950 (19)
 
@@ -380,9 +386,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 40900011177 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589235) – Rīga · **62**
+- [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589235) – Rīga · **59**
 
 ## Reģ. Nr. 40900011285 (2)
 
@@ -475,12 +481,12 @@ Haszno Score: **56**/100
 
 ## Reģ. Nr. 40900035103 (4)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Sociālais aprūpētājs](https://haszno.com/hu/allasok/kulso/590109) – Ziedkalnes 3 · **55**
-- [Sociālais rehabilitētājs](https://haszno.com/hu/allasok/kulso/590107) – Ziedkalnes 3 · **55**
-- [Ginekologs, dzemdību speciālists](https://haszno.com/hu/allasok/kulso/590033) – Ropaži · **55**
-- [Psihologs](https://haszno.com/hu/allasok/kulso/589799) – Ropaži · **59**
+- [Sociālais aprūpētājs](https://haszno.com/hu/allasok/kulso/590109) – Ziedkalnes 3 · **53**
+- [Sociālais rehabilitētājs](https://haszno.com/hu/allasok/kulso/590107) – Ziedkalnes 3 · **53**
+- [Ginekologs, dzemdību speciālists](https://haszno.com/hu/allasok/kulso/590033) – Ropaži · **53**
+- [Psihologs](https://haszno.com/hu/allasok/kulso/589799) – Ropaži · **57**
 
 ## Reģ. Nr. 40900035122 (9)
 
@@ -800,9 +806,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90000018622 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Būvinspektors](https://haszno.com/hu/allasok/kulso/589546) – Alūksne · **60**
+- [Būvinspektors](https://haszno.com/hu/allasok/kulso/589546) – Alūksne · **57**
 
 ## Reģ. Nr. 90000022399 (2)
 
@@ -962,9 +968,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90000042516 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589334) – Jelgava · **62**
+- [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589334) – Jelgava · **59**
 
 ## Reģ. Nr. 90000043403 (13)
 
@@ -1005,9 +1011,9 @@ Haszno Score: **61**/100
 
 ## Reģ. Nr. 90000048364 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/614936) – Rēzekne · **62**
+- [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/614936) – Rēzekne · **59**
 
 ## Reģ. Nr. 90000048472 (6)
 
@@ -1034,12 +1040,12 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90000051595 (4)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [MĀSA/ vispārējās aprūpes MĀSA bērnu aprūpē](https://haszno.com/hu/allasok/kulso/589868) – Jūrmala · **59**
-- [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589867) – Jūrmala · **59**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589866) – Jūrmala · **59**
-- [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/589865) – Jūrmala · **59**
+- [MĀSA/ vispārējās aprūpes MĀSA bērnu aprūpē](https://haszno.com/hu/allasok/kulso/589868) – Jūrmala · **57**
+- [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589867) – Jūrmala · **57**
+- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589866) – Jūrmala · **57**
+- [Speciālais pedagogs](https://haszno.com/hu/allasok/kulso/589865) – Jūrmala · **57**
 
 ## Reģ. Nr. 90000051627 (5)
 
@@ -1524,12 +1530,12 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90001672316 (4)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Statistiķis](https://haszno.com/hu/allasok/kulso/614955) – Rīga · **64**
-- [Tiesas SEKRETĀRS](https://haszno.com/hu/allasok/kulso/589800) – Ogre · **59**
-- [Tiesas SEKRETĀRS](https://haszno.com/hu/allasok/kulso/589331) – Rīga · **64**
-- [Tiesas sēžu SEKRETĀRS](https://haszno.com/hu/allasok/kulso/589330) – Rīga · **64**
+- [Statistiķis](https://haszno.com/hu/allasok/kulso/614955) – Rīga · **62**
+- [Tiesas SEKRETĀRS](https://haszno.com/hu/allasok/kulso/589800) – Ogre · **57**
+- [Tiesas SEKRETĀRS](https://haszno.com/hu/allasok/kulso/589331) – Rīga · **62**
+- [Tiesas sēžu SEKRETĀRS](https://haszno.com/hu/allasok/kulso/589330) – Rīga · **62**
 
 ## Reģ. Nr. 90001689793 (4)
 
@@ -1569,9 +1575,9 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90001834903 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Psihologs](https://haszno.com/hu/allasok/kulso/589466) – Valmiera · **60**
+- [Psihologs](https://haszno.com/hu/allasok/kulso/589466) – Valmiera · **57**
 
 ## Reģ. Nr. 90001834941 (1)
 
@@ -1811,9 +1817,9 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 90009116327 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589903) – Gulbene · **57**
+- [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589903) – Gulbene · **54**
 
 ## Reģ. Nr. 90009202489 (1)
 

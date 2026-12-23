@@ -1622,9 +1622,9 @@ Haszno Score: **66**/100
 
 ## Mondelēz International (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **73**
+- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **71**
 
 ## Mondi SCP, a.s. (2)
 
@@ -3291,9 +3291,9 @@ Haszno Score: **71**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **59**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **61**
 
 ## OTIS Výťahy s.r.o. (4)
 
@@ -5335,9 +5335,9 @@ Haszno Score: **66**/100
 
 ## Quest Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **80**
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **75**
 
 ## QUICK TRANS s.r.o. (1)
 
@@ -6418,7 +6418,7 @@ Haszno Score: **67**/100
 
 ## Schaeffler (10)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Referent / referentka účtovania s anglickým jazykom pre oddelenie Intercompany](https://haszno.com/hu/allasok/kulso/607511) – Žilina · **78**
 - [Mechatronik - koordinátor pre servis špeciálnych strojov a zariadení](https://haszno.com/hu/allasok/kulso/549329) – Kysucké Nové Mesto · **69**
@@ -6429,7 +6429,7 @@ Haszno Score: **72**/100
 - [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/547516) – Kysucké Nové Mesto · **76**
 - [Digital Business Solution Professional (m/ž)](https://haszno.com/hu/allasok/kulso/547515) – Kysucké Nové Mesto · **74**
 - [Špecialista digitálnych riešení](https://haszno.com/hu/allasok/kulso/547514) – Kysucké Nové Mesto · **74**
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **63**
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **65**
 
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (7)
 

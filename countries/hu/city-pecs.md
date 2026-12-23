@@ -1,20 +1,16 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+45 open jobs · 33 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
 - [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Raben Trans European Hungary Kft. – Pécs · **78** · 🆕
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Seiren Hungary Kft. – Pécs · **81** · 🆕
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629856) – Seiren Hungary Kft. – Pécs · **81** · 🆕
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Padthaiwokbar Kft. – Pécs · **85** · 🆕
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Padthaiwokbar Kft. – Pécs · **85** · 🆕
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Prec Tech Kft. – Pécs · **78** · 🆕
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Cnc Partner Kft. – Pécs · **78** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -33,7 +29,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **78** · 🆕
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **78**
 
 ## Concentrix (5)
 
@@ -47,10 +43,10 @@ Haszno Score: **83**/100
 
 ## Csm Architect Szolgáltató és Tanacsado Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **74**
-- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **74**
+- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **76**
+- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **76**
 
 ## Decathlon (2)
 
@@ -79,9 +75,9 @@ Haszno Score: **70**/100
 
 ## H Penta Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **71**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **73**
 
 ## Harman (1)
 
@@ -116,9 +112,9 @@ Haszno Score: **81**/100
 
 ## Korber Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **70**/100
 
-- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **78**
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **70**
 
 ## Lpp Hungary Kft. (1)
 
@@ -142,14 +138,14 @@ Haszno Score: **83**/100
 
 Haszno Score: **85**/100
 
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **85** · 🆕
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **85** · 🆕
+- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **85**
+- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **85**
 
 ## Prec Tech Kft. (1)
 
 Haszno Score: **78**/100
 
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **78** · 🆕
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **78**
 
 ## Raben Trans European Hungary Kft. (1)
 
