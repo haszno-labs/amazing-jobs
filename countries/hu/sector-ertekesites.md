@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-440 open jobs · 262 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+440 open jobs · 263 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 - [Értékesítési képviselő](https://haszno.com/hu/allasok/kulso/629873) – Mateco Hungary Kft. – Szikszo · **81** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Le Sorelle Kereskedelmi és Szolgáltató Bt. – Hungary · **70** · 🆕
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
 - [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – INNIO Group – Budapest · **77** · 🆕
 - [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Emauzer Kft. – Budapest · **78** · 🆕
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Pepco Hungary Kft. – Mezokovacshaza · **88** · 🆕
@@ -19,7 +20,6 @@
 - [Területi Értékesítési Képviselő (Szentes)](https://haszno.com/hu/allasok/kulso/629890) – Unix Auto Kft. – Szentes · **85** · 🆕
 - [Eladó - részmunkaidő (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/629849) – Kik Textil és Non Food Kft. – Kiskunhalas · **58** · 🆕
 - [Patikalátogató területi képviselő (Pest Vármegye)](https://haszno.com/hu/allasok/kulso/619649) – Profession Services – Hungary · **80** · 🆕
-- [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Tumlare Corporation Hungary Kft. – Budapest · **81** · 🆕
 
 ## ABB (2)
 
@@ -197,13 +197,12 @@ Haszno Score: **70**/100
 
 - [Direkt értékesítő - slepptúrás](https://haszno.com/hu/allasok/kulso/442447) – Hungary · **70**
 
-## Bosch (3)
+## Bosch (2)
 
-Haszno Score: **85**/100
+Haszno Score: **95**/100
 
 - [Rexroth - Sales Hunter / Értékesítő mérnök](https://haszno.com/hu/allasok/kulso/599178) – Budapest · **95**
 - [Sales Operations &amp; Data Management Specialist](https://haszno.com/hu/allasok/kulso/599162) – Budapest · **95**
-- [Rexroth - Sales Hunter / Értékesítő mérnök](https://haszno.com/hu/allasok/kulso/393628) – Hungary · **64**
 
 ## Bosch Group (1)
 
@@ -857,9 +856,9 @@ Haszno Score: **71**/100
 
 ## Kodano Optyk Sp Z O (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [E-commerce és marketing szakember - magyar piac](https://haszno.com/hu/allasok/kulso/475830) – O · **78**
+- [E-commerce és marketing szakember - magyar piac](https://haszno.com/hu/allasok/kulso/475830) – O · **76**
 
 ## Kostal Global Business Services Center Kft. (2)
 
@@ -1162,6 +1161,12 @@ Haszno Score: **73**/100
 
 - [Pénztáros diákmunka](https://haszno.com/hu/allasok/kulso/450659) – Sopron · **78**
 - [Primark Aréna Mall-ruhabolti kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/434448) – Hungary · **68**
+
+## Pappas Auto Magyarország Kft. (1)
+
+Haszno Score: **86**/100
+
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **86** · 🆕
 
 ## Parizsi Kft. (1)
 
@@ -1665,7 +1670,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **81** · 🆕
+- [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **81**
 
 ## Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag (1)
 

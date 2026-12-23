@@ -1,11 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-43 open jobs · 36 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+44 open jobs · 37 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
 - [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Bafu Kft. – Szeged · **78** · 🆕
 - [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Cib Bank Zrt. – Szeged · **85** · 🆕
 - [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Metrans Szeged Kft. – Szeged · **78** · 🆕
@@ -157,9 +158,15 @@ Haszno Score: **81**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **76**
+
+## Pappas Auto Magyarország Kft. (1)
+
+Haszno Score: **86**/100
+
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **86** · 🆕
 
 ## Pc Trade Systems Kft. (1)
 

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-274 open jobs · 128 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+274 open jobs · 128 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Adient (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **72**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## Adient Slovakia s.r.o. (1)
 

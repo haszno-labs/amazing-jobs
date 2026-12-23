@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,658 open jobs
+1,659 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,8 +193,9 @@
 
 - [Účtovanie ťa baví, rutina nie? Poď k nám. Menej faktúr, viac vplyvu ako funguje ERP.](https://haszno.com/hu/allasok/kulso/594965) – valYOU s. r. o. – Bratislava IV · **66**
 
-## Bratislava Metropolitan Area (1)
+## Bratislava Metropolitan Area (2)
 
+- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Dexfinity – Bratislava Metropolitan Area · remote · **69**
 - [Obchodný zástupca / Obchodná zástupkyňa okuliarové rámy](https://haszno.com/hu/allasok/kulso/567837) – KODANO S.A. – Bratislava Metropolitan Area · **69**
 
 ## Bratislava region (5)

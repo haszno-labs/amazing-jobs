@@ -128,9 +128,9 @@ Haszno Score: **76**/100
 
 ## Civil Ertek Egyesulet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szociális gondozó](https://haszno.com/hu/allasok/kulso/475751) – Üllő · **73**
+- [Szociális gondozó](https://haszno.com/hu/allasok/kulso/475751) – Üllő · **71**
 
 ## Clario (3)
 
@@ -315,9 +315,9 @@ Haszno Score: **61**/100
 
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gondozási egységvezető ápoló - idősek otthona](https://haszno.com/hu/allasok/kulso/475752) – Budapest · **65**
+- [Gondozási egységvezető ápoló - idősek otthona](https://haszno.com/hu/allasok/kulso/475752) – Budapest · **63**
 
 ## Kazincbarcikai Kórház (4)
 

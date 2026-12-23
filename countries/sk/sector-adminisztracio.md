@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-509 open jobs · 390 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+510 open jobs · 391 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – TESCO STORES SR, a.s. – Bratislava · **72** · 🆕
 
 ## 1 Click, s. r. o. (1)
@@ -43,6 +44,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Administratívna pracovníčka/pracovník v skladových priestoroch](https://haszno.com/hu/allasok/kulso/587753) – Cukrovarská, Sládkovičovo · **75**
+
+## Adient (1)
+
+Haszno Score: **78**/100
+
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 

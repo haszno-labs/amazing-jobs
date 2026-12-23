@@ -1,16 +1,18 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-466 open jobs · 105 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+472 open jobs · 107 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Mads Marton Aron Iskolaszövetkezet – Csomor · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Mads Marton Aron Iskolaszövetkezet – Gyula · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/634362) – Henkel – Környe · **80** · 🆕
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Sensirion AG – Hungary · **73** · 🆕
@@ -322,10 +324,11 @@ Haszno Score: **52**/100
 
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/424544) – Hungary · **52**
 
-## Győri Tankerületi Központ (2)
+## Győri Tankerületi Központ (3)
 
 Haszno Score: **80**/100
 
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **80**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **80**
 
@@ -689,7 +692,7 @@ Haszno Score: **78**/100
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Veresegyhaz · **78**
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **80**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **80**
-- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **72**
+- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **70**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **72**
 - [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **78**
 - [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **70**
@@ -829,6 +832,13 @@ Haszno Score: **73**/100
 
 - [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **73**
 
+## Pappas Auto Magyarország Kft. (2)
+
+Haszno Score: **86**/100
+
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **86** · 🆕
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86** · 🆕
+
 ## Pázmándfalui Közös Önkormányzati Hivatal (1)
 
 Haszno Score: **75**/100
@@ -848,10 +858,12 @@ Haszno Score: **76**/100
 - [Kommunikációs gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/316033) – Budapest · **76**
 - [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **76**
 
-## Prodiák Iskolaszövetkezet (8)
+## Prodiák Iskolaszövetkezet (10)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **90**
+- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **90**
 - [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **78**
 - [Gyakornok \| PT-2 Központi Bemi Raktár és Szerszámélező \| Technikai Szolgáltatások](https://haszno.com/hu/allasok/kulso/500510) – Hungary · **75**
 - [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **73**
@@ -992,6 +1004,12 @@ Haszno Score: **78**/100
 Haszno Score: **85**/100
 
 - [Kormányablak osztályvezető](https://haszno.com/hu/allasok/kulso/539827) – Vasvár · **85**
+
+## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
+
+Haszno Score: **83**/100
+
+- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **83**
 
 ## WHC Diák Iskolaszövetkezet (2)
 

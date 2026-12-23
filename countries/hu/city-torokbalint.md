@@ -59,6 +59,6 @@ Haszno Score: **76**/100
 - [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **76**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **77**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **72**
-- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **77**
+- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **75**
 - [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **77**
 - [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **75**

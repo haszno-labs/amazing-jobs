@@ -1,10 +1,10 @@
 # France – Franciaország
 
-544 open jobs · 62 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+544 open jobs · 62 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Orange S.A. France – Franta · **74** · 🆕
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – Dougs – France · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Dust – Paris · **89** · 🆕
 - [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – Golden Hire – France · **75** · 🆕
 - [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – Waat – France · **70** · 🆕
-- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – Grafana Labs – France · remote · **80** · 🆕
 
 ## Accenture France (1)
 
@@ -220,7 +219,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80** · 🆕
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **78**
 

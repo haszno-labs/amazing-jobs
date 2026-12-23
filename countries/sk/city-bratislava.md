@@ -1,11 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,359 open jobs · 905 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+2,363 open jobs · 907 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – TESCO STORES SR, a.s. – Bratislava · **72** · 🆕
 - [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/633293) – Zurich Insurance Company Ltd, organizačná zložka – Bratislava · **88** · 🆕
 - [Pokladník/predavač -polovičný úväzok - Bratislava, Nivy centrum](https://haszno.com/hu/allasok/kulso/633282) – Pepco Slovakia s.r.o. – Bratislava · **82** · 🆕
@@ -124,6 +126,12 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [Účtovník/Účtovníčka](https://haszno.com/hu/allasok/kulso/576318) – Magnetová 11, Bratislava · **69**
+
+## Adient (1)
+
+Haszno Score: **78**/100
+
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -1439,6 +1447,12 @@ Haszno Score: **66**/100
 
 - [Dispečer/Špediter cartransport](https://haszno.com/hu/allasok/kulso/594936) – Staviteľská, Bratislava · **66**
 
+## DEFEND INSURANCE GROUP (1)
+
+Haszno Score: **73**/100
+
+- [Naštartujte rast na Slovensku. 🚀 Business Development Manager (m/ž) \| 6 týždňov dovolenky \| 2 dni osobného voľna \| Flexibilný pracovný čas \| Odmeny za výsledky](https://haszno.com/hu/allasok/kulso/635846) – Bratislava · **73**
+
 ## DEICHMANN-OBUV SK s.r.o. (3)
 
 Haszno Score: **68**/100
@@ -1753,10 +1767,11 @@ Haszno Score: **66**/100
 
 - [Čašník/Čašníčka](https://haszno.com/hu/allasok/kulso/582578) – Sedlárska 6, Bratislava · **66**
 
-## dunnhumby (1)
+## dunnhumby (2)
 
 Haszno Score: **76**/100
 
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/625538) – Bratislava · **76**
 
 ## EasyCash, s.r.o. (1)
@@ -4959,10 +4974,11 @@ Haszno Score: **73**/100
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **72**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **78**
 
-## PwC Slovakia (7)
+## PwC Slovakia (8)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **82**
 - [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **80**
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**

@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-449 open jobs · 233 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+450 open jobs · 234 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -354,6 +354,12 @@ Haszno Score: **62**/100
 Haszno Score: **69**/100
 
 - [FP&amp;A / Sales Controller](https://haszno.com/hu/allasok/kulso/585466) – CTPark Prešov North, Vranovská, Prešov · **69**
+
+## DEFEND INSURANCE GROUP (1)
+
+Haszno Score: **73**/100
+
+- [Naštartujte rast na Slovensku. 🚀 Business Development Manager (m/ž) \| 6 týždňov dovolenky \| 2 dni osobného voľna \| Flexibilný pracovný čas \| Odmeny za výsledky](https://haszno.com/hu/allasok/kulso/635846) – Bratislava · **73**
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 

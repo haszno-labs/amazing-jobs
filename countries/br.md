@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-178 open jobs · 113 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+178 open jobs · 113 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Flex – Sorocaba, São Paulo, Brazil · **79** · 🆕
 - [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – CHENUT, OLIVEIRA, SANTIAGO - SOCIEDADE DE ADVOGADOS – Brazil · **70** · 🆕
@@ -34,8 +34,6 @@
 - [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – GSK – Brazil · **73** · 🆕
 - [Analista de Infraestrutura Júnior](https://haszno.com/hu/allasok/kulso/609526) – V8 Tech – Brazil · **73** · 🆕
 - [Junior Support Analyst \| Customer Service](https://haszno.com/hu/allasok/kulso/609537) – TownSq – Brazil · **70** · 🆕
-- [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/609592) – Loadsmart – Brazil · **75** · 🆕
-- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brafton – Brazil · remote · **80** · 🆕
 
 ## 3Y Health (1)
 
@@ -135,7 +133,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **80** · 🆕
+- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **80**
 - [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **78**
 - [Paid Search Specialist (PPC) - Brazil](https://haszno.com/hu/allasok/kulso/468445) – Brazil · remote · **73**
 
@@ -489,7 +487,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/609592) – Brazil · **75** · 🆕
+- [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/609592) – Brazil · **75**
 
 ## Machine Learning Reply (1)
 

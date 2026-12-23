@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-336 open jobs · 196 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+336 open jobs · 196 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – SAP – Budapest · **76** · 🆕
 - [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Kolmar Group AG – Hungary · **70** · 🆕
@@ -15,7 +15,6 @@
 - [EuMEA Tax Manager](https://haszno.com/hu/allasok/kulso/619771) – Nufarm Hungaria Kft. – Hungary · **73** · 🆕
 - [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Cib Bank Zrt. – Veszprém · **85** · 🆕
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – MOL Group – Budapest · **80** · 🆕
-- [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Kpmg – Hungary · **69** · 🆕
 
 ## ABBYY (13)
 
@@ -196,9 +195,9 @@ Haszno Score: **78**/100
 
 ## CapsLock (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **83**
+- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **81**
 - [Finance Director](https://haszno.com/hu/allasok/kulso/2865) – Hungary · remote · **76**
 
 ## Castrol (2)
@@ -664,7 +663,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **64**/100
 
-- [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **69** · 🆕
+- [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **69**
 - [Graduate - Audit Insurance](https://haszno.com/hu/allasok/kulso/515965) – Hungary · **64**
 - [Senior Manager - Financial Services Risk Consulting](https://haszno.com/hu/allasok/kulso/459073) – Hungary · **62**
 - [Manager/Senior Manager for Microsoft Dynamics Finance](https://haszno.com/hu/allasok/kulso/450775) – Hungary · **62**

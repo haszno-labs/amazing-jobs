@@ -1,10 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,501 open jobs · 2,053 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+4,502 open jobs · 2,054 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mestská časť Bratislava-Nové Mesto (1)
+
+Haszno Score: **67**/100
+
+- [Vedúca/Vedúci kancelárie starostu](https://haszno.com/hu/allasok/kulso/574594) – Vajnorská 98, Nové Mesto · **67**
 
 ## Mestská časť Bratislava-Petržalka (5)
 

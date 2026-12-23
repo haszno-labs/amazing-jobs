@@ -1,12 +1,42 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,915 open jobs · 1,328 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
+3,920 open jobs · 1,331 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Sendsol (1)
+
+Haszno Score: **76**/100
+
+- [Marketing Manager (Equity Based)](https://haszno.com/hu/allasok/kulso/461070) – remote · **76**
+
+## Sensata Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Sales Specialist - Off Road](https://haszno.com/hu/allasok/kulso/58445) – remote · **73**
+
+## Sentra (1)
+
+Haszno Score: **72**/100
+
+- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/1936) – remote · **72**
+
+## SeQura (1)
+
+Haszno Score: **75**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/420333) – remote · **75**
+
+## Servebolt.com (1)
+
+Haszno Score: **69**/100
+
+- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/2676) – remote · **69**
 
 ## SGS (2)
 
@@ -1670,9 +1700,9 @@ Haszno Score: **77**/100
 
 ## Veta Virtual (19)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **80**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **73**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **73**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **73**

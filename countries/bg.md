@@ -1,16 +1,15 @@
 # Bulgaria – Bulgária
 
-1,363 open jobs · 476 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
+1,363 open jobs · 476 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
 - [Общи работници в сладоледена фабрика, оператори на машини в Словения](https://haszno.com/hu/allasok/kulso/633395) – KOMBI PREVOZI, Dejan Manojlović s.p. – Bulgaria · **51** · 🆕
 - [Продавач- консултант 4 часово работно време](https://haszno.com/hu/allasok/kulso/633394) – Таримекс ООД – Пазарджик · **62** · 🆕
 - [Механик на тежкотоварни автомобили](https://haszno.com/hu/allasok/kulso/633203) – Миген ЕООД – Bulgaria · **51** · 🆕
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – GoDaddy – Bulgaria · remote · **78** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -213,7 +212,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **78**/100
 
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **78** · 🆕
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **78**
 
 ## GOLDEN FIRST LINE LLC (1)
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,501 open jobs · 2,053 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+4,502 open jobs · 2,054 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2922,6 +2922,12 @@ Haszno Score: **58**/100
 Haszno Score: **76**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/592610) – Tomášikova 64, Bratislava · **76**
+
+## Danfoss (1)
+
+Haszno Score: **78**/100
+
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
 
 ## Danfoss Power Solutions a.s. (1)
 
@@ -8298,9 +8304,3 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [Vedúci/ a stavebného úradu](https://haszno.com/hu/allasok/kulso/582157) – Miestny úrad Karlova Ves, Námestie sv. Františka, Bratislava · **64**
-
-## Mestská časť Bratislava-Nové Mesto (1)
-
-Haszno Score: **67**/100
-
-- [Vedúca/Vedúci kancelárie starostu](https://haszno.com/hu/allasok/kulso/574594) – Vajnorská 98, Nové Mesto · **67**

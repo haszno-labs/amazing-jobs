@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-265 open jobs · 145 companies · Haszno Score 75/100 · 🆕 89 new in 24 h
+265 open jobs · 145 companies · Haszno Score 75/100 · 🆕 82 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (89)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
 
 - [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Enterprise Solutions Inc. – Mississauga, Ontario, Canada · **81** · 🆕
 - [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Indegene Private limited – Canada · **81** · 🆕
@@ -46,7 +46,7 @@
 - [Manager, Policy Communications (West, Canada &amp; Social Impact)](https://haszno.com/hu/allasok/kulso/630828) – Instacart – Canada · remote · **78** · 🆕
 - [Staff Software Development Engineer](https://haszno.com/hu/allasok/kulso/630829) – GoDaddy – Canada · remote · **78** · 🆕
 - [Insights Manager](https://haszno.com/hu/allasok/kulso/630834) – Instacart – Canada · remote · **80** · 🆕
-- … 49 more, marked 🆕 in the company list (all parts)
+- … 42 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -174,7 +174,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **75** · 🆕
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/609613) – Canada · **75**
 
 ## Checkit (1)
 
@@ -347,7 +347,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Project Manager Drug Safety-Medical device &amp; IVD; Remote Canada](https://haszno.com/hu/allasok/kulso/609595) – Canada · **77** · 🆕
+- [Project Manager Drug Safety-Medical device &amp; IVD; Remote Canada](https://haszno.com/hu/allasok/kulso/609595) – Canada · **77**
 
 ## Fragomen (1)
 
@@ -906,7 +906,7 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **80**
-- [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **76** · 🆕
+- [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **76**
 - [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **76**
 
 ## Thumbtack (2)
@@ -926,9 +926,9 @@ Haszno Score: **56**/100
 
 Haszno Score: **75**/100
 
-- [Principal Architect](https://haszno.com/hu/allasok/kulso/621144) – Canada · remote · **74** · 🆕
-- [Senior AI Enablement Engineer](https://haszno.com/hu/allasok/kulso/621134) – Canada · remote · **74** · 🆕
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/621132) – Canada · remote · **76** · 🆕
+- [Principal Architect](https://haszno.com/hu/allasok/kulso/621144) – Canada · remote · **74**
+- [Senior AI Enablement Engineer](https://haszno.com/hu/allasok/kulso/621134) – Canada · remote · **74**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/621132) – Canada · remote · **76**
 
 ## Umdasch Group (1)
 
@@ -949,7 +949,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Senior FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/621155) – Canada · remote · **74** · 🆕
+- [Senior FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/621155) – Canada · remote · **74**
 - [Senior Software Development Engineer in Test](https://haszno.com/hu/allasok/kulso/439140) – Canada · remote · **67**
 
 ## Verndale (1)

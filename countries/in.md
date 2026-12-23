@@ -1,10 +1,10 @@
 # India
 
-166 open jobs · 119 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
+166 open jobs · 119 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – Fortive – India · **80** · 🆕
 - [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – Refold AI – India · **73** · 🆕
@@ -37,10 +37,6 @@
 - [ZohoOne CRM Consultant and Support Specialist](https://haszno.com/hu/allasok/kulso/609522) – DripWorks, Inc – India · **81** · 🆕
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609527) – Sysdig – India · **77** · 🆕
 - [Zoho Developer Position](https://haszno.com/hu/allasok/kulso/609535) – DripWorks, Inc – India · **81** · 🆕
-- [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – Parexel – India · **80** · 🆕
-- [Assistant Manager - Technology](https://haszno.com/hu/allasok/kulso/609574) – Mashreq – India · **77** · 🆕
-- [Senior AI scientist](https://haszno.com/hu/allasok/kulso/609609) – Cerence – India · **73** · 🆕
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – GitLab – India · **80** · 🆕
 
 ## 30 Sundays (1)
 
@@ -133,7 +129,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI scientist](https://haszno.com/hu/allasok/kulso/609609) – India · **73** · 🆕
+- [Senior AI scientist](https://haszno.com/hu/allasok/kulso/609609) – India · **73**
 
 ## ChargePoint (1)
 
@@ -309,7 +305,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **80** · 🆕
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **80**
 - [Staff Software Engineer, AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/602797) – India · **80**
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **81**
 
@@ -437,7 +433,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Assistant Manager - Technology](https://haszno.com/hu/allasok/kulso/609574) – India · **77** · 🆕
+- [Assistant Manager - Technology](https://haszno.com/hu/allasok/kulso/609574) – India · **77**
 
 ## MCO (1)
 
@@ -479,10 +475,10 @@ Haszno Score: **75**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **78**
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **76**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **71**
 
 ## Motive (2)
 
@@ -545,7 +541,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **80** · 🆕
+- [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **80**
 
 ## PATH (1)
 

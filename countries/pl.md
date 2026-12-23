@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-618 open jobs · 77 companies · Haszno Score 75/100 · 🆕 19 new in 24 h
+618 open jobs · 77 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Allegro – Polonia · **76** · 🆕
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Allegro – Polonia · **74** · 🆕
@@ -23,8 +23,6 @@
 - [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Syneos Health India Private Limited – Poland · **88** · 🆕
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Ledgebrook – Poland · **77** · 🆕
 - [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – ContactLink Solutions – Poland · **77** · 🆕
-- [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Alimentiv – Poland · remote · **83** · 🆕
-- [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Docplanner – Poland · remote · **78** · 🆕
 
 ## Affirm (1)
 
@@ -60,7 +58,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **83** · 🆕
+- [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **83**
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **79**
 
 ## Allegro (52)
@@ -232,7 +230,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **78** · 🆕
+- [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **78**
 - [Senior Engineering Manager – Payments (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/459842) – Poland · remote · **73**
 
 ## Dropbox (1)

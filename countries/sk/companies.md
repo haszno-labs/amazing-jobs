@@ -395,11 +395,12 @@ Haszno Score: **71**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/578895) – Senec · **71**
 
-## Adient (1)
+## Adient (2)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **72**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78** · 🆕
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## Adient Slovakia s.r.o. (2)
 
@@ -2278,6 +2279,12 @@ Haszno Score: **78**/100
 
 - [Provozní údržbář](https://haszno.com/hu/allasok/kulso/576533) – Žižkova 1595, Frýdlant nad Ostravicí · **78**
 - [Řidič C+E – AXEL GLASS - 45 000 + odměny z plnění plánu](https://haszno.com/hu/allasok/kulso/574650) – Žižkova 1595, Frýdlant nad Ostravicí · **78**
+
+## Axelera AI (1)
+
+Haszno Score: **73**/100
+
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **73**
 
 ## AXIS-DENT, s.r.o. (3)
 
@@ -5266,10 +5273,12 @@ Haszno Score: **76**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/592610) – Tomášikova 64, Bratislava · **76**
 
-## Danfoss (3)
+## Danfoss (5)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80** · 🆕
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
 - [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **72**
 - [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
@@ -5446,6 +5455,12 @@ Haszno Score: **72**/100
 - [Decathlon Nitra\: Športová poradkyňa / Športový poradca RYBOLOV](https://haszno.com/hu/allasok/kulso/557167) – Decathlon, Štefánikova trieda, Nitra · **72**
 - [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **74**
 - [Decathlon Eurovea\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/545789) – Decathlon Eurovea, Pribinova, Ružinov · **74**
+
+## DEFEND INSURANCE GROUP (1)
+
+Haszno Score: **73**/100
+
+- [Naštartujte rast na Slovensku. 🚀 Business Development Manager (m/ž) \| 6 týždňov dovolenky \| 2 dni osobného voľna \| Flexibilný pracovný čas \| Odmeny za výsledky](https://haszno.com/hu/allasok/kulso/635846) – Bratislava · **73**
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 
@@ -5822,6 +5837,12 @@ Haszno Score: **76**/100
 Haszno Score: **72**/100
 
 - [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **72**
+
+## Dexfinity (1)
+
+Haszno Score: **69**/100
+
+- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Bratislava Metropolitan Area · remote · **69**
 
 ## DEXIS SLOVAKIA s.r.o. (1)
 
@@ -6500,10 +6521,11 @@ Haszno Score: **80**/100
 - [Špecialista/ka IT podpory (1. a 2. level)](https://haszno.com/hu/allasok/kulso/548088) – Dunajská Streda · **82**
 - [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **82**
 
-## dunnhumby (1)
+## dunnhumby (2)
 
 Haszno Score: **76**/100
 
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/625538) – Bratislava · **76**
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (2)

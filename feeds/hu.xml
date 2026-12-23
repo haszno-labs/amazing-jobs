@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T10:11:30.912Z</updated>
+  <updated>2026-12-23T12:11:31.694Z</updated>
   <entry>
     <title>Social Media Executive – Four Seasons</title>
     <id>https://haszno.com/hu/allasok/kulso/633723</id>
@@ -157,22 +157,6 @@
     <published>2026-12-23T04:02:25.000Z</published>
     <updated>2026-12-23T04:02:25.000Z</updated>
     <summary>Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Product Manager, PMM (Product &amp; Go-to-Market) – Percona</title>
-    <id>https://haszno.com/hu/allasok/kulso/631279</id>
-    <link href="https://haszno.com/hu/allasok/kulso/631279"/>
-    <published>2026-12-23T03:34:45.000Z</published>
-    <updated>2026-12-23T03:34:45.000Z</updated>
-    <summary>Bulgaria, Croatia, Hungary, Ireland, Italy, Poland, Portugal, Spain · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Offensive Security Engineer – Block Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/631301</id>
-    <link href="https://haszno.com/hu/allasok/kulso/631301"/>
-    <published>2026-12-23T03:24:42.000Z</published>
-    <updated>2026-12-23T03:24:42.000Z</updated>
-    <summary>Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Hungary, Ireland, Italy, Kosovo, Malta, Montenegro, Poland, Portugal, Romania, Serbia, South Africa, Spain · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Senior DevOps Engineer – Peridot Capital Solutions Hungary Services Kft.</title>
@@ -375,12 +359,20 @@
     <summary>Hajdúböszörmény · Haszno Score 78/100</summary>
   </entry>
   <entry>
-    <title>LiveOps &amp; Feature Economy Manager (all genders) – JustPlay GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/626874</id>
-    <link href="https://haszno.com/hu/allasok/kulso/626874"/>
-    <published>2026-12-23T00:32:21.000Z</published>
-    <updated>2026-12-23T00:32:21.000Z</updated>
-    <summary>Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · Haszno Score 78/100</summary>
+    <title>KIA Értékesítési tanácsadó – Pappas Auto Magyarország Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/635855</id>
+    <link href="https://haszno.com/hu/allasok/kulso/635855"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Szeged · Haszno Score 86/100</summary>
+  </entry>
+  <entry>
+    <title>Garancia ügyintéző – Pappas Auto Magyarország Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/635854</id>
+    <link href="https://haszno.com/hu/allasok/kulso/635854"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Debrecen · Haszno Score 86/100</summary>
   </entry>
   <entry>
     <title>Csomagoló operátor – Henkel</title>
@@ -405,5 +397,13 @@
     <published>2026-12-22T23:00:00.000Z</published>
     <updated>2026-12-22T23:00:00.000Z</updated>
     <summary>Orosháza · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Előkészítő mérnök – Belotti General Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/629722</id>
+    <link href="https://haszno.com/hu/allasok/kulso/629722"/>
+    <published>2026-12-22T23:00:00.000Z</published>
+    <updated>2026-12-22T23:00:00.000Z</updated>
+    <summary>Budapest · Haszno Score 78/100</summary>
   </entry>
 </feed>

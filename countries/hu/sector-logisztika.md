@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-339 open jobs · 211 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+339 open jobs · 211 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Wizz Air – Budapest · **78** · 🆕
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Flaga Hungaria Kft. – Budaörs · **81** · 🆕
@@ -16,7 +16,6 @@
 - [Szenior Légi fuvarszervező](https://haszno.com/hu/allasok/kulso/619632) – Geodis Hungary Logistics Kft. – Budapest · **83** · 🆕
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Sika – Biatorbágy · **80** · 🆕
 - [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Metrans Szeged Kft. – Szeged · **78** · 🆕
-- [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Profession Services – Hungary · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -822,9 +821,9 @@ Haszno Score: **83**/100
 
 ## Meh Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **73**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **71**
 
 ## Menton Jobs Kft. (2)
 
@@ -1042,7 +1041,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **80** · 🆕
+- [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **80**
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/546251) – Gyál · **77**
 
 ## Prohuman Zrt. (2)
@@ -1115,9 +1114,9 @@ Haszno Score: **73**/100
 
 ## Sangsin Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Purchasing assistant](https://haszno.com/hu/allasok/kulso/129117) – Jászberény · **73**
+- [Purchasing assistant](https://haszno.com/hu/allasok/kulso/129117) – Jászberény · **69**
 
 ## Sezako Hungary Kft. (1)
 

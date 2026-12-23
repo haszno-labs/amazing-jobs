@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-331 open jobs · 220 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+332 open jobs · 221 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
 - [Személyi asszisztens / Executive Assistant (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/619596) – Spa Operator Kft. – Budapest · **78** · 🆕
 - [French Speaking HR Administrator](https://haszno.com/hu/allasok/kulso/629813) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Street Kitchen Kft. – Hungary · **75** · 🆕
@@ -172,7 +173,7 @@ Haszno Score: **66**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **71**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
-- [Administration Specialist for Home Comfort](https://haszno.com/hu/allasok/kulso/486079) – Budapest, , Hungary · **66**
+- [Administration Specialist for Home Comfort](https://haszno.com/hu/allasok/kulso/486079) – Budapest, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
 
 ## Budai Egeszsegkozpont Zrt. (1)
@@ -681,9 +682,9 @@ Haszno Score: **78**/100
 
 ## Kozbeszerzesi Hatosag (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Hatósági referens (jogász)](https://haszno.com/hu/allasok/kulso/475810) – Budapest · **78**
+- [Hatósági referens (jogász)](https://haszno.com/hu/allasok/kulso/475810) – Budapest · **76**
 
 ## Közép-Pesti Tankerületi Központ (3)
 
@@ -1025,6 +1026,12 @@ Haszno Score: **78**/100
 
 - [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Pápa · **78**
 
+## Pappas Auto Magyarország Kft. (1)
+
+Haszno Score: **86**/100
+
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86** · 🆕
+
 ## Penny Market Kft. (2)
 
 Haszno Score: **83**/100
@@ -1099,9 +1106,9 @@ Haszno Score: **75**/100
 
 ## Rohlik Group (1)
 
-Haszno Score: **90**/100
+Haszno Score: **86**/100
 
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/577409) – Budapest HQ · **90**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/577409) – Budapest HQ · **86**
 
 ## Roland Berger (1)
 
@@ -1129,9 +1136,9 @@ Haszno Score: **77**/100
 
 ## Schaeffler Motion Technologies Debrecen Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Recruitment professional](https://haszno.com/hu/allasok/kulso/475788) – Debrecen · **78**
+- [Recruitment professional](https://haszno.com/hu/allasok/kulso/475788) – Debrecen · **76**
 
 ## Schneider Autohaz Kft. (1)
 

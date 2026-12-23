@@ -1,15 +1,14 @@
 # Australia – Ausztrália
 
-51 open jobs · 38 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+51 open jobs · 38 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – LINC Education – Australia · **73** · 🆕
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – One World Global Services – Australia · **77** · 🆕
 - [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – LINC Education – Australia · **73** · 🆕
-- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – ActiveCampaign – Australia · remote · **69** · 🆕
 
 ## Actian (1)
 
@@ -21,7 +20,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **69** · 🆕
+- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **69**
 
 ## Alimentiv (1)
 

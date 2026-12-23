@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 119 new in 24 h
+4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (119)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
 
 - [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/635316) – Kuehne+Nagel – Birmingham, England, UK · **71** · 🆕
 - [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – The Growth Foundation – United Kingdom · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Early Years (KG Teacher) WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633277) – Step 2 Recruitment LTD – Doha · **84** · 🆕
 - [Senior Customer Communications Manager - 9-12 Month FTC](https://haszno.com/hu/allasok/kulso/633396) – South West Water – Bristol · **72** · 🆕
 - [Healthcare Assistant - Complex Physical Care](https://haszno.com/hu/allasok/kulso/633397) – Randstad Care – Penrith · **80** · 🆕
-- … 79 more, marked 🆕 in the company list (all parts)
+- … 68 more, marked 🆕 in the company list (all parts)
 
 ## 2i Recruit Ltd (2)
 
@@ -2856,8 +2856,8 @@ Haszno Score: **86**/100
 
 Haszno Score: **73**/100
 
-- [Sales Dialler Manager](https://haszno.com/hu/allasok/kulso/609558) – United Kingdom · **73** · 🆕
-- [Growth &amp; Demand Generation Lead](https://haszno.com/hu/allasok/kulso/609557) – United Kingdom · **73** · 🆕
+- [Sales Dialler Manager](https://haszno.com/hu/allasok/kulso/609558) – United Kingdom · **73**
+- [Growth &amp; Demand Generation Lead](https://haszno.com/hu/allasok/kulso/609557) – United Kingdom · **73**
 
 ## Five9 (4)
 
@@ -5175,13 +5175,13 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Change Partner](https://haszno.com/hu/allasok/kulso/620909) – United Kingdom · remote · **80** · 🆕
-- [Change Partner, FTC](https://haszno.com/hu/allasok/kulso/620908) – United Kingdom · remote · **82** · 🆕
-- [Credit Analyst, Business Borrowing](https://haszno.com/hu/allasok/kulso/620907) – United Kingdom · remote · **80** · 🆕
-- [Credit Data Commercial Specialist](https://haszno.com/hu/allasok/kulso/620906) – United Kingdom · remote · **78** · 🆕
-- [Employee Relations Advisor, EU](https://haszno.com/hu/allasok/kulso/620905) – United Kingdom · remote · **80** · 🆕
-- [Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/620904) – United Kingdom · remote · **80** · 🆕
-- [Partner Risk Delivery Lead](https://haszno.com/hu/allasok/kulso/620903) – United Kingdom · remote · **80** · 🆕
+- [Change Partner](https://haszno.com/hu/allasok/kulso/620909) – United Kingdom · remote · **80**
+- [Change Partner, FTC](https://haszno.com/hu/allasok/kulso/620908) – United Kingdom · remote · **82**
+- [Credit Analyst, Business Borrowing](https://haszno.com/hu/allasok/kulso/620907) – United Kingdom · remote · **80**
+- [Credit Data Commercial Specialist](https://haszno.com/hu/allasok/kulso/620906) – United Kingdom · remote · **78**
+- [Employee Relations Advisor, EU](https://haszno.com/hu/allasok/kulso/620905) – United Kingdom · remote · **80**
+- [Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/620904) – United Kingdom · remote · **80**
+- [Partner Risk Delivery Lead](https://haszno.com/hu/allasok/kulso/620903) – United Kingdom · remote · **80**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/602155) – United Kingdom · remote · **80**
 - [Lead Data Scientist](https://haszno.com/hu/allasok/kulso/602148) – United Kingdom · remote · **78**
 - [Principal, Business Borrowing &amp; Underwriting](https://haszno.com/hu/allasok/kulso/593022) – United Kingdom · **77**
@@ -5595,7 +5595,7 @@ Haszno Score: **77**/100
 - [Senior Account Manager, Agentic AI Cyber Platform — UK&amp;I](https://haszno.com/hu/allasok/kulso/569212) – United Kingdom · **77**
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – United Kingdom · **77**
 - [Corporate Communications Specialist, EMEA](https://haszno.com/hu/allasok/kulso/569184) – United Kingdom · **77**
-- [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **76**
+- [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **74**
 
 ## Nxtgen Recruitment (14)
 
@@ -5859,7 +5859,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Senior Market Development Analyst (Inside Sales Representative)](https://haszno.com/hu/allasok/kulso/609571) – United Kingdom · **80** · 🆕
+- [Senior Market Development Analyst (Inside Sales Representative)](https://haszno.com/hu/allasok/kulso/609571) – United Kingdom · **80**
 
 ## Park Lane Recruitment Ltd (1)
 

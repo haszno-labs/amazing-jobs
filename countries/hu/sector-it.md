@@ -1,13 +1,12 @@
 # IT · Hungary – Magyarország
 
-360 open jobs · 200 companies · Haszno Score 78/100 · 🆕 22 new in 24 h
+359 open jobs · 199 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/631301) – Block Labs – Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Hungary, Ireland, Italy, Kosovo, Malta, Montenegro, Poland, Portugal, Romania, Serbia, South Africa, Spain · **75** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Peridot Capital Solutions Hungary Services Kft. – Hungary · **70** · 🆕
 - [Senior Data Engineer, Vice President](https://haszno.com/hu/allasok/kulso/629835) – Blackrock Hungary Kft. – Hungary · **77** · 🆕
 - [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
@@ -26,8 +25,6 @@
 - [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Medicare Zrt. – Budapest · **85** · 🆕
 - [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Trenkwalder – Hungary · **69** · 🆕
 - [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Euronics Vorosko Kft. – Budapest · **83** · 🆕
-- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Egis Gyogyszergyar Zrt. – Hungary · **77** · 🆕
-- [Senior Windows szerver rendszergazda](https://haszno.com/hu/allasok/kulso/629777) – Libri Bookline Zrt. – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -207,12 +204,6 @@ Haszno Score: **77**/100
 - [Senior Data Engineer, Vice President](https://haszno.com/hu/allasok/kulso/629835) – Hungary · **77** · 🆕
 - [Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)](https://haszno.com/hu/allasok/kulso/571913) – Hungary · **77**
 
-## Block Labs (1)
-
-Haszno Score: **75**/100
-
-- [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/631301) – Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Hungary, Ireland, Italy, Kosovo, Malta, Montenegro, Poland, Portugal, Romania, Serbia, South Africa, Spain · **75** · 🆕
-
 ## Bosch (17)
 
 Haszno Score: **90**/100
@@ -384,7 +375,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **77** · 🆕
+- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **77**
 
 ## Elevenlabs (1)
 
@@ -470,11 +461,11 @@ Haszno Score: **78**/100
 
 ## Formlabs (14)
 
-Haszno Score: **92**/100
+Haszno Score: **91**/100
 
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/604611) – Budapest · **96**
 - [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/604607) – Budapest, Hungary · **98**
-- [Senior C++ Software Engineer, 3D Desktop Application](https://haszno.com/hu/allasok/kulso/373187) – Budapest, Hungary · **96**
+- [Senior C++ Software Engineer, 3D Desktop Application](https://haszno.com/hu/allasok/kulso/373187) – Budapest, Hungary · **93**
 - [Italian speaking - Technical Support Specialist (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/373186) – Budapest, Hungary · **94**
 - [German speaking - Technical Support Specialist (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/373184) – Budapest, Hungary · **94**
 - [Technical Support Specialist Intern - Italian speaking](https://haszno.com/hu/allasok/kulso/191170) – Budapest, Hungary · **91**
@@ -711,7 +702,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Senior Windows szerver rendszergazda](https://haszno.com/hu/allasok/kulso/629777) – Budapest · **78** · 🆕
+- [Senior Windows szerver rendszergazda](https://haszno.com/hu/allasok/kulso/629777) – Budapest · **78**
 
 ## Lifelancer (2)
 

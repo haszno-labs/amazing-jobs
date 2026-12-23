@@ -1,23 +1,21 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+45 open jobs · 33 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
 - [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Raben Trans European Hungary Kft. – Pécs · **78** · 🆕
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Seiren Hungary Kft. – Pécs · **81** · 🆕
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629856) – Seiren Hungary Kft. – Pécs · **81** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **76**
-- [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **76**
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **74**
+- [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **74**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
@@ -163,8 +161,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629856) – Pécs · **81** · 🆕
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **81** · 🆕
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629856) – Pécs · **81**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **81**
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 

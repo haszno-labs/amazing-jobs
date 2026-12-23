@@ -1,12 +1,24 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,684 open jobs · 1,293 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
+3,687 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Supersub (1)
+
+Haszno Score: **72**/100
+
+- [Data Scientist - Remote](https://haszno.com/hu/allasok/kulso/276465) – remote · **72**
+
+## SupportYourApp (1)
+
+Haszno Score: **69**/100
+
+- [(fluent Ukrainian) DevOps Engineer (EU, remote)](https://haszno.com/hu/allasok/kulso/385545) – remote · **69**
 
 ## Surfe (2)
 
@@ -1049,9 +1061,9 @@ Haszno Score: **77**/100
 
 ## Veta Virtual (19)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **80**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
 - [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **73**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **73**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **73**

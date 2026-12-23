@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-96 open jobs · 60 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+97 open jobs · 61 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
 - [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Tranzit Ker Zrt. – Debrecen · **83** · 🆕
 
@@ -283,6 +284,12 @@ Haszno Score: **78**/100
 
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **78**
 
+## Pappas Auto Magyarország Kft. (1)
+
+Haszno Score: **86**/100
+
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86** · 🆕
+
 ## Pharma Print Kft. (1)
 
 Haszno Score: **78**/100
@@ -330,9 +337,9 @@ Haszno Score: **81**/100
 
 ## Schaeffler Motion Technologies Debrecen Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Recruitment professional](https://haszno.com/hu/allasok/kulso/475788) – Debrecen · **78**
+- [Recruitment professional](https://haszno.com/hu/allasok/kulso/475788) – Debrecen · **76**
 
 ## Shoprenter Kft. (1)
 

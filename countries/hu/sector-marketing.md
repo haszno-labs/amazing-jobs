@@ -473,7 +473,7 @@ Haszno Score: **79**/100
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **80**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559945) – Budapest XII. · **80**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **85**
-- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **72**
+- [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **70**
 
 ## Mindrift (1)
 
@@ -697,9 +697,9 @@ Haszno Score: **83**/100
 
 ## Tamasi Hus Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **70**
+- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **66**
 
 ## Tchibo Budapest Kft. (1)
 
@@ -813,6 +813,6 @@ Haszno Score: **86**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **77**
+- [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **75**

@@ -1,28 +1,10 @@
 # United States – Egyesült Államok
 
-2,916 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 445 new in 24 h
+2,916 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 369 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Vivi (1)
-
-Haszno Score: **70**/100
-
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/538027) – United States · **70**
-
-## VivSoft Technologies (1)
-
-Haszno Score: **73**/100
-
-- [Graphic &amp; Product Designer](https://haszno.com/hu/allasok/kulso/626926) – United States · **73** · 🆕
-
-## Volta Labs, Inc. (1)
-
-Haszno Score: **74**/100
-
-- [Key Account Manager, USA](https://haszno.com/hu/allasok/kulso/455814) – United States · remote · **74**
 
 ## Voltera Power (1)
 
@@ -165,11 +147,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/621150) – United States · remote · **80** · 🆕
-- [Peer to Peer Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621143) – United States · remote · **80** · 🆕
-- [CRDT Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621138) – United States · remote · **78** · 🆕
-- [Edge Network Software Engineer](https://haszno.com/hu/allasok/kulso/621135) – United States · remote · **78** · 🆕
-- [Mission Integration Engineer, Mobile](https://haszno.com/hu/allasok/kulso/621131) – United States · remote · **80** · 🆕
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/621150) – United States · remote · **80**
+- [Peer to Peer Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621143) – United States · remote · **80**
+- [CRDT Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621138) – United States · remote · **78**
+- [Edge Network Software Engineer](https://haszno.com/hu/allasok/kulso/621135) – United States · remote · **78**
+- [Mission Integration Engineer, Mobile](https://haszno.com/hu/allasok/kulso/621131) – United States · remote · **80**
 
 ## Wellhub (2)
 
@@ -182,7 +164,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Reimbursement Coordinator - Eligibility &amp; Authorization - Home Health &amp; Hospice](https://haszno.com/hu/allasok/kulso/609599) – United States · **70** · 🆕
+- [Reimbursement Coordinator - Eligibility &amp; Authorization - Home Health &amp; Hospice](https://haszno.com/hu/allasok/kulso/609599) – United States · **70**
 
 ## Wellstar Health System (1)
 
@@ -448,7 +430,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/609578) – United States · **73** · 🆕
+- [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/609578) – United States · **73**
 
 ## Zip (2)
 
@@ -474,14 +456,14 @@ Haszno Score: **84**/100
 
 Haszno Score: **70**/100
 
-- [Manager Regulatory Intelligence](https://haszno.com/hu/allasok/kulso/609575) – United States · **70** · 🆕
+- [Manager Regulatory Intelligence](https://haszno.com/hu/allasok/kulso/609575) – United States · **70**
 
 ## Zoom Communications, Inc. (2)
 
 Haszno Score: **81**/100
 
 - [Tax Transactions &amp; Controversy Lead](https://haszno.com/hu/allasok/kulso/626970) – United States · **81** · 🆕
-- [Renewal Operations Manager](https://haszno.com/hu/allasok/kulso/609582) – United States · **81** · 🆕
+- [Renewal Operations Manager](https://haszno.com/hu/allasok/kulso/609582) – United States · **81**
 
 ## Zuora (4)
 

@@ -1,10 +1,10 @@
 # China – Kína
 
-28 open jobs · 23 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+28 open jobs · 23 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – 友邦科技 – Chengdu, Sichuan, China · **73** · 🆕
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – ChinaNetCenter - The leading CDN &amp; IDC provider in China – Xiamen, Fujian, China · **58** · 🆕
@@ -16,7 +16,6 @@
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – Abbott – China · **77** · 🆕
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Deloitte – Chongqing, China · **76** · 🆕
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – Agilent Technologies – China · **77** · 🆕
-- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – Cummins – China · **78** · 🆕
 
 ## ABB (1)
 
@@ -72,7 +71,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **78** · 🆕
+- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **78**
 
 ## Danaher (2)
 
@@ -89,9 +88,9 @@ Haszno Score: **76**/100
 
 ## HSBC (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **63**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **58**
 
 ## Hudl (1)
 

@@ -1,8 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-509 open jobs · 230 companies · Haszno Score 74/100
+510 open jobs · 231 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -332,6 +336,12 @@ Haszno Score: **72**/100
 Haszno Score: **66**/100
 
 - [IT Špecialista / Správca IT](https://haszno.com/hu/allasok/kulso/587901) – Kutuzovova, Bratislava · **66**
+
+## Danfoss (1)
+
+Haszno Score: **80**/100
+
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80** · 🆕
 
 ## Datacomp s.r.o. (1)
 

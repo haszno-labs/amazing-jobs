@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-25 open jobs · 21 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+26 open jobs · 22 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,6 +131,12 @@ Haszno Score: **79**/100
 Haszno Score: **70**/100
 
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **70**
+
+## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
+
+Haszno Score: **83**/100
+
+- [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **83**
 
 ## Veszpremi Foegyhazmegye (1)
 

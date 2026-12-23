@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-230 open jobs · 31 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+230 open jobs · 31 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Internship in Organizational Capability &amp; Enablement…](https://haszno.com/hu/allasok/kulso/633425) – Roche – Elvetia · **74** · 🆕
 - [Real Estate Business Operations &amp; ESG Support (12-month…](https://haszno.com/hu/allasok/kulso/633440) – UBS – Elvetia · **76** · 🆕
@@ -22,7 +22,6 @@
 - [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Horizon3.ai – Switzerland · remote · **82** · 🆕
 - [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – H1 – Switzerland · remote · **80** · 🆕
 - [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – TEAM PARTNERS – Switzerland · **70** · 🆕
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Sobi – Switzerland · **80** · 🆕
 
 ## ABB (20)
 
@@ -335,7 +334,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **80** · 🆕
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **80**
 
 ## Speechify (1)
 

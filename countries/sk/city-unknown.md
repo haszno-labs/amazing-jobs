@@ -49,9 +49,9 @@ Haszno Score: **64**/100
 
 ## Adient (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **72**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## adm Group (1)
 
@@ -158,6 +158,12 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [C++ Software Engineer](https://haszno.com/hu/allasok/kulso/575760) – Remote work · **76**
+
+## Axelera AI (1)
+
+Haszno Score: **73**/100
+
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **73**
 
 ## AYMO s.r.o. (1)
 

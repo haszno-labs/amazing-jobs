@@ -38,9 +38,9 @@ Haszno Score: **83**/100
 
 ## Bone Teaching Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **78**
+- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **75**
 
 ## Bps Tanulok Egyesulete (1)
 
@@ -305,9 +305,9 @@ Haszno Score: **72**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **85**
+- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **83**
 
 ## Semmelweis Egyetem Szak és Tovabbkepzesi Központ (1)
 

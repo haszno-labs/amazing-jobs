@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 119 new in 24 h
+4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -861,7 +861,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **76** · 🆕
+- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **76**
 
 ## Sytner Group (10)
 
@@ -2070,7 +2070,7 @@ Haszno Score: **76**/100
 - [Cafe Team Manager](https://haszno.com/hu/allasok/kulso/565967) – London · **72**
 - [Team Manager - Ambient](https://haszno.com/hu/allasok/kulso/554412) – Kettering · **72**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/554411) – Jersey · **72**
-- [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **78**
+- [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **76**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **78**
 - [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **78**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543636) – Newtown · **76**

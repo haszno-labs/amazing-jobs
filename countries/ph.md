@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-104 open jobs · 64 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+104 open jobs · 64 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Bjak – Philippines · **80** · 🆕
 - [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Fortive – Philippines · **80** · 🆕
@@ -24,7 +24,6 @@
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Full Scale – Philippines · **70** · 🆕
 - [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Sonic Electronix – Philippines · **70** · 🆕
 - [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Boogie Consulting &amp; Projects – Philippines · **70** · 🆕
-- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – CrossCountry Consulting – Philippines · remote · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -112,7 +111,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **78** · 🆕
+- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **78**
 - [Netsuite Functional Senior Consultant](https://haszno.com/hu/allasok/kulso/439183) – Philippines · remote · **73**
 - [Netsuite Support &amp; Optimization (PPS) Senior Consultant](https://haszno.com/hu/allasok/kulso/439181) – Philippines · remote · **71**
 - [Coupa Technical Integration Consultant](https://haszno.com/hu/allasok/kulso/439177) – Philippines · remote · **71**

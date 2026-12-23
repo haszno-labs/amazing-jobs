@@ -1,11 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-826 open jobs · 489 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+828 open jobs · 490 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
 - [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
 - [1 350 € + 13. plat + bonusy! Práca v automobilovej výrobe v Dolnom Kubíne – vhodná aj pre absolventov!](https://haszno.com/hu/allasok/kulso/633284) – TRANSFER \| Personálna agentúra – Dolný Kubín · **72** · 🆕
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
@@ -586,6 +587,12 @@ Haszno Score: **80**/100
 
 - [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **80**
 
+## Dexfinity (1)
+
+Haszno Score: **69**/100
+
+- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Bratislava Metropolitan Area · remote · **69**
+
 ## DHL Group (1)
 
 Haszno Score: **72**/100
@@ -645,10 +652,11 @@ Haszno Score: **78**/100
 
 - [Upratovač – pomocné práce v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/575233) – Veľký Meder · **78**
 
-## dunnhumby (1)
+## dunnhumby (2)
 
 Haszno Score: **76**/100
 
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/625538) – Bratislava · **76**
 
 ## DYNAMIK HOLDING, a.s. (1)

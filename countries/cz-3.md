@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## Rudova Pekárna s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [Pizzař/Pizzařka](https://haszno.com/hu/allasok/kulso/562337) – Ostrava · **68**
-
-## RUKO s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Střihači textilu, kůží a podobných materiálů](https://haszno.com/hu/allasok/kulso/561247) – Suchdol · **62**
 
 ## Rungrawan Kaewsrisai (1)
 
@@ -3020,13 +3008,13 @@ Haszno Score: **68**/100
 
 ## T-Mobile Czech Republic a.s.; Slovak Telekom a.s. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Analytik/Analytička kybernetické bezpečnosti - SOC L1](https://haszno.com/hu/allasok/kulso/577482) – Praha · **82**
 - [Staň se specialistou/specialistkou Magenta Experience Centra v Brně!](https://haszno.com/hu/allasok/kulso/544890) – Brno · **77**
 - [Staň se specialistou prodeje a zákaznické péče v T-Mobile Jihlava ! (ž/m)](https://haszno.com/hu/allasok/kulso/543818) – Jihlava · **77**
 - [Specialista/Specialistka prodeje a zákaznické péče - T-Mobile Hradec Králové](https://haszno.com/hu/allasok/kulso/543802) – Hradec Králové · **77**
-- [Product manažer/manažerka pro kybernetickou bezpečnost - Managed Cyber Defence](https://haszno.com/hu/allasok/kulso/543293) – Praha · **82**
+- [Product manažer/manažerka pro kybernetickou bezpečnost - Managed Cyber Defence](https://haszno.com/hu/allasok/kulso/543293) – Praha · **79**
 - [Senior Ethical Hacker (f/m)](https://haszno.com/hu/allasok/kulso/543281) – Praha · **84**
 - [Cyber Security Engineer - EDR/MDR (f/m)](https://haszno.com/hu/allasok/kulso/543270) – Praha · **80**
 

@@ -65,9 +65,9 @@ Haszno Score: **72**/100
 
 ## Auto Palace Delpest Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **78**
+- [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **76**
 
 ## Avl (1)
 
@@ -120,9 +120,9 @@ Haszno Score: **83**/100
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Customer Insight Execuitve](https://haszno.com/hu/allasok/kulso/475831) – Dunaharaszti · **85**
+- [Customer Insight Execuitve](https://haszno.com/hu/allasok/kulso/475831) – Dunaharaszti · **83**
 
 ## Cognizant (3)
 
@@ -480,9 +480,9 @@ Haszno Score: **64**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **76**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 

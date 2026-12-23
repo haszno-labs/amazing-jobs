@@ -410,12 +410,6 @@ Haszno Score: **70**/100
 
 - [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **70**
 
-## Közszolgállás (1)
-
-Haszno Score: **60**/100
-
-- [Műszermérnök](https://haszno.com/hu/allasok/kulso/393629) – Hungary · **60**
-
 ## Ksh Bt. (1)
 
 Haszno Score: **73**/100
@@ -577,6 +571,12 @@ Haszno Score: **77**/100
 
 - [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/459179) – Csomor · **76**
 - [Process Engineer/Manufacturing Leader/Production Manager Traineeship Program](https://haszno.com/hu/allasok/kulso/332746) – Csomor · **78**
+
+## Prodiák Iskolaszövetkezet (1)
+
+Haszno Score: **90**/100
+
+- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **90**
 
 ## Profession Services (3)
 

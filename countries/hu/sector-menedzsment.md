@@ -1,15 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-479 open jobs · 298 companies · Haszno Score 77/100 · 🆕 26 new in 24 h
+477 open jobs · 296 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/631279) – Percona – Bulgaria, Croatia, Hungary, Ireland, Italy, Poland, Portugal, Spain · **78** · 🆕
-- [LiveOps &amp; Feature Economy Manager (all genders)](https://haszno.com/hu/allasok/kulso/626874) – JustPlay GmbH – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **78** · 🆕
 - [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Credipass Magyarország – Budapest · **80** · 🆕
 - [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Diageo – Budapest · **71** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/629795) – Calida AG – Hungary · **70** · 🆕
@@ -906,12 +904,6 @@ Haszno Score: **77**/100
 - [Telephelyvezető](https://haszno.com/hu/allasok/kulso/483998) – Budapest · **78**
 - [Vagyonhasznosítási Igazgató](https://haszno.com/hu/allasok/kulso/459074) – Budapest · **76**
 
-## JustPlay GmbH (1)
-
-Haszno Score: **78**/100
-
-- [LiveOps &amp; Feature Economy Manager (all genders)](https://haszno.com/hu/allasok/kulso/626874) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **78** · 🆕
-
 ## K H Bank Zrt. (12)
 
 Haszno Score: **85**/100
@@ -1424,12 +1416,6 @@ Haszno Score: **80**/100
 - [Csoportvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129134) – Salgótarján · **78**
 - [Csoportvezető (Berettyóújfalu)](https://haszno.com/hu/allasok/kulso/87538) – Berettyoujfalu · **74**
 
-## Percona (1)
-
-Haszno Score: **78**/100
-
-- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/631279) – Bulgaria, Croatia, Hungary, Ireland, Italy, Poland, Portugal, Spain · **78** · 🆕
-
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
 
 Haszno Score: **70**/100
@@ -1468,9 +1454,9 @@ Haszno Score: **82**/100
 
 ## Previo Hu Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Üzletfejlesztési tanácsadó - Balaton, Délnyugat-Magyarország](https://haszno.com/hu/allasok/kulso/129167) – Hungary · **62**
+- [Üzletfejlesztési tanácsadó - Balaton, Délnyugat-Magyarország](https://haszno.com/hu/allasok/kulso/129167) – Hungary · **58**
 
 ## Primark (1)
 
@@ -1587,9 +1573,9 @@ Haszno Score: **75**/100
 
 ## Sangsin Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Maintenance manager](https://haszno.com/hu/allasok/kulso/129116) – Jászberény · **73**
+- [Maintenance manager](https://haszno.com/hu/allasok/kulso/129116) – Jászberény · **69**
 
 ## Sanofi (5)
 
@@ -1886,9 +1872,9 @@ Haszno Score: **75**/100
 
 ## Vat Vakuumventile AG (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/484065) – Hungary · **72**
+- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/484065) – Hungary · **70**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/450658) – Hungary · **70**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/434441) – Hungary · **70**
 

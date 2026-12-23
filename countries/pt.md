@@ -1,16 +1,15 @@
 # Portugal – Portugália
 
-46 open jobs · 33 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+47 open jobs · 34 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Tether Operations Limited – Portugal · **88** · 🆕
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Gopuff – Portugal · **73** · 🆕
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Fusion Consulting – Portugal · **77** · 🆕
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Decskill – Lisbon, Portugal · **71** · 🆕
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Körber – Portugal · **73** · 🆕
 
 ## Accenture (1)
 
@@ -157,7 +156,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **73** · 🆕
+- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **73**
 
 ## LUZA Group (2)
 
@@ -177,6 +176,12 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
+
+## SAP (1)
+
+Haszno Score: **76**/100
+
+- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **76**
 
 ## SDG Group (1)
 

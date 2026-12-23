@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Parexel – Czechia · **80** · 🆕
 - [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – RAVEN a. s. – Czechia · **68** · 🆕
@@ -18,8 +18,6 @@
 - [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – evisions Advertising s.r.o. – Praha · **80** · 🆕
 - [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – 3DDen s.r.o. – Praha · **79** · 🆕
 - [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Epico International .s.r.o. – Praha · **80** · 🆕
-- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Expandeo.com – Czechia · remote · **69** · 🆕
-- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – ADMASYS CZ s.r.o. – Brno · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -548,7 +546,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – Brno · **77** · 🆕
+- [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – Brno · **77**
 
 ## ADOCAR s.r.o. (1)
 
@@ -1983,9 +1981,9 @@ Haszno Score: **62**/100
 
 ## AUKRO (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Týmový asistent/ka (až 45 000, Praha)](https://haszno.com/hu/allasok/kulso/543500) – Praha · **67**
+- [Týmový asistent/ka (až 45 000, Praha)](https://haszno.com/hu/allasok/kulso/543500) – Praha · **64**
 
 ## Aumeto s.r.o. (2)
 
@@ -7427,7 +7425,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **69**/100
 
-- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Czechia · remote · **69** · 🆕
+- [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Czechia · remote · **69**
 
 ## EXPO EVENT s.r.o. (1)
 
@@ -10742,3 +10740,15 @@ Haszno Score: **61**/100
 Haszno Score: **71**/100
 
 - [Nákupčí (m/ž)](https://haszno.com/hu/allasok/kulso/558909) – Frýdek-Místek · **71**
+
+## INVALA, v.o.s. (1)
+
+Haszno Score: **60**/100
+
+- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/559143) – Loukov · **60**
+
+## INVESSALES, spol. s r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**

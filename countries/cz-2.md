@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,363 open jobs · 4,270 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## INVALA, v.o.s. (1)
-
-Haszno Score: **60**/100
-
-- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/559143) – Loukov · **60**
-
-## INVESSALES, spol. s r. o. (1)
-
-Haszno Score: **63**/100
-
-- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**
 
 ## Invity (2)
 
@@ -8423,9 +8411,9 @@ Haszno Score: **64**/100
 
 ## Play'N'Grow s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [🏅 Partnership Business Developer \| sportovní síť Membros \| Praha + remote \| IČO](https://haszno.com/hu/allasok/kulso/544129) – Praha · **75**
+- [🏅 Partnership Business Developer \| sportovní síť Membros \| Praha + remote \| IČO](https://haszno.com/hu/allasok/kulso/544129) – Praha · **72**
 
 ## PLIS s.r.o. (1)
 
@@ -10349,3 +10337,15 @@ Haszno Score: **62**/100
 Haszno Score: **62**/100
 
 - [OBSLUHA STROJŮ](https://haszno.com/hu/allasok/kulso/560872) – Náchod · **62**
+
+## Rudova Pekárna s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Pizzař/Pizzařka](https://haszno.com/hu/allasok/kulso/562337) – Ostrava · **68**
+
+## RUKO s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Střihači textilu, kůží a podobných materiálů](https://haszno.com/hu/allasok/kulso/561247) – Suchdol · **62**

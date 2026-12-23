@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
 
+## SIESTA REAL ESTATE s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **65** · 🆕
+
 ## SIIX EMS Slovakia s.r.o. (2)
 
 Haszno Score: **80**/100

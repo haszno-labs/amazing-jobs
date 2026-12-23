@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-55 open jobs · 35 companies · Haszno Score 73/100
+56 open jobs · 36 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **74**/100
 Haszno Score: **66**/100
 
 - [Python / Full-Stack Developer AI &amp; Internal Applications (m/ž)](https://haszno.com/hu/allasok/kulso/575733) – Bratislava · **66**
+
+## Axelera AI (1)
+
+Haszno Score: **73**/100
+
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **73**
 
 ## Bizzcom s.r.o. (1)
 

@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,092 open jobs · 3,481 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+10,100 open jobs · 3,484 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,684)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,687)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,359 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,363 | 9 |
 | [Košice](sk/city-kosice.md) | 495 | 2 |
 | [Nitra](sk/city-nitra.md) | 350 | 1 |
 | [Trnava](sk/city-trnava.md) | 267 | 1 |
@@ -34,7 +34,7 @@
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 86 |  |
 | [Senec](sk/city-senec.md) | 81 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 78 | 2 |
-| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 76 |  |
+| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 77 |  |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 71 |  |
 | [Malacky](sk/city-malacky.md) | 67 |  |
@@ -91,9 +91,9 @@
 | [Námestovo](sk/city-namestovo.md) | 21 |  |
 | [Nová Dubnica](sk/city-nova-dubnica.md) | 20 |  |
 | [Púchov](sk/city-puchov.md) | 20 |  |
+| [Vrbové](sk/city-vrbove.md) | 20 | 1 |
 | [Gbeľany](sk/city-gbelany.md) | 19 |  |
 | [Humenné](sk/city-humenne.md) | 19 |  |
-| [Vrbové](sk/city-vrbove.md) | 19 |  |
 | [Barca](sk/city-barca.md) | 18 |  |
 | [Ivanka pri Dunaji](sk/city-ivanka-pri-dunaji.md) | 18 |  |
 | [Lamač](sk/city-lamac.md) | 18 | 1 |
@@ -101,28 +101,28 @@
 | [Čadca](sk/city-cadca.md) | 16 |  |
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,658 | 2 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 1 |
+| [Other places – Többi település](sk/city-other.md) | 1,659 | 2 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 377 | 1 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 348 | 1 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,501 | 12 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,023 | 3 |
-| [Marketing](sk/sector-marketing.md) | 826 | 3 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 349 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,502 | 12 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,024 | 3 |
+| [Marketing](sk/sector-marketing.md) | 828 | 4 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 704 | 1 |
-| [IT](sk/sector-it.md) | 509 |  |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 509 | 1 |
+| [IT](sk/sector-it.md) | 510 | 1 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 510 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 464 | 5 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 449 | 1 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 450 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 274 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 231 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 135 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 120 | 1 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 110 |  |
-| [AI – MI](sk/sector-ai.md) | 55 |  |
+| [AI – MI](sk/sector-ai.md) | 56 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 44 | 1 |
 | [Translation – Fordítás](sk/sector-forditas.md) | 35 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 29 |  |
@@ -131,8 +131,11 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
 - [Údržbár - elektrikár/údržbárka-elektrikárka, peza a.s., člen skupiny penam slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633374) – Člen koncernu AGROFERT – Žilina · **74** · 🆕
 - [Pekár - peciar/pekárka-peciarka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633373) – Člen koncernu AGROFERT – Žilina · **74** · 🆕
 - [Pekár - miesič /pekárka-miesička- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633372) – Člen koncernu AGROFERT – Žilina · **76** · 🆕
