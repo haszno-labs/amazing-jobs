@@ -546,9 +546,9 @@ Haszno Score: **77**/100
 
 ## Optum India (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI or ML Engineer](https://haszno.com/hu/allasok/kulso/525344) – India · **69**
+- [AI or ML Engineer](https://haszno.com/hu/allasok/kulso/525344) – India · **64**
 
 ## OSOME (1)
 

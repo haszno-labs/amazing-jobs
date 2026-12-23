@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-20 open jobs · 16 companies · Haszno Score 77/100
+19 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,13 +23,12 @@ Haszno Score: **70**/100
 
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/218853) – Szigetszentmiklós · **70**
 
-## Express Luck Europe Electric Kft. (3)
+## Express Luck Europe Electric Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **83**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **81**
 - [Operátor](https://haszno.com/hu/allasok/kulso/400946) – Szigetszentmiklós · **76**
-- [Sales assistant](https://haszno.com/hu/allasok/kulso/324286) – Szigetszentmiklós · **68**
 
 ## Fiege (1)
 

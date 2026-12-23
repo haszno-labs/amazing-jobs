@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-30 open jobs · 26 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+29 open jobs · 25 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,6 @@
 Haszno Score: **75**/100
 
 - [HR business partner](https://haszno.com/hu/allasok/kulso/248703) – Veszprém · **75**
-
-## Bourns Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Inside Sales Representative (German and English speaking)](https://haszno.com/hu/allasok/kulso/426210) – Veszprém · **68**
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 

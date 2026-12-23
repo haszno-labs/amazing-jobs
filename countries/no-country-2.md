@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,147 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
+6,148 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1332,9 +1332,9 @@ Haszno Score: **65**/100
 
 ## Kayak (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/481069) – Berlin Office · **68**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/481069) – Berlin Office · **66**
 
 ## Kayzen (3)
 
@@ -1638,11 +1638,12 @@ Haszno Score: **76**/100
 
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/522971) – remote · **76**
 
-## Kobie (1)
+## Kobie (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **75**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/643082) – Indianapolis, IN · remote · **78**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **78**
 
 ## Kobie Marketing (2)
 
@@ -4735,7 +4736,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **67**/100
 
-- [Account Executive - DACH (Mid Market)](https://haszno.com/hu/allasok/kulso/626649) · **67** · 🆕
+- [Account Executive - DACH (Mid Market)](https://haszno.com/hu/allasok/kulso/626649) · **67**
 
 ## OpenX (1)
 
@@ -4944,9 +4945,9 @@ Haszno Score: **68**/100
 
 ## Outside (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Sales Account Executive - Media, Advertising, Sponsorships (Bike, Snow, Run, Hik](https://haszno.com/hu/allasok/kulso/551504) – Canada, United States · **75**
+- [Sales Account Executive - Media, Advertising, Sponsorships (Bike, Snow, Run, Hik](https://haszno.com/hu/allasok/kulso/551504) – Canada, United States · **77**
 
 ## Outsourced Pro Global (1)
 
@@ -6370,7 +6371,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Senior Associate, Azure AI Engineer](https://haszno.com/hu/allasok/kulso/622114) – Louisville, KY · **80** · 🆕
+- [Senior Associate, Azure AI Engineer](https://haszno.com/hu/allasok/kulso/622114) – Louisville, KY · **80**
 
 ## PwC Middle East (1)
 
@@ -6946,7 +6947,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [AI Engineer I](https://haszno.com/hu/allasok/kulso/622117) – Waltham, MA · **73** · 🆕
+- [AI Engineer I](https://haszno.com/hu/allasok/kulso/622117) – Waltham, MA · **73**
 
 ## Republic Services (2)
 
@@ -8482,11 +8483,11 @@ Haszno Score: **68**/100
 
 ## SoSafe (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Corporate Sales Development Representative Spain](https://haszno.com/hu/allasok/kulso/517275) – Spain · **72**
-- [Team Lead Sales Development (SDR) DACH](https://haszno.com/hu/allasok/kulso/481068) – Cologne · **79**
-- [Head of Customer Marketing](https://haszno.com/hu/allasok/kulso/481067) – Cologne · **73**
+- [Team Lead Sales Development (SDR) DACH](https://haszno.com/hu/allasok/kulso/481068) – Cologne · **77**
+- [Head of Customer Marketing](https://haszno.com/hu/allasok/kulso/481067) – Cologne · **71**
 - [Dein Einstieg in den Vertrieb als SDR (m/w/d) – Quereinsteiger willkommen](https://haszno.com/hu/allasok/kulso/435978) – Germany · **70**
 
 ## SOSi (1)
@@ -9896,9 +9897,3 @@ Haszno Score: **68**/100
 
 - [Specialized Trades - Account Executive, Firms](https://haszno.com/hu/allasok/kulso/492396) – United States · **68**
 - [Canadian French Translation Reviser](https://haszno.com/hu/allasok/kulso/485434) – Canada · **68**
-
-## The Center for Shared AI Prosperity (1)
-
-Haszno Score: **65**/100
-
-- [Research Strategist](https://haszno.com/hu/allasok/kulso/452183) – United States · **65**

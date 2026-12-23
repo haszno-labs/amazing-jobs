@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-320 open jobs · 214 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
+317 open jobs · 211 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -511,12 +511,6 @@ Haszno Score: **80**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **80**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **80**
 
-## Fusetech Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/72649) – Kaposvár · **67**
-
 ## Fuyao Glass Eastern Europe Kft. (1)
 
 Haszno Score: **88**/100
@@ -724,12 +718,6 @@ Haszno Score: **77**/100
 
 - [Műszakvezető - Bag](https://haszno.com/hu/allasok/kulso/572105) – Bag · **77**
 
-## Knorr (1)
-
-Haszno Score: **63**/100
-
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/426148) – Bremse · **63**
-
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **73**/100
@@ -778,12 +766,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **78**
-
-## Lear Corporation Hungary Kft. Kecskemet (1)
-
-Haszno Score: **71**/100
-
-- [Termelési és munkaügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/426086) – Kecskemét · **71**
 
 ## Levox Kft. (1)
 

@@ -275,9 +275,9 @@ Haszno Score: **75**/100
 
 ## STES spol.s r.o. (1)
 
-Haszno Score: **53**/100
+Haszno Score: **56**/100
 
-- [Inštalatér](https://haszno.com/hu/allasok/kulso/609244) – Trenčiansky kraj · **53**
+- [Inštalatér](https://haszno.com/hu/allasok/kulso/609244) – Trenčiansky kraj · **56**
 
 ## SYNERGIE (1)
 

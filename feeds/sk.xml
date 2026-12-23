@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T16:51:48.017Z</updated>
+  <updated>2026-12-23T19:11:38.304Z</updated>
   <entry>
     <title>Plant Assistant – Adient</title>
     <id>https://haszno.com/hu/allasok/kulso/635851</id>
@@ -29,6 +29,14 @@
     <published>2026-12-23T11:23:54.113Z</published>
     <updated>2026-12-23T11:23:54.113Z</updated>
     <summary>Bratislava · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Technický pracovník v odvetví voda, kúrenie a plyn – STES spol.s r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/641920</id>
+    <link href="https://haszno.com/hu/allasok/kulso/641920"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Ilava, Trenčiansky kraj · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Práca s prírodnou kozmetikou BODHI® - full/part time – Bodhi s.r.o. - www.bodhispa.sk</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Považská Bystrica · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zdarma. Nástup 7. január. – TWF Consulting, s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/639174</id>
-    <link href="https://haszno.com/hu/allasok/kulso/639174"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Nitra · Haszno Score 84/100</summary>
   </entry>
 </feed>

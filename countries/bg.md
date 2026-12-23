@@ -33,10 +33,10 @@ Haszno Score: **59**/100
 
 ## Appfire (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **76**
-- [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **74**
+- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **78**
+- [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **76**
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
 

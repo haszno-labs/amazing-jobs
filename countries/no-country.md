@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-6,147 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
+6,148 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641209) – Deloitte – Louisville, KY · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641207) – Deloitte – Jersey City, NJ · **78** · 🆕
@@ -38,7 +38,6 @@
 - [LMS Technical Maintenance &amp; Development Specialist / Partner](https://haszno.com/hu/allasok/kulso/638035) – Inco Network – France, Germany, Italy, Poland, United Kingdom · **70** · 🆕
 - [Staff Product Designer, AI Models](https://haszno.com/hu/allasok/kulso/638036) – GitLab – Israel, Poland, United Kingdom · **80** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/635315) – techcarrot – Greater Chennai Area · **75** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/635312) – Humana – Dallas, TX · remote · **80** · 🆕
 - [Projektleiter TGA (m/w/d)](https://haszno.com/hu/allasok/kulso/637793) – zeitgeist districts gmbh – Essenbach · **81** · 🆕
 - [Referent Online-Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/637792) – Optigrün international AG – Krauchenwies · **79** · 🆕
 - [Mitarbeiter im Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/637790) – secupay AG – Pulsnitz · **82** · 🆕
@@ -48,7 +47,8 @@
 - [Administrative Operations Assistant (Remote, U.S./Canada)](https://haszno.com/hu/allasok/kulso/638075) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
 - [Home-Based Data Entry &amp; Typing Operations Associate](https://haszno.com/hu/allasok/kulso/638074) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
 - [Remote Office Support Specialist](https://haszno.com/hu/allasok/kulso/638072) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
-- … 71 more, marked 🆕 in the company list (all parts)
+- [Bausoftware-Consultant &amp; Trainer (m/w/d) - Bauingenieure &amp; Architekten](https://haszno.com/hu/allasok/kulso/637800) – promosie GmbH – Riedbach · **81** · 🆕
+- … 63 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -203,7 +203,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **66**/100
 
-- [Technical Support Engineer / Technical Account Manager – Customer Success (m/w/d)](https://haszno.com/hu/allasok/kulso/481073) – Munich · **65**
+- [Technical Support Engineer / Technical Account Manager – Customer Success (m/w/d)](https://haszno.com/hu/allasok/kulso/481073) – Munich · **63**
 - [IT Systems Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/476964) – Munich · **65**
 - [Senior Softwareentwickler Angular Web-GUI (m/w/d)](https://haszno.com/hu/allasok/kulso/476963) – Munich · **67**
 - [Lead Developer Fullstack (m/w/d)](https://haszno.com/hu/allasok/kulso/476962) – Munich · **67**
@@ -1662,22 +1662,22 @@ Haszno Score: **80**/100
 
 ## Artefact (5)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Senior Deployed AI Engineer – Anthropic](https://haszno.com/hu/allasok/kulso/579981) – Greater São Paulo Area · **64**
-- [(Junior) AI Product Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/481062) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **69**
-- [Junior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481061) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **71**
-- [Senior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481060) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **71**
-- [Senior KI-Trainer\:in &amp; AI-Adoption-Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/481059) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **69**
+- [(Junior) AI Product Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/481062) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **67**
+- [Junior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481061) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **69**
+- [Senior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481060) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **69**
+- [Senior KI-Trainer\:in &amp; AI-Adoption-Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/481059) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **67**
 
 ## Artefactlinkedin (4)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [(Junior) AI Product Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/481058) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **67**
-- [Junior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481057) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **69**
-- [Senior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481056) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **69**
-- [Senior KI-Trainer\:in &amp; AI-Adoption-Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/481055) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **67**
+- [(Junior) AI Product Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/481058) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **65**
+- [Junior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481057) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **67**
+- [Senior Applied AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/481056) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **67**
+- [Senior KI-Trainer\:in &amp; AI-Adoption-Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/481055) – Berlin, Berlin; Hamburg, Hamburg; München, Bavaria · **65**
 
 ## Artenglück (1)
 
@@ -3781,9 +3781,9 @@ Haszno Score: **81**/100
 
 ## CCOF (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Financial Data &amp; Systems Analyst](https://haszno.com/hu/allasok/kulso/517146) – United States · **65**
+- [Financial Data &amp; Systems Analyst](https://haszno.com/hu/allasok/kulso/517146) – United States · **68**
 
 ## CD PROJEKT RED (2)
 
@@ -5581,8 +5581,8 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Solutions Architect - Digital Natives and Startups](https://haszno.com/hu/allasok/kulso/508925) – Berlin; Munich · **77**
-- [Solutions Architect, CustomerLake](https://haszno.com/hu/allasok/kulso/481066) – Berlin; Munich · **75**
-- [Staff Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/481065) – Berlin; Munich · **71**
+- [Solutions Architect, CustomerLake](https://haszno.com/hu/allasok/kulso/481066) – Berlin; Munich · **73**
+- [Staff Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/481065) – Berlin; Munich · **69**
 - [AI Engineer – Forward Deployed Engineering (AI FDE)](https://haszno.com/hu/allasok/kulso/464791) – United States · **70**
 - [AI Engineer - FDE (Forward Deployed Engineer)](https://haszno.com/hu/allasok/kulso/443931) – United States · **70**
 - [Strategic Core Account Executive - Automotive](https://haszno.com/hu/allasok/kulso/414640) – Baden-Württemberg · **71**
@@ -9276,13 +9276,13 @@ Haszno Score: **65**/100
 
 ## hellofresh (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Director, Global Logistics Standards](https://haszno.com/hu/allasok/kulso/508924) – Berlin, Berlin · **73**
 - [Director, Performance Marketing ( all genders)](https://haszno.com/hu/allasok/kulso/508923) – Berlin, Berlin · **75**
 - [Senior Backend Engineer - Marketing Automation (all genders)](https://haszno.com/hu/allasok/kulso/508922) – Berlin, Berlin · **77**
-- [Senior Associate, Influencer Marketing (Factor US) (all genders)](https://haszno.com/hu/allasok/kulso/481064) – Berlin, Berlin · **77**
-- [Senior Manager - Global Product Ops Excellence (all genders)](https://haszno.com/hu/allasok/kulso/481063) – Berlin, Berlin · **77**
+- [Senior Associate, Influencer Marketing (Factor US) (all genders)](https://haszno.com/hu/allasok/kulso/481064) – Berlin, Berlin · **75**
+- [Senior Manager - Global Product Ops Excellence (all genders)](https://haszno.com/hu/allasok/kulso/481063) – Berlin, Berlin · **75**
 - [Backend Engineer - Marketing Automation (m,f,x)](https://haszno.com/hu/allasok/kulso/447649) – Berlin, Berlin · **77**
 
 ## HendrenAI (1)
@@ -9465,7 +9465,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Sales Development Representative DACH - befristet auf 12 Monate (all genders)](https://haszno.com/hu/allasok/kulso/626659) – Flensburg · **76** · 🆕
+- [Sales Development Representative DACH - befristet auf 12 Monate (all genders)](https://haszno.com/hu/allasok/kulso/626659) – Flensburg · **76**
 - [Senior Data Science - Dynamic Pricing &amp; Revenue Management](https://haszno.com/hu/allasok/kulso/488943) – Munich · **77**
 - [Data Scientist – Mid-level/Senior](https://haszno.com/hu/allasok/kulso/488942) – Munich · **75**
 - [Senior Data Scientist - Rankings &amp; Recommendations (all genders)](https://haszno.com/hu/allasok/kulso/488941) – Munich · **75**
@@ -9567,7 +9567,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/635312) – Dallas, TX · remote · **80** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/635312) – Dallas, TX · remote · **80**
 - [Accounting Lead](https://haszno.com/hu/allasok/kulso/473122) – United States · **70**
 - [Behavioral Health Case Manager Professional](https://haszno.com/hu/allasok/kulso/473067) – United States · **70**
 - [Director, Product Management](https://haszno.com/hu/allasok/kulso/464771) – United States · **70**

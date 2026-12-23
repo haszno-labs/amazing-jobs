@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-17 open jobs · 13 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+16 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,6 @@ Haszno Score: **70**/100
 
 - [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **70**
 - [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **70**
-
-## Marshall Ablakgyar Kft. (1)
-
-Haszno Score: **64**/100
-
-- [HR referens](https://haszno.com/hu/allasok/kulso/72734) – Eger · **64**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-6,147 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
+6,148 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## The Center for Shared AI Prosperity (1)
+
+Haszno Score: **65**/100
+
+- [Research Strategist](https://haszno.com/hu/allasok/kulso/452183) – United States · **65**
 
 ## The Chicago School (1)
 
@@ -205,9 +211,9 @@ Haszno Score: **66**/100
 
 ## Thorit (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Working Student AI Software Engineer, LangChain (all genders)](https://haszno.com/hu/allasok/kulso/481070) – Böblingen Headquater · **75**
+- [Working Student AI Software Engineer, LangChain (all genders)](https://haszno.com/hu/allasok/kulso/481070) – Böblingen Headquater · **73**
 - [Forward Deployed Engineer (all genders)](https://haszno.com/hu/allasok/kulso/423066) – Böblingen Headquater · **75**
 
 ## Thorn (1)
@@ -432,9 +438,9 @@ Haszno Score: **64**/100
 
 ## Trading 212 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/481071) – Berlin · **68**
+- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/481071) – Berlin · **66**
 
 ## trafficdesign GmbH (2)
 
@@ -1251,9 +1257,9 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/626648) · **66** · 🆕
-- [Director, Strategic Partnerships (DACH)](https://haszno.com/hu/allasok/kulso/626647) · **72** · 🆕
-- [Senior Sales Manager - Media (m/w/d)](https://haszno.com/hu/allasok/kulso/626646) · **66** · 🆕
+- [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/626648) · **66**
+- [Director, Strategic Partnerships (DACH)](https://haszno.com/hu/allasok/kulso/626647) · **72**
+- [Senior Sales Manager - Media (m/w/d)](https://haszno.com/hu/allasok/kulso/626646) · **66**
 - [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **84**
 - [Director, Global People Processes &amp; Strategic Projects](https://haszno.com/hu/allasok/kulso/485234) · **67**
 
@@ -1635,9 +1641,9 @@ Haszno Score: **63**/100
 
 ## Watershed (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sustainability solutions consultant (french &amp; german speaking)](https://haszno.com/hu/allasok/kulso/481072) – London OR Berlin · **68**
+- [Sustainability solutions consultant (french &amp; german speaking)](https://haszno.com/hu/allasok/kulso/481072) – London OR Berlin · **66**
 
 ## Watkins Wellness (1)
 
@@ -2207,10 +2213,10 @@ Haszno Score: **68**/100
 
 ## Yubico (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/513335) – United States · **70**
-- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/496448) – Canada · **70**
+- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/513335) – United States · **72**
+- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/496448) – Canada · **72**
 
 ## YugabyteDB (1)
 

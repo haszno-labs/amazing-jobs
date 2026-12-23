@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+20 open jobs · 17 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,6 @@ Haszno Score: **73**/100
 Haszno Score: **85**/100
 
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85** · 🆕
-
-## Interspar (1)
-
-Haszno Score: **61**/100
-
-- [Áruházvezető (Szombathely)](https://haszno.com/hu/allasok/kulso/72710) – Szombathely · **61**
 
 ## Jabil Circuit Magyarország Kft. (1)
 

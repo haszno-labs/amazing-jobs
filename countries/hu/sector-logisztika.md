@@ -6,6 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – TAKKT Group – Budapest · **78** · 🆕
 - [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – A.P. Moller - Maersk – Budapest · **75** · 🆕
 - [Kiszállító töltő-karbantartó](https://haszno.com/hu/allasok/kulso/641761) – Alois Dallmayr Automaten Service Bt. – Hungary · **78** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Noritta Trade Kft. – Debrecen · **78** · 🆕
@@ -14,7 +15,6 @@
 - [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Stanley Electric Hungary Kft. – Gyöngyös · **83** · 🆕
 - [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Meh Zrt. – Szombathely · **81** · 🆕
 - [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Magyar Posta Zrt. – Szekszárd · **85** · 🆕
-- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Wizz Air – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -80,9 +80,9 @@ Haszno Score: **78**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **76**
 
 ## Auchan Retail Magyarország (1)
 
@@ -248,11 +248,17 @@ Haszno Score: **67**/100
 
 - [Logisztikai folyamatfejlesztési és automatizálási szakértő](https://haszno.com/hu/allasok/kulso/494641) – Hungary · **67**
 
+## Darwin Recruitment (1)
+
+Haszno Score: **73**/100
+
+- [Transport/Logistics (Turkish) - Hungary](https://haszno.com/hu/allasok/kulso/643066) – Budapest · remote · **73**
+
 ## Decathlon (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **68**
+- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **63**
 
 ## Deligo (1)
 
@@ -418,12 +424,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/524110) – Dunakeszi · **73**
-
-## Gamma Zrt. (1)
-
-Haszno Score: **65**/100
-
-- [Külkereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/234150) – Budapest · **65**
 
 ## Ganz EEG Kft. (1)
 
@@ -1043,12 +1043,6 @@ Haszno Score: **68**/100
 
 - [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **68**
 
-## Porsche Hungaria Kereskedelmi Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Raktári munkatárs](https://haszno.com/hu/allasok/kulso/72802) – Budaörs · **67**
-
 ## POSTAAUTÓ DUNA ZRT. (2)
 
 Haszno Score: **72**/100
@@ -1229,6 +1223,12 @@ Haszno Score: **76**/100
 - [Nemzetközi fuvarszervező](https://haszno.com/hu/allasok/kulso/499259) – Debrecen · **76**
 - [Nemzetközi tehergépjármű vezető](https://haszno.com/hu/allasok/kulso/499258) – Debrecen · **76**
 
+## TAKKT Group (1)
+
+Haszno Score: **78**/100
+
+- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78** · 🆕
+
 ## Tata Consultancy Services Limited Magyarországi Fioktelepe (1)
 
 Haszno Score: **72**/100
@@ -1407,7 +1407,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **78**/100
 
-- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **78** · 🆕
+- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **78**
 
 ## Wolt (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,385 open jobs · 996 companies · Haszno Score 77/100 · 🆕 65 new in 24 h
+4,388 open jobs · 996 companies · Haszno Score 77/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,7 +25,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Interim Finance Officer - Accounts Payable](https://haszno.com/hu/allasok/kulso/633268) – London · **72** · 🆕
+- [Interim Finance Officer - Accounts Payable](https://haszno.com/hu/allasok/kulso/633268) – London · **72**
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/607750) – London · **74**
 - [Interim Financial Accountant - 6 Months](https://haszno.com/hu/allasok/kulso/554407) – London · **72**
 
@@ -264,7 +264,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Regional Energy Strategy Manager](https://haszno.com/hu/allasok/kulso/633406) – London · **76** · 🆕
+- [Regional Energy Strategy Manager](https://haszno.com/hu/allasok/kulso/633406) – London · **76**
 - [Procure-to-Pay (P2P) Analyst](https://haszno.com/hu/allasok/kulso/557675) – Glasgow · **74**
 
 ## SGS (2)
@@ -395,9 +395,9 @@ Haszno Score: **69**/100
 
 ## Sonatype (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Sales Engineer (Spanish Speaking)](https://haszno.com/hu/allasok/kulso/388932) – United Kingdom · remote · **68**
+- [Sales Engineer (Spanish Speaking)](https://haszno.com/hu/allasok/kulso/388932) – United Kingdom · remote · **71**
 
 ## Source4 Personnel Solutions (2)
 
@@ -410,7 +410,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Senior Customer Communications Manager - 9-12 Month FTC](https://haszno.com/hu/allasok/kulso/633396) – Bristol · **72** · 🆕
+- [Senior Customer Communications Manager - 9-12 Month FTC](https://haszno.com/hu/allasok/kulso/633396) – Bristol · **72**
 - [Asset Management System Manager (ISO 55001)](https://haszno.com/hu/allasok/kulso/618383) – Exeter · **72**
 
 ## Southern Water (1)
@@ -552,10 +552,10 @@ Haszno Score: **84**/100
 
 - [Secondary Teachers WANTED - Dubai / Sharjah / Abu Dhabi](https://haszno.com/hu/allasok/kulso/633514) – Dubai · **84**
 - [Primary Teacher - UAE (Abu Dhabi / Sharjah / Dubai)](https://haszno.com/hu/allasok/kulso/633415) – Dubai · **84**
-- [Early Years Teacher (KG Teacher) - Dubai / Sharjah / Abu Dhabi, UAE](https://haszno.com/hu/allasok/kulso/633411) – Dubai · **84** · 🆕
-- [Secondary Teachers WANTED - Doha, Qatar (Aug 2027 Start)](https://haszno.com/hu/allasok/kulso/633409) – Doha · **84** · 🆕
-- [Primary Teachers WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633405) – Doha · **84** · 🆕
-- [Early Years (KG Teacher) WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633277) – Doha · **84** · 🆕
+- [Early Years Teacher (KG Teacher) - Dubai / Sharjah / Abu Dhabi, UAE](https://haszno.com/hu/allasok/kulso/633411) – Dubai · **84**
+- [Secondary Teachers WANTED - Doha, Qatar (Aug 2027 Start)](https://haszno.com/hu/allasok/kulso/633409) – Doha · **84**
+- [Primary Teachers WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633405) – Doha · **84**
+- [Early Years (KG Teacher) WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633277) – Doha · **84**
 
 ## Sterling Williams LTD (1)
 
@@ -800,9 +800,9 @@ Haszno Score: **71**/100
 
 ## Teleperformance Ltd (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Customer service - NHSBT - Outbound](https://haszno.com/hu/allasok/kulso/553710) – Newtownards · **77**
+- [Customer service - NHSBT - Outbound](https://haszno.com/hu/allasok/kulso/553710) – Newtownards · **75**
 
 ## Telespazio (6)
 
@@ -907,7 +907,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Junior Sous Chef](https://haszno.com/hu/allasok/kulso/633270) – Inverness · **80** · 🆕
+- [Junior Sous Chef](https://haszno.com/hu/allasok/kulso/633270) – Inverness · **80**
 - [Kitchen Assistant](https://haszno.com/hu/allasok/kulso/618993) – Rochester · **80**
 - [Server](https://haszno.com/hu/allasok/kulso/618992) – Nottingham · **80**
 - [Supervisor](https://haszno.com/hu/allasok/kulso/618991) – Renfrew · **80**

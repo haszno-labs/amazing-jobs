@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,876 open jobs · 1,332 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+3,877 open jobs · 1,330 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -330,9 +330,9 @@ Haszno Score: **75**/100
 
 ## Start To Finish Consulting GmbH (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Media Buyer / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/480018) – remote · **86**
+- [Media Buyer / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/480018) – remote · **84**
 - [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/466891) – remote · **84**
 
 ## Startup Talents (27)
@@ -1758,7 +1758,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **69**/100
 
-- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **69** · 🆕
+- [Sales Specialist RVI](https://haszno.com/hu/allasok/kulso/625029) – remote · **69**
 
 ## water IT Security GmbH (5)
 
@@ -1846,7 +1846,7 @@ Haszno Score: **67**/100
 
 ## Welo Global (35)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522756) – remote · **81**
 - [English to Lao Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522750) – remote · **81**
@@ -1857,7 +1857,7 @@ Haszno Score: **77**/100
 - [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **83**
 - [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/508303) – remote · **81**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
-- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **81**
+- [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/442789) – remote · **74**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **81**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **79**

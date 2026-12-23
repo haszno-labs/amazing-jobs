@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-451 open jobs · 236 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+450 open jobs · 236 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -194,7 +194,7 @@ Haszno Score: **69**/100
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **69**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **74**
 
-## BILLA s.r.o. (11)
+## BILLA s.r.o. (10)
 
 Haszno Score: **79**/100
 
@@ -207,7 +207,6 @@ Haszno Score: **79**/100
 - [Vedúci predajne (ž/m) Trainee - Žilinský kraj (Bytča)](https://haszno.com/hu/allasok/kulso/588106) – Žilinský kraj · **77**
 - [Vedúci predajne (ž/m) Trainee - Trenčiansky kraj (Nová Dubnica)](https://haszno.com/hu/allasok/kulso/588103) – Nová Dubnica · **77**
 - [Vedúci predajne (ž/m) Trainee - Trenčiansky kraj](https://haszno.com/hu/allasok/kulso/576665) – Trenčiansky kraj · **80**
-- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/546752) – Dunajská Streda · **82**
 - [Vedúci predajne (ž/m) Trainee - Prešov](https://haszno.com/hu/allasok/kulso/546377) – Prešov · **82**
 
 ## BL INT, s. r. o. (1)

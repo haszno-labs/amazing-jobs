@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-21 open jobs · 17 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+20 open jobs · 17 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,13 +22,12 @@ Haszno Score: **78**/100
 
 - [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
 
-## Fusetech Kft. (3)
+## Fusetech Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
 - [Áruátvevő/Raktáros](https://haszno.com/hu/allasok/kulso/442405) – Kaposvár · **79**
 - [Sajtoló üzem supervisor](https://haszno.com/hu/allasok/kulso/87612) – Kaposvár · **72**
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/72649) – Kaposvár · **67**
 
 ## J Star Motion Hungary Kft. (2)
 

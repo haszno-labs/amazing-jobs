@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-102 open jobs · 65 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+100 open jobs · 64 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -204,11 +204,10 @@ Haszno Score: **73**/100
 
 - [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73**
 
-## Interspar (2)
+## Interspar (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Áruházvezető (Debrecen)](https://haszno.com/hu/allasok/kulso/426133) – Debrecen · **68**
 - [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **73**
 
 ## K H Bank Zrt. (3)
@@ -263,12 +262,6 @@ Haszno Score: **83**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **85**
 - [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **80**
-
-## Mercarius Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/426084) – Debrecen · **73**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 

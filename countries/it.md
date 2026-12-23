@@ -1,17 +1,23 @@
 # Italy – Olaszország
 
-4,100 open jobs · 1,073 companies · Haszno Score 67/100 · 🆕 58 new in 24 h
+4,106 open jobs · 1,075 companies · Haszno Score 67/100 · 🆕 64 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
 
 - [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Ecolab Inc. – Italy · **88** · 🆕
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Lexroom – Italy · remote · **84** · 🆕
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Lexroom – Italy · remote · **84** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Bitsight – Italy · **73** · 🆕
+- [Addetto/a Back Office Commerciale](https://haszno.com/hu/allasok/kulso/641926) – Manpower AGRATE BRIANZA Business Professional (HUB) – provincia di Milano · **72** · 🆕
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/641925) – Attal Group Filiale di Bari – Bari (BA) · **62** · 🆕
+- [ADDETTO/ADDETTA OFFICINA MEZZI PESANTI](https://haszno.com/hu/allasok/kulso/641924) – Maw Filiale di Cremona – Cremona (CR) · **57** · 🆕
+- [STAGE IMPIEGATA/O AMMINISTRATIVA/O – BACK OFFICE](https://haszno.com/hu/allasok/kulso/641923) – Synergie Filiale di Padova – Piove di Sacco (PD) · **60** · 🆕
+- [Impiegato/a assicurativo/a](https://haszno.com/hu/allasok/kulso/641922) – Manpower FOGGIA Trieste – provincia di Foggia · **65** · 🆕
+- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/641921) – Adecco Talent Attraction – provincia di Lucca · **62** · 🆕
 - [OPERAIO DI PRODUZIONE REPARTO ELETTRICO](https://haszno.com/hu/allasok/kulso/640561) – ADHR GROUP Verona – Verona (VR) · **62** · 🆕
 - [OPERAIO DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/640560) – ADHR GROUP Milano – Rho (MI) · **59** · 🆕
 - [MONTICHIARI\_CUOCHI E CUOCHE CENTRO COTTURA](https://haszno.com/hu/allasok/kulso/640559) – Manpower CORE Volume – Montichiari · **62** · 🆕
@@ -42,13 +48,7 @@
 - [CUOCO/A CATERING AEREO - AEROPORTO NAPOLI](https://haszno.com/hu/allasok/kulso/636643) – Adecco Tourism &amp; Fashion Malpensa – Napoli (NA) · **62** · 🆕
 - [Manutentore junior](https://haszno.com/hu/allasok/kulso/636642) – Eurointerim Brusaporto – Seriate (BG) · **74** · 🆕
 - [Operatori di produzione](https://haszno.com/hu/allasok/kulso/636641) – Manpower POMEZIA (HUB) – provincia di Roma · **70** · 🆕
-- [SCAFFALISTA GDO - ADDETTO/A VENDITA](https://haszno.com/hu/allasok/kulso/636640) – La Soluzione spa – Follonica (GR) · **60** · 🆕
-- [Montatore meccanico – Categorie protette (art. 1 / art. 18 L. 68/99)](https://haszno.com/hu/allasok/kulso/636639) – Adecco Talent Attraction – provincia di Roma · **76** · 🆕
-- [Add. alla sistemazione pezzi su telai](https://haszno.com/hu/allasok/kulso/636638) – Adecco Talent Attraction – provincia di Chieti · **76** · 🆕
-- [Operai alimentari](https://haszno.com/hu/allasok/kulso/636637) – Adecco Talent Attraction – provincia di Parma · **74** · 🆕
-- [Autista e addetto/a al magazzino](https://haszno.com/hu/allasok/kulso/636636) – Adecco Talent Attraction – provincia di Udine · **74** · 🆕
-- [ADDETTO MANUTENZIONE MECCANICA (f/m/nb)](https://haszno.com/hu/allasok/kulso/636635) – Randstad Filiale di Gallarate Technical – provincia di Varese · **69** · 🆕
-- … 18 more, marked 🆕 in the company list (all parts)
+- … 24 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -313,10 +313,11 @@ Haszno Score: **69**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (443)
+## Adecco Talent Attraction (444)
 
 Haszno Score: **73**/100
 
+- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/641921) – provincia di Lucca · **62** · 🆕
 - [Montatore meccanico – Categorie protette (art. 1 / art. 18 L. 68/99)](https://haszno.com/hu/allasok/kulso/636639) – provincia di Roma · **76** · 🆕
 - [Add. alla sistemazione pezzi su telai](https://haszno.com/hu/allasok/kulso/636638) – provincia di Chieti · **76** · 🆕
 - [Operai alimentari](https://haszno.com/hu/allasok/kulso/636637) – provincia di Parma · **74** · 🆕
@@ -1702,10 +1703,11 @@ Haszno Score: **72**/100
 - [Elettricista Senior – Responsabile Squadra](https://haszno.com/hu/allasok/kulso/556223) – Busca (CN) · **72**
 - [Tecnico Installatore e Manutentore HVAC](https://haszno.com/hu/allasok/kulso/552866) – Marene (CN) · **72**
 
-## Attal Group Filiale di Bari (2)
+## Attal Group Filiale di Bari (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
+- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/641925) – Bari (BA) · **62** · 🆕
 - [ADDETTI VENDITA](https://haszno.com/hu/allasok/kulso/548662) – Massafra (TA) · **62**
 - [SALDATORE](https://haszno.com/hu/allasok/kulso/545426) – Bari (BA) · **72**
 
@@ -4597,10 +4599,11 @@ Haszno Score: **69**/100
 - [Addetto/a Vendita - Carugate](https://haszno.com/hu/allasok/kulso/610916) – provincia di Milano · **70**
 - [magazziniere](https://haszno.com/hu/allasok/kulso/553687) – provincia di Monza e della Brianza · **68**
 
-## Manpower AGRATE BRIANZA Business Professional (HUB) (2)
+## Manpower AGRATE BRIANZA Business Professional (HUB) (3)
 
 Haszno Score: **72**/100
 
+- [Addetto/a Back Office Commerciale](https://haszno.com/hu/allasok/kulso/641926) – provincia di Milano · **72** · 🆕
 - [Talent Acquisition Specialist - sostituzione maternità](https://haszno.com/hu/allasok/kulso/616356) – provincia di Monza e della Brianza · **72**
 - [Addetto/a Ufficio Affari Regolatori](https://haszno.com/hu/allasok/kulso/616353) – provincia di Monza e della Brianza · **72**
 
@@ -4831,6 +4834,12 @@ Haszno Score: **67**/100
 Haszno Score: **57**/100
 
 - [ADDETTO/A AL TAGLIO JUNIOR – PELLETTERIA](https://haszno.com/hu/allasok/kulso/619996) – provincia di Firenze · **57**
+
+## Manpower FOGGIA Trieste (1)
+
+Haszno Score: **65**/100
+
+- [Impiegato/a assicurativo/a](https://haszno.com/hu/allasok/kulso/641922) – provincia di Foggia · **65** · 🆕
 
 ## Manpower FORLI Gramsci (2)
 
@@ -5522,6 +5531,12 @@ Haszno Score: **70**/100
 
 - [Macchinista di linea, settore alimentare â€“ Forlimpopoli](https://haszno.com/hu/allasok/kulso/611017) – Forlimpopoli (FC) · **70**
 - [Operai e Operaie Montatori Meccanici e Assemblatori](https://haszno.com/hu/allasok/kulso/610919) – Sant'Agata Feltria (RN) · **70**
+
+## Maw Filiale di Cremona (1)
+
+Haszno Score: **57**/100
+
+- [ADDETTO/ADDETTA OFFICINA MEZZI PESANTI](https://haszno.com/hu/allasok/kulso/641924) – Cremona (CR) · **57** · 🆕
 
 ## Maw Filiale di Desio (1)
 

@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-545 open jobs · 76 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+546 open jobs · 76 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Docplanner – Poland · remote · **78** · 🆕
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Parexel – Poland · **80** · 🆕
 - [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Strada – Poland · **80** · 🆕
@@ -122,9 +123,9 @@ Haszno Score: **70**/100
 
 ## Appfire (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Solution Engineer - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/504137) – Poland · remote · **74**
+- [Senior Solution Engineer - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/504137) – Poland · remote · **76**
 
 ## Appunite (2)
 
@@ -221,10 +222,11 @@ Haszno Score: **73**/100
 
 - [Senior Global Human Resources Specialist - Poland](https://haszno.com/hu/allasok/kulso/376209) – Poland · remote · **73**
 
-## Docplanner (2)
+## Docplanner (3)
 
 Haszno Score: **76**/100
 
+- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Poland · remote · **78** · 🆕
 - [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **78**
 - [Senior Engineering Manager – Payments (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/459842) – Poland · remote · **73**
 

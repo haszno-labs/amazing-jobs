@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,100 open jobs · 1,073 companies · Haszno Score 67/100 · 🆕 58 new in 24 h
+4,106 open jobs · 1,075 companies · Haszno Score 67/100 · 🆕 64 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2277,11 +2277,12 @@ Haszno Score: **62**/100
 - [IMPIEGATO/A UFFICIO TECNICO – AUTOCAD 2D E DISTINTE BASE - RAL €27K-30K](https://haszno.com/hu/allasok/kulso/554383) – Santo Stino di Livenza (VE) · **62**
 - [TECNICO PREVENTIVISTA – PROGETTAZIONE STAMPI E STAMPAGGIO PLASTICA - RAL € 30-38K](https://haszno.com/hu/allasok/kulso/553866) – Oderzo (TV) · **62**
 
-## Synergie Filiale di Padova (1)
+## Synergie Filiale di Padova (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [ADDETTO/A ALL'ASSEMBLAGGIO DI SCHEDE ELETTRONICHE](https://haszno.com/hu/allasok/kulso/620059) – provincia di Venezia · **59**
+- [STAGE IMPIEGATA/O AMMINISTRATIVA/O – BACK OFFICE](https://haszno.com/hu/allasok/kulso/641923) – Piove di Sacco (PD) · **60** · 🆕
+- [ADDETTO/A ALL'ASSEMBLAGGIO DI SCHEDE ELETTRONICHE](https://haszno.com/hu/allasok/kulso/620059) – provincia di Venezia · **62**
 
 ## Synergie Filiale di Palazzolo (2)
 

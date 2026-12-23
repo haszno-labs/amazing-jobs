@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-310 open jobs · 222 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+308 open jobs · 220 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -124,12 +124,6 @@ Haszno Score: **75**/100
 
 - [Villanyszerelő(Budapest)](https://haszno.com/hu/allasok/kulso/307788) – Budapest · **75**
 - [Burkoló(Budapest)](https://haszno.com/hu/allasok/kulso/218754) – Budapest · **75**
-
-## Barnes Hungary Luxury Homes Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Office Manager / Vezetői asszisztens – luxus ingatlaniroda (BARNES)](https://haszno.com/hu/allasok/kulso/426085) – Budapest · **68**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -990,12 +984,6 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/467395) – Hungary · **65**
-
-## Porsche Inter Auto Hungaria Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Szervizasszisztens](https://haszno.com/hu/allasok/kulso/72828) – Győr · **64**
 
 ## Pos Partner Payment Zrt. (1)
 

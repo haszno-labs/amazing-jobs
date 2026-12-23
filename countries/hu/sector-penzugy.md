@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-339 open jobs · 198 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+336 open jobs · 196 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,12 +106,6 @@ Haszno Score: **68**/100
 
 - [Investment Strategist](https://haszno.com/hu/allasok/kulso/467462) – Hungary · **68**
 - [Treasury Operations Specialist](https://haszno.com/hu/allasok/kulso/450616) – Hungary · **68**
-
-## Bav Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Ékszerbecsüs (Budapest, XIII. kerület) - BÁV Zrt.](https://haszno.com/hu/allasok/kulso/426135) – Budapest · **68**
 
 ## Beck And Partners Kft. (4)
 
@@ -369,9 +363,9 @@ Haszno Score: **77**/100
 
 ## Erste Magyarország (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Hitelezési tanácsadó - Pesti Partner Centrum](https://haszno.com/hu/allasok/kulso/525326) – Hungary · **72**
+- [Hitelezési tanácsadó - Pesti Partner Centrum](https://haszno.com/hu/allasok/kulso/525326) – Hungary · **67**
 
 ## Eurofins (1)
 
@@ -464,12 +458,6 @@ Haszno Score: **77**/100
 
 - [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/575327) – Budapest · **77**
 
-## Greenwest Invest Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/426227) – Győr · **68**
-
 ## Groupama Biztosito Zrt. (3)
 
 Haszno Score: **75**/100
@@ -540,6 +528,12 @@ Haszno Score: **73**/100
 - [Kontroller](https://haszno.com/hu/allasok/kulso/572070) – Hungary · **80**
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/72816) – Hungary · **66**
 
+## IcruitmenT (1)
+
+Haszno Score: **77**/100
+
+- [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – Budapest Metropolitan Area · **77**
+
 ## Ict Europa Finance Zrt. (1)
 
 Haszno Score: **78**/100
@@ -601,9 +595,9 @@ Haszno Score: **65**/100
 
 - [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **65**
 
-## K H Bank Zrt. (8)
+## K H Bank Zrt. (7)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
 - [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – Budapest · **88**
 - [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **88**
@@ -612,7 +606,6 @@ Haszno Score: **83**/100
 - [banki tanácsadó - befektetések - BUDAPEST, XI., ALLEE](https://haszno.com/hu/allasok/kulso/507733) – Budapest · **83**
 - [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **81**
 - [digitális lakossági hitelek folyamatmenedzser](https://haszno.com/hu/allasok/kulso/451872) – Hungary · **75**
-- [folyamatmenedzser - vállalat és KKV hitelezés](https://haszno.com/hu/allasok/kulso/72672) – Budapest · **69**
 
 ## Karrier Hungária (1)
 
@@ -1147,12 +1140,6 @@ Haszno Score: **85**/100
 
 - [Senior bérszámfejtési és TB-i ügyintéző (LV)](https://haszno.com/hu/allasok/kulso/572003) – Alsónémedi · **85**
 
-## Tele Direct Bpo Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Evidence Collection Agent](https://haszno.com/hu/allasok/kulso/417679) – Hungary · **60**
-
 ## Terminál Log KFT (1)
 
 Haszno Score: **72**/100
@@ -1175,10 +1162,10 @@ Haszno Score: **69**/100
 
 ## Tessero (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **82**
-- [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **72**
+- [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **67**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (1)
 
@@ -1188,9 +1175,9 @@ Haszno Score: **77**/100
 
 ## TK Elevator (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **72**
+- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **67**
 
 ## Trenkwalder (4)
 

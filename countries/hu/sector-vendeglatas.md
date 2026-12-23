@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-201 open jobs · 89 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+201 open jobs · 89 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Sapex Duett Kft. – Hajdusamson · **78** · 🆕
 - [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – JLL – Budapest · **76** · 🆕
@@ -15,7 +15,6 @@
 - [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Mads Marton Aron Iskolaszövetkezet – Gyula · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Cukrász](https://haszno.com/hu/allasok/kulso/629757) – Csaszari Pekseg Kft. – Csaszar · **81** · 🆕
-- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Randstad Hungary – Budapest · **76** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -585,7 +584,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **76**/100
 
-- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **76** · 🆕
+- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **76**
 
 ## Remedios Magyarország Kft. (1)
 

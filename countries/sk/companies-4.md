@@ -1655,11 +1655,12 @@ Haszno Score: **77**/100
 - [Sales Manager pre SK trh](https://haszno.com/hu/allasok/kulso/594841) – Bratislava · **77**
 - [Sales Manager pre rakúsky trh](https://haszno.com/hu/allasok/kulso/594827) – Bratislava · **77**
 
-## STES spol.s r.o. (1)
+## STES spol.s r.o. (2)
 
-Haszno Score: **53**/100
+Haszno Score: **62**/100
 
-- [Inštalatér](https://haszno.com/hu/allasok/kulso/609244) – Trenčiansky kraj · **53**
+- [Technický pracovník v odvetví voda, kúrenie a plyn](https://haszno.com/hu/allasok/kulso/641920) – Ilava, Trenčiansky kraj · **68** · 🆕
+- [Inštalatér](https://haszno.com/hu/allasok/kulso/609244) – Trenčiansky kraj · **56**
 
 ## STIGA Slovakia, s.r.o. (1)
 
@@ -2338,7 +2339,7 @@ Haszno Score: **77**/100
 
 - [Dátový a procesný analytik/Dátová a procesná analytička](https://haszno.com/hu/allasok/kulso/567035) – Košice · **77**
 
-## Talent Solutions, s.r.o. (64)
+## Talent Solutions, s.r.o. (63)
 
 Haszno Score: **81**/100
 
@@ -2394,7 +2395,6 @@ Haszno Score: **81**/100
 - [Vedúci/vedúca údržby. Výzva pre tých, ktorí vedia, ako má fungovať údržba.](https://haszno.com/hu/allasok/kulso/575108) – Žarnovica · **82**
 - [V práci rozhodujú čísla, v živote aj čas \| Špecialista/špecialistka pre mzdy a personalistiku](https://haszno.com/hu/allasok/kulso/575083) – Bratislava · **82**
 - [Senior SCCM / Intune Engineer (Windows Endpoint)](https://haszno.com/hu/allasok/kulso/574736) – Bratislava · **83**
-- [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/574611) – Bratislava · **82**
 - [SCCM / Intune Administrator (Windows Client)](https://haszno.com/hu/allasok/kulso/567301) – Bratislava · **86**
 - [Elektrotechnik/ Elektrotechnička vo výrobe – stabilná práca a atraktívny plat!](https://haszno.com/hu/allasok/kulso/566126) – Vlkanová · **82**
 - [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/566123) – Košice · **82**

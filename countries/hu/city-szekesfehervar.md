@@ -1,17 +1,16 @@
 # Székesfehérvár · Hungary – Magyarország
 
-72 open jobs · 50 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+71 open jobs · 49 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Vm Car Mobility Kft. – Székesfehérvár · **78** · 🆕
 - [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Mav Palyamukodtetesi Zrt. – Székesfehérvár · **85** · 🆕
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Ki Takarit Kft. – Székesfehérvár · **78** · 🆕
 - [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641765) – Bericap Zarodastechnikai Cikkeket Gyártó Beteti Társaság – Székesfehérvár · **70** · 🆕
 - [Logisztikai és raktári koordinátor](https://haszno.com/hu/allasok/kulso/641770) – Ananda Hungary Kft. – Székesfehérvár · **78** · 🆕
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Howmet Aerospace – Székesfehérvár · **74** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -34,9 +33,9 @@ Haszno Score: **78**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **76**
 
 ## Axial Kft. (1)
 
@@ -111,7 +110,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74** · 🆕
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
@@ -150,12 +149,6 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Székesfehérvár · **78** · 🆕
-
-## Lindstrom Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/72827) – Székesfehérvár · **64**
 
 ## Magyar Kiraly Management Kft. (1)
 

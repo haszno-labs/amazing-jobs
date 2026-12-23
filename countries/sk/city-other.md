@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,662 open jobs
+1,660 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1066,12 +1066,11 @@
 - [Raktáros](https://haszno.com/hu/allasok/kulso/582091) – Duna Electronics, s.r.o. – Komárom · **83**
 - [Húsbolti eladó](https://haszno.com/hu/allasok/kulso/588196) – JAKAB Komárom, s. r. o. – Námestie Kossutha, Komárom · **66**
 
-## Komjatice (5)
+## Komjatice (4)
 
 - [Špecialista oddelenia (ž/m) - Komjatice](https://haszno.com/hu/allasok/kulso/640587) – BILLA s.r.o. – Komjatice · **82** · 🆕
 - [Predavačka - Námestie O. Cabana, Komjatice](https://haszno.com/hu/allasok/kulso/609165) – Letmann, s.r.o. – Komjatice · **82**
 - [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/574563) – ALL GUSTO s.r.o. – Vinohradská 1810/127, Komjatice · **77**
-- [Špecialista oddelenia (ž/m) - Komjatice](https://haszno.com/hu/allasok/kulso/546743) – BILLA s.r.o. – Komjatice · **82**
 - [Predavačka na TPP - Komjatice](https://haszno.com/hu/allasok/kulso/595182) – Letmann, s.r.o. – Komjatice · **75**
 
 ## Konská (1)
@@ -2672,7 +2671,7 @@
 - [Oblastný/á zástupca/zástupkyňa požičovňa – Stupava](https://haszno.com/hu/allasok/kulso/591962) – Stavebniny DEK s.r.o. – Hviezdoslavova, Stupava · **79**
 - [Konzultant/ka predaja na skrátený 20 hod. úväzok – Stupava](https://haszno.com/hu/allasok/kulso/591961) – Stavebniny DEK s.r.o. – Hviezdoslavova 169, Stupava · **79**
 
-## Štúrovo (10)
+## Štúrovo (9)
 
 - [Špecialista oddelenia (ž/m) - Štúrovo](https://haszno.com/hu/allasok/kulso/640588) – BILLA s.r.o. – Štúrovo · **82** · 🆕
 - [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Štúrovo](https://haszno.com/hu/allasok/kulso/633703) – TAURIS, a.s. – Štúrovo · **84**
@@ -2680,7 +2679,6 @@
 - [Vodič VZV](https://haszno.com/hu/allasok/kulso/578982) – SKC foundry s. r. o. – Továrenská cesta 7, Priemyselný obvod pri Dunaji, Štúrovo · **69**
 - [Supervízor výroby](https://haszno.com/hu/allasok/kulso/584537) – SKC foundry s. r. o. – Štúrovo · **67**
 - [Hlavný/á recepčný/á Front Office Manager](https://haszno.com/hu/allasok/kulso/588394) – MADOM TRADE s. r. o. – Štúrovo · **66**
-- [Špecialista oddelenia (ž/m) - Štúrovo](https://haszno.com/hu/allasok/kulso/592152) – BILLA s.r.o. – Štúrovo · **77**
 - [Konzultant/Konzultantka Štúrovo](https://haszno.com/hu/allasok/kulso/594520) – Slovenská sporiteľňa, a.s. – Štúrovo · **67**
 - [Štúrovo - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594983) – SPIRIT s.r.o. – Štúrovo · **79**
 - [Office asistent / Fakturant / Administratívny pracovník](https://haszno.com/hu/allasok/kulso/594863) – B&amp;B TEAM, s.r.o. – Továrenská cesta 10, Štúrovo · **74**

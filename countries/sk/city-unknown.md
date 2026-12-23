@@ -1173,9 +1173,9 @@ Haszno Score: **70**/100
 
 ## Quest Software (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **75**
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **70**
 
 ## R4U s.r.o. (1)
 

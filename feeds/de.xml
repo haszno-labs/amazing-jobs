@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/de.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T14:11:36.830Z</updated>
+  <updated>2026-12-23T19:11:38.304Z</updated>
+  <entry>
+    <title>Regional Sales Manager - DACH – ExtraHop</title>
+    <id>https://haszno.com/hu/allasok/kulso/642614</id>
+    <link href="https://haszno.com/hu/allasok/kulso/642614"/>
+    <published>2026-12-23T13:07:58.000Z</published>
+    <updated>2026-12-23T13:07:58.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Senior Key Account Sales Tender Manager (m/w/d) Bundesweit – Culligan</title>
     <id>https://haszno.com/hu/allasok/kulso/637974</id>
@@ -13,6 +21,14 @@
     <published>2026-12-23T12:35:27.000Z</published>
     <updated>2026-12-23T12:35:27.000Z</updated>
     <summary>Germany · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Majors Account Executive, DACH – vercel</title>
+    <id>https://haszno.com/hu/allasok/kulso/642616</id>
+    <link href="https://haszno.com/hu/allasok/kulso/642616"/>
+    <published>2026-12-23T12:06:47.000Z</published>
+    <updated>2026-12-23T12:06:47.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Lead Software Engineer, Platform (m/f/d) – RhymeQ Technologies GmbH</title>
@@ -327,6 +343,14 @@
     <summary>Germany · Haszno Score 85/100</summary>
   </entry>
   <entry>
+    <title>Senior Customer Success Manager - Germany – Chainguard</title>
+    <id>https://haszno.com/hu/allasok/kulso/642620</id>
+    <link href="https://haszno.com/hu/allasok/kulso/642620"/>
+    <published>2026-12-23T09:21:59.000Z</published>
+    <updated>2026-12-23T09:21:59.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
     <title>Partner Sales Engineer – Chainguard</title>
     <id>https://haszno.com/hu/allasok/kulso/637294</id>
     <link href="https://haszno.com/hu/allasok/kulso/637294"/>
@@ -381,29 +405,5 @@
     <published>2026-12-23T09:01:02.000Z</published>
     <updated>2026-12-23T09:01:02.000Z</updated>
     <summary>Bremen · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Fullstack Developer (w/m/d) – VITAS GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/637829</id>
-    <link href="https://haszno.com/hu/allasok/kulso/637829"/>
-    <published>2026-12-23T09:01:01.000Z</published>
-    <updated>2026-12-23T09:01:01.000Z</updated>
-    <summary>Nuremberg · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Anwendungsadministrator/-berater (w/m/d) für HR-Lösungen – Lecos GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/637828</id>
-    <link href="https://haszno.com/hu/allasok/kulso/637828"/>
-    <published>2026-12-23T09:01:01.000Z</published>
-    <updated>2026-12-23T09:01:01.000Z</updated>
-    <summary>Leipzig · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Head of Produkt- und Marktentwicklung Bestandsgeschäft (m/w/d) – GENO Broker GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/637827</id>
-    <link href="https://haszno.com/hu/allasok/kulso/637827"/>
-    <published>2026-12-23T09:01:01.000Z</published>
-    <updated>2026-12-23T09:01:01.000Z</updated>
-    <summary>Frankfurt am Main · Haszno Score 77/100</summary>
   </entry>
 </feed>

@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-34 open jobs · 21 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+35 open jobs · 22 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Mercado Libre – Bogotá, Capital District, Colombia · **69** · 🆕
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Stefanini – Colombia · **77** · 🆕
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Check Point Software – Colombia · **75** · 🆕
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Applaudo – Colombia · **73** · 🆕
@@ -90,6 +91,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **73**
+
+## Mercado Libre (1)
+
+Haszno Score: **69**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **69** · 🆕
 
 ## Mindrift (3)
 

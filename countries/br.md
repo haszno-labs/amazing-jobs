@@ -297,9 +297,9 @@ Haszno Score: **74**/100
 
 ## Fastly (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Director of Partnerships - Brazil](https://haszno.com/hu/allasok/kulso/455839) – Brazil · remote · **69**
+- [Director of Partnerships - Brazil](https://haszno.com/hu/allasok/kulso/455839) – Brazil · remote · **71**
 
 ## Flex (2)
 

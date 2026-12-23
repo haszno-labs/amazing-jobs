@@ -1,6 +1,6 @@
 # Myjava · Slovakia – Szlovákia
 
-27 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+26 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,13 +20,12 @@ Haszno Score: **72**/100
 
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/567106) – Myjava · **72**
 
-## BILLA s.r.o. (3)
+## BILLA s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82** · 🆕
 - [Brigádnik (ž/m) - Myjava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594521) – Myjava · **77**
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/582251) – Myjava · **77**
 
 ## Bytový podnik Myjava spol. s r.o. (1)
 

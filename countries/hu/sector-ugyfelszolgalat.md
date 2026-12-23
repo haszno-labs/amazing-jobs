@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 118 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+167 open jobs · 116 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Furge Diak Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Raiffeisen Bank Zrt. – Nyíregyháza · **85** · 🆕
@@ -13,7 +13,6 @@
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
-- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – The HEINEKEN Company – Sopron · **75** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -357,12 +356,6 @@ Haszno Score: **78**/100
 
 - [Munkafelvevő](https://haszno.com/hu/allasok/kulso/459039) – Budapest · **78**
 
-## Lindstrom Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/72827) – Székesfehérvár · **64**
-
 ## Lvc Diamond Kft. (1)
 
 Haszno Score: **83**/100
@@ -423,9 +416,9 @@ Haszno Score: **70**/100
 
 ## MET Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/399280) – Hungary · **65**
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/399280) – Hungary · **60**
 
 ## Mind-Diák Iskolaszövetkezet (8)
 
@@ -668,7 +661,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – Sopron · **75** · 🆕
+- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – Sopron · **75**
 
 ## Thermo Fisher Scientific (4)
 
@@ -678,12 +671,6 @@ Haszno Score: **79**/100
 - [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **80**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **72**
 - [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **80**
-
-## Ticketpro Hungary Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Ügyfélkapcsolati és IT munkatárs](https://haszno.com/hu/allasok/kulso/72832) – Budapest · **64**
 
 ## Trans Sped Container Logistic Kft. (1)
 

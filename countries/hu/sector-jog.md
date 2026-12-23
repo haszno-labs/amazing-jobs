@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 57 companies · Haszno Score 77/100
+61 open jobs · 55 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,12 +35,6 @@ Haszno Score: **78**/100
 
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **77**
-
-## Blackrock Hungary Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/417678) – Hungary · **65**
 
 ## Bosch (2)
 
@@ -284,12 +278,6 @@ Haszno Score: **84**/100
 Haszno Score: **65**/100
 
 - [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **65**
-
-## Szerencsejatek Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [Kamarai jogtanácsos](https://haszno.com/hu/allasok/kulso/72766) – Budapest · **69**
 
 ## Tmf Magyarország Kft. (2)
 

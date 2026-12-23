@@ -1,12 +1,19 @@
 # Japan – Japán
 
-44 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+45 open jobs · 20 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Acquia, Inc. – Japan · remote · **81** · 🆕
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – One World Global Services – Japan · **77** · 🆕
+
+## Acquia, Inc. (1)
+
+Haszno Score: **81**/100
+
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81** · 🆕
 
 ## Akamai Technologies (10)
 

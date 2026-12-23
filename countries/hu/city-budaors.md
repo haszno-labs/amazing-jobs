@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 29 companies · Haszno Score 78/100
+49 open jobs · 29 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,12 +146,11 @@ Haszno Score: **73**/100
 - [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/316142) – Budaörs · **73**
 - [Osztályvezető - Budaörs](https://haszno.com/hu/allasok/kulso/316141) – Budaörs · **73**
 
-## Porsche Hungaria Kereskedelmi Kft. (2)
+## Porsche Hungaria Kereskedelmi Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
 - [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **76**
-- [Raktári munkatárs](https://haszno.com/hu/allasok/kulso/72802) – Budaörs · **67**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -169,11 +168,12 @@ Haszno Score: **79**/100
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **78**
 - [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **78**
 
-## Tesco Magyarország (1)
+## Tesco Magyarország (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **75**
+- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **78**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **78**
 
 ## UPS (3)
 

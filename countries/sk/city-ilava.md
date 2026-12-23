@@ -1,8 +1,12 @@
 # Ilava · Slovakia – Szlovákia
 
-22 open jobs · 11 companies · Haszno Score 75/100
+23 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technický pracovník v odvetví voda, kúrenie a plyn](https://haszno.com/hu/allasok/kulso/641920) – STES spol.s r.o. – Ilava, Trenčiansky kraj · **68** · 🆕
 
 ## BizLink Industry Slovakia spol. s r. o. (1)
 
@@ -67,6 +71,12 @@ Haszno Score: **79**/100
 Haszno Score: **61**/100
 
 - [Pomocný pracovník v sklade - Ilava. Doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/595308) – Ľ. Štúra, Ilava · **61**
+
+## STES spol.s r.o. (1)
+
+Haszno Score: **68**/100
+
+- [Technický pracovník v odvetví voda, kúrenie a plyn](https://haszno.com/hu/allasok/kulso/641920) – Ilava, Trenčiansky kraj · **68** · 🆕
 
 ## Torsus Slovakia, s. r. o. (8)
 

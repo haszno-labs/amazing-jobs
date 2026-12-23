@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-185 open jobs · 124 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+180 open jobs · 119 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -286,12 +286,6 @@ Haszno Score: **60**/100
 
 - [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **60**
 
-## Hankook Tire Magyarország Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Kommunikációs Unit Menedzser](https://haszno.com/hu/allasok/kulso/200329) – Racalmas · **68**
-
 ## Hc Linear Kft. (1)
 
 Haszno Score: **81**/100
@@ -409,12 +403,6 @@ Haszno Score: **70**/100
 
 - [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **70**
 
-## Lvc Diamond Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Direkt marketing kampánymenedzser](https://haszno.com/hu/allasok/kulso/426198) – Budapest · **71**
-
 ## Magyar Muszaki és Kozlekedesi Muzeum (2)
 
 Haszno Score: **64**/100
@@ -445,12 +433,6 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Freelance SEO Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/305323) – Hungary · remote · **71**
-
-## Mbh Bank Nyrt. (1)
-
-Haszno Score: **69**/100
-
-- [Prémium specialista - Szolnok (Hősök fiók)](https://haszno.com/hu/allasok/kulso/72675) – Szolnok · **69**
 
 ## Media Markt Magyarország Kft. (1)
 
@@ -654,12 +636,6 @@ Haszno Score: **78**/100
 - [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **78**
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **78**
 
-## Semilab Zrt. (1)
-
-Haszno Score: **64**/100
-
-- [SEM Termék-és Alkalmazásfelelős](https://haszno.com/hu/allasok/kulso/72790) – Budapest · **64**
-
 ## Shoebox Kft. (1)
 
 Haszno Score: **61**/100
@@ -799,12 +775,6 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [App Store Optimization (ASO) Manager — Organic Growth](https://haszno.com/hu/allasok/kulso/396629) – Hungary · remote · **69**
-
-## Xpg Cee Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Product Specialist](https://haszno.com/hu/allasok/kulso/426199) – Budapest · **68**
 
 ## Yadimen Consulting Limited (1)
 

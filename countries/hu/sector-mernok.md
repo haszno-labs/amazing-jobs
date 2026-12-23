@@ -244,9 +244,9 @@ Haszno Score: **76**/100
 
 ## Express Luck Europe Electric Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **83**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/484089) – Szigetszentmiklós · **81**
 
 ## Faurecia (1)
 
@@ -274,10 +274,10 @@ Haszno Score: **85**/100
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **77**
-- [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **83**
+- [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **81**
 
 ## Foxpost Kft. (1)
 
@@ -661,9 +661,9 @@ Haszno Score: **73**/100
 
 ## Richter Gedeon Nyrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Szenior kutató-fejlesztő analitikus](https://haszno.com/hu/allasok/kulso/506055) – Hungary · **70**
+- [Szenior kutató-fejlesztő analitikus](https://haszno.com/hu/allasok/kulso/506055) – Hungary · **65**
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/163960) – Budapest · **80**
 
 ## Roto Elzett Certa Kft. (1)

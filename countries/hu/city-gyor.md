@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-63 open jobs · 49 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+61 open jobs · 47 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,12 +108,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Műszaki beszerző](https://haszno.com/hu/allasok/kulso/409335) – Győr · **73**
-
-## Greenwest Invest Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/426227) – Győr · **68**
 
 ## Gyhg Nonprofit Kft. (1)
 
@@ -272,12 +266,6 @@ Haszno Score: **80**/100
 Haszno Score: **88**/100
 
 - [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **88**
-
-## Porsche Inter Auto Hungaria Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Szervizasszisztens](https://haszno.com/hu/allasok/kulso/72828) – Győr · **64**
 
 ## Prodiák Iskolaszövetkezet (1)
 

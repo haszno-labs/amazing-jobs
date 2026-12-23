@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-166 open jobs · 70 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+167 open jobs · 70 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Docplanner – Spain · remote · **78** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – OGA.ai – Camas, Andalusia, Spain · **69** · 🆕
 - [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – knowmad mood – Spain · **77** · 🆕
 - [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – knowmad mood – Spain · **77** · 🆕
@@ -142,10 +143,11 @@ Haszno Score: **73**/100
 
 - [Senior Global Human Resources Specialist - Spain](https://haszno.com/hu/allasok/kulso/376207) – Spain · remote · **73**
 
-## Docplanner (2)
+## Docplanner (3)
 
 Haszno Score: **76**/100
 
+- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78** · 🆕
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **78**
 - [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **73**
 

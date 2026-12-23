@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-34 open jobs · 19 companies · Haszno Score 75/100
+33 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,12 +53,6 @@ Haszno Score: **56**/100
 Haszno Score: **79**/100
 
 - [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **79**
-
-## Lotte Infracell Hungary Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Vezetőségi tolmács (koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/72791) – Kornye · **67**
 
 ## Mindrift (4)
 

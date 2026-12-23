@@ -1,10 +1,105 @@
 # United States – Egyesült Államok
 
-2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 340 new in 24 h
+2,931 open jobs · 1,430 companies · Haszno Score 74/100 · 🆕 365 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
+
+## Verisk (1)
+
+Haszno Score: **68**/100
+
+- [Actuarial Opportunities](https://haszno.com/hu/allasok/kulso/427581) – United States · **68**
+
+## Verse (1)
+
+Haszno Score: **70**/100
+
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/504375) – United States · remote · **70**
+
+## VIAVI Solutions (1)
+
+Haszno Score: **65**/100
+
+- [AMS Solutions Sales Executive](https://haszno.com/hu/allasok/kulso/431773) – United States · **65**
+
+## Vibrant Emotional Health (3)
+
+Haszno Score: **73**/100
+
+- [Program Manager, 988 Wellness Program](https://haszno.com/hu/allasok/kulso/637996) – United States · **73** · 🆕
+- [Specialist, Quality Improvement](https://haszno.com/hu/allasok/kulso/609505) – United States · **73**
+- [Sr. Motion Designer](https://haszno.com/hu/allasok/kulso/538007) – United States · **73**
+
+## Visante Consulting LLC (1)
+
+Haszno Score: **78**/100
+
+- [IT Security Specialist](https://haszno.com/hu/allasok/kulso/529697) – United States · **78**
+
+## Visio Lending (2)
+
+Haszno Score: **73**/100
+
+- [Mortgage Loan Processor](https://haszno.com/hu/allasok/kulso/638023) – United States · **73** · 🆕
+- [Senior Collateral Underwriter](https://haszno.com/hu/allasok/kulso/627002) – United States · **73** · 🆕
+
+## Vivi (1)
+
+Haszno Score: **70**/100
+
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/538027) – United States · **70**
+
+## VivSoft Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Graphic &amp; Product Designer](https://haszno.com/hu/allasok/kulso/626926) – United States · **73** · 🆕
+
+## Volta Labs, Inc. (1)
+
+Haszno Score: **74**/100
+
+- [Key Account Manager, USA](https://haszno.com/hu/allasok/kulso/455814) – United States · remote · **74**
+
+## Voltera Power (1)
+
+Haszno Score: **70**/100
+
+- [Design Manager (EV Infrastructure)](https://haszno.com/hu/allasok/kulso/504394) – United States · remote · **70**
+
+## Voltus (1)
+
+Haszno Score: **68**/100
+
+- [Senior Corporate Counsel](https://haszno.com/hu/allasok/kulso/431705) – United States · **68**
+
+## Vonage (2)
+
+Haszno Score: **74**/100
+
+- [Enterprise Account Director, New Business (API/CPaaS)](https://haszno.com/hu/allasok/kulso/468480) – United States · remote · **75**
+- [Mid-Market Account Executive, New Business (API/CPaaS)](https://haszno.com/hu/allasok/kulso/468479) – United States · remote · **73**
+
+## Voting Rights Lab (1)
+
+Haszno Score: **70**/100
+
+- [Policy &amp; Legislative Tracking Associate (Remote, Permanent &amp; Temporary Roles)](https://haszno.com/hu/allasok/kulso/529687) – United States · **70**
+
+## Voyant Photonics (2)
+
+Haszno Score: **73**/100
+
+- [Photonics Layout Engineer (Onsite/Hybrid)](https://haszno.com/hu/allasok/kulso/631367) – United States · **73** · 🆕
+- [Senior Silicon Photonics Design Engineer](https://haszno.com/hu/allasok/kulso/631269) – United States · **73** · 🆕
+
+## VSP Vision (1)
+
+Haszno Score: **68**/100
+
+- [Director, Claim Intake and Payment Integrity](https://haszno.com/hu/allasok/kulso/431776) – United States · **68**
 
 ## VT Enterprise (1)
 
@@ -71,6 +166,13 @@ Haszno Score: **77**/100
 - [(USA) Senior Manager, Tax](https://haszno.com/hu/allasok/kulso/551495) – United States · **77**
 - [Manager, Advanced Analytics, Gaming &amp; Toys](https://haszno.com/hu/allasok/kulso/538005) – United States · **77**
 - [Principal, Software Engineer - Walmart Data Ventures](https://haszno.com/hu/allasok/kulso/538001) – United States · **77**
+
+## Ware Malcomb (2)
+
+Haszno Score: **78**/100
+
+- [Job Captain, Architecture - Advanced Projects Group](https://haszno.com/hu/allasok/kulso/642874) – United States · remote · **78** · 🆕
+- [Project Manager, Architecture - Advanced Projects Group](https://haszno.com/hu/allasok/kulso/642863) – United States · remote · **78** · 🆕
 
 ## Wasabi Technologies (2)
 
@@ -301,11 +403,13 @@ Haszno Score: **65**/100
 
 - [Relentlessly Curious Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/504773) – USA · **65**
 
-## Yubico (1)
+## Yubico (3)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
-- [Enterprise Account Director, West](https://haszno.com/hu/allasok/kulso/500321) – United States · remote · **75**
+- [Commercial Named Account Executive](https://haszno.com/hu/allasok/kulso/642879) – United States · remote · **84** · 🆕
+- [Enterprise Account Director, Central](https://haszno.com/hu/allasok/kulso/642865) – United States · remote · **82** · 🆕
+- [Enterprise Account Director, West](https://haszno.com/hu/allasok/kulso/500321) – United States · remote · **77**
 
 ## Zapier (1)
 
@@ -384,10 +488,12 @@ Haszno Score: **65**/100
 
 - [Senior Staff Security Engineer, Vulnerability Management](https://haszno.com/hu/allasok/kulso/427687) – United States · **65**
 
-## Zocks (2)
+## Zocks (4)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Principal Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/642880) – United States · remote · **83** · 🆕
+- [Solution Consultant](https://haszno.com/hu/allasok/kulso/642866) – United States · remote · **85** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/504373) – United States · remote · **80**
 - [Principal Content Marketer](https://haszno.com/hu/allasok/kulso/504369) – United States · remote · **78**
 

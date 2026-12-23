@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-48 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+47 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,12 +121,11 @@ Haszno Score: **74**/100
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/475697) – Kecskemét · **74**
 - [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/475696) – Kecskemét · **74**
 
-## Lear Corporation Hungary Kft. Kecskemet (2)
+## Lear Corporation Hungary Kft. Kecskemet (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **76**
-- [Termelési és munkaügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/426086) – Kecskemét · **71**
 
 ## Lipoti Pekseg Kft. (1)
 
