@@ -1,11 +1,12 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-26 open jobs · 17 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+27 open jobs · 18 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Grand Hotel Kempinski High Tatras – Štrbské Pleso, Vysoké Tatry · **72** · 🆕
 - [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – VPS Vysoké Tatry, s.r.o. – Vysoké Tatry · **76** · 🆕
 
 ## APLEND, s.r.o. (3)
@@ -33,6 +34,12 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Čašníčka / čašník](https://haszno.com/hu/allasok/kulso/585587) – Tatranská Lomnica, Vysoké Tatry · **72**
+
+## Grand Hotel Kempinski High Tatras (1)
+
+Haszno Score: **72**/100
+
+- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Štrbské Pleso, Vysoké Tatry · **72** · 🆕
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
 

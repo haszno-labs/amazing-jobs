@@ -1,19 +1,25 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-343 open jobs · 213 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+344 open jobs · 214 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – A.P. Moller - Maersk – Budapest · **75** · 🆕
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Wizz Air – Budapest · **78** · 🆕
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Flaga Hungaria Kft. – Budaörs · **81** · 🆕
 
 ## A Credit Kft. (1)
 
 Haszno Score: **81**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – Mór · **81**
+
+## A.P. Moller - Maersk (1)
+
+Haszno Score: **75**/100
+
+- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **75** · 🆕
 
 ## ABBYY (1)
 
@@ -351,7 +357,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81** · 🆕
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
 
 ## Flamstop Kft. (1)
 
@@ -1139,9 +1145,9 @@ Haszno Score: **78**/100
 
 ## Sole Mizo Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **73**
+- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **71**
 
 ## Spar Magyarország Kft. (4)
 

@@ -97,9 +97,9 @@ Haszno Score: **73**/100
 
 ## Szigeti Co Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **73**
+- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **71**
 
 ## Vem Metal Kft. (1)
 

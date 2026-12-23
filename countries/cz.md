@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,500 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,500 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Solvertech – Zašová · **69** · 🆕
 - [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – DeepScout – Praha · **69** · 🆕
@@ -17,7 +17,6 @@
 - [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Deloitte – Brno, South Moravia, Czech Republic · **78** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -5149,7 +5148,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **78** · 🆕
+- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **78**
 
 ## Deloitte Advisory s.r.o. (1)
 

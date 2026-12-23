@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-956 open jobs
+958 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,10 +47,11 @@
 
 - [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Staphyt Hungary Kft. – Alsonana · **75**
 
-## Alsónémedi (7)
+## Alsónémedi (8)
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Beck And Partners Kft. – Alsónémedi · **85**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Gls General Logistics Systems Hungary Kft. – Alsónémedi · **83**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – PENNY Hungary – Alsónémedi · **67**
 - [Senior bérszámfejtési és TB-i ügyintéző (LV)](https://haszno.com/hu/allasok/kulso/572003) – Tech People Hungary Kft. – Alsónémedi · **85**
 - [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – PENNY – Alsónémedi · **70**
 - [TOBORZÁSI ÉS KIVÁLASZTÁSI CSOPORTVEZETŐ](https://haszno.com/hu/allasok/kulso/324347) – Penny Market Kft. – Alsónémedi · **83**
@@ -515,8 +516,8 @@
 
 ## Dunakeszi (11)
 
-- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81**
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Control X Medical Zrt. – Dunakeszi · **78**
+- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/524110) – Galvanize Nutrition Kft. – Dunakeszi · **78**
 - [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **73**
 - [Komissziózás és árufeltöltés Dunakeszin](https://haszno.com/hu/allasok/kulso/499386) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Dunakeszi · **80**
@@ -710,6 +711,10 @@
 - [IMPIEGATO LOGISTICO – GRANAROLO (BO)](https://haszno.com/hu/allasok/kulso/548470) – Humangest SpA Filiale di Bologna – Granarolo dell'Emilia (BO) · **62**
 - [Addetto/a Logistica - Categorie Protette L.68/99](https://haszno.com/hu/allasok/kulso/544500) – Orienta Divisione Categorie Protette – Granarolo dell'Emilia (BO) · **72**
 
+## Greater Szeged Area (1)
+
+- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Mars – Greater Szeged Area · **75** · 🆕
+
 ## Gyál (5)
 
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/546251) – Profession Services – Gyál · **77**
@@ -720,7 +725,7 @@
 
 ## Gyongyosfalu (1)
 
-- [Hegesztőmérnök / Schweißingenieur](https://haszno.com/hu/allasok/kulso/619581) – Doll Hungaria Kft. – Gyongyosfalu · **78** · 🆕
+- [Hegesztőmérnök / Schweißingenieur](https://haszno.com/hu/allasok/kulso/619581) – Doll Hungaria Kft. – Gyongyosfalu · **78**
 
 ## Gyömrő (2)
 
@@ -894,7 +899,7 @@
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/490935) – Dometic Zrt. – Jászberény · **78**
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/442355) – Dometic Zrt. – Jászberény · **76**
 - [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/442356) – Dometic Zrt. – Jászberény · **76**
-- [Üzletvezető (Jászberény)](https://haszno.com/hu/allasok/kulso/358237) – Pepco Hungary Kft. – Jászberény · **86**
+- [Üzletvezető (Jászberény)](https://haszno.com/hu/allasok/kulso/358237) – Pepco Hungary Kft. – Jászberény · **83**
 - [Eladó-pénztáros (Jászberény)](https://haszno.com/hu/allasok/kulso/341159) – Pepco Hungary Kft. – Jászberény · **83**
 - [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Rosenberger Automotive Cabling Kft. – Jászberény · **75**
 - [Maintenance manager](https://haszno.com/hu/allasok/kulso/129116) – Sangsin Hungary Kft. – Jászberény · **69**
@@ -978,7 +983,7 @@
 - [Visual Merchandiser (Keszthely, teljes munkaidő)](https://haszno.com/hu/allasok/kulso/491048) – C A Mode Kft. – Keszthely · **73**
 - [Gazdasági vezető](https://haszno.com/hu/allasok/kulso/442472) – Antal Kft. – Keszthely · **78**
 - [Inside Sales Engineer (LV)](https://haszno.com/hu/allasok/kulso/341256) – Tech People Hungary Kft. – Keszthely · **80**
-- [Eladó-pénztáros (Keszthely)](https://haszno.com/hu/allasok/kulso/129226) – Pepco Hungary Kft. – Keszthely · **78**
+- [Eladó-pénztáros (Keszthely)](https://haszno.com/hu/allasok/kulso/129226) – Pepco Hungary Kft. – Keszthely · **74**
 - [Alkatrész értékesítő (LV)](https://haszno.com/hu/allasok/kulso/129235) – Tech People Hungary Kft. – Keszthely · **71**
 
 ## Kethely (1)
@@ -1607,9 +1612,9 @@
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Lpp Hungary Kft. – Salgótarján · **80**
 - [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Orszagos Rendor Fokapitanysag – Salgótarján · **73**
 - [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/248631) – Dr Orkenyi Eva Kozjegyzoi Irodaja – Salgótarján · **62**
-- [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129133) – Pepco Hungary Kft. – Salgótarján · **78**
-- [Csoportvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129134) – Pepco Hungary Kft. – Salgótarján · **78**
-- [Eladó-pénztáros (Salgótarján)](https://haszno.com/hu/allasok/kulso/129135) – Pepco Hungary Kft. – Salgótarján · **78**
+- [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129133) – Pepco Hungary Kft. – Salgótarján · **74**
+- [Csoportvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129134) – Pepco Hungary Kft. – Salgótarján · **74**
+- [Eladó-pénztáros (Salgótarján)](https://haszno.com/hu/allasok/kulso/129135) – Pepco Hungary Kft. – Salgótarján · **74**
 
 ## San Giovanni in Persiceto (BO) (1)
 
@@ -1916,7 +1921,7 @@
 
 ## Uri (1)
 
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Melon Hr Technology Kft. – Uri · **78**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Melon Hr Technology Kft. – Uri · **74**
 
 ## Vác (11)
 
@@ -1971,7 +1976,7 @@
 - [Roncsolásmentes anyagvizsgáló](https://haszno.com/hu/allasok/kulso/559969) – Humán Centrum Kft. – Veresegyház · **78**
 - [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Mind-Diák Iskolaszövetkezet – Veresegyház · **75**
 - [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Mind-Diák Iskolaszövetkezet – Veresegyház · **75**
-- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Butter Layers Kft. – Veresegyhaz · **70**
+- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Butter Layers Kft. – Veresegyhaz · **66**
 
 ## Vertesszolos (1)
 
@@ -2014,4 +2019,4 @@
 
 ## Zurich (1)
 
-- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Eth – Zurich · **70**
+- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Eth – Zurich · **68**

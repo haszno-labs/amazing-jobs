@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-2,904 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 361 new in 24 h
+2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 351 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (361)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (351)
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – Deloitte – New York, NY · **78** · 🆕
 - [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Motus – Chicago, IL · **73** · 🆕
 - [Legal Billing Coordinator (Billing Specialist)](https://haszno.com/hu/allasok/kulso/637952) – RR Donnelley – United States · **75** · 🆕
 - [Senior Product Manager - AI Infrastructure Management](https://haszno.com/hu/allasok/kulso/637953) – Mirantis – United States · **80** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Project Manager - Government](https://haszno.com/hu/allasok/kulso/638032) – CDW – United States · **77** · 🆕
 - [Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/638033) – Connexus Credit Union – United States · **70** · 🆕
 - [SIU Senior Investigator](https://haszno.com/hu/allasok/kulso/638037) – EMC Insurance – United States · **70** · 🆕
-- [Sr Product Manager - Data Partnerships](https://haszno.com/hu/allasok/kulso/638039) – Eftsure – United States · **73** · 🆕
-- … 321 more, marked 🆕 in the company list (all parts)
+- … 311 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -387,7 +387,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior Backend Engineer, GraphQL](https://haszno.com/hu/allasok/kulso/622382) – United States · **70** · 🆕
+- [Senior Backend Engineer, GraphQL](https://haszno.com/hu/allasok/kulso/622382) – United States · **70**
 
 ## Akamai Technologies (5)
 
@@ -869,7 +869,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/622389) – United States · **70** · 🆕
+- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/622389) – United States · **70**
 
 ## Atomic (1)
 
@@ -2302,7 +2302,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Mgr, Enterprise Automation](https://haszno.com/hu/allasok/kulso/622384) – United States · **70** · 🆕
+- [Mgr, Enterprise Automation](https://haszno.com/hu/allasok/kulso/622384) – United States · **70**
 
 ## CourseCareers (4)
 
@@ -2575,10 +2575,12 @@ Haszno Score: **76**/100
 - [Partnerships &amp; Alliances Manager](https://haszno.com/hu/allasok/kulso/573035) – United States · remote · **76**
 - [Enterprise Account Executive, SaaS Sales -- Mountain and Pacific NW](https://haszno.com/hu/allasok/kulso/573031) – United States · remote · **76**
 
-## Deloitte (2)
+## Deloitte (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **78** · 🆕
+- [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **78**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **76**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **76**
 
@@ -4054,7 +4056,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Auto Physical Damage Sr Appraiser - General Motors Insurance](https://haszno.com/hu/allasok/kulso/622387) – United States · **70** · 🆕
+- [Auto Physical Damage Sr Appraiser - General Motors Insurance](https://haszno.com/hu/allasok/kulso/622387) – United States · **70**
 
 ## GoHealth Urgent Care (1)
 
@@ -4450,7 +4452,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Customer Success Manager \| Fully Remote US](https://haszno.com/hu/allasok/kulso/622401) – United States · **78** · 🆕
+- [Customer Success Manager \| Fully Remote US](https://haszno.com/hu/allasok/kulso/622401) – United States · **78**
 
 ## HOME DEPOT U.S.A., INC. (1)
 
@@ -6615,7 +6617,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Associate Director, PKU Marketing](https://haszno.com/hu/allasok/kulso/622403) – United States · **77** · 🆕
+- [Associate Director, PKU Marketing](https://haszno.com/hu/allasok/kulso/622403) – United States · **77**
 - [Associate Director, Enterprise Integration, Strategic Planning &amp; Operations](https://haszno.com/hu/allasok/kulso/573405) – United States · **77**
 - [Senior Manager, Process Optimization](https://haszno.com/hu/allasok/kulso/569284) – United States · **77**
 
@@ -8679,7 +8681,7 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Life &amp; Annuity Advisor \| Work From Anywhere \| Real Mentorship](https://haszno.com/hu/allasok/kulso/622412) – United States · **75**
-- [Senior Life &amp; Annuity Sales Agent \| 100% Remote, Live &amp; Work Anywhere](https://haszno.com/hu/allasok/kulso/622396) – United States · **75** · 🆕
+- [Senior Life &amp; Annuity Sales Agent \| 100% Remote, Live &amp; Work Anywhere](https://haszno.com/hu/allasok/kulso/622396) – United States · **75**
 - [Life &amp; Annuity Sales Agent - Remote, Training Provided](https://haszno.com/hu/allasok/kulso/582888) – United States · **75**
 - [Experienced Life Insurance Agent \| Remote \| Own Your Book](https://haszno.com/hu/allasok/kulso/582887) – United States · **75**
 
@@ -9387,7 +9389,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Senior Creator Partnerships Specialist](https://haszno.com/hu/allasok/kulso/622385) – United States · **73** · 🆕
+- [Senior Creator Partnerships Specialist](https://haszno.com/hu/allasok/kulso/622385) – United States · **73**
 - [TikTok Shop Affiliate Coordinator (Sparkpod)](https://haszno.com/hu/allasok/kulso/609616) – United States · **73**
 
 ## UOH UPS Inc (Ohio) (2)
@@ -9434,7 +9436,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Director of Leadership Annual Giving](https://haszno.com/hu/allasok/kulso/622397) – United States · **70** · 🆕
+- [Director of Leadership Annual Giving](https://haszno.com/hu/allasok/kulso/622397) – United States · **70**
 
 ## USA TODAY (1)
 
@@ -9502,7 +9504,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Junior Full Stack Web Developer\: C\#, ASP.NET (SaaS)](https://haszno.com/hu/allasok/kulso/622392) – United States · **70** · 🆕
+- [Junior Full Stack Web Developer\: C\#, ASP.NET (SaaS)](https://haszno.com/hu/allasok/kulso/622392) – United States · **70**
 
 ## VaxCare (1)
 
@@ -9653,9 +9655,3 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Director, Claim Intake and Payment Integrity](https://haszno.com/hu/allasok/kulso/431776) – United States · **68**
-
-## VT Enterprise (1)
-
-Haszno Score: **68**/100
-
-- [Technical Blogger, Writer (Telecommute)](https://haszno.com/hu/allasok/kulso/435840) – United States · **68**

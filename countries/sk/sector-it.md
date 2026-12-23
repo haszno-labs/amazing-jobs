@@ -1,12 +1,16 @@
 # IT · Slovakia – Szlovákia
 
-510 open jobs · 233 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+514 open jobs · 233 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
+- [Finančný analytik/finančná analytička so zameraním na Power BI](https://haszno.com/hu/allasok/kulso/641137) – Talent Solutions, s.r.o. – Bratislava · **86** · 🆕
+- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Manuvia, a. s. – Slovakia · **70** · 🆕
+- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Manuvia, a. s. – Žilina · **78** · 🆕
+- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Manuvia, a. s. – Slovakia · **68** · 🆕
 - [IT technik](https://haszno.com/hu/allasok/kulso/639180) – GOPAS SR, a.s. – Dr. Vladimíra Clementisa, Bratislava · **79** · 🆕
 - [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – BTCS Slovakia s. r. o. – Bottova 1, Bratislava · **78** · 🆕
 
@@ -904,10 +908,13 @@ Haszno Score: **78**/100
 - [Finančný analytik / Finančná analytička so znalosťou Power BI](https://haszno.com/hu/allasok/kulso/588063) – Bratislava · **81**
 - [Simulation &amp; Software Development Engineer (FEM)](https://haszno.com/hu/allasok/kulso/584246) – Trenčiansky kraj · **86**
 
-## Manuvia, a. s. (6)
+## Manuvia, a. s. (9)
 
 Haszno Score: **73**/100
 
+- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **70** · 🆕
+- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Žilina · **78** · 🆕
+- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **68** · 🆕
 - [Technical Lead (m/f) -JAVA 8-21, React, Azure/AWS -GLOBAL project](https://haszno.com/hu/allasok/kulso/545784) – Bratislava · **69**
 - [Senior Specialist Client Services (m/f) - SCCM, MS Intune, M365](https://haszno.com/hu/allasok/kulso/545205) – Bratislava · **73**
 - [IT technik pre monitoring (m/ž)](https://haszno.com/hu/allasok/kulso/545061) – Bratislava · **76**
@@ -1473,10 +1480,11 @@ Haszno Score: **82**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/576429) – Bottova 2a, Bratislava · **82**
 
-## Talent Solutions, s.r.o. (4)
+## Talent Solutions, s.r.o. (5)
 
 Haszno Score: **83**/100
 
+- [Finančný analytik/finančná analytička so zameraním na Power BI](https://haszno.com/hu/allasok/kulso/641137) – Bratislava · **86** · 🆕
 - [Penetration Tester – Full Environment Testing](https://haszno.com/hu/allasok/kulso/592612) – District Nitra · **81**
 - [Lead Java Developer (Spring Boot, React)](https://haszno.com/hu/allasok/kulso/588029) – Bratislava · **77**
 - [Java Engineering Team Lead (Bratislava, German B2)](https://haszno.com/hu/allasok/kulso/576629) – Bratislava · **86**

@@ -1,14 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-337 open jobs · 197 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+338 open jobs · 198 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – SAP – Budapest · **76** · 🆕
-- [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Kolmar Group AG – Hungary · **70** · 🆕
-- [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – K H Bank Zrt. – Budapest · **88** · 🆕
 
 ## ABBYY (13)
 
@@ -606,7 +604,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – Budapest · **88** · 🆕
+- [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – Budapest · **88**
 - [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **88**
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **88**
 - [banki tanácsadó (kkv) - Kiskunhalas](https://haszno.com/hu/allasok/kulso/524093) – Kiskunhalas · **88**
@@ -625,7 +623,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Hungary · **70** · 🆕
+- [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Hungary · **70**
 
 ## Kostal Global Business Services Center Kft. (6)
 
@@ -682,9 +680,9 @@ Haszno Score: **67**/100
 
 ## Kronospan (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Könyvelő (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/523508) – Hungary · **70**
+- [Könyvelő (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/523508) – Hungary · **65**
 
 ## Külső-Pesti Tankerületi Központ (1)
 
@@ -878,6 +876,12 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [Supplementary Health Insurance Advisor](https://haszno.com/hu/allasok/kulso/571924) – Rl · **70**
+
+## MVM (1)
+
+Haszno Score: **76**/100
+
+- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **76**
 
 ## Mvm Informatika Zrt. (2)
 
@@ -1092,9 +1096,9 @@ Haszno Score: **73**/100
 
 ## Specitec SA (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Accounting Specialist for a Private Bank - Permanent position](https://haszno.com/hu/allasok/kulso/475712) – Hungary · **68**
+- [Accounting Specialist for a Private Bank - Permanent position](https://haszno.com/hu/allasok/kulso/475712) – Hungary · **66**
 
 ## Spice Communication Kft. (1)
 
@@ -1197,11 +1201,11 @@ Haszno Score: **68**/100
 
 ## Tulip Interfaces (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/595961) – Budapest, Hungary · **100**
 - [AP Accountant](https://haszno.com/hu/allasok/kulso/595960) – Budapest, Hungary · **100**
-- [AR Accountant](https://haszno.com/hu/allasok/kulso/523509) – Hungary · **79**
+- [AR Accountant](https://haszno.com/hu/allasok/kulso/523509) – Hungary · **74**
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/499389) – Hungary · **70**
 - [AP Accountant](https://haszno.com/hu/allasok/kulso/499388) – Hungary · **70**
 

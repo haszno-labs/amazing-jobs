@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-61 open jobs · 48 companies · Haszno Score 77/100
+62 open jobs · 48 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,10 +131,11 @@ Haszno Score: **78**/100
 - [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
 - [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **81**
 
-## Győri Tankerületi Központ (1)
+## Győri Tankerületi Központ (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **70**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
 
 ## Hilti Group (1)

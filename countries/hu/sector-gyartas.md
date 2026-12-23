@@ -812,11 +812,11 @@ Haszno Score: **76**/100
 
 ## Melon Hr Technology Kft. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Kisber · **83**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Uri · **78**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Uri · **74**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/87668) – Nagykanizsa · **74**
 
 ## Mercedes-Benz Group (1)
@@ -1183,9 +1183,9 @@ Haszno Score: **68**/100
 
 ## Szigeti Co Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **73**
+- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **71**
 
 ## Tdk Hungary Components Kft. (1)
 

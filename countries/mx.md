@@ -204,9 +204,9 @@ Haszno Score: **73**/100
 
 ## Kinsta (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Support Engineer](https://haszno.com/hu/allasok/kulso/485006) – Mexico · remote · **71**
+- [Support Engineer](https://haszno.com/hu/allasok/kulso/485006) – Mexico · remote · **73**
 
 ## Lingaro (3)
 

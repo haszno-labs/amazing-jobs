@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-197 open jobs · 86 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+198 open jobs · 87 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,9 +72,9 @@ Haszno Score: **88**/100
 
 ## Butter Layers Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **70**
+- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **66**
 
 ## Cloud Network Technology Kft. (1)
 
@@ -527,11 +527,11 @@ Haszno Score: **73**/100
 
 ## Pizza Forte Kft. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Területi vezető](https://haszno.com/hu/allasok/kulso/483976) – Hungary · **66**
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475853) – Budapest · **76**
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **76**
+- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475853) – Budapest · **74**
+- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **74**
 
 ## Pizzavas Kft. (1)
 
@@ -577,6 +577,12 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **76** · 🆕
+
+## Remedios Magyarország Kft. (1)
+
+Haszno Score: **79**/100
+
+- [Felszolgáló - Anantara New York Palace Hotel\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/640594) – Budapest · **79**
 
 ## Rmc Medical Zrt. (1)
 

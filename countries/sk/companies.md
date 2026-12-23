@@ -3000,10 +3000,25 @@ Haszno Score: **64**/100
 
 - [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/579222) – Haanova 28, Petržalka · **64**
 
-## BILLA s.r.o. (91)
+## BILLA s.r.o. (106)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Štúrovo](https://haszno.com/hu/allasok/kulso/640588) – Štúrovo · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Komjatice](https://haszno.com/hu/allasok/kulso/640587) – Komjatice · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640584) – Dunajská Streda · **82** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640583) – Dunajská Streda · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Staré Mesto](https://haszno.com/hu/allasok/kulso/640580) – Bratislava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Karadžičova ul.](https://haszno.com/hu/allasok/kulso/640579) – Bratislava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava](https://haszno.com/hu/allasok/kulso/640578) – Bratislava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/640577) – Bratislava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Mýtna ul.](https://haszno.com/hu/allasok/kulso/640576) – Bratislava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Muchovo námestie](https://haszno.com/hu/allasok/kulso/640575) – Bratislava · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Bratislava, Staré Mesto - Carlton](https://haszno.com/hu/allasok/kulso/640568) – Bratislava · **82** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/640567) – Bratislava · **82** · 🆕
 - [Špecialista oddelenia (ž/m) - Žilina](https://haszno.com/hu/allasok/kulso/607517) – Žilina · **82**
 - [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82**
 - [Obchodný pracovník (ž/m) - Spišská Nová Ves, OC Madaras](https://haszno.com/hu/allasok/kulso/607513) – Spišská Nová Ves · **82**
@@ -3275,6 +3290,12 @@ Haszno Score: **75**/100
 
 - [Pracovník lahôdkarskej výroby](https://haszno.com/hu/allasok/kulso/574862) – Majerská 56, Vrakuňa · **75**
 
+## Bodhi s.r.o. - www&#46;bodhispa.sk (1)
+
+Haszno Score: **79**/100
+
+- [Práca s prírodnou kozmetikou BODHI® - full/part time](https://haszno.com/hu/allasok/kulso/641146) – Námestie Andreja Hlinku, Bratislava · **79** · 🆕
+
 ## BOGE Elastmetall Slovakia, a.s. (1)
 
 Haszno Score: **74**/100
@@ -3486,10 +3507,11 @@ Haszno Score: **70**/100
 
 - [Zástupca/zástupkyňa predajne BA Rača - znalosť maďarského jazyka](https://haszno.com/hu/allasok/kulso/591648) – Púchovská 10, Bratislava · **70**
 
-## Brightpick s. r. o. (10)
+## Brightpick s. r. o. (11)
 
 Haszno Score: **73**/100
 
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **74** · 🆕
 - [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 - [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Poď s nami skladať roboty! - Montážnik (m/ž) mobilných robotov](https://haszno.com/hu/allasok/kulso/592453) – Bratislava · **69**
@@ -4173,6 +4195,13 @@ Haszno Score: **77**/100
 Haszno Score: **66**/100
 
 - [Finančný účtovník / Finančná účtovníčka](https://haszno.com/hu/allasok/kulso/588265) – Bratislava · **66**
+
+## Cestovná kancelária DAKA, s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Product Tester &amp; Tech/AI Sales Specialist (m/ž) – DAKA Soft (2 pozície)](https://haszno.com/hu/allasok/kulso/640566) – Bojnická 18, Bratislava · **80** · 🆕
+- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – 29. augusta 37, Banská Bystrica · **82** · 🆕
 
 ## CET PLUS spol. s r.o. (1)
 
@@ -7299,10 +7328,3 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Data Security Analyst](https://haszno.com/hu/allasok/kulso/594578) – Remote work · **74**
-
-## ESET, Psychoterapeutická a psychosomatická klinika, s.r.o. (2)
-
-Haszno Score: **80**/100
-
-- [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – Úvalská, Strašnice · **80**
-- [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – Úvalská, Strašnice · **80**

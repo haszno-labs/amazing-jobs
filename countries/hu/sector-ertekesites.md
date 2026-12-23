@@ -1,16 +1,15 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-436 open jobs · 265 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+436 open jobs · 265 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Értékesítési képviselő](https://haszno.com/hu/allasok/kulso/629873) – Mateco Hungary Kft. – Szikszo · **81** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Le Sorelle Kereskedelmi és Szolgáltató Bt. – Hungary · **70** · 🆕
 - [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
 - [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – INNIO Group – Budapest · **77** · 🆕
-- [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Emauzer Kft. – Budapest · **78** · 🆕
 
 ## ABB (2)
 
@@ -435,7 +434,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Budapest · **78** · 🆕
+- [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Budapest · **78**
 
 ## Emerson (1)
 
@@ -493,9 +492,9 @@ Haszno Score: **61**/100
 
 ## Experis AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Cashier Desk Specialist](https://haszno.com/hu/allasok/kulso/475711) – Hungary · **65**
+- [Cashier Desk Specialist](https://haszno.com/hu/allasok/kulso/475711) – Hungary · **63**
 
 ## Express Luck Europe Electric Kft. (1)
 
@@ -1205,15 +1204,15 @@ Haszno Score: **79**/100
 
 ## Pepco Hungary Kft. (25)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Mezokovacshaza · **88**
 - [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Maglod · **88**
 - [Eladó-pénztáros (Pilisvörösvár)](https://haszno.com/hu/allasok/kulso/546246) – Pilisvörösvár · **88**
 - [Eladó-pénztáros (Balatonalmádi)](https://haszno.com/hu/allasok/kulso/491036) – Balatonalmadi · **83**
 - [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **83**
-- [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **86**
-- [Üzletvezető (Jászberény)](https://haszno.com/hu/allasok/kulso/358237) – Jászberény · **86**
+- [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **83**
+- [Üzletvezető (Jászberény)](https://haszno.com/hu/allasok/kulso/358237) – Jászberény · **83**
 - [Eladó-pénztáros (Jászberény)](https://haszno.com/hu/allasok/kulso/341159) – Jászberény · **83**
 - [Eladó-pénztáros (Mezőkövesd)](https://haszno.com/hu/allasok/kulso/276572) – Mezokovesd · **83**
 - [Eladó-pénztáros (Hatvan)](https://haszno.com/hu/allasok/kulso/276571) – Hatvan · **83**
@@ -1228,10 +1227,10 @@ Haszno Score: **83**/100
 - [Eladó-pénztáros (Ajka)](https://haszno.com/hu/allasok/kulso/261395) – Ajka · **83**
 - [Eladó-pénztáros (Szigetszentmiklós)](https://haszno.com/hu/allasok/kulso/171059) – Szigetszentmiklós · **78**
 - [Eladó-pénztáros (Budapest, Campona)](https://haszno.com/hu/allasok/kulso/157134) – Budapest · **83**
-- [Eladó-pénztáros (Keszthely)](https://haszno.com/hu/allasok/kulso/129226) – Keszthely · **78**
-- [Eladó-pénztáros (Szombathely)](https://haszno.com/hu/allasok/kulso/129200) – Szombathely · **78**
-- [Eladó-pénztáros (Salgótarján)](https://haszno.com/hu/allasok/kulso/129135) – Salgótarján · **78**
-- [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129133) – Salgótarján · **78**
+- [Eladó-pénztáros (Keszthely)](https://haszno.com/hu/allasok/kulso/129226) – Keszthely · **74**
+- [Eladó-pénztáros (Szombathely)](https://haszno.com/hu/allasok/kulso/129200) – Szombathely · **74**
+- [Eladó-pénztáros (Salgótarján)](https://haszno.com/hu/allasok/kulso/129135) – Salgótarján · **74**
+- [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129133) – Salgótarján · **74**
 
 ## Petite Geneve Petrovic Kft. (1)
 

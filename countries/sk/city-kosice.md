@@ -1,11 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-500 open jobs · 236 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+502 open jobs · 237 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Operátor Lisu aj pre absolventov (m,ž)](https://haszno.com/hu/allasok/kulso/641136) – Manuvia, a. s. – Košice · **76** · 🆕
+- [Farmaceut/ka](https://haszno.com/hu/allasok/kulso/641135) – PHARMACOPOLA LEKÁREŇ, s.r.o. – Cesta pod Hradovou, Košice · **77** · 🆕
 - [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – GOLDEN ROYAL Group, s.r.o. – Vodná 8, Košice · **80** · 🆕
 - [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/639162) – ČSOB Finančná skupina – Košice · **76** · 🆕
 - [Security Monitoring Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/636672) – ESET, spol. s r.o. – Košice · **64** · 🆕
@@ -1001,10 +1003,11 @@ Haszno Score: **79**/100
 
 - [Site HSE Manager \| projekt Košice \| onsite](https://haszno.com/hu/allasok/kulso/582258) – Košice · **79**
 
-## Manuvia, a. s. (12)
+## Manuvia, a. s. (13)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Operátor Lisu aj pre absolventov (m,ž)](https://haszno.com/hu/allasok/kulso/641136) – Košice · **76** · 🆕
 - [Nový rok nová práca - Testovanie kontrola finálnych produktov (m,ž) praca kde ste ocennení - 12 hod zmeny](https://haszno.com/hu/allasok/kulso/636610) – Košice · **76** · 🆕
 - [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/582254) – Košice · **71**
 - [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/548027) – Košice · **71**
@@ -1204,6 +1207,12 @@ Haszno Score: **54**/100
 Haszno Score: **71**/100
 
 - [Zástupca /-kyňa stavbyvedúceho pre inžinierske siete - junior](https://haszno.com/hu/allasok/kulso/584464) – Košice · **71**
+
+## PHARMACOPOLA LEKÁREŇ, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Farmaceut/ka](https://haszno.com/hu/allasok/kulso/641135) – Cesta pod Hradovou, Košice · **77** · 🆕
 
 ## PHOBOS spol. s r.o. (1)
 

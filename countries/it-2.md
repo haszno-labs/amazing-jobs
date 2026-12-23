@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,088 open jobs · 1,069 companies · Haszno Score 67/100 · 🆕 46 new in 24 h
+4,100 open jobs · 1,073 companies · Haszno Score 67/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2063,6 +2063,12 @@ Haszno Score: **60**/100
 - [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/566042) – Busto Arsizio (VA) · **60**
 - [ADDETTO / A VENDITE - PANIFICIO](https://haszno.com/hu/allasok/kulso/556762) – Busto Arsizio (VA) · **60**
 
+## Synergie Filiale di Cantù (1)
+
+Haszno Score: **57**/100
+
+- [OPERAIO / A METALMECCANICO - ANCHE SENZA ESPERIENZA](https://haszno.com/hu/allasok/kulso/640555) – Brenna (CO) · **57** · 🆕
+
 ## Synergie Filiale di Castano Primo (MI) (2)
 
 Haszno Score: **62**/100
@@ -2079,11 +2085,12 @@ Haszno Score: **63**/100
 - [OPERAIO/A IN FALEGNAMERIA](https://haszno.com/hu/allasok/kulso/616111) – Castelfiorentino (FI) · **62**
 - [SALDATORE / SALDATRICE](https://haszno.com/hu/allasok/kulso/557143) – Certaldo (FI) · **62**
 
-## Synergie Filiale di Catania (1)
+## Synergie Filiale di Catania (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Capo Area e Capo Squadra-SIRACUSA](https://haszno.com/hu/allasok/kulso/557401) – Priolo Gargallo (SR) · **69**
+- [SISTEMISTA JUNIOR – BARCELLONA POZZO DI GOTTO (ME)](https://haszno.com/hu/allasok/kulso/640552) – Barcellona Pozzo di Gotto (ME) · **62** · 🆕
+- [Capo Area e Capo Squadra-SIRACUSA](https://haszno.com/hu/allasok/kulso/557401) – Priolo Gargallo (SR) · **72**
 
 ## Synergie Filiale di Cernusco sul Naviglio (3)
 
@@ -2474,16 +2481,25 @@ Haszno Score: **64**/100
 - [CHANNEL&amp;DIGITAL SALES-COLOGNOLA AI COLLI (VR)](https://haszno.com/hu/allasok/kulso/563153) – Verona Provincia · **64**
 - [RESPONSABILE QUALITÀ-SETTORE EDILE-CASTEL D'AZZANO](https://haszno.com/hu/allasok/kulso/557544) – Castel d'Azzano (VR) · **64**
 
+## Synergie Filiale di Vicenza (1)
+
+Haszno Score: **59**/100
+
+- [STAGE HR RECRUITER PER STAFF INTERNO](https://haszno.com/hu/allasok/kulso/640551) – provincia di Vicenza · **59** · 🆕
+
 ## Synergie Italia Divisione Permanent Bergamasco (1)
 
 Haszno Score: **59**/100
 
 - [OPERAIO/OPERAIA ATTREZZISTA TORNI CNC](https://haszno.com/hu/allasok/kulso/547042) – Morengo (BG) · **59**
 
-## Synergie Sede (113)
+## Synergie Sede (116)
 
 Haszno Score: **65**/100
 
+- [AUTISTA C-CQC ADDETTO/A ALLO SPURGO](https://haszno.com/hu/allasok/kulso/640554) – provincia di Ferrara · **62** · 🆕
+- [MAGAZZINIERE CON PATENTINO DEL MULETTO - SETTORE LEGNO](https://haszno.com/hu/allasok/kulso/640553) – Pandino (CR) · **64** · 🆕
+- [ADDETTO/A ALLA PRODUZIONE DI BANCALI IN LEGNO](https://haszno.com/hu/allasok/kulso/640550) – Pandino (CR) · **64** · 🆕
 - [ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE)](https://haszno.com/hu/allasok/kulso/632573) – Quarto d'Altino (VE) · **62** · 🆕
 - [OPERAIO/OPERAIA METALMECCANICO/A JUNIOR](https://haszno.com/hu/allasok/kulso/621363) – Lecco (LC) · **64**
 - [Buyer Estero - Addetto/a Acquisti Internazionali](https://haszno.com/hu/allasok/kulso/620268) – provincia di Latina · **74**

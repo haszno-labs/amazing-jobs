@@ -1,8 +1,12 @@
 # Komárno · Slovakia – Szlovákia
 
-41 open jobs · 30 companies · Haszno Score 75/100
+42 open jobs · 30 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – BILLA s.r.o. – Komárno · **82** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -34,10 +38,11 @@ Haszno Score: **79**/100
 
 - [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/585511) – Komárno · **79**
 
-## BILLA s.r.o. (1)
+## BILLA s.r.o. (2)
 
 Haszno Score: **82**/100
 
+- [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **82** · 🆕
 - [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/546742) – Komárno · **82**
 
 ## CONFED SLOVAKIA s.r.o. (2)

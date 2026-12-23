@@ -1,11 +1,14 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-448 open jobs · 235 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+451 open jobs · 236 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640583) – BILLA s.r.o. – Dunajská Streda · **82** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/640567) – BILLA s.r.o. – Bratislava · **82** · 🆕
+- [Product Tester &amp; Tech/AI Sales Specialist (m/ž) – DAKA Soft (2 pozície)](https://haszno.com/hu/allasok/kulso/640566) – Cestovná kancelária DAKA, s.r.o. – Bojnická 18, Bratislava · **80** · 🆕
 - [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Záložňa Breva – Spišská Nová Ves · **74** · 🆕
 - [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – HERO SLOVAKIA s.r.o. – Bratislavský kraj · **79** · 🆕
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Manuvia, a. s. – Košický kraj · **78** · 🆕
@@ -191,10 +194,12 @@ Haszno Score: **69**/100
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **69**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **74**
 
-## BILLA s.r.o. (9)
+## BILLA s.r.o. (11)
 
 Haszno Score: **79**/100
 
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640583) – Dunajská Streda · **82** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/640567) – Bratislava · **82** · 🆕
 - [Vedúci predajne (ž/m) Trainee - Bardejov](https://haszno.com/hu/allasok/kulso/607514) – Bardejov · **82**
 - [Zástupca vedúceho predajne senior (ž/m)- Piešťany](https://haszno.com/hu/allasok/kulso/595167) – Piešťany · **73**
 - [Zástupca vedúceho predajne senior (ž/m)- Prešov](https://haszno.com/hu/allasok/kulso/594588) – Prešov · **77**
@@ -251,6 +256,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Skladník/Skladníčka pre e-shop](https://haszno.com/hu/allasok/kulso/556843) – Nové Zámky · **77**
+
+## Cestovná kancelária DAKA, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Product Tester &amp; Tech/AI Sales Specialist (m/ž) – DAKA Soft (2 pozície)](https://haszno.com/hu/allasok/kulso/640566) – Bojnická 18, Bratislava · **80** · 🆕
 
 ## Chateau GRAND BARI s.r.o. (1)
 

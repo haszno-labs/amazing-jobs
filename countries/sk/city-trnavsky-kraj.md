@@ -1,8 +1,12 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-71 open jobs · 58 companies · Haszno Score 74/100
+72 open jobs · 59 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Talent Solutions, s.r.o. – Trnavský kraj · **82** · 🆕
 
 ## APS Slovakia, s.r.o. (1)
 
@@ -352,6 +356,12 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Obchodný zástupca pre západné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/588059) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **75**
+
+## Talent Solutions, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Trnavský kraj · **82** · 🆕
 
 ## TSC Slovakia s. r. o. (1)
 

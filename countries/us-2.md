@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-2,904 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 361 new in 24 h
+2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 351 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
+
+## VT Enterprise (1)
+
+Haszno Score: **68**/100
+
+- [Technical Blogger, Writer (Telecommute)](https://haszno.com/hu/allasok/kulso/435840) – United States · **68**
 
 ## VulnCheck Inc. (1)
 
@@ -350,7 +356,7 @@ Haszno Score: **77**/100
 
 - [HR Process Analyst](https://haszno.com/hu/allasok/kulso/638025) – United States · **77** · 🆕
 - [Software Development Engineer, Full Stack](https://haszno.com/hu/allasok/kulso/637984) – United States · **77** · 🆕
-- [Software Engineering, Full Stack](https://haszno.com/hu/allasok/kulso/622398) – United States · **77** · 🆕
+- [Software Engineering, Full Stack](https://haszno.com/hu/allasok/kulso/622398) – United States · **77**
 - [Mortgage Pricing &amp; Margin Management Manager](https://haszno.com/hu/allasok/kulso/609487) – United States · **77**
 - [Senior Manager, Strategic Sourcing](https://haszno.com/hu/allasok/kulso/525722) – United States · **77**
 - [Workforce Capability Insights Strategist](https://haszno.com/hu/allasok/kulso/525658) – United States · **77**

@@ -1,12 +1,15 @@
 # Marketing · Slovakia – Szlovákia
 
-825 open jobs · 493 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+830 open jobs · 494 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
+- [Práca s prírodnou kozmetikou BODHI® - full/part time](https://haszno.com/hu/allasok/kulso/641146) – Bodhi s.r.o. - www&#46;bodhispa.sk – Námestie Andreja Hlinku, Bratislava · **79** · 🆕
+- [Mzdy a personalistika \| Odborná práca, flexibilita a viac času pre seba](https://haszno.com/hu/allasok/kulso/641138) – Talent Solutions, s.r.o. – Bratislava · **84** · 🆕
+- [Nastavovač vstrekolisov s platom až 2000€ + príplatky (m/ž)](https://haszno.com/hu/allasok/kulso/640570) – Manuvia, a. s. – Hlohovec · **76** · 🆕
 - [Marketingový riaditeľ / marketingová riaditeľka - drevko.sk](https://haszno.com/hu/allasok/kulso/639173) – DREVKO s.r.o. – Trstená · **77** · 🆕
 - [Stavebný pracovník – opravy a dokončovacie práce \| Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/639171) – DYNAMIK HOLDING, a.s. – Bratislava · **84** · 🆕
 - [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
@@ -365,6 +368,12 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Brand manager - Beauty segment](https://haszno.com/hu/allasok/kulso/591999) – Námestie Mateja Korvína 1, Bratislava · **64**
+
+## Bodhi s.r.o. - www&#46;bodhispa.sk (1)
+
+Haszno Score: **79**/100
+
+- [Práca s prírodnou kozmetikou BODHI® - full/part time](https://haszno.com/hu/allasok/kulso/641146) – Námestie Andreja Hlinku, Bratislava · **79** · 🆕
 
 ## Bóna LABELS s.r.o. (1)
 
@@ -1651,10 +1660,13 @@ Haszno Score: **79**/100
 - [Operátor výroby/ Kontrolór kvality (m/ž) - Práca na víkendy alebo 3 zmeny](https://haszno.com/hu/allasok/kulso/549140) – Trnava · **79**
 - [Prípravár/prípravárka stavebných projektov](https://haszno.com/hu/allasok/kulso/546372) – Bratislavský kraj · **86**
 
-## Manuvia, a. s. (10)
+## Manuvia, a. s. (13)
 
 Haszno Score: **71**/100
 
+- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **69**
+- [Nastavovač vstrekolisov s platom až 2000€ + príplatky (m/ž)](https://haszno.com/hu/allasok/kulso/640570) – Hlohovec · **76** · 🆕
+- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/640349) – Topoľčany · **69**
 - [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Trenčín · **76** · 🆕
 - [Nový rok nová práca - Testovanie kontrola finálnych produktov (m,ž) praca kde ste ocennení - 12 hod zmeny](https://haszno.com/hu/allasok/kulso/636610) – Košice · **76** · 🆕
 - [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **72**
@@ -2797,10 +2809,11 @@ Haszno Score: **72**/100
 - [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – Myjava · **76**
 - [Šička v Bratislave so mzdou od 1000 EUR v čistom mesačne + príspevok na ubytovanie/dopravu](https://haszno.com/hu/allasok/kulso/579071) – Bratislava · **71**
 
-## Talent Solutions, s.r.o. (7)
+## Talent Solutions, s.r.o. (8)
 
 Haszno Score: **81**/100
 
+- [Mzdy a personalistika \| Odborná práca, flexibilita a viac času pre seba](https://haszno.com/hu/allasok/kulso/641138) – Bratislava · **84** · 🆕
 - [Inžinier/Inžinierka pre zákaznícke reklamácie](https://haszno.com/hu/allasok/kulso/608469) – Kechnec · **84**
 - [Vedúci/ vedúca analytického oddelenia - zaujímavé benefity, stabilná spoločnosť, práca priamo do kmeňa spoločnosti](https://haszno.com/hu/allasok/kulso/594904) – Žarnovica · **79**
 - [Pracuj v elektro výrobe senzorov pre autonómne vozidlá! Práca na 12tky a mesačné bonusy!](https://haszno.com/hu/allasok/kulso/594862) – Kechnec · **79**

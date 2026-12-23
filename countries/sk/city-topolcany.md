@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-53 open jobs · 29 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+55 open jobs · 30 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,6 +110,13 @@ Haszno Score: **73**/100
 - [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **76**
 - [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **74**
 - [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **76**
+
+## Manuvia, a. s. (2)
+
+Haszno Score: **69**/100
+
+- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **69**
+- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/640349) – Topoľčany · **69**
 
 ## Pankl Automotive Slovakia s.r.o. (3)
 

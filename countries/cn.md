@@ -1,10 +1,10 @@
 # China – Kína
 
-37 open jobs · 31 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+37 open jobs · 31 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – TCL.Online Services Incorporated – Wuhan, Hubei, China · **69** · 🆕
 - [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – RMG Talent – China · **80** · 🆕
@@ -22,9 +22,6 @@
 - [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – Chainlink Labs – China · **77** · 🆕
 - [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – Watts Water Technologies – China · **75** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – Danaher – China · **77** · 🆕
-- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – Abbott – China · **77** · 🆕
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Deloitte – Chongqing, China · **76** · 🆕
-- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – Agilent Technologies – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -37,7 +34,7 @@ Haszno Score: **80**/100
 Haszno Score: **77**/100
 
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **77** · 🆕
-- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **77** · 🆕
+- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **77**
 
 ## AbbVie (1)
 
@@ -49,7 +46,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77** · 🆕
+- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77**
 
 ## Amgen (1)
 
@@ -112,7 +109,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **76** · 🆕
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **76**
 
 ## Ergomed (1)
 

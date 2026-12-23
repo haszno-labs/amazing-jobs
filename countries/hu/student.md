@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-511 open jobs · 111 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+512 open jobs · 111 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -378,10 +378,11 @@ Haszno Score: **52**/100
 
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/424544) – Hungary · **52**
 
-## Győri Tankerületi Központ (3)
+## Győri Tankerületi Központ (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **70**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **80**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **80**

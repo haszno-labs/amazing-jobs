@@ -1,8 +1,13 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-110 open jobs · 87 companies · Haszno Score 74/100
+112 open jobs · 88 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Brightpick s. r. o. – Plynárenská 4937/6, Ružinov · **74** · 🆕
+- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
 
 ## A3 Soft s.r.o. (2)
 
@@ -112,6 +117,12 @@ Haszno Score: **61**/100
 Haszno Score: **82**/100
 
 - [Servisný technik / technička](https://haszno.com/hu/allasok/kulso/587092) – Žilinský kraj · **82**
+
+## Brightpick s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **74** · 🆕
 
 ## Bytkomfort - Servis, s.r.o. (1)
 
@@ -299,10 +310,11 @@ Haszno Score: **80**/100
 - [Elektroúdržbár/ka vstrekolisov (s dopravou)](https://haszno.com/hu/allasok/kulso/588126) – Čab · **79**
 - [Servisný technik/Servisná technička (§22) \| Bratislava](https://haszno.com/hu/allasok/kulso/576605) – Bratislava · **80**
 
-## Manuvia, a. s. (3)
+## Manuvia, a. s. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Bratislavský kraj · **76** · 🆕
 - [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76**
 - [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
 - [Elektroúdržbár m,ž – údržba a opravy zariadení až po 2000 Eur](https://haszno.com/hu/allasok/kulso/545384) – Košice · **71**

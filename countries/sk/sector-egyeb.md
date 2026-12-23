@@ -1,13 +1,17 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,452 open jobs · 2,062 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
+4,456 open jobs · 2,064 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (53)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
 
+- [Obsluha elektrického vozíka vo výrobe \| Mzda od 1 200€ + bonusy + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/641143) – Talent Solutions, s.r.o. – Bratislava · **84** · 🆕
+- [Farmaceut/ka](https://haszno.com/hu/allasok/kulso/641135) – PHARMACOPOLA LEKÁREŇ, s.r.o. – Cesta pod Hradovou, Košice · **77** · 🆕
+- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Lepšia Práca – Martin · **56** · 🆕
+- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – Cestovná kancelária DAKA, s.r.o. – 29. augusta 37, Banská Bystrica · **82** · 🆕
 - [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Mr. Mo 420 s. r. o. – Staré Mesto · **69** · 🆕
 - [Vodič s hydraulickou rukou (skupina C+E) s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/639175) – RAVEN a. s. – Považská Bystrica · **76** · 🆕
 - [Poď kontrolovať oceľové výlisky - vizuálna a hmatová kontrola. 3 zmeny, 13. plat, doprava v Nitre / smer Zlaté Moravce zdarma. Nástup 7. január.](https://haszno.com/hu/allasok/kulso/639174) – TWF Consulting, s.r.o. – Nitra · **84** · 🆕
@@ -44,11 +48,7 @@
 - [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – ČSOB Finančná skupina – Topoľčany · **74** · 🆕
 - [B2B obchodník – chémia a priemysel](https://haszno.com/hu/allasok/kulso/636623) – FORTISCHEM, a. s. – Nováky · **76** · 🆕
 - [Stavbyvedúci pre realizáciu priemyselných a pozemných stavieb.](https://haszno.com/hu/allasok/kulso/636622) – PROPLUSCO spol. s r. o. – Slovakia · **68** · 🆕
-- [Technická obsluha výrobných zariadení v Nitre. Mzda aj 2000 EUR a ďalšie benefity.](https://haszno.com/hu/allasok/kulso/636621) – PROPLUSCO spol. s r. o. – Nitra · **76** · 🆕
-- [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/636618) – PROPLUSCO spol. s r. o. – Bratislava · **74** · 🆕
-- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Manuvia, a. s. – Humenné, okres Humenné · **76** · 🆕
-- [Pomocný pracovník - Krompachy (m,ž)](https://haszno.com/hu/allasok/kulso/636611) – Manuvia, a. s. – Krompachy, Košický kraj · **76** · 🆕
-- … 13 more, marked 🆕 in the company list (all parts)
+- … 17 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -2357,6 +2357,12 @@ Haszno Score: **62**/100
 Haszno Score: **66**/100
 
 - [Finančný účtovník / Finančná účtovníčka](https://haszno.com/hu/allasok/kulso/588265) – Bratislava · **66**
+
+## Cestovná kancelária DAKA, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – 29. augusta 37, Banská Bystrica · **82** · 🆕
 
 ## CET PLUS spol. s r.o. (1)
 
@@ -7209,10 +7215,11 @@ Haszno Score: **79**/100
 - [Montážní dělník ve společnosti Bosch Powertrain s.r.o. Jihlava • mzda 46.100 Kč • možnost ubytování • týdenní zálohy na mzdu 2.000 Kč](https://haszno.com/hu/allasok/kulso/555595) – Jihlava · **77**
 - [Bosch Powertrain s.r.o. Jihlava • montážní dělník • mzda 46.100 Kč • možnost ubytování](https://haszno.com/hu/allasok/kulso/554659) – Jihlava · **80**
 
-## Lepšia Práca (13)
+## Lepšia Práca (14)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
+- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Martin · **56** · 🆕
 - [Chyžná (Pantei, s.r.o.)](https://haszno.com/hu/allasok/kulso/595166) – Prešov · **65**
 - [Tlačiar/tlačiarka (CHEMOSVIT, a.s.)](https://haszno.com/hu/allasok/kulso/594612) – Štúrova 101, Svit · **71**
 - [Stavebný pracovník (ESIN, s. r. o.)](https://haszno.com/hu/allasok/kulso/594592) – Rožňava · **65**

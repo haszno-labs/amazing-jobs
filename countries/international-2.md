@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,802 open jobs · 1,766 companies · Haszno Score 73/100 · 🆕 111 new in 24 h
+5,801 open jobs · 1,766 companies · Haszno Score 73/100 · 🆕 110 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,7 +51,7 @@ Haszno Score: **66**/100
 - [Financial Analyst - Fully Remote \| Up to $85/hr](https://haszno.com/hu/allasok/kulso/474923) – remote · **66**
 - [German Lawyer - AI Trainer](https://haszno.com/hu/allasok/kulso/474921) – remote · **61**
 - [Brazilian Portuguese Audio Engineer](https://haszno.com/hu/allasok/kulso/451188) – remote · **81**
-- [Bilingual Internet Evaluator - French - AI Trainer](https://haszno.com/hu/allasok/kulso/451187) – remote · **61**
+- [Bilingual Internet Evaluator - French - AI Trainer](https://haszno.com/hu/allasok/kulso/451187) – remote · **56**
 - [French Transcription Expert - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/451186) – remote · **66**
 - [Hindi Transcription Specialist - Fully Remote \| Up to $18/hr](https://haszno.com/hu/allasok/kulso/451185) – remote · **66**
 - [German Lawyer - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/451178) – remote · **66**
@@ -719,8 +719,8 @@ Haszno Score: **74**/100
 - [Puzzle Solver (Coding)](https://haszno.com/hu/allasok/kulso/384390) – remote · **81**
 - [Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/377044) – remote · **79**
 - [AI/ML Engineer, Internal Platforms](https://haszno.com/hu/allasok/kulso/377040) – remote · **78**
-- [Pediatric Hospitalist](https://haszno.com/hu/allasok/kulso/368734) – remote · **79**
-- [Internal Medicine Hospitalist](https://haszno.com/hu/allasok/kulso/368719) – remote · **79**
+- [Pediatric Hospitalist](https://haszno.com/hu/allasok/kulso/368734) – remote · **74**
+- [Internal Medicine Hospitalist](https://haszno.com/hu/allasok/kulso/368719) – remote · **74**
 - [Cardiologist](https://haszno.com/hu/allasok/kulso/362476) – remote · **79**
 - [Pediatrician](https://haszno.com/hu/allasok/kulso/362475) – remote · **81**
 - [Neurologist](https://haszno.com/hu/allasok/kulso/362474) – remote · **79**
@@ -4833,7 +4833,7 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **83** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81**
 - [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **79**
 - [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **81**
 - [Talent Acquisition and HR Lead - Part time](https://haszno.com/hu/allasok/kulso/483599) – remote · **81**
@@ -5131,14 +5131,13 @@ Haszno Score: **71**/100
 
 - [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
 
-## The Studio (5)
+## The Studio (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **79**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **79**
 - [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **81**
-- [Video Editor - Social, Paid Ads &amp; YouTube](https://haszno.com/hu/allasok/kulso/2496) – remote · **69**
 - [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **70**
 
 ## Think Academy US (1)

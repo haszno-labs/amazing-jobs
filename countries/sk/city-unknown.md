@@ -885,6 +885,13 @@ Haszno Score: **70**/100
 - [Vedúci/vedúca stavebnej výroby I Slovensko](https://haszno.com/hu/allasok/kulso/584234) – Slovakia · **74**
 - [Stavbyvedúci / Stavbyvedúca – energetické stavby](https://haszno.com/hu/allasok/kulso/582396) – Slovakia · **71**
 
+## Manuvia, a. s. (2)
+
+Haszno Score: **69**/100
+
+- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **70** · 🆕
+- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **68** · 🆕
+
 ## MAPEI SK, s.r.o. (1)
 
 Haszno Score: **63**/100

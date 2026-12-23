@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-166 open jobs · 70 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+166 open jobs · 70 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – OGA.ai – Camas, Andalusia, Spain · **69** · 🆕
 - [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – knowmad mood – Spain · **77** · 🆕
@@ -18,7 +18,6 @@
 - [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – IRIUM – Spain · **77** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Verint – Spain · **73** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Fusion Consulting – Spain · **77** · 🆕
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Description Ciklum – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -129,7 +128,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **75** · 🆕
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **75**
 
 ## Dexcom (1)
 

@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-19 open jobs · 16 companies · Haszno Score 76/100
+19 open jobs · 16 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,9 +61,9 @@ Haszno Score: **70**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Eladó-pénztáros (Szombathely)](https://haszno.com/hu/allasok/kulso/129200) – Szombathely · **78**
+- [Eladó-pénztáros (Szombathely)](https://haszno.com/hu/allasok/kulso/129200) – Szombathely · **74**
 
 ## Rapko Door Kft. (1)
 

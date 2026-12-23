@@ -1,11 +1,14 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-275 open jobs · 129 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+278 open jobs · 130 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/641141) – Talent Solutions, s.r.o. – Bratislava · **84** · 🆕
+- [Finance Manager CEE \| Take the Next Step in Your Finance Career](https://haszno.com/hu/allasok/kulso/640582) – SYNERGIE – Chorvátsky Grob · **76** · 🆕
+- [Junior Payroll Specialist \| Vstúpte do sveta miezd aj bez praxe (60 % úväzok)](https://haszno.com/hu/allasok/kulso/640564) – Talent Solutions, s.r.o. – Bratislava · **84** · 🆕
 - [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Manuvia, a. s. – Poprad, okres Poprad · **76** · 🆕
 - [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – TMF Group – Bratislava · **73** · 🆕
 
@@ -778,16 +781,24 @@ Haszno Score: **72**/100
 - [Senior Auditor with focus on Operations &amp; Change](https://haszno.com/hu/allasok/kulso/582268) – Mlynské nivy, Bratislava · **71**
 - [Accounts Payable Accountant (Hybrid)](https://haszno.com/hu/allasok/kulso/581952) – Mlynské nivy 12, Bratislava · **69**
 
+## SYNERGIE (1)
+
+Haszno Score: **76**/100
+
+- [Finance Manager CEE \| Take the Next Step in Your Finance Career](https://haszno.com/hu/allasok/kulso/640582) – Chorvátsky Grob · **76** · 🆕
+
 ## Synpulse Slovakia s.r.o. (1)
 
 Haszno Score: **79**/100
 
 - [Delegated Underwriting Authority Associate](https://haszno.com/hu/allasok/kulso/595101) – Bottova, Bratislava · **79**
 
-## Talent Solutions, s.r.o. (4)
+## Talent Solutions, s.r.o. (6)
 
 Haszno Score: **83**/100
 
+- [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/641141) – Bratislava · **84** · 🆕
+- [Junior Payroll Specialist \| Vstúpte do sveta miezd aj bez praxe (60 % úväzok)](https://haszno.com/hu/allasok/kulso/640564) – Bratislava · **84** · 🆕
 - [Linux Infrastructure Lead – Product Owner (Banking)](https://haszno.com/hu/allasok/kulso/592101) – District Nitra · **85**
 - [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/592062) – Bratislava · **81**
 - [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/574611) – Bratislava · **82**

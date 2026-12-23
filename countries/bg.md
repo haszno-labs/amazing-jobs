@@ -1,13 +1,14 @@
 # Bulgaria – Bulgária
 
-1,376 open jobs · 480 companies · Haszno Score 59/100 · 🆕 17 new in 24 h
+1,377 open jobs · 480 companies · Haszno Score 59/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Medtronic – Bulgaria · **77** · 🆕
 - [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
+- [Оператор, център за обаждания с испански език](https://haszno.com/hu/allasok/kulso/640350) – TELUS Digital Bulgaria – София · **64** · 🆕
 - [ПРОДАВАЧ-КОНСУЛТАНТИ/ ЦАРИГРАДСКО ШОСЕ](https://haszno.com/hu/allasok/kulso/638767) – ДЖАМБО ЕС.Б ЕООД – София · **54** · 🆕
 - [Оператор, център за обаждания с датски език](https://haszno.com/hu/allasok/kulso/638766) – TELUS Digital Bulgaria – София · **64** · 🆕
 - [Охрана в платен паркинг](https://haszno.com/hu/allasok/kulso/638765) – Изи Паркинг ЕООД – София · **59** · 🆕
@@ -489,10 +490,11 @@ Haszno Score: **51**/100
 
 - [Механици на камиони и автобуси – Нидерландия \| 660 € нето/седмица – All Inclusive](https://haszno.com/hu/allasok/kulso/546141) – Bulgaria · **51**
 
-## TELUS Digital Bulgaria (16)
+## TELUS Digital Bulgaria (17)
 
 Haszno Score: **66**/100
 
+- [Оператор, център за обаждания с испански език](https://haszno.com/hu/allasok/kulso/640350) – София · **64** · 🆕
 - [Оператор, център за обаждания с датски език](https://haszno.com/hu/allasok/kulso/638766) – София · **64** · 🆕
 - [Оператор, център за обаждания с иврит](https://haszno.com/hu/allasok/kulso/638764) – София · **64** · 🆕
 - [Оператор, център за обаждания с киргизки език](https://haszno.com/hu/allasok/kulso/638763) – София · **64** · 🆕

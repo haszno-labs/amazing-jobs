@@ -1,11 +1,13 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-139 open jobs · 87 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+141 open jobs · 87 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Špecialista/špecialistka životného prostredia](https://haszno.com/hu/allasok/kulso/640586) – Talent Solutions, s.r.o. – Bratislavský kraj · **82** · 🆕
+- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
 - [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – HERO SLOVAKIA s.r.o. – Bratislavský kraj · **79** · 🆕
 
 ## AGEL SK a.s. (1)
@@ -323,10 +325,11 @@ Haszno Score: **82**/100
 - [Obchodný zástupca/kyňa s maďarčinou (Bratislavský kraj)](https://haszno.com/hu/allasok/kulso/547122) – Bratislavský kraj · **82**
 - [Prípravár/prípravárka stavebných projektov](https://haszno.com/hu/allasok/kulso/546372) – Bratislavský kraj · **86**
 
-## Manuvia, a. s. (6)
+## Manuvia, a. s. (7)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Bratislavský kraj · **76** · 🆕
 - [Zamestnaj sa ako balič/ka v Malackách so zabezpečenou dopravou zo smerov Skalica, Holíč!Plat do 1200 eur!](https://haszno.com/hu/allasok/kulso/576350) – Bratislavský kraj · **70**
 - [Obchodný manažér (m/ž) - logistika/doprava](https://haszno.com/hu/allasok/kulso/545621) – Trnavský kraj, Bratislavský kraj · **69**
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **73**
@@ -478,10 +481,11 @@ Haszno Score: **70**/100
 - [Neurológ / Neurologička – Bratislava \| Žiadne nočné\| 3 týždne práce, 1 týždeň voľna,](https://haszno.com/hu/allasok/kulso/590308) – Bratislavský kraj · **71**
 - [Senior HR Konzultant / Konzultantka](https://haszno.com/hu/allasok/kulso/588408) – Bratislavský kraj · **69**
 
-## Talent Solutions, s.r.o. (4)
+## Talent Solutions, s.r.o. (5)
 
 Haszno Score: **81**/100
 
+- [Špecialista/špecialistka životného prostredia](https://haszno.com/hu/allasok/kulso/640586) – Bratislavský kraj · **82** · 🆕
 - [Facility Coordinator \| Správa priemyselných budov a technickej infraštruktúry](https://haszno.com/hu/allasok/kulso/587075) – Bratislavský kraj · **82**
 - [Skúsený obchodný zástupca / Skúsená obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/585531) – Bratislavský kraj · **79**
 - [Výrobný inžinier/Výrobná inžinierka – optimalizácia výrobných procesov \| Automotive](https://haszno.com/hu/allasok/kulso/579205) – Bratislavský kraj · **79**

@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-206 open jobs · 136 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+207 open jobs · 137 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Mars – Greater Szeged Area · **75** · 🆕
 - [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – wherewework Jobs – Miskolc · **82** · 🆕
 - [Tervező mérnök](https://haszno.com/hu/allasok/kulso/629830) – Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. – Dunaújváros · **78** · 🆕
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Quantum Machines – Budapest · remote · **74** · 🆕
@@ -435,6 +436,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Supplier quality engineer](https://haszno.com/hu/allasok/kulso/248632) – Balassagyarmat · **75**
+
+## Mars (1)
+
+Haszno Score: **75**/100
+
+- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Greater Szeged Area · **75** · 🆕
 
 ## Matusz Vad Zrt. (1)
 

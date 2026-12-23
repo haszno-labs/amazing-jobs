@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-185 open jobs · 124 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+186 open jobs · 125 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -570,6 +570,12 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – Alsónémedi · **70**
+
+## PENNY Hungary (1)
+
+Haszno Score: **67**/100
+
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **67**
 
 ## Pharma Print Kft. (1)
 

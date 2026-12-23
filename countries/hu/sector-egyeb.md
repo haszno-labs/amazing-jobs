@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-116 open jobs · 63 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+117 open jobs · 64 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -301,6 +301,12 @@ Haszno Score: **79**/100
 - [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **80**
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **82**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **88**
+
+## MOL Group (1)
+
+Haszno Score: **78**/100
+
+- [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **78**
 
 ## MVM (1)
 

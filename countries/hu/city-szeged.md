@@ -201,9 +201,9 @@ Haszno Score: **78**/100
 
 ## Sole Mizo Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **73**
+- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **71**
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (2)
 

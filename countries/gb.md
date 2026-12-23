@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,384 open jobs · 996 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
+4,385 open jobs · 996 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Deloitte – Birmingham, AL · **78** · 🆕
 - [Lead AI &amp; Automation Engineer (MCP &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/640339) – Citi – London, England, UK · **75** · 🆕
 - [Agentic Harness Engineer](https://haszno.com/hu/allasok/kulso/638681) – NearTech Search – London Area, United Kingdom · **69** · 🆕
 - [Business Support &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/637977) – RecruitMyMom – United Kingdom · **70** · 🆕
@@ -47,7 +48,6 @@
 - [Behaviour and Welfare Assistant](https://haszno.com/hu/allasok/kulso/633266) – Hays Specialist Recruitment Limited – Cambridge · **84** · 🆕
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/633267) – Amodo Design – Sheffield · **72** · 🆕
 - [Interim Finance Officer - Accounts Payable](https://haszno.com/hu/allasok/kulso/633268) – Robertson Bell – London · **72** · 🆕
-- [Asset Strategy &amp; Feasibility Lead](https://haszno.com/hu/allasok/kulso/633269) – Curo – Bath · **76** · 🆕
 - … 68 more, marked 🆕 in the company list (all parts)
 
 ## 2i Recruit Ltd (2)
@@ -2223,10 +2223,11 @@ Haszno Score: **78**/100
 
 - [Director, Text-to-Speech Synthesis Research](https://haszno.com/hu/allasok/kulso/602152) – United Kingdom · remote · **78**
 
-## Deloitte (1)
+## Deloitte (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **78** · 🆕
 - [Manager, AI and Prompting, Digital Procurement](https://haszno.com/hu/allasok/kulso/544905) – Manchester · **74**
 
 ## Dennis and Robinson T/A Paula Rosa Manhattan (1)
@@ -3567,9 +3568,9 @@ Haszno Score: **73**/100
 
 ## Hedin Automotive Mercedes-Benz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Accounts Assistant](https://haszno.com/hu/allasok/kulso/553712) – Weybridge · **73**
+- [Accounts Assistant](https://haszno.com/hu/allasok/kulso/553712) – Weybridge · **71**
 
 ## HELEN FALLON CONSULTING LTD (1)
 
@@ -4150,7 +4151,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **75**/100
 
-- [PFI Technical Services Manager](https://haszno.com/hu/allasok/kulso/622380) – United Kingdom · **75** · 🆕
+- [PFI Technical Services Manager](https://haszno.com/hu/allasok/kulso/622380) – United Kingdom · **75**
 
 ## Journey recruitment (1)
 

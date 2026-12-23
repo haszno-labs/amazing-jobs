@@ -78,9 +78,9 @@ Haszno Score: **85**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **86**
+- [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **83**
 
 ## Raiffeisen Bank Zrt. (1)
 

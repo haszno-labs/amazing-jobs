@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,650 open jobs · 659 companies · Haszno Score 76/100 · 🆕 202 new in 24 h
+1,650 open jobs · 659 companies · Haszno Score 76/100 · 🆕 194 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (202)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (194)
 
 - [Senior Key Account Sales Tender Manager (m/w/d) Bundesweit](https://haszno.com/hu/allasok/kulso/637974) – Culligan – Germany · **70** · 🆕
 - [Lead Software Engineer, Platform (m/f/d)](https://haszno.com/hu/allasok/kulso/637774) – RhymeQ Technologies GmbH – Karlsruhe, Remote · **88** · 🆕
@@ -46,7 +46,7 @@
 - [Teamassistenz (m/w/div.) Development/Stiftung Elbphilharmonie](https://haszno.com/hu/allasok/kulso/637819) – Elbphilharmonie und Laeiszhalle Betriebsgesellschaft mbH – Hamburg · **69** · 🆕
 - [Projektleiter / Baubegleiter (m/w/d) - Kernsanierung GK1 &amp; 2](https://haszno.com/hu/allasok/kulso/637821) – BrickUp GmbH – Hamburg · **82** · 🆕
 - [Team Lead Talent Acquisition (m/f/d)](https://haszno.com/hu/allasok/kulso/638105) – Recare Deutschland GmbH – Germany · **85** · 🆕
-- … 162 more, marked 🆕 in the company list (all parts)
+- … 154 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (6)
 
@@ -54,7 +54,7 @@ Haszno Score: **78**/100
 
 - [Teamlead Technische Planung PV (m/w/d) - 1KOMMA5° Handwerk - Berlin / Hamburg /](https://haszno.com/hu/allasok/kulso/637993) – Germany · **77** · 🆕
 - [Product Manager – International Energy Retail (m/f/d)](https://haszno.com/hu/allasok/kulso/637801) – Hamburg · **80** · 🆕
-- [Financial Services Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/622157) – Berlin, Remote · **78** · 🆕
+- [Financial Services Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/622157) – Berlin, Remote · **78**
 - [Praktikant\:in (m/w/d) AI &amp; Automation – Operations](https://haszno.com/hu/allasok/kulso/609293) – Berlin · **80**
 - [(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)](https://haszno.com/hu/allasok/kulso/592846) – Berlin · **80**
 - [(Senior) Product Manager Smart Metering &amp; Steering (m/f/d)](https://haszno.com/hu/allasok/kulso/422677) – Germany · remote · **72**
@@ -186,7 +186,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Data Reliability Engineer (TrustFlow)](https://haszno.com/hu/allasok/kulso/622161) – Berlin · **81** · 🆕
+- [Data Reliability Engineer (TrustFlow)](https://haszno.com/hu/allasok/kulso/622161) – Berlin · **81**
 
 ## Allianz (90)
 
@@ -504,9 +504,9 @@ Haszno Score: **83**/100
 
 Haszno Score: **82**/100
 
-- [Product Development Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622156) – Berlin · **82** · 🆕
-- [Senior E-Commerce Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622155) – Berlin · **82** · 🆕
-- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/622154) – Berlin · **82** · 🆕
+- [Product Development Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622156) – Berlin · **82**
+- [Senior E-Commerce Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/622155) – Berlin · **82**
+- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/622154) – Berlin · **82**
 
 ## BasedBuilders Ltd. (2)
 
@@ -1001,7 +1001,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Selbstständige Unternehmensberater (m/w/d)](https://haszno.com/hu/allasok/kulso/622379) – Germany · **78** · 🆕
+- [Selbstständige Unternehmensberater (m/w/d)](https://haszno.com/hu/allasok/kulso/622379) – Germany · **78**
 
 ## CONROO GmbH (1)
 
@@ -4125,7 +4125,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **79**/100
 
-- [Founders Associate CPO Office](https://haszno.com/hu/allasok/kulso/622159) – Munich · **79** · 🆕
+- [Founders Associate CPO Office](https://haszno.com/hu/allasok/kulso/622159) – Munich · **79**
 
 ## SPIRIT/21 (1)
 
@@ -4211,7 +4211,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Software Security Engineer (all genders)](https://haszno.com/hu/allasok/kulso/622158) – Karlsruhe · **77** · 🆕
+- [Software Security Engineer (all genders)](https://haszno.com/hu/allasok/kulso/622158) – Karlsruhe · **77**
 
 ## Starforge (10)
 

@@ -45,9 +45,9 @@ Haszno Score: **83**/100
 
 ## Harper (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **65**
+- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **60**
 
 ## Harvey (1)
 

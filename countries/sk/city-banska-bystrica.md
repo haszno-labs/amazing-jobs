@@ -1,8 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-172 open jobs · 120 companies · Haszno Score 73/100
+173 open jobs · 121 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – Cestovná kancelária DAKA, s.r.o. – 29. augusta 37, Banská Bystrica · **82** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -116,6 +120,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Krupiér / Krupiérka / Barman/Barmanka v kasíne Banská Bystrica](https://haszno.com/hu/allasok/kulso/633542) – Námestie Vajanského, Banská Bystrica · **80**
+
+## Cestovná kancelária DAKA, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Predajca / predajkyňa zájazdov (TPP) – Banská Bystrica (OC Terminal)](https://haszno.com/hu/allasok/kulso/640565) – 29. augusta 37, Banská Bystrica · **82** · 🆕
 
 ## Človek v ohrození, n.o. (1)
 

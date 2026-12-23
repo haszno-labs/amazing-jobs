@@ -172,9 +172,9 @@ Haszno Score: **85**/100
 
 ## Pizza Forte Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **76**
+- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **74**
 
 ## Raiffeisen Bank Zrt. (1)
 

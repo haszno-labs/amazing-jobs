@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,452 open jobs · 2,062 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
+4,456 open jobs · 2,064 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1726,6 +1726,12 @@ Haszno Score: **78**/100
 Haszno Score: **64**/100
 
 - [Farmaceut (8 hodín, víkend voľný)](https://haszno.com/hu/allasok/kulso/585658) – Bratislava III, Bratislava · **64**
+
+## PHARMACOPOLA LEKÁREŇ, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Farmaceut/ka](https://haszno.com/hu/allasok/kulso/641135) – Cesta pod Hradovou, Košice · **77** · 🆕
 
 ## Pharmonia s.r.o. (2)
 
@@ -4523,10 +4529,11 @@ Haszno Score: **77**/100
 
 - [Dátový a procesný analytik/Dátová a procesná analytička](https://haszno.com/hu/allasok/kulso/567035) – Košice · **77**
 
-## Talent Solutions, s.r.o. (18)
+## Talent Solutions, s.r.o. (19)
 
 Haszno Score: **81**/100
 
+- [Obsluha elektrického vozíka vo výrobe \| Mzda od 1 200€ + bonusy + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/641143) – Bratislava · **84** · 🆕
 - [Technická podpora výrobných liniek \| Od 1 550 € + nástupný bonus 700 € + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/639158) – Bratislava · **84** · 🆕
 - [Máte skúsenosti s elektroúdržbou? Získajte mzdu od 1 750 €, bonusy a bezplatné ubytovanie!](https://haszno.com/hu/allasok/kulso/639154) – Bratislava · **84** · 🆕
 - [Výrobný pracovník/výrobná pracovníčka na 3 zmeny](https://haszno.com/hu/allasok/kulso/608472) – Prešov · **82**

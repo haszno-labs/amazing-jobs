@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,645 open jobs · 1,297 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+3,644 open jobs · 1,297 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -238,7 +238,7 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **83** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81**
 - [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **79**
 - [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **81**
 - [Talent Acquisition and HR Lead - Part time](https://haszno.com/hu/allasok/kulso/483599) – remote · **81**
@@ -396,14 +396,13 @@ Haszno Score: **71**/100
 
 - [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
 
-## The Studio (5)
+## The Studio (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **79**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **79**
 - [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **81**
-- [Video Editor - Social, Paid Ads &amp; YouTube](https://haszno.com/hu/allasok/kulso/2496) – remote · **69**
 - [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **70**
 
 ## Thomson Reuters (1)

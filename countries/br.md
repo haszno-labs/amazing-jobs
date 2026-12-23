@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-172 open jobs · 108 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
+172 open jobs · 108 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – iFood – Brazil · **61** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – Perform – São Paulo, Brazil · remote · **76** · 🆕
@@ -34,7 +34,6 @@
 - [Estagiário em TI](https://haszno.com/hu/allasok/kulso/626945) – Vetta Tecnologia – Brazil · **73** · 🆕
 - [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Vetta Tecnologia – Brazil · **73** · 🆕
 - [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Emiteai Solucoes em Tecnologia Ltda – Brazil · **73** · 🆕
-- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Berlitz – Brazil · **73** · 🆕
 
 ## 3Y Health (1)
 
@@ -116,7 +115,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **73** · 🆕
+- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **73**
 
 ## Binance (2)
 

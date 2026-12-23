@@ -1,12 +1,8 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 29 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+49 open jobs · 29 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Flaga Hungaria Kft. – Budaörs · **81** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -56,7 +52,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81** · 🆕
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
 
 ## Geodis Hungary Logistics Kft. (1)
 

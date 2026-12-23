@@ -170,9 +170,9 @@ Haszno Score: **69**/100
 
 ## Kinsta (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **73**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **75**
 
 ## LINC Education (2)
 

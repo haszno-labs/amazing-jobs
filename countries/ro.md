@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,890 open jobs · 497 companies · Haszno Score 73/100 · 🆕 74 new in 24 h
+1,890 open jobs · 497 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (74)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
 
 - [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Software Mind – Romania · **77** · 🆕
 - [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – QUICK SMART CONSTRUCT S.R.L. – București · **69** · 🆕
@@ -46,7 +46,7 @@
 - [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/623125) – Celestica – Oradea · **76** · 🆕
 - [Senior .NET Software Engineer](https://haszno.com/hu/allasok/kulso/623126) – Celestica – Oradea · **78** · 🆕
 - [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – DXC Luxoft – Romania · remote · **78** · 🆕
-- … 34 more, marked 🆕 in the company list (all parts)
+- … 21 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2754,7 +2754,7 @@ Haszno Score: **64**/100
 
 - [Asistent Vânzări CCC - Auchan Titan part-time 6H (F/M/D)](https://haszno.com/hu/allasok/kulso/633330) – București · **62** · 🆕
 - [Asistent Vânzări CCC - M-park Titan part-time 6H (F/M/D)](https://haszno.com/hu/allasok/kulso/633328) – București · **62** · 🆕
-- [Asistent Vânzări (part-time 4h) - CCC Shopping City Timisoara (F/M/D)](https://haszno.com/hu/allasok/kulso/619972) – Timișoara · **65** · 🆕
+- [Asistent Vânzări (part-time 4h) - CCC Shopping City Timisoara (F/M/D)](https://haszno.com/hu/allasok/kulso/619972) – Timișoara · **65**
 - [Director Magazin CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/607166) – Crevedia · **65**
 
 ## Modivo Romania (1)
@@ -3950,14 +3950,14 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [Inginer Proiectant Instalatii Sanitare, Apa, Canal si Gaze](https://haszno.com/hu/allasok/kulso/620034) – București · **74** · 🆕
-- [Inginer Calitate](https://haszno.com/hu/allasok/kulso/619983) – București · **74** · 🆕
-- [Pricing Specialist](https://haszno.com/hu/allasok/kulso/619982) – București · **74** · 🆕
-- [Inginer agronom](https://haszno.com/hu/allasok/kulso/619981) – Călărași (Călărași) · **74** · 🆕
-- [Inginer utilitati](https://haszno.com/hu/allasok/kulso/619980) – București · **74** · 🆕
-- [Receptionist -clinica stomatologica](https://haszno.com/hu/allasok/kulso/619979) – București · **72** · 🆕
-- [Coordonator Receptie Clinica Stomatologica](https://haszno.com/hu/allasok/kulso/619978) – București · **74** · 🆕
-- [Asistent Medical Generalist](https://haszno.com/hu/allasok/kulso/619977) – București · **72** · 🆕
+- [Inginer Proiectant Instalatii Sanitare, Apa, Canal si Gaze](https://haszno.com/hu/allasok/kulso/620034) – București · **74**
+- [Inginer Calitate](https://haszno.com/hu/allasok/kulso/619983) – București · **74**
+- [Pricing Specialist](https://haszno.com/hu/allasok/kulso/619982) – București · **74**
+- [Inginer agronom](https://haszno.com/hu/allasok/kulso/619981) – Călărași (Călărași) · **74**
+- [Inginer utilitati](https://haszno.com/hu/allasok/kulso/619980) – București · **74**
+- [Receptionist -clinica stomatologica](https://haszno.com/hu/allasok/kulso/619979) – București · **72**
+- [Coordonator Receptie Clinica Stomatologica](https://haszno.com/hu/allasok/kulso/619978) – București · **74**
+- [Asistent Medical Generalist](https://haszno.com/hu/allasok/kulso/619977) – București · **72**
 
 ## TEAMLAND SRL (24)
 
@@ -3977,10 +3977,10 @@ Haszno Score: **82**/100
 - [Ambalator manual - Productie lactate - Sector 2](https://haszno.com/hu/allasok/kulso/633332) – București · **82** · 🆕
 - [Store Manager-Tulcea](https://haszno.com/hu/allasok/kulso/633331) – Tulcea · **84** · 🆕
 - [Store Manager- Optica Medicala](https://haszno.com/hu/allasok/kulso/633329) – București · **82** · 🆕
-- [Human Resources Business Partner](https://haszno.com/hu/allasok/kulso/619976) – București · **84** · 🆕
-- [Asistent Medical Anestezie](https://haszno.com/hu/allasok/kulso/619975) – București · **80** · 🆕
-- [Inginer Irigatii - Calarasi](https://haszno.com/hu/allasok/kulso/619974) – Constanța · **82** · 🆕
-- [Receptionist clinica stomatologie](https://haszno.com/hu/allasok/kulso/619973) – București · **80** · 🆕
+- [Human Resources Business Partner](https://haszno.com/hu/allasok/kulso/619976) – București · **84**
+- [Asistent Medical Anestezie](https://haszno.com/hu/allasok/kulso/619975) – București · **80**
+- [Inginer Irigatii - Calarasi](https://haszno.com/hu/allasok/kulso/619974) – Constanța · **82**
+- [Receptionist clinica stomatologie](https://haszno.com/hu/allasok/kulso/619973) – București · **80**
 - [Operator Call Center](https://haszno.com/hu/allasok/kulso/619971) – București · **80** · 🆕
 - [Patient Care Specialist](https://haszno.com/hu/allasok/kulso/619970) – București · **80** · 🆕
 - [Business Development Specialist – Servicii HR](https://haszno.com/hu/allasok/kulso/619969) – București · **82** · 🆕

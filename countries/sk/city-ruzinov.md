@@ -1,8 +1,12 @@
 # Ružinov · Slovakia – Szlovákia
 
-89 open jobs · 73 companies · Haszno Score 72/100
+90 open jobs · 73 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Brightpick s. r. o. – Plynárenská 4937/6, Ružinov · **74** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -66,10 +70,11 @@ Haszno Score: **64**/100
 
 - [právnik/čka - referent/ka Odbor majetku a vnútornej správy](https://haszno.com/hu/allasok/kulso/585158) – Ružinov · **64**
 
-## Brightpick s. r. o. (3)
+## Brightpick s. r. o. (4)
 
 Haszno Score: **75**/100
 
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **74** · 🆕
 - [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 - [Senior Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/608902) – Plynárenská 4937/6, Ružinov · **76**
 - [Strategic HR &amp; Organization Partner](https://haszno.com/hu/allasok/kulso/574629) – Plynárenská 4937/6, Ružinov · **74**

@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-477 open jobs · 298 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+480 open jobs · 299 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -303,10 +303,10 @@ Haszno Score: **70**/100
 
 ## Castrol (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Hungary - Budapest · **91**
-- [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/523507) – Hungary · **70**
+- [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/523507) – Hungary · **65**
 
 ## Cegled Varos Onkormanyzata (1)
 
@@ -415,7 +415,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **72**/100
 
-- [Senior Transfer Pricing Advisor](https://haszno.com/hu/allasok/kulso/523510) – Hungary · **72**
+- [Senior Transfer Pricing Advisor](https://haszno.com/hu/allasok/kulso/523510) – Hungary · **67**
 - [Senior Consultant, Deal Transformation – Operational Due Diligence and M&amp;A Value Creation](https://haszno.com/hu/allasok/kulso/507680) – Hungary · **70**
 - [Senior / Assistant Manager, Large &amp; Complex Audit - Geneva](https://haszno.com/hu/allasok/kulso/507678) – Hungary · **70**
 - [Crisis &amp; Resilience Manager, Cyber Risk Services](https://haszno.com/hu/allasok/kulso/507676) – Hungary · **70**
@@ -543,9 +543,9 @@ Haszno Score: **81**/100
 
 ## Eth (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Zurich · **70**
+- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Zurich · **68**
 
 ## Eurofins (1)
 
@@ -580,10 +580,10 @@ Haszno Score: **65**/100
 
 ## EY (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Manager - Forensics &amp; Integrity Services](https://haszno.com/hu/allasok/kulso/527309) – Budapest · **76**
-- [Audit Manager](https://haszno.com/hu/allasok/kulso/523512) – Hungary · **70**
+- [Audit Manager](https://haszno.com/hu/allasok/kulso/523512) – Hungary · **65**
 
 ## Ey Ernst Young AG (1)
 
@@ -1081,6 +1081,12 @@ Haszno Score: **60**/100
 
 - [Associate Consultant Intern, Summer 2027 – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/462743) – Budapest · **60**
 
+## Matchmaking (1)
+
+Haszno Score: **75**/100
+
+- [Co-General Manager](https://haszno.com/hu/allasok/kulso/640591) – Budapest · **75**
+
 ## Mav Palyamukodtetesi Zrt. (2)
 
 Haszno Score: **83**/100
@@ -1211,10 +1217,11 @@ Haszno Score: **74**/100
 
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **74**
 
-## MOL Group (1)
+## MOL Group (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
+- [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **78**
 - [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **65**
 
 ## Mol Nyrt. (3)
@@ -1243,10 +1250,11 @@ Haszno Score: **80**/100
 
 - [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **80**
 
-## MVM (1)
+## MVM (2)
 
 Haszno Score: **80**/100
 
+- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **80**
 - [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **80**
 
 ## Mvm Demasz Aramhalozati Kft. (1)
@@ -1396,11 +1404,11 @@ Haszno Score: **83**/100
 
 ## Pepco Hungary Kft. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **86**
 - [Csoportvezető (Tiszavasvári)](https://haszno.com/hu/allasok/kulso/276559) – Tiszavasvari · **83**
-- [Csoportvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129134) – Salgótarján · **78**
+- [Csoportvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129134) – Salgótarján · **74**
 - [Csoportvezető (Berettyóújfalu)](https://haszno.com/hu/allasok/kulso/87538) – Berettyoujfalu · **74**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
@@ -1646,9 +1654,9 @@ Haszno Score: **80**/100
 
 ## Specitec SA (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Junior Operational Risk Manager for a Private Bank - Permanent Position](https://haszno.com/hu/allasok/kulso/475713) – Hungary · **68**
+- [Junior Operational Risk Manager for a Private Bank - Permanent Position](https://haszno.com/hu/allasok/kulso/475713) – Hungary · **66**
 
 ## Sportserve (1)
 
