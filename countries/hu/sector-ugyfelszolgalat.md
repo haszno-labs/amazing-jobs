@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-170 open jobs · 116 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+170 open jobs · 116 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Dreher Sorgyarak Zrt. – Budapest · **75** · 🆕
 - [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Prezi – Hungary · remote · **71** · 🆕
@@ -12,9 +12,6 @@
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
 - [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – The HEINEKEN Company – Sopron · **75** · 🆕
-- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Grafton – Recruitment · **75** · 🆕
-- [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Optesz Opus Zrt. – Hungary · **73** · 🆕
-- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta – Budapest · **73** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -280,7 +277,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **75** · 🆕
+- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Recruitment · **75**
 
 ## Griffsoft Zrt. (1)
 
@@ -499,7 +496,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **73** · 🆕
+- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **73**
 
 ## Nn Biztosito Zrt. (1)
 
@@ -523,7 +520,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **73** · 🆕
+- [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **73**
 
 ## Otp Bank Nyrt. (6)
 

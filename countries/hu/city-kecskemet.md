@@ -18,9 +18,9 @@ Haszno Score: **82**/100
 
 ## Acps Automotive Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **78**
+- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **76**
 
 ## Bács-Kiskun Megyei Kormányhivatal (1)
 

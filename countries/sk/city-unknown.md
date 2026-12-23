@@ -472,11 +472,12 @@ Haszno Score: **74**/100
 
 - [Data Security Analyst](https://haszno.com/hu/allasok/kulso/594578) – Remote work · **74**
 
-## ESFIA, s.r.o. (1)
+## ESFIA, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
-- [Elektroprojektant](https://haszno.com/hu/allasok/kulso/574924) – Slovakia · remote · **77**
+- [PLC Programátor](https://haszno.com/hu/allasok/kulso/639181) – Slovakia · remote · **82** · 🆕
+- [Elektroprojektant](https://haszno.com/hu/allasok/kulso/574924) – Slovakia · remote · **80**
 
 ## ETIS Slovakia, a.s. (1)
 
@@ -804,6 +805,12 @@ Haszno Score: **64**/100
 
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
 - [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
+
+## Lepšia Práca (1)
+
+Haszno Score: **68**/100
+
+- [Majster, stavbyvedúci, stavebný koordinátor (LUKOTECH,s.r.o.)](https://haszno.com/hu/allasok/kulso/639161) – Slovakia · **68** · 🆕
 
 ## LES-WOOD s.r.o. (1)
 

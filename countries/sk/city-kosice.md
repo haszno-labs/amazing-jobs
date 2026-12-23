@@ -1,11 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-500 open jobs · 236 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+502 open jobs · 236 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – GOLDEN ROYAL Group, s.r.o. – Vodná 8, Košice · **80** · 🆕
+- [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/639162) – ČSOB Finančná skupina – Košice · **76** · 🆕
 - [Security Monitoring Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/636672) – ESET, spol. s r.o. – Košice · **64** · 🆕
 - [Lekár - oddelenie ORL; pozícia pre lekára/lekárku so špecializáciou v odbore aj bez špecializácie](https://haszno.com/hu/allasok/kulso/636669) – Východoslovenský onkologický ústav, a.s. – Košice · **80** · 🆕
 - [Prevádzkový/á elektrikár/ka](https://haszno.com/hu/allasok/kulso/636664) – KOSIT a.s. – Košice · **84** · 🆕
@@ -306,10 +308,11 @@ Haszno Score: **69**/100
 
 - [Recruiter (KE) s maďarčinou - Expanzia na maďarský trh](https://haszno.com/hu/allasok/kulso/585494) – Košice · **69**
 
-## ČSOB Finančná skupina (5)
+## ČSOB Finančná skupina (6)
 
 Haszno Score: **76**/100
 
+- [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/639162) – Košice · **76** · 🆕
 - [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/578250) – Košice · **76**
 - [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/575393) – Košice · **74**
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/546918) – Košice · **74**
@@ -440,9 +443,9 @@ Haszno Score: **68**/100
 
 ## DYNAMIK HOLDING, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Rozpočtár pozemných stavieb \| Košice (m/ž)](https://haszno.com/hu/allasok/kulso/594692) – Štúrova, Košice · **77**
+- [Rozpočtár pozemných stavieb \| Košice (m/ž)](https://haszno.com/hu/allasok/kulso/594692) – Štúrova, Košice · **79**
 
 ## EDYMAX Job Management a.s. (1)
 
@@ -594,11 +597,12 @@ Haszno Score: **60**/100
 
 - [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **60**
 
-## GOLDEN ROYAL Group, s.r.o. (1)
+## GOLDEN ROYAL Group, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
-- [Chyžná/Chyžný](https://haszno.com/hu/allasok/kulso/574781) – Vodná 8, Košice · **72**
+- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **80** · 🆕
+- [Chyžná/Chyžný](https://haszno.com/hu/allasok/kulso/574781) – Vodná 8, Košice · **75**
 
 ## GoodWill Recruitment, s.r.o. (21)
 

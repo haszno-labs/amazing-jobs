@@ -1,8 +1,12 @@
 # Petržalka · Slovakia – Szlovákia
 
-124 open jobs · 80 companies · Haszno Score 73/100
+125 open jobs · 80 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – REHAU Industries s.r.o. – Kopčianska 82a, Petržalka · **80** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -374,11 +378,12 @@ Haszno Score: **72**/100
 
 - [Prevádzkový manažér / Prevádzková manažérka - Súkromná klinika](https://haszno.com/hu/allasok/kulso/585056) – Urpínska 1, Petržalka · **72**
 
-## REHAU Industries s.r.o. (1)
+## REHAU Industries s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
-- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **81**
+- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – Kopčianska 82a, Petržalka · **80** · 🆕
+- [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **84**
 
 ## SALESIANER MIETTEX s. r. o. (4)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-201 open jobs · 86 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+205 open jobs · 86 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -127,10 +127,14 @@ Haszno Score: **78**/100
 
 - [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **78**
 
-## Diákmunka \| euDiákok Iskolaszövetkezet (2)
+## Diákmunka \| euDiákok Iskolaszövetkezet (6)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
+- [Dolgozz, fejlődj, pizzázz - jelentkezz a Pizza Huthoz!](https://haszno.com/hu/allasok/kulso/639227) – Pest · **70**
+- [Légy barista a Starbucksban, kezdj azonnal és építs karriert!](https://haszno.com/hu/allasok/kulso/639226) – Budapest · **70**
+- [DIÁKMUNKA GYORSÉTTEREMBEN – CSATLAKOZZ HOZZÁNK!](https://haszno.com/hu/allasok/kulso/639224) – Budapest · **63**
+- [Dolgozz, fejlődj, pizzázz - vár az egri és győri Pizza Hut étterem!](https://haszno.com/hu/allasok/kulso/639214) – Heves · **63**
 - [Dolgozz éttermi kisegítőként egy tokaji étteremben!](https://haszno.com/hu/allasok/kulso/639151) – Borsod-Abaúj-Zemplén · **72**
 - [SZERETED A PÖRGÉST? VÁR A DUNAKESZI MCDONALD'S® ÉTTEREM!](https://haszno.com/hu/allasok/kulso/639145) – Budapest · **63**
 
@@ -238,9 +242,9 @@ Haszno Score: **70**/100
 
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Reggeliztető felszolgáló (diák) - Diákmunka](https://haszno.com/hu/allasok/kulso/483972) – Hungary · **65**
+- [Reggeliztető felszolgáló (diák) - Diákmunka](https://haszno.com/hu/allasok/kulso/483972) – Hungary · **63**
 
 ## HD Direkt Hungary Kft. (1)
 
@@ -562,9 +566,9 @@ Haszno Score: **81**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **70**
+- [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **68**
 
 ## PULLMAN (1)
 

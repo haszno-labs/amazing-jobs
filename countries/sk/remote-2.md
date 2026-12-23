@@ -1,12 +1,60 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,689 open jobs · 1,296 companies · Haszno Score 73/100 · 🆕 46 new in 24 h
+3,700 open jobs · 1,298 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Strada (5)
+
+Haszno Score: **80**/100
+
+- [Workday Director - EMEA Professional Services Leader](https://haszno.com/hu/allasok/kulso/484454) – remote · **81**
+- [SAP Payroll Implementation Manager - DACH](https://haszno.com/hu/allasok/kulso/416144) – remote · **81**
+- [Workday Presales Solution Architect, EMEA, Work from Home](https://haszno.com/hu/allasok/kulso/368705) – remote · **79**
+- [Benefits Administration Delivery Analyst German Speaker](https://haszno.com/hu/allasok/kulso/243454) – remote · **80**
+- [Client HR Tech Lead](https://haszno.com/hu/allasok/kulso/243387) – remote · **80**
+
+## Strattmont (1)
+
+Haszno Score: **59**/100
+
+- [Head of Engineering](https://haszno.com/hu/allasok/kulso/444172) – remote · **59**
+
+## Strike (1)
+
+Haszno Score: **68**/100
+
+- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **68**
+
+## Stripe (1)
+
+Haszno Score: **75**/100
+
+- [Staff Product Manager, Mobile](https://haszno.com/hu/allasok/kulso/388689) – remote · **75**
+
+## Summa Linguae Technologies (2)
+
+Haszno Score: **73**/100
+
+- [Software Engineer - Fullstack](https://haszno.com/hu/allasok/kulso/256416) – remote · **73**
+- [Quality Lead – Multilingual Data](https://haszno.com/hu/allasok/kulso/256383) – remote · **73**
+
+## Sumsub (1)
+
+Haszno Score: **74**/100
+
+- [Solutions Engineer (EMEA)](https://haszno.com/hu/allasok/kulso/49333) – remote · **74**
+
+## Supabase (2)
+
+Haszno Score: **83**/100
+
+- [Talent Operations Coordinator](https://haszno.com/hu/allasok/kulso/569862) – Remote, EMEA · **91**
+- [Support Engineer (EMEA - Weekends)](https://haszno.com/hu/allasok/kulso/388705) – remote · **75**
 
 ## Super Dispatch (2)
 
@@ -279,18 +327,13 @@ Haszno Score: **72**/100
 - [Head of Technical Content](https://haszno.com/hu/allasok/kulso/331159) – remote · **73**
 - [Marketing Analytics Specialist - Paid Acquisition](https://haszno.com/hu/allasok/kulso/185234) – remote · **71**
 
-## Tangible (2)
+## Tangible (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80** · 🆕
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **80**
 - [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
-
-## Tarini Consulting (1)
-
-Haszno Score: **69**/100
-
-- [Sales Executive - Zoho Services](https://haszno.com/hu/allasok/kulso/2893) – remote · **69**
 
 ## Taxes for Expats (1)
 
@@ -1140,10 +1183,11 @@ Haszno Score: **77**/100
 - [Director – Identity and Access Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/394056) – remote · **81**
 - [Senior Director – HR COEs, Global Talent Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/1940) – remote · **72**
 
-## Victoria Metrics Inc (5)
+## Victoria Metrics Inc (6)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
+- [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **93** · 🆕
 - [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **87**
 - [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **84**
 - [Revenue Operations Lead (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/191208) – remote · **82**

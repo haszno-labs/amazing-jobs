@@ -1,8 +1,12 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-111 open jobs · 42 companies · Haszno Score 74/100
+112 open jobs · 42 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vodič s hydraulickou rukou (skupina C+E) s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/639175) – RAVEN a. s. – Považská Bystrica · **76** · 🆕
 
 ## Alpin Consulting s.r.o. (1)
 
@@ -228,10 +232,11 @@ Haszno Score: **74**/100
 
 - [Zvárač/ka v strojárskej výrobe v Považskej Bystrici.](https://haszno.com/hu/allasok/kulso/553751) – Považská Bystrica · **74**
 
-## RAVEN a. s. (26)
+## RAVEN a. s. (27)
 
 Haszno Score: **72**/100
 
+- [Vodič s hydraulickou rukou (skupina C+E) s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/639175) – Považská Bystrica · **76** · 🆕
 - [Koordinátor administratívnych činností (m/ž)](https://haszno.com/hu/allasok/kulso/590414) – Šoltésovej 420/2, Považská Bystrica · **71**
 - [Elektromechanik strojov s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590413) – Robotnícka 1, Považská Bystrica · **71**
 - [Strojný zámočník - údržbár s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/590411) – Robotnícka 1, Považská Bystrica · **71**

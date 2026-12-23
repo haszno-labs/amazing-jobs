@@ -1,12 +1,14 @@
 # IT · Slovakia – Szlovákia
 
-510 open jobs · 231 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+512 open jobs · 232 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
+- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – GOPAS SR, a.s. – Dr. Vladimíra Clementisa, Bratislava · **79** · 🆕
+- [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – BTCS Slovakia s. r. o. – Bottova 1, Bratislava · **78** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -218,10 +220,11 @@ Haszno Score: **82**/100
 
 - [SAP konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/633661) – Topoľčany · **82**
 
-## BTCS Slovakia s. r. o. (3)
+## BTCS Slovakia s. r. o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – Bottova 1, Bratislava · **78** · 🆕
 - [Senior Python Developer – Quantitative Trading Systems](https://haszno.com/hu/allasok/kulso/585727) – Bottova, Bratislava · **71**
 - [Senior Custody Developer (office 3 days a week)](https://haszno.com/hu/allasok/kulso/576832) – Bottova 1, Bratislava · **71**
 - [Senior IT Workplace Support Engineer](https://haszno.com/hu/allasok/kulso/576774) – Bottova 1/1, Bratislava · **71**
@@ -640,6 +643,12 @@ Haszno Score: **83**/100
 - [IT Program Manager (Experience from manufacturing company needed) (m/f)](https://haszno.com/hu/allasok/kulso/579404) – Remote work · **81**
 - [Senior ERP Consultant](https://haszno.com/hu/allasok/kulso/575004) – Košice · **84**
 - [System Engineer – Capacitive Sensing Systems (Automotive)](https://haszno.com/hu/allasok/kulso/556569) – Košice · **84**
+
+## GOPAS SR, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – Dr. Vladimíra Clementisa, Bratislava · **79** · 🆕
 
 ## Grafton Slovakia s.r.o. (5)
 

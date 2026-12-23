@@ -75,7 +75,7 @@ Haszno Score: **82**/100
 Haszno Score: **84**/100
 
 - [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – London · **95**
-- [Product Design Manager](https://haszno.com/hu/allasok/kulso/478899) – London · remote · **93**
+- [Product Design Manager](https://haszno.com/hu/allasok/kulso/478899) – London · remote · **91**
 - [Senior People Partner (Business Enablement &amp; Data Ops)](https://haszno.com/hu/allasok/kulso/395561) – London · **89**
 - [Director of Engineering - Customer Workflows](https://haszno.com/hu/allasok/kulso/339018) – London · **84**
 - [Director of Engineering - Product Foundations](https://haszno.com/hu/allasok/kulso/339017) – London · remote · **84**
@@ -2446,7 +2446,7 @@ Haszno Score: **77**/100
 - [Systematic Trader - Commodities / FX - Man Group plc](https://haszno.com/hu/allasok/kulso/607755) – London · **74**
 - [Financial Crime Project Manager - Name Screening - M&amp;G](https://haszno.com/hu/allasok/kulso/607754) – London · **80**
 - [Risk and Finance Domain Director - SMBC](https://haszno.com/hu/allasok/kulso/565704) – London · **72**
-- [Associate Director - Products &amp; Structuring - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/553714) – London · **76**
+- [Associate Director - Products &amp; Structuring - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/553714) – London · **74**
 - [Academy Talent &amp; Partnership Lead - Quilter](https://haszno.com/hu/allasok/kulso/550064) – London · **74**
 - [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **74**
 - [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **74**
@@ -2546,7 +2546,7 @@ Haszno Score: **91**/100
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **86**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/518875) – United Kingdom · remote · **93**
 - [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **90**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **95**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **93**
 
 ## Elix Sourcing Solutions Limited (7)
 

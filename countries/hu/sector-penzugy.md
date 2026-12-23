@@ -1,18 +1,16 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-336 open jobs · 196 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+338 open jobs · 197 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – SAP – Budapest · **76** · 🆕
 - [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Kolmar Group AG – Hungary · **70** · 🆕
 - [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – K H Bank Zrt. – Budapest · **88** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/619764) – Beck And Partners Kft. – Kerekegyhaza · **85** · 🆕
 - [Kontrolling ügyintéző](https://haszno.com/hu/allasok/kulso/619765) – Liszt Ferenc Zenemuveszeti Egyetem – Budapest · **78** · 🆕
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Beck And Partners Kft. – Miskolc · **85** · 🆕
-- [EuMEA Tax Manager](https://haszno.com/hu/allasok/kulso/619771) – Nufarm Hungaria Kft. – Hungary · **73** · 🆕
 
 ## ABBYY (13)
 
@@ -34,9 +32,9 @@ Haszno Score: **91**/100
 
 ## Accace Hungary Outsourcing Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/358253) – Budapest · **78**
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/358253) – Budapest · **75**
 
 ## Adecco Kft. (1)
 
@@ -122,7 +120,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **85** · 🆕
+- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **85**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/619764) – Kerekegyhaza · **85** · 🆕
 - [FINANCE AND OPERATIONS DIRECTOR](https://haszno.com/hu/allasok/kulso/589112) – Hungary · **77**
 - [Teljes körű könyvelő](https://haszno.com/hu/allasok/kulso/490943) – Tata · **80**
@@ -301,6 +299,12 @@ Haszno Score: **73**/100
 
 - [Compensation &amp; Benefits Analyst](https://haszno.com/hu/allasok/kulso/143229) – Üllő · **73**
 
+## Diákmunka \| euDiákok Iskolaszövetkezet (1)
+
+Haszno Score: **70**/100
+
+- [GAZDASÁGI HALLGATÓ VAGY? CSATLAKOZZ PÉNZÜGY-SZÁMVITELI CSAPATUNKHOZ!](https://haszno.com/hu/allasok/kulso/639228) – Budapest · **70**
+
 ## Dometic Zrt. (1)
 
 Haszno Score: **76**/100
@@ -398,9 +402,9 @@ Haszno Score: **82**/100
 
 ## Feintool System Parts Tokod Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Kontrolling vezető](https://haszno.com/hu/allasok/kulso/129128) – Tokod · **70**
+- [Kontrolling vezető](https://haszno.com/hu/allasok/kulso/129128) – Tokod · **66**
 
 ## Finance And More Kft. (1)
 
@@ -907,7 +911,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [EuMEA Tax Manager](https://haszno.com/hu/allasok/kulso/619771) – Hungary · **73** · 🆕
+- [EuMEA Tax Manager](https://haszno.com/hu/allasok/kulso/619771) – Hungary · **73**
 
 ## Obudai Egyetem (1)
 
@@ -1284,10 +1288,11 @@ Haszno Score: **77**/100
 - [Hitelügyintéző-pénztáros ( World Mall)](https://haszno.com/hu/allasok/kulso/502987) – Hungary · **73**
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (PEST MEGYE)](https://haszno.com/hu/allasok/kulso/502986) – Pest · **73**
 
-## wherewework Jobs (2)
+## wherewework Jobs (3)
 
 Haszno Score: **77**/100
 
+- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **78**
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/595364) – Budapest · remote · **82**
 - [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **72**
 

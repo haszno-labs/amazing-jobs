@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-299 open jobs · 215 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+300 open jobs · 215 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – wherewework Jobs – Miskolc · **80** · 🆕
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Projektvezető (Villamos kivitelezés)](https://haszno.com/hu/allasok/kulso/629828) – Amper Kft. – Dunaújváros · **81** · 🆕
 - [Kőműves](https://haszno.com/hu/allasok/kulso/629850) – Grin Bau Kft. – Mohacs · **81** · 🆕
@@ -19,8 +20,6 @@
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/619657) – Luna Park East Kft. – Hungary · **70** · 🆕
 - [Karosszérialakatos](https://haszno.com/hu/allasok/kulso/629852) – Szigetvari Autohaz Kft. – Szigetvar · **78** · 🆕
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Trenkwalder – Vecsés · **77** · 🆕
-- [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Top Estate Kft. – Telki · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -138,7 +137,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Hungary · **77** · 🆕
+- [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Hungary · **77**
 - [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Hungary · **77**
 - [Ingatlangazdálkodási projektmenedzser](https://haszno.com/hu/allasok/kulso/507609) – Hungary · **72**
 - [Faipari kalkulátor](https://haszno.com/hu/allasok/kulso/507608) – Hungary · **72**
@@ -184,11 +183,11 @@ Haszno Score: **65**/100
 
 ## Bosch (7)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
 - [Karbantartó mérnök - Épületvillamossági terület](https://haszno.com/hu/allasok/kulso/599227) – Miskolc · **88**
 - [Villamos karbantartó technikus \| Electrical Maintenance Technician](https://haszno.com/hu/allasok/kulso/599213) – Miskolc · **88**
-- [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **92**
+- [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **88**
 - [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **92**
 - [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/599197) – Maklár · **92**
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **90**
@@ -360,9 +359,9 @@ Haszno Score: **78**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/475776) – Budapest · **85**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/475776) – Budapest · **83**
 
 ## Egri Tankerületi Központ (1)
 
@@ -552,9 +551,9 @@ Haszno Score: **68**/100
 
 ## Hankook Tire Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Villamosmérnök (Karbantartási osztály)](https://haszno.com/hu/allasok/kulso/475688) – Racalmas · **78**
+- [Villamosmérnök (Karbantartási osztály)](https://haszno.com/hu/allasok/kulso/475688) – Racalmas · **76**
 
 ## Harom Piller Kft. (1)
 
@@ -829,9 +828,9 @@ Haszno Score: **73**/100
 
 ## Mega Logistic Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/475687) – Budapest · **78**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/475687) – Budapest · **76**
 
 ## Menton Jobs Kft. (1)
 
@@ -1266,7 +1265,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78** · 🆕
+- [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78**
 - [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **70**
 
 ## Trans Sped Kft. (1)
@@ -1277,9 +1276,9 @@ Haszno Score: **69**/100
 
 ## Trendo Corner Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Építőipari projektmenedzser](https://haszno.com/hu/allasok/kulso/483989) – Budapest · **78**
+- [Építőipari projektmenedzser](https://haszno.com/hu/allasok/kulso/483989) – Budapest · **76**
 
 ## Trenkwalder (11)
 
@@ -1390,8 +1389,9 @@ Haszno Score: **70**/100
 
 - [Épületgépész projektvezető](https://haszno.com/hu/allasok/kulso/502981) – Hungary · **70**
 
-## wherewework Jobs (1)
+## wherewework Jobs (2)
 
 Haszno Score: **80**/100
 
+- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **80** · 🆕
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **80**

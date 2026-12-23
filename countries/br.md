@@ -1,11 +1,13 @@
 # Brazil – Brazília
 
-169 open jobs · 106 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+171 open jobs · 107 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – iFood – Brazil · **61** · 🆕
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – Perform – São Paulo, Brazil · remote · **76** · 🆕
 - [Analista de CRM](https://haszno.com/hu/allasok/kulso/637980) – MedSênior Brasil – Brazil · **70** · 🆕
 - [Analista QA Junior](https://haszno.com/hu/allasok/kulso/638053) – MTP Métodos e Tecnologia – Brasil – Brazil · **70** · 🆕
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – AIR – Brazil · **77** · 🆕
@@ -35,7 +37,6 @@
 - [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Berlitz – Brazil · **73** · 🆕
 - [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Samsung Electronics – Brazil · **70** · 🆕
 - [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – EVT – Brazil · **73** · 🆕
-- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – Lefosse – São Paulo, Brazil · **71** · 🆕
 
 ## 3Y Health (1)
 
@@ -418,6 +419,12 @@ Haszno Score: **75**/100
 
 - [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **75**
 
+## iFood (1)
+
+Haszno Score: **61**/100
+
+- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **61** · 🆕
+
 ## IOB (1)
 
 Haszno Score: **70**/100
@@ -448,7 +455,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – São Paulo, Brazil · **71** · 🆕
+- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – São Paulo, Brazil · **71**
 
 ## Libbs Farmacêutica (Oficial) (1)
 
@@ -565,10 +572,11 @@ Haszno Score: **66**/100
 
 - [Customer Success – Ecommerce Performance Marketing](https://haszno.com/hu/allasok/kulso/460127) – Brazil · remote · **66**
 
-## Perform (1)
+## Perform (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – São Paulo, Brazil · remote · **76** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **74**
 
 ## Pitang (1)

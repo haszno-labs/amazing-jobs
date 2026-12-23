@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,163 open jobs · 3,167 companies · Haszno Score 71/100 · 🆕 167 new in 24 h
+6,165 open jobs · 3,167 companies · Haszno Score 71/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,11 +45,12 @@ Haszno Score: **65**/100
 
 - [AI Coding and Data Quality Engineering Analyst](https://haszno.com/hu/allasok/kulso/464775) – India · **65**
 
-## Thales (1)
+## Thales (2)
 
-Haszno Score: **65**/100
+Haszno Score: **74**/100
 
-- [Sr. Product Manager - Bot Management](https://haszno.com/hu/allasok/kulso/443987) – United States · **65**
+- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **80**
+- [Sr. Product Manager - Bot Management](https://haszno.com/hu/allasok/kulso/443987) – United States · **68**
 
 ## Thatch (1)
 
@@ -1800,7 +1801,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Bulgarian Localization QA Tester / Proofreader](https://haszno.com/hu/allasok/kulso/622517) – France, Greece, Italy, Romania, Spain · **80** · 🆕
+- [Bulgarian Localization QA Tester / Proofreader](https://haszno.com/hu/allasok/kulso/622517) – France, Greece, Italy, Romania, Spain · **80**
 - [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/485483) – South Korea · **75**
 - [Generative AI Analyst \| Ukrainian (Poland)](https://haszno.com/hu/allasok/kulso/460671) – Poland · **73**
 - [Generative AI Analyst \| Spanish (US)](https://haszno.com/hu/allasok/kulso/460497) – United States · **73**
@@ -2483,7 +2484,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **72**/100
 
-- [Senior Cloud Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/622519) – Germany, Portugal, Spain · **77** · 🆕
+- [Senior Cloud Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/622519) – Germany, Portugal, Spain · **77**
 - [Senior Forward Deployed Engineer Data (m/f/d)](https://haszno.com/hu/allasok/kulso/473146) – Germany, Portugal, Spain · **70**
 - [Forward Deployed Engineer Data (m/f/d)](https://haszno.com/hu/allasok/kulso/473124) – Germany, Portugal, Spain · **70**
 - [Senior Forward Deployed Engineer Cloud Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/464785) – Germany, Portugal, Spain · **70**
@@ -2524,9 +2525,9 @@ Haszno Score: **72**/100
 
 ## ZweiDigital GmbH (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/477012) – Frankfurt am Main · **81**
+- [Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/477012) – Frankfurt am Main · **79**
 - [Senior Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/443665) – Frankfurt am Main · **79**
 
 ## Zscaler (3)

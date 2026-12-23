@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-310 open jobs · 209 companies · Haszno Score 76/100 · 🆕 22 new in 24 h
+311 open jobs · 209 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – wherewework Jobs – Miskolc · **82** · 🆕
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Henkel – Környe · **80** · 🆕
@@ -25,9 +25,6 @@
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Trenkwalder – Hungary · **69** · 🆕
 - [Gépkezelő - Kálló](https://haszno.com/hu/allasok/kulso/619758) – Trenkwalder – Kallo · **77** · 🆕
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Hovany Csoport – Kecskemét · **75** · 🆕
-- [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Adecco Kft. – Tiszaújváros · **85** · 🆕
-- [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Adecco Kft. – Tiszaújváros · **85** · 🆕
-- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -39,8 +36,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Tiszaújváros · **85** · 🆕
-- [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Tiszaújváros · **85** · 🆕
+- [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Tiszaújváros · **85**
+- [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Tiszaújváros · **85**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **77**
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/490948) – Nagyigmand · **80**
 
@@ -393,9 +390,9 @@ Haszno Score: **81**/100
 
 ## Elevenpark Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Műszakvezető - Élménypark](https://haszno.com/hu/allasok/kulso/475860) – Budapest · **76**
+- [Műszakvezető - Élménypark](https://haszno.com/hu/allasok/kulso/475860) – Budapest · **74**
 
 ## Emk Eszak Magyarországi Kornyezetvedelmi Kft. (2)
 
@@ -571,9 +568,9 @@ Haszno Score: **73**/100
 
 ## Hansa Invest Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **73**
+- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **71**
 
 ## Harman Professional Kft. (1)
 
@@ -728,9 +725,9 @@ Haszno Score: **83**/100
 
 ## Kurz Plast Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/475778) – Kiskoros · **78**
+- [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/475778) – Kiskoros · **76**
 
 ## Kvv Zrt. (2)
 
@@ -814,15 +811,15 @@ Haszno Score: **88**/100
 
 ## Mektec Manufacturing Corporation Europe Hu Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior folyamattechnikus (automata gyártósoron)](https://haszno.com/hu/allasok/kulso/475777) – Pecel · **78**
+- [Senior folyamattechnikus (automata gyártósoron)](https://haszno.com/hu/allasok/kulso/475777) – Pecel · **76**
 
 ## Melon Hr Technology Kft. (4)
 
 Haszno Score: **81**/100
 
-- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88** · 🆕
+- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Kisber · **83**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Uri · **78**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/87668) – Nagykanizsa · **74**
@@ -1210,10 +1207,11 @@ Haszno Score: **70**/100
 
 - [Minőségellenőr 3](https://haszno.com/hu/allasok/kulso/497703) – Hungary · **70**
 
-## thyssenkrupp (1)
+## thyssenkrupp (2)
 
 Haszno Score: **78**/100
 
+- [Gyártástámogató technikus - PD](https://haszno.com/hu/allasok/kulso/639784) – Jászfényszaru · **78**
 - [Gyártástámogató technikus - PD](https://haszno.com/hu/allasok/kulso/622144) – Jászfényszaru · **78**
 
 ## Tim X Group Professional Kft. (1)

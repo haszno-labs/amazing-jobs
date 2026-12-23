@@ -1,8 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-86 open jobs · 46 companies · Haszno Score 76/100
+87 open jobs · 47 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – RUPPENTHAL, spol. s r.o. – Dunajská Streda · **69** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -234,6 +238,12 @@ Haszno Score: **78**/100
 
 - [Quality Inspector (f/m/d)](https://haszno.com/hu/allasok/kulso/547692) – Dunajská Streda · **78**
 - [Quality Inspector (f/m/d)](https://haszno.com/hu/allasok/kulso/547287) – Dunajská Streda · **78**
+
+## RUPPENTHAL, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – Dunajská Streda · **69** · 🆕
 
 ## Schindler Dunajská Streda a. s. (1)
 

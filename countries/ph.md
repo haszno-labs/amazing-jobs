@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Outsource Recruiter – Philippines · **70** · 🆕
 - [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Forcepoint – Philippines · **75** · 🆕
@@ -25,7 +25,6 @@
 - [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Outsource Access – Philippines · **73** · 🆕
 - [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Olivia Professional Solutions – Philippines · **70** · 🆕
 - [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Access Offshoring Philippines, Inc. – Philippines · **78** · 🆕
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Full Scale – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -160,7 +159,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **70** · 🆕
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **70**
 
 ## Gloss (1)
 

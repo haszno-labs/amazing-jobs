@@ -1,13 +1,18 @@
 # Stará Ľubovňa · Slovakia – Szlovákia
 
-22 open jobs · 15 companies · Haszno Score 72/100
+23 open jobs · 15 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ČSOB Finančná skupina (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/639166) – ČSOB Finančná skupina – Stará Ľubovňa · **76** · 🆕
+
+## ČSOB Finančná skupina (3)
 
 Haszno Score: **75**/100
 
+- [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/639166) – Stará Ľubovňa · **76** · 🆕
 - [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578244) – Stará Ľubovňa · **76**
 - [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/575387) – Stará Ľubovňa · **74**
 

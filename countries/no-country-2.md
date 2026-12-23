@@ -1,16 +1,10 @@
 # Country not given – Ország nincs megadva
 
-6,163 open jobs · 3,167 companies · Haszno Score 71/100 · 🆕 167 new in 24 h
+6,165 open jobs · 3,167 companies · Haszno Score 71/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2** · [3](no-country-3.md)
-
-## HyperGuest (1)
-
-Haszno Score: **65**/100
-
-- [Supply Account Manager - Argentina](https://haszno.com/hu/allasok/kulso/496484) – Argentina · **65**
 
 ## Hypersonica (3)
 
@@ -185,7 +179,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Ingénieur.e en Intelligence Artificielle](https://haszno.com/hu/allasok/kulso/625008) – Greater Paris Metropolitan Region · **71** · 🆕
+- [Ingénieur.e en Intelligence Artificielle](https://haszno.com/hu/allasok/kulso/625008) – Greater Paris Metropolitan Region · **71**
 
 ## Iktara Infotech (1)
 
@@ -531,9 +525,9 @@ Haszno Score: **65**/100
 
 ## innoWerft (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [auditect GmbH/Assistenz der Geschäftsführung/Founder’s Associate (m/w/d), VZ/TZ oder Studienendspurt](https://haszno.com/hu/allasok/kulso/477019) – Stuttgart · **66**
+- [auditect GmbH/Assistenz der Geschäftsführung/Founder’s Associate (m/w/d), VZ/TZ oder Studienendspurt](https://haszno.com/hu/allasok/kulso/477019) – Stuttgart · **64**
 
 ## Inogen (1)
 
@@ -967,7 +961,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Associate Director, Clinical Operations](https://haszno.com/hu/allasok/kulso/622524) – Canada, United States · **83** · 🆕
+- [Associate Director, Clinical Operations](https://haszno.com/hu/allasok/kulso/622524) – Canada, United States · **83**
 - [Associate Director, Development Outsourcing](https://haszno.com/hu/allasok/kulso/443876) – United States · **76**
 
 ## Jadeclass Education (1)
@@ -3297,9 +3291,9 @@ Haszno Score: **65**/100
 
 ## MM Coaching Limited (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Inbound Appointment Setter \| Full-Time \| Remote](https://haszno.com/hu/allasok/kulso/513190) – Pakistan · **80**
+- [Inbound Appointment Setter \| Full-Time \| Remote](https://haszno.com/hu/allasok/kulso/513190) – Pakistan · **78**
 
 ## MMDSmart Ltd (2)
 
@@ -4750,7 +4744,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Software Architekt C++ (m/w/d) Werkzeugbahnberechnung](https://haszno.com/hu/allasok/kulso/622199) – Weßling · **79** · 🆕
+- [Software Architekt C++ (m/w/d) Werkzeugbahnberechnung](https://haszno.com/hu/allasok/kulso/622199) – Weßling · **79**
 
 ## OpenBorder (1)
 
@@ -5509,9 +5503,9 @@ Haszno Score: **68**/100
 
 ## Pflegehelden (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Social Media Manager\:in &amp; Content Creator (m/w/d)](https://haszno.com/hu/allasok/kulso/477020) – Hamburg · **66**
+- [Social Media Manager\:in &amp; Content Creator (m/w/d)](https://haszno.com/hu/allasok/kulso/477020) – Hamburg · **64**
 
 ## PharmaForceIQ (1)
 
@@ -5803,7 +5797,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **72**/100
 
-- [Content Producer](https://haszno.com/hu/allasok/kulso/622522) – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77** · 🆕
+- [Content Producer](https://haszno.com/hu/allasok/kulso/622522) – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77**
 - [Programmatic Media Strategist](https://haszno.com/hu/allasok/kulso/504951) – Brazil · **72**
 - [Paid Advertising Strategist](https://haszno.com/hu/allasok/kulso/500773) – Argentina · **72**
 - [Programmatic Senior Media Manager, Healthcare](https://haszno.com/hu/allasok/kulso/500752) – Argentina, Brazil, Mexico · **72**
@@ -6370,7 +6364,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Team Lead Quality (m/w/d)](https://haszno.com/hu/allasok/kulso/622204) – Oberhaching · **77** · 🆕
+- [Team Lead Quality (m/w/d)](https://haszno.com/hu/allasok/kulso/622204) – Oberhaching · **77**
 
 ## Pure Human Resources (1)
 
@@ -6756,7 +6750,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Sales Team Lead, Aerospace &amp; Defense](https://haszno.com/hu/allasok/kulso/622526) – Germany, Spain, United Kingdom · **70** · 🆕
+- [Sales Team Lead, Aerospace &amp; Defense](https://haszno.com/hu/allasok/kulso/622526) – Germany, Spain, United Kingdom · **70**
 
 ## Reap HR Consultancy (1)
 
@@ -6952,7 +6946,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **88**/100
 
-- [Offboarding Specialist EMEA](https://haszno.com/hu/allasok/kulso/635906) – EMEA (Remote) · **93** · 🆕
+- [Offboarding Specialist EMEA](https://haszno.com/hu/allasok/kulso/635906) – EMEA (Remote) · **93**
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/605749) – EMEA · remote · **91**
 - [Onboarding Specialist EMEA](https://haszno.com/hu/allasok/kulso/605748) – EMEA (Remote) · **84**
 - [Knowledge Operations Specialist](https://haszno.com/hu/allasok/kulso/605747) – EMEA · remote · **87**
@@ -7745,9 +7739,9 @@ Haszno Score: **65**/100
 
 ## Schaffmann Consultants Executive Search (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Geschäftsführer (m/w/d) – Ingenieurbüro](https://haszno.com/hu/allasok/kulso/477011) – Offenburg · **64**
+- [Geschäftsführer (m/w/d) – Ingenieurbüro](https://haszno.com/hu/allasok/kulso/477011) – Offenburg · **62**
 
 ## ScholarshipOwl (1)
 
@@ -8365,7 +8359,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Technical Lead Software Integration &amp; Architecture (m/f/d)](https://haszno.com/hu/allasok/kulso/622203) – Braunschweig · **74** · 🆕
+- [Technical Lead Software Integration &amp; Architecture (m/f/d)](https://haszno.com/hu/allasok/kulso/622203) – Braunschweig · **74**
 - [Hardware/Software Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/622198) – Braunschweig · **78** · 🆕
 
 ## SMC National (1)

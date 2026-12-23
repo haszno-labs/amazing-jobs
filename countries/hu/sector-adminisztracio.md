@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-339 open jobs · 227 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+340 open jobs · 228 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Beosztás\: leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/637752) – Police Headquarters of Hajdú-Bihar County (Hajdú-Bihar Vármegyei Rendőr-főkapitányság) – Budapest · **77** · 🆕
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – CS Outsource – Hungary · **67** · 🆕
@@ -15,7 +15,6 @@
 - [French Speaking HR Administrator](https://haszno.com/hu/allasok/kulso/629813) – Computacenter Services Kft. – Budapest · **88** · 🆕
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Street Kitchen Kft. – Hungary · **75** · 🆕
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Extor Energy Zrt. – Budaörs · **78** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -61,9 +60,9 @@ Haszno Score: **83**/100
 
 ## Artisjus Magyar Szerzoi Jogvedo Iroda Egyesulet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Junior iratforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/475707) – Budapest · **73**
+- [Junior iratforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/475707) – Budapest · **71**
 
 ## Autohome Magyarország Kft. (1)
 
@@ -194,9 +193,9 @@ Haszno Score: **84**/100
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [(szak) asszisztens - Járóbeteg Szakrendelő-EEG](https://haszno.com/hu/allasok/kulso/358219) – Budapest · **81**
+- [(szak) asszisztens - Járóbeteg Szakrendelő-EEG](https://haszno.com/hu/allasok/kulso/358219) – Budapest · **78**
 
 ## BUDAPESTI UZSOKI UTCAI KÓRHÁZ (1)
 
@@ -418,7 +417,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **78** · 🆕
+- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **78**
 
 ## Faerch Group (1)
 
@@ -521,9 +520,9 @@ Haszno Score: **73**/100
 
 ## Hankook Tire Magyarország Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Szálló Management Asszisztens](https://haszno.com/hu/allasok/kulso/475703) – Racalmas · **83**
+- [Szálló Management Asszisztens](https://haszno.com/hu/allasok/kulso/475703) – Racalmas · **81**
 - [HR asszisztens](https://haszno.com/hu/allasok/kulso/248560) – Racalmas · **78**
 
 ## Hc Linear Kft. (1)
@@ -652,9 +651,9 @@ Haszno Score: **76**/100
 
 ## Jwh Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Általános irodai ügyintéző (angolul beszélő)](https://haszno.com/hu/allasok/kulso/129129) – Komárom · **70**
+- [Általános irodai ügyintéző (angolul beszélő)](https://haszno.com/hu/allasok/kulso/129129) – Komárom · **66**
 
 ## K H Bank Zrt. (1)
 
@@ -695,9 +694,9 @@ Haszno Score: **80**/100
 
 ## Kelet-Pesti Tankerületi Központ (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Szabadság Sugárúti Általános Iskola \_ Gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/396116) – Hungary · **64**
+- [Szabadság Sugárúti Általános Iskola \_ Gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/396116) – Hungary · **59**
 
 ## Kifli Hu Shop Kft. (1)
 
@@ -713,11 +712,11 @@ Haszno Score: **76**/100
 
 ## Közép-Pesti Tankerületi Központ (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **82**
-- [kollégiumi gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/424548) – Hungary · **67**
-- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/424547) – Hungary · **67**
+- [kollégiumi gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/424548) – Hungary · **62**
+- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/424547) – Hungary · **62**
 
 ## Közszolgállás (1)
 
@@ -749,6 +748,12 @@ Haszno Score: **70**/100
 
 - [French Speaking HR Intern](https://haszno.com/hu/allasok/kulso/300244) – Budapest · **70**
 
+## Lidl Magyarország (1)
+
+Haszno Score: **78**/100
+
+- [Head of HR Services](https://haszno.com/hu/allasok/kulso/639760) – Budapest · **78**
+
 ## LÖRINCI KÖZÖS ÖNKORMÁNYZATI HIVATAL (2)
 
 Haszno Score: **88**/100
@@ -765,7 +770,7 @@ Haszno Score: **83**/100
 - [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **88**
 - [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **88**
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/490945) – Tatabánya · **83**
-- [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **83**
+- [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **81**
 - [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **81**
 - [RFP elszámolás ellenőrzési referens (Salgótarján)](https://haszno.com/hu/allasok/kulso/475708) – Salgótarján · **81**
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **83**
@@ -912,8 +917,8 @@ Haszno Score: **79**/100
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507785) – Hungary · **72**
 - [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **80**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/499312) – Hungary · **72**
-- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **80**
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **80**
+- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **78**
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **78**
 - [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/405084) – Budapest XIII. kerület · **86**
 
 ## Miskolci (1)
@@ -1115,10 +1120,10 @@ Haszno Score: **70**/100
 
 ## Prohuman Zrt. (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/571922) – Budapest · **88**
-- [FM Adminisztrátor](https://haszno.com/hu/allasok/kulso/475705) – Hungary · **80**
+- [FM Adminisztrátor](https://haszno.com/hu/allasok/kulso/475705) – Hungary · **78**
 - [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **83**
 - [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **83**
 

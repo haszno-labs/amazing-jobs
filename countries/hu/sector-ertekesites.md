@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-442 open jobs · 264 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+446 open jobs · 265 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Értékesítési képviselő](https://haszno.com/hu/allasok/kulso/629873) – Mateco Hungary Kft. – Szikszo · **81** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Le Sorelle Kereskedelmi és Szolgáltató Bt. – Hungary · **70** · 🆕
@@ -13,9 +13,6 @@
 - [Töltőállomás kezelő](https://haszno.com/hu/allasok/kulso/619658) – Emauzer Kft. – Budapest · **78** · 🆕
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Pepco Hungary Kft. – Mezokovacshaza · **88** · 🆕
 - [Promóter - Budapest](https://haszno.com/hu/allasok/kulso/619724) – Trenkwalder – Budapest · **77** · 🆕
-- [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Fress Market Kft. – Ujkigyos · **78** · 🆕
-- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Sandoz Hungária – Budapest · **78** · 🆕
-- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – SOLARKIT – Budapest · **78** · 🆕
 
 ## ABB (2)
 
@@ -257,9 +254,9 @@ Haszno Score: **82**/100
 
 ## Cfb Consulting Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Értékesítő – energetikai terület](https://haszno.com/hu/allasok/kulso/475706) – Budapest · **78**
+- [Értékesítő – energetikai terület](https://haszno.com/hu/allasok/kulso/475706) – Budapest · **76**
 
 ## Chef Market Zrt. (1)
 
@@ -364,10 +361,13 @@ Haszno Score: **75**/100
 
 - [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **75**
 
-## Diákmunka \| euDiákok Iskolaszövetkezet (2)
+## Diákmunka \| euDiákok Iskolaszövetkezet (5)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
+- [ROXFORTI HANGULAT AZ ÉV VÉGÉIG - BOLTI ELADÓT KERESÜNK!](https://haszno.com/hu/allasok/kulso/639220) – Budapest · **63**
+- [DOLGOZZ BUDAPESTEN BOLTI KISEGÍTŐKÉNT A TÉLI SZEZONBAN!](https://haszno.com/hu/allasok/kulso/639213) – Budapest · **67**
+- [BOLTI KISEGÍTÉS AZ ADVENTI IDŐSZAKBAN VIDÉKI NAGYVÁROSOKBAN!](https://haszno.com/hu/allasok/kulso/639211) – Budapest · **67**
 - [LEGYÉL BOLTI KISEGÍTŐ BUDAPESTEN!](https://haszno.com/hu/allasok/kulso/639150) – Budapest · **72**
 - [LEGYÉL TE IS A SZENTENDREI SINSAY TAGJA BOLTI KISEGÍTŐ POZÍCIÓBAN!](https://haszno.com/hu/allasok/kulso/639138) – Pest · **70**
 
@@ -565,7 +565,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Ujkigyos · **78** · 🆕
+- [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Ujkigyos · **78**
 
 ## Fressnapf Hungaria Kft. (2)
 
@@ -1424,7 +1424,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **78** · 🆕
+- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **78**
 
 ## Sanofi (2)
 
@@ -1499,7 +1499,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **78** · 🆕
+- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **78**
 
 ## Spar Magyarország Kft. (2)
 
@@ -1745,6 +1745,12 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **78**
+
+## wherewework Jobs (1)
+
+Haszno Score: **78**/100
+
+- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **78**
 
 ## Wk Hu Kft. (1)
 

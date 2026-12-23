@@ -1,12 +1,15 @@
 # Marketing · Slovakia – Szlovákia
 
-833 open jobs · 491 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+836 open jobs · 492 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
+- [Marketingový riaditeľ / marketingová riaditeľka - drevko.sk](https://haszno.com/hu/allasok/kulso/639173) – DREVKO s.r.o. – Trstená · **77** · 🆕
+- [Stavebný pracovník – opravy a dokončovacie práce \| Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/639171) – DYNAMIK HOLDING, a.s. – Bratislava · **84** · 🆕
+- [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Právnik/čka pre nájomné vzťahy](https://haszno.com/hu/allasok/kulso/636626) – Magistrát hlavného mesta SR Bratislavy – Primaciálne námestie 1, Bratislava · **76** · 🆕
 - [Senior Právnik/čka pre správu pohľadávok z nájomných vzťahov](https://haszno.com/hu/allasok/kulso/636625) – Magistrát hlavného mesta SR Bratislavy – Primaciálne námestie 1, Bratislava · **76** · 🆕
 - [Operátor/ka CNC strojov s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/636619) – PROPLUSCO spol. s r. o. – Terchová · **76** · 🆕
@@ -496,10 +499,11 @@ Haszno Score: **80**/100
 
 - [Operátor/Operátorka výroby - – práca na prípravku a zváranie MIG](https://haszno.com/hu/allasok/kulso/567216) – CT Park, Prílohy, Zavar, Trnava Region · **80**
 
-## ČSOB Finančná skupina (2)
+## ČSOB Finančná skupina (3)
 
 Haszno Score: **76**/100
 
+- [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **76** · 🆕
 - [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/547530) – Bratislava · **76**
 - [Prémiový bankár - ČSOB Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/546910) – Košice · **76**
 
@@ -645,6 +649,12 @@ Haszno Score: **76**/100
 - [Hľadáš novú zákazku? Ponúkame 10 €hod. + príplatky](https://haszno.com/hu/allasok/kulso/574942) – Automobilová 1, Trnava · **78**
 - [Detailista/ka s dobrým okom? Pridaj sa k nám. Od 10€hod. + príplatky](https://haszno.com/hu/allasok/kulso/552411) – Voderady 454, Voderady · **75**
 
+## DREVKO s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Marketingový riaditeľ / marketingová riaditeľka - drevko.sk](https://haszno.com/hu/allasok/kulso/639173) – Trstená · **77** · 🆕
+
 ## DT LEGAL, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -664,11 +674,12 @@ Haszno Score: **76**/100
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/625538) – Bratislava · **76**
 
-## DYNAMIK HOLDING, a.s. (1)
+## DYNAMIK HOLDING, a.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
-- [Prípravár stavebných projektov junior \| Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/596023) – Štúrova, Nitra · **73**
+- [Stavebný pracovník – opravy a dokončovacie práce \| Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/639171) – Bratislava · **84** · 🆕
+- [Prípravár stavebných projektov junior \| Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/596023) – Štúrova, Nitra · **75**
 
 ## E.M.A. - ELEKTROMATERIÁL spol s r.o. (1)
 
@@ -3044,9 +3055,9 @@ Haszno Score: **71**/100
 
 ## UVECTO d.o.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **60**
+- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **62**
 
 ## V + V JASNÁ, s.r.o. (1)
 

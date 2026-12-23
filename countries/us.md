@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-2,908 open jobs · 1,424 companies · Haszno Score 74/100 · 🆕 406 new in 24 h
+2,908 open jobs · 1,424 companies · Haszno Score 74/100 · 🆕 398 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (406)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (398)
 
 - [Legal Billing Coordinator (Billing Specialist)](https://haszno.com/hu/allasok/kulso/637952) – RR Donnelley – United States · **75** · 🆕
 - [Senior Product Manager - AI Infrastructure Management](https://haszno.com/hu/allasok/kulso/637953) – Mirantis – United States · **80** · 🆕
@@ -48,7 +48,7 @@
 - [SIU Senior Investigator](https://haszno.com/hu/allasok/kulso/638037) – EMC Insurance – United States · **70** · 🆕
 - [Sr Product Manager - Data Partnerships](https://haszno.com/hu/allasok/kulso/638039) – Eftsure – United States · **73** · 🆕
 - [US Regional Quality Systems Manager- Growth Sites](https://haszno.com/hu/allasok/kulso/638042) – Jabil – United States · **80** · 🆕
-- … 366 more, marked 🆕 in the company list (all parts)
+- … 358 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -825,7 +825,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **70** · 🆕
+- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **70**
 
 ## Ashley Digital (1)
 
@@ -2836,7 +2836,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Director, Delivery Lead](https://haszno.com/hu/allasok/kulso/622532) – United States · **70** · 🆕
+- [Director, Delivery Lead](https://haszno.com/hu/allasok/kulso/622532) – United States · **70**
 
 ## DuckDuckGo (1)
 
@@ -3415,7 +3415,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Market Cost Pricing Coordinator](https://haszno.com/hu/allasok/kulso/622530) – United States · **77** · 🆕
+- [Market Cost Pricing Coordinator](https://haszno.com/hu/allasok/kulso/622530) – United States · **77**
 
 ## Fetch Package (1)
 
@@ -4588,7 +4588,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Identity Management Engineer (Ping IDM)](https://haszno.com/hu/allasok/kulso/622512) – United States · **70** · 🆕
+- [Sr. Identity Management Engineer (Ping IDM)](https://haszno.com/hu/allasok/kulso/622512) – United States · **70**
 
 ## Idera, Inc. (1)
 
@@ -5776,7 +5776,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Senior Manager, Benefits](https://haszno.com/hu/allasok/kulso/622509) – United States · **73** · 🆕
+- [Senior Manager, Benefits](https://haszno.com/hu/allasok/kulso/622509) – United States · **73**
 - [Social Community Manager](https://haszno.com/hu/allasok/kulso/602930) – United States · **73**
 
 ## Millennium (1)
@@ -8225,7 +8225,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Senior Data Scientist / Engineering Analytics &amp; AI Developer](https://haszno.com/hu/allasok/kulso/622527) – United States · **73** · 🆕
+- [Senior Data Scientist / Engineering Analytics &amp; AI Developer](https://haszno.com/hu/allasok/kulso/622527) – United States · **73**
 
 ## Soteria (1)
 
@@ -8286,7 +8286,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Offensive Security Consultant](https://haszno.com/hu/allasok/kulso/622531) – United States · **70** · 🆕
+- [Offensive Security Consultant](https://haszno.com/hu/allasok/kulso/622531) – United States · **70**
 
 ## Speechify (10)
 
@@ -9275,7 +9275,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Сold-calling SDR, Trucking Insurance](https://haszno.com/hu/allasok/kulso/622510) – United States · **78** · 🆕
+- [Сold-calling SDR, Trucking Insurance](https://haszno.com/hu/allasok/kulso/622510) – United States · **78**
 
 ## U.S. Bank (1)
 

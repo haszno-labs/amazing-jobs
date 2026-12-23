@@ -2078,7 +2078,7 @@ Haszno Score: **75**/100
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/554411) – Jersey · **72**
 - [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **76**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **76**
-- [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **78**
+- [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **76**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543636) – Newtown · **76**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543635) – Newtown · **76**
 - [Customer Assistant - Service](https://haszno.com/hu/allasok/kulso/543634) – Newtown · **76**

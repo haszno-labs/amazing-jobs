@@ -1,18 +1,16 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-207 open jobs · 134 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+209 open jobs · 136 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – wherewework Jobs – Miskolc · **82** · 🆕
 - [Tervező mérnök](https://haszno.com/hu/allasok/kulso/629830) – Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. – Dunaújváros · **78** · 🆕
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Quantum Machines – Budapest · remote · **74** · 🆕
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [Teszt folyamattechnikus I](https://haszno.com/hu/allasok/kulso/629875) – Jabil Circuit Hungary Contract Manufacturing Services Ltd. – Tiszaújváros · **78** · 🆕
-- [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Adecco Kft. – Hungary · **77** · 🆕
-- [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Adecco Kft. – Hungary · **77** · 🆕
-- [Levegőtisztaság-védelmi mérnök és projektkoordinátor](https://haszno.com/hu/allasok/kulso/619587) – Fonor Kft. – Budapest · **78** · 🆕
 
 ## Accelleron (1)
 
@@ -24,8 +22,8 @@ Haszno Score: **60**/100
 
 Haszno Score: **77**/100
 
-- [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Hungary · **77** · 🆕
-- [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Hungary · **77** · 🆕
+- [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Hungary · **77**
+- [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Hungary · **77**
 
 ## Arm Hungary Kft. (3)
 
@@ -177,9 +175,9 @@ Haszno Score: **62**/100
 
 ## Dr Oetker Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Munkavédelmi specialista](https://haszno.com/hu/allasok/kulso/475779) – Janossomorja · **73**
+- [Munkavédelmi specialista](https://haszno.com/hu/allasok/kulso/475779) – Janossomorja · **71**
 
 ## Dtg Cement Kft. (1)
 
@@ -252,7 +250,13 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Levegőtisztaság-védelmi mérnök és projektkoordinátor](https://haszno.com/hu/allasok/kulso/619587) – Budapest · **78** · 🆕
+- [Levegőtisztaság-védelmi mérnök és projektkoordinátor](https://haszno.com/hu/allasok/kulso/619587) – Budapest · **78**
+
+## Formlabs (1)
+
+Haszno Score: **85**/100
+
+- [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/639762) – Budapest · **85**
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
@@ -858,6 +862,12 @@ Haszno Score: **72**/100
 Haszno Score: **82**/100
 
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **82**
+
+## wherewework Jobs (1)
+
+Haszno Score: **82**/100
+
+- [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – Miskolc · **82** · 🆕
 
 ## Wise (2)
 

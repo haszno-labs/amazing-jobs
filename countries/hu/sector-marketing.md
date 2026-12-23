@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-186 open jobs · 124 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+187 open jobs · 125 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Four Seasons – Budapest · **74** · 🆕
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Four Seasons – Budapest · **74** · 🆕
@@ -13,9 +13,6 @@
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Opella – Budapest · **76** · 🆕
 - [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Trenkwalder – Vecsés · **77** · 🆕
-- [Store Visual Merchandiser](https://haszno.com/hu/allasok/kulso/619725) – Lc Waikiki Retail Hu Kft. – Budapest · **78** · 🆕
-- [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Nemzeti Kommunikacios Hivatal – Budapest · **78** · 🆕
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Cib Bank Zrt. – Szeged · **85** · 🆕
 
 ## ADAMA Ltd. (2)
 
@@ -128,10 +125,10 @@ Haszno Score: **78**/100
 
 ## Cib Bank Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **85** · 🆕
-- [Prémium banki tanácsadó (Siófok)](https://haszno.com/hu/allasok/kulso/475720) – Siófok · **80**
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **85**
+- [Prémium banki tanácsadó (Siófok)](https://haszno.com/hu/allasok/kulso/475720) – Siófok · **78**
 - [Kiemelt prémium, magnifica bankár (XIV. kerület, Bosnyák téri Fiók)](https://haszno.com/hu/allasok/kulso/475718) – Budapest · **80**
 
 ## Clario (1)
@@ -177,6 +174,12 @@ Haszno Score: **86**/100
 - [CRM Consultant](https://haszno.com/hu/allasok/kulso/602978) – Budapest · **86**
 - [Paid Social Lead](https://haszno.com/hu/allasok/kulso/539279) – Hungary · **70**
 - [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/539278) – Hungary · **74**
+
+## Diákmunka \| euDiákok Iskolaszövetkezet (1)
+
+Haszno Score: **70**/100
+
+- [DOLGOZZ TE IS A MEDIA MARKTBAN AZ ORSZÁG MINDEN TERÜLETÉN!](https://haszno.com/hu/allasok/kulso/639222) – Budapest · **70**
 
 ## Dr Goodwin Shop Kft. (1)
 
@@ -388,7 +391,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Store Visual Merchandiser](https://haszno.com/hu/allasok/kulso/619725) – Budapest · **78** · 🆕
+- [Store Visual Merchandiser](https://haszno.com/hu/allasok/kulso/619725) – Budapest · **78**
 
 ## Longevity Property Group Limited (1)
 
@@ -537,7 +540,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Budapest · **78** · 🆕
+- [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Budapest · **78**
 
 ## Nemzeti Media és Hirkozlesi Hatosag (1)
 

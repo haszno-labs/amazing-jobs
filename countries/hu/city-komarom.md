@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-18 open jobs · 10 companies · Haszno Score 78/100
+18 open jobs · 10 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **68**/100
 
 ## Jwh Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Általános irodai ügyintéző (angolul beszélő)](https://haszno.com/hu/allasok/kulso/129129) – Komárom · **70**
+- [Általános irodai ügyintéző (angolul beszélő)](https://haszno.com/hu/allasok/kulso/129129) – Komárom · **66**
 
 ## Kfc (1)
 

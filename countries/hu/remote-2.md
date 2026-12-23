@@ -1,12 +1,49 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,921 open jobs · 1,331 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
+3,932 open jobs · 1,333 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## SEIDOR (5)
+
+Haszno Score: **78**/100
+
+- [Senior Enterprise Architect l European Commission - Remote in EU](https://haszno.com/hu/allasok/kulso/567841) – remote · **80**
+- [Service Delivery Manager – European Institutions \| Remote (EU)](https://haszno.com/hu/allasok/kulso/551693) – remote · **82**
+- [Lead Business Analyst - Near site - Brussels / Luxembourg - European Commission](https://haszno.com/hu/allasok/kulso/492614) – remote · **78**
+- [Lead test automation specialist - Near site - Brussels / Luxembourg - European C](https://haszno.com/hu/allasok/kulso/483582) – remote · **78**
+- [IS tester - Far site - Brussels (Remote work allowed anywhere in EU territory)](https://haszno.com/hu/allasok/kulso/279977) – remote · **73**
+
+## Seidor Gesein (1)
+
+Haszno Score: **72**/100
+
+- [Desarrollador/a Full Stack Angular y .NET](https://haszno.com/hu/allasok/kulso/604721) – remote · **72**
+
+## Sekoia (3)
+
+Haszno Score: **71**/100
+
+- [Business Development Representative (BDR) EMEA](https://haszno.com/hu/allasok/kulso/263595) – remote · **74**
+- [Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/86641) – remote · **68**
+- [CRM Admin / Go-To-Market Systems Engineer](https://haszno.com/hu/allasok/kulso/1944) – remote · **70**
+
+## Selection Book (1)
+
+Haszno Score: **59**/100
+
+- [COPYWRITER \| COPY, FUNNELS &amp; AUTOMATIONS](https://haszno.com/hu/allasok/kulso/420318) – remote · **59**
+
+## Semble (2)
+
+Haszno Score: **72**/100
+
+- [Junior Technical Solutions Engineer (Remote from EU)](https://haszno.com/hu/allasok/kulso/184812) – remote · **73**
+- [Technical Solutions Engineer - OutSystems (Remote from EU)](https://haszno.com/hu/allasok/kulso/183575) – remote · **71**
 
 ## SemiAnalysis (1)
 
@@ -850,18 +887,13 @@ Haszno Score: **72**/100
 - [Head of Technical Content](https://haszno.com/hu/allasok/kulso/331159) – remote · **73**
 - [Marketing Analytics Specialist - Paid Acquisition](https://haszno.com/hu/allasok/kulso/185234) – remote · **71**
 
-## Tangible (2)
+## Tangible (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80** · 🆕
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **80**
 - [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
-
-## Tarini Consulting (1)
-
-Haszno Score: **69**/100
-
-- [Sales Executive - Zoho Services](https://haszno.com/hu/allasok/kulso/2893) – remote · **69**
 
 ## Taxes for Expats (1)
 
@@ -1776,10 +1808,11 @@ Haszno Score: **77**/100
 - [Director – Identity and Access Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/394056) – remote · **81**
 - [Senior Director – HR COEs, Global Talent Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/1940) – remote · **72**
 
-## Victoria Metrics Inc (5)
+## Victoria Metrics Inc (6)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
+- [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **93** · 🆕
 - [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **87**
 - [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **84**
 - [Revenue Operations Lead (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/191208) – remote · **82**

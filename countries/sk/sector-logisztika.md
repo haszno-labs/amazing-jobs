@@ -1,8 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-135 open jobs · 97 companies · Haszno Score 75/100
+136 open jobs · 98 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – RUPPENTHAL, spol. s r.o. – Dunajská Streda · **69** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (1)
 
@@ -468,6 +472,12 @@ Haszno Score: **76**/100
 Haszno Score: **67**/100
 
 - [Procurement Specialist (part-time)](https://haszno.com/hu/allasok/kulso/594931) – Prešov · **67**
+
+## RUPPENTHAL, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – Dunajská Streda · **69** · 🆕
 
 ## SCHNEIDER ELECTRIC SLOVAKIA, spol. s r.o. (1)
 

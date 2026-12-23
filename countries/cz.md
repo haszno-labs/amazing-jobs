@@ -1,25 +1,23 @@
 # Czechia – Csehország
 
-7,578 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,580 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Solvertech – Zašová · **69** · 🆕
 - [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – DeepScout – Praha · **69** · 🆕
 - [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Via Tempia – Říčany u Prahy · **69** · 🆕
 - [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Parexel – Czechia · **80** · 🆕
-- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – HOTEL OBEREGGEN – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **71** · 🆕
+- [Nový rok, nová práca! Pridaj sa k nám do skladu s oblečením v Prahe, mzda až 40.000Kč (Skladník/vodič VZV)](https://haszno.com/hu/allasok/kulso/639176) – CentralWork Slovakia, s.r.o. – Praha · **80** · 🆕
+- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – HOTEL OBEREGGEN – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **74** · 🆕
 - [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
 - [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Deloitte – Brno, South Moravia, Czech Republic · **78** · 🆕
-- [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – TangibleCodes – Czechia · remote · **69** · 🆕
-- [AI Product Builder](https://haszno.com/hu/allasok/kulso/615016) – Kinalisoft – Brno · **69** · 🆕
-- [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – evisions Advertising s.r.o. – Praha · **80** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -3760,10 +3758,11 @@ Haszno Score: **61**/100
 - [lakýrník v kovovýrobě](https://haszno.com/hu/allasok/kulso/561681) – České Budějovice · **60**
 - [Lisař/ka](https://haszno.com/hu/allasok/kulso/561677) – České Budějovice · **62**
 
-## CentralWork Slovakia, s.r.o. (1)
+## CentralWork Slovakia, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
+- [Nový rok, nová práca! Pridaj sa k nám do skladu s oblečením v Prahe, mzda až 40.000Kč (Skladník/vodič VZV)](https://haszno.com/hu/allasok/kulso/639176) – Praha · **80** · 🆕
 - [Skladník/vodič VZV - sklad s oblečením Praha, až 40.000Kč. Nástup Január 2027!](https://haszno.com/hu/allasok/kulso/591012) – Praha · **75**
 
 ## CENTROM z. s. (2)
@@ -7359,9 +7358,9 @@ Haszno Score: **65**/100
 
 ## Escro (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Product Builder](https://haszno.com/hu/allasok/kulso/543286) – Praha · **67**
+- [Product Builder](https://haszno.com/hu/allasok/kulso/543286) – Praha · **64**
 
 ## Eskárna, s.r.o. (1)
 
@@ -7590,7 +7589,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **78**/100
 
-- [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – Praha · **80** · 🆕
+- [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – Praha · **80**
 - [SEO Specialist (medior/senior) 🤖 SEO, AI i nadupaný mezinárodní tým – přidáš se?](https://haszno.com/hu/allasok/kulso/543512) – Praha · **75**
 
 ## EVISTAVBY s.r.o. (1)
@@ -10266,9 +10265,9 @@ Haszno Score: **65**/100
 
 ## HOTEL OBEREGGEN (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **71** · 🆕
+- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **74** · 🆕
 
 ## Hotel Ondrášův dvůr, s.r.o. (2)
 

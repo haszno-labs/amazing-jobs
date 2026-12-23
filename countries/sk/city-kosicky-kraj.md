@@ -1,11 +1,12 @@
 # Košický kraj · Slovakia – Szlovákia
 
-124 open jobs · 85 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+125 open jobs · 85 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639164) – ČSOB Finančná skupina – Prešovský kraj, Košický kraj · **76** · 🆕
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Manuvia, a. s. – Košický kraj · **78** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (2)
@@ -77,10 +78,11 @@ Haszno Score: **66**/100
 
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **66**
 
-## ČSOB Finančná skupina (5)
+## ČSOB Finančná skupina (6)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639164) – Prešovský kraj, Košický kraj · **76** · 🆕
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región východ (M/Ž)](https://haszno.com/hu/allasok/kulso/585166) – Prešovský kraj, Košický kraj · **69**
 - [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **69**
@@ -113,9 +115,9 @@ Haszno Score: **71**/100
 
 ## DYNAMIK HOLDING, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Stavbyvedúci \| Pozemné stavby v SR a ČR (m/ž)](https://haszno.com/hu/allasok/kulso/576763) – Bratislavský kraj, Košický kraj · **80**
+- [Stavbyvedúci \| Pozemné stavby v SR a ČR (m/ž)](https://haszno.com/hu/allasok/kulso/576763) – Bratislavský kraj, Košický kraj · **82**
 
 ## EKOPLAST RA s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,578 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,580 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -955,6 +955,12 @@ Haszno Score: **62**/100
 Haszno Score: **68**/100
 
 - [Šička / švadlena ve výrobě– výroba sportovních potřeb](https://haszno.com/hu/allasok/kulso/564970) – Havířov · **68**
+
+## SAP (1)
+
+Haszno Score: **74**/100
+
+- [Junior Machine Learning Engineer – Enterprise Performance Management](https://haszno.com/hu/allasok/kulso/639772) – Brno, South Moravia, Czech Republic · **74**
 
 ## SAP Services s.r.o. (1)
 
@@ -3823,7 +3829,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – Czechia · remote · **69** · 🆕
+- [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – Czechia · remote · **69**
 
 ## TANGS CCTT s.r.o. (1)
 

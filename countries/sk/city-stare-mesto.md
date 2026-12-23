@@ -1,8 +1,12 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-31 open jobs · 26 companies · Haszno Score 72/100
+32 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Mr. Mo 420 s. r. o. – Staré Mesto · **69** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -107,6 +111,12 @@ Haszno Score: **74**/100
 Haszno Score: **67**/100
 
 - [Asistent predaja - Ardielo papiernictvo v OC Stanica Košice](https://haszno.com/hu/allasok/kulso/574599) – Železničná stanica Košice, Staničné námestie, Staré Mesto · **67**
+
+## Mr. Mo 420 s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Staré Mesto · **69** · 🆕
 
 ## Múzeum mesta Bratislavy (1)
 

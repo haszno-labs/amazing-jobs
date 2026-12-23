@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-60 open jobs · 48 companies · Haszno Score 78/100
+60 open jobs · 48 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -150,9 +150,9 @@ Haszno Score: **85**/100
 
 ## Intersnack Magyarország Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **80**
+- [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **78**
 - [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **78**
 
 ## Kfc (1)
@@ -300,6 +300,6 @@ Haszno Score: **76**/100
 
 ## Tk Accelis Materials Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/358211) – Győr · **73**
+- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/358211) – Győr · **70**
