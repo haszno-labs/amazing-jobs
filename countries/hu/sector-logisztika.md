@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-339 open jobs · 211 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+341 open jobs · 212 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -265,6 +265,13 @@ Haszno Score: **84**/100
 Haszno Score: **65**/100
 
 - [Raktáros Munkatárs](https://haszno.com/hu/allasok/kulso/515952) – Hungary · **65**
+
+## Diákmunka \| euDiákok Iskolaszövetkezet (2)
+
+Haszno Score: **72**/100
+
+- [Éld meg másképp a munkát a Gyömrői úti dm üzletben árufeltöltőként](https://haszno.com/hu/allasok/kulso/639140) – Budapest · **72**
+- [Raktári diákmunka Debrecenben – januári kezdéssel](https://haszno.com/hu/allasok/kulso/639139) – Hajdú-Bihar · **72**
 
 ## Diatron Medicinai Instrumentumok Zrt. (2)
 
@@ -948,7 +955,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **67**/100
 
-- [Merchandiser (polcszervizes) - Dél Pest](https://haszno.com/hu/allasok/kulso/254450) – Hungary · **67**
+- [Merchandiser (polcszervizes) - Dél Pest](https://haszno.com/hu/allasok/kulso/254450) – Pest · **67**
 
 ## Orienta Divisione Categorie Protette (1)
 
@@ -982,12 +989,12 @@ Haszno Score: **78**/100
 
 ## Pannonjob Kft. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **80**
-- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475736) – Hungary · **72**
-- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475735) – Hungary · **72**
-- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475734) – Székesfehérvár · **80**
+- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **78**
+- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475736) – Hungary · **70**
+- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475735) – Hungary · **70**
+- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475734) – Székesfehérvár · **78**
 - [Senior stratégiai beszerző](https://haszno.com/hu/allasok/kulso/170973) – Székesfehérvár · **75**
 
 ## Payer Industries Hungary Kft. (1)

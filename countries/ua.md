@@ -1,11 +1,13 @@
 # Ukraine – Ukrajna
 
-22 open jobs · 18 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+24 open jobs · 20 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – OSW Group – Ukraine · **73** · 🆕
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Sigma Software – Ukraine · **73** · 🆕
 - [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – GT – Ukraine · remote · **76** · 🆕
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Boosta – Ukraine · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **70** · 🆕
@@ -99,6 +101,12 @@ Haszno Score: **77**/100
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80**
 - [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **73**
 
+## OSW Group (1)
+
+Haszno Score: **73**/100
+
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **73** · 🆕
+
 ## Pearl (1)
 
 Haszno Score: **71**/100
@@ -110,6 +118,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Search Engine Evaluator - Ukrainian (Ukraine)](https://haszno.com/hu/allasok/kulso/427627) – Ukraine · **70**
+
+## Sigma Software (1)
+
+Haszno Score: **73**/100
+
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **73** · 🆕
 
 ## Solidgate (1)
 

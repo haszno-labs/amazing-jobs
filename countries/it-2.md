@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,138 open jobs · 1,064 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
+4,146 open jobs · 1,069 companies · Haszno Score 67/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -758,6 +758,12 @@ Haszno Score: **69**/100
 
 - [OPERAIO CANTINIERE (f/m/nb)](https://haszno.com/hu/allasok/kulso/612378) – provincia di Chieti · **69**
 
+## Randstad Filiale di Poggibonsi (1)
+
+Haszno Score: **57**/100
+
+- [ADDETTO ALLE PULIZIE CHIUSDINO (F/M/NB)](https://haszno.com/hu/allasok/kulso/638775) – provincia di Siena · **57** · 🆕
+
 ## Randstad Filiale di Reggio Emilia Technical (1)
 
 Haszno Score: **57**/100
@@ -1461,6 +1467,12 @@ Haszno Score: **72**/100
 
 - [Operaio Addetto al Confezionamento Farmaceutico – 3 Turni – Milano Sud (M/F/NB)](https://haszno.com/hu/allasok/kulso/549619) – provincia di Frosinone · **72**
 - [Operatore di produzione e confezionamento farmaceutico (m/f/nb)](https://haszno.com/hu/allasok/kulso/547827) – provincia di Frosinone · **72**
+
+## Randstad Unit Sourcing Specialist Medical (1)
+
+Haszno Score: **69**/100
+
+- [OSS per servizio di integrazione scolastica](https://haszno.com/hu/allasok/kulso/638776) – provincia di Vicenza · **69** · 🆕
 
 ## Randstad Unit Sourcing Specialist Medical Milano (1)
 

@@ -1,16 +1,15 @@
 # Singapore – Szingapúr
 
-46 open jobs · 36 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+46 open jobs · 36 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Chainguard – Singapore · remote · **82** · 🆕
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Bjak – Singapore · remote · **74** · 🆕
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Bjak – Singapore · remote · **74** · 🆕
 - [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Zscaler – Singapore · remote · **83** · 🆕
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – PayPal – Singapore · **67** · 🆕
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – ByteDance – Singapore · **65** · 🆕
 - [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Michael Page – Singapore · **66** · 🆕
 
@@ -174,7 +173,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **67**/100
 
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **67** · 🆕
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **67**
 
 ## Ping Identity (1)
 

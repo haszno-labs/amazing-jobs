@@ -1,17 +1,16 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-161 open jobs · 100 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+163 open jobs · 102 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. – Torokkoppany · **78** · 🆕
 - [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Szent Borbala Otthon Nonprofit Kozhasznu Kft. – Komlo · **78** · 🆕
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Lsm Empatia Kft. – Hungary · **70** · 🆕
 - [Osztályvezető orvos](https://haszno.com/hu/allasok/kulso/619637) – Fejer Megyei Katasztrofavedelmi Igazgatosag – Székesfehérvár · **70** · 🆕
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Teva – Hungary · **62** · 🆕
-- [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Semmelweis Egyetem Neurologiai Klinika – Budapest · **78** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -139,7 +138,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Business Quality Assurance Associate - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475744) – Budapest · **77**
+- [Business Quality Assurance Associate - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475744) – Budapest · **75**
 - [Delivery Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475742) – Budapest · **77**
 - [Dutch speaking Affiliate Pharmacovigilance Associate](https://haszno.com/hu/allasok/kulso/475741) – Budapest · **77**
 - [Pharmacovigilance QC Associates with French/German/Italian/Dutch/Spanish/Portuguese/Russian/Czech/Slovak](https://haszno.com/hu/allasok/kulso/475740) – Budapest · **77**
@@ -176,11 +175,23 @@ Haszno Score: **70**/100
 - [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **70**
 - [Orvoslátogató – Kelet-Magyarországi területre](https://haszno.com/hu/allasok/kulso/276555) – Hungary · **70**
 
+## Egis Pharmaceuticals PLC (1)
+
+Haszno Score: **86**/100
+
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **86**
+
 ## Enelis Zrt. (1)
 
 Haszno Score: **61**/100
 
 - [Gyógyszertári rendszertanácsadó-Északnyugat/ Délnyugat Magyarország](https://haszno.com/hu/allasok/kulso/87640) – Hungary · **61**
+
+## Észak-Pesti Centrumkórház-Honvédkórház (1)
+
+Haszno Score: **85**/100
+
+- [Egészségügyi kisegítő](https://haszno.com/hu/allasok/kulso/638750) – Budapest · **85**
 
 ## Eurofins Medserv Kft. (1)
 
@@ -343,9 +354,9 @@ Haszno Score: **78**/100
 
 ## Koros Plazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **78**
+- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **76**
 
 ## Krka Magyarország Kft. (1)
 
@@ -501,10 +512,10 @@ Haszno Score: **79**/100
 
 ## PSI CRO (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **68**
-- [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **72**
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **70**
+- [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)
 
@@ -531,7 +542,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **78**/100
 
-- [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **78** · 🆕
+- [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **78**
 
 ## Semmelweis University (2)
 

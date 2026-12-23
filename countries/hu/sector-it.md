@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-359 open jobs · 199 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+359 open jobs · 199 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Peridot Capital Solutions Hungary Services Kft. – Hungary · **70** · 🆕
@@ -19,7 +19,6 @@
 - [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Job Szemelyzeti Tanacsado Kft. – Hungary · **73** · 🆕
 - [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Mylife Diabetes Care AG – Hungary · **70** · 🆕
 - [Supply Planning Data Analyst](https://haszno.com/hu/allasok/kulso/619635) – Nufarm Hungaria Kft. – Hungary · **73** · 🆕
-- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Swiss Medical Services Kft. – Budapest · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -139,7 +138,7 @@ Haszno Score: **75**/100
 
 - [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **80**
 - [IT Service delivery- és projektmenedzser (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/484122) – Hungary · **70**
-- [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/475802) – Hungary · **72**
+- [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/475802) – Hungary · **70**
 - [IT support és rendszerüzemeltető mérnök](https://haszno.com/hu/allasok/kulso/459053) – Budapest · **78**
 
 ## Betsson (3)
@@ -964,10 +963,10 @@ Haszno Score: **91**/100
 
 ## Pannonjob Kft. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Senior Security Engineer – Infrastructure &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/484040) – Hungary · **77**
-- [DevSecOps / Platform Security Engineer](https://haszno.com/hu/allasok/kulso/484039) – Hungary · **77**
+- [Senior Security Engineer – Infrastructure &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/484040) – Hungary · **75**
+- [DevSecOps / Platform Security Engineer](https://haszno.com/hu/allasok/kulso/484039) – Hungary · **75**
 - [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/426147) – Hungary · **75**
 - [Rendszermérnök](https://haszno.com/hu/allasok/kulso/163989) – Székesfehérvár · **80**
 
@@ -1031,9 +1030,9 @@ Haszno Score: **78**/100
 
 ## Rosenberger Magyarország Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **85**
+- [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **83**
 - [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Jaszarokszallas · **80**
 
 ## Rossmann Magyarország Kft. (1)
@@ -1172,7 +1171,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **85**/100
 
-- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **85** · 🆕
+- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **85**
 - [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **85**
 - [IT Projektmenedzser (junior - szoftverfejlesztési projektek)](https://haszno.com/hu/allasok/kulso/475717) – Budapest · **85**
 
@@ -1266,10 +1265,10 @@ Haszno Score: **85**/100
 
 ## Unix Auto Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Budapest · **85** · 🆕
-- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/475804) – Budapest · **80**
+- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/475804) – Budapest · **78**
 
 ## Valeo (1)
 

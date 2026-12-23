@@ -1158,9 +1158,9 @@ Haszno Score: **67**/100
 
 ## Cisco (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **78**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **80**
 
 ## City Dental Clinic s.r.o. (2)
 
@@ -6031,9 +6031,9 @@ Haszno Score: **74**/100
 
 ## Symprove (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **64**
+- [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **60**
 
 ## SYNERGIE (10)
 

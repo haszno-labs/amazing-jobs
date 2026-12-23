@@ -266,9 +266,9 @@ Haszno Score: **69**/100
 
 ## Cisco (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **78**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **80**
 
 ## Clarios (3)
 

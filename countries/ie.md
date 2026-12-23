@@ -1,12 +1,20 @@
 # Ireland – Írország
 
-46 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+48 open jobs · 33 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – 8 West Consulting – Ireland · **70** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Zeelo – Ireland · **70** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Wrike – Ireland · **80** · 🆕
+
+## 8 West Consulting (1)
+
+Haszno Score: **70**/100
+
+- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **70** · 🆕
 
 ## Ajax Systems (1)
 
@@ -208,3 +216,9 @@ Haszno Score: **76**/100
 Haszno Score: **80**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **80** · 🆕
+
+## Zeelo (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **70** · 🆕

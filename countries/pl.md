@@ -1,11 +1,14 @@
 # Poland – Lengyelország
 
-615 open jobs · 75 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
+617 open jobs · 76 companies · Haszno Score 75/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
+- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Parexel – Poland · **80** · 🆕
+- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Strada – Poland · **80** · 🆕
 - [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Allegro – Polonia · **76** · 🆕
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Allegro – Polonia · **74** · 🆕
 - [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – KGHM Polska Miedz – Polonia · **74** · 🆕
@@ -119,9 +122,9 @@ Haszno Score: **74**/100
 
 ## AmerisourceBergen (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer 2](https://haszno.com/hu/allasok/kulso/431765) – Poland · **68**
+- [Software Engineer 2](https://haszno.com/hu/allasok/kulso/431765) – Poland · **70**
 
 ## Appfire (1)
 
@@ -386,9 +389,9 @@ Haszno Score: **75**/100
 
 ## Kodland (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **75**
+- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **77**
 
 ## Ledgebrook (1)
 
@@ -675,6 +678,12 @@ Haszno Score: **80**/100
 
 - [Mid-Market Account Executive Rest of Region](https://haszno.com/hu/allasok/kulso/518848) – Poland · remote · **80**
 
+## Nagarro (1)
+
+Haszno Score: **80**/100
+
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **80** · 🆕
+
 ## OpenAI (1)
 
 Haszno Score: **82**/100
@@ -709,9 +718,15 @@ Haszno Score: **69**/100
 
 ## OSW Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **70**
+- [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **73**
+
+## Parexel (1)
+
+Haszno Score: **80**/100
+
+- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **80** · 🆕
 
 ## PKO Bank Polski (129)
 
@@ -897,12 +912,6 @@ Haszno Score: **78**/100
 
 - [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **78**
 
-## SGS (1)
-
-Haszno Score: **70**/100
-
-- [Global Technical Reviewer - MDSAP](https://haszno.com/hu/allasok/kulso/423461) – Poland · **70**
-
 ## Skillbourg (18)
 
 Haszno Score: **74**/100
@@ -956,10 +965,11 @@ Haszno Score: **78**/100
 
 - [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **78**
 
-## Strada (1)
+## Strada (2)
 
 Haszno Score: **80**/100
 
+- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **80** · 🆕
 - [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **80** · 🆕
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)

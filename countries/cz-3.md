@@ -1,10 +1,34 @@
 # Czechia – Csehország
 
-7,575 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,578 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Regionální muzeum v Chrudimi (1)
+
+Haszno Score: **54**/100
+
+- [Projektový manažer](https://haszno.com/hu/allasok/kulso/562641) – Předhradí · **54**
+
+## REHABILITACE Broumovská spol. s r.o. (1)
+
+Haszno Score: **50**/100
+
+- [FYZIOTERAPEUT/KA](https://haszno.com/hu/allasok/kulso/561852) – Liberec · **50**
+
+## Rehabilitace Třeboň s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [fyzioterapeuti](https://haszno.com/hu/allasok/kulso/562198) – Třeboň · **65**
+
+## Rehabilitační ústav Brandýs nad Orlicí (1)
+
+Haszno Score: **67**/100
+
+- [Administrativní pracovník manažera kvality (M/Ž)](https://haszno.com/hu/allasok/kulso/558574) – Brandýs nad Orlicí · **67**
 
 ## Rehabilitační ústav Kladruby (2)
 
@@ -2181,6 +2205,12 @@ Haszno Score: **62**/100
 Haszno Score: **65**/100
 
 - [Pomocní pracovníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/563211) – Olomouc · **65**
+
+## Solvertech (1)
+
+Haszno Score: **69**/100
+
+- [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Zašová · **69** · 🆕
 
 ## SOMI-CNC s.r.o. (1)
 

@@ -1,14 +1,8 @@
 # Croatia – Horvátország
 
-10 open jobs · 10 companies · Haszno Score 74/100
+8 open jobs · 8 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Ergomed (1)
-
-Haszno Score: **73**/100
-
-- [Senior Associate, Regulatory &amp; PV Network](https://haszno.com/hu/allasok/kulso/423324) – Croatia · **73**
 
 ## EverAI (1)
 
@@ -21,12 +15,6 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **75**
-
-## Lifted (an Upwork Company) (1)
-
-Haszno Score: **73**/100
-
-- [Croatian Speakers Needed to Help Train AI Agents on Tasks](https://haszno.com/hu/allasok/kulso/423412) – Croatia · **73**
 
 ## Mindrift (1)
 

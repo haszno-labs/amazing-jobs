@@ -1,11 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Outsource Recruiter – Philippines · **70** · 🆕
+- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Forcepoint – Philippines · **75** · 🆕
+- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – SupportNinja – Philippines · **70** · 🆕
+- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Remote Workmate – Philippines · **70** · 🆕
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Bjak – Philippines · **80** · 🆕
 - [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Fortive – Philippines · **80** · 🆕
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Bjak – Philippines · **80** · 🆕
@@ -35,12 +39,6 @@ Haszno Score: **78**/100
 
 - [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **78** · 🆕
 
-## Babel Audio (1)
-
-Haszno Score: **70**/100
-
-- [Tagalog Conversation Partner (AI Training) - Pag-record ng Group Conversation sa](https://haszno.com/hu/allasok/kulso/423350) – Philippines · **70**
-
 ## BEL USA (1)
 
 Haszno Score: **70**/100
@@ -68,12 +66,6 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **70**
-
-## Branders (1)
-
-Haszno Score: **65**/100
-
-- [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/423452) – Philippines · **65**
 
 ## C9 Staff (1)
 
@@ -120,12 +112,6 @@ Haszno Score: **77**/100
 
 - [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Philippines · **77**
 
-## Elevate Calls Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Sales &amp; Marketing with AI Experience](https://haszno.com/hu/allasok/kulso/423442) – Philippines · **73**
-
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 
 Haszno Score: **71**/100
@@ -139,11 +125,11 @@ Haszno Score: **75**/100
 - [Lead Assistant Manager \| Sapphire \| Financial Analyst \| Shared Services](https://haszno.com/hu/allasok/kulso/538175) – Philippines · **75**
 - [AssistantManager](https://haszno.com/hu/allasok/kulso/538160) – Philippines · **75**
 
-## Expedock (1)
+## Forcepoint (1)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/423383) – Philippines · **68**
+- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **75** · 🆕
 
 ## Fortive (1)
 
@@ -280,6 +266,12 @@ Haszno Score: **73**/100
 
 - [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Philippines · **73** · 🆕
 
+## Outsource Recruiter (1)
+
+Haszno Score: **70**/100
+
+- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **70** · 🆕
+
 ## PLACE (3)
 
 Haszno Score: **75**/100
@@ -324,6 +316,12 @@ Haszno Score: **68**/100
 Haszno Score: **68**/100
 
 - [Corporate Compliance &amp; Legal Operations Specialist](https://haszno.com/hu/allasok/kulso/435923) – Philippines · **68**
+
+## Remote Workmate (1)
+
+Haszno Score: **70**/100
+
+- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **70** · 🆕
 
 ## RFA (4)
 
@@ -384,6 +382,12 @@ Haszno Score: **73**/100
 
 - [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **73**
 - [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **73**
+
+## SupportNinja (1)
+
+Haszno Score: **70**/100
+
+- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **70** · 🆕
 
 ## Tecspal (6)
 

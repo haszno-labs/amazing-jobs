@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-39 open jobs · 23 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+34 open jobs · 21 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,12 +80,6 @@ Haszno Score: **73**/100
 - [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **73**
 - [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **73**
 
-## Inetum (1)
-
-Haszno Score: **70**/100
-
-- [Técnico Junior Sistemas Middleware](https://haszno.com/hu/allasok/kulso/423432) – Colombia · **70**
-
 ## Localpayment (1)
 
 Haszno Score: **73**/100
@@ -117,15 +111,6 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **70**
-
-## PERCEPTIO S.A.S (4)
-
-Haszno Score: **78**/100
-
-- [LÍDER DE PROYECTO CLOUD AWS](https://haszno.com/hu/allasok/kulso/423466) – Colombia · **78**
-- [CONSULTOR REAL STATE](https://haszno.com/hu/allasok/kulso/423430) – Colombia · **78**
-- [CONSULTOR SAP DRC](https://haszno.com/hu/allasok/kulso/423423) – Colombia · **78**
-- [CONSULTOR SAP MM MIGRATION COCKPIT](https://haszno.com/hu/allasok/kulso/423408) – Colombia · **78**
 
 ## Publicis Groupe (9)
 

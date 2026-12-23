@@ -1,6 +1,6 @@
 # Chile
 
-18 open jobs · 7 companies · Haszno Score 71/100
+9 open jobs · 6 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,20 +36,6 @@ Haszno Score: **77**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **77**
-
-## Prosegur (9)
-
-Haszno Score: **70**/100
-
-- [Arquitecto Azure](https://haszno.com/hu/allasok/kulso/423421) – Chile · **70**
-- [Servicio Ciso\: Responsable de ciberseguridad](https://haszno.com/hu/allasok/kulso/423400) – Chile · **70**
-- [desarrollador fullstack semi senior / senior](https://haszno.com/hu/allasok/kulso/423390) – Chile · **70**
-- [Especialista unix linux](https://haszno.com/hu/allasok/kulso/423348) – Chile · **70**
-- [Desarrollador Senior Node.js/TypeScript](https://haszno.com/hu/allasok/kulso/423342) – Chile · **70**
-- [Qa Funcional Senior SAP - Qa Funcional Senior SAP](https://haszno.com/hu/allasok/kulso/423329) – Chile · **70**
-- [Arquitecto Azure Senior](https://haszno.com/hu/allasok/kulso/423298) – Chile · **70**
-- [Desarrollador Backend Arduino](https://haszno.com/hu/allasok/kulso/423297) – Chile · **70**
-- [Integrador de Oracle OSD ODI](https://haszno.com/hu/allasok/kulso/423293) – Chile · **70**
 
 ## Salfa Rent (1)
 

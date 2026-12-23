@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-185 open jobs · 123 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+186 open jobs · 124 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -347,9 +347,9 @@ Haszno Score: **85**/100
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior OTC Product Manager](https://haszno.com/hu/allasok/kulso/475825) – Hungary · **68**
+- [Senior OTC Product Manager](https://haszno.com/hu/allasok/kulso/475825) – Hungary · **66**
 
 ## K H Bank Zrt. (2)
 
@@ -786,6 +786,12 @@ Haszno Score: **67**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/490350) – Hungary · **67**
 - [Junior Brand Manager](https://haszno.com/hu/allasok/kulso/490348) – Hungary · **67**
+
+## WHC Reloc (1)
+
+Haszno Score: **75**/100
+
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **75**
 
 ## Wing Zrt. (1)
 

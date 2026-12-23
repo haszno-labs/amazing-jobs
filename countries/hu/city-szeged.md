@@ -179,9 +179,9 @@ Haszno Score: **75**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **75**
+- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **73**
 
 ## Securitas (1)
 

@@ -1,11 +1,12 @@
 # Belgium
 
-208 open jobs · 28 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+209 open jobs · 29 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Esko – Belgium · **77** · 🆕
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Umicore – Belgia · **74** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Fusion Consulting – Belgium · **77** · 🆕
 - [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – KPMG Australia – Belgium · **70** · 🆕
@@ -115,6 +116,12 @@ Haszno Score: **73**/100
 - [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **74**
 - [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **74**
 - [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Belgia · **74**
+
+## Esko (1)
+
+Haszno Score: **77**/100
+
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **77** · 🆕
 
 ## Fusion Consulting (1)
 

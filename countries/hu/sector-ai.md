@@ -103,10 +103,10 @@ Haszno Score: **83**/100
 
 ## OPSWAT (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
-- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **86**
+- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **82**
 
 ## Poland and Central-Eastern Europe (2)
 

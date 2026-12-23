@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-338 open jobs · 226 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+339 open jobs · 227 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Beosztás\: leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/637752) – Police Headquarters of Hajdú-Bihar County (Hajdú-Bihar Vármegyei Rendőr-főkapitányság) – Budapest · **77** · 🆕
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – CS Outsource – Hungary · **67** · 🆕
@@ -16,7 +16,6 @@
 - [Adminisztrátor – Padthai Wokbar Központi konyha, X. kerület](https://haszno.com/hu/allasok/kulso/619597) – Street Kitchen Kft. – Hungary · **75** · 🆕
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Extor Energy Zrt. – Budaörs · **78** · 🆕
-- [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Biggeorge Property Nyrt. – Hungary · **75** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -104,11 +103,11 @@ Haszno Score: **75**/100
 
 ## Bardi Auto Zrt. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **82**
 - [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Budapest · **85**
-- [HR Business Partner(Budapest)](https://haszno.com/hu/allasok/kulso/358256) – Budapest · **83**
+- [HR Business Partner(Budapest)](https://haszno.com/hu/allasok/kulso/358256) – Budapest · **80**
 
 ## Bay Zoltan Kozhasznu Nonprofit Kft. (1)
 
@@ -135,7 +134,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **75** · 🆕
+- [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **75**
 
 ## Bio-Rad Laboratories, Inc. (1)
 
@@ -296,6 +295,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **78**
+
+## Diákmunka \| euDiákok Iskolaszövetkezet (1)
+
+Haszno Score: **63**/100
+
+- [HR GYAKORNOKOT KERESÜNK EGY DEBRECENI IRODÁBA, JANUÁRI KEZDÉSSEL!](https://haszno.com/hu/allasok/kulso/639135) – Hajdú-Bihar · **63**
 
 ## Dr Kiss Miklos Ugyvedi Iroda (1)
 
@@ -641,9 +646,9 @@ Haszno Score: **84**/100
 
 ## Jozsefvarosi Gazdalkodasi Központ Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Közműreferens](https://haszno.com/hu/allasok/kulso/475709) – Budapest · **78**
+- [Közműreferens](https://haszno.com/hu/allasok/kulso/475709) – Budapest · **76**
 
 ## Jwh Kft. (1)
 
@@ -753,7 +758,7 @@ Haszno Score: **88**/100
 
 ## Magyar Allamkincstar (14)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Távérzékelési ellenőrzési referens](https://haszno.com/hu/allasok/kulso/507662) – Budapest · **88**
 - [Felülvizsgálati és ellenőrzési referens (Szekszárd)](https://haszno.com/hu/allasok/kulso/507655) – Szekszárd · **88**
@@ -761,8 +766,8 @@ Haszno Score: **84**/100
 - [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **88**
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/490945) – Tatabánya · **83**
 - [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **83**
-- [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **83**
-- [RFP elszámolás ellenőrzési referens (Salgótarján)](https://haszno.com/hu/allasok/kulso/475708) – Salgótarján · **83**
+- [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **81**
+- [RFP elszámolás ellenőrzési referens (Salgótarján)](https://haszno.com/hu/allasok/kulso/475708) – Salgótarján · **81**
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **83**
 - [RFP közbeszerzés ellenőrzési referens (Budapest)](https://haszno.com/hu/allasok/kulso/459113) – Budapest · **81**
 - [Államháztartási hatósági referens](https://haszno.com/hu/allasok/kulso/459054) – Budapest · **86**
@@ -1042,9 +1047,9 @@ Haszno Score: **73**/100
 
 ## Papai Vizmu Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Pápa · **78**
+- [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Pápa · **75**
 
 ## Pappas Auto Magyarország Kft. (1)
 
@@ -1067,9 +1072,9 @@ Haszno Score: **75**/100
 
 ## Petranyi Auto Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Szerviz asszisztens (Budaörsi út)](https://haszno.com/hu/allasok/kulso/366700) – Budapest · **78**
+- [Szerviz asszisztens (Budaörsi út)](https://haszno.com/hu/allasok/kulso/366700) – Budapest · **75**
 
 ## Pipelife Hungaria Kft. (1)
 
@@ -1365,10 +1370,10 @@ Haszno Score: **66**/100
 
 ## Tudatos Diak Iskolaszövetkezet (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81**
-- [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/475786) – Budapest · **76**
+- [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/475786) – Budapest · **74**
 
 ## Tv Zrt. (1)
 
@@ -1433,9 +1438,9 @@ Haszno Score: **63**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **80**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **82**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 

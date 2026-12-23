@@ -1,12 +1,8 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 25 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+28 open jobs · 25 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Tranzit Ker Zrt. – Debrecen · **83** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -159,4 +155,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83** · 🆕
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83**

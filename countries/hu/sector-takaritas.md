@@ -1,8 +1,13 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-45 open jobs · 35 companies · Haszno Score 77/100
+48 open jobs · 36 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – ITS Kft. – Budapest XXII. kerület · **82** · 🆕
+- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – ITS Kft. – Budapest XI. kerület · **79** · 🆕
 
 ## Accor (1)
 
@@ -121,11 +126,13 @@ Haszno Score: **73**/100
 
 - [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **73**
 
-## ITS Kft. (1)
+## ITS Kft. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **75**/100
 
-- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **61**
+- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **82** · 🆕
+- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **79** · 🆕
+- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **64**
 
 ## Langved Kft. (1)
 
@@ -166,9 +173,15 @@ Haszno Score: **80**/100
 
 ## Nke Campus Xxi Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **78**
+- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **76**
+
+## Nyergesújfalu Város Önkormányzata (1)
+
+Haszno Score: **85**/100
+
+- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **85**
 
 ## Obsitos Clean Team Kft. (2)
 

@@ -98,9 +98,9 @@ Haszno Score: **86**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **75**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **78**
 
 ## Elektronika Kft. (1)
 
@@ -243,10 +243,10 @@ Haszno Score: **78**/100
 
 ## Pannonjob Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **80**
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **80**
 
 ## Predl Ugyvedi Iroda (1)
 

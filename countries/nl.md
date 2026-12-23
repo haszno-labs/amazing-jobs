@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-160 open jobs · 47 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+161 open jobs · 48 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Qblox – Netherlands · **75** · 🆕
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 - [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Arkipel – Netherlands · **70** · 🆕
 - [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – VluchtelingenWerk \| Vrijwilligers – Netherlands · **70** · 🆕
@@ -272,6 +273,12 @@ Haszno Score: **78**/100
 Haszno Score: **80**/100
 
 - [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **80**
+
+## Qblox (1)
+
+Haszno Score: **75**/100
+
+- [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Netherlands · **75** · 🆕
 
 ## Reddit (2)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,546 open jobs · 992 companies · Haszno Score 77/100 · 🆕 107 new in 24 h
+4,547 open jobs · 994 companies · Haszno Score 77/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1591,6 +1591,12 @@ Haszno Score: **76**/100
 
 - [Enterprise Data Architect &amp; Governance Lead - 9-month engagement (UK Remote)](https://haszno.com/hu/allasok/kulso/427688) – United Kingdom · **76**
 
+## Twilio (1)
+
+Haszno Score: **77**/100
+
+- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **77** · 🆕
+
 ## TXP Technology x People (1)
 
 Haszno Score: **75**/100
@@ -1722,9 +1728,9 @@ Haszno Score: **73**/100
 
 ## Version 1 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510816) – United Kingdom · remote · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510816) – United Kingdom · remote · **68**
 
 ## Version 1 Solutions Limited (1)
 
@@ -2094,13 +2100,6 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Research and Evaluation Officer](https://haszno.com/hu/allasok/kulso/556251) – Bristol · **69**
-
-## Word Monster (2)
-
-Haszno Score: **68**/100
-
-- [Principal Medical Writer - Medical Communications](https://haszno.com/hu/allasok/kulso/423457) – United Kingdom · **68**
-- [Scientific Director](https://haszno.com/hu/allasok/kulso/423354) – United Kingdom · **68**
 
 ## Workera AI (1)
 

@@ -447,9 +447,9 @@ Haszno Score: **74**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/475880) – Budapest · **88**
+- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/475880) – Budapest · **86**
 
 ## Msk Hungary Bt. (1)
 

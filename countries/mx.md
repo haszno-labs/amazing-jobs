@@ -1,11 +1,13 @@
 # Mexico – Mexikó
 
-100 open jobs · 63 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+100 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Respond.io – Mexico · **80** · 🆕
+- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Trend Micro – Mexico · **70** · 🆕
 - [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Infios – Mexico · **70** · 🆕
 - [Sales Account Executive - Majors](https://haszno.com/hu/allasok/kulso/630821) – Zscaler – Mexico · remote · **83** · 🆕
 - [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Dandy – Mexico · remote · **80** · 🆕
@@ -164,12 +166,6 @@ Haszno Score: **70**/100
 
 - [Lead Proposals Specialist](https://haszno.com/hu/allasok/kulso/431629) – Mexico · **70**
 
-## GSB Solutions (1)
-
-Haszno Score: **68**/100
-
-- [Java Backend \| Remote in Mexico](https://haszno.com/hu/allasok/kulso/423417) – Mexico · **68**
-
 ## Horizon3.ai (1)
 
 Haszno Score: **80**/100
@@ -187,12 +183,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **70**
-
-## Indeed (1)
-
-Haszno Score: **70**/100
-
-- [Software Engineer II](https://haszno.com/hu/allasok/kulso/423394) – Mexico · **70**
 
 ## Infios (1)
 
@@ -334,6 +324,12 @@ Haszno Score: **71**/100
 - [Senior Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468458) – Mexico · remote · **71**
 - [Accountant I - Mexico remote](https://haszno.com/hu/allasok/kulso/455807) – Mexico · remote · **71**
 
+## Respond.io (1)
+
+Haszno Score: **80**/100
+
+- [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **80** · 🆕
+
 ## Samsara (5)
 
 Haszno Score: **72**/100
@@ -377,6 +373,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **73**
+
+## Trend Micro (1)
+
+Haszno Score: **70**/100
+
+- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **70** · 🆕
 
 ## Truelogic (1)
 

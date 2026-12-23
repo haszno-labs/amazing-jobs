@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 85 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+201 open jobs · 86 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -127,6 +127,13 @@ Haszno Score: **78**/100
 
 - [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **78**
 
+## Diákmunka \| euDiákok Iskolaszövetkezet (2)
+
+Haszno Score: **68**/100
+
+- [Dolgozz éttermi kisegítőként egy tokaji étteremben!](https://haszno.com/hu/allasok/kulso/639151) – Borsod-Abaúj-Zemplén · **72**
+- [SZERETED A PÖRGÉST? VÁR A DUNAKESZI MCDONALD'S® ÉTTEREM!](https://haszno.com/hu/allasok/kulso/639145) – Budapest · **63**
+
 ## Dorothea Hotel Zrt. (1)
 
 Haszno Score: **76**/100
@@ -211,9 +218,9 @@ Haszno Score: **62**/100
 
 ## Gasztvital Szolgáltató Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **78**
+- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **76**
 
 ## Geotherm Udulo Kft. (3)
 
@@ -530,7 +537,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Területi vezető](https://haszno.com/hu/allasok/kulso/483976) – Hungary · **68**
+- [Területi vezető](https://haszno.com/hu/allasok/kulso/483976) – Hungary · **66**
 - [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475853) – Budapest · **76**
 - [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **76**
 

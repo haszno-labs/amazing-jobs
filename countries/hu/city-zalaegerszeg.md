@@ -99,9 +99,9 @@ Haszno Score: **77**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **78**
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **80**
 
 ## Zala Pamaty Kft. (1)
 

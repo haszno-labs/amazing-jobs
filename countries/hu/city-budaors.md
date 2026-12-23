@@ -1,15 +1,14 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 29 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+49 open jobs · 29 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Flaga Hungaria Kft. – Budaörs · **81** · 🆕
 - [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Extor Energy Zrt. – Budaörs · **78** · 🆕
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Bbox Solutions Kft. – Budaörs · **78** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -33,7 +32,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **78** · 🆕
+- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **78**
 
 ## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (3)
 

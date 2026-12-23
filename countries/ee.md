@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,213 open jobs · 403 companies · Haszno Score 57/100 · 🆕 43 new in 24 h
+1,212 open jobs · 402 companies · Haszno Score 57/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -940,12 +940,6 @@ Haszno Score: **66**/100
 - [Senior Finance Business Partner](https://haszno.com/hu/allasok/kulso/591823) – Estonia · remote · **68**
 - [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/591688) – Estonia · remote · **65**
 - [Rootsi keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/591687) – Estonia · remote · **65**
-
-## iLogos Game Studios (1)
-
-Haszno Score: **68**/100
-
-- [2D Props Artist/Graphic Designer](https://haszno.com/hu/allasok/kulso/423320) – Estonia · **68**
 
 ## IMS Solutions OÜ (1)
 

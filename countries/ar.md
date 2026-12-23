@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-47 open jobs · 32 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+43 open jobs · 28 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78**
-
-## Asspa Sarl (1)
-
-Haszno Score: **73**/100
-
-- [Conseiller(ère) commercial(e) freelance – Espagnol &amp; Français – 100 % télétravai](https://haszno.com/hu/allasok/kulso/423322) – Argentina · **73**
 
 ## Avenga (1)
 
@@ -96,12 +90,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73**
-
-## Making Sense (1)
-
-Haszno Score: **65**/100
-
-- [Product Owner](https://haszno.com/hu/allasok/kulso/423331) – Argentina · **65**
 
 ## Mindrift (3)
 
@@ -179,23 +167,11 @@ Haszno Score: **63**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
 
-## Spines (1)
-
-Haszno Score: **65**/100
-
-- [Book Production Editor](https://haszno.com/hu/allasok/kulso/423309) – Argentina · **65**
-
 ## The Ward Law Group (1)
 
 Haszno Score: **73**/100
 
 - [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **73**
-
-## Tires-Easy (1)
-
-Haszno Score: **65**/100
-
-- [Customer Service Representative (English &amp; Spanish Speaking) - Remote, Argentina](https://haszno.com/hu/allasok/kulso/423341) – Argentina · **65**
 
 ## Welo Global (3)
 

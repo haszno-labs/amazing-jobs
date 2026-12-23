@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-207 open jobs · 134 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+207 open jobs · 134 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Tervező mérnök](https://haszno.com/hu/allasok/kulso/629830) – Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. – Dunaújváros · **78** · 🆕
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Quantum Machines – Budapest · remote · **74** · 🆕
@@ -13,12 +13,6 @@
 - [Process Safety Engineer](https://haszno.com/hu/allasok/kulso/619585) – Adecco Kft. – Hungary · **77** · 🆕
 - [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Adecco Kft. – Hungary · **77** · 🆕
 - [Levegőtisztaság-védelmi mérnök és projektkoordinátor](https://haszno.com/hu/allasok/kulso/619587) – Fonor Kft. – Budapest · **78** · 🆕
-- [Labormérnök](https://haszno.com/hu/allasok/kulso/619591) – Beck And Partners Kft. – Nagykanizsa · **85** · 🆕
-- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Huawei Technologies Hungary Kft. – Hungary · **75** · 🆕
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Bbox Solutions Kft. – Budaörs · **78** · 🆕
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **80** · 🆕
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80** · 🆕
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – MOL Group – Budapest · **82** · 🆕
 
 ## Accelleron (1)
 
@@ -57,13 +51,13 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **78** · 🆕
+- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **78**
 
 ## Beck And Partners Kft. (1)
 
 Haszno Score: **85**/100
 
-- [Labormérnök](https://haszno.com/hu/allasok/kulso/619591) – Nagykanizsa · **85** · 🆕
+- [Labormérnök](https://haszno.com/hu/allasok/kulso/619591) – Nagykanizsa · **85**
 
 ## Bepatech Kft. (1)
 
@@ -325,7 +319,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **75** · 🆕
+- [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **75**
 
 ## Huber Suhner AG (1)
 
@@ -488,9 +482,9 @@ Haszno Score: **79**/100
 
 Haszno Score: **81**/100
 
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **80** · 🆕
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **80** · 🆕
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **82** · 🆕
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **80**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **80**
+- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **82**
 
 ## Mol Nyrt. (2)
 

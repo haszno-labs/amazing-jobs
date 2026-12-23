@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-229 open jobs · 30 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+230 open jobs · 31 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Workiva – Switzerland · **75** · 🆕
 - [Internship in Organizational Capability &amp; Enablement…](https://haszno.com/hu/allasok/kulso/633425) – Roche – Elvetia · **74** · 🆕
 - [Real Estate Business Operations &amp; ESG Support (12-month…](https://haszno.com/hu/allasok/kulso/633440) – UBS – Elvetia · **76** · 🆕
 - [Privatkundenberater/in Retail, Dietikon (80 - 100%)](https://haszno.com/hu/allasok/kulso/633441) – UBS – Elvetia · **74** · 🆕
@@ -393,6 +394,12 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **80**
+
+## Workiva (1)
+
+Haszno Score: **75**/100
+
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **75** · 🆕
 
 ## yellowshark AG (2)
 

@@ -91,6 +91,6 @@ Haszno Score: **77**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **80**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **82**

@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-156 open jobs · 15 companies · Haszno Score 75/100
+155 open jobs · 14 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,12 +71,6 @@ Haszno Score: **70**/100
 - [Technicien de maintenance \@Cactus SA](https://haszno.com/hu/allasok/kulso/548933) – Luxemburg · **70**
 - [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **70**
 - [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **70**
-
-## DataOne (1)
-
-Haszno Score: **65**/100
-
-- [JURISTE DROIT DES AFFAIRES, CONTENTIEUX &amp; RÉGLEMENTATION ( English speaker)](https://haszno.com/hu/allasok/kulso/423290) – Luxembourg · **65**
 
 ## Deloitte (1)
 

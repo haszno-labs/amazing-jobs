@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-894 open jobs · 243 companies · Haszno Score 60/100
+893 open jobs · 242 companies · Haszno Score 60/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2106,9 +2106,3 @@ Haszno Score: **61**/100
 Haszno Score: **57**/100
 
 - [Informācijas tehnoloģiju (it) pakalpojumu pārvaldības procesu vadītājs](https://haszno.com/hu/allasok/kulso/589428) – Rīga · **57**
-
-## Summa Linguae Technologies (1)
-
-Haszno Score: **68**/100
-
-- [Quality Control Specialist - Latvian](https://haszno.com/hu/allasok/kulso/423366) – Latvia · **68**

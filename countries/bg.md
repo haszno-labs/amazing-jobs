@@ -1,12 +1,18 @@
 # Bulgaria – Bulgária
 
-1,370 open jobs · 478 companies · Haszno Score 59/100 · 🆕 11 new in 24 h
+1,376 open jobs · 480 companies · Haszno Score 59/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Medtronic – Bulgaria · **77** · 🆕
 - [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
+- [ПРОДАВАЧ-КОНСУЛТАНТИ/ ЦАРИГРАДСКО ШОСЕ](https://haszno.com/hu/allasok/kulso/638767) – ДЖАМБО ЕС.Б ЕООД – София · **54** · 🆕
+- [Оператор, център за обаждания с датски език](https://haszno.com/hu/allasok/kulso/638766) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Охрана в платен паркинг](https://haszno.com/hu/allasok/kulso/638765) – Изи Паркинг ЕООД – София · **59** · 🆕
+- [Оператор, център за обаждания с иврит](https://haszno.com/hu/allasok/kulso/638764) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с киргизки език](https://haszno.com/hu/allasok/kulso/638763) – TELUS Digital Bulgaria – София · **64** · 🆕
 - [Финансов консултант – инвестиции и спестявания](https://haszno.com/hu/allasok/kulso/636186) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
 - [German-Speaking Microsoft Dynamics 365 CRM Developer](https://haszno.com/hu/allasok/kulso/636185) – Bulwork First IT/ ITES Recruitment Agency – Варна · **64** · 🆕
 - [Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/636184) – Bulwork First IT/ ITES Recruitment Agency – Варна · **64** · 🆕
@@ -347,6 +353,12 @@ Haszno Score: **59**/100
 
 - [Багерист / Оператор на строителни машини в Германия (м/ж/д)](https://haszno.com/hu/allasok/kulso/547340) – Bulgaria · **59**
 
+## Medtronic (1)
+
+Haszno Score: **77**/100
+
+- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **77** · 🆕
+
 ## MV Reinigungsservice GmbH (1)
 
 Haszno Score: **59**/100
@@ -477,10 +489,13 @@ Haszno Score: **51**/100
 
 - [Механици на камиони и автобуси – Нидерландия \| 660 € нето/седмица – All Inclusive](https://haszno.com/hu/allasok/kulso/546141) – Bulgaria · **51**
 
-## TELUS Digital Bulgaria (13)
+## TELUS Digital Bulgaria (16)
 
 Haszno Score: **66**/100
 
+- [Оператор, център за обаждания с датски език](https://haszno.com/hu/allasok/kulso/638766) – София · **64** · 🆕
+- [Оператор, център за обаждания с иврит](https://haszno.com/hu/allasok/kulso/638764) – София · **64** · 🆕
+- [Оператор, център за обаждания с киргизки език](https://haszno.com/hu/allasok/kulso/638763) – София · **64** · 🆕
 - [Оператор, център за обаждания с арабски език](https://haszno.com/hu/allasok/kulso/623078) – София · **64**
 - [Оператор, център за обаждания с албански език](https://haszno.com/hu/allasok/kulso/623077) – София · **64**
 - [Оператор, център за обаждания с амхарски език](https://haszno.com/hu/allasok/kulso/623076) – София · **64**
@@ -1413,10 +1428,11 @@ Haszno Score: **61**/100
 - [Продавач на зеленчуци кв.Надежда](https://haszno.com/hu/allasok/kulso/544645) – София · **60**
 - [Касиер - кв. Надежда](https://haszno.com/hu/allasok/kulso/541880) – София · **62**
 
-## ДЖАМБО ЕС.Б ЕООД (8)
+## ДЖАМБО ЕС.Б ЕООД (9)
 
-Haszno Score: **58**/100
+Haszno Score: **57**/100
 
+- [ПРОДАВАЧ-КОНСУЛТАНТИ/ ЦАРИГРАДСКО ШОСЕ](https://haszno.com/hu/allasok/kulso/638767) – София · **54** · 🆕
 - [ПРОДАВАЧ-КОНСУЛТАНТИ/ МАГАЗИН СТАРА ЗАГОРА](https://haszno.com/hu/allasok/kulso/556212) – Стара Загора · **52**
 - [Хигиенисти/ки за магазин РУСЕ](https://haszno.com/hu/allasok/kulso/556207) – Мартен · **62**
 - [КАСИЕРИ / БУРГАС](https://haszno.com/hu/allasok/kulso/555918) – Бургас · **52**
@@ -1987,6 +2003,12 @@ Haszno Score: **53**/100
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/541906) – Септември · **54**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/541905) – Пещера · **54**
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/541897) – Севлиево · **54**
+
+## Изи Паркинг ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Охрана в платен паркинг](https://haszno.com/hu/allasok/kulso/638765) – София · **59** · 🆕
 
 ## Илчеви Крепежи ЕООД (1)
 

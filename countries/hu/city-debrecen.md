@@ -1,14 +1,13 @@
 # Debrecen · Hungary – Magyarország
 
-98 open jobs · 61 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+98 open jobs · 61 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Tranzit Ker Zrt. – Debrecen · **83** · 🆕
 
 ## Aldi (1)
 
@@ -384,7 +383,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **81**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83** · 🆕
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83**
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **78**
 
 ## Trenkwalder (1)

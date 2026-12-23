@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,12 +41,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **73**
-
-## Maker Lab (1)
-
-Haszno Score: **68**/100
-
-- [Project Manager (Creative &amp; Social)](https://haszno.com/hu/allasok/kulso/423312) – Indonesia · **68**
 
 ## PT.Bina Kompetisi Indonesia (1)
 

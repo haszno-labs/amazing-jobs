@@ -1,15 +1,18 @@
 # Czechia – Csehország
 
-7,575 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,578 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Solvertech – Zašová · **69** · 🆕
+- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – DeepScout – Praha · **69** · 🆕
 - [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Via Tempia – Říčany u Prahy · **69** · 🆕
 - [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Parexel – Czechia · **80** · 🆕
+- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – HOTEL OBEREGGEN – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **71** · 🆕
 - [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – RAVEN a. s. – Czechia · **68** · 🆕
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
@@ -17,7 +20,6 @@
 - [Senior Java Full Stack Developer \| 100% Remote \| Dlouhodobá spolupráce](https://haszno.com/hu/allasok/kulso/615014) – TangibleCodes – Czechia · remote · **69** · 🆕
 - [AI Product Builder](https://haszno.com/hu/allasok/kulso/615016) – Kinalisoft – Brno · **69** · 🆕
 - [UX Lead](https://haszno.com/hu/allasok/kulso/615015) – evisions Advertising s.r.o. – Praha · **80** · 🆕
-- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – 3DDen s.r.o. – Praha · **79** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -97,7 +99,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **79**/100
 
-- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – Praha · **79** · 🆕
+- [Medior specialista online marketingu — social media a vizuální obsah (AI first)](https://haszno.com/hu/allasok/kulso/610290) – Praha · **79**
 
 ## 3K - PROFIL s.r.o. (2)
 
@@ -5121,6 +5123,12 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Operátor výroby - omílač ( m/ž )](https://haszno.com/hu/allasok/kulso/562959) – Jihlava · **65**
+
+## DeepScout (1)
+
+Haszno Score: **69**/100
+
+- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – Praha · **69** · 🆕
 
 ## DEEX DELIVERY EXPRESS s.r.o. (1)
 
@@ -10256,6 +10264,12 @@ Haszno Score: **65**/100
 
 - [Recepční v hotelích a dalších ubytovacích zařízeních](https://haszno.com/hu/allasok/kulso/560856) – Veselí nad Lužnicí · **65**
 
+## HOTEL OBEREGGEN (1)
+
+Haszno Score: **71**/100
+
+- [Kuchár pre raňajky a studenú kuchyňu s praxou](https://haszno.com/hu/allasok/kulso/638760) – Hotel Obereggen, Via Obereggen, Eggen, Autonome Provinz Bozen - Südtirol, Italien · **71** · 🆕
+
 ## Hotel Ondrášův dvůr, s.r.o. (2)
 
 Haszno Score: **67**/100
@@ -10660,24 +10674,3 @@ Haszno Score: **75**/100
 Haszno Score: **62**/100
 
 - [Order Management Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/563455) – Modřice · **62**
-
-## IMJ stavby s.r.o. (2)
-
-Haszno Score: **62**/100
-
-- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/615055) – Czechia · **62**
-- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/615054) – Czechia · **62**
-
-## Immobilien Consulting s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/564227) – Pohořelice · **62**
-
-## Impec technology s.r.o. (3)
-
-Haszno Score: **68**/100
-
-- [Obsluha CNC laseru - operátor výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/562489) – Vysoké Mýto · **68**
-- [Obsluha CNC lisu - operátor výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/562488) – Vysoké Mýto · **68**
-- [Svářeč (M/Ž)](https://haszno.com/hu/allasok/kulso/562487) – Vysoké Mýto · **68**

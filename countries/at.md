@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-308 open jobs · 41 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
+309 open jobs · 42 companies · Haszno Score 74/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
+- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Wire – Austria · **70** · 🆕
 - [Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/633429) – SPAR Österreich – Austria · **76** · 🆕
 - [Koch für die Fleisch- und Wurstabteilung (m/w/d) 15-38,5…](https://haszno.com/hu/allasok/kulso/633430) – SPAR Österreich – Austria · **76** · 🆕
 - [Verkäufer Obst und Gemüse (m/w/d) 20 Std./Wo in…](https://haszno.com/hu/allasok/kulso/633431) – SPAR Österreich – Austria · **76** · 🆕
@@ -549,6 +550,12 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [Site Manager / Senior Site Manager / Austria or Germany](https://haszno.com/hu/allasok/kulso/594702) – Graz, Austria · **81**
+
+## Wire (1)
+
+Haszno Score: **70**/100
+
+- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **70** · 🆕
 
 ## Zscaler (1)
 

@@ -1,32 +1,18 @@
 # Peru
 
-15 open jobs · 8 companies · Haszno Score 71/100
+13 open jobs · 6 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AENZA (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-Haszno Score: **55**/100
-
-- [PROYECTISTA A - MECÁNICA PIPING](https://haszno.com/hu/allasok/kulso/423448) – Peru · **55**
-
-## Atento (1)
-
-Haszno Score: **70**/100
-
-- [Todo Chiclayo/ Asesores de ventas integratel/ Teletrabajo - Comisiones ilimitada](https://haszno.com/hu/allasok/kulso/423413) – Peru · **70**
+- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – SGS – Peru · **77** · 🆕
 
 ## Marketeros Agencia (1)
 
 Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
-
-## MDY (1)
-
-Haszno Score: **60**/100
-
-- [Trabaja desde casa!! Atención al cliente Claro /Con o sin exp/Todas las provinci](https://haszno.com/hu/allasok/kulso/423353) – Peru · **60**
 
 ## Mindrift (2)
 
@@ -58,3 +44,9 @@ Haszno Score: **75**/100
 - [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **75**
 - [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **75**
 - [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **75**
+
+## SGS (1)
+
+Haszno Score: **77**/100
+
+- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – Peru · **77** · 🆕

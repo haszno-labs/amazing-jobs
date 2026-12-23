@@ -1,11 +1,14 @@
 # France – Franciaország
 
-545 open jobs · 62 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+547 open jobs · 64 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – Groupe BBL – France · **70** · 🆕
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – Intuitive – France · **77** · 🆕
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – Fusion Consulting – France · **77** · 🆕
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – Filigran – France · remote · **78** · 🆕
 - [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Orange S.A. France – Franta · **74** · 🆕
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – Dougs – France · **77** · 🆕
@@ -92,12 +95,6 @@ Haszno Score: **71**/100
 Haszno Score: **63**/100
 
 - [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **63**
-
-## B2L METAL (1)
-
-Haszno Score: **65**/100
-
-- [Chargée de clientèle H/F](https://haszno.com/hu/allasok/kulso/423310) – France · **65**
 
 ## BioCatch (1)
 
@@ -204,6 +201,12 @@ Haszno Score: **79**/100
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
 
+## Fusion Consulting (1)
+
+Haszno Score: **77**/100
+
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **77** · 🆕
+
 ## GitLab (2)
 
 Haszno Score: **78**/100
@@ -225,6 +228,12 @@ Haszno Score: **78**/100
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **78**
 
+## Groupe BBL (1)
+
+Haszno Score: **70**/100
+
+- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70** · 🆕
+
 ## Harmattan AI (1)
 
 Haszno Score: **73**/100
@@ -243,6 +252,12 @@ Haszno Score: **77**/100
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
+
+## Intuitive (1)
+
+Haszno Score: **77**/100
+
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **77** · 🆕
 
 ## Invisible Technologies (1)
 

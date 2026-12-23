@@ -1,11 +1,12 @@
 # Thailand – Thaiföld
 
-16 open jobs · 12 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+17 open jobs · 13 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Strada Inc. – Thailand · **78** · 🆕
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Bjak – Thailand · remote · **74** · 🆕
 - [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Cloudbeds – Thailand · remote · **78** · 🆕
 - [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Cloudbeds – Thailand · remote · **76** · 🆕
@@ -74,6 +75,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Account Manager](https://haszno.com/hu/allasok/kulso/431677) – Thailand · **73**
+
+## Strada Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **78** · 🆕
 
 ## Talance (1)
 

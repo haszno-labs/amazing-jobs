@@ -1,12 +1,8 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-18 open jobs · 14 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+19 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Trenkwalder – Szigetszentmiklós · **77** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -94,4 +90,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **77** · 🆕
+- [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Szigetszentmiklós · **77**
+
+## WHC Reloc (1)
+
+Haszno Score: **75**/100
+
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **75**

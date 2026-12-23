@@ -1,12 +1,8 @@
 # Veszprém · Hungary – Magyarország
 
-26 open jobs · 22 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+26 open jobs · 22 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Cib Bank Zrt. – Veszprém · **85** · 🆕
 
 ## Balluff Elektronika Kft. (1)
 
@@ -30,7 +26,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **85** · 🆕
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **85**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 

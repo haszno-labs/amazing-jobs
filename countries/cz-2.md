@@ -1,10 +1,31 @@
 # Czechia – Csehország
 
-7,575 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,578 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IMJ stavby s.r.o. (2)
+
+Haszno Score: **62**/100
+
+- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/615055) – Czechia · **62**
+- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/615054) – Czechia · **62**
+
+## Immobilien Consulting s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/564227) – Pohořelice · **62**
+
+## Impec technology s.r.o. (3)
+
+Haszno Score: **68**/100
+
+- [Obsluha CNC laseru - operátor výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/562489) – Vysoké Mýto · **68**
+- [Obsluha CNC lisu - operátor výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/562488) – Vysoké Mýto · **68**
+- [Svářeč (M/Ž)](https://haszno.com/hu/allasok/kulso/562487) – Vysoké Mýto · **68**
 
 ## IMPLANTA s.r.o. (1)
 
@@ -7242,9 +7263,9 @@ Haszno Score: **61**/100
 
 ## NICEBOY s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Marketing product designer pro NICEBOY 💛](https://haszno.com/hu/allasok/kulso/545233) – Praha · **72**
+- [Marketing product designer pro NICEBOY 💛](https://haszno.com/hu/allasok/kulso/545233) – Praha · **68**
 
 ## Niehoff Nábytek k.s. (1)
 
@@ -10282,27 +10303,3 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Knihovník/knihovnice v přímých službách](https://haszno.com/hu/allasok/kulso/558620) – Karviná · **69**
-
-## Regionální muzeum v Chrudimi (1)
-
-Haszno Score: **54**/100
-
-- [Projektový manažer](https://haszno.com/hu/allasok/kulso/562641) – Předhradí · **54**
-
-## REHABILITACE Broumovská spol. s r.o. (1)
-
-Haszno Score: **50**/100
-
-- [FYZIOTERAPEUT/KA](https://haszno.com/hu/allasok/kulso/561852) – Liberec · **50**
-
-## Rehabilitace Třeboň s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [fyzioterapeuti](https://haszno.com/hu/allasok/kulso/562198) – Třeboň · **65**
-
-## Rehabilitační ústav Brandýs nad Orlicí (1)
-
-Haszno Score: **67**/100
-
-- [Administrativní pracovník manažera kvality (M/Ž)](https://haszno.com/hu/allasok/kulso/558574) – Brandýs nad Orlicí · **67**

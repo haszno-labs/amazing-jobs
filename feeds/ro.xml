@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T13:11:39.057Z</updated>
+  <updated>2026-12-23T14:11:36.830Z</updated>
+  <entry>
+    <title>[VKS] Mobile Software Engineer (React Native/TypeScript) – Software Mind</title>
+    <id>https://haszno.com/hu/allasok/kulso/637985</id>
+    <link href="https://haszno.com/hu/allasok/kulso/637985"/>
+    <published>2026-12-23T11:56:19.000Z</published>
+    <updated>2026-12-23T11:56:19.000Z</updated>
+    <summary>Romania · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Asistent Manager – QUICK SMART CONSTRUCT S.R.L.</title>
     <id>https://haszno.com/hu/allasok/kulso/636631</id>
@@ -13,6 +21,14 @@
     <published>2026-12-23T11:55:02.000Z</published>
     <updated>2026-12-23T11:55:02.000Z</updated>
     <summary>București · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Technical Account Manager – Regnology</title>
+    <id>https://haszno.com/hu/allasok/kulso/638125</id>
+    <link href="https://haszno.com/hu/allasok/kulso/638125"/>
+    <published>2026-12-23T08:58:37.000Z</published>
+    <updated>2026-12-23T08:58:37.000Z</updated>
+    <summary>Romania · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Electrician (795) – Delgaz Grid SA</title>
@@ -388,22 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/619960"/>
     <published>2026-12-22T17:53:38.000Z</published>
     <updated>2026-12-22T17:53:38.000Z</updated>
-    <summary>Deva · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>SEF DEPARTAMENT ECONOMIC APA PROD S.A – FOX MANAGEMENT CONSULTANTS SRL</title>
-    <id>https://haszno.com/hu/allasok/kulso/619961</id>
-    <link href="https://haszno.com/hu/allasok/kulso/619961"/>
-    <published>2026-12-22T17:48:57.000Z</published>
-    <updated>2026-12-22T17:48:57.000Z</updated>
-    <summary>Deva · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>SEF DEPARTAMENT CALITATE APA PROD S.A – FOX MANAGEMENT CONSULTANTS SRL</title>
-    <id>https://haszno.com/hu/allasok/kulso/619962</id>
-    <link href="https://haszno.com/hu/allasok/kulso/619962"/>
-    <published>2026-12-22T17:47:19.000Z</published>
-    <updated>2026-12-22T17:47:19.000Z</updated>
     <summary>Deva · Haszno Score 82/100</summary>
   </entry>
 </feed>

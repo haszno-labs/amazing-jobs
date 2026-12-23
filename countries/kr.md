@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-22 open jobs · 13 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+21 open jobs · 12 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,12 +79,6 @@ Haszno Score: **83**/100
 Haszno Score: **75**/100
 
 - [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **75**
-
-## Syneos Health India Private Limited (1)
-
-Haszno Score: **81**/100
-
-- [Site Contracts Specialist II/Sr - Sponsor dedicated](https://haszno.com/hu/allasok/kulso/423381) – South Korea · **81**
 
 ## Welo Global (3)
 

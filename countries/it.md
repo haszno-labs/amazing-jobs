@@ -1,16 +1,24 @@
 # Italy – Olaszország
 
-4,138 open jobs · 1,064 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
+4,146 open jobs · 1,069 companies · Haszno Score 67/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
+- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Ecolab Inc. – Italy · **88** · 🆕
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Lexroom – Italy · remote · **84** · 🆕
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Lexroom – Italy · remote · **84** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Bitsight – Italy · **73** · 🆕
+- [OSS per servizio di integrazione scolastica](https://haszno.com/hu/allasok/kulso/638776) – Randstad Unit Sourcing Specialist Medical – provincia di Vicenza · **69** · 🆕
+- [ADDETTO ALLE PULIZIE CHIUSDINO (F/M/NB)](https://haszno.com/hu/allasok/kulso/638775) – Randstad Filiale di Poggibonsi – provincia di Siena · **57** · 🆕
+- [AUTISTA patente C e CQC](https://haszno.com/hu/allasok/kulso/638774) – Manpower MANTOVA (HUB) – provincia di Mantova · **72** · 🆕
+- [Addette/i pulizie](https://haszno.com/hu/allasok/kulso/638773) – Manpower LECCO ERBA (HUB) – provincia di Lecco · **69** · 🆕
+- [Addetto/a al confezionamento alimentare part-time](https://haszno.com/hu/allasok/kulso/638772) – Manpower MANTOVA (HUB) – provincia di Mantova · **72** · 🆕
+- [Responsabile di Sala](https://haszno.com/hu/allasok/kulso/638771) – Manpower MOC BOLOGNA – provincia di Bologna · **69** · 🆕
+- [Impiegato amministrativo - ufficio solventi - Struttura ospedaliera](https://haszno.com/hu/allasok/kulso/638770) – Adecco Selezione – Italia · **74** · 🆕
 - [MANUTENTORE ELETTROMECCANICO SU 2 TURNI](https://haszno.com/hu/allasok/kulso/636651) – In Job spa Filiale di Bussolengo – Bussolengo (VR) · **62** · 🆕
 - [ENERGY SPECIALIST](https://haszno.com/hu/allasok/kulso/636650) – In Job spa Filiale di Verona – Vicenza (VI) · **60** · 🆕
 - [CAPO FORNO TRATTAMENTI TERMICI](https://haszno.com/hu/allasok/kulso/636649) – Relizont Filiale di Manerbio – Dello (BS) · **59** · 🆕
@@ -40,15 +48,7 @@
 - [OPERAIO/A METALMECCANICO - CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/632571) – Synergie Filiale di Rho – Cornaredo (MI) · **61** · 🆕
 - [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/632570) – Synergie Filiale di Avellino – provincia di Benevento · **60** · 🆕
 - [Progettista di impianti](https://haszno.com/hu/allasok/kulso/632569) – Maw Filiale di Oderzo – Maserada sul Piave (TV) · **69** · 🆕
-- [Venditore / Venditrice autoveicoli - Colonna](https://haszno.com/hu/allasok/kulso/632568) – Direzione Lavoro – Colonna (RM) · **74** · 🆕
-- [Junior Production Planner](https://haszno.com/hu/allasok/kulso/632567) – In Job spa Filiale di Vicenza – Sossano (VI) · **70** · 🆕
-- [ADDETTO AL MAGAZZINO](https://haszno.com/hu/allasok/kulso/632566) – Orienta Filiale di Vimercate – Brugherio (MB) · **64** · 🆕
-- [Programmatore CNC](https://haszno.com/hu/allasok/kulso/632565) – Relizont Filiale di Reggio Emilia – Castelnovo ne' Monti (RE) · **72** · 🆕
-- [ADDETTO ALLA LOGISTICA E GESTIONALI (F/M/NB)](https://haszno.com/hu/allasok/kulso/632564) – Randstad Filiale di Novi Ligure (AL) – provincia di Alessandria · **59** · 🆕
-- [Operatori Socio Sanitari (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/632563) – Randstad Unit Bologna Healthcare – provincia di Ravenna · **74** · 🆕
-- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – La Rosée – Italy · **70** · 🆕
-- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – B&amp;A Consulting – Italy · **73** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -297,10 +297,11 @@ Haszno Score: **62**/100
 - [CARRELLISTA RETRATTILISTA 3 TURNI - SANGUINETTO (VR)](https://haszno.com/hu/allasok/kulso/617963) – Sanguinetto (VR) · **62**
 - [CARRELLISTA RETRATTILISTA DIURNO - SANGUINETTO (VR)](https://haszno.com/hu/allasok/kulso/617962) – Sanguinetto (VR) · **62**
 
-## Adecco Selezione (10)
+## Adecco Selezione (11)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Impiegato amministrativo - ufficio solventi - Struttura ospedaliera](https://haszno.com/hu/allasok/kulso/638770) – Italia · **74** · 🆕
 - [COMMESSA/O SUPERMERCATO – STAGE – PISA (PI)](https://haszno.com/hu/allasok/kulso/621382) – Pisa (PI) · **62**
 - [ORIENTAMENTO E SUPPORTO AL LAVORO - S. Martino Buon Albergo (VR)](https://haszno.com/hu/allasok/kulso/618872) – San Martino Buon Albergo (VR) · **72**
 - [ORIENTAMENTO E SUPPORTO AL LAVORO - Verona (VR)](https://haszno.com/hu/allasok/kulso/618871) – Verona (VR) · **74**
@@ -2309,6 +2310,12 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [SENIOR HR GENERALIST – HOSPITALITY](https://haszno.com/hu/allasok/kulso/615997) – Roma (RM) · **59**
+
+## Ecolab Inc. (1)
+
+Haszno Score: **88**/100
+
+- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **88** · 🆕
 
 ## Elasio Agenzia per il Lavoro (1)
 
@@ -4439,9 +4446,9 @@ Haszno Score: **62**/100
 
 ## knowmad mood (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **75**
+- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **77**
 
 ## La Risorsa Umana (1)
 
@@ -4903,6 +4910,12 @@ Haszno Score: **71**/100
 
 - [Addetti al montaggio meccanico](https://haszno.com/hu/allasok/kulso/552867) – provincia di Lecce · **71**
 
+## Manpower LECCO ERBA (HUB) (1)
+
+Haszno Score: **69**/100
+
+- [Addette/i pulizie](https://haszno.com/hu/allasok/kulso/638773) – provincia di Lecco · **69** · 🆕
+
 ## Manpower LEGNAGO Minzoni (1)
 
 Haszno Score: **59**/100
@@ -4936,11 +4949,13 @@ Haszno Score: **71**/100
 - [Manutentore Elettrico - Tempo indeterminato](https://haszno.com/hu/allasok/kulso/612480) – provincia di Brescia · **70**
 - [Operaio Addetto Movimentazione Materiali](https://haszno.com/hu/allasok/kulso/611181) – provincia di Brescia · **70**
 
-## Manpower MANTOVA (HUB) (1)
+## Manpower MANTOVA (HUB) (3)
 
-Haszno Score: **57**/100
+Haszno Score: **68**/100
 
-- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **57**
+- [AUTISTA patente C e CQC](https://haszno.com/hu/allasok/kulso/638774) – provincia di Mantova · **72** · 🆕
+- [Addetto/a al confezionamento alimentare part-time](https://haszno.com/hu/allasok/kulso/638772) – provincia di Mantova · **72** · 🆕
+- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **60**
 
 ## Manpower MERATE Prinetti (4)
 
@@ -4977,6 +4992,12 @@ Haszno Score: **65**/100
 
 - [carpentiere](https://haszno.com/hu/allasok/kulso/555756) – provincia di Venezia · **70**
 - [SALDATORE A FILO](https://haszno.com/hu/allasok/kulso/555271) – provincia di Venezia · **60**
+
+## Manpower MOC BOLOGNA (1)
+
+Haszno Score: **69**/100
+
+- [Responsabile di Sala](https://haszno.com/hu/allasok/kulso/638771) – provincia di Bologna · **69** · 🆕
 
 ## Manpower MOC FIRENZE (5)
 
