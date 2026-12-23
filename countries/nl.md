@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-165 open jobs · 50 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+160 open jobs · 47 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,25 +46,12 @@ Haszno Score: **80**/100
 - [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **80**
 - [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **80**
 
-## BetterHelp (2)
-
-Haszno Score: **71**/100
-
-- [GZ-psycholoog](https://haszno.com/hu/allasok/kulso/367615) – Netherlands · remote · **71**
-- [Integratief Counselor](https://haszno.com/hu/allasok/kulso/367614) – Netherlands · remote · **71**
-
 ## Bjak (2)
 
 Haszno Score: **75**/100
 
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **74**
-
-## Brafton (1)
-
-Haszno Score: **71**/100
-
-- [Freelance SEO Content Writer - Dutch](https://haszno.com/hu/allasok/kulso/367608) – Netherlands · remote · **71**
 
 ## Chainguard (4)
 
@@ -232,13 +219,6 @@ Haszno Score: **67**/100
 - [Je čas zarobiť viac! Práca v sklade so sladkosťami, drogériou, potravinami a nápojmi. Pracuj na 3 zmeny a zarábaj bomby. Mzda až do 3550€ mesačne!](https://haszno.com/hu/allasok/kulso/548187) – Holandsko · **71**
 - [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/547671) – Netherlands · **66**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/547299) – Netherlands · **68**
-
-## Lightspeed Commerce (2)
-
-Haszno Score: **73**/100
-
-- [Field Sales Representative - Rotterdam](https://haszno.com/hu/allasok/kulso/367586) – Netherlands · remote · **73**
-- [Field Sales Account Executive](https://haszno.com/hu/allasok/kulso/367580) – Netherlands · remote · **73**
 
 ## LogIQ (4)
 

@@ -1,8 +1,12 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-138 open jobs · 86 companies · Haszno Score 72/100
+139 open jobs · 87 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – HERO SLOVAKIA s.r.o. – Bratislavský kraj · **79** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -189,6 +193,12 @@ Haszno Score: **62**/100
 Haszno Score: **82**/100
 
 - [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/619804) – Bratislavský kraj · **82**
+
+## HERO SLOVAKIA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – Bratislavský kraj · **79** · 🆕
 
 ## Hilti Slovakia spol. s r.o. (1)
 

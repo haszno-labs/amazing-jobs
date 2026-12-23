@@ -1,11 +1,12 @@
 # France – Franciaország
 
-544 open jobs · 62 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+545 open jobs · 62 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – Filigran – France · remote · **78** · 🆕
 - [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Orange S.A. France – Franta · **74** · 🆕
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – Dougs – France · **77** · 🆕
 - [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – Q-Tech – France · **75** · 🆕
@@ -194,10 +195,11 @@ Haszno Score: **73**/100
 - [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - France)](https://haszno.com/hu/allasok/kulso/405805) – France · remote · **71**
 
-## Filigran (3)
+## Filigran (4)
 
 Haszno Score: **79**/100
 
+- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78** · 🆕
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**

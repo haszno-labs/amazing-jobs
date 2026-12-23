@@ -121,9 +121,9 @@ Haszno Score: **80**/100
 
 ## Metro Kereskedelmi Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **78**
+- [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **76**
 - [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **73**
 
 ## Mind-Diák Iskolaszövetkezet (3)

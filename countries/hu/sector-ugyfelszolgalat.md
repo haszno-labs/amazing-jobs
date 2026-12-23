@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-170 open jobs · 116 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+170 open jobs · 116 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Dreher Sorgyarak Zrt. – Budapest · **75** · 🆕
 - [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Prezi – Hungary · remote · **71** · 🆕
@@ -15,7 +15,6 @@
 - [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Grafton – Recruitment · **75** · 🆕
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Optesz Opus Zrt. – Hungary · **73** · 🆕
 - [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta – Budapest · **73** · 🆕
-- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Dreher Sorgyarak Zrt. – Budapest · **83** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -77,9 +76,9 @@ Haszno Score: **70**/100
 
 ## Bebusch Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **76**
 
 ## Beck And Partners Kft. (1)
 
@@ -188,7 +187,7 @@ Haszno Score: **70**/100
 Haszno Score: **79**/100
 
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **75** · 🆕
-- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Budapest · **83** · 🆕
+- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Budapest · **83**
 
 ## E Hungary Zrt. (2)
 
@@ -744,9 +743,9 @@ Haszno Score: **70**/100
 
 ## Vision Recruitment Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Dutch-Speaking Service Desk Agent](https://haszno.com/hu/allasok/kulso/475881) – Hungary · **77**
+- [Dutch-Speaking Service Desk Agent](https://haszno.com/hu/allasok/kulso/475881) – Hungary · **75**
 - [French-Speaking Service Desk Agent](https://haszno.com/hu/allasok/kulso/400967) – Hungary · **70**
 
 ## Vodafone (1)

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-299 open jobs · 215 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
+299 open jobs · 215 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Projektvezető (Villamos kivitelezés)](https://haszno.com/hu/allasok/kulso/629828) – Amper Kft. – Dunaújváros · **81** · 🆕
@@ -23,8 +23,6 @@
 - [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Top Estate Kft. – Telki · **78** · 🆕
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/629773) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Szerviz munkatervező](https://haszno.com/hu/allasok/kulso/619608) – Trenkwalder – Szigetszentmiklós · **77** · 🆕
-- [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/629886) – Mvm Emasz Aramhalozati Kft. – Encs · **86** · 🆕
-- [Épületgépész csőszerelő](https://haszno.com/hu/allasok/kulso/629734) – Profession Services – Hungary · **80** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -643,9 +641,9 @@ Haszno Score: **62**/100
 
 ## Kesz Ipari Technologiak Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **73**
+- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **71**
 
 ## Kifli Hu Shop Kft. (1)
 
@@ -897,7 +895,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **86**/100
 
-- [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/629886) – Encs · **86** · 🆕
+- [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/629886) – Encs · **86**
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **86**
 
 ## Nemak Gyor Kft. (1)
@@ -984,7 +982,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **77**/100
 
-- [Épületgépész csőszerelő](https://haszno.com/hu/allasok/kulso/629734) – Hungary · **80** · 🆕
+- [Épületgépész csőszerelő](https://haszno.com/hu/allasok/kulso/629734) – Hungary · **80**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/546224) – Hungary · **80**
 - [Villamos biztonsági felülvizsgáló](https://haszno.com/hu/allasok/kulso/532545) – Tiszaújváros · **77**
 - [Karbantartási munkatárs - Vas megye keleti régió](https://haszno.com/hu/allasok/kulso/491027) – Hungary · **75**
@@ -1049,9 +1047,9 @@ Haszno Score: **82**/100
 
 ## Realis Rem Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Épületüzemeltetési karbantartó (villamos/gépész)](https://haszno.com/hu/allasok/kulso/483994) – Budapest · **73**
+- [Épületüzemeltetési karbantartó (villamos/gépész)](https://haszno.com/hu/allasok/kulso/483994) – Budapest · **71**
 
 ## Richter Gedeon Nyrt. (1)
 

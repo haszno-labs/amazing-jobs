@@ -6,9 +6,9 @@
 
 ## Bebusch Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **76**
 
 ## BorgWarner (1)
 

@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-26 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+22 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,9 +35,9 @@ Haszno Score: **70**/100
 - [Sales Manager (Crypto Payments)](https://haszno.com/hu/allasok/kulso/435870) – Cyprus · **70**
 - [Chief Information Security Officer (CISO)](https://haszno.com/hu/allasok/kulso/435814) – Cyprus · **70**
 
-## HyperHug (11)
+## HyperHug (7)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **78**
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **80**
@@ -46,10 +46,6 @@ Haszno Score: **74**/100
 - [Live Ops Game Designer](https://haszno.com/hu/allasok/kulso/405804) – Cyprus · remote · **73**
 - [3D Environment &amp; Prop Artist](https://haszno.com/hu/allasok/kulso/388950) – Cyprus · remote · **73**
 - [Support Agent](https://haszno.com/hu/allasok/kulso/388943) – Cyprus · remote · **73**
-- [Senior Unity Developer (Anti Cheat)](https://haszno.com/hu/allasok/kulso/367596) – Cyprus · remote · **71**
-- [Senior 3D Animator](https://haszno.com/hu/allasok/kulso/367592) – Cyprus · remote · **71**
-- [Senior Unity Developer](https://haszno.com/hu/allasok/kulso/367590) – Cyprus · remote · **71**
-- [3D Artist (weapon skins)](https://haszno.com/hu/allasok/kulso/367589) – Cyprus · remote · **73**
 
 ## Mayflower (1)
 

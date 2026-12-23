@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-178 open jobs · 113 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
+177 open jobs · 113 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Flex – Sorocaba, São Paulo, Brazil · **79** · 🆕
 - [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – CHENUT, OLIVEIRA, SANTIAGO - SOCIEDADE DE ADVOGADOS – Brazil · **70** · 🆕
@@ -30,10 +30,6 @@
 - [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Samsung Electronics – Brazil · **70** · 🆕
 - [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – EVT – Brazil · **73** · 🆕
 - [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – Lefosse – São Paulo, Brazil · **71** · 🆕
-- [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – CI&amp;T – Brazil · **77** · 🆕
-- [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – GSK – Brazil · **73** · 🆕
-- [Analista de Infraestrutura Júnior](https://haszno.com/hu/allasok/kulso/609526) – V8 Tech – Brazil · **73** · 🆕
-- [Junior Support Analyst \| Customer Service](https://haszno.com/hu/allasok/kulso/609537) – TownSq – Brazil · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -188,7 +184,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **77** · 🆕
+- [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **77**
 - [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – Brazil · **77**
 
 ## Codex (1)
@@ -393,7 +389,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – Brazil · **73** · 🆕
+- [Especialista Planejamento e Governança RH (Rio de Janeiro/RJ ou São Paulo/SP)](https://haszno.com/hu/allasok/kulso/609486) – Brazil · **73**
 
 ## GX2 Tecnologia (3)
 
@@ -677,7 +673,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Junior Support Analyst \| Customer Service](https://haszno.com/hu/allasok/kulso/609537) – Brazil · **70** · 🆕
+- [Junior Support Analyst \| Customer Service](https://haszno.com/hu/allasok/kulso/609537) – Brazil · **70**
 
 ## TRM Labs (2)
 
@@ -686,13 +682,12 @@ Haszno Score: **81**/100
 - [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **84**
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **78**
 
-## Truelogic (3)
+## Truelogic (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **78**
 - [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **75**
-- [Junior Back-End Engineer - Management Solutions (Brazil)](https://haszno.com/hu/allasok/kulso/410333) – Brazil · remote · **73**
 
 ## TSMG (1)
 
@@ -722,7 +717,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Analista de Infraestrutura Júnior](https://haszno.com/hu/allasok/kulso/609526) – Brazil · **73** · 🆕
+- [Analista de Infraestrutura Júnior](https://haszno.com/hu/allasok/kulso/609526) – Brazil · **73**
 - [Analista Devops Sênior](https://haszno.com/hu/allasok/kulso/533927) – Brazil · **73**
 
 ## V360 (1)

@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-45 open jobs · 35 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+46 open jobs · 36 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Chainguard – Singapore · remote · **82** · 🆕
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Bjak – Singapore · remote · **74** · 🆕
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Bjak – Singapore · remote · **74** · 🆕
 - [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Zscaler – Singapore · remote · **83** · 🆕
@@ -43,6 +44,12 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Business Development Manager - Singapore](https://haszno.com/hu/allasok/kulso/422930) – Singapore · remote · **78**
+
+## Chainguard (1)
+
+Haszno Score: **82**/100
+
+- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82** · 🆕
 
 ## Crowdstrike (1)
 
@@ -134,9 +141,9 @@ Haszno Score: **66**/100
 
 ## Motional (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **78**
+- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **73**
 - [Principal Software Engineer - Remote Vehicle Assistance](https://haszno.com/hu/allasok/kulso/427197) – Singapore · remote · **73**
 
 ## Nethermind (1)
@@ -171,9 +178,9 @@ Haszno Score: **67**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **82**
+- [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **77**
 
 ## Quinnox Solutions (1)
 

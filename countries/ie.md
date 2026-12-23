@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-48 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+46 open jobs · 31 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,11 @@ Haszno Score: **68**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545075) – Ireland · **68**
 
-## CoderPad (2)
+## CoderPad (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **74**
-- [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/367585) – Ireland · remote · **69**
 
 ## Dexcom (1)
 
@@ -196,14 +195,13 @@ Haszno Score: **76**/100
 
 - [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76**
 
-## Twilio (4)
+## Twilio (3)
 
 Haszno Score: **76**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
 - [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
 - [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **75**
-- [DevOps Engineer (Observability)](https://haszno.com/hu/allasok/kulso/367612) – Ireland · remote · **75**
 
 ## Wrike (1)
 

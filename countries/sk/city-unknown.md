@@ -1154,10 +1154,11 @@ Haszno Score: **81**/100
 - [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **80**
 - [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **82**
 
-## PROPLUSCO spol. s r. o. (1)
+## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
+- [Stavbyvedúci pre realizáciu priemyselných a pozemných stavieb.](https://haszno.com/hu/allasok/kulso/636622) – Slovakia · **68** · 🆕
 - [Stavbyvedúci pre realizáciu priemyselných a pozemných stavieb.](https://haszno.com/hu/allasok/kulso/576480) – Slovakia · **66**
 
 ## PRP, s.r.o. (1)
@@ -1204,6 +1205,13 @@ Haszno Score: **69**/100
 Haszno Score: **76**/100
 
 - [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **76**
+
+## RAVEN a. s. (2)
+
+Haszno Score: **68**/100
+
+- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/636656) – Slovakia · **68** · 🆕
+- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/636654) – Slovakia · **68** · 🆕
 
 ## Rayzon Technologies AG (1)
 

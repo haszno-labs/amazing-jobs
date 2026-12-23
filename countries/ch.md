@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-230 open jobs · 31 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+229 open jobs · 30 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Internship in Organizational Capability &amp; Enablement…](https://haszno.com/hu/allasok/kulso/633425) – Roche – Elvetia · **74** · 🆕
 - [Real Estate Business Operations &amp; ESG Support (12-month…](https://haszno.com/hu/allasok/kulso/633440) – UBS – Elvetia · **76** · 🆕
@@ -21,7 +21,6 @@
 - [Global Engineering Process &amp; Traceability Management Lead…](https://haszno.com/hu/allasok/kulso/633526) – ABB – Elvetia · **82** · 🆕
 - [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Horizon3.ai – Switzerland · remote · **82** · 🆕
 - [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – H1 – Switzerland · remote · **80** · 🆕
-- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – TEAM PARTNERS – Switzerland · **70** · 🆕
 
 ## ABB (20)
 
@@ -346,7 +345,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **70** · 🆕
+- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **70**
 
 ## Tenable (1)
 
@@ -394,12 +393,6 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **80**
-
-## Welo Global (1)
-
-Haszno Score: **74**/100
-
-- [Talent Pool\: Romansh Speakers (Switzerland)](https://haszno.com/hu/allasok/kulso/367602) – Switzerland · remote · **74**
 
 ## yellowshark AG (2)
 

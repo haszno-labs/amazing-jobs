@@ -1,11 +1,12 @@
 # India
 
-166 open jobs · 119 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+167 open jobs · 120 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Accenture in India – Bengaluru, Karnataka, India · **73** · 🆕
 - [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – Fortive – India · **80** · 🆕
 - [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – Refold AI – India · **73** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – Refold AI – India · **73** · 🆕
@@ -27,16 +28,6 @@
 - [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – Datavail – India · **70** · 🆕
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – Ovation Law Firm – India · **70** · 🆕
 - [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – India · **85** · 🆕
-- [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – MomentText – Pune Division, Maharashtra, India · **75** · 🆕
-- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – TP – Gurugram, Haryana, India · **73** · 🆕
-- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Sapiens – Bengaluru, Karnataka, India · **76** · 🆕
-- [Senior Systems Engineer (IT Ops Infra -AD Server)](https://haszno.com/hu/allasok/kulso/609493) – Hudson Valley Systems – India · **73** · 🆕
-- [Scrum Master (Remote \| India \| U.S. Client)](https://haszno.com/hu/allasok/kulso/609503) – Hudson Valley Systems – India · **73** · 🆕
-- [Implementation Lead](https://haszno.com/hu/allasok/kulso/609515) – Goodera – India · **70** · 🆕
-- [Purchasing Specialist India (Work From Home)](https://haszno.com/hu/allasok/kulso/609518) – DripWorks, Inc – India · **81** · 🆕
-- [ZohoOne CRM Consultant and Support Specialist](https://haszno.com/hu/allasok/kulso/609522) – DripWorks, Inc – India · **81** · 🆕
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609527) – Sysdig – India · **77** · 🆕
-- [Zoho Developer Position](https://haszno.com/hu/allasok/kulso/609535) – DripWorks, Inc – India · **81** · 🆕
 
 ## 30 Sundays (1)
 
@@ -55,6 +46,12 @@ Haszno Score: **85**/100
 Haszno Score: **77**/100
 
 - [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **77** · 🆕
+
+## Accenture in India (1)
+
+Haszno Score: **73**/100
+
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Bengaluru, Karnataka, India · **73** · 🆕
 
 ## Akamai Technologies (3)
 
@@ -207,9 +204,9 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Zoho Developer Position](https://haszno.com/hu/allasok/kulso/609535) – India · **81** · 🆕
-- [ZohoOne CRM Consultant and Support Specialist](https://haszno.com/hu/allasok/kulso/609522) – India · **81** · 🆕
-- [Purchasing Specialist India (Work From Home)](https://haszno.com/hu/allasok/kulso/609518) – India · **81** · 🆕
+- [Zoho Developer Position](https://haszno.com/hu/allasok/kulso/609535) – India · **81**
+- [ZohoOne CRM Consultant and Support Specialist](https://haszno.com/hu/allasok/kulso/609522) – India · **81**
+- [Purchasing Specialist India (Work From Home)](https://haszno.com/hu/allasok/kulso/609518) – India · **81**
 
 ## Ebiquity (1)
 
@@ -325,7 +322,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Implementation Lead](https://haszno.com/hu/allasok/kulso/609515) – India · **70** · 🆕
+- [Implementation Lead](https://haszno.com/hu/allasok/kulso/609515) – India · **70**
 
 ## Harris (1)
 
@@ -349,8 +346,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Scrum Master (Remote \| India \| U.S. Client)](https://haszno.com/hu/allasok/kulso/609503) – India · **73** · 🆕
-- [Senior Systems Engineer (IT Ops Infra -AD Server)](https://haszno.com/hu/allasok/kulso/609493) – India · **73** · 🆕
+- [Scrum Master (Remote \| India \| U.S. Client)](https://haszno.com/hu/allasok/kulso/609503) – India · **73**
+- [Senior Systems Engineer (IT Ops Infra -AD Server)](https://haszno.com/hu/allasok/kulso/609493) – India · **73**
 
 ## HypeOn AI (1)
 
@@ -465,7 +462,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – Pune Division, Maharashtra, India · **75** · 🆕
+- [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – Pune Division, Maharashtra, India · **75**
 
 ## MoneyGram (1)
 
@@ -638,7 +635,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **76** · 🆕
+- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **76**
 
 ## SCIKIQ (1)
 
@@ -710,7 +707,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609527) – India · **77** · 🆕
+- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609527) – India · **77**
 
 ## Teladoc Health (1)
 
@@ -722,7 +719,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – Gurugram, Haryana, India · **73** · 🆕
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – Gurugram, Haryana, India · **73**
 
 ## TransPerfect (1)
 

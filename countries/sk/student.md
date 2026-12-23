@@ -1,11 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-349 open jobs · 212 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+350 open jobs · 213 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
@@ -276,6 +277,12 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
+
+## ČSOB Finančná skupina (1)
+
+Haszno Score: **74**/100
+
+- [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74** · 🆕
 
 ## DAMIAN JASNA HOTEL RESORT &amp; RESIDENCES s.r.o. (2)
 

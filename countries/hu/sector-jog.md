@@ -225,9 +225,9 @@ Haszno Score: **72**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **83**
+- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **81**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -243,9 +243,9 @@ Haszno Score: **78**/100
 
 ## Pannonjob Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
+- [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **80**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
 
 ## Predl Ugyvedi Iroda (1)

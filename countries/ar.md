@@ -1,25 +1,14 @@
 # Argentina – Argentína
 
-54 open jobs · 34 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+47 open jobs · 32 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **75** · 🆕
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **75** · 🆕
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Softtek – Argentina · **75** · 🆕
-- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Areti Bank – Argentina · **78** · 🆕
-
-## 3Y Health (5)
-
-Haszno Score: **75**/100
-
-- [AI Product Engineer](https://haszno.com/hu/allasok/kulso/406067) – Argentina · remote · **75**
-- [Founding Engineer](https://haszno.com/hu/allasok/kulso/406065) – Argentina · remote · **75**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/406063) – Argentina · remote · **75**
-- [Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/406062) – Argentina · remote · **75**
-- [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/406058) – Argentina · remote · **75**
 
 ## Anyone AI (1)
 
@@ -31,7 +20,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78** · 🆕
+- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78**
 
 ## Asspa Sarl (1)
 
@@ -156,13 +145,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **70**
-
-## Particle41 (2)
-
-Haszno Score: **73**/100
-
-- [Devops Engineer (AWS)](https://haszno.com/hu/allasok/kulso/406066) – Argentina · remote · **73**
-- [Data Engineer (Tableau)](https://haszno.com/hu/allasok/kulso/406057) – Argentina · remote · **73**
 
 ## R/GA (1)
 

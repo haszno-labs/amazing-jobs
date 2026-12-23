@@ -1485,10 +1485,11 @@ Haszno Score: **74**/100
 
 - [Stavebný technik/technička - Majster/Majsterka (Bratislava, Trnava)](https://haszno.com/hu/allasok/kulso/587815) – Bratislavský kraj, Trnavský kraj · **74**
 
-## AQUA PRO EUROPE, a.s. (3)
+## AQUA PRO EUROPE, a.s. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Distribučný pracovník / vodič sk. C](https://haszno.com/hu/allasok/kulso/636627) – Lužianky · **80** · 🆕
 - [Distribučný pracovník /čka so sk. C](https://haszno.com/hu/allasok/kulso/595011) – Bratislavský kraj · **75**
 - [Pracovník/čka distribúcie vp sk. C](https://haszno.com/hu/allasok/kulso/594658) – Košice-Dargovských hrdinov, Košice · **75**
 - [Servisno-sanitačný technik](https://haszno.com/hu/allasok/kulso/574624) – Bojnická 20, Bratislava · **78**
@@ -3506,6 +3507,12 @@ Haszno Score: **73**/100
 - [Senior Infrastructure Administrator](https://haszno.com/hu/allasok/kulso/556834) – Plynárenská 6, Bratislava · **76**
 - [Elektromechanik - stavba a oživovanie robotov](https://haszno.com/hu/allasok/kulso/555073) – Bratislava - Ružinov 10014, Bratislava · **72**
 
+## British Embassy (1)
+
+Haszno Score: **71**/100
+
+- [Political Intern (SVK26-026669)](https://haszno.com/hu/allasok/kulso/636658) – Bratislava · **71** · 🆕
+
 ## British International School Bratislava (5)
 
 Haszno Score: **76**/100
@@ -4918,10 +4925,12 @@ Haszno Score: **76**/100
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **77**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **75**
 
-## ČSOB Finančná skupina (88)
+## ČSOB Finančná skupina (90)
 
 Haszno Score: **72**/100
 
+- [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74** · 🆕
+- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – Topoľčany · **74** · 🆕
 - [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **76** · 🆕
 - [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **74**
 - [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
@@ -5558,10 +5567,11 @@ Haszno Score: **63**/100
 - [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **62**
 - [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **66**
 
-## Deloitte (12)
+## Deloitte (13)
 
 Haszno Score: **62**/100
 
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64** · 🆕
 - [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **59**
 - [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **59**
 - [Senior konzultant/ka - fúzie a akvizície](https://haszno.com/hu/allasok/kulso/582062) – Bratislava · **59**
@@ -6304,9 +6314,9 @@ Haszno Score: **62**/100
 
 ## DP World (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **78**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **80**
 
 ## DP World Logistics Slovakia s. r. o. (2)
 
@@ -7287,29 +7297,3 @@ Haszno Score: **68**/100
 - [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **70**
 - [Senior Software Developer – Investment &amp; Insurance Experience (all humans)](https://haszno.com/hu/allasok/kulso/547327) – Bratislava · **72**
 - [Senior ServiceNow Developer (all humans)](https://haszno.com/hu/allasok/kulso/547326) – Bratislava · **72**
-
-## ESCO Integra, s. r. o. (2)
-
-Haszno Score: **72**/100
-
-- [Servisný/á technik/-čka TZB](https://haszno.com/hu/allasok/kulso/566172) – Bratislavský kraj · **72**
-- [Senior projektový manažér (TZB, HVAC, energetické služby)](https://haszno.com/hu/allasok/kulso/566171) – Bratislavský kraj · **72**
-
-## ESCO Servis s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Mechanik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/582195) – Prešov · **74**
-
-## eSense s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Data Security Analyst](https://haszno.com/hu/allasok/kulso/594578) – Remote work · **74**
-
-## ESET, Psychoterapeutická a psychosomatická klinika, s.r.o. (2)
-
-Haszno Score: **80**/100
-
-- [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – Úvalská, Strašnice · **80**
-- [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – Úvalská, Strašnice · **80**

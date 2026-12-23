@@ -1,11 +1,14 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-25 open jobs · 22 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+28 open jobs · 24 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Deloitte – Bratislava · **64** · 🆕
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – NMG Pharma GmbH – Zavarská 10H, Trnava · **82** · 🆕
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – NMG Pharma GmbH – Zavarská 10H, Trnava · **82** · 🆕
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Johnson &amp; Johnson MedTech – Bratislava · **73** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
@@ -44,6 +47,12 @@ Haszno Score: **74**/100
 
 - [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **73**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **74**
+
+## Deloitte (1)
+
+Haszno Score: **64**/100
+
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64** · 🆕
 
 ## Evolveum s. r. o. (1)
 
@@ -99,6 +108,13 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Lawyer (He/She)](https://haszno.com/hu/allasok/kulso/582452) – Eurovea, Pribinova, Ružinov, Bratislava · **69**
+
+## NMG Pharma GmbH (2)
+
+Haszno Score: **82**/100
+
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **82** · 🆕
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **82** · 🆕
 
 ## Siemens Healthcare s. r. o. (1)
 

@@ -348,9 +348,9 @@ Haszno Score: **71**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **78**
+- [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **73**
 
 ## Welo Global (1)
 

@@ -1,8 +1,12 @@
 # Ružomberok · Slovakia – Szlovákia
 
-43 open jobs · 37 companies · Haszno Score 71/100
+44 open jobs · 38 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – One more time s. r. o. – Hrabovská dolina, Ružomberok · **62** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -170,6 +174,12 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Farmaceut/ka RK, 1.900€ (po-pia 8 hod zmeny), nástupný bonus 3000 €](https://haszno.com/hu/allasok/kulso/582053) – Ružomberok · **71**
+
+## One more time s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **62** · 🆕
 
 ## Performia s. r. o. (1)
 

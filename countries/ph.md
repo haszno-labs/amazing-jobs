@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-104 open jobs · 64 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Bjak – Philippines · **80** · 🆕
 - [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Fortive – Philippines · **80** · 🆕
@@ -22,8 +22,6 @@
 - [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Olivia Professional Solutions – Philippines · **70** · 🆕
 - [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Access Offshoring Philippines, Inc. – Philippines · **78** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Full Scale – Philippines · **70** · 🆕
-- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Sonic Electronix – Philippines · **70** · 🆕
-- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Boogie Consulting &amp; Projects – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -69,7 +67,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **70** · 🆕
+- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **70**
 
 ## Branders (1)
 
@@ -234,12 +232,6 @@ Haszno Score: **80**/100
 - [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **80** · 🆕
 - [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **80** · 🆕
 
-## Lingaro (1)
-
-Haszno Score: **75**/100
-
-- [Project Manager](https://haszno.com/hu/allasok/kulso/410331) – Philippines · remote · **75**
-
 ## LiveAboard.com BV (1)
 
 Haszno Score: **78**/100
@@ -371,7 +363,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **70** · 🆕
+- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **70**
 
 ## Sprout Social (1)
 

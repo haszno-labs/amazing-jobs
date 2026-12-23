@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,038 open jobs · 494 companies · Haszno Score 74/100 · 🆕 110 new in 24 h
+2,039 open jobs · 495 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (110)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
 
+- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – QUICK SMART CONSTRUCT S.R.L. – București · **69** · 🆕
 - [Electrician (795)](https://haszno.com/hu/allasok/kulso/633319) – Delgaz Grid SA – Piatra-Neamț · **82** · 🆕
 - [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Libra Internet Bank – Timișoara · **80** · 🆕
 - [Tear Down Technician / Tehnician Analiza si Demontare](https://haszno.com/hu/allasok/kulso/633321) – THYSSENKRUPP BILSTEIN S.A. – Sibiu · **72** · 🆕
@@ -45,8 +46,7 @@
 - [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – DXC Luxoft – Romania · remote · **78** · 🆕
 - [Montator subansamble Long Parts](https://haszno.com/hu/allasok/kulso/623128) – Airbus – Brașov · **70** · 🆕
 - [Practicant - 6 month determined](https://haszno.com/hu/allasok/kulso/623129) – Airbus – Brașov · **72** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/623130) – Airbus – București · **78** · 🆕
-- … 70 more, marked 🆕 in the company list (all parts)
+- … 62 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -319,29 +319,29 @@ Haszno Score: **75**/100
 
 ## AME HR SOLUTION S.R.L. (43)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Electrician – Fabrică](https://haszno.com/hu/allasok/kulso/621822) – Brașov · **69**
 - [Electrician automatist - mentenanța electrică a utilajelor](https://haszno.com/hu/allasok/kulso/621821) – Brașov · **67**
 - [Tehnician magazie (picker) - operare stivuitor lame laterale](https://haszno.com/hu/allasok/kulso/621819) – Brașov · **65**
 - [LINE FEEDER – Operare stivuitor LAME LATERALE](https://haszno.com/hu/allasok/kulso/621818) – Brașov · **65**
 - [STIVUITORIST – FRONTAL (EXTERIOR) ȘI LAME LATERALE](https://haszno.com/hu/allasok/kulso/621817) – Brașov · **57**
-- [Metrolog verificator](https://haszno.com/hu/allasok/kulso/616387) – București · **74**
-- [Sudori (electrod si Mig-Mag)](https://haszno.com/hu/allasok/kulso/616385) – Arad · **68**
-- [Dulgher](https://haszno.com/hu/allasok/kulso/616383) – Arad · **68**
-- [Zidar](https://haszno.com/hu/allasok/kulso/616382) – Arad · **68**
-- [Motostivuitorist](https://haszno.com/hu/allasok/kulso/616381) – Timișoara · **70**
-- [Lacatus mecanic](https://haszno.com/hu/allasok/kulso/616380) – Brașov · **68**
-- [Programator masini cu comanda numerica (CNC)](https://haszno.com/hu/allasok/kulso/616379) – Brașov · **70**
-- [Programator masini cu comanda numerica (CNC)](https://haszno.com/hu/allasok/kulso/616378) – Brașov · **70**
-- [Operator presa](https://haszno.com/hu/allasok/kulso/616377) – Sibiu · **68**
-- [Operator computerized numerical control (CNC)](https://haszno.com/hu/allasok/kulso/616376) – Sibiu · **68**
-- [Electrician mentenanta](https://haszno.com/hu/allasok/kulso/616375) – Sibiu · **72**
-- [Mecanic Intretinere Utilaje](https://haszno.com/hu/allasok/kulso/616374) – Sibiu · **72**
-- [Operator Reglaje Utilaje](https://haszno.com/hu/allasok/kulso/616373) – Sibiu · **72**
-- [Fochist](https://haszno.com/hu/allasok/kulso/616372) – Sibiu · **72**
-- [Motostivuitorist](https://haszno.com/hu/allasok/kulso/616371) – București · **72**
-- [Operator productie](https://haszno.com/hu/allasok/kulso/616370) – București · **72**
+- [Metrolog verificator](https://haszno.com/hu/allasok/kulso/616387) – București · **71**
+- [Sudori (electrod si Mig-Mag)](https://haszno.com/hu/allasok/kulso/616385) – Arad · **65**
+- [Dulgher](https://haszno.com/hu/allasok/kulso/616383) – Arad · **65**
+- [Zidar](https://haszno.com/hu/allasok/kulso/616382) – Arad · **65**
+- [Motostivuitorist](https://haszno.com/hu/allasok/kulso/616381) – Timișoara · **67**
+- [Lacatus mecanic](https://haszno.com/hu/allasok/kulso/616380) – Brașov · **65**
+- [Programator masini cu comanda numerica (CNC)](https://haszno.com/hu/allasok/kulso/616379) – Brașov · **67**
+- [Programator masini cu comanda numerica (CNC)](https://haszno.com/hu/allasok/kulso/616378) – Brașov · **67**
+- [Operator presa](https://haszno.com/hu/allasok/kulso/616377) – Sibiu · **65**
+- [Operator computerized numerical control (CNC)](https://haszno.com/hu/allasok/kulso/616376) – Sibiu · **65**
+- [Electrician mentenanta](https://haszno.com/hu/allasok/kulso/616375) – Sibiu · **69**
+- [Mecanic Intretinere Utilaje](https://haszno.com/hu/allasok/kulso/616374) – Sibiu · **69**
+- [Operator Reglaje Utilaje](https://haszno.com/hu/allasok/kulso/616373) – Sibiu · **69**
+- [Fochist](https://haszno.com/hu/allasok/kulso/616372) – Sibiu · **69**
+- [Motostivuitorist](https://haszno.com/hu/allasok/kulso/616371) – București · **69**
+- [Operator productie](https://haszno.com/hu/allasok/kulso/616370) – București · **69**
 - [Inginer mecanic](https://haszno.com/hu/allasok/kulso/616369) – București · **72**
 - [Electrician Fabrică - Disponibilitate pentru deplasări în străinătate](https://haszno.com/hu/allasok/kulso/616317) – Brașov · **72**
 - [Motostivuitorist](https://haszno.com/hu/allasok/kulso/616316) – Brașov · **68**
@@ -710,10 +710,10 @@ Haszno Score: **77**/100
 
 ## BUNGE ROMANIA SRL (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Field Trader](https://haszno.com/hu/allasok/kulso/616390) – Cluj-Napoca · **77**
-- [HR Operations &amp; Payroll Specialist with German (Austria)](https://haszno.com/hu/allasok/kulso/616388) – București · **82**
+- [HR Operations &amp; Payroll Specialist with German (Austria)](https://haszno.com/hu/allasok/kulso/616388) – București · **79**
 
 ## BUSINESS HOTELS INVESTMENT S.A. (1)
 
@@ -762,7 +762,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Operator comenzi Jumbo (F/M)\: 16,77–17,08 € brut/oră](https://haszno.com/hu/allasok/kulso/607165) – Romania · **69** · 🆕
+- [Operator comenzi Jumbo (F/M)\: 16,77–17,08 € brut/oră](https://haszno.com/hu/allasok/kulso/607165) – Romania · **69**
 
 ## CARTOFISSERIE SA (1)
 
@@ -910,7 +910,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [Customer Representative with German – Bucharest](https://haszno.com/hu/allasok/kulso/607163) – București · **69** · 🆕
+- [Customer Representative with German – Bucharest](https://haszno.com/hu/allasok/kulso/607163) – București · **69**
 
 ## Concord (1)
 
@@ -1475,7 +1475,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Consilier juridic](https://haszno.com/hu/allasok/kulso/610962) – București · **80** · 🆕
+- [Consilier juridic](https://haszno.com/hu/allasok/kulso/610962) – București · **80**
 - [Inginer Proiectant Energetician - Studii de Sistem și Racordare la Rețea](https://haszno.com/hu/allasok/kulso/610960) – București · **78** · 🆕
 - [Inginer avize, acorduri și autorizații](https://haszno.com/hu/allasok/kulso/610956) – București · **82** · 🆕
 - [Consultant vânzări - fonduri europene](https://haszno.com/hu/allasok/kulso/610953) – București · **80** · 🆕
@@ -2240,7 +2240,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Secretar Asistent Director](https://haszno.com/hu/allasok/kulso/607164) – Ghimbav · **77** · 🆕
+- [Secretar Asistent Director](https://haszno.com/hu/allasok/kulso/607164) – Ghimbav · **77**
 
 ## ICON plc (2)
 
@@ -2309,7 +2309,7 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Agent Vanzari D2D – PPC Energie](https://haszno.com/hu/allasok/kulso/612755) – Galați (Galați) · **74**
-- [Consultant Relații Clienți – Retenție B2C\| Vodafone \| Hibrid](https://haszno.com/hu/allasok/kulso/607167) – București · **72** · 🆕
+- [Consultant Relații Clienți – Retenție B2C\| Vodafone \| Hibrid](https://haszno.com/hu/allasok/kulso/607167) – București · **72**
 
 ## INTERBRAND RICHTIG SRL (1)
 
@@ -2469,7 +2469,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **69**/100
 
-- [Responsabil mediu](https://haszno.com/hu/allasok/kulso/607168) – Sibiu · **69** · 🆕
+- [Responsabil mediu](https://haszno.com/hu/allasok/kulso/607168) – Sibiu · **69**
 
 ## KUNDEN BROKER COMPANIE DE BROKERAJ S.R.L. (1)
 
@@ -2514,7 +2514,7 @@ Haszno Score: **74**/100
 
 - [Specialist Production Planning Production Facility (m/f/d)](https://haszno.com/hu/allasok/kulso/613388) – Arad · **72**
 - [Tehnician Mentenanță Automatizări (m/f/d)](https://haszno.com/hu/allasok/kulso/613384) – Arad · **72**
-- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **81** · 🆕
+- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **81**
 - [Lead Specialist Production Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/566151) – Beiu · **72**
 - [Segment Leader (m/f/d)](https://haszno.com/hu/allasok/kulso/566150) – Arad · **72**
 - [Operator cablaje auto (m/f/d)](https://haszno.com/hu/allasok/kulso/566149) – Beiu · **74**
@@ -2831,7 +2831,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Asistent Medical Generalist – Chirurgie Generala și Ortopedie](https://haszno.com/hu/allasok/kulso/607162) – București · **69** · 🆕
+- [Asistent Medical Generalist – Chirurgie Generala și Ortopedie](https://haszno.com/hu/allasok/kulso/607162) – București · **69**
 
 ## Mesopotamia (1)
 
@@ -2887,9 +2887,9 @@ Haszno Score: **72**/100
 
 ## Mobiup Distribution SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Reprezentant comercial B2B](https://haszno.com/hu/allasok/kulso/616386) – Alexandria · **77**
+- [Reprezentant comercial B2B](https://haszno.com/hu/allasok/kulso/616386) – Alexandria · **74**
 
 ## MODIVO (4)
 
@@ -2898,7 +2898,7 @@ Haszno Score: **64**/100
 - [Asistent Vânzări CCC - Auchan Titan part-time 6H (F/M/D)](https://haszno.com/hu/allasok/kulso/633330) – București · **62** · 🆕
 - [Asistent Vânzări CCC - M-park Titan part-time 6H (F/M/D)](https://haszno.com/hu/allasok/kulso/633328) – București · **62** · 🆕
 - [Asistent Vânzări (part-time 4h) - CCC Shopping City Timisoara (F/M/D)](https://haszno.com/hu/allasok/kulso/619972) – Timișoara · **65** · 🆕
-- [Director Magazin CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/607166) – Crevedia · **65** · 🆕
+- [Director Magazin CCC Crevedia Retail Park (F/M/D)](https://haszno.com/hu/allasok/kulso/607166) – Crevedia · **65**
 
 ## Modivo Romania (1)
 
@@ -3389,6 +3389,12 @@ Haszno Score: **77**/100
 
 - [BUSINESS DEVELOPMENT SPECIALIST](https://haszno.com/hu/allasok/kulso/612451) – București · **77**
 
+## QUICK SMART CONSTRUCT S.R.L. (1)
+
+Haszno Score: **69**/100
+
+- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – București · **69** · 🆕
+
 ## RABEN LOGISTICS ROMANIA S.R.L. (1)
 
 Haszno Score: **67**/100
@@ -3692,9 +3698,9 @@ Haszno Score: **70**/100
 
 ## SC TEMA ENERGY SA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sef santier instalatii](https://haszno.com/hu/allasok/kulso/616384) – București · **75**
+- [Sef santier instalatii](https://haszno.com/hu/allasok/kulso/616384) – București · **72**
 
 ## SC TIN LAVIR SERV SRL (2)
 

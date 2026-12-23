@@ -116,9 +116,9 @@ Haszno Score: **70**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **80**
+- [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **78**
 
 ## Novochem Agro Kft. (1)
 

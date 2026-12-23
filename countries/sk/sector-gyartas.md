@@ -1,11 +1,14 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-464 open jobs · 265 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+467 open jobs · 266 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/636668) – Martur Slovakia Automotive Seating and Interiors s. r. o. – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Trnava · **74** · 🆕
+- [Hľadáme operátorov výroby v Prešove s možnosťou kariérneho rastu - aj bez skúseností](https://haszno.com/hu/allasok/kulso/636657) – SYNERGIE – Prešov · **76** · 🆕
+- [Operátor/ka pekárenskej výroby v Prešove - zarobte až 1 300 € mesačne!](https://haszno.com/hu/allasok/kulso/636653) – SYNERGIE – Prešov · **74** · 🆕
 - [Údržbár - elektrikár/údržbárka-elektrikárka, peza a.s., člen skupiny penam slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633374) – Člen koncernu AGROFERT – Žilina · **74** · 🆕
 - [Pekár - peciar/pekárka-peciarka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633373) – Člen koncernu AGROFERT – Žilina · **74** · 🆕
 - [Pekár - miesič /pekárka-miesička- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633372) – Člen koncernu AGROFERT – Žilina · **76** · 🆕
@@ -950,6 +953,12 @@ Haszno Score: **72**/100
 
 - [Operátor CNC - obrábač kovov (m/ž)](https://haszno.com/hu/allasok/kulso/560021) – MAR SK, Ulica priemyselná, Sučany · **72**
 
+## Martur Slovakia Automotive Seating and Interiors s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/636668) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Trnava · **74** · 🆕
+
 ## MATADOR Automotive Vráble, a.s. (3)
 
 Haszno Score: **79**/100
@@ -1526,10 +1535,12 @@ Haszno Score: **74**/100
 - [CNC sústružník/CNC sústružníčka (nástupný bonus 600 eur)](https://haszno.com/hu/allasok/kulso/557639) – Továrenská, Dubnica nad Váhom · **74**
 - [CNC frézar/frézarka - 3 osé frézy junior](https://haszno.com/hu/allasok/kulso/556923) – Továrenská 1, Dubnica nad Váhom · **74**
 
-## SYNERGIE (1)
+## SYNERGIE (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
+- [Hľadáme operátorov výroby v Prešove s možnosťou kariérneho rastu - aj bez skúseností](https://haszno.com/hu/allasok/kulso/636657) – Prešov · **76** · 🆕
+- [Operátor/ka pekárenskej výroby v Prešove - zarobte až 1 300 € mesačne!](https://haszno.com/hu/allasok/kulso/636653) – Prešov · **74** · 🆕
 - [Náborový bonus 2 000 € pre operátora výroby v Myjave – mzda 1 390 € + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580588) – Trenčiansky kraj · **76**
 
 ## Syráreň Havran, a.s. (2)

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-477 open jobs · 296 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+477 open jobs · 296 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Bkk Zrt. – Hungary · **77** · 🆕
@@ -29,7 +29,6 @@
 - [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Raben Trans European Hungary Kft. – Pécs · **78** · 🆕
 - [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/619607) – Mol Nyrt. – Budapest · **88** · 🆕
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/629733) – Adecco Kft. – Hungary · **77** · 🆕
-- [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Spar Magyarország Kft. – Bicske · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1022,7 +1021,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **80**/100
 
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **85**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
 - [Shift leader Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375319) – Budapest · **75**
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **80**
 - [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **80**
@@ -1654,7 +1653,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Bicske · **85** · 🆕
+- [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Bicske · **85**
 - [Beruházási projektvezető főmunkatárs](https://haszno.com/hu/allasok/kulso/143047) – Bicske · **75**
 
 ## Specitec SA (1)

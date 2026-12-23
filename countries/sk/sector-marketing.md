@@ -1,12 +1,17 @@
 # Marketing · Slovakia – Szlovákia
 
-828 open jobs · 490 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+833 open jobs · 491 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
+- [Právnik/čka pre nájomné vzťahy](https://haszno.com/hu/allasok/kulso/636626) – Magistrát hlavného mesta SR Bratislavy – Primaciálne námestie 1, Bratislava · **76** · 🆕
+- [Senior Právnik/čka pre správu pohľadávok z nájomných vzťahov](https://haszno.com/hu/allasok/kulso/636625) – Magistrát hlavného mesta SR Bratislavy – Primaciálne námestie 1, Bratislava · **76** · 🆕
+- [Operátor/ka CNC strojov s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/636619) – PROPLUSCO spol. s r. o. – Terchová · **76** · 🆕
+- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Manuvia, a. s. – Trenčín · **76** · 🆕
+- [Nový rok nová práca - Testovanie kontrola finálnych produktov (m,ž) praca kde ste ocennení - 12 hod zmeny](https://haszno.com/hu/allasok/kulso/636610) – Manuvia, a. s. – Košice · **76** · 🆕
 - [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
 - [1 350 € + 13. plat + bonusy! Práca v automobilovej výrobe v Dolnom Kubíne – vhodná aj pre absolventov!](https://haszno.com/hu/allasok/kulso/633284) – TRANSFER \| Personálna agentúra – Dolný Kubín · **72** · 🆕
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
@@ -1608,6 +1613,13 @@ Haszno Score: **70**/100
 - [Hľadáme šikovných vodičov VZV - m/ž s platným VZV preukazom\: Práca v stabilnej spoločnosti s atraktívnym platom a bonusmi!](https://haszno.com/hu/allasok/kulso/567086) – Malacky · **70**
 - [Skladník v Holíči - Získajte stabilnú prácu s atraktívnym platom a skvelým kolektívom!](https://haszno.com/hu/allasok/kulso/567042) – Holíč · **70**
 
+## Magistrát hlavného mesta SR Bratislavy (2)
+
+Haszno Score: **76**/100
+
+- [Právnik/čka pre nájomné vzťahy](https://haszno.com/hu/allasok/kulso/636626) – Primaciálne námestie 1, Bratislava · **76** · 🆕
+- [Senior Právnik/čka pre správu pohľadávok z nájomných vzťahov](https://haszno.com/hu/allasok/kulso/636625) – Primaciálne námestie 1, Bratislava · **76** · 🆕
+
 ## Magna (2)
 
 Haszno Score: **71**/100
@@ -1634,10 +1646,12 @@ Haszno Score: **79**/100
 - [Operátor výroby/ Kontrolór kvality (m/ž) - Práca na víkendy alebo 3 zmeny](https://haszno.com/hu/allasok/kulso/549140) – Trnava · **79**
 - [Prípravár/prípravárka stavebných projektov](https://haszno.com/hu/allasok/kulso/546372) – Bratislavský kraj · **86**
 
-## Manuvia, a. s. (8)
+## Manuvia, a. s. (10)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Trenčín · **76** · 🆕
+- [Nový rok nová práca - Testovanie kontrola finálnych produktov (m,ž) praca kde ste ocennení - 12 hod zmeny](https://haszno.com/hu/allasok/kulso/636610) – Košice · **76** · 🆕
 - [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **72**
 - [Práca pri Prešove - Župčany- operátor/ka výroby elektrických zariadení (349\*5.002) stredná škola podmienkou!!!vlastná doprava !!!](https://haszno.com/hu/allasok/kulso/574680) – Prešov · **62**
 - [Pracovník/čka výroby na vstrekolisy – stabilná práca v trojzmennom režime v Považskej Bystrici](https://haszno.com/hu/allasok/kulso/567186) – Považská Bystrica · **72**
@@ -2249,10 +2263,11 @@ Haszno Score: **79**/100
 
 - [ZS -Gastroenterológia, prax výhodou, preplatenie stabilizačného príspevku (M,Ž)](https://haszno.com/hu/allasok/kulso/580641) – Bratislava · **79**
 
-## PROPLUSCO spol. s r. o. (11)
+## PROPLUSCO spol. s r. o. (12)
 
 Haszno Score: **72**/100
 
+- [Operátor/ka CNC strojov s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/636619) – Terchová · **76** · 🆕
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76** · 🆕
 - [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **69**
 - [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **67**

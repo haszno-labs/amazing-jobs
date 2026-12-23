@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-618 open jobs · 77 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
+615 open jobs · 75 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Allegro – Polonia · **76** · 🆕
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Allegro – Polonia · **74** · 🆕
@@ -22,7 +22,6 @@
 - [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Appunite – Poland · **73** · 🆕
 - [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Syneos Health India Private Limited – Poland · **88** · 🆕
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Ledgebrook – Poland · **77** · 🆕
-- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – ContactLink Solutions – Poland · **77** · 🆕
 
 ## Affirm (1)
 
@@ -198,7 +197,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **77** · 🆕
+- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **77**
 
 ## Coupa Software, Inc. (1)
 
@@ -277,12 +276,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Senior\_ka w zespole Tax Advisory Support EY Advantage (Łódź, PL, 92-332)](https://haszno.com/hu/allasok/kulso/602923) – Poland · **75**
-
-## FreeBalance (1)
-
-Haszno Score: **71**/100
-
-- [R&amp;D Global Director](https://haszno.com/hu/allasok/kulso/367583) – Poland · remote · **71**
 
 ## Fusion Consulting (2)
 
@@ -719,13 +712,6 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **70**
-
-## Payoneer (2)
-
-Haszno Score: **70**/100
-
-- [Manager, Sales Development](https://haszno.com/hu/allasok/kulso/367593) – Poland · remote · **71**
-- [Customer Success &amp; Sales Specialist - Fluent in Ukrainian](https://haszno.com/hu/allasok/kulso/367588) – Poland · remote · **69**
 
 ## PKO Bank Polski (129)
 

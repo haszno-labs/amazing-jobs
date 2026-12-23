@@ -1,11 +1,12 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-44 open jobs · 34 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+45 open jobs · 34 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – PROPLUSCO spol. s r. o. – Prešov · **78** · 🆕
 - [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – DHL Express – Bratislava · **74** · 🆕
 
 ## Aktiia SA (1)
@@ -156,10 +157,11 @@ Haszno Score: **81**/100
 - [Helpdesk operátor/ka (M/Ž)](https://haszno.com/hu/allasok/kulso/594485) – Bratislava III · **81**
 - [Helpdesk operátor/ka (M/Ž)](https://haszno.com/hu/allasok/kulso/582319) – Bratislava III · **81**
 
-## PROPLUSCO spol. s r. o. (1)
+## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78** · 🆕
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/560005) – Prešov · **76**
 
 ## Roche (1)

@@ -1,8 +1,12 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-45 open jobs · 29 companies · Haszno Score 72/100
+46 open jobs · 30 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Záložňa Breva – Spišská Nová Ves · **74** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -193,3 +197,9 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **77**
+
+## Záložňa Breva (1)
+
+Haszno Score: **74**/100
+
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74** · 🆕

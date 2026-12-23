@@ -1,8 +1,13 @@
 # Poprad · Slovakia – Szlovákia
 
-97 open jobs · 69 companies · Haszno Score 73/100
+99 open jobs · 70 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Manuvia, a. s. – Poprad, okres Poprad · **76** · 🆕
+- [Špecialista/ka výrobných procesov – povrchové úpravy](https://haszno.com/hu/allasok/kulso/636613) – Manuvia, a. s. – Poprad, okres Poprad · **76** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -220,6 +225,13 @@ Haszno Score: **80**/100
 Haszno Score: **79**/100
 
 - [IoT Development Engineer](https://haszno.com/hu/allasok/kulso/594558) – Poprad · **79**
+
+## Manuvia, a. s. (2)
+
+Haszno Score: **76**/100
+
+- [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Poprad, okres Poprad · **76** · 🆕
+- [Špecialista/ka výrobných procesov – povrchové úpravy](https://haszno.com/hu/allasok/kulso/636613) – Poprad, okres Poprad · **76** · 🆕
 
 ## MAXIMETAL s.r.o. (1)
 

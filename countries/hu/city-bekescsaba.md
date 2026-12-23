@@ -30,10 +30,10 @@ Haszno Score: **69**/100
 
 ## Hirschmann Car Communication Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/484134) – Békéscsaba · **74**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **81**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **79**
 
 ## Hovany Csoport (1)
 

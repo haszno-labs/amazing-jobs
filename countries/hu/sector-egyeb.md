@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-90 open jobs · 60 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+92 open jobs · 61 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **73** · 🆕
 - [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Bkk Zrt. – Hungary · **77** · 🆕
@@ -82,6 +83,12 @@ Haszno Score: **79**/100
 - [!Most Wanted!](https://haszno.com/hu/allasok/kulso/44107) – Budapest, Budapest, Magyarország · **76**
 - [Future Contract Projects](https://haszno.com/hu/allasok/kulso/44106) – Budapest, Budapest, Magyarország · **81**
 
+## Bonafarm Csoport (1)
+
+Haszno Score: **73**/100
+
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **73** · 🆕
+
 ## Bosch (1)
 
 Haszno Score: **86**/100
@@ -131,11 +138,12 @@ Haszno Score: **65**/100
 
 - [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **65**
 
-## DP World (1)
+## DP World (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **80**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **82**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **82**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 

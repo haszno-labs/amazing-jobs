@@ -834,9 +834,9 @@ Haszno Score: **75**/100
 
 ## Mohu Mol Hulladekgazdalkodasi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/475876) – Budapest · **78**
+- [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/475876) – Budapest · **76**
 
 ## Mol Gbs Magyarország Kft. (2)
 

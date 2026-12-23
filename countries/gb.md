@@ -1,14 +1,16 @@
 # United Kingdom – Egyesült Királyság
 
-4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
+4,546 open jobs · 992 companies · Haszno Score 77/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (107)
 
 - [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/635316) – Kuehne+Nagel – Birmingham, England, UK · **71** · 🆕
+- [Field Service Engineer - UK Remote](https://haszno.com/hu/allasok/kulso/637296) – Formlabs – United Kingdom · remote · **85** · 🆕
+- [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – Chainguard – United Kingdom · remote · **80** · 🆕
 - [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – The Growth Foundation – United Kingdom · **70** · 🆕
 - [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – Terac – United Kingdom · **75** · 🆕
 - [CRM &amp; Marketing Automation COE Lead - United Kingdom](https://haszno.com/hu/allasok/kulso/631306) – Dexcom – United Kingdom · **77** · 🆕
@@ -46,9 +48,7 @@
 - [Trainee Mortgage Advisor](https://haszno.com/hu/allasok/kulso/633274) – Gascoigne Pees – Basingstoke · **75** · 🆕
 - [Senior HR Advisor](https://haszno.com/hu/allasok/kulso/633276) – Kingdom People – Manchester · **78** · 🆕
 - [Early Years (KG Teacher) WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633277) – Step 2 Recruitment LTD – Doha · **84** · 🆕
-- [Senior Customer Communications Manager - 9-12 Month FTC](https://haszno.com/hu/allasok/kulso/633396) – South West Water – Bristol · **72** · 🆕
-- [Healthcare Assistant - Complex Physical Care](https://haszno.com/hu/allasok/kulso/633397) – Randstad Care – Penrith · **80** · 🆕
-- … 68 more, marked 🆕 in the company list (all parts)
+- … 67 more, marked 🆕 in the company list (all parts)
 
 ## 2i Recruit Ltd (2)
 
@@ -999,7 +999,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Software Engineer - AI](https://haszno.com/hu/allasok/kulso/605755) – Knutsford, England, UK · **73** · 🆕
+- [Software Engineer - AI](https://haszno.com/hu/allasok/kulso/605755) – Knutsford, England, UK · **73**
 
 ## Bath Spa University (2)
 
@@ -1453,7 +1453,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Client Director](https://haszno.com/hu/allasok/kulso/609463) – United Kingdom · **73** · 🆕
+- [Client Director](https://haszno.com/hu/allasok/kulso/609463) – United Kingdom · **73**
 - [Customer Success Manager (Strategic Accounts Team)](https://haszno.com/hu/allasok/kulso/602777) – United Kingdom · **73**
 - [Learner Onboarding Specialist (1 year FTC)](https://haszno.com/hu/allasok/kulso/598431) – United Kingdom · **73**
 
@@ -1640,10 +1640,10 @@ Haszno Score: **78**/100
 
 ## Chainguard (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – United Kingdom · remote · **80** · 🆕
 - [Public Sector Account Executive - UK](https://haszno.com/hu/allasok/kulso/491724) – United Kingdom · remote · **78**
-- [Staff Product Security Engineer](https://haszno.com/hu/allasok/kulso/405825) – United Kingdom · remote · **73**
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/388945) – United Kingdom · remote · **73**
 
 ## Chambers and Partners (2)
@@ -1846,9 +1846,9 @@ Haszno Score: **78**/100
 
 ## Cobalt (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/572734) – United Kingdom · remote · **74**
+- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/572734) – United Kingdom · remote · **76**
 
 ## Cobalt Housing Limited (1)
 
@@ -2163,10 +2163,10 @@ Haszno Score: **76**/100
 
 ## Datadog (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Major Account Manager (UK)](https://haszno.com/hu/allasok/kulso/484780) – United Kingdom · remote · **84**
-- [Principal GSI Partner Manager - Accenture (EMEA)](https://haszno.com/hu/allasok/kulso/468241) – United Kingdom · remote · **82**
+- [Principal GSI Partner Manager - Accenture (EMEA)](https://haszno.com/hu/allasok/kulso/468241) – United Kingdom · remote · **77**
 - [Director, Enterprise Sales (Public Sector)](https://haszno.com/hu/allasok/kulso/438901) – United Kingdom · remote · **77**
 
 ## Davenham Switchgear Ltd (2)
@@ -2567,12 +2567,11 @@ Haszno Score: **69**/100
 
 - [HR Administrator](https://haszno.com/hu/allasok/kulso/613298) – Bradford · **69**
 
-## Enable (2)
+## Enable (1)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Customer Success Manager, Enterprise](https://haszno.com/hu/allasok/kulso/388940) – United Kingdom · remote · **71**
-- [Functional Consultant](https://haszno.com/hu/allasok/kulso/367587) – United Kingdom · remote · **73**
 
 ## Energy Exemplar (1)
 
@@ -2905,6 +2904,12 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Customer Services Administrator](https://haszno.com/hu/allasok/kulso/565577) – Bromley · **71**
+
+## Formlabs (1)
+
+Haszno Score: **85**/100
+
+- [Field Service Engineer - UK Remote](https://haszno.com/hu/allasok/kulso/637296) – United Kingdom · remote · **85** · 🆕
 
 ## Fortive (2)
 
@@ -3554,7 +3559,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Clinical Education Facilitator - CAMHS Specialist Mental Health Nurse](https://haszno.com/hu/allasok/kulso/609530) – United Kingdom · **78** · 🆕
+- [Clinical Education Facilitator - CAMHS Specialist Mental Health Nurse](https://haszno.com/hu/allasok/kulso/609530) – United Kingdom · **78**
 
 ## Heap &amp; Co (2)
 
@@ -5791,12 +5796,6 @@ Haszno Score: **80**/100
 - [Solutions Consultant - Major Accounts - Consumer](https://haszno.com/hu/allasok/kulso/525739) – United Kingdom · **80**
 - [Cortex &amp; Cloud Sales Specialist](https://haszno.com/hu/allasok/kulso/525687) – United Kingdom · **80**
 - [Major Account Manager](https://haszno.com/hu/allasok/kulso/525622) – United Kingdom · **80**
-
-## Panopto (1)
-
-Haszno Score: **72**/100
-
-- [Sales Development Representative (EMEA)](https://haszno.com/hu/allasok/kulso/367582) – United Kingdom · remote · **72**
 
 ## ParentPay Group (1)
 

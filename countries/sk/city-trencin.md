@@ -1,8 +1,12 @@
 # Trenčín · Slovakia – Szlovákia
 
-150 open jobs · 99 companies · Haszno Score 73/100
+151 open jobs · 99 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Manuvia, a. s. – Trenčín · **76** · 🆕
 
 ## Advokátska kancelária JUDr. Andrej Opet, s. r. o. (1)
 
@@ -293,10 +297,11 @@ Haszno Score: **82**/100
 - [Finančný kontrolór/ kontrolórka](https://haszno.com/hu/allasok/kulso/615946) – Trenčín · **86**
 - [Procesný inžinier/ka \| Znalosť strojárskych technológii](https://haszno.com/hu/allasok/kulso/590315) – Trenčín · **77**
 
-## Manuvia, a. s. (1)
+## Manuvia, a. s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Trenčín · **76** · 🆕
 - [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
 
 ## mBank S.A., pobočka zahraničnej banky (2)

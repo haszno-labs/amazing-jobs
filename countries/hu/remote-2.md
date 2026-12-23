@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,920 open jobs · 1,331 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+3,917 open jobs · 1,330 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Sendsol (1)
-
-Haszno Score: **76**/100
-
-- [Marketing Manager (Equity Based)](https://haszno.com/hu/allasok/kulso/461070) – remote · **76**
 
 ## Sensata Technologies (1)
 
@@ -1209,7 +1203,7 @@ Haszno Score: **82**/100
 - [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **91**
 - [Localization Project Manager - EMEA](https://haszno.com/hu/allasok/kulso/111696) – remote · **73**
 
-## TransPerfect (19)
+## TransPerfect (18)
 
 Haszno Score: **76**/100
 
@@ -1227,7 +1221,6 @@ Haszno Score: **76**/100
 - [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **78**
 - [Freelance English into Portuguese (Brazil) IT/ Technical Patent Translator](https://haszno.com/hu/allasok/kulso/132266) – remote · **71**
 - [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/7195) – remote · **74**
-- [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/2897) – remote · **74**
 - [Freelance Traditional Chinese (Taiwan) into English Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1991) – remote · **72**
 - [Freelance English into Traditional Chinese (Taiwan) Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1981) – remote · **72**
 - [Hungarian to English Translation, Pharmacovigilance, Serious Adverse Event Form](https://haszno.com/hu/allasok/kulso/1848) – Hungary, United Kingdom · remote · **68**
@@ -1509,12 +1502,10 @@ Haszno Score: **73**/100
 
 - [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
 
-## Valdera (4)
+## Valdera (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/308311) – remote · **70**
-- [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/308310) – remote · **70**
 - [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/305322) – remote · **75**
 - [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/301514) – remote · **75**
 
@@ -1656,7 +1647,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76** · 🆕
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
 
 ## VendueTech (3)
 

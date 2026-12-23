@@ -1,16 +1,15 @@
 # Indonesia – Indonézia
 
-15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Bjak – Indonesia · **80** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Bjak – Indonesia · **80** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Shippit – Indonesia · **73** · 🆕
 - [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Tether Operations Limited – Indonesia · **88** · 🆕
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Shippit – Indonesia · **73** · 🆕
 
 ## Bjak (2)
 
@@ -60,7 +59,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **73** · 🆕
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **73** · 🆕
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **73**
 
 ## Tether Operations Limited (1)
 

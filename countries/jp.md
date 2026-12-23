@@ -1,13 +1,12 @@
 # Japan – Japán
 
-45 open jobs · 20 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+44 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – One World Global Services – Japan · **77** · 🆕
-- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Hyred – Japan · **70** · 🆕
 
 ## Akamai Technologies (10)
 
@@ -58,17 +57,17 @@ Haszno Score: **73**/100
 
 ## GitLab (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **81**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83**
-- [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **83**
+- [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **78**
 
 ## Hyred (1)
 
 Haszno Score: **70**/100
 
-- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **70** · 🆕
+- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **70**
 
 ## Instructure (1)
 
@@ -126,12 +125,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **70**
-
-## StackAdapt (1)
-
-Haszno Score: **69**/100
-
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/410335) – Japan · remote · **69**
 
 ## Twilio (4)
 

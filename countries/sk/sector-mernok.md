@@ -1,11 +1,14 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-704 open jobs · 357 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+707 open jobs · 358 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – KOSIT a.s. – Barca · **84** · 🆕
+- [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Manuvia, a. s. – Sačurov · **76** · 🆕
+- [Industrial Engineer (Layouts)](https://haszno.com/hu/allasok/kulso/636606) – Volvo Car Slovakia s. r. o. – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76** · 🆕
 - [Predajca / predajkyňa servisných služieb kľúčovým zákazníkom energetických systémov](https://haszno.com/hu/allasok/kulso/633283) – Zeppelin SK s.r.o. – Slovakia · **74** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
@@ -487,9 +490,9 @@ Haszno Score: **71**/100
 
 ## DP World (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **78**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **80**
 
 ## Dr. Alex Aesthetics (2)
 
@@ -1065,6 +1068,12 @@ Haszno Score: **71**/100
 
 - [Elektrotechnik pre spúšťanie zariadení TZB (M/Ž)](https://haszno.com/hu/allasok/kulso/595107) – Nitra · **71**
 
+## KOSIT a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – Barca · **84** · 🆕
+
 ## KraussMaffei Technologies, spol. s r.o. (1)
 
 Haszno Score: **69**/100
@@ -1264,10 +1273,11 @@ Haszno Score: **79**/100
 - [Inžinier/Inžinierka zavádzania výrobných technológií (FAT/SAT)](https://haszno.com/hu/allasok/kulso/546378) – Nitriansky kraj · **84**
 - [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **86**
 
-## Manuvia, a. s. (15)
+## Manuvia, a. s. (16)
 
 Haszno Score: **71**/100
 
+- [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Sačurov · **76** · 🆕
 - [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **67**
 - [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **71**
 - [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **71**
@@ -2328,10 +2338,11 @@ Haszno Score: **82**/100
 
 - [Technik/Technička požiarnej ochrany](https://haszno.com/hu/allasok/kulso/555065) – Bratislava · **82**
 
-## Volvo Car Slovakia s. r. o. (7)
+## Volvo Car Slovakia s. r. o. (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Industrial Engineer (Layouts)](https://haszno.com/hu/allasok/kulso/636606) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76** · 🆕
 - [Technik/technička štíhlej výroby - rozvíjajte zručnosti a štandardizujte výrobné procesy v novej automobilke](https://haszno.com/hu/allasok/kulso/585785) – Volvo Car Košice, Valaliky · **71**
 - [Technik/technička kvality - analyzujte procesy a metódy kvality novej automobilky](https://haszno.com/hu/allasok/kulso/578918) – Volvo Car Košice, Valaliky · **74**
 - [Technik/technička logistiky - kontrolór/ka inventúry v novom závode](https://haszno.com/hu/allasok/kulso/576886) – Volvo Car Košice, Valaliky · **72**

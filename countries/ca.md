@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-265 open jobs · 145 companies · Haszno Score 75/100 · 🆕 82 new in 24 h
+265 open jobs · 145 companies · Haszno Score 75/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
 
 - [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Enterprise Solutions Inc. – Mississauga, Ontario, Canada · **81** · 🆕
 - [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Indegene Private limited – Canada · **81** · 🆕
@@ -46,7 +46,7 @@
 - [Manager, Policy Communications (West, Canada &amp; Social Impact)](https://haszno.com/hu/allasok/kulso/630828) – Instacart – Canada · remote · **78** · 🆕
 - [Staff Software Development Engineer](https://haszno.com/hu/allasok/kulso/630829) – GoDaddy – Canada · remote · **78** · 🆕
 - [Insights Manager](https://haszno.com/hu/allasok/kulso/630834) – Instacart – Canada · remote · **80** · 🆕
-- … 42 more, marked 🆕 in the company list (all parts)
+- … 38 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -184,10 +184,10 @@ Haszno Score: **70**/100
 
 ## Clipboard (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/533404) – Canada · remote · **80**
-- [Sr. Payroll Administrator (Canada)](https://haszno.com/hu/allasok/kulso/508711) – Canada · remote · **84**
+- [Sr. Payroll Administrator (Canada)](https://haszno.com/hu/allasok/kulso/508711) – Canada · remote · **79**
 
 ## Cognizant (2)
 
@@ -245,7 +245,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Senior Full-Stack Platform Engineer - AI-Assisted Engineering](https://haszno.com/hu/allasok/kulso/609499) – Canada · **78** · 🆕
+- [Senior Full-Stack Platform Engineer - AI-Assisted Engineering](https://haszno.com/hu/allasok/kulso/609499) – Canada · **78**
 
 ## Dot Compliance (1)
 
@@ -357,9 +357,9 @@ Haszno Score: **75**/100
 
 ## Fullscript (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Accountant, Q2C](https://haszno.com/hu/allasok/kulso/508704) – Canada · remote · **74**
+- [Senior Accountant, Q2C](https://haszno.com/hu/allasok/kulso/508704) – Canada · remote · **69**
 - [Senior Business Systems Analyst, NetSuite](https://haszno.com/hu/allasok/kulso/508694) – Canada · remote · **76**
 - [Senior Manager, Growth Marketing (Ecommerce)](https://haszno.com/hu/allasok/kulso/508689) – Canada · remote · **74**
 - [Senior People Operations Specialist](https://haszno.com/hu/allasok/kulso/508684) – Canada · remote · **74**
@@ -449,7 +449,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Account Manager, Distributors, US/CAN](https://haszno.com/hu/allasok/kulso/609508) – Canada · **75** · 🆕
+- [Senior Account Manager, Distributors, US/CAN](https://haszno.com/hu/allasok/kulso/609508) – Canada · **75**
 
 ## Inspira Education (1)
 
@@ -591,7 +591,7 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/610162) – Toronto, Ontario, Canada · **76** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605757) – Toronto, Ontario, Canada · **76** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605757) – Toronto, Ontario, Canada · **76**
 
 ## Mattermost (2)
 
@@ -833,10 +833,10 @@ Haszno Score: **65**/100
 
 ## StackAdapt (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Quality Engineer](https://haszno.com/hu/allasok/kulso/533459) – Canada · remote · **78**
-- [Account Manager, Quebec](https://haszno.com/hu/allasok/kulso/504370) – Canada · remote · **78**
+- [Account Manager, Quebec](https://haszno.com/hu/allasok/kulso/504370) – Canada · remote · **73**
 
 ## Stantec (2)
 
@@ -974,7 +974,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Virtual Admin Assistant - Canada](https://haszno.com/hu/allasok/kulso/609502) – Canada · **78** · 🆕
+- [Virtual Admin Assistant - Canada](https://haszno.com/hu/allasok/kulso/609502) – Canada · **78**
 
 ## WCG Services (1)
 

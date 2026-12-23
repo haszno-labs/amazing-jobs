@@ -1,8 +1,12 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-77 open jobs · 39 companies · Haszno Score 73/100
+78 open jobs · 39 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Lakovač v Dubnici nad Váhom s priemernou mzdou až 1450€ mesačne](https://haszno.com/hu/allasok/kulso/636629) – SYNERGIE – Dubnica nad Váhom · **76** · 🆕
 
 ## APIS Plastic Slovakia s.r.o. (3)
 
@@ -241,10 +245,11 @@ Haszno Score: **74**/100
 - [CNC sústružník/CNC sústružníčka (nástupný bonus 600 eur)](https://haszno.com/hu/allasok/kulso/557639) – Továrenská, Dubnica nad Váhom · **74**
 - [CNC frézar/frézarka - 3 osé frézy junior](https://haszno.com/hu/allasok/kulso/556923) – Továrenská 1, Dubnica nad Váhom · **74**
 
-## SYNERGIE (1)
+## SYNERGIE (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Lakovač v Dubnici nad Váhom s priemernou mzdou až 1450€ mesačne](https://haszno.com/hu/allasok/kulso/636629) – Dubnica nad Váhom · **76** · 🆕
 - [Lakovač v Dubnici nad Váhom s priemernou mzdou 1450€ mesačne](https://haszno.com/hu/allasok/kulso/579172) – Dubnica nad Váhom · **71**
 
 ## Talent Solutions, s.r.o. (2)

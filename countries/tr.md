@@ -1,12 +1,18 @@
 # Türkiye – Törökország
 
-10 open jobs · 7 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+11 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Conduent – Turkey · **77** · 🆕
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Bentego – Istanbul, Türkiye · remote · **73** · 🆕
+
+## Bentego (1)
+
+Haszno Score: **73**/100
+
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **73** · 🆕
 
 ## Concentrix (1)
 
@@ -18,7 +24,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **77** · 🆕
+- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **77**
 
 ## EverAI (2)
 

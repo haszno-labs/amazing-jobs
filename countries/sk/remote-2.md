@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,687 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
+3,685 open jobs · 1,294 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Supersub (1)
-
-Haszno Score: **72**/100
-
-- [Data Scientist - Remote](https://haszno.com/hu/allasok/kulso/276465) – remote · **72**
 
 ## SupportYourApp (1)
 
@@ -879,12 +873,10 @@ Haszno Score: **73**/100
 
 - [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
 
-## Valdera (4)
+## Valdera (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/308311) – remote · **70**
-- [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/308310) – remote · **70**
 - [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/305322) – remote · **75**
 - [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/301514) – remote · **75**
 
@@ -1023,7 +1015,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76** · 🆕
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
 
 ## VendueTech (3)
 

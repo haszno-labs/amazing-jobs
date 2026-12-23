@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,146 open jobs · 3,162 companies · Haszno Score 71/100 · 🆕 137 new in 24 h
+6,149 open jobs · 3,164 companies · Haszno Score 71/100 · 🆕 126 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -875,12 +875,12 @@ Haszno Score: **73**/100
 
 ## United-Biosource-Corporation (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Call Center Supervisor (Non-Clinical) - 11AM - 8PM ET Schedule](https://haszno.com/hu/allasok/kulso/481270) – United States · **72**
 - [Director, Business Development - Patient Support Services](https://haszno.com/hu/allasok/kulso/477308) – United States · **72**
 - [Pharmacovigilance Safety Systems Manager - Argus (PL/SQL)](https://haszno.com/hu/allasok/kulso/473100) – United States · **70**
-- [Clinical Contracts Manager](https://haszno.com/hu/allasok/kulso/472968) – United States · **72**
+- [Clinical Contracts Manager](https://haszno.com/hu/allasok/kulso/472968) – United States · **70**
 
 ## UnitedLex (1)
 
@@ -998,9 +998,9 @@ Haszno Score: **73**/100
 
 ## USA The Nature Conservancy (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/472974) – United Kingdom · **68**
+- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/472974) – United Kingdom · **66**
 
 ## USA TODAY (1)
 
@@ -1387,9 +1387,9 @@ Haszno Score: **65**/100
 
 ## VINCI Energies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Engenheiro de Planejamento](https://haszno.com/hu/allasok/kulso/472988) – Brazil · **65**
+- [Engenheiro de Planejamento](https://haszno.com/hu/allasok/kulso/472988) – Brazil · **63**
 
 ## Vira Games (1)
 
@@ -1517,8 +1517,8 @@ Haszno Score: **72**/100
 - [AI Performance Evaluator, Film, Theatre &amp; Animation \| German Language Expertise](https://haszno.com/hu/allasok/kulso/481257) – Spain · **72**
 - [AI Performance Evaluator, Film, Theatre &amp; Animation \| Italian Language Expertise](https://haszno.com/hu/allasok/kulso/481254) – Spain · **72**
 - [Italy Corporate &amp; Legal Specialist (SME) - AI Evaluator, Italian Language](https://haszno.com/hu/allasok/kulso/477365) – United Kingdom, United States · **72**
-- [User Experience Study Tester - OKX Crypto Exchange](https://haszno.com/hu/allasok/kulso/473000) – Singapore · **72**
-- [Vietnam Corporate &amp; Legal Specialist (SME) - AI Evaluator, Vietnamese](https://haszno.com/hu/allasok/kulso/472993) – Singapore · **72**
+- [User Experience Study Tester - OKX Crypto Exchange](https://haszno.com/hu/allasok/kulso/473000) – Singapore · **70**
+- [Vietnam Corporate &amp; Legal Specialist (SME) - AI Evaluator, Vietnamese](https://haszno.com/hu/allasok/kulso/472993) – Singapore · **70**
 
 ## Voltus (2)
 
@@ -2161,9 +2161,9 @@ Haszno Score: **65**/100
 
 ## Yale New Haven Health (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Outpatient Coder I (per diem)](https://haszno.com/hu/allasok/kulso/473031) – United States · **68**
+- [Outpatient Coder I (per diem)](https://haszno.com/hu/allasok/kulso/473031) – United States · **66**
 
 ## Yelp, Inc (6)
 

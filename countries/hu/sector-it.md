@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-359 open jobs · 199 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+359 open jobs · 199 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/629766) – Peridot Capital Solutions Hungary Services Kft. – Hungary · **70** · 🆕
@@ -20,11 +20,6 @@
 - [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Mylife Diabetes Care AG – Hungary · **70** · 🆕
 - [Supply Planning Data Analyst](https://haszno.com/hu/allasok/kulso/619635) – Nufarm Hungaria Kft. – Hungary · **73** · 🆕
 - [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Swiss Medical Services Kft. – Budapest · **85** · 🆕
-- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Nagarro – Hungary · remote · **83** · 🆕
-- [IT Solution Architect - Integrációs fókusz (GYM)](https://haszno.com/hu/allasok/kulso/629776) – Tech People Hungary Kft. – Budapest · **85** · 🆕
-- [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Medicare Zrt. – Budapest · **85** · 🆕
-- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Trenkwalder – Hungary · **69** · 🆕
-- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Euronics Vorosko Kft. – Budapest · **83** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -423,7 +418,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **83**/100
 
-- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Budapest · **83** · 🆕
+- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Budapest · **83**
 
 ## Evista Kft (2)
 
@@ -817,7 +812,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Budapest · **85** · 🆕
+- [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Budapest · **85**
 - [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **72**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (1)
@@ -909,8 +904,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83** · 🆕
-- [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **83**
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83**
+- [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
 - [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**
 - [Senior SAP SD Consultant with German](https://haszno.com/hu/allasok/kulso/228295) – Hungary · remote · **78**
 - [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **70**
@@ -1198,7 +1193,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [IT Solution Architect - Integrációs fókusz (GYM)](https://haszno.com/hu/allasok/kulso/629776) – Budapest · **85** · 🆕
+- [IT Solution Architect - Integrációs fókusz (GYM)](https://haszno.com/hu/allasok/kulso/629776) – Budapest · **85**
 - [MEDIOR SCRUM MASTER (NK)](https://haszno.com/hu/allasok/kulso/324371) – Budapest · **80**
 
 ## Tester Work (1)
@@ -1232,7 +1227,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **69**/100
 
-- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Hungary · **69** · 🆕
+- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Hungary · **69**
 
 ## TRIGO (1)
 

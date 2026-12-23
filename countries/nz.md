@@ -1,13 +1,12 @@
 # New Zealand – Új-Zéland
 
-11 open jobs · 4 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+11 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – Livestock Improvement Corporation (LIC) – New Zealand · **70** · 🆕
-- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – Productive Playhouse – New Zealand · **77** · 🆕
 
 ## Datacom (5)
 
@@ -38,4 +37,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **77** · 🆕
+- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **77**

@@ -1,8 +1,12 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-136 open jobs · 89 companies · Haszno Score 74/100
+137 open jobs · 90 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodno-technický zástupca/obchodno -technická zástupkyňa pre Nitriansky región](https://haszno.com/hu/allasok/kulso/636665) – MAPEI SK, s.r.o. – Nitriansky kraj · **82** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
 
@@ -366,6 +370,12 @@ Haszno Score: **71**/100
 - [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **71**
 - [Elektromechanik (m/ž), Zlaté Moravce](https://haszno.com/hu/allasok/kulso/545062) – Nitriansky kraj · **74**
 - [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/544837) – Nitriansky kraj · **74**
+
+## MAPEI SK, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodno-technický zástupca/obchodno -technická zástupkyňa pre Nitriansky región](https://haszno.com/hu/allasok/kulso/636665) – Nitriansky kraj · **82** · 🆕
 
 ## MedSynthesis s.r.o. (1)
 

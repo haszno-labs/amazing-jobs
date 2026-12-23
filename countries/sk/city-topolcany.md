@@ -1,8 +1,12 @@
 # Topoľčany · Slovakia – Szlovákia
 
-52 open jobs · 28 companies · Haszno Score 74/100
+53 open jobs · 29 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – ČSOB Finančná skupina – Topoľčany · **74** · 🆕
 
 ## AB-COM, s.r.o. (1)
 
@@ -47,6 +51,12 @@ Haszno Score: **73**/100
 - [Hyza Pracovník/čka do výroby - dvojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565400) – Odbojárov 2279/37, Topoľčany · **72**
 - [Mechanik / Mechanička osobných a nákladných vozidiel, Topoľčany](https://haszno.com/hu/allasok/kulso/556031) – Topoľčany · **74**
 
+## ČSOB Finančná skupina (1)
+
+Haszno Score: **74**/100
+
+- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – Topoľčany · **74** · 🆕
+
 ## Diamo SK s.r.o. (1)
 
 Haszno Score: **73**/100
@@ -55,9 +65,9 @@ Haszno Score: **73**/100
 
 ## DP World (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **78**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **80**
 
 ## europlac s.r.o. (1)
 

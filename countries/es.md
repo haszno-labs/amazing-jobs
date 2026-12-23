@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-165 open jobs · 72 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+164 open jobs · 71 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – OGA.ai – Camas, Andalusia, Spain · **69** · 🆕
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Tusclasesparticulares – Spain · **75** · 🆕
@@ -13,9 +13,6 @@
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Verint – Spain · **73** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Fusion Consulting – Spain · **77** · 🆕
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Description Ciklum – Spain · **75** · 🆕
-- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Job&amp;Talent – Spain · **75** · 🆕
-- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Logicalis Spain – Spain · **70** · 🆕
-- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Airalo – Spain · **80** · 🆕
 
 ## 1NCE (1)
 
@@ -46,7 +43,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **80** · 🆕
+- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **80**
 
 ## Aitana (1)
 
@@ -90,12 +87,6 @@ Haszno Score: **75**/100
 Haszno Score: **74**/100
 
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **74**
-
-## Brafton (1)
-
-Haszno Score: **71**/100
-
-- [Freelance SEO Content Writer - Spanish](https://haszno.com/hu/allasok/kulso/367605) – Spain · remote · **71**
 
 ## Cívica (1)
 
@@ -148,10 +139,10 @@ Haszno Score: **73**/100
 
 ## Docplanner (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **78**
-- [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **78**
+- [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **73**
 
 ## Domingo Alonso Group (1)
 
@@ -281,7 +272,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **75** · 🆕
+- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **75**
 
 ## Lightspeed Commerce (2)
 
@@ -294,7 +285,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **70** · 🆕
+- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **70**
 
 ## Magnific (1)
 

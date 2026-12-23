@@ -1,12 +1,8 @@
 # Győr · Hungary – Magyarország
 
-60 open jobs · 48 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+60 open jobs · 48 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Medicare Zrt. – Győr · **85** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -207,7 +203,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **85**/100
 
-- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **85** · 🆕
+- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **85**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (1)
 

@@ -1,11 +1,14 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-450 open jobs · 234 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+453 open jobs · 235 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Záložňa Breva – Spišská Nová Ves · **74** · 🆕
+- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – HERO SLOVAKIA s.r.o. – Bratislavský kraj · **79** · 🆕
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Manuvia, a. s. – Košický kraj · **78** · 🆕
 - [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – SWAN, a.s. – Banskobystrický kraj · **78** · 🆕
 
 ## 1.day s.r.o. (3)
@@ -618,6 +621,12 @@ Haszno Score: **82**/100
 
 - [Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/557645) – Kliňanská cesta, Námestovo · **82**
 
+## HERO SLOVAKIA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Sales Representative (Bratislava a Záhorie)](https://haszno.com/hu/allasok/kulso/636663) – Bratislavský kraj · **79** · 🆕
+
 ## Hilti Slovakia spol. s r.o. (2)
 
 Haszno Score: **74**/100
@@ -912,10 +921,11 @@ Haszno Score: **81**/100
 - [Industry Business Development Manager with Slovak and English](https://haszno.com/hu/allasok/kulso/585520) – Bratislavský kraj · **77**
 - [Zarobte 1660€ brutto mesačne s Manpower pre Amazon. K tomu kopec benefitov, doprava až na pracovisko zadarmo a strava za 1€](https://haszno.com/hu/allasok/kulso/552568) – Sereď · **84**
 
-## Manuvia, a. s. (1)
+## Manuvia, a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **78** · 🆕
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **73**
 
 ## MASAM, s.r.o. (1)
@@ -1614,10 +1624,11 @@ Haszno Score: **84**/100
 
 - [Predajný poradca nábytku Möbelix Šamorín](https://haszno.com/hu/allasok/kulso/554499) – Bratislavský kraj · **84**
 
-## Záložňa Breva (2)
+## Záložňa Breva (3)
 
 Haszno Score: **74**/100
 
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74** · 🆕
 - [Pomocná pracovná sila na predajni v Banskej Bystrici, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/578338) – Banská Bystrica · **74**
 - [Pomocná pracovná sila na predajni v Košiciach, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/549541) – Košice · **74**
 

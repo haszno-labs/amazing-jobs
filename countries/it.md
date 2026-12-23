@@ -1,14 +1,36 @@
 # Italy – Olaszország
 
-4,117 open jobs · 1,058 companies · Haszno Score 67/100 · 🆕 20 new in 24 h
+4,138 open jobs · 1,064 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
+- [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Lexroom – Italy · remote · **84** · 🆕
+- [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Lexroom – Italy · remote · **84** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Bitsight – Italy · **73** · 🆕
+- [MANUTENTORE ELETTROMECCANICO SU 2 TURNI](https://haszno.com/hu/allasok/kulso/636651) – In Job spa Filiale di Bussolengo – Bussolengo (VR) · **62** · 🆕
+- [ENERGY SPECIALIST](https://haszno.com/hu/allasok/kulso/636650) – In Job spa Filiale di Verona – Vicenza (VI) · **60** · 🆕
+- [CAPO FORNO TRATTAMENTI TERMICI](https://haszno.com/hu/allasok/kulso/636649) – Relizont Filiale di Manerbio – Dello (BS) · **59** · 🆕
+- [MAGAZZINIERE METALMECCANICO](https://haszno.com/hu/allasok/kulso/636648) – ADHR GROUP Cesena – Cesena (FC) · **59** · 🆕
+- [PROJECT ENGINEER \| IMPIANTI INDUSTRIALI E FACILITY](https://haszno.com/hu/allasok/kulso/636647) – ADHR GROUP Polo Verona – San Bonifacio (VR) · **64** · 🆕
+- [OPERAIA TESSILE/CUCITRICE](https://haszno.com/hu/allasok/kulso/636646) – ADHR GROUP Padova – Saonara (PD) · **59** · 🆕
+- [MONTATORE MECCANICO](https://haszno.com/hu/allasok/kulso/636645) – ADHR Polo Torino – Asti (AT) · **64** · 🆕
+- [ADDETTI CATERING AEREO- CENTRO COTTURA BOLOGNA](https://haszno.com/hu/allasok/kulso/636644) – Adecco Tourism &amp; Fashion Malpensa – Bologna (BO) · **62** · 🆕
+- [CUOCO/A CATERING AEREO - AEROPORTO NAPOLI](https://haszno.com/hu/allasok/kulso/636643) – Adecco Tourism &amp; Fashion Malpensa – Napoli (NA) · **62** · 🆕
+- [Manutentore junior](https://haszno.com/hu/allasok/kulso/636642) – Eurointerim Brusaporto – Seriate (BG) · **74** · 🆕
+- [Operatori di produzione](https://haszno.com/hu/allasok/kulso/636641) – Manpower POMEZIA (HUB) – provincia di Roma · **70** · 🆕
+- [SCAFFALISTA GDO - ADDETTO/A VENDITA](https://haszno.com/hu/allasok/kulso/636640) – La Soluzione spa – Follonica (GR) · **60** · 🆕
+- [Montatore meccanico – Categorie protette (art. 1 / art. 18 L. 68/99)](https://haszno.com/hu/allasok/kulso/636639) – Adecco Talent Attraction – provincia di Roma · **76** · 🆕
+- [Add. alla sistemazione pezzi su telai](https://haszno.com/hu/allasok/kulso/636638) – Adecco Talent Attraction – provincia di Chieti · **76** · 🆕
+- [Operai alimentari](https://haszno.com/hu/allasok/kulso/636637) – Adecco Talent Attraction – provincia di Parma · **74** · 🆕
+- [Autista e addetto/a al magazzino](https://haszno.com/hu/allasok/kulso/636636) – Adecco Talent Attraction – provincia di Udine · **74** · 🆕
+- [ADDETTO MANUTENZIONE MECCANICA (f/m/nb)](https://haszno.com/hu/allasok/kulso/636635) – Randstad Filiale di Gallarate Technical – provincia di Varese · **69** · 🆕
+- [Addetto mensa (m/f/nb)](https://haszno.com/hu/allasok/kulso/636634) – Randstad Filiale di Ivrea – provincia di Valle d'Aosta · **67** · 🆕
+- [operaio addetto alla cementazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/636633) – Randstad Filiale di Casalecchio di Reno Technical – provincia di Bologna · **72** · 🆕
+- [impiegato/a assicurativo/a](https://haszno.com/hu/allasok/kulso/636632) – Manpower RIMINI Circonv. Occ. – provincia di Rimini · **67** · 🆕
 - [PAYROLL SPECIALIST](https://haszno.com/hu/allasok/kulso/634381) – Randstad Talent Selection Lecco – provincia di Lecco · **62** · 🆕
 - [Addetto/a vendita - GDO PT- Dormelletto](https://haszno.com/hu/allasok/kulso/634380) – Adecco Talent Attraction – provincia di Novara · **76** · 🆕
 - [INFERMIERI/E CHIRURGIA GENERALE E SUB ACUTI](https://haszno.com/hu/allasok/kulso/634379) – Manpower MONZA (HUB) – provincia di Monza e della Brianza · **59** · 🆕
@@ -26,8 +48,7 @@
 - [Operatori Socio Sanitari (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/632563) – Randstad Unit Bologna Healthcare – provincia di Ravenna · **74** · 🆕
 - [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – La Rosée – Italy · **70** · 🆕
 - [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – B&amp;A Consulting – Italy · **73** · 🆕
-- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Evonik Industries AG – Italy · **83** · 🆕
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Sysdig – Italy · **77** · 🆕
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -291,10 +312,14 @@ Haszno Score: **68**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (443)
+## Adecco Talent Attraction (447)
 
 Haszno Score: **73**/100
 
+- [Montatore meccanico – Categorie protette (art. 1 / art. 18 L. 68/99)](https://haszno.com/hu/allasok/kulso/636639) – provincia di Roma · **76** · 🆕
+- [Add. alla sistemazione pezzi su telai](https://haszno.com/hu/allasok/kulso/636638) – provincia di Chieti · **76** · 🆕
+- [Operai alimentari](https://haszno.com/hu/allasok/kulso/636637) – provincia di Parma · **74** · 🆕
+- [Autista e addetto/a al magazzino](https://haszno.com/hu/allasok/kulso/636636) – provincia di Udine · **74** · 🆕
 - [Addetto/a vendita - GDO PT- Dormelletto](https://haszno.com/hu/allasok/kulso/634380) – provincia di Novara · **76** · 🆕
 - [Impiegato/a - Categorie Protette (L. 68/99) - Sarezzo](https://haszno.com/hu/allasok/kulso/634378) – provincia di Brescia · **74** · 🆕
 - [OSS - RSA - Forlì](https://haszno.com/hu/allasok/kulso/621515) – provincia di Forlì-Cesena · **72**
@@ -739,6 +764,13 @@ Haszno Score: **73**/100
 - [Academy Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/544097) – provincia di Milano · **76**
 - [OPERAI ADDETTI AL MONTAGGIO \| AZIENDA MULTINAZIONALE](https://haszno.com/hu/allasok/kulso/543446) – provincia di Bergamo · **64**
 
+## Adecco Tourism &amp; Fashion Malpensa (2)
+
+Haszno Score: **62**/100
+
+- [ADDETTI CATERING AEREO- CENTRO COTTURA BOLOGNA](https://haszno.com/hu/allasok/kulso/636644) – Bologna (BO) · **62** · 🆕
+- [CUOCO/A CATERING AEREO - AEROPORTO NAPOLI](https://haszno.com/hu/allasok/kulso/636643) – Napoli (NA) · **62** · 🆕
+
 ## ADHR GROUP Altopascio (2)
 
 Haszno Score: **67**/100
@@ -782,6 +814,12 @@ Haszno Score: **69**/100
 Haszno Score: **62**/100
 
 - [OPERAI DI PRODUZIONE METALMECCANICA JUNIOR](https://haszno.com/hu/allasok/kulso/617086) – Italia · **62**
+
+## ADHR GROUP Cesena (1)
+
+Haszno Score: **59**/100
+
+- [MAGAZZINIERE METALMECCANICO](https://haszno.com/hu/allasok/kulso/636648) – Cesena (FC) · **59** · 🆕
 
 ## ADHR GROUP Cittadella (1)
 
@@ -882,6 +920,12 @@ Haszno Score: **66**/100
 - [Magazziniere](https://haszno.com/hu/allasok/kulso/545838) – Cornuda (TV) · **74**
 - [OPERAI CALZATURIERI 6\:30 - 16\:00](https://haszno.com/hu/allasok/kulso/545423) – Montebelluna (TV) · **62**
 
+## ADHR GROUP Padova (1)
+
+Haszno Score: **59**/100
+
+- [OPERAIA TESSILE/CUCITRICE](https://haszno.com/hu/allasok/kulso/636646) – Saonara (PD) · **59** · 🆕
+
 ## ADHR GROUP Padova Permanent (1)
 
 Haszno Score: **59**/100
@@ -926,10 +970,11 @@ Haszno Score: **64**/100
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/617255) – Parma (PR) · **64**
 - [IMPIEGATO UFFICIO TECNICO](https://haszno.com/hu/allasok/kulso/617175) – Parma (PR) · **64**
 
-## ADHR GROUP Polo Verona (15)
+## ADHR GROUP Polo Verona (16)
 
 Haszno Score: **66**/100
 
+- [PROJECT ENGINEER \| IMPIANTI INDUSTRIALI E FACILITY](https://haszno.com/hu/allasok/kulso/636647) – San Bonifacio (VR) · **64** · 🆕
 - [PROGETTISTA MECCANICO R&amp;amp;D](https://haszno.com/hu/allasok/kulso/621450) – Villafranca di Verona (VR) · **74**
 - [PROGETTISTA MECCANICO R&amp;amp;D](https://haszno.com/hu/allasok/kulso/617088) – Villafranca di Verona (VR) · **74**
 - [PROGETTISTA ELETTRICO - QUADRI ELETTRICI](https://haszno.com/hu/allasok/kulso/616501) – Villafranca di Verona (VR) · **64**
@@ -1054,14 +1099,15 @@ Haszno Score: **65**/100
 - [PRODUCTION PLANNER](https://haszno.com/hu/allasok/kulso/549414) – Monfalcone (GO) · **62**
 - [BUYER TECNICO](https://haszno.com/hu/allasok/kulso/548868) – provincia di Gorizia · **62**
 
-## ADHR Polo Torino (4)
+## ADHR Polo Torino (5)
 
 Haszno Score: **68**/100
 
-- [DISEGNATORE PROGETTISTA MECCANICO JUNIOR](https://haszno.com/hu/allasok/kulso/618196) – Caramagna Piemonte (CN) · **62**
-- [TORNITORE CNC](https://haszno.com/hu/allasok/kulso/612264) – Pinerolo (TO) · **64**
-- [Controllo qualità](https://haszno.com/hu/allasok/kulso/610999) – Borgosesia (VC) · **72**
-- [Tecnico di manutenzione elettrica](https://haszno.com/hu/allasok/kulso/549973) – Collegno (TO) · **72**
+- [MONTATORE MECCANICO](https://haszno.com/hu/allasok/kulso/636645) – Asti (AT) · **64** · 🆕
+- [DISEGNATORE PROGETTISTA MECCANICO JUNIOR](https://haszno.com/hu/allasok/kulso/618196) – Caramagna Piemonte (CN) · **64**
+- [TORNITORE CNC](https://haszno.com/hu/allasok/kulso/612264) – Pinerolo (TO) · **66**
+- [Controllo qualità](https://haszno.com/hu/allasok/kulso/610999) – Borgosesia (VC) · **74**
+- [Tecnico di manutenzione elettrica](https://haszno.com/hu/allasok/kulso/549973) – Collegno (TO) · **74**
 
 ## AgentScout (2)
 
@@ -1718,12 +1764,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **73** · 🆕
-
-## Brafton (1)
-
-Haszno Score: **71**/100
-
-- [Freelance SEO Content Writer - Italian](https://haszno.com/hu/allasok/kulso/367606) – Italy · remote · **71**
 
 ## C2C (1)
 
@@ -2674,10 +2714,11 @@ Haszno Score: **67**/100
 
 - [Operai/e su turni](https://haszno.com/hu/allasok/kulso/612259) – Antegnate (BG) · **67**
 
-## Eurointerim Brusaporto (6)
+## Eurointerim Brusaporto (7)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Manutentore junior](https://haszno.com/hu/allasok/kulso/636642) – Seriate (BG) · **74** · 🆕
 - [AMMINISTRAZIONE DEL PERSONALE PART-TIME](https://haszno.com/hu/allasok/kulso/617448) – Brusaporto (BG) · **66**
 - [Controllo qualità su due turni](https://haszno.com/hu/allasok/kulso/617447) – Bergamo (BG) · **72**
 - [back office commerciale estero](https://haszno.com/hu/allasok/kulso/614275) – Brusaporto (BG) · **72**
@@ -4050,10 +4091,11 @@ Haszno Score: **62**/100
 - [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/616513) – Roncadelle (BS) · **62**
 - [IMPIEGATA/O INSERIMENTO DATI - CLIENTI FRANCIA](https://haszno.com/hu/allasok/kulso/616436) – Gussago (BS) · **62**
 
-## In Job spa Filiale di Bussolengo (3)
+## In Job spa Filiale di Bussolengo (4)
 
 Haszno Score: **61**/100
 
+- [MANUTENTORE ELETTROMECCANICO SU 2 TURNI](https://haszno.com/hu/allasok/kulso/636651) – Bussolengo (VR) · **62** · 🆕
 - [OPERATORI DI PRODUZIONE ALIMENTARE](https://haszno.com/hu/allasok/kulso/620071) – Bussolengo (VR) · **62**
 - [OPERAIO/A ADDETTO/A AL CONFEZIONAMENTO](https://haszno.com/hu/allasok/kulso/613645) – Sona (VR) · **60**
 - [ADDETTA/O BANCO PANE PART TIME DOMENICA](https://haszno.com/hu/allasok/kulso/613545) – Bussolengo (VR) · **60**
@@ -4127,10 +4169,11 @@ Haszno Score: **63**/100
 - [ADDETTO/A ALLA PRESSOPIEGATURA](https://haszno.com/hu/allasok/kulso/611837) – Riese Pio X (TV) · **62**
 - [SCAFFALISTA](https://haszno.com/hu/allasok/kulso/611836) – Silea (TV) · **72**
 
-## In Job spa Filiale di Verona (2)
+## In Job spa Filiale di Verona (3)
 
 Haszno Score: **61**/100
 
+- [ENERGY SPECIALIST](https://haszno.com/hu/allasok/kulso/636650) – Vicenza (VI) · **60** · 🆕
 - [ADDETTO/A VENDITA GASTRONOMIA GDO - SUPERMERCATO](https://haszno.com/hu/allasok/kulso/613646) – Asiago (VI) · **60**
 - [OPERATORE ECOLOGICO CON PATENTE B](https://haszno.com/hu/allasok/kulso/612772) – Vicenza (VI) · **62**
 
@@ -4412,11 +4455,12 @@ Haszno Score: **70**/100
 
 - [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **70** · 🆕
 
-## La Soluzione spa (1)
+## La Soluzione spa (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Manutentore Antincendio Junior](https://haszno.com/hu/allasok/kulso/614007) – Cassano d'Adda (MI) · **69**
+- [SCAFFALISTA GDO - ADDETTO/A VENDITA](https://haszno.com/hu/allasok/kulso/636640) – Follonica (GR) · **60** · 🆕
+- [Manutentore Antincendio Junior](https://haszno.com/hu/allasok/kulso/614007) – Cassano d'Adda (MI) · **72**
 
 ## La Soluzione spa Filiale di Verona (5)
 
@@ -4513,10 +4557,12 @@ Haszno Score: **75**/100
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **75**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **75**
 
-## Lexroom (5)
+## Lexroom (7)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84** · 🆕
+- [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84** · 🆕
 - [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **77**
@@ -5189,10 +5235,11 @@ Haszno Score: **69**/100
 
 - [ADDETTO-A ALLA PIANIFICAZIONE DELLE ATTIVITÀ DI TEST E COLLAUDO\_settore ferroviario](https://haszno.com/hu/allasok/kulso/616011) – provincia di Pistoia · **69**
 
-## Manpower POMEZIA (HUB) (2)
+## Manpower POMEZIA (HUB) (3)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
+- [Operatori di produzione](https://haszno.com/hu/allasok/kulso/636641) – provincia di Roma · **70** · 🆕
 - [ASSOCIATE QUALITY CONTROL](https://haszno.com/hu/allasok/kulso/617596) – provincia di Roma · **62**
 - [Operatori e operatrice di produzione](https://haszno.com/hu/allasok/kulso/546027) – provincia di Roma · **70**
 
@@ -5251,6 +5298,12 @@ Haszno Score: **67**/100
 - [ADDETTO/A UFFICIO FORMAZIONE SICUREZZA](https://haszno.com/hu/allasok/kulso/619917) – provincia di Reggio Emilia · **64**
 - [TECNICO SERVICE / MANUTENTORE ELETTROTECNICO JUNIOR](https://haszno.com/hu/allasok/kulso/619916) – provincia di Reggio Emilia · **64**
 - [ADDETTO AL MONTAGGIO](https://haszno.com/hu/allasok/kulso/616112) – provincia di Reggio Emilia · **62**
+
+## Manpower RIMINI Circonv. Occ. (1)
+
+Haszno Score: **67**/100
+
+- [impiegato/a assicurativo/a](https://haszno.com/hu/allasok/kulso/636632) – provincia di Rimini · **67** · 🆕
 
 ## Manpower RIVAROLO Engineering (2)
 

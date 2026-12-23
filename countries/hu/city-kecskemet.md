@@ -112,9 +112,9 @@ Haszno Score: **76**/100
 
 ## Kesz Ipari Technologiak Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **73**
+- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **71**
 
 ## Leadec Kft. (2)
 
@@ -205,9 +205,9 @@ Haszno Score: **81**/100
 
 ## Szucs Pal (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **65**
+- [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **63**
 
 ## Trenkwalder (6)
 
@@ -230,6 +230,6 @@ Haszno Score: **88**/100
 
 ## Zavita Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépkocsivezető-áruszállító](https://haszno.com/hu/allasok/kulso/484115) – Kecskemét · **73**
+- [Gépkocsivezető-áruszállító](https://haszno.com/hu/allasok/kulso/484115) – Kecskemét · **71**

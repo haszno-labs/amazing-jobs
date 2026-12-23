@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-72 open jobs · 56 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+73 open jobs · 57 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -359,3 +359,9 @@ Haszno Score: **78**/100
 Haszno Score: **80**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **80**
+
+## wppmedia (1)
+
+Haszno Score: **67**/100
+
+- [Junior Digital Specialist lehetőség szakmai képzéssel – WPP Media](https://haszno.com/hu/allasok/kulso/636676) – Budapest, Hungary · **67**

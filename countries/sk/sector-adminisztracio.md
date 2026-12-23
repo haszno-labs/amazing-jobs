@@ -1,12 +1,14 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-510 open jobs · 391 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+512 open jobs · 392 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
+- [Asistentka / asistent vedenia spoločnosti](https://haszno.com/hu/allasok/kulso/636660) – RAI - INTERNACIONAL, s.r.o. – Vydrica, Žižkova, Bratislava · **79** · 🆕
+- [Recruitment asistent na polovičný úväzok - doba určitá (m/ž)](https://haszno.com/hu/allasok/kulso/636608) – Kaufland Slovenská republika v.o.s. – Bratislava · **78** · 🆕
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – TESCO STORES SR, a.s. – Bratislava · **72** · 🆕
 
 ## 1 Click, s. r. o. (1)
@@ -1039,10 +1041,11 @@ Haszno Score: **70**/100
 
 - [Asistent/ka produkcie dabingu](https://haszno.com/hu/allasok/kulso/565169) – Antolská 4, Petržalka · **70**
 
-## Kaufland Slovenská republika v.o.s. (1)
+## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Recruitment asistent na polovičný úväzok - doba určitá (m/ž)](https://haszno.com/hu/allasok/kulso/636608) – Bratislava · **78** · 🆕
 - [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **73**
 
 ## KLIMAVEX a.s. (1)
@@ -1765,6 +1768,12 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Rádiologický asistent](https://haszno.com/hu/allasok/kulso/590252) – Poliklinika Tehelná, Tehelná, Nové Mesto · **70**
+
+## RAI - INTERNACIONAL, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Asistentka / asistent vedenia spoločnosti](https://haszno.com/hu/allasok/kulso/636660) – Vydrica, Žižkova, Bratislava · **79** · 🆕
 
 ## Railtrans International, a.s. (1)
 

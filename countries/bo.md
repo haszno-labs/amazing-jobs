@@ -1,12 +1,8 @@
 # Bolivia – Bolívia
 
-6 open jobs · 3 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+6 open jobs · 3 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Spanish Bilingual Medical Virtual Assistant](https://haszno.com/hu/allasok/kulso/609543) – Neolytix – Bolivia · **73** · 🆕
 
 ## BairesDev (1)
 
@@ -27,4 +23,4 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Spanish Bilingual Medical Virtual Assistant](https://haszno.com/hu/allasok/kulso/609543) – Bolivia · **73** · 🆕
+- [Spanish Bilingual Medical Virtual Assistant](https://haszno.com/hu/allasok/kulso/609543) – Bolivia · **73**

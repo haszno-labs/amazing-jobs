@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,547 open jobs · 992 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
+4,546 open jobs · 992 companies · Haszno Score 77/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -880,13 +880,13 @@ Haszno Score: **75**/100
 
 ## Tailscale (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **82**
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **80**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **77**
 - [Partner Sales Manager, EMEA](https://haszno.com/hu/allasok/kulso/476573) – United Kingdom · remote · **78**
-- [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/468239) – United Kingdom · remote · **76**
+- [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/468239) – United Kingdom · remote · **71**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/371829) – United Kingdom · remote · **75**
 
 ## Talent STEM Ltd (2)
@@ -1021,11 +1021,11 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (3)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **93**
-- [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **84**
+- [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **81**
 
 ## Thames Water Utilities Limited (21)
 
@@ -1662,10 +1662,10 @@ Haszno Score: **69**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **78**
-- [Senior Counsel, EMEA Employment](https://haszno.com/hu/allasok/kulso/468243) – United Kingdom · remote · **76**
+- [Senior Counsel, EMEA Employment](https://haszno.com/hu/allasok/kulso/468243) – United Kingdom · remote · **71**
 
 ## Venn Group (4)
 
@@ -1935,9 +1935,9 @@ Haszno Score: **73**/100
 
 ## Wellhub (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior PR Manager, Europe](https://haszno.com/hu/allasok/kulso/459840) – United Kingdom · remote · **76**
+- [Senior PR Manager, Europe](https://haszno.com/hu/allasok/kulso/459840) – United Kingdom · remote · **71**
 
 ## Wells &amp; Co. (4)
 
@@ -2057,7 +2057,7 @@ Haszno Score: **76**/100
 
 ## WM Morrisons (21)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Store Colleague](https://haszno.com/hu/allasok/kulso/621661) – Cirencester · **76**
 - [Store Colleague](https://haszno.com/hu/allasok/kulso/621657) – Aberdeen · **76**
@@ -2071,7 +2071,7 @@ Haszno Score: **76**/100
 - [Team Manager - Ambient](https://haszno.com/hu/allasok/kulso/554412) – Kettering · **72**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/554411) – Jersey · **72**
 - [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **76**
-- [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **78**
+- [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **76**
 - [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **78**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543636) – Newtown · **76**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543635) – Newtown · **76**

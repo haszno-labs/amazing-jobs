@@ -1,15 +1,15 @@
 # Ukraine – Ukrajna
 
-21 open jobs · 17 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+22 open jobs · 18 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – GT – Ukraine · remote · **76** · 🆕
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Boosta – Ukraine · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **70** · 🆕
 - [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Valtech – Ukraine · **73** · 🆕
-- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Centro.team – Ukraine · **70** · 🆕
 
 ## Binance (2)
 
@@ -35,7 +35,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **70** · 🆕
+- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **70**
 
 ## CommIT (1)
 
@@ -67,6 +67,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78**
+
+## GT (1)
+
+Haszno Score: **76**/100
+
+- [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **76** · 🆕
 
 ## Hivestack (1)
 

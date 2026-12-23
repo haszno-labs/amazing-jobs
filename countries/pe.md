@@ -1,12 +1,8 @@
 # Peru
 
-15 open jobs · 8 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+15 open jobs · 8 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Marketeros Agencia – Peru · **73** · 🆕
 
 ## AENZA (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73** · 🆕
+- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
 
 ## MDY (1)
 

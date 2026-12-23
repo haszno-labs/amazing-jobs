@@ -1,12 +1,19 @@
 # Bulgaria – Bulgária
 
-1,363 open jobs · 476 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
+1,370 open jobs · 478 companies · Haszno Score 59/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
+- [Финансов консултант – инвестиции и спестявания](https://haszno.com/hu/allasok/kulso/636186) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
+- [German-Speaking Microsoft Dynamics 365 CRM Developer](https://haszno.com/hu/allasok/kulso/636185) – Bulwork First IT/ ITES Recruitment Agency – Варна · **64** · 🆕
+- [Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/636184) – Bulwork First IT/ ITES Recruitment Agency – Варна · **64** · 🆕
+- [Microsoft 365 &amp; Power Platform Solution Consultant](https://haszno.com/hu/allasok/kulso/636183) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
+- [Senior Windows Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/636182) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
+- [Младши експерт](https://haszno.com/hu/allasok/kulso/636181) – Регионална здравна инспекция - Добрич – Добрич · **59** · 🆕
+- [Общ работник](https://haszno.com/hu/allasok/kulso/636180) – ЕСД КОНСТРУКШЪН ЕООД – Кърджали · **59** · 🆕
 - [Общи работници в сладоледена фабрика, оператори на машини в Словения](https://haszno.com/hu/allasok/kulso/633395) – KOMBI PREVOZI, Dejan Manojlović s.p. – Bulgaria · **51** · 🆕
 - [Продавач- консултант 4 часово работно време](https://haszno.com/hu/allasok/kulso/633394) – Таримекс ООД – Пазарджик · **62** · 🆕
 - [Механик на тежкотоварни автомобили](https://haszno.com/hu/allasok/kulso/633203) – Миген ЕООД – Bulgaria · **51** · 🆕
@@ -64,10 +71,15 @@ Haszno Score: **57**/100
 
 - [Международен шофьор с категория C+E в Европа](https://haszno.com/hu/allasok/kulso/544427) – Bulgaria · **57**
 
-## Bulwork First IT/ ITES Recruitment Agency (39)
+## Bulwork First IT/ ITES Recruitment Agency (44)
 
 Haszno Score: **58**/100
 
+- [Финансов консултант – инвестиции и спестявания](https://haszno.com/hu/allasok/kulso/636186) – София · **64** · 🆕
+- [German-Speaking Microsoft Dynamics 365 CRM Developer](https://haszno.com/hu/allasok/kulso/636185) – Варна · **64** · 🆕
+- [Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/636184) – Варна · **64** · 🆕
+- [Microsoft 365 &amp; Power Platform Solution Consultant](https://haszno.com/hu/allasok/kulso/636183) – София · **64** · 🆕
+- [Senior Windows Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/636182) – София · **64** · 🆕
 - [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64**
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/553974) – София · **51**
 - [Junior Digital Payments &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/553833) – София · **61**
@@ -1789,6 +1801,12 @@ Haszno Score: **59**/100
 - [Оператор на металорежещи машини](https://haszno.com/hu/allasok/kulso/545738) – Пловдив · **59**
 - [Оператор на шприц машина](https://haszno.com/hu/allasok/kulso/545737) – Пловдив · **59**
 
+## ЕСД КОНСТРУКШЪН ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Общ работник](https://haszno.com/hu/allasok/kulso/636180) – Кърджали · **59** · 🆕
+
 ## ЕСДЖИ ТРАНС 2019 ЕООД (1)
 
 Haszno Score: **57**/100
@@ -2993,6 +3011,12 @@ Haszno Score: **58**/100
 - [Младши експерт](https://haszno.com/hu/allasok/kulso/556211) – Берковица · **57**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/556210) – Берковица · **57**
 - [Горски инспектор](https://haszno.com/hu/allasok/kulso/544848) – Берковица · **60**
+
+## Регионална здравна инспекция - Добрич (1)
+
+Haszno Score: **59**/100
+
+- [Младши експерт](https://haszno.com/hu/allasok/kulso/636181) – Добрич · **59** · 🆕
 
 ## Рейл Солюшънс ЕООД (3)
 

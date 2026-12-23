@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,117 open jobs · 1,058 companies · Haszno Score 67/100 · 🆕 20 new in 24 h
+4,138 open jobs · 1,064 companies · Haszno Score 67/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -356,11 +356,12 @@ Haszno Score: **69**/100
 
 - [Impiegato ufficio qualità (f/m/nb)](https://haszno.com/hu/allasok/kulso/556371) – provincia di Bologna · **69**
 
-## Randstad Filiale di Casalecchio di Reno Technical (1)
+## Randstad Filiale di Casalecchio di Reno Technical (2)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Addetto al montaggio (M/F/NB)](https://haszno.com/hu/allasok/kulso/616007) – provincia di Bologna · **67**
+- [operaio addetto alla cementazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/636633) – provincia di Bologna · **72** · 🆕
+- [Addetto al montaggio (M/F/NB)](https://haszno.com/hu/allasok/kulso/616007) – provincia di Bologna · **70**
 
 ## Randstad Filiale di Castelfranco Veneto (1)
 
@@ -470,6 +471,12 @@ Haszno Score: **69**/100
 
 - [addetto allestimento catering aeroportuale](https://haszno.com/hu/allasok/kulso/553693) – provincia di Varese · **69**
 
+## Randstad Filiale di Gallarate Technical (1)
+
+Haszno Score: **69**/100
+
+- [ADDETTO MANUTENZIONE MECCANICA (f/m/nb)](https://haszno.com/hu/allasok/kulso/636635) – provincia di Varese · **69** · 🆕
+
 ## Randstad Filiale di Gavardo (6)
 
 Haszno Score: **73**/100
@@ -511,6 +518,12 @@ Haszno Score: **71**/100
 - [impiegato ufficio spedizioni marittime e terrestri f/m/nb](https://haszno.com/hu/allasok/kulso/618432) – provincia di Bologna · **72**
 - [impiegato commerciale estero f/m/nb](https://haszno.com/hu/allasok/kulso/549990) – provincia di Bologna · **70**
 - [Addetto Smaltatura - Laboratorio ceramico (M/F/NB)](https://haszno.com/hu/allasok/kulso/548055) – provincia di Bologna · **72**
+
+## Randstad Filiale di Ivrea (1)
+
+Haszno Score: **67**/100
+
+- [Addetto mensa (m/f/nb)](https://haszno.com/hu/allasok/kulso/636634) – provincia di Valle d'Aosta · **67** · 🆕
 
 ## Randstad Filiale di Lamezia Terme (1)
 
@@ -1488,6 +1501,12 @@ Haszno Score: **71**/100
 Haszno Score: **59**/100
 
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/611829) – Cherasco (CN) · **59**
+
+## Relizont Filiale di Manerbio (1)
+
+Haszno Score: **59**/100
+
+- [CAPO FORNO TRATTAMENTI TERMICI](https://haszno.com/hu/allasok/kulso/636649) – Dello (BS) · **59** · 🆕
 
 ## Relizont Filiale di Merate (1)
 
@@ -2586,7 +2605,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **77**/100
 
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **77** · 🆕
+- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **77**
 
 ## TECHNOALPIN EAST EUROPE, s.r.o. (1)
 
