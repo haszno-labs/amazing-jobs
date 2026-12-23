@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-13 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+12 open jobs · 10 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,6 @@ Haszno Score: **85**/100
 
 - [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **85**
 
-## Mediboost (1)
-
-Haszno Score: **68**/100
-
-- [Outbound Sales Representative](https://haszno.com/hu/allasok/kulso/427669) – South Africa · **68**
-
 ## Mindrift (2)
 
 Haszno Score: **77**/100
@@ -47,9 +41,9 @@ Haszno Score: **77**/100
 
 ## NTT DATA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **77**
+- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **72**
 
 ## NVIDIA (1)
 

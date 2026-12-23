@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-71 open jobs · 57 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+73 open jobs · 59 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -302,6 +302,12 @@ Haszno Score: **67**/100
 - [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **68**
 - [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **65**
 
+## Sárospataki Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospatak · **77**
+
 ## Schott Hungary Kft. (1)
 
 Haszno Score: **83**/100
@@ -325,6 +331,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **73**
+
+## Szederinda Óvoda és Konyha (1)
+
+Haszno Score: **73**/100
+
+- [Óvodapedagógus / Óvodaigazgató helyettes](https://haszno.com/hu/allasok/kulso/644087) – Rózsafa · **73**
 
 ## Székesfehérvári Tankerületi Központ (1)
 

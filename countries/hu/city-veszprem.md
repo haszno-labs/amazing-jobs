@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-29 open jobs · 25 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+33 open jobs · 29 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,6 +66,12 @@ Haszno Score: **68**/100
 
 - [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
 
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Bolti dolgozó - Veszprém, Észak-keleti útgyűrű 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644116) – Veszprém · **84**
+
 ## Lpp Hungary Kft. (1)
 
 Haszno Score: **80**/100
@@ -108,6 +114,12 @@ Haszno Score: **78**/100
 
 - [Belföldi fuvarszervező](https://haszno.com/hu/allasok/kulso/546317) – Veszprém · **78**
 
+## Praktiker (1)
+
+Haszno Score: **80**/100
+
+- [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **80**
+
 ## Rapko Door Kft. (1)
 
 Haszno Score: **83**/100
@@ -131,6 +143,12 @@ Haszno Score: **83**/100
 Haszno Score: **65**/100
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **65** · 🆕
+
+## Trafimax Bt. (1)
+
+Haszno Score: **81**/100
+
+- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **81**
 
 ## Valeo (1)
 
@@ -164,3 +182,9 @@ Haszno Score: **83**/100
 Haszno Score: **62**/100
 
 - [IT támogató munkatárs](https://haszno.com/hu/allasok/kulso/213057) – Veszprém · **62**
+
+## VÖRÖSKŐ Kft. (1)
+
+Haszno Score: **80**/100
+
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **80**

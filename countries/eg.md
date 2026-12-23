@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-5 open jobs · 4 companies · Haszno Score 73/100
+5 open jobs · 4 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,6 +25,6 @@ Haszno Score: **65**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **80**
+- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **75**

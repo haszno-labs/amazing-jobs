@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-19 open jobs · 17 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+20 open jobs · 18 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -105,6 +105,12 @@ Haszno Score: **83**/100
 Haszno Score: **75**/100
 
 - [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **75**
+
+## Tolna Megyei Kormányhivatal (1)
+
+Haszno Score: **85**/100
+
+- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **85**
 
 ## VÖRÖSKŐ Kft. (1)
 

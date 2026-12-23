@@ -24,11 +24,11 @@ Haszno Score: **58**/100
 
 ## Ad's up Consulting (3)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **73**
-- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **73**
-- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **73**
+- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **68**
+- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **68**
+- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **68**
 
 ## Advanced Machine Intelligence (3)
 
@@ -694,10 +694,10 @@ Haszno Score: **71**/100
 
 ## Palo Alto Networks (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **80**
-- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **80**
+- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **75**
+- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **75**
 
 ## Pentera (1)
 

@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-29 open jobs · 18 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+30 open jobs · 19 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,6 +54,12 @@ Haszno Score: **79**/100
 Haszno Score: **81**/100
 
 - [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **81** · 🆕
+
+## Lidl (1)
+
+Haszno Score: **82**/100
+
+- [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **82**
 
 ## OTP Bank (1)
 

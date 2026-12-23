@@ -1,14 +1,15 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-51 open jobs · 39 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+52 open jobs · 40 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Vm Car Mobility Kft. – Székesfehérvár · **78** · 🆕
 - [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Mav Palyamukodtetesi Zrt. – Székesfehérvár · **85** · 🆕
 - [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – B N Magyarország Kft. – Nagykanizsa · **83** · 🆕
+- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Hungarocontrol Zrt. – Budapest XVIII. kerület · **77** · 🆕
 - [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – ITS Kft. – Budapest XXII. kerület · **82** · 🆕
 - [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – ITS Kft. – Budapest XI. kerület · **79** · 🆕
 
@@ -20,9 +21,9 @@ Haszno Score: **88**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **75**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **78**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -134,6 +135,12 @@ Haszno Score: **53**/100
 Haszno Score: **73**/100
 
 - [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **73**
+
+## Hungarocontrol Zrt. (1)
+
+Haszno Score: **77**/100
+
+- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **77** · 🆕
 
 ## ITS Kft. (3)
 

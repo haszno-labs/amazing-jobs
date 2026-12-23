@@ -161,9 +161,9 @@ Haszno Score: **76**/100
 
 ## Axelera AI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **73**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **76**
 
 ## AYMO s.r.o. (1)
 
@@ -173,10 +173,10 @@ Haszno Score: **69**/100
 
 ## BairesDev (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **76**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **76**
+- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **71**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **71**
 
 ## Bardusch Slovakia s. r. o. (1)
 
@@ -280,9 +280,9 @@ Haszno Score: **61**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **76**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **71**
 
 ## CODERAMA s. r. o. (3)
 
@@ -796,10 +796,10 @@ Haszno Score: **61**/100
 
 ## Lenovo (2)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **70**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **61**
 
 ## Lepšia Práca (1)
 
@@ -1292,9 +1292,9 @@ Haszno Score: **71**/100
 
 ## Shoptet, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **66**
+- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **61**
 
 ## Siemens Healthcare s. r. o. (5)
 
@@ -1332,9 +1332,9 @@ Haszno Score: **54**/100
 
 ## SLOVNAFT, a.s. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **70**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
 
 ## SOAR sk, a.s. (1)

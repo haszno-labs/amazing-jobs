@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+21 open jobs · 18 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,6 +57,12 @@ Haszno Score: **85**/100
 Haszno Score: **78**/100
 
 - [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **78**
+
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Üzletvezető - Szombathely és környéke 80 km-es körzetben (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644121) – Szombathely · **84**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 

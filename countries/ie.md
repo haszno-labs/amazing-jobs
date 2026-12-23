@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-48 open jobs · 33 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+46 open jobs · 31 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,12 +167,6 @@ Haszno Score: **86**/100
 
 - [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86**
 
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - English (Ireland)](https://haszno.com/hu/allasok/kulso/427629) – Ireland · **70**
-
 ## Schindler UK (1)
 
 Haszno Score: **69**/100
@@ -184,12 +178,6 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **71**
-
-## SonicWall (1)
-
-Haszno Score: **65**/100
-
-- [Inside Territory Manager- Dutch Speaker](https://haszno.com/hu/allasok/kulso/427729) – Ireland · **65**
 
 ## Speechify (1)
 

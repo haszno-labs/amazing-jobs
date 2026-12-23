@@ -1,6 +1,6 @@
 # Chile
 
-9 open jobs · 6 companies · Haszno Score 72/100
+10 open jobs · 6 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,11 @@ Haszno Score: **70**/100
 
 - [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **70**
 
-## Blacksmith Agency (2)
+## Blacksmith Agency (3)
 
 Haszno Score: **72**/100
 
+- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **72**
 - [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **72**
 - [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **72**
 

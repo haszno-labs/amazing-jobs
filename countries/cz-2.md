@@ -1,17 +1,10 @@
 # Czechia – Csehország
 
-7,500 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
+7,499 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## INDACAL s.r.o. (2)
-
-Haszno Score: **68**/100
-
-- [Montážní dělníci elektrických a energetických zařízení](https://haszno.com/hu/allasok/kulso/559777) – Zdice · **68**
-- [Pracovníci ostrahy, strážní](https://haszno.com/hu/allasok/kulso/559776) – Zdice · **68**
 
 ## IndiGO group s.r.o. (1)
 
@@ -10409,3 +10402,16 @@ Haszno Score: **73**/100
 - [Product Design Engineer, Wearables](https://haszno.com/hu/allasok/kulso/564651) – Praha · **74**
 - [Creative Content Specialist](https://haszno.com/hu/allasok/kulso/543283) – Praha · **72**
 - [Finance &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/543277) – Praha · **72**
+
+## REVER PLUS s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562776) – Praha · **65**
+- [Uklízeči a pomocníci v administrativních objektech](https://haszno.com/hu/allasok/kulso/561486) – Praha · **65**
+
+## REVIANT s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [zámečník](https://haszno.com/hu/allasok/kulso/561418) – Horšovský Týn · **62**

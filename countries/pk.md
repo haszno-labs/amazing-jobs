@@ -1,12 +1,13 @@
 # Pakistan – Pakisztán
 
-11 open jobs · 10 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+12 open jobs · 10 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Contour Software – Lahore, Punjab, Pakistan · **72** · 🆕
+- [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Motive – Pakistan · **77** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Contour Software – Karāchi, Sindh, Pakistan · **78** · 🆕
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Motive – Pakistan · **77** · 🆕
 
@@ -47,10 +48,11 @@ Haszno Score: **77**/100
 
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **77**
 
-## Motive (1)
+## Motive (2)
 
 Haszno Score: **77**/100
 
+- [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **77** · 🆕
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **77** · 🆕
 
 ## Productive Playhouse (1)

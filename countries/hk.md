@@ -1,12 +1,13 @@
 # Hong Kong SAR China – Hongkong KKT
 
-12 open jobs · 8 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+12 open jobs · 8 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
+- [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – NXP Semiconductors – Hong Kong · **70** · 🆕
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Agilent Technologies – Hong Kong · **67** · 🆕
 
 ## Agilent Technologies (1)
@@ -43,17 +44,17 @@ Haszno Score: **71**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **71**
 
+## NXP Semiconductors (1)
+
+Haszno Score: **70**/100
+
+- [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **70** · 🆕
+
 ## OKX (1)
 
 Haszno Score: **79**/100
 
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **79** · 🆕
-
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - Chinese Traditional (Hong Kong)](https://haszno.com/hu/allasok/kulso/427630) – Hong Kong · **70**
 
 ## Zscaler (1)
 

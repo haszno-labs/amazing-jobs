@@ -1,6 +1,6 @@
 # China – Kína
 
-38 open jobs · 32 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+37 open jobs · 31 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,12 +55,6 @@ Haszno Score: **77**/100
 
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **77** · 🆕
 
-## Appcharge (1)
-
-Haszno Score: **65**/100
-
-- [Customer Success Manager, China](https://haszno.com/hu/allasok/kulso/427618) – China · **65**
-
 ## Bausch Health (1)
 
 Haszno Score: **75**/100
@@ -100,11 +94,11 @@ Haszno Score: **78**/100
 
 ## Danaher (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **77** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **77** · 🆕
-- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **77**
+- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **72**
 
 ## Deloitte (1)
 

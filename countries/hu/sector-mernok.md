@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-217 open jobs · 143 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+217 open jobs · 143 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Mars – Greater Szeged Area · **75** · 🆕
 - [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Mav Palyamukodtetesi Zrt. – Fonyod · **85** · 🆕
@@ -18,7 +18,6 @@
 - [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
 - [Tervező mérnök](https://haszno.com/hu/allasok/kulso/629830) – Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. – Dunaújváros · **78** · 🆕
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Quantum Machines – Budapest · remote · **74** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 
 ## Accelleron (1)
 
@@ -756,9 +755,9 @@ Haszno Score: **77**/100
 
 ## Swietelsky Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [BIM mérnök (Infrastruktúra területen)](https://haszno.com/hu/allasok/kulso/484088) – Budapest · **73**
+- [BIM mérnök (Infrastruktúra területen)](https://haszno.com/hu/allasok/kulso/484088) – Budapest · **71**
 
 ## Szenzortechnika Kft. (1)
 
@@ -847,7 +846,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **71**/100
 
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **77** · 🆕
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **77**
 - [ML/AI Validation Engineer](https://haszno.com/hu/allasok/kulso/450705) – Hungary · **70**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/450681) – Hungary · **70**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/450674) – Hungary · **70**

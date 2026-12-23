@@ -1,11 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+103 open jobs · 63 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Circle of Greatness – Philippines · **70** · 🆕
+- [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – ASG Company – Philippines · **70** · 🆕
+- [Lead Generation Executive](https://haszno.com/hu/allasok/kulso/643356) – Pubity Group Ltd – Philippines · **78** · 🆕
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Outsource Recruiter – Philippines · **70** · 🆕
 - [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Forcepoint – Philippines · **75** · 🆕
 - [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – SupportNinja – Philippines · **70** · 🆕
@@ -32,6 +35,12 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **78**
+
+## ASG Company (1)
+
+Haszno Score: **70**/100
+
+- [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – Philippines · **70** · 🆕
 
 ## BEL USA (1)
 
@@ -66,6 +75,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **70**
+
+## Circle of Greatness (1)
+
+Haszno Score: **70**/100
+
+- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Philippines · **70** · 🆕
 
 ## ClickUp (1)
 
@@ -224,12 +239,6 @@ Haszno Score: **73**/100
 
 - [Junior Media Specialist](https://haszno.com/hu/allasok/kulso/439174) – Philippines · remote · **73**
 
-## Mediboost (1)
-
-Haszno Score: **68**/100
-
-- [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/427705) – Philippines · **68**
-
 ## Motorola Solutions (1)
 
 Haszno Score: **77**/100
@@ -280,11 +289,11 @@ Haszno Score: **70**/100
 
 - [Engagement Coordinator - US Hours (MSP Operations)](https://haszno.com/hu/allasok/kulso/305249) – Philippines · **70**
 
-## Pramira (1)
+## Pubity Group Ltd (1)
 
-Haszno Score: **65**/100
+Haszno Score: **78**/100
 
-- [Freelance Website Developer &amp; Graphic Designer](https://haszno.com/hu/allasok/kulso/427682) – Philippines · **65**
+- [Lead Generation Executive](https://haszno.com/hu/allasok/kulso/643356) – Philippines · **78** · 🆕
 
 ## R1 RCM (1)
 
@@ -298,12 +307,6 @@ Haszno Score: **73**/100
 
 - [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – Philippines · **73**
 - [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **73**
-
-## Remote Office (1)
-
-Haszno Score: **68**/100
-
-- [Bookkeeper/Accountant](https://haszno.com/hu/allasok/kulso/427722) – Philippines · **68**
 
 ## Remote Raven (1)
 

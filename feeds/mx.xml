@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T14:11:36.830Z</updated>
+  <updated>2026-12-23T21:11:35.765Z</updated>
+  <entry>
+    <title>Backend Developer .NET – SQL – Consultec-TI</title>
+    <id>https://haszno.com/hu/allasok/kulso/643311</id>
+    <link href="https://haszno.com/hu/allasok/kulso/643311"/>
+    <published>2026-12-23T16:32:07.000Z</published>
+    <updated>2026-12-23T16:32:07.000Z</updated>
+    <summary>Mexico · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer - Mexico – Bizmoni Corp.</title>
+    <id>https://haszno.com/hu/allasok/kulso/643383</id>
+    <link href="https://haszno.com/hu/allasok/kulso/643383"/>
+    <published>2026-12-23T13:28:19.000Z</published>
+    <updated>2026-12-23T13:28:19.000Z</updated>
+    <summary>Mexico · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>Business Development Representative (NA - Spanish speaker) – Respond.io</title>
     <id>https://haszno.com/hu/allasok/kulso/638064</id>
@@ -59,8 +75,8 @@
     <id>https://haszno.com/hu/allasok/kulso/626829</id>
     <link href="https://haszno.com/hu/allasok/kulso/626829"/>
     <published>2026-12-23T00:56:58.000Z</published>
-    <updated>2026-12-23T00:56:58.000Z</updated>
-    <summary>Mexico · Haszno Score 70/100</summary>
+    <updated>2026-12-23T21:11:35.765Z</updated>
+    <summary>Mexico · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Remote French Instructor (Government – Berlitz</title>
@@ -389,21 +405,5 @@
     <published>2026-12-19T22:49:48.000Z</published>
     <updated>2026-12-19T22:49:48.000Z</updated>
     <summary>Mexico · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Registered Nurse – Prointegrate</title>
-    <id>https://haszno.com/hu/allasok/kulso/529672</id>
-    <link href="https://haszno.com/hu/allasok/kulso/529672"/>
-    <published>2026-12-19T22:42:39.000Z</published>
-    <updated>2026-12-19T22:42:39.000Z</updated>
-    <summary>Mexico · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Medical Science Liaison - Obesity and Related Conditions – Amgen</title>
-    <id>https://haszno.com/hu/allasok/kulso/525573</id>
-    <link href="https://haszno.com/hu/allasok/kulso/525573"/>
-    <published>2026-12-19T18:51:57.000Z</published>
-    <updated>2026-12-19T18:51:57.000Z</updated>
-    <summary>Mexico · Haszno Score 77/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+21 open jobs · 18 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,6 +71,12 @@ Haszno Score: **66**/100
 Haszno Score: **78**/100
 
 - [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **78** · 🆕
+
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Bolti dolgozó - Kaposvár., Füredi út 97. (6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644105) – Kaposvár · **84**
 
 ## Luckympex Kft. (1)
 

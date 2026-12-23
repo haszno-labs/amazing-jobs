@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,180 new in 24 h
+10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,142 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -545,7 +545,7 @@ Haszno Score: **80**/100
 
 - [IVA-Sjuksköterska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624437) – Sundsvall · **80** · 🆕
 - [Barnmorska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624436) – Sundsvall · **80** · 🆕
-- [Kommunuppdrag i Västerås 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/623086) – Västerås · **80** · 🆕
+- [Kommunuppdrag i Västerås 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/623086) – Västerås · **80**
 - [Sommarens Kommunuppdrag i Vilhelmina \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541123) – Vilhelmina · **80**
 - [Kommunuppdrag\: SÄBO i Vilhelmina \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541120) – Vilhelmina · **80**
 - [Kommunuppdrag i Piteå\| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541115) – Piteå · **80**
@@ -1626,7 +1626,7 @@ Haszno Score: **82**/100
 - [Kundtjänstmedarbetare](https://haszno.com/hu/allasok/kulso/632765) – Borås · **82** · 🆕
 - [Orderkoordinator till Lucchini Sweden AB](https://haszno.com/hu/allasok/kulso/632559) – Surahammar · **82** · 🆕
 - [key Account Manager](https://haszno.com/hu/allasok/kulso/632477) – Huddinge · **82** · 🆕
-- [Industrimedarbetare pulverfyllning med TIG svetsning](https://haszno.com/hu/allasok/kulso/623090) – Surahammar · **82** · 🆕
+- [Industrimedarbetare pulverfyllning med TIG svetsning](https://haszno.com/hu/allasok/kulso/623090) – Surahammar · **82**
 - [Bioinformatician, Data Scientist](https://haszno.com/hu/allasok/kulso/615931) – Uppsala · **84**
 - [Produktspecialist Mikroskopi](https://haszno.com/hu/allasok/kulso/615838) – Danderyd · **82**
 - [Scientist](https://haszno.com/hu/allasok/kulso/615524) – Uppsala · **84**
@@ -1750,7 +1750,7 @@ Haszno Score: **74**/100
 - [Erfaren ekonom till värdepappersmarknadsenheten](https://haszno.com/hu/allasok/kulso/639134) – Stockholm · **74** · 🆕
 - [Assistenter till Regeringskansliets politiska ledning](https://haszno.com/hu/allasok/kulso/636380) – Stockholm · **74** · 🆕
 - [Kvalificerad handläggare - arbeta med frågor inom socialtjänstens område](https://haszno.com/hu/allasok/kulso/636284) – Stockholm · **74** · 🆕
-- [Enhetsassistent till Justitiedepartementet (kort anställning)](https://haszno.com/hu/allasok/kulso/623083) – Stockholm · **74** · 🆕
+- [Enhetsassistent till Justitiedepartementet (kort anställning)](https://haszno.com/hu/allasok/kulso/623083) – Stockholm · **74**
 - [Jurist till Rättssekretariatet - arbeta med lagstiftning inom Socialfrågor](https://haszno.com/hu/allasok/kulso/615492) – Stockholm · **74**
 - [Sveriges utrikes och underrättelsetjänst söker psykologer](https://haszno.com/hu/allasok/kulso/610805) – Stockholm · **74**
 - [Storagetekniker – bidra till en robust och säker IT-miljö](https://haszno.com/hu/allasok/kulso/595985) – Stockholm · **74**
@@ -2158,9 +2158,9 @@ Haszno Score: **74**/100
 - [Undersköterska/omvårdnadsassistent till thorax-kärlkliniken](https://haszno.com/hu/allasok/kulso/634576) – Linköping · **74** · 🆕
 - [Utredare till enheten för planering och styrning](https://haszno.com/hu/allasok/kulso/633113) – Linköping · **74** · 🆕
 - [Utvecklingschef till Psykiatricentrum](https://haszno.com/hu/allasok/kulso/633112) – Linköping · **74** · 🆕
-- [Kurator till barn- och ungdomsspykiatrisk avdelning](https://haszno.com/hu/allasok/kulso/623118) – Linköping · **74** · 🆕
-- [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/623115) – Norrköping · **74** · 🆕
-- [Nurses to Motala Hospital, Region Östergötland - Sweden](https://haszno.com/hu/allasok/kulso/623107) – Motala · **76** · 🆕
+- [Kurator till barn- och ungdomsspykiatrisk avdelning](https://haszno.com/hu/allasok/kulso/623118) – Linköping · **74**
+- [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/623115) – Norrköping · **74**
+- [Nurses to Motala Hospital, Region Östergötland - Sweden](https://haszno.com/hu/allasok/kulso/623107) – Motala · **76**
 - [Vårdadministratörer välkomnas sommaren 2027](https://haszno.com/hu/allasok/kulso/619850) – Linköping · **74**
 - [Vårdadministratörer välkomnas sommaren 2027](https://haszno.com/hu/allasok/kulso/619837) – Motala · **74**
 - [Vårdadministratörer välkomnas sommaren 2027](https://haszno.com/hu/allasok/kulso/619827) – Norrköping · **74**
@@ -4076,7 +4076,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Bingovärd](https://haszno.com/hu/allasok/kulso/623110) – Lund · **80** · 🆕
+- [Bingovärd](https://haszno.com/hu/allasok/kulso/623110) – Lund · **80**
 - [Bingovärd](https://haszno.com/hu/allasok/kulso/540906) – Lund · **80**
 
 ## Skanska SK a.s. (1)
@@ -4720,7 +4720,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Planerare](https://haszno.com/hu/allasok/kulso/623093) – Falkenberg · **77** · 🆕
+- [Planerare](https://haszno.com/hu/allasok/kulso/623093) – Falkenberg · **77**
 
 ## Städfamiljen Aktiebolag (3)
 
@@ -5781,7 +5781,7 @@ Haszno Score: **69**/100
 Haszno Score: **76**/100
 
 - [Verksamhetsutvecklare sökes till Röda korset Piteå](https://haszno.com/hu/allasok/kulso/636441) – Piteå · **74** · 🆕
-- [Street Fundraiser / Värvare / Göteborg / 2027](https://haszno.com/hu/allasok/kulso/623104) – Göteborg · **78** · 🆕
+- [Street Fundraiser / Värvare / Göteborg / 2027](https://haszno.com/hu/allasok/kulso/623104) – Göteborg · **78**
 - [Work a Fundraiser for the Swedish Red Cross in Uppsala &amp; save lives !](https://haszno.com/hu/allasok/kulso/607070) – Uppsala · **78**
 - [Work a Fundraiser for the Swedish Red Cross in Stockholm &amp; save lives !](https://haszno.com/hu/allasok/kulso/607068) – Stockholm · **78**
 - [Tematisk rådgivare Migration](https://haszno.com/hu/allasok/kulso/584119) – Stockholm · **74**

@@ -1,15 +1,14 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-25 open jobs · 21 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+24 open jobs · 21 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – ExtraHop – United Arab Emirates · remote · **80** · 🆕
 - [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – ExtraHop Networks – United Arab Emirates · **75** · 🆕
 - [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – Tufin – United Arab Emirates · **73** · 🆕
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – myAlfred – Dubai, United Arab Emirates · **76** · 🆕
 
 ## 115 Ventures (2)
 
@@ -48,6 +47,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Staff Customer Engineer](https://haszno.com/hu/allasok/kulso/439102) – United Arab Emirates · remote · **77**
+
+## Core42 (1)
+
+Haszno Score: **73**/100
+
+- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **73**
 
 ## databricks (1)
 
@@ -108,7 +113,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **76** · 🆕
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **76**
 
 ## NVIDIA (1)
 
@@ -122,21 +127,14 @@ Haszno Score: **73**/100
 
 - [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **73**
 
-## Sumara Technology (1)
-
-Haszno Score: **65**/100
-
-- [Backend Engineer - Java Spring Boot (Intermediate &amp; Senior)](https://haszno.com/hu/allasok/kulso/427662) – United Arab Emirates · **65**
-
 ## Tufin (1)
 
 Haszno Score: **73**/100
 
 - [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **73** · 🆕
 
-## Vurke Inc (2)
+## Vurke Inc (1)
 
 Haszno Score: **78**/100
 
 - [MLOps Engineer](https://haszno.com/hu/allasok/kulso/431696) – United Arab Emirates · **78**
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/427621) – United Arab Emirates · **78**

@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-11 open jobs · 8 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+10 open jobs · 7 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,12 +40,6 @@ Haszno Score: **77**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **77**
-
-## Sezzle (1)
-
-Haszno Score: **70**/100
-
-- [Senior Software Engineer, Security Platform](https://haszno.com/hu/allasok/kulso/427709) – Turkey · **70**
 
 ## Simplyright GmbH (1)
 

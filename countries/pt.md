@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-48 open jobs · 34 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+46 open jobs · 33 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,12 +146,6 @@ Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73**
 
-## HumanIT Digital Consulting (1)
-
-Haszno Score: **68**/100
-
-- [Senior iOS Developer (SwiftUI/Swift) - Portugal Full Remote](https://haszno.com/hu/allasok/kulso/427668) – Portugal · **68**
-
 ## Inetum (1)
 
 Haszno Score: **77**/100
@@ -164,12 +158,11 @@ Haszno Score: **73**/100
 
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **73**
 
-## LUZA Group (2)
+## LUZA Group (1)
 
 Haszno Score: **73**/100
 
 - [Infrastructure Systems Administrator](https://haszno.com/hu/allasok/kulso/435906) – Portugal · **73**
-- [Senior Datacenter &amp; Private Cloud Engineer](https://haszno.com/hu/allasok/kulso/427585) – Portugal · **73**
 
 ## Mindrift (1)
 

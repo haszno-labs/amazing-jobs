@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-487 open jobs · 304 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+495 open jobs · 311 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – EUROAPI – Budapest · **74** · 🆕
 - [Product Manager - Equipment Solutions (EQS)](https://haszno.com/hu/allasok/kulso/641739) – ESAB Corporation – Budapest · **78** · 🆕
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
 - [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Jobcapital Kft. – Zalaegerszeg · **81** · 🆕
@@ -180,10 +181,11 @@ Haszno Score: **70**/100
 
 - [Asset manager](https://haszno.com/hu/allasok/kulso/241719) – Hungary · **70**
 
-## Biotechusa Kft. (1)
+## BioTech Usa Kft (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
+- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/644713) – Budapest · **86**
 - [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **73**
 
 ## Bkk Zrt. (7)
@@ -564,11 +566,17 @@ Haszno Score: **68**/100
 
 - [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Zurich · **68**
 
-## Eurofins (1)
+## EUROAPI (1)
 
 Haszno Score: **74**/100
 
-- [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **74**
+- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **74** · 🆕
+
+## Eurofins (1)
+
+Haszno Score: **69**/100
+
+- [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **69**
 
 ## Eurofins Food And Feed Testing Gyula Kft. (1)
 
@@ -680,9 +688,9 @@ Haszno Score: **73**/100
 
 ## Fressnapf International Business Services (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **72**
+- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **67**
 
 ## Fusetech Kft. (1)
 
@@ -725,6 +733,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Hálózattámogatási specialista (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/507688) – Hungary · **77**
+
+## GSK (1)
+
+Haszno Score: **80**/100
+
+- [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – Gödöllő · **80**
 
 ## Halbo Industry Service Ipari és Szolgáltató Kft. (1)
 
@@ -1104,6 +1118,12 @@ Haszno Score: **76**/100
 
 - [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **76**
 
+## MailerLite (1)
+
+Haszno Score: **71**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/644147) – Budapest · remote · **71**
+
 ## Mastercard (1)
 
 Haszno Score: **60**/100
@@ -1404,6 +1424,12 @@ Haszno Score: **71**/100
 
 - [Management Support Specialist - Competence Center](https://haszno.com/hu/allasok/kulso/551274) – Budapest · **71**
 
+## Opella (1)
+
+Haszno Score: **76**/100
+
+- [Customer Performance Manager - Hungary](https://haszno.com/hu/allasok/kulso/644154) – Budapest · **76**
+
 ## OTP Bank (4)
 
 Haszno Score: **86**/100
@@ -1431,6 +1457,12 @@ Haszno Score: **77**/100
 Haszno Score: **83**/100
 
 - [Épületvillamossági csoportvezető](https://haszno.com/hu/allasok/kulso/589130) – Budapest · **83**
+
+## PENNY (1)
+
+Haszno Score: **72**/100
+
+- [KAMERASZOBA KOORDINÁTOR](https://haszno.com/hu/allasok/kulso/644075) – Alsónémedi · **72**
 
 ## Pepco Hungary Kft. (4)
 
@@ -1476,6 +1508,12 @@ Haszno Score: **80**/100
 Haszno Score: **82**/100
 
 - [Vedúci realizácie/Site manager s priemernou mzdou až 3610 EUR a nástupným bonusom až 3000 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/578932) – Maďarsko · **82**
+
+## Praktiker (1)
+
+Haszno Score: **80**/100
+
+- [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **80**
 
 ## Previo Hu Kft. (1)
 
@@ -1638,9 +1676,9 @@ Haszno Score: **90**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Program Manager - Core Components](https://haszno.com/hu/allasok/kulso/484061) – Hungary · **68**
+- [Program Manager - Core Components](https://haszno.com/hu/allasok/kulso/484061) – Hungary · **66**
 
 ## SGS (3)
 
@@ -1818,6 +1856,12 @@ Haszno Score: **79**/100
 - [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
 - [Maintenance Coordinator](https://haszno.com/hu/allasok/kulso/341150) – Jászfényszaru · **80**
 - [Maintenance Supervisor / Coordinator](https://haszno.com/hu/allasok/kulso/341149) – Jászfényszaru · **80**
+
+## Trafimax Bt. (1)
+
+Haszno Score: **81**/100
+
+- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **81**
 
 ## Transcosmos Kft. (1)
 

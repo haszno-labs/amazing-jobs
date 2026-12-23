@@ -1,13 +1,19 @@
 # Brazil – Brazília
 
-172 open jobs · 108 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
+177 open jobs · 113 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Atlas Governance – Brazil · **70** · 🆕
+- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Inetum – Brazil · **77** · 🆕
+- [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Montreal \| Tecnologia e Inovação – Brazil · **70** · 🆕
+- [Controller Financeiro](https://haszno.com/hu/allasok/kulso/643355) – Trakto – Brazil · **70** · 🆕
 - [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – iFood – Brazil · **61** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – Perform – São Paulo, Brazil · remote · **76** · 🆕
+- [Desenvolvedor Fullstack - Júnior](https://haszno.com/hu/allasok/kulso/643368) – FCamara – Brazil · **80** · 🆕
+- [Pessoa Product Designer Pleno](https://haszno.com/hu/allasok/kulso/643396) – FCamara – Brazil · **80** · 🆕
 - [Analista de CRM](https://haszno.com/hu/allasok/kulso/637980) – MedSênior Brasil – Brazil · **70** · 🆕
 - [Analista QA Junior](https://haszno.com/hu/allasok/kulso/638053) – MTP Métodos e Tecnologia – Brasil – Brazil · **70** · 🆕
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – AIR – Brazil · **77** · 🆕
@@ -104,6 +110,12 @@ Haszno Score: **73**/100
 - [Pessoa Product Manager \| Produtos com IA para professoras \| Vaga Afirmativa para](https://haszno.com/hu/allasok/kulso/551567) – Brazil · **73**
 - [Pessoa Product Designer \| Experiências com IA \| Vaga Afirmativa para Pessoas Neg](https://haszno.com/hu/allasok/kulso/538068) – Brazil · **73**
 
+## Atlas Governance (1)
+
+Haszno Score: **70**/100
+
+- [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Brazil · **70** · 🆕
+
 ## BairesDev (1)
 
 Haszno Score: **73**/100
@@ -193,11 +205,11 @@ Haszno Score: **75**/100
 
 ## Conduent (3)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Analista de Compras Junior](https://haszno.com/hu/allasok/kulso/525672) – Brazil · **77**
-- [Analista de Atendimento Técnico III](https://haszno.com/hu/allasok/kulso/525671) – Brazil · **77**
-- [Analista de Compras Pleno](https://haszno.com/hu/allasok/kulso/525602) – Brazil · **77**
+- [Analista de Compras Junior](https://haszno.com/hu/allasok/kulso/525672) – Brazil · **72**
+- [Analista de Atendimento Técnico III](https://haszno.com/hu/allasok/kulso/525671) – Brazil · **72**
+- [Analista de Compras Pleno](https://haszno.com/hu/allasok/kulso/525602) – Brazil · **72**
 
 ## Contabilizei (4)
 
@@ -301,6 +313,13 @@ Haszno Score: **71**/100
 
 - [Director of Partnerships - Brazil](https://haszno.com/hu/allasok/kulso/455839) – Brazil · remote · **71**
 
+## FCamara (2)
+
+Haszno Score: **80**/100
+
+- [Pessoa Product Designer Pleno](https://haszno.com/hu/allasok/kulso/643396) – Brazil · **80** · 🆕
+- [Desenvolvedor Fullstack - Júnior](https://haszno.com/hu/allasok/kulso/643368) – Brazil · **80** · 🆕
+
 ## Flex (2)
 
 Haszno Score: **80**/100
@@ -331,9 +350,9 @@ Haszno Score: **73**/100
 
 ## Genesys (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Red Team Engagement Manager, Information Security](https://haszno.com/hu/allasok/kulso/525733) – Brazil · **73**
+- [Red Team Engagement Manager, Information Security](https://haszno.com/hu/allasok/kulso/525733) – Brazil · **68**
 
 ## GitLab (6)
 
@@ -421,6 +440,12 @@ Haszno Score: **61**/100
 
 - [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **61** · 🆕
 
+## Inetum (1)
+
+Haszno Score: **77**/100
+
+- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Brazil · **77** · 🆕
+
 ## IOB (1)
 
 Haszno Score: **70**/100
@@ -502,6 +527,12 @@ Haszno Score: **73**/100
 
 - [Technical Program Manager](https://haszno.com/hu/allasok/kulso/443408) – Brazil · remote · **73**
 
+## Montreal \| Tecnologia e Inovação (1)
+
+Haszno Score: **70**/100
+
+- [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Brazil · **70** · 🆕
+
 ## MTP Métodos e Tecnologia – Brasil (1)
 
 Haszno Score: **70**/100
@@ -549,12 +580,11 @@ Haszno Score: **65**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/435833) – Brazil · **65**
 
-## Panini Brasil (2)
+## Panini Brasil (1)
 
 Haszno Score: **68**/100
 
 - [Designer Freelancer \|\| Banco de Contatos](https://haszno.com/hu/allasok/kulso/431673) – Brazil · **68**
-- [Editor Freelancer \|\| Banco de Contatos](https://haszno.com/hu/allasok/kulso/427569) – Brazil · **68**
 
 ## Pantheon (1)
 
@@ -647,6 +677,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Junior Support Analyst \| Customer Service](https://haszno.com/hu/allasok/kulso/609537) – Brazil · **70**
+
+## Trakto (1)
+
+Haszno Score: **70**/100
+
+- [Controller Financeiro](https://haszno.com/hu/allasok/kulso/643355) – Brazil · **70** · 🆕
 
 ## TRM Labs (2)
 

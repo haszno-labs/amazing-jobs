@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-308 open jobs · 220 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+310 open jobs · 222 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,6 +49,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/467529) – Miskolc · **73**
+
+## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
+
+Haszno Score: **78**/100
+
+- [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Csongrád · **78**
 
 ## Alteo Nyrt. (1)
 
@@ -104,7 +110,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **68**/100
 
-- [DeLaval szervizszerelő (Csongrád megye)](https://haszno.com/hu/allasok/kulso/434512) – Hungary · **68**
+- [DeLaval szervizszerelő (Csongrád megye)](https://haszno.com/hu/allasok/kulso/434512) – Csongrad · **68**
 
 ## Baja Energetika Kft. (1)
 
@@ -1148,6 +1154,12 @@ Haszno Score: **81**/100
 
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **81**
 
+## Semmelweis University (1)
+
+Haszno Score: **84**/100
+
+- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **84**
+
 ## Sharp Invest Kft. (1)
 
 Haszno Score: **81**/100
@@ -1292,12 +1304,12 @@ Haszno Score: **76**/100
 
 - [Junior Felvonószerelő (Munkaviszony melletti képzési program)](https://haszno.com/hu/allasok/kulso/567059) – Budapest · **76**
 
-## Top Estate Kft. (2)
+## Top-Estate Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78**
-- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **70**
+- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **73**
 
 ## Trans Sped Kft. (1)
 

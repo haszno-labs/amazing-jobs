@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-17 open jobs · 13 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+16 open jobs · 12 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,12 +39,6 @@ Haszno Score: **80**/100
 
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **77**
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **82**
-
-## Gosoft(Thailand)Co.,Ltd. (1)
-
-Haszno Score: **73**/100
-
-- [ML/AI Engineer](https://haszno.com/hu/allasok/kulso/427616) – Thailand · **73**
 
 ## Halter (1)
 

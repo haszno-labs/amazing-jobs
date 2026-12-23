@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,180 new in 24 h
+10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,142 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -215,8 +215,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **84**/100
 
-- [SiC Project Leader \~ Shaping the future of semiconductor technology!](https://haszno.com/hu/allasok/kulso/623106) – Linköping · **84** · 🆕
-- [Join us as our next SiC R&amp;D Scientist](https://haszno.com/hu/allasok/kulso/623105) – Linköping · **84** · 🆕
+- [SiC Project Leader \~ Shaping the future of semiconductor technology!](https://haszno.com/hu/allasok/kulso/623106) – Linköping · **84**
+- [Join us as our next SiC R&amp;D Scientist](https://haszno.com/hu/allasok/kulso/623105) – Linköping · **84**
 
 ## Swerock Aktiebolag (2)
 
@@ -1297,7 +1297,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Serviceinriktad hotellreceptionist sökes till vårt team](https://haszno.com/hu/allasok/kulso/623089) – Hässleholm · **77** · 🆕
+- [Serviceinriktad hotellreceptionist sökes till vårt team](https://haszno.com/hu/allasok/kulso/623089) – Hässleholm · **77**
 
 ## UBAB Aktiebolag (1)
 
@@ -1564,7 +1564,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [IT-säkerhetsansvarig](https://haszno.com/hu/allasok/kulso/623097) – Uppsala · **69** · 🆕
+- [IT-säkerhetsansvarig](https://haszno.com/hu/allasok/kulso/623097) – Uppsala · **69**
 
 ## Upplands Väsby kommun (3)
 
@@ -1599,7 +1599,7 @@ Haszno Score: **74**/100
 - [Sjuksköterska med samordningsansvar](https://haszno.com/hu/allasok/kulso/640496) – Uppsala · **74** · 🆕
 - [Projektledare Nyfiket Uppsala kommun](https://haszno.com/hu/allasok/kulso/639063) – Uppsala · **74** · 🆕
 - [Stödassistent till Åriket och Mumindalens korttidsboende](https://haszno.com/hu/allasok/kulso/633080) – Uppsala · **74** · 🆕
-- [Kock (ambulerande) till Måltidsservice](https://haszno.com/hu/allasok/kulso/623099) – Uppsala · **74** · 🆕
+- [Kock (ambulerande) till Måltidsservice](https://haszno.com/hu/allasok/kulso/623099) – Uppsala · **74**
 - [Controller Miljö och hälsoskyddsnämnden och fastighetsavdelningen](https://haszno.com/hu/allasok/kulso/619866) – Uppsala · **74**
 - [Undersköterska med teamombudsansvar till Stenhagens vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/615896) – Uppsala · **74**
 - [Processamordnare med inriktning mot skoladministrativa system](https://haszno.com/hu/allasok/kulso/615872) – Uppsala · **74**
@@ -2228,9 +2228,9 @@ Haszno Score: **80**/100
 
 ## Vattenfall (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **70**
+- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **65**
 
 ## Vattenfall AB (21)
 
@@ -2794,7 +2794,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [VR Norrtåg söker lokförare till Ånge](https://haszno.com/hu/allasok/kulso/623091) – Ånge · **77** · 🆕
+- [VR Norrtåg söker lokförare till Ånge](https://haszno.com/hu/allasok/kulso/623091) – Ånge · **77**
 
 ## Vy Buss AB (2)
 

@@ -1,11 +1,12 @@
 # Pécs · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+45 open jobs · 34 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Decathlon – Pécs · **78** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Concentrix – Pécs · **84** · 🆕
 
@@ -44,10 +45,11 @@ Haszno Score: **76**/100
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **76**
 - [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **76**
 
-## Decathlon (2)
+## Decathlon (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **78** · 🆕
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **80**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80**
 
@@ -142,6 +144,12 @@ Haszno Score: **85**/100
 Haszno Score: **78**/100
 
 - [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **78**
+
+## Prodiák Iskolaszövetkezet (1)
+
+Haszno Score: **88**/100
+
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
 
 ## Raben Trans European Hungary Kft. (1)
 

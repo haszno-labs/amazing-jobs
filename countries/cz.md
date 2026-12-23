@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,500 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
+7,499 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8125,12 +8125,6 @@ Haszno Score: **77**/100
 
 - [Účetní](https://haszno.com/hu/allasok/kulso/558490) – Široký Důl · **77**
 
-## Fliff (1)
-
-Haszno Score: **68**/100
-
-- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/427593) – Czechia · **68**
-
 ## Flight Design general aviation CZ s.r.o. (1)
 
 Haszno Score: **68**/100
@@ -10703,3 +10697,10 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [recepční v ubytovacím zařízení](https://haszno.com/hu/allasok/kulso/558769) – Litoměřice · **68**
+
+## INDACAL s.r.o. (2)
+
+Haszno Score: **68**/100
+
+- [Montážní dělníci elektrických a energetických zařízení](https://haszno.com/hu/allasok/kulso/559777) – Zdice · **68**
+- [Pracovníci ostrahy, strážní](https://haszno.com/hu/allasok/kulso/559776) – Zdice · **68**

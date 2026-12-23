@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,030 open jobs · 518 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
+1,032 open jobs · 520 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -820,9 +820,9 @@ Haszno Score: **81**/100
 
 ## Devoteam (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **72**
+- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **67**
 
 ## DHL Group (5)
 
@@ -1022,6 +1022,12 @@ Haszno Score: **81**/100
 
 - [PLC Programátor](https://haszno.com/hu/allasok/kulso/639181) – Slovakia · remote · **82** · 🆕
 - [Elektroprojektant](https://haszno.com/hu/allasok/kulso/574924) – Slovakia · remote · **80**
+
+## Essity (1)
+
+Haszno Score: **73**/100
+
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **73**
 
 ## Essity Slovakia, s.r.o. (1)
 
@@ -1775,9 +1781,9 @@ Haszno Score: **72**/100
 
 ## Lenovo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **70**
 
 ## Lenovo (Slovakia) s.r.o. (5)
 
@@ -3015,6 +3021,12 @@ Haszno Score: **66**/100
 Haszno Score: **76**/100
 
 - [Administratíva - projekťáčka /projekťák](https://haszno.com/hu/allasok/kulso/616059) – Robotnícka 4352, Považská Bystrica · **76**
+
+## Spin Master (1)
+
+Haszno Score: **76**/100
+
+- [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **76**
 
 ## Spin Master International B.V. (1)
 

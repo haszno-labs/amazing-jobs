@@ -1,11 +1,12 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-43 open jobs · 34 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+45 open jobs · 35 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – KLARSTEIN (Berlin Brands Group) – Bratislava · remote · **76** · 🆕
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – PROPLUSCO spol. s r. o. – Prešov · **78** · 🆕
 - [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – DHL Express – Bratislava · **74** · 🆕
 
@@ -103,10 +104,11 @@ Haszno Score: **78**/100
 - [Intern for Client Services UK team (for students only)](https://haszno.com/hu/allasok/kulso/609006) – Plynárenská 7, Ružinov, Bratislava · **78**
 - [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78**
 
-## KLARSTEIN (Berlin Brands Group) (2)
+## KLARSTEIN (Berlin Brands Group) (3)
 
 Haszno Score: **75**/100
 
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **76** · 🆕
 - [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **74**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**
 
@@ -215,6 +217,12 @@ Haszno Score: **62**/100
 Haszno Score: **79**/100
 
 - [Ansible Tower/AWX Support Specialist - m/ž](https://haszno.com/hu/allasok/kulso/555195) – Slovakia · remote · **79**
+
+## Wolt (1)
+
+Haszno Score: **85**/100
+
+- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **85**
 
 ## Wolt Slovensko s. r. o. (1)
 

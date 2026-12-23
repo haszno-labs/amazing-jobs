@@ -1,16 +1,17 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-163 open jobs · 102 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+164 open jobs · 103 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Teva – Veszprém · **65** · 🆕
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Medicare Zrt. – Veszprém · **85** · 🆕
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. – Torokkoppany · **78** · 🆕
 - [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Szent Borbala Otthon Nonprofit Kozhasznu Kft. – Komlo · **78** · 🆕
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Lsm Empatia Kft. – Hungary · **70** · 🆕
+- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – AWO-Sozialdienst Rostock gGmbH – Und · **71** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -47,6 +48,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **73**
+
+## AWO-Sozialdienst Rostock gGmbH (1)
+
+Haszno Score: **71**/100
+
+- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **71** · 🆕
 
 ## B Braun Avitum Hungary Zrt. (1)
 
@@ -362,7 +369,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **68**/100
 
-- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Hungary · **68**
+- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **68**
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 
@@ -551,10 +558,10 @@ Haszno Score: **78**/100
 
 ## Semmelweis University (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **82**
-- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **82**
+- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **84**
+- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **84**
 
 ## Skin + Me (1)
 

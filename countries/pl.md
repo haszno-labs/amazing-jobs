@@ -1,11 +1,15 @@
 # Poland – Lengyelország
 
-546 open jobs · 76 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+546 open jobs · 73 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Ehvert Engineering Inc. – Poland · **78** · 🆕
+- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Digital Forms – Poland · **77** · 🆕
+- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Digital Forms – Poland · **77** · 🆕
+- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Digital Forms – Poland · **77** · 🆕
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Docplanner – Poland · remote · **78** · 🆕
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Parexel – Poland · **80** · 🆕
@@ -20,12 +24,6 @@
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Digital Forms – Poland · **77** · 🆕
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Sphera – Poland · **78** · 🆕
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Digital Forms – Poland · **77** · 🆕
-
-## Affirm (1)
-
-Haszno Score: **70**/100
-
-- [Senior Software Engineer, Mobile (Repayment UX)](https://haszno.com/hu/allasok/kulso/427605) – Poland · **70**
 
 ## Akamai Technologies (19)
 
@@ -202,16 +200,13 @@ Haszno Score: **83**/100
 
 - [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **83**
 
-## Danaher (1)
-
-Haszno Score: **70**/100
-
-- [Senior SAP Development Engineer](https://haszno.com/hu/allasok/kulso/427625) – Poland · **70**
-
-## Digital Forms (3)
+## Digital Forms (6)
 
 Haszno Score: **77**/100
 
+- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **77** · 🆕
+- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **77** · 🆕
+- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **77** · 🆕
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **77** · 🆕
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **77** · 🆕
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **77** · 🆕
@@ -242,6 +237,12 @@ Haszno Score: **70**/100
 
 - [Digital Workplace SME (MS365)](https://haszno.com/hu/allasok/kulso/598525) – Poland · **70**
 
+## Ehvert Engineering Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **78** · 🆕
+
 ## Elevenlabs (3)
 
 Haszno Score: **80**/100
@@ -249,12 +250,6 @@ Haszno Score: **80**/100
 - [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **80**
 - [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **80**
 - [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **80**
-
-## Eurofins (1)
-
-Haszno Score: **70**/100
-
-- [Master Data Administrator](https://haszno.com/hu/allasok/kulso/427733) – Poland · **70**
 
 ## EverAI (2)
 
@@ -467,14 +462,14 @@ Haszno Score: **71**/100
 - [Lider – Liderka Zmiany / Sinsay / Rondo Wiatraczna /…](https://haszno.com/hu/allasok/kulso/617482) – Polonia · **69**
 - [Elektromechanik / Elektromechaniczka utrzymania ruchu](https://haszno.com/hu/allasok/kulso/617397) – Polonia · **69**
 - [Dekorator – Dekoratorka / Reserved / City Center /…](https://haszno.com/hu/allasok/kulso/617292) – Polonia · **69**
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / House / Arkadia /…](https://haszno.com/hu/allasok/kulso/616232) – Polonia · **72**
-- [PO Lidera – Liderki Zmiany / Sinsay / CH Mrówka / Ciechanów](https://haszno.com/hu/allasok/kulso/616231) – Polonia · **72**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Cropp / Agora Bytom…](https://haszno.com/hu/allasok/kulso/616230) – Polonia · **72**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Ster /…](https://haszno.com/hu/allasok/kulso/616229) – Polonia · **72**
-- [Head Designer](https://haszno.com/hu/allasok/kulso/616228) – Polonia · **72**
-- [Lider – Liderka Zmiany / Sinsay / Retail Park / Suchedniów…](https://haszno.com/hu/allasok/kulso/616227) – Polonia · **72**
-- [Junior Engineering Manager (IT Core)](https://haszno.com/hu/allasok/kulso/616226) – Polonia · **72**
-- [Lider – Liderka Zmiany 0,75 etatu / Sinsay / Zodiak /…](https://haszno.com/hu/allasok/kulso/616225) – Polonia · **72**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / House / Arkadia /…](https://haszno.com/hu/allasok/kulso/616232) – Polonia · **69**
+- [PO Lidera – Liderki Zmiany / Sinsay / CH Mrówka / Ciechanów](https://haszno.com/hu/allasok/kulso/616231) – Polonia · **69**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Cropp / Agora Bytom…](https://haszno.com/hu/allasok/kulso/616230) – Polonia · **69**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Ster /…](https://haszno.com/hu/allasok/kulso/616229) – Polonia · **69**
+- [Head Designer](https://haszno.com/hu/allasok/kulso/616228) – Polonia · **69**
+- [Lider – Liderka Zmiany / Sinsay / Retail Park / Suchedniów…](https://haszno.com/hu/allasok/kulso/616227) – Polonia · **69**
+- [Junior Engineering Manager (IT Core)](https://haszno.com/hu/allasok/kulso/616226) – Polonia · **69**
+- [Lider – Liderka Zmiany 0,75 etatu / Sinsay / Zodiak /…](https://haszno.com/hu/allasok/kulso/616225) – Polonia · **69**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / City Park…](https://haszno.com/hu/allasok/kulso/612112) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni 0,5 etatu / Sinsay / A Centrum…](https://haszno.com/hu/allasok/kulso/612111) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni 0,75/0,5 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/612110) – Polonia · **74**
@@ -885,9 +880,9 @@ Haszno Score: **74**/100
 
 ## Storware Sp. z o.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **78**
+- [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **73**
 
 ## Strada (2)
 
@@ -940,9 +935,3 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Polish AI Data Rater](https://haszno.com/hu/allasok/kulso/77552) – Poland · remote · **78**
-
-## XTB (1)
-
-Haszno Score: **65**/100
-
-- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/427673) – Poland · **65**

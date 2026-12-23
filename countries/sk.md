@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,061 open jobs · 3,502 companies · Haszno Score 74/100 · 🆕 149 new in 24 h
+10,070 open jobs · 3,504 companies · Haszno Score 74/100 · 🆕 151 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,646)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,605)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,335 | 46 |
-| [Košice](sk/city-kosice.md) | 502 | 11 |
+| [Bratislava](sk/city-bratislava.md) | 2,341 | 48 |
+| [Košice](sk/city-kosice.md) | 503 | 11 |
 | [Nitra](sk/city-nitra.md) | 349 | 4 |
 | [Trnava](sk/city-trnava.md) | 270 | 4 |
 | [Žilina](sk/city-zilina.md) | 251 | 6 |
@@ -78,10 +78,10 @@
 | [Trebišov](sk/city-trebisov.md) | 25 |  |
 | [Zlaté Moravce](sk/city-zlate-moravce.md) | 25 |  |
 | [Horná Streda](sk/city-horna-streda.md) | 24 |  |
+| [Rožňava](sk/city-roznava.md) | 24 |  |
 | [Šurany](sk/city-surany.md) | 24 |  |
 | [Detva](sk/city-detva.md) | 23 |  |
 | [Ilava](sk/city-ilava.md) | 23 | 1 |
-| [Rožňava](sk/city-roznava.md) | 23 |  |
 | [Stará Turá](sk/city-stara-tura.md) | 23 |  |
 | [Voderady](sk/city-voderady.md) | 23 |  |
 | [Jaslovské Bohunice](sk/city-jaslovske-bohunice.md) | 22 |  |
@@ -101,7 +101,7 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,660 | 15 |
+| [Other places – Többi település](sk/city-other.md) | 1,661 | 15 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 374 | 8 |
 
 ## By sector – Szakterület szerint
@@ -109,21 +109,21 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 349 | 3 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,457 | 58 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,030 | 27 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,458 | 58 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,032 | 27 |
 | [Marketing](sk/sector-marketing.md) | 830 | 15 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 702 | 4 |
 | [IT](sk/sector-it.md) | 514 | 7 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 510 | 5 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 513 | 6 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 455 | 9 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 450 | 7 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 277 | 5 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 230 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 132 | 1 |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 133 | 1 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 121 | 2 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 | 2 |
 | [AI – MI](sk/sector-ai.md) | 56 |  |
-| [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 43 | 2 |
+| [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 | 3 |
 | [Translation – Fordítás](sk/sector-forditas.md) | 35 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 29 |  |
 | [Legal – Jog](sk/sector-jog.md) | 28 | 4 |
@@ -131,8 +131,10 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 | 1 |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (149)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (151)
 
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – KLARSTEIN (Berlin Brands Group) – Bratislava · remote · **76** · 🆕
 - [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
@@ -171,6 +173,4 @@
 - [Nastavovač vstrekolisov s platom až 2000€ + príplatky (m/ž)](https://haszno.com/hu/allasok/kulso/640570) – Manuvia, a. s. – Hlohovec · **76** · 🆕
 - [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Manuvia, a. s. – Slovakia · **68** · 🆕
 - [Špecialista oddelenia (ž/m) - Bratislava, Staré Mesto - Carlton](https://haszno.com/hu/allasok/kulso/640568) – BILLA s.r.o. – Bratislava · **82** · 🆕
-- [Vedúci predajne (ž/m) Trainee - Bratislava](https://haszno.com/hu/allasok/kulso/640567) – BILLA s.r.o. – Bratislava · **82** · 🆕
-- [Product Tester &amp; Tech/AI Sales Specialist (m/ž) – DAKA Soft (2 pozície)](https://haszno.com/hu/allasok/kulso/640566) – Cestovná kancelária DAKA, s.r.o. – Bojnická 18, Bratislava · **80** · 🆕
-- … 109 more, marked 🆕 in [the company list](sk/companies.md)
+- … 111 more, marked 🆕 in [the company list](sk/companies.md)

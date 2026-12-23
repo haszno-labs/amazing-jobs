@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-2,001 open jobs · 1,210 companies · Haszno Score 59/100 · 🆕 9 new in 24 h
+2,000 open jobs · 1,210 companies · Haszno Score 59/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7907,12 +7907,11 @@ Haszno Score: **57**/100
 
 - [Specijalista za digitalni marketing i...](https://haszno.com/hu/allasok/kulso/553673) – Beograd · **57**
 
-## Xsolla (2)
+## Xsolla (1)
 
 Haszno Score: **70**/100
 
 - [Staff Software Engineer (Identity &amp; Access Control)](https://haszno.com/hu/allasok/kulso/431786) – Serbia · **70**
-- [Software Development Director](https://haszno.com/hu/allasok/kulso/427645) – Serbia · **70**
 
 ## Yala Habibi d.o.o. (1)
 

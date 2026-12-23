@@ -18,9 +18,9 @@ Haszno Score: **66**/100
 
 ## Axelera AI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **73**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **76**
 
 ## Bizzcom s.r.o. (1)
 
@@ -43,9 +43,9 @@ Haszno Score: **67**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **76**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **71**
 
 ## ComAp Slovakia s.r.o. (1)
 

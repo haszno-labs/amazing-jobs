@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,106 open jobs · 1,075 companies · Haszno Score 67/100 · 🆕 64 new in 24 h
+4,105 open jobs · 1,073 companies · Haszno Score 67/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
 
+- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – LeTueLezioni – Italy · **77** · 🆕
 - [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Ecolab Inc. – Italy · **88** · 🆕
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Lexroom – Italy · remote · **84** · 🆕
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Lexroom – Italy · remote · **84** · 🆕
@@ -47,8 +48,7 @@
 - [ADDETTI CATERING AEREO- CENTRO COTTURA BOLOGNA](https://haszno.com/hu/allasok/kulso/636644) – Adecco Tourism &amp; Fashion Malpensa – Bologna (BO) · **62** · 🆕
 - [CUOCO/A CATERING AEREO - AEROPORTO NAPOLI](https://haszno.com/hu/allasok/kulso/636643) – Adecco Tourism &amp; Fashion Malpensa – Napoli (NA) · **62** · 🆕
 - [Manutentore junior](https://haszno.com/hu/allasok/kulso/636642) – Eurointerim Brusaporto – Seriate (BG) · **74** · 🆕
-- [Operatori di produzione](https://haszno.com/hu/allasok/kulso/636641) – Manpower POMEZIA (HUB) – provincia di Roma · **70** · 🆕
-- … 24 more, marked 🆕 in the company list (all parts)
+- … 25 more, marked 🆕 in the company list (all parts)
 
 ## AB Lavoro (12)
 
@@ -1796,12 +1796,6 @@ Haszno Score: **69**/100
 
 - [VIDEO MAKER](https://haszno.com/hu/allasok/kulso/589023) – Milan, Lombardy, Italy · **69**
 
-## Companial Companial (1)
-
-Haszno Score: **68**/100
-
-- [Partner Success Manager Italy](https://haszno.com/hu/allasok/kulso/427715) – Italy · **68**
-
 ## CPL &amp; Taylor by Synergos Srl (2)
 
 Haszno Score: **80**/100
@@ -2035,12 +2029,6 @@ Haszno Score: **67**/100
 - [ADDETTA/O LINEE DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/549816) – Capriate San Gervasio (BG) · **64**
 - [ADDETTA/O MENSA RELIGIOSA](https://haszno.com/hu/allasok/kulso/549404) – Orta San Giulio (NO) · **62**
 - [Digital Marketing Assistant](https://haszno.com/hu/allasok/kulso/548045) – Genova (GE) · **74**
-
-## Doosan (1)
-
-Haszno Score: **68**/100
-
-- [District Manager (Remote, IT)](https://haszno.com/hu/allasok/kulso/427720) – Italy · **68**
 
 ## During S.p.A. Filiale di Alba (33)
 
@@ -4535,13 +4523,14 @@ Haszno Score: **52**/100
 
 - [OSS CLINICA BRA](https://haszno.com/hu/allasok/kulso/557268) – Bra,in Provincia di Cuneo · **52**
 
-## LeTueLezioni (3)
+## LeTueLezioni (4)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **75**
-- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **75**
-- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **75**
+- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **77** · 🆕
+- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **77**
+- [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **77**
+- [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **77**
 
 ## Lexroom (7)
 

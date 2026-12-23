@@ -1,12 +1,26 @@
 # Peru
 
-13 open jobs · 6 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+16 open jobs · 9 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Atento – Peru · **75** · 🆕
+- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Partner Service SAC – Peru · **83** · 🆕
 - [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – SGS – Peru · **77** · 🆕
+
+## Atento (1)
+
+Haszno Score: **75**/100
+
+- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **75** · 🆕
+
+## Blacksmith Agency (1)
+
+Haszno Score: **72**/100
+
+- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **72**
 
 ## Marketeros Agencia (1)
 
@@ -30,6 +44,12 @@ Haszno Score: **69**/100
 - [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **65**
 - [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **65**
 - [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **75**
+
+## Partner Service SAC (1)
+
+Haszno Score: **83**/100
+
+- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **83** · 🆕
 
 ## Perform (1)
 

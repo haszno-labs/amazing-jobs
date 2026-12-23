@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-510 open jobs · 393 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+513 open jobs · 394 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
 - [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
 - [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – REHAU Industries s.r.o. – Kopčianska 82a, Petržalka · **80** · 🆕
 - [Asistentka / asistent vedenia spoločnosti](https://haszno.com/hu/allasok/kulso/636660) – RAI - INTERNACIONAL, s.r.o. – Vydrica, Žižkova, Bratislava · **79** · 🆕
@@ -703,6 +704,12 @@ Haszno Score: **67**/100
 Haszno Score: **74**/100
 
 - [Asistent/ka predaja šperkov a hodiniek v OC Južanka Trenčín, FRANK s.r.o.](https://haszno.com/hu/allasok/kulso/591710) – OZC Južanka, Generála Svobodu, Trenčín-Sídlisko Juh · **74**
+
+## Fronius Österreich (1)
+
+Haszno Score: **69**/100
+
+- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Trnava Region · **69**
 
 ## Fronius Slovensko s.r.o. (1)
 
@@ -2185,10 +2192,12 @@ Haszno Score: **77**/100
 
 - [Asistent predaja - TERRANOVA, Nitra](https://haszno.com/hu/allasok/kulso/574877) – Mlyny, Štefánikova trieda, Nitra · **77**
 
-## TESCO STORES SR, a.s. (12)
+## TESCO STORES SR, a.s. (14)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **74** · 🆕
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **74**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72** · 🆕
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **67**
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/592160) – Bratislava · **67**

@@ -1,6 +1,6 @@
 # Japan – Japán
 
-45 open jobs · 20 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+36 open jobs · 20 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,9 +15,9 @@ Haszno Score: **81**/100
 
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81** · 🆕
 
-## Akamai Technologies (10)
+## Akamai Technologies (9)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **77**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **77**
@@ -28,7 +28,6 @@ Haszno Score: **76**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **77**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **77**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **77**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/427553) – Japan · **70**
 
 ## Beyond Next Ventures (1)
 
@@ -100,20 +99,12 @@ Haszno Score: **83**/100
 
 - [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83**
 
-## ReachExt K.K. (10)
+## ReachExt K.K. (2)
 
 Haszno Score: **70**/100
 
 - [Lead Consultant - MFG Functional Consultant](https://haszno.com/hu/allasok/kulso/431735) – Japan · **70**
 - [PMO - NVI Infrastructure Industry](https://haszno.com/hu/allasok/kulso/431711) – Japan · **70**
-- [Open Systems Architect - Legacy Modernization](https://haszno.com/hu/allasok/kulso/427744) – Japan · **70**
-- [Senior Consultant- Anaplan Development &amp; Technical Support](https://haszno.com/hu/allasok/kulso/427716) – Japan · **70**
-- [Unit Manager HR](https://haszno.com/hu/allasok/kulso/427707) – Japan · **70**
-- [Finance Software Engineer](https://haszno.com/hu/allasok/kulso/427699) – Japan · **70**
-- [Customer Support - Insurance](https://haszno.com/hu/allasok/kulso/427663) – Japan · **70**
-- [Senior Consultant - OCI consultant](https://haszno.com/hu/allasok/kulso/427636) – Japan · **70**
-- [Mainframe Architect](https://haszno.com/hu/allasok/kulso/427632) – Japan · **70**
-- [Construction Project Manager](https://haszno.com/hu/allasok/kulso/427626) – Japan · **70**
 
 ## SAP (1)
 

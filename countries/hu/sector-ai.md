@@ -1,8 +1,14 @@
 # AI – MI · Hungary – Magyarország
 
-36 open jobs · 27 companies · Haszno Score 78/100
+37 open jobs · 28 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Axelera AI (1)
+
+Haszno Score: **76**/100
+
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **76**
 
 ## Bamboo Works (1)
 

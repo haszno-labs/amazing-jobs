@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-33 open jobs · 18 companies · Haszno Score 76/100
+32 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,9 +120,8 @@ Haszno Score: **79**/100
 
 - [Freelance Transcriptionist \| Hungarian Language (Task-Based)](https://haszno.com/hu/allasok/kulso/309313) – Hungary · remote · **79**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **58**/100
+Haszno Score: **63**/100
 
 - [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **63**
-- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/228311) – Hungary · remote · **53**

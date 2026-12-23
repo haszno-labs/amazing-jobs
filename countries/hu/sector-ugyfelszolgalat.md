@@ -1,13 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-167 open jobs · 116 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+168 open jobs · 117 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Furge Diak Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Raiffeisen Bank Zrt. – Nyíregyháza · **85** · 🆕
+- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Decathlon – Pécs · **78** · 🆕
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Dreher Sorgyarak Zrt. – Budapest · **75** · 🆕
 - [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Prezi – Hungary · remote · **71** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Concentrix – Pécs · remote · **80** · 🆕
@@ -153,6 +154,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Dunaharaszti · **73**
+
+## Decathlon (1)
+
+Haszno Score: **78**/100
+
+- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **78** · 🆕
 
 ## DeutschAkademie (1)
 
@@ -332,10 +339,11 @@ Haszno Score: **65**/100
 
 - [iREMS Customer Support Representative](https://haszno.com/hu/allasok/kulso/467399) – Hungary · **65**
 
-## K H Bank Zrt. (1)
+## K H Bank Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **87**/100
 
+- [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **90**
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **83**
 
 ## Kdb Bank Europa Zrt. (1)
@@ -413,12 +421,6 @@ Haszno Score: **83**/100
 Haszno Score: **70**/100
 
 - [IT Service Desk Agent with German](https://haszno.com/hu/allasok/kulso/601501) – Hungary · **70**
-
-## MET Group (1)
-
-Haszno Score: **60**/100
-
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/399280) – Hungary · **60**
 
 ## Mind-Diák Iskolaszövetkezet (8)
 
@@ -508,6 +510,12 @@ Haszno Score: **78**/100
 
 - [Ügyfélszolgálati specialista/Diszpécser](https://haszno.com/hu/allasok/kulso/572090) – Biatorbágy · **78**
 
+## OKX (1)
+
+Haszno Score: **81**/100
+
+- [Senior Agent, Customer Service (Polish Speaker)](https://haszno.com/hu/allasok/kulso/644150) – Budapest · **81**
+
 ## One Magyarország Zrt. (1)
 
 Haszno Score: **70**/100
@@ -557,9 +565,9 @@ Haszno Score: **71**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **78**
+- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **73**
 
 ## Profession Services (1)
 
@@ -575,9 +583,9 @@ Haszno Score: **85**/100
 
 ## Rockwool Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/366692) – Tapolca · **78**
+- [Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/366692) – Tapolca · **75**
 
 ## Rosenberger Automotive Cabling Kft. (1)
 
@@ -709,12 +717,11 @@ Haszno Score: **76**/100
 
 - [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **76**
 
-## Veeva Systems (2)
+## Veeva Systems (1)
 
 Haszno Score: **75**/100
 
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/351660) – Hungary · remote · **75**
-- [IT Consultant - System Analyst - Veeva Promomats](https://haszno.com/hu/allasok/kulso/334829) – Hungary · remote · **75**
 
 ## VELUX (3)
 

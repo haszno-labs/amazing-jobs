@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-26 open jobs · 24 companies · Haszno Score 75/100
+27 open jobs · 25 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -143,6 +143,12 @@ Haszno Score: **67**/100
 Haszno Score: **67**/100
 
 - [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **67**
+
+## Top-Estate Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **88**
 
 ## Tranzit Ker Zrt. (1)
 

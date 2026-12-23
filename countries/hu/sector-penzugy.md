@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-336 open jobs · 196 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+337 open jobs · 198 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – ADAMA Ltd. – Budapest · **84** · 🆕
 - [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Raiffeisen Bank Zrt. – Nyíregyháza · **85** · 🆕
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – SAP – Budapest · **76** · 🆕
 
@@ -33,6 +34,12 @@ Haszno Score: **75**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/358253) – Budapest · **75**
 
+## ADAMA Ltd. (1)
+
+Haszno Score: **84**/100
+
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **84** · 🆕
+
 ## Adecco Kft. (1)
 
 Haszno Score: **78**/100
@@ -56,6 +63,12 @@ Haszno Score: **70**/100
 Haszno Score: **84**/100
 
 - [Tax Manager](https://haszno.com/hu/allasok/kulso/599770) – Budapest · **84**
+
+## Alpiq (1)
+
+Haszno Score: **75**/100
+
+- [Short-Term Asset Trader](https://haszno.com/hu/allasok/kulso/644149) – Budapest · **75**
 
 ## Alpok Audit Bt. (1)
 
@@ -133,9 +146,9 @@ Haszno Score: **75**/100
 
 ## BMW Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Specialist Insurance Retail Area Manager](https://haszno.com/hu/allasok/kulso/407664) – Hungary · remote · **70**
+- [Specialist Insurance Retail Area Manager](https://haszno.com/hu/allasok/kulso/407664) – Hungary · remote · **73**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
@@ -180,12 +193,11 @@ Haszno Score: **78**/100
 
 - [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **78**
 
-## CapsLock (2)
+## CapsLock (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **81**
-- [Finance Director](https://haszno.com/hu/allasok/kulso/2865) – Hungary · remote · **76**
 
 ## Castrol (2)
 
@@ -517,9 +529,9 @@ Haszno Score: **82**/100
 
 ## HumanField Executive and Specialist Search (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **72**
+- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **67**
 
 ## Humanfield Kft. (2)
 

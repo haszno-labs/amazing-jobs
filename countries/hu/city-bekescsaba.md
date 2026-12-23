@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 79/100
+19 open jobs · 14 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,6 +46,12 @@ Haszno Score: **68**/100
 Haszno Score: **76**/100
 
 - [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **76**
+
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Üzletvezető-Békéscsaba és 80 km-es körzete](https://haszno.com/hu/allasok/kulso/644092) – Békéscsaba · **84**
 
 ## Magyar Allamkincstar (1)
 

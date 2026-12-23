@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,457 open jobs · 2,064 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+4,458 open jobs · 2,064 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4718,10 +4718,11 @@ Haszno Score: **80**/100
 
 - [Webeditor/ka a redaktor/ka pre portál ta3.com](https://haszno.com/hu/allasok/kulso/574831) – Kalinčiakova 33, Bratislava · **80**
 
-## TELUS Digital (1)
+## TELUS Digital (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Pracovník zákaznického servisu (m/f/d) s češtinou](https://haszno.com/hu/allasok/kulso/644009) – Bratislava · **81**
 - [Pracovník zákaznického servisu (m/f/d) s češtinou](https://haszno.com/hu/allasok/kulso/609147) – Remote work · **83**
 
 ## TEMPUS GROUP a.s. (10)

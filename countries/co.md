@@ -1,12 +1,13 @@
 # Colombia – Kolumbia
 
-35 open jobs · 22 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+35 open jobs · 23 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Mercado Libre – Bogotá, Capital District, Colombia · **69** · 🆕
+- [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – The Auctus Group – Colombia · **70** · 🆕
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Stefanini – Colombia · **77** · 🆕
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Check Point Software – Colombia · **75** · 🆕
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Applaudo – Colombia · **73** · 🆕
@@ -17,12 +18,11 @@ Haszno Score: **73**/100
 
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **73** · 🆕
 
-## Aprende Institute (2)
+## Aprende Institute (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **75**
-- [Docente Diseño de Cejas Remoto](https://haszno.com/hu/allasok/kulso/427612) – Colombia · **68**
 
 ## Check Point Software (1)
 
@@ -149,6 +149,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77** · 🆕
+
+## The Auctus Group (1)
+
+Haszno Score: **70**/100
+
+- [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **70** · 🆕
 
 ## Ualá (1)
 

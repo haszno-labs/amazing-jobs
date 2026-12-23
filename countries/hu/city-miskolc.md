@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-68 open jobs · 33 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
+69 open jobs · 34 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,6 +93,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **72**
+
+## Fogarasi Ép-Gépész Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **83**
 
 ## Guardians (1)
 

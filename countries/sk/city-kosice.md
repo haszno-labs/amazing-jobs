@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-502 open jobs · 237 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+503 open jobs · 238 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1100,9 +1100,9 @@ Haszno Score: **81**/100
 
 ## MinebeaMitsumi Europe (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **77**
+- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **72**
 
 ## MO Group, s. r. o. (1)
 
@@ -1665,6 +1665,12 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/581853) – Košice · **74**
+
+## Wolt (1)
+
+Haszno Score: **85**/100
+
+- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **85**
 
 ## Wolt Slovensko s. r. o. (1)
 

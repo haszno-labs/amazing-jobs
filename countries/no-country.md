@@ -1,54 +1,54 @@
 # Country not given – Ország nincs megadva
 
-6,148 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,149 open jobs · 3,163 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (115)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/644053) – Novartis India – Greater Hyderabad Area · **75** · 🆕
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Deloitte – Honolulu, HI · **76** · 🆕
+- [Vermögensbetreuer (m/w/d)](https://haszno.com/hu/allasok/kulso/643095) – Ostfriesische Volksbank eG – Leer · **84** · 🆕
+- [Editorial team lead](https://haszno.com/hu/allasok/kulso/643299) – AMICULUM – Ireland, United Kingdom · **73** · 🆕
+- [Support Specialist](https://haszno.com/hu/allasok/kulso/643301) – Backlight – Canada, United States · **75** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641209) – Deloitte – Louisville, KY · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641207) – Deloitte – Jersey City, NJ · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641205) – Deloitte – Wichita, KS · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641204) – Deloitte – Minneapolis, MN · **78** · 🆕
 - [Manager AI Expert F/H](https://haszno.com/hu/allasok/kulso/641203) – Deloitte – Mechouar, Casablanca-Settat, Morocco · **76** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641202) – Deloitte – Inglewood, CA · **78** · 🆕
+- [Senior Consultant\*/ Manager\* - Insurance (m/w/d)](https://haszno.com/hu/allasok/kulso/643111) – capco · **70** · 🆕
+- [(Senior) Consultant\* - Meldewesen / Regulatory Reporting](https://haszno.com/hu/allasok/kulso/643110) – capco · **70** · 🆕
+- [(Senior) Consultant\* - SEPA-Payments](https://haszno.com/hu/allasok/kulso/643107) – capco · **70** · 🆕
+- [Software Developer – Junior to Senior (LATAM)](https://haszno.com/hu/allasok/kulso/643326) – NetForemost, Inc – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **78** · 🆕
+- [(Senior) Projektmanager\:in Onboarding &amp; Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/643114) – Ralph – Berlin HQ · **78** · 🆕
+- [Manager, AI Transformation Portfolio](https://haszno.com/hu/allasok/kulso/643333) – International Rescue Committee – Colombia, United Kingdom, United States · **75** · 🆕
+- [Director, AI Transformation](https://haszno.com/hu/allasok/kulso/643336) – Human Agency – Canada, United States · **70** · 🆕
+- [Research and Science Editor](https://haszno.com/hu/allasok/kulso/644673) – Nebius – Remote - Europe · **82** · 🆕
+- [Editorial Partnerships Lead](https://haszno.com/hu/allasok/kulso/644666) – Nebius – Remote - Europe · **82** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/639775) – Deloitte – Honolulu, HI · **78** · 🆕
+- [Junior 1st Level Support Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/643144) – JobRad® Loop – Kabelsketal · **73** · 🆕
+- [Senior Observability &amp; Monitoring Engineer – Bilingual (Remote-LATAM)](https://haszno.com/hu/allasok/kulso/643372) – Pearster – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
+- [Design Content Producer, Healthcare](https://haszno.com/hu/allasok/kulso/643375) – Power Digital Marketing – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77** · 🆕
 - [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/641223) – VGW EU – Europe Remote · **86** · 🆕
+- [Softwareentwickler C\#/.NET – Prüf- und Produktionssysteme (m/w/d)](https://haszno.com/hu/allasok/kulso/643150) – Smart Battery Solutions GmbH – Kleinostheim · **79** · 🆕
+- [Sales Director (B2G, Law Enforcement - APAC)](https://haszno.com/hu/allasok/kulso/643393) – TRG Research and Development – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **75** · 🆕
+- [Werkstudent Human Resources (m/w/d)](https://haszno.com/hu/allasok/kulso/643159) – Evertaste GmbH – Alzey · **77** · 🆕
 - [US Manager Call Center](https://haszno.com/hu/allasok/kulso/637964) – Kodland – Argentina, Brazil · **77** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/637765) – Cloud Reboot – Tampa, FL · **71** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/637764) – SAP – Palo Alto, CA · **76** · 🆕
+- [HR Business Partner in Teilzeit 20 – 25 Std. (m/w/d)](https://haszno.com/hu/allasok/kulso/643187) – Waldemar Link GmbH &amp; Co. KG – Norderstedt · **82** · 🆕
+- [(Senior) Technical Project Manager - Electronics Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/643191) – Quantum-Systems GmbH – Gilching · **90** · 🆕
 - [(Junior) Online-Vertrieb / E-Commerce Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/637775) – Ardap Care GmbH – Bocholt · **77** · 🆕
-- [Firmenkundenberater (m/w/d) Binnenschifffahrt](https://haszno.com/hu/allasok/kulso/637773) – Ostfriesische Volksbank eG – Duisburg · **81** · 🆕
+- [Firmenkundenberater (m/w/d) Binnenschifffahrt](https://haszno.com/hu/allasok/kulso/637773) – Ostfriesische Volksbank eG – Duisburg · **84** · 🆕
 - [HR Business Partner &amp; Vertragsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/637772) – VOLENTUM Deutschland GmbH – Wolfsburg · **82** · 🆕
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/637778) – Tipico – Halle (Saale) · **78** · 🆕
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/637777) – Tipico – Osnabrück · **78** · 🆕
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/637776) – Tipico – Halle (Saale) · **78** · 🆕
 - [Staff AI Engineer, Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/635895) – Rubrik – Palo Alto, CA · **80** · 🆕
 - [Embedded Systems Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/637779) – PCB Arts GmbH – Fürth · **79** · 🆕
-- [IT-Projektmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/637782) – Connectyd GmbH – Filderstadt · **81** · 🆕
-- [V108C Personal Injury Case Manager IV](https://haszno.com/hu/allasok/kulso/638004) – Job Duck – Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States · **77** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/638015) – Harris – Canada, United States · **77** · 🆕
-- [EverPro- Business System Analyst (Remote US)](https://haszno.com/hu/allasok/kulso/638020) – EverCommerce – Canada, United States · **73** · 🆕
-- [Principal AI Security Consultant](https://haszno.com/hu/allasok/kulso/635852) – ControlPlane – Remote and/or London (right to work in UK or EU required) · **89** · 🆕
-- [Werkstudent Identifizierung (w/m/d)](https://haszno.com/hu/allasok/kulso/637784) – secupay AG – Pulsnitz · **80** · 🆕
-- [Werkstudent IT-Security – ISO 27001 Zertifizierung (m/w/x)](https://haszno.com/hu/allasok/kulso/637788) – WIANCO – Darmstadt · **74** · 🆕
-- [Principal Consultant - Supply Chain Security](https://haszno.com/hu/allasok/kulso/635853) – ControlPlane – Remote and/or London (right to work in UK or EU required) · **91** · 🆕
-- [LMS Technical Maintenance &amp; Development Specialist / Partner](https://haszno.com/hu/allasok/kulso/638035) – Inco Network – France, Germany, Italy, Poland, United Kingdom · **70** · 🆕
-- [Staff Product Designer, AI Models](https://haszno.com/hu/allasok/kulso/638036) – GitLab – Israel, Poland, United Kingdom · **80** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/635315) – techcarrot – Greater Chennai Area · **75** · 🆕
-- [Projektleiter TGA (m/w/d)](https://haszno.com/hu/allasok/kulso/637793) – zeitgeist districts gmbh – Essenbach · **81** · 🆕
-- [Referent Online-Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/637792) – Optigrün international AG – Krauchenwies · **79** · 🆕
-- [Mitarbeiter im Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/637790) – secupay AG – Pulsnitz · **82** · 🆕
-- [Product Manager (m/f/d) – Air, Land &amp; Sea](https://haszno.com/hu/allasok/kulso/637796) – Quantum-Systems GmbH – Gilching · **90** · 🆕
-- [Director \| Transition &amp; Transformation \| Kosovo or Bulgaria-based \| GERMAN &amp; Eng](https://haszno.com/hu/allasok/kulso/638069) – Sutherland – Bulgaria, Kosovo · **73** · 🆕
-- [Virtual Data &amp; Transcription Support Specialist](https://haszno.com/hu/allasok/kulso/638071) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
-- [Administrative Operations Assistant (Remote, U.S./Canada)](https://haszno.com/hu/allasok/kulso/638075) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
-- [Home-Based Data Entry &amp; Typing Operations Associate](https://haszno.com/hu/allasok/kulso/638074) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
-- [Remote Office Support Specialist](https://haszno.com/hu/allasok/kulso/638072) – BINUS UNIVERSITY – Canada, United States · **75** · 🆕
-- [Bausoftware-Consultant &amp; Trainer (m/w/d) - Bauingenieure &amp; Architekten](https://haszno.com/hu/allasok/kulso/637800) – promosie GmbH – Riedbach · **81** · 🆕
-- … 63 more, marked 🆕 in the company list (all parts)
+- … 75 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -1236,10 +1236,11 @@ Haszno Score: **71**/100
 - [Biostatistics Director, Oncology Biosimilars- US Remote](https://haszno.com/hu/allasok/kulso/460599) – United States · **70**
 - [Graduate Intern - Regulatory Affairs - Obesity](https://haszno.com/hu/allasok/kulso/439549) – United States · **70**
 
-## AMICULUM (2)
+## AMICULUM (3)
 
 Haszno Score: **73**/100
 
+- [Editorial team lead](https://haszno.com/hu/allasok/kulso/643299) – Ireland, United Kingdom · **73** · 🆕
 - [Experienced medical writer](https://haszno.com/hu/allasok/kulso/631243) – Ireland, United Kingdom · **73** · 🆕
 - [Experienced account manager](https://haszno.com/hu/allasok/kulso/631213) – Ireland, United Kingdom · **73** · 🆕
 
@@ -1745,10 +1746,10 @@ Haszno Score: **68**/100
 
 ## ASG (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/597155) – Remote (UK or EU). Applicants must be based in, and eligible to work in, the UK or EU. · **87**
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/477247) – Canada, United States · **66**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/597155) – Remote (UK or EU). Applicants must be based in, and eligible to work in, the UK or EU. · **89**
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/477247) – Canada, United States · **68**
 
 ## AspenTech (1)
 
@@ -1843,12 +1844,12 @@ Haszno Score: **81**/100
 
 ## Atento (4)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Ventas call gestion remoto de lunes a sabado horario ful time/ planilla completa](https://haszno.com/hu/allasok/kulso/517198) – Peru · **72**
-- [Trabaja desde casa/ Portabilidad / Comisiones Ilimitadas / con o sin Experiencia](https://haszno.com/hu/allasok/kulso/513210) – Peru · **72**
-- [Especialista em Retenção (Grupo Educacional) - Unidade Cabula (Home Office)](https://haszno.com/hu/allasok/kulso/504928) – Brazil · **72**
-- [Trabajo desde casa de lunes a sabado de 9am a 6m full time planilla completa - L](https://haszno.com/hu/allasok/kulso/492456) – Peru · **72**
+- [Ventas call gestion remoto de lunes a sabado horario ful time/ planilla completa](https://haszno.com/hu/allasok/kulso/517198) – Peru · **70**
+- [Trabaja desde casa/ Portabilidad / Comisiones Ilimitadas / con o sin Experiencia](https://haszno.com/hu/allasok/kulso/513210) – Peru · **70**
+- [Especialista em Retenção (Grupo Educacional) - Unidade Cabula (Home Office)](https://haszno.com/hu/allasok/kulso/504928) – Brazil · **70**
+- [Trabajo desde casa de lunes a sabado de 9am a 6m full time planilla completa - L](https://haszno.com/hu/allasok/kulso/492456) – Peru · **70**
 
 ## athenahealth (3)
 
@@ -1995,7 +1996,7 @@ Haszno Score: **75**/100
 
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/456027) – Munich · **75**
 
-## Auto1Group (12)
+## Auto1Group (8)
 
 Haszno Score: **74**/100
 
@@ -2007,10 +2008,6 @@ Haszno Score: **74**/100
 - [Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)](https://haszno.com/hu/allasok/kulso/472792) · **61**
 - [Senior Mitarbeiter\:in im 1st Level Kundenservice – Remote deutschlandweit (d/m/w](https://haszno.com/hu/allasok/kulso/460519) – Germany · **68**
 - [Senior Mitarbeiter\:in im 1st Level Kundenservice – Remote deutschlandweit (d/m/w)](https://haszno.com/hu/allasok/kulso/439313) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **69**
-- [Senior Brand Marketing Manager (f/m/x) - French speaking](https://haszno.com/hu/allasok/kulso/410586) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **75**
-- [Senior Brand Marketing Manager (f/m/x) - German speaking](https://haszno.com/hu/allasok/kulso/410585) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **75**
-- [Senior Brand Marketing Manager (f/m/x) - Italian speaking](https://haszno.com/hu/allasok/kulso/410584) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **75**
-- [Senior Brand Marketing Manager (f/m/x) - Spanish speaking](https://haszno.com/hu/allasok/kulso/410583) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **75**
 
 ## Autocorp.ai (1)
 
@@ -2193,12 +2190,6 @@ Haszno Score: **68**/100
 - [Design Engineer (m/w/d), Teil- oder Vollzeit, Remote](https://haszno.com/hu/allasok/kulso/456284) – Germany · **68**
 - [Product Designer UX/UI (m/w/d), Teil- oder Vollzeit, Remote](https://haszno.com/hu/allasok/kulso/452161) – Germany · **68**
 
-## Azul (1)
-
-Haszno Score: **71**/100
-
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/427591) – Canada, United States · **71**
-
 ## Azumo (1)
 
 Haszno Score: **65**/100
@@ -2260,6 +2251,12 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Werkstudent (m/w/d) im Brand Management und Social Media-Marketing](https://haszno.com/hu/allasok/kulso/443703) – Mainz-Kastel · **74**
+
+## Backlight (1)
+
+Haszno Score: **75**/100
+
+- [Support Specialist](https://haszno.com/hu/allasok/kulso/643301) – Canada, United States · **75** · 🆕
 
 ## Backline Alliance (1)
 
@@ -2385,9 +2382,9 @@ Haszno Score: **65**/100
 
 ## Batch Robotics GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Forward Deployed Robotics Engineer – Hardware, Software &amp; Customer Installations (m/f/d)](https://haszno.com/hu/allasok/kulso/477008) – Munich · **72**
+- [Forward Deployed Robotics Engineer – Hardware, Software &amp; Customer Installations (m/f/d)](https://haszno.com/hu/allasok/kulso/477008) – Munich · **77**
 
 ## Bath Planet (1)
 
@@ -2655,13 +2652,12 @@ Haszno Score: **68**/100
 - [Desenvolvedor (a) Backend Sênior - Java e IA (Remoto)](https://haszno.com/hu/allasok/kulso/509245) – Brazil · **68**
 - [Desenvolvedor Fullstack \| Agentes de IA (Remoto)](https://haszno.com/hu/allasok/kulso/489140) – Brazil · **68**
 
-## BeyondTrust (3)
+## BeyondTrust (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Account Executive II](https://haszno.com/hu/allasok/kulso/496485) – Spain · **70**
 - [GTM Recruiter (3 month Contract)](https://haszno.com/hu/allasok/kulso/485588) – United States · **70**
-- [Sr Product Manager](https://haszno.com/hu/allasok/kulso/427677) – Canada, United States · **68**
 
 ## BFA Global (1)
 
@@ -2879,13 +2875,6 @@ Haszno Score: **68**/100
 
 - [Staff Software Engineer, Frontend](https://haszno.com/hu/allasok/kulso/452245) – Albania, Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Ireland, Italy, Kosovo, Malta, Montenegro, Portugal, Romania, Serbia, South Africa, Spain · **68**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/452233) – Albania, Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Ireland, Italy, Kosovo, Malta, Montenegro, Portugal, Romania, Serbia, Spain · **68**
-
-## Bloom (2)
-
-Haszno Score: **68**/100
-
-- [VP of Marketing \| Poppy &amp; Peonies](https://haszno.com/hu/allasok/kulso/427712) – Canada, United States · **68**
-- [Director of Brand &amp; Social \| Poppy &amp; Peonies](https://haszno.com/hu/allasok/kulso/427654) – Canada, United States · **68**
 
 ## Bloom Future (1)
 
@@ -3191,12 +3180,11 @@ Haszno Score: **65**/100
 - [Founder's Associate (m/w/d) Unternehmensnachfolge · Werkstudent](https://haszno.com/hu/allasok/kulso/477013) – Munich · **65**
 - [Founder's Associate (m/w/d) Unternehmensnachfolge · Pflichtpraktikum in Vollzeit](https://haszno.com/hu/allasok/kulso/477010) – Munich · **65**
 
-## BROADMIND (2)
+## BROADMIND (1)
 
 Haszno Score: **68**/100
 
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/456271) – United States · **68**
-- [PR Specialist](https://haszno.com/hu/allasok/kulso/456263) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **68**
 
 ## BrowserStack (1)
 
@@ -3495,16 +3483,19 @@ Haszno Score: **68**/100
 
 - [Real Estate Receiver](https://haszno.com/hu/allasok/kulso/492360) – United States · **68**
 
-## capco (6)
+## capco (9)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598239) · **74**
-- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598238) · **72**
-- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598237) · **74**
-- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598236) · **74**
-- [Senior Microsoft Dynamics Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/598235) · **74**
-- [Senior Microsoft Dynamics Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/598234) · **74**
+- [Senior Consultant\*/ Manager\* - Insurance (m/w/d)](https://haszno.com/hu/allasok/kulso/643111) · **70** · 🆕
+- [(Senior) Consultant\* - Meldewesen / Regulatory Reporting](https://haszno.com/hu/allasok/kulso/643110) · **70** · 🆕
+- [(Senior) Consultant\* - SEPA-Payments](https://haszno.com/hu/allasok/kulso/643107) · **70** · 🆕
+- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598239) · **72**
+- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598238) · **70**
+- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598237) · **72**
+- [Senior Business Analyst\* – Wealth Management &amp; Advisory Platforms](https://haszno.com/hu/allasok/kulso/598236) · **72**
+- [Senior Microsoft Dynamics Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/598235) · **72**
+- [Senior Microsoft Dynamics Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/598234) · **72**
 
 ## Capgemini Technology Services (23)
 
@@ -3540,10 +3531,11 @@ Haszno Score: **65**/100
 
 - [Communications Consultant – Large Projects Lead](https://haszno.com/hu/allasok/kulso/439500) – United Kingdom · **65**
 
-## Capital One (6)
+## Capital One (7)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [AI Engineer 5 (Gen AI SDK\: Agentic AI, Guardrails, Evaluation)](https://haszno.com/hu/allasok/kulso/644696) – McLean, VA · **80**
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/594839) – McLean, VA · **80**
 - [AI Engineer 5 (AI Foundations\: Evaluations and Agentic Workflows)](https://haszno.com/hu/allasok/kulso/594831) – McLean, VA · **80**
 - [Full-stack Engineer 5, Shopping Tech](https://haszno.com/hu/allasok/kulso/517267) – United States · **72**
@@ -3883,15 +3875,15 @@ Haszno Score: **71**/100
 
 ## Cerby, Inc. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Staff Backend Engineer – Access Management](https://haszno.com/hu/allasok/kulso/504795) – United States · **76**
+- [Staff Backend Engineer – Access Management](https://haszno.com/hu/allasok/kulso/504795) – United States · **78**
 
 ## Cercina Studio (1)
 
 Haszno Score: **69**/100
 
-- [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Tunis, Tunisia · **69** · 🆕
+- [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Tunis, Tunisia · **69**
 
 ## Cerence (1)
 
@@ -4101,29 +4093,29 @@ Haszno Score: **65**/100
 
 ## cigus GmbH (21)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Software Asset Manager / IT-Lizenzmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/622248) – Laupheim · **82**
-- [Application Engineer Software / Applikationsingenieur Software (m/w/d)](https://haszno.com/hu/allasok/kulso/622216) – Roßdorf · **82**
-- [Software Project Lead – Embedded Solutions (m/w/d)](https://haszno.com/hu/allasok/kulso/622215) – Oberkochen · **82**
-- [SPS-Softwareentwickler (m/w/d) Rockwell Automation](https://haszno.com/hu/allasok/kulso/477088) – Crailsheim, Baden-Württemberg, Deutschland · **77**
-- [Mechanikentwickler Tool- und Handhabungssysteme (m/w/d)](https://haszno.com/hu/allasok/kulso/477087) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Systemtestingenieur – Elektronenmikroskopie und Wafer-Inspektion (m/w/d)](https://haszno.com/hu/allasok/kulso/477086) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Senior Softwareentwickler C\# / .NET für Montage- und Justageprozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/477085) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Technical Architect LPP Source (m/w/d)](https://haszno.com/hu/allasok/kulso/477084) – Jena, Thüringen, Deutschland · **77**
-- [Softwareentwickler C\# / .NET für Montage- und Justageprozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/477083) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Product Owner Softwareentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/477082) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Requirements Engineer Software (m/w/d)](https://haszno.com/hu/allasok/kulso/477081) – Oberkochen, Baden-Württemberg, Deutschland · **77**
-- [Projektleiter Software Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/477080) – Oberkochen, Baden-Württemberg, Deutschland · **77**
-- [Embedded Software Test Development Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/477079) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Softwareentwickler für Tools und Anwendungen / C\# (m/w/d)](https://haszno.com/hu/allasok/kulso/477078) – Tettnang, Baden-Württemberg, Deutschland · **75**
-- [Softwareentwickler Embedded Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/477077) – Tettnang, Baden-Württemberg, Deutschland · **75**
-- [Entwickler Reparaturprozesse für photolithographische Masken (m/w/d)](https://haszno.com/hu/allasok/kulso/477076) – Roßdorf, Hessen, Deutschland · **75**
-- [Senior Development Engineer – Verbindungstechnologie (m/w/d)](https://haszno.com/hu/allasok/kulso/477075) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Application &amp; Automation Engineer Prozessoptimierung / Aqualogic® (m/w/d)](https://haszno.com/hu/allasok/kulso/477074) – Rimpar , Bayern, Deutschland · **75**
-- [AI &amp; Data Science Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/477072) – Oberkochen, Baden-Württemberg, Deutschland · **75**
-- [Senior Automation Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/477071) – Isny im Allgäu, Baden-Württemberg, Deutschland · **75**
-- [Produktmanager Satellitenkommunikation (m/w/d)](https://haszno.com/hu/allasok/kulso/477070) – Immenstaad am Bodensee, Baden-Württemberg, Deutschland · **75**
+- [Senior Software Asset Manager / IT-Lizenzmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/622248) – Laupheim · **84**
+- [Application Engineer Software / Applikationsingenieur Software (m/w/d)](https://haszno.com/hu/allasok/kulso/622216) – Roßdorf · **84**
+- [Software Project Lead – Embedded Solutions (m/w/d)](https://haszno.com/hu/allasok/kulso/622215) – Oberkochen · **84**
+- [SPS-Softwareentwickler (m/w/d) Rockwell Automation](https://haszno.com/hu/allasok/kulso/477088) – Crailsheim, Baden-Württemberg, Deutschland · **79**
+- [Mechanikentwickler Tool- und Handhabungssysteme (m/w/d)](https://haszno.com/hu/allasok/kulso/477087) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Systemtestingenieur – Elektronenmikroskopie und Wafer-Inspektion (m/w/d)](https://haszno.com/hu/allasok/kulso/477086) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Senior Softwareentwickler C\# / .NET für Montage- und Justageprozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/477085) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Technical Architect LPP Source (m/w/d)](https://haszno.com/hu/allasok/kulso/477084) – Jena, Thüringen, Deutschland · **79**
+- [Softwareentwickler C\# / .NET für Montage- und Justageprozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/477083) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Product Owner Softwareentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/477082) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Requirements Engineer Software (m/w/d)](https://haszno.com/hu/allasok/kulso/477081) – Oberkochen, Baden-Württemberg, Deutschland · **79**
+- [Projektleiter Software Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/477080) – Oberkochen, Baden-Württemberg, Deutschland · **79**
+- [Embedded Software Test Development Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/477079) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Softwareentwickler für Tools und Anwendungen / C\# (m/w/d)](https://haszno.com/hu/allasok/kulso/477078) – Tettnang, Baden-Württemberg, Deutschland · **77**
+- [Softwareentwickler Embedded Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/477077) – Tettnang, Baden-Württemberg, Deutschland · **77**
+- [Entwickler Reparaturprozesse für photolithographische Masken (m/w/d)](https://haszno.com/hu/allasok/kulso/477076) – Roßdorf, Hessen, Deutschland · **77**
+- [Senior Development Engineer – Verbindungstechnologie (m/w/d)](https://haszno.com/hu/allasok/kulso/477075) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Application &amp; Automation Engineer Prozessoptimierung / Aqualogic® (m/w/d)](https://haszno.com/hu/allasok/kulso/477074) – Rimpar , Bayern, Deutschland · **77**
+- [AI &amp; Data Science Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/477072) – Oberkochen, Baden-Württemberg, Deutschland · **77**
+- [Senior Automation Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/477071) – Isny im Allgäu, Baden-Württemberg, Deutschland · **77**
+- [Produktmanager Satellitenkommunikation (m/w/d)](https://haszno.com/hu/allasok/kulso/477070) – Immenstaad am Bodensee, Baden-Württemberg, Deutschland · **77**
 
 ## Cimpress/Vista (1)
 
@@ -4379,7 +4371,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/637765) – Tampa, FL · **71** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/637765) – Tampa, FL · **71**
 
 ## Cloud Sangha (1)
 
@@ -5512,10 +5504,10 @@ Haszno Score: **55**/100
 
 ## Danaher (12)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/525731) – Ireland, United Kingdom · **77**
-- [Channel Partner Manager – Africa](https://haszno.com/hu/allasok/kulso/525616) – Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cô · **77**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/525731) – Ireland, United Kingdom · **72**
+- [Channel Partner Manager – Africa](https://haszno.com/hu/allasok/kulso/525616) – Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cô · **72**
 - [Principal Engineer, Application Security - USA Remote](https://haszno.com/hu/allasok/kulso/521276) – United States · **72**
 - [Senior Customer Technical Support Specialist - 2nd Shift- REMOTE](https://haszno.com/hu/allasok/kulso/492480) – United States · **72**
 - [Staff Medical &amp; Scientific Affairs Liaison - Cardiometabolic](https://haszno.com/hu/allasok/kulso/489298) – United States · **72**
@@ -5623,11 +5615,11 @@ Haszno Score: **76**/100
 
 ## Datavant (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Coding Consultant Outpatient - PRN - Sign On Bonus($1000-$1500)](https://haszno.com/hu/allasok/kulso/464663) – United States · **68**
-- [Human Resource Generalist](https://haszno.com/hu/allasok/kulso/460517) – United States · **68**
-- [CPC- Processor Customer Support- 9095](https://haszno.com/hu/allasok/kulso/439526) – United States · **68**
+- [Coding Consultant Outpatient - PRN - Sign On Bonus($1000-$1500)](https://haszno.com/hu/allasok/kulso/464663) – United States · **70**
+- [Human Resource Generalist](https://haszno.com/hu/allasok/kulso/460517) – United States · **70**
+- [CPC- Processor Customer Support- 9095](https://haszno.com/hu/allasok/kulso/439526) – United States · **70**
 
 ## David Kennedy Recruitment (2)
 
@@ -5781,10 +5773,11 @@ Haszno Score: **61**/100
 
 - [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **61**
 
-## Deloitte (19)
+## Deloitte (20)
 
 Haszno Score: **77**/100
 
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Honolulu, HI · **76** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641209) – Louisville, KY · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641207) – Jersey City, NJ · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641205) – Wichita, KS · **78** · 🆕
@@ -6120,11 +6113,11 @@ Haszno Score: **65**/100
 
 ## Distribusion Technologies GmbH (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [(Senior) Technical Customer Support Agent - French Speaking (all genders)](https://haszno.com/hu/allasok/kulso/622433) – Brazil, Chile, Colombia, Mexico · **81**
 - [Senior Application Security Engineer (all genders)](https://haszno.com/hu/allasok/kulso/509250) – Germany, Italy, Poland, Portugal, Spain · **76**
-- [Lead Technical Product Manager, Rail Integrations (all genders)](https://haszno.com/hu/allasok/kulso/481053) – Berlin · **71**
+- [Lead Technical Product Manager, Rail Integrations (all genders)](https://haszno.com/hu/allasok/kulso/481053) – Berlin · **69**
 
 ## Diversified (1)
 
@@ -7201,6 +7194,12 @@ Haszno Score: **79**/100
 - [Content Creator &amp; Social Media Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/509012) – Konstanz · **79**
 - [Online Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/504598) – Konstanz · **79**
 
+## Evertaste GmbH (1)
+
+Haszno Score: **77**/100
+
+- [Werkstudent Human Resources (m/w/d)](https://haszno.com/hu/allasok/kulso/643159) – Alzey · **77** · 🆕
+
 ## EverTrue (1)
 
 Haszno Score: **68**/100
@@ -7388,12 +7387,6 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [AU HR and Payroll Admin (Xero) WFH](https://haszno.com/hu/allasok/kulso/456328) – Australia · **65**
-
-## Express Chipping (1)
-
-Haszno Score: **65**/100
-
-- [Freelance Marketing Graphic Designer &amp; Short-Form Video Editor](https://haszno.com/hu/allasok/kulso/427660) – Argentina, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Mexico, Nicaragua, Peru, United States, Venezuela · **65**
 
 ## Extra &amp; Bold GmbH (1)
 
@@ -7727,11 +7720,11 @@ Haszno Score: **65**/100
 
 ## FlexIT Consulting GmbH (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [IT-Leiter / Head of IT (m/w/d) – Infrastruktur &amp; Digitalisierung](https://haszno.com/hu/allasok/kulso/492188) – Blomberg · **77**
-- [KI-Testmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/488924) – Cologne · **75**
-- [Group IT Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/477018) – Hagen · **73**
+- [IT-Leiter / Head of IT (m/w/d) – Infrastruktur &amp; Digitalisierung](https://haszno.com/hu/allasok/kulso/492188) – Blomberg · **79**
+- [KI-Testmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/488924) – Cologne · **77**
+- [Group IT Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/477018) – Hagen · **75**
 
 ## Flight Centre Travel Group (12)
 
@@ -7934,12 +7927,11 @@ Haszno Score: **68**/100
 - [Ingénieur calculs mécaniques (H/F)](https://haszno.com/hu/allasok/kulso/447956) – Belgium · **68**
 - [Chef de projet Système Ferroviaire (H/F)](https://haszno.com/hu/allasok/kulso/439627) – France · **68**
 
-## Fortinet (2)
+## Fortinet (1)
 
 Haszno Score: **70**/100
 
 - [Solution Architect - SASE/SDWAN - Territory Sales](https://haszno.com/hu/allasok/kulso/444004) – Germany · **70**
-- [Systems Engineer](https://haszno.com/hu/allasok/kulso/427556) – El Salvador · **70**
 
 ## Fortive (7)
 
@@ -8218,9 +8210,9 @@ Haszno Score: **73**/100
 
 ## gaiia (1)
 
-Haszno Score: **63**/100
+Haszno Score: **68**/100
 
-- [Head of Security](https://haszno.com/hu/allasok/kulso/477195) – Canada · **63**
+- [Head of Security](https://haszno.com/hu/allasok/kulso/477195) – Canada · **68**
 
 ## Gainwell Technologies (2)
 
@@ -9353,10 +9345,10 @@ Haszno Score: **65**/100
 
 ## HighLevel (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Lead Security Engineer - Penetration Testing &amp; AI Security](https://haszno.com/hu/allasok/kulso/485529) – India · **68**
-- [Director, SDET](https://haszno.com/hu/allasok/kulso/481269) – India · **68**
+- [Lead Security Engineer - Penetration Testing &amp; AI Security](https://haszno.com/hu/allasok/kulso/485529) – India · **70**
+- [Director, SDET](https://haszno.com/hu/allasok/kulso/481269) – India · **70**
 
 ## Highlight (1)
 
@@ -9557,6 +9549,12 @@ Haszno Score: **73**/100
 - [Head of Creator Management (m/w/d)](https://haszno.com/hu/allasok/kulso/476965) – Berlin · **69**
 - [Data Platform Engineer (m/w/d) MS Fabric](https://haszno.com/hu/allasok/kulso/456008) – Landsberg am Lech · **71**
 
+## Human Agency (1)
+
+Haszno Score: **70**/100
+
+- [Director, AI Transformation](https://haszno.com/hu/allasok/kulso/643336) – Canada, United States · **70** · 🆕
+
 ## Human8 (1)
 
 Haszno Score: **65**/100
@@ -9681,3 +9679,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Softwareentwickler (m/w/d)](https://haszno.com/hu/allasok/kulso/464422) – Schutterwald, Baden-Württemberg, Deutschland · **77**
+
+## HyPlus Technology GmbH (4)
+
+Haszno Score: **78**/100
+
+- [Senior Data Scientist (m/w/d)](https://haszno.com/hu/allasok/kulso/443645) – Ratingen, Nordrhein-Westfalen, Germany · **77**
+- [Data Analyst (m/w/d)](https://haszno.com/hu/allasok/kulso/443644) – Ratingen, Nordrhein-Westfalen, Germany · **77**
+- [Senior Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/443643) – Ratingen, Nordrhein-Westfalen, Germany · **79**
+- [Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/443642) – Ratingen, Nordrhein-Westfalen, Germany · **79**

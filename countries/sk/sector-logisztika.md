@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-132 open jobs · 98 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+133 open jobs · 99 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -327,6 +327,12 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Lead Strategic Buyer (Fluent German &amp; English)](https://haszno.com/hu/allasok/kulso/580615) – KraussMaffei Technologies, Ulica priemyselná, Sučany · **74**
+
+## Lenovo (1)
+
+Haszno Score: **78**/100
+
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
 
 ## Lenovo (Slovakia) s.r.o. (1)
 

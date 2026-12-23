@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-180 open jobs · 119 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+182 open jobs · 119 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,12 +75,12 @@ Haszno Score: **78**/100
 
 - [Marketing &amp; Brand Coordinator](https://haszno.com/hu/allasok/kulso/375368) – Budapest · **78**
 
-## Biotechusa Kft. (2)
+## BioTech Usa Kft (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **73**
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **83**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **86**
 
 ## Bosch (3)
 
@@ -117,9 +117,9 @@ Haszno Score: **87**/100
 
 ## Central Médiacsoport Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **78**
+- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **73**
 
 ## Cib Bank Zrt. (3)
 
@@ -248,10 +248,12 @@ Haszno Score: **83**/100
 - [Field Marketing Specialist (Events)](https://haszno.com/hu/allasok/kulso/44028) – Budapest, Hungary · **75**
 - [Event Marketing Manager (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44027) – Budapest, Hungary · **75**
 
-## Four Seasons (2)
+## Four Seasons (4)
 
 Haszno Score: **74**/100
 
+- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/644091) – Budapest · **74**
+- [Social Media Executive](https://haszno.com/hu/allasok/kulso/644081) – Budapest · **74**
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **74** · 🆕
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **74** · 🆕
 
@@ -543,9 +545,9 @@ Haszno Score: **85**/100
 
 ## PENNY (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – Alsónémedi · **70**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – Alsónémedi · **72**
 
 ## PENNY Hungary (1)
 

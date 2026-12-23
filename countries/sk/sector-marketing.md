@@ -1505,9 +1505,9 @@ Haszno Score: **78**/100
 
 ## Lenovo (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **61**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (2)
 

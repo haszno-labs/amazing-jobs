@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-167 open jobs · 70 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+165 open jobs · 69 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,12 +31,6 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **69**
-
-## Affirm (1)
-
-Haszno Score: **70**/100
-
-- [Senior Software Engineer, Mobile (Repayment UX)](https://haszno.com/hu/allasok/kulso/427572) – Spain · **70**
 
 ## Agentúra PRO-STAFF s.r.o. (2)
 
@@ -471,12 +465,11 @@ Haszno Score: **77**/100
 
 - [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **77** · 🆕
 
-## Superside (2)
+## Superside (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **77**
-- [AI Enablement and Learning Specialist](https://haszno.com/hu/allasok/kulso/427725) – Spain · **73**
 
 ## TECDATA ENGINEERING (3)
 

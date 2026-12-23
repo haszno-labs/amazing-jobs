@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-121 open jobs · 68 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+130 open jobs · 75 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **73** · 🆕
@@ -13,10 +13,17 @@
 - [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Bkk Zrt. – Hungary · **77** · 🆕
+- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – ABACUS MEDICINE – Budapest · **59** · 🆕
 - [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Oberbank – Budapest · **81** · 🆕
 - [JELENTKEZZ A NEW YORKERBE ORSZÁGOSAN!](https://haszno.com/hu/allasok/kulso/639223) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [ÜGESS BE AZ ÚJÉVBE A KINCSEM PARKBAN!](https://haszno.com/hu/allasok/kulso/639136) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
 - [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82** · 🆕
+
+## ABACUS MEDICINE (1)
+
+Haszno Score: **59**/100
+
+- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **59** · 🆕
 
 ## ABB (1)
 
@@ -30,10 +37,11 @@ Haszno Score: **76**/100
 
 - [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **76**
 
-## Adecco Kft. (1)
+## Adecco Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **82**
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **80**
 
 ## ADHR GROUP Cento (4)
@@ -87,6 +95,12 @@ Haszno Score: **79**/100
 - [!Most Wanted!](https://haszno.com/hu/allasok/kulso/44107) – Budapest, Budapest, Magyarország · **76**
 - [Future Contract Projects](https://haszno.com/hu/allasok/kulso/44106) – Budapest, Budapest, Magyarország · **81**
 
+## BMW Group (1)
+
+Haszno Score: **80**/100
+
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **80**
+
 ## Bonafarm Csoport (1)
 
 Haszno Score: **73**/100
@@ -104,6 +118,12 @@ Haszno Score: **86**/100
 Haszno Score: **78**/100
 
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **78** · 🆕
+
+## Budapesti Módszertani Szociális Központ és Intézményei (1)
+
+Haszno Score: **77**/100
+
+- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **77**
 
 ## BYD (1)
 
@@ -278,11 +298,24 @@ Haszno Score: **78**/100
 
 - [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **78** · 🆕
 
+## Körös-Vidéki Vízügyi Igazgatóság (1)
+
+Haszno Score: **77**/100
+
+- [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Szeghalom · **77**
+
 ## KUMA - Kunstacademie Maldegem (1)
 
 Haszno Score: **69**/100
 
 - [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **69**
+
+## Lidl (2)
+
+Haszno Score: **82**/100
+
+- [Higiéniai munkatárs - Körmend, Remetei Filep u. 2. (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644704) – Körmend · **82**
+- [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **82**
 
 ## MATERASSO Slovakia s.r.o (1)
 
@@ -384,9 +417,9 @@ Haszno Score: **76**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **78**
+- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **73**
 
 ## Rail clinic s.r.o. (1)
 
@@ -399,6 +432,12 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **80**
+
+## Semmelweis University (1)
+
+Haszno Score: **84**/100
+
+- [adatfeldolgozó munkatárs](https://haszno.com/hu/allasok/kulso/644117) – Budapest · **84**
 
 ## Sensirion AG (1)
 
@@ -466,6 +505,12 @@ Haszno Score: **88**/100
 Haszno Score: **61**/100
 
 - [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **61**
+
+## Wipro (1)
+
+Haszno Score: **80**/100
+
+- [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **80**
 
 ## Wise Payments Limited Magyarországi (1)
 

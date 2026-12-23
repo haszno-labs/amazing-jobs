@@ -1,12 +1,14 @@
 # Argentina – Argentína
 
-44 open jobs · 29 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+45 open jobs · 30 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Pomelo – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – EMCD – Argentina · **78** · 🆕
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Consultec-TI – Argentina · **73** · 🆕
 
 ## Anyone AI (1)
 
@@ -32,6 +34,12 @@ Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
 
+## Consultec-TI (1)
+
+Haszno Score: **73**/100
+
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Argentina · **73** · 🆕
+
 ## CookUnity (1)
 
 Haszno Score: **82**/100
@@ -49,6 +57,12 @@ Haszno Score: **70**/100
 Haszno Score: **82**/100
 
 - [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82**
+
+## EMCD (1)
+
+Haszno Score: **78**/100
+
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **78** · 🆕
 
 ## Grow UP HR (1)
 
@@ -143,12 +157,6 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73**
-
-## Sezzle (1)
-
-Haszno Score: **70**/100
-
-- [Senior Security Engineer, Detection &amp; Response](https://haszno.com/hu/allasok/kulso/427695) – Argentina · **70**
 
 ## Silver.dev (2)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-201 open jobs · 89 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+202 open jobs · 89 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,11 +35,12 @@ Haszno Score: **86**/100
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**
 - [Cukrász részlegvezető](https://haszno.com/hu/allasok/kulso/577465) – Budapest · **82**
 
-## AGCO Corporation (1)
+## AGCO Corporation (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **75**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **78**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **78**
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
@@ -184,11 +185,11 @@ Haszno Score: **73**/100
 
 ## Four Seasons (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **76**
 - [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **76**
-- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **66**
+- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **61**
 
 ## Four Seasons Hotel (1)
 

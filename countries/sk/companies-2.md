@@ -91,6 +91,12 @@ Haszno Score: **78**/100
 - [Obchodný zástupca/Obchodná zástupkyňa pre Prešovský kraj](https://haszno.com/hu/allasok/kulso/588061) – Prešovský kraj · **77**
 - [Vodič/ka dodávky pre východné Slovensko](https://haszno.com/hu/allasok/kulso/575119) – Košický kraj · **80**
 
+## Essity (1)
+
+Haszno Score: **73**/100
+
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **73**
+
 ## Essity Slovakia, s.r.o. (3)
 
 Haszno Score: **79**/100
@@ -1285,6 +1291,12 @@ Haszno Score: **73**/100
 
 - [Global Manager Transfer Pricing (f/m/d)](https://haszno.com/hu/allasok/kulso/587866) – Remote work · **73**
 - [Global Technical Product Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/585336) – Potvorice · **73**
+
+## Fronius Österreich (1)
+
+Haszno Score: **69**/100
+
+- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Trnava Region · **69**
 
 ## Fronius Slovensko s.r.o. (1)
 
@@ -4919,10 +4931,11 @@ Haszno Score: **67**/100
 
 - [Obchodný zástupca/zástupkyňa - ambulantný predaj](https://haszno.com/hu/allasok/kulso/576531) – Esterházyovcov, Galanta · **67**
 
-## KLARSTEIN (Berlin Brands Group) (7)
+## KLARSTEIN (Berlin Brands Group) (8)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **76** · 🆕
 - [Accounts Receivable Accountant - SAP](https://haszno.com/hu/allasok/kulso/587902) – Bratislava · **71**
 - [Accounts Payable Accountant SAP GUI/SAP 4 HANA](https://haszno.com/hu/allasok/kulso/582051) – Bratislava · **75**
 - [Brand &amp; Social Lead](https://haszno.com/hu/allasok/kulso/578343) – Bratislava · **76**
@@ -5915,12 +5928,13 @@ Haszno Score: **66**/100
 - [Manažér/manažérka](https://haszno.com/hu/allasok/kulso/592155) – Slovakia · **61**
 - [LARA BAGS hľadá brigádnikov/brigádničky (BB/ZV) - Predavač/ka](https://haszno.com/hu/allasok/kulso/556942) – Banskobystrický kraj · **70**
 
-## Lenovo (2)
+## Lenovo (3)
 
-Haszno Score: **64**/100
+Haszno Score: **70**/100
 
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **70**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **61**
 
 ## Lenovo (Slovakia) s.r.o. (9)
 

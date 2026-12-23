@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-227 open jobs · 31 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+226 open jobs · 30 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,9 +70,9 @@ Haszno Score: **79**/100
 
 ## Cloudflare (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **70**
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **73**
 
 ## CXC (1)
 
@@ -249,12 +249,6 @@ Haszno Score: **73**/100
 - [Accelerated Rotational/Trainee Program - Strategy Portfolio…](https://haszno.com/hu/allasok/kulso/545291) – Elvetia · **76**
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
 - [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **74**
-
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - French (Switzerland)](https://haszno.com/hu/allasok/kulso/427704) – Switzerland · **70**
 
 ## SBB CFF FFS (50)
 

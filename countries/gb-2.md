@@ -1,45 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,388 open jobs · 996 companies · Haszno Score 77/100 · 🆕 39 new in 24 h
+4,386 open jobs · 995 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Robert Walters (10)
-
-Haszno Score: **76**/100
-
-- [HR Manager/Head of HR - 12 Months contract](https://haszno.com/hu/allasok/kulso/621999) – London · **78**
-- [Director, Securitisation Risk ( Credit)](https://haszno.com/hu/allasok/kulso/621746) – London · **76**
-- [Interim Cyber / Tech / Data Associate - 0-8PQE - FTC](https://haszno.com/hu/allasok/kulso/618138) – London · **76**
-- [Finance Processing Team Leader](https://haszno.com/hu/allasok/kulso/617655) – Liverpool · **76**
-- [Credit Controller](https://haszno.com/hu/allasok/kulso/617580) – Manchester · **80**
-- [Interim Finance Business Partner](https://haszno.com/hu/allasok/kulso/613094) – Nottingham · **76**
-- [Website Manager](https://haszno.com/hu/allasok/kulso/610893) – London · **78**
-- [Accounts Payble Clerk](https://haszno.com/hu/allasok/kulso/565583) – Northampton · **72**
-- [Finance Project Accountant - ERP](https://haszno.com/hu/allasok/kulso/562704) – London · **76**
-- [ER Advisor - 6 months contract](https://haszno.com/hu/allasok/kulso/555506) – London · **76**
-
-## Robertson Bell (3)
-
-Haszno Score: **73**/100
-
-- [Interim Finance Officer - Accounts Payable](https://haszno.com/hu/allasok/kulso/633268) – London · **72**
-- [Financial Controller](https://haszno.com/hu/allasok/kulso/607750) – London · **74**
-- [Interim Financial Accountant - 6 Months](https://haszno.com/hu/allasok/kulso/554407) – London · **72**
-
-## Robinsons Brewery (1)
-
-Haszno Score: **73**/100
-
-- [Kitchen Porter - live out](https://haszno.com/hu/allasok/kulso/614067) – Wrexham · **73**
-
-## Rockstar (1)
-
-Haszno Score: **65**/100
-
-- [Product Manager, Product Innovation](https://haszno.com/hu/allasok/kulso/431802) – United Kingdom · **65**
 
 ## ROSE &amp; YOUNG RECRUITMENT LTD (1)
 
@@ -252,7 +217,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/633261) – Nottingham · **78** · 🆕
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/633261) – Nottingham · **78**
 - [Finance Assistant Accounts Payable](https://haszno.com/hu/allasok/kulso/621563) – Wolverhampton · **78**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/621415) – Ibstock · **80**
 - [Credit &amp; Risk Analyst](https://haszno.com/hu/allasok/kulso/619955) – Leicester · **78**
@@ -885,9 +850,9 @@ Haszno Score: **85**/100
 
 ## The Adaptavist Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **70**
+- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **65**
 
 ## The Ardonagh Group (1)
 
@@ -1178,10 +1143,10 @@ Haszno Score: **69**/100
 
 ## TJX (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
-- [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **77**
+- [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
 
 ## TLTP Education (7)
 
@@ -1394,11 +1359,11 @@ Haszno Score: **77**/100
 
 ## Turner &amp; Townsend (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **74**
 - [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **74**
-- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **75**
+- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **70**
 
 ## Turning Point (7)
 
@@ -1411,12 +1376,6 @@ Haszno Score: **77**/100
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **78**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **78**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
-
-## Turnitin, LLC (1)
-
-Haszno Score: **76**/100
-
-- [Enterprise Data Architect &amp; Governance Lead - 9-month engagement (UK Remote)](https://haszno.com/hu/allasok/kulso/427688) – United Kingdom · **76**
 
 ## Twilio (1)
 

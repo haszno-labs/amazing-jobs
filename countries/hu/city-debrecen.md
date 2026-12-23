@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-100 open jobs · 64 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+101 open jobs · 65 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,6 +149,12 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78**
+
+## Ecofamily (1)
+
+Haszno Score: **73**/100
+
+- [Üzletvezető-helyettes](https://haszno.com/hu/allasok/kulso/644083) – Debrecen · **73**
 
 ## Ecopro Bm Hungary Zrt. (5)
 

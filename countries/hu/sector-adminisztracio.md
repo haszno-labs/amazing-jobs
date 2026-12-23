@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-329 open jobs · 222 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+340 open jobs · 231 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [RFP közbeszerzés ellenőrzési referens (Debrecen)](https://haszno.com/hu/allasok/kulso/641794) – Magyar Allamkincstar – Debrecen · **88** · 🆕
 - [Beosztás\: leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/637752) – Police Headquarters of Hajdú-Bihar County (Hajdú-Bihar Vármegyei Rendőr-főkapitányság) – Budapest · **77** · 🆕
@@ -12,6 +12,7 @@
 - [Back office munkatárs](https://haszno.com/hu/allasok/kulso/637749) – UNIQA Biztosító – Budapest · **77** · 🆕
 - [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Szerencsejatek Zrt. – Budapest · **88** · 🆕
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Trenkwalder – Jászfényszaru · **77** · 🆕
+- [STOCK ASSISTANT](https://haszno.com/hu/allasok/kulso/644700) – MANGO – Budapest · **63** · 🆕
 - [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
 
 ## Adecco Kft. (1)
@@ -126,6 +127,12 @@ Haszno Score: **75**/100
 Haszno Score: **67**/100
 
 - [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/443597) – Hungary · **67**
+
+## Belváros Lipótváros Egészségügyi Szolgálat (1)
+
+Haszno Score: **77**/100
+
+- [Titkárnő](https://haszno.com/hu/allasok/kulso/644074) – Budapest · **77**
 
 ## Biggeorge Property Nyrt. (1)
 
@@ -257,10 +264,11 @@ Haszno Score: **67**/100
 
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **67** · 🆕
 
-## Csobankai Polgarmesteri Hivatal (1)
+## Csobánkai Polgármesteri Hivatal (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/644070) – Csobánka · **83**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/358132) – Csobanka · **75**
 
 ## Debreceni Vizmu Zrt. (1)
@@ -689,6 +697,12 @@ Haszno Score: **76**/100
 
 - [Hatósági referens (jogász)](https://haszno.com/hu/allasok/kulso/475810) – Budapest · **76**
 
+## KÖRÖSLADÁNYI POLGÁRMESTERI HIVATAL (1)
+
+Haszno Score: **83**/100
+
+- [szociális ügyintéző](https://haszno.com/hu/allasok/kulso/644112) – Körösladány · **83**
+
 ## Közép-Pesti Tankerületi Központ (1)
 
 Haszno Score: **82**/100
@@ -788,6 +802,12 @@ Haszno Score: **78**/100
 
 - [HR Business partner](https://haszno.com/hu/allasok/kulso/619687) – Vaskeresztes · **78**
 
+## MANGO (1)
+
+Haszno Score: **63**/100
+
+- [STOCK ASSISTANT](https://haszno.com/hu/allasok/kulso/644700) – Budapest · **63** · 🆕
+
 ## Mania Fitness Kft. (1)
 
 Haszno Score: **78**/100
@@ -846,10 +866,10 @@ Haszno Score: **78**/100
 
 ## MET Group (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **63**
-- [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **76**
+- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **61**
+- [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
 
 ## METRO Magyarország (1)
 
@@ -1032,6 +1052,12 @@ Haszno Score: **86**/100
 
 - [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86** · 🆕
 
+## PENNY (1)
+
+Haszno Score: **72**/100
+
+- [BÉR- ÉS TB ÜGYINTÉZŐ](https://haszno.com/hu/allasok/kulso/644088) – Alsónémedi · **72**
+
 ## Penny Market Kft. (2)
 
 Haszno Score: **83**/100
@@ -1075,6 +1101,12 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Budapest · **78**
+
+## Prodiák Iskolaszövetkezet (1)
+
+Haszno Score: **88**/100
+
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
 
 ## Prohuman Zrt. (4)
 
@@ -1148,9 +1180,9 @@ Haszno Score: **85**/100
 
 ## Semmelweis University (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/471154) – Hungary · **67**
+- [titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/471154) – Hungary · **69**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
@@ -1299,6 +1331,18 @@ Haszno Score: **72**/100
 
 - [Packing tréning adminisztrátor](https://haszno.com/hu/allasok/kulso/494636) – Hungary · **72**
 
+## Tolcsvai Közös Önkormányzati Hivatal (1)
+
+Haszno Score: **83**/100
+
+- [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/644076) – Erdőhorváti · **83**
+
+## Tolna Megyei Kormányhivatal (1)
+
+Haszno Score: **85**/100
+
+- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **85**
+
 ## Transcom Hungary Kft. (2)
 
 Haszno Score: **64**/100
@@ -1367,10 +1411,11 @@ Haszno Score: **70**/100
 
 - [Közbeszerzési asszisztens](https://haszno.com/hu/allasok/kulso/226399) – Budapest · **70**
 
-## Veolia (2)
+## Veolia (3)
 
-Haszno Score: **93**/100
+Haszno Score: **90**/100
 
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
 - [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **95**
 
@@ -1386,11 +1431,23 @@ Haszno Score: **70**/100
 
 - [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **70**
 
+## VÖRÖSKŐ Kft. (1)
+
+Haszno Score: **80**/100
+
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **80**
+
 ## WHC Family (1)
 
 Haszno Score: **67**/100
 
 - [Irodai adminisztrátor-kismama](https://haszno.com/hu/allasok/kulso/494637) – Hungary · **67**
+
+## WHC Heads (1)
+
+Haszno Score: **78**/100
+
+- [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **78**
 
 ## WHC PERSONAL KFT. (1)
 

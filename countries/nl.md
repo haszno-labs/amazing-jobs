@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-153 open jobs · 49 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+153 open jobs · 50 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Alea – Netherlands · **70** · 🆕
 - [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Qblox – Netherlands · **75** · 🆕
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 - [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Arkipel – Netherlands · **70** · 🆕
@@ -24,6 +25,12 @@ Haszno Score: **72**/100
 - [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/547864) – Montfoort, Holandsko · **72**
 - [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/545360) – Utrecht, Holandsko · **72**
 - [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/544599) – Utrecht, Holandsko · **72**
+
+## Alea (1)
+
+Haszno Score: **70**/100
+
+- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **70** · 🆕
 
 ## Arkipel (1)
 
@@ -271,9 +278,9 @@ Haszno Score: **78**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **80**
+- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **75**
 
 ## Qblox (1)
 
@@ -281,12 +288,11 @@ Haszno Score: **75**/100
 
 - [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Netherlands · **75** · 🆕
 
-## Reddit (2)
+## Reddit (1)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
 - [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78**
-- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/427650) – Netherlands · **70**
 
 ## ReliaQuest (1)
 

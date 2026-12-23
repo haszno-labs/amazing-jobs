@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-21 open jobs · 12 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+20 open jobs · 11 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,12 +54,6 @@ Haszno Score: **60**/100
 Haszno Score: **73**/100
 
 - [Legal Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/427199) – South Korea · remote · **73**
-
-## Invisible Technologies (1)
-
-Haszno Score: **53**/100
-
-- [Korean Translator – AI Trainer](https://haszno.com/hu/allasok/kulso/427739) – South Korea · **53**
 
 ## Karrot (1)
 

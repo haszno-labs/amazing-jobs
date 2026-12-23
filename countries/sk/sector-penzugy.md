@@ -747,9 +747,9 @@ Haszno Score: **62**/100
 
 ## Spin Master (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **71**
+- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **74**
 
 ## Spin Master International B.V. (1)
 

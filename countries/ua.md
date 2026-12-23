@@ -1,13 +1,13 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 20 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+23 open jobs · 19 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – OSW Group – Ukraine · **73** · 🆕
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Sigma Software – Ukraine · **73** · 🆕
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Sigma Software – Ukraine · **75** · 🆕
 - [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – GT – Ukraine · remote · **76** · 🆕
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Boosta – Ukraine · **80** · 🆕
 
@@ -111,17 +111,11 @@ Haszno Score: **71**/100
 
 - [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **71**
 
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - Ukrainian (Ukraine)](https://haszno.com/hu/allasok/kulso/427627) – Ukraine · **70**
-
 ## Sigma Software (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **73** · 🆕
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **75** · 🆕
 
 ## Solidgate (1)
 

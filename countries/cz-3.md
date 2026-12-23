@@ -1,23 +1,10 @@
 # Czechia – Csehország
 
-7,500 open jobs · 4,386 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
+7,499 open jobs · 4,385 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## REVER PLUS s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562776) – Praha · **65**
-- [Uklízeči a pomocníci v administrativních objektech](https://haszno.com/hu/allasok/kulso/561486) – Praha · **65**
-
-## REVIANT s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [zámečník](https://haszno.com/hu/allasok/kulso/561418) – Horšovský Týn · **62**
 
 ## Revital Group s.r.o. (3)
 

@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-351 open jobs · 218 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+354 open jobs · 220 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -308,9 +308,9 @@ Haszno Score: **72**/100
 
 ## Dr. Répási Gábor e.v. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **69**
+- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **64**
 
 ## Duvenbeck Immo Kft. (1)
 
@@ -390,6 +390,12 @@ Haszno Score: **76**/100
 
 - [Műszaki-beszerzési koordinátor](https://haszno.com/hu/allasok/kulso/475768) – Törökbálint · **76**
 
+## Fogarasi Ép-Gépész Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **83**
+
 ## Fox Transfers Kft. (1)
 
 Haszno Score: **73**/100
@@ -427,9 +433,9 @@ Haszno Score: **73**/100
 
 ## Ganz EEG Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **75**
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **70**
 
 ## GE HealthCare (1)
 
@@ -828,11 +834,12 @@ Haszno Score: **70**/100
 
 - [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/307917) – Budapest · **70**
 
-## Matusz Vad Zrt. (1)
+## Matusz Vad Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/500497) – Budapest · **85**
+- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **88**
+- [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/500497) – Budapest · **88**
 
 ## Mav Szemelyszallitasi Zrt. (1)
 
@@ -1390,6 +1397,12 @@ Haszno Score: **75**/100
 
 - [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – Ecser · **82**
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/494640) – Hungary · **67**
+
+## WHC Senior (1)
+
+Haszno Score: **73**/100
+
+- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **73**
 
 ## Wise (1)
 

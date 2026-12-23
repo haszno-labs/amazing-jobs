@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,890 open jobs · 497 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+1,890 open jobs · 497 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Software Mind – Romania · **77** · 🆕
 - [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – QUICK SMART CONSTRUCT S.R.L. – București · **69** · 🆕
@@ -39,14 +39,6 @@
 - [Consultant asigurari si servicii financiare – PART-TIME / FULL-TIME](https://haszno.com/hu/allasok/kulso/633423) – ENEA LUCIAN ÎNTREPRINDERE INDIVIDUALĂ – București · remote · **59** · 🆕
 - [REFERENT EXPORT](https://haszno.com/hu/allasok/kulso/633424) – AGRIMOL TRADE SRL – București · **75** · 🆕
 - [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – RECONS SA – Arad · **77** · 🆕
-- [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/623121) – DXC Luxoft – Romania · remote · **78** · 🆕
-- [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/623122) – Celestica – Oradea · **76** · 🆕
-- [Onsite Project Manager](https://haszno.com/hu/allasok/kulso/623123) – DXC Luxoft – Romania · remote · **78** · 🆕
-- [Regular DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623124) – DXC Luxoft – Romania · remote · **78** · 🆕
-- [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/623125) – Celestica – Oradea · **76** · 🆕
-- [Senior .NET Software Engineer](https://haszno.com/hu/allasok/kulso/623126) – Celestica – Oradea · **78** · 🆕
-- [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – DXC Luxoft – Romania · remote · **78** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -140,7 +132,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/623134) – București · **76** · 🆕
+- [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/623134) – București · **76**
 - [RFP Coordination Manager](https://haszno.com/hu/allasok/kulso/613904) – București · **76**
 - [HR Administrator (Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/613903) – București · **78**
 - [Finance Transformation Project Manager](https://haszno.com/hu/allasok/kulso/613900) – București · **74**
@@ -200,11 +192,11 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Site-Security-Expert](https://haszno.com/hu/allasok/kulso/623132) – Brașov · **72** · 🆕
-- [Installation and Commissioning Engineer](https://haszno.com/hu/allasok/kulso/623131) – București · **76** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/623130) – București · **78** · 🆕
-- [Practicant - 6 month determined](https://haszno.com/hu/allasok/kulso/623129) – Brașov · **72** · 🆕
-- [Montator subansamble Long Parts](https://haszno.com/hu/allasok/kulso/623128) – Brașov · **70** · 🆕
+- [Site-Security-Expert](https://haszno.com/hu/allasok/kulso/623132) – Brașov · **72**
+- [Installation and Commissioning Engineer](https://haszno.com/hu/allasok/kulso/623131) – București · **76**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/623130) – București · **78**
+- [Practicant - 6 month determined](https://haszno.com/hu/allasok/kulso/623129) – Brașov · **72**
+- [Montator subansamble Long Parts](https://haszno.com/hu/allasok/kulso/623128) – Brașov · **70**
 - [Talent Acquisition Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/613831) – București · **74**
 - [Planning - Reporting Financial Controller](https://haszno.com/hu/allasok/kulso/613746) – Brașov · **72**
 - [Senior Cybersecurity Architect](https://haszno.com/hu/allasok/kulso/613745) – București · **76**
@@ -262,8 +254,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Senior Project Contract Manager](https://haszno.com/hu/allasok/kulso/623135) – București · **76** · 🆕
-- [Supply Chain Graduate with German](https://haszno.com/hu/allasok/kulso/623133) – Cluj-Napoca · **76** · 🆕
+- [Senior Project Contract Manager](https://haszno.com/hu/allasok/kulso/623135) – București · **76**
+- [Supply Chain Graduate with German](https://haszno.com/hu/allasok/kulso/623133) – Cluj-Napoca · **76**
 - [Global Buyer Transport &amp; Logistics](https://haszno.com/hu/allasok/kulso/613834) – Cluj-Napoca · **72**
 - [Plants &amp; Tools Technician / Genirail Driver](https://haszno.com/hu/allasok/kulso/613748) – București · **76**
 - [Network &amp; Telecom System Design Leader](https://haszno.com/hu/allasok/kulso/613739) – București · **74**
@@ -772,9 +764,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Senior .NET Software Engineer](https://haszno.com/hu/allasok/kulso/623126) – Oradea · **78** · 🆕
-- [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/623125) – Oradea · **76** · 🆕
-- [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/623122) – Oradea · **76** · 🆕
+- [Senior .NET Software Engineer](https://haszno.com/hu/allasok/kulso/623126) – Oradea · **78**
+- [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/623125) – Oradea · **76**
+- [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/623122) – Oradea · **76**
 - [Specialist, Material Costing and Awards](https://haszno.com/hu/allasok/kulso/612211) – Oradea · **76**
 - [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/552424) – Oradea · **76**
 - [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/552423) – Oradea · **76**
@@ -1250,10 +1242,10 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – Romania · remote · **78** · 🆕
-- [Regular DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623124) – Romania · remote · **78** · 🆕
-- [Onsite Project Manager](https://haszno.com/hu/allasok/kulso/623123) – Romania · remote · **78** · 🆕
-- [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/623121) – Romania · remote · **78** · 🆕
+- [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – Romania · remote · **78**
+- [Regular DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623124) – Romania · remote · **78**
+- [Onsite Project Manager](https://haszno.com/hu/allasok/kulso/623123) – Romania · remote · **78**
+- [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/623121) – Romania · remote · **78**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/613671) – București · **76**
 - [Backend &amp; Data Engineering Technical Lead](https://haszno.com/hu/allasok/kulso/613670) – București · **78**
 - [Cyber Threat Intelligence Specialist](https://haszno.com/hu/allasok/kulso/613669) – București · **76**
@@ -2368,7 +2360,7 @@ Haszno Score: **77**/100
 
 ## LEONI (11)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Specialist Production Planning Production Facility (m/f/d)](https://haszno.com/hu/allasok/kulso/613388) – Arad · **72**
 - [Tehnician Mentenanță Automatizări (m/f/d)](https://haszno.com/hu/allasok/kulso/613384) – Arad · **72**
@@ -2380,7 +2372,7 @@ Haszno Score: **74**/100
 - [Tehnician Mentenanță (m/f/d)](https://haszno.com/hu/allasok/kulso/564353) – Beiuș · **72**
 - [Lead Specialist Operations Quality (m/f/d)](https://haszno.com/hu/allasok/kulso/564349) – Arad · **72**
 - [Specialist Technical Maintenance Production Facility](https://haszno.com/hu/allasok/kulso/564348) – Arad · **72**
-- [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **81**
+- [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **76**
 
 ## Leroy Merlin Romania (4)
 

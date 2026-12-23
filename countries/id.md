@@ -1,11 +1,12 @@
 # Indonesia – Indonézia
 
-14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Lifted (an Upwork Company) – Indonesia · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Bjak – Indonesia · **80** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Bjak – Indonesia · **80** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Shippit – Indonesia · **73** · 🆕
@@ -25,9 +26,9 @@ Haszno Score: **75**/100
 
 ## Danaher (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **77**
+- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **72**
 
 ## DECA (1)
 
@@ -40,6 +41,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **73**
+
+## Lifted (an Upwork Company) (1)
+
+Haszno Score: **80**/100
+
+- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80** · 🆕
 
 ## PT.Bina Kompetisi Indonesia (1)
 

@@ -1,10 +1,29 @@
 # Country not given – Ország nincs megadva
 
-6,148 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 103 new in 24 h
+6,149 open jobs · 3,163 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## The Bar Brother (1)
+
+Haszno Score: **65**/100
+
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/492448) – Poland · **65**
+
+## The Bonadio Group (1)
+
+Haszno Score: **65**/100
+
+- [Learning Experience Developer](https://haszno.com/hu/allasok/kulso/489260) – United States · **65**
+
+## The CE Shop (2)
+
+Haszno Score: **68**/100
+
+- [Specialized Trades - Account Executive, Firms](https://haszno.com/hu/allasok/kulso/492396) – United States · **68**
+- [Canadian French Translation Reviser](https://haszno.com/hu/allasok/kulso/485434) – Canada · **68**
 
 ## The Center for Shared AI Prosperity (1)
 
@@ -26,10 +45,10 @@ Haszno Score: **73**/100
 
 ## The Cigna Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Evening Shift - 24/7 Clinical Support Behavioral Licensed Clinician - Evernorth](https://haszno.com/hu/allasok/kulso/500838) – United States · **68**
-- [QA Automation Engineer -EviCore - Remote](https://haszno.com/hu/allasok/kulso/492510) – United States · **68**
+- [Evening Shift - 24/7 Clinical Support Behavioral Licensed Clinician - Evernorth](https://haszno.com/hu/allasok/kulso/500838) – United States · **70**
+- [QA Automation Engineer -EviCore - Remote](https://haszno.com/hu/allasok/kulso/492510) – United States · **70**
 
 ## The Config Team (1)
 
@@ -222,12 +241,6 @@ Haszno Score: **63**/100
 
 - [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/477283) – United States · **63**
 
-## Thoropass (1)
-
-Haszno Score: **65**/100
-
-- [ISO Senior Associate, InfoSec Solutions](https://haszno.com/hu/allasok/kulso/427700) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dom · **65**
-
 ## ThreatDown (1)
 
 Haszno Score: **71**/100
@@ -340,7 +353,7 @@ Haszno Score: **78**/100
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/582644) – Brandenburg · **78**
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/582642) – Halle (Saale) · **78**
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/582608) – Halle (Saale) · **78**
-- [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/521033) – Osnabrück · **78**
+- [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/582607) – Osnabrück · **78**
 
 ## TISTA Science and Technology Corporation (1)
 
@@ -521,6 +534,12 @@ Haszno Score: **65**/100
 
 - [Program Success Associate](https://haszno.com/hu/allasok/kulso/492443) – Costa Rica · **65**
 
+## TRG Research and Development (1)
+
+Haszno Score: **75**/100
+
+- [Sales Director (B2G, Law Enforcement - APAC)](https://haszno.com/hu/allasok/kulso/643393) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **75** · 🆕
+
 ## Tribe Wellness Sales, Inc. (1)
 
 Haszno Score: **73**/100
@@ -675,12 +694,6 @@ Haszno Score: **70**/100
 
 - [Senior Cost Manager / Quantity Surveyor - Data Center Construction](https://haszno.com/hu/allasok/kulso/513299) – United States · **70**
 - [Project Manager Healthcare Construction](https://haszno.com/hu/allasok/kulso/481327) – United States · **70**
-
-## Turno (1)
-
-Haszno Score: **65**/100
-
-- [Senior Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/427666) – Argentina, Brazil, Costa Rica · **65**
 
 ## Tutored by Teachers (2)
 
@@ -1185,12 +1198,11 @@ Haszno Score: **73**/100
 
 - [Client Experience Manager - Property Management &amp; Owner Communication](https://haszno.com/hu/allasok/kulso/513290) – Argentina, Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Honduras, Nicaragua, Panama, Paraguay, Peru, Suriname, Uruguay, Venezuela · **73**
 
-## vercel (2)
+## Vercel (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Majors Account Executive, DACH](https://haszno.com/hu/allasok/kulso/500524) · **63**
-- [Account Executive, Commercial](https://haszno.com/hu/allasok/kulso/410590) · **67**
 
 ## Verint (1)
 
@@ -1583,10 +1595,11 @@ Haszno Score: **63**/100
 
 - [Pricing Actuary (Motor)](https://haszno.com/hu/allasok/kulso/477356) – France · **63**
 
-## Waldemar Link GmbH &amp; Co. KG (3)
+## Waldemar Link GmbH &amp; Co. KG (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [HR Business Partner in Teilzeit 20 – 25 Std. (m/w/d)](https://haszno.com/hu/allasok/kulso/643187) – Norderstedt · **82** · 🆕
 - [(Junior) Supplier Quality Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/592833) – Norderstedt · **82**
 - [Senior IT-System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/439333) – Norderstedt · **77**
 - [Senior HR Business Partner (m/w/d)](https://haszno.com/hu/allasok/kulso/439300) – Norderstedt · **77**
@@ -2218,12 +2231,6 @@ Haszno Score: **72**/100
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/513335) – United States · **72**
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/496448) – Canada · **72**
 
-## YugabyteDB (1)
-
-Haszno Score: **65**/100
-
-- [Technical Support Engineer US](https://haszno.com/hu/allasok/kulso/427643) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **65**
-
 ## Yum! Restaurants International Limited &amp; Co. KG (1)
 
 Haszno Score: **72**/100
@@ -2378,12 +2385,6 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Senior Software Development Engineer, FrontEnd](https://haszno.com/hu/allasok/kulso/521299) – United States · **68**
-
-## Zinc Network (1)
-
-Haszno Score: **65**/100
-
-- [Mixed Methods Research and Evaluation Manager - Moldova, London or remote](https://haszno.com/hu/allasok/kulso/427690) – Moldova, United Kingdom · **65**
 
 ## Zipline (1)
 

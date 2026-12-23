@@ -2280,9 +2280,9 @@ Haszno Score: **78**/100
 
 ## Axelera AI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **73**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **76**
 
 ## AXIS-DENT, s.r.o. (3)
 
@@ -2418,10 +2418,10 @@ Haszno Score: **66**/100
 
 ## BairesDev (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **76**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **76**
+- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **71**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **71**
 
 ## BaK TRANS s.r.o. (1)
 
@@ -4510,9 +4510,9 @@ Haszno Score: **74**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **76**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **71**
 
 ## Človek v ohrození, n.o. (1)
 
@@ -5841,9 +5841,9 @@ Haszno Score: **76**/100
 
 ## Devoteam (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **72**
+- [Project Manager, Bratislava](https://haszno.com/hu/allasok/kulso/526269) – Bratislava · **67**
 
 ## Dexfinity (1)
 

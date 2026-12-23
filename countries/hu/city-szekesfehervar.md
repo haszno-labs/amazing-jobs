@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-71 open jobs · 49 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+72 open jobs · 50 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,6 +149,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Székesfehérvár · **78** · 🆕
+
+## Lidl (1)
+
+Haszno Score: **84**/100
+
+- [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **84**
 
 ## Magyar Kiraly Management Kft. (1)
 

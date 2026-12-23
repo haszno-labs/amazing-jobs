@@ -1,6 +1,6 @@
 # Belgium
 
-209 open jobs · 29 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+208 open jobs · 29 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -235,12 +235,11 @@ Haszno Score: **69**/100
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
 
-## RWS Group (2)
+## RWS Group (1)
 
 Haszno Score: **70**/100
 
 - [Search Engine Evaluator - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/431740) – Belgium · **70**
-- [Search Engine Evaluator - French (Belgium)](https://haszno.com/hu/allasok/kulso/427731) – Belgium · **70**
 
 ## Skillbourg (43)
 

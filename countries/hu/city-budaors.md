@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 29 companies · Haszno Score 79/100
+51 open jobs · 30 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -119,6 +119,12 @@ Haszno Score: **75**/100
 - [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **76**
 - [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **73**
 
+## METRO Magyarország (1)
+
+Haszno Score: **82**/100
+
+- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **82**
+
 ## Mind-Diák Iskolaszövetkezet (3)
 
 Haszno Score: **78**/100
@@ -183,10 +189,11 @@ Haszno Score: **71**/100
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **66**
 
-## Veolia (3)
+## Veolia (4)
 
-Haszno Score: **94**/100
+Haszno Score: **92**/100
 
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **95**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **95**
