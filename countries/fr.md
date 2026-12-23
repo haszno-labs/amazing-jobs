@@ -91,9 +91,9 @@ Haszno Score: **71**/100
 
 ## ASI ® (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **63**
+- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **58**
 
 ## B.T.D., s.r.o. (1)
 

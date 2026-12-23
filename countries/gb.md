@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,386 open jobs · 995 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,387 open jobs · 996 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Junior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/645278) – Frontier Economics – London Area, United Kingdom · remote · **69** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Deloitte – Birmingham, AL · **78** · 🆕
 - [Lead AI &amp; Automation Engineer (MCP &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/640339) – Citi – London, England, UK · **75** · 🆕
 - [Lead AI Consultant](https://haszno.com/hu/allasok/kulso/643338) – Hitachi Solutions – United Kingdom · **70** · 🆕
@@ -2964,6 +2965,12 @@ Haszno Score: **73**/100
 
 - [Italian speaking Research and Client Support Assistant](https://haszno.com/hu/allasok/kulso/610981) – Wilmslow · **74**
 - [Export Sales Administrator](https://haszno.com/hu/allasok/kulso/555340) – Poole · **72**
+
+## Frontier Economics (1)
+
+Haszno Score: **69**/100
+
+- [Junior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/645278) – London Area, United Kingdom · remote · **69** · 🆕
 
 ## Fusion People Ltd (2)
 
@@ -7323,15 +7330,3 @@ Haszno Score: **73**/100
 - [Interim Finance Officer - Accounts Payable](https://haszno.com/hu/allasok/kulso/633268) – London · **72**
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/607750) – London · **74**
 - [Interim Financial Accountant - 6 Months](https://haszno.com/hu/allasok/kulso/554407) – London · **72**
-
-## Robinsons Brewery (1)
-
-Haszno Score: **73**/100
-
-- [Kitchen Porter - live out](https://haszno.com/hu/allasok/kulso/614067) – Wrexham · **73**
-
-## Rockstar (1)
-
-Haszno Score: **65**/100
-
-- [Product Manager, Product Innovation](https://haszno.com/hu/allasok/kulso/431802) – United Kingdom · **65**

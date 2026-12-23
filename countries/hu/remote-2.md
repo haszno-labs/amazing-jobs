@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,836 open jobs · 1,318 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+3,834 open jobs · 1,318 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -124,7 +124,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Backend Software Engineering Team Lead](https://haszno.com/hu/allasok/kulso/641688) – remote · **87** · 🆕
+- [Backend Software Engineering Team Lead](https://haszno.com/hu/allasok/kulso/641688) – remote · **87**
 - [Analytics Implementation Consultant](https://haszno.com/hu/allasok/kulso/534652) – remote · **85**
 - [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/492670) – remote · **83**
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/455438) – remote · **81**
@@ -617,13 +617,12 @@ Haszno Score: **72**/100
 
 - [Applied AI Engineer - Internal Tools (100% Remote)](https://haszno.com/hu/allasok/kulso/319242) – remote · **72**
 
-## TD SYNNEX (4)
+## TD SYNNEX (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/444227) – remote · **76**
 - [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **77**
-- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/2858) – remote · **70**
 - [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/2814) – remote · **72**
 
 ## TE Connectivity (6)
@@ -834,10 +833,10 @@ Haszno Score: **71**/100
 
 ## The Studio (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **79**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **79**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
 - [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **81**
 - [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **70**
 
@@ -1183,9 +1182,9 @@ Haszno Score: **78**/100
 
 ## ULTRA Recruitment (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **75**
+- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **73**
 
 ## Unisys (1)
 
@@ -1825,9 +1824,9 @@ Haszno Score: **69**/100
 
 - [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **69**
 
-## WIRE IT (20)
+## WIRE IT (19)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
@@ -1848,7 +1847,6 @@ Haszno Score: **77**/100
 - [Pentester AWS](https://haszno.com/hu/allasok/kulso/103599) – remote · **72**
 - [Autonomous Networks Solution Engineer](https://haszno.com/hu/allasok/kulso/103595) – remote · **72**
 - [Mid-Level DevOps Engineer](https://haszno.com/hu/allasok/kulso/102725) – remote · **74**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/2859) – remote · **72**
 
 ## Wirex (1)
 

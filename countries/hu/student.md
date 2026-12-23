@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-550 open jobs · 122 companies · Haszno Score 78/100 · 🆕 23 new in 24 h
+551 open jobs · 122 companies · Haszno Score 78/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1016,10 +1016,11 @@ Haszno Score: **72**/100
 
 - [Számviteli ügyintézői munkakör](https://haszno.com/hu/allasok/kulso/443599) – Hungary · **72**
 
-## Raiffeisen Bank Polska S.A. (3)
+## Raiffeisen Bank Polska S.A. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **88**
 - [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **84**
 - [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **77**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **73**

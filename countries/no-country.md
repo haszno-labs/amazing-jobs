@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-6,149 open jobs · 3,163 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
+6,150 open jobs · 3,164 companies · Haszno Score 71/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (115)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (113)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/644053) – Novartis India – Greater Hyderabad Area · **75** · 🆕
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Deloitte – Honolulu, HI · **76** · 🆕
@@ -48,7 +48,7 @@
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/637776) – Tipico – Halle (Saale) · **78** · 🆕
 - [Staff AI Engineer, Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/635895) – Rubrik – Palo Alto, CA · **80** · 🆕
 - [Embedded Systems Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/637779) – PCB Arts GmbH – Fürth · **79** · 🆕
-- … 75 more, marked 🆕 in the company list (all parts)
+- … 73 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -291,7 +291,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **68**/100
 
-- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626627) · **68** · 🆕
+- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626627) · **68**
 
 ## Accenture (18)
 
@@ -578,9 +578,9 @@ Haszno Score: **70**/100
 
 ## Agile Defense (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Data Engineer - Stuttgart](https://haszno.com/hu/allasok/kulso/481048) – Stuttgart, Germany · **66**
+- [Data Engineer - Stuttgart](https://haszno.com/hu/allasok/kulso/481048) – Stuttgart, Germany · **64**
 
 ## Agilent Technologies (5)
 
@@ -1655,11 +1655,11 @@ Haszno Score: **76**/100
 
 ## Arsipa GmbH (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Engineering Manager Gini Run (w/m/d)](https://haszno.com/hu/allasok/kulso/481046) – Berlin, Berlin, Deutschland · **79**
-- [Product Manager (w/m/d) - Fachmodule Arbeitsmedizin &amp; Arbeitssicherheit](https://haszno.com/hu/allasok/kulso/481045) – Berlin, Berlin, Deutschland · **79**
-- [Data Product Owner (w/m/d) - hybrid in Berlin](https://haszno.com/hu/allasok/kulso/481044) – Berlin, Berlin, Deutschland · **81**
+- [Engineering Manager Gini Run (w/m/d)](https://haszno.com/hu/allasok/kulso/481046) – Berlin, Berlin, Deutschland · **77**
+- [Product Manager (w/m/d) - Fachmodule Arbeitsmedizin &amp; Arbeitssicherheit](https://haszno.com/hu/allasok/kulso/481045) – Berlin, Berlin, Deutschland · **77**
+- [Data Product Owner (w/m/d) - hybrid in Berlin](https://haszno.com/hu/allasok/kulso/481044) – Berlin, Berlin, Deutschland · **79**
 
 ## Artefact (5)
 
@@ -2805,10 +2805,10 @@ Haszno Score: **75**/100
 
 ## Black Semiconductor GmbH (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Techniker (m/w/d) Qualitätssicherung](https://haszno.com/hu/allasok/kulso/485553) – Germany · **68**
-- [Techniker (m/w/d) Qualitätssicherung](https://haszno.com/hu/allasok/kulso/481041) – Aachen, Germany · **77**
+- [Techniker (m/w/d) Qualitätssicherung](https://haszno.com/hu/allasok/kulso/481041) – Aachen, Germany · **75**
 
 ## BlackBelt (3)
 
@@ -3911,9 +3911,9 @@ Haszno Score: **73**/100
 
 ## CesiumAstro (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/481047) – Munich, Germany · **71**
+- [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/481047) – Munich, Germany · **69**
 
 ## CEYLAN GmbH (1)
 
@@ -4503,10 +4503,10 @@ Haszno Score: **78**/100
 
 ## Codesphere (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Senior Tech Recruiter (m/f/d)](https://haszno.com/hu/allasok/kulso/508926) – Karlsruhe · **71**
-- [Working Student CEO Office (m/f/d)](https://haszno.com/hu/allasok/kulso/481039) – Karlsruhe · **69**
+- [Working Student CEO Office (m/f/d)](https://haszno.com/hu/allasok/kulso/481039) – Karlsruhe · **67**
 
 ## Cofertility (1)
 
@@ -5379,10 +5379,10 @@ Haszno Score: **65**/100
 
 ## Customer.io (6)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Customer Success Manager, Scale](https://haszno.com/hu/allasok/kulso/622495) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **77**
-- [Senior Account Executive - UK&amp;I (Remote)](https://haszno.com/hu/allasok/kulso/596634) – EMEA Remote · **93**
+- [Senior Account Executive - UK&amp;I (Remote)](https://haszno.com/hu/allasok/kulso/596634) – EMEA Remote · **91**
 - [Mid-Market Account Executive, UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/596633) – EMEA Remote · **86**
 - [Commercial Account Manager, UK&amp;I (Remote)](https://haszno.com/hu/allasok/kulso/596632) – EMEA Remote · **91**
 - [Associate Account Executive, UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/596631) – EMEA Remote · **84**
@@ -6553,10 +6553,10 @@ Haszno Score: **76**/100
 
 ## Efficioconsulting (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Management Consultant - Manager/Senior Manager - Germany](https://haszno.com/hu/allasok/kulso/481050) – Dusseldorf · **69**
-- [Management Consultant - Senior Consultant - Germany](https://haszno.com/hu/allasok/kulso/481049) – Dusseldorf · **67**
+- [Management Consultant - Manager/Senior Manager - Germany](https://haszno.com/hu/allasok/kulso/481050) – Dusseldorf · **67**
+- [Management Consultant - Senior Consultant - Germany](https://haszno.com/hu/allasok/kulso/481049) – Dusseldorf · **65**
 
 ## Efí Bank (1)
 

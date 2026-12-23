@@ -1591,7 +1591,7 @@
 
 ## Püspökladány (1)
 
-- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Johnson Controls – Püspökladány · **76**
+- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Johnson Controls – Püspökladány · **78**
 
 ## Rabahidveg (3)
 

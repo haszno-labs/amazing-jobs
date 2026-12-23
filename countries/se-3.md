@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,142 new in 24 h
+10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -543,8 +543,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [IVA-Sjuksköterska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624437) – Sundsvall · **80** · 🆕
-- [Barnmorska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624436) – Sundsvall · **80** · 🆕
+- [IVA-Sjuksköterska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624437) – Sundsvall · **80**
+- [Barnmorska \| Sundsvall 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/624436) – Sundsvall · **80**
 - [Kommunuppdrag i Västerås 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/623086) – Västerås · **80**
 - [Sommarens Kommunuppdrag i Vilhelmina \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541123) – Vilhelmina · **80**
 - [Kommunuppdrag\: SÄBO i Vilhelmina \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/541120) – Vilhelmina · **80**
@@ -798,7 +798,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Peritum söker projekt- och produktionskoordinator](https://haszno.com/hu/allasok/kulso/624426) – Malmö · **77** · 🆕
+- [Peritum söker projekt- och produktionskoordinator](https://haszno.com/hu/allasok/kulso/624426) – Malmö · **77**
 
 ## Permobil Aktiebolag (1)
 

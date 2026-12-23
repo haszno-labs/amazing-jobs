@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,377 open jobs · 480 companies · Haszno Score 59/100 · 🆕 18 new in 24 h
+1,378 open jobs · 481 companies · Haszno Score 59/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Ucha.se / Уча.се – Bulgaria · remote · **81** · 🆕
 - [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Medtronic – Bulgaria · **77** · 🆕
 - [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
 - [Оператор, център за обаждания с испански език](https://haszno.com/hu/allasok/kulso/640350) – TELUS Digital Bulgaria – София · **64** · 🆕
@@ -511,6 +512,12 @@ Haszno Score: **66**/100
 - [Customer Consultant – with Included Italian Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544851) – София · **68**
 - [Customer Consultant – with Included Spanish Language Training (B2 Level)](https://haszno.com/hu/allasok/kulso/544850) – София · **68**
 - [Customer Consultant – with Included Spanish Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544849) – София · **68**
+
+## Ucha.se / Уча.се (1)
+
+Haszno Score: **81**/100
+
+- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **81** · 🆕
 
 ## YD Express GmbH (1)
 

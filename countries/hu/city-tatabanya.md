@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-20 open jobs · 19 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,6 +86,12 @@ Haszno Score: **85**/100
 Haszno Score: **83**/100
 
 - [Eladó-pénztáros (Tatabánya)](https://haszno.com/hu/allasok/kulso/358238) – Tatabánya · **83**
+
+## Raiffeisen Bank Polska S.A. (1)
+
+Haszno Score: **88**/100
+
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **88**
 
 ## Raiffeisen Bank Zrt. (1)
 

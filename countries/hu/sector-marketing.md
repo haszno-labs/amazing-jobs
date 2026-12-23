@@ -241,7 +241,7 @@ Haszno Score: **83**/100
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Budapest, Hungary · **98**
 - [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **96**
 - [Digital Community &amp; Growth Specialist](https://haszno.com/hu/allasok/kulso/191154) – Budapest, Hungary · **84**
-- [Events Logistics Intern (EMEA)](https://haszno.com/hu/allasok/kulso/166608) – Budapest, Hungary · **82**
+- [Events Logistics Intern (EMEA)](https://haszno.com/hu/allasok/kulso/166608) – Budapest, Hungary · **77**
 - [Trade Show Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44043) – Budapest, Hungary · **75**
 - [Social Media and Community Operations Specialist](https://haszno.com/hu/allasok/kulso/44035) – Budapest, Hungary · **80**
 - [Senior Events Marketing Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44034) – Budapest, Hungary · **83**

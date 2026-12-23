@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-359 open jobs · 202 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+360 open jobs · 203 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -352,6 +352,12 @@ Haszno Score: **78**/100
 
 - [.NET developer](https://haszno.com/hu/allasok/kulso/572013) – Budapest · **83**
 - [Klinikai kémiai analizátor tesztelő](https://haszno.com/hu/allasok/kulso/234136) – Budapest · **73**
+
+## Dreher Sorgyarak Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Kazángépész-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/645236) – Budapest · **78**
 
 ## Dynata (1)
 
@@ -1114,9 +1120,9 @@ Haszno Score: **73**/100
 
 ## Skyguide (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [ICT Specialist for ATM Data Processing](https://haszno.com/hu/allasok/kulso/484030) – Hungary · **57**
+- [ICT Specialist for ATM Data Processing](https://haszno.com/hu/allasok/kulso/484030) – Hungary · **55**
 
 ## SME Careers (1)
 
@@ -1204,9 +1210,9 @@ Haszno Score: **78**/100
 
 ## Tester Work (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
+- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **70**
 
 ## Tether Operations Limited (2)
 

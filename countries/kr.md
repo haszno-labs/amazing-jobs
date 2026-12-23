@@ -57,9 +57,9 @@ Haszno Score: **73**/100
 
 ## Karrot (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **61**
+- [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **56**
 
 ## Precision Medicine Group (2)
 

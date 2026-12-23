@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,149 open jobs · 3,163 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
+6,150 open jobs · 3,164 companies · Haszno Score 71/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1090,9 +1090,15 @@ Haszno Score: **73**/100
 
 ## Johnson Controls (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Principal Product Cybersecurity Architect](https://haszno.com/hu/allasok/kulso/492447) – United States · **70**
+- [Senior Principal Product Cybersecurity Architect](https://haszno.com/hu/allasok/kulso/492447) – United States · **72**
+
+## Jordan Kuwait Bank (1)
+
+Haszno Score: **79**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/645275) – Amman, Jordan · **79**
 
 ## Jorie AI (1)
 
@@ -2313,9 +2319,9 @@ Haszno Score: **69**/100
 
 ## Litmus (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Partner Manager – Cloud and AI Partners, EMEA](https://haszno.com/hu/allasok/kulso/481040) – Germany · **73**
+- [Partner Manager – Cloud and AI Partners, EMEA](https://haszno.com/hu/allasok/kulso/481040) – Germany · **71**
 
 ## Little Caesars (1)
 
@@ -5107,9 +5113,9 @@ Haszno Score: **74**/100
 
 ## Parity (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior People Operations Manager (1 Year Maternity Cover)](https://haszno.com/hu/allasok/kulso/481042) – Germany · **68**
+- [Senior People Operations Manager (1 Year Maternity Cover)](https://haszno.com/hu/allasok/kulso/481042) – Germany · **66**
 
 ## Parloa (1)
 
@@ -9807,9 +9813,9 @@ Haszno Score: **68**/100
 
 ## Tester Work (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [QA Testers wanted in Singapore!](https://haszno.com/hu/allasok/kulso/489215) – Singapore · **70**
+- [QA Testers wanted in Singapore!](https://haszno.com/hu/allasok/kulso/489215) – Singapore · **73**
 
 ## Tether Operations Limited (8)
 
@@ -9874,9 +9880,3 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Placement Support Executive -Remote](https://haszno.com/hu/allasok/kulso/481316) – United Kingdom · **68**
-
-## The Athletic (1)
-
-Haszno Score: **65**/100
-
-- [Manager, Account Management](https://haszno.com/hu/allasok/kulso/492453) – Canada, United States · **65**

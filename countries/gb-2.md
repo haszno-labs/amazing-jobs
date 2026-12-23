@@ -1,10 +1,22 @@
 # United Kingdom – Egyesült Királyság
 
-4,386 open jobs · 995 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,387 open jobs · 996 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
+
+## Robinsons Brewery (1)
+
+Haszno Score: **73**/100
+
+- [Kitchen Porter - live out](https://haszno.com/hu/allasok/kulso/614067) – Wrexham · **73**
+
+## Rockstar (1)
+
+Haszno Score: **65**/100
+
+- [Product Manager, Product Innovation](https://haszno.com/hu/allasok/kulso/431802) – United Kingdom · **65**
 
 ## ROSE &amp; YOUNG RECRUITMENT LTD (1)
 

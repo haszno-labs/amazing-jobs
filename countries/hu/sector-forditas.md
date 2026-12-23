@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-32 open jobs · 18 companies · Haszno Score 76/100
+33 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **72**
+
+## GE HealthCare (1)
+
+Haszno Score: **83**/100
+
+- [Lead Clinical Validation Specialist](https://haszno.com/hu/allasok/kulso/645238) – Budapest · **83**
 
 ## INFUSE (1)
 
@@ -73,7 +79,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **78**
+- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **76**
 - [Language Lead - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388193) – Hungary · remote · **76**
 - [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **78**
 
@@ -109,9 +115,9 @@ Haszno Score: **72**/100
 
 ## TSMG (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **79**
+- [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **77**
 - [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **80**
 
 ## Volga Partners (1)

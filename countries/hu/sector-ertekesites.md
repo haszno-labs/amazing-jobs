@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-468 open jobs · 276 companies · Haszno Score 76/100 · 🆕 25 new in 24 h
+472 open jobs · 278 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – CEE Chamber – Debrecen · **76** · 🆕
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – CEE Chamber – Debrecen · **76** · 🆕
 - [Field Sales Representative](https://haszno.com/hu/allasok/kulso/641740) – ESAB Corporation – Budapest · **80** · 🆕
 - [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Eventus Sopron Kft. – Sopron · **78** · 🆕
 - [Értékesítési Menedzser (Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641819) – Profession Hu Kft. – Komárom · **70** · 🆕
@@ -30,7 +32,6 @@
 - [Bolti dolgozó- Kistarcsa, Szabadság útja 60. (8,6,5,4 órás munkaidő](https://haszno.com/hu/allasok/kulso/644056) – Lidl – Kistarcsa · **84** · 🆕
 - [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/644017) – regio játék – Budapest · **77** · 🆕
 - [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
-- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – INNIO Group – Budapest · **77** · 🆕
 
 ## ABB (2)
 
@@ -44,6 +45,12 @@ Haszno Score: **73**/100
 Haszno Score: **88**/100
 
 - [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/253246) – Budapest, Hungary (Hybrid) · **88**
+
+## ABT Hungária Tanácsadó Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Területi értékesítési képviselő (Kelet-Magyarország)](https://haszno.com/hu/allasok/kulso/645364) – Budapest · **85**
 
 ## Adverteyes (1)
 
@@ -270,6 +277,13 @@ Haszno Score: **70**/100
 Haszno Score: **82**/100
 
 - [Head of Customer Operations](https://haszno.com/hu/allasok/kulso/603522) – Hungary - Budapest · **82**
+
+## CEE Chamber (2)
+
+Haszno Score: **76**/100
+
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **76** · 🆕
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **76** · 🆕
 
 ## Cfb Consulting Zrt. (1)
 
@@ -792,7 +806,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **77** · 🆕
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **77**
 
 ## Interspar (2)
 
@@ -838,11 +852,12 @@ Haszno Score: **68**/100
 
 - [Sales engineer](https://haszno.com/hu/allasok/kulso/507768) – Hungary · **68**
 
-## Johnson Controls (1)
+## Johnson Controls (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **78**
+- [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **84**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **80**
 
 ## Jonas Software UK &amp; Europe (1)
 
@@ -902,9 +917,9 @@ Haszno Score: **71**/100
 
 ## Knoblauch GmbH (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **71**
+- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **66**
 
 ## Kodano Optyk Sp Z O (1)
 

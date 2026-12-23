@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,142 new in 24 h
+10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1113,7 +1113,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Specialpedagog till Ringsjöskolan](https://haszno.com/hu/allasok/kulso/624423) – Höör · **72** · 🆕
+- [Specialpedagog till Ringsjöskolan](https://haszno.com/hu/allasok/kulso/624423) – Höör · **72**
 - [Stödpedagog till LSS-boende i Höör](https://haszno.com/hu/allasok/kulso/577669) – Höör · **72**
 - [Rektor till förskola i Höör](https://haszno.com/hu/allasok/kulso/541007) – Höör · **72**
 
@@ -2757,7 +2757,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Frisör](https://haszno.com/hu/allasok/kulso/624433) – Stockholm · **73** · 🆕
+- [Frisör](https://haszno.com/hu/allasok/kulso/624433) – Stockholm · **73**
 
 ## Klobogård AB (1)
 
@@ -3007,13 +3007,13 @@ Haszno Score: **72**/100
 
 Haszno Score: **84**/100
 
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624434) – Falun · **84** · 🆕
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624432) – Rättvik · **84** · 🆕
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624431) – Malung-Sälen · **84** · 🆕
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624430) – Karlskrona · **84** · 🆕
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624429) – Kristianstad · **84** · 🆕
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624428) – Karlshamn · **84** · 🆕
-- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624427) – Ronneby · **84** · 🆕
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624434) – Falun · **84**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624432) – Rättvik · **84**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624431) – Malung-Sälen · **84**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624430) – Karlskrona · **84**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624429) – Kristianstad · **84**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624428) – Karlshamn · **84**
+- [Senior IT-specialist till Närkraft](https://haszno.com/hu/allasok/kulso/624427) – Ronneby · **84**
 
 ## Kraftsam Rekrytering &amp; Bemanning AB (59)
 
@@ -6496,7 +6496,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Växthusodling 2027](https://haszno.com/hu/allasok/kulso/624435) – Linköping · **73** · 🆕
+- [Växthusodling 2027](https://haszno.com/hu/allasok/kulso/624435) – Linköping · **73**
 
 ## Nya Blixtens Pizzeria Handelsbolag (1)
 

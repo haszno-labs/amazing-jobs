@@ -1042,9 +1042,9 @@ Haszno Score: **72**/100
 
 ## Everbridge (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **83**
+- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **80**
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/103600) – Hungary · remote · **76**
 
 ## Evista Kft (2)
@@ -1799,9 +1799,9 @@ Haszno Score: **71**/100
 
 ## Knoblauch GmbH (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **71**
+- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **66**
 
 ## Kolmar Group AG (1)
 
@@ -2624,7 +2624,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **78**
+- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **76**
 - [Language Lead - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388193) – Hungary · remote · **76**
 - [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **78**
 
@@ -2735,7 +2735,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **71**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71** · 🆕
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
 
 ## Prinzhorn Holding GmbH (1)
 
@@ -3129,9 +3129,9 @@ Haszno Score: **76**/100
 
 ## Skyguide (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [ICT Specialist for ATM Data Processing](https://haszno.com/hu/allasok/kulso/484030) – Hungary · **57**
+- [ICT Specialist for ATM Data Processing](https://haszno.com/hu/allasok/kulso/484030) – Hungary · **55**
 
 ## Smart Kontakt Zrt. (1)
 
@@ -3420,9 +3420,9 @@ Haszno Score: **67**/100
 
 ## Tester Work (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
+- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **70**
 
 ## Tether Operations Limited (3)
 
@@ -3569,9 +3569,9 @@ Haszno Score: **66**/100
 
 ## TSMG (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **79**
+- [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **77**
 - [Quality control specialist for AI/ ML with Hungarian language](https://haszno.com/hu/allasok/kulso/442808) – Hungary · remote · **74**
 - [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **80**
 - [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **82**

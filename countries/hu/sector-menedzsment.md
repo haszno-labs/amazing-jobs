@@ -911,9 +911,9 @@ Haszno Score: **81**/100
 
 ## Johnson Controls (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **76**
+- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **78**
 
 ## Jozsefvarosi Gazdalkodasi Központ Zrt. (2)
 

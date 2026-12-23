@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,142 new in 24 h
+10,784 open jobs · 2,395 companies · Haszno Score 77/100 · 🆕 2,125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,142)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,125)
 
 - [Senior C++ Developer – Sensor Signal Processing for Automated Driving](https://haszno.com/hu/allasok/kulso/641941) – SkillHuset Sweden AB – Södertälje · **84** · 🆕
 - [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641940) – Ramboll Sweden AB – Göteborg · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Praktiska Gymnasiet Malmö Limhamn söker timvikarier](https://haszno.com/hu/allasok/kulso/641963) – AcadeMedia Support AB – Malmö · **82** · 🆕
 - [KIP senior kalkyl- och inköpsspecialist till Clausen &amp; Lovén](https://haszno.com/hu/allasok/kulso/641965) – The We Select Company AB – Hässleholm · **82** · 🆕
 - [NELLY – Assortment Manager](https://haszno.com/hu/allasok/kulso/641966) – Infinity Human Resources Sweden AB – Göteborg · **80** · 🆕
-- … 2,102 more, marked 🆕 in the company list (all parts)
+- … 2,085 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2034,8 +2034,8 @@ Haszno Score: **82**/100
 
 - [Avarn Security söker hundförare till Tillsyn Göteborg](https://haszno.com/hu/allasok/kulso/634530) – Göteborg · **82** · 🆕
 - [Avarn Security söker serviceinriktade väktare!](https://haszno.com/hu/allasok/kulso/632929) – Borlänge · **82** · 🆕
-- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624425) – Örnsköldsvik · **82** · 🆕
-- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624424) – Östersund · **82** · 🆕
+- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624425) – Örnsköldsvik · **82**
+- [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624424) – Östersund · **82**
 - [Avarn Security söker väktare till Skellefteå](https://haszno.com/hu/allasok/kulso/608431) – Skellefteå · **82**
 - [Avarn Security söker väktare till Kiruna](https://haszno.com/hu/allasok/kulso/607074) – Kiruna · **82**
 - [Avarn Security söker EDD-team till objekt i Oskarshamn, Deltid](https://haszno.com/hu/allasok/kulso/606607) – Oskarshamn · **82**
@@ -3098,7 +3098,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Bli herrfrisör hos Broshans Barber i Uppsala](https://haszno.com/hu/allasok/kulso/624421) – Uppsala · **73** · 🆕
+- [Bli herrfrisör hos Broshans Barber i Uppsala](https://haszno.com/hu/allasok/kulso/624421) – Uppsala · **73**
 
 ## Brottsförebyggande Rådet (5)
 
@@ -6011,7 +6011,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [People &amp; Culture Advisor](https://haszno.com/hu/allasok/kulso/624422) – Stockholm · **71** · 🆕
+- [People &amp; Culture Advisor](https://haszno.com/hu/allasok/kulso/624422) – Stockholm · **71**
 
 ## Föreningen Solåkrabyn (1)
 

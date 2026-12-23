@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-6,149 open jobs · 3,163 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
+6,150 open jobs · 3,164 companies · Haszno Score 71/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
+
+## The Athletic (1)
+
+Haszno Score: **65**/100
+
+- [Manager, Account Management](https://haszno.com/hu/allasok/kulso/492453) – Canada, United States · **65**
 
 ## The Bar Brother (1)
 
@@ -218,7 +224,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **67**/100
 
-- [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/626623) · **68** · 🆕
+- [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/626623) · **68**
 - [Working Student - Product (f/m/d)](https://haszno.com/hu/allasok/kulso/489000) · **65**
 
 ## thinkcellsoftware (2)
@@ -1463,10 +1469,10 @@ Haszno Score: **80**/100
 
 ## Vivenu (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [(Senior) Commercial Customer Success Manager (d/f/m)](https://haszno.com/hu/allasok/kulso/481052) – Düsseldorf · **69**
-- [Senior Technical Product Manager (d/f/m)](https://haszno.com/hu/allasok/kulso/481051) – Frankfurt · **71**
+- [(Senior) Commercial Customer Success Manager (d/f/m)](https://haszno.com/hu/allasok/kulso/481052) – Düsseldorf · **67**
+- [Senior Technical Product Manager (d/f/m)](https://haszno.com/hu/allasok/kulso/481051) – Frankfurt · **69**
 
 ## VivSoft Technologies (1)
 

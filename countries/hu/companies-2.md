@@ -6,6 +6,44 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Payer Industries Hungary Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Strategic Buyer – Technical (BOM &amp; Non-BOM)](https://haszno.com/hu/allasok/kulso/475728) – Ajka · **81**
+- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/442462) – Ajka · **81**
+
+## Pázmándfalui Közös Önkormányzati Hivatal (1)
+
+Haszno Score: **75**/100
+
+- [Gazdálkodási előadó (könyvelő)](https://haszno.com/hu/allasok/kulso/548159) – Hungary · **75**
+
+## Pc Trade Systems Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **78**
+
+## Pedrano Hazepito Kft. (2)
+
+Haszno Score: **76**/100
+
+- [Épületvillamossági csoportvezető](https://haszno.com/hu/allasok/kulso/589130) – Budapest · **83**
+- [Építésvezető (lakóingatlan)](https://haszno.com/hu/allasok/kulso/434350) – Hungary · **68**
+
+## Peek &amp; Cloppenburg\* B.V. &amp; Co. KG, Düsseldorf (1)
+
+Haszno Score: **61**/100
+
+- [Eladó](https://haszno.com/hu/allasok/kulso/567332) – Budapest · **61**
+
+## Pellerdi Kozuzemi és Vagyonkezelo Nonprofit Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Hentes](https://haszno.com/hu/allasok/kulso/601468) – Pellerd · **78**
+
 ## PENNY (6)
 
 Haszno Score: **72**/100
@@ -102,7 +140,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **78**
+- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **76**
 - [Language Lead - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388193) – Hungary · remote · **76**
 - [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **78**
 
@@ -391,7 +429,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **71**/100
 
-- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71** · 🆕
+- [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
 
 ## Primark (4)
 
@@ -680,10 +718,11 @@ Haszno Score: **73**/100
 
 - [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **73**
 
-## Raiffeisen Bank Polska S.A. (3)
+## Raiffeisen Bank Polska S.A. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **88**
 - [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **84**
 - [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **77**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **73**
@@ -1535,9 +1574,9 @@ Haszno Score: **76**/100
 
 ## Skyguide (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [ICT Specialist for ATM Data Processing](https://haszno.com/hu/allasok/kulso/484030) – Hungary · **57**
+- [ICT Specialist for ATM Data Processing](https://haszno.com/hu/allasok/kulso/484030) – Hungary · **55**
 
 ## Slachta Margit Nemzeti Szocialpolitikai Intézet (2)
 
@@ -2437,9 +2476,9 @@ Haszno Score: **73**/100
 
 ## Tester Work (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
+- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **70**
 
 ## Tether Operations Limited (3)
 
@@ -2522,7 +2561,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82** · 🆕
+- [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82**
 - [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **80**
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **72**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **72**
@@ -2837,9 +2876,9 @@ Haszno Score: **66**/100
 
 ## TSMG (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **79**
+- [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **77**
 - [Quality control specialist for AI/ ML with Hungarian language](https://haszno.com/hu/allasok/kulso/442808) – Hungary · remote · **74**
 - [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **80**
 - [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **82**

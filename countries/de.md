@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,717 open jobs · 689 companies · Haszno Score 76/100 · 🆕 253 new in 24 h
+1,717 open jobs · 689 companies · Haszno Score 76/100 · 🆕 233 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (253)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (233)
 
 - [Kundenbetreuer\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643094) – CARvinci® – Münster · **76** · 🆕
 - [Marketing Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643093) – CARvinci® – Münster · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Trainingsentwickler Talgo 230 (m/w/d)](https://haszno.com/hu/allasok/kulso/643129) – Flix – Berlin, Germany · **78** · 🆕
 - [Werkstudent\:in KI-Entwicklung und Automatisierung](https://haszno.com/hu/allasok/kulso/643130) – Sinus - Büro für Kommunikation GmbH – Cologne · **86** · 🆕
 - [Customer Service Specialist (m/w/d) für Premium Hundezubehör](https://haszno.com/hu/allasok/kulso/643133) – William Walker GmbH – Berlin, Remote · **79** · 🆕
-- … 213 more, marked 🆕 in the company list (all parts)
+- … 193 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (6)
 
@@ -93,7 +93,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626626) – Berlin; Munich; Hamburg; Frankfurt · **76** · 🆕
+- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626626) – Berlin; Munich; Hamburg; Frankfurt · **76**
 
 ## Accenture (4)
 
@@ -669,7 +669,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Founding Designer (German-speaking)](https://haszno.com/hu/allasok/kulso/626633) – Munich · **78** · 🆕
+- [Founding Designer (German-speaking)](https://haszno.com/hu/allasok/kulso/626633) – Munich · **78**
 
 ## Brainlab (1)
 
@@ -819,7 +819,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Regional Sales Director](https://haszno.com/hu/allasok/kulso/626625) – München, Bavaria · **71** · 🆕
+- [Regional Sales Director](https://haszno.com/hu/allasok/kulso/626625) – München, Bavaria · **71**
 
 ## cbs Corporate Business Solutions GmbH (2)
 
@@ -1859,7 +1859,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Mitarbeiter Qualitätssicherung (m/w/d) – Natürliche Rohstoffe für Food, Feed &amp; Nutrition](https://haszno.com/hu/allasok/kulso/626642) – Munich · **72** · 🆕
+- [Mitarbeiter Qualitätssicherung (m/w/d) – Natürliche Rohstoffe für Food, Feed &amp; Nutrition](https://haszno.com/hu/allasok/kulso/626642) – Munich · **72**
 - [Product Manager Tee (m/w/d) – Rohwaren Internationale Einkauf &amp; internationaler Vertrieb](https://haszno.com/hu/allasok/kulso/609262) – Munich · **74**
 
 ## GitLab (1)
@@ -1974,7 +1974,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **86**/100
 
-- [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/626641) – Potsdam, Brandenburg, Deutschland · **86** · 🆕
+- [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/626641) – Potsdam, Brandenburg, Deutschland · **86**
 - [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/598244) – Stralsund, Mecklenburg-Vorpommern, Deutschland · **86**
 - [Verkäuferin / Weihnachtsaushilfe (m/w/d) – Pop-up-Store / Teilzeit / Werkstudent](https://haszno.com/hu/allasok/kulso/537810) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **86**
 
@@ -2408,7 +2408,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Legal AI Engineer (all genders)](https://haszno.com/hu/allasok/kulso/626635) – Munich · **74** · 🆕
+- [Legal AI Engineer (all genders)](https://haszno.com/hu/allasok/kulso/626635) – Munich · **74**
 - [Business Development Representative - German Speaking (all genders)](https://haszno.com/hu/allasok/kulso/573170) – Munich · **74**
 
 ## Kevin Kehr (2)
@@ -2594,7 +2594,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **69**/100
 
-- [Werkstudent\:in Guest Service (m/f/d)](https://haszno.com/hu/allasok/kulso/626640) – Munich, Bayern, Germany · **69** · 🆕
+- [Werkstudent\:in Guest Service (m/f/d)](https://haszno.com/hu/allasok/kulso/626640) – Munich, Bayern, Germany · **69**
 
 ## Limetax (2)
 
@@ -2697,8 +2697,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Finance Engineer](https://haszno.com/hu/allasok/kulso/626638) – Berlin · **76** · 🆕
-- [Senior Talent Partner](https://haszno.com/hu/allasok/kulso/626637) – Berlin · **74** · 🆕
+- [Finance Engineer](https://haszno.com/hu/allasok/kulso/626638) – Berlin · **76**
+- [Senior Talent Partner](https://haszno.com/hu/allasok/kulso/626637) – Berlin · **74**
 - [Head of Infrastructure (GPU Fleet)](https://haszno.com/hu/allasok/kulso/521040) – Berlin · **78**
 
 ## Lyft (5)
@@ -2715,7 +2715,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [SAP Integration Consultant - M-Files SAP Connector \| EMEA (FIN/SWE/NOR/GER/UK)](https://haszno.com/hu/allasok/kulso/626643) – Germany, Remote · **73** · 🆕
+- [SAP Integration Consultant - M-Files SAP Connector \| EMEA (FIN/SWE/NOR/GER/UK)](https://haszno.com/hu/allasok/kulso/626643) – Germany, Remote · **73**
 
 ## M2. technology &amp; project consulting GmbH (1)
 
@@ -3034,7 +3034,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Senior People Business Partner](https://haszno.com/hu/allasok/kulso/626634) – Berlin · **80** · 🆕
+- [Senior People Business Partner](https://haszno.com/hu/allasok/kulso/626634) – Berlin · **80**
 
 ## MOVESELL GmbH (1)
 
@@ -3960,10 +3960,10 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Lagermitarbeiter / Picker / Kommissionierer (m/w/d)](https://haszno.com/hu/allasok/kulso/626632) – Garching bei München, Germany · **78** · 🆕
-- [Lagerhelfer / Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/626631) – Garching bei München, Germany · **78** · 🆕
-- [Staplerfahrer (m/w/d)](https://haszno.com/hu/allasok/kulso/626630) – Garching bei München, Germany · **76** · 🆕
-- [Staplerfahrer / Fachkraft für Lagerlogistik – Schubmast (m/w/d)](https://haszno.com/hu/allasok/kulso/626629) – Garching bei München, Germany · **78** · 🆕
+- [Lagermitarbeiter / Picker / Kommissionierer (m/w/d)](https://haszno.com/hu/allasok/kulso/626632) – Garching bei München, Germany · **78**
+- [Lagerhelfer / Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/626631) – Garching bei München, Germany · **78**
+- [Staplerfahrer (m/w/d)](https://haszno.com/hu/allasok/kulso/626630) – Garching bei München, Germany · **76**
+- [Staplerfahrer / Fachkraft für Lagerlogistik – Schubmast (m/w/d)](https://haszno.com/hu/allasok/kulso/626629) – Garching bei München, Germany · **78**
 
 ## Rotzinger Group (1)
 
@@ -4106,7 +4106,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Team Lead Talent Acquisition (all genders)](https://haszno.com/hu/allasok/kulso/626644) – Berlin, Germany · **75** · 🆕
+- [Team Lead Talent Acquisition (all genders)](https://haszno.com/hu/allasok/kulso/626644) – Berlin, Germany · **75**
 
 ## Sierra (1)
 
@@ -4467,7 +4467,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Head of People Tech &amp; Analytics](https://haszno.com/hu/allasok/kulso/626628) – Berlin, Germany · **78** · 🆕
+- [Head of People Tech &amp; Analytics](https://haszno.com/hu/allasok/kulso/626628) – Berlin, Germany · **78**
 - [Senior Android Engineer - KMP](https://haszno.com/hu/allasok/kulso/410524) – Berlin · **70**
 
 ## Sunday Natural (1)
@@ -4622,7 +4622,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Enterprise Deployment Strategist](https://haszno.com/hu/allasok/kulso/626639) – Berlin · **78** · 🆕
+- [Enterprise Deployment Strategist](https://haszno.com/hu/allasok/kulso/626639) – Berlin · **78**
 
 ## Temporal Technologies (2)
 
@@ -4693,7 +4693,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Senior Embedded Software Engineer – Device Platform (all genders)](https://haszno.com/hu/allasok/kulso/626636) – Germany - Remote · **78** · 🆕
+- [Senior Embedded Software Engineer – Device Platform (all genders)](https://haszno.com/hu/allasok/kulso/626636) – Germany - Remote · **78**
 
 ## TQG (1)
 
@@ -5151,7 +5151,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Working Student Motion &amp; Graphic Design](https://haszno.com/hu/allasok/kulso/626624) – Berlin, Berlin · **74** · 🆕
+- [Working Student Motion &amp; Graphic Design](https://haszno.com/hu/allasok/kulso/626624) – Berlin, Berlin · **74**
 - [Working Student Motion &amp; Graphic Design](https://haszno.com/hu/allasok/kulso/609339) – Berlin · **74**
 
 ## Zeal Network (3)

@@ -36,9 +36,9 @@ Haszno Score: **74**/100
 
 ## BNP Paribas CIB (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **71**
+- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **66**
 
 ## Capital on Tap (2)
 
