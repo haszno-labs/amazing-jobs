@@ -1,13 +1,14 @@
 # Zvolen · Slovakia – Szlovákia
 
-95 open jobs · 51 companies · Haszno Score 74/100
+97 open jobs · 52 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (17)
+## AGEL SK a.s. (18)
 
 Haszno Score: **81**/100
 
+- [Pomocný pracovník údržby (m/ž) - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/633385) – Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra (m/ž) - Nemocnica AGEL Krupina](https://haszno.com/hu/allasok/kulso/609025) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Rádiologický technik (m/ž) Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/596009) – Zvolen · **75**
 - [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/592803) – Zvolen · **77**
@@ -252,6 +253,12 @@ Haszno Score: **64**/100
 Haszno Score: **64**/100
 
 - [Office manažér / Office manažérka – administratíva a chod kancelárie](https://haszno.com/hu/allasok/kulso/575742) – Zvolen · **64**
+
+## RENOVIN s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Interný strategický marketér / marketérka](https://haszno.com/hu/allasok/kulso/633593) – Zvolen · **77**
 
 ## RODMA, s.r.o. (1)
 

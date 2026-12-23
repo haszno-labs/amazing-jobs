@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## INVESSALES, spol. s r. o. (1)
-
-Haszno Score: **63**/100
-
-- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**
 
 ## Invity (2)
 
@@ -8769,7 +8763,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Business Development](https://haszno.com/hu/allasok/kulso/605765) – Czechia · remote · **69** · 🆕
+- [Business Development](https://haszno.com/hu/allasok/kulso/605765) – Czechia · remote · **69**
 
 ## Prasident s.r.o. (1)
 
@@ -10251,11 +10245,11 @@ Haszno Score: **65**/100
 
 ## ROUVY (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – Praha · **74**
 - [⚡ROUVY Creative Director](https://haszno.com/hu/allasok/kulso/543798) – Praha · **71**
-- [🔐 Infrastructure Security Engineer 🚴](https://haszno.com/hu/allasok/kulso/543498) – Praha · **74**
+- [🔐 Infrastructure Security Engineer 🚴](https://haszno.com/hu/allasok/kulso/543498) – Praha · **71**
 - [Social Media Specialist](https://haszno.com/hu/allasok/kulso/542151) – Praha · **72**
 
 ## Rovera trans s.r.o. (1)
@@ -10354,3 +10348,15 @@ Haszno Score: **62**/100
 Haszno Score: **60**/100
 
 - [masér/ka](https://haszno.com/hu/allasok/kulso/615283) – Praha · **60**
+
+## RUSUMET s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Montér kovových konstrukcí (m/ž)](https://haszno.com/hu/allasok/kulso/563369) – Rosice · **65**
+
+## RUTSTAV s.r.o. (1)
+
+Haszno Score: **57**/100
+
+- [ZEDNÍK BEZ VZDĚLÁNÍ](https://haszno.com/hu/allasok/kulso/559461) – Czechia · **57**

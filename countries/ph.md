@@ -371,9 +371,9 @@ Haszno Score: **82**/100
 
 ## UpGuard (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/476833) – Philippines · remote · **75**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/476833) – Philippines · remote · **73**
 
 ## Verified First (1)
 

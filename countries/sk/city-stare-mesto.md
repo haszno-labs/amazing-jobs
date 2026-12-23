@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 73/100
+31 open jobs · 26 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,12 @@ Haszno Score: **71**/100
 Haszno Score: **60**/100
 
 - [Sales Team Leader Small Enterprises (Profesia.sk)](https://haszno.com/hu/allasok/kulso/587107) – Pribinova 7828/19, Staré Mesto · **60**
+
+## Avicenna pharmacy, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Farmaceut / farmaceutka do novej lekárne v Starom Meste](https://haszno.com/hu/allasok/kulso/633537) – Lekáreň Mariánska, Heydukova, Staré Mesto · **71**
 
 ## BAM - EKO a.s. (2)
 

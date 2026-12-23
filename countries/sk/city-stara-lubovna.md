@@ -1,6 +1,6 @@
 # Stará Ľubovňa · Slovakia – Szlovákia
 
-21 open jobs · 14 companies · Haszno Score 73/100
+22 open jobs · 15 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,6 +70,12 @@ Haszno Score: **65**/100
 
 - [Hľadám lekára oftalmológa do očnej ambulancie v Starej Ľubovni. Plat 4000€ . MOžnosť odkúpenia ambulancie.](https://haszno.com/hu/allasok/kulso/579310) – Stará Ľubovňa · **65**
 - [Hľadám lekára oftalmológa do očnej ambulancie v Starej Ľubovni. Plat 4000€ . MOžnosť odkúpenia ambulancie.](https://haszno.com/hu/allasok/kulso/548009) – Stará Ľubovňa · **65**
+
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
+
+Haszno Score: **64**/100
+
+- [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/633609) – Stará Ľubovňa · **64**
 
 ## Prima banka Slovensko, a.s. (1)
 

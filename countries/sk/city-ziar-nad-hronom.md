@@ -1,6 +1,6 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-37 open jobs · 18 companies · Haszno Score 76/100
+39 open jobs · 20 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,6 +76,12 @@ Haszno Score: **74**/100
 
 - [Staňte sa predajcom v Happy Pets Žiar nad Hronom a pomáhajte zvieratám každý deň](https://haszno.com/hu/allasok/kulso/587154) – Andreja Hlinku, Žiar nad Hronom · **74**
 
+## Hydro Extrusion Slovakia a.s. (1)
+
+Haszno Score: **79**/100
+
+- [CNC zoraďovač](https://haszno.com/hu/allasok/kulso/633694) – Žiar nad Hronom · **79**
+
 ## LAMA SK a. s. (1)
 
 Haszno Score: **74**/100
@@ -88,6 +94,12 @@ Haszno Score: **71**/100
 
 - [Farmaceutický/á laborant/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/587977) – Žiar nad Hronom · **71**
 - [Farmaceut/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/584486) – Žiar nad Hronom · **71**
+
+## PHARMACOPOLA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Referentka / Referent zákazníckeho servisu Pharmacopola s.r.o.](https://haszno.com/hu/allasok/kulso/633590) – Žiar nad Hronom · **79**
 
 ## PLANEO (1)
 

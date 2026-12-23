@@ -1,8 +1,12 @@
 # Lamač · Slovakia – Szlovákia
 
-17 open jobs · 8 companies · Haszno Score 75/100
+18 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – SIESTA REAL ESTATE s. r. o. – Borinská 10, Lamač · **65** · 🆕
 
 ## CINRE s. r. o. (5)
 
@@ -40,6 +44,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC BORY MALL v Bratislave](https://haszno.com/hu/allasok/kulso/567192) – Bory Mall, Lamač · **80**
+
+## SIESTA REAL ESTATE s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **65** · 🆕
 
 ## SPIRIT s.r.o. (1)
 

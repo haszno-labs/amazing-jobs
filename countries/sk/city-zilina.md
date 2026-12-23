@@ -1,8 +1,16 @@
 # Žilina · Slovakia – Szlovákia
 
-241 open jobs · 146 companies · Haszno Score 73/100
+251 open jobs · 151 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [Údržbár - elektrikár/údržbárka-elektrikárka, peza a.s., člen skupiny penam slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633374) – Člen koncernu AGROFERT – Žilina · **74** · 🆕
+- [Pekár - peciar/pekárka-peciarka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633373) – Člen koncernu AGROFERT – Žilina · **74** · 🆕
+- [Pekár - miesič /pekárka-miesička- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633372) – Člen koncernu AGROFERT – Žilina · **76** · 🆕
+- [Pekár-zoraďovač /pekárka-zoraďovačka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633370) – Člen koncernu AGROFERT – Žilina · **76** · 🆕
+- [Špeditér (M/Ž) - Žilina](https://haszno.com/hu/allasok/kulso/633300) – DHL Group – Žilina · **76** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -11,6 +19,12 @@ Haszno Score: **77**/100
 - [Projektový manažér/Projektová manažérka stavby](https://haszno.com/hu/allasok/kulso/592557) – Žilina · **77**
 - [Asistent/asistentka stavby/stavebný technik/stavebná technička](https://haszno.com/hu/allasok/kulso/592556) – Žilina · **77**
 - [Koordinátor/koordinátorka projektovej dokumentácie a inžinieringu (Design &amp; Engineering)](https://haszno.com/hu/allasok/kulso/585773) – Žilina · **77**
+
+## Adient Slovakia s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/633555) – Adient Slovakia, s.r.o. OZ Žilina, Kysucká, Žilina · **84**
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -125,10 +139,14 @@ Haszno Score: **67**/100
 - [Majster/ Majsterka výroby v strojárskej spoločnosti](https://haszno.com/hu/allasok/kulso/591811) – BROCH ADLER SLOVAKIA, s.r.o., Bytčianska, Považský Chlmec, Žilina · **67**
 - [Nástrojár / nástrojárka v kovárenskej výrobe](https://haszno.com/hu/allasok/kulso/590415) – BROCH ADLER SLOVAKIA, s.r.o., Bytčianska, Považský Chlmec, Žilina · **67**
 
-## Člen koncernu AGROFERT (1)
+## Člen koncernu AGROFERT (5)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Údržbár - elektrikár/údržbárka-elektrikárka, peza a.s., člen skupiny penam slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633374) – Žilina · **74** · 🆕
+- [Pekár - peciar/pekárka-peciarka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633373) – Žilina · **74** · 🆕
+- [Pekár - miesič /pekárka-miesička- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633372) – Žilina · **76** · 🆕
+- [Pekár-zoraďovač /pekárka-zoraďovačka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633370) – Žilina · **76** · 🆕
 - [Pracovník/pracovníčka pekárenskej výroby - PEZA a.s., člen skupiny PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/579338) – Žilina · **71**
 
 ## codium, s.r.o. (2)
@@ -169,6 +187,12 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Zubný lekár, zubná lekárka](https://haszno.com/hu/allasok/kulso/547117) – Vojtecha Spanyola 1757/1, Žilina · **69**
+
+## DHL Group (1)
+
+Haszno Score: **76**/100
+
+- [Špeditér (M/Ž) - Žilina](https://haszno.com/hu/allasok/kulso/633300) – Žilina · **76** · 🆕
 
 ## Diecézna charita Žilina (1)
 
@@ -287,11 +311,12 @@ Haszno Score: **74**/100
 
 - [Hľadáme zamestnancov do zabehnutej prevádzky Mr. Kebab v Žiline, OC Aupark (Pracovník/Pracovníčka rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/587973) – Žilina · **74**
 
-## HSF System SK, s.r.o. (1)
+## HSF System SK, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Príprava stavebnej výroby](https://haszno.com/hu/allasok/kulso/574755) – Žilina · **77**
+- [Prípravár/prípravárka a koordinátor/koordinátorka TZB](https://haszno.com/hu/allasok/kulso/633591) – Žilina · **84**
+- [Príprava stavebnej výroby](https://haszno.com/hu/allasok/kulso/574755) – Žilina · **79**
 
 ## Hyperia s.r.o. (1)
 
@@ -392,6 +417,12 @@ Haszno Score: **75**/100
 Haszno Score: **72**/100
 
 - [Asistent manažéra predajne (m/ž), Žilina](https://haszno.com/hu/allasok/kulso/543314) – Žilina · **72**
+
+## Lindex Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Asistent/ka predaja na rôzne typy úväzkov - OC Mirage](https://haszno.com/hu/allasok/kulso/633589) – OC Mirage, Námestie Andreja Hlinku 7B, Žilina · **79**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -871,6 +902,12 @@ Haszno Score: **77**/100
 
 - [Akvizičný leasingový manažér (M/Ž) pre región Orava a Kysuce](https://haszno.com/hu/allasok/kulso/587871) – Žilina · **77**
 
+## teamative Slovakia s. r. o. (1)
+
+Haszno Score: **70**/100
+
+- [Hľadáme spoľahlivých dodávateľov na kontrolu kvality produktov v Žiline](https://haszno.com/hu/allasok/kulso/633658) – Žilina · **70**
+
 ## Teraz a. s. (1)
 
 Haszno Score: **71**/100
@@ -965,6 +1002,12 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [HR manažér / HR manažérka (Personálny manažér / Personálna manažérka)](https://haszno.com/hu/allasok/kulso/585294) – Žilina · **77**
+
+## Zbor väzenskej a justičnej stráže (1)
+
+Haszno Score: **64**/100
+
+- [Samostatný strážny úseku eskortnej a špeciálnej činnosti oddelenia ochrany](https://haszno.com/hu/allasok/kulso/633556) – Žilina · **64**
 
 ## Žilinský samosprávny kraj (4)
 

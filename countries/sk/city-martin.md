@@ -1,8 +1,12 @@
 # Martin · Slovakia – Szlovákia
 
-63 open jobs · 50 companies · Haszno Score 72/100
+66 open jobs · 51 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -84,9 +88,9 @@ Haszno Score: **73**/100
 
 ## FENIX Security s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Pracovník/pracovníčka SBS - Martin](https://haszno.com/hu/allasok/kulso/591906) – Lidl, Dúbravca, Košúty, Martin · **73**
+- [Pracovník/pracovníčka SBS - Martin](https://haszno.com/hu/allasok/kulso/591906) – Lidl, Dúbravca, Košúty, Martin · **75**
 
 ## Ferrata s. r. o. (1)
 
@@ -137,6 +141,12 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Farmaceut/ka - Martin](https://haszno.com/hu/allasok/kulso/594445) – Martin · **71**
+
+## LEXUM Slovakia s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Zdravotná/ý sestra/brat do detskej očnej ambulancie](https://haszno.com/hu/allasok/kulso/633383) – Martin · **82**
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
@@ -211,10 +221,11 @@ Haszno Score: **75**/100
 
 - [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **75**
 
-## PROPLUSCO spol. s r. o. (2)
+## PROPLUSCO spol. s r. o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76** · 🆕
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/567292) – Martin · **74**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **72**
 
@@ -285,10 +296,11 @@ Haszno Score: **67**/100
 - [Výrobný pracovník/pracovníčka - montáž filtrov](https://haszno.com/hu/allasok/kulso/582314) – Martin · **67**
 - [Technická obsluha strojov a zariadení](https://haszno.com/hu/allasok/kulso/580624) – Martin · **67**
 
-## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
 Haszno Score: **78**/100
 
+- [Poradca/Poradkyňa klienta Martin - OC Tulip](https://haszno.com/hu/allasok/kulso/633560) – Martin · **78**
 - [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
 
 ## WASABI MT s. r. o. (1)

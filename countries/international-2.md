@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,894 open jobs · 1,762 companies · Haszno Score 73/100 · 🆕 82 new in 24 h
+5,878 open jobs · 1,765 companies · Haszno Score 73/100 · 🆕 89 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -638,6 +638,12 @@ Haszno Score: **72**/100
 - [Revenue Strategy Associate - AI Solutions Consulting](https://haszno.com/hu/allasok/kulso/491984) – Canada, United States · remote · **75**
 - [Corporate Development Lead](https://haszno.com/hu/allasok/kulso/468485) – Canada, United States · remote · **73**
 
+## Metabase (1)
+
+Haszno Score: **75**/100
+
+- [Success Engineer](https://haszno.com/hu/allasok/kulso/633966) – remote · **75** · 🆕
+
 ## MetalBear (4)
 
 Haszno Score: **76**/100
@@ -975,9 +981,9 @@ Haszno Score: **73**/100
 
 ## Mimi Ruth Premium Coaching by Mirjam Bleuel (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Diätologin / Diätologe in Vollzeit (m/w/d) - 100% Home-Office](https://haszno.com/hu/allasok/kulso/470514) – remote · **68**
+- [Diätologin / Diätologe in Vollzeit (m/w/d) - 100% Home-Office](https://haszno.com/hu/allasok/kulso/470514) – remote · **70**
 
 ## Mind Partners (3)
 
@@ -1315,10 +1321,11 @@ Haszno Score: **76**/100
 - [Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/2324) – remote · **74**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
 
-## Nebius (46)
+## Nebius (47)
 
 Haszno Score: **78**/100
 
+- [Application Security Engineer](https://haszno.com/hu/allasok/kulso/634222) – remote · **64**
 - [Partner Solutions Architect](https://haszno.com/hu/allasok/kulso/603676) – remote · **85**
 - [Technical Project Manager (Hardware)](https://haszno.com/hu/allasok/kulso/590826) – remote · **87**
 - [Data Center - Supply Chain Manager (EMEA)](https://haszno.com/hu/allasok/kulso/534410) – remote · **85**
@@ -1487,9 +1494,9 @@ Haszno Score: **69**/100
 
 ## Nomina (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/122737) – remote · **68**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/122737) – remote · **71**
 
 ## Nordic Global (1)
 
@@ -1556,7 +1563,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Head of Project Management - CNS/Neuroscience (US/EU)](https://haszno.com/hu/allasok/kulso/619348) – remote · **73** · 🆕
+- [Head of Project Management - CNS/Neuroscience (US/EU)](https://haszno.com/hu/allasok/kulso/619348) – remote · **73**
 
 ## Novra (3)
 
@@ -1927,7 +1934,7 @@ Haszno Score: **69**/100
 
 ## Outside (9)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Client Services Partner](https://haszno.com/hu/allasok/kulso/630853) – Canada, United States · remote · **78** · 🆕
 - [Engineering Manager, MapMyFitness](https://haszno.com/hu/allasok/kulso/630839) – Canada, United States · remote · **76** · 🆕
@@ -1936,8 +1943,8 @@ Haszno Score: **77**/100
 - [Social Media Strategist](https://haszno.com/hu/allasok/kulso/630819) – Canada, United States · remote · **76** · 🆕
 - [Social Media Strategist - Cycling Specialist](https://haszno.com/hu/allasok/kulso/630814) – Canada, United States · remote · **78** · 🆕
 - [Technical Product Manager, CRM &amp; Communications Platform](https://haszno.com/hu/allasok/kulso/630809) – Canada, United States · remote · **78** · 🆕
-- [Creative Strategist](https://haszno.com/hu/allasok/kulso/476811) – Canada, United States · remote · **75**
-- [Creator Marketing Manager, Audience](https://haszno.com/hu/allasok/kulso/476807) – Canada, United States · remote · **73**
+- [Creative Strategist](https://haszno.com/hu/allasok/kulso/476811) – Canada, United States · remote · **73**
+- [Creator Marketing Manager, Audience](https://haszno.com/hu/allasok/kulso/476807) – Canada, United States · remote · **71**
 
 ## OutsourcedIn (1)
 
@@ -2300,9 +2307,9 @@ Haszno Score: **76**/100
 
 ## planetlabs (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Director of Sales, Europe](https://haszno.com/hu/allasok/kulso/472777) – Remote, Remote · **69**
+- [Director of Sales, Europe](https://haszno.com/hu/allasok/kulso/472777) – Remote, Remote · **67**
 
 ## PlanetScale (1)
 
@@ -2892,9 +2899,9 @@ Haszno Score: **70**/100
 
 ## Recare Deutschland GmbH (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Senior AI/ML Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/472795) – Remote job, Remote · **81**
+- [Senior AI/ML Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/472795) – Remote job, Remote · **79**
 - [Senior Talent Acquisition Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/460342) – Remote job, Remote · **79**
 
 ## Recruitee (2)
@@ -2955,7 +2962,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/476396) – remote · **82**
+- [Senior SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/476396) – remote · **80**
 - [Senior Copywriter](https://haszno.com/hu/allasok/kulso/468235) – Canada, United Kingdom, United States · remote · **80**
 - [Growth Marketing Intern (Discovery)](https://haszno.com/hu/allasok/kulso/468234) – remote · **78**
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/468232) – Canada, United Kingdom, United States · remote · **78**
@@ -3833,11 +3840,11 @@ Haszno Score: **64**/100
 
 ## SkyUp &amp;amp; JoinUp! (3)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/330077) – remote · **69**
-- [I want to be a part of SkyUp team \\ Хочу стати частиною команди SkyUp](https://haszno.com/hu/allasok/kulso/319231) – remote · **64**
-- [I want to be a part of Join Up! team\\ Хочу стати частиною команди Join Up!](https://haszno.com/hu/allasok/kulso/314990) – remote · **64**
+- [I want to be a part of SkyUp team \\ Хочу стати частиною команди SkyUp](https://haszno.com/hu/allasok/kulso/319231) – remote · **69**
+- [I want to be a part of Join Up! team\\ Хочу стати частиною команди Join Up!](https://haszno.com/hu/allasok/kulso/314990) – remote · **69**
 
 ## Skyven Technologies (1)
 
@@ -4274,7 +4281,7 @@ Haszno Score: **82**/100
 
 ## Startup Talents (27)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Senior Devops Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425829) – remote · **78**
 - [Technical Lead Developer (Remote EU)](https://haszno.com/hu/allasok/kulso/425827) – remote · **69**
@@ -4297,7 +4304,7 @@ Haszno Score: **77**/100
 - [Head of Ecosystem (Solana)](https://haszno.com/hu/allasok/kulso/425803) – remote · **78**
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/425802) – remote · **74**
 - [Senior Validator Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425801) – remote · **80**
-- [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **69**
+- [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **74**
 - [Business Development Lead Europe (UK or Remote)](https://haszno.com/hu/allasok/kulso/425798) – remote · **76**
 - [Senior Backend Engineer (Stellar ecosystem)](https://haszno.com/hu/allasok/kulso/425797) – remote · **80**
 - [Engineering Manager (Golang - Python)](https://haszno.com/hu/allasok/kulso/425791) – remote · **73**
@@ -5873,7 +5880,7 @@ Haszno Score: **79**/100
 - [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334858) – remote · **80**
 - [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/334852) – remote · **80**
 - [Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/334851) – Hungary, Poland · remote · **75**
-- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334842) – remote · **75**
+- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334842) – remote · **80**
 - [Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/334835) – Hungary, Poland · remote · **75**
 - [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334834) – remote · **80**
 - [Implementation Consultant - Commercial (Remote or Onsite)](https://haszno.com/hu/allasok/kulso/334832) – remote · **80**
@@ -5944,10 +5951,10 @@ Haszno Score: **73**/100
 
 ## Veriff (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/537335) – Estonia, Spain, United Kingdom · remote · **76**
-- [VP of Product, Veriff Network](https://haszno.com/hu/allasok/kulso/476569) – remote · **80**
+- [VP of Product, Veriff Network](https://haszno.com/hu/allasok/kulso/476569) – remote · **78**
 - [Senior Director of Product Marketing](https://haszno.com/hu/allasok/kulso/426956) – Spain, United Kingdom, United States · remote · **71**
 
 ## Versus Trade (1)
@@ -6744,7 +6751,7 @@ Haszno Score: **74**/100
 - [PhysioNet Competitor (Biomedical Signal Processing &amp; ML), Remote- Contract](https://haszno.com/hu/allasok/kulso/131917) – remote · **78**
 - [Mechanical Engineering Expert, Remote -Contract](https://haszno.com/hu/allasok/kulso/131914) – remote · **78**
 - [Competitive Data Scientist (Kaggle), Remote- Contract](https://haszno.com/hu/allasok/kulso/128711) – remote · **75**
-- [STEM Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/125141) – remote · **78**
+- [STEM Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/125141) – remote · **74**
 - [🌍 Aerodynamics Expert, Remote- Contract](https://haszno.com/hu/allasok/kulso/82044) – remote · **74**
 - [🌍 ML Engineer, Remote- Contract](https://haszno.com/hu/allasok/kulso/79418) – remote · **74**
 - [Competitive Data Scientist (Kaggle) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/79417) – remote · **76**
@@ -6859,9 +6866,9 @@ Haszno Score: **76**/100
 
 ## Yoga Outside (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Kurzzeitige Unterstützung einer Marketingmanager\:in gesucht!](https://haszno.com/hu/allasok/kulso/472798) – Berlin, Remote · **62**
+- [Kurzzeitige Unterstützung einer Marketingmanager\:in gesucht!](https://haszno.com/hu/allasok/kulso/472798) – Berlin, Remote · **60**
 
 ## Yopeso (2)
 

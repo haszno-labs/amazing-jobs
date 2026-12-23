@@ -1,8 +1,14 @@
 # Voderady · Slovakia – Szlovákia
 
-21 open jobs · 11 companies · Haszno Score 73/100
+23 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Audia Plastics, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Plánovač / plánovačka výroby](https://haszno.com/hu/allasok/kulso/633587) – Voderady pri Trnave, Voderady · **79**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
@@ -37,10 +43,11 @@ Haszno Score: **77**/100
 
 - [Vodič/ka kamiónu VODERADY pravidelná denná linka](https://haszno.com/hu/allasok/kulso/576780) – Voderady · **77**
 
-## InoBat Europe j.s.a. (5)
+## InoBat Europe j.s.a. (6)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/633690) – Voderady · **76**
 - [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/592391) – Voderady · **69**
 - [Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/592380) – Voderady · **71**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/592105) – Voderady pri Trnave, Voderady · **71**

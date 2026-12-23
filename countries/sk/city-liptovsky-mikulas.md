@@ -1,6 +1,6 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-74 open jobs · 46 companies · Haszno Score 74/100
+75 open jobs · 46 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -271,10 +271,11 @@ Haszno Score: **62**/100
 
 - [Operátor/ka kožiarskej výroby - Mokrá dielňa](https://haszno.com/hu/allasok/kulso/588062) – Liptovský Mikuláš · **62**
 
-## SNICO, s.r.o. (2)
+## SNICO, s.r.o. (3)
 
 Haszno Score: **80**/100
 
+- [Pracovník recepčnej a informátorskej služby](https://haszno.com/hu/allasok/kulso/633640) – Družstevná 8, Liptovský Mikuláš · **80**
 - [Skladník, vodič VZV](https://haszno.com/hu/allasok/kulso/557289) – Liptovský Mikuláš · **80**
 - [Robotník na plniacej linke](https://haszno.com/hu/allasok/kulso/557288) – Liptovský Mikuláš · **80**
 

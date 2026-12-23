@@ -1,11 +1,12 @@
 # Belgium
 
-205 open jobs · 27 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+206 open jobs · 27 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Umicore – Belgia · **74** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Fusion Consulting – Belgium · **77** · 🆕
 - [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – KPMG Australia – Belgium · **70** · 🆕
 
@@ -301,10 +302,11 @@ Haszno Score: **68**/100
 
 - [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **68**
 
-## Umicore (24)
+## Umicore (25)
 
 Haszno Score: **73**/100
 
+- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74** · 🆕
 - [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **69**
 - [Facilitair medewerker ploegen](https://haszno.com/hu/allasok/kulso/617940) – Belgia · **71**
 - [Werkmeester Utilities](https://haszno.com/hu/allasok/kulso/617939) – Belgia · **71**

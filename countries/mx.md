@@ -361,7 +361,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Senior Full-stack Engineer (Java/Go) - Media (Mexico)](https://haszno.com/hu/allasok/kulso/476835) – Mexico · remote · **77**
+- [Senior Full-stack Engineer (Java/Go) - Media (Mexico)](https://haszno.com/hu/allasok/kulso/476835) – Mexico · remote · **75**
 - [Talent Sourcer (Strategy &amp; Consulting) - Technology &amp; Creative Network](https://haszno.com/hu/allasok/kulso/410336) – Mexico · remote · **73**
 - [Talent Sourcer (Design &amp; Creative) - Technology &amp; Creative Network](https://haszno.com/hu/allasok/kulso/410334) – Mexico · remote · **73**
 - [Junior Back-End Engineer - Management Solutions (Mexico)](https://haszno.com/hu/allasok/kulso/410332) – Mexico · remote · **73**

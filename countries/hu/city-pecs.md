@@ -203,9 +203,9 @@ Haszno Score: **69**/100
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **78**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **76**
 
 ## Trenkwalder (2)
 

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-479 open jobs · 298 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+479 open jobs · 298 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Mobilitásstratégiai Szakértő](https://haszno.com/hu/allasok/kulso/629821) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Mobilitási adatmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/629822) – Bkk Zrt. – Hungary · **77** · 🆕
@@ -34,9 +34,6 @@
 - [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Spar Magyarország Kft. – Bicske · **88** · 🆕
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Pannonjob Kft. – Székesfehérvár · **85** · 🆕
 - [Postavezető III.](https://haszno.com/hu/allasok/kulso/619787) – Magyar Posta Zrt. – Gardony · **85** · 🆕
-- [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Eximbank Zrt. – Budapest · **83** · 🆕
-- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Thyssenkrupp Components Technology Hungary Kft. – Hungary · **77** · 🆕
-- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Menton Jobs Kft. – Hungary · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -596,7 +593,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **80**/100
 
-- [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Budapest · **83** · 🆕
+- [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Budapest · **83**
 - [Országkockázat elemző](https://haszno.com/hu/allasok/kulso/459121) – Budapest · **76**
 
 ## Expleo Technology (1)
@@ -1150,7 +1147,7 @@ Haszno Score: **81**/100
 - [Univerzális tanácsadó - Kapuvár](https://haszno.com/hu/allasok/kulso/546173) – Kapuvar · **88**
 - [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88**
 - [Mikro- és kisvállalati specialista - Paks](https://haszno.com/hu/allasok/kulso/491015) – Paks · **83**
-- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **83**
+- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **81**
 - [Területi fiókegység vezető - Baja](https://haszno.com/hu/allasok/kulso/475722) – Baja · **88**
 - [Univerzális tanácsadó - Csurgó](https://haszno.com/hu/allasok/kulso/459128) – Csurgo · **81**
 - [Mikro- és kisvállalati szakértő - Belváros](https://haszno.com/hu/allasok/kulso/459119) – Hungary · **73**
@@ -1194,7 +1191,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **77** · 🆕
+- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **77**
 - [LEAN Szakértő (Folyamatfejlesztés)](https://haszno.com/hu/allasok/kulso/532492) – Gyál · **85**
 - [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **72**
 
@@ -1410,9 +1407,9 @@ Haszno Score: **85**/100
 
 ## Pannonpharma Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [EHS szakértő](https://haszno.com/hu/allasok/kulso/484125) – Pecsvarad · **83**
+- [EHS szakértő](https://haszno.com/hu/allasok/kulso/484125) – Pecsvarad · **81**
 - [Műszeres Laborvezető](https://haszno.com/hu/allasok/kulso/307933) – Pecsvarad · **73**
 
 ## Pedrano Hazepito Kft. (1)
@@ -1810,7 +1807,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77** · 🆕
+- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
 - [Maintenance Coordinator](https://haszno.com/hu/allasok/kulso/341150) – Jászfényszaru · **80**
 - [Maintenance Supervisor / Coordinator](https://haszno.com/hu/allasok/kulso/341149) – Jászfényszaru · **80**
 

@@ -1,8 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-348 open jobs · 180 companies · Haszno Score 73/100
+350 open jobs · 181 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/633292) – Lugera &amp; Maklér spol.s r.o. – Nitra · **74** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -11,6 +15,12 @@ Haszno Score: **67**/100
 - [Sestra](https://haszno.com/hu/allasok/kulso/585080) – Dolnočermánska 62, Nitra · **67**
 - [Praktická sestra-asistent](https://haszno.com/hu/allasok/kulso/585076) – Dolnočermánska 62, Nitra · **67**
 - [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/585069) – Dolnočermánska 62, Nitra · **67**
+
+## A R A V E R a. s. (1)
+
+Haszno Score: **76**/100
+
+- [Asistent/-ka predaja nových vozidiel VW - prevádzka Nitra](https://haszno.com/hu/allasok/kulso/633699) – ARAVER a.s., Nitra - autorizovaný predaj a servis Volkswagen, Audi, Topoľčianska, Dražovce, Nitra · **76**
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -608,10 +618,11 @@ Haszno Score: **84**/100
 
 - [Manažér Prevádzky (m/ž) \| SINSAY \| SHOPLAND \| TPP](https://haszno.com/hu/allasok/kulso/587067) – Nitra · **84**
 
-## Lugera &amp; Maklér spol.s r.o. (9)
+## Lugera &amp; Maklér spol.s r.o. (10)
 
 Haszno Score: **70**/100
 
+- [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/633292) – Nitra · **74** · 🆕
 - [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **74**
 - [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/544414) – Nitra · **65**
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/544408) – Nitra · **67**

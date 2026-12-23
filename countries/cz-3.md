@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## RUSUMET s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Montér kovových konstrukcí (m/ž)](https://haszno.com/hu/allasok/kulso/563369) – Rosice · **65**
-
-## RUTSTAV s.r.o. (1)
-
-Haszno Score: **57**/100
-
-- [ZEDNÍK BEZ VZDĚLÁNÍ](https://haszno.com/hu/allasok/kulso/559461) – Czechia · **57**
 
 ## RV Styl s. r. o. (1)
 
@@ -2717,9 +2705,9 @@ Haszno Score: **65**/100
 
 ## Studio Fontána spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [🎶 🎸🎤Office Manager/ka pro hudební IT firmu](https://haszno.com/hu/allasok/kulso/545236) – Praha · **64**
+- [🎶 🎸🎤Office Manager/ka pro hudební IT firmu](https://haszno.com/hu/allasok/kulso/545236) – Praha · **60**
 
 ## STV STAV s.r.o. (2)
 
@@ -2800,7 +2788,7 @@ Haszno Score: **61**/100
 
 - [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564681) – Otrokovice · **61**
 
-## Sunny Smile s.r.o. (1)
+## Sunny Smile s. r. o. (1)
 
 Haszno Score: **62**/100
 

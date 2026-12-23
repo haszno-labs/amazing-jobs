@@ -17,9 +17,9 @@ Haszno Score: **67**/100
 
 ## Animoca Brands Limited (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **76**
+- [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **74**
 
 ## Binance (5)
 

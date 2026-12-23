@@ -1,25 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,687 open jobs · 1,290 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+3,682 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 41 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Surfe (2)
-
-Haszno Score: **72**/100
-
-- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/334822) – remote · **71**
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/307771) – remote · **73**
-
-## Swapcard (1)
-
-Haszno Score: **80**/100
-
-- [Found no open roles? Apply here!](https://haszno.com/hu/allasok/kulso/450332) – remote · **80**
 
 ## Swish Analytics (1)
 
@@ -967,7 +954,7 @@ Haszno Score: **79**/100
 - [Senior Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/334862) – remote · **80**
 - [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334858) – remote · **80**
 - [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/334852) – remote · **80**
-- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334842) – remote · **75**
+- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334842) – remote · **80**
 - [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334834) – remote · **80**
 - [Implementation Consultant - Commercial (Remote or Onsite)](https://haszno.com/hu/allasok/kulso/334832) – remote · **80**
 - [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/334828) – remote · **80**

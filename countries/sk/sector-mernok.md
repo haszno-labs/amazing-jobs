@@ -1,8 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-694 open jobs · 350 companies · Haszno Score 74/100
+704 open jobs · 357 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predajca / predajkyňa servisných služieb kľúčovým zákazníkom energetických systémov](https://haszno.com/hu/allasok/kulso/633283) – Zeppelin SK s.r.o. – Slovakia · **74** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -214,9 +218,15 @@ Haszno Score: **79**/100
 
 ## BE-SOFT a.s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Bezpečnostný technik/technička a technik/technička požiarnej ochrany Bratislava](https://haszno.com/hu/allasok/kulso/588134) – Astrová, Bratislava · **76**
+- [Bezpečnostný technik/technička a technik/technička požiarnej ochrany Bratislava](https://haszno.com/hu/allasok/kulso/588134) – Astrová, Bratislava · **79**
+
+## Bekaert (1)
+
+Haszno Score: **78**/100
+
+- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **78**
 
 ## Bel Power Solutions, s.r.o. (1)
 
@@ -279,6 +289,12 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Bytový technik / Bytová technička](https://haszno.com/hu/allasok/kulso/592107) – Myjava · **66**
+
+## Bytový podnik Piešťany, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Energetik / energetička – tepelné hospodárstvo](https://haszno.com/hu/allasok/kulso/633489) – Piešťany · **82**
 
 ## BYTSERVIS 2M s.r.o. (1)
 
@@ -613,11 +629,12 @@ Haszno Score: **77**/100
 
 - [Technik údržby - Banská prevádzka](https://haszno.com/hu/allasok/kulso/587110) – Gemerská Poloma · **77**
 
-## Eurotec, k.s. (1)
+## Eurotec, k.s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
-- [Konštruktér/ka - Automatizácia vo výrobe](https://haszno.com/hu/allasok/kulso/579129) – Uherský Ostroh · **69**
+- [Hlavní konstruktér/ka - Vedoucí konstrukce](https://haszno.com/hu/allasok/kulso/633602) – Na Zámecké 725/725, Uherský Ostroh · **76**
+- [Konštruktér/ka - Automatizácia vo výrobe](https://haszno.com/hu/allasok/kulso/579129) – Uherský Ostroh · **71**
 
 ## EuroView s.r.o. (1)
 
@@ -669,6 +686,12 @@ Haszno Score: **77**/100
 Haszno Score: **82**/100
 
 - [Revízny technik elektrických zariadení a technik EPS a HSP](https://haszno.com/hu/allasok/kulso/554919) – Bratislava · **82**
+
+## floorING a.s. (1)
+
+Haszno Score: **69**/100
+
+- [Stavebný technik/stavebná technička](https://haszno.com/hu/allasok/kulso/633592) – Slovakia · **69**
 
 ## Formel D Slovakia s.r.o. (1)
 
@@ -751,6 +774,12 @@ Haszno Score: **76**/100
 
 - [Inženýrský geolog/geoložka - Medior/senior](https://haszno.com/hu/allasok/kulso/595237) – Šmahova 112, Brno-Slatina · **77**
 - [Hydrogeolog/hydrogeoložka](https://haszno.com/hu/allasok/kulso/595225) – Šmahova 112, Brno-Slatina · **75**
+
+## GEWE-TEC SK s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Quality Engineer for Automotive](https://haszno.com/hu/allasok/kulso/633688) – Galanta · **84**
 
 ## GIB EnergyX Slovakia s.r.o. (8)
 
@@ -882,9 +911,9 @@ Haszno Score: **77**/100
 
 ## HSF System SK, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Stavebný technik, Majster](https://haszno.com/hu/allasok/kulso/592748) – Slovakia · **67**
+- [Stavebný technik, Majster](https://haszno.com/hu/allasok/kulso/592748) – Slovakia · **69**
 
 ## HYDAC Electronic, s.r.o. (1)
 
@@ -934,6 +963,13 @@ Haszno Score: **83**/100
 
 - [CAD Engineer](https://haszno.com/hu/allasok/kulso/576487) – Trnava · **84**
 - [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **81**
+
+## Inalogy, a.s. (2)
+
+Haszno Score: **82**/100
+
+- [Junior IAM Engineer](https://haszno.com/hu/allasok/kulso/633495) – Digital Park II, Einsteinova, Petržalka, Bratislava · **82**
+- [IAM Engineer](https://haszno.com/hu/allasok/kulso/633481) – Digital Park II, Einsteinova, Petržalka, Bratislava · **82**
 
 ## INDEX NOSLUŠ s.r.o. (5)
 
@@ -1288,6 +1324,12 @@ Haszno Score: **81**/100
 Haszno Score: **67**/100
 
 - [Aplikačný/á inžinier/ka - Koncepčný/á pláner/ka](https://haszno.com/hu/allasok/kulso/581892) – Dubnica nad Váhom · **67**
+
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+
+Haszno Score: **84**/100
+
+- [Stavbyvedúci / Senior technik TZB – Bratislava (p1094)](https://haszno.com/hu/allasok/kulso/633655) – Bratislava · **84**
 
 ## MB idea SK, s. r. o. (1)
 
@@ -2298,10 +2340,11 @@ Haszno Score: **73**/100
 - [Strojársky technik/technička pre manuálne obrábanie - pridajte sa do nášho tímu údržby!](https://haszno.com/hu/allasok/kulso/552389) – Volvo Car Košice, Valaliky · **76**
 - [Senior technik/technička elektroúdržby – pridaj sa do nášho tímu](https://haszno.com/hu/allasok/kulso/552251) – Volvo Car Košice, Valaliky · **76**
 
-## Volvo Group Slovakia, s.r.o. (1)
+## Volvo Group Slovakia, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Prijímacia technička /Prijímací technik, servis Malacky](https://haszno.com/hu/allasok/kulso/633607) – Malacky · **82**
 - [Prijímacia technička /Prijímací technik, servis Topoľčany](https://haszno.com/hu/allasok/kulso/582328) – Topoľčany · **77**
 
 ## VSK PRO-ZEO, s. r. o. (1)
@@ -2405,6 +2448,12 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Servisný a aplikačný technik/čka (výjazdy/špeciálne technológie)](https://haszno.com/hu/allasok/kulso/592687) – Trenčín · **74**
+
+## Zeppelin SK s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Predajca / predajkyňa servisných služieb kľúčovým zákazníkom energetických systémov](https://haszno.com/hu/allasok/kulso/633283) – Slovakia · **74** · 🆕
 
 ## ZF Active Safety Slovakia s.r.o. (3)
 

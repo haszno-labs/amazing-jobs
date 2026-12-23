@@ -1,8 +1,12 @@
 # Trnava · Slovakia – Szlovákia
 
-263 open jobs · 145 companies · Haszno Score 75/100
+267 open jobs · 147 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – TRANSFER \| Personálna agentúra – Trnava · **74** · 🆕
 
 ## 1.day s.r.o. (2)
 
@@ -265,6 +269,12 @@ Haszno Score: **80**/100
 
 - [Odborný predajca I Trnava I City Aréna](https://haszno.com/hu/allasok/kulso/567299) – Trnava · **80**
 
+## Easy Check, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Zákaznícky servis / Obsluha prevádzky](https://haszno.com/hu/allasok/kulso/633386) – EASY CHECK STK - KO -TACHOGRAFY TRNAVA, Technická, Trnava · **79**
+
 ## EMIS s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -330,9 +340,9 @@ Haszno Score: **79**/100
 
 ## FENIX Security s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Pracovník/ Pracovníčka SBS - Trnava](https://haszno.com/hu/allasok/kulso/575383) – City Aréna, Kollárova, Trnava · **76**
+- [Pracovník/ Pracovníčka SBS - Trnava](https://haszno.com/hu/allasok/kulso/575383) – City Aréna, Kollárova, Trnava · **78**
 
 ## FMC - dialyzačné služby, s.r.o. (2)
 
@@ -340,6 +350,12 @@ Haszno Score: **77**/100
 
 - [Sestra dialyzačného strediska Trnava s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/579340) – Andreja Žarnova 11, Trnava · **77**
 - [Sestra dialyzačného strediska Trnava na čiastočný úväzok s náborovým príspevkom](https://haszno.com/hu/allasok/kulso/576781) – Andreja Žarnova 11, Trnava · **77**
+
+## Freecars s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Autolakovník](https://haszno.com/hu/allasok/kulso/633492) – Skladová, Trnava · **77**
 
 ## Fronius Slovensko s.r.o. (1)
 
@@ -844,10 +860,11 @@ Haszno Score: **66**/100
 
 - [Vodič/skladník](https://haszno.com/hu/allasok/kulso/590309) – Jaslovské Bohunice, Trnava · **66**
 
-## TRANSFER \| Personálna agentúra (6)
+## TRANSFER \| Personálna agentúra (7)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – Trnava · **74** · 🆕
 - [Nastúp na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/592287) – Trnava · **67**
 - [CNC špecialista (m/ž) – Fanuc \| Kusová výroba \| Trnava \| Ubytovanie](https://haszno.com/hu/allasok/kulso/585101) – Trnava · **71**
 - [Hľadáme šikovných pracovníkov do výroby v Cíferi – mzda 1 000 € + bonusy!](https://haszno.com/hu/allasok/kulso/576645) – Trnava · **70**
@@ -910,10 +927,11 @@ Haszno Score: **69**/100
 
 - [Predajca v exkluzívnej očnej optike Trnava](https://haszno.com/hu/allasok/kulso/582121) – OC MAX, Ferka Urbánka, Trnava · **69**
 
-## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (3)
 
 Haszno Score: **79**/100
 
+- [Osobný bankár/bankárka - MC Trnava](https://haszno.com/hu/allasok/kulso/633554) – Trnava · **80**
 - [Vedúci/Vedúca tímu Trnava - Dolné Bašty](https://haszno.com/hu/allasok/kulso/549862) – Trnava · **80**
 - [Osobný poradca/poradkyňa klienta Trnava - OC Arkadia](https://haszno.com/hu/allasok/kulso/549708) – Trnava · **78**
 

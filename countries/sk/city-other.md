@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,633 open jobs
+1,658 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,8 +24,9 @@
 
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/579361) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Alekšince · **69**
 
-## Babindol (1)
+## Babindol (2)
 
+- [Mechanizátor](https://haszno.com/hu/allasok/kulso/633479) – ROJA - Slovensko s.r.o. – Babindol · **77**
 - [Upratovačka](https://haszno.com/hu/allasok/kulso/580649) – ROBI, spol. s r.o. – Babindol · **57**
 
 ## Báč (1)
@@ -275,8 +276,9 @@
 - [Senior AI-assisted Full-stack Application Developer (m/w) – on-site](https://haszno.com/hu/allasok/kulso/582434) – Bizzcom s.r.o. – Bučany · **75**
 - [Systémový mechatronický konštruktér/konštruktérka robotov](https://haszno.com/hu/allasok/kulso/588409) – Novo s.r.o. – Bučany · **79**
 
-## Budča (3)
+## Budča (4)
 
+- [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/633480) – VEDOS, s.r.o. – Budča · **82**
 - [Automechanik / Automechanička Scania – Budča](https://haszno.com/hu/allasok/kulso/557286) – SCANIA SLOVAKIA s.r.o. – Budča · **80**
 - [Hľadáme posilu do tímu – Správca vozového parku / Asistent (prenájom náhradných vozidiel)](https://haszno.com/hu/allasok/kulso/566275) – VALCOM RENT s. r. o. – Budča · **69**
 - [Information security analyst junior / Junior špecialista/špecialistka informačnej bezpečnosti](https://haszno.com/hu/allasok/kulso/581821) – GLS General Logistics Systems Slovakia s.r.o. – Budča · **76**
@@ -427,8 +429,9 @@
 - [Finančný kontrolór](https://haszno.com/hu/allasok/kulso/596071) – SAG Slovakia s.r.o. – Chocholná - Velčice · **77**
 - [Hľadáme šikovného zámočníka/zámočníčku!](https://haszno.com/hu/allasok/kulso/596058) – SAG Slovakia s.r.o. – Chocholná-Velčice, Chocholná - Velčice · **75**
 
-## Chorvátsky Grob (2)
+## Chorvátsky Grob (3)
 
+- [Projektový manažér/Projektová manažérka elektro – dátové centrá pre Schneider Electric (DACH), zákazky, kde vidíš každú hodinu aj každé euro](https://haszno.com/hu/allasok/kulso/633288) – Electronic services s. r. o. – Chorvátsky Grob · **72** · 🆕
 - [Asistent/ka predaja zákazníkom pre Tesco Supermatket Chorvátsky Grob](https://haszno.com/hu/allasok/kulso/574627) – TESCO STORES SR, a.s. – Chorvátsky Grob · **70**
 - [Farmaceut/ka - Chorvátsky Grob](https://haszno.com/hu/allasok/kulso/576407) – Lekárne Dr.Max – Chorvátsky Grob · **74**
 
@@ -478,6 +481,10 @@
 ## District Žilina (1)
 
 - [Production Operator in Film Manufacturing \| 3 Shifts \| €1,200–€1,600](https://haszno.com/hu/allasok/kulso/557638) – TRANSFER \| Personálna agentúra – District Žilina · **80**
+
+## Diviacka Nová Ves (1)
+
+- [Pracovník/pracovníčka SBS - Biedronka Diviacka Nová Ves](https://haszno.com/hu/allasok/kulso/633391) – FENIX Security s.r.o. – Diviacka Nová Ves · **82**
 
 ## Dlhé nad Cirochou (1)
 
@@ -606,7 +613,7 @@
 ## Dudince (2)
 
 - [Masér/masérka](https://haszno.com/hu/allasok/kulso/609104) – SLOVTHERMAE, Kúpele Diamant Dudince, š.p. – Kúpeľná 107/1, Dudince · **67**
-- [Pracovník/pracovníčka SBS - Dudince](https://haszno.com/hu/allasok/kulso/566324) – FENIX Security s.r.o. – Biedronka, K. Braxatorisa, Dudince · **78**
+- [Pracovník/pracovníčka SBS - Dudince](https://haszno.com/hu/allasok/kulso/566324) – FENIX Security s.r.o. – Biedronka, K. Braxatorisa, Dudince · **80**
 
 ## Dunajská Lužná (6)
 
@@ -757,8 +764,8 @@
 
 ## Harmanec (3)
 
-- [Operátor rozvodne](https://haszno.com/hu/allasok/kulso/574916) – SHP Group – Harmanec · **65**
-- [Elektrikár/ Elektrikárka – príležitosť pre technických nadšencov](https://haszno.com/hu/allasok/kulso/578885) – SHP Group – Harmanec · **65**
+- [Operátor rozvodne](https://haszno.com/hu/allasok/kulso/574916) – SHP Group – Harmanec · **67**
+- [Elektrikár/ Elektrikárka – príležitosť pre technických nadšencov](https://haszno.com/hu/allasok/kulso/578885) – SHP Group – Harmanec · **67**
 - [Junior IT Support \| Podpora koncových používateľov](https://haszno.com/hu/allasok/kulso/594668) – SOFTIP, a.s. – Harmanec · **72**
 
 ## Heimarbeit (1)
@@ -937,7 +944,7 @@
 
 ## Jamník (1)
 
-- [Obsluha linky](https://haszno.com/hu/allasok/kulso/565897) – ROVA-SK a.s. – Jamník, Košický kraj · **75**
+- [Obsluha linky](https://haszno.com/hu/allasok/kulso/565897) – ROVA-SK a.s. – Jamník, Košický kraj · **78**
 
 ## Jánovce (1)
 
@@ -994,6 +1001,10 @@
 - [Projektant profesionálnych kuchyň Autocad - externá spolupráca](https://haszno.com/hu/allasok/kulso/585376) – GASTMA, s.r.o. – Hraničná 2, Juh · **77**
 - [Pridajte sa k nášmu tímu na čerpacej stanici a získajte nové skúsenosti](https://haszno.com/hu/allasok/kulso/594737) – SLAVKOZ s.r.o. – OMV, Moldavská cesta, Juh · **72**
 - [Pridajte sa k nášmu tímu a pomáhajte s expedíciou v eshope](https://haszno.com/hu/allasok/kulso/594790) – Cb elektro s.r.o. – Krivá 25, Juh · **74**
+
+## Kamenica nad Cirochou (1)
+
+- [Vonkajšia údržba farmy (Kamenica a Topoľovka) 1.200EUR](https://haszno.com/hu/allasok/kulso/633490) – TK Agro s.r.o. – Kamenica nad Cirochou · **79**
 
 ## Kapušany (2)
 
@@ -1251,8 +1262,9 @@
 - [Práca skladníka/čky s VZV v dynamickej firme – priateľský kolektív a istota zamestnania](https://haszno.com/hu/allasok/kulso/595289) – UMAKOV Group, a. s. – Hornádska, Krompachy · **62**
 - [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Manuvia, a. s. – Krompachy, Košický kraj · **67**
 
-## Krupina (10)
+## Krupina (11)
 
+- [Technicko-dopravný/á dispečer/ka KA](https://haszno.com/hu/allasok/kulso/633543) – INCAR, s.r.o. – Krupina · **84**
 - [Samostaný účtovník/Samostatná účtovníčka](https://haszno.com/hu/allasok/kulso/619801) – BROTHER INDUSTRIES (SLOVAKIA) s.r.o. – Osloboditeľov 929/15, Krupina · **82**
 - [Poradca/Poradkyňa klienta Krupina](https://haszno.com/hu/allasok/kulso/556177) – Všeobecná úverová banka, a.s., Intesa Sanpaolo – Krupina · **78**
 - [Farmaceut/ka - Krupina](https://haszno.com/hu/allasok/kulso/565285) – Lekárne Dr.Max – Krupina · **74**
@@ -1284,6 +1296,10 @@
 ## Kuřim (1)
 
 - [NÁSTROJAŘ - LISOVNA KOVŮ \| přestěhuj se do ČR a získej bonus 5 320 EUR!](https://haszno.com/hu/allasok/kulso/566414) – Tyco Electronics Czech s.r.o. – 4, K AMP 1293, Kuřim · **77**
+
+## Kútniky (1)
+
+- [Autoelektrikár nákladných vozidiel](https://haszno.com/hu/allasok/kulso/633541) – REYLON SM, s.r.o. – Kútniky · **79**
 
 ## Kúty (3)
 
@@ -1438,8 +1454,9 @@
 
 - [Vedúci-vedúca predajne Potraviny COOP Jednota Liptovské Revúce](https://haszno.com/hu/allasok/kulso/595261) – COOP Jednota – Liptovské Revúce · **55**
 
-## Liptovský Hrádok (11)
+## Liptovský Hrádok (12)
 
+- [Manipulačný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/633691) – OZO, a.s. – Liptovský Hrádok · **75**
 - [Kuchár à la carte](https://haszno.com/hu/allasok/kulso/541437) – Grand Castle Liptovský Hrádok – Magdalény Zai 1, Liptovský Hrádok · **74**
 - [Pomocný kuchár/ka](https://haszno.com/hu/allasok/kulso/541434) – Grand Castle Liptovský Hrádok – Magdalény Zai 1, Liptovský Hrádok · **74**
 - [Elektrikár (m/ž) \| Čierny Váh - Ranné zmeny \| 13. a 14. plat \| Každoročné zvyšovanie mzdy](https://haszno.com/hu/allasok/kulso/548410) – Slovenské elektrárne, a.s. – Liptovský Hrádok · **82**
@@ -1535,6 +1552,10 @@
 
 - [Elektrikár/ka - údržbár/ka liniek - nástupný bonus 1 000 €](https://haszno.com/hu/allasok/kulso/549859) – IKEA Industry Slovakia s. r. o. – Majcichov · **74**
 
+## Malá Ida (1)
+
+- [Údržbár - ZŤP nad 70%](https://haszno.com/hu/allasok/kulso/633642) – MI - fun s.r.o. – FUN, Malinová, Malá Ida · **73**
+
 ## Malá Ida-Šaca (1)
 
 - [Expedient](https://haszno.com/hu/allasok/kulso/578870) – Smart SK, s. r. o. – Košice-Šaca, Kvetná, Kvetná, Malá Ida-Šaca · **68**
@@ -1592,8 +1613,9 @@
 
 - [Obsluha herne/kasína – Matúškovo,Šaľa](https://haszno.com/hu/allasok/kulso/596102) – SLOV-MATIC, s.r.o. – Matúškovo · **70**
 
-## Medzev (4)
+## Medzev (5)
 
+- [Nový rok – nová príležitosť! Pracuj ako operátor/ka CNC strojov](https://haszno.com/hu/allasok/kulso/633478) – TANDEM personal partner s.r.o. – Medzev · **82**
 - [Operátor/ka tlakového liatia - Cestovné preplatené v plnej výške](https://haszno.com/hu/allasok/kulso/585058) – TANDEM personal partner s.r.o. – Medzev · **77**
 - [Rozpočtár/ka - Kalkulant/ka stavieb - Doprava zabezpečená](https://haszno.com/hu/allasok/kulso/576331) – EUCOS SK s.r.o. – Medzev · **77**
 - [Zámočník/zvárač MIG/MAG](https://haszno.com/hu/allasok/kulso/595109) – TRANSPORT SYSTEMS, spol. s r.o. – Medzev · **69**
@@ -1611,17 +1633,18 @@
 ## Močenok (3)
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/565666) – Mäspoma spol. s r.o. – Čingov, Močenok · **66**
-- [Pracovník/pracovníčka SBS - Močenok](https://haszno.com/hu/allasok/kulso/575381) – FENIX Security s.r.o. – Biedronka, Biskupa Klucha, Močenok · **78**
+- [Pracovník/pracovníčka SBS - Močenok](https://haszno.com/hu/allasok/kulso/575381) – FENIX Security s.r.o. – Biedronka, Biskupa Klucha, Močenok · **80**
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/576821) – ORLÍK, o.z. – Močenok · **69**
 
-## Modra (11)
+## Modra (12)
 
+- [Analytický/á chemik/chemička v IPC tíme (oddelenie kontroly kvality) - 2-zmenná prevádzka - zástup za MD](https://haszno.com/hu/allasok/kulso/633652) – hameln rds s. r. o. – Horná 36, Modra · **74**
 - [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Stredná odborná škola vinársko - ovocinárska – Modra · **65**
 - [Zvárač /zváračka M/Ž](https://haszno.com/hu/allasok/kulso/566327) – KNOTT spol. s r.o. – Modra · **72**
 - [Stabilné zamestnanie - hľadáme šikovných betonárov na živnosť](https://haszno.com/hu/allasok/kulso/574997) – INDEX NOSLUŠ s.r.o. – Modra · **73**
 - [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Stredná odborná škola vinársko - ovocinárska – Modra · **65**
 - [Obchodný pracovník (ž/m) - Modra](https://haszno.com/hu/allasok/kulso/588046) – BILLA s.r.o. – Modra · **77**
-- [Senior Controller m/ž](https://haszno.com/hu/allasok/kulso/590460) – hameln rds s. r. o. – Modra · **68**
+- [Senior Controller m/ž](https://haszno.com/hu/allasok/kulso/590460) – hameln rds s. r. o. – Modra · **71**
 - [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Ko.Ma.Co-sk s.r.o. – Modra · **72**
 - [Skladník/Skladníčka elektrotechnických súčiastok](https://haszno.com/hu/allasok/kulso/592350) – BITTNER AUDIO s.r.o. – Modra · **68**
 - [Hľadáme skúseného hlavného účtovníka pre stabilnú firmu](https://haszno.com/hu/allasok/kulso/585692) – H&amp;O Group – Modra · **69**
@@ -1880,8 +1903,9 @@
 - [Elektrokonštruktér/ka](https://haszno.com/hu/allasok/kulso/582482) – NEEDLE RECRUITMENT s.r.o. – Okres Martin · **79**
 - [Manažér / manažérka ekonomiky a financií](https://haszno.com/hu/allasok/kulso/588460) – PAY s.r.o. – Okres Martin · **72**
 
-## Okres Nitra (1)
+## Okres Nitra (2)
 
+- [Pridaj sa k nám do špičkového autorizovaného servisu ako Mechanik / Mechanička osobných a nákladných vozidiel v Pohraniciach](https://haszno.com/hu/allasok/kulso/633369) – Člen koncernu AGROFERT – Okres Nitra · **76** · 🆕
 - [Oftalmológ / očný lekár – súkromná očná ambulancia](https://haszno.com/hu/allasok/kulso/591815) – BOV Clinic, s. r. o. – Okres Nitra · **66**
 
 ## Okres Nové Zámky (1)
@@ -1916,6 +1940,10 @@
 ## Okres Ústí nad Labem (1)
 
 - [Dentálna hygienička / Dentálny hygienik](https://haszno.com/hu/allasok/kulso/588448) – Lékárna Petrovice s.r.o. – Okres Ústí nad Labem · **72**
+
+## Okres Žiar nad Hronom (1)
+
+- [Back Office Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/633549) – JEDEN RODIČ, n.o. – Okres Žiar nad Hronom · **74**
 
 ## Okres Zlín (1)
 
@@ -2001,8 +2029,9 @@
 
 - [Pokladník-pokladníčka 081 Papradno 1096](https://haszno.com/hu/allasok/kulso/566445) – COOP Jednota – Papradno · **62**
 
-## Partizánske (8)
+## Partizánske (9)
 
+- [Predavač/ka v obchode s oblečením Partizánske - 50% úväzok](https://haszno.com/hu/allasok/kulso/633596) – Takko Fashion Slovakia s. r. o. – Partizánske · **70**
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/608873) – ADOS Partizánske, s.r.o. – Partizánske · **77**
 - [Farmaceut/ka - Partizánske](https://haszno.com/hu/allasok/kulso/552259) – Lekárne Dr.Max – Partizánske · **76**
 - [Klientsky poradca/poradkyňa, Partizánske](https://haszno.com/hu/allasok/kulso/557378) – Generali Poisťovňa, pobočka poisťovne z iného členského štátu – Partizánske · **62**
@@ -2361,8 +2390,9 @@
 
 - [Prevádzkový/á elektrikár/ka](https://haszno.com/hu/allasok/kulso/594624) – Vodárenská spoločnosť Ružomberok, a.s. – Ružomberok-Černová · **74**
 
-## Sabinov (5)
+## Sabinov (6)
 
+- [Montážny pracovník TZB / Vzduchotechnika](https://haszno.com/hu/allasok/kulso/633700) – ErkonKlima s. r. o. – Priemyselná štvrť 232/13, Sabinov · **69**
 - [Obsluha robotizovanej zváracej linky (m/ž) – spolupráca na živnosť](https://haszno.com/hu/allasok/kulso/608470) – TRANSFER \| Personálna agentúra – Sabinov · **74**
 - [Osobný bankár - Sabinov (M/Ž)](https://haszno.com/hu/allasok/kulso/576413) – Prima banka Slovensko, a.s. – Sabinov · **82**
 - [Zubný lekár/lekárka](https://haszno.com/hu/allasok/kulso/578943) – CLINDENS, s.r.o. – Sabinov · **74**
@@ -2400,6 +2430,10 @@
 ## Sebedražie (1)
 
 - [Lakýrnik / Lakýrnička](https://haszno.com/hu/allasok/kulso/587863) – COMPAAN, spol. s r.o. – Športová 475/475, Sebedražie · **60**
+
+## Sečovce (1)
+
+- [Sečovce - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633377) – ANJ Nutrition Group s. r. o. – Sečovce · **76**
 
 ## Selce (2)
 
@@ -2444,8 +2478,9 @@
 
 - [Referent/ka skladového hospodárstva](https://haszno.com/hu/allasok/kulso/585176) – Liečebné termálne kúpele, a.s. – Sklené Teplice - kúpele 100, Sklené Teplice · **74**
 
-## Sládkovičovo (13)
+## Sládkovičovo (14)
 
+- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Bekaert – Sládkovičovo · **78**
 - [Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/608952) – POLYTEC Composites Slovakia s.r.o. – Veľkoúľanská cesta 1051, Sládkovičovo · **82**
 - [Pracovník vlastnej ochrany](https://haszno.com/hu/allasok/kulso/548240) – Pierre Baguette s.r.o – Sládkovičovo · **82**
 - [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Bekaert – Sládkovičovo · **78**
@@ -2624,8 +2659,9 @@
 - [Oblastný/á zástupca/zástupkyňa požičovňa – Stupava](https://haszno.com/hu/allasok/kulso/591962) – Stavebniny DEK s.r.o. – Hviezdoslavova, Stupava · **79**
 - [Konzultant/ka predaja na skrátený 20 hod. úväzok – Stupava](https://haszno.com/hu/allasok/kulso/591961) – Stavebniny DEK s.r.o. – Hviezdoslavova 169, Stupava · **79**
 
-## Štúrovo (8)
+## Štúrovo (9)
 
+- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Štúrovo](https://haszno.com/hu/allasok/kulso/633703) – TAURIS, a.s. – Štúrovo · **84**
 - [Hlavný účtovník / Senior Accountant](https://haszno.com/hu/allasok/kulso/576324) – NonStop Consulting Ltd – Štúrovo · **84**
 - [Vodič VZV](https://haszno.com/hu/allasok/kulso/578982) – SKC foundry s. r. o. – Továrenská cesta 7, Priemyselný obvod pri Dunaji, Štúrovo · **69**
 - [Supervízor výroby](https://haszno.com/hu/allasok/kulso/584537) – SKC foundry s. r. o. – Štúrovo · **67**
@@ -2688,7 +2724,7 @@
 
 ## Svätý Kríž (1)
 
-- [Manipulačný pracovník](https://haszno.com/hu/allasok/kulso/566173) – OZO, a.s. – Svätý Kríž · **73**
+- [Manipulačný pracovník](https://haszno.com/hu/allasok/kulso/566173) – OZO, a.s. – Svätý Kríž · **76**
 
 ## Svidník (5)
 
@@ -2952,11 +2988,12 @@
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – ČSAD Uherské Hradiště a.s. – Uherský Brod · **77**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – ČSAD Uherské Hradiště a.s. – Uherský Brod · **75**
 
-## Uherský Ostroh (3)
+## Uherský Ostroh (4)
 
-- [Mechatronik(čka) / Mechanik(čka) výrobných liniek](https://haszno.com/hu/allasok/kulso/609176) – Eurotec, k.s. – Uherský Ostroh · **74**
-- [Elektrikár/ka - provozný/á údržbár/ka](https://haszno.com/hu/allasok/kulso/578875) – Eurotec, k.s. – Na Zámecké 725/725, Uherský Ostroh · **74**
-- [Konštruktér/ka - Automatizácia vo výrobe](https://haszno.com/hu/allasok/kulso/579129) – Eurotec, k.s. – Uherský Ostroh · **69**
+- [Hlavní konstruktér/ka - Vedoucí konstrukce](https://haszno.com/hu/allasok/kulso/633602) – Eurotec, k.s. – Na Zámecké 725/725, Uherský Ostroh · **76**
+- [Mechatronik(čka) / Mechanik(čka) výrobných liniek](https://haszno.com/hu/allasok/kulso/609176) – Eurotec, k.s. – Uherský Ostroh · **76**
+- [Elektrikár/ka - provozný/á údržbár/ka](https://haszno.com/hu/allasok/kulso/578875) – Eurotec, k.s. – Na Zámecké 725/725, Uherský Ostroh · **76**
+- [Konštruktér/ka - Automatizácia vo výrobe](https://haszno.com/hu/allasok/kulso/579129) – Eurotec, k.s. – Uherský Ostroh · **71**
 
 ## Uhorská Ves (1)
 
@@ -2991,9 +3028,10 @@
 - [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/579109) – TINKO STYLING, s.r.o. – Penzión a Reštaurácia Pohoda, Valča · **72**
 - [Čašník/recepčný](https://haszno.com/hu/allasok/kulso/588027) – M-Interior, s r.o. – Valča · **62**
 
-## Vavrečka (1)
+## Vavrečka (2)
 
-- [Nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/553903) – Incap Electronics Slovakia s. r. o. – Vavrečka · **69**
+- [Správca/správkyňa projektovej a produktovej dokumentácie](https://haszno.com/hu/allasok/kulso/633656) – Incap Electronics Slovakia s. r. o. – Vavrečka · **72**
+- [Nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/553903) – Incap Electronics Slovakia s. r. o. – Vavrečka · **72**
 
 ## Veľká Ida (7)
 
@@ -3029,6 +3067,10 @@
 
 - [Pracovník/pracovníčka marketingu](https://haszno.com/hu/allasok/kulso/585135) – AGRO CS Slovakia, a.s. – Veľké Dravce · **74**
 
+## Veľké Kapušany (1)
+
+- [Poradca/Poradkyňa klienta Veľké Kapušany](https://haszno.com/hu/allasok/kulso/633551) – Všeobecná úverová banka, a.s., Intesa Sanpaolo – Veľké Kapušany · **78**
+
 ## Veľké Kosihy (4)
 
 - [Operátor / operátorka výroby - nástupný plat brutto 1042€ + od 100 do 220€ bonus - plus príplatky podľa zákona cca. 450€ + doprava zdarma](https://haszno.com/hu/allasok/kulso/587878) – Vicente Torns Slovakia, a.s. – Športová 348, Veľké Kosihy · **77**
@@ -3062,8 +3104,9 @@
 - [Strojník/-čka plávajúceho stroja](https://haszno.com/hu/allasok/kulso/590455) – Danucem Slovensko a.s. – Veľké Úľany · **79**
 - [Strojník/Strojníčka technologickej linky](https://haszno.com/hu/allasok/kulso/592711) – Danucem Slovensko a.s. – Veľké Úľany · **79**
 
-## Veľké Zálužie (5)
+## Veľké Zálužie (6)
 
+- [Lekár / Lekár psychiater](https://haszno.com/hu/allasok/kulso/633553) – Psychiatrická nemocnica – Rínok 334, Veľké Zálužie · **69**
 - [Sestra do zubnej ambulancie](https://haszno.com/hu/allasok/kulso/574578) – NATA-DENT s.r.o. – Veľké Zálužie · **75**
 - [Operátor/ka - Nastavovač/ka porcovne a baliarne](https://haszno.com/hu/allasok/kulso/579417) – HSH spoločnosť s ručením obmedzeným – Veľké Zálužie · **67**
 - [Vodič / Vodička nákladného vozidla C + E , každý deň doma](https://haszno.com/hu/allasok/kulso/594597) – HSH spoločnosť s ručením obmedzeným – Veľké Zálužie · **67**
@@ -3107,7 +3150,7 @@
 
 ## Veselí nad Moravou (1)
 
-- [Programátor/ka zariadenia AOI - 2 směny](https://haszno.com/hu/allasok/kulso/578861) – Eurotec, k.s. – Kollárova 1670, Veselí nad Moravou · **74**
+- [Programátor/ka zariadenia AOI - 2 směny](https://haszno.com/hu/allasok/kulso/578861) – Eurotec, k.s. – Kollárova 1670, Veselí nad Moravou · **76**
 
 ## Veternik (1)
 
@@ -3141,8 +3184,11 @@
 - [Projektový manažér/ka Junior](https://haszno.com/hu/allasok/kulso/579157) – SKARTEK s.r.o. – Vlčkovce · **77**
 - [Asistent/tka v administratíve](https://haszno.com/hu/allasok/kulso/579153) – SKARTEK s.r.o. – Vlčkovce 474, Vlčkovce · **75**
 
-## Vlkanová (8)
+## Vlkanová (11)
 
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/633547) – Hanjoo Light Metal s. r. o. – Matuškova 48, Vlkanová · **74**
+- [Operátor/Operátorka odlievacích liniek - nízkotlakové odlievanie hliníka](https://haszno.com/hu/allasok/kulso/633546) – Hanjoo Light Metal s. r. o. – Vlkanová · **74**
+- [Elektromechanik/Elektromechanička výrobných zariadení](https://haszno.com/hu/allasok/kulso/633545) – Hanjoo Light Metal s. r. o. – Vlkanová · **74**
 - [elektro - údržbár/ka (údržbár/ka foriem, strojov a zariadení)](https://haszno.com/hu/allasok/kulso/546547) – Küster - automobilová technika spol. s r. o. – Matuškova 48, Vlkanová · **71**
 - [Referent oddelenia obchodnej podpory a logistiky](https://haszno.com/hu/allasok/kulso/557067) – AVG group, a. s. – Vlkanovská, Vlkanová · **67**
 - [Sústružník- m/ž/d](https://haszno.com/hu/allasok/kulso/556926) – GPM Tools, s.r.o. – Továrenská 320, Vlkanová · **75**

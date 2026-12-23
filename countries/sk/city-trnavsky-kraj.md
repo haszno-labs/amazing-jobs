@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-70 open jobs · 57 companies · Haszno Score 73/100
+71 open jobs · 58 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,6 +192,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **70**
+
+## Linde Material Handling Slovenská republika s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Servisný technik/čka v teréne – samostatná práca s profi výbavou a vlastnou firemnou dodávkou, BA/TT kraj](https://haszno.com/hu/allasok/kulso/633693) – Bratislavský kraj, Trnavský kraj · **82**
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 

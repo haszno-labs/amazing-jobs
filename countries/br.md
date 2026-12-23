@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-171 open jobs · 108 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
+172 open jobs · 108 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Flex – Sorocaba, São Paulo, Brazil · **79** · 🆕
 - [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – CHENUT, OLIVEIRA, SANTIAGO - SOCIEDADE DE ADVOGADOS – Brazil · **70** · 🆕
 - [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Addvisor – Brazil · **70** · 🆕
 - [Analista de Treinamento](https://haszno.com/hu/allasok/kulso/631196) – 5C Company LLC – Brazil · **81** · 🆕
@@ -326,10 +327,11 @@ Haszno Score: **67**/100
 
 - [Director of Partnerships - Brazil](https://haszno.com/hu/allasok/kulso/455839) – Brazil · remote · **67**
 
-## Flex (1)
+## Flex (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **79** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **81**
 
 ## Fortive (3)
@@ -663,10 +665,10 @@ Haszno Score: **81**/100
 
 ## Truelogic (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **78**
-- [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **77**
+- [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **75**
 - [Junior Back-End Engineer - Management Solutions (Brazil)](https://haszno.com/hu/allasok/kulso/410333) – Brazil · remote · **73**
 
 ## UNIAO SOCIAL CAMILIANA (1)

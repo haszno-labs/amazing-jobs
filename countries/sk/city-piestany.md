@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-96 open jobs · 42 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+97 open jobs · 42 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,12 @@
 
 ## A R A V E R a. s. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Predajca náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587857) – Žilinská cesta, Piešťany · **69**
-- [Vedúci predaja náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587193) – Žilinská cesta, Piešťany · **69**
-- [Autoklampiar - karosár (Škoda/Seat/VW)](https://haszno.com/hu/allasok/kulso/582368) – Žilinská cesta, Piešťany · **67**
-- [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **68**
+- [Predajca náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587857) – Žilinská cesta, Piešťany · **71**
+- [Vedúci predaja náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587193) – Žilinská cesta, Piešťany · **71**
+- [Autoklampiar - karosár (Škoda/Seat/VW)](https://haszno.com/hu/allasok/kulso/582368) – Žilinská cesta, Piešťany · **69**
+- [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **70**
 
 ## Action Slovakia s.r.o. (1)
 
@@ -54,10 +54,11 @@ Haszno Score: **74**/100
 - [Zástupca vedúceho predajne senior (ž/m)- Piešťany](https://haszno.com/hu/allasok/kulso/595167) – Piešťany · **73**
 - [Obchodný pracovník (ž/m) - Piešťany, Krajinská ul.](https://haszno.com/hu/allasok/kulso/588076) – Piešťany · **77**
 
-## Bytový podnik Piešťany, s.r.o. (2)
+## Bytový podnik Piešťany, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Energetik / energetička – tepelné hospodárstvo](https://haszno.com/hu/allasok/kulso/633489) – Piešťany · **82**
 - [Hlavný účtovník / ekonóm (m/ž)](https://haszno.com/hu/allasok/kulso/575175) – Školská 19, Piešťany · **78**
 - [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **80**
 

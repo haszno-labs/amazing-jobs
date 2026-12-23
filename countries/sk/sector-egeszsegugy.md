@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-228 open jobs · 149 companies · Haszno Score 72/100
+231 open jobs · 151 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -459,10 +459,11 @@ Haszno Score: **72**/100
 
 - [Dentálna hygienička / Dentálny hygienik](https://haszno.com/hu/allasok/kulso/588448) – Okres Ústí nad Labem · **72**
 
-## LEXUM Slovakia s.r.o. (1)
+## LEXUM Slovakia s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [Zdravotná/ý sestra/brat do detskej očnej ambulancie](https://haszno.com/hu/allasok/kulso/633383) – Martin · **82**
 - [Staňte sa súčasťou nášho tímu – pozícia zdravotná sestra/zdravotný brat](https://haszno.com/hu/allasok/kulso/595189) – Trenčín · **73**
 
 ## Lienka DD, n.o. (1)
@@ -693,6 +694,12 @@ Haszno Score: **71**/100
 
 - [Psychológ/Psychologička v Psychiatrickej liečebni v Sučanoch](https://haszno.com/hu/allasok/kulso/548606) – Psychiatrická liečebňa Sučany, Hradiská, Sučany - sever · **71**
 
+## Psychiatrická nemocnica (1)
+
+Haszno Score: **69**/100
+
+- [Lekár / Lekár psychiater](https://haszno.com/hu/allasok/kulso/633553) – Rínok 334, Veľké Zálužie · **69**
+
 ## Psychopulz, s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -863,6 +870,12 @@ Haszno Score: **73**/100
 
 - [Study Nurse](https://haszno.com/hu/allasok/kulso/576456) – Bárdošova 2, Bratislava · **72**
 - [Lekár/Lekárka - Study Physician](https://haszno.com/hu/allasok/kulso/576455) – Bratislava · **74**
+
+## Sunny Smile s. r. o. (1)
+
+Haszno Score: **59**/100
+
+- [Hľadáme dentálnu hygieničku, ktorá sa nebojí zubného kameňa viac ako pondelkového rána](https://haszno.com/hu/allasok/kulso/633299) – Malinovského 24, Nové Mesto nad Váhom · **59**
 
 ## SYNERGIE (1)
 

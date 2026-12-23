@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-75 open jobs · 38 companies · Haszno Score 73/100
+76 open jobs · 39 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,6 +32,12 @@ Haszno Score: **78**/100
 - [Cyber SecOps Leader](https://haszno.com/hu/allasok/kulso/584414) – Dubnica nad Váhom · **82**
 - [Manažér nákupu (m/ž)](https://haszno.com/hu/allasok/kulso/581923) – Dubnica nad Váhom · **77**
 - [Personálny špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/581915) – Dubnica nad Váhom · **77**
+
+## Bestreal s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Mzdový účtovník, samostatný účtovník](https://haszno.com/hu/allasok/kulso/633689) – Pod Hájom, Dubnica nad Váhom · **69**
 
 ## COUNTRIA KPD s.r.o. (1)
 

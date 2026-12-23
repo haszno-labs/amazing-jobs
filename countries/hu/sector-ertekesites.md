@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-435 open jobs · 261 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+436 open jobs · 262 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Értékesítési képviselő](https://haszno.com/hu/allasok/kulso/629873) – Mateco Hungary Kft. – Szikszo · **81** · 🆕
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Le Sorelle Kereskedelmi és Szolgáltató Bt. – Hungary · **70** · 🆕
@@ -20,7 +20,6 @@
 - [Eladó - részmunkaidő (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/629849) – Kik Textil és Non Food Kft. – Kiskunhalas · **58** · 🆕
 - [Patikalátogató területi képviselő (Pest Vármegye)](https://haszno.com/hu/allasok/kulso/619649) – Profession Services – Hungary · **80** · 🆕
 - [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Tumlare Corporation Hungary Kft. – Budapest · **81** · 🆕
-- [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Beck And Partners Kft. – Budapest · **85** · 🆕
 
 ## ABB (2)
 
@@ -65,6 +64,12 @@ Haszno Score: **77**/100
 
 - [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **84**
 - [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – Pápa · **69**
+
+## Alfa Laval (1)
+
+Haszno Score: **74**/100
+
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/633716) – Budapest · **74**
 
 ## Aranyablak Kft. (2)
 
@@ -141,10 +146,10 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Budapest · **85** · 🆕
+- [Termékmenedzser (természettudományos taneszközök)](https://haszno.com/hu/allasok/kulso/619741) – Budapest · **85**
 - [Multinacionális üzleteket látogató területi képviselő](https://haszno.com/hu/allasok/kulso/499292) – Hungary · **72**
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/490905) – Debrecen · **80**
-- [Sales representative (Zala-, Somogy- és Baranya megye)](https://haszno.com/hu/allasok/kulso/484126) – Zala · **80**
+- [Sales representative (Zala-, Somogy- és Baranya megye)](https://haszno.com/hu/allasok/kulso/484126) – Zala · **78**
 - [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/484123) – Bekes · **80**
 - [Értékesítő és üzletfejlesztő – egészségügy](https://haszno.com/hu/allasok/kulso/459152) – Hungary · **70**
 
@@ -279,9 +284,9 @@ Haszno Score: **75**/100
 
 ## Coca-Cola HBC (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **65**
+- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **67**
 
 ## Comnica Kft. (1)
 
@@ -408,9 +413,9 @@ Haszno Score: **83**/100
 
 ## ecosio (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish](https://haszno.com/hu/allasok/kulso/472771) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote · **80**
+- [Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish](https://haszno.com/hu/allasok/kulso/472771) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote · **78**
 
 ## Ekszer Webaruhaz Kft. (1)
 

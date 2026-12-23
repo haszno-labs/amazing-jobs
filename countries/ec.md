@@ -1,14 +1,24 @@
 # Ecuador
 
-4 open jobs · 3 companies · Haszno Score 76/100
+5 open jobs · 4 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [IBM Global Alliance Director](https://haszno.com/hu/allasok/kulso/634244) – Canonical – Quito, Pichincha, Ecuador · remote · **81** · 🆕
 
 ## BairesDev (1)
 
 Haszno Score: **78**/100
 
 - [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/625551) – Ecuador · remote · **78**
+
+## Canonical (1)
+
+Haszno Score: **81**/100
+
+- [IBM Global Alliance Director](https://haszno.com/hu/allasok/kulso/634244) – Quito, Pichincha, Ecuador · remote · **81** · 🆕
 
 ## Localpayment (1)
 

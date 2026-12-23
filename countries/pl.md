@@ -1,11 +1,15 @@
 # Poland – Lengyelország
 
-603 open jobs · 66 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+607 open jobs · 66 companies · Haszno Score 75/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Allegro – Polonia · **76** · 🆕
+- [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Allegro – Polonia · **74** · 🆕
+- [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – KGHM Polska Miedz – Polonia · **74** · 🆕
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/633439) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Fusion Consulting – Poland · **77** · 🆕
 - [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Strada – Poland · **80** · 🆕
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Digital Forms – Poland · **77** · 🆕
@@ -53,10 +57,12 @@ Haszno Score: **81**/100
 - [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **83** · 🆕
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **79**
 
-## Allegro (50)
+## Allegro (52)
 
 Haszno Score: **74**/100
 
+- [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **74** · 🆕
+- [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Polonia · **76** · 🆕
 - [Senior Machine Learning Engineer - Data Platform](https://haszno.com/hu/allasok/kulso/622134) – Polonia · **75**
 - [Manager, Business Process Management](https://haszno.com/hu/allasok/kulso/622060) – Polonia · **69**
 - [UX Researcher - Consumer Experience](https://haszno.com/hu/allasok/kulso/620129) – Polonia · **69**
@@ -308,10 +314,11 @@ Haszno Score: **78**/100
 
 - [Technical Customer Support Associate (Day Weekend and Bank Holiday Shifts)](https://haszno.com/hu/allasok/kulso/620923) – Poland · remote · **78**
 
-## KGHM Polska Miedz (16)
+## KGHM Polska Miedz (17)
 
 Haszno Score: **74**/100
 
+- [Elektromonter pod ziemią](https://haszno.com/hu/allasok/kulso/633438) – Polonia · **74** · 🆕
 - [Specjalista Konstruktor Elektryk](https://haszno.com/hu/allasok/kulso/617629) – Polonia · **69**
 - [Ślusarz - mechanik pod ziemią](https://haszno.com/hu/allasok/kulso/612935) – Polonia · **76**
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/608916) – Polonia · **76**
@@ -674,10 +681,11 @@ Haszno Score: **70**/100
 - [Manager, Sales Development](https://haszno.com/hu/allasok/kulso/367593) – Poland · remote · **71**
 - [Customer Success &amp; Sales Specialist - Fluent in Ukrainian](https://haszno.com/hu/allasok/kulso/367588) – Poland · remote · **69**
 
-## PKO Bank Polski (128)
+## PKO Bank Polski (129)
 
 Haszno Score: **81**/100
 
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/633439) – Polonia · **84** · 🆕
 - [Menedżerka/Menedżer ds. cyfryzacji procesu kredytowego](https://haszno.com/hu/allasok/kulso/622137) – Polonia · **77**
 - [Architektka korporacyjna/Architekt korporacyjny](https://haszno.com/hu/allasok/kulso/622129) – Polonia · **77**
 - [Starsza Specjalistka / Starszy Specjalista ds. operacji Red…](https://haszno.com/hu/allasok/kulso/622096) – Polonia · **77**
@@ -937,9 +945,9 @@ Haszno Score: **80**/100
 
 ## Vonage (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **77**
+- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **75**
 - [Senior Creative Director](https://haszno.com/hu/allasok/kulso/388938) – Poland · remote · **71**
 
 ## Welo Global (2)

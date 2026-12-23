@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-94 open jobs · 68 companies · Haszno Score 73/100
+97 open jobs · 69 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,6 +141,12 @@ Haszno Score: **68**/100
 
 - [Kuriér doručovateľskej služby](https://haszno.com/hu/allasok/kulso/595074) – Poprad · **68**
 
+## Inter Cars Slovenská republika s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Hľadáme skúseného obchodného zástupcu pre dynamický tím na predaj LKW dielov.](https://haszno.com/hu/allasok/kulso/633488) – Poprad · **72**
+
 ## J.R.G. s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -198,10 +204,11 @@ Haszno Score: **71**/100
 
 - [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **71**
 
-## Lunys, s.r.o. (5)
+## Lunys, s.r.o. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Marketingový špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/633701) – Poprad · **82**
 - [Operátor linky/segmentový vychystávač (m/ž)](https://haszno.com/hu/allasok/kulso/594680) – Poprad · **75**
 - [Projektový koordinátor pre školské programy (m/ž)](https://haszno.com/hu/allasok/kulso/587954) – Poprad · **77**
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **82**
@@ -364,10 +371,11 @@ Haszno Score: **72**/100
 
 - [Asistent/Ka Predaja Zákazníkom -skrátený úväzok 30 hod/týž. pre Tesco Poprad Fórum ( zastupovanie počas dlhodobej PN)](https://haszno.com/hu/allasok/kulso/548423) – Poprad · **72**
 
-## Textile House for EURO TRADE, s.r.o. (1)
+## Textile House for EURO TRADE, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
+- [Predavačka v predajni second hand textilu - Poprad](https://haszno.com/hu/allasok/kulso/633637) – Námestie svätého Egídia, Námestie svätého Egídia, Poprad · **84**
 - [Brigádnik/čka - predavač/ka (študent)Textile House/second hand textil - Poprad](https://haszno.com/hu/allasok/kulso/594504) – Námestie svätého Egídia 112, Poprad · **75**
 
 ## TRANSFER \| Personálna agentúra (3)

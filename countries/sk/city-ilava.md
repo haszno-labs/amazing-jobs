@@ -1,6 +1,6 @@
 # Ilava · Slovakia – Szlovákia
 
-21 open jobs · 10 companies · Haszno Score 75/100
+22 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,12 @@ Haszno Score: **82**/100
 
 - [Autoelektrikár/ka](https://haszno.com/hu/allasok/kulso/555893) – Ilava · **82**
 - [Prijímací technik/čka](https://haszno.com/hu/allasok/kulso/555892) – Ilava · **82**
+
+## Felss Rotaform s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Koordinátor/ka údržby](https://haszno.com/hu/allasok/kulso/633604) – Ilava, Štúrova, Ilava · **77**
 
 ## FOKUS očná optika, a.s. (1)
 

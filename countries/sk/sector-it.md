@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-505 open jobs · 227 companies · Haszno Score 74/100
+509 open jobs · 230 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -208,6 +208,12 @@ Haszno Score: **74**/100
 
 - [Junior ICT technik/čka](https://haszno.com/hu/allasok/kulso/615950) – Plynárenská 4937/6, Ružinov · **74**
 
+## Brueckner Slovakia, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [SAP konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/633661) – Topoľčany · **82**
+
 ## BTCS Slovakia s. r. o. (3)
 
 Haszno Score: **71**/100
@@ -223,10 +229,11 @@ Haszno Score: **77**/100
 - [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **78**
 - [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **76**
 
-## Caterpillar Slovakia, s. r. o. (5)
+## Caterpillar Slovakia, s. r. o. (6)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Mobile Automation Test Engineer](https://haszno.com/hu/allasok/kulso/633595) – Košice · **76**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/595202) – Košice · **67**
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/595115) – Košice · **71**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/582496) – Košice · **71**
@@ -281,10 +288,10 @@ Haszno Score: **68**/100
 
 ## CODERAMA s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – Slovakia · remote · **74**
-- [Medior Manuálno/Automatizovaný/á Tester/ka](https://haszno.com/hu/allasok/kulso/546539) – Slovakia · remote · **74**
+- [Databricks Data Engineer/Architect](https://haszno.com/hu/allasok/kulso/616057) – Slovakia · remote · **76**
+- [Medior Manuálno/Automatizovaný/á Tester/ka](https://haszno.com/hu/allasok/kulso/546539) – Slovakia · remote · **76**
 
 ## codium, s.r.o. (2)
 
@@ -525,6 +532,12 @@ Haszno Score: **72**/100
 - [ETL / DWH Analyst &amp; Developer (SQL, Oracle)](https://haszno.com/hu/allasok/kulso/609230) – Bratislava · **71**
 - [Senior UNIX / IBM AIX Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/596039) – Bratislava · **73**
 
+## Evolveum s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Java DevOps Developer](https://haszno.com/hu/allasok/kulso/633653) – Slovakia · remote · **74**
+
 ## exe, a.s. (1)
 
 Haszno Score: **79**/100
@@ -579,6 +592,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Operátor (IT eszközök) – Operátor/ka (IT zariadení)](https://haszno.com/hu/allasok/kulso/585711) – Osada Reviczkého 38, Gúta · **71**
+
+## Gamanet Corp. s. r. o. (1)
+
+Haszno Score: **79**/100
+
+- [IT Admin](https://haszno.com/hu/allasok/kulso/633559) – Zátišie, Bratislava · **79**
 
 ## GeoServices, s. r. o. (1)
 

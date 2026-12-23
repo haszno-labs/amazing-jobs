@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-45 open jobs · 35 companies · Haszno Score 73/100
+47 open jobs · 36 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,6 +45,12 @@ Haszno Score: **69**/100
 
 - [Recepčná/ý, klientský poradca](https://haszno.com/hu/allasok/kulso/566235) – Galanta · **69**
 
+## Čerpacie stanice OMV Slovensko (1)
+
+Haszno Score: **64**/100
+
+- [Obsluha ČS](https://haszno.com/hu/allasok/kulso/633611) – Galanta · **64**
+
 ## ČSOB Finančná skupina (1)
 
 Haszno Score: **71**/100
@@ -77,10 +83,11 @@ Haszno Score: **66**/100
 
 - [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **66**
 
-## GEWE-TEC SK s.r.o. (2)
+## GEWE-TEC SK s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Quality Engineer for Automotive](https://haszno.com/hu/allasok/kulso/633688) – Galanta · **84**
 - [Projektový manažér/Projektová manažérka](https://haszno.com/hu/allasok/kulso/609106) – Kolónia 3232/46, Galanta · **82**
 - [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **82**
 

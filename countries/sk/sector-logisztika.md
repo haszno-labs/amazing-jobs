@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-132 open jobs · 95 companies · Haszno Score 75/100
+135 open jobs · 97 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,12 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **68**
+
+## ANJ Nutrition Group s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **76**
 
 ## Arthur Hunt s.r.o. (1)
 
@@ -251,9 +257,9 @@ Haszno Score: **77**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **82**
+- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **84**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (2)
 
@@ -319,6 +325,12 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Lead Strategic Buyer (Fluent German &amp; English)](https://haszno.com/hu/allasok/kulso/580615) – KraussMaffei Technologies, Ulica priemyselná, Sučany · **74**
+
+## Lenovo (Slovakia) s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/633558) – Bratislava · **82**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (1)
 
@@ -552,10 +564,11 @@ Haszno Score: **88**/100
 
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 
-## VEDOS, s.r.o. (1)
+## VEDOS, s.r.o. (2)
 
 Haszno Score: **82**/100
 
+- [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/633480) – Budča · **82**
 - [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/553887) – Prešovský kraj, Košický kraj · **82**
 
 ## Vertiv Slovakia, a. s. (3)

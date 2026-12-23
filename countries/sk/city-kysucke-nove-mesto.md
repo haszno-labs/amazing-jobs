@@ -1,6 +1,6 @@
 # Kysucké Nové Mesto · Slovakia – Szlovákia
 
-22 open jobs · 12 companies · Haszno Score 73/100
+23 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,10 +35,11 @@ Haszno Score: **72**/100
 
 - [Asistent manažéra predajne (m/ž), Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/543313) – Kysucké Nové Mesto · **72**
 
-## M Trading Slovakia, s.r.o. (2)
+## M Trading Slovakia, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [CNC operátor/stolár](https://haszno.com/hu/allasok/kulso/633597) – Kysucké Nové Mesto · **80**
 - [CNC operátor/stolár](https://haszno.com/hu/allasok/kulso/594674) – Kysucké Nové Mesto · **75**
 - [Zákaznícka podpora pre český a nemecký trh](https://haszno.com/hu/allasok/kulso/581908) – Kysucké Nové Mesto · **77**
 

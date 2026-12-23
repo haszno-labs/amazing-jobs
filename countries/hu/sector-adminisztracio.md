@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-331 open jobs · 220 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+331 open jobs · 220 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Személyi asszisztens / Executive Assistant (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/619596) – Spa Operator Kft. – Budapest · **78** · 🆕
 - [French Speaking HR Administrator](https://haszno.com/hu/allasok/kulso/629813) – Computacenter Services Kft. – Budapest · **88** · 🆕
@@ -14,9 +14,6 @@
 - [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Biggeorge Property Nyrt. – Hungary · **75** · 🆕
 - [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szegedi Kornyezetgazdalkodasi Nonprofit Kft. – Szeged · **78** · 🆕
 - [HR Business partner](https://haszno.com/hu/allasok/kulso/619687) – Mam Hungaria Kft. – Vaskeresztes · **78** · 🆕
-- [HR generalist](https://haszno.com/hu/allasok/kulso/619691) – Huawei Technologies Hungary Kft. – Budapest · **83** · 🆕
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Tudatos Diak Iskolaszövetkezet – Miskolc · **81** · 🆕
-- [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Prizma Work Kft. – Budapest · **78** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -123,7 +120,7 @@ Haszno Score: **75**/100
 - [Védjegyelbíráló](https://haszno.com/hu/allasok/kulso/589090) – Hungary · **77**
 - [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **80**
 - [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/499239) – Hungary · **72**
-- [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **72**
+- [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **70**
 
 ## Belső-Pesti Tankerületi Központ (1)
 
@@ -354,9 +351,9 @@ Haszno Score: **70**/100
 
 ## Eotvos Lorand Tudomanyegyetem Kancellaria (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Junior tűz- és munkavédelmi előadó](https://haszno.com/hu/allasok/kulso/143100) – Budapest · **75**
+- [Junior tűz- és munkavédelmi előadó](https://haszno.com/hu/allasok/kulso/143100) – Budapest · **71**
 
 ## Észak-Budapesti Tankerületi Központ (1)
 
@@ -525,7 +522,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **80**/100
 
-- [HR generalist](https://haszno.com/hu/allasok/kulso/619691) – Budapest · **83** · 🆕
+- [HR generalist](https://haszno.com/hu/allasok/kulso/619691) – Budapest · **83**
 - [Administrative Specialist - Chinese Speaking](https://haszno.com/hu/allasok/kulso/400804) – Budapest · **76**
 
 ## Humán Centrum Kft. (2)
@@ -1064,7 +1061,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Budapest · **78** · 🆕
+- [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Budapest · **78**
 
 ## Pro Duck Kft. (1)
 
@@ -1193,9 +1190,9 @@ Haszno Score: **73**/100
 
 ## Swiss Medical Services Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Junior HR generalista](https://haszno.com/hu/allasok/kulso/475791) – Budapest · **80**
+- [Junior HR generalista](https://haszno.com/hu/allasok/kulso/475791) – Budapest · **78**
 
 ## Syngenta (1)
 
@@ -1336,7 +1333,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **79**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81** · 🆕
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81**
 - [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/475786) – Budapest · **76**
 
 ## Tv Zrt. (1)
@@ -1444,7 +1441,7 @@ Haszno Score: **81**/100
 
 ## Zocks (2)
 
-Haszno Score: **90**/100
+Haszno Score: **86**/100
 
 - [Receptionist / Office Assistant Intern (fixed-term)](https://haszno.com/hu/allasok/kulso/381760) – Budapest · **91**
-- [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **89**
+- [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **80**

@@ -1,15 +1,20 @@
 # Šaľa · Slovakia – Szlovákia
 
-29 open jobs · 22 companies · Haszno Score 73/100
+35 open jobs · 23 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ANJ Nutrition Group s. r. o. (2)
+## ANJ Nutrition Group s. r. o. (7)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **65**
-- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **65**
+- [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
+- [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **74**
+- [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **74**
+- [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **76**
+- [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **76**
+- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **67**
+- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **67**
 
 ## Annsam AB (1)
 
@@ -124,6 +129,12 @@ Haszno Score: **68**/100
 Haszno Score: **78**/100
 
 - [Promotér/ka pre Raiffeisen banku v Šali](https://haszno.com/hu/allasok/kulso/565014) – Šaľa · **78**
+
+## Textile House for EURO TRADE, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Brigádnik/čka (Predavač/ka) Textile House/second hand textil - Šaľa](https://haszno.com/hu/allasok/kulso/633598) – Vlčanská 6, Šaľa · **80**
 
 ## Varexpres s.r.o. (1)
 

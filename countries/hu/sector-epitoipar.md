@@ -497,9 +497,9 @@ Haszno Score: **65**/100
 
 ## Gloria Ingatlan Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/129172) – Hungary · **65**
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/129172) – Hungary · **61**
 
 ## Gomep Ipari és Kereskedelmi Kft. (1)
 

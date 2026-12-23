@@ -1,8 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-485 open jobs · 233 companies · Haszno Score 74/100
+495 open jobs · 236 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Junior analytický chemik – naštartujte svoju kariéru v laboratóriu (m/ž)](https://haszno.com/hu/allasok/kulso/633281) – SYNERGIE – Košice · **76** · 🆕
+- [Analytický chemik – inštrumentálna analytika a validácia metód (m/ž)](https://haszno.com/hu/allasok/kulso/633280) – SYNERGIE – Košice · **76** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -173,6 +178,12 @@ Haszno Score: **77**/100
 
 - [Vedúci pobočky KE (m/ž)](https://haszno.com/hu/allasok/kulso/557756) – Košice · **77**
 
+## BE-SOFT a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Konzultant/konzultantka pracovnej zdravotnej služby (verejný zdravotník/verejná zdravotníčka) - Košice](https://haszno.com/hu/allasok/kulso/633588) – Košice · **82**
+
 ## benea s. r. o. (1)
 
 Haszno Score: **62**/100
@@ -252,10 +263,11 @@ Haszno Score: **74**/100
 
 - [Hľadáme Operátora pre ohraňovacie lisy a CNC laser](https://haszno.com/hu/allasok/kulso/585127) – Dopravná 6, Košice · **74**
 
-## Caterpillar Slovakia, s. r. o. (11)
+## Caterpillar Slovakia, s. r. o. (12)
 
 Haszno Score: **72**/100
 
+- [Mobile Automation Test Engineer](https://haszno.com/hu/allasok/kulso/633595) – Košice · **76**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/595202) – Košice · **67**
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/595115) – Košice · **71**
 - [Software Engineer – genAI](https://haszno.com/hu/allasok/kulso/591749) – Košice · **71**
@@ -899,10 +911,11 @@ Haszno Score: **67**/100
 - [Automechanik (Garake)](https://haszno.com/hu/allasok/kulso/585702) – Magnezitárska 5, Košice · **65**
 - [Operátor výroby odsirovacích zmesí (Opta Minerals (Kosice) a.s.)](https://haszno.com/hu/allasok/kulso/582276) – Vstupný areál Nippon steel, Košice · **69**
 
-## Lived, s. r. o. (1)
+## Lived, s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
+- [Vedúci referent skladu](https://haszno.com/hu/allasok/kulso/633644) – Košice · **74**
 - [Dispečer / dispečerka vlakovej a cestnej prevádzky](https://haszno.com/hu/allasok/kulso/595010) – Košice · **69**
 
 ## localhost s.r.o. (4)
@@ -922,9 +935,9 @@ Haszno Score: **75**/100
 
 ## LONGLEGS s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **71**
+- [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **74**
 
 ## LPP Slovakia, s.r.o. (4)
 
@@ -1130,10 +1143,11 @@ Haszno Score: **73**/100
 - [Technical writer &amp; Pre-sales Engineer (networking)](https://haszno.com/hu/allasok/kulso/567090) – CASSOVAR, Košice · **72**
 - [Network Analyst](https://haszno.com/hu/allasok/kulso/552241) – CASSOVAR, Košice · **74**
 
-## O2 Slovakia, s.r.o. (1)
+## O2 Slovakia, s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/633594) – Košice · **72**
 - [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574581) – Košice · **70**
 
 ## OBI Slovakia s.r.o. (2)
@@ -1415,6 +1429,13 @@ Haszno Score: **66**/100
 
 - [Sociálny pracovník / Sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/582426) – Košice · **66**
 
+## SYNERGIE (2)
+
+Haszno Score: **76**/100
+
+- [Junior analytický chemik – naštartujte svoju kariéru v laboratóriu (m/ž)](https://haszno.com/hu/allasok/kulso/633281) – Košice · **76** · 🆕
+- [Analytický chemik – inštrumentálna analytika a validácia metód (m/ž)](https://haszno.com/hu/allasok/kulso/633280) – Košice · **76** · 🆕
+
 ## TAKTIK vydavateľstvo, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -1429,10 +1450,11 @@ Haszno Score: **79**/100
 - [Výrobný inžinier / Výrobná inžinierka - spájanie/zváranie (Automotive E-Mobility)](https://haszno.com/hu/allasok/kulso/588025) – Košice · **77**
 - [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/566123) – Košice · **82**
 
-## TANDEM personal partner s.r.o. (3)
+## TANDEM personal partner s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Začni nový rok s novou prácou v automotive!](https://haszno.com/hu/allasok/kulso/633475) – Košice · **84**
 - [Operátor/operátorka výroby v automotive - Hľadáme spoľahlivých ľudí](https://haszno.com/hu/allasok/kulso/594486) – Košice · **79**
 - [Práca vo výrobe - automobilový priemysel](https://haszno.com/hu/allasok/kulso/585451) – Košice · **79**
 - [Dokladanie a picking tovaru](https://haszno.com/hu/allasok/kulso/585053) – Košice · **75**
@@ -1474,10 +1496,11 @@ Haszno Score: **80**/100
 - [Hľadáme skúseného stavbyvedúcu/eho na riadenie dynamických stavebných projektov – stabilná práca a skvelý kolektív](https://haszno.com/hu/allasok/kulso/567124) – Košice · **82**
 - [Automechanik / Automechanička do servisu Renault/Dacia – spoľahlivé zamestnanie a možnosť výplaty každý deň](https://haszno.com/hu/allasok/kulso/565402) – Rastislavova 110, Košice · **80**
 
-## Textile House for EURO TRADE, s.r.o. (2)
+## Textile House for EURO TRADE, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Predavač/ka v predajni second hand textilu - Košice](https://haszno.com/hu/allasok/kulso/633638) – Parkovisko, Štúrova 50, Košice · **84**
 - [Brigádnik/čka (Predavač/ka) Textile House/second hand textil - Košice](https://haszno.com/hu/allasok/kulso/594492) – Parkovisko, Štúrova 50, Košice · **75**
 - [Predavač/ka v predajni second hand textilu - Košice](https://haszno.com/hu/allasok/kulso/594491) – Parkovisko, Štúrova 50, Košice · **79**
 
@@ -1519,10 +1542,11 @@ Haszno Score: **67**/100
 - [Zváračské práce v kovovýrobe\| Dlhodobá spolupráca \| Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/579272) – Košice · **63**
 - [Operátor/ka CNC strojov v Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/557754) – Košice · **71**
 
-## TRIGO Slovakia, s.r.o. (1)
+## TRIGO Slovakia, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Hľadáme vedúceho/vedúcu zmeny na kontrole kvality!](https://haszno.com/hu/allasok/kulso/633657) – Košice · **84**
 - [Posila do tímu kvality - Práca vhodná pre mužov aj ženy! - 9 Eur/Hod.](https://haszno.com/hu/allasok/kulso/608812) – Košice · **82**
 
 ## TRIGON Consulting s.r.o. (1)
@@ -1530,6 +1554,12 @@ Haszno Score: **82**/100
 Haszno Score: **77**/100
 
 - [Operátor / Nastavovač CNC ohraňovacieho lisu (vhodné aj pre absolventov) M/Ž](https://haszno.com/hu/allasok/kulso/592051) – Košice · **77**
+
+## TWF Consulting, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Technický manažér pre správu nehnuteľností Košice a okolie](https://haszno.com/hu/allasok/kulso/633387) – Košice · **84**
 
 ## UNIQA (1)
 

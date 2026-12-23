@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-50 open jobs · 27 companies · Haszno Score 74/100
+52 open jobs · 28 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,13 @@ Haszno Score: **72**/100
 Haszno Score: **71**/100
 
 - [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **71**
+
+## Brueckner Slovakia, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Referent/Referentka nákupu](https://haszno.com/hu/allasok/kulso/633687) – Topoľčany · **82**
+- [SAP konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/633661) – Topoľčany · **82**
 
 ## CASINO RESPECT s.r.o. (2)
 

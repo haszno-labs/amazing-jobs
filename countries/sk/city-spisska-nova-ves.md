@@ -1,6 +1,6 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-43 open jobs · 27 companies · Haszno Score 72/100
+45 open jobs · 29 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,6 +65,12 @@ Haszno Score: **74**/100
 
 - [Farmaceut/ka - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/576434) – Spišská Nová Ves · **74**
 
+## MARKMONT, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Hľadáme skúseného zvárača do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/633557) – Spišská Nová Ves · **82**
+
 ## MPC CESSI a. s. (1)
 
 Haszno Score: **66**/100
@@ -121,6 +127,12 @@ Haszno Score: **59**/100
 
 - [Predajca (prac. doba max do 16\:30) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585428) – Spišská Nová Ves · **59**
 - [Vedúci pobočky - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585426) – Spišská Nová Ves · **59**
+
+## ROVA-SK a.s. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodný zástupca/Obchodná zástupkyňa pre strešné krytiny](https://haszno.com/hu/allasok/kulso/633603) – Jamník, Jamník, Spišská Nová Ves · **82**
 
 ## SAMTEK, s.r.o. (1)
 

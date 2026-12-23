@@ -1,13 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-65 open jobs · 32 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+65 open jobs · 32 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Beck And Partners Kft. – Miskolc · **85** · 🆕
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Tudatos Diak Iskolaszövetkezet – Miskolc · **81** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -232,4 +231,4 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81** · 🆕
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81**

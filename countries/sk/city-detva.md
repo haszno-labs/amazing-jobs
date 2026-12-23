@@ -1,6 +1,6 @@
 # Detva · Slovakia – Szlovákia
 
-22 open jobs · 10 companies · Haszno Score 74/100
+23 open jobs · 11 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **77**/100
 
 - [Technológ](https://haszno.com/hu/allasok/kulso/588011) – Detva · **75**
 - [Zámočník, zvárač](https://haszno.com/hu/allasok/kulso/575031) – Detva · **78**
+
+## JOB FARM s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/633645) – Detva · **78**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 

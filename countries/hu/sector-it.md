@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-360 open jobs · 201 companies · Haszno Score 78/100 · 🆕 21 new in 24 h
+361 open jobs · 201 companies · Haszno Score 78/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Staff Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/631301) – Block Labs – Armenia, Bosnia and Herzegovina, Bulgaria, Croatia, Georgia, Greece, Hungary, Ireland, Italy, Kosovo, Malta, Montenegro, Poland, Portugal, Romania, Serbia, South Africa, Spain · **75** · 🆕
@@ -13,6 +13,7 @@
 - [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [IT Business Analyst](https://haszno.com/hu/allasok/kulso/629807) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [IT-vezető / Rendszergazda](https://haszno.com/hu/allasok/kulso/629768) – Re Glass Kft. – Orosháza · **78** · 🆕
+- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – MP Solutions Ltd. – Hungary · remote · **91** · 🆕
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Fusion Consulting – Hungary · remote · **82** · 🆕
 - [Senior Software Engineer AI Services](https://haszno.com/hu/allasok/kulso/619693) – Luware AG – Hungary · **75** · 🆕
 - [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Unix Auto Kft. – Budapest · **85** · 🆕
@@ -886,11 +887,12 @@ Haszno Score: **73**/100
 - [IT Business Analyst](https://haszno.com/hu/allasok/kulso/629807) – Hungary · **73** · 🆕
 - [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Hungary · **73** · 🆕
 
-## MP Solutions Ltd. (1)
+## MP Solutions Ltd. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **88**/100
 
-- [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **81**
+- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – Hungary · remote · **91** · 🆕
+- [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **84**
 
 ## Msci Kft. (1)
 
@@ -1111,9 +1113,9 @@ Haszno Score: **65**/100
 
 ## Shapr3D (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior IT Support Specialist](https://haszno.com/hu/allasok/kulso/44067) – Budapest, Hungary · **80**
+- [Junior IT Support Specialist](https://haszno.com/hu/allasok/kulso/44067) – Budapest, Hungary · **75**
 
 ## Shoprenter Kft. (1)
 
@@ -1387,8 +1389,8 @@ Haszno Score: **84**/100
 
 ## Zocks (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **79**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **81**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **80**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **75**

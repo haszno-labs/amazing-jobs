@@ -1,8 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-119 open jobs · 80 companies · Haszno Score 73/100
+120 open jobs · 80 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Recepčná/ný hotel SKI](https://haszno.com/hu/allasok/kulso/633287) – Tatry mountain resorts, a.s. – Demänovská dolina, Demänovská Dolina · **82** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -444,10 +448,11 @@ Haszno Score: **72**/100
 - [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **69**
 - [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **74**
 
-## Tatry mountain resorts, a.s. (12)
+## Tatry mountain resorts, a.s. (13)
 
 Haszno Score: **79**/100
 
+- [Recepčná/ný hotel SKI](https://haszno.com/hu/allasok/kulso/633287) – Demänovská dolina, Demänovská Dolina · **82** · 🆕
 - [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **79**
 - [Hotelový manažér/ka pre Grandhotel Praha Tatranská Lomnica](https://haszno.com/hu/allasok/kulso/590393) – Grandhotel Praha\*\*\*\* Tatranská Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **75**

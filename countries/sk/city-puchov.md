@@ -1,6 +1,6 @@
 # Púchov · Slovakia – Szlovákia
 
-19 open jobs · 11 companies · Haszno Score 74/100
+20 open jobs · 12 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,6 +65,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Hľadáme šikovné posily do predajne PIMA Shop Púchov – získajte plat až 1 150 € v čistom a prácu, ktorá vás baví!](https://haszno.com/hu/allasok/kulso/588403) – Púchov · **74**
+
+## PMB Slovakia, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Práca vo výrobe káblových zväzkov Ž/M](https://haszno.com/hu/allasok/kulso/633702) – Púchov · **79**
 
 ## Prima banka Slovensko, a.s. (1)
 

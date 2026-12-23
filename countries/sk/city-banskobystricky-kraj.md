@@ -1,8 +1,13 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-74 open jobs · 41 companies · Haszno Score 74/100
+78 open jobs · 44 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Oliver Juraj Fekiač – Banskobystrický kraj · **71** · 🆕
+- [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – SWAN, a.s. – Banskobystrický kraj · **78** · 🆕
 
 ## ADOS MEDICUS, s.r.o. (1)
 
@@ -15,6 +20,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Servisný technik junior - možnosť získať odborné oprávnenia napr. §21 (m/ž)](https://haszno.com/hu/allasok/kulso/566487) – Banskobystrický kraj · **71**
+
+## ANJ Nutrition Group s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - stredné Slovensko](https://haszno.com/hu/allasok/kulso/633298) – Banskobystrický kraj · **76**
 
 ## AZ CAR, s.r.o. (1)
 
@@ -147,6 +158,12 @@ Haszno Score: **72**/100
 
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **72**
 
+## Oliver Juraj Fekiač (1)
+
+Haszno Score: **71**/100
+
+- [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Banskobystrický kraj · **71** · 🆕
+
 ## Persona Grata HR s.r.o. (5)
 
 Haszno Score: **81**/100
@@ -175,11 +192,12 @@ Haszno Score: **79**/100
 
 - [Obchodně - projektový specialista](https://haszno.com/hu/allasok/kulso/607518) – Banskobystrický kraj · **79**
 
-## Red Bull Slovensko s.r.o. (1)
+## Red Bull Slovensko s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **76**/100
 
-- [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/609190) – Banskobystrický kraj · **68**
+- [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/633649) – Banskobystrický kraj · **80**
+- [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/609190) – Banskobystrický kraj · **71**
 
 ## SDS - Smart Delivery Service SK, s.r.o. (1)
 
@@ -217,6 +235,12 @@ Haszno Score: **72**/100
 Haszno Score: **58**/100
 
 - [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **58**
+
+## SWAN, a.s. (1)
+
+Haszno Score: **78**/100
+
+- [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – Banskobystrický kraj · **78** · 🆕
 
 ## SYNERGIE (2)
 

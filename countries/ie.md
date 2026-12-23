@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-43 open jobs · 27 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+44 open jobs · 27 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,11 +58,12 @@ Haszno Score: **72**/100
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **74**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/367585) – Ireland · remote · **69**
 
-## Dr.Shane Cadden (1)
+## Dr.Shane Cadden (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Dentist](https://haszno.com/hu/allasok/kulso/632462) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **68**
+- [Dentist](https://haszno.com/hu/allasok/kulso/633473) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **71**
+- [Dentist](https://haszno.com/hu/allasok/kulso/632462) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **71**
 
 ## Dropbox (2)
 

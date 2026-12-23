@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-39 open jobs · 24 companies · Haszno Score 75/100
+40 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,10 +120,11 @@ Haszno Score: **81**/100
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/582325) – Prešovský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/553754) – Prešovský kraj · **84**
 
-## Pharmonia s.r.o. (2)
+## Pharmonia s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Medicínsky/a Reprezentant/ka - NEU, URO produkty](https://haszno.com/hu/allasok/kulso/633493) – Žilinský kraj, Prešovský kraj · **84**
 - [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/592660) – Žilinský kraj, Prešovský kraj · **79**
 - [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **79**
 

@@ -1,19 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,917 open jobs · 1,326 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
+3,914 open jobs · 1,327 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## SGS (2)
-
-Haszno Score: **78**/100
-
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396631) – remote · **78**
-- [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396623) – remote · **78**
 
 ## shopware AG (1)
 
@@ -419,7 +412,7 @@ Haszno Score: **85**/100
 
 ## Startup Talents (27)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Senior Devops Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425829) – remote · **78**
 - [Technical Lead Developer (Remote EU)](https://haszno.com/hu/allasok/kulso/425827) – remote · **69**
@@ -442,7 +435,7 @@ Haszno Score: **77**/100
 - [Head of Ecosystem (Solana)](https://haszno.com/hu/allasok/kulso/425803) – remote · **78**
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/425802) – remote · **74**
 - [Senior Validator Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425801) – remote · **80**
-- [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **69**
+- [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **74**
 - [Business Development Lead Europe (UK or Remote)](https://haszno.com/hu/allasok/kulso/425798) – remote · **76**
 - [Senior Backend Engineer (Stellar ecosystem)](https://haszno.com/hu/allasok/kulso/425797) – remote · **80**
 - [Engineering Manager (Golang - Python)](https://haszno.com/hu/allasok/kulso/425791) – remote · **73**
@@ -1580,7 +1573,7 @@ Haszno Score: **79**/100
 - [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334858) – remote · **80**
 - [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/334852) – remote · **80**
 - [Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/334851) – Hungary, Poland · remote · **75**
-- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334842) – remote · **75**
+- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334842) – remote · **80**
 - [Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/334835) – Hungary, Poland · remote · **75**
 - [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334834) – remote · **80**
 - [Implementation Consultant - Commercial (Remote or Onsite)](https://haszno.com/hu/allasok/kulso/334832) – remote · **80**

@@ -1,11 +1,12 @@
 # China – Kína
 
-24 open jobs · 20 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+25 open jobs · 20 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – ChinaNetCenter - The leading CDN &amp; IDC provider in China – Xiamen, Fujian, China · **58** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – STEMCELL Technologies Inc. – China · **78** · 🆕
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – Abbott – China · **77** · 🆕
 - [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – Chainlink Labs – China · **77** · 🆕
@@ -53,11 +54,12 @@ Haszno Score: **77**/100
 
 - [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **77** · 🆕
 
-## ChinaNetCenter - The leading CDN &amp; IDC provider in China (1)
+## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **67**
+- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **58** · 🆕
+- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **70**
 
 ## Cummins (1)
 

@@ -279,7 +279,7 @@ Haszno Score: **73**/100
 - [Ügyfélszolgálati és Üzletfejlesztési Vezető](https://haszno.com/hu/allasok/kulso/490985) – Hungary · **72**
 - [IT Service delivery- és projektmenedzser (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/484122) – Hungary · **72**
 - [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/475802) – Hungary · **72**
-- [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **72**
+- [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **70**
 - [Értékesítő és üzletfejlesztő – egészségügy](https://haszno.com/hu/allasok/kulso/459152) – Hungary · **70**
 - [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **70**
 - [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **70**
@@ -615,9 +615,9 @@ Haszno Score: **76**/100
 
 ## Coca-Cola HBC (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **65**
+- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **67**
 
 ## Coface (1)
 
@@ -1282,9 +1282,9 @@ Haszno Score: **70**/100
 
 ## Gloria Ingatlan Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/129172) – Hungary · **65**
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/129172) – Hungary · **61**
 
 ## GoGlobal (1)
 
@@ -2176,7 +2176,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **70** · 🆕
+- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **70**
 
 ## Mbh Bank Nyrt. (7)
 
@@ -2226,7 +2226,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **77** · 🆕
+- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **77**
 - [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **77**
 - [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **72**
 - [Üzletági értékesítő](https://haszno.com/hu/allasok/kulso/178464) – Hungary · **72**
@@ -2304,7 +2304,7 @@ Haszno Score: **77**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Hungary · remote · **78**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/571402) – Hungary · remote · **78**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/471600) – Hungary · remote · **78**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/471600) – Hungary · remote · **76**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/389755) – Hungary · remote · **76**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/372652) – Hungary · remote · **76**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/369442) – Hungary · remote · **76**
@@ -2362,11 +2362,12 @@ Haszno Score: **73**/100
 - [IT Business Analyst](https://haszno.com/hu/allasok/kulso/629807) – Hungary · **73** · 🆕
 - [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Hungary · **73** · 🆕
 
-## MP Solutions Ltd. (1)
+## MP Solutions Ltd. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **88**/100
 
-- [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **81**
+- [Javascript Developer](https://haszno.com/hu/allasok/kulso/633842) – Hungary · remote · **91** · 🆕
+- [Full Stack / Backend Developer (Node.js, AWS, Serverless)](https://haszno.com/hu/allasok/kulso/37877) – Hungary · remote · **84**
 
 ## Msci Kft. (4)
 
@@ -2548,9 +2549,9 @@ Haszno Score: **80**/100
 
 ## Opella (1)
 
-Haszno Score: **51**/100
+Haszno Score: **54**/100
 
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **51**
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **54**
 
 ## OPSWAT (1)
 
@@ -3521,7 +3522,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77** · 🆕
+- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
 - [General Accountant (GL, ICO, AR, AP)](https://haszno.com/hu/allasok/kulso/601405) – Hungary · **77**
 
 ## Tipographic Kft. (1)

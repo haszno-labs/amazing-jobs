@@ -261,9 +261,9 @@ Haszno Score: **83**/100
 
 ## EDB (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Senior, Talent Acquisition Specialist - Technical](https://haszno.com/hu/allasok/kulso/476804) – Canada · remote · **73**
+- [Senior, Talent Acquisition Specialist - Technical](https://haszno.com/hu/allasok/kulso/476804) – Canada · remote · **71**
 - [Contract - Senior, Talent Acquisition Specialist (Sales)](https://haszno.com/hu/allasok/kulso/443426) – Canada · remote · **73**
 
 ## Elation Health (1)

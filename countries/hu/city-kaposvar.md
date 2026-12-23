@@ -54,9 +54,9 @@ Haszno Score: **75**/100
 
 ## Kometa Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **70**
+- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **66**
 
 ## Koto Autohaz Kft. (1)
 

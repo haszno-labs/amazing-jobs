@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-66 open jobs · 41 companies · Haszno Score 73/100
+67 open jobs · 41 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -263,10 +263,11 @@ Haszno Score: **65**/100
 
 - [Hľadáme predavačov a predavačky vo viacerých mestách na Slovensku\: Ivanka pri Nitre, Malacky, Pezinok, Holíč, Banská Bystrica, Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/565660) – Malacky · **65**
 
-## Volvo Group Slovakia, s.r.o. (1)
+## Volvo Group Slovakia, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Prijímacia technička /Prijímací technik, servis Malacky](https://haszno.com/hu/allasok/kulso/633607) – Malacky · **82**
 - [Skladníčka / Skladník servis Malacky](https://haszno.com/hu/allasok/kulso/581826) – Malacky · **77**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)

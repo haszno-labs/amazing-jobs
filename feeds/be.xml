@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T09:02:55.638Z</updated>
+  <updated>2026-12-23T10:11:30.912Z</updated>
+  <entry>
+    <title>Production Professional – Umicore</title>
+    <id>https://haszno.com/hu/allasok/kulso/633437</id>
+    <link href="https://haszno.com/hu/allasok/kulso/633437"/>
+    <published>2026-12-23T05:41:35.000Z</published>
+    <updated>2026-12-23T05:41:35.000Z</updated>
+    <summary>Belgia · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Senior MES SME Consultant - German Speaking – Fusion Consulting</title>
     <id>https://haszno.com/hu/allasok/kulso/631185</id>
@@ -207,14 +215,6 @@
     <summary>Belgium · Haszno Score 77/100</summary>
   </entry>
   <entry>
-    <title>Cybersecurity &amp; AI Experts (Medior, Senior, Expert) – Capyx</title>
-    <id>https://haszno.com/hu/allasok/kulso/589026</id>
-    <link href="https://haszno.com/hu/allasok/kulso/589026"/>
-    <published>2026-12-21T17:43:43.246Z</published>
-    <updated>2026-12-21T17:43:43.246Z</updated>
-    <summary>Brussels, Brussels Region, Belgium · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
     <title>Technieker industriële HVAC installaties met een affiniteit… – UZ Leuven</title>
     <id>https://haszno.com/hu/allasok/kulso/574519</id>
     <link href="https://haszno.com/hu/allasok/kulso/574519"/>
@@ -229,6 +229,14 @@
     <published>2026-12-21T01:07:34.000Z</published>
     <updated>2026-12-21T01:07:34.000Z</updated>
     <summary>remote · Haszno Score 63/100</summary>
+  </entry>
+  <entry>
+    <title>Cybersecurity &amp; AI Experts (Medior, Senior, Expert) – Capyx</title>
+    <id>https://haszno.com/hu/allasok/kulso/589026</id>
+    <link href="https://haszno.com/hu/allasok/kulso/589026"/>
+    <published>2026-12-21T00:00:00.000Z</published>
+    <updated>2026-12-23T10:11:30.912Z</updated>
+    <summary>Brussels, Brussels Region, Belgium · Haszno Score 65/100</summary>
   </entry>
   <entry>
     <title>Production Manager - Oudenaarde, BE – Syensqo</title>
@@ -396,14 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/543580"/>
     <published>2026-12-20T01:18:05.000Z</published>
     <updated>2026-12-20T01:18:05.000Z</updated>
-    <summary>Belgia · remote · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Medior Data Engineer (m/v/x) – Skillbourg</title>
-    <id>https://haszno.com/hu/allasok/kulso/543581</id>
-    <link href="https://haszno.com/hu/allasok/kulso/543581"/>
-    <published>2026-12-20T01:17:52.000Z</published>
-    <updated>2026-12-20T01:17:52.000Z</updated>
     <summary>Belgia · remote · Haszno Score 72/100</summary>
   </entry>
 </feed>

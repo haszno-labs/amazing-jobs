@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-169 open jobs · 116 companies · Haszno Score 73/100
+174 open jobs · 120 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **72**/100
 
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/581839) – Banská Bystrica · **72**
+
+## ADRIAN GROUP s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Ekonóm / Ekonómka](https://haszno.com/hu/allasok/kulso/633651) – Lazovná 53, Banská Bystrica · **69**
 
 ## AGEL SK a.s. (2)
 
@@ -106,6 +112,12 @@ Haszno Score: **74**/100
 
 - [Asistentka predaja zlatých a strieborných šperkov](https://haszno.com/hu/allasok/kulso/584501) – Na Troskách 25, Banská Bystrica · **74**
 
+## CASINO RESPECT s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Banská Bystrica](https://haszno.com/hu/allasok/kulso/633542) – Námestie Vajanského, Banská Bystrica · **80**
+
 ## Človek v ohrození, n.o. (1)
 
 Haszno Score: **67**/100
@@ -186,6 +198,12 @@ Haszno Score: **66**/100
 Haszno Score: **67**/100
 
 - [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **67**
+
+## EMPIRIA Maráček s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Banská Bystrica - jedna zmena](https://haszno.com/hu/allasok/kulso/633606) – Banská Bystrica · **74**
 
 ## EQUINOX, s.r.o. (1)
 
@@ -546,9 +564,15 @@ Haszno Score: **82**/100
 
 ## SHP Group (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Strojník(čka) a vodič(ka) VZV - ECOPAP](https://haszno.com/hu/allasok/kulso/594840) – Banská Bystrica · **60**
+- [Strojník(čka) a vodič(ka) VZV - ECOPAP](https://haszno.com/hu/allasok/kulso/594840) – Banská Bystrica · **62**
+
+## Slovak Parcel Service s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Operačný pracovník depa (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/633643) – Banská Bystrica · **82**
 
 ## Slovanet, a. s. (1)
 
@@ -734,10 +758,11 @@ Haszno Score: **74**/100
 
 - [Pomocná pracovná sila na predajni v Banskej Bystrici, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/578338) – Banská Bystrica · **74**
 
-## Zbor väzenskej a justičnej stráže (2)
+## Zbor väzenskej a justičnej stráže (3)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/633486) – Banská Bystrica · **64**
 - [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **58**
 - [Psychológ/psychologička](https://haszno.com/hu/allasok/kulso/580626) – Banská Bystrica · **59**
 

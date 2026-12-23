@@ -13,9 +13,9 @@ Haszno Score: **79**/100
 
 ## ABB Robotics Slovakia s. r. o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **75**
+- [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **78**
 
 ## Aduco, s. r. o. (1)
 
@@ -67,9 +67,9 @@ Haszno Score: **64**/100
 
 ## Atlas Copco s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Servisný technik/technička pre lepiacu techniku s vyhláškou §21, 22 alebo 23](https://haszno.com/hu/allasok/kulso/562249) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **69**
+- [Servisný technik/technička pre lepiacu techniku s vyhláškou §21, 22 alebo 23](https://haszno.com/hu/allasok/kulso/562249) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **72**
 
 ## AUTO POLA, s. r. o. (1)
 

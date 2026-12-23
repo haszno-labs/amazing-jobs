@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-335 open jobs · 196 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+335 open jobs · 196 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – SAP – Budapest · **76** · 🆕
 - [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Kolmar Group AG – Hungary · **70** · 🆕
@@ -17,7 +17,6 @@
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – MOL Group – Budapest · **80** · 🆕
 - [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Kpmg – Hungary · **69** · 🆕
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Pannonjob Kft. – Székesfehérvár · **85** · 🆕
-- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Maxwell Biosystems AG – Hungary · **70** · 🆕
 
 ## ABBYY (13)
 
@@ -180,9 +179,9 @@ Haszno Score: **76**/100
 
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Csoportszintű Gazdasági Igazgató (CFO) - BME Leányvállalatok](https://haszno.com/hu/allasok/kulso/484066) – Budapest · **78**
+- [Csoportszintű Gazdasági Igazgató (CFO) - BME Leányvállalatok](https://haszno.com/hu/allasok/kulso/484066) – Budapest · **76**
 
 ## BUDAPESTI SZENT MARGIT KÓRHÁZ (1)
 
@@ -776,7 +775,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **70** · 🆕
+- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **70**
 
 ## Mbh Bank Nyrt. (11)
 

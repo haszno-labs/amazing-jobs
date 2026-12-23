@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-46 open jobs · 35 companies · Haszno Score 73/100
+47 open jobs · 35 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,11 +193,12 @@ Haszno Score: **72**/100
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/608893) – Pezinok · **74**
 - [Technik údržby – zmenový údržbár](https://haszno.com/hu/allasok/kulso/588125) – Pezinok · **69**
 
-## Spojená škola, Myslenická 1, Pezinok (1)
+## Spojená škola, Myslenická 1, Pezinok (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575132) – Myslenická 1, Pezinok · **69**
+- [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/633605) – Myslenická 1, Pezinok · **74**
+- [Učiteľ / učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575132) – Myslenická 1, Pezinok · **72**
 
 ## Tatra banka, a.s. (2)
 

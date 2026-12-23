@@ -1,12 +1,15 @@
 # Bulgaria – Bulgária
 
-1,358 open jobs · 472 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
+1,361 open jobs · 474 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Hopper – Bulgaria · remote · **76** · 🆕
+- [Общи работници в сладоледена фабрика, оператори на машини в Словения](https://haszno.com/hu/allasok/kulso/633395) – KOMBI PREVOZI, Dejan Manojlović s.p. – Bulgaria · **51** · 🆕
+- [Продавач- консултант 4 часово работно време](https://haszno.com/hu/allasok/kulso/633394) – Таримекс ООД – Пазарджик · **62** · 🆕
+- [Механик на тежкотоварни автомобили](https://haszno.com/hu/allasok/kulso/633203) – Миген ЕООД – Bulgaria · **51** · 🆕
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – GoDaddy – Bulgaria · remote · **78** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -294,6 +297,12 @@ Haszno Score: **55**/100
 Haszno Score: **44**/100
 
 - [ПРОДАВАЧ-КОНСУЛТАНТ/КА](https://haszno.com/hu/allasok/kulso/548722) – София · **44**
+
+## KOMBI PREVOZI, Dejan Manojlović s.p. (1)
+
+Haszno Score: **51**/100
+
+- [Общи работници в сладоледена фабрика, оператори на машини в Словения](https://haszno.com/hu/allasok/kulso/633395) – Bulgaria · **51** · 🆕
 
 ## KRASTEV BAUTENSCHUTZ GMBH (1)
 
@@ -2472,6 +2481,12 @@ Haszno Score: **57**/100
 - [Общи работници](https://haszno.com/hu/allasok/kulso/547354) – София · **57**
 - [Общи работници](https://haszno.com/hu/allasok/kulso/547353) – Гоце Делчев · **57**
 
+## Миген ЕООД (1)
+
+Haszno Score: **51**/100
+
+- [Механик на тежкотоварни автомобили](https://haszno.com/hu/allasok/kulso/633203) – Bulgaria · **51** · 🆕
+
 ## МИД-Н-Строй ООД (1)
 
 Haszno Score: **59**/100
@@ -3340,11 +3355,12 @@ Haszno Score: **54**/100
 
 - [Шивач/ка](https://haszno.com/hu/allasok/kulso/555302) – Габрово · **54**
 
-## Таримекс ООД (1)
+## Таримекс ООД (2)
 
-Haszno Score: **57**/100
+Haszno Score: **61**/100
 
-- [Служител -TARITA каса](https://haszno.com/hu/allasok/kulso/555631) – Пазарджик · **57**
+- [Продавач- консултант 4 часово работно време](https://haszno.com/hu/allasok/kulso/633394) – Пазарджик · **62** · 🆕
+- [Служител -TARITA каса](https://haszno.com/hu/allasok/kulso/555631) – Пазарджик · **60**
 
 ## ТВ-НЕТ ООД (1)
 

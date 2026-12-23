@@ -6,6 +6,21 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Precipart SA (1)
+
+Haszno Score: **70**/100
+
+- [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Hungary · **70**
+
+## Precision for Medicine (4)
+
+Haszno Score: **79**/100
+
+- [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375820) – Hungary · remote · **81**
+- [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243405) – Hungary · remote · **78**
+- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **78**
+- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **78**
+
 ## Precision Medicine Group (3)
 
 Haszno Score: **79**/100
@@ -64,7 +79,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Budapest · **78** · 🆕
+- [Közbeszerzési és pályázati referens](https://haszno.com/hu/allasok/kulso/619712) – Budapest · **78**
 
 ## PRO Business Solutions s.r.o. (1)
 
@@ -741,10 +756,11 @@ Haszno Score: **71**/100
 
 - [Burkoló](https://haszno.com/hu/allasok/kulso/467452) – Nyirbogat · **71**
 
-## Sandoz Hungária (2)
+## Sandoz Hungária (3)
 
 Haszno Score: **78**/100
 
+- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **78**
 - [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **78** · 🆕
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **78**
 
@@ -1010,10 +1026,10 @@ Haszno Score: **90**/100
 
 ## Shapr3D (2)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/221814) – Budapest, Hungary · **89**
-- [Junior IT Support Specialist](https://haszno.com/hu/allasok/kulso/44067) – Budapest, Hungary · **80**
+- [Junior IT Support Specialist](https://haszno.com/hu/allasok/kulso/44067) – Budapest, Hungary · **75**
 
 ## Sharp Invest Kft. (2)
 
@@ -1563,11 +1579,11 @@ Haszno Score: **65**/100
 
 ## Swiss Medical Services Kft. (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **85** · 🆕
 - [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **85**
-- [Junior HR generalista](https://haszno.com/hu/allasok/kulso/475791) – Budapest · **80**
+- [Junior HR generalista](https://haszno.com/hu/allasok/kulso/475791) – Budapest · **78**
 - [IT Projektmenedzser (junior - szoftverfejlesztési projektek)](https://haszno.com/hu/allasok/kulso/475717) – Budapest · **85**
 - [Recepciós és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/450612) – Budapest · **83**
 
@@ -2162,7 +2178,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77** · 🆕
+- [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
 - [General Accountant (GL, ICO, AR, AP)](https://haszno.com/hu/allasok/kulso/601405) – Hungary · **77**
 - [Maintenance Coordinator](https://haszno.com/hu/allasok/kulso/341150) – Jászfényszaru · **80**
 - [Maintenance Supervisor / Coordinator](https://haszno.com/hu/allasok/kulso/341149) – Jászfényszaru · **80**
@@ -2263,9 +2279,9 @@ Haszno Score: **79**/100
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **78**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **76**
 
 ## Tpa Hu Kft. (2)
 
@@ -2440,7 +2456,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81** · 🆕
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81**
 - [Élménypark műszakvezető - Diákmunka](https://haszno.com/hu/allasok/kulso/601432) – Hungary · **75**
 - [Recepciós, játék irányító - Diákmunka](https://haszno.com/hu/allasok/kulso/601412) – Hungary · **75**
 - [Éttermi munkatárs hamburgeres gyorsétteremben – Móricz Zsigmond körtér - Diákmunka](https://haszno.com/hu/allasok/kulso/499418) – Hungary · **70**
@@ -3433,10 +3449,10 @@ Haszno Score: **78**/100
 
 ## Zocks (5)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **79**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **81**
 - [Receptionist / Office Assistant Intern (fixed-term)](https://haszno.com/hu/allasok/kulso/381760) – Budapest · **91**
-- [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **89**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **80**
+- [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **80**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **75**

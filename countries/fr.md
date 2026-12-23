@@ -1,11 +1,12 @@
 # France – Franciaország
 
-540 open jobs · 60 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+541 open jobs · 60 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Orange S.A. France – Franta · **74** · 🆕
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – Dougs – France · **77** · 🆕
 - [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – Q-Tech – France · **75** · 🆕
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Dust – Paris · **89** · 🆕
@@ -250,9 +251,9 @@ Haszno Score: **53**/100
 
 ## Kong Inc. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Staff Customer Success Manager](https://haszno.com/hu/allasok/kulso/476558) – France · remote · **86**
+- [Staff Customer Success Manager](https://haszno.com/hu/allasok/kulso/476558) – France · remote · **84**
 
 ## L'atelier des Chefs (1)
 
@@ -499,10 +500,11 @@ Haszno Score: **77**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77**
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77**
 
-## Orange S.A. France (158)
+## Orange S.A. France (159)
 
 Haszno Score: **71**/100
 
+- [Technicien d'Intervention grande hauteur (RS) F/H](https://haszno.com/hu/allasok/kulso/633436) – Franta · **74** · 🆕
 - [Architecte technique Enablers SIM et Services Mobiles F/H](https://haszno.com/hu/allasok/kulso/622128) – Franta · **71**
 - [OW - Stage Product Owner &amp; QA Order Management F/H](https://haszno.com/hu/allasok/kulso/622119) – Franta · **71**
 - [Responsable de la Sécurité des Systèmes d'Information…](https://haszno.com/hu/allasok/kulso/622092) – Franta · **69**

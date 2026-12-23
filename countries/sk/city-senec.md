@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-79 open jobs · 57 companies · Haszno Score 74/100
+81 open jobs · 57 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -216,10 +216,11 @@ Haszno Score: **69**/100
 
 - [Brigáda - Balenie objednávok z eshopu](https://haszno.com/hu/allasok/kulso/595320) – Senec · **69**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Senior manager / Vedúci skladu / hutnícky materiál / (P1095)](https://haszno.com/hu/allasok/kulso/633540) – Senec · **80**
 - [Pracuj ako picker v Senci (p915)](https://haszno.com/hu/allasok/kulso/588283) – Senec · **79**
 
 ## Mea Stoma s.r.o. (1)
@@ -297,9 +298,9 @@ Haszno Score: **74**/100
 
 ## teamative Slovakia s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Pridajte sa k nášmu tímu na administratívnu pozíciu v Senci](https://haszno.com/hu/allasok/kulso/576698) – Senec · **66**
+- [Pridajte sa k nášmu tímu na administratívnu pozíciu v Senci](https://haszno.com/hu/allasok/kulso/576698) – Senec · **69**
 
 ## TERNO real estate s.r.o. (1)
 
@@ -325,10 +326,11 @@ Haszno Score: **69**/100
 
 - [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **69**
 
-## TVM Transport &amp; Logistics s. r. o. (1)
+## TVM Transport &amp; Logistics s. r. o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **69**/100
 
+- [Fleet manager](https://haszno.com/hu/allasok/kulso/633705) – Diaľničná cesta, Senec · **74**
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/596103) – Diaľničná cesta, Senec · **63**
 
 ## VEDOS, s.r.o. (1)

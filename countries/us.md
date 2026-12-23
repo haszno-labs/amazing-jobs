@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-2,645 open jobs · 1,243 companies · Haszno Score 75/100 · 🆕 451 new in 24 h
+2,646 open jobs · 1,244 companies · Haszno Score 75/100 · 🆕 451 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1614,9 +1614,9 @@ Haszno Score: **68**/100
 
 ## Chili Piper (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/476812) – United States · remote · **66**
+- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/476812) – United States · remote · **64**
 
 ## Choate Agency (1)
 
@@ -1819,6 +1819,12 @@ Haszno Score: **73**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/529681) – United States · **73**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/529609) – United States · **73**
+
+## Codal (1)
+
+Haszno Score: **74**/100
+
+- [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **74**
 
 ## CodePath (2)
 
@@ -2075,9 +2081,9 @@ Haszno Score: **70**/100
 
 ## Crescent (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Director of Sales (Business Development)](https://haszno.com/hu/allasok/kulso/476832) – United States · remote · **68**
+- [Director of Sales (Business Development)](https://haszno.com/hu/allasok/kulso/476832) – United States · remote · **66**
 
 ## Cresta (2)
 
@@ -2950,7 +2956,7 @@ Haszno Score: **75**/100
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/533474) – United States · remote · **78**
 - [Staff Engineer - Backend/Kotlin](https://haszno.com/hu/allasok/kulso/533473) – United States · remote · **78**
 - [Staff Engineer - Mobile/Kotlin](https://haszno.com/hu/allasok/kulso/533472) – United States · remote · **78**
-- [Staff Engineer - Full Stack (Java/Kotlin) REMOTE](https://haszno.com/hu/allasok/kulso/476805) – United States · remote · **73**
+- [Staff Engineer - Full Stack (Java/Kotlin) REMOTE](https://haszno.com/hu/allasok/kulso/476805) – United States · remote · **71**
 - [Senior Software Engineering Manager](https://haszno.com/hu/allasok/kulso/455864) – United States · remote · **71**
 - [Senior Staff Engineer - Mobile/Kotlin](https://haszno.com/hu/allasok/kulso/455852) – United States · remote · **71**
 
@@ -3145,9 +3151,9 @@ Haszno Score: **70**/100
 
 ## Flourish (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/476810) – United States · remote · **70**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/476810) – United States · remote · **68**
 
 ## Flowers Foods (1)
 
@@ -3332,9 +3338,9 @@ Haszno Score: **75**/100
 
 ## FullStory (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Account Executive, Strategic](https://haszno.com/hu/allasok/kulso/476831) – United States · remote · **68**
+- [Account Executive, Strategic](https://haszno.com/hu/allasok/kulso/476831) – United States · remote · **66**
 
 ## fullthrottle.ai (1)
 
@@ -5417,10 +5423,10 @@ Haszno Score: **70**/100
 
 ## Neo4j (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Corporate Account Executive](https://haszno.com/hu/allasok/kulso/476809) – United States · remote · **75**
-- [Senior Account Executive – US State &amp; Local (SLED)](https://haszno.com/hu/allasok/kulso/476806) – United States · remote · **77**
+- [Corporate Account Executive](https://haszno.com/hu/allasok/kulso/476809) – United States · remote · **73**
+- [Senior Account Executive – US State &amp; Local (SLED)](https://haszno.com/hu/allasok/kulso/476806) – United States · remote · **75**
 
 ## Neolytix (1)
 
@@ -6605,26 +6611,26 @@ Haszno Score: **75**/100
 
 ## Reliable Robotics Corporation (18)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sr. GNC Engineer, Navigation](https://haszno.com/hu/allasok/kulso/476830) – United States · remote · **73**
-- [Systems Engineer - Mission Definition](https://haszno.com/hu/allasok/kulso/476829) – United States · remote · **73**
-- [Sr. Guidance Engineer](https://haszno.com/hu/allasok/kulso/476828) – United States · remote · **73**
-- [Sr. Systems Safety Engineer](https://haszno.com/hu/allasok/kulso/476827) – United States · remote · **73**
-- [Flight Control Law Engineer](https://haszno.com/hu/allasok/kulso/476826) – United States · remote · **73**
-- [Radar Algorithms Engineer](https://haszno.com/hu/allasok/kulso/476825) – United States · remote · **73**
-- [Software Engineer, Mission Systems](https://haszno.com/hu/allasok/kulso/476824) – United States · remote · **71**
-- [Sr. Flight Software Engineer](https://haszno.com/hu/allasok/kulso/476823) – United States · remote · **73**
-- [Sr. Flight Control Law Engineer](https://haszno.com/hu/allasok/kulso/476822) – United States · remote · **73**
-- [Build Software Engineer](https://haszno.com/hu/allasok/kulso/476821) – United States · remote · **73**
-- [Sr. Software Integration and Test Engineer](https://haszno.com/hu/allasok/kulso/476820) – United States · remote · **73**
-- [Sr. FPGA Design Engineer, Radar](https://haszno.com/hu/allasok/kulso/476819) – United States · remote · **75**
-- [Sr. FPGA Verification Engineer, Radar](https://haszno.com/hu/allasok/kulso/476818) – United States · remote · **73**
-- [Sr. Systems Engineer](https://haszno.com/hu/allasok/kulso/476817) – United States · remote · **73**
-- [Sr. FPGA Engineer, Certification](https://haszno.com/hu/allasok/kulso/476816) – United States · remote · **73**
-- [Sr. Systems Engineer (Flight Planning and Displays Systems)](https://haszno.com/hu/allasok/kulso/476815) – United States · remote · **73**
-- [Sr. Simulation Software Engineer](https://haszno.com/hu/allasok/kulso/476814) – United States · remote · **71**
-- [Systems Engineer - Mission Performance](https://haszno.com/hu/allasok/kulso/476813) – United States · remote · **73**
+- [Sr. GNC Engineer, Navigation](https://haszno.com/hu/allasok/kulso/476830) – United States · remote · **71**
+- [Systems Engineer - Mission Definition](https://haszno.com/hu/allasok/kulso/476829) – United States · remote · **71**
+- [Sr. Guidance Engineer](https://haszno.com/hu/allasok/kulso/476828) – United States · remote · **71**
+- [Sr. Systems Safety Engineer](https://haszno.com/hu/allasok/kulso/476827) – United States · remote · **71**
+- [Flight Control Law Engineer](https://haszno.com/hu/allasok/kulso/476826) – United States · remote · **71**
+- [Radar Algorithms Engineer](https://haszno.com/hu/allasok/kulso/476825) – United States · remote · **71**
+- [Software Engineer, Mission Systems](https://haszno.com/hu/allasok/kulso/476824) – United States · remote · **69**
+- [Sr. Flight Software Engineer](https://haszno.com/hu/allasok/kulso/476823) – United States · remote · **71**
+- [Sr. Flight Control Law Engineer](https://haszno.com/hu/allasok/kulso/476822) – United States · remote · **71**
+- [Build Software Engineer](https://haszno.com/hu/allasok/kulso/476821) – United States · remote · **71**
+- [Sr. Software Integration and Test Engineer](https://haszno.com/hu/allasok/kulso/476820) – United States · remote · **71**
+- [Sr. FPGA Design Engineer, Radar](https://haszno.com/hu/allasok/kulso/476819) – United States · remote · **73**
+- [Sr. FPGA Verification Engineer, Radar](https://haszno.com/hu/allasok/kulso/476818) – United States · remote · **71**
+- [Sr. Systems Engineer](https://haszno.com/hu/allasok/kulso/476817) – United States · remote · **71**
+- [Sr. FPGA Engineer, Certification](https://haszno.com/hu/allasok/kulso/476816) – United States · remote · **71**
+- [Sr. Systems Engineer (Flight Planning and Displays Systems)](https://haszno.com/hu/allasok/kulso/476815) – United States · remote · **71**
+- [Sr. Simulation Software Engineer](https://haszno.com/hu/allasok/kulso/476814) – United States · remote · **69**
+- [Systems Engineer - Mission Performance](https://haszno.com/hu/allasok/kulso/476813) – United States · remote · **71**
 
 ## Remedy (1)
 
@@ -8134,10 +8140,10 @@ Haszno Score: **78**/100
 
 ## TSS (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Assurance Manager- Construction &amp; Real Estate](https://haszno.com/hu/allasok/kulso/476808) – United States · remote · **73**
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/476803) – United States · remote · **69**
+- [Assurance Manager- Construction &amp; Real Estate](https://haszno.com/hu/allasok/kulso/476808) – United States · remote · **71**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/476803) – United States · remote · **67**
 
 ## Turner &amp; Townsend (2)
 

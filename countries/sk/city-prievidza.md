@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-54 open jobs · 45 companies · Haszno Score 74/100
+56 open jobs · 46 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -75,6 +75,13 @@ Haszno Score: **80**/100
 Haszno Score: **76**/100
 
 - [Referent/ka legalizačného tímu – fakturácia a dotácie](https://haszno.com/hu/allasok/kulso/548105) – Priemyselná 2, Priemyselný obvod, Prievidza · **76**
+
+## EnergoInvest s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Hľadáme skúseného kúrenára/kúrenárku na stabilnú prácu v tíme](https://haszno.com/hu/allasok/kulso/633698) – Prievidza · **80**
+- [Hľadáme rozpočtára/rozpočtárku, projektového manažéra/manažérku pre TZB (vykurovaciu techniku)](https://haszno.com/hu/allasok/kulso/633696) – K. Nováckeho 699/4b, Prievidza · **82**
 
 ## FOKUS očná optika, a.s. (1)
 

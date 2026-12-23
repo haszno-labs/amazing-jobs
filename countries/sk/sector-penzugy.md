@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-272 open jobs · 127 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+274 open jobs · 128 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,9 +16,9 @@ Haszno Score: **72**/100
 
 ## Adient Slovakia s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/554354) – Adient Slovakia s.r.o., Bratislava Business Center, Štúrova, Bratislava · **81**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/554354) – Adient Slovakia s.r.o., Bratislava Business Center, Štúrova, Bratislava · **84**
 
 ## adm Group (1)
 
@@ -329,9 +329,9 @@ Haszno Score: **78**/100
 
 ## hameln rds s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Senior Controller m/ž](https://haszno.com/hu/allasok/kulso/590460) – Modra · **68**
+- [Senior Controller m/ž](https://haszno.com/hu/allasok/kulso/590460) – Modra · **71**
 
 ## HDI Versicherung AG pobočka poisťovne z iného členského štátu (1)
 
@@ -341,9 +341,9 @@ Haszno Score: **74**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **86**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **88**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (8)
 
@@ -378,9 +378,9 @@ Haszno Score: **80**/100
 
 ## Ing. Milan Singhofer s.r.o. - Broker Consulting, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Finance &amp; Back Office Asistent pre regionálneho riaditeľa v Bratislave](https://haszno.com/hu/allasok/kulso/547528) – Trnavská cesta 3, Bratislava · **79**
+- [Finance &amp; Back Office Asistent pre regionálneho riaditeľa v Bratislave](https://haszno.com/hu/allasok/kulso/547528) – Trnavská cesta 3, Bratislava · **82**
 
 ## Insignia Lifestyle Services s. r. o. (2)
 
@@ -756,9 +756,9 @@ Haszno Score: **69**/100
 
 ## SWAN, a.s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Accountant (m/ž)](https://haszno.com/hu/allasok/kulso/567175) – Bratislava · **73**
+- [Accountant (m/ž)](https://haszno.com/hu/allasok/kulso/567175) – Bratislava · **76**
 
 ## Swiss Re (7)
 
@@ -836,6 +836,12 @@ Haszno Score: **73**/100
 
 - [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **73** · 🆕
 
+## TMF Services Slovakia s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/633491) – Dvořákovo nábrežie 4, Staré Mesto, Bratislava · **71**
+
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
 Haszno Score: **77**/100
@@ -861,10 +867,11 @@ Haszno Score: **76**/100
 
 - [Head of Plant Controlling (VCK)](https://haszno.com/hu/allasok/kulso/619795) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76**
 
-## Všeobecná úverová banka, a.s., Intesa Sanpaolo (9)
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (10)
 
 Haszno Score: **79**/100
 
+- [Osobný bankár/bankárka - MC Trnava](https://haszno.com/hu/allasok/kulso/633554) – Trnava · **80**
 - [Osobný bankár/bankárka oblasť Bratislava](https://haszno.com/hu/allasok/kulso/581959) – Bratislava · **75**
 - [Osobný bankár/bankárka Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/576798) – Dubnica nad Váhom · **78**
 - [Osobný bankár/bankárka Prešov - Masarykova](https://haszno.com/hu/allasok/kulso/575072) – Prešov · **78**

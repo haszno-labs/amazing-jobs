@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-52 open jobs · 32 companies · Haszno Score 73/100
+55 open jobs · 35 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -152,6 +152,18 @@ Haszno Score: **77**/100
 
 - [Senior Software Engineer / Engineerin – Applied AI &amp; Intelligent Document Processing](https://haszno.com/hu/allasok/kulso/549332) – Tehelná, Nitra · **77**
 
+## Seznam.cz Slovensko, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Machine Learning Researcher – Advertising Systems](https://haszno.com/hu/allasok/kulso/633704) – Bottova 2a, Bratislava · **77**
+
+## SHP Group (1)
+
+Haszno Score: **67**/100
+
+- [AI Solutions Architect &amp; Engineer](https://haszno.com/hu/allasok/kulso/633388) – Bratislava · **67**
+
 ## Slovak Telekom, a.s. (1)
 
 Haszno Score: **67**/100
@@ -183,6 +195,12 @@ Haszno Score: **77**/100
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/592801) – Bratislava · **77**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/592800) – Bratislava · **77**
 - [Forward Deployed AI Engineer (M/Ž)](https://haszno.com/hu/allasok/kulso/579261) – Bratislava · **77**
+
+## teamative a.s. (1)
+
+Haszno Score: **84**/100
+
+- [AI Developer\: študent/ka na čiastočný úväzok](https://haszno.com/hu/allasok/kulso/633552) – Bratislava · **84**
 
 ## The Capital Markets Company Slovakia, s. r. o. (2)
 

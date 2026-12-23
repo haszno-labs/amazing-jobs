@@ -1,8 +1,13 @@
 # Prešov · Slovakia – Szlovákia
 
-172 open jobs · 100 companies · Haszno Score 73/100
+176 open jobs · 103 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Vedúci/a pobočky v plotovom centre - Prešov](https://haszno.com/hu/allasok/kulso/633302) – EKOfence, s.r.o. – Prešov · **79** · 🆕
+- [Nástup priamo do kmeňa! Operátor/operátorka výroby, priemerný plat 1 650 €](https://haszno.com/hu/allasok/kulso/633297) – Talent Solutions, s.r.o. – Prešov · **82** · 🆕
 
 ## 365DentalCare s. r. o. (1)
 
@@ -160,6 +165,12 @@ Haszno Score: **69**/100
 
 - [Pomocný prevádzkový pracovník/Pomocná prevádzková pracovníčka - TPP/skrátený úväzok/na dohodu](https://haszno.com/hu/allasok/kulso/566448) – Lomnická, Solivar, Prešov · **69**
 
+## EKOfence, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Vedúci/a pobočky v plotovom centre - Prešov](https://haszno.com/hu/allasok/kulso/633302) – Prešov · **79** · 🆕
+
 ## ELCOM, spoločnosť s ručením obmedzeným, Prešov (1)
 
 Haszno Score: **62**/100
@@ -304,6 +315,12 @@ Haszno Score: **70**/100
 - [Chyžná (Pantei, s.r.o.)](https://haszno.com/hu/allasok/kulso/595166) – Prešov · **65**
 - [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **74**
 - [Pracovník oddelenia služieb zákazníkom (operátor callcentra) (UNIZDRAV Prešov, s.r.o.)](https://haszno.com/hu/allasok/kulso/554641) – Lastovičia 7, Šalgovík, Prešov · **72**
+
+## LONGLEGS s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Nová pracovná príležitosť od januára 2027 – Operátor potravinárskej výroby](https://haszno.com/hu/allasok/kulso/633659) – Prešov · **74**
 
 ## LPP Slovakia, s.r.o. (1)
 
@@ -453,6 +470,12 @@ Haszno Score: **72**/100
 
 - [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/582512) – Kutuzovova 4, Solivar, Prešov · **72**
 
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
+
+Haszno Score: **64**/100
+
+- [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Prešov (Novum)](https://haszno.com/hu/allasok/kulso/633608) – Prešov · **64**
+
 ## PAUTINO s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -560,10 +583,11 @@ Haszno Score: **69**/100
 
 - [Zdravotnícky laborant/zdravotnícka laborantka](https://haszno.com/hu/allasok/kulso/594944) – Prešov · **69**
 
-## Talent Solutions, s.r.o. (4)
+## Talent Solutions, s.r.o. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Nástup priamo do kmeňa! Operátor/operátorka výroby, priemerný plat 1 650 €](https://haszno.com/hu/allasok/kulso/633297) – Prešov · **82** · 🆕
 - [Výrobný pracovník/výrobná pracovníčka na 3 zmeny](https://haszno.com/hu/allasok/kulso/608472) – Prešov · **82**
 - [Operátor/operátorka výroby s priemernou mzdou 1650 € nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/594955) – Prešov · **77**
 - [Manažér / Manažérka kvality](https://haszno.com/hu/allasok/kulso/594932) – Prešov · **79**

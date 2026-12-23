@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 12 new in 24 h
+7,359 open jobs · 4,267 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Parexel – Czechia · **80** · 🆕
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – ManpowerGroup s.r.o. – Olomoucký kraj · **82** · 🆕
@@ -19,7 +19,6 @@
 - [Business Development &amp; Partnerships Manager CZ/SK pro Expandeo.com (remote)](https://haszno.com/hu/allasok/kulso/605762) – Expandeo.com – Czechia · remote · **69** · 🆕
 - [Obchodně-technický zástupce (zástupkyně) pro Moravu](https://haszno.com/hu/allasok/kulso/605764) – ADMASYS CZ s.r.o. – Brno · **77** · 🆕
 - [Logistics Specialist (i bez praxe) – globální IT infrastruktura](https://haszno.com/hu/allasok/kulso/605763) – CDN77 – Praha · **69** · 🆕
-- [Business Development](https://haszno.com/hu/allasok/kulso/605765) – Praktik – Czechia · remote · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -2857,9 +2856,9 @@ Haszno Score: **70**/100
 
 ## Blindspot Solutions (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [AI Product Engineer - Buďte první, kdo přinese AI do GEOSANu](https://haszno.com/hu/allasok/kulso/543496) – Praha · **67**
+- [AI Product Engineer - Buďte první, kdo přinese AI do GEOSANu](https://haszno.com/hu/allasok/kulso/543496) – Praha · **64**
 
 ## Bloomreach (3)
 
@@ -3381,9 +3380,9 @@ Haszno Score: **57**/100
 
 ## BuyDubai (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/543497) – Brno · **67**
+- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/543497) – Brno · **64**
 
 ## Bühler CZ s.r.o. (3)
 
@@ -7738,9 +7737,9 @@ Haszno Score: **69**/100
 
 ## FIEDLER AMS s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [DevOps Engineer elektroniky pro ekologii 😊](https://haszno.com/hu/allasok/kulso/543495) – České Budějovice · **75**
+- [DevOps Engineer elektroniky pro ekologii 😊](https://haszno.com/hu/allasok/kulso/543495) – České Budějovice · **72**
 
 ## Fiera a.s. (1)
 
@@ -10736,3 +10735,9 @@ Haszno Score: **71**/100
 Haszno Score: **60**/100
 
 - [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/559143) – Loukov · **60**
+
+## INVESSALES, spol. s r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Odborný pracovník ve stavebnictví - přípravář staveb M/Ž](https://haszno.com/hu/allasok/kulso/559215) – Trhové Dušníky · **63**

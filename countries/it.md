@@ -1,14 +1,25 @@
 # Italy – Olaszország
 
-4,099 open jobs · 1,051 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+4,110 open jobs · 1,054 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Bitsight – Italy · **73** · 🆕
+- [ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE)](https://haszno.com/hu/allasok/kulso/632573) – Synergie Sede – Quarto d'Altino (VE) · **62** · 🆕
+- [ELETTRICISTA SENIOR](https://haszno.com/hu/allasok/kulso/632572) – Synergie Filiale di Legnano – Legnano (MI) · **62** · 🆕
+- [OPERAIO/A METALMECCANICO - CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/632571) – Synergie Filiale di Rho – Cornaredo (MI) · **61** · 🆕
+- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/632570) – Synergie Filiale di Avellino – provincia di Benevento · **60** · 🆕
+- [Progettista di impianti](https://haszno.com/hu/allasok/kulso/632569) – Maw Filiale di Oderzo – Maserada sul Piave (TV) · **69** · 🆕
+- [Venditore / Venditrice autoveicoli - Colonna](https://haszno.com/hu/allasok/kulso/632568) – Direzione Lavoro – Colonna (RM) · **74** · 🆕
+- [Junior Production Planner](https://haszno.com/hu/allasok/kulso/632567) – In Job spa Filiale di Vicenza – Sossano (VI) · **70** · 🆕
+- [ADDETTO AL MAGAZZINO](https://haszno.com/hu/allasok/kulso/632566) – Orienta Filiale di Vimercate – Brugherio (MB) · **64** · 🆕
+- [Programmatore CNC](https://haszno.com/hu/allasok/kulso/632565) – Relizont Filiale di Reggio Emilia – Castelnovo ne' Monti (RE) · **72** · 🆕
+- [ADDETTO ALLA LOGISTICA E GESTIONALI (F/M/NB)](https://haszno.com/hu/allasok/kulso/632564) – Randstad Filiale di Novi Ligure (AL) – provincia di Alessandria · **59** · 🆕
+- [Operatori Socio Sanitari (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/632563) – Randstad Unit Bologna Healthcare – provincia di Ravenna · **74** · 🆕
 - [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – La Rosée – Italy · **70** · 🆕
 - [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – B&amp;A Consulting – Italy · **73** · 🆕
 - [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Evonik Industries AG – Italy · **83** · 🆕
@@ -1931,9 +1942,9 @@ Haszno Score: **79**/100
 
 ## Datadog (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **84**
+- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **82**
 - [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **77**
 
 ## Deloitte (1)
@@ -1948,10 +1959,11 @@ Haszno Score: **59**/100
 
 - [SPECIALISTA FISCALE E TRIBUTARIO](https://haszno.com/hu/allasok/kulso/549406) – provincia di Brindisi · **59**
 
-## Direzione Lavoro (24)
+## Direzione Lavoro (25)
 
 Haszno Score: **67**/100
 
+- [Venditore / Venditrice autoveicoli - Colonna](https://haszno.com/hu/allasok/kulso/632568) – Colonna (RM) · **74** · 🆕
 - [Magazziniere Carrellista](https://haszno.com/hu/allasok/kulso/621369) – Acquaviva delle Fonti (BA) · **72**
 - [ADDETTO/A ALLO STIRO A PRESSA](https://haszno.com/hu/allasok/kulso/618443) – Perugia (PG) · **62**
 - [Manutentore Stampi - Azienda Plastica](https://haszno.com/hu/allasok/kulso/617524) – Aprilia (LT) · **74**
@@ -4105,10 +4117,11 @@ Haszno Score: **62**/100
 - [ADDETTO/ADDETTA ALLA MANUTENZIONE JUNIOR](https://haszno.com/hu/allasok/kulso/617599) – Casalmaggiore (CR) · **62**
 - [MONTATORE MECCANICO ESPERTO](https://haszno.com/hu/allasok/kulso/617234) – Reggio Emilia (RE) · **62**
 
-## In Job spa Filiale di Vicenza (3)
+## In Job spa Filiale di Vicenza (4)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
+- [Junior Production Planner](https://haszno.com/hu/allasok/kulso/632567) – Sossano (VI) · **70** · 🆕
 - [ADDETTO AL MONTAGGIO](https://haszno.com/hu/allasok/kulso/621367) – Grumolo delle Abbadesse (VI) · **60**
 - [OPERAIO / A CONFEZIONAMENTO](https://haszno.com/hu/allasok/kulso/620134) – Sossano (VI) · **62**
 - [MONTATORE MECCANICO](https://haszno.com/hu/allasok/kulso/611962) – Sovizzo (VI) · **62**
@@ -5494,6 +5507,12 @@ Haszno Score: **73**/100
 - [Accountant Professional](https://haszno.com/hu/allasok/kulso/557009) – Milano (MI) · **72**
 - [Senior Finance &amp; Operations Specialist](https://haszno.com/hu/allasok/kulso/556875) – Milano (MI) · **74**
 
+## Maw Filiale di Oderzo (1)
+
+Haszno Score: **69**/100
+
+- [Progettista di impianti](https://haszno.com/hu/allasok/kulso/632569) – Maserada sul Piave (TV) · **69** · 🆕
+
 ## Maw Filiale di Orzinuovi (1)
 
 Haszno Score: **57**/100
@@ -6599,10 +6618,11 @@ Haszno Score: **66**/100
 - [MAGAZZINIERE CARRELLISTA](https://haszno.com/hu/allasok/kulso/545160) – Verona (VR) · **64**
 - [REFERENTE OPERATIVO DI COMMESSA](https://haszno.com/hu/allasok/kulso/544930) – San Giovanni Lupatoto (VR) · **66**
 
-## Orienta Filiale di Vimercate (7)
+## Orienta Filiale di Vimercate (8)
 
 Haszno Score: **66**/100
 
+- [ADDETTO AL MAGAZZINO](https://haszno.com/hu/allasok/kulso/632566) – Brugherio (MB) · **64** · 🆕
 - [OPERAIO METALMECCANICO CONTROLLO QUALITÀ IMBALLAGGIO](https://haszno.com/hu/allasok/kulso/617233) – Monza (MB) · **64**
 - [JUNIOR IMPIEGATO LOGISTICO](https://haszno.com/hu/allasok/kulso/616182) – Usmate Velate (MB) · **64**
 - [Impiegato Certificazioni Qualità Sistemi di Gestione](https://haszno.com/hu/allasok/kulso/612374) – Besana in Brianza (MB) · **74**

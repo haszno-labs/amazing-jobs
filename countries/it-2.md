@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,099 open jobs · 1,051 companies · Haszno Score 67/100 · 🆕 5 new in 24 h
+4,110 open jobs · 1,054 companies · Haszno Score 67/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -652,6 +652,12 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [Addetto al banco salumeria f/m/nb](https://haszno.com/hu/allasok/kulso/612873) – provincia di Teramo · **69**
+
+## Randstad Filiale di Novi Ligure (AL) (1)
+
+Haszno Score: **59**/100
+
+- [ADDETTO ALLA LOGISTICA E GESTIONALI (F/M/NB)](https://haszno.com/hu/allasok/kulso/632564) – provincia di Alessandria · **59** · 🆕
 
 ## Randstad Filiale di Oderzo (1)
 
@@ -1362,14 +1368,15 @@ Haszno Score: **69**/100
 
 - [progettista elettronico dc/dc](https://haszno.com/hu/allasok/kulso/611178) – provincia di Livorno · **69**
 
-## Randstad Unit Bologna Healthcare (4)
+## Randstad Unit Bologna Healthcare (5)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [INFERMIER (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/566025) – provincia di Ravenna · **72**
-- [INFERMIERI (m/f/nb) per importante ospedale privato a Reggio Emilia](https://haszno.com/hu/allasok/kulso/565767) – provincia di Reggio Emilia · **72**
-- [INFERMIERI (m/f/nb) per importante ospedale privato a Reggio Emilia](https://haszno.com/hu/allasok/kulso/565503) – provincia di Ravenna · **72**
-- [Operatori socio sanitari - OSS - (m/f/nb) per importante ospedale privato a Bologna](https://haszno.com/hu/allasok/kulso/556628) – provincia di Bologna · **72**
+- [Operatori Socio Sanitari (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/632563) – provincia di Ravenna · **74** · 🆕
+- [INFERMIER (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/566025) – provincia di Ravenna · **74**
+- [INFERMIERI (m/f/nb) per importante ospedale privato a Reggio Emilia](https://haszno.com/hu/allasok/kulso/565767) – provincia di Reggio Emilia · **74**
+- [INFERMIERI (m/f/nb) per importante ospedale privato a Reggio Emilia](https://haszno.com/hu/allasok/kulso/565503) – provincia di Ravenna · **74**
+- [Operatori socio sanitari - OSS - (m/f/nb) per importante ospedale privato a Bologna](https://haszno.com/hu/allasok/kulso/556628) – provincia di Bologna · **74**
 
 ## Randstad Unit Constraction Facility (2)
 
@@ -1533,11 +1540,12 @@ Haszno Score: **62**/100
 - [ADDETTO AL MONTAGGIO ELETTRICO](https://haszno.com/hu/allasok/kulso/614186) – Azzano Decimo (PN) · **62**
 - [MANUTENTORE MECCANICO](https://haszno.com/hu/allasok/kulso/610899) – Roveredo in Piano (PN) · **62**
 
-## Relizont Filiale di Reggio Emilia (1)
+## Relizont Filiale di Reggio Emilia (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Farmacista](https://haszno.com/hu/allasok/kulso/620267) – Salsomaggiore Terme (PR) · **69**
+- [Programmatore CNC](https://haszno.com/hu/allasok/kulso/632565) – Castelnovo ne' Monti (RE) · **72** · 🆕
+- [Farmacista](https://haszno.com/hu/allasok/kulso/620267) – Salsomaggiore Terme (PR) · **72**
 
 ## Relizont Filiale di Verona (1)
 
@@ -1962,10 +1970,11 @@ Haszno Score: **62**/100
 - [OPERAIO/A DI PRODUZIONE – SETTORE PELLETTERIA \| ANCONA](https://haszno.com/hu/allasok/kulso/560525) – provincia di Ancona · **62**
 - [CARRELLISTA MAGAZZINIERE/A CON PATENTE MULETTO](https://haszno.com/hu/allasok/kulso/549407) – provincia di Ancona · **62**
 
-## Synergie Filiale di Avellino (3)
+## Synergie Filiale di Avellino (4)
 
 Haszno Score: **61**/100
 
+- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/632570) – provincia di Benevento · **60** · 🆕
 - [MANUTENTORE/TRICE ELETTROMECCANICO/A](https://haszno.com/hu/allasok/kulso/621387) – provincia di Avellino · **62**
 - [ELETTRAUTO IN TIROCINIO](https://haszno.com/hu/allasok/kulso/621384) – provincia di Benevento · **60**
 - [CARROZZIERE/A](https://haszno.com/hu/allasok/kulso/615998) – provincia di Benevento · **60**
@@ -2171,11 +2180,12 @@ Haszno Score: **68**/100
 - [ADDETTO/A ALL'IMBALLAGGIO E CARRELLISTA - LEGNAGO](https://haszno.com/hu/allasok/kulso/545832) – Legnago (VR) · **62**
 - [ADDETTO/A MARKETING E SVILUPPO CLIENTI ESTERI - MINERBE](https://haszno.com/hu/allasok/kulso/545831) – Minerbe (VR) · **62**
 
-## Synergie Filiale di Legnano (1)
+## Synergie Filiale di Legnano (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [CUOCO/A](https://haszno.com/hu/allasok/kulso/612363) – Rho (MI) · **67**
+- [ELETTRICISTA SENIOR](https://haszno.com/hu/allasok/kulso/632572) – Legnano (MI) · **62** · 🆕
+- [CUOCO/A](https://haszno.com/hu/allasok/kulso/612363) – Rho (MI) · **70**
 
 ## Synergie Filiale di Magenta (1)
 
@@ -2297,6 +2307,12 @@ Haszno Score: **72**/100
 - [Addetto/a ufficio gare d'appalto](https://haszno.com/hu/allasok/kulso/612665) – Campagnola Emilia (RE) · **74**
 - [Addetto/a al controllo qualità](https://haszno.com/hu/allasok/kulso/612361) – Campagnola Emilia (RE) · **74**
 - [IMP. UFFICIO ACQUISTI](https://haszno.com/hu/allasok/kulso/612260) – Campagnola Emilia (RE) · **64**
+
+## Synergie Filiale di Rho (1)
+
+Haszno Score: **61**/100
+
+- [OPERAIO/A METALMECCANICO - CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/632571) – Cornaredo (MI) · **61** · 🆕
 
 ## Synergie Filiale di Rivarolo Canavese (1)
 
@@ -2439,10 +2455,11 @@ Haszno Score: **59**/100
 
 - [OPERAIO/OPERAIA ATTREZZISTA TORNI CNC](https://haszno.com/hu/allasok/kulso/547042) – Morengo (BG) · **59**
 
-## Synergie Sede (112)
+## Synergie Sede (113)
 
 Haszno Score: **65**/100
 
+- [ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE)](https://haszno.com/hu/allasok/kulso/632573) – Quarto d'Altino (VE) · **62** · 🆕
 - [OPERAIO/OPERAIA METALMECCANICO/A JUNIOR](https://haszno.com/hu/allasok/kulso/621363) – Lecco (LC) · **64**
 - [Buyer Estero - Addetto/a Acquisti Internazionali](https://haszno.com/hu/allasok/kulso/620268) – provincia di Latina · **74**
 - [UN/A CAPO TURNO FONDERIA](https://haszno.com/hu/allasok/kulso/618808) – Bedizzole (BS) · **64**

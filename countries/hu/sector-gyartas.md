@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-300 open jobs · 204 companies · Haszno Score 76/100 · 🆕 23 new in 24 h
+301 open jobs · 205 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Pék](https://haszno.com/hu/allasok/kulso/629753) – Csaszari Pekseg Kft. – Csaszar · **81** · 🆕
@@ -13,6 +13,7 @@
 - [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/629838) – Pata Jozsef Gepipari Kft. – Fajsz · **81** · 🆕
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/629839) – Pata Jozsef Gepipari Kft. – Fajsz · **81** · 🆕
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. – Törökbálint · **81** · 🆕
+- [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/634362) – Henkel – Környe · **80** · 🆕
 - [Előkészítő mérnök](https://haszno.com/hu/allasok/kulso/629722) – Belotti General Kft. – Budapest · **78** · 🆕
 - [Töltő-és Palackvizsgáló gépsorkezelő](https://haszno.com/hu/allasok/kulso/629840) – Flaga Hungaria Kft. – Lakitelek · **81** · 🆕
 - [Nehézgép-kezelő](https://haszno.com/hu/allasok/kulso/619754) – Ereco Zrt. – Budapest · **78** · 🆕
@@ -579,6 +580,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Operátor](https://haszno.com/hu/allasok/kulso/332803) – Pécs · **75**
+
+## Henkel (1)
+
+Haszno Score: **80**/100
+
+- [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/634362) – Környe · **80** · 🆕
 
 ## Henkel Magyarország Operations Kft. (1)
 

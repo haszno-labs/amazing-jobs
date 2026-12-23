@@ -1,11 +1,14 @@
 # Austria – Ausztria
 
-304 open jobs · 40 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
+307 open jobs · 40 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
+- [Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/633429) – SPAR Österreich – Austria · **76** · 🆕
+- [Koch für die Fleisch- und Wurstabteilung (m/w/d) 15-38,5…](https://haszno.com/hu/allasok/kulso/633430) – SPAR Österreich – Austria · **76** · 🆕
+- [Verkäufer Obst und Gemüse (m/w/d) 20 Std./Wo in…](https://haszno.com/hu/allasok/kulso/633431) – SPAR Österreich – Austria · **76** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/626991) – Fusion Consulting – Austria · **77** · 🆕
 - [Traineeprogramm Filialleitung - 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/624438) – SPAR Österreich – Austria · **74** · 🆕
 - [Mitarbeiter Frischdienst (m/w/d), 25 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/624439) – SPAR Österreich – Austria · **76** · 🆕
@@ -345,10 +348,13 @@ Haszno Score: **74**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **74**
 
-## SPAR Österreich (110)
+## SPAR Österreich (113)
 
 Haszno Score: **74**/100
 
+- [Verkäufer Obst und Gemüse (m/w/d) 20 Std./Wo in…](https://haszno.com/hu/allasok/kulso/633431) – Austria · **76** · 🆕
+- [Koch für die Fleisch- und Wurstabteilung (m/w/d) 15-38,5…](https://haszno.com/hu/allasok/kulso/633430) – Austria · **76** · 🆕
+- [Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/633429) – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/624468) – Austria · **74** · 🆕
 - [Lehrling Feinkostfachverkauf mit Schwerpunkt Brot, Käse &amp;…](https://haszno.com/hu/allasok/kulso/624467) – Austria · **74** · 🆕
 - [SPAR Lehrling Einzelhandel mit Schwerpunkt Lebensmittel…](https://haszno.com/hu/allasok/kulso/624466) – Austria · **74** · 🆕

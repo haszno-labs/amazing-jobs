@@ -1,6 +1,6 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-85 open jobs · 46 companies · Haszno Score 76/100
+86 open jobs · 46 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -215,10 +215,11 @@ Haszno Score: **73**/100
 
 - [Pracovník / pracovníčka SBS - Dunajská Streda](https://haszno.com/hu/allasok/kulso/594514) – Galantská cesta, Dunajská Streda · **73**
 
-## PERSONALITY, s.r.o. (1)
+## PERSONALITY, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
+- [Senior účtovník / účtovníčka pre slovenskú obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/633660) – Dunajská Streda · **84**
 - [Chief Accoutant pre výrobno - obchodnú spoločnosť](https://haszno.com/hu/allasok/kulso/585073) – Dunajská Streda · **79**
 
 ## Primelex s.r.o. (1)

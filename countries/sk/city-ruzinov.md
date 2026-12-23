@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-91 open jobs · 72 companies · Haszno Score 72/100
+92 open jobs · 73 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -183,6 +183,12 @@ Haszno Score: **78**/100
 Haszno Score: **66**/100
 
 - [Notársky koncipient/ koncipientka](https://haszno.com/hu/allasok/kulso/588085) – Páričkova 24, Ružinov · **66**
+
+## Junior Achievement Slovensko (1)
+
+Haszno Score: **71**/100
+
+- [Kreatívny Tvorca digitálneho obsahu pre neziskovku JA Slovensko](https://haszno.com/hu/allasok/kulso/633695) – Haburská 49C, Ružinov · **71**
 
 ## Justin Paukin (1)
 

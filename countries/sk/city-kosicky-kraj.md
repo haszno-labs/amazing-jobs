@@ -1,14 +1,15 @@
 # Košický kraj · Slovakia – Szlovákia
 
-122 open jobs · 85 companies · Haszno Score 75/100
+123 open jobs · 85 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ABB Robotics Slovakia s. r. o. (1)
+## ABB Robotics Slovakia s. r. o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **75**
+- [Sales Engineer – Robotika a automatizácia](https://haszno.com/hu/allasok/kulso/633639) – Prešovský kraj, Košický kraj · **76**
+- [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **78**
 
 ## Aduco, s. r. o. (2)
 

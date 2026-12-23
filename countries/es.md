@@ -352,8 +352,8 @@ Haszno Score: **73**/100
 - [Account Executive – Spain](https://haszno.com/hu/allasok/kulso/618267) – Spania · remote · **73**
 - [Customer Success Manager – Spain](https://haszno.com/hu/allasok/kulso/618251) – Spania · remote · **73**
 - [Senior Frontend Engineer (React / TypeScript) – Spain](https://haszno.com/hu/allasok/kulso/618177) – Spania · remote · **73**
-- [Sales Development Representative – Spain](https://haszno.com/hu/allasok/kulso/617195) – Spania · remote · **76**
-- [Fractional Content Writer (HR Tech) – Spain](https://haszno.com/hu/allasok/kulso/617193) – Spania · remote · **78**
+- [Sales Development Representative – Spain](https://haszno.com/hu/allasok/kulso/617195) – Spania · remote · **73**
+- [Fractional Content Writer (HR Tech) – Spain](https://haszno.com/hu/allasok/kulso/617193) – Spania · remote · **75**
 - [Product Designer (Recruiter Tools) – Spain](https://haszno.com/hu/allasok/kulso/617191) – Spania · remote · **76**
 - [Customer Support Specialist – Spain](https://haszno.com/hu/allasok/kulso/617131) – Spania · remote · **76**
 - [Fractional Data Protection Advisor (GDPR) – Spain](https://haszno.com/hu/allasok/kulso/617120) – Spania · remote · **78**

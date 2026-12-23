@@ -18,9 +18,9 @@ Haszno Score: **71**/100
 
 ## Genius Sports (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **78**
+- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **74**
 
 ## Horizon3.ai (1)
 

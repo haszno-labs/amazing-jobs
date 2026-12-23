@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T09:02:55.638Z</updated>
+  <updated>2026-12-23T10:11:30.912Z</updated>
   <entry>
     <title>Solutions Architect – Wrike</title>
     <id>https://haszno.com/hu/allasok/kulso/631270</id>
@@ -80,11 +80,19 @@
   </entry>
   <entry>
     <title>Dentist – Dr.Shane Cadden</title>
+    <id>https://haszno.com/hu/allasok/kulso/633473</id>
+    <link href="https://haszno.com/hu/allasok/kulso/633473"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Dentist – Dr.Shane Cadden</title>
     <id>https://haszno.com/hu/allasok/kulso/632462</id>
     <link href="https://haszno.com/hu/allasok/kulso/632462"/>
     <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · Haszno Score 68/100</summary>
+    <updated>2026-12-23T10:11:30.912Z</updated>
+    <summary>Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Software Engineer, AI Data - Cork, Ireland – Speechify</title>

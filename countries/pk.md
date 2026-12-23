@@ -1,11 +1,12 @@
 # Pakistan – Pakisztán
 
-11 open jobs · 10 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+12 open jobs · 11 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Contour Software – Karāchi, Sindh, Pakistan · **75** · 🆕
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Motive – Pakistan · **77** · 🆕
 - [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – We Are Working – Pakistan · **70** · 🆕
 - [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Taent Sphere 360 – Pakistan · **70** · 🆕
@@ -17,6 +18,12 @@ Haszno Score: **72**/100
 
 - [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **75**
 - [Applied AI Engineer - US CPA Firm](https://haszno.com/hu/allasok/kulso/423374) – Pakistan · **68**
+
+## Contour Software (1)
+
+Haszno Score: **75**/100
+
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **75** · 🆕
 
 ## Founder Institute (1)
 

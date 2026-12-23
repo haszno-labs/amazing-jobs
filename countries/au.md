@@ -101,9 +101,9 @@ Haszno Score: **75**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Senior Service Delivery Coordinator](https://haszno.com/hu/allasok/kulso/476836) – Australia · remote · **79**
+- [Senior Service Delivery Coordinator](https://haszno.com/hu/allasok/kulso/476836) – Australia · remote · **77**
 
 ## Fieldguide (1)
 
@@ -218,7 +218,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **72**/100
 
-- [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **75**
+- [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
 - [Staff Security Engineer (Product &amp; Cloud)](https://haszno.com/hu/allasok/kulso/439176) – Australia · remote · **73**
 - [Director of Customer Success, APAC](https://haszno.com/hu/allasok/kulso/422920) – Australia · remote · **69**
 

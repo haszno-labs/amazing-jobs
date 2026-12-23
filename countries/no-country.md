@@ -1,13 +1,15 @@
 # Country not given – Ország nincs megadva
 
-6,657 open jobs · 3,410 companies · Haszno Score 71/100 · 🆕 150 new in 24 h
+6,659 open jobs · 3,410 companies · Haszno Score 71/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (147)
 
+- [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) – Ahold Delhaize · **66** · 🆕
+- [Global CT Product Marketing Manager - Premium](https://haszno.com/hu/allasok/kulso/633433) – Royal Philips · **66** · 🆕
 - [Customer Onboarding Specialist - 100% Remote - LATAM](https://haszno.com/hu/allasok/kulso/631177) – Hostaway – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **78** · 🆕
 - [Platform Professional Services Senior Consultant - German-Speaking (Remote, EUR)](https://haszno.com/hu/allasok/kulso/631178) – Crowdstrike – Germany, Spain, United Kingdom · **77** · 🆕
 - [Experienced account manager](https://haszno.com/hu/allasok/kulso/631213) – AMICULUM – Ireland, United Kingdom · **73** · 🆕
@@ -46,9 +48,7 @@
 - [Manager, Customer Success](https://haszno.com/hu/allasok/kulso/627001) – Athennian – Canada, United States · **70** · 🆕
 - [Principal Feasibility and Recruitment Specialist - UK or South Africa (Home-base](https://haszno.com/hu/allasok/kulso/627003) – Parexel – South Africa, United Kingdom · **80** · 🆕
 - [Virtual Records Management Assistant](https://haszno.com/hu/allasok/kulso/627008) – BINUS UNIVERSITY – Canada, United States · **70** · 🆕
-- [Ingénieur.e en Intelligence Artificielle](https://haszno.com/hu/allasok/kulso/625008) – Ikivia – Greater Paris Metropolitan Region · **71** · 🆕
-- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/625007) – Reaktor – Helsinki Metropolitan Area · **71** · 🆕
-- … 110 more, marked 🆕 in the company list (all parts)
+- … 107 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -90,9 +90,9 @@ Haszno Score: **72**/100
 
 ## 4ALLPORTAL GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Head of Product Management (m/w/d)](https://haszno.com/hu/allasok/kulso/472794) – Gütersloh, Nordrhein-Westfalen, Deutschland · **74**
+- [Head of Product Management (m/w/d)](https://haszno.com/hu/allasok/kulso/472794) – Gütersloh, Nordrhein-Westfalen, Deutschland · **72**
 
 ## 4Leaf Services (1)
 
@@ -682,10 +682,11 @@ Haszno Score: **71**/100
 - [ServiceNow Principal Technical Consultant - IRM/SecOps](https://haszno.com/hu/allasok/kulso/460677) – United States · **70**
 - [Forward Deployed Engineer - AI SOC](https://haszno.com/hu/allasok/kulso/427748) – United States · **70**
 
-## Ahold Delhaize (17)
+## Ahold Delhaize (18)
 
 Haszno Score: **65**/100
 
+- [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **66** · 🆕
 - [Stage Content specialist](https://haszno.com/hu/allasok/kulso/621323) · **61**
 - [Manager Value Chain Decarbonization](https://haszno.com/hu/allasok/kulso/621322) · **61**
 - [Junior Software Engineer - Tech Analytics](https://haszno.com/hu/allasok/kulso/621321) · **61**
@@ -2142,8 +2143,8 @@ Haszno Score: **73**/100
 - [Security Engineer – Detection &amp; Response (m/f/d)](https://haszno.com/hu/allasok/kulso/533642) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **80**
 - [Security Engineer – Offensive Automation &amp; WAF (m/f/d)](https://haszno.com/hu/allasok/kulso/533641) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **80**
 - [Senior Performance Marketing Manager B2B (f/m/x)](https://haszno.com/hu/allasok/kulso/533640) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **78**
-- [Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)](https://haszno.com/hu/allasok/kulso/472792) · **63**
-- [Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)](https://haszno.com/hu/allasok/kulso/472791) · **63**
+- [Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)](https://haszno.com/hu/allasok/kulso/472792) · **61**
+- [Werkstudent Kundenberatung &amp; Fahrzeugankauf (m/w/d)](https://haszno.com/hu/allasok/kulso/472791) · **61**
 - [Senior Mitarbeiter\:in im 1st Level Kundenservice – Remote deutschlandweit (d/m/w](https://haszno.com/hu/allasok/kulso/460519) – Germany · **66**
 - [Senior Mitarbeiter\:in im 1st Level Kundenservice – Remote deutschlandweit (d/m/w)](https://haszno.com/hu/allasok/kulso/439313) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **69**
 - [Senior Brand Marketing Manager (f/m/x) - French speaking](https://haszno.com/hu/allasok/kulso/410586) – HQ Berlin - Bergmannstr 214\|Bergmannstr · **75**
@@ -2949,9 +2950,9 @@ Haszno Score: **73**/100
 
 ## bits&amp;birds GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Social Media &amp; Community Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/472762) – Munich · **74**
+- [Social Media &amp; Community Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/472762) – Munich · **72**
 
 ## Bitsight (1)
 
@@ -3945,20 +3946,20 @@ Haszno Score: **71**/100
 
 ## caronsale (26)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Regional Sales Director (m/w/d) – Vertriebsleitung Region Süd](https://haszno.com/hu/allasok/kulso/504658) – Ulm · **75**
 - [Regional Sales Director (m/w/d) – Vertriebsleitung Region Süd](https://haszno.com/hu/allasok/kulso/504657) – München · **75**
 - [Regional Sales Director (m/w/d) – Vertriebsleitung Region Süd](https://haszno.com/hu/allasok/kulso/504656) – Augsburg · **75**
-- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472790) – Gelsenkirchen · **73**
-- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472789) – Bochum · **73**
-- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472788) – Hamm · **73**
-- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472787) – Dortmund · **73**
-- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472786) – Münster · **73**
-- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472785) – Recklinghausen · **73**
-- [Account Executive Außendienst – Nord/Ost (m/w/d)](https://haszno.com/hu/allasok/kulso/472784) – Region Nordost · **73**
-- [Inside Sales Manager - Caddie AI (m/w/d)](https://haszno.com/hu/allasok/kulso/472783) – Berlin · **73**
-- [Sales Operations Specialist – AI &amp; Automation (m/w/d)](https://haszno.com/hu/allasok/kulso/472782) – Berlin · **73**
+- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472790) – Gelsenkirchen · **71**
+- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472789) – Bochum · **71**
+- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472788) – Hamm · **71**
+- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472787) – Dortmund · **71**
+- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472786) – Münster · **71**
+- [Account Executive Außendienst – Großraum Münster (m/w/d)](https://haszno.com/hu/allasok/kulso/472785) – Recklinghausen · **71**
+- [Account Executive Außendienst – Nord/Ost (m/w/d)](https://haszno.com/hu/allasok/kulso/472784) – Region Nordost · **71**
+- [Inside Sales Manager - Caddie AI (m/w/d)](https://haszno.com/hu/allasok/kulso/472783) – Berlin · **71**
+- [Sales Operations Specialist – AI &amp; Automation (m/w/d)](https://haszno.com/hu/allasok/kulso/472782) – Berlin · **71**
 - [Account Executive Außendienst – Großraum Bielefeld (m/w/d)](https://haszno.com/hu/allasok/kulso/410551) – Paderborn · **71**
 - [Account Executive Außendienst – Großraum Bielefeld (m/w/d)](https://haszno.com/hu/allasok/kulso/410550) – Bielefeld · **71**
 - [Account Executive Außendienst – Großraum Bielefeld (m/w/d)](https://haszno.com/hu/allasok/kulso/410549) – Kassel · **71**
@@ -4008,9 +4009,9 @@ Haszno Score: **73**/100
 
 ## Catawiki (1)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Expert Wine](https://haszno.com/hu/allasok/kulso/604041) – Remote - Europe · **91**
+- [Expert Wine](https://haszno.com/hu/allasok/kulso/604041) – Remote - Europe · **89**
 
 ## Catholic Funeral &amp; Cemetery Services (1)
 
@@ -4083,10 +4084,10 @@ Haszno Score: **65**/100
 
 ## celonis (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Lead Deployment Architect](https://haszno.com/hu/allasok/kulso/472775) – Munich · **73**
-- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/472774) – Munich · **73**
+- [Lead Deployment Architect](https://haszno.com/hu/allasok/kulso/472775) – Munich · **71**
+- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/472774) – Munich · **71**
 
 ## Censys (1)
 
@@ -4576,9 +4577,9 @@ Haszno Score: **70**/100
 
 ## Clarivate (1)
 
-Haszno Score: **66**/100
+Haszno Score: **70**/100
 
-- [PCT Patent Analyst (Contract) - Chemistry/Biotech](https://haszno.com/hu/allasok/kulso/456276) – United States · **66**
+- [PCT Patent Analyst (Contract) - Chemistry/Biotech](https://haszno.com/hu/allasok/kulso/456276) – United States · **70**
 
 ## Claroty (1)
 
@@ -5662,7 +5663,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Ingenieure (all genders) Architektur / Bauingenieurwesen / Wirtschaftsingenieurwesen](https://haszno.com/hu/allasok/kulso/609311) – Bremervörde · **77** · 🆕
+- [Ingenieure (all genders) Architektur / Bauingenieurwesen / Wirtschaftsingenieurwesen](https://haszno.com/hu/allasok/kulso/609311) – Bremervörde · **77**
 
 ## CTI Consulting (1)
 
@@ -7056,7 +7057,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **72**/100
 
-- [SPS-Programmierer für Service und OT-Security (m/w/d)](https://haszno.com/hu/allasok/kulso/609307) – Bad Oeynhausen · **74** · 🆕
+- [SPS-Programmierer für Service und OT-Security (m/w/d)](https://haszno.com/hu/allasok/kulso/609307) – Bad Oeynhausen · **74**
 - [Customer Success Engineer (m/w/d) – Digitalisierung von Recyclinganlagen](https://haszno.com/hu/allasok/kulso/508967) – Aachen · **69**
 
 ## Eide Bailly LLP (8)
@@ -8104,9 +8105,9 @@ Haszno Score: **72**/100
 
 ## FFS Fresh Food Services (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Junior Business Controller (m, w, d)](https://haszno.com/hu/allasok/kulso/472770) – Bochum · **64**
+- [Junior Business Controller (m, w, d)](https://haszno.com/hu/allasok/kulso/472770) – Bochum · **62**
 
 ## FHI 360 (3)
 

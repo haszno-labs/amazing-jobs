@@ -137,9 +137,9 @@ Haszno Score: **78**/100
 
 ## Codal (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **71**
+- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **74**
 
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
