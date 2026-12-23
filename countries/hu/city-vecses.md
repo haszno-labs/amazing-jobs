@@ -1,8 +1,12 @@
 # Vecsés · Hungary – Magyarország
 
-20 open jobs · 13 companies · Haszno Score 78/100
+21 open jobs · 14 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Dynamit Nobel Defence Hungary Zrt. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -24,6 +28,12 @@ Haszno Score: **66**/100
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **71**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
+
+## Dynamit Nobel Defence Hungary Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **78** · 🆕
 
 ## Expeditors (2)
 
@@ -53,9 +63,9 @@ Haszno Score: **78**/100
 
 ## Menzies Aviation Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **75**
+- [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **70**
 
 ## Milsped Hungary Kft. (1)
 
@@ -71,9 +81,9 @@ Haszno Score: **90**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **81**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **86**
 
 ## Trenkwalder (3)
 

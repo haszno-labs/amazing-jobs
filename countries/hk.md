@@ -1,11 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-11 open jobs · 7 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+12 open jobs · 8 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Agilent Technologies – Hong Kong · **67** · 🆕
 
 ## Agilent Technologies (1)
@@ -41,6 +42,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **71**
+
+## OKX (1)
+
+Haszno Score: **79**/100
+
+- [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **79** · 🆕
 
 ## RWS Group (1)
 

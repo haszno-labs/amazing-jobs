@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 351 new in 24 h
+2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 340 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (351)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (340)
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – Deloitte – New York, NY · **78** · 🆕
 - [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Motus – Chicago, IL · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Project Manager - Government](https://haszno.com/hu/allasok/kulso/638032) – CDW – United States · **77** · 🆕
 - [Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/638033) – Connexus Credit Union – United States · **70** · 🆕
 - [SIU Senior Investigator](https://haszno.com/hu/allasok/kulso/638037) – EMC Insurance – United States · **70** · 🆕
-- … 311 more, marked 🆕 in the company list (all parts)
+- … 300 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -723,7 +723,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Director - Business Development, Facilities - West (Remote Location = West or Ce](https://haszno.com/hu/allasok/kulso/622359) – United States · **70** · 🆕
+- [Director - Business Development, Facilities - West (Remote Location = West or Ce](https://haszno.com/hu/allasok/kulso/622359) – United States · **70**
 
 ## Arcadia (1)
 
@@ -1088,7 +1088,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/622376) – United States · **73** · 🆕
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/622376) – United States · **73**
 
 ## Beazley Security (1)
 
@@ -1254,7 +1254,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Claims Adjuster III](https://haszno.com/hu/allasok/kulso/622365) – United States · **78** · 🆕
+- [Claims Adjuster III](https://haszno.com/hu/allasok/kulso/622365) – United States · **78**
 
 ## Blueprint (1)
 
@@ -2975,7 +2975,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Senior Specialist, Clinical Imaging, TMTT](https://haszno.com/hu/allasok/kulso/622377) – United States · **75** · 🆕
+- [Senior Specialist, Clinical Imaging, TMTT](https://haszno.com/hu/allasok/kulso/622377) – United States · **75**
 - [Senior Specialist, Cardiac CT Imaging, TMTT](https://haszno.com/hu/allasok/kulso/435807) – United States · **68**
 
 ## Eftsure (2)
@@ -3674,7 +3674,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **72**/100
 
-- [Named Regional Account Manager](https://haszno.com/hu/allasok/kulso/622340) – United States · **77** · 🆕
+- [Named Regional Account Manager](https://haszno.com/hu/allasok/kulso/622340) – United States · **77**
 - [Sales Engineer, Major Enterprise](https://haszno.com/hu/allasok/kulso/427554) – United States · **70**
 - [Cloud Solution Architect](https://haszno.com/hu/allasok/kulso/427552) – United States · **70**
 
@@ -4607,7 +4607,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **74**/100
 
-- [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/622342) – United States · **77** · 🆕
+- [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/622342) – United States · **77**
 - [Director, Digital Analytics, Experimentation, &amp; Automation](https://haszno.com/hu/allasok/kulso/410316) – United States · remote · **73**
 - [Principal Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/410314) – United States · remote · **73**
 - [Senior Manager, Product Analytics (Growth)](https://haszno.com/hu/allasok/kulso/410311) – United States · remote · **73**
@@ -6501,7 +6501,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/626941) – United States · **75** · 🆕
-- [Operations Analyst-2](https://haszno.com/hu/allasok/kulso/622352) – United States · **75** · 🆕
+- [Operations Analyst-2](https://haszno.com/hu/allasok/kulso/622352) – United States · **75**
 
 ## Oneida Technical Solutions (1)
 
@@ -8814,7 +8814,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Director, Evernorth Wholesale Distribution &amp; Manufacturer Relations - Remote](https://haszno.com/hu/allasok/kulso/622505) – United States · **73**
-- [Encore - Resource Planning Sr. Advisor - Evernorth - Remote](https://haszno.com/hu/allasok/kulso/622371) – United States · **73** · 🆕
+- [Encore - Resource Planning Sr. Advisor - Evernorth - Remote](https://haszno.com/hu/allasok/kulso/622371) – United States · **73**
 
 ## The Davey Tree Expert Company (1)
 
@@ -9302,8 +9302,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622364) – United States · **75** · 🆕
-- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622350) – United States · **75** · 🆕
+- [Senior Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622364) – United States · **75**
+- [Incident Response Analyst](https://haszno.com/hu/allasok/kulso/622350) – United States · **75**
 
 ## Umdasch Group (1)
 

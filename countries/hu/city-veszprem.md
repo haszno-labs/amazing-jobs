@@ -1,8 +1,15 @@
 # Veszprém · Hungary – Magyarország
 
-26 open jobs · 22 companies · Haszno Score 77/100
+30 open jobs · 26 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Teva – Veszprém · **65** · 🆕
+- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Job Force Iskolaszövetkezet – Veszprém · **81** · 🆕
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Medicare Zrt. – Veszprém · **85** · 🆕
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Komfort Bazis Kft. – Veszprém · **78** · 🆕
 
 ## Balluff Elektronika Kft. (1)
 
@@ -12,9 +19,9 @@ Haszno Score: **75**/100
 
 ## Bourns Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Inside Sales Representative (German and English speaking)](https://haszno.com/hu/allasok/kulso/426210) – Veszprém · **73**
+- [Inside Sales Representative (German and English speaking)](https://haszno.com/hu/allasok/kulso/426210) – Veszprém · **68**
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 
@@ -34,6 +41,12 @@ Haszno Score: **81**/100
 
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **81**
 
+## Job Force Iskolaszövetkezet (1)
+
+Haszno Score: **81**/100
+
+- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **81** · 🆕
+
 ## Jost Hungaria Kft. (2)
 
 Haszno Score: **79**/100
@@ -46,6 +59,12 @@ Haszno Score: **79**/100
 Haszno Score: **75**/100
 
 - [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **75**
+
+## Komfort Bazis Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **78** · 🆕
 
 ## Krka Magyarország Kft. (1)
 
@@ -70,6 +89,12 @@ Haszno Score: **80**/100
 Haszno Score: **76**/100
 
 - [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **76**
+
+## Medicare Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **85** · 🆕
 
 ## Modivo Hungary Kft. (1)
 
@@ -106,6 +131,12 @@ Haszno Score: **80**/100
 Haszno Score: **83**/100
 
 - [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **83**
+
+## Teva (1)
+
+Haszno Score: **65**/100
+
+- [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **65** · 🆕
 
 ## Valeo (1)
 

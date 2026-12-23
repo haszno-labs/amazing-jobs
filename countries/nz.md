@@ -1,20 +1,22 @@
 # New Zealand – Új-Zéland
 
-9 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+11 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – Livestock Improvement Corporation (LIC) – New Zealand · **70** · 🆕
+- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Datacom – Wellington, New Zealand · **78** · 🆕
 
-## Datacom (3)
+## Datacom (5)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **78** · 🆕
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **76**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **76**
-- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **68**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **70**
+- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **63**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **65**
 
 ## Halter (4)
 
@@ -29,7 +31,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **70** · 🆕
+- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **70**
 
 ## Productive Playhouse (1)
 

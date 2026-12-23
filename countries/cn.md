@@ -1,11 +1,12 @@
 # China – Kína
 
-37 open jobs · 31 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+38 open jobs · 32 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
 - [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – TCL.Online Services Incorporated – Wuhan, Hubei, China · **69** · 🆕
 - [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – RMG Talent – China · **80** · 🆕
 - [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – Ergomed – China · **80** · 🆕
@@ -143,9 +144,9 @@ Haszno Score: **71**/100
 
 ## Orange Connex (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **61**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **56**
 
 ## Palmstreet (1)
 
@@ -214,3 +215,9 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **69**
+
+## 纬创软件有限公司 (1)
+
+Haszno Score: **65**/100
+
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **65** · 🆕

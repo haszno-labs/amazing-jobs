@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,650 open jobs · 659 companies · Haszno Score 76/100 · 🆕 194 new in 24 h
+1,650 open jobs · 659 companies · Haszno Score 76/100 · 🆕 190 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (194)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (190)
 
 - [Senior Key Account Sales Tender Manager (m/w/d) Bundesweit](https://haszno.com/hu/allasok/kulso/637974) – Culligan – Germany · **70** · 🆕
 - [Lead Software Engineer, Platform (m/f/d)](https://haszno.com/hu/allasok/kulso/637774) – RhymeQ Technologies GmbH – Karlsruhe, Remote · **88** · 🆕
@@ -46,7 +46,7 @@
 - [Teamassistenz (m/w/div.) Development/Stiftung Elbphilharmonie](https://haszno.com/hu/allasok/kulso/637819) – Elbphilharmonie und Laeiszhalle Betriebsgesellschaft mbH – Hamburg · **69** · 🆕
 - [Projektleiter / Baubegleiter (m/w/d) - Kernsanierung GK1 &amp; 2](https://haszno.com/hu/allasok/kulso/637821) – BrickUp GmbH – Hamburg · **82** · 🆕
 - [Team Lead Talent Acquisition (m/f/d)](https://haszno.com/hu/allasok/kulso/638105) – Recare Deutschland GmbH – Germany · **85** · 🆕
-- … 154 more, marked 🆕 in the company list (all parts)
+- … 150 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (6)
 
@@ -740,7 +740,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [HR Generalist / Office Management (m/w/d) -Teilzeit (20 Std./Woche)](https://haszno.com/hu/allasok/kulso/622151) – Berlin · **79** · 🆕
+- [HR Generalist / Office Management (m/w/d) -Teilzeit (20 Std./Woche)](https://haszno.com/hu/allasok/kulso/622151) – Berlin · **79**
 
 ## CAPCELLENCE Management GmbH (2)
 
@@ -1409,7 +1409,7 @@ Haszno Score: **83**/100
 - [Principal Technical Product Manager Platform (w/m/d/x)](https://haszno.com/hu/allasok/kulso/626620) – Berlin · **82** · 🆕
 - [Principal Product Designer (w/m/d/x)](https://haszno.com/hu/allasok/kulso/626619) – Berlin · **82** · 🆕
 - [Staff Technical Product Manager Data &amp; AI (w/m/d/x)](https://haszno.com/hu/allasok/kulso/626618) – Berlin · **82** · 🆕
-- [Senior Customer Delivery Manager (w/m/d/x) Software for Insurances](https://haszno.com/hu/allasok/kulso/622150) – Berlin · **84** · 🆕
+- [Senior Customer Delivery Manager (w/m/d/x) Software for Insurances](https://haszno.com/hu/allasok/kulso/622150) – Berlin · **84**
 
 ## Emoli, s. r. o. (1)
 
@@ -1558,7 +1558,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Security Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/622152) – Leipzig · **76** · 🆕
+- [Security Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/622152) – Leipzig · **76**
 
 ## Ewor (4)
 
@@ -2227,7 +2227,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/622149) – Berlin, Remote · **81** · 🆕
+- [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/622149) – Berlin, Remote · **81**
 
 ## Jobgether (3)
 

@@ -1,11 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-48 open jobs · 36 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+51 open jobs · 39 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Vm Car Mobility Kft. – Székesfehérvár · **78** · 🆕
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Mav Palyamukodtetesi Zrt. – Székesfehérvár · **85** · 🆕
+- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – B N Magyarország Kft. – Nagykanizsa · **83** · 🆕
 - [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – ITS Kft. – Budapest XXII. kerület · **82** · 🆕
 - [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – ITS Kft. – Budapest XI. kerület · **79** · 🆕
 
@@ -32,6 +35,12 @@ Haszno Score: **73**/100
 Haszno Score: **52**/100
 
 - [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **52**
+
+## B N Magyarország Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **83** · 🆕
 
 ## B+N Referencia Zrt. (2)
 
@@ -153,6 +162,12 @@ Haszno Score: **84**/100
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **82**
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **85**
 
+## Mav Palyamukodtetesi Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **85** · 🆕
+
 ## Mezőkövesdi Tankerületi Központ (1)
 
 Haszno Score: **64**/100
@@ -236,3 +251,9 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **81**
+
+## Vm Car Mobility Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **78** · 🆕

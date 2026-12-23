@@ -1,8 +1,18 @@
 # Kisvarda · Hungary – Magyarország
 
-15 open jobs · 4 companies · Haszno Score 79/100
+16 open jobs · 5 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Aero Space Power Kft. – Kisvarda · **78** · 🆕
+
+## Aero Space Power Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **78** · 🆕
 
 ## Hada Kft. (1)
 

@@ -108,9 +108,9 @@ Haszno Score: **88**/100
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **80**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **85**
 
 ## Metro Kereskedelmi Kft. (2)
 
@@ -121,11 +121,11 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
-- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **85**
+- [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **80**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -148,10 +148,10 @@ Haszno Score: **73**/100
 
 ## Porsche Hungaria Kereskedelmi Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **76**
-- [Raktári munkatárs](https://haszno.com/hu/allasok/kulso/72802) – Budaörs · **72**
+- [Raktári munkatárs](https://haszno.com/hu/allasok/kulso/72802) – Budaörs · **67**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

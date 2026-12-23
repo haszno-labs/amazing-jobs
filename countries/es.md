@@ -323,9 +323,9 @@ Haszno Score: **77**/100
 
 ## OCX (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **65**
+- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **60**
 
 ## OGA.ai (1)
 

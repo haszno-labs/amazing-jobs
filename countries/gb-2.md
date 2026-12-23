@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,385 open jobs · 996 companies · Haszno Score 77/100 · 🆕 108 new in 24 h
+4,385 open jobs · 996 companies · Haszno Score 77/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -373,7 +373,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Production / Operations Supervisor - IT Recycling &amp; Refurbishment](https://haszno.com/hu/allasok/kulso/633505) – Ystrad Mynach · **77** · 🆕
+- [Production / Operations Supervisor - IT Recycling &amp; Refurbishment](https://haszno.com/hu/allasok/kulso/633505) – Ystrad Mynach · **77**
 
 ## SMT Recruitment (1)
 
@@ -484,7 +484,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – United Kingdom · **81** · 🆕
+- [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – United Kingdom · **81**
 
 ## SRG (3)
 
@@ -550,8 +550,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **84**/100
 
-- [Secondary Teachers WANTED - Dubai / Sharjah / Abu Dhabi](https://haszno.com/hu/allasok/kulso/633514) – Dubai · **84** · 🆕
-- [Primary Teacher - UAE (Abu Dhabi / Sharjah / Dubai)](https://haszno.com/hu/allasok/kulso/633415) – Dubai · **84** · 🆕
+- [Secondary Teachers WANTED - Dubai / Sharjah / Abu Dhabi](https://haszno.com/hu/allasok/kulso/633514) – Dubai · **84**
+- [Primary Teacher - UAE (Abu Dhabi / Sharjah / Dubai)](https://haszno.com/hu/allasok/kulso/633415) – Dubai · **84**
 - [Early Years Teacher (KG Teacher) - Dubai / Sharjah / Abu Dhabi, UAE](https://haszno.com/hu/allasok/kulso/633411) – Dubai · **84** · 🆕
 - [Secondary Teachers WANTED - Doha, Qatar (Aug 2027 Start)](https://haszno.com/hu/allasok/kulso/633409) – Doha · **84** · 🆕
 - [Primary Teachers WANTED - Doha, Qatar](https://haszno.com/hu/allasok/kulso/633405) – Doha · **84** · 🆕
@@ -919,10 +919,10 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Mechanic](https://haszno.com/hu/allasok/kulso/633530) – Uxbridge · **78** · 🆕
-- [Health and Safety Advisor](https://haszno.com/hu/allasok/kulso/633529) – Huntingdon · **74** · 🆕
-- [Environmental Advisor](https://haszno.com/hu/allasok/kulso/633528) – Exeter · **76** · 🆕
-- [Trainer](https://haszno.com/hu/allasok/kulso/633527) – Rochester · **74** · 🆕
+- [Mechanic](https://haszno.com/hu/allasok/kulso/633530) – Uxbridge · **78**
+- [Health and Safety Advisor](https://haszno.com/hu/allasok/kulso/633529) – Huntingdon · **74**
+- [Environmental Advisor](https://haszno.com/hu/allasok/kulso/633528) – Exeter · **76**
+- [Trainer](https://haszno.com/hu/allasok/kulso/633527) – Rochester · **74**
 - [Machine Operator](https://haszno.com/hu/allasok/kulso/617229) – Fareham · **76**
 - [Specialist Equipment Technician](https://haszno.com/hu/allasok/kulso/613304) – Uxbridge · **74**
 - [Plant Technician](https://haszno.com/hu/allasok/kulso/613303) – Uxbridge · **74**
@@ -1660,13 +1660,13 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633503) – Leicester · **78** · 🆕
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633502) – Halifax · **78** · 🆕
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633501) – Leyland · **78** · 🆕
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633499) – Hull · **78** · 🆕
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633498) – Inverurie · **78** · 🆕
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633497) – Manchester · **78** · 🆕
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633496) – Neath · **78** · 🆕
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633503) – Leicester · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633502) – Halifax · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633501) – Leyland · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633499) – Hull · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633498) – Inverurie · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633497) – Manchester · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/633496) – Neath · **78**
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/616479) – Addlestone · **78**
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/616477) – Cranleigh · **78**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/616475) – Farnham · **78**
@@ -1835,9 +1835,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78** · 🆕
-- [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78** · 🆕
-- [Shift Manager](https://haszno.com/hu/allasok/kulso/633518) – Greater Manchester · **78** · 🆕
+- [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78**
+- [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78**
+- [Shift Manager](https://haszno.com/hu/allasok/kulso/633518) – Greater Manchester · **78**
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **76**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **74**
 - [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **78**
@@ -1862,8 +1862,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **76** · 🆕
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **74** · 🆕
+- [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **76**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **74**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **74**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617074) – Houghton Le Spring · **74**
 - [Creative Therapist](https://haszno.com/hu/allasok/kulso/617073) – Nuneaton · **76**

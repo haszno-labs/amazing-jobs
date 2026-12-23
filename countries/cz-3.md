@@ -1692,9 +1692,9 @@ Haszno Score: **65**/100
 
 ## Skupina Klik.cz (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Product Owner – autopojištění &amp; klientský účet](https://haszno.com/hu/allasok/kulso/544889) – Praha · **67**
+- [Product Owner – autopojištění &amp; klientský účet](https://haszno.com/hu/allasok/kulso/544889) – Praha · **63**
 - [IT Support Specialist](https://haszno.com/hu/allasok/kulso/543518) – Praha · **67**
 
 ## SKY &amp; FACILITY s.r.o. (1)

@@ -1,14 +1,19 @@
 # Szombathely · Hungary – Magyarország
 
-19 open jobs · 16 companies · Haszno Score 75/100
+21 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
+- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Meh Zrt. – Szombathely · **81** · 🆕
+
 ## Aladdin Medical Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/392435) – Szombathely · **73**
+- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/392435) – Szombathely · **78**
 
 ## Alpok Audit Bt. (1)
 
@@ -24,9 +29,9 @@ Haszno Score: **73**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **76**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
 
 ## Faerch Group (2)
 
@@ -41,11 +46,17 @@ Haszno Score: **73**/100
 
 - [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **73**
 
+## Furge Diak Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85** · 🆕
+
 ## Interspar (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Áruházvezető (Szombathely)](https://haszno.com/hu/allasok/kulso/72710) – Szombathely · **66**
+- [Áruházvezető (Szombathely)](https://haszno.com/hu/allasok/kulso/72710) – Szombathely · **61**
 
 ## Jabil Circuit Magyarország Kft. (1)
 
@@ -58,6 +69,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **70**
+
+## Meh Zrt. (1)
+
+Haszno Score: **81**/100
+
+- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **81** · 🆕
 
 ## Pepco Hungary Kft. (1)
 
@@ -80,9 +97,9 @@ Haszno Score: **81**/100
 
 ## Tdk Hungary Components Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **76**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **81**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **76**
 
 ## Villkasz Kft. (1)
@@ -93,9 +110,9 @@ Haszno Score: **69**/100
 
 ## Vitra Factory Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **73**
+- [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **78**
 
 ## X Metal Sheet Kft. (1)
 

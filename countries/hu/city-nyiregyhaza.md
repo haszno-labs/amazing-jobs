@@ -1,8 +1,14 @@
 # Nyíregyháza · Hungary – Magyarország
 
-36 open jobs · 27 companies · Haszno Score 76/100
+39 open jobs · 28 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Mav Palyamukodtetesi Zrt. – Nyíregyháza · **81** · 🆕
+- [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Raiffeisen Bank Zrt. – Nyíregyháza · **85** · 🆕
+- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Raiffeisen Bank Zrt. – Nyíregyháza · **85** · 🆕
 
 ## Aktual Bau Kft. (1)
 
@@ -49,15 +55,15 @@ Haszno Score: **70**/100
 
 ## Hubner H Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **75**
+- [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **70**
 
 ## Huperion Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **78**
+- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **73**
 
 ## Idomsoft Zrt. (2)
 
@@ -80,6 +86,12 @@ Haszno Score: **78**/100
 Haszno Score: **88**/100
 
 - [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **88**
+
+## Mav Palyamukodtetesi Zrt. (1)
+
+Haszno Score: **81**/100
+
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **81** · 🆕
 
 ## Mf Credit Kft. (1)
 
@@ -131,18 +143,20 @@ Haszno Score: **78**/100
 
 ## Opus Titasz Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/491005) – Nyíregyháza · **78**
-- [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **78**
+- [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/491005) – Nyíregyháza · **83**
+- [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **83**
 
-## Raiffeisen Bank Zrt. (3)
+## Raiffeisen Bank Zrt. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **85** · 🆕
+- [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Nyíregyháza · **85** · 🆕
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **83**
 - [TELEFONOS HITELTANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/316091) – Nyíregyháza · **75**
-- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **75**
+- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/129175) – Nyíregyháza · **71**
 
 ## Randstad Hungary (1)
 

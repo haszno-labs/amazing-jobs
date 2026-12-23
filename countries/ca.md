@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-268 open jobs · 149 companies · Haszno Score 75/100 · 🆕 85 new in 24 h
+268 open jobs · 149 companies · Haszno Score 75/100 · 🆕 72 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (72)
 
 - [Senior Data Scientist, Marketing Analytics (copy)](https://haszno.com/hu/allasok/kulso/637967) – TTEC Digital – Canada · **73** · 🆕
 - [Clinical Program Manager](https://haszno.com/hu/allasok/kulso/637969) – IT Advantage – Canada · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Security Incident Manager](https://haszno.com/hu/allasok/kulso/630804) – Instacart – Canada · remote · **80** · 🆕
 - [Specialist Account Executive - ZT Branch](https://haszno.com/hu/allasok/kulso/630806) – Zscaler – Canada · remote · **83** · 🆕
 - [Retail Partner Lead](https://haszno.com/hu/allasok/kulso/630808) – Instacart – Canada · remote · **78** · 🆕
-- … 45 more, marked 🆕 in the company list (all parts)
+- … 32 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -214,20 +214,20 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Trainer, Claims Support Services](https://haszno.com/hu/allasok/kulso/622355) – Canada · **73** · 🆕
-- [Rehabilitation Specialist](https://haszno.com/hu/allasok/kulso/622353) – Canada · **73** · 🆕
+- [Trainer, Claims Support Services](https://haszno.com/hu/allasok/kulso/622355) – Canada · **73**
+- [Rehabilitation Specialist](https://haszno.com/hu/allasok/kulso/622353) – Canada · **73**
 
 ## Doctors of BC (7)
 
 Haszno Score: **75**/100
 
-- [Senior Administrative Assistant, Physician Business Services (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622370) – Canada · **75** · 🆕
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622369) – Canada · **75** · 🆕
-- [Manager, Facility Based Business Advisors (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622367) – Canada · **75** · 🆕
-- [Manager, CRM &amp; Digital Intake Platforms](https://haszno.com/hu/allasok/kulso/622366) – Canada · **75** · 🆕
-- [Senior Administrative Assistant, SCC Strategic Initiatives](https://haszno.com/hu/allasok/kulso/622361) – Canada · **75** · 🆕
-- [Project Coordinator, Indigenous-Specific Anti-Racism, Portfolio Operations](https://haszno.com/hu/allasok/kulso/622349) – Canada · **75** · 🆕
-- [Senior Health Economist](https://haszno.com/hu/allasok/kulso/622335) – Canada · **75** · 🆕
+- [Senior Administrative Assistant, Physician Business Services (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622370) – Canada · **75**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622369) – Canada · **75**
+- [Manager, Facility Based Business Advisors (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622367) – Canada · **75**
+- [Manager, CRM &amp; Digital Intake Platforms](https://haszno.com/hu/allasok/kulso/622366) – Canada · **75**
+- [Senior Administrative Assistant, SCC Strategic Initiatives](https://haszno.com/hu/allasok/kulso/622361) – Canada · **75**
+- [Project Coordinator, Indigenous-Specific Anti-Racism, Portfolio Operations](https://haszno.com/hu/allasok/kulso/622349) – Canada · **75**
+- [Senior Health Economist](https://haszno.com/hu/allasok/kulso/622335) – Canada · **75**
 
 ## Dordar Inc. (1)
 
@@ -701,7 +701,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **70** · 🆕
+- [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **70**
 
 ## ODESIA INTELLIGENCE (1)
 
@@ -895,8 +895,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Bilingual Client Care Associate, Remote - 6 Month Contract](https://haszno.com/hu/allasok/kulso/622358) – Canada · **73** · 🆕
-- [Independent Contractor - Technical Writer](https://haszno.com/hu/allasok/kulso/622334) – Canada · **73** · 🆕
+- [Bilingual Client Care Associate, Remote - 6 Month Contract](https://haszno.com/hu/allasok/kulso/622358) – Canada · **73**
+- [Independent Contractor - Technical Writer](https://haszno.com/hu/allasok/kulso/622334) – Canada · **73**
 
 ## Think Academy US (1)
 
@@ -984,7 +984,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Director, Operations](https://haszno.com/hu/allasok/kulso/622363) – Canada · **70** · 🆕
+- [Director, Operations](https://haszno.com/hu/allasok/kulso/622363) – Canada · **70**
 
 ## Virtual Assistant Canada LLC. (1)
 

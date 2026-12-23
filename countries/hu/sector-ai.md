@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-36 open jobs · 27 companies · Haszno Score 79/100
+36 open jobs · 27 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,9 +39,9 @@ Haszno Score: **84**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **76**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **71**
 
 ## DATAPAO (1)
 

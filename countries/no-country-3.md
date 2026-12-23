@@ -1,16 +1,10 @@
 # Country not given – Ország nincs megadva
 
-6,146 open jobs · 3,164 companies · Haszno Score 71/100 · 🆕 119 new in 24 h
+6,147 open jobs · 3,165 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
-
-## The Center for Shared AI Prosperity (1)
-
-Haszno Score: **65**/100
-
-- [Research Strategist](https://haszno.com/hu/allasok/kulso/452183) – United States · **65**
 
 ## The Chicago School (1)
 
@@ -566,10 +560,10 @@ Haszno Score: **69**/100
 
 ## Tripledot Studios (2)
 
-Haszno Score: **86**/100
+Haszno Score: **82**/100
 
-- [Product Director (Midcore Direction)](https://haszno.com/hu/allasok/kulso/589019) – Remote Europe · **85**
-- [Product Director (Hybrid Casual)](https://haszno.com/hu/allasok/kulso/589018) – Remote Europe · **87**
+- [Product Director (Midcore Direction)](https://haszno.com/hu/allasok/kulso/589019) – Remote Europe · **81**
+- [Product Director (Hybrid Casual)](https://haszno.com/hu/allasok/kulso/589018) – Remote Europe · **83**
 
 ## TripleTen (1)
 
@@ -1024,11 +1018,11 @@ Haszno Score: **65**/100
 
 ## V4C.ai (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Data Scientist - Onshore (B)](https://haszno.com/hu/allasok/kulso/513205) – United States · **68**
 - [Associate Data Engineer - Mexico](https://haszno.com/hu/allasok/kulso/509207) – Mexico · **68**
-- [Senior Data QA-Onshore](https://haszno.com/hu/allasok/kulso/477173) – United States · **68**
+- [Senior Data QA-Onshore](https://haszno.com/hu/allasok/kulso/477173) – United States · **66**
 
 ## væridion (7)
 
@@ -1301,6 +1295,12 @@ Haszno Score: **77**/100
 
 - [Paid Media / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508937) – Berlin · **77**
 - [Creative Strategist – Performance Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/508930) – Berlin · **77**
+
+## VGW EU (1)
+
+Haszno Score: **86**/100
+
+- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/641223) – Europe Remote · **86** · 🆕
 
 ## Viaggio Partners, Inc. (1)
 

@@ -1,12 +1,14 @@
 # Other – Egyéb · Hungary – Magyarország
 
-117 open jobs · 64 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+119 open jobs · 66 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **73** · 🆕
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Komfort Bazis Kft. – Veszprém · **78** · 🆕
 - [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Bkk Zrt. – Hungary · **77** · 🆕
@@ -98,6 +100,12 @@ Haszno Score: **86**/100
 
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/599226) – Maklár · **86**
 
+## Botok és Kovek Epites és Foldmunka Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **78** · 🆕
+
 ## BYD (1)
 
 Haszno Score: **75**/100
@@ -164,9 +172,9 @@ Haszno Score: **69**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **65**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
 
 ## DP World (2)
 
@@ -264,6 +272,12 @@ Haszno Score: **69**/100
 Haszno Score: **57**/100
 
 - [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **57**
+
+## Komfort Bazis Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **78** · 🆕
 
 ## KUMA - Kunstacademie Maldegem (1)
 

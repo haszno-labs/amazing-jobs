@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-53 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+55 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,10 +88,12 @@ Haszno Score: **74**/100
 - [Senior Forward Deployed Engineer (AI Agent)](https://haszno.com/hu/allasok/kulso/435412) – Australia · remote · **73**
 - [Strategic Sales Director, Australia](https://haszno.com/hu/allasok/kulso/435411) – Australia · remote · **75**
 
-## Datacom (1)
+## Datacom (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **76**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **76**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **78**
 
 ## Deccan AI (1)

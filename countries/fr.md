@@ -1,10 +1,10 @@
 # France – Franciaország
 
-543 open jobs · 65 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+543 open jobs · 65 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – Groupe BBL – France · **70** · 🆕
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – Intuitive – France · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – Q-Tech – France · **75** · 🆕
 - [Prijmeme tesárov do Francúzska](https://haszno.com/hu/allasok/kulso/641140) – B.T.D., s.r.o. – Francúzsko · **73** · 🆕
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Dust – Paris · **89** · 🆕
-- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – Golden Hire – France · **75** · 🆕
 
 ## Accenture France (1)
 
@@ -224,7 +223,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **75** · 🆕
+- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **75**
 
 ## Grafana Labs (3)
 

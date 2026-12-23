@@ -1,18 +1,20 @@
 # Kaposvár · Hungary – Magyarország
 
-19 open jobs · 16 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+21 open jobs · 17 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
+- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
 - [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Koto Autohaz Kft. – Kaposvár · **78** · 🆕
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **73**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
@@ -22,17 +24,24 @@ Haszno Score: **78**/100
 
 ## Fusetech Kft. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Áruátvevő/Raktáros](https://haszno.com/hu/allasok/kulso/442405) – Kaposvár · **79**
 - [Sajtoló üzem supervisor](https://haszno.com/hu/allasok/kulso/87612) – Kaposvár · **72**
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/72649) – Kaposvár · **72**
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/72649) – Kaposvár · **67**
+
+## J Star Motion Hungary Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81** · 🆕
+- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **81** · 🆕
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **73**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **78**
 
 ## K H Bank Zrt. (1)
 

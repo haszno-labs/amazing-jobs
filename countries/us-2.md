@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 351 new in 24 h
+2,906 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 340 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,7 +60,7 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **77**
-- [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – United States · **77** · 🆕
+- [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – United States · **77**
 - [(USA) Distinguished, Technical Program Manager](https://haszno.com/hu/allasok/kulso/582897) – United States · **77**
 - [(USA) Principal, Product Manager - Trip Experience and DSP](https://haszno.com/hu/allasok/kulso/582890) – United States · **77**
 - [Manager, Data Analytics](https://haszno.com/hu/allasok/kulso/582886) – United States · **77**

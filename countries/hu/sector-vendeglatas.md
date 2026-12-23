@@ -1,12 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-198 open jobs · 87 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+201 open jobs · 89 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Sapex Duett Kft. – Hajdusamson · **78** · 🆕
 - [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – JLL – Budapest · **76** · 🆕
+- [Gyorséttermi munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/641805) – Multi Job Iskolaszövetkezet – Hungary · **70** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Mads Marton Aron Iskolaszövetkezet – Csomor · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -299,9 +301,9 @@ Haszno Score: **88**/100
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **73**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **78**
 
 ## JLL (1)
 
@@ -401,9 +403,9 @@ Haszno Score: **79**/100
 
 ## Magyar Kiraly Management Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/129049) – Székesfehérvár · **70**
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/129049) – Székesfehérvár · **66**
 
 ## Mákvirág Étterem (2)
 
@@ -426,10 +428,11 @@ Haszno Score: **83**/100
 
 - [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **83**
 
-## Mega Logistic Zrt. (1)
+## Mega Logistic Zrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **83**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **76**
 
 ## MEININGER Hotels (1)
@@ -462,6 +465,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Recepciós](https://haszno.com/hu/allasok/kulso/307898) – Budapest · **70**
+
+## Multi Job Iskolaszövetkezet (1)
+
+Haszno Score: **70**/100
+
+- [Gyorséttermi munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/641805) – Hungary · **70** · 🆕
 
 ## Munka Mindenkinek Szocialis Szövetkezet (1)
 
@@ -589,6 +598,12 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Ellátásszervezési (recepciós) munkatárs](https://haszno.com/hu/allasok/kulso/499409) – Budapest · **73**
+
+## Sapex Duett Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **78** · 🆕
 
 ## St Trinity Property Group (1)
 

@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-545 open jobs · 76 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+545 open jobs · 76 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Parexel – Poland · **80** · 🆕
@@ -19,8 +19,6 @@
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Digital Forms – Poland · **77** · 🆕
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Sphera – Poland · **78** · 🆕
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Digital Forms – Poland · **77** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Knowit Group – Poland · **75** · 🆕
-- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Knowit Group – Poland · **75** · 🆕
 
 ## Affirm (1)
 
@@ -377,8 +375,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **75** · 🆕
-- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **75** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **75**
+- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **75**
 - [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **75**
 - [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **73**
 

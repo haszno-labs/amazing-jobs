@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-47 open jobs · 33 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+48 open jobs · 34 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,6 +52,12 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **76**
+
+## Codit (1)
+
+Haszno Score: **77**/100
+
+- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **77**
 
 ## Codurance (1)
 

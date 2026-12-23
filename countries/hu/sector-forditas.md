@@ -56,9 +56,9 @@ Haszno Score: **79**/100
 
 ## Lotte Infracell Hungary Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Vezetőségi tolmács (koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/72791) – Kornye · **72**
+- [Vezetőségi tolmács (koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/72791) – Kornye · **67**
 
 ## Mindrift (4)
 

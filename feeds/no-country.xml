@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T16:51:48.017Z</updated>
+  <updated>2026-12-23T18:11:34.998Z</updated>
   <entry>
     <title>Customer Agentic AI Engineer – Deloitte</title>
     <id>https://haszno.com/hu/allasok/kulso/641209</id>
@@ -61,6 +61,14 @@
     <published>2026-12-23T14:40:49.156Z</published>
     <updated>2026-12-23T14:40:49.156Z</updated>
     <summary>Honolulu, HI · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Live Ops Manager (Mobile Gaming) – VGW EU</title>
+    <id>https://haszno.com/hu/allasok/kulso/641223</id>
+    <link href="https://haszno.com/hu/allasok/kulso/641223"/>
+    <published>2026-12-23T13:42:11.000Z</published>
+    <updated>2026-12-23T13:42:11.000Z</updated>
+    <summary>Europe Remote · remote · Haszno Score 86/100</summary>
   </entry>
   <entry>
     <title>US Manager Call Center – Kodland</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T08:20:08.000Z</published>
     <updated>2026-12-23T08:20:08.000Z</updated>
     <summary>Lahnau · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>Product Owner (m/w/d) Hardware – Janitza electronics GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/637830</id>
-    <link href="https://haszno.com/hu/allasok/kulso/637830"/>
-    <published>2026-12-23T08:20:08.000Z</published>
-    <updated>2026-12-23T08:20:08.000Z</updated>
-    <summary>Lahnau · Haszno Score 82/100</summary>
   </entry>
 </feed>

@@ -1,11 +1,12 @@
 # India
 
-171 open jobs · 123 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+172 open jobs · 124 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Concept Reply US – Kochi, Kerala, India · **73** · 🆕
 - [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Flix – Gurugram, Haryana, India · **78** · 🆕
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Accenture in India – Bengaluru, Karnataka, India · **73** · 🆕
 - [Senior Product Manager - Partner Experience (India)](https://haszno.com/hu/allasok/kulso/637968) – OSOME – India · **73** · 🆕
@@ -30,8 +31,6 @@
 - [Strategic Account Manager, India, Ahmedabad/Mumbai](https://haszno.com/hu/allasok/kulso/626930) – Danaher – India · **77** · 🆕
 - [2nd Level Support Specialist](https://haszno.com/hu/allasok/kulso/626965) – SkyCell AG – India · **81** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/623054) – ChargePoint – India · remote · **78** · 🆕
-- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Datacolor – Mumbai, Maharashtra, India · remote · **73** · 🆕
-- [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – Kognitiv Inc. – India · **78** · 🆕
 
 ## 30 Sundays (1)
 
@@ -162,6 +161,12 @@ Haszno Score: **75**/100
 
 - [Video Lead](https://haszno.com/hu/allasok/kulso/533988) – India · **75**
 
+## Concept Reply US (1)
+
+Haszno Score: **73**/100
+
+- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **73** · 🆕
+
 ## Conduent (1)
 
 Haszno Score: **70**/100
@@ -190,7 +195,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **73** · 🆕
+- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **73**
 
 ## Datavail (1)
 
@@ -418,7 +423,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – India · **78** · 🆕
+- [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – India · **78**
 
 ## Koru UX Design LLP (1)
 

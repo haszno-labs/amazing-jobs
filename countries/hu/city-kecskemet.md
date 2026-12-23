@@ -123,10 +123,10 @@ Haszno Score: **74**/100
 
 ## Lear Corporation Hungary Kft. Kecskemet (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **76**
-- [Termelési és munkaügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/426086) – Kecskemét · **76**
+- [Termelési és munkaügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/426086) – Kecskemét · **71**
 
 ## Lipoti Pekseg Kft. (1)
 

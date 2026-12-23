@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-72 open jobs · 58 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+72 open jobs · 58 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **75**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **70**
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -22,9 +22,9 @@ Haszno Score: **75**/100
 
 ## Benedetto Gyermekvedelmi (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/65502) – Szolgalat · **61**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/65502) – Szolgalat · **56**
 
 ## Bernath Kalman Reformatus Gimnazium (5)
 
@@ -110,9 +110,9 @@ Haszno Score: **91**/100
 
 ## Debreceni Nemzetkozi Iskola (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **75**
+- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **70**
 
 ## Dél-Budai Tankerületi Központ (1)
 
@@ -122,9 +122,9 @@ Haszno Score: **77**/100
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **75**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **70**
 
 ## Eduforyou Szakkepzo Iskola és Technikum (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **62**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **76**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
 
 ## Észak-Pesti Tankerületi Központ (1)
 
@@ -159,9 +159,9 @@ Haszno Score: **79**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **81**
+- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
 
 ## Győri Tankerületi Központ (1)
 
@@ -241,9 +241,9 @@ Haszno Score: **69**/100
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **78**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **73**
 
 ## Magyar Képzőművészeti Egyetem (1)
 
@@ -279,15 +279,15 @@ Haszno Score: **65**/100
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Gyógypedagógus (fejlesztőpedagógus)](https://haszno.com/hu/allasok/kulso/491043) – Petfurdo · **73**
+- [Gyógypedagógus (fejlesztőpedagógus)](https://haszno.com/hu/allasok/kulso/491043) – Petfurdo · **78**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Kollegium (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **73**
+- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **78**
 
 ## Prohuman Zrt. (1)
 
@@ -303,10 +303,10 @@ Haszno Score: **70**/100
 
 ## Rgm Solution Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **73**
-- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **70**
+- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **68**
+- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **65**
 
 ## Schott Hungary Kft. (1)
 

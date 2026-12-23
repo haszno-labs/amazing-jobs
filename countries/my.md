@@ -1,16 +1,14 @@
 # Malaysia – Malajzia
 
-14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Bjak – Malaysia · **80** · 🆕
 - [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Pavebank – Malaysia · **81** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Bjak – Malaysia · **80** · 🆕
-- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Parexel – Malaysia · **80** · 🆕
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Berlitz – Malaysia · **73** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -29,7 +27,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **73** · 🆕
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **73**
 
 ## Bjak (2)
 
@@ -54,7 +52,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **80** · 🆕
+- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **80**
 
 ## Pavebank (1)
 

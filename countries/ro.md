@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,890 open jobs · 497 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
+1,890 open jobs · 497 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
 - [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Software Mind – Romania · **77** · 🆕
 - [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – QUICK SMART CONSTRUCT S.R.L. – București · **69** · 🆕
@@ -46,7 +46,7 @@
 - [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/623125) – Celestica – Oradea · **76** · 🆕
 - [Senior .NET Software Engineer](https://haszno.com/hu/allasok/kulso/623126) – Celestica – Oradea · **78** · 🆕
 - [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – DXC Luxoft – Romania · remote · **78** · 🆕
-- … 21 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -910,9 +910,9 @@ Haszno Score: **83**/100
 
 ## CONFIDENTIAL (11)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
-- [Responsabil ambalare comenzi online](https://haszno.com/hu/allasok/kulso/616234) – București · **62**
+- [Responsabil ambalare comenzi online](https://haszno.com/hu/allasok/kulso/616234) – București · **59**
 - [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **68**
 - [Instructor de Inot &amp; Salvamar – 40% din fiecare abonament](https://haszno.com/hu/allasok/kulso/616072) – București · **47**
 - [Director Vanzari](https://haszno.com/hu/allasok/kulso/613998) – Craiova · **62**
@@ -970,7 +970,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **67**/100
 
-- [Casier/a](https://haszno.com/hu/allasok/kulso/619964) – București · **67** · 🆕
+- [Casier/a](https://haszno.com/hu/allasok/kulso/619964) – București · **67**
 
 ## CYBERNET AUTOCENTER S.R.L. (1)
 
@@ -1732,11 +1732,11 @@ Haszno Score: **71**/100
 
 Haszno Score: **82**/100
 
-- [DIRECTOR GENERAL APA PROD SA](https://haszno.com/hu/allasok/kulso/619963) – Deva · **82** · 🆕
-- [SEF DEPARTAMENT CALITATE APA PROD S.A](https://haszno.com/hu/allasok/kulso/619962) – Deva · **82** · 🆕
-- [SEF DEPARTAMENT ECONOMIC APA PROD S.A](https://haszno.com/hu/allasok/kulso/619961) – Deva · **82** · 🆕
-- [SEF DEPARTAMENT EXPLOATARE APA PROD S.A](https://haszno.com/hu/allasok/kulso/619960) – Deva · **82** · 🆕
-- [SEF DEPARTAMENT TEHNIC APA PROD S.A](https://haszno.com/hu/allasok/kulso/619959) – Deva · **82** · 🆕
+- [DIRECTOR GENERAL APA PROD SA](https://haszno.com/hu/allasok/kulso/619963) – Deva · **82**
+- [SEF DEPARTAMENT CALITATE APA PROD S.A](https://haszno.com/hu/allasok/kulso/619962) – Deva · **82**
+- [SEF DEPARTAMENT ECONOMIC APA PROD S.A](https://haszno.com/hu/allasok/kulso/619961) – Deva · **82**
+- [SEF DEPARTAMENT EXPLOATARE APA PROD S.A](https://haszno.com/hu/allasok/kulso/619960) – Deva · **82**
+- [SEF DEPARTAMENT TEHNIC APA PROD S.A](https://haszno.com/hu/allasok/kulso/619959) – Deva · **82**
 
 ## Fressnapf Romania (2)
 
@@ -2645,7 +2645,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **59**/100
 
-- [Key Account Manager B2B – Vânzări Corporate - Materiale si produse promotionale](https://haszno.com/hu/allasok/kulso/619965) – București · **59** · 🆕
+- [Key Account Manager B2B – Vânzări Corporate - Materiale si produse promotionale](https://haszno.com/hu/allasok/kulso/619965) – București · **59**
 
 ## MEDIST S.R.L. (1)
 
@@ -2770,7 +2770,7 @@ Haszno Score: **61**/100
 - [Store Manager / Director Magazin CCC Park Lake (F/M/D)](https://haszno.com/hu/allasok/kulso/621919) – București · **62**
 - [Asistent Vânzări CCC - part-time (4h/6h)- Cosmopolis Plaza (F/M/D)](https://haszno.com/hu/allasok/kulso/621632) – București · **59**
 - [Instore Visual Merchandiser - Sun Plaza CCC (F/M/D)](https://haszno.com/hu/allasok/kulso/618341) – București · **59**
-- [Store Manager / Director Magazin CCC Afi Brasov (F/M/D)](https://haszno.com/hu/allasok/kulso/616233) – Brașov · **62**
+- [Store Manager / Director Magazin CCC Afi Brasov (F/M/D)](https://haszno.com/hu/allasok/kulso/616233) – Brașov · **59**
 - [Asistent Vânzări CCC - (part-time) - Shopping City Galați](https://haszno.com/hu/allasok/kulso/556693) – Galați (Galați) · **62**
 - [Deputy/Store Manager ShockPrice - Reghin (f/m/d)](https://haszno.com/hu/allasok/kulso/547841) – Târgu Mureș · **62**
 
@@ -3981,12 +3981,12 @@ Haszno Score: **82**/100
 - [Asistent Medical Anestezie](https://haszno.com/hu/allasok/kulso/619975) – București · **80**
 - [Inginer Irigatii - Calarasi](https://haszno.com/hu/allasok/kulso/619974) – Constanța · **82**
 - [Receptionist clinica stomatologie](https://haszno.com/hu/allasok/kulso/619973) – București · **80**
-- [Operator Call Center](https://haszno.com/hu/allasok/kulso/619971) – București · **80** · 🆕
-- [Patient Care Specialist](https://haszno.com/hu/allasok/kulso/619970) – București · **80** · 🆕
-- [Business Development Specialist – Servicii HR](https://haszno.com/hu/allasok/kulso/619969) – București · **82** · 🆕
-- [Asistent Medical Bloc Operator-Ortopedie](https://haszno.com/hu/allasok/kulso/619968) – București · **82** · 🆕
-- [Asistent medical EEG - DEBUTANT](https://haszno.com/hu/allasok/kulso/619967) – București · **82** · 🆕
-- [Asistent Medical Ambulator](https://haszno.com/hu/allasok/kulso/619966) – București · **80** · 🆕
+- [Operator Call Center](https://haszno.com/hu/allasok/kulso/619971) – București · **80**
+- [Patient Care Specialist](https://haszno.com/hu/allasok/kulso/619970) – București · **80**
+- [Business Development Specialist – Servicii HR](https://haszno.com/hu/allasok/kulso/619969) – București · **82**
+- [Asistent Medical Bloc Operator-Ortopedie](https://haszno.com/hu/allasok/kulso/619968) – București · **82**
+- [Asistent medical EEG - DEBUTANT](https://haszno.com/hu/allasok/kulso/619967) – București · **82**
+- [Asistent Medical Ambulator](https://haszno.com/hu/allasok/kulso/619966) – București · **80**
 
 ## TECH CONFORT SRL (1)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Outsource Recruiter – Philippines · **70** · 🆕
 - [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Forcepoint – Philippines · **75** · 🆕
@@ -20,8 +20,6 @@
 - [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Lightspeed Commerce – Philippines · remote · **80** · 🆕
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Bjak – Philippines · **80** · 🆕
 - [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – LiveAboard.com BV – Philippines · **78** · 🆕
-- [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – RecruitGo – Philippines · **73** · 🆕
-- [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Verified First – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -298,7 +296,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – Philippines · **73** · 🆕
+- [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – Philippines · **73**
 - [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **73**
 
 ## Remote Office (1)
@@ -412,7 +410,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **70** · 🆕
+- [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **70**
 
 ## Vurke Inc (1)
 
