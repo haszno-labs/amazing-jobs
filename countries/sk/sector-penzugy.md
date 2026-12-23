@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-275 open jobs · 128 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+275 open jobs · 129 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -160,7 +160,7 @@ Haszno Score: **57**/100
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **57**
 - [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **57**
 
-## ČSOB Finančná skupina (23)
+## ČSOB Finančná skupina (20)
 
 Haszno Score: **72**/100
 
@@ -176,8 +176,6 @@ Haszno Score: **72**/100
 - [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **71**
 - [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **71**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **71**
-- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/578981) – Dolný Kubín · **71**
-- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/578978) – Čadca · **71**
 - [Klientsky pracovník pre Poštovú banku - Svidník (M/Ž)](https://haszno.com/hu/allasok/kulso/576715) – Svidník · **71**
 - [Klientsky pracovník pre Poštovú banku - Stropkov (M/Ž)](https://haszno.com/hu/allasok/kulso/576714) – Stropkov · **71**
 - [Klientsky pracovník pre Poštovú banku - Revúca (M/Ž)](https://haszno.com/hu/allasok/kulso/576713) – Revúca · **71**
@@ -186,7 +184,6 @@ Haszno Score: **72**/100
 - [Klientsky pracovník pre Poštovú banku - Vráble (M/Ž)](https://haszno.com/hu/allasok/kulso/575197) – Vráble · **74**
 - [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **74**
 - [Klientsky pracovník pre Poštovú banku - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/557151) – Bardejov · **74**
-- [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/545066) – Žilina · **71**
 
 ## Cushman &amp; Wakefield Slovensko s.r.o. (1)
 
@@ -395,6 +392,13 @@ Haszno Score: **76**/100
 Haszno Score: **82**/100
 
 - [Staňte sa súčasťou nášho tímu ako Payroll &amp; Personalista/ka](https://haszno.com/hu/allasok/kulso/567210) – Bratislava · **82**
+
+## Kanadevia Inova (2)
+
+Haszno Score: **82**/100
+
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **82**
 
 ## Kanadevia Inova Slovensko s.r.o. (2)
 
@@ -850,10 +854,11 @@ Haszno Score: **77**/100
 
 - [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/594978) – Bratislava · **77**
 
-## UNIQA Group Services (1)
+## UNIQA Group Services (2)
 
-Haszno Score: **62**/100
+Haszno Score: **71**/100
 
+- [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **80**
 - [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **62**
 
 ## Vertiv Slovakia, a. s. (2)

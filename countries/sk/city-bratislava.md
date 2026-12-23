@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,383 open jobs · 911 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+2,324 open jobs · 913 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -480,11 +480,10 @@ Haszno Score: **70**/100
 - [Obrábač kovov (sústružník, frézar)](https://haszno.com/hu/allasok/kulso/576497) – Rybničná, Bratislava · **70**
 - [Projektant elektro](https://haszno.com/hu/allasok/kulso/566494) – Rybničná 40, Bratislava · **70**
 
-## ATALIAN SK s. r. o. (3)
+## ATALIAN SK s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Technik údržby / Elektrikár / Údržbár](https://haszno.com/hu/allasok/kulso/592681) – Bratislava · **69**
 - [Vedúci technickej údržby - Bratislava](https://haszno.com/hu/allasok/kulso/576559) – Bratislava · **74**
 - [Technik údržby / Elektrikár / Údržbár](https://haszno.com/hu/allasok/kulso/576508) – Bratislava · **72**
 
@@ -1325,7 +1324,7 @@ Haszno Score: **75**/100
 
 - [Senior Sales Supervisor mit aktiver Telefonie](https://haszno.com/hu/allasok/kulso/594544) – Hálkova, Bratislava, Slowakei · **75**
 
-## ČSOB Finančná skupina (38)
+## ČSOB Finančná skupina (35)
 
 Haszno Score: **72**/100
 
@@ -1363,9 +1362,6 @@ Haszno Score: **72**/100
 - [Java developer pre vývoj mobilného bankovníctva (m/ž)](https://haszno.com/hu/allasok/kulso/574486) – Bratislava · **74**
 - [Senior Projektový manažér pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/557634) – Bratislava · **72**
 - [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **74**
-- [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/547683) – Bratislava · **74**
-- [Poradca senior - ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/547532) – Bratislava · **74**
-- [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/547530) – Bratislava · **76**
 - [Expert pre oblasť účtovníctva a finančného reportingu pre ČSOB Poisťovni (M/Ž)](https://haszno.com/hu/allasok/kulso/541443) – Bratislava · **74**
 
 ## Cushman &amp; Wakefield Slovensko s.r.o. (2)
@@ -1800,12 +1796,11 @@ Haszno Score: **66**/100
 
 - [Čašník/Čašníčka](https://haszno.com/hu/allasok/kulso/582578) – Sedlárska 6, Bratislava · **66**
 
-## dunnhumby (2)
+## dunnhumby (1)
 
 Haszno Score: **76**/100
 
 - [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/625538) – Bratislava · **76**
 
 ## DYNAMIK HOLDING, a.s. (1)
 
@@ -2721,13 +2716,12 @@ Haszno Score: **82**/100
 - [Junior IAM Engineer](https://haszno.com/hu/allasok/kulso/633495) – Digital Park II, Einsteinova, Petržalka, Bratislava · **82**
 - [IAM Engineer](https://haszno.com/hu/allasok/kulso/633481) – Digital Park II, Einsteinova, Petržalka, Bratislava · **82**
 
-## INDEX NOSLUŠ s.r.o. (9)
+## INDEX NOSLUŠ s.r.o. (8)
 
 Haszno Score: **80**/100
 
 - [Naštartuj kariéru v HR! Asistent/ka náboru a administratívy - mzda od 1600€ brutto](https://haszno.com/hu/allasok/kulso/608451) – Bratislava · **80**
 - [Technik audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/590399) – Bratislava · **77**
-- [Špecialista audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/585104) – Bratislava · **77**
 - [Systémový inžinier audiovizuálnych riešení (m/ž) – návrh, nastavenie a servis - práca na 1 zmenu - víkendy voľné](https://haszno.com/hu/allasok/kulso/576666) – Bratislava · **80**
 - [Senior B2B Obchodný zástupca m/ž - predaj služieb – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/575207) – Bratislava · **82**
 - [Tvoja vysnívaná brigáda\: Balenie kníh a vychystávanie objednávok. Výplata každý týždeň!](https://haszno.com/hu/allasok/kulso/557389) – na Pantoch, Bratislava, Bratislava · **78**
@@ -3032,6 +3026,13 @@ Haszno Score: **84**/100
 Haszno Score: **75**/100
 
 - [Módny konzultant/ka TATUUM Bratislava](https://haszno.com/hu/allasok/kulso/579201) – Bratislava · **75**
+
+## Kanadevia Inova (2)
+
+Haszno Score: **82**/100
+
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
 
 ## Kanadevia Inova Slovensko s.r.o. (15)
 
@@ -3754,12 +3755,11 @@ Haszno Score: **64**/100
 
 - [servisný technik/ servisná technička / práca v office, predajca pečiatok, vizitiek](https://haszno.com/hu/allasok/kulso/585582) – Vajnorská 5, Bratislava · **64**
 
-## MEGGLE Slovakia s. r. o. (4)
+## MEGGLE Slovakia s. r. o. (3)
 
 Haszno Score: **74**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – Studená 35, Bratislava · **74**
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/554924) – Studená 35, Bratislava · **72**
 - [Junior energetik/energetička](https://haszno.com/hu/allasok/kulso/554490) – Studená ulica 35, Bratislava · **74**
 - [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/554489) – Studená 35, Bratislava · **74**
 
@@ -4394,12 +4394,11 @@ Haszno Score: **71**/100
 - [Terénny sociálny pracovník](https://haszno.com/hu/allasok/kulso/575059) – Bratislava · **72**
 - [Psychológ](https://haszno.com/hu/allasok/kulso/575024) – Ulica Svornosti, Bratislava · **70**
 
-## OTIS Výťahy s.r.o. (3)
+## OTIS Výťahy s.r.o. (2)
 
 Haszno Score: **75**/100
 
 - [Administratívna podpora obchodného oddelenia - Nové výťahy a výmeny výťahov](https://haszno.com/hu/allasok/kulso/578959) – Nové Mesto 10055, Bratislava · **75**
-- [Projektový manažér/ka - výťahy (Bratislava)](https://haszno.com/hu/allasok/kulso/575772) – Vajnorská 100a, Bratislava · **75**
 - [Projektový manažér/ka - výťahy (Bratislava)](https://haszno.com/hu/allasok/kulso/575765) – Vajnorská 100a, Bratislava · **75**
 
 ## OUR MEDIA SR a. s. (2)
@@ -4569,21 +4568,14 @@ Haszno Score: **75**/100
 
 - [Výkonný riaditeľ](https://haszno.com/hu/allasok/kulso/585188) – Bratislava · **75**
 
-## Persona Grata HR s.r.o. (13)
+## Persona Grata HR s.r.o. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/609041) – Bratislava · **84**
 - [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/609038) – Bratislava · **82**
 - [Zubný lekár - Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/609037) – Bratislava · **82**
 - [Výčapník v pivovare (M/Ž)](https://haszno.com/hu/allasok/kulso/596065) – Bratislava · **73**
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/592677) – Bratislava · **79**
-- [Zubný lekár - Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/592670) – Bratislava · **77**
-- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/592668) – Bratislava · **77**
-- [Strojný zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/588241) – Bratislava · **79**
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/585593) – Bratislava · **79**
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/582322) – Bratislava · **79**
-- [Kuchár, Bratislava - centrum (M/Ž)](https://haszno.com/hu/allasok/kulso/582318) – Bratislava · **77**
 - [Strojný zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/581913) – Bratislava · **79**
 - [Kuchár, Bratislava - centrum (M/Ž)](https://haszno.com/hu/allasok/kulso/553755) – Bratislava · **82**
 
@@ -4850,9 +4842,9 @@ Haszno Score: **71**/100
 - [Hľadáme recepčnú/ho (ž/m) na rezidentský bytový dom v modernom centre BA.](https://haszno.com/hu/allasok/kulso/592633) – Bratislava · **69**
 - [Hľadáme pracovníka bezpečnosti m/ž na polyfunkčný objekt v lukratívnom centre BA !](https://haszno.com/hu/allasok/kulso/565164) – Bratislava · **72**
 
-## PROPLUSCO spol. s r. o. (19)
+## PROPLUSCO spol. s r. o. (18)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/636618) – Bratislava · **74** · 🆕
 - [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **74**
@@ -4861,7 +4853,6 @@ Haszno Score: **71**/100
 - [Obchodný zástupca pre akvizíciu](https://haszno.com/hu/allasok/kulso/587192) – Bratislava · **69**
 - [Hľadáš flexibilnú brigádu? \| Balenie objednávok \| Výplata každý týždeň](https://haszno.com/hu/allasok/kulso/587066) – Bratislava · **74**
 - [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **67**
-- [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/585559) – Bratislava · **69**
 - [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **74**
 - [Jednoduchá práca pri Bratislave \| Hraničné priechody Jarovce a Čunovo \| Denné zmeny](https://haszno.com/hu/allasok/kulso/584253) – Bratislava · **76**
 - [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **71**
@@ -4880,57 +4871,21 @@ Haszno Score: **72**/100
 
 - [Hľadáme milú a usmievavú posilu na pozíciu Zubný/á asistent/ka? Rozširujeme tím a na našu stomatologickú kliniku hľadáme práve Teba!](https://haszno.com/hu/allasok/kulso/574586) – Mlynské nivy, Bratislava · **72**
 
-## Protect Company SK, s.r.o. (99)
+## Protect Company SK, s.r.o. (63)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Hľadáme posilu do tímu](https://haszno.com/hu/allasok/kulso/609232) – Plynárenská, Bratislava · **73**
 - [Bez skúseností, ale s možnosťou nadštandardného príjmu](https://haszno.com/hu/allasok/kulso/609064) – Plynárenská, Bratislava · **84**
 - [Rozbehni kariéru v obchode a financiách](https://haszno.com/hu/allasok/kulso/609063) – Plynárenská, Bratislava · **82**
 - [Dostaneš šancu – zvyšok ťa naučíme](https://haszno.com/hu/allasok/kulso/609062) – Plynárenská, Bratislava · **80**
-- [Predávaj. Alebo zostaň priemerný/priemerná.](https://haszno.com/hu/allasok/kulso/595233) – Plynárenská, Bratislava · **71**
-- [Obchod a financie\: štart kariéry pre ambicióznych ľudí](https://haszno.com/hu/allasok/kulso/595232) – Plynárenská, Bratislava · **73**
-- [Tvoja prvá kariéra vo financiách – všetko ťa naučíme](https://haszno.com/hu/allasok/kulso/595175) – Plynárenská, Bratislava · **73**
-- [Začni kariéru v obchode a financiách](https://haszno.com/hu/allasok/kulso/595174) – Plynárenská, Bratislava · **75**
-- [Portfólio manažér/manažérka - skúsenosti nie sú nutnosťou](https://haszno.com/hu/allasok/kulso/594872) – Plynárenská, Bratislava · **79**
-- [Začni kariéru, ktorá má zmysel](https://haszno.com/hu/allasok/kulso/594806) – Plynárenská, Bratislava · **77**
-- [Ambiciózna práca pre ľudí, čo chcú viac](https://haszno.com/hu/allasok/kulso/594805) – Plynárenská, Bratislava · **77**
-- [Naštartuj kariéru vo financiách na vyššej úrovni](https://haszno.com/hu/allasok/kulso/594609) – Plynárenská, Bratislava · **79**
-- [Buď súčasťou nášho kolektívu aj bez skúseností](https://haszno.com/hu/allasok/kulso/594608) – Plynárenská, Bratislava · **79**
-- [Zarábaj komunikáciou – štart kariéry bez skúseností](https://haszno.com/hu/allasok/kulso/594489) – Plynárenská, Bratislava · **77**
-- [Finančný obchodník/obchodníčka junior – fix + provízie bez stropu](https://haszno.com/hu/allasok/kulso/594488) – Plynárenská, Bratislava · **79**
-- [Začni od nuly a posuň sa vyššie](https://haszno.com/hu/allasok/kulso/592772) – Plynárenská, Bratislava · **77**
-- [Junior konzultant/konzultantka pre oblasť financií a obchodu](https://haszno.com/hu/allasok/kulso/592273) – Plynárenská, Bratislava · **79**
-- [Staň sa súčasťou nášho tímu - skúsenosti nepotrebuješ!](https://haszno.com/hu/allasok/kulso/592272) – Plynárenská, Bratislava · **77**
-- [Predaj finančných služieb cez telefón – junior pozícia](https://haszno.com/hu/allasok/kulso/592069) – Plynárenská, Bratislava · **79**
-- [Zarábaj komunikáciou – práca v Bratislave (bez skúseností)](https://haszno.com/hu/allasok/kulso/592068) – Plynárenská, Bratislava · **77**
-- [Rozšír náš tím o svoj talent - aj bez praxe](https://haszno.com/hu/allasok/kulso/588166) – Plynárenská, Bratislava · **77**
-- [Kariéra v obchode a financiách – naučíme ťa všetko](https://haszno.com/hu/allasok/kulso/588165) – Plynárenská, Bratislava · **79**
-- [Nová práca bez skúseností? Máme riešenie](https://haszno.com/hu/allasok/kulso/588164) – Plynárenská, Bratislava · **77**
-- [Skúsenosti nepotrebuješ! Naštartuj svoju kariéru!](https://haszno.com/hu/allasok/kulso/588020) – Plynárenská, Bratislava · **77**
-- [Rozvíjaj obchodné a finančné zručnosti - prax nepotrebuješ](https://haszno.com/hu/allasok/kulso/588003) – Plynárenská, Bratislava · **79**
-- [Junior Sales Consultant](https://haszno.com/hu/allasok/kulso/588002) – Mickiewiczova 9, Bratislava · **79**
-- [Chceš zmenu? Pridaj sa do skvelého tímu obchodníkov](https://haszno.com/hu/allasok/kulso/587997) – Plynárenská, Bratislava · **77**
-- [Junior obchodný konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/587225) – Plynárenská, Bratislava · **79**
 - [Hľadáme novú energiu do tímu](https://haszno.com/hu/allasok/kulso/587224) – Plynárenská, Bratislava · **77**
 - [Finančné call centrum](https://haszno.com/hu/allasok/kulso/587204) – Plynárenská, Bratislava · **77**
-- [Buď súčasťou rastúceho tímu - prax nepotrebuješ](https://haszno.com/hu/allasok/kulso/587114) – Plynárenská, Bratislava · **79**
-- [Kariéra bez praxe. Výsledky bez limitov](https://haszno.com/hu/allasok/kulso/587113) – Plynárenská, Bratislava · **79**
-- [Komunikácia s klientmi a predaj služieb po telefóne](https://haszno.com/hu/allasok/kulso/585840) – Plynárenská, Bratislava · **77**
-- [Bez skúseností? Nevadí! Začni tu!](https://haszno.com/hu/allasok/kulso/585605) – Plynárenská, Bratislava · **77**
 - [Junior obchodník/obchodníčka – možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/585577) – Plynárenská, Bratislava · **79**
 - [Štart kariéry bez skúseností a praxe](https://haszno.com/hu/allasok/kulso/585576) – Plynárenská, Bratislava · **77**
-- [Tvoja šanca v obchode a financiách začína tu](https://haszno.com/hu/allasok/kulso/585480) – Plynárenská, Bratislava · **75**
 - [Rýchly rast. Reálne výsledky. Silný základ.](https://haszno.com/hu/allasok/kulso/585445) – Plynárenská, Bratislava · **77**
-- [Bez praxe? Poď k nám!](https://haszno.com/hu/allasok/kulso/585422) – Plynárenská, Bratislava · **79**
 - [Predaj finančných produktov a služieb](https://haszno.com/hu/allasok/kulso/585181) – Plynárenská, Bratislava · **79**
 - [Pre tých, čo nechcú stáť na mieste - ambícia sa tu mení na výsledky](https://haszno.com/hu/allasok/kulso/585180) – Plynárenská, Bratislava · **77**
 - [Práca, kde sa výsledky premietnu do výplaty](https://haszno.com/hu/allasok/kulso/585113) – Plynárenská, Bratislava · **77**
-- [Vstúp do sveta obchodu aj bez skúseností](https://haszno.com/hu/allasok/kulso/585082) – Plynárenská, Bratislava · **79**
-- [Hľadáme nových kolegov/kolegyne do tímu – prax nepotrebuješ](https://haszno.com/hu/allasok/kulso/585081) – Plynárenská, Bratislava · **77**
-- [Bez skúseností, ale s možnosťou nadštandardného príjmu](https://haszno.com/hu/allasok/kulso/584536) – Plynárenská, Bratislava · **79**
-- [Rozbehni kariéru v obchode a financiách](https://haszno.com/hu/allasok/kulso/582270) – Plynárenská, Bratislava · **77**
-- [Dostaneš šancu – zvyšok ťa naučíme](https://haszno.com/hu/allasok/kulso/582202) – Plynárenská, Bratislava · **75**
 - [Staň sa obchodníkom/obchodníčkou vo svete financií](https://haszno.com/hu/allasok/kulso/582201) – Plynárenská, Bratislava · **77**
 - [Pridaj sa k nášmu rastúcemu tímu](https://haszno.com/hu/allasok/kulso/582150) – Plynárenská, Bratislava · **77**
 - [Buduj kariéru v dynamickom svete financií](https://haszno.com/hu/allasok/kulso/582149) – Plynárenská, Bratislava · **77**
@@ -5064,14 +5019,13 @@ Haszno Score: **76**/100
 - [Security Specialist - senior](https://haszno.com/hu/allasok/kulso/580586) – Bratislava · **76**
 - [Senior Java IT Developer](https://haszno.com/hu/allasok/kulso/580585) – Bratislava · **80**
 
-## Railtrans International, a.s. (4)
+## Railtrans International, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Staňte sa súčasťou tímu ako dispečer železničnej dopravy](https://haszno.com/hu/allasok/kulso/609152) – Bratislava · **84**
 - [Biznis asistent/ka](https://haszno.com/hu/allasok/kulso/592095) – Bratislava · **79**
 - [Junior obchodný manažér (M/Ž) pre rozvoj obchodných činností](https://haszno.com/hu/allasok/kulso/591024) – Račianska 1524/75, Bratislava · **79**
-- [Staňte sa súčasťou tímu ako dispečer železničnej dopravy](https://haszno.com/hu/allasok/kulso/550020) – Bratislava · **75**
 
 ## RASPB, s.r.o. (4)
 
@@ -5706,11 +5660,10 @@ Haszno Score: **67**/100
 
 - [Čeľustný ortopéd- spolupráca s podielovým modelom](https://haszno.com/hu/allasok/kulso/588237) – Údernícka, Petržalka, Bratislava · **67**
 
-## SmartHotel s. r. o. (2)
+## SmartHotel s. r. o. (1)
 
 Haszno Score: **72**/100
 
-- [Čašník - brigádne - vyberte si vhodné časy, kedy chcete brigádovať](https://haszno.com/hu/allasok/kulso/575405) – Bratislava · **72**
 - [Čašník - brigádne - vyberte si vhodné časy, kedy chcete brigádovať](https://haszno.com/hu/allasok/kulso/556713) – Bratislava · **72**
 
 ## Smartility s.r.o. (4)
@@ -6062,21 +6015,18 @@ Haszno Score: **60**/100
 
 - [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **60**
 
-## SYNERGIE (11)
+## SYNERGIE (8)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Upratovačka – Bratislava IV \| Mzda až do 1 360 € brutto](https://haszno.com/hu/allasok/kulso/639155) – Bratislava · **74** · 🆕
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/610852) – Bratislava · **72**
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/610847) – Bratislava · **76**
 - [Neurológ/Neurologička – súkromná ambulancia bez časového tlaku](https://haszno.com/hu/allasok/kulso/590306) – Bratislava · **69**
-- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/588034) – Bratislava · **67**
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/588030) – Bratislava · **71**
 - [Balič a kontrólor kvality výrobkov v Bratislave, priemerná mzda až 1600 € mesačne, vhodné pre ženy](https://haszno.com/hu/allasok/kulso/584451) – Bratislava · **69**
 - [Nastavovač výrobnej linky \| Mzda od 1 550 € + zabezpečené ubytovanie](https://haszno.com/hu/allasok/kulso/580591) – Bratislava · **74**
 - [Šička v Bratislave so mzdou od 1000 EUR v čistom mesačne + príspevok na ubytovanie/dopravu](https://haszno.com/hu/allasok/kulso/579071) – Bratislava · **71**
 - [HR Manažér/ka pre SK&amp;CZ](https://haszno.com/hu/allasok/kulso/576612) – Bratislava · **72**
-- [Upratovačka – Bratislava IV \| Mzda až do 1 360 € brutto](https://haszno.com/hu/allasok/kulso/557762) – Bratislava · **69**
 
 ## synlab slovakia s. r. o. (1)
 
@@ -6222,7 +6172,7 @@ Haszno Score: **81**/100
 - [Predajca / predajkyňa osobných a úžitkových automobilov](https://haszno.com/hu/allasok/kulso/567018) – Bratislava · **82**
 - [Správca/správkyňa vozového parku osobných a užitkových vozidiel](https://haszno.com/hu/allasok/kulso/553419) – Bratislava · **84**
 
-## TERNO real estate s.r.o. (46)
+## TERNO real estate s.r.o. (44)
 
 Haszno Score: **80**/100
 
@@ -6256,7 +6206,6 @@ Haszno Score: **80**/100
 - [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Rusovce](https://haszno.com/hu/allasok/kulso/575400) – Bratislava · **82**
 - [KRAJ potravín Vedúci predajne (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/566186) – Bratislava · **82**
 - [KRAJ potravín Vedúci predajne (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/566184) – Bratislava · **82**
-- [Zástupca vedúceho predajne (M/Ž) Terno Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/555472) – Bratislava · **79**
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava - Zlaté piesky](https://haszno.com/hu/allasok/kulso/555471) – Bratislava · **79**
 - [Zástupca vedúceho predajne (M/Ž) Terno Bratislava - Devínska nová Ves](https://haszno.com/hu/allasok/kulso/555470) – Bratislava · **79**
 - [Vedúci predajne (M/Ž) Terno Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/555469) – Bratislava · **79**
@@ -6265,7 +6214,6 @@ Haszno Score: **80**/100
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava - Karlova Ves](https://haszno.com/hu/allasok/kulso/555463) – Bratislava · **79**
 - [Zástupca vedúceho predajne (M/Ž) Terno Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/555334) – Bratislava · **79**
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava- Ružinov](https://haszno.com/hu/allasok/kulso/555332) – Bratislava · **79**
-- [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/555330) – Bratislava · **79**
 - [Vedúci predajne (M/Ž) Terno - Bratislava - Karlova Ves](https://haszno.com/hu/allasok/kulso/555201) – Bratislava · **79**
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava - Dúbravka](https://haszno.com/hu/allasok/kulso/555199) – Bratislava · **79**
 - [Zástupca vedúceho predajne (M/Ž) Terno Bratislava - Nové mesto/Staré mesto](https://haszno.com/hu/allasok/kulso/555068) – Bratislava · **82**
@@ -6496,6 +6444,12 @@ Haszno Score: **71**/100
 - [Tréner predaja poistenia](https://haszno.com/hu/allasok/kulso/557848) – Krasovského 3986/15, Petržalka, Bratislava · **69**
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/548769) – Krasovského 3986/15, Petržalka, Bratislava · **72**
 
+## UNIQA Group Services (1)
+
+Haszno Score: **80**/100
+
+- [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **80**
+
 ## Unique People Košice (1)
 
 Haszno Score: **73**/100
@@ -6666,11 +6620,10 @@ Haszno Score: **74**/100
 - [Vedúci tímu výstavby e-mobility (m/ž)](https://haszno.com/hu/allasok/kulso/554359) – Bratislava · **74**
 - [Vedúci tímu prevádzky e-mobility (m/ž)](https://haszno.com/hu/allasok/kulso/554358) – Bratislava · **74**
 
-## Všeobecná úverová banka, a.s., Intesa Sanpaolo (18)
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (17)
 
 Haszno Score: **78**/100
 
-- [Poradca/Poradkyňa klienta región - oblasť Bratislava](https://haszno.com/hu/allasok/kulso/582044) – Bratislava · **73**
 - [Osobný bankár/bankárka oblasť Bratislava](https://haszno.com/hu/allasok/kulso/581959) – Bratislava · **75**
 - [Poradca/Poradkyňa podnikateľa Bratislava](https://haszno.com/hu/allasok/kulso/576796) – Bratislava · **78**
 - [Brigádnik/Brigádnička pre Obchodnú sieť Leasing](https://haszno.com/hu/allasok/kulso/576756) – Bratislava · **76**
@@ -6954,15 +6907,13 @@ Haszno Score: **65**/100
 - [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/595012) – ZOOM optika, s. r. o., Žitná, Bratislava · **65**
 - [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **65**
 
-## Zurich Insurance Company Ltd, organizačná zložka (15)
+## Zurich Insurance Company Ltd, organizačná zložka (13)
 
 Haszno Score: **83**/100
 
 - [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/633293) – Bratislava · **88** · 🆕
 - [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Bratislava · **84**
 - [Pricing Analyst](https://haszno.com/hu/allasok/kulso/608733) – Bratislava · **84**
-- [Pricing Analyst](https://haszno.com/hu/allasok/kulso/545778) – Bratislava · **79**
-- [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/545777) – Bratislava · **83**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/545612) – Bratislava · **79**
 - [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/545599) – Bratislava · **79**
 - [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/545598) – Bratislava · **79**

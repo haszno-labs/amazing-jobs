@@ -1,10 +1,10 @@
 # France – Franciaország
 
-547 open jobs · 64 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+542 open jobs · 64 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – Groupe BBL – France · **70** · 🆕
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – Intuitive – France · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – Q-Tech – France · **75** · 🆕
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Dust – Paris · **89** · 🆕
 - [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – Golden Hire – France · **75** · 🆕
-- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – Waat – France · **70** · 🆕
 
 ## Accenture France (1)
 
@@ -290,7 +289,7 @@ Haszno Score: **74**/100
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
 - [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
 
-## LVMH Moët Hennessy Louis Vuitton SE (175)
+## LVMH Moët Hennessy Louis Vuitton SE (171)
 
 Haszno Score: **81**/100
 
@@ -439,8 +438,6 @@ Haszno Score: **81**/100
 - [TRAINING PROJECT MANAGER – TRAVEL RETAIL EUROPE](https://haszno.com/hu/allasok/kulso/549667) – Franta · **82**
 - [Stage - Assistant Communication Interne F/H](https://haszno.com/hu/allasok/kulso/549666) – Franta · **80**
 - [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/549665) – Franta · **82**
-- [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/549664) – Franta · **82**
-- [Commis de Pâtisserie (H/F)](https://haszno.com/hu/allasok/kulso/549663) – Franta · **82**
 - [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/548706) – Franta · **84**
 - [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/546462) – Franta · **82**
 - [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/546461) – Franta · **84**
@@ -453,7 +450,6 @@ Haszno Score: **81**/100
 - [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/546094) – Franta · **82**
 - [STAGE- Assistant(e) Brand Activation (F/H) - Septembre 2027](https://haszno.com/hu/allasok/kulso/546093) – Franta · **82**
 - [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/546092) – Franta · **82**
-- [Stage – Assistant.e Chef.fe de Projet Joaillerie (F/H) –…](https://haszno.com/hu/allasok/kulso/546091) – Franta · **84**
 - [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/546090) – Franta · **84**
 - [Stage – Assistant(e) VM GRAPHIC DESIGNER (F/H)](https://haszno.com/hu/allasok/kulso/546089) – Franta · **82**
 - [CDI - Supply &amp; Distribution Planner - Packaging &amp; Uniformes…](https://haszno.com/hu/allasok/kulso/546088) – Franta · **82**
@@ -468,7 +464,6 @@ Haszno Score: **81**/100
 - [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84**
 - [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**
 - [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **84**
-- [Berluti Stage - Assistant(e) pôle architecture et…](https://haszno.com/hu/allasok/kulso/544016) – Franta · **84**
 
 ## marcus evans (1)
 
@@ -528,7 +523,7 @@ Haszno Score: **77**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77**
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77**
 
-## Orange S.A. France (159)
+## Orange S.A. France (158)
 
 Haszno Score: **71**/100
 
@@ -547,7 +542,6 @@ Haszno Score: **71**/100
 - [Technicien d'Intervention Réseau Boucle Locale - Secteur…](https://haszno.com/hu/allasok/kulso/622048) – Franta · **69**
 - [Senior Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/622047) – Franta · **69**
 - [Ingénieur commercial Connectivité/Workplace F/H](https://haszno.com/hu/allasok/kulso/622041) – Franta · **69**
-- [Technicien d'intervention Boucle Locale - Aureilhan F/H](https://haszno.com/hu/allasok/kulso/622040) – Franta · **69**
 - [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/620184) – Franta · **69**
 - [Consultant confirmé Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/620133) – Franta · **69**
 - [Security Manager F/H](https://haszno.com/hu/allasok/kulso/620131) – Franta · **69**
@@ -857,7 +851,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **70** · 🆕
+- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **70**
 
 ## Welo Global (2)
 

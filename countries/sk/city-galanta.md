@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-47 open jobs · 36 companies · Haszno Score 73/100
+46 open jobs · 36 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,12 +63,11 @@ Haszno Score: **66**/100
 
 - [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **66**
 
-## Danucem Slovensko a.s. (3)
+## Danucem Slovensko a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/608459) – Galanta · **84**
-- [Elektrikár/-ka technologických zariadení - stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/590456) – Galanta · **79**
 - [Technik/čka BOZP a PO](https://haszno.com/hu/allasok/kulso/588482) – Galanta · **79**
 
 ## E.M.A. - ELEKTROMATERIÁL spol s r.o. (1)

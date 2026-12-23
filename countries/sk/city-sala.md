@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-35 open jobs · 23 companies · Haszno Score 74/100
+34 open jobs · 23 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,12 +62,11 @@ Haszno Score: **78**/100
 
 - [Vodič nákladného vozidla (zber komunálneho odpadu v meste Šaľa) (m/ž)](https://haszno.com/hu/allasok/kulso/554211) – Šaľa · **78**
 
-## GECO, s. r. o. (2)
+## GECO, s. r. o. (1)
 
 Haszno Score: **67**/100
 
 - [Predavač/ka zástupca/kyňa vedúceho/ej\_Šaľa](https://haszno.com/hu/allasok/kulso/582479) – Šaľa · **67**
-- [Predavač/ka zástupca/kyňa vedúceho/ej\_Šaľa](https://haszno.com/hu/allasok/kulso/557763) – Šaľa · **67**
 
 ## JY, s. r. o. (1)
 

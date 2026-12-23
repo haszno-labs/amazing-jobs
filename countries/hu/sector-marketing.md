@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-187 open jobs · 125 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+185 open jobs · 124 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Four Seasons – Budapest · **74** · 🆕
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Four Seasons – Budapest · **74** · 🆕
@@ -12,14 +12,12 @@
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – ADAMA Ltd. – Budapest · **88** · 🆕
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Opella – Budapest · **76** · 🆕
 - [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Trenkwalder – Vecsés · **77** · 🆕
 
-## ADAMA Ltd. (2)
+## ADAMA Ltd. (1)
 
 Haszno Score: **88**/100
 
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **88** · 🆕
-- [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/594500) – Budapest · **88**
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
@@ -125,11 +123,11 @@ Haszno Score: **78**/100
 
 ## Cib Bank Zrt. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **85**
 - [Prémium banki tanácsadó (Siófok)](https://haszno.com/hu/allasok/kulso/475720) – Siófok · **78**
-- [Kiemelt prémium, magnifica bankár (XIV. kerület, Bosnyák téri Fiók)](https://haszno.com/hu/allasok/kulso/475718) – Budapest · **80**
+- [Kiemelt prémium, magnifica bankár (XIV. kerület, Bosnyák téri Fiók)](https://haszno.com/hu/allasok/kulso/475718) – Budapest · **78**
 
 ## Clario (1)
 
@@ -478,12 +476,6 @@ Haszno Score: **79**/100
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **85**
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475753) – Hungary · **70**
 
-## Mindrift (1)
-
-Haszno Score: **76**/100
-
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/389755) – Hungary · remote · **76**
-
 ## MOBILFOX (1)
 
 Haszno Score: **73**/100
@@ -706,9 +698,9 @@ Haszno Score: **66**/100
 
 ## Tchibo Budapest Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Brand Manager – Prémium kávémárkák](https://haszno.com/hu/allasok/kulso/475821) – Budapest · **78**
+- [Brand Manager – Prémium kávémárkák](https://haszno.com/hu/allasok/kulso/475821) – Budapest · **76**
 
 ## Technik Invest Kft. (1)
 
@@ -739,7 +731,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **77** · 🆕
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **77**
 
 ## Tresorit (1)
 

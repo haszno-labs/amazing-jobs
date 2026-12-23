@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-171 open jobs · 107 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
+172 open jobs · 108 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – iFood – Brazil · **61** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – Perform – São Paulo, Brazil · remote · **76** · 🆕
@@ -35,8 +35,6 @@
 - [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Vetta Tecnologia – Brazil · **73** · 🆕
 - [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Emiteai Solucoes em Tecnologia Ltda – Brazil · **73** · 🆕
 - [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Berlitz – Brazil · **73** · 🆕
-- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Samsung Electronics – Brazil · **70** · 🆕
-- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – EVT – Brazil · **73** · 🆕
 
 ## 3Y Health (1)
 
@@ -291,7 +289,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – Brazil · **73** · 🆕
+- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – Brazil · **73**
 
 ## EY (1)
 
@@ -591,11 +589,17 @@ Haszno Score: **77**/100
 
 - [Brazilian Portuguese - Politics Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/529591) – Brazil · **77**
 
+## Saint-Gobain Brasil (1)
+
+Haszno Score: **71**/100
+
+- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **71**
+
 ## Samsung Electronics (1)
 
 Haszno Score: **70**/100
 
-- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **70** · 🆕
+- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **70**
 
 ## Sicredi (1)
 

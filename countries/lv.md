@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-893 open jobs · 242 companies · Haszno Score 60/100
+891 open jobs · 242 companies · Haszno Score 60/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,14 +120,12 @@ Haszno Score: **57**/100
 
 - [Fizioterapeits](https://haszno.com/hu/allasok/kulso/589370) – Jūrmala · **57**
 
-## Reģ. Nr. 40003286750 (8)
+## Reģ. Nr. 40003286750 (6)
 
 Haszno Score: **60**/100
 
 - [Komercdarbības speciālists](https://haszno.com/hu/allasok/kulso/614901) – Rīga · **64**
 - [Siltumiekārtu remontatslēdznieks](https://haszno.com/hu/allasok/kulso/589706) – Rīga · **59**
-- [Siltumiekārtu remontatslēdznieks](https://haszno.com/hu/allasok/kulso/589705) – Rīga · **59**
-- [Siltumiekārtu remontatslēdznieks](https://haszno.com/hu/allasok/kulso/589704) – Rīga · **59**
 - [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/589703) – Rīga · **59**
 - [Elektroinženieris](https://haszno.com/hu/allasok/kulso/589702) – Rīga · **59**
 - [Elektronikas /kontrolmēraparātu tehniķis](https://haszno.com/hu/allasok/kulso/589701) – Rīga · **59**

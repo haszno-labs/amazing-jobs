@@ -1,12 +1,12 @@
 # Italy – Olaszország
 
-4,146 open jobs · 1,069 companies · Haszno Score 67/100 · 🆕 49 new in 24 h
+4,088 open jobs · 1,069 companies · Haszno Score 67/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–R](it.md) · **R–Z**
 
-## Randstad Divisione E-Search (115)
+## Randstad Divisione E-Search (114)
 
 Haszno Score: **64**/100
 
@@ -124,7 +124,6 @@ Haszno Score: **64**/100
 - [ADDETTO AL BANCO MACELLERIA (F/M/NB) - TREZZO SULL'ADDA (MI)](https://haszno.com/hu/allasok/kulso/612766) – provincia di Milano · **64**
 - [ADDETTO CASSA E ALLESTIMENTO (F/M/NB) - MIRANDOLA (MO)](https://haszno.com/hu/allasok/kulso/612765) – provincia di Modena · **64**
 - [Operatore di raffineria (Aiutanti a caldo/freddo, Tubista, Montatore Meccanico e Saldatore TIG) (F/M/NB)](https://haszno.com/hu/allasok/kulso/557792) – provincia di Cagliari · **74**
-- [OPERAIO METALMECCANICO (f/m/nb) - FANO (PU)](https://haszno.com/hu/allasok/kulso/550077) – provincia di Pesaro Urbino · **74**
 
 ## Randstad Divisione Full HR Services - Alexion (4)
 
@@ -268,12 +267,11 @@ Haszno Score: **62**/100
 - [TORNITORE CNC CON ESPERIENZA](https://haszno.com/hu/allasok/kulso/543671) – provincia di Vicenza · **62**
 - [ASSISTENZA TECNICA](https://haszno.com/hu/allasok/kulso/543455) – provincia di Padova · **62**
 
-## Randstad Filiale di Belluno Healthcare (2)
+## Randstad Filiale di Belluno Healthcare (1)
 
 Haszno Score: **72**/100
 
 - [Aiuto Cuoco](https://haszno.com/hu/allasok/kulso/613169) – provincia di Trento · **72**
-- [Aiuto Cuoco](https://haszno.com/hu/allasok/kulso/565645) – provincia di Trento · **72**
 
 ## Randstad Filiale di Benevento (1)
 
@@ -969,14 +967,12 @@ Haszno Score: **67**/100
 
 - [Impiegata Amministrativa m/f/nb](https://haszno.com/hu/allasok/kulso/565625) – provincia di Treviso · **67**
 
-## Randstad Filiale di Trieste (4)
+## Randstad Filiale di Trieste (2)
 
 Haszno Score: **62**/100
 
 - [IMPIEGATO AMMINISTRATIVO LEGALE SETTORE PUBBLICO (M/F/NB)](https://haszno.com/hu/allasok/kulso/617660) – provincia di Trieste · **62**
 - [ADDETTO PULIZIE SANITARIE (M/F/NB)](https://haszno.com/hu/allasok/kulso/617607) – provincia di Trieste · **62**
-- [IMPIEGATO AMMINISTRATIVO LEGALE SETTORE PUBBLICO (M/F/NB)](https://haszno.com/hu/allasok/kulso/614042) – provincia di Trieste · **62**
-- [ADDETTO PULIZIE SANITARIE (M/F/NB)](https://haszno.com/hu/allasok/kulso/565111) – provincia di Trieste · **62**
 
 ## Randstad Filiale di Varese (1)
 
@@ -1198,11 +1194,10 @@ Haszno Score: **69**/100
 
 - [Impiegato Commerciale (F/M/NB)](https://haszno.com/hu/allasok/kulso/552709) – provincia di Reggio Calabria · **69**
 
-## Randstad Talent Selection Cuneo Technical (2)
+## Randstad Talent Selection Cuneo Technical (1)
 
 Haszno Score: **72**/100
 
-- [Fresatore CNC (f/m/nb)](https://haszno.com/hu/allasok/kulso/555936) – provincia di Cuneo · **72**
 - [Fresatore CNC (f/m/nb)](https://haszno.com/hu/allasok/kulso/543673) – provincia di Cuneo · **72**
 
 ## Randstad Talent Selection Firenze (1)
@@ -1355,7 +1350,7 @@ Haszno Score: **69**/100
 
 - [aiuto canalista](https://haszno.com/hu/allasok/kulso/618276) – provincia di Cosenza · **69**
 
-## Randstad Talent Selection Villafranca (16)
+## Randstad Talent Selection Villafranca (15)
 
 Haszno Score: **74**/100
 
@@ -1369,7 +1364,6 @@ Haszno Score: **74**/100
 - [Tecnico Softwarista Service](https://haszno.com/hu/allasok/kulso/543467) – provincia di Vicenza · **74**
 - [Progettista Meccanico](https://haszno.com/hu/allasok/kulso/543465) – provincia di Vicenza · **74**
 - [Disegnatore Meccanico 3D](https://haszno.com/hu/allasok/kulso/543464) – provincia di Verona · **76**
-- [Montatore Meccanico](https://haszno.com/hu/allasok/kulso/543461) – provincia di Vicenza · **74**
 - [Manutentore meccanico settore alimentare](https://haszno.com/hu/allasok/kulso/543460) – provincia di Verona · **74**
 - [Manutentore Meccanico su due turni](https://haszno.com/hu/allasok/kulso/543456) – provincia di Verona · **74**
 - [Manutentore Meccanico settore alimentare](https://haszno.com/hu/allasok/kulso/543454) – provincia di Verona · **74**
@@ -2156,7 +2150,7 @@ Haszno Score: **62**/100
 - [ADDETTO/A ALLA RISTORAZIONE PART TIME](https://haszno.com/hu/allasok/kulso/614000) – Barberino di Mugello (FI) · **62**
 - [ADDETTO/A VENDITE](https://haszno.com/hu/allasok/kulso/613999) – Firenze (FI) · **62**
 
-## Synergie Filiale di Gemona del Friuli (UD) (19)
+## Synergie Filiale di Gemona del Friuli (UD) (18)
 
 Haszno Score: **63**/100
 
@@ -2174,7 +2168,6 @@ Haszno Score: **63**/100
 - [ADDETTO/A LAVORAZIONE PROSCIUTTI](https://haszno.com/hu/allasok/kulso/554038) – San Daniele del Friuli (UD) · **64**
 - [OPERATORE/OPERATRICE SETTORE ALIMENTARE](https://haszno.com/hu/allasok/kulso/554037) – San Daniele del Friuli (UD) · **62**
 - [RESPONSABILE PUNTO VENDITA SETTORE ALIMENTARE](https://haszno.com/hu/allasok/kulso/554036) – San Daniele del Friuli (UD) · **62**
-- [ADDETTO/A CUCINA](https://haszno.com/hu/allasok/kulso/553873) – Gemona del Friuli (UD) · **62**
 - [OPERATORE/OPERATRICE CAM](https://haszno.com/hu/allasok/kulso/553872) – Forgaria nel Friuli (UD) · **62**
 - [OPERATORE/OPERATRICE R&amp;amp;D](https://haszno.com/hu/allasok/kulso/553871) – Forgaria nel Friuli (UD) · **74**
 - [OPERAIO/A JUNIOR PER SERVIZI INDUSTRIALI](https://haszno.com/hu/allasok/kulso/553870) – Gemona del Friuli (UD) · **62**

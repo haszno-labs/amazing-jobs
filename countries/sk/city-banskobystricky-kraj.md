@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-79 open jobs · 44 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+73 open jobs · 44 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,13 +53,11 @@ Haszno Score: **75**/100
 
 - [Obchodný konzultant a školiteľ/Obchodná konzultantka a školiteľka systému Cardis](https://haszno.com/hu/allasok/kulso/592646) – Banskobystrický kraj · **75**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578243) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76**
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/575388) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **74**
 
 ## Förch Slovensko s.r.o. (1)
 
@@ -166,15 +164,12 @@ Haszno Score: **71**/100
 
 - [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Banskobystrický kraj · **71** · 🆕
 
-## Persona Grata HR s.r.o. (5)
+## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/609048) – Banskobystrický kraj · **84**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **79**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/585071) – Banskobystrický kraj · **79**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/582326) – Banskobystrický kraj · **79**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/553753) – Banskobystrický kraj · **84**
 
 ## QUICKSEAL INTERNATIONAL (1)
 
@@ -194,12 +189,11 @@ Haszno Score: **79**/100
 
 - [Obchodně - projektový specialista](https://haszno.com/hu/allasok/kulso/607518) – Banskobystrický kraj · **79**
 
-## Red Bull Slovensko s.r.o. (2)
+## Red Bull Slovensko s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
 - [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/633649) – Banskobystrický kraj · **80**
-- [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/609190) – Banskobystrický kraj · **71**
 
 ## SDS - Smart Delivery Service SK, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-60 open jobs · 48 companies · Haszno Score 77/100
+61 open jobs · 48 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **73**/100
 
 ## Asmpt Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/129070) – Győr · **70**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/129070) – Győr · **66**
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -29,10 +29,11 @@ Haszno Score: **75**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **75**
 
-## Bardi Auto Zrt. (1)
+## Bardi Auto Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **82**
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **80**
 
 ## Bardon Bardon Kft. (1)
@@ -75,9 +76,9 @@ Haszno Score: **75**/100
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **81**
+- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **79**
 
 ## Eto Futball Kft. (1)
 
@@ -169,9 +170,9 @@ Haszno Score: **73**/100
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktáros / targoncavezető](https://haszno.com/hu/allasok/kulso/475857) – Győr · **73**
+- [Raktáros / targoncavezető](https://haszno.com/hu/allasok/kulso/475857) – Győr · **71**
 
 ## Lisi Automotive Hungary Kft. (1)
 
@@ -187,9 +188,9 @@ Haszno Score: **80**/100
 
 ## Mateco Hungary Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **83**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **76**
 
 ## Matusz Vad Zrt. (2)

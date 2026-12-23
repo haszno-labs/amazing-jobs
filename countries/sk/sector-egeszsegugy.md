@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-231 open jobs · 151 companies · Haszno Score 72/100
+230 open jobs · 151 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -651,12 +651,11 @@ Haszno Score: **72**/100
 - [Sestra na interné oddelenie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576535) – Trebišov · **72**
 - [Sestra na ambulancii - Pediatria - PLK ProCare Bory - Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/576326) – Bratislava · **74**
 
-## Persona Grata HR s.r.o. (2)
+## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **82**
-- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/588407) – Nitra · **77**
 
 ## Pokoj a zdravie, n.o. (1)
 

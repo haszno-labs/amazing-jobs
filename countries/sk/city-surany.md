@@ -1,6 +1,6 @@
 # Šurany · Slovakia – Szlovákia
 
-25 open jobs · 12 companies · Haszno Score 77/100
+24 open jobs · 12 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,7 +22,7 @@ Haszno Score: **82**/100
 
 - [Špecialista oddelenia (ž/m) - Šurany](https://haszno.com/hu/allasok/kulso/607501) – Šurany · **82**
 
-## GIB EnergyX Slovakia s.r.o. (12)
+## GIB EnergyX Slovakia s.r.o. (11)
 
 Haszno Score: **82**/100
 
@@ -36,7 +36,6 @@ Haszno Score: **82**/100
 - [Inžinier/ka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/581925) – Šurany · **79**
 - [Manažér/ka údržby nevýrobných zariadení](https://haszno.com/hu/allasok/kulso/579409) – Šurany · **79**
 - [Inžinier/ka výrobných zariadení - zameranie na zváranie](https://haszno.com/hu/allasok/kulso/575196) – Šurany · **82**
-- [Senior Inžinier/ka potrubných systémov a technických médií](https://haszno.com/hu/allasok/kulso/575190) – Šurany · **82**
 - [Nákupca Nepriameho materiálu](https://haszno.com/hu/allasok/kulso/567303) – Šurany · **82**
 
 ## HRONAN s.r.o. (1)

@@ -1,16 +1,14 @@
 # Portugal – Portugália
 
-47 open jobs · 33 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+47 open jobs · 33 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Fusion Consulting – Portugal · **77** · 🆕
 - [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Tether Operations Limited – Portugal · **88** · 🆕
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Gopuff – Portugal · **73** · 🆕
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Fusion Consulting – Portugal · **77** · 🆕
-- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Decskill – Lisbon, Portugal · **71** · 🆕
 
 ## Accenture (1)
 
@@ -78,7 +76,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **71**/100
 
-- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71** · 🆕
+- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71**
 
 ## Devoteam (1)
 
@@ -127,7 +125,7 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **77** · 🆕
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **77** · 🆕
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **77**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **77**
 
 ## Gopuff (1)

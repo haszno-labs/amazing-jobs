@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-37 open jobs · 19 companies · Haszno Score 76/100
+34 open jobs · 19 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,17 +60,14 @@ Haszno Score: **72**/100
 
 - [Vezetőségi tolmács (koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/72791) – Kornye · **72**
 
-## Mindrift (7)
+## Mindrift (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582995) – Hungary · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Hungary · remote · **78**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/571402) – Hungary · remote · **78**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/471600) – Hungary · remote · **76**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/372652) – Hungary · remote · **76**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/369442) – Hungary · remote · **76**
 
 ## One World Global Services (1)
 

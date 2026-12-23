@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-230 open jobs · 31 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+227 open jobs · 31 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,12 +54,11 @@ Haszno Score: **75**/100
 
 - [Senior Software Engineer - C Sharp / dot NET](https://haszno.com/hu/allasok/kulso/556394) – Zurich · **75**
 
-## adesso Schweiz AG (2)
+## adesso Schweiz AG (1)
 
 Haszno Score: **76**/100
 
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76**
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/523522) – Switzerland · **76**
 
 ## autocentrum gmbh (3)
 
@@ -257,7 +256,7 @@ Haszno Score: **70**/100
 
 - [Search Engine Evaluator - French (Switzerland)](https://haszno.com/hu/allasok/kulso/427704) – Switzerland · **70**
 
-## SBB CFF FFS (52)
+## SBB CFF FFS (50)
 
 Haszno Score: **71**/100
 
@@ -280,7 +279,6 @@ Haszno Score: **71**/100
 - [Lokführer\:in der Kat. B. 80–100 %](https://haszno.com/hu/allasok/kulso/617546) – Elvetia · **69**
 - [Quereinstieg Lokführer\:in Bauzug mit handwerklicher…](https://haszno.com/hu/allasok/kulso/617537) – Elvetia · **69**
 - [Vorarbeiter\:in Gleisbau](https://haszno.com/hu/allasok/kulso/617481) – Elvetia · **67**
-- [Quereinstieg in den Polizeiberuf - Ausbildung als…](https://haszno.com/hu/allasok/kulso/617473) – Elvetia · **69**
 - [Pilote de locomotive cat. B100 déjà formé (h/f/d)](https://haszno.com/hu/allasok/kulso/617472) – Elvetia · **69**
 - [Ausgebildete Lokführer\:in Kat. B100](https://haszno.com/hu/allasok/kulso/617466) – Elvetia · **71**
 - [Quereinstieg Sicherheitswärter\:in / Sicherheitschef\:in](https://haszno.com/hu/allasok/kulso/617459) – Elvetia · **69**
@@ -305,7 +303,6 @@ Haszno Score: **71**/100
 - [Chef·fe de team Assistance clientèle](https://haszno.com/hu/allasok/kulso/556138) – Elvetia · **72**
 - [Responsable de mandats entretien voie ferrée](https://haszno.com/hu/allasok/kulso/555050) – Elvetia · **72**
 - [Fachspezialist\:in Schaden](https://haszno.com/hu/allasok/kulso/549278) – Elvetia · **70**
-- [Assistant·e clientèle en charge du contrôle des titres de…](https://haszno.com/hu/allasok/kulso/549103) – Elvetia · **72**
 - [Assistant·e clientèle en charge du contrôle des titres de…](https://haszno.com/hu/allasok/kulso/549100) – Elvetia · **72**
 - [Kundenassistent\:in](https://haszno.com/hu/allasok/kulso/545300) – Elvetia · **76**
 - [Mitarbeiter\:in 3D-Geodaten &amp; Lichtraumprofil](https://haszno.com/hu/allasok/kulso/545295) – Elvetia · **72**

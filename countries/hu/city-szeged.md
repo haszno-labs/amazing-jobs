@@ -1,13 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-44 open jobs · 37 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+43 open jobs · 37 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Bafu Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -25,7 +24,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **78** · 🆕
+- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **78**
 
 ## Bonafarm Zrt. (1)
 
@@ -188,12 +187,11 @@ Haszno Score: **90**/100
 
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **90**
 
-## Shell Hungary Kereskedelmi Zrt. (2)
+## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434505) – Szeged · **78**
 
 ## Sherry Tavasz Kft. (1)
 

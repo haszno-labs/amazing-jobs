@@ -132,9 +132,9 @@ Haszno Score: **75**/100
 
 ## Szolnok Megyei Jogu Varos Onkormanyzata (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/484062) – Szolnok · **73**
+- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/484062) – Szolnok · **71**
 
 ## Tpa Hu Kft. (1)
 

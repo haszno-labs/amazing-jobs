@@ -1,6 +1,6 @@
 # Čadca · Slovakia – Szlovákia
 
-16 open jobs · 13 companies · Haszno Score 73/100
+15 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,12 +11,11 @@ Haszno Score: **83**/100
 - [Supervízor skladu a logistiky (m/ž)](https://haszno.com/hu/allasok/kulso/575228) – Podzávoz, Čadca · **82**
 - [Referent pre oblasť životného prostredia (m/ž)](https://haszno.com/hu/allasok/kulso/546380) – Podzávoz 3240, Čadca · **84**
 
-## ČSOB Finančná skupina (2)
+## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
-- [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/578978) – Čadca · **71**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 

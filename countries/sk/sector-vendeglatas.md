@@ -114,9 +114,9 @@ Haszno Score: **69**/100
 
 ## DHL Express (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **66**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
 
 ## EUROHOTEL a.s. (1)
 

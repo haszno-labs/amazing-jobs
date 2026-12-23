@@ -24,9 +24,9 @@ Haszno Score: **81**/100
 
 ## Flamstop Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Műszaki-beszerzési koordinátor](https://haszno.com/hu/allasok/kulso/475768) – Törökbálint · **78**
+- [Műszaki-beszerzési koordinátor](https://haszno.com/hu/allasok/kulso/475768) – Törökbálint · **76**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

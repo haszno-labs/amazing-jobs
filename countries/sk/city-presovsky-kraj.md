@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-40 open jobs · 24 companies · Haszno Score 75/100
+35 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,11 +60,10 @@ Haszno Score: **77**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa pre Prešovský kraj](https://haszno.com/hu/allasok/kulso/588061) – Prešovský kraj · **77**
 
-## EUROtruck, s.r.o. (2)
+## EUROtruck, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588377) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565291) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **80**
 
 ## Geis SK s.r.o. (3)
@@ -110,22 +109,18 @@ Haszno Score: **77**/100
 
 - [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
 
-## Persona Grata HR s.r.o. (5)
+## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/609047) – Prešovský kraj · **84**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **79**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/585072) – Prešovský kraj · **79**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/582325) – Prešovský kraj · **79**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/553754) – Prešovský kraj · **84**
 
-## Pharmonia s.r.o. (3)
+## Pharmonia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Medicínsky/a Reprezentant/ka - NEU, URO produkty](https://haszno.com/hu/allasok/kulso/633493) – Žilinský kraj, Prešovský kraj · **84**
-- [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/592660) – Žilinský kraj, Prešovský kraj · **79**
 - [Medicínsky/a Reprezentant/ka - severné SK](https://haszno.com/hu/allasok/kulso/580684) – Žilinský kraj, Prešovský kraj · **79**
 
 ## PRO Business Solutions s.r.o. (1)

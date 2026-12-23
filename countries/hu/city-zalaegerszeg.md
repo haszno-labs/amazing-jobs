@@ -39,11 +39,11 @@ Haszno Score: **81**/100
 
 ## Inter Cars Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **76**
+- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **74**
 
-## Otp Bank Nyrt. (1)
+## OTP Bank (1)
 
 Haszno Score: **88**/100
 

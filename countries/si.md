@@ -1,6 +1,6 @@
 # Slovenia – Szlovénia
 
-1,038 open jobs · 150 companies · Haszno Score 61/100 · 🆕 63 new in 24 h
+1,036 open jobs · 150 companies · Haszno Score 61/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1611,7 +1611,7 @@ Haszno Score: **57**/100
 
 - [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **57**
 
-## UKCLJ (43)
+## UKCLJ (41)
 
 Haszno Score: **63**/100
 
@@ -1629,7 +1629,6 @@ Haszno Score: **63**/100
 - [Srednja medicinska sestra v intenzivni negi (m/ž) Interna klinika - center za geriatrično medicino](https://haszno.com/hu/allasok/kulso/578289) – Ljubljana · **64**
 - [Srednja medicinska sestra v urgentni dejavnosti (m/ž) Interna klinika - Internistična prva pomoč](https://haszno.com/hu/allasok/kulso/578288) – Ljubljana · **64**
 - [Dipl. medicinska sestra v triaži urgentne dejavnosti (UC) (m/ž) Interna klinika, Internistična prva pomoč](https://haszno.com/hu/allasok/kulso/578287) – Ljubljana · **64**
-- [Srednja medicinska sestra v negovalni enoti v bolnišnični dejavnosti (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/549481) – Ljubljana · **59**
 - [Dipl. medicinska sestra v sterilizaciji v bolnišnični dejavnosti (m/ž) Oskrbovalne službe, Centralna sterilizacija](https://haszno.com/hu/allasok/kulso/548798) – Ljubljana · **59**
 - [Zdravnik specialist PPD3 (m/ž) Interna klinika - KO za revmatologijo](https://haszno.com/hu/allasok/kulso/548547) – Ljubljana · **59**
 - [Dipl. medicinska sestra v intenzivni negi (m/ž) Klinika za otorinolaringologijo in cervikofacialno kirurgijo](https://haszno.com/hu/allasok/kulso/548546) – Ljubljana · **59**
@@ -1652,7 +1651,6 @@ Haszno Score: **63**/100
 - [Dipl. babica v negovalni poporodni negi (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543706) – Ljubljana · **64**
 - [Dipl. babica v perinatalni ambulanti (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543705) – Ljubljana · **64**
 - [Dipl. babica v porodnem bloku ali IT III (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543704) – Ljubljana · **64**
-- [Dipl. babica v negovalni poporodni negi (m/ž) Ginekološka klinika, Klinični oddelek za perinatologijo](https://haszno.com/hu/allasok/kulso/543703) – Ljubljana · **64**
 - [Socialni delavec III - pripravnik (m/ž) Supas, služba za socialne zadeva](https://haszno.com/hu/allasok/kulso/543494) – Ljubljana · **64**
 - [Pomočnik (dietnega) kuharja III v ZSV (m/ž) Služba bolniške prehrane in dietoterapije](https://haszno.com/hu/allasok/kulso/543257) – Ljubljana · **64**
 - [Kuhar V (m/ž) Služba bolniške prehrane in dietoterapije](https://haszno.com/hu/allasok/kulso/543256) – Ljubljana · **64**

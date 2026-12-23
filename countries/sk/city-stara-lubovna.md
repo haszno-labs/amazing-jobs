@@ -1,6 +1,6 @@
 # Stará Ľubovňa · Slovakia – Szlovákia
 
-23 open jobs · 15 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+20 open jobs · 15 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,19 +8,16 @@
 
 - [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/639166) – ČSOB Finančná skupina – Stará Ľubovňa · **76** · 🆕
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/639166) – Stará Ľubovňa · **76** · 🆕
-- [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578244) – Stará Ľubovňa · **76**
-- [Reprezentant ČSOB Poisťovne pre Starú Ľubovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/575387) – Stará Ľubovňa · **74**
 
-## GAS Familia, s.r.o. (3)
+## GAS Familia, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Hľadáme precízneho účtovníka do nášho tímu](https://haszno.com/hu/allasok/kulso/585597) – Stará Ľubovňa · **77**
 - [Pracovná príležitosť pre technika výrobnej linky v stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/575189) – Prešovská 8, Stará Ľubovňa · **80**
 - [Hľadáme precízneho účtovníka do nášho tímu](https://haszno.com/hu/allasok/kulso/547905) – Stará Ľubovňa · **82**
 

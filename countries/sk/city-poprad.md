@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-99 open jobs · 70 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+98 open jobs · 70 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -349,12 +349,11 @@ Haszno Score: **69**/100
 
 - [Vodič/cestár, vodička/cestárka](https://haszno.com/hu/allasok/kulso/547685) – Poprad · **69**
 
-## SYNERGIE (2)
+## SYNERGIE (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Predajca nových áut](https://haszno.com/hu/allasok/kulso/610848) – Poprad · **76**
-- [Predajca nových áut](https://haszno.com/hu/allasok/kulso/588014) – Poprad · **71**
 
 ## Tatra Clima, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-174 open jobs · 120 companies · Haszno Score 73/100
+172 open jobs · 120 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,11 +49,10 @@ Haszno Score: **66**/100
 
 - [Cukrár/cukrárka](https://haszno.com/hu/allasok/kulso/582189) – Nám. Š. Moysesa, Banská Bystrica · **66**
 
-## Autocentrum AAA Auto a. s. (2)
+## Autocentrum AAA Auto a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/555598) – Banská Bystrica · **67**
 - [Klientský poradca / Klientská poradkyňa](https://haszno.com/hu/allasok/kulso/554781) – Banská Bystrica · **74**
 
 ## Autonovo, a. s. (1)
@@ -332,12 +331,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut/ka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/587956) – Banská Bystrica · **71**
 
-## Lepšia Práca (2)
+## Lepšia Práca (1)
 
 Haszno Score: **76**/100
 
 - [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608467) – Družby 14, Banská Bystrica · **76**
-- [Špecialista pre predaj a kontakt so zákazníkmi pre okres Banská Bystrica (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/545975) – Družby 14, Banská Bystrica · **76**
 
 ## LPP Slovakia, s.r.o. (1)
 

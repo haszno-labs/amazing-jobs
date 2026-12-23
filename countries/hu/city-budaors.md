@@ -185,7 +185,7 @@ Haszno Score: **71**/100
 
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **78**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **68**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **66**
 
 ## Veolia (3)
 

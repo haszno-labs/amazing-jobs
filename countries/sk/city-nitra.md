@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-353 open jobs · 182 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+349 open jobs · 182 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -516,11 +516,10 @@ Haszno Score: **67**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/579406) – Nitra · **67**
 
-## Jaguar Land Rover (5)
+## Jaguar Land Rover (4)
 
 Haszno Score: **73**/100
 
-- [Automechanik/čka](https://haszno.com/hu/allasok/kulso/591698) – Nitra · **71**
 - [Technik/čka údržby](https://haszno.com/hu/allasok/kulso/585786) – Nitra · **71**
 - [Výrobný pracovník / operátor/operátorka](https://haszno.com/hu/allasok/kulso/574968) – Nitra · **74**
 - [Retušér/ka vzhľadových a funkčných chýb na lakovni](https://haszno.com/hu/allasok/kulso/554658) – Nitra · **74**
@@ -627,13 +626,12 @@ Haszno Score: **84**/100
 
 - [Manažér Prevádzky (m/ž) \| SINSAY \| SHOPLAND \| TPP](https://haszno.com/hu/allasok/kulso/587067) – Nitra · **84**
 
-## Lugera &amp; Maklér spol.s r.o. (10)
+## Lugera &amp; Maklér spol.s r.o. (9)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/633292) – Nitra · **74** · 🆕
 - [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **74**
-- [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/544414) – Nitra · **65**
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/544408) – Nitra · **67**
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/544401) – Nitra · **71**
 - [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **71**
@@ -897,12 +895,11 @@ Haszno Score: **74**/100
 - [Lekár (špecialista) - Oftalmológ - PLK ProCare Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/567054) – Nitra · **74**
 - [Fyzioterapeut (skrátený úväzok, poobedné hodiny) - PLK ProCare Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/567038) – Nitra · **74**
 
-## Persona Grata HR s.r.o. (2)
+## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **82**
-- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/588407) – Nitra · **77**
 
 ## PERSONALITY, s.r.o. (7)
 
@@ -950,14 +947,13 @@ Haszno Score: **79**/100
 - [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **80**
 - [Skúšobný technik /Overovač tachografov](https://haszno.com/hu/allasok/kulso/566283) – Nitra · **78**
 
-## PROPLUSCO spol. s r. o. (5)
+## PROPLUSCO spol. s r. o. (4)
 
 Haszno Score: **74**/100
 
 - [Technická obsluha výrobných zariadení v Nitre. Mzda aj 2000 EUR a ďalšie benefity.](https://haszno.com/hu/allasok/kulso/636621) – Nitra · **76** · 🆕
 - [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/587215) – Nitra · **71**
 - [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/587207) – Nitra · **71**
-- [Technická obsluha výrobných zariadení v Nitre. Mzda aj 2000 EUR a ďalšie benefity.](https://haszno.com/hu/allasok/kulso/575075) – Nitra · **74**
 - [Technik vo výrobe plastových komponentov v Nitre.](https://haszno.com/hu/allasok/kulso/547525) – Nitra · **76**
 
 ## Prva ručna autoumyvaren s.r.o. (1)

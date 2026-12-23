@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-62 open jobs · 57 companies · Haszno Score 77/100
+63 open jobs · 57 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,10 +29,11 @@ Haszno Score: **74**/100
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **78**
 - [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **70**
 
-## Bkk Zrt. (1)
+## Bkk Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **77**
 
 ## Blackrock Hungary Kft. (1)

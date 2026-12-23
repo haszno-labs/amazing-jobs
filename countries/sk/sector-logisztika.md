@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-136 open jobs · 98 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+132 open jobs · 98 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,12 +192,10 @@ Haszno Score: **74**/100
 
 - [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **74**
 
-## EUROtruck, s.r.o. (4)
+## EUROtruck, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588377) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588376) – Banskobystrický kraj, Košický kraj · **77**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565291) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **80**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **80**
 
@@ -352,10 +350,10 @@ Haszno Score: **70**/100
 
 ## Lunys, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **82**
-- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **61**
+- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **56**
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 
@@ -589,13 +587,12 @@ Haszno Score: **73**/100
 - [Materials &amp; Production Planner](https://haszno.com/hu/allasok/kulso/585817) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
 - [Logistics Engineer](https://haszno.com/hu/allasok/kulso/576452) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **76**
 
-## Volvo Car Slovakia s. r. o. (3)
+## Volvo Car Slovakia s. r. o. (2)
 
 Haszno Score: **72**/100
 
 - [Logistics Engineer (VCK)](https://haszno.com/hu/allasok/kulso/555329) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **71**
 - [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/555192) – Volvo Car Košice, Valaliky · **73**
-- [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/549133) – Volvo Car Košice, Valaliky · **73**
 
 ## Webasto Convertibles Slovakia s.r.o. (1)
 
@@ -621,12 +618,11 @@ Haszno Score: **61**/100
 
 - [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **61**
 
-## ZF (2)
+## ZF (1)
 
 Haszno Score: **75**/100
 
 - [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **75**
-- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/560016) – Levice · **75**
 
 ## ZF Active Safety Slovakia s.r.o. (1)
 

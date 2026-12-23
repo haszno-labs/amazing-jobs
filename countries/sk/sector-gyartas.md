@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-467 open jobs · 266 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+454 open jobs · 266 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -289,11 +289,10 @@ Haszno Score: **72**/100
 
 - [Operátor / Operátorka výroby](https://haszno.com/hu/allasok/kulso/565672) – CTPark Prešov North, Vranovská, Prešov · **72**
 
-## DEKRA kvalifikácia a poradenstvo s.r.o. (3)
+## DEKRA kvalifikácia a poradenstvo s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
-- [Všeobecný operátor v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/596013) – Malý Krtíš · **73**
 - [Operátor výroby - montáž komponentov, obsluha CNC v Kechneci. Doprava z RV, KCH, TV, PO zabezpečená!](https://haszno.com/hu/allasok/kulso/588453) – Košice - okolie · **77**
 - [Všeobecný operátor v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/585147) – Malý Krtíš · **77**
 
@@ -862,12 +861,11 @@ Haszno Score: **73**/100
 
 - [Pridaj sa do rozvíjajúcej sa spoločnosti. Hľadáme šikovného operátora/ku s možnosťou rastu.](https://haszno.com/hu/allasok/kulso/594681) – LYRA GROUP s.r.o. / LYRA CHOCOLATE, Pri Parku, Ivanka pri Nitre · **73**
 
-## M Trading Slovakia, s.r.o. (2)
+## M Trading Slovakia, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [CNC operátor/stolár](https://haszno.com/hu/allasok/kulso/633597) – Kysucké Nové Mesto · **80**
-- [CNC operátor/stolár](https://haszno.com/hu/allasok/kulso/594674) – Kysucké Nové Mesto · **75**
 
 ## M.A. TRADE SK, s. r. o. (1)
 
@@ -988,12 +986,11 @@ Haszno Score: **67**/100
 
 - [Operátor vo výrobe formovaných dielov](https://haszno.com/hu/allasok/kulso/588311) – Rožňava · **67**
 
-## MEGGLE Slovakia s. r. o. (2)
+## MEGGLE Slovakia s. r. o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – Studená 35, Bratislava · **74**
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/554924) – Studená 35, Bratislava · **72**
 
 ## Metal Service Centre - IMC Slovakia, s.r.o. (1)
 
@@ -1081,11 +1078,10 @@ Haszno Score: **77**/100
 
 - [Operátor v elektrovýrobe](https://haszno.com/hu/allasok/kulso/590395) – Ulica na Hlinách 998/7, Nová Dubnica · **77**
 
-## Newport Group, a.s. (4)
+## Newport Group, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Lektor pre kurz Operátor výroby - Heľpa (okres Brezno) na dobu určitú 6 mesiacov](https://haszno.com/hu/allasok/kulso/595285) – Heľpa · **75**
 - [Suplujúci Lektor pre kurz Operátor výroby - Trebišov, Košice, Nové Zámky, Topoľčany, Nitra, Čadca, Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/548939) – Trebišov · **72**
 - [Lektor pre kurz Operátor výroby - Heľpa (okres Brezno) na dobu určitú 6 mesiacov](https://haszno.com/hu/allasok/kulso/546554) – Heľpa · **84**
 - [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Bardejov · **84**
@@ -1199,9 +1195,9 @@ Haszno Score: **77**/100
 
 - [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **77**
 
-## Persona Grata HR s.r.o. (15)
+## Persona Grata HR s.r.o. (6)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/609051) – Žilinský kraj · **84**
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/609048) – Banskobystrický kraj · **84**
@@ -1209,15 +1205,6 @@ Haszno Score: **81**/100
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **79**
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **79**
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **79**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/585072) – Prešovský kraj · **79**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/585071) – Banskobystrický kraj · **79**
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/585070) – Žilinský kraj · **79**
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/582327) – Žilinský kraj · **79**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/582326) – Banskobystrický kraj · **79**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/582325) – Prešovský kraj · **79**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/553754) – Prešovský kraj · **84**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/553753) – Banskobystrický kraj · **84**
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/553752) – Žilinský kraj · **84**
 
 ## Phoenix Services Slovensko s.r.o. (1)
 

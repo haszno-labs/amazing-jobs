@@ -9,7 +9,7 @@
 - [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
 
-## Aldi (1)
+## ALDI (1)
 
 Haszno Score: **82**/100
 
@@ -203,11 +203,11 @@ Haszno Score: **73**/100
 
 ## K H Bank Zrt. (3)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **88**
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **83**
-- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **83**
+- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **81**
 
 ## Keri Pharma Hungary Kft. (1)
 
@@ -330,10 +330,10 @@ Haszno Score: **76**/100
 
 ## Schaeffler Debrecen Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/475774) – Debrecen · **81**
-- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/475773) – Debrecen · **81**
+- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/475774) – Debrecen · **79**
+- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/475773) – Debrecen · **79**
 
 ## Schaeffler Motion Technologies Debrecen Kft. (1)
 

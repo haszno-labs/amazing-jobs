@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-40 open jobs · 23 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+39 open jobs · 23 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,12 +49,11 @@ Haszno Score: **62**/100
 - [Zástupca/kyňa vedúcej Supermarket COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567257) – Dolný Kubín · **62**
 - [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567256) – Dolný Kubín · **62**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
-- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/578981) – Dolný Kubín · **71**
 - [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **74**
 
 ## FONTANA, a.s. (2)

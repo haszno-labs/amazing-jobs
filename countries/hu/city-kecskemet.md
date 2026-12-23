@@ -1,14 +1,12 @@
 # Kecskemét · Hungary – Magyarország
 
-49 open jobs · 35 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+48 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Trenkwalder – Kecskemét · **77** · 🆕
-- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Padthaiwokbar Kft. – Kecskemét · **85** · 🆕
-- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Hovany Csoport – Kecskemét · **75** · 🆕
 
 ## ABB (1)
 
@@ -96,7 +94,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **75** · 🆕
+- [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **75**
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
@@ -170,7 +168,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **85** · 🆕
+- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **85**
 
 ## Pizza Forte Kft. (1)
 
@@ -190,11 +188,10 @@ Haszno Score: **70**/100
 
 - [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **70**
 
-## Shell Hungary Kereskedelmi Zrt. (2)
+## Shell Hungary Kereskedelmi Zrt. (1)
 
 Haszno Score: **85**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532423) – Kecskemét · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **85**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)

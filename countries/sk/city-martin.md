@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-67 open jobs · 51 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+64 open jobs · 51 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,13 +60,11 @@ Haszno Score: **67**/100
 
 - [Pracovník bezpečnostnej služby Martin](https://haszno.com/hu/allasok/kulso/553742) – Martin · **67**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/639163) – Martin · **76** · 🆕
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/578249) – Martin · **76**
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/575391) – Martin · **74**
 
 ## Daffer spol. s r.o. (1)
 
@@ -223,12 +221,11 @@ Haszno Score: **75**/100
 
 - [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **75**
 
-## PROPLUSCO spol. s r. o. (3)
+## PROPLUSCO spol. s r. o. (2)
 
 Haszno Score: **74**/100
 
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76** · 🆕
-- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/567292) – Martin · **74**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **72**
 
 ## SLOVCLEAN a.s. (1)

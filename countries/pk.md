@@ -23,9 +23,9 @@ Haszno Score: **75**/100
 
 ## Founder Institute (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **73**
+- [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **71**
 
 ## HR Ways (1)
 

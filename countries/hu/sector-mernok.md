@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-209 open jobs · 136 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+206 open jobs · 136 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -303,9 +303,9 @@ Haszno Score: **70**/100
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **81**
+- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **78**
 
 ## Hilti Hungaria Kft. (1)
 
@@ -752,10 +752,10 @@ Haszno Score: **76**/100
 
 ## Trenkwalder (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/490959) – Balassagyarmat · **72**
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/475772) – Tiszakecske · **72**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/475772) – Tiszakecske · **70**
 - [Field Service Engineer – EMEA (Self‑Employed)](https://haszno.com/hu/allasok/kulso/434439) – Hungary · **62**
 
 ## TRIGO (1)
@@ -789,7 +789,7 @@ Haszno Score: **79**/100
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **81**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**
 
-## Vat Vakuumventile AG (12)
+## Vat Vakuumventile AG (9)
 
 Haszno Score: **71**/100
 
@@ -801,10 +801,7 @@ Haszno Score: **71**/100
 - [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/450672) – Hungary · **70**
 - [Development Engineer - Control Systems](https://haszno.com/hu/allasok/kulso/434447) – Hungary · **70**
 - [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/434442) – Hungary · **70**
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/434440) – Hungary · **70**
-- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/434438) – Hungary · **70**
 - [Head of Engineering](https://haszno.com/hu/allasok/kulso/434413) – Hungary · **70**
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/434411) – Hungary · **70**
 
 ## Veeva Systems (1)
 

@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-151 open jobs · 99 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+148 open jobs · 99 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -256,13 +256,12 @@ Haszno Score: **71**/100
 
 - [Farmaceut/ka - Trenčín](https://haszno.com/hu/allasok/kulso/582065) – Trenčín · **71**
 
-## Lepšia Práca (3)
+## Lepšia Práca (2)
 
 Haszno Score: **74**/100
 
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/608468) – Vysokoškolákov 6, Trenčín · **76**
 - [Špecialista pre predaj a kontakt so zákazníkmi pre Trenčiansky kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/574748) – Bratislavská 31, Zlatovce, Trenčín · **71**
-- [Špecialista pre predaj a kontakt so zákazníkmi pre Žilinský kraj (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/557045) – Vysokoškolákov 6, Trenčín · **74**
 
 ## Letecké opravovne Trenčín, a.s. (1)
 
@@ -492,14 +491,12 @@ Haszno Score: **79**/100
 
 - [Obsluha CNC Laserového stroja/ohraňovacieho lisu](https://haszno.com/hu/allasok/kulso/552261) – Trenčín · **79**
 
-## SYNERGIE (4)
+## SYNERGIE (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/610853) – Trenčín · **72**
 - [Fyzioterapeut (na skrátený úväzok)](https://haszno.com/hu/allasok/kulso/610851) – Trenčín · **72**
-- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/588035) – Trenčín · **67**
-- [Fyzioterapeut (na skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588033) – Trenčín · **67**
 
 ## Tatra banka, a.s. (2)
 

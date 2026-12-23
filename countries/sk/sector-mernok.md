@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-707 open jobs · 358 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+702 open jobs · 358 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -142,11 +142,10 @@ Haszno Score: **75**/100
 
 - [Technik / technička automatizácie – servis a implementácia](https://haszno.com/hu/allasok/kulso/557753) – Žilina · **75**
 
-## ATALIAN SK s. r. o. (2)
+## ATALIAN SK s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Technik údržby / Elektrikár / Údržbár](https://haszno.com/hu/allasok/kulso/592681) – Bratislava · **69**
 - [Technik údržby / Elektrikár / Údržbár](https://haszno.com/hu/allasok/kulso/576508) – Bratislava · **72**
 
 ## AtB Pharma, s.r.o. (1)
@@ -784,7 +783,7 @@ Haszno Score: **84**/100
 
 - [Quality Engineer for Automotive](https://haszno.com/hu/allasok/kulso/633688) – Galanta · **84**
 
-## GIB EnergyX Slovakia s.r.o. (8)
+## GIB EnergyX Slovakia s.r.o. (7)
 
 Haszno Score: **81**/100
 
@@ -795,7 +794,6 @@ Haszno Score: **81**/100
 - [Elektrotechnický Inžinier - Stavebné odvetvie](https://haszno.com/hu/allasok/kulso/581926) – Nitriansky kraj · **79**
 - [Inžinier/ka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/581925) – Šurany · **79**
 - [Inžinier/ka výrobných zariadení - zameranie na zváranie](https://haszno.com/hu/allasok/kulso/575196) – Šurany · **82**
-- [Senior Inžinier/ka potrubných systémov a technických médií](https://haszno.com/hu/allasok/kulso/575190) – Šurany · **82**
 
 ## Gindre Komponenty, s.r.o. (1)
 
@@ -1031,10 +1029,10 @@ Haszno Score: **71**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **65**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **67**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **67**
+- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **69**
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 
@@ -1664,14 +1662,11 @@ Haszno Score: **69**/100
 - [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **67**
 - [Zástupca /-kyňa stavbyvedúceho pre inžinierske siete - junior](https://haszno.com/hu/allasok/kulso/584464) – Košice · **71**
 
-## Persona Grata HR s.r.o. (5)
+## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/609041) – Bratislava · **84**
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/592677) – Bratislava · **79**
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/585593) – Bratislava · **79**
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/582322) – Bratislava · **79**
 - [Senior strojný konštruktér/konštruktérka (M/Ž)](https://haszno.com/hu/allasok/kulso/582296) – Bratislava II · **79**
 
 ## PERSONALITY, s.r.o. (4)

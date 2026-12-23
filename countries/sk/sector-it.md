@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-512 open jobs · 232 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+510 open jobs · 233 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -774,6 +774,12 @@ Haszno Score: **66**/100
 
 - [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **66**
 
+## Kanadevia Inova (1)
+
+Haszno Score: **82**/100
+
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
+
 ## Kanadevia Inova Slovensko s.r.o. (4)
 
 Haszno Score: **81**/100
@@ -848,13 +854,13 @@ Haszno Score: **70**/100
 
 ## localhost s.r.o. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/592614) – Košice · **83**
 - [Lead Software Engineer Wanted!](https://haszno.com/hu/allasok/kulso/585075) – Remote work · **83**
 - [Scrum Master Wanted – Guide Teams to Greater Success](https://haszno.com/hu/allasok/kulso/582572) – Remote work · **81**
 - [Experienced Data Platform Engineer (SQL, AWS, Python)](https://haszno.com/hu/allasok/kulso/574827) – Remote work · **82**
-- [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **81**
+- [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **77**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
@@ -1128,14 +1134,11 @@ Haszno Score: **77**/100
 - [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **77**
 - [Senior Risk Data &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/557764) – Bratislava · **77**
 
-## Persona Grata HR s.r.o. (4)
+## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
 - [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/609042) – Ružinov · **84**
-- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/592680) – Ružinov · **79**
-- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/585589) – Ružinov · **79**
-- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/582324) – Ružinov · **79**
 
 ## PERSONALITY, s.r.o. (2)
 

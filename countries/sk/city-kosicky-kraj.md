@@ -1,6 +1,6 @@
 # Košický kraj · Slovakia – Szlovákia
 
-125 open jobs · 85 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+122 open jobs · 85 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,16 +78,14 @@ Haszno Score: **66**/100
 
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **66**
 
-## ČSOB Finančná skupina (6)
+## ČSOB Finančná skupina (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639164) – Prešovský kraj, Košický kraj · **76** · 🆕
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región východ (M/Ž)](https://haszno.com/hu/allasok/kulso/585166) – Prešovský kraj, Košický kraj · **69**
 - [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **69**
-- [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/578247) – Prešovský kraj, Košický kraj · **76**
-- [Reprezentant ČSOB Poisťovne pre východné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/575390) – Prešovský kraj, Košický kraj · **74**
 
 ## Danucem Slovensko a.s. (1)
 
@@ -137,11 +135,10 @@ Haszno Score: **80**/100
 
 - [Vodič/ka dodávky pre východné Slovensko](https://haszno.com/hu/allasok/kulso/575119) – Košický kraj · **80**
 
-## EUROtruck, s.r.o. (2)
+## EUROtruck, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/588376) – Banskobystrický kraj, Košický kraj · **77**
 - [Vodič kamiónu jazdenie linky SK - AT - SK, víkendy doma](https://haszno.com/hu/allasok/kulso/565290) – Banskobystrický kraj, Košický kraj · **80**
 
 ## EZ-ELEKTROSYSTÉMY Košice s.r.o. (1)

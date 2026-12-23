@@ -72,10 +72,10 @@ Haszno Score: **73**/100
 
 ## Magyar Allamkincstar (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **81**
-- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **83**
+- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **81**
 
 ## Mega Logistic Zrt. (1)
 

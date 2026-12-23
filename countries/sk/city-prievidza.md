@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-56 open jobs · 46 companies · Haszno Score 74/100
+55 open jobs · 46 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,12 +126,11 @@ Haszno Score: **64**/100
 
 - [Koordinátor skladu a eshopu](https://haszno.com/hu/allasok/kulso/588175) – Šumperská 62, Prievidza · **64**
 
-## Kaufland Slovenská republika v.o.s. (3)
+## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76**
-- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545781) – Prievidza · **67**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **71**
 
 ## KOVOK PRIEVIDZA, s.r.o. (1)

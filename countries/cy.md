@@ -1,12 +1,8 @@
 # Cyprus – Ciprus
 
-22 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+22 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Mayflower – Cyprus · **70** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -51,7 +47,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **70** · 🆕
+- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **70**
 
 ## SATUR TRAVEL a.s. (5)
 

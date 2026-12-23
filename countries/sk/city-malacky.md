@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-69 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+66 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,12 +66,11 @@ Haszno Score: **62**/100
 
 - [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **62**
 
-## Danucem Slovensko a.s. (2)
+## Danucem Slovensko a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
 - [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/608462) – Malacky · **84**
-- [Zmenový elektrikár/Zmenová elektrikárka](https://haszno.com/hu/allasok/kulso/590457) – Malacky · **79**
 
 ## DentLife Malacky s.r.o (1)
 
@@ -242,14 +241,12 @@ Haszno Score: **79**/100
 
 - [Malacky - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594990) – Malacky · **79**
 
-## SYNERGIE (4)
+## SYNERGIE (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/636655) – Malacky · **76** · 🆕
 - [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/636630) – Malacky · **76** · 🆕
-- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/579176) – Malacky · **71**
-- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/579174) – Malacky · **71**
 
 ## Takko Fashion Slovakia s. r. o. (1)
 

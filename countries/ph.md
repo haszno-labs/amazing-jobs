@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Outsource Recruiter – Philippines · **70** · 🆕
 - [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Forcepoint – Philippines · **75** · 🆕
@@ -22,9 +22,6 @@
 - [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – LiveAboard.com BV – Philippines · **78** · 🆕
 - [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – RecruitGo – Philippines · **73** · 🆕
 - [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Verified First – Philippines · **70** · 🆕
-- [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Outsource Access – Philippines · **73** · 🆕
-- [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Olivia Professional Solutions – Philippines · **70** · 🆕
-- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Access Offshoring Philippines, Inc. – Philippines · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -36,7 +33,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **78** · 🆕
+- [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **78**
 
 ## BEL USA (1)
 
@@ -257,13 +254,13 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Philippines · **70** · 🆕
+- [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Philippines · **70**
 
 ## Outsource Access (1)
 
 Haszno Score: **73**/100
 
-- [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Philippines · **73** · 🆕
+- [Inside Sales / Sales Ops Coordinator](https://haszno.com/hu/allasok/kulso/622405) – Philippines · **73**
 
 ## Outsource Recruiter (1)
 

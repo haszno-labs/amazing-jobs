@@ -1,6 +1,6 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-32 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+31 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut / farmaceutka do novej lekárne v Starom Meste](https://haszno.com/hu/allasok/kulso/633537) – Lekáreň Mariánska, Heydukova, Staré Mesto · **71**
 
-## BAM - EKO a.s. (2)
+## BAM - EKO a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/609072) – Sedlárska, Staré Mesto · **80**
-- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/590352) – Sedlárska, Staré Mesto · **75**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
 

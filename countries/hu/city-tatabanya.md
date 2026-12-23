@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Graboplast Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **73**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **71**
 
 ## Grundfos Magyarország Kft. (1)
 

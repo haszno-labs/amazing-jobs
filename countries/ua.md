@@ -1,17 +1,15 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 20 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+24 open jobs · 20 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – OSW Group – Ukraine · **73** · 🆕
 - [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Sigma Software – Ukraine · **73** · 🆕
 - [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – GT – Ukraine · remote · **76** · 🆕
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Boosta – Ukraine · **80** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – BrainStack – Ukraine · **70** · 🆕
-- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Valtech – Ukraine · **73** · 🆕
 
 ## Binance (2)
 
@@ -31,7 +29,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **70** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **70**
 
 ## Centro.team (1)
 
@@ -135,4 +133,4 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **73** · 🆕
+- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **73**

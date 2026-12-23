@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 25 companies · Haszno Score 74/100
+27 open jobs · 25 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,12 +100,11 @@ Haszno Score: **73**/100
 
 - [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **73**
 
-## Lidea Hungary Kft. (2)
+## Lidea Hungary Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **68**
-- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/261235) – Hungary · **70**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 

@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-73 open jobs · 57 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+71 open jobs · 57 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,12 +84,11 @@ Haszno Score: **76**/100
 
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76** · 🆕
 
-## Ceglédi Tankerületi Központ (2)
+## Ceglédi Tankerületi Központ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
 - [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **67**
-- [7 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/424545) – Hungary · **62**
 
 ## Cloudbeds (1)
 
@@ -196,10 +195,10 @@ Haszno Score: **65**/100
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **80**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **70**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
 
 ## Kecskemeti Szakkepzesi Centrum (2)
 
@@ -327,12 +326,11 @@ Haszno Score: **73**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **73**
 
-## Székesfehérvári Tankerületi Központ (2)
+## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
 - [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **72**
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/396117) – Hungary · **62**
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 

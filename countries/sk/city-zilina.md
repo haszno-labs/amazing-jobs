@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-251 open jobs · 151 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+250 open jobs · 151 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -156,13 +156,12 @@ Haszno Score: **76**/100
 - [QA Engineer - junior/medior m/f](https://haszno.com/hu/allasok/kulso/594482) – Kálov 356, Žilina · **75**
 - [QA Tester Brigádnik (študent/študentka / part-time)](https://haszno.com/hu/allasok/kulso/588116) – Kálov 356, Žilina · **77**
 
-## ČSOB Finančná skupina (3)
+## ČSOB Finančná skupina (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku ČSOB Žilina - OC Aupark (M/Ž)](https://haszno.com/hu/allasok/kulso/547118) – Žilina · **74**
-- [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/545066) – Žilina · **71**
 
 ## CURADEN Slovakia s.r.o. (1)
 

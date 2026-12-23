@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-125 open jobs · 80 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+124 open jobs · 80 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -296,14 +296,13 @@ Haszno Score: **81**/100
 
 - [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **81**
 
-## Mercurius Pro, o. c. p., a. s. (4)
+## Mercurius Pro, o. c. p., a. s. (3)
 
 Haszno Score: **74**/100
 
 - [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **74**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/574571) – Krasovského 13, Petržalka · **74**
 - [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/574570) – Krasovského 13, Petržalka · **74**
-- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/554077) – Krasovského 13, Petržalka · **74**
 
 ## Mestská časť Bratislava-Petržalka (7)
 

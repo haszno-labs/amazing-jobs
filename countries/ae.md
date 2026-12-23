@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+24 open jobs · 20 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -87,9 +87,9 @@ Haszno Score: **75**/100
 
 ## Help AG (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **75**
+- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **70**
 
 ## Lloyds Ventures (1)
 
@@ -97,12 +97,11 @@ Haszno Score: **65**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **65**
 
-## myAlfred (2)
+## myAlfred (1)
 
 Haszno Score: **76**/100
 
 - [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **76** · 🆕
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/552211) – Dubai, United Arab Emirates · **76**
 
 ## NVIDIA (1)
 

@@ -1,11 +1,12 @@
 # India
 
-170 open jobs · 121 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
+171 open jobs · 123 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Flix – Gurugram, Haryana, India · **78** · 🆕
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Accenture in India – Bengaluru, Karnataka, India · **73** · 🆕
 - [Senior Product Manager - Partner Experience (India)](https://haszno.com/hu/allasok/kulso/637968) – OSOME – India · **73** · 🆕
 - [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – Syneos Health India Private Limited – India · **88** · 🆕
@@ -34,11 +35,6 @@
 - [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – dell – India · **75** · 🆕
 - [Research &amp; Development Engineer - QA](https://haszno.com/hu/allasok/kulso/622390) – Motive – India · **77** · 🆕
 - [Market Data Product Specialist](https://haszno.com/hu/allasok/kulso/622402) – Numerix – India · **70** · 🆕
-- [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – Genpact – India · **75** · 🆕
-- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/622435) – Ralliant – India · **73** · 🆕
-- [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – Datavail – India · **70** · 🆕
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – Ovation Law Firm – India · **70** · 🆕
-- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – India · **85** · 🆕
 
 ## 30 Sundays (1)
 
@@ -50,7 +46,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – India · **85** · 🆕
+- [Area Sales Manager - Lab Chemicals](https://haszno.com/hu/allasok/kulso/622501) – India · **85**
 
 ## Abbott (1)
 
@@ -203,7 +199,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **70** · 🆕
+- [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **70**
 
 ## dell (1)
 
@@ -231,14 +227,13 @@ Haszno Score: **70**/100
 
 - [Media Analyst](https://haszno.com/hu/allasok/kulso/533996) – India · **70**
 
-## Ecolab (4)
+## Ecolab (3)
 
 Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **74**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **74**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555818) – Bengaluru East, Karnataka, India · **74**
 
 ## enterprisedb (1)
 
@@ -289,6 +284,12 @@ Haszno Score: **75**/100
 
 - [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **75**
 
+## Flix (1)
+
+Haszno Score: **78**/100
+
+- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **78** · 🆕
+
 ## Fortive (3)
 
 Haszno Score: **80**/100
@@ -309,11 +310,17 @@ Haszno Score: **73**/100
 
 - [AI Chatbot &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/574931) – New Delhi, Delhi, India · **73**
 
+## GE HealthCare (1)
+
+Haszno Score: **83**/100
+
+- [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **83**
+
 ## Genpact (1)
 
 Haszno Score: **75**/100
 
-- [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **75** · 🆕
+- [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **75**
 
 ## Ghost VFX (1)
 
@@ -551,7 +558,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **70** · 🆕
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **70**
 
 ## Parexel (1)
 
@@ -608,7 +615,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/622435) – India · **73** · 🆕
+- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/622435) – India · **73**
 
 ## Rare Carat (1)
 

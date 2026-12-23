@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-268 open jobs · 149 companies · Haszno Score 75/100 · 🆕 87 new in 24 h
+268 open jobs · 149 companies · Haszno Score 75/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (87)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
 
 - [Senior Data Scientist, Marketing Analytics (copy)](https://haszno.com/hu/allasok/kulso/637967) – TTEC Digital – Canada · **73** · 🆕
 - [Clinical Program Manager](https://haszno.com/hu/allasok/kulso/637969) – IT Advantage – Canada · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Security Incident Manager](https://haszno.com/hu/allasok/kulso/630804) – Instacart – Canada · remote · **80** · 🆕
 - [Specialist Account Executive - ZT Branch](https://haszno.com/hu/allasok/kulso/630806) – Zscaler – Canada · remote · **83** · 🆕
 - [Retail Partner Lead](https://haszno.com/hu/allasok/kulso/630808) – Instacart – Canada · remote · **78** · 🆕
-- … 47 more, marked 🆕 in the company list (all parts)
+- … 45 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -105,7 +105,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **75** · 🆕
+- [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **75**
 
 ## Banyan Software (1)
 
@@ -625,7 +625,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **77** · 🆕
+- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **77**
 
 ## MNP (1)
 
@@ -641,10 +641,10 @@ Haszno Score: **78**/100
 
 ## Motive (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Enterprise Account Executive- Quebec](https://haszno.com/hu/allasok/kulso/480847) – Canada · remote · **75**
-- [Enterprise Account Executive- Western Canada](https://haszno.com/hu/allasok/kulso/480845) – Canada · remote · **75**
+- [Enterprise Account Executive- Quebec](https://haszno.com/hu/allasok/kulso/480847) – Canada · remote · **73**
+- [Enterprise Account Executive- Western Canada](https://haszno.com/hu/allasok/kulso/480845) – Canada · remote · **73**
 
 ## Mozilla (2)
 

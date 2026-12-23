@@ -1,14 +1,12 @@
 # Argentina – Argentína
 
-43 open jobs · 28 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+44 open jobs · 29 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Softtek – Argentina · **75** · 🆕
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Softtek – Argentina · **75** · 🆕
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Softtek – Argentina · **75** · 🆕
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Pomelo – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
 
 ## Anyone AI (1)
 
@@ -134,6 +132,12 @@ Haszno Score: **70**/100
 
 - [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **70**
 
+## Pomelo (1)
+
+Haszno Score: **69**/100
+
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
+
 ## R/GA (1)
 
 Haszno Score: **73**/100
@@ -157,9 +161,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **75** · 🆕
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **75** · 🆕
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **75** · 🆕
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **75**
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **75**
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **75**
 
 ## Software Mind (1)
 

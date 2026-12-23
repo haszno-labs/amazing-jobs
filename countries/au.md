@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-52 open jobs · 39 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+53 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Humanforce – Melbourne, Victoria, Australia · **69** · 🆕
 - [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Airlock Digital – Australia · **70** · 🆕
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – LINC Education – Australia · **73** · 🆕
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – One World Global Services – Australia · **77** · 🆕
@@ -142,6 +143,12 @@ Haszno Score: **80**/100
 - [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **81**
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **83**
 - [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/439103) – Australia · remote · **76**
+
+## Humanforce (1)
+
+Haszno Score: **69**/100
+
+- [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Melbourne, Victoria, Australia · **69** · 🆕
 
 ## infisical (1)
 

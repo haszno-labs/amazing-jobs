@@ -1,15 +1,14 @@
 # Colombia – Kolumbia
 
-34 open jobs · 21 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+34 open jobs · 21 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Stefanini – Colombia · **77** · 🆕
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Check Point Software – Colombia · **75** · 🆕
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Applaudo – Colombia · **73** · 🆕
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Softtek – Colombia · **75** · 🆕
 
 ## Applaudo (1)
 
@@ -136,7 +135,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **75** · 🆕
+- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **75**
 
 ## Stefanini (1)
 

@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-45 open jobs · 34 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+43 open jobs · 34 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -150,19 +150,17 @@ Haszno Score: **70**/100
 
 - [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **70**
 
-## Persona Grata HR s.r.o. (2)
+## Persona Grata HR s.r.o. (1)
 
 Haszno Score: **81**/100
 
-- [Helpdesk operátor/ka (M/Ž)](https://haszno.com/hu/allasok/kulso/594485) – Bratislava III · **81**
 - [Helpdesk operátor/ka (M/Ž)](https://haszno.com/hu/allasok/kulso/582319) – Bratislava III · **81**
 
-## PROPLUSCO spol. s r. o. (2)
+## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78** · 🆕
-- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/560005) – Prešov · **76**
 
 ## Roche (1)
 

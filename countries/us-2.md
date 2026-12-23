@@ -1,35 +1,10 @@
 # United States – Egyesült Államok
 
-2,908 open jobs · 1,424 companies · Haszno Score 74/100 · 🆕 398 new in 24 h
+2,904 open jobs · 1,425 companies · Haszno Score 74/100 · 🆕 361 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Voting Rights Lab (1)
-
-Haszno Score: **70**/100
-
-- [Policy &amp; Legislative Tracking Associate (Remote, Permanent &amp; Temporary Roles)](https://haszno.com/hu/allasok/kulso/529687) – United States · **70**
-
-## Voyant Photonics (2)
-
-Haszno Score: **73**/100
-
-- [Photonics Layout Engineer (Onsite/Hybrid)](https://haszno.com/hu/allasok/kulso/631367) – United States · **73** · 🆕
-- [Senior Silicon Photonics Design Engineer](https://haszno.com/hu/allasok/kulso/631269) – United States · **73** · 🆕
-
-## VSP Vision (1)
-
-Haszno Score: **68**/100
-
-- [Director, Claim Intake and Payment Integrity](https://haszno.com/hu/allasok/kulso/431776) – United States · **68**
-
-## VT Enterprise (1)
-
-Haszno Score: **68**/100
-
-- [Technical Blogger, Writer (Telecommute)](https://haszno.com/hu/allasok/kulso/435840) – United States · **68**
 
 ## VulnCheck Inc. (1)
 
@@ -78,7 +53,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **77** · 🆕
+- [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **77**
 - [Senior Director, Technology Operations, Marketplace](https://haszno.com/hu/allasok/kulso/622337) – United States · **77** · 🆕
 - [(USA) Distinguished, Technical Program Manager](https://haszno.com/hu/allasok/kulso/582897) – United States · **77**
 - [(USA) Principal, Product Manager - Trip Experience and DSP](https://haszno.com/hu/allasok/kulso/582890) – United States · **77**
@@ -121,7 +96,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **70** · 🆕
+- [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **70**
 
 ## webAI (5)
 

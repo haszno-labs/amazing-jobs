@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-170 open jobs · 116 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+167 open jobs · 116 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -125,7 +125,7 @@ Haszno Score: **83**/100
 Haszno Score: **76**/100
 
 - [Greek Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/589083) – Budapest · **77**
-- [Dutch Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/484037) – Budapest · **77**
+- [Dutch Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/484037) – Budapest · **75**
 - [French speaking eSignature Customer Support Representative](https://haszno.com/hu/allasok/kulso/400966) – Budapest · **75**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (3)
@@ -136,15 +136,14 @@ Haszno Score: **73**/100
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/499399) – Hungary · **72**
 - [Diszpécser diákmunka Újpesten](https://haszno.com/hu/allasok/kulso/349666) – Hungary · **67**
 
-## Concentrix (7)
+## Concentrix (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Pécs · remote · **80** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/624267) – Pécs · **84** · 🆕
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **84**
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **84**
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/591645) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/526802) – Hungary · remote · **80**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/508862) – Hungary · **76**
 
@@ -154,12 +153,11 @@ Haszno Score: **78**/100
 
 - [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Dunaharaszti · **78**
 
-## DeutschAkademie (2)
+## DeutschAkademie (1)
 
 Haszno Score: **71**/100
 
 - [Customer Service Mitarbeiter\:in – Back Office 100% Remote](https://haszno.com/hu/allasok/kulso/264923) – Hungary · remote · **71**
-- [Customer Service Mitarbeiter\:in – Back Office 100% Remote](https://haszno.com/hu/allasok/kulso/264896) – Hungary · remote · **71**
 
 ## Doktor Domus Kft. (1)
 
@@ -195,9 +193,9 @@ Haszno Score: **81**/100
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **81**
+- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **79**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
@@ -248,12 +246,11 @@ Haszno Score: **62**/100
 
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **62**
 
-## Földi Nikolett EV (2)
+## Földi Nikolett EV (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Ügyfélkapcsolati tanácsadó](https://haszno.com/hu/allasok/kulso/522988) – Hungary · **70**
-- [Ügyfélkapcsolati tanácsadó](https://haszno.com/hu/allasok/kulso/497695) – Hungary · **65**
 
 ## Fressnapf Deutschland (1)
 
@@ -522,7 +519,7 @@ Haszno Score: **73**/100
 
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **73**
 
-## Otp Bank Nyrt. (6)
+## OTP Bank (6)
 
 Haszno Score: **84**/100
 
@@ -583,9 +580,9 @@ Haszno Score: **75**/100
 
 ## Rudi Transport Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Biatorbágy · **73**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Biatorbágy · **69**
 
 ## Sales Consulting (1)
 
