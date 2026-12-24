@@ -1,11 +1,12 @@
 # Belgium
 
-213 open jobs · 34 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+214 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Altia – Belgium · **70** · 🆕
 - [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – EMW, Inc. – Belgium · **78** · 🆕
 
 ## AB InBev (11)
@@ -30,6 +31,12 @@ Haszno Score: **71**/100
 
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **71**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **71**
+
+## Altia (1)
+
+Haszno Score: **70**/100
+
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **70** · 🆕
 
 ## ATENA (1)
 

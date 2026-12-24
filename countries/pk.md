@@ -71,9 +71,9 @@ Haszno Score: **75**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Bilingual Project Contributor (Sindhi / English)](https://haszno.com/hu/allasok/kulso/551646) – Pakistan · **77**
+- [Bilingual Project Contributor (Sindhi / English)](https://haszno.com/hu/allasok/kulso/551646) – Pakistan · **72**
 
 ## Taent Sphere 360 (1)
 

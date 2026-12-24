@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-582 open jobs · 74 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
+583 open jobs · 75 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – tesa – Poland · **73** · 🆕
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
@@ -24,21 +25,6 @@
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – LPP – Polonia · **74** · 🆕
 - [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – LPP – Polonia · **74** · 🆕
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – LPP – Polonia · **74** · 🆕
-- [Specjalista / Specjalistka ds. Wdrożeń Ubezpieczeń](https://haszno.com/hu/allasok/kulso/645449) – Lux Med – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645452) – Lux Med – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645453) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645454) – Lux Med – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645455) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645456) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645457) – Lux Med – Polonia · **74** · 🆕
-- [Psychoterapeuta / Psychoterapeutka](https://haszno.com/hu/allasok/kulso/645459) – Lux Med – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645460) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645461) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645462) – Lux Med – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (Periodontologia)](https://haszno.com/hu/allasok/kulso/645463) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (endodoncja)](https://haszno.com/hu/allasok/kulso/645464) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Lux Med – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Lux Med – Polonia · **74** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -152,9 +138,9 @@ Haszno Score: **73**/100
 
 ## Avenga (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **77**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **72**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **72**
 - [Senior AI Engineer (AI Agents &amp; Consulting)](https://haszno.com/hu/allasok/kulso/447992) – Poland · **70**
 
@@ -400,9 +386,9 @@ Haszno Score: **75**/100
 
 ## Kodland (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **77**
+- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **72**
 
 ## Ledgebrook (1)
 
@@ -559,21 +545,21 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (endodoncja)](https://haszno.com/hu/allasok/kulso/645464) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (Periodontologia)](https://haszno.com/hu/allasok/kulso/645463) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645462) – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645461) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645460) – Polonia · **74** · 🆕
-- [Psychoterapeuta / Psychoterapeutka](https://haszno.com/hu/allasok/kulso/645459) – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645457) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645456) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645455) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645454) – Polonia · **72** · 🆕
-- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645453) – Polonia · **74** · 🆕
-- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645452) – Polonia · **72** · 🆕
-- [Specjalista / Specjalistka ds. Wdrożeń Ubezpieczeń](https://haszno.com/hu/allasok/kulso/645449) – Polonia · **72** · 🆕
+- [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Polonia · **74**
+- [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Polonia · **74**
+- [Dentysta / Dentystka (endodoncja)](https://haszno.com/hu/allasok/kulso/645464) – Polonia · **74**
+- [Dentysta / Dentystka (Periodontologia)](https://haszno.com/hu/allasok/kulso/645463) – Polonia · **74**
+- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645462) – Polonia · **72**
+- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645461) – Polonia · **74**
+- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645460) – Polonia · **74**
+- [Psychoterapeuta / Psychoterapeutka](https://haszno.com/hu/allasok/kulso/645459) – Polonia · **72**
+- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645457) – Polonia · **74**
+- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645456) – Polonia · **74**
+- [Dentysta / Dentystka (ortodoncja)](https://haszno.com/hu/allasok/kulso/645455) – Polonia · **74**
+- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645454) – Polonia · **72**
+- [Dentysta / Dentystka (endodoncja pod mikroskopem)](https://haszno.com/hu/allasok/kulso/645453) – Polonia · **74**
+- [Dentysta / Dentystka (praca w soboty)](https://haszno.com/hu/allasok/kulso/645452) – Polonia · **72**
+- [Specjalista / Specjalistka ds. Wdrożeń Ubezpieczeń](https://haszno.com/hu/allasok/kulso/645449) – Polonia · **72**
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/622023) – Polonia · **71**
 - [Asystent / Asystentka Stomatologiczna](https://haszno.com/hu/allasok/kulso/622018) – Polonia · **71**
 - [Pielęgniarz / Pielęgniarka - Warszawa (ul. Prosta 51)](https://haszno.com/hu/allasok/kulso/622017) – Polonia · **67**
@@ -682,9 +668,9 @@ Haszno Score: **75**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **72**
 
 ## Mirek s.r.o. (1)
 
@@ -964,6 +950,12 @@ Haszno Score: **77**/100
 Haszno Score: **88**/100
 
 - [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Poland · **88**
+
+## tesa (1)
+
+Haszno Score: **73**/100
+
+- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **73** · 🆕
 
 ## Veeam Software (1)
 

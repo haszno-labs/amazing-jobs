@@ -1,20 +1,22 @@
 # Argentina – Argentína
 
-53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **73** · 🆕
+- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Sweetcarolinatravels – Argentina · **75** · 🆕
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – R/GA Careers Page – Argentina · **70** · 🆕
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – R/GA – Argentina · remote · **76** · 🆕
 - [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Enterprise Management Solutions, Inc. – Argentina · **78** · 🆕
 
 ## Anyone AI (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **77**
+- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **72**
 
 ## Areti Bank (1)
 
@@ -24,9 +26,9 @@ Haszno Score: **78**/100
 
 ## Avenga (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **77**
+- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **72**
 - [Principal Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/464759) – Argentina · **70**
 
 ## Baufest (1)
@@ -113,11 +115,11 @@ Haszno Score: **68**/100
 
 ## Mindrift (3)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **72**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **72**
 
 ## Mitto (1)
 
@@ -136,13 +138,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **73**
-
-## Mutt Data (2)
-
-Haszno Score: **68**/100
-
-- [Data Engineer Lead dl](https://haszno.com/hu/allasok/kulso/443984) – Argentina · **68**
-- [Data Engineer Senior dl](https://haszno.com/hu/allasok/kulso/443939) – Argentina · **68**
 
 ## Newsweek (5)
 
@@ -173,6 +168,12 @@ Haszno Score: **76**/100
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **76**
 
+## R/GA Careers Page (1)
+
+Haszno Score: **70**/100
+
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **70** · 🆕
+
 ## Silver.dev (2)
 
 Haszno Score: **74**/100
@@ -194,11 +195,12 @@ Haszno Score: **63**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
 
-## Sweetcarolinatravels (1)
+## Sweetcarolinatravels (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **73** · 🆕
+- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **75** · 🆕
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **75** · 🆕
 
 ## The Ward Law Group (1)
 

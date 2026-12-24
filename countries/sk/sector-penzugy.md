@@ -130,9 +130,9 @@ Haszno Score: **60**/100
 
 ## Confidential Company (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **61**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
 
 ## Constellium Automotive Žilina, s.r.o. (1)
 

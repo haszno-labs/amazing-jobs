@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-521 open jobs · 328 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
+523 open jobs · 330 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Senior Product Manager - Fully Remote Job](https://haszno.com/hu/allasok/kulso/662158) – Openprovider – Bulgaria, Croatia, Greece, Hungary, Lithuania, Morocco, Poland, Portugal, Serbia, Ukraine · **70** · 🆕
+- [Delivery Manager (Datacenter Field Services) - Hungary](https://haszno.com/hu/allasok/kulso/662162) – Rebootmonkey – Hungary · **70** · 🆕
 - [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Finance Sales Hungary Kft. – Veszprém · **83** · 🆕
 - [Régióvezető](https://haszno.com/hu/allasok/kulso/660606) – Saga Foods Zrt. – Hungary · **70** · 🆕
 - [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/660543) – Helbling Technik AG – Hungary · **73** · 🆕
@@ -1511,6 +1513,12 @@ Haszno Score: **76**/100
 
 - [Customer Performance Manager - Hungary](https://haszno.com/hu/allasok/kulso/644154) – Budapest · **76**
 
+## Openprovider (1)
+
+Haszno Score: **70**/100
+
+- [Senior Product Manager - Fully Remote Job](https://haszno.com/hu/allasok/kulso/662158) – Bulgaria, Croatia, Greece, Hungary, Lithuania, Morocco, Poland, Portugal, Serbia, Ukraine · **70** · 🆕
+
 ## OTP Bank (4)
 
 Haszno Score: **85**/100
@@ -1673,6 +1681,12 @@ Haszno Score: **64**/100
 Haszno Score: **73**/100
 
 - [PPC Operations lead / Head of PPC](https://haszno.com/hu/allasok/kulso/459070) – Budapest · **73**
+
+## Rebootmonkey (1)
+
+Haszno Score: **70**/100
+
+- [Delivery Manager (Datacenter Field Services) - Hungary](https://haszno.com/hu/allasok/kulso/662162) – Hungary · **70** · 🆕
 
 ## Reed Magyarország Kft. (1)
 

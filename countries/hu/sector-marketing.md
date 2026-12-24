@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-192 open jobs · 122 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+193 open jobs · 123 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -626,6 +626,12 @@ Haszno Score: **63**/100
 
 - [Regional Digital Campaign Expert (Maternity Cover)](https://haszno.com/hu/allasok/kulso/539281) – Hungary · **65**
 - [Digital Campaign Specialist](https://haszno.com/hu/allasok/kulso/539276) – Hungary · **61**
+
+## Rossmann HU (1)
+
+Haszno Score: **84**/100
+
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **84**
 
 ## Rossmann Magyarország Kft. (1)
 

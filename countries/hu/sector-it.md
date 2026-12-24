@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-375 open jobs · 216 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+375 open jobs · 216 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Swissquote Bank SA – Hungary · **70** · 🆕
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
@@ -22,7 +22,6 @@
 - [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Commit Smart Kft. – Veszprém · **78** · 🆕
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/650808) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – EUROAPI – Budapest · **76** · 🆕
-- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Adverteyes – Hungary · remote · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **73** · 🆕
+- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **73**
 
 ## Advocate Business Consulting Informatikai Kft. (2)
 

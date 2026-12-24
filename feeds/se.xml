@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T17:11:32.124Z</updated>
+  <updated>2026-12-24T20:11:41.258Z</updated>
+  <entry>
+    <title>Staff AI Engineer, Grafana AI/ML | Sweden | Remote – Grafana Labs</title>
+    <id>https://haszno.com/hu/allasok/kulso/662694</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662694"/>
+    <published>2026-12-24T19:42:27.376Z</published>
+    <updated>2026-12-24T19:42:27.376Z</updated>
+    <summary>Stockholm, Stockholm County, Sweden · remote · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Lokalvårdare – George Städfirma AB</title>
     <id>https://haszno.com/hu/allasok/kulso/659347</id>
@@ -397,13 +405,5 @@
     <published>2026-12-24T10:06:55.000Z</published>
     <updated>2026-12-24T10:06:55.000Z</updated>
     <summary>Jönköping · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Kock – SH i Norrköping AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/654848</id>
-    <link href="https://haszno.com/hu/allasok/kulso/654848"/>
-    <published>2026-12-24T09:32:25.000Z</published>
-    <updated>2026-12-24T09:32:25.000Z</updated>
-    <summary>Norrköping · Haszno Score 77/100</summary>
   </entry>
 </feed>

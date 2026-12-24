@@ -1,11 +1,13 @@
 # Spain – Spanyolország
 
-184 open jobs · 77 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+182 open jobs · 76 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
+- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
 - [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Grupo NS – Spain · **73** · 🆕
 - [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Veeam Software – Spain · remote · **80** · 🆕
@@ -69,6 +71,12 @@ Haszno Score: **76**/100
 
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **76**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **76**
+
+## Arsys (1)
+
+Haszno Score: **70**/100
+
+- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **70** · 🆕
 
 ## Baufest (1)
 
@@ -298,9 +306,9 @@ Haszno Score: **70**/100
 
 ## Magnific (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **75**
+- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **70**
 
 ## Manbau (1)
 
@@ -310,12 +318,12 @@ Haszno Score: **70**/100
 
 ## Mindrift (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **72**
 
 ## Moniepoint (1)
 
@@ -330,17 +338,12 @@ Haszno Score: **75**/100
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Spain · **77**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **72**
 
-## Nombre (1)
+## Nombre (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Máster en Deporte y Discapacidad](https://haszno.com/hu/allasok/kulso/464636) – Spain · **65**
-
-## nVent (1)
-
-Haszno Score: **71**/100
-
-- [Territory Account Manager - nVent Data Center Solutions](https://haszno.com/hu/allasok/kulso/443913) – Spain · **71**
+- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **75** · 🆕
+- [Máster en Deporte y Discapacidad](https://haszno.com/hu/allasok/kulso/464636) – Spain · **68**
 
 ## OCX (1)
 
@@ -387,11 +390,11 @@ Haszno Score: **75**/100
 
 ## Productive Playhouse (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77**
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77**
-- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **77**
+- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **72**
 
 ## Prodware Netherlands (1)
 
@@ -517,11 +520,11 @@ Haszno Score: **72**/100
 
 ## TECDATA ENGINEERING (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **78**
 - [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **78**
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **78**
+- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **73**
 
 ## Tremendous (1)
 
@@ -550,12 +553,6 @@ Haszno Score: **80**/100
 
 - [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Spain · remote · **80** · 🆕
 
-## Veeva Systems (1)
-
-Haszno Score: **73**/100
-
-- [Product Owner (Link Key Accounts)](https://haszno.com/hu/allasok/kulso/443995) – Spain · **73**
-
 ## Verint (1)
 
 Haszno Score: **75**/100
@@ -575,16 +572,14 @@ Haszno Score: **76**/100
 - [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **76**
 - [Legal Counsel (German-Speaking)](https://haszno.com/hu/allasok/kulso/459846) – Spain · remote · **75**
 
-## Welo Global (9)
+## Welo Global (7)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Spain · **80**
 - [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **81**
 - [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Spain · remote · **81**
 - [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572727) – Spain · remote · **81**
 - [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **81**
-- [Alpheratz Project - Basque (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/443986) – Spain · **73**
-- [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/443946) – Spain · **73**
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **74**
 - [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **74**

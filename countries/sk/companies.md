@@ -1555,9 +1555,9 @@ Haszno Score: **65**/100
 
 ## Arch Telecom (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **71**
+- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **66**
 
 ## ARCH&amp;CRAFTS s.r.o. (1)
 
@@ -4428,10 +4428,11 @@ Haszno Score: **69**/100
 
 - [Pán učiteľ alebo pani učiteľka matematiky](https://haszno.com/hu/allasok/kulso/557068) – Školská 1661/4, Hviezdoslavov · **69**
 
-## Cisco (1)
+## Cisco (2)
 
 Haszno Score: **80**/100
 
+- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **80**
 - [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **80**
 
 ## City Dental Clinic s.r.o. (2)
@@ -4713,9 +4714,9 @@ Haszno Score: **78**/100
 
 ## Confidential Company (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **61**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
 
 ## Constellium Automotive Žilina, s.r.o. (2)
 
@@ -5634,10 +5635,11 @@ Haszno Score: **60**/100
 - [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **60**
 - [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
 
-## Deloitte (14)
+## Deloitte (15)
 
 Haszno Score: **66**/100
 
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **78**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80** · 🆕
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
@@ -6512,9 +6514,9 @@ Haszno Score: **66**/100
 
 ## DSV - Global Transport and Logistics (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **71**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **66**
 
 ## DSV Road s. r. o. (3)
 

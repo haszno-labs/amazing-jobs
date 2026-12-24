@@ -19,9 +19,9 @@ Haszno Score: **77**/100
 
 ## Berlitz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **73**
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **75**
 
 ## Bjak (2)
 
@@ -68,9 +68,9 @@ Haszno Score: **81**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Bilingual Project Contributor (Malay / English)](https://haszno.com/hu/allasok/kulso/551595) – Malaysia · **77**
+- [Bilingual Project Contributor (Malay / English)](https://haszno.com/hu/allasok/kulso/551595) – Malaysia · **72**
 - [Malay Language Project Contributor](https://haszno.com/hu/allasok/kulso/533838) – Malaysia · **72**
 
 ## Respond.io (1)

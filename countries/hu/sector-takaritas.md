@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-53 open jobs · 39 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+51 open jobs · 38 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,12 +65,11 @@ Haszno Score: **76**/100
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **78**
 - [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **73**
 
-## Debreceni Javítóintézet (2)
+## Debreceni Javítóintézet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **80**/100
 
 - [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **80**
-- [Takarító](https://haszno.com/hu/allasok/kulso/416133) – Hungary · **60**
 
 ## Debreceni Tankerületi Központ (1)
 
@@ -164,12 +163,6 @@ Haszno Score: **79**/100
 Haszno Score: **85**/100
 
 - [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **85**
-
-## Mezőkövesdi Tankerületi Központ (1)
-
-Haszno Score: **59**/100
-
-- [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **59**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 

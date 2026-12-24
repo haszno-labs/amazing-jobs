@@ -1,6 +1,6 @@
 # Bolivia – Bolívia
 
-7 open jobs · 4 companies · Haszno Score 76/100
+7 open jobs · 4 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,12 +18,12 @@ Haszno Score: **70**/100
 
 ## Mindrift (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593046) – Bolivia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582854) – Bolivia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573494) – Bolivia · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551572) – Bolivia · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551572) – Bolivia · **72**
 
 ## Neolytix (1)
 

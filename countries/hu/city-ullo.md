@@ -1,6 +1,6 @@
 # Üllő · Hungary – Magyarország
 
-15 open jobs · 7 companies · Haszno Score 82/100
+16 open jobs · 7 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,10 +28,11 @@ Haszno Score: **78**/100
 
 - [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **78**
 
-## Rossmann HU (2)
+## Rossmann HU (3)
 
 Haszno Score: **83**/100
 
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **84**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **82**
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **84**
 

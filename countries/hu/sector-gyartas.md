@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-304 open jobs · 204 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+302 open jobs · 202 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,12 +60,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/467501) – Detk · **73**
-
-## AmRest Holdings SE (1)
-
-Haszno Score: **74**/100
-
-- [Junior Műszakvezető - Cegléd](https://haszno.com/hu/allasok/kulso/443590) – Cegléd · **74**
 
 ## Asmpt Magyarország Kft. (1)
 
@@ -936,9 +930,9 @@ Haszno Score: **80**/100
 
 ## Opus Cégcsoport (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **80**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **75**
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **67**
 
 ## Opus Titasz Zrt. (4)
@@ -949,12 +943,6 @@ Haszno Score: **82**/100
 - [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **81**
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **81**
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490909) – Balmazujvaros · **81**
-
-## OSI International Holding GmbH (1)
-
-Haszno Score: **65**/100
-
-- [Minőségbiztosítási csoportvezető](https://haszno.com/hu/allasok/kulso/443589) – Hungary · **65**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

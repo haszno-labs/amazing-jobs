@@ -1,14 +1,24 @@
 # Ireland – Írország
 
-47 open jobs · 32 companies · Haszno Score 75/100
+48 open jobs · 33 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Action1 – Ireland · **78** · 🆕
 
 ## 8 West Consulting (1)
 
 Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **70**
+
+## Action1 (1)
+
+Haszno Score: **78**/100
+
+- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **78** · 🆕
 
 ## Ajax Systems (1)
 

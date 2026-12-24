@@ -1,12 +1,18 @@
 # India
 
-252 open jobs · 170 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+244 open jobs · 165 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Solytics Partners – Pune Division, Maharashtra, India · **73** · 🆕
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – Lux Decor Collection – India · **70** · 🆕
+- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – First Advantage – India · **75** · 🆕
 - [Sr. Specialist, AI Engineering](https://haszno.com/hu/allasok/kulso/661757) – MSD – Hyderabad, Telangana, India · **76** · 🆕
+- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – Eurofins – India · **77** · 🆕
+- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – CrucialLogics – India · **73** · 🆕
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – Fortrea – India · **77** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – Abbott – India · **77** · 🆕
@@ -87,14 +93,13 @@ Haszno Score: **76**/100
 - [Instrumentation Design - Oil and Gas (Mumbai) (India, Any Where In India, IN)](https://haszno.com/hu/allasok/kulso/456303) – India · **76**
 - [TALENT ACQUISITION OFFICER - HO (India, Any Where In India, IN)](https://haszno.com/hu/allasok/kulso/456213) – India · **76**
 
-## Akamai Technologies (4)
+## Akamai Technologies (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Software Development Engineer in Test](https://haszno.com/hu/allasok/kulso/573569) – India · **77**
 - [Site Reliability Engineer II..](https://haszno.com/hu/allasok/kulso/573567) – India · **77**
 - [Software Engineer.Senior II](https://haszno.com/hu/allasok/kulso/573476) – India · **77**
-- [Senior Site Reliability Engineer (Linux)](https://haszno.com/hu/allasok/kulso/443977) – India · **70**
 
 ## Alimentiv (1)
 
@@ -146,12 +151,6 @@ Haszno Score: **80**/100
 Haszno Score: **68**/100
 
 - [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/447995) – India · **68**
-
-## Atlassian (1)
-
-Haszno Score: **70**/100
-
-- [Principal Analyst, Sales Operations - APAC](https://haszno.com/hu/allasok/kulso/443849) – India · **70**
 
 ## Axalta (1)
 
@@ -285,11 +284,11 @@ Haszno Score: **71**/100
 
 - [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **71**
 
-## Cosben Engineering Pvt. Ltd. (1)
+## CrucialLogics (1)
 
 Haszno Score: **73**/100
 
-- [Sales Manager - Chennai](https://haszno.com/hu/allasok/kulso/443921) – India · **73**
+- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **73** · 🆕
 
 ## CSG (1)
 
@@ -356,12 +355,6 @@ Haszno Score: **75**/100
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **74**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **74**
 
-## Elsevier (1)
-
-Haszno Score: **68**/100
-
-- [Senior Data Analyst II](https://haszno.com/hu/allasok/kulso/443919) – India · **68**
-
 ## Ergomed (1)
 
 Haszno Score: **80**/100
@@ -374,10 +367,11 @@ Haszno Score: **62**/100
 
 - [Freelancer Talent Panel](https://haszno.com/hu/allasok/kulso/368333) – India · **62**
 
-## Eurofins (1)
+## Eurofins (2)
 
 Haszno Score: **77**/100
 
+- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **77** · 🆕
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **77** · 🆕
 
 ## EXL (7)
@@ -394,16 +388,16 @@ Haszno Score: **72**/100
 
 ## EY (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552210) – Kochi, Kerala, India · **78**
+- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552210) – Kochi, Kerala, India · **73**
 - [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **78**
 
-## FairMoney (1)
+## First Advantage (1)
 
-Haszno Score: **65**/100
+Haszno Score: **75**/100
 
-- [Senior Risk Analyst - Android Lending](https://haszno.com/hu/allasok/kulso/443926) – India · **65**
+- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **75** · 🆕
 
 ## Flexiple (1)
 
@@ -432,6 +426,12 @@ Haszno Score: **78**/100
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573423) – India · **80**
 - [Software Engineering](https://haszno.com/hu/allasok/kulso/464675) – India · **73**
 
+## Fortrea (1)
+
+Haszno Score: **77**/100
+
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **77** · 🆕
+
 ## Fresh Prints (1)
 
 Haszno Score: **77**/100
@@ -450,11 +450,12 @@ Haszno Score: **83**/100
 
 - [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **83**
 
-## Genpact (1)
+## Genpact (2)
 
 Haszno Score: **75**/100
 
 - [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **75**
+- [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **75**
 
 ## Ghost VFX (1)
 
@@ -475,12 +476,6 @@ Haszno Score: **80**/100
 Haszno Score: **65**/100
 
 - [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – India · **65**
-
-## Globalization Partners (1)
-
-Haszno Score: **68**/100
-
-- [Principal Data Scientist](https://haszno.com/hu/allasok/kulso/443888) – India · **68**
 
 ## Gold Standard (1)
 
@@ -582,18 +577,6 @@ Haszno Score: **73**/100
 - [SRE - Security Engineer](https://haszno.com/hu/allasok/kulso/573524) – India · **73**
 - [Spark Developer](https://haszno.com/hu/allasok/kulso/573523) – India · **73**
 
-## Integrella IT Consulting PL (1)
-
-Haszno Score: **65**/100
-
-- [Integration Architect](https://haszno.com/hu/allasok/kulso/443918) – India · **65**
-
-## Jeeves (1)
-
-Haszno Score: **68**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/444015) – India · **68**
-
 ## JumpCloud (1)
 
 Haszno Score: **77**/100
@@ -636,6 +619,12 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – Serilingampalli, Telangana, India · **75** · 🆕
+
+## Lux Decor Collection (1)
+
+Haszno Score: **70**/100
+
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **70** · 🆕
 
 ## Mactores (2)
 
@@ -700,12 +689,6 @@ Haszno Score: **67**/100
 - [Associate Specialist - AI Engineer, Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525342) – India · **63**
 - [Associate Specialist, AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525337) – India · **65**
 
-## Nagarro (1)
-
-Haszno Score: **73**/100
-
-- [Senior Engineer](https://haszno.com/hu/allasok/kulso/443852) – India · **73**
-
 ## NTT DATA North America (1)
 
 Haszno Score: **66**/100
@@ -729,12 +712,6 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Senior Developer Relations Manager](https://haszno.com/hu/allasok/kulso/569193) – India · **77**
-
-## One World Global Services (1)
-
-Haszno Score: **70**/100
-
-- [Somali/Swahili \:Interpreter](https://haszno.com/hu/allasok/kulso/443920) – India · **70**
 
 ## Optum India (1)
 
@@ -760,12 +737,11 @@ Haszno Score: **70**/100
 
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/622487) – India · **70**
 
-## Parexel (2)
+## Parexel (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **80**
-- [Program Coordinator](https://haszno.com/hu/allasok/kulso/443869) – India · **73**
 
 ## PATH (1)
 
@@ -873,14 +849,6 @@ Haszno Score: **73**/100
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – India · **73**
 - [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – India · **73**
 
-## Rolling Arrays (3)
-
-Haszno Score: **68**/100
-
-- [Workday Core HCM - Lead Consultant](https://haszno.com/hu/allasok/kulso/443905) – India · **68**
-- [SAP SF Onboarding &amp; Offboarding - Senior Consultant](https://haszno.com/hu/allasok/kulso/443891) – India · **68**
-- [SAP SF Onboarding &amp; Offboarding - Lead Consultant](https://haszno.com/hu/allasok/kulso/443873) – India · **68**
-
 ## Rubrik (1)
 
 Haszno Score: **80**/100
@@ -941,6 +909,12 @@ Haszno Score: **75**/100
 Haszno Score: **81**/100
 
 - [2nd Level Support Specialist](https://haszno.com/hu/allasok/kulso/626965) – India · **81**
+
+## Solytics Partners (1)
+
+Haszno Score: **73**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Pune Division, Maharashtra, India · **73** · 🆕
 
 ## Speechify (1)
 
@@ -1024,9 +998,9 @@ Haszno Score: **73**/100
 
 ## Teladoc Health (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **73**
+- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **68**
 
 ## Thakral One (1)
 
@@ -1109,12 +1083,11 @@ Haszno Score: **70**/100
 
 - [Sr. Ecommerce Accounting Expert](https://haszno.com/hu/allasok/kulso/582850) – India · **70**
 
-## Welo Global (2)
+## Welo Global (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Talent Specialist](https://haszno.com/hu/allasok/kulso/582856) – India · **80**
-- [MSR Project - Hindi Culture Expert](https://haszno.com/hu/allasok/kulso/443947) – India · **73**
 
 ## Welocalize (3)
 

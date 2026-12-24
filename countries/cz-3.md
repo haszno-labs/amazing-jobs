@@ -6185,9 +6185,9 @@ Haszno Score: **50**/100
 
 ## Vilgain (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Performance Manager](https://haszno.com/hu/allasok/kulso/544641) – Praha · **70**
+- [Performance Manager](https://haszno.com/hu/allasok/kulso/544641) – Praha · **73**
 
 ## VIN - CORFU company s.r.o. (1)
 

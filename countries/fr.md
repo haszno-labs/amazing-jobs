@@ -1,11 +1,14 @@
 # France – Franciaország
 
-648 open jobs · 76 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
+647 open jobs · 77 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (90)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
 
+- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
+- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
+- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – Les Bijoux de Paloma – France · **70** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Harmattan AI – Paris, Île-de-France, France · **76** · 🆕
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Orange S.A. France – Franta · **74** · 🆕
@@ -43,10 +46,7 @@
 - [Stage Recherche – Implémentation d'extensions d'un outil de…](https://haszno.com/hu/allasok/kulso/651180) – Orange S.A. France – Franta · **74** · 🆕
 - [Resp. coordination &amp; Performance Engins Sous-Marins F/H](https://haszno.com/hu/allasok/kulso/651181) – Orange S.A. France – Franta · **74** · 🆕
 - [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/651182) – Orange S.A. France – Franta · **74** · 🆕
-- [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/651183) – Orange S.A. France – Franta · **74** · 🆕
-- [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/651184) – Orange S.A. France – Franta · **74** · 🆕
-- [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/651187) – Orange S.A. France – Franta · **74** · 🆕
-- … 50 more, marked 🆕 in the company list (all parts)
+- … 53 more, marked 🆕 in the company list (all parts)
 
 ## 360Learning (1)
 
@@ -121,11 +121,10 @@ Haszno Score: **74**/100
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **71**
 - [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **71**
 
-## Algolia (2)
+## Algolia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Director, Engineering, AI Search](https://haszno.com/hu/allasok/kulso/444009) – France · **68**
 - [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **71**
 
 ## ASI ® (1)
@@ -196,15 +195,14 @@ Haszno Score: **63**/100
 
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **63**
 
-## Dougs (5)
+## Dougs (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **77**
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77**
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **72**
 - [Comptable Conseil H/F](https://haszno.com/hu/allasok/kulso/448016) – France · **70**
-- [Collaborateur comptable PME H/F](https://haszno.com/hu/allasok/kulso/443822) – France · **70**
 
 ## DriiveMe (4)
 
@@ -233,6 +231,12 @@ Haszno Score: **83**/100
 - [IT Ops](https://haszno.com/hu/allasok/kulso/162188) – Paris · **81**
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/162187) – Paris · **76**
 - [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **79**
+
+## Eduneo (1)
+
+Haszno Score: **70**/100
+
+- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **70** · 🆕
 
 ## Elevenlabs (1)
 
@@ -294,12 +298,11 @@ Haszno Score: **75**/100
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **74**
 - [Senior Professional Services Project Manager, Paris](https://haszno.com/hu/allasok/kulso/405801) – France · remote · **76**
 
-## Golden Hire (2)
+## Golden Hire (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **75**
-- [Conseiller Commercial - Freelance H/F](https://haszno.com/hu/allasok/kulso/443826) – France · **68**
 
 ## Grafana Labs (3)
 
@@ -346,12 +349,6 @@ Haszno Score: **75**/100
 
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **75**
 
-## Invisible Technologies (1)
-
-Haszno Score: **53**/100
-
-- [German Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/444008) – France · **53**
-
 ## Kolecto (1)
 
 Haszno Score: **48**/100
@@ -381,6 +378,13 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Téléprospecteur automobile (H/F) - Freelance - 100% Télétravail](https://haszno.com/hu/allasok/kulso/448029) – France · **65**
+
+## Liberkeys par Crédit Mutuel Arkéa (2)
+
+Haszno Score: **73**/100
+
+- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **73** · 🆕
+- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **73** · 🆕
 
 ## Lightspeed Commerce (2)
 
@@ -1040,10 +1044,10 @@ Haszno Score: **73**/100
 
 ## TransPerfect (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **80**
-- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **80**
+- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **75**
+- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **75**
 
 ## Waat (1)
 

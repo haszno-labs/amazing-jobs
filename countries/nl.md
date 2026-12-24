@@ -1,11 +1,17 @@
 # Netherlands – Hollandia
 
-154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+160 open jobs · 54 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Flosum – Netherlands · **77** · 🆕
+- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Keolis Nederland B.V. – Netherlands · **70** · 🆕
+- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Alfa1 Group – Netherlands · **73** · 🆕
+- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Rebootmonkey – Netherlands · **75** · 🆕
+- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Alfa1 Group – Netherlands · **73** · 🆕
+- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Rebootmonkey – Netherlands · **75** · 🆕
 - [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – commercetools – Netherlands · **73** · 🆕
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Mozilla – Netherlands · **77** · 🆕
 
@@ -29,6 +35,13 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **70**
+
+## Alfa1 Group (2)
+
+Haszno Score: **73**/100
+
+- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **73** · 🆕
+- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **73** · 🆕
 
 ## Arkipel (1)
 
@@ -132,6 +145,12 @@ Haszno Score: **74**/100
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **71**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **71**
 
+## Flosum (1)
+
+Haszno Score: **77**/100
+
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **77** · 🆕
+
 ## GitLab (6)
 
 Haszno Score: **81**/100
@@ -215,6 +234,12 @@ Haszno Score: **67**/100
 - [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/547671) – Netherlands · **66**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/547299) – Netherlands · **68**
 
+## Keolis Nederland B.V. (1)
+
+Haszno Score: **70**/100
+
+- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **70** · 🆕
+
 ## LogIQ (4)
 
 Haszno Score: **71**/100
@@ -279,6 +304,13 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Netherlands · **75**
+
+## Rebootmonkey (2)
+
+Haszno Score: **75**/100
+
+- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Netherlands · **75** · 🆕
+- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Netherlands · **75** · 🆕
 
 ## Reddit (1)
 

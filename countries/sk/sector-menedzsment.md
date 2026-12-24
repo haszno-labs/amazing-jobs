@@ -1,11 +1,12 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,039 open jobs · 523 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+1,043 open jobs · 525 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
 - [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – CloudTalk – Slovakia · remote · **73** · 🆕
 - [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Canonical – Bratislava · remote · **79** · 🆕
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Canonical – Bratislava · remote · **77** · 🆕
@@ -1000,10 +1001,11 @@ Haszno Score: **72**/100
 
 - [Senior projektový manažér (TZB, HVAC, energetické služby)](https://haszno.com/hu/allasok/kulso/566171) – Bratislavský kraj · **72**
 
-## ESET, spol. s r.o. (6)
+## ESET, spol. s r.o. (7)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
+- [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **78**
 - [Senior Security Monitoring Analyst – Leadership Pathway (m/f/n)](https://haszno.com/hu/allasok/kulso/594444) – Bratislava · **59**
 - [Release Manager (m/f/n)](https://haszno.com/hu/allasok/kulso/592219) – Bratislava · **59**
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/585760) – Bratislava · **59**
@@ -1077,6 +1079,12 @@ Haszno Score: **81**/100
 
 - [Špecialista Middle Office pre úverové operácie/ Špecialistka Middle Office pre úverové operácie](https://haszno.com/hu/allasok/kulso/615948) – Grösslingová 1, Bratislava · **80**
 - [Špecialista riadenia rizík - bankový, poisťovací expert / Špecialistka riadenia rizík - banková, poisťovacia expertka](https://haszno.com/hu/allasok/kulso/565893) – Bratislava · **82**
+
+## EY (1)
+
+Haszno Score: **80**/100
+
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **80** · 🆕
 
 ## EY – Ernst &amp; Young (1)
 
@@ -1199,6 +1207,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [AR Analyst (FTC 12 months)](https://haszno.com/hu/allasok/kulso/552748) – Ganz House Eurovea, Čulenova, Old Town, Bratislava · **69**
+
+## Freudenberg Filtration Technologies (1)
+
+Haszno Score: **75**/100
+
+- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **75**
 
 ## Freudenberg Filtration Technologies Slovensko, s. r. o. (2)
 
@@ -2637,10 +2651,11 @@ Haszno Score: **74**/100
 - [Data &amp; AI Governance Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567024) – Bratislava · **76**
 - [Data Quality Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567023) – Bratislava · **76**
 
-## PwC Slovakia (5)
+## PwC Slovakia (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **76**
 - [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **82**
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
@@ -3353,9 +3368,9 @@ Haszno Score: **63**/100
 
 ## UltaHost (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Executive &amp; Personal Assistant to Tech Executive](https://haszno.com/hu/allasok/kulso/552199) – Bratislava · remote · **75**
+- [Executive &amp; Personal Assistant to Tech Executive](https://haszno.com/hu/allasok/kulso/552199) – Bratislava · remote · **70**
 
 ## Uniconn Technology Slovakia s. r. o. (1)
 
@@ -3380,11 +3395,11 @@ Haszno Score: **70**/100
 
 ## UNIQA Group Services (3)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Business Analyst Associate / Consultant Associate](https://haszno.com/hu/allasok/kulso/582419) – Remote work · **59**
 - [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **59**
-- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **78**
+- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **73**
 
 ## Univerzita Komenského v Bratislave, Rektorát (1)
 

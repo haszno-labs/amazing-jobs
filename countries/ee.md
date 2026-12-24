@@ -1,11 +1,19 @@
 # Estonia – Észtország
 
-1,183 open jobs · 399 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
+1,191 open jobs · 400 companies · Haszno Score 57/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/662123) – Rebootmonkey – Estonia · **75** · 🆕
+- [Internal Projects Lead](https://haszno.com/hu/allasok/kulso/662128) – Rebootmonkey – Estonia · **75** · 🆕
+- [Full Stack Developer](https://haszno.com/hu/allasok/kulso/662130) – Rebootmonkey – Estonia · **75** · 🆕
+- [Human Resources Manager](https://haszno.com/hu/allasok/kulso/662134) – Rebootmonkey – Estonia · **75** · 🆕
+- [SEO Strategist / Head of SEO](https://haszno.com/hu/allasok/kulso/662138) – Rebootmonkey – Estonia · **75** · 🆕
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/662146) – Rebootmonkey – Estonia · **75** · 🆕
+- [Project Manager (Jira &amp; ISO 27001 Expertise)](https://haszno.com/hu/allasok/kulso/662147) – Rebootmonkey – Estonia · **75** · 🆕
+- [Linux Engineer - Remote](https://haszno.com/hu/allasok/kulso/662169) – Rebootmonkey – Estonia · **75** · 🆕
 - [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – CapsLock – Estonia · **80** · 🆕
 
 ## 1OFFICE OÜ (1)
@@ -1759,9 +1767,9 @@ Haszno Score: **49**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **77**
+- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **72**
 
 ## Projektibüroo OÜ (3)
 
@@ -1831,6 +1839,19 @@ Haszno Score: **52**/100
 Haszno Score: **46**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/613015) – Estonia · **46**
+
+## Rebootmonkey (8)
+
+Haszno Score: **75**/100
+
+- [Linux Engineer - Remote](https://haszno.com/hu/allasok/kulso/662169) – Estonia · **75** · 🆕
+- [Project Manager (Jira &amp; ISO 27001 Expertise)](https://haszno.com/hu/allasok/kulso/662147) – Estonia · **75** · 🆕
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/662146) – Estonia · **75** · 🆕
+- [SEO Strategist / Head of SEO](https://haszno.com/hu/allasok/kulso/662138) – Estonia · **75** · 🆕
+- [Human Resources Manager](https://haszno.com/hu/allasok/kulso/662134) – Estonia · **75** · 🆕
+- [Full Stack Developer](https://haszno.com/hu/allasok/kulso/662130) – Estonia · **75** · 🆕
+- [Internal Projects Lead](https://haszno.com/hu/allasok/kulso/662128) – Estonia · **75** · 🆕
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/662123) – Estonia · **75** · 🆕
 
 ## Regionaal- ja Põllumajandusministeerium (2)
 

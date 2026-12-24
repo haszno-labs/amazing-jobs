@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T19:11:54.269Z</updated>
+  <updated>2026-12-24T20:11:41.258Z</updated>
+  <entry>
+    <title>Database Administrator MariaDB – Dedalus</title>
+    <id>https://haszno.com/hu/allasok/kulso/662060</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662060"/>
+    <published>2026-12-24T18:36:42.000Z</published>
+    <updated>2026-12-24T18:36:42.000Z</updated>
+    <summary>Italy · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>SALES - AGENTE DI VENDITA – It's Prodigy</title>
+    <id>https://haszno.com/hu/allasok/kulso/662117</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662117"/>
+    <published>2026-12-24T18:19:56.000Z</published>
+    <updated>2026-12-24T18:19:56.000Z</updated>
+    <summary>Italy · Haszno Score 60/100</summary>
+  </entry>
   <entry>
     <title>Senior Data Analyst – ShopFully</title>
     <id>https://haszno.com/hu/allasok/kulso/661243</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Montichiari · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>ADDETTO AL MONTAGGIO – ADHR GROUP Pordenone</title>
-    <id>https://haszno.com/hu/allasok/kulso/640558</id>
-    <link href="https://haszno.com/hu/allasok/kulso/640558"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Fiume Veneto (PN) · Haszno Score 60/100</summary>
-  </entry>
-  <entry>
-    <title>Saldatore a MIG – ADHR GROUP Fano</title>
-    <id>https://haszno.com/hu/allasok/kulso/640557</id>
-    <link href="https://haszno.com/hu/allasok/kulso/640557"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Montefelcino (PU) · Haszno Score 72/100</summary>
   </entry>
 </feed>

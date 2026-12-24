@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-40 open jobs · 29 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+39 open jobs · 28 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,12 +44,6 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
-
-## Erste Group Bank (1)
-
-Haszno Score: **76**/100
-
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/416132) – Nyíregyháza · **76**
 
 ## Hubner H Kft. (1)
 

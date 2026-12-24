@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-516 open jobs · 234 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+517 open jobs · 235 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
 - [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – VSE – Košice · **74** · 🆕
 
 ## 91 s.r.o. (1)
@@ -520,7 +521,7 @@ Haszno Score: **61**/100
 - [Senior C++ Software Developer with Python (m/f/n)](https://haszno.com/hu/allasok/kulso/566116) – Bratislava · **62**
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **62**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **59**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **74**
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **69**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Java Streaming Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/546543) – Bratislava · **64**
 
@@ -838,6 +839,12 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Informatik/informatička - IT servisný technik/technička](https://haszno.com/hu/allasok/kulso/575065) – Michalovce · **67**
+
+## Lenovo (1)
+
+Haszno Score: **76**/100
+
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76** · 🆕
 
 ## Lenovo (Slovakia) s.r.o. (1)
 
@@ -1564,9 +1571,9 @@ Haszno Score: **72**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **72**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
 
 ## UNIQA Group Services (2)
 

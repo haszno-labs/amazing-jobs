@@ -1,6 +1,6 @@
 # Azerbaijan – Azerbajdzsán
 
-2 open jobs · 2 companies · Haszno Score 74/100
+2 open jobs · 2 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,6 +12,6 @@ Haszno Score: **70**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Azerbaijani Language Project Contributor](https://haszno.com/hu/allasok/kulso/551616) – Azerbaijan · **77**
+- [Azerbaijani Language Project Contributor](https://haszno.com/hu/allasok/kulso/551616) – Azerbaijan · **72**

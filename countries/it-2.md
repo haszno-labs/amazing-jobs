@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,162 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 33 new in 24 h
+4,162 open jobs · 1,085 companies · Haszno Score 67/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2632,12 +2632,11 @@ Haszno Score: **61**/100
 - [ADDETTI ALLA FORATURA E LAVORAZIONE MANUALE METALLI](https://haszno.com/hu/allasok/kulso/547045) – Lusigliè (TO) · **60**
 - [IMPIEGATO/A LOGISTICO CON LINGUA INGLESE](https://haszno.com/hu/allasok/kulso/545830) – Lusigliè (TO) · **62**
 
-## Sysdig (2)
+## Sysdig (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **77**
-- [Senior Software Engineer (Monitor Ingestion team)](https://haszno.com/hu/allasok/kulso/443904) – Italy · **70**
 
 ## TECHNOALPIN EAST EUROPE, s.r.o. (1)
 

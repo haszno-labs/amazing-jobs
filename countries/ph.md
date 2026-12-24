@@ -1,11 +1,12 @@
 # Philippines – Fülöp-szigetek
 
-144 open jobs · 88 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+140 open jobs · 87 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Staff Outsource Solutions – Philippines · **78** · 🆕
 - [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – XTRM – Philippines · **70** · 🆕
 - [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Staffing for Doctors – Philippines · **77** · 🆕
 - [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Winning Assistants – Philippines · **70** · 🆕
@@ -97,15 +98,6 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **70**
-
-## BOS Staffing (4)
-
-Haszno Score: **70**/100
-
-- [Account Receivable/Collections Specialist](https://haszno.com/hu/allasok/kulso/443857) – Philippines · **70**
-- [B2C Appointment Setter (Debt Settlement)](https://haszno.com/hu/allasok/kulso/443856) – Philippines · **70**
-- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/443855) – Philippines · **70**
-- [Credit Services Specialist (Credit Repair)](https://haszno.com/hu/allasok/kulso/443854) – Philippines · **70**
 
 ## C9 Staff (1)
 
@@ -248,12 +240,6 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **70**
-
-## Gabtech Global, LLC (1)
-
-Haszno Score: **73**/100
-
-- [Data Entry &amp; Reporting Analyst (Part time)](https://haszno.com/hu/allasok/kulso/443871) – Philippines · **73**
 
 ## Gloss (1)
 
@@ -410,10 +396,10 @@ Haszno Score: **70**/100
 
 ## PLACE (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Compliance Monitoring Specialist – Social Media and Opt-Outs (Remote/WFH)](https://haszno.com/hu/allasok/kulso/631320) – Philippines · **75**
-- [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – Philippines · **75**
+- [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – Philippines · **70**
 - [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – Philippines · **70**
 
 ## Pontoon Solutions (1)
@@ -476,12 +462,12 @@ Haszno Score: **47**/100
 
 ## Satellite Office (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **75** · 🆕
 - [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **75** · 🆕
 - [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **75** · 🆕
-- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **75**
+- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **70**
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **70**
 
 ## Sharesource Australia BPO Corporation (1)
@@ -504,10 +490,16 @@ Haszno Score: **70**/100
 
 ## St Trinity Property Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **80**
-- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **80**
+- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **75**
+
+## Staff Outsource Solutions (1)
+
+Haszno Score: **78**/100
+
+- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **78** · 🆕
 
 ## Staffing for Doctors (4)
 
@@ -520,9 +512,9 @@ Haszno Score: **75**/100
 
 ## STAFFVIRTUAL (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **73**
+- [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **68**
 - [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **68**
 
 ## SupportNinja (1)

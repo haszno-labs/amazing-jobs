@@ -1,54 +1,54 @@
 # United States – Egyesült Államok
 
-3,690 open jobs · 1,825 companies · Haszno Score 73/100 · 🆕 379 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 440 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (379)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (440)
 
-- [Senior Platform Operations Coordinator, Ads Marketplace](https://haszno.com/hu/allasok/kulso/661466) – Life360 – United States · remote · **78** · 🆕
-- [Channel Account Manager I, Service Providers](https://haszno.com/hu/allasok/kulso/661467) – Huntress – United States · remote · **82** · 🆕
-- [Engineering Manager (Frontend)](https://haszno.com/hu/allasok/kulso/661468) – ClickUp – United States · remote · **78** · 🆕
-- [Account Executive, Private Equity](https://haszno.com/hu/allasok/kulso/661469) – Juniper Square – United States · remote · **76** · 🆕
-- [Shift Operations Coordinator - US Remote](https://haszno.com/hu/allasok/kulso/661470) – PerfectServe – United States · remote · **78** · 🆕
-- [Senior Manager, Ad Monetization](https://haszno.com/hu/allasok/kulso/661471) – Life360 – United States · remote · **74** · 🆕
-- [Account Executive II, Mid-Market](https://haszno.com/hu/allasok/kulso/661472) – Huntress – United States · remote · **82** · 🆕
-- [Staff Backend Engineer, Hierarchy](https://haszno.com/hu/allasok/kulso/661473) – ClickUp – United States · remote · **82** · 🆕
-- [People Operations Manager](https://haszno.com/hu/allasok/kulso/661474) – Juniper Square – United States · remote · **76** · 🆕
-- [Senior Financial Analyst - US Remote](https://haszno.com/hu/allasok/kulso/661475) – PerfectServe – United States · remote · **78** · 🆕
-- [Principal, Strategic Partnerships](https://haszno.com/hu/allasok/kulso/661476) – Life360 – United States · remote · **76** · 🆕
-- [Enterprise Account Executive - K-12](https://haszno.com/hu/allasok/kulso/661477) – Qualtrics – United States · remote · **72** · 🆕
-- [Senior DevOps Engineering Manager](https://haszno.com/hu/allasok/kulso/661478) – BetterHelp – United States · remote · **80** · 🆕
-- [Enterprise Account Executive - Healthcare Providers (West)](https://haszno.com/hu/allasok/kulso/661479) – Qualtrics – United States · remote · **72** · 🆕
-- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/661480) – BetterHelp – United States · remote · **76** · 🆕
-- [Senior Manager, AR Accounting](https://haszno.com/hu/allasok/kulso/661481) – Chomps – United States · remote · **74** · 🆕
-- [Enterprise Account Executive - Healthcare Providers (East)](https://haszno.com/hu/allasok/kulso/661482) – Qualtrics – United States · remote · **72** · 🆕
-- [Principal Product Manager, Network Economics](https://haszno.com/hu/allasok/kulso/661483) – BetterHelp – United States · remote · **78** · 🆕
-- [Learner, Media](https://haszno.com/hu/allasok/kulso/661484) – Chomps – United States · remote · **74** · 🆕
-- [Pulmonary Rehab Therapist \*(Pulmonary Rehab Experience Required)](https://haszno.com/hu/allasok/kulso/661485) – Aviary Health – United States · remote · **80** · 🆕
-- [Enterprise Account Executive - Healthcare Providers (Central)](https://haszno.com/hu/allasok/kulso/661486) – Qualtrics – United States · remote · **72** · 🆕
-- [Head of Security Engineering](https://haszno.com/hu/allasok/kulso/661487) – BetterHelp – United States · remote · **78** · 🆕
-- [Software Engineer, AI (Early Career)](https://haszno.com/hu/allasok/kulso/658092) – Ande – New York, NY · **69** · 🆕
-- [Senior Manager, Operations Technology](https://haszno.com/hu/allasok/kulso/661488) – Aypa Power – United States · remote · **78** · 🆕
-- [PreSales Solutions Engineer](https://haszno.com/hu/allasok/kulso/661490) – Sumo Logic – United States · remote · **80** · 🆕
-- [Senior Prompt Designer II](https://haszno.com/hu/allasok/kulso/661491) – BOLD – United States · remote · **77** · 🆕
-- [CX Lead, Diagnostics &amp; Quality](https://haszno.com/hu/allasok/kulso/661492) – Lifeforce – United States · remote · **73** · 🆕
-- [Senior Manager of Project Development, WECC](https://haszno.com/hu/allasok/kulso/661493) – Aypa Power – United States · remote · **80** · 🆕
-- [Staff Software Engineer - Data Platform &amp; Entity Resolution](https://haszno.com/hu/allasok/kulso/661495) – 6sense – United States · remote · **78** · 🆕
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/661496) – Sumo Logic – United States · remote · **82** · 🆕
-- [Sales Executive, Campground &amp; RV Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657372) – Grondia (CampOne GmbH) – United States · **81** · 🆕
-- [Senior Admissions Representative](https://haszno.com/hu/allasok/kulso/657378) – Sonoran Desert Institute – United States · **70** · 🆕
-- [Senior Sales Director](https://haszno.com/hu/allasok/kulso/657384) – Trustpoint – United States · **73** · 🆕
-- [Content Partnership Intern](https://haszno.com/hu/allasok/kulso/657385) – Advertise Purple – United States · **70** · 🆕
-- [Staff Attorney](https://haszno.com/hu/allasok/kulso/657386) – Trustpoint – United States · **73** · 🆕
-- [AV Broadcast Design Engineer](https://haszno.com/hu/allasok/kulso/657387) – 8K Solutions – United States · **70** · 🆕
-- [Account Executive](https://haszno.com/hu/allasok/kulso/657390) – Aptly – United States · **70** · 🆕
-- [AI Engineer (Agentic Marketing)](https://haszno.com/hu/allasok/kulso/657392) – VAST Data – United States · **73** · 🆕
-- [AI Solutions Delivery Manager](https://haszno.com/hu/allasok/kulso/657394) – Franciscan Health – United States · **70** · 🆕
-- [Senior eDiscovery Project Manager &amp; Team Lead](https://haszno.com/hu/allasok/kulso/657393) – Trustpoint – United States · **73** · 🆕
-- … 339 more, marked 🆕 in the company list (all parts)
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/661971) – Points North – United States · **70** · 🆕
+- [Director of Maintenance (Mgr Programs 2) - 31619 (McLean, VA, Remote, United Sta](https://haszno.com/hu/allasok/kulso/661972) – HII – United States · **73** · 🆕
+- [Data Scientist IV](https://haszno.com/hu/allasok/kulso/661973) – Premera Blue Cross – United States · **70** · 🆕
+- [Account Executive – Commercial Lines](https://haszno.com/hu/allasok/kulso/661974) – Verisk – United States · **75** · 🆕
+- [Government Business Development Leader](https://haszno.com/hu/allasok/kulso/661976) – Allegion – United States · **75** · 🆕
+- [Sr. Manager Provider Recruitment](https://haszno.com/hu/allasok/kulso/661977) – apree health – United States · **70** · 🆕
+- [Director Analyst – AI Economics and Cost Structure Transformation - Remote, US](https://haszno.com/hu/allasok/kulso/661979) – Gartner – United States · **80** · 🆕
+- [(USA) Distinguished, Design Researcher](https://haszno.com/hu/allasok/kulso/661980) – Walmart - Internal – United States · **77** · 🆕
+- [Corporate Functions Summer 2027 Intern (Undergraduate)](https://haszno.com/hu/allasok/kulso/661982) – Centene Corporation – United States · **77** · 🆕
+- [Neurofibromatosis News Columnist](https://haszno.com/hu/allasok/kulso/661987) – Bionews, Inc. – United States · **81** · 🆕
+- [Finance Analyst II - Healthcare](https://haszno.com/hu/allasok/kulso/661986) – Centene Corporation – United States · **77** · 🆕
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/661985) – Alltec Angewandte Laserlicht Technologie GmbH – United States · **78** · 🆕
+- [Bioinformatics Specialist - Doctorate Level](https://haszno.com/hu/allasok/kulso/661990) – Metas Solutions – United States · **70** · 🆕
+- [Project Coordinator, Electrical](https://haszno.com/hu/allasok/kulso/661992) – VIATechnik Inc. – United States · **85** · 🆕
+- [User Interface Architect](https://haszno.com/hu/allasok/kulso/661993) – CACI International Inc – United States · **83** · 🆕
+- [Hematology/Oncology Physician - AI Medical Projects – REMOTE](https://haszno.com/hu/allasok/kulso/661994) – ELITEBRAIN – United States · **73** · 🆕
+- [Sr. OT Security Analyst](https://haszno.com/hu/allasok/kulso/661999) – Carlisle Companies Incorporated – United States · **70** · 🆕
+- [VDC Manager](https://haszno.com/hu/allasok/kulso/662000) – VIATechnik Inc. – United States · **85** · 🆕
+- [Sales Producer (Marine Insurance Agency)](https://haszno.com/hu/allasok/kulso/662001) – Brown &amp; Brown Insurance – United States · **73** · 🆕
+- [Sr. Manager Partner Marketing](https://haszno.com/hu/allasok/kulso/662006) – Corpay – United States · **75** · 🆕
+- [Data Engineer, Data Products](https://haszno.com/hu/allasok/kulso/662008) – Limble – United States · **73** · 🆕
+- [Engineer III, Revenue Systems](https://haszno.com/hu/allasok/kulso/662010) – Nelnet – United States · **73** · 🆕
+- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/662013) – Wpromote – United States · **77** · 🆕
+- [Sr. Data Scientist II - Product Analytics (Remote Eligible)](https://haszno.com/hu/allasok/kulso/662019) – Smartsheet – United States · **77** · 🆕
+- [Head of Revenue Marketing](https://haszno.com/hu/allasok/kulso/662023) – Lattice – United States · **70** · 🆕
+- [Czech Medical Interpreter](https://haszno.com/hu/allasok/kulso/662026) – GLS – United States · **75** · 🆕
+- [Sr. Consultant - Smart Buildings](https://haszno.com/hu/allasok/kulso/662027) – CannonDesign – United States · **75** · 🆕
+- [Optimization Engineer](https://haszno.com/hu/allasok/kulso/662033) – Cordia LLC – United States · **78** · 🆕
+- [Director, Axios Live Marketing](https://haszno.com/hu/allasok/kulso/662032) – Axios – United States · **73** · 🆕
+- [Appeals Coordinator](https://haszno.com/hu/allasok/kulso/662034) – Devoted Health – United States · **75** · 🆕
+- [Field Medical Advisor - East](https://haszno.com/hu/allasok/kulso/662035) – Revance – United States · **75** · 🆕
+- [Senior Implementation Project Manager](https://haszno.com/hu/allasok/kulso/662039) – Corpay – United States · **75** · 🆕
+- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/662041) – Tebra – United States · **70** · 🆕
+- [Account Manager, Central Region](https://haszno.com/hu/allasok/kulso/662042) – SafelyYou – United States · **70** · 🆕
+- [Analytics Consultant](https://haszno.com/hu/allasok/kulso/662045) – Health Care Service Corporation – United States · **73** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/662047) – Employee Family Protection – United States · **70** · 🆕
+- [Full Stack Developer - Mid Level](https://haszno.com/hu/allasok/kulso/662056) – Netrist Solutions – United States · **70** · 🆕
+- [VP, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/662061) – H1 Insights – United States · **70** · 🆕
+- [Dari Medical Interpreter](https://haszno.com/hu/allasok/kulso/662062) – GLS – United States · **75** · 🆕
+- [Supervisor, Healthcare Compliance Investigation](https://haszno.com/hu/allasok/kulso/662063) – Public Consulting Group – United States · **70** · 🆕
+- … 400 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -210,6 +210,12 @@ Haszno Score: **74**/100
 - [BCBA - Clinical Assessor](https://haszno.com/hu/allasok/kulso/468484) – United States · remote · **73**
 - [Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!](https://haszno.com/hu/allasok/kulso/468481) – United States · remote · **75**
 
+## AbsenceSoft, LLC (1)
+
+Haszno Score: **78**/100
+
+- [Business Analyst II](https://haszno.com/hu/allasok/kulso/662097) – United States · **78** · 🆕
+
 ## Academy of Art University (1)
 
 Haszno Score: **65**/100
@@ -224,14 +230,14 @@ Haszno Score: **70**/100
 
 ## Accenture (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Accenture Construct – Lead Cost Manager, ANS](https://haszno.com/hu/allasok/kulso/647847) – United States · **77** · 🆕
 - [SAP Platform Security Manager](https://haszno.com/hu/allasok/kulso/627004) – United States · **77**
 - [Talent &amp; Workforce Consultant - Health Industry](https://haszno.com/hu/allasok/kulso/622489) – United States · **77**
 - [SAP Retail Store Operations Technology Senior Manager](https://haszno.com/hu/allasok/kulso/573391) – United States · **77**
-- [Cyber Crisis &amp; Readiness Consultant](https://haszno.com/hu/allasok/kulso/551582) – United States · **77**
-- [Accenture Edge - Oracle Financials Lead](https://haszno.com/hu/allasok/kulso/551532) – United States · **77**
+- [Cyber Crisis &amp; Readiness Consultant](https://haszno.com/hu/allasok/kulso/551582) – United States · **72**
+- [Accenture Edge - Oracle Financials Lead](https://haszno.com/hu/allasok/kulso/551532) – United States · **72**
 - [Workday Adaptive Planning Sales Lead](https://haszno.com/hu/allasok/kulso/464642) – United States · **70**
 - [Offerings &amp; Products AI Native Engineering Consultant](https://haszno.com/hu/allasok/kulso/456260) – United States · **70**
 
@@ -294,6 +300,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Area Development Manager](https://haszno.com/hu/allasok/kulso/529753) – United States · **70**
+
+## Acquia (1)
+
+Haszno Score: **70**/100
+
+- [Director, Analyst Relations and Communications](https://haszno.com/hu/allasok/kulso/662094) – United States · **70** · 🆕
 
 ## ACTEL (1)
 
@@ -361,13 +373,12 @@ Haszno Score: **78**/100
 - [Applied AI Data Scientist](https://haszno.com/hu/allasok/kulso/602386) – United States · remote · **80**
 - [General Counsel](https://haszno.com/hu/allasok/kulso/508710) – United States · remote · **73**
 
-## AECOM (3)
+## AECOM (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Senior Transportation Designer](https://haszno.com/hu/allasok/kulso/602906) – United States · **77**
 - [Senior Piping Designer](https://haszno.com/hu/allasok/kulso/602791) – United States · **77**
-- [Sr. Environmental Permitting Specialist](https://haszno.com/hu/allasok/kulso/443991) – United States · **70**
 
 ## Aegis Ventures (1)
 
@@ -409,11 +420,12 @@ Haszno Score: **68**/100
 
 - [Global Getaway Planner](https://haszno.com/hu/allasok/kulso/448042) – United States · **68**
 
-## Affirm (3)
+## Affirm (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Staff Technical Account Manager](https://haszno.com/hu/allasok/kulso/551625) – United States · **77**
+- [Product Marketing Lead](https://haszno.com/hu/allasok/kulso/662091) – United States · **77** · 🆕
+- [Staff Technical Account Manager](https://haszno.com/hu/allasok/kulso/551625) – United States · **72**
 - [Senior Director, Revenue Enablement](https://haszno.com/hu/allasok/kulso/538048) – United States · **72**
 - [Staff Software Engineer, Backend (Online Storage)](https://haszno.com/hu/allasok/kulso/529615) – United States · **72**
 
@@ -551,9 +563,9 @@ Haszno Score: **71**/100
 
 ## Algolia (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/551589) – United States · **75**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/551589) – United States · **70**
 
 ## AlgoSec (1)
 
@@ -574,11 +586,12 @@ Haszno Score: **65**/100
 
 - [Strategic Events Sales Development Representative](https://haszno.com/hu/allasok/kulso/533932) – United States · **65**
 
-## Allegion (1)
+## Allegion (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Specification Consultant I - Remote Texas](https://haszno.com/hu/allasok/kulso/609450) – United States · **73**
+- [Government Business Development Leader](https://haszno.com/hu/allasok/kulso/661976) – United States · **75** · 🆕
+- [Specification Consultant I - Remote Texas](https://haszno.com/hu/allasok/kulso/609450) – United States · **75**
 
 ## Allen Integrated Solutions (5)
 
@@ -610,9 +623,15 @@ Haszno Score: **55**/100
 
 - [SENIOR CONSTRUCTION ACCOUNTANT](https://haszno.com/hu/allasok/kulso/464704) – United States · **55**
 
+## Alltec Angewandte Laserlicht Technologie GmbH (1)
+
+Haszno Score: **78**/100
+
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/661985) – United States · **78** · 🆕
+
 ## AlphaSense (10)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Enterprise Account Executive, Strategic Consulting](https://haszno.com/hu/allasok/kulso/652720) – United States · **80** · 🆕
 - [Account Executive, Enterprise Suite - Financial Services](https://haszno.com/hu/allasok/kulso/602918) – United States · **80**
@@ -620,7 +639,7 @@ Haszno Score: **81**/100
 - [Solutions Engineer](https://haszno.com/hu/allasok/kulso/598491) – United States · **80**
 - [Associate Account Executive, Strategics](https://haszno.com/hu/allasok/kulso/598430) – United States · **80**
 - [Director, Integrated Campaign Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/573013) – United States · remote · **81**
-- [Manager of Accounting](https://haszno.com/hu/allasok/kulso/551677) – United States · **80**
+- [Manager of Accounting](https://haszno.com/hu/allasok/kulso/551677) – United States · **75**
 - [Account Director, Corporate (Energy and Industrials)](https://haszno.com/hu/allasok/kulso/551043) – United States · remote · **85**
 - [Digital Customer Success Manager, Corporate](https://haszno.com/hu/allasok/kulso/551037) – United States · remote · **81**
 - [Account Executive, Government &amp; Public Sector](https://haszno.com/hu/allasok/kulso/533470) – United States · remote · **81**
@@ -630,12 +649,6 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Application Support Engineer (Remote) - US](https://haszno.com/hu/allasok/kulso/443430) – United States · remote · **70**
-
-## Alta (1)
-
-Haszno Score: **65**/100
-
-- [Account Executive](https://haszno.com/hu/allasok/kulso/443965) – United States · **65**
 
 ## Altanovo (1)
 
@@ -734,13 +747,12 @@ Haszno Score: **70**/100
 
 - [Senior Platform Engineer, Databricks, MLOps and GenAI Ops](https://haszno.com/hu/allasok/kulso/652719) – United States · **70** · 🆕
 
-## American Water Chemicals (3)
+## American Water Chemicals (2)
 
 Haszno Score: **68**/100
 
 - [Technical Sales Representative -Houston, Texas](https://haszno.com/hu/allasok/kulso/456291) – United States · **68**
 - [Technical Sales Representative - East Coast](https://haszno.com/hu/allasok/kulso/452207) – United States · **68**
-- [Applications Engineer - California](https://haszno.com/hu/allasok/kulso/443830) – United States · **68**
 
 ## AmeriSave Mortgage Corp. (1)
 
@@ -815,13 +827,6 @@ Haszno Score: **76**/100
 
 - [Emerging Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/647423) – United States · remote · **76**
 
-## Ampro ADLINK Technology, Inc. (2)
-
-Haszno Score: **76**/100
-
-- [Key Account Manager (Texas Area)](https://haszno.com/hu/allasok/kulso/443914) – United States · **76**
-- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/443892) – United States · **76**
-
 ## Anchor QEA (1)
 
 Haszno Score: **65**/100
@@ -855,9 +860,9 @@ Haszno Score: **71**/100
 
 ## anecdotes (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Regional Sales Manager - US](https://haszno.com/hu/allasok/kulso/551594) – United States · **70**
+- [Regional Sales Manager - US](https://haszno.com/hu/allasok/kulso/551594) – United States · **65**
 
 ## ANGI (3)
 
@@ -869,9 +874,9 @@ Haszno Score: **80**/100
 
 ## Anika Systems (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sr. API Engineer](https://haszno.com/hu/allasok/kulso/551648) – United States · **70**
+- [Sr. API Engineer](https://haszno.com/hu/allasok/kulso/551648) – United States · **65**
 
 ## Anteriad (1)
 
@@ -906,9 +911,9 @@ Haszno Score: **65**/100
 
 ## ApartmentIQ (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/551509) – United States · **73**
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/551509) – United States · **68**
 - [Head of Product, AI Workflows](https://haszno.com/hu/allasok/kulso/529715) – United States · **68**
 
 ## Apex Tool Group (1)
@@ -928,6 +933,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Electrical Product Development Engineer](https://haszno.com/hu/allasok/kulso/573515) – United States · **70**
+
+## apree health (1)
+
+Haszno Score: **70**/100
+
+- [Sr. Manager Provider Recruitment](https://haszno.com/hu/allasok/kulso/661977) – United States · **70** · 🆕
 
 ## Aptar (1)
 
@@ -967,12 +978,6 @@ Haszno Score: **73**/100
 - [Senior Cybersecurity Compliance Analyst](https://haszno.com/hu/allasok/kulso/647989) – United States · **73** · 🆕
 - [Cybersecurity Compliance Analyst II](https://haszno.com/hu/allasok/kulso/647972) – United States · **73** · 🆕
 
-## Aquent (1)
-
-Haszno Score: **65**/100
-
-- [Recruiting Associate](https://haszno.com/hu/allasok/kulso/443985) – United States · **65**
-
 ## Aramark (1)
 
 Haszno Score: **70**/100
@@ -1010,13 +1015,6 @@ Haszno Score: **70**/100
 
 - [Design Engineer](https://haszno.com/hu/allasok/kulso/626978) – United States · **70**
 
-## Argano (2)
-
-Haszno Score: **70**/100
-
-- [Oracle EPM Senior Project Manager](https://haszno.com/hu/allasok/kulso/443906) – United States · **70**
-- [Data Architect - Microsoft Fabric](https://haszno.com/hu/allasok/kulso/443895) – United States · **70**
-
 ## Argon Medical Devices (1)
 
 Haszno Score: **65**/100
@@ -1038,9 +1036,9 @@ Haszno Score: **70**/100
 
 ## Arine (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/551588) – United States · **75**
+- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/551588) – United States · **70**
 
 ## Arizona Department of Economic Security (1)
 
@@ -1097,12 +1095,6 @@ Haszno Score: **65**/100
 
 - [Commercial Strategy and Planning Director](https://haszno.com/hu/allasok/kulso/538100) – United States · **65**
 
-## Asahi Kasei (1)
-
-Haszno Score: **65**/100
-
-- [National Accounts Manager (Pharmaceuticals)](https://haszno.com/hu/allasok/kulso/443862) – United States · **65**
-
 ## Asana (1)
 
 Haszno Score: **70**/100
@@ -1141,21 +1133,19 @@ Haszno Score: **65**/100
 
 - [Bilingual Team Lead, Patient Solutions](https://haszno.com/hu/allasok/kulso/452224) – United States · **65**
 
-## Assurant (4)
+## Assurant (3)
 
 Haszno Score: **68**/100
 
 - [Manager, Contact Center Workforce Management](https://haszno.com/hu/allasok/kulso/464699) – United States · **68**
 - [Dir, Operational Sourcing](https://haszno.com/hu/allasok/kulso/452185) – United States · **68**
 - [Strategic Sourcing Manager, Technology and Software](https://haszno.com/hu/allasok/kulso/452181) – United States · **68**
-- [Summer 2027 Intern\: Assurant Claims Operations Intern](https://haszno.com/hu/allasok/kulso/443924) – United States · **68**
 
-## AST SpaceMobile (2)
+## AST SpaceMobile (1)
 
 Haszno Score: **68**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/448022) – United States · **68**
-- [Structural Analyst](https://haszno.com/hu/allasok/kulso/443860) – United States · **68**
 
 ## Astrana Health (1)
 
@@ -1306,11 +1296,12 @@ Haszno Score: **80**/100
 - [Clinical Liaison](https://haszno.com/hu/allasok/kulso/520810) – United States · remote · **77**
 - [Director, Growth Marketing &amp; Revenue Operations](https://haszno.com/hu/allasok/kulso/520809) – United States · remote · **77**
 
-## Axios (1)
+## Axios (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Director, Editorial Booking](https://haszno.com/hu/allasok/kulso/626887) – United States · **70**
+- [Director, Axios Live Marketing](https://haszno.com/hu/allasok/kulso/662032) – United States · **73** · 🆕
+- [Director, Editorial Booking](https://haszno.com/hu/allasok/kulso/626887) – United States · **73**
 
 ## Axon (2)
 
@@ -1353,10 +1344,10 @@ Haszno Score: **65**/100
 
 ## Baker Tilly (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Director, Core Banking Transformation](https://haszno.com/hu/allasok/kulso/573510) – United States · **77**
-- [Tax Manager - Flow-Through](https://haszno.com/hu/allasok/kulso/551615) – United States · **77**
+- [Tax Manager - Flow-Through](https://haszno.com/hu/allasok/kulso/551615) – United States · **72**
 - [Tax Manager- Individual Tax Services](https://haszno.com/hu/allasok/kulso/468955) – United States · **70**
 
 ## Baldwin Risk Partners, LLC (1)
@@ -1461,14 +1452,19 @@ Haszno Score: **77**/100
 
 - [Audit Manager - Affordable Housing](https://haszno.com/hu/allasok/kulso/643310) – United States · **77**
 
-## Bekaert (4)
+## BeiGene (1)
+
+Haszno Score: **77**/100
+
+- [Director, Global Medical Affairs - Hematology (zanubrutinib)](https://haszno.com/hu/allasok/kulso/662084) – United States · **77** · 🆕
+
+## Bekaert (3)
 
 Haszno Score: **70**/100
 
 - [Key Account Manager (Remote, US)](https://haszno.com/hu/allasok/kulso/456321) – United States · **70**
 - [Regional Sales Manager (Remote, US)](https://haszno.com/hu/allasok/kulso/452144) – United States · **70**
 - [Underground Technical Business Development Manager (Remote, US)](https://haszno.com/hu/allasok/kulso/447936) – United States · **70**
-- [Technical Service (Mining) (Remote, US)](https://haszno.com/hu/allasok/kulso/443827) – United States · **70**
 
 ## Bennie (2)
 
@@ -1557,14 +1553,21 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Commercial Programs Associate](https://haszno.com/hu/allasok/kulso/647400) – United States · remote · **74** · 🆕
-- [Controller](https://haszno.com/hu/allasok/kulso/647396) – United States · remote · **76** · 🆕
+- [Commercial Programs Associate](https://haszno.com/hu/allasok/kulso/647400) – United States · remote · **74**
+- [Controller](https://haszno.com/hu/allasok/kulso/647396) – United States · remote · **76**
 
 ## BioMarin Pharmaceutical Inc. (1)
 
 Haszno Score: **73**/100
 
 - [Senior Director, Digital Technology and AI Product Owner – Plan to Deliver](https://haszno.com/hu/allasok/kulso/525665) – United States · **73**
+
+## Bionews, Inc. (2)
+
+Haszno Score: **81**/100
+
+- [PNH News Columnist](https://haszno.com/hu/allasok/kulso/662113) – United States · **81** · 🆕
+- [Neurofibromatosis News Columnist](https://haszno.com/hu/allasok/kulso/661987) – United States · **81** · 🆕
 
 ## Bishop Fox (1)
 
@@ -1620,12 +1623,6 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Sr. Estimator- Civil (Solar)](https://haszno.com/hu/allasok/kulso/460608) – United States · **65**
-
-## Blavity Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Senior Account Director, Blavity Media Group](https://haszno.com/hu/allasok/kulso/444013) – United States · **73**
 
 ## Blend360 (3)
 
@@ -1737,9 +1734,9 @@ Haszno Score: **73**/100
 
 ## Boomerang Health Care (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vice President of Revenue Cycle](https://haszno.com/hu/allasok/kulso/551591) – United States · **70**
+- [Vice President of Revenue Cycle](https://haszno.com/hu/allasok/kulso/551591) – United States · **65**
 
 ## Boston Beer Company (1)
 
@@ -1832,11 +1829,12 @@ Haszno Score: **68**/100
 
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/456271) – United States · **68**
 
-## Brown &amp; Brown Insurance (1)
+## Brown &amp; Brown Insurance (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive, Private Equity, Commercial Lines](https://haszno.com/hu/allasok/kulso/622429) – United States · **70**
+- [Sales Producer (Marine Insurance Agency)](https://haszno.com/hu/allasok/kulso/662001) – United States · **73** · 🆕
+- [Senior Account Executive, Private Equity, Commercial Lines](https://haszno.com/hu/allasok/kulso/622429) – United States · **73**
 
 ## BRPH (1)
 
@@ -1918,10 +1916,11 @@ Haszno Score: **73**/100
 
 - [Sales Director](https://haszno.com/hu/allasok/kulso/452166) – United States · **73**
 
-## CACI International Inc (13)
+## CACI International Inc (14)
 
 Haszno Score: **81**/100
 
+- [User Interface Architect](https://haszno.com/hu/allasok/kulso/661993) – United States · **83** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/627005) – United States · **83**
 - [SAP Integration Suite Senior Developer](https://haszno.com/hu/allasok/kulso/626886) – United States · **83**
 - [Senior Applications Programmer](https://haszno.com/hu/allasok/kulso/626821) – United States · **83**
@@ -1935,18 +1934,6 @@ Haszno Score: **81**/100
 - [Service Operations Manager](https://haszno.com/hu/allasok/kulso/525620) – United States · **78**
 - [Workforce Development Project Manager - Journeyman](https://haszno.com/hu/allasok/kulso/525597) – United States · **78**
 - [Experienced Background Investigator I](https://haszno.com/hu/allasok/kulso/525590) – United States · **78**
-
-## Cadence Design Systems (1)
-
-Haszno Score: **65**/100
-
-- [Application Engineer Architect (STA SignOff)](https://haszno.com/hu/allasok/kulso/443917) – United States · **65**
-
-## Caesars Entertainment (1)
-
-Haszno Score: **65**/100
-
-- [Product Owner II](https://haszno.com/hu/allasok/kulso/444001) – United States · **65**
 
 ## Calibrant Energy (2)
 
@@ -1975,10 +1962,11 @@ Haszno Score: **73**/100
 - [Senior Piping Engineer (Power Generation / Gas-to-Power)](https://haszno.com/hu/allasok/kulso/520874) – United States · remote · **73**
 - [Senior Mechanical Engineer (Power Generation / Gas-to-Power)](https://haszno.com/hu/allasok/kulso/520873) – United States · remote · **73**
 
-## CannonDesign (2)
+## CannonDesign (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Sr. Consultant - Smart Buildings](https://haszno.com/hu/allasok/kulso/662027) – United States · **75** · 🆕
 - [Electrical Cost Estimator - FOS](https://haszno.com/hu/allasok/kulso/439120) – United States · remote · **73**
 - [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/439113) – United States · remote · **73**
 
@@ -2019,12 +2007,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Tester/QA Lead](https://haszno.com/hu/allasok/kulso/538026) – United States · **65**
-
-## Capital One (1)
-
-Haszno Score: **70**/100
-
-- [Full- stack Engineer 5 - Capital One Shopping Tech (Categories Team) (Remote - E](https://haszno.com/hu/allasok/kulso/443998) – United States · **70**
 
 ## Capital Technology Group (1)
 
@@ -2108,6 +2090,12 @@ Haszno Score: **65**/100
 
 - [IT Project Lead - Cyber Security](https://haszno.com/hu/allasok/kulso/456266) – United States · **65**
 
+## Carlisle Companies Incorporated (1)
+
+Haszno Score: **70**/100
+
+- [Sr. OT Security Analyst](https://haszno.com/hu/allasok/kulso/661999) – United States · **70** · 🆕
+
 ## Carrington (1)
 
 Haszno Score: **70**/100
@@ -2184,13 +2172,15 @@ Haszno Score: **70**/100
 
 - [New Enterprise Business Development Director](https://haszno.com/hu/allasok/kulso/573525) – United States · **70**
 
-## Centene Corporation (3)
+## Centene Corporation (5)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Compliance Officer - New Hampshire](https://haszno.com/hu/allasok/kulso/662085) – United States · **77** · 🆕
+- [Finance Analyst II - Healthcare](https://haszno.com/hu/allasok/kulso/661986) – United States · **77** · 🆕
+- [Corporate Functions Summer 2027 Intern (Undergraduate)](https://haszno.com/hu/allasok/kulso/661982) – United States · **77** · 🆕
 - [HEDIS Program Manager IV](https://haszno.com/hu/allasok/kulso/609600) – United States · **77**
 - [Project Coordinator I](https://haszno.com/hu/allasok/kulso/582893) – United States · **77**
-- [Manager, Category Management](https://haszno.com/hu/allasok/kulso/443825) – United States · **70**
 
 ## Center for Autism and Related Disorders (CARD) (1)
 
@@ -2348,12 +2338,6 @@ Haszno Score: **70**/100
 
 - [Network Engineer II](https://haszno.com/hu/allasok/kulso/657395) – United States · **70** · 🆕
 
-## Cherry Bekaert (1)
-
-Haszno Score: **68**/100
-
-- [Transaction Tax Partner](https://haszno.com/hu/allasok/kulso/443868) – United States · **68**
-
 ## Chess.com (1)
 
 Haszno Score: **68**/100
@@ -2509,12 +2493,6 @@ Haszno Score: **72**/100
 - [Principal Enterprise Onboarding Manager](https://haszno.com/hu/allasok/kulso/455834) – United States · remote · **71**
 - [District Onboarding Manager](https://haszno.com/hu/allasok/kulso/455822) – United States · remote · **75**
 
-## Clausen Miller (1)
-
-Haszno Score: **65**/100
-
-- [Litigation Associate Attorney – Florida](https://haszno.com/hu/allasok/kulso/443993) – United States · **65**
-
 ## ClearGov (1)
 
 Haszno Score: **70**/100
@@ -2565,12 +2543,6 @@ Haszno Score: **65**/100
 
 - [Executive Vice President, Operations](https://haszno.com/hu/allasok/kulso/533904) – United States · **65**
 
-## ClinChoice (1)
-
-Haszno Score: **68**/100
-
-- [Director, Business Development](https://haszno.com/hu/allasok/kulso/443879) – United States · **68**
-
 ## Clipboard (11)
 
 Haszno Score: **75**/100
@@ -2613,12 +2585,6 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Senior Web Developer &amp; Technical SEO Lead](https://haszno.com/hu/allasok/kulso/533956) – United States · **65**
-
-## Cloudera (1)
-
-Haszno Score: **68**/100
-
-- [Senior Solutions Engineer - Federal Civilian](https://haszno.com/hu/allasok/kulso/443874) – United States · **68**
 
 ## Cloudflare, Inc. (2)
 
@@ -2701,6 +2667,12 @@ Haszno Score: **75**/100
 
 - [Senior Field Engineer (Pre-Sales/Forward Deployed)](https://haszno.com/hu/allasok/kulso/602868) – United States · **75**
 
+## Cohen Veterans Network (1)
+
+Haszno Score: **70**/100
+
+- [Manager, Quality Assurance](https://haszno.com/hu/allasok/kulso/662099) – United States · **70** · 🆕
+
 ## Cohere Commerce (1)
 
 Haszno Score: **65**/100
@@ -2726,10 +2698,11 @@ Haszno Score: **70**/100
 
 - [Manager, Client Strategy](https://haszno.com/hu/allasok/kulso/647939) – United States · **70** · 🆕
 
-## College Board (2)
+## College Board (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Assistant Director, K-12 Delivery Specialist](https://haszno.com/hu/allasok/kulso/662101) – United States · **75** · 🆕
 - [Associate Director, Reporting and Analysis](https://haszno.com/hu/allasok/kulso/598590) – United States · **75**
 - [Director I, AP Physics C\: Electricity &amp; Magnetism Curriculum and Assessment](https://haszno.com/hu/allasok/kulso/464654) – United States · **68**
 
@@ -2792,15 +2765,15 @@ Haszno Score: **65**/100
 
 ## Community Health Center (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Workday Analyst](https://haszno.com/hu/allasok/kulso/551689) – United States · **70**
+- [Workday Analyst](https://haszno.com/hu/allasok/kulso/551689) – United States · **65**
 
 ## Community Resources for Justice (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Data &amp; Policy Specialist](https://haszno.com/hu/allasok/kulso/551562) – United States · **70**
+- [Data &amp; Policy Specialist](https://haszno.com/hu/allasok/kulso/551562) – United States · **65**
 
 ## Compass Group (2)
 
@@ -3027,6 +3000,12 @@ Haszno Score: **73**/100
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/508674) – United States · remote · **71**
 - [Onboarding Specialist](https://haszno.com/hu/allasok/kulso/508669) – United States · remote · **73**
 
+## Cordia LLC (1)
+
+Haszno Score: **78**/100
+
+- [Optimization Engineer](https://haszno.com/hu/allasok/kulso/662033) – United States · **78** · 🆕
+
 ## Core &amp; Main (1)
 
 Haszno Score: **70**/100
@@ -3052,12 +3031,15 @@ Haszno Score: **70**/100
 
 - [Part-Time Online Course Facilitator\: AI Strategy and Organizational Change](https://haszno.com/hu/allasok/kulso/643334) – United States · **70**
 
-## Corpay (2)
+## Corpay (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Director, Financial Institution Sales](https://haszno.com/hu/allasok/kulso/657461) – United States · **73** · 🆕
-- [Folio Specialist](https://haszno.com/hu/allasok/kulso/657424) – United States · **73** · 🆕
+- [VP of Business Development - eCommerce Digital Solutions](https://haszno.com/hu/allasok/kulso/662120) – United States · **75** · 🆕
+- [Senior Implementation Project Manager](https://haszno.com/hu/allasok/kulso/662039) – United States · **75** · 🆕
+- [Sr. Manager Partner Marketing](https://haszno.com/hu/allasok/kulso/662006) – United States · **75** · 🆕
+- [Director, Financial Institution Sales](https://haszno.com/hu/allasok/kulso/657461) – United States · **75** · 🆕
+- [Folio Specialist](https://haszno.com/hu/allasok/kulso/657424) – United States · **75** · 🆕
 
 ## CorroHealth (1)
 
@@ -3132,12 +3114,6 @@ Haszno Score: **68**/100
 
 - [Property Adj- Inside](https://haszno.com/hu/allasok/kulso/468953) – United States · **68**
 
-## Credit Acceptance (1)
-
-Haszno Score: **65**/100
-
-- [Senior Manager, Consumer Lifecycle Marketing](https://haszno.com/hu/allasok/kulso/443929) – United States · **65**
-
 ## Crescendo.ai (1)
 
 Haszno Score: **68**/100
@@ -3192,12 +3168,6 @@ Haszno Score: **75**/100
 
 - [Field Journeyman Site Acceptance Technician](https://haszno.com/hu/allasok/kulso/652058) – United States · remote · **76** · 🆕
 - [Field Master Electrician](https://haszno.com/hu/allasok/kulso/652055) – United States · remote · **74** · 🆕
-
-## CTI Consulting (1)
-
-Haszno Score: **65**/100
-
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/443923) – United States · **65**
 
 ## CU Medicine (1)
 
@@ -3324,18 +3294,17 @@ Haszno Score: **70**/100
 
 ## DAS Health (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Network Operations Center (NOC) Analyst](https://haszno.com/hu/allasok/kulso/551674) – United States · **73**
+- [Network Operations Center (NOC) Analyst](https://haszno.com/hu/allasok/kulso/551674) – United States · **68**
 - [Network Engineer](https://haszno.com/hu/allasok/kulso/533879) – United States · **68**
 
-## Databricks (3)
+## Databricks (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Sr. Specialist Solutions Architect - AI Natives](https://haszno.com/hu/allasok/kulso/638123) – United States · **77**
 - [AI Engineer – Forward Deployed Engineering (AI FDE)](https://haszno.com/hu/allasok/kulso/464791) – United States · **70**
-- [AI Engineer - FDE (Forward Deployed Engineer)](https://haszno.com/hu/allasok/kulso/443931) – United States · **70**
 
 ## Datadog (9)
 
@@ -3373,12 +3342,11 @@ Haszno Score: **75**/100
 
 - [Policyholder Services Representative I](https://haszno.com/hu/allasok/kulso/602871) – United States · **75**
 
-## Davina Group Industrial Supply (2)
+## Davina Group Industrial Supply (1)
 
 Haszno Score: **68**/100
 
 - [Data Processing Specialist — Entry Level](https://haszno.com/hu/allasok/kulso/447917) – United States · **68**
-- [Operations Support Specialist-Davina Group](https://haszno.com/hu/allasok/kulso/443846) – United States · **68**
 
 ## Deckers Brands (1)
 
@@ -3484,11 +3452,12 @@ Haszno Score: **78**/100
 - [Senior AWS Solutions Architect – Technical Lead](https://haszno.com/hu/allasok/kulso/460093) – United States · remote · **79**
 - [Senior Serverless Architect (AWS)](https://haszno.com/hu/allasok/kulso/460083) – United States · remote · **77**
 
-## Devoted Health (1)
+## Devoted Health (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Weekend APP Manager- Care On Demand](https://haszno.com/hu/allasok/kulso/464667) – United States · **65**
+- [Appeals Coordinator](https://haszno.com/hu/allasok/kulso/662034) – United States · **75** · 🆕
+- [Weekend APP Manager- Care On Demand](https://haszno.com/hu/allasok/kulso/464667) – United States · **68**
 
 ## Dexcom (1)
 
@@ -3583,12 +3552,6 @@ Haszno Score: **68**/100
 
 - [Director, Global Program Management](https://haszno.com/hu/allasok/kulso/385350) – United States · **68**
 
-## Diversified Automation (1)
-
-Haszno Score: **65**/100
-
-- [Project Claims &amp; Commercial Controls Manager](https://haszno.com/hu/allasok/kulso/443966) – United States · **65**
-
 ## Divine Mercy University (1)
 
 Haszno Score: **65**/100
@@ -3638,9 +3601,9 @@ Haszno Score: **66**/100
 
 ## Doma (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/551507) – United States · **73**
+- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/551507) – United States · **68**
 
 ## Dominion Financial Services (1)
 
@@ -3660,9 +3623,9 @@ Haszno Score: **78**/100
 
 ## Doordash (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Associate Manager, Marketing Science, Organic Search &amp; AI Discovery](https://haszno.com/hu/allasok/kulso/551666) – United States · **73**
+- [Associate Manager, Marketing Science, Organic Search &amp; AI Discovery](https://haszno.com/hu/allasok/kulso/551666) – United States · **68**
 - [Marketing Web Developer, Organic Search &amp; AI Discovery (Senior Associate)](https://haszno.com/hu/allasok/kulso/538013) – United States · **68**
 
 ## dormakaba (2)
@@ -3712,12 +3675,6 @@ Haszno Score: **74**/100
 - [Customer Success Lead](https://haszno.com/hu/allasok/kulso/572996) – United States · remote · **74**
 - [GTM Systems Administrator](https://haszno.com/hu/allasok/kulso/500346) – United States · remote · **75**
 - [Renewals Manager](https://haszno.com/hu/allasok/kulso/455790) – United States · remote · **71**
-
-## DSM (1)
-
-Haszno Score: **68**/100
-
-- [Senior Key Account Manager, Pet Food - US Based](https://haszno.com/hu/allasok/kulso/443820) – United States · **68**
 
 ## Duck Creek Technologies (1)
 
@@ -3772,7 +3729,7 @@ Haszno Score: **65**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/464744) – United States · **65**
 
-## EagleView (5)
+## EagleView (4)
 
 Haszno Score: **70**/100
 
@@ -3780,7 +3737,6 @@ Haszno Score: **70**/100
 - [Systems Integrations Architect](https://haszno.com/hu/allasok/kulso/452251) – United States · **70**
 - [Sr. Staff Engineer](https://haszno.com/hu/allasok/kulso/452129) – United States · **70**
 - [Sr. Strategic Account Manager](https://haszno.com/hu/allasok/kulso/447880) – United States · **70**
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/443831) – United States · **70**
 
 ## EAPC Architects Engineers (2)
 
@@ -4001,11 +3957,12 @@ Haszno Score: **68**/100
 
 - [Manager, Engineering](https://haszno.com/hu/allasok/kulso/473008) – United States · **68**
 
-## ELITEBRAIN (1)
+## ELITEBRAIN (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [CUDA Engineering Expert - REMOTE](https://haszno.com/hu/allasok/kulso/627011) – United States · **75**
+- [Hematology/Oncology Physician - AI Medical Projects – REMOTE](https://haszno.com/hu/allasok/kulso/661994) – United States · **73** · 🆕
+- [CUDA Engineering Expert - REMOTE](https://haszno.com/hu/allasok/kulso/627011) – United States · **73**
 
 ## Elliott Davis (1)
 
@@ -4050,6 +4007,12 @@ Haszno Score: **73**/100
 - [Sales Development Representative (Inside Sales) Enterprise](https://haszno.com/hu/allasok/kulso/647871) – United States · **73** · 🆕
 - [Sales Development Representative (Inside Sales)](https://haszno.com/hu/allasok/kulso/647856) – United States · **73** · 🆕
 
+## Employee Family Protection (1)
+
+Haszno Score: **70**/100
+
+- [Account Manager](https://haszno.com/hu/allasok/kulso/662047) – United States · **70** · 🆕
+
 ## Employer Direct Healthcare (1)
 
 Haszno Score: **70**/100
@@ -4058,16 +4021,16 @@ Haszno Score: **70**/100
 
 ## Employment Process Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Human Resources Generalist- remote with limited on-site 3 nationwide locations](https://haszno.com/hu/allasok/kulso/551633) – United States · **73**
+- [Human Resources Generalist- remote with limited on-site 3 nationwide locations](https://haszno.com/hu/allasok/kulso/551633) – United States · **68**
 - [KPI/SLA Performance and Data Manager](https://haszno.com/hu/allasok/kulso/534000) – United States · **68**
 
 ## Empower (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Financial Customer Service Professional - March 2027 Start Date](https://haszno.com/hu/allasok/kulso/551671) – United States · **73**
+- [Financial Customer Service Professional - March 2027 Start Date](https://haszno.com/hu/allasok/kulso/551671) – United States · **68**
 
 ## EnCharge AI (2)
 
@@ -4098,12 +4061,6 @@ Haszno Score: **83**/100
 Haszno Score: **72**/100
 
 - [Energy Market Analyst (Support)](https://haszno.com/hu/allasok/kulso/472539) – United States · remote · **72**
-
-## Energy Solutions (1)
-
-Haszno Score: **65**/100
-
-- [Clean Transportation Intern - Remote, US](https://haszno.com/hu/allasok/kulso/443938) – United States · **65**
 
 ## EnergyHub (2)
 
@@ -4540,15 +4497,15 @@ Haszno Score: **65**/100
 
 ## First Due (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/551649) – United States · **75**
+- [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/551649) – United States · **70**
 
 ## FIS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Architect Lead, Systematics](https://haszno.com/hu/allasok/kulso/551593) – United States · **78**
+- [Architect Lead, Systematics](https://haszno.com/hu/allasok/kulso/551593) – United States · **73**
 
 ## FiscalNote (1)
 
@@ -4746,8 +4703,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Founding Account Executive](https://haszno.com/hu/allasok/kulso/647401) – United States · remote · **78** · 🆕
-- [Clinical LVN/LPN](https://haszno.com/hu/allasok/kulso/647397) – United States · remote · **76** · 🆕
+- [Founding Account Executive](https://haszno.com/hu/allasok/kulso/647401) – United States · remote · **78**
+- [Clinical LVN/LPN](https://haszno.com/hu/allasok/kulso/647397) – United States · remote · **76**
 
 ## Forge (2)
 
@@ -4933,9 +4890,9 @@ Haszno Score: **68**/100
 
 ## fullthrottle.ai (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/551670) – United States · **70**
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/551670) – United States · **65**
 
 ## Fulton Bank (1)
 
@@ -4983,10 +4940,11 @@ Haszno Score: **74**/100
 
 - [Business Development Representative, Provider](https://haszno.com/hu/allasok/kulso/533462) – United States · remote · **74**
 
-## Gartner (2)
+## Gartner (3)
 
 Haszno Score: **80**/100
 
+- [Director Analyst – AI Economics and Cost Structure Transformation - Remote, US](https://haszno.com/hu/allasok/kulso/661979) – United States · **80** · 🆕
 - [Sr Executive Partner](https://haszno.com/hu/allasok/kulso/573397) – United States · **80**
 - [AI Vendor Market Expert (Senior Director, Analyst – Fully Remote United States)](https://haszno.com/hu/allasok/kulso/533479) – United States · remote · **79**
 
@@ -5009,9 +4967,9 @@ Haszno Score: **73**/100
 - [Customer Supply Excellence Associate](https://haszno.com/hu/allasok/kulso/464740) – United States · **73**
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/464670) – United States · **73**
 
-## GE Vernova (11)
+## GE Vernova (10)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Welder](https://haszno.com/hu/allasok/kulso/626995) – United States · **77**
 - [Application Engineer (Technical Sales) - Defense](https://haszno.com/hu/allasok/kulso/609570) – United States · **77**
@@ -5023,7 +4981,6 @@ Haszno Score: **73**/100
 - [Principal Engineer, Advanced Manufacturing Simulation](https://haszno.com/hu/allasok/kulso/464666) – United States · **70**
 - [Global Enterprise Marketing Manager](https://haszno.com/hu/allasok/kulso/464644) – United States · **70**
 - [Senior Engineer, Stability Analysis](https://haszno.com/hu/allasok/kulso/460499) – United States · **70**
-- [Logistics Portfolio Manager](https://haszno.com/hu/allasok/kulso/443823) – United States · **70**
 
 ## GeBBS (2)
 
@@ -5180,14 +5137,14 @@ Haszno Score: **65**/100
 
 ## GitLab (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Regional Sales Director, Federal Civilian](https://haszno.com/hu/allasok/kulso/643364) – United States · **80**
 - [Senior Automation Engineer, IT](https://haszno.com/hu/allasok/kulso/638134) – United States · **80**
 - [Strategic Account Executive - Texas](https://haszno.com/hu/allasok/kulso/626953) – United States · **80**
 - [New Business Account Executive - East](https://haszno.com/hu/allasok/kulso/626861) – United States · **80**
 - [Staff Product Manager, Secrets Manager](https://haszno.com/hu/allasok/kulso/598424) – United States · **80**
-- [Ecosystem Sales Manager, Named](https://haszno.com/hu/allasok/kulso/551505) – United States · **80**
+- [Ecosystem Sales Manager, Named](https://haszno.com/hu/allasok/kulso/551505) – United States · **75**
 
 ## Givebacks (1)
 
@@ -5237,11 +5194,13 @@ Haszno Score: **70**/100
 
 - [Data Product Owner](https://haszno.com/hu/allasok/kulso/638115) – United States · **70**
 
-## GLS (1)
+## GLS (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Amharic Medical Interpreter](https://haszno.com/hu/allasok/kulso/657463) – United States · **73** · 🆕
+- [Dari Medical Interpreter](https://haszno.com/hu/allasok/kulso/662062) – United States · **75** · 🆕
+- [Czech Medical Interpreter](https://haszno.com/hu/allasok/kulso/662026) – United States · **75** · 🆕
+- [Amharic Medical Interpreter](https://haszno.com/hu/allasok/kulso/657463) – United States · **75** · 🆕
 
 ## GM Financial (1)
 
@@ -5367,12 +5326,11 @@ Haszno Score: **68**/100
 - [Power/Electrical Engineer (EIT - Wichita, KS)](https://haszno.com/hu/allasok/kulso/469046) – United States · **68**
 - [Power/Electrical Engineer (EIT - Colorado Springs, CO)](https://haszno.com/hu/allasok/kulso/464792) – United States · **68**
 
-## Guidehealth (2)
+## Guidehealth (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/622406) – United States · **75**
-- [Remote Clinical Quality Improvement Coordinator](https://haszno.com/hu/allasok/kulso/443937) – United States · **68**
 
 ## Guidehouse (4)
 
@@ -5385,9 +5343,9 @@ Haszno Score: **74**/100
 
 ## Guideline (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/551545) – United States · **70**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/551545) – United States · **65**
 
 ## GuidePoint Security LLC (1)
 
@@ -5415,6 +5373,12 @@ Haszno Score: **76**/100
 - [Events Marketing Specialist](https://haszno.com/hu/allasok/kulso/525165) – United States · remote · **80**
 - [Principal Customer Success Manager - Pharma](https://haszno.com/hu/allasok/kulso/468487) – United States · remote · **71**
 - [Sr. Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/455861) – United States · remote · **73**
+
+## H1 Insights (1)
+
+Haszno Score: **70**/100
+
+- [VP, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/662061) – United States · **70** · 🆕
 
 ## HACE (1)
 
@@ -5465,13 +5429,12 @@ Haszno Score: **78**/100
 
 - [FS - 023 Mandarin Interpreter - Oakland, CA](https://haszno.com/hu/allasok/kulso/657464) – United States · **78** · 🆕
 
-## Happy Howl (3)
+## Happy Howl (2)
 
 Haszno Score: **68**/100
 
 - [VP of Marketing](https://haszno.com/hu/allasok/kulso/456296) – United States · **68**
 - [Senior Creative Strategist](https://haszno.com/hu/allasok/kulso/447903) – United States · **68**
-- [Head of Ecommerce and Retention](https://haszno.com/hu/allasok/kulso/443818) – United States · **68**
 
 ## Harbor (1)
 
@@ -5595,13 +5558,14 @@ Haszno Score: **73**/100
 - [Principal, Clinical Product](https://haszno.com/hu/allasok/kulso/476774) – United States · remote · **71**
 - [Director, Clinical Product (Payer &amp; Outcomes)](https://haszno.com/hu/allasok/kulso/476773) – United States · remote · **71**
 
-## Health Care Service Corporation (3)
+## Health Care Service Corporation (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [National Medicare Sales (IC) Manager- Work From Home](https://haszno.com/hu/allasok/kulso/627014) – United States · **75**
-- [Enterprise Data Analyst - Work from Home](https://haszno.com/hu/allasok/kulso/622499) – United States · **75**
-- [Analytics and Reporting Consultant](https://haszno.com/hu/allasok/kulso/609614) – United States · **75**
+- [Analytics Consultant](https://haszno.com/hu/allasok/kulso/662045) – United States · **73** · 🆕
+- [National Medicare Sales (IC) Manager- Work From Home](https://haszno.com/hu/allasok/kulso/627014) – United States · **73**
+- [Enterprise Data Analyst - Work from Home](https://haszno.com/hu/allasok/kulso/622499) – United States · **73**
+- [Analytics and Reporting Consultant](https://haszno.com/hu/allasok/kulso/609614) – United States · **73**
 
 ## Health Systems Insight (1)
 
@@ -5646,10 +5610,10 @@ Haszno Score: **72**/100
 
 ## Her Campus Media (4)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Her Campus Wellness Editorial Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551672) – United States · **73**
-- [Social Media &amp; Content Creation Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551584) – United States · **73**
+- [Her Campus Wellness Editorial Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551672) – United States · **68**
+- [Social Media &amp; Content Creation Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551584) – United States · **68**
 - [Multimedia Producer Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/538032) – United States · **68**
 - [Editorial Intern, Spoon University - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/533921) – United States · **68**
 
@@ -5676,6 +5640,12 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Coder - Outpatient](https://haszno.com/hu/allasok/kulso/631184) – United States · **75**
+
+## HII (1)
+
+Haszno Score: **73**/100
+
+- [Director of Maintenance (Mgr Programs 2) - 31619 (McLean, VA, Remote, United Sta](https://haszno.com/hu/allasok/kulso/661972) – United States · **73** · 🆕
 
 ## Hillel International (1)
 
@@ -5736,12 +5706,6 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Senior Product Designer, Mobile](https://haszno.com/hu/allasok/kulso/520870) – United States · remote · **68**
-
-## Hone Health (1)
-
-Haszno Score: **65**/100
-
-- [Founding Physician, Hone Black (Full-Time) \[Remote\]](https://haszno.com/hu/allasok/kulso/443981) – United States · **65**
 
 ## Hopper (2)
 
@@ -5806,16 +5770,15 @@ Haszno Score: **73**/100
 - [Enterprise Account Executive – US](https://haszno.com/hu/allasok/kulso/647985) – United States · **73** · 🆕
 - [Mid-Market Account Executive – US](https://haszno.com/hu/allasok/kulso/647981) – United States · **73** · 🆕
 
-## Huntress (6)
+## Huntress (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Account Executive II, Mid-Market](https://haszno.com/hu/allasok/kulso/661472) – United States · remote · **82** · 🆕
 - [Channel Account Manager I, Service Providers](https://haszno.com/hu/allasok/kulso/661467) – United States · remote · **82** · 🆕
 - [Principal Product Marketing Manager - Managed EDR](https://haszno.com/hu/allasok/kulso/520848) – United States · remote · **75**
 - [Principal Product Marketing Manager - IIS](https://haszno.com/hu/allasok/kulso/520839) – United States · remote · **77**
 - [Principal Product Marketing Manager - Identity](https://haszno.com/hu/allasok/kulso/485009) – United States · remote · **75**
-- [Security Operations Analyst - West Coast](https://haszno.com/hu/allasok/kulso/443927) – United States · **70**
 
 ## Huntridge Labs, LLC (1)
 
@@ -5902,6 +5865,12 @@ Haszno Score: **65**/100
 
 - [Director, Business Development](https://haszno.com/hu/allasok/kulso/460560) – United States · **65**
 
+## Imagine360 (1)
+
+Haszno Score: **70**/100
+
+- [Client Reimbursement Intake Specialist](https://haszno.com/hu/allasok/kulso/662104) – United States · **70** · 🆕
+
 ## IMAGINEEER LLC (1)
 
 Haszno Score: **78**/100
@@ -5919,6 +5888,12 @@ Haszno Score: **67**/100
 Haszno Score: **75**/100
 
 - [RVP of Sales, Enterprise](https://haszno.com/hu/allasok/kulso/647421) – United States · remote · **75**
+
+## Impiricus (1)
+
+Haszno Score: **75**/100
+
+- [Data Platform &amp; Integration Engineer (Contract)](https://haszno.com/hu/allasok/kulso/662079) – United States · **75** · 🆕
 
 ## IMPLAN Group LLC (1)
 
@@ -5947,17 +5922,11 @@ Haszno Score: **70**/100
 
 - [Operations Lead, Strategic Growth Initiatives](https://haszno.com/hu/allasok/kulso/602900) – United States · **70**
 
-## Included Health (1)
-
-Haszno Score: **65**/100
-
-- [Associate Medical Director, Maternal and Pediatric Health](https://haszno.com/hu/allasok/kulso/443961) – United States · **65**
-
 ## Indegene Private limited (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Project Coordinator](https://haszno.com/hu/allasok/kulso/551579) – United States · **81**
+- [Project Coordinator](https://haszno.com/hu/allasok/kulso/551579) – United States · **76**
 
 ## Independence Pet Group (1)
 
@@ -6012,9 +5981,9 @@ Haszno Score: **80**/100
 
 ## Inspired Solutions, Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior ServiceNow Developer](https://haszno.com/hu/allasok/kulso/551564) – United States · **78**
+- [Senior ServiceNow Developer](https://haszno.com/hu/allasok/kulso/551564) – United States · **73**
 
 ## Instacart (9)
 
@@ -6029,6 +5998,12 @@ Haszno Score: **77**/100
 - [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team](https://haszno.com/hu/allasok/kulso/591393) – United States · remote · **78**
 - [Government Affairs Manager II, Midwest and Central Region](https://haszno.com/hu/allasok/kulso/591389) – United States · remote · **78**
 - [Senior Software Engineer II - Core Experience, Page Builder](https://haszno.com/hu/allasok/kulso/464729) – United States · **70**
+
+## Instead (1)
+
+Haszno Score: **70**/100
+
+- [Field Events Coordinator](https://haszno.com/hu/allasok/kulso/662081) – United States · **70** · 🆕
 
 ## Instructure (1)
 
@@ -6072,12 +6047,6 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Medical Annotators/ Translator (SME)](https://haszno.com/hu/allasok/kulso/452221) – United States · **65**
-
-## Interim HealthCare of Manhattan (1)
-
-Haszno Score: **65**/100
-
-- [RN – Pediatric Operating Room PRN Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/443848) – United States · **65**
 
 ## Intermedia Intelligent Communications (1)
 
@@ -6142,12 +6111,6 @@ Haszno Score: **71**/100
 - [RVP, Enterprise Sales Leader](https://haszno.com/hu/allasok/kulso/573036) – United States · remote · **74**
 - [Director, Enterprise Sales, Key Accounts](https://haszno.com/hu/allasok/kulso/488700) – United States · remote · **67**
 
-## Irth (1)
-
-Haszno Score: **68**/100
-
-- [Quality Analyst](https://haszno.com/hu/allasok/kulso/443861) – United States · **68**
-
 ## Isos Technology (1)
 
 Haszno Score: **70**/100
@@ -6207,9 +6170,9 @@ Haszno Score: **70**/100
 
 ## Izzio Artisan Bakery (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [National Account Manager - Sandwich &amp; Bakery](https://haszno.com/hu/allasok/kulso/551687) – United States · **70**
+- [National Account Manager - Sandwich &amp; Bakery](https://haszno.com/hu/allasok/kulso/551687) – United States · **65**
 
 ## J.G. Wentworth Home Lending, LLC (1)
 
@@ -6219,10 +6182,10 @@ Haszno Score: **73**/100
 
 ## Jabil (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [US Regional Quality Systems Manager- Growth Sites](https://haszno.com/hu/allasok/kulso/638042) – United States · **80**
-- [Technical Business Unit Manager - JDAS](https://haszno.com/hu/allasok/kulso/551626) – United States · **80**
+- [Technical Business Unit Manager - JDAS](https://haszno.com/hu/allasok/kulso/551626) – United States · **75**
 - [Business Unit Director](https://haszno.com/hu/allasok/kulso/538042) – United States · **75**
 
 ## Jack (1)
@@ -6230,18 +6193,6 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/624279) – San Francisco, CA · **72**
-
-## Jade Biosciences, Inc. (1)
-
-Haszno Score: **76**/100
-
-- [Associate Director, Development Outsourcing](https://haszno.com/hu/allasok/kulso/443876) – United States · **76**
-
-## Jencap (1)
-
-Haszno Score: **65**/100
-
-- [Senior Underwriter - Medical Stop Loss - Remote](https://haszno.com/hu/allasok/kulso/443932) – United States · **65**
 
 ## Jerry (1)
 
@@ -6279,13 +6230,12 @@ Haszno Score: **75**/100
 - [PODS101\: Coding Team member/Curriculum Designer](https://haszno.com/hu/allasok/kulso/598443) – United States · **75**
 - [MKTG000\: Department Head](https://haszno.com/hu/allasok/kulso/598442) – United States · **75**
 
-## Job Listings at Liquidity Services Inc. (3)
+## Job Listings at Liquidity Services Inc. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Director, Buyer Development](https://haszno.com/hu/allasok/kulso/638061) – United States · **83**
 - [Sr. Enterprise Architect](https://haszno.com/hu/allasok/kulso/538099) – United States · **78**
-- [eCommerce Analyst II](https://haszno.com/hu/allasok/kulso/443950) – United States · **76**
 
 ## Job Mobz (1)
 
@@ -6302,9 +6252,9 @@ Haszno Score: **80**/100
 
 ## Jonathan Rose Companies (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Asset Manager - DC Metro Area](https://haszno.com/hu/allasok/kulso/551647) – United States · **70**
+- [Senior Asset Manager - DC Metro Area](https://haszno.com/hu/allasok/kulso/551647) – United States · **65**
 
 ## JPMorgan Chase &amp; Co. (5)
 
@@ -6470,12 +6420,6 @@ Haszno Score: **84**/100
 - [Mid-Market Regional Sales Director](https://haszno.com/hu/allasok/kulso/460076) – United States · remote · **85**
 - [Senior Analyst Relations Manager](https://haszno.com/hu/allasok/kulso/460071) – United States · remote · **83**
 
-## Keysight Technologies (1)
-
-Haszno Score: **65**/100
-
-- [Inside Sales Rep - Software Renewals (Government / Public Sector)](https://haszno.com/hu/allasok/kulso/443858) – United States · **65**
-
 ## Kidsfirstco (1)
 
 Haszno Score: **65**/100
@@ -6497,9 +6441,9 @@ Haszno Score: **73**/100
 
 ## Know My HR, LLC (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Client Operations Coordinator](https://haszno.com/hu/allasok/kulso/551583) – United States · **78**
+- [Client Operations Coordinator](https://haszno.com/hu/allasok/kulso/551583) – United States · **73**
 
 ## KnowBe4, Inc. (3)
 
@@ -6509,19 +6453,12 @@ Haszno Score: **79**/100
 - [Account Manager (ENT/Strategic) (Remote) (Austin, Texas)](https://haszno.com/hu/allasok/kulso/520865) – United States · remote · **83**
 - [Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)](https://haszno.com/hu/allasok/kulso/520862) – United States · remote · **83**
 
-## Kobie Marketing (1)
-
-Haszno Score: **68**/100
-
-- [Decision Science Analyst](https://haszno.com/hu/allasok/kulso/443959) – United States · **68**
-
-## KODA Technologies (3)
+## KODA Technologies (2)
 
 Haszno Score: **68**/100
 
 - [Tooling Design Engineer](https://haszno.com/hu/allasok/kulso/456324) – United States · **68**
 - [Vehicle Test Bed Engineer](https://haszno.com/hu/allasok/kulso/456309) – United States · **68**
-- [Electrical Ground Support Engineer (EGSE)](https://haszno.com/hu/allasok/kulso/443845) – United States · **68**
 
 ## Kodiak AI, Inc. (1)
 
@@ -6541,9 +6478,9 @@ Haszno Score: **82**/100
 
 ## Koniag Government Services (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Sr. Proposal Manager](https://haszno.com/hu/allasok/kulso/551580) – United States · **77**
+- [Sr. Proposal Manager](https://haszno.com/hu/allasok/kulso/551580) – United States · **72**
 - [MuleSoft Developer](https://haszno.com/hu/allasok/kulso/468926) – United States · **70**
 
 ## Kontakt.io (3)
@@ -6606,13 +6543,12 @@ Haszno Score: **68**/100
 
 - [Solutions Director (United States, US)](https://haszno.com/hu/allasok/kulso/456214) – United States · **68**
 
-## Language Services Associates (3)
+## Language Services Associates (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Quechua Interpreter](https://haszno.com/hu/allasok/kulso/602372) – United States · remote · **80**
 - [Tongan Interpreter](https://haszno.com/hu/allasok/kulso/602368) – United States · remote · **80**
-- [Bassa - Remote Telephonic Interpreters](https://haszno.com/hu/allasok/kulso/443972) – United States · **70**
 
 ## LanguageLine Solutions (7)
 
@@ -6655,6 +6591,12 @@ Haszno Score: **75**/100
 - [Principal Product Manager, AI &amp; Brand Experience](https://haszno.com/hu/allasok/kulso/602952) – United States · **77**
 - [Influencer Marketing Account Lead](https://haszno.com/hu/allasok/kulso/435393) – United States · remote · **73**
 
+## Lattice (1)
+
+Haszno Score: **70**/100
+
+- [Head of Revenue Marketing](https://haszno.com/hu/allasok/kulso/662023) – United States · **70** · 🆕
+
 ## Launch Potato (7)
 
 Haszno Score: **71**/100
@@ -6679,6 +6621,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Student Defense Paralegal](https://haszno.com/hu/allasok/kulso/582896) – United States · **70**
+
+## LCMC Health (1)
+
+Haszno Score: **70**/100
+
+- [Charge Review Analyst - Revenue Integrity](https://haszno.com/hu/allasok/kulso/662114) – United States · **70** · 🆕
 
 ## Leading Educators (1)
 
@@ -6839,7 +6787,7 @@ Haszno Score: **76**/100
 - [Senior Manager, Ad Monetization](https://haszno.com/hu/allasok/kulso/661471) – United States · remote · **74** · 🆕
 - [Senior Platform Operations Coordinator, Ads Marketplace](https://haszno.com/hu/allasok/kulso/661466) – United States · remote · **78** · 🆕
 - [Manager, Corporate Strategy](https://haszno.com/hu/allasok/kulso/652053) – United States · remote · **78** · 🆕
-- [Channel Marketing Manager, BLE/Tile, Device Sales](https://haszno.com/hu/allasok/kulso/647398) – United States · remote · **74** · 🆕
+- [Channel Marketing Manager, BLE/Tile, Device Sales](https://haszno.com/hu/allasok/kulso/647398) – United States · remote · **74**
 - [Principal Product Manager, Identity &amp; Trust](https://haszno.com/hu/allasok/kulso/573050) – United States · remote · **76**
 - [Senior B2B Demand Generation Specialist, Life360 Ads](https://haszno.com/hu/allasok/kulso/525164) – United States · remote · **78**
 - [Senior Client Partner, Programmatic - Chicago/LA](https://haszno.com/hu/allasok/kulso/525160) – United States · remote · **78**
@@ -6875,6 +6823,12 @@ Haszno Score: **65**/100
 
 - [Senior Client Success Director](https://haszno.com/hu/allasok/kulso/473020) – United States · **65**
 
+## Limble (1)
+
+Haszno Score: **73**/100
+
+- [Data Engineer, Data Products](https://haszno.com/hu/allasok/kulso/662008) – United States · **73** · 🆕
+
 ## Linesight (1)
 
 Haszno Score: **68**/100
@@ -6906,15 +6860,14 @@ Haszno Score: **65**/100
 
 - [Sales Engineer (Remote, US Based)](https://haszno.com/hu/allasok/kulso/529713) – United States · **65**
 
-## Litify (5)
+## Litify (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Account Executive (AI Specialist)](https://haszno.com/hu/allasok/kulso/656860) – United States · remote · **82** · 🆕
 - [Associate Technical Architect (AI Agents)](https://haszno.com/hu/allasok/kulso/656855) – United States · remote · **78** · 🆕
 - [Director of Engineering (Law Firm Software)](https://haszno.com/hu/allasok/kulso/656853) – United States · remote · **80** · 🆕
 - [Enterprise Program Manager (ELM)](https://haszno.com/hu/allasok/kulso/656852) – United States · remote · **76** · 🆕
-- [Account Executive (AI Specialist)](https://haszno.com/hu/allasok/kulso/443902) – United States · **70**
 
 ## LivaNova (1)
 
@@ -6944,9 +6897,9 @@ Haszno Score: **65**/100
 
 ## Lockheed Martin Corporation (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Consultant Analyst Staff](https://haszno.com/hu/allasok/kulso/551640) – United States · **75**
+- [Consultant Analyst Staff](https://haszno.com/hu/allasok/kulso/551640) – United States · **70**
 
 ## Loka, Inc (2)
 
@@ -7020,28 +6973,21 @@ Haszno Score: **65**/100
 
 - [Embedded Software Developer – Product Enablement](https://haszno.com/hu/allasok/kulso/472987) – United States · **65**
 
-## Lyra Health (6)
+## Lyra Health (5)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [\[Contract\] Senior Fraud, Waste, and Abuse Operations Associate](https://haszno.com/hu/allasok/kulso/643370) – United States · **77**
 - [Director, Corporate Strategy](https://haszno.com/hu/allasok/kulso/643322) – United States · **77**
 - [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Missouri](https://haszno.com/hu/allasok/kulso/582862) – United States · **77**
 - [Senior Actuary](https://haszno.com/hu/allasok/kulso/573399) – United States · **77**
 - [vIOP ASW Group Facilitator](https://haszno.com/hu/allasok/kulso/569122) – United States · **77**
-- [Market Activation Analyst (Health Plans / Health Systems)](https://haszno.com/hu/allasok/kulso/444011) – United States · **70**
 
 ## Lytx (1)
 
 Haszno Score: **70**/100
 
 - [Senior Key Account Manager, Public Sector](https://haszno.com/hu/allasok/kulso/626940) – United States · **70**
-
-## M3 USA (1)
-
-Haszno Score: **68**/100
-
-- [Physician Recruiting Consultant](https://haszno.com/hu/allasok/kulso/443943) – United States · **68**
 
 ## Madaket Health (1)
 
@@ -7051,11 +6997,11 @@ Haszno Score: **70**/100
 
 ## Magnific (3)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [RevOps Systems Administrator](https://haszno.com/hu/allasok/kulso/551665) – United States · **75**
-- [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **75**
-- [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **75**
+- [RevOps Systems Administrator](https://haszno.com/hu/allasok/kulso/551665) – United States · **70**
+- [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **70**
+- [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **70**
 
 ## Magnit (1)
 
@@ -7094,10 +7040,10 @@ Haszno Score: **65**/100
 
 ## Maleda Tech (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Associate Principal, Strategic Finance &amp; Analytics](https://haszno.com/hu/allasok/kulso/569159) – United States · **75**
-- [Market Coordinator, US East](https://haszno.com/hu/allasok/kulso/551508) – United States · **75**
+- [Market Coordinator, US East](https://haszno.com/hu/allasok/kulso/551508) – United States · **70**
 - [Account Executive, Sacramento](https://haszno.com/hu/allasok/kulso/533917) – United States · **70**
 
 ## Manifest Cyber (5)
@@ -7119,15 +7065,15 @@ Haszno Score: **77**/100
 
 ## MANSCAPED (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Director, Strategic Accounts - Walmart &amp; Target](https://haszno.com/hu/allasok/kulso/551522) – United States · **70**
+- [Senior Director, Strategic Accounts - Walmart &amp; Target](https://haszno.com/hu/allasok/kulso/551522) – United States · **65**
 
 ## ManTech (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/551560) – United States · **77**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/551560) – United States · **72**
 
 ## MarketStar (1)
 
@@ -7221,12 +7167,6 @@ Haszno Score: **70**/100
 - [Security Advocate](https://haszno.com/hu/allasok/kulso/500320) – United States · remote · **69**
 - [VP of People](https://haszno.com/hu/allasok/kulso/443373) – United States · remote · **71**
 
-## MBC TECHNOLOGY GROUP INC (1)
-
-Haszno Score: **73**/100
-
-- [Customer Success Manager – Cybersecurity](https://haszno.com/hu/allasok/kulso/443925) – United States · **73**
-
 ## McGraw Hill (1)
 
 Haszno Score: **70**/100
@@ -7296,9 +7236,9 @@ Haszno Score: **68**/100
 
 ## Mercer Advisors (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Senior Product Manager, Custodian Platforms](https://haszno.com/hu/allasok/kulso/551492) – United States · **75**
+- [Senior Product Manager, Custodian Platforms](https://haszno.com/hu/allasok/kulso/551492) – United States · **70**
 - [Portfolio Consultant](https://haszno.com/hu/allasok/kulso/460606) – United States · **68**
 
 ## Mercury (5)
@@ -7326,9 +7266,9 @@ Haszno Score: **73**/100
 
 ## Merit America (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Vice President of Academic Affairs &amp; Institutional Readiness](https://haszno.com/hu/allasok/kulso/551568) – United States · **73**
+- [Vice President of Academic Affairs &amp; Institutional Readiness](https://haszno.com/hu/allasok/kulso/551568) – United States · **68**
 - [Director, Instruction and Learner Experience](https://haszno.com/hu/allasok/kulso/529729) – United States · **68**
 
 ## Meta (5)
@@ -7343,9 +7283,15 @@ Haszno Score: **74**/100
 
 ## Meta Care Inc (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Director of Nutrition](https://haszno.com/hu/allasok/kulso/551569) – United States · **78**
+- [Director of Nutrition](https://haszno.com/hu/allasok/kulso/551569) – United States · **73**
+
+## Metas Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Bioinformatics Specialist - Doctorate Level](https://haszno.com/hu/allasok/kulso/661990) – United States · **70** · 🆕
 
 ## Metasys (1)
 
@@ -7374,10 +7320,10 @@ Haszno Score: **73**/100
 
 ## Miaplaza (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Health Curriculum Developer](https://haszno.com/hu/allasok/kulso/638077) – United States · **78**
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/551549) – United States · **78**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/551549) – United States · **73**
 
 ## Micro-Epsilon Inspection s.r.o. (2)
 
@@ -7447,10 +7393,11 @@ Haszno Score: **70**/100
 
 - [Head of Operations &amp; Growth](https://haszno.com/hu/allasok/kulso/647918) – United States · **70** · 🆕
 
-## Mindrift (3)
+## Mindrift (4)
 
 Haszno Score: **77**/100
 
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/662106) – United States · **77** · 🆕
 - [Executive Communications, Sales &amp; Marketing Expert\: Freelance AI Project](https://haszno.com/hu/allasok/kulso/657569) – United States · **77** · 🆕
 - [Commercial Contracts Attorney (US)\: AI Evaluation Expert](https://haszno.com/hu/allasok/kulso/657561) – United States · **77** · 🆕
 - [Executive Communications, Sales &amp; Marketing Expert\: AI Evaluation](https://haszno.com/hu/allasok/kulso/657474) – United States · **77** · 🆕
@@ -7467,14 +7414,13 @@ Haszno Score: **77**/100
 - [Territory Manager - Tulsa, OK](https://haszno.com/hu/allasok/kulso/621133) – United States · remote · **78**
 - [Executive Director, Clinical Development](https://haszno.com/hu/allasok/kulso/500344) – United States · remote · **75**
 
-## Mirantis (4)
+## Mirantis (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Senior Product Manager - AI Infrastructure Management](https://haszno.com/hu/allasok/kulso/637953) – United States · **80**
 - [Technical Product Manager, Kubernetes Services – remote in the US](https://haszno.com/hu/allasok/kulso/622483) – United States · **80**
 - [Technical Product Manager, Managed Kubernetes for AI Clouds - remote in the US](https://haszno.com/hu/allasok/kulso/602957) – United States · **80**
-- [Revenue accountant](https://haszno.com/hu/allasok/kulso/443997) – United States · **73**
 
 ## Miratech (2)
 
@@ -7527,9 +7473,9 @@ Haszno Score: **78**/100
 
 ## MKS2 Technologies (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Data Analyst/ Scrum Master](https://haszno.com/hu/allasok/kulso/551542) – United States · **73**
+- [Data Analyst/ Scrum Master](https://haszno.com/hu/allasok/kulso/551542) – United States · **68**
 - [Data Ops Engineer](https://haszno.com/hu/allasok/kulso/533936) – United States · **68**
 - [Graph Engineer](https://haszno.com/hu/allasok/kulso/533885) – United States · **68**
 - [Senior Java Developer](https://haszno.com/hu/allasok/kulso/533438) – United States · remote · **76**
@@ -7539,6 +7485,12 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Physical Therapist](https://haszno.com/hu/allasok/kulso/533895) – United States · **65**
+
+## Modern Classrooms Project (1)
+
+Haszno Score: **70**/100
+
+- [Content Production Manager](https://haszno.com/hu/allasok/kulso/662073) – United States · **70** · 🆕
 
 ## Modernizing Medicine, Inc. (1)
 
@@ -7574,12 +7526,6 @@ Haszno Score: **70**/100
 
 - [Data Migration Specialist / SQL Developer](https://haszno.com/hu/allasok/kulso/533852) – United States · **70**
 - [Integrated Marketing Manager](https://haszno.com/hu/allasok/kulso/533851) – United States · **70**
-
-## Monalee (1)
-
-Haszno Score: **65**/100
-
-- [Support Engineer](https://haszno.com/hu/allasok/kulso/443899) – United States · **65**
 
 ## Mondelēz International (1)
 
@@ -7618,9 +7564,9 @@ Haszno Score: **76**/100
 - [Director, Onboard Core Software](https://haszno.com/hu/allasok/kulso/427178) – United States · remote · **69**
 - [Perception Engineer](https://haszno.com/hu/allasok/kulso/427170) – United States · remote · **73**
 
-## Motive (15)
+## Motive (14)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Manager, Solutions Engineering — Mid Market](https://haszno.com/hu/allasok/kulso/643320) – United States · **77**
 - [Senior Manager, Installation Partnerships](https://haszno.com/hu/allasok/kulso/569213) – United States · **77**
@@ -7636,14 +7582,12 @@ Haszno Score: **74**/100
 - [Director, Enterprise and Strategic Implementation](https://haszno.com/hu/allasok/kulso/464726) – United States · **70**
 - [Senior Solutions Engineer, Enterprise (West)](https://haszno.com/hu/allasok/kulso/464669) – United States · **70**
 - [Business Strategy &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/460550) – United States · **70**
-- [Senior Solutions Engineer, Enterprise (Central Region)](https://haszno.com/hu/allasok/kulso/443897) – United States · **70**
 
-## Motorola Solutions (2)
+## Motorola Solutions (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Customer Support Manager - (Silent Sentinel) - US Remote](https://haszno.com/hu/allasok/kulso/551628) – United States · **77**
-- [Senior Business Development Engineer (BDE), US Army](https://haszno.com/hu/allasok/kulso/443898) – United States · **70**
+- [Customer Support Manager - (Silent Sentinel) - US Remote](https://haszno.com/hu/allasok/kulso/551628) – United States · **72**
 
 ## Motu Novu LLC (1)
 
@@ -7659,9 +7603,9 @@ Haszno Score: **73**/100
 
 ## Mozilla (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Staff Quantitative User Researcher](https://haszno.com/hu/allasok/kulso/551558) – United States · **77**
+- [Staff Quantitative User Researcher](https://haszno.com/hu/allasok/kulso/551558) – United States · **72**
 - [Senior Staff Data Engineer](https://haszno.com/hu/allasok/kulso/464634) – United States · **70**
 
 ## MRI Software (1)
@@ -7759,9 +7703,9 @@ Haszno Score: **65**/100
 
 ## National Carwash Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Project Manager - Implementation](https://haszno.com/hu/allasok/kulso/551538) – United States · **70**
+- [Project Manager - Implementation](https://haszno.com/hu/allasok/kulso/551538) – United States · **65**
 
 ## National Life Insurance Company (4)
 
@@ -7797,9 +7741,9 @@ Haszno Score: **74**/100
 
 ## Nationwide Property &amp; Appraisal Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Accounts Payable &amp; Billing/Collections Specialist](https://haszno.com/hu/allasok/kulso/551643) – United States · **70**
+- [Accounts Payable &amp; Billing/Collections Specialist](https://haszno.com/hu/allasok/kulso/551643) – United States · **65**
 
 ## Nava (1)
 
@@ -7828,14 +7772,13 @@ Haszno Score: **65**/100
 
 - [Testing Specialist (Bilingual)](https://haszno.com/hu/allasok/kulso/464736) – United States · **65**
 
-## Nebius (4)
+## Nebius (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Compensation Business Partner, GTM](https://haszno.com/hu/allasok/kulso/455803) – United States · remote · **78**
 - [Field CTO, Financial Services AI Infrastructure](https://haszno.com/hu/allasok/kulso/455798) – United States · remote · **76**
 - [GPU Cluster Architect](https://haszno.com/hu/allasok/kulso/455794) – United States · remote · **80**
-- [Principal Product Marketing Manager - Enterprise](https://haszno.com/hu/allasok/kulso/444014) – United States · **73**
 
 ## Neerdigital (1)
 
@@ -7848,6 +7791,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Franchise Business Coach](https://haszno.com/hu/allasok/kulso/631221) – United States · **70**
+
+## Nelnet (1)
+
+Haszno Score: **73**/100
+
+- [Engineer III, Revenue Systems](https://haszno.com/hu/allasok/kulso/662010) – United States · **73** · 🆕
 
 ## Nemean Solutions (1)
 
@@ -7947,6 +7896,12 @@ Haszno Score: **78**/100
 
 - [Territory Account Manager, Enterprise Sales - Great Lakes, US](https://haszno.com/hu/allasok/kulso/630771) – United States · remote · **78**
 
+## Netrist Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Full Stack Developer - Mid Level](https://haszno.com/hu/allasok/kulso/662056) – United States · **70** · 🆕
+
 ## NetSpeek (3)
 
 Haszno Score: **68**/100
@@ -7957,17 +7912,17 @@ Haszno Score: **68**/100
 
 ## NetVendor (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/551578) – United States · **70**
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/551578) – United States · **65**
 
 ## Network Connex (3)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Senior Project Manager - Data Center Infrastructure](https://haszno.com/hu/allasok/kulso/569135) – United States · **75**
-- [Managing Director- Strategic Programs](https://haszno.com/hu/allasok/kulso/551514) – United States · **75**
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/389591) – United States · **73**
+- [Managing Director- Strategic Programs](https://haszno.com/hu/allasok/kulso/551514) – United States · **70**
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/389591) – United States · **68**
 
 ## Neuron7.ai (2)
 
@@ -8039,18 +7994,12 @@ Haszno Score: **70**/100
 
 ## NielsenIQ (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/647920) – United States · **75** · 🆕
 - [Associate Client Manager - Insights](https://haszno.com/hu/allasok/kulso/647858) – United States · **75** · 🆕
 - [Senior Research Analyst](https://haszno.com/hu/allasok/kulso/647846) – United States · **75** · 🆕
-- [Pre-Sales Consultant - GDSN Specialist](https://haszno.com/hu/allasok/kulso/551525) – United States · **75**
-
-## Nift (1)
-
-Haszno Score: **65**/100
-
-- [Senior Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/443893) – United States · **65**
+- [Pre-Sales Consultant - GDSN Specialist](https://haszno.com/hu/allasok/kulso/551525) – United States · **70**
 
 ## Nike (1)
 
@@ -8102,12 +8051,6 @@ Haszno Score: **75**/100
 - [IT Project Manager II](https://haszno.com/hu/allasok/kulso/638085) – United States · **75**
 - [IT Trainer I](https://haszno.com/hu/allasok/kulso/609506) – United States · **75**
 
-## North American Bancard (1)
-
-Haszno Score: **65**/100
-
-- [Senior Sales Director (Electronic Billing)](https://haszno.com/hu/allasok/kulso/443877) – United States · **65**
-
 ## North Cloud Partners (1)
 
 Haszno Score: **65**/100
@@ -8122,22 +8065,16 @@ Haszno Score: **69**/100
 
 ## Novartis (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Associate Director, Data Partnerships - CVM/Renal](https://haszno.com/hu/allasok/kulso/551675) – United States · **75**
+- [Associate Director, Data Partnerships - CVM/Renal](https://haszno.com/hu/allasok/kulso/551675) – United States · **70**
 
 ## NPR (National Public Radio) (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Manager, Network Philanthropy - Leadership Tier](https://haszno.com/hu/allasok/kulso/569160) – United States · **73**
-- [Senior Manager, Network Philanthropy - Collaboration, Music and Membership Tiers](https://haszno.com/hu/allasok/kulso/551621) – United States · **73**
-
-## Nscale (1)
-
-Haszno Score: **68**/100
-
-- [Programmatic EHS Manager - Low Voltage Deployment](https://haszno.com/hu/allasok/kulso/443996) – United States · **68**
+- [Senior Manager, Network Philanthropy - Collaboration, Music and Membership Tiers](https://haszno.com/hu/allasok/kulso/551621) – United States · **68**
 
 ## NTT DATA (2)
 
@@ -8226,10 +8163,10 @@ Haszno Score: **70**/100
 
 ## OCHIN (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [SUPERVISOR, EPIC INPATIENT CLINICAL](https://haszno.com/hu/allasok/kulso/627006) – United States · **65**
-- [EPIC MYCHART SOLUTIONS DEVELOPER](https://haszno.com/hu/allasok/kulso/551609) – United States · **65**
+- [EPIC MYCHART SOLUTIONS DEVELOPER](https://haszno.com/hu/allasok/kulso/551609) – United States · **60**
 
 ## Ochsner Health (1)
 
@@ -8254,9 +8191,9 @@ Haszno Score: **65**/100
 
 ## Oklo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Mechanical Design Engineer - Rapid Concept Engineering](https://haszno.com/hu/allasok/kulso/551537) – United States · **70**
+- [Senior Mechanical Design Engineer - Rapid Concept Engineering](https://haszno.com/hu/allasok/kulso/551537) – United States · **65**
 
 ## OKX (1)
 
@@ -8264,12 +8201,11 @@ Haszno Score: **76**/100
 
 - [Sr. Brand Designer](https://haszno.com/hu/allasok/kulso/455796) – United States · remote · **76**
 
-## Olsson (2)
+## Olsson (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Outside Plant Engineering Project Manager](https://haszno.com/hu/allasok/kulso/652722) – United States · **75** · 🆕
-- [Electrical Instrumentation Engineer - Data Center](https://haszno.com/hu/allasok/kulso/443956) – United States · **68**
 
 ## OLLY (3)
 
@@ -8323,13 +8259,12 @@ Haszno Score: **73**/100
 
 - [Business Development Executive, HRC - Remote (PST)](https://haszno.com/hu/allasok/kulso/622460) – United States · **73**
 
-## OneForma (3)
+## OneForma (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/626941) – United States · **75**
 - [Operations Analyst-2](https://haszno.com/hu/allasok/kulso/622352) – United States · **75**
-- [Speech Intern-4](https://haszno.com/hu/allasok/kulso/443894) – United States · **68**
 
 ## Oneida Technical Solutions (1)
 
@@ -8339,9 +8274,9 @@ Haszno Score: **65**/100
 
 ## OneSource Virtual (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Payroll Tax Case Administrator](https://haszno.com/hu/allasok/kulso/551669) – United States · **70**
+- [Payroll Tax Case Administrator](https://haszno.com/hu/allasok/kulso/551669) – United States · **65**
 
 ## OneSpan Inc. (1)
 
@@ -8405,7 +8340,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/647402) – United States · remote · **72** · 🆕
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/647402) – United States · remote · **72**
 
 ## ORA (1)
 
@@ -8413,12 +8348,11 @@ Haszno Score: **70**/100
 
 - [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/529691) – United States · **70**
 
-## Oracle Corporation (2)
+## Oracle Corporation (1)
 
 Haszno Score: **68**/100
 
 - [Lead Principal Applied Scientist](https://haszno.com/hu/allasok/kulso/464718) – United States · **68**
-- [NetSuite Account Executive - Business Services - RP](https://haszno.com/hu/allasok/kulso/443872) – United States · **68**
 
 ## OREADY LLC (1)
 
@@ -8440,12 +8374,6 @@ Haszno Score: **78**/100
 
 - [Demand Generation Manager](https://haszno.com/hu/allasok/kulso/573011) – United States · remote · **78**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/572998) – United States · remote · **78**
-
-## Osaic, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Senior Estate Planning Strategist](https://haszno.com/hu/allasok/kulso/443889) – United States · **73**
 
 ## Osano (5)
 
@@ -8557,7 +8485,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Senior Integrated Campaign Manager, Corporate](https://haszno.com/hu/allasok/kulso/647399) – United States · remote · **81** · 🆕
+- [Senior Integrated Campaign Manager, Corporate](https://haszno.com/hu/allasok/kulso/647399) – United States · remote · **81**
 - [Event Marketing Manager, Americas](https://haszno.com/hu/allasok/kulso/637530) – United States · remote · **81**
 - [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/637527) – United States · remote · **79**
 
@@ -8605,14 +8533,12 @@ Haszno Score: **65**/100
 
 - [Utilization Review Specialist](https://haszno.com/hu/allasok/kulso/525625) – United States · **65**
 
-## Parsons Corporation (4)
+## Parsons Corporation (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [SOX Intern Summer 2027 (6 months)](https://haszno.com/hu/allasok/kulso/638121) – United States · **77**
 - [Technical Director-Train Control/ATS](https://haszno.com/hu/allasok/kulso/460589) – United States · **70**
-- [Principal Enterprise Architect](https://haszno.com/hu/allasok/kulso/443870) – United States · **70**
-- [Change Order Analyst](https://haszno.com/hu/allasok/kulso/443866) – United States · **70**
 
 ## Particle41 (1)
 
@@ -8637,12 +8563,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/626854) – United States · **70**
-
-## Patch (1)
-
-Haszno Score: **65**/100
-
-- [Vice President, AI Product &amp; Engineering](https://haszno.com/hu/allasok/kulso/443964) – United States · **65**
 
 ## Path Robotics (3)
 
@@ -8696,10 +8616,10 @@ Haszno Score: **73**/100
 
 ## PDW (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Account Manager, U.S. Navy &amp; U.S. Marine Corps](https://haszno.com/hu/allasok/kulso/551528) – United States · **73**
-- [Senior Capture Manager](https://haszno.com/hu/allasok/kulso/551496) – United States · **73**
+- [Account Manager, U.S. Navy &amp; U.S. Marine Corps](https://haszno.com/hu/allasok/kulso/551528) – United States · **68**
+- [Senior Capture Manager](https://haszno.com/hu/allasok/kulso/551496) – United States · **68**
 
 ## Peerspace (1)
 
@@ -8731,10 +8651,11 @@ Haszno Score: **65**/100
 
 - [Sales Development Specialist](https://haszno.com/hu/allasok/kulso/525685) – United States · **65**
 
-## PeopleScout (2)
+## PeopleScout (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
+- [Recruiter](https://haszno.com/hu/allasok/kulso/662065) – United States · **75** · 🆕
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/464720) – United States · **68**
 - [Technical Recruiter](https://haszno.com/hu/allasok/kulso/464698) – United States · **68**
 
@@ -8793,12 +8714,6 @@ Haszno Score: **80**/100
 - [Head of Internal Communications](https://haszno.com/hu/allasok/kulso/572987) – United States · remote · **78**
 - [Senior Product Manager (Prediction Markets)](https://haszno.com/hu/allasok/kulso/572986) – United States · remote · **80**
 
-## Pharmavise Corporation (1)
-
-Haszno Score: **65**/100
-
-- [Clinical Research Manager](https://haszno.com/hu/allasok/kulso/443909) – United States · **65**
-
 ## Philips (1)
 
 Haszno Score: **68**/100
@@ -8838,12 +8753,11 @@ Haszno Score: **80**/100
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/533434) – United States · remote · **84**
 - [Director, Sales](https://haszno.com/hu/allasok/kulso/533431) – United States · remote · **78**
 
-## Pinterest (2)
+## Pinterest (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Sr. Counsel, Securities &amp; Governance](https://haszno.com/hu/allasok/kulso/637961) – United States · **75**
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/443992) – United States · **68**
 
 ## Pitney Bowes (1)
 
@@ -8902,6 +8816,12 @@ Haszno Score: **76**/100
 - [Sr. Monetization Strategy &amp; Pricing Manager (US)](https://haszno.com/hu/allasok/kulso/460653) – United States · **70**
 - [(US) Principal ML System Engineer](https://haszno.com/hu/allasok/kulso/455867) – United States · remote · **77**
 
+## Points North (1)
+
+Haszno Score: **70**/100
+
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/661971) – United States · **70** · 🆕
+
 ## Polygon Labs (3)
 
 Haszno Score: **75**/100
@@ -8924,12 +8844,6 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/579185) – New York, NY · **71**
-
-## Power Digital Marketing (1)
-
-Haszno Score: **70**/100
-
-- [Group Director](https://haszno.com/hu/allasok/kulso/443976) – United States · **70**
 
 ## Pragmatic Institute (1)
 
@@ -8978,6 +8892,12 @@ Haszno Score: **73**/100
 
 - [Service Desk Analyst (M-F 8am-5pm ET)](https://haszno.com/hu/allasok/kulso/464733) – United States · **73**
 
+## Premera Blue Cross (1)
+
+Haszno Score: **70**/100
+
+- [Data Scientist IV](https://haszno.com/hu/allasok/kulso/661973) – United States · **70** · 🆕
+
 ## Premier Global Links (2)
 
 Haszno Score: **73**/100
@@ -8990,12 +8910,6 @@ Haszno Score: **73**/100
 Haszno Score: **85**/100
 
 - [HR Technology Associate](https://haszno.com/hu/allasok/kulso/609504) – United States · **85**
-
-## Premier Mortgage Resources (1)
-
-Haszno Score: **65**/100
-
-- [Loan Officer Assistant](https://haszno.com/hu/allasok/kulso/443933) – United States · **65**
 
 ## Prescott Solutions (2)
 
@@ -9078,10 +8992,11 @@ Haszno Score: **70**/100
 
 - [Director, Business Development (Life Sciences)](https://haszno.com/hu/allasok/kulso/602935) – United States · **70**
 
-## Prointegrate (52)
+## Prointegrate (53)
 
 Haszno Score: **69**/100
 
+- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/662149) – United States · **75** · 🆕
 - [CAM Programmer (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/631271) – United States · **75**
 - [5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/626876) – United States · **75**
 - [Mechanical Design Enginee- Aerospace CNC Parts](https://haszno.com/hu/allasok/kulso/622498) – United States · **75**
@@ -9160,6 +9075,12 @@ Haszno Score: **70**/100
 
 - [Security Research Engineer](https://haszno.com/hu/allasok/kulso/652727) – United States · **70** · 🆕
 
+## Propane Education &amp; Research Council (1)
+
+Haszno Score: **60**/100
+
+- [AUTOGAS - SENIOR MANAGER, BUSINESS DEVELOPMENT](https://haszno.com/hu/allasok/kulso/662071) – United States · **60** · 🆕
+
 ## Prophecy (1)
 
 Haszno Score: **70**/100
@@ -9215,6 +9136,18 @@ Haszno Score: **65**/100
 
 - [Research Assistant](https://haszno.com/hu/allasok/kulso/452122) – United States · **65**
 
+## PTC (1)
+
+Haszno Score: **70**/100
+
+- [Associate Cloud Operations and Quality Engineer](https://haszno.com/hu/allasok/kulso/662092) – United States · **70** · 🆕
+
+## Public Consulting Group (1)
+
+Haszno Score: **70**/100
+
+- [Supervisor, Healthcare Compliance Investigation](https://haszno.com/hu/allasok/kulso/662063) – United States · **70** · 🆕
+
 ## Pulse Biosciences, Inc. (1)
 
 Haszno Score: **78**/100
@@ -9229,9 +9162,9 @@ Haszno Score: **70**/100
 
 ## Purdue University (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Purdue Global Assistant Dean of Strategic Initiatives - School of Nursing (Remot](https://haszno.com/hu/allasok/kulso/551586) – United States · **73**
+- [Purdue Global Assistant Dean of Strategic Initiatives - School of Nursing (Remot](https://haszno.com/hu/allasok/kulso/551586) – United States · **68**
 
 ## PureCars (1)
 
@@ -9440,9 +9373,9 @@ Haszno Score: **83**/100
 
 ## Radish Lab (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://haszno.com/hu/allasok/kulso/551548) – United States · **70**
+- [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://haszno.com/hu/allasok/kulso/551548) – United States · **65**
 
 ## Rain (4)
 
@@ -9494,3 +9427,42 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/427174) – United States · remote · **68**
+
+## RealTruck (1)
+
+Haszno Score: **70**/100
+
+- [Demand Planner](https://haszno.com/hu/allasok/kulso/569241) – United States · **70**
+
+## Recom (1)
+
+Haszno Score: **68**/100
+
+- [Outbound Leader](https://haszno.com/hu/allasok/kulso/460574) – United States · **68**
+
+## Reconext (1)
+
+Haszno Score: **65**/100
+
+- [Inventory Sales &amp; Value Recovery Manager (Remote - Midwest/Eastern US)](https://haszno.com/hu/allasok/kulso/551664) – United States · **65**
+
+## Recorded Future, Inc. (3)
+
+Haszno Score: **85**/100
+
+- [Account Director, West](https://haszno.com/hu/allasok/kulso/642885) – United States · remote · **86**
+- [Technical Account Manager (Public Sector)](https://haszno.com/hu/allasok/kulso/642870) – United States · remote · **86**
+- [Senior Product Manager, Digital Risk Protection Takedowns](https://haszno.com/hu/allasok/kulso/520899) – United States · remote · **83**
+
+## Red Hat (1)
+
+Haszno Score: **75**/100
+
+- [Strategic Accounts Manager](https://haszno.com/hu/allasok/kulso/631219) – United States · **75**
+
+## Red Nucleus (2)
+
+Haszno Score: **68**/100
+
+- [Associate Director, Regulatory Advisory (RID00268)](https://haszno.com/hu/allasok/kulso/551676) – United States · **68**
+- [Manager, Product Delivery (iTakeControl) - RID00274](https://haszno.com/hu/allasok/kulso/538019) – United States · **68**

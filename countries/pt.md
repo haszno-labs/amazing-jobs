@@ -1,20 +1,28 @@
 # Portugal – Portugália
 
-52 open jobs · 38 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+54 open jobs · 40 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Adentis Portugal – Lisbon, Portugal · remote · **75** · 🆕
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Guesty – Portugal · **73** · 🆕
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Flosum – Portugal · **77** · 🆕
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Gopuff – Portugal · remote · **74** · 🆕
 - [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – ICON – Portugal · **75** · 🆕
-- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – EDP S.A. – Portugalia · **74** · 🆕
 
 ## Accenture (1)
 
 Haszno Score: **82**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **82**
+
+## Adentis Portugal (1)
+
+Haszno Score: **75**/100
+
+- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **75** · 🆕
 
 ## Air Apps (1)
 
@@ -118,7 +126,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **74** · 🆕
+- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **74**
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
@@ -144,6 +152,12 @@ Haszno Score: **73**/100
 
 - [Staff Information Security Engineer](https://haszno.com/hu/allasok/kulso/422676) – Portugal · remote · **73**
 
+## Flosum (1)
+
+Haszno Score: **77**/100
+
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **77** · 🆕
+
 ## Fusion Consulting (3)
 
 Haszno Score: **77**/100
@@ -158,6 +172,12 @@ Haszno Score: **74**/100
 
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74** · 🆕
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **73**
+
+## Guesty (1)
+
+Haszno Score: **73**/100
+
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **73** · 🆕
 
 ## HAVI (1)
 
@@ -224,12 +244,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **75**
-
-## Syneos Health India Private Limited (1)
-
-Haszno Score: **81**/100
-
-- [CRA - Future roles (Portugal)](https://haszno.com/hu/allasok/kulso/443908) – Portugal · **81**
 
 ## TAP Air Portugal (4)
 

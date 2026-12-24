@@ -1,6 +1,6 @@
 # Finland – Finnország
 
-6 open jobs · 5 companies · Haszno Score 73/100
+5 open jobs · 4 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,12 +25,6 @@ Haszno Score: **73**/100
 
 ## Telenor Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/551557) – Finland · **70**
-
-## Welo Global (1)
-
-Haszno Score: **73**/100
-
-- [Generative AI Analyst \| Finnish (Finland)](https://haszno.com/hu/allasok/kulso/443960) – Finland · **73**
+- [Senior Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/551557) – Finland · **65**

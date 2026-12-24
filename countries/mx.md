@@ -1,11 +1,15 @@
 # Mexico – Mexikó
 
-132 open jobs · 79 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+130 open jobs · 77 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Sweetcarolinatravels – Mexico · **75** · 🆕
+- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Guesty – Mexico · **73** · 🆕
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – GSB Solutions – Mexico · **75** · 🆕
+- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Veralto – Mexico · **70** · 🆕
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – We Clone You – Mexico · **73** · 🆕
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – We Clone You – Mexico · **73** · 🆕
 - [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Workera AI – Mexico · remote · **76** · 🆕
@@ -78,10 +82,10 @@ Haszno Score: **68**/100
 
 ## Berlitz (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/626831) – Mexico · **73**
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622493) – Mexico · **73**
+- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/626831) – Mexico · **75**
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622493) – Mexico · **75**
 
 ## Bizmoni Corp. (1)
 
@@ -213,17 +217,23 @@ Haszno Score: **70**/100
 
 - [Representante de Atención al Cliente en Viajes (Remoto)](https://haszno.com/hu/allasok/kulso/460647) – Mexico · **70**
 
+## GSB Solutions (1)
+
+Haszno Score: **75**/100
+
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **75** · 🆕
+
+## Guesty (1)
+
+Haszno Score: **73**/100
+
+- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **73** · 🆕
+
 ## Horizon3.ai (1)
 
 Haszno Score: **80**/100
 
 - [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **80**
-
-## Humand (1)
-
-Haszno Score: **70**/100
-
-- [Outbound Sales Development Representative \| México](https://haszno.com/hu/allasok/kulso/443844) – Mexico · **70**
 
 ## ICON (1)
 
@@ -237,18 +247,6 @@ Haszno Score: **73**/100
 
 - [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **73**
 
-## Imperative Logistics (1)
-
-Haszno Score: **65**/100
-
-- [IT Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/443896) – Mexico · **65**
-
-## Inetum (1)
-
-Haszno Score: **70**/100
-
-- [BATCH SCHEDULLING ( AVANGRID - GOPTS ) (Reemplazo)](https://haszno.com/hu/allasok/kulso/444012) – Mexico · **70**
-
 ## Infios (1)
 
 Haszno Score: **70**/100
@@ -260,12 +258,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/609606) – Mexico · **75**
-
-## Ingredion (1)
-
-Haszno Score: **68**/100
-
-- [Global Data Analyst](https://haszno.com/hu/allasok/kulso/443928) – Mexico · **68**
 
 ## Instructure (2)
 
@@ -317,9 +309,9 @@ Haszno Score: **77**/100
 
 ## Motive (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **77**
+- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **72**
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **75**
 - [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **73**
 
@@ -328,12 +320,6 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Data 360 Consultant](https://haszno.com/hu/allasok/kulso/447980) – Mexico · **68**
-
-## Nature's Touch Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Key Account Manager - Mexico City](https://haszno.com/hu/allasok/kulso/443843) – Mexico · **73**
 
 ## Nextiva (1)
 
@@ -434,12 +420,6 @@ Haszno Score: **71**/100
 - [Customer Success Account Manager](https://haszno.com/hu/allasok/kulso/443378) – Mexico · remote · **69**
 - [Finance &amp; Billing Support Specialist](https://haszno.com/hu/allasok/kulso/443375) – Mexico · remote · **69**
 
-## Sezzle (1)
-
-Haszno Score: **65**/100
-
-- [Senior Security Engineer, Network &amp; Zero Trust](https://haszno.com/hu/allasok/kulso/444003) – Mexico · **65**
-
 ## Softtek (4)
 
 Haszno Score: **75**/100
@@ -463,10 +443,16 @@ Haszno Score: **75**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **77**
-- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **77**
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **72**
+
+## Sweetcarolinatravels (1)
+
+Haszno Score: **75**/100
+
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **75** · 🆕
 
 ## Tech9 (1)
 
@@ -503,6 +489,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **77**
+
+## Veralto (1)
+
+Haszno Score: **70**/100
+
+- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **70** · 🆕
 
 ## Virtual Construction Assistants (1)
 

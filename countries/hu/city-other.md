@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-995 open jobs
+996 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -147,7 +147,7 @@
 
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/641795) – Opus Titasz Zrt. – Berettyoujfalu · **83**
 - [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Raiffeisen Bank Zrt. – Berettyoujfalu · **88**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Opus Cégcsoport – Berettyóújfalu · **80**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Opus Cégcsoport – Berettyóújfalu · **75**
 
 ## Biatorbágy (11)
 
@@ -368,7 +368,7 @@
 
 - [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Poland and Central-Eastern Europe – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **76**
 
-## Cegléd (11)
+## Cegléd (10)
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601381) – Trenkwalder – Cegléd · **77**
 - [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Ceglédi Kistérségi Szociális Szolgáltató és Gyermekjóléti Központ – Cegléd · **77**
@@ -379,7 +379,6 @@
 - [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **73**
 - [Minőségügyi vezető](https://haszno.com/hu/allasok/kulso/459174) – Ecseri Kft. – Cegléd · **73**
 - [Prémium Helyszín- és Értékesítési Menedzser](https://haszno.com/hu/allasok/kulso/450738) – Technik Invest Kft. – Cegléd · **73**
-- [Junior Műszakvezető - Cegléd](https://haszno.com/hu/allasok/kulso/443590) – AmRest Holdings SE – Cegléd · **74**
 - [HR és bérszámfejtési koordinátor](https://haszno.com/hu/allasok/kulso/426160) – Szido Kft. – Cegléd · **73**
 
 ## Celldomolk (5)
@@ -1304,6 +1303,10 @@
 - [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – A Credit Kft. – Mór · **81**
 - [Operátor](https://haszno.com/hu/allasok/kulso/467455) – Beraman Hungary Ipari Szolgáltató Kft. – Mór · **73**
 
+## Morocco (1)
+
+- [Senior Product Manager - Fully Remote Job](https://haszno.com/hu/allasok/kulso/662158) – Openprovider – Bulgaria, Croatia, Greece, Hungary, Lithuania, Morocco, Poland, Portugal, Serbia, Ukraine · **70** · 🆕
+
 ## Mosonmagyaróvár (8)
 
 - [Szerviztechnikus, szerelő](https://haszno.com/hu/allasok/kulso/601465) – Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. – Mosonmagyaróvár · **81**
@@ -1548,6 +1551,10 @@
 ## Petnehaza (1)
 
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/491000) – Furge Diak Iskolaszövetkezet – Petnehaza · **78**
+
+## Ph (1)
+
+- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662121) – Growmodo GmbH – Albania, Argentina, Belarus, Brazil, Chile, Colombia, Croatia, Czechia, Ecuador, Egypt, Estonia, Guatemala, Honduras, Hungary, Malaysia, Mexico, Moldova, Montenegro, Morocco, North Macedonia, Peru, Ph · **78** · 🆕
 
 ## Pilisjaszfalu (1)
 

@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-97 open jobs · 37 companies · Haszno Score 74/100
+98 open jobs · 38 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,6 +51,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Kvetinárka/kvetinár - Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/578937) – Nové Mesto nad Váhom · **77**
+
+## Freudenberg Filtration Technologies (1)
+
+Haszno Score: **75**/100
+
+- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **75**
 
 ## Greatech Mechatronics (Slovakia) s.r.o. (2)
 

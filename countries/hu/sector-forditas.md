@@ -1,12 +1,8 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-37 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+37 open jobs · 20 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – TransPerfect – Hungary · remote · **81** · 🆕
 
 ## ASC Global (1)
 
@@ -122,7 +118,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **77**/100
 
-- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – Hungary · remote · **81** · 🆕
+- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – Hungary · remote · **81**
 - [Freelance Linguists Needed – Simplified Chinese &gt; Hungarian \| MTPE &amp; Proofreadin](https://haszno.com/hu/allasok/kulso/1631) – Hungary · remote · **72**
 
 ## TSMG (2)

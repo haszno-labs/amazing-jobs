@@ -61,10 +61,11 @@ Haszno Score: **79**/100
 - [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – Úvalská, Strašnice · **77**
 - [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – Úvalská, Strašnice · **80**
 
-## ESET, spol. s r.o. (42)
+## ESET, spol. s r.o. (43)
 
 Haszno Score: **62**/100
 
+- [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **78**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76** · 🆕
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
 - [Security Monitoring Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/636673) – Bratislava · **64**
@@ -101,7 +102,7 @@ Haszno Score: **62**/100
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **62**
 - [Customer Support Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/556700) – Bratislava · **62**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **59**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **74**
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **69**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **64**
 - [UI/UX Product Designer – Design System (m/f/n)](https://haszno.com/hu/allasok/kulso/546555) – Bratislava · **64**
@@ -516,10 +517,11 @@ Haszno Score: **66**/100
 
 - [Obchodný manažér pre západné Slovensko](https://haszno.com/hu/allasok/kulso/594635) – Slovakia · **66**
 
-## EY (1)
+## EY (2)
 
 Haszno Score: **80**/100
 
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **80** · 🆕
 - [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **80**
 
 ## EY – Ernst &amp; Young (13)
@@ -1345,6 +1347,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [AR Analyst (FTC 12 months)](https://haszno.com/hu/allasok/kulso/552748) – Ganz House Eurovea, Čulenova, Old Town, Bratislava · **69**
+
+## Freudenberg Filtration Technologies (1)
+
+Haszno Score: **75**/100
+
+- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **75**
 
 ## Freudenberg Filtration Technologies Slovensko, s. r. o. (2)
 
@@ -2852,9 +2860,9 @@ Haszno Score: **72**/100
 
 ## Hirelight EB Consulting (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **69**
+- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **64**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 
@@ -6018,10 +6026,11 @@ Haszno Score: **66**/100
 - [Manažér/manažérka](https://haszno.com/hu/allasok/kulso/592155) – Slovakia · **61**
 - [LARA BAGS hľadá brigádnikov/brigádničky (BB/ZV) - Predavač/ka](https://haszno.com/hu/allasok/kulso/556942) – Banskobystrický kraj · **70**
 
-## Lenovo (3)
+## Lenovo (4)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76** · 🆕
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **63**
 - [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
@@ -6392,9 +6401,9 @@ Haszno Score: **81**/100
 
 ## localhost.company (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **75**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
 
 ## LOFT HOTEL, s.r.o. (1)
 

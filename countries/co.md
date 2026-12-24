@@ -1,11 +1,14 @@
 # Colombia – Kolumbia
 
-48 open jobs · 35 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+51 open jobs · 38 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – TeamTalent – Colombia · **60** · 🆕
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Sweetcarolinatravels – Colombia · **75** · 🆕
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – The Ward Law Group – Colombia · **73** · 🆕
 - [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – The Intern Group – Colombia · **70** · 🆕
 - [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Colombia · **85** · 🆕
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – TripleTen – Colombia · **75** · 🆕
@@ -19,9 +22,9 @@ Haszno Score: **85**/100
 
 ## Applaudo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **73**
+- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **75**
 
 ## Aprende Institute (1)
 
@@ -92,9 +95,9 @@ Haszno Score: **70**/100
 
 ## GoGlobal (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **75**
+- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **70**
 
 ## Gorilla Logic (2)
 
@@ -136,11 +139,11 @@ Haszno Score: **69**/100
 
 ## Mindrift (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **72**
 
 ## NetPartners International (1)
 
@@ -186,6 +189,18 @@ Haszno Score: **77**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77**
 
+## Sweetcarolinatravels (1)
+
+Haszno Score: **75**/100
+
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75** · 🆕
+
+## TeamTalent (1)
+
+Haszno Score: **60**/100
+
+- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **60** · 🆕
+
 ## Teamwork Corporate (1)
 
 Haszno Score: **65**/100
@@ -209,6 +224,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **70** · 🆕
+
+## The Ward Law Group (1)
+
+Haszno Score: **73**/100
+
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **73** · 🆕
 
 ## Trakii (1)
 

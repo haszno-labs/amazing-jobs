@@ -50,9 +50,9 @@ Haszno Score: **75**/100
 
 ## Arch Telecom (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **71**
+- [T-Mobile Retail Sales Associate SAN RAFAEL \| 3rd St](https://haszno.com/hu/allasok/kulso/536659) – Nitra · **66**
 
 ## Architektonická kancelária Csanda-Piterka, s.r.o. (1)
 

@@ -1,8 +1,12 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-37 open jobs · 22 companies · Haszno Score 72/100
+38 open jobs · 23 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Volga Partners – Slovakia · remote · **84** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -142,6 +146,12 @@ Haszno Score: **72**/100
 - [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **71**
 - [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **71**
 - [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
+
+## Volga Partners (1)
+
+Haszno Score: **84**/100
+
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84** · 🆕
 
 ## Welo Global (3)
 

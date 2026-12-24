@@ -1,13 +1,14 @@
 # Sweden – Svédország
 
-10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 128 new in 24 h
+10,900 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 122 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (128)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (122)
 
+- [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Grafana Labs – Stockholm, Stockholm County, Sweden · remote · **78** · 🆕
 - [Lokalvårdare](https://haszno.com/hu/allasok/kulso/659347) – George Städfirma AB – Järfälla · **70** · 🆕
 - [Change Manager – IT Transformation &amp; Category Planning System](https://haszno.com/hu/allasok/kulso/659346) – Veritaz AB – Göteborg · **82** · 🆕
 - [Financial Controller – Technical Administration Year-End Close](https://haszno.com/hu/allasok/kulso/659345) – Veritaz AB – Höganäs · **84** · 🆕
@@ -47,8 +48,7 @@
 - [Grillpersona](https://haszno.com/hu/allasok/kulso/654841) – ICV Restaurang AB – Upplands Väsby · **73** · 🆕
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/654840) – Getdet AB – Stockholm · **78** · 🆕
 - [Operationssjuksköterska sökes till operation i Växjö mar](https://haszno.com/hu/allasok/kulso/654839) – Sanandum AB – Växjö · **80** · 🆕
-- [Sjuksköterska sökes till akutmottagning i Visby jan–mar](https://haszno.com/hu/allasok/kulso/654838) – Sanandum AB – Gotland · **80** · 🆕
-- … 88 more, marked 🆕 in the company list (all parts)
+- … 82 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -492,7 +492,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Erfaren målare sökes med ansvarskänsla](https://haszno.com/hu/allasok/kulso/645394) – Sundbyberg · **73** · 🆕
+- [Erfaren målare sökes med ansvarskänsla](https://haszno.com/hu/allasok/kulso/645394) – Sundbyberg · **73**
 
 ## ACT Wellness (1)
 
@@ -3177,7 +3177,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Extraassistent sökes till aktiv man söder om Stockholm](https://haszno.com/hu/allasok/kulso/645396) – Stockholm · **82** · 🆕
+- [Extraassistent sökes till aktiv man söder om Stockholm](https://haszno.com/hu/allasok/kulso/645396) – Stockholm · **82**
 - [Personlig assistent sökes till aktiv kvinna (dagtid, vardagar), Älvsjö](https://haszno.com/hu/allasok/kulso/615857) – Stockholm · **82**
 - [Vill du bli min personliga assistent under skoldagarna i Karlskrona?](https://haszno.com/hu/allasok/kulso/586819) – Karlskrona · **82**
 - [Vill du bli min personliga assistent och dela mina äventyr?](https://haszno.com/hu/allasok/kulso/586700) – Nybro · **82**

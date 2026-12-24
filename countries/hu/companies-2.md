@@ -6,38 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## Oms Retail Kft. (2)
-
-Haszno Score: **73**/100
-
-- [Projektvezető gyakornok – nemzetközi vezetői utánpótlásprogram](https://haszno.com/hu/allasok/kulso/660522) – Hungary · **73** · 🆕
-- [Projektvezető gyakornok – vezetői utánpótlásprogram német nyelvtudással](https://haszno.com/hu/allasok/kulso/660521) – Hungary · **73** · 🆕
-
-## Omterra (2)
-
-Haszno Score: **77**/100
-
-- [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **80** · 🆕
-- [Management Support Specialist - Competence Center](https://haszno.com/hu/allasok/kulso/551274) – Budapest · **74**
-
-## One Magyarország Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/254497) – Budapest · **70**
-
-## One World Global Services (1)
-
-Haszno Score: **77**/100
-
-- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
-
-## Onobar Kft. (1)
-
-Haszno Score: **78**/100
-
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Budapest · **78**
-
 ## Opella (3)
 
 Haszno Score: **66**/100
@@ -45,6 +13,12 @@ Haszno Score: **66**/100
 - [Customer Performance Manager - Hungary](https://haszno.com/hu/allasok/kulso/644154) – Budapest · **76**
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **76**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **47**
+
+## Openprovider (1)
+
+Haszno Score: **70**/100
+
+- [Senior Product Manager - Fully Remote Job](https://haszno.com/hu/allasok/kulso/662158) – Bulgaria, Croatia, Greece, Hungary, Lithuania, Morocco, Poland, Portugal, Serbia, Ukraine · **70** · 🆕
 
 ## OPSWAT (3)
 
@@ -64,9 +38,9 @@ Haszno Score: **78**/100
 
 ## Opus Cégcsoport (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **80**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **75**
 - [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/548154) – Szerencs · **80**
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **67**
 
@@ -139,12 +113,6 @@ Haszno Score: **70**/100
 Haszno Score: **62**/100
 
 - [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **62**
-
-## OSI International Holding GmbH (1)
-
-Haszno Score: **65**/100
-
-- [Minőségbiztosítási csoportvezető](https://haszno.com/hu/allasok/kulso/443589) – Hungary · **65**
 
 ## Ostorosbor Zrt. (1)
 
@@ -1013,12 +981,6 @@ Haszno Score: **81**/100
 - [Sofőr betonszállító mixer autóra](https://haszno.com/hu/allasok/kulso/650736) – Mariapocs · **81** · 🆕
 - [Sportszervező,gokartkarbantartó](https://haszno.com/hu/allasok/kulso/650735) – Mariapocs · **81** · 🆕
 
-## Rácalmás Város Önkormányzat (1)
-
-Haszno Score: **67**/100
-
-- [Számviteli ügyintézői munkakör](https://haszno.com/hu/allasok/kulso/443599) – Hungary · **67**
-
 ## Rack Auto Kft. (1)
 
 Haszno Score: **73**/100
@@ -1148,6 +1110,12 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Épületüzemeltetési karbantartó (villamos/gépész)](https://haszno.com/hu/allasok/kulso/483994) – Budapest · **73**
+
+## Rebootmonkey (1)
+
+Haszno Score: **70**/100
+
+- [Delivery Manager (Datacenter Field Services) - Hungary](https://haszno.com/hu/allasok/kulso/662162) – Hungary · **70** · 🆕
 
 ## Recruby Hungary Kft. (1)
 
@@ -1306,8 +1274,9 @@ Haszno Score: **79**/100
 
 ## Rossmann HU (8)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **84**
 - [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **82**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **82**
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **84**
@@ -1315,7 +1284,6 @@ Haszno Score: **75**/100
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Celldomolk · **67**
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
 - [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **69**
-- [Budapest, XIII.kerület, Szent István körút - Eladó/Pénztáros, Kereskedelem](https://haszno.com/hu/allasok/kulso/443588) – Budapest · **62**
 
 ## Rossmann Magyarország Kft. (8)
 
@@ -2345,13 +2313,12 @@ Haszno Score: **56**/100
 
 - [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **56**
 
-## Syngenta Group (3)
+## Syngenta Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **80**
 - [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **61**
-- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **62**
 
 ## Synlab Hungary Kft. (2)
 
@@ -2489,12 +2456,6 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [HR és bérszámfejtési koordinátor](https://haszno.com/hu/allasok/kulso/426160) – Cegléd · **73**
-
-## Szigethalmi Polgármesteri Hivatal (1)
-
-Haszno Score: **67**/100
-
-- [Ipar-kereskedelmi ügyintéző és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/443598) – Hungary · **67**
 
 ## Szigeti Co Kft. (1)
 
@@ -3006,9 +2967,9 @@ Haszno Score: **46**/100
 
 ## Top Notch Consultancy (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **71**
+- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **69**
 
 ## Top Service Hungaria Kft. (2)
 
@@ -3090,7 +3051,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – Hungary · remote · **81** · 🆕
+- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – Hungary · remote · **81**
 - [SEO Specialist](https://haszno.com/hu/allasok/kulso/1680) – Hungary · remote · **72**
 - [Freelance Linguists Needed – Simplified Chinese &gt; Hungarian \| MTPE &amp; Proofreadin](https://haszno.com/hu/allasok/kulso/1631) – Hungary · remote · **72**
 

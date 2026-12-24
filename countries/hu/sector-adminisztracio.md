@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-359 open jobs · 249 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+358 open jobs · 248 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -142,12 +142,6 @@ Haszno Score: **74**/100
 - [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **80**
 - [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/499239) – Hungary · **70**
 - [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **70**
-
-## Belső-Pesti Tankerületi Központ (1)
-
-Haszno Score: **62**/100
-
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/443597) – Hungary · **62**
 
 ## Belváros Lipótváros Egészségügyi Szolgálat (1)
 

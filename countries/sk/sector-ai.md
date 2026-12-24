@@ -41,6 +41,12 @@ Haszno Score: **67**/100
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/581971) – Landererova 12, Bratislava · **67**
 
+## Cisco (1)
+
+Haszno Score: **80**/100
+
+- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **80**
+
 ## Cloudbeds (1)
 
 Haszno Score: **69**/100
@@ -227,12 +233,6 @@ Haszno Score: **59**/100
 Haszno Score: **69**/100
 
 - [AI Platform Engineer (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/574741) – Košice · **69**
-
-## Welo Global (1)
-
-Haszno Score: **68**/100
-
-- [Generative AI Analyst \| Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/444007) – Slovakia · **68**
 
 ## Západoslovenská energetika, a.s. (1)
 

@@ -1,6 +1,6 @@
 # Kenya
 
-10 open jobs · 5 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+9 open jobs · 5 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,7 +27,7 @@ Haszno Score: **78**/100
 
 - [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **78**
 
-## Medecins Sans Frontieres (Doctors Without Borders) (6)
+## Medecins Sans Frontieres (Doctors Without Borders) (5)
 
 Haszno Score: **70**/100
 
@@ -36,7 +36,6 @@ Haszno Score: **70**/100
 - [Paediatric POCUS (Point of Care Ultrasound) - Volunteer Medical Specialist](https://haszno.com/hu/allasok/kulso/447988) – Kenya · **70**
 - [Endocrinology (Gender-Affirming Hormone Therapy) - Volunteer Medical Specialist](https://haszno.com/hu/allasok/kulso/447975) – Kenya · **70**
 - [Mental Health - Volunteer Medical Specialist](https://haszno.com/hu/allasok/kulso/447946) – Kenya · **70**
-- [Nursing - Volunteer Medical Specialist](https://haszno.com/hu/allasok/kulso/443819) – Kenya · **70**
 
 ## Socomec Group (1)
 

@@ -1,8 +1,12 @@
 # Indonesia – Indonézia
 
-15 open jobs · 13 companies · Haszno Score 74/100
+16 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Rebootmonkey – Indonesia · **75** · 🆕
 
 ## Alpha Iota BPO (1)
 
@@ -53,6 +57,12 @@ Haszno Score: **70**/100
 
 - [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **70**
 
+## Rebootmonkey (1)
+
+Haszno Score: **75**/100
+
+- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75** · 🆕
+
 ## Shippit (2)
 
 Haszno Score: **73**/100
@@ -74,9 +84,9 @@ Haszno Score: **70**/100
 
 ## Wego Pte Ltd (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **81**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
 
 ## World Animal Protection (1)
 

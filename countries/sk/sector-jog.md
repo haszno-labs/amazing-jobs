@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-28 open jobs · 24 companies · Haszno Score 71/100
+29 open jobs · 24 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,10 +41,11 @@ Haszno Score: **74**/100
 - [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **73**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **74**
 
-## Deloitte (1)
+## Deloitte (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **78**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
 
 ## Evolveum s. r. o. (1)

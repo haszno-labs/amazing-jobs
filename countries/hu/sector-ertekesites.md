@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-471 open jobs · 281 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+470 open jobs · 280 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662121) – Growmodo GmbH – Albania, Argentina, Belarus, Brazil, Chile, Colombia, Croatia, Czechia, Ecuador, Egypt, Estonia, Guatemala, Honduras, Hungary, Malaysia, Mexico, Moldova, Montenegro, Morocco, North Macedonia, Peru, Ph · **78** · 🆕
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/660601) – Wast Bet Trans Kft. – Hungary · **70** · 🆕
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Lpp Hungary Kft. – Pécs · **85** · 🆕
@@ -686,10 +687,11 @@ Haszno Score: **77**/100
 
 - [Sales Order Coordinator (French or German speaking)](https://haszno.com/hu/allasok/kulso/619779) – Recruitment · **77**
 
-## Growmodo (1)
+## Growmodo GmbH (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662121) – Albania, Argentina, Belarus, Brazil, Chile, Colombia, Croatia, Czechia, Ecuador, Egypt, Estonia, Guatemala, Honduras, Hungary, Malaysia, Mexico, Moldova, Montenegro, Morocco, North Macedonia, Peru, Ph · **78** · 🆕
 - [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/551271) – Budapest · remote · **75**
 
 ## Guess Hungary Kft. (2)
@@ -756,9 +758,9 @@ Haszno Score: **73**/100
 
 ## HR Energy Recruitment Agency (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **80**
+- [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **78**
 
 ## Humán Centrum Kft. (3)
 
@@ -989,12 +991,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Kereskedelmi asszisztens (részmunkaidős)](https://haszno.com/hu/allasok/kulso/507759) – Budapest · **73**
-
-## Levi Strauss (1)
-
-Haszno Score: **57**/100
-
-- [Sales Stylist 30H/W](https://haszno.com/hu/allasok/kulso/443596) – Hungary · **57**
 
 ## Libri (1)
 
@@ -1513,14 +1509,13 @@ Haszno Score: **87**/100
 
 - [B2B Sales Manager](https://haszno.com/hu/allasok/kulso/577416) – Budapest HQ · remote · **87**
 
-## Rossmann HU (4)
+## Rossmann HU (3)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
 - [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **82**
 - [Jászárokszállás - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/575339) – Jászárokszállás · **82**
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Celldomolk · **67**
-- [Budapest, XIII.kerület, Szent István körút - Eladó/Pénztáros, Kereskedelem](https://haszno.com/hu/allasok/kulso/443588) – Budapest · **62**
 
 ## Rossmann Magyarország Kft. (1)
 

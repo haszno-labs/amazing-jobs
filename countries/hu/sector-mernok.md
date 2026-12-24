@@ -837,9 +837,9 @@ Haszno Score: **68**/100
 
 ## Top Notch Consultancy (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **71**
+- [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **69**
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 

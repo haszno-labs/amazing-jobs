@@ -1,13 +1,15 @@
 # Italy – Olaszország
 
-4,162 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 33 new in 24 h
+4,162 open jobs · 1,085 companies · Haszno Score 67/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Dedalus – Italy · **73** · 🆕
+- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – It's Prodigy – Italy · **60** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – ShopFully – Italy · remote · **76** · 🆕
 - [Addetto allo stampaggio](https://haszno.com/hu/allasok/kulso/659343) – Iziwork SpA – Castelli Calepio (BG) · **74** · 🆕
 - [Operaio di Produzione](https://haszno.com/hu/allasok/kulso/659342) – Iziwork SpA – Castelli Calepio (BG) · **74** · 🆕
@@ -1980,6 +1982,12 @@ Haszno Score: **77**/100
 - [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **77**
 - [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **77**
 
+## Dedalus (1)
+
+Haszno Score: **73**/100
+
+- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **73** · 🆕
+
 ## Deloitte (1)
 
 Haszno Score: **67**/100
@@ -2894,12 +2902,6 @@ Haszno Score: **80**/100
 
 - [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **80**
 
-## Gerresheimer (1)
-
-Haszno Score: **65**/100
-
-- [SAP Consultant](https://haszno.com/hu/allasok/kulso/443979) – Italy · **65**
-
 ## Gi Group - Hirevo Mechanical Toscana (1)
 
 Haszno Score: **69**/100
@@ -3773,12 +3775,6 @@ Haszno Score: **67**/100
 - [ADDETTO/A PRODUZIONE MECCANICA](https://haszno.com/hu/allasok/kulso/620080) – provincia di Lecco · **62**
 - [magazziniere](https://haszno.com/hu/allasok/kulso/545408) – provincia di Monza e della Brianza · **72**
 
-## Glow25 (by Primal State Performance GmbH) (1)
-
-Haszno Score: **73**/100
-
-- [Key Account Manager Italy - Focus Business Development (all genders)](https://haszno.com/hu/allasok/kulso/443958) – Italy · **73**
-
 ## Gottardo Spa (8)
 
 Haszno Score: **71**/100
@@ -4242,6 +4238,12 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **65**
+
+## It's Prodigy (1)
+
+Haszno Score: **60**/100
+
+- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **60** · 🆕
 
 ## Iziwork SpA (45)
 
@@ -5807,6 +5809,12 @@ Haszno Score: **66**/100
 Haszno Score: **57**/100
 
 - [COLLABORATRICE DOMESTICA - ROMA CENTRO](https://haszno.com/hu/allasok/kulso/617824) – Roma · **57**
+
+## N2JSoft (1)
+
+Haszno Score: **73**/100
+
+- [Growth Marketer - Italian Market](https://haszno.com/hu/allasok/kulso/489293) – Italy · **73**
 
 ## Nearform (1)
 

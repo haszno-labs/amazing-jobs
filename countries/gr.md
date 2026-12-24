@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-14 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+13 open jobs · 10 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **79**/100
 
 - [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **82**
 - [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **75**
-
-## Evotym (1)
-
-Haszno Score: **70**/100
-
-- [Sales Manager (Crypto Payments)](https://haszno.com/hu/allasok/kulso/443835) – Greece · **70**
 
 ## IQVIA (2)
 

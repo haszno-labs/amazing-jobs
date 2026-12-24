@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,322 open jobs · 470 companies · Haszno Score 58/100 · 🆕 17 new in 24 h
+1,321 open jobs · 469 companies · Haszno Score 58/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -454,9 +454,9 @@ Haszno Score: **54**/100
 
 ## SupportYourApp (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **77**
+- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **72**
 
 ## T AND S TRADING BULGARIA EOOD (1)
 
@@ -519,12 +519,6 @@ Haszno Score: **64**/100
 Haszno Score: **81**/100
 
 - [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **81** · 🆕
-
-## Welo Global (1)
-
-Haszno Score: **73**/100
-
-- [Generative AI Analyst \| Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/443935) – Bulgaria · **73**
 
 ## YD Express GmbH (1)
 

@@ -1577,6 +1577,12 @@ Haszno Score: **69**/100
 
 - [Hľadáme realitného makléra](https://haszno.com/hu/allasok/kulso/567077) – Slovakia · remote · **69**
 
+## Volga Partners (1)
+
+Haszno Score: **84**/100
+
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84** · 🆕
+
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (7)
 
 Haszno Score: **80**/100
@@ -1601,13 +1607,12 @@ Haszno Score: **69**/100
 
 - [Obchodný zástupca / obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/547523) – Slovakia · **69**
 
-## Welo Global (4)
+## Welo Global (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
-- [Generative AI Analyst \| Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/444007) – Slovakia · **68**
 - [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
 
 ## WHC Slovakia s.r.o. (1)

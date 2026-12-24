@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,422 open jobs · 654 companies · Haszno Score 79/100 · 🆕 59 new in 24 h
+1,421 open jobs · 653 companies · Haszno Score 79/100 · 🆕 58 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (59)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
 
 - [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – McKinsey &amp; Company – Budapest · remote · **75** · 🆕
 - [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Omterra – Budapest · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Festo – Budapest · **80** · 🆕
 - [Senior Employee Relations &amp; HR Operations Expert](https://haszno.com/hu/allasok/kulso/660631) – Mol Nyrt. – Budapest · **88** · 🆕
 - [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Bunge Zrt. – Budapest · **75** · 🆕
-- … 19 more, marked 🆕 in the company list (all parts)
+- … 18 more, marked 🆕 in the company list (all parts)
 
 ## A.P. Moller - Maersk (1)
 
@@ -1858,7 +1858,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **81** · 🆕
+- [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Budapest · **81**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/650857) – Budapest · **81**
 
 ## Getronics Global Service Centre Zartkoruen Mukodo Reszvenytarsasag (1)
@@ -1940,7 +1940,7 @@ Haszno Score: **82**/100
 - [Flotta kockázatvállaló](https://haszno.com/hu/allasok/kulso/507732) – Budapest · **80**
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/507652) – Budapest · **80**
 
-## Growmodo (1)
+## Growmodo GmbH (1)
 
 Haszno Score: **75**/100
 
@@ -3821,12 +3821,6 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Raktáros / Áruösszekészítő / Komissiózó](https://haszno.com/hu/allasok/kulso/619755) – Budapest · **78**
-
-## Rossmann HU (1)
-
-Haszno Score: **62**/100
-
-- [Budapest, XIII.kerület, Szent István körút - Eladó/Pénztáros, Kereskedelem](https://haszno.com/hu/allasok/kulso/443588) – Budapest · **62**
 
 ## Rsm Hungary Konyvvizsgalo Zrt. (1)
 

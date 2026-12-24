@@ -1,14 +1,14 @@
 # Lozorno · Slovakia – Szlovákia
 
-27 open jobs · 17 companies · Haszno Score 73/100
+27 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Confidential Company (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **61**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
 
 ## DACHSER Slovakia a. s. (2)
 

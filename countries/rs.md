@@ -1,11 +1,13 @@
 # Serbia – Szerbia
 
-1,980 open jobs · 1,199 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+1,981 open jobs · 1,199 companies · Haszno Score 59/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Flosum – Serbia · **77** · 🆕
+- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Syneos Health India Private Limited – Serbia · **88** · 🆕
 - [Monter garažnih vrata](https://haszno.com/hu/allasok/kulso/652402) – Sezam-Doors d.o.o. – Subotica · **59** · 🆕
 - [CNC operater – kartonaža](https://haszno.com/hu/allasok/kulso/651099) – Banim reklame – Kraljevo · **62** · 🆕
 - [Kontrolor na liniji tehničkog pregleda](https://haszno.com/hu/allasok/kulso/650976) – Petrokor d.o.o. – Beograd · **62** · 🆕
@@ -2444,6 +2446,12 @@ Haszno Score: **61**/100
 
 - [HR Shared Service Center Consultant](https://haszno.com/hu/allasok/kulso/651102) – Subotica · **62**
 - [Service Engineer – Technical Service...](https://haszno.com/hu/allasok/kulso/547210) – Subotica · **60**
+
+## Flosum (1)
+
+Haszno Score: **77**/100
+
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **77** · 🆕
 
 ## Flying Cargo YU d.o.o. (1)
 
@@ -6889,10 +6897,11 @@ Haszno Score: **59**/100
 
 - [Bravar - zavarivač](https://haszno.com/hu/allasok/kulso/544778) – Alibunar · **59**
 
-## Syneos Health India Private Limited (1)
+## Syneos Health India Private Limited (2)
 
 Haszno Score: **88**/100
 
+- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **88** · 🆕
 - [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **88**
 
 ## SZ Student Novi Sad (5)
@@ -7832,12 +7841,6 @@ Haszno Score: **57**/100
 Haszno Score: **54**/100
 
 - [Specijalista za digitalni marketing i...](https://haszno.com/hu/allasok/kulso/553673) – Beograd · **54**
-
-## Xsolla (1)
-
-Haszno Score: **68**/100
-
-- [Web3 Fullstack Engineer](https://haszno.com/hu/allasok/kulso/443983) – Serbia · **68**
 
 ## Yala Habibi d.o.o. (1)
 

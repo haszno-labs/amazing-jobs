@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-569 open jobs · 129 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+562 open jobs · 124 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,12 +82,6 @@ Haszno Score: **78**/100
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **69**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **67**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **82**
-
-## Belső-Pesti Tankerületi Központ (1)
-
-Haszno Score: **62**/100
-
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/443597) – Hungary · **62**
 
 ## Belváros Lipótváros Egészségügyi Szolgálat (1)
 
@@ -194,12 +188,11 @@ Haszno Score: **83**/100
 
 - [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör · **83**
 
-## Debreceni Javítóintézet (2)
+## Debreceni Javítóintézet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **80**/100
 
 - [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **80**
-- [Takarító](https://haszno.com/hu/allasok/kulso/416133) – Hungary · **60**
 
 ## Debreceni Tankerületi Központ (1)
 
@@ -289,13 +282,6 @@ Haszno Score: **77**/100
 
 - [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **73**
 - [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **81**
-
-## Erste Group Bank (2)
-
-Haszno Score: **72**/100
-
-- [Bankfióki tanácsadó - Kálvin tér](https://haszno.com/hu/allasok/kulso/443594) – Hungary · **68**
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/416132) – Nyíregyháza · **76**
 
 ## Észak-Budapesti Tankerületi Központ (1)
 
@@ -674,12 +660,6 @@ Haszno Score: **85**/100
 
 - [2 fő Gondozó](https://haszno.com/hu/allasok/kulso/639781) – Mélykút · **85**
 
-## Mezőkövesdi Tankerületi Központ (1)
-
-Haszno Score: **59**/100
-
-- [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **59**
-
 ## Mind-Diák Iskolaszövetkezet (149)
 
 Haszno Score: **78**/100
@@ -1039,12 +1019,6 @@ Haszno Score: **81**/100
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **73**
 - [Raktári szemléző - Diákmunka](https://haszno.com/hu/allasok/kulso/475861) – Maglod · **81**
 
-## Rácalmás Város Önkormányzat (1)
-
-Haszno Score: **67**/100
-
-- [Számviteli ügyintézői munkakör](https://haszno.com/hu/allasok/kulso/443599) – Hungary · **67**
-
 ## Raiffeisen Bank Polska S.A. (4)
 
 Haszno Score: **82**/100
@@ -1056,8 +1030,9 @@ Haszno Score: **82**/100
 
 ## Rossmann HU (8)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **84**
 - [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **82**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **82**
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **84**
@@ -1065,7 +1040,6 @@ Haszno Score: **75**/100
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Celldomolk · **67**
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
 - [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **69**
-- [Budapest, XIII.kerület, Szent István körút - Eladó/Pénztáros, Kereskedelem](https://haszno.com/hu/allasok/kulso/443588) – Budapest · **62**
 
 ## Sárospataki Tankerületi Központ (1)
 
@@ -1109,12 +1083,6 @@ Haszno Score: **86**/100
 
 - [Területi képviselő (Isaszeg – Pécel – Gyömrő – Monor)](https://haszno.com/hu/allasok/kulso/644104) – PE · **86**
 - [Területi képviselő - Dunaújváros és vonzáskörzete](https://haszno.com/hu/allasok/kulso/644103) – FE · **86**
-
-## Szigethalmi Polgármesteri Hivatal (1)
-
-Haszno Score: **67**/100
-
-- [Ipar-kereskedelmi ügyintéző és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/443598) – Hungary · **67**
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 

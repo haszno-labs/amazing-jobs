@@ -302,9 +302,9 @@ Haszno Score: **79**/100
 
 ## localhost.company (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **75**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
 
 ## MADOM TRADE s. r. o. (1)
 

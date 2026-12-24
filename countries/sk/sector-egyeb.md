@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,488 open jobs · 2,077 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+4,490 open jobs · 2,078 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5375,9 +5375,9 @@ Haszno Score: **68**/100
 
 ## Hirelight EB Consulting (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **69**
+- [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **64**
 
 ## HKS Forge, s.r.o. (6)
 
@@ -8247,6 +8247,12 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **81**
+
+## Merck Group (1)
+
+Haszno Score: **75**/100
+
+- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **75**
 
 ## Mercurius Pro, o. c. p., a. s. (2)
 

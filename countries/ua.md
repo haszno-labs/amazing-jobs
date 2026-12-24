@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 19 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+24 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,10 +17,10 @@ Haszno Score: **78**/100
 
 ## Boosta (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **80**
-- [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **80**
+- [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **75**
 
 ## BrainStack (1)
 
@@ -42,9 +42,9 @@ Haszno Score: **77**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **75**
+- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
 
 ## EverAI (2)
 
@@ -73,9 +73,9 @@ Haszno Score: **70**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **72**
 
 ## Mint Group (2)
 
@@ -99,9 +99,9 @@ Haszno Score: **73**/100
 
 ## Pearl (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **71**
+- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **66**
 
 ## Sigma Software (1)
 

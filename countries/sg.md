@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-58 open jobs · 42 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+59 open jobs · 43 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **70** · 🆕
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
@@ -149,9 +150,9 @@ Haszno Score: **68**/100
 
 ## IO Tech Solutions Limited (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **78**
+- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **73**
 
 ## Market Leaders (1)
 
@@ -197,9 +198,9 @@ Haszno Score: **70**/100
 
 ## PayPal (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **67**
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **70**
 
 ## Perle (1)
 
@@ -213,6 +214,12 @@ Haszno Score: **74**/100
 
 - [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **77**
 - [Regional Alliance Manager](https://haszno.com/hu/allasok/kulso/447921) – Singapore · **70**
+
+## Quadmark (1)
+
+Haszno Score: **70**/100
+
+- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **70** · 🆕
 
 ## Reddit (3)
 

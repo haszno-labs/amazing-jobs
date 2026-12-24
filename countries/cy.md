@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-22 open jobs · 10 companies · Haszno Score 76/100
+19 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,14 +45,6 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **70**
-
-## Muse Group (3)
-
-Haszno Score: **73**/100
-
-- [Product Owner, Dealer portal](https://haszno.com/hu/allasok/kulso/443990) – Cyprus · **73**
-- [AI Engineering Architect](https://haszno.com/hu/allasok/kulso/443963) – Cyprus · **73**
-- [Head of Desktop Engineering](https://haszno.com/hu/allasok/kulso/443962) – Cyprus · **73**
 
 ## SATUR TRAVEL a.s. (5)
 

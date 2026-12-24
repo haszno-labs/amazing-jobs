@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-66 open jobs · 49 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+65 open jobs · 48 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -238,12 +238,6 @@ Haszno Score: **79**/100
 
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
 - [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **80**
-
-## Mkb Bank Nyrt (1)
-
-Haszno Score: **78**/100
-
-- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **78**
 
 ## Off Highway Hungary Kft. (2)
 

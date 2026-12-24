@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-311 open jobs · 45 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+312 open jobs · 46 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Dedalus – Austria · **73** · 🆕
 - [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – PKE – Vienna, Austria · **69** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/645401) – SPAR Österreich – Austria · **76** · 🆕
 - [Verkäufer Allrounder (m/w/d) 15-25 Std./Wo](https://haszno.com/hu/allasok/kulso/645403) – SPAR Österreich – Austria · **76** · 🆕
@@ -16,8 +17,6 @@
 - [Doppellehre Einzelhandel mit Schwerpunkt Lebensmittel und…](https://haszno.com/hu/allasok/kulso/645409) – SPAR Österreich – Austria · **74** · 🆕
 - [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – SPAR Österreich – Austria · **76** · 🆕
 - [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – SPAR Österreich – Austria · **76** · 🆕
-- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Red Bull GmbH – Austria · **86** · 🆕
-- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Red Bull GmbH – Austria · **84** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -71,6 +70,12 @@ Haszno Score: **75**/100
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
 - [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
+
+## Dedalus (1)
+
+Haszno Score: **73**/100
+
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **73** · 🆕
 
 ## ecosio (2)
 
@@ -310,8 +315,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84** · 🆕
-- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86** · 🆕
+- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
+- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
 - [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **79**
 - [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **79**
 - [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **77**

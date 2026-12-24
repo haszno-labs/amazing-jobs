@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-359 open jobs · 211 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+355 open jobs · 209 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -404,13 +404,6 @@ Haszno Score: **76**/100
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
 - [Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)](https://haszno.com/hu/allasok/kulso/442317) – Mosonmagyaróvár · **78**
 - [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **67**
-
-## Erste Group Bank (2)
-
-Haszno Score: **72**/100
-
-- [Bankfióki tanácsadó - Kálvin tér](https://haszno.com/hu/allasok/kulso/443594) – Hungary · **68**
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/416132) – Nyíregyháza · **76**
 
 ## Erste Magyarország (1)
 
@@ -902,12 +895,11 @@ Haszno Score: **84**/100
 
 - [Accountant - German Speaking (Austrian GAAP)](https://haszno.com/hu/allasok/kulso/645976) – Budapest · **84**
 
-## Mkb Bank Nyrt (2)
+## Mkb Bank Nyrt (1)
 
-Haszno Score: **83**/100
+Haszno Score: **88**/100
 
 - [Bankfióki gyakornok - 7. kerület](https://haszno.com/hu/allasok/kulso/645361) – Budapest · **88**
-- [Pénzügyi tanácsadó - Győr, Lehel utca](https://haszno.com/hu/allasok/kulso/443591) – Győr · **78**
 
 ## Mkk Zrt. (1)
 
@@ -1087,12 +1079,6 @@ Haszno Score: **77**/100
 
 - [Medior bérszámfejtő](https://haszno.com/hu/allasok/kulso/589214) – Hungary · **80**
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **73**
-
-## Rácalmás Város Önkormányzat (1)
-
-Haszno Score: **67**/100
-
-- [Számviteli ügyintézői munkakör](https://haszno.com/hu/allasok/kulso/443599) – Hungary · **67**
 
 ## Raiffeisen Bank Zrt. (14)
 
