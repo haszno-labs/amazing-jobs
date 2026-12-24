@@ -350,9 +350,9 @@ Haszno Score: **65**/100
 
 ## Affirm (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/496467) – Spain · **72**
+- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/496467) – Spain · **70**
 - [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/496435) – Poland · **72**
 
 ## Agentify (4)
@@ -4207,7 +4207,7 @@ Haszno Score: **67**/100
 - [Online Visiting Professor Outpatient Coding](https://haszno.com/hu/allasok/kulso/504974) – United States · **68**
 - [Online Visiting Professor of Manufacturing and Automation](https://haszno.com/hu/allasok/kulso/496582) – United States · **66**
 - [Online Visiting Professor of Cybersecurity](https://haszno.com/hu/allasok/kulso/496555) – United States · **66**
-- [Online Visiting Professor of Software Development](https://haszno.com/hu/allasok/kulso/496466) – United States · **68**
+- [Online Visiting Professor of Software Development](https://haszno.com/hu/allasok/kulso/496466) – United States · **66**
 
 ## Devsu (2)
 

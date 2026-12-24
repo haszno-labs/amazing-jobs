@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,475 open jobs · 1,685 companies · Haszno Score 73/100 · 🆕 79 new in 24 h
+5,475 open jobs · 1,685 companies · Haszno Score 73/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,7 +12,7 @@ Haszno Score: **66**/100
 
 - [Audio Engineer - Fully Remote - AI Trainer](https://haszno.com/hu/allasok/kulso/660637) – remote · **53** · 🆕
 - [AI Safety Practitioner - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/648028) – remote · **64**
-- [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **77** · 🆕
+- [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **77**
 - [Corporate Designer - Aesthetics Specialist](https://haszno.com/hu/allasok/kulso/648026) – remote · **79** · 🆕
 - [Health Science Expert - Assessment Author](https://haszno.com/hu/allasok/kulso/635824) – remote · **79**
 - [AI Research Scientist - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/601688) – remote · **68**

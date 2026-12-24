@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,716 open jobs · 1,302 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+3,716 open jobs · 1,302 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
 
 - [Senior Account Executive (m/f/d) in Berlin or Remote EU](https://haszno.com/hu/allasok/kulso/663539) – KNIME AG – remote · **81** · 🆕
 - [Source to Pay (S2P) Workstream Lead](https://haszno.com/hu/allasok/kulso/663478) – Meta Resources Group – remote · **75** · 🆕
@@ -50,7 +50,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Freelance DevOps Engineer, Swiss Drupal hosting and Kubernetes (m/f/d), part-tim](https://haszno.com/hu/allasok/kulso/663082) – B-works – remote · **78** · 🆕
 - [Freelance Drupal Back-end Developer, Migration (m/f/d), remote](https://haszno.com/hu/allasok/kulso/663086) – B-works – remote · **78** · 🆕
 - [Sales Manager - 100% Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/663009) – Digistore – remote · **76** · 🆕
-- … 18 more, marked 🆕 in the company list (all parts)
+- … 17 more, marked 🆕 in the company list (all parts)
 
 ## 2trde (1)
 
@@ -5376,7 +5376,7 @@ Haszno Score: **66**/100
 
 - [Audio Engineer - Fully Remote - AI Trainer](https://haszno.com/hu/allasok/kulso/660637) – remote · **53** · 🆕
 - [AI Safety Practitioner - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/648028) – remote · **64**
-- [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **77** · 🆕
+- [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **77**
 - [Corporate Designer - Aesthetics Specialist](https://haszno.com/hu/allasok/kulso/648026) – remote · **79** · 🆕
 - [Health Science Expert - Assessment Author](https://haszno.com/hu/allasok/kulso/635824) – remote · **79**
 - [AI Research Scientist - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/601688) – remote · **68**

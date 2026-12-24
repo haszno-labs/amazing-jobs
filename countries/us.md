@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 336 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 335 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (336)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (335)
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/661971) – Points North – United States · **70** · 🆕
 - [Director of Maintenance (Mgr Programs 2) - 31619 (McLean, VA, Remote, United Sta](https://haszno.com/hu/allasok/kulso/661972) – HII – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [VP, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/662061) – H1 Insights – United States · **70** · 🆕
 - [Dari Medical Interpreter](https://haszno.com/hu/allasok/kulso/662062) – GLS – United States · **75** · 🆕
 - [Supervisor, Healthcare Compliance Investigation](https://haszno.com/hu/allasok/kulso/662063) – Public Consulting Group – United States · **70** · 🆕
-- … 296 more, marked 🆕 in the company list (all parts)
+- … 295 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -6912,7 +6912,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Specialist](https://haszno.com/hu/allasok/kulso/647836) – United States · **70** · 🆕
+- [Business Development Specialist](https://haszno.com/hu/allasok/kulso/647836) – United States · **70**
 
 ## Lucet (2)
 

@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,475 open jobs · 1,685 companies · Haszno Score 73/100 · 🆕 79 new in 24 h
+5,475 open jobs · 1,685 companies · Haszno Score 73/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664509) – H2O.ai – Colombo, Western Province, Sri Lanka · remote · **74** · 🆕
 - [Senior Account Executive (m/f/d) in Berlin or Remote EU](https://haszno.com/hu/allasok/kulso/663539) – KNIME AG – remote · **81** · 🆕
@@ -48,7 +48,7 @@
 - [Sales Management Intern](https://haszno.com/hu/allasok/kulso/658492) – Web Redefine – remote · **80** · 🆕
 - [Marketing Intern](https://haszno.com/hu/allasok/kulso/658491) – Web Redefine – remote · **78** · 🆕
 - [General Operation Intern](https://haszno.com/hu/allasok/kulso/658488) – Web Redefine – remote · **78** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
+- … 38 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
