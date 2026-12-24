@@ -1,12 +1,8 @@
 # Piešťany · Slovakia – Szlovákia
 
-96 open jobs · 42 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+96 open jobs · 42 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Almo Group Transport – Piešťany · **69** · 🆕
 
 ## A R A V E R a. s. (4)
 
@@ -27,7 +23,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **69** · 🆕
+- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **69**
 
 ## Alzheimercentrum Piešťany, n.o. (3)
 
@@ -64,11 +60,11 @@ Haszno Score: **80**/100
 
 ## DIPLOMAT DENTAL s.r.o. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Elektrotechnický inžinier/ inžinierka pre oblasť kvality](https://haszno.com/hu/allasok/kulso/596030) – Piešťany · **75**
-- [Skladník/ skladníčka s VZV na jednu zmenu](https://haszno.com/hu/allasok/kulso/594997) – Piešťany · **79**
-- [Zvárač / zváračka](https://haszno.com/hu/allasok/kulso/594996) – Piešťany · **77**
+- [Skladník/ skladníčka s VZV na jednu zmenu](https://haszno.com/hu/allasok/kulso/594997) – Piešťany · **75**
+- [Zvárač / zváračka](https://haszno.com/hu/allasok/kulso/594996) – Piešťany · **73**
 - [Údržbár/údržbárka na jednu zmenu](https://haszno.com/hu/allasok/kulso/592777) – Piešťany · **77**
 - [CNC sústružník/ sústružníčka](https://haszno.com/hu/allasok/kulso/591748) – Piešťany · **75**
 - [Zámočník / zámočníčka práca na jednu zmenu](https://haszno.com/hu/allasok/kulso/585330) – Piešťany · **77**
@@ -111,10 +107,10 @@ Haszno Score: **74**/100
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Top práca od nového roka pri Piešťanoch – 2 zmeny, doprava zadarmo z okolia](https://haszno.com/hu/allasok/kulso/594934) – Piešťany · **77**
-- [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **86**
+- [Top práca od nového roka pri Piešťanoch – 2 zmeny, doprava zadarmo z okolia](https://haszno.com/hu/allasok/kulso/594934) – Piešťany · **73**
+- [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **84**
 
 ## IT - svet mladých, o.z. (1)
 
@@ -124,9 +120,9 @@ Haszno Score: **71**/100
 
 ## Klíma pre Teba s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Servisný technik HVAC zariadení](https://haszno.com/hu/allasok/kulso/554506) – Piešťany · **71**
+- [Servisný technik HVAC zariadení](https://haszno.com/hu/allasok/kulso/554506) – Piešťany · **69**
 
 ## KLIMATECH s. r. o. (1)
 
@@ -201,10 +197,10 @@ Haszno Score: **82**/100
 
 ## P&amp;P Construction s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Hľadáme CNC Sústružníka \| Piešťany/HPP/IČO/3 Zmeny/Ubytovanie!](https://haszno.com/hu/allasok/kulso/595099) – Piešťany Airport, Žilinská cesta, Piešťany · **77**
-- [Hľadáme CNC Frézara \| Piešťany/HPP/IČO/ 3 Zmeny/Ubytovanie!](https://haszno.com/hu/allasok/kulso/576851) – Piešťany · **80**
+- [Hľadáme CNC Sústružníka \| Piešťany/HPP/IČO/3 Zmeny/Ubytovanie!](https://haszno.com/hu/allasok/kulso/595099) – Piešťany Airport, Žilinská cesta, Piešťany · **73**
+- [Hľadáme CNC Frézara \| Piešťany/HPP/IČO/ 3 Zmeny/Ubytovanie!](https://haszno.com/hu/allasok/kulso/576851) – Piešťany · **77**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -245,18 +241,18 @@ Haszno Score: **67**/100
 
 ## SLOVENSKÉ LIEČEBNÉ KÚPELE PIEŠŤANY, a.s. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Upratovačka](https://haszno.com/hu/allasok/kulso/594664) – Piešťany · **75**
+- [Upratovačka](https://haszno.com/hu/allasok/kulso/594664) – Piešťany · **71**
 - [Chyžná](https://haszno.com/hu/allasok/kulso/560028) – Piešťany · **75**
-- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/557643) – Piešťany · **80**
+- [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/557643) – Piešťany · **77**
 - [Masér](https://haszno.com/hu/allasok/kulso/554639) – Piešťany · **80**
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Piešťany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594982) – Piešťany · **79**
+- [Piešťany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594982) – Piešťany · **75**
 
 ## SPORTISIMO s.r.o. (1)
 
@@ -266,11 +262,11 @@ Haszno Score: **75**/100
 
 ## STAKOTRA MANUFACTURING, s.r.o. (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Geodet/Geodetka](https://haszno.com/hu/allasok/kulso/595047) – Piešťany · **79**
+- [Geodet/Geodetka](https://haszno.com/hu/allasok/kulso/595047) – Piešťany · **75**
 - [Strojný zámočník/dispečer - strojná zámočníčka/dispečerka](https://haszno.com/hu/allasok/kulso/582553) – Piešťany · **79**
-- [Obrábač/Obrábačka kovov](https://haszno.com/hu/allasok/kulso/576771) – Piešťany · **82**
+- [Obrábač/Obrábačka kovov](https://haszno.com/hu/allasok/kulso/576771) – Piešťany · **79**
 - [Strojný zámočník / Strojná zámočníčka](https://haszno.com/hu/allasok/kulso/574820) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
 - [Programátor / Programátorka CNC obrábacieho centra](https://haszno.com/hu/allasok/kulso/574819) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
 - [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/574817) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
@@ -279,18 +275,18 @@ Haszno Score: **81**/100
 
 ## Talent Solutions, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Inžinier/inžinierka kvality pre elektroniku a vývoj – od nápadu až po finálny produkt](https://haszno.com/hu/allasok/kulso/594921) – Piešťany · **79**
+- [Inžinier/inžinierka kvality pre elektroniku a vývoj – od nápadu až po finálny produkt](https://haszno.com/hu/allasok/kulso/594921) – Piešťany · **75**
 - [Inžinier kvality – mechanika / strojárska výroba](https://haszno.com/hu/allasok/kulso/582122) – Piešťany · **77**
 
 ## Technický skúšobný ústav Piešťany, a. s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Kalibračný technik / Kalibračná technička – nalaď svoju kariéru na správnu frekvenciu](https://haszno.com/hu/allasok/kulso/592829) – Krajinská, Piešťany · **67**
 - [Finančný/á riaditeľ/ka (CFO) – stratégia, čísla a rozhodnutia](https://haszno.com/hu/allasok/kulso/565004) – Krajinská, Piešťany · **70**
-- [Senior Recruiter / Senior Recruiterka – hľadáme talent na hľadanie talentov!](https://haszno.com/hu/allasok/kulso/555714) – Krajinská, Piešťany · **72**
+- [Senior Recruiter / Senior Recruiterka – hľadáme talent na hľadanie talentov!](https://haszno.com/hu/allasok/kulso/555714) – Krajinská, Piešťany · **70**
 
 ## TOP GAME GROUP, s.r.o. (1)
 
@@ -300,7 +296,7 @@ Haszno Score: **77**/100
 
 ## TRANSFER \| Personálna agentúra (11)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **74**
 - [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **63**
@@ -310,6 +306,6 @@ Haszno Score: **70**/100
 - [Chceš stabilnú prácu a peniaze navyše? Operátor výroby – mzda 1 150 € + bonusy!](https://haszno.com/hu/allasok/kulso/585432) – Piešťany · **67**
 - [Výroba, ktorá sa oplatí! Operátor/ka výroby vo Vrbovom – plat 1 350 € + zabezpečená doprava z okolia a ďalšie výhody.](https://haszno.com/hu/allasok/kulso/582269) – Piešťany · **69**
 - [Poď pracovať do skladu v PN na dve zmeny, VZV výhodou, doprava z okolia zabezpečená ! !](https://haszno.com/hu/allasok/kulso/581903) – Piešťany · **69**
-- [Práca, kde ťa odmenia v Piešťanoch! 1 350 € + bonusy + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/576677) – Piešťany · **72**
+- [Práca, kde ťa odmenia v Piešťanoch! 1 350 € + bonusy + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/576677) – Piešťany · **69**
 - [Hľadáme precíznych operátorov/operátorky! Bonusy, 13. a 14. plat a strava za 0,50 €](https://haszno.com/hu/allasok/kulso/556919) – Piešťany · **72**
 - [Práca v elektro výrobe v okolí Piešťan, zabezpečená doprava z okolia + iné benefity\|1350 eur](https://haszno.com/hu/allasok/kulso/545979) – Piešťany · **74**

@@ -1,6 +1,6 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-27 open jobs · 14 companies · Haszno Score 76/100
+27 open jobs · 14 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,32 +12,32 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Brigádnik (ž/m) - Veľký Meder](https://haszno.com/hu/allasok/kulso/594782) – Veľký Meder · **77**
+- [Brigádnik (ž/m) - Veľký Meder](https://haszno.com/hu/allasok/kulso/594782) – Veľký Meder · **73**
 
 ## DUNEA, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Upratovač / Upratovačka – pomoc v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/576467) – Veľký Meder · **78**
+- [Upratovač / Upratovačka – pomoc v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/576467) – Veľký Meder · **75**
 - [Upratovač – pomocné práce v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/575233) – Veľký Meder · **78**
 - [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **82**
 
 ## Edscha Velky Meder, s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [PLC programátor/ka](https://haszno.com/hu/allasok/kulso/595066) – Veľký Meder · **77**
-- [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/595064) – Veľký Meder · **75**
+- [PLC programátor/ka](https://haszno.com/hu/allasok/kulso/595066) – Veľký Meder · **73**
+- [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/595064) – Veľký Meder · **71**
 - [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/592732) – Mostová 41, Veľký Meder · **77**
 - [Výrobný zmenový kontrolór / Výrobná zmenová kontrolórka](https://haszno.com/hu/allasok/kulso/576341) – Veľký Meder · **80**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Pracuj v režime krátky/dlhý týždeň s platom 1 400 € – 2 200 € brutto - Vedúci výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/594889) – Veľký Meder · **79**
+- [Pracuj v režime krátky/dlhý týždeň s platom 1 400 € – 2 200 € brutto - Vedúci výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/594889) – Veľký Meder · **75**
 
 ## LPP Slovakia, s.r.o. (2)
 

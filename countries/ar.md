@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-45 open jobs · 30 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+45 open jobs · 31 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Enterprise Management Solutions, Inc. – Argentina · **78** · 🆕
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Pomelo – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
 - [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – EMCD – Argentina · **78** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Consultec-TI – Argentina · **73** · 🆕
@@ -64,6 +65,12 @@ Haszno Score: **78**/100
 
 - [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **78** · 🆕
 
+## Enterprise Management Solutions, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **78** · 🆕
+
 ## Grow UP HR (1)
 
 Haszno Score: **70**/100
@@ -99,9 +106,9 @@ Haszno Score: **70**/100
 
 ## Kenny Habetz Injury Law (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **73**
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **68**
 
 ## Mindrift (3)
 
@@ -129,7 +136,7 @@ Haszno Score: **73**/100
 
 - [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **73**
 
-## Newsweek (6)
+## Newsweek (5)
 
 Haszno Score: **73**/100
 
@@ -138,13 +145,12 @@ Haszno Score: **73**/100
 - [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/443379) – Argentina · remote · **73**
 - [Magazine Designer](https://haszno.com/hu/allasok/kulso/443377) – Argentina · remote · **75**
 - [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **71**
-- [Director of Technology, Ad Tech](https://haszno.com/hu/allasok/kulso/410328) – Argentina · remote · **71**
 
 ## On City (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **70**
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **65**
 
 ## Pomelo (1)
 
@@ -187,9 +193,9 @@ Haszno Score: **73**/100
 
 ## Welo Global (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **85**
+- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **80**
 - [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **76**
 - [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **76**
 

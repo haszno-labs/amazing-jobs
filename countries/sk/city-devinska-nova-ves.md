@@ -1,6 +1,6 @@
 # Devínska Nová Ves · Slovakia – Szlovákia
 
-30 open jobs · 20 companies · Haszno Score 72/100
+30 open jobs · 20 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **75**/100
 
 ## Decathlon SK s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [DECATHLON Bory\: Líder/ka oddelenia!](https://haszno.com/hu/allasok/kulso/595114) – Decathlon - Bory, Devínska Nová Ves · **69**
+- [DECATHLON Bory\: Líder/ka oddelenia!](https://haszno.com/hu/allasok/kulso/595114) – Decathlon - Bory, Devínska Nová Ves · **65**
 
 ## Dom sociálnych služieb Senecio,n.o. (1)
 
@@ -75,10 +75,10 @@ Haszno Score: **67**/100
 
 ## HECHT SK, spol. s r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Manažér/ka predajne pripravovanej novej predajne záhradnej techniky HECHT - Bratislava; priemerná mesačná mzda na tejto pozícií je 2000€ brutto](https://haszno.com/hu/allasok/kulso/594845) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **67**
-- [Predajný technik/technička záhradnej techniky novej predajne HECHT - Bratislava; priemerná mzda zamestnanca na tejto pozícií je 1800€ brutto](https://haszno.com/hu/allasok/kulso/594844) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **69**
+- [Manažér/ka predajne pripravovanej novej predajne záhradnej techniky HECHT - Bratislava; priemerná mesačná mzda na tejto pozícií je 2000€ brutto](https://haszno.com/hu/allasok/kulso/594845) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **63**
+- [Predajný technik/technička záhradnej techniky novej predajne HECHT - Bratislava; priemerná mzda zamestnanca na tejto pozícií je 1800€ brutto](https://haszno.com/hu/allasok/kulso/594844) – Kúpeľne Ptáček \| Bratislava-Bory, Devínska Nová Ves · **65**
 
 ## LAMA SK a. s. (1)
 

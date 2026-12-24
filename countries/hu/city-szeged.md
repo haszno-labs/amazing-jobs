@@ -1,12 +1,8 @@
 # Szeged · Hungary – Magyarország
 
-43 open jobs · 37 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+43 open jobs · 37 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Pappas Auto Magyarország Kft. – Szeged · **86** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -161,7 +157,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **86**/100
 
-- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **86** · 🆕
+- [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **86**
 
 ## Pc Trade Systems Kft. (1)
 
@@ -207,10 +203,10 @@ Haszno Score: **71**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81**
-- [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **76**
+- [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **74**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
@@ -226,9 +222,9 @@ Haszno Score: **78**/100
 
 ## Szent Gyorgyi Albert Agora (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **65**
+- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **63**
 
 ## Xeronext Kft. (1)
 

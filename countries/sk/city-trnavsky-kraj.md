@@ -1,12 +1,8 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-72 open jobs · 59 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+73 open jobs · 60 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Talent Solutions, s.r.o. – Trnavský kraj · **82** · 🆕
 
 ## APS Slovakia, s.r.o. (1)
 
@@ -28,9 +24,9 @@ Haszno Score: **59**/100
 
 ## AZ-Lines s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Vodič / Vodička autobusu](https://haszno.com/hu/allasok/kulso/576522) – Trnavský kraj · **69**
+- [Vodič / Vodička autobusu](https://haszno.com/hu/allasok/kulso/576522) – Trnavský kraj · **66**
 
 ## BENU / PHOENIX (2)
 
@@ -77,9 +73,9 @@ Haszno Score: **77**/100
 
 ## GEOTHERM Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Technický konzultant/ka pre moderné vykurovanie](https://haszno.com/hu/allasok/kulso/594798) – Bratislavský kraj, Trnavský kraj · **77**
+- [Technický konzultant/ka pre moderné vykurovanie](https://haszno.com/hu/allasok/kulso/594798) – Bratislavský kraj, Trnavský kraj · **73**
 
 ## Greg Hamm, s. r. o. (1)
 
@@ -169,9 +165,9 @@ Haszno Score: **66**/100
 
 ## LACA-CLEVER HANDS, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Vodič](https://haszno.com/hu/allasok/kulso/576461) – Trnavský kraj · **77**
+- [Vodič](https://haszno.com/hu/allasok/kulso/576461) – Trnavský kraj · **74**
 
 ## LAMA SK a. s. (1)
 
@@ -287,9 +283,9 @@ Haszno Score: **84**/100
 
 ## Railtrans International, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Hľadáme rušňovodiča/ku s vášňou pre železnice! 1 900 - 2200 EUR + ďaľšie odmeny](https://haszno.com/hu/allasok/kulso/548759) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **84**
+- [Hľadáme rušňovodiča/ku s vášňou pre železnice! 1 900 - 2200 EUR + ďaľšie odmeny](https://haszno.com/hu/allasok/kulso/548759) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
 
 ## REAL - K, s.r.o. (1)
 
@@ -361,7 +357,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Trnavský kraj · **82** · 🆕
+- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Trnavský kraj · **82**
 
 ## TSC Slovakia s. r. o. (1)
 
@@ -374,3 +370,9 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **69**
+
+## Z - TRADE SK s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **71**

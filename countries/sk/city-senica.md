@@ -1,18 +1,14 @@
 # Senica · Slovakia – Szlovákia
 
-43 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+43 open jobs · 23 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – BILLA s.r.o. – Senica · **82** · 🆕
-
 ## 1.day s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/576658) – Senica · **80**
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/576658) – Senica · **77**
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82** · 🆕
+- [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **82**
 
 ## BYTSERVIS 2M s.r.o. (1)
 
@@ -52,9 +48,9 @@ Haszno Score: **68**/100
 
 ## EKOLEKAREN s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Farmaceut/Farmaceutka - Senica (TESCO)](https://haszno.com/hu/allasok/kulso/594962) – Senica · **67**
+- [Farmaceut/Farmaceutka - Senica (TESCO)](https://haszno.com/hu/allasok/kulso/594962) – Senica · **63**
 - [Farmaceutický laborant / laborantka Senica (Tesco)](https://haszno.com/hu/allasok/kulso/588122) – Senica · **67**
 
 ## FaxCopy a.s. (1)
@@ -65,10 +61,10 @@ Haszno Score: **79**/100
 
 ## HÍLEK a spol. a.s. Senica (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576576) – Senica · **80**
-- [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576575) – Senica · **80**
+- [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576576) – Senica · **77**
+- [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576575) – Senica · **77**
 
 ## KOVOBEL, a.s. (1)
 
@@ -90,7 +86,7 @@ Haszno Score: **71**/100
 
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (11)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Supplier Quality Assurance Engineer Development (m/f)](https://haszno.com/hu/allasok/kulso/587868) – Čáčovská cesta 1447/1, Senica · **75**
 - [Výrobkový auditor (m/ž) Q/HR](https://haszno.com/hu/allasok/kulso/585365) – Čáčovská cesta, Senica · **71**
@@ -99,10 +95,10 @@ Haszno Score: **74**/100
 - [Supplier Quality Engineer Plant (m/f) - Fixed-Term Maternity Cover](https://haszno.com/hu/allasok/kulso/582474) – Čáčovská cesta 1447/1, Senica · **73**
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - /m/ž/](https://haszno.com/hu/allasok/kulso/576316) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **74**
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/576314) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
-- [IMM Nastavovač senior - (m/ž)](https://haszno.com/hu/allasok/kulso/556323) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
-- [IMM Nastavovač - (m/ž)](https://haszno.com/hu/allasok/kulso/556186) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
-- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - m/ž](https://haszno.com/hu/allasok/kulso/555719) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **76**
-- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/555718) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
+- [IMM Nastavovač senior - (m/ž)](https://haszno.com/hu/allasok/kulso/556323) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
+- [IMM Nastavovač - (m/ž)](https://haszno.com/hu/allasok/kulso/556186) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
+- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - m/ž](https://haszno.com/hu/allasok/kulso/555719) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **74**
+- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/555718) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
 
 ## MAML trade s.r.o. (1)
 

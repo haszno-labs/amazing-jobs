@@ -1,12 +1,8 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-45 open jobs · 30 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+45 open jobs · 30 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Záložňa Breva – Spišská Nová Ves · **74** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -82,17 +78,17 @@ Haszno Score: **66**/100
 
 ## NATURAL, s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/582303) – Duklianska 51, Spišská Nová Ves · **77**
 - [Asistent/ka obchodného riaditeľa](https://haszno.com/hu/allasok/kulso/579099) – Duklianska 51, Spišská Nová Ves · **77**
-- [Obchodný zástupca pre CZ a SK](https://haszno.com/hu/allasok/kulso/576546) – Duklianska 51, Spišská Nová Ves · **80**
+- [Obchodný zástupca pre CZ a SK](https://haszno.com/hu/allasok/kulso/576546) – Duklianska 51, Spišská Nová Ves · **77**
 
 ## Penta Hospitals SK, a. s. (13)
 
 Haszno Score: **69**/100
 
-- [Záhradník/Záhradníčka - špecialista starostlivosti o zeleň - Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/594988) – Spišská Nová Ves · **69**
+- [Záhradník/Záhradníčka - špecialista starostlivosti o zeleň - Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/594988) – Spišská Nová Ves · **65**
 - [Sestra inštrumentárka/Náborový príspevok 4000eur/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585832) – Spišská Nová Ves · **71**
 - [Lekár (špecialista) - Anestéziológ/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585353) – Spišská Nová Ves · **67**
 - [Lekár (špecialista) - Chirurg/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/585352) – Spišská Nová Ves · **67**
@@ -104,7 +100,7 @@ Haszno Score: **69**/100
 - [Sestra - Intenzívna starostlivosť v neonatológii/Náborový príspevok 4000eur/Spišská Nová Nemocnica (m/ž)](https://haszno.com/hu/allasok/kulso/579037) – Spišská Nová Ves · **69**
 - [Lekár/Lekárka absolventi pre Spišskú Novú Nemocnicu](https://haszno.com/hu/allasok/kulso/574763) – Spišská Nová Ves · **69**
 - [Lekár/Lekárka bez špecializácie/Spišská Nová Nemocnica](https://haszno.com/hu/allasok/kulso/574758) – Spišská Nová Ves · **71**
-- [Vrátnik Informátor/Vrátnička Informátorka - Spišská Nová Nemocnica!](https://haszno.com/hu/allasok/kulso/566454) – Spišská Nová Ves · **69**
+- [Vrátnik Informátor/Vrátnička Informátorka - Spišská Nová Nemocnica!](https://haszno.com/hu/allasok/kulso/566454) – Spišská Nová Ves · **65**
 
 ## Pepco Slovakia s.r.o. (1)
 
@@ -163,9 +159,9 @@ Haszno Score: **66**/100
 
 ## TAURIS, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/576791) – Spišská Nová Ves · **79**
+- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/576791) – Spišská Nová Ves · **75**
 
 ## TEMPUS GROUP a.s. (1)
 
@@ -201,4 +197,4 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74** · 🆕
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74**

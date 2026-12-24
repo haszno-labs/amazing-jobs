@@ -1,11 +1,12 @@
 # China – Kína
 
-37 open jobs · 31 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+37 open jobs · 31 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
 - [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – TCL.Online Services Incorporated – Wuhan, Hubei, China · **69** · 🆕
 - [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – RMG Talent – China · **80** · 🆕
@@ -20,9 +21,6 @@
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – Fortive – China · **80** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – STEMCELL Technologies Inc. – China · **78** · 🆕
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – Abbott – China · **77** · 🆕
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – Chainlink Labs – China · **77** · 🆕
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – Watts Water Technologies – China · **75** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – Danaher – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -71,7 +69,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **77** · 🆕
+- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **77**
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
 
@@ -97,7 +95,7 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **77** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **77** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **77**
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **72**
 
 ## Deloitte (1)
@@ -138,21 +136,21 @@ Haszno Score: **71**/100
 
 ## Orange Connex (1)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **56**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **54**
 
 ## Palmstreet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **75**
+- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **73**
 
-## Panda Drum (1)
+## PeopleScope (Asia) (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Sourcing &amp; Supplier Manager](https://haszno.com/hu/allasok/kulso/431622) – China · **68**
+- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **70** · 🆕
 
 ## RMG Talent (1)
 
@@ -182,15 +180,15 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **75** · 🆕
+- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **75**
 
 ## Welo Global (3)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **80**
-- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **81**
-- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **81**
+- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **76**
+- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **76**
 
 ## Z1 Tech (1)
 

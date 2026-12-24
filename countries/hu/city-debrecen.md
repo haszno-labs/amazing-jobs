@@ -1,10 +1,10 @@
 # Debrecen · Hungary – Magyarország
 
-103 open jobs · 66 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+103 open jobs · 66 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – CEE Chamber – Debrecen · **76** · 🆕
 - [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – CEE Chamber – Debrecen · **76** · 🆕
@@ -12,8 +12,6 @@
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Mav Palyamukodtetesi Zrt. – Debrecen · **81** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Noritta Trade Kft. – Debrecen · **78** · 🆕
 - [RFP közbeszerzés ellenőrzési referens (Debrecen)](https://haszno.com/hu/allasok/kulso/641794) – Magyar Allamkincstar – Debrecen · **88** · 🆕
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Pappas Auto Magyarország Kft. – Debrecen · **86** · 🆕
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
 
 ## ALDI (1)
 
@@ -70,7 +68,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76** · 🆕
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76**
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **76**
 
 ## CEE Chamber (2)
@@ -288,12 +286,12 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **80**
-- [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **90**
-- [Kérdőívezés telefonon](https://haszno.com/hu/allasok/kulso/371032) – Debrecen · **77**
-- [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **90**
+- [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **87**
+- [Kérdőívezés telefonon](https://haszno.com/hu/allasok/kulso/371032) – Debrecen · **74**
+- [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 - [Customer Service Representative – On-Site Customer Support](https://haszno.com/hu/allasok/kulso/362435) – Debrecen · **83**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
@@ -324,7 +322,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **86**/100
 
-- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86** · 🆕
+- [Garancia ügyintéző](https://haszno.com/hu/allasok/kulso/635854) – Debrecen · **86**
 
 ## Pharma Print Kft. (1)
 

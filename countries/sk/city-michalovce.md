@@ -24,9 +24,9 @@ Haszno Score: **75**/100
 
 ## EXIsport, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Brigáda pre študentov – EXIsport Michalovce](https://haszno.com/hu/allasok/kulso/594781) – Michalovce · **75**
+- [Brigáda pre študentov – EXIsport Michalovce](https://haszno.com/hu/allasok/kulso/594781) – Michalovce · **71**
 
 ## HECHT SK, spol. s r.o. (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **76**/100
 
 ## KUBA-JODA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Dispečer / dispečerka medzinárodnej prepravy osôb](https://haszno.com/hu/allasok/kulso/553411) – Michalovce · **79**
+- [Dispečer / dispečerka medzinárodnej prepravy osôb](https://haszno.com/hu/allasok/kulso/553411) – Michalovce · **77**
 
 ## LEKOS - Internet a televízia (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **69**/100
 
 ## MALKI s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **81**
+- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **79**
 
 ## Manuvia, a. s. (3)
 
@@ -87,9 +87,9 @@ Haszno Score: **73**/100
 
 ## ORION TRANS EUROPE s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **77**
+- [Logistický manažér/ka](https://haszno.com/hu/allasok/kulso/554078) – Michalovce · **75**
 
 ## Pulse Europe s. r. o. (2)
 
@@ -112,15 +112,15 @@ Haszno Score: **67**/100
 
 ## StoneR s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Realitný maklér, asistent realitného makléra.](https://haszno.com/hu/allasok/kulso/552579) – Michalovce, Košice Region · **79**
+- [Realitný maklér, asistent realitného makléra.](https://haszno.com/hu/allasok/kulso/552579) – Michalovce, Košice Region · **77**
 
 ## Súkromná bezpečnostná služba SHIELD, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Člen/členka zásahovej jednotky](https://haszno.com/hu/allasok/kulso/594797) – Michalovce · **66**
+- [Člen/členka zásahovej jednotky](https://haszno.com/hu/allasok/kulso/594797) – Michalovce · **62**
 
 ## SYRÁREŇ BEL SLOVENSKO a.s. (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **72**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **76**
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 

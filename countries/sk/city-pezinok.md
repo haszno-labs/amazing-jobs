@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-47 open jobs · 35 companies · Haszno Score 73/100
+47 open jobs · 35 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@ Haszno Score: **71**/100
 
 ## CITY GASTRO a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Pomocná sila do kuchyne – Domov seniorov Pezinok](https://haszno.com/hu/allasok/kulso/594963) – Hrnčiarska 37, Pezinok · **69**
+- [Pomocná sila do kuchyne – Domov seniorov Pezinok](https://haszno.com/hu/allasok/kulso/594963) – Hrnčiarska 37, Pezinok · **65**
 
 ## Copo Slovakia s.r.o. (3)
 
@@ -78,9 +78,9 @@ Haszno Score: **71**/100
 
 ## JMP - Stavební stroje s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Máte vzťah k technike? Bagre Mecalac hľadajú servisáka.](https://haszno.com/hu/allasok/kulso/576601) – Pezinok · **75**
+- [Máte vzťah k technike? Bagre Mecalac hľadajú servisáka.](https://haszno.com/hu/allasok/kulso/576601) – Pezinok · **72**
 
 ## KONN s.r.o. (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **74**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **69**
+- [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **65**
 
 ## Lyreco CE, SE (1)
 
@@ -151,9 +151,9 @@ Haszno Score: **80**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **79**
+- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **75**
 
 ## Personálna agentúra WORK s.r.o. (1)
 

@@ -1,29 +1,25 @@
 # Other – Egyéb · Hungary – Magyarország
 
-130 open jobs · 75 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+130 open jobs · 74 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Grafton Recruitment – Budapest · **74** · 🆕
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **73** · 🆕
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **76** · 🆕
 - [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Komfort Bazis Kft. – Veszprém · **78** · 🆕
 - [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Bkk Zrt. – Hungary · **77** · 🆕
 - [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – ABACUS MEDICINE – Budapest · **59** · 🆕
-- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Oberbank – Budapest · **81** · 🆕
-- [JELENTKEZZ A NEW YORKERBE ORSZÁGOSAN!](https://haszno.com/hu/allasok/kulso/639223) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
-- [ÜGESS BE AZ ÚJÉVBE A KINCSEM PARKBAN!](https://haszno.com/hu/allasok/kulso/639136) – Diákmunka \| euDiákok Iskolaszövetkezet – Budapest · **72** · 🆕
-- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82** · 🆕
 
 ## ABACUS MEDICINE (1)
 
 Haszno Score: **59**/100
 
-- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **59** · 🆕
+- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **59**
 
 ## ABB (1)
 
@@ -103,9 +99,9 @@ Haszno Score: **80**/100
 
 ## Bonafarm Csoport (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **73** · 🆕
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **76** · 🆕
 
 ## Bosch (1)
 
@@ -156,12 +152,6 @@ Haszno Score: **80**/100
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **80**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80**
 
-## Deutsche Telekom (1)
-
-Haszno Score: **58**/100
-
-- [Aktuelle Jobangebote weltweit](https://haszno.com/hu/allasok/kulso/429815) – Hungary · **58**
-
 ## Diákmunka \| euDiákok Iskolaszövetkezet (22)
 
 Haszno Score: **69**/100
@@ -169,10 +159,10 @@ Haszno Score: **69**/100
 - [ÉJJELI BAGOLY VAGY? AKKOR TÉGED VÁR A MEKI CSAPATA!](https://haszno.com/hu/allasok/kulso/639230) – Budapest · **72**
 - [SZERETSZ VEZETNI? DOLGOZZ AZ EGYIK LEGNAGYOBB AUTÓKÖLCSÖNZŐNÉL!](https://haszno.com/hu/allasok/kulso/639229) – Budapest · **70**
 - [VIDÉKEN ÉLSZ? A PEPCO TÉGED VÁR!](https://haszno.com/hu/allasok/kulso/639225) – Bács-Kiskun · **67**
-- [JELENTKEZZ A NEW YORKERBE ORSZÁGOSAN!](https://haszno.com/hu/allasok/kulso/639223) – Budapest · **72** · 🆕
+- [JELENTKEZZ A NEW YORKERBE ORSZÁGOSAN!](https://haszno.com/hu/allasok/kulso/639223) – Budapest · **72**
 - [RENDEZVÉNYKISEGÍTÉS A TÉLI SZÜNETBEN - PÖRGŐS MUNKA BUDAPESTEN!](https://haszno.com/hu/allasok/kulso/639219) – Budapest · **70**
 - [VÁR A BALTONBOGLÁRI PEPCO!](https://haszno.com/hu/allasok/kulso/639218) – Fejér · **70**
-- [Éld meg másképp a munkát a budapesti dm üzletekben!](https://haszno.com/hu/allasok/kulso/639217) – Budapest · **70**
+- [Éld meg másképp a munkát a budapesti dm üzletekben!](https://haszno.com/hu/allasok/kulso/639217) – Budapest · **67**
 - [KERESS AKÁR BR. 3050 FORINTOT ÓRÁNKÉNT KÜLDEMÉNYFELDOLGOZÓKÉNT!](https://haszno.com/hu/allasok/kulso/639215) – Pest · **63**
 - [DIÁKMUNKA A LIDL-NÉL KIEMELT ÓRABÉREN!](https://haszno.com/hu/allasok/kulso/639212) – Budapest · **67**
 - [ÉJJELI BAGOLY VAGY? TÉGED VÁR A KASZINÓ!](https://haszno.com/hu/allasok/kulso/639210) – Budapest · **67**
@@ -180,14 +170,14 @@ Haszno Score: **69**/100
 - [H&amp;M MŰSZAKOK ADVENT ELŐTT - KARÁCSONY ELŐTTI KIFIZETÉSSEL!](https://haszno.com/hu/allasok/kulso/639152) – Budapest · **69**
 - [Dolgozz ez Euronics üzletében kasszásként Kazincbarcikán!](https://haszno.com/hu/allasok/kulso/639149) – Borsod-Abaúj-Zemplén · **67**
 - [FOGADJ A JÓ HANGULATRA, LÉGY TERMINÁLKEZELŐ AZ ÜGETŐSZILVESZTEREN!](https://haszno.com/hu/allasok/kulso/639148) – Budapest · **67**
-- [KASSZÁZZ KIEMELT ÓRABÉREN A LIDL-BEN](https://haszno.com/hu/allasok/kulso/639147) – Budapest · **72**
-- [Világmárka épül a KÖKI-ben – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639146) – Budapest · **72**
+- [KASSZÁZZ KIEMELT ÓRABÉREN A LIDL-BEN](https://haszno.com/hu/allasok/kulso/639147) – Budapest · **70**
+- [Világmárka épül a KÖKI-ben – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639146) – Budapest · **70**
 - [Éld meg másképp a munkát a Dunakeszi, Nádas utcai dm üzletben!](https://haszno.com/hu/allasok/kulso/639144) – Pest · **70**
-- [Világmárka épül a CAMPONA-ban – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639143) – Budapest · **72**
-- [EGY JÓ CSAPAT, PÖRGŐS NAPOK ÉS KÁVÉILLAT – VÁR A TCHIBO!](https://haszno.com/hu/allasok/kulso/639142) – Budapest · **70**
+- [Világmárka épül a CAMPONA-ban – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639143) – Budapest · **70**
+- [EGY JÓ CSAPAT, PÖRGŐS NAPOK ÉS KÁVÉILLAT – VÁR A TCHIBO!](https://haszno.com/hu/allasok/kulso/639142) – Budapest · **67**
 - [Éld meg másképp a munkát az nagykőrösi dm üzletben](https://haszno.com/hu/allasok/kulso/639141) – Pest · **67**
 - [Éld meg másképp a munkát a egri dm üzletben!](https://haszno.com/hu/allasok/kulso/639137) – Heves · **70**
-- [ÜGESS BE AZ ÚJÉVBE A KINCSEM PARKBAN!](https://haszno.com/hu/allasok/kulso/639136) – Budapest · **72** · 🆕
+- [ÜGESS BE AZ ÚJÉVBE A KINCSEM PARKBAN!](https://haszno.com/hu/allasok/kulso/639136) – Budapest · **72**
 
 ## Dl Kft. (1)
 
@@ -210,9 +200,9 @@ Haszno Score: **50**/100
 
 ## Envirotis Holding Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **80**
+- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **78**
 
 ## Etjca SpA Bologna (1)
 
@@ -232,10 +222,11 @@ Haszno Score: **75**/100
 
 - [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **75**
 
-## Grafton Recruitment (1)
+## Grafton Recruitment (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **74** · 🆕
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **76**
 
 ## Győri Tankerületi Központ (1)
@@ -250,11 +241,12 @@ Haszno Score: **74**/100
 
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
 
-## Humán Centrum Kft. (2)
+## Humán Centrum Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Roncsolásmentes anyagvizsgáló](https://haszno.com/hu/allasok/kulso/559969) – Veresegyház · **78**
+- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/645367) – Hungary · **76**
+- [Roncsolásmentes anyagvizsgáló](https://haszno.com/hu/allasok/kulso/559969) – Veresegyház · **75**
 - [Számlakezelési munkatárs](https://haszno.com/hu/allasok/kulso/559964) – Budapest III. · **82**
 
 ## Humangest SpA Filiale di Bologna (6)
@@ -288,9 +280,9 @@ Haszno Score: **69**/100
 
 ## Klinikum Oldenburg gGmbH (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **57**
+- [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **55**
 
 ## Komfort Bazis Kft. (1)
 
@@ -331,20 +323,19 @@ Haszno Score: **92**/100
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 
-## Mind-Diák Iskolaszövetkezet (12)
+## Mind-Diák Iskolaszövetkezet (11)
 
 Haszno Score: **79**/100
 
-- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82** · 🆕
-- [Változásmenedzsment igazgatósági gyakornok](https://haszno.com/hu/allasok/kulso/565003) – Budapest XI. · **79**
+- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82**
 - [Loyalty Partner Sourcer gyakornok](https://haszno.com/hu/allasok/kulso/564991) – Budapest · **75**
 - [Délutános küldeményrendszerező](https://haszno.com/hu/allasok/kulso/564987) – Budapest XVIII. · **77**
 - [Délelőtti csomagrendezés](https://haszno.com/hu/allasok/kulso/564982) – Budapest XVIII. · **79**
 - [Éjszakai csomagrendezés](https://haszno.com/hu/allasok/kulso/564028) – Budapest XVIII. · **73**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Nyolcésfél kiállítótér · **79**
 - [Szerződésmenedzsment gyakornok](https://haszno.com/hu/allasok/kulso/562060) – Budapest XIII. · **75**
-- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **78**
-- [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **80**
+- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **76**
+- [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **78**
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **82**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **88**
 
@@ -388,7 +379,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **81** · 🆕
+- [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **81**
 
 ## Orienta Filiale di Ferrara (1)
 
@@ -514,9 +505,9 @@ Haszno Score: **80**/100
 
 ## Wise Payments Limited Magyarországi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [BAAM Control Specialist](https://haszno.com/hu/allasok/kulso/366683) – Hungary · **73**
+- [BAAM Control Specialist](https://haszno.com/hu/allasok/kulso/366683) – Hungary · **70**
 
 ## Wolt (1)
 

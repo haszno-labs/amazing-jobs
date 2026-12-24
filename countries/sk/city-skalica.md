@@ -6,14 +6,14 @@
 
 ## AGEL SK a.s. (15)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Otorinolaryngológ M/Ž](https://haszno.com/hu/allasok/kulso/595127) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
-- [Lekár / Lekárka so špec. Fyziatria, balneológia a liečebná rehabilitácia M/Ž](https://haszno.com/hu/allasok/kulso/595126) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
+- [Otorinolaryngológ M/Ž](https://haszno.com/hu/allasok/kulso/595127) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **75**
+- [Lekár / Lekárka so špec. Fyziatria, balneológia a liečebná rehabilitácia M/Ž](https://haszno.com/hu/allasok/kulso/595126) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **75**
 - [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
 - [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/581998) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
 - [Sestra na chirurgickú ambulanciu zameranú na ošetrovanie rán M/Ž](https://haszno.com/hu/allasok/kulso/581957) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **77**
-- [Rádiologický technik/čka](https://haszno.com/hu/allasok/kulso/576842) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**
+- [Rádiologický technik/čka](https://haszno.com/hu/allasok/kulso/576842) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
 - [Sestra na Ortopedickom oddelení (M/Ž)](https://haszno.com/hu/allasok/kulso/576396) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova 7, Skalica · **80**
 - [Sestra na Centrálne operačné sály (M/Ž)](https://haszno.com/hu/allasok/kulso/576300) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **80**
 - [Zdravotnícky záchranár m/ž - záchranná zdravotná služba](https://haszno.com/hu/allasok/kulso/574875) – Fakultná nemocnica AGEL Skalica, Koreszkova, Skalica · **78**
@@ -44,9 +44,9 @@ Haszno Score: **77**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Bezpečnostný pracovník na obchodnú prevádzku Skalica](https://haszno.com/hu/allasok/kulso/594999) – Skalica · **69**
+- [Bezpečnostný pracovník na obchodnú prevádzku Skalica](https://haszno.com/hu/allasok/kulso/594999) – Skalica · **65**
 
 ## LPP Slovakia, s.r.o. (1)
 
@@ -62,10 +62,10 @@ Haszno Score: **79**/100
 
 ## Predajno-servisná sieť a importér Škoda Auto (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Autolakýrnik](https://haszno.com/hu/allasok/kulso/555476) – Skalica · **59**
-- [Servisný poradca / Prijímací technik pre poistné udalosti](https://haszno.com/hu/allasok/kulso/554075) – Skalica · **64**
+- [Servisný poradca / Prijímací technik pre poistné udalosti](https://haszno.com/hu/allasok/kulso/554075) – Skalica · **62**
 
 ## Prima banka Slovensko, a.s. (1)
 

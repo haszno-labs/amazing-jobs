@@ -1,14 +1,14 @@
 # Brezno · Slovakia – Szlovákia
 
-15 open jobs · 11 companies · Haszno Score 74/100
+15 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Diago Vibrodiagnostic s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Sústružník - klasika](https://haszno.com/hu/allasok/kulso/554208) – Mostárenská, Mazorníkovo, Brezno · **69**
+- [Sústružník - klasika](https://haszno.com/hu/allasok/kulso/554208) – Mostárenská, Mazorníkovo, Brezno · **67**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **74**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Osobný bankár - Brezno (M/Ž)](https://haszno.com/hu/allasok/kulso/576818) – Brezno · **82**
+- [Osobný bankár - Brezno (M/Ž)](https://haszno.com/hu/allasok/kulso/576818) – Brezno · **79**
 
 ## Tatry mountain resorts, a.s. (3)
 
@@ -70,6 +70,6 @@ Haszno Score: **67**/100
 
 ## VONSCH spol. s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **77**
+- [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **75**

@@ -91,15 +91,15 @@ Haszno Score: **80**/100
 
 ## mobil online, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **72**
+- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **68**
 
 ## Modivo Slovakia, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **74**
+- [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **72**
 
 ## Moja Srdcovka (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **74**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **84**
+- [Osobný bankár - Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/555726) – Lučenec · **82**
 
 ## REALTHERM Slovakia s.r.o. (1)
 
@@ -163,6 +163,6 @@ Haszno Score: **71**/100
 
 ## VIOLKA n. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Sestra v Zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/576573) – Rúbanisko III, Lučenec · **67**
+- [Sestra v Zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/576573) – Rúbanisko III, Lučenec · **64**

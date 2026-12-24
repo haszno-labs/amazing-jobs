@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-46 open jobs · 36 companies · Haszno Score 73/100
+46 open jobs · 36 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **83**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **78**
+- [CNC programátor / zoraďovač pre kusovú výrobu so mzdou až 2 500€ + možnosť ubytovania](https://haszno.com/hu/allasok/kulso/548952) – Galanta · **75**
 
 ## Ivan Pikulík (1)
 
@@ -104,9 +104,9 @@ Haszno Score: **60**/100
 
 ## KL Logistic Service spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Obchodný zástupca/zástupkyňa - ambulantný predaj](https://haszno.com/hu/allasok/kulso/576531) – Esterházyovcov, Galanta · **67**
+- [Obchodný zástupca/zástupkyňa - ambulantný predaj](https://haszno.com/hu/allasok/kulso/576531) – Esterházyovcov, Galanta · **64**
 
 ## KOCUR, s.r.o. (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **67**/100
 
 ## PROXENTA a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Manažér logistiky a nákupu v potravinárstve Healthy Food Supplements s. r. o.](https://haszno.com/hu/allasok/kulso/594818) – Galanta · **69**
+- [Manažér logistiky a nákupu v potravinárstve Healthy Food Supplements s. r. o.](https://haszno.com/hu/allasok/kulso/594818) – Galanta · **65**
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 

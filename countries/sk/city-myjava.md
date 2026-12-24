@@ -1,12 +1,8 @@
 # Myjava · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+26 open jobs · 18 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – BILLA s.r.o. – Myjava · **82** · 🆕
 
 ## B. Braun Medical s.r.o. (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82** · 🆕
+- [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **82**
 - [Brigádnik (ž/m) - Myjava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594521) – Myjava · **77**
 
 ## Bytový podnik Myjava spol. s r.o. (1)
@@ -42,9 +38,9 @@ Haszno Score: **71**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Bezpečnostný pracovník na obchodnú prevádzku Myjava](https://haszno.com/hu/allasok/kulso/594998) – Myjava · **69**
+- [Bezpečnostný pracovník na obchodnú prevádzku Myjava](https://haszno.com/hu/allasok/kulso/594998) – Myjava · **65**
 
 ## Lekárne Dr.Max (2)
 
@@ -68,25 +64,25 @@ Haszno Score: **69**/100
 
 ## Reutter SK s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Finančný/á manažér/ka](https://haszno.com/hu/allasok/kulso/554774) – Myjava · **82**
-- [Procesný/á inžinier/ka (pre sériu)](https://haszno.com/hu/allasok/kulso/554080) – Myjava · **82**
+- [Finančný/á manažér/ka](https://haszno.com/hu/allasok/kulso/554774) – Myjava · **80**
+- [Procesný/á inžinier/ka (pre sériu)](https://haszno.com/hu/allasok/kulso/554080) – Myjava · **80**
 - [Kontrolór/ka kvality](https://haszno.com/hu/allasok/kulso/552570) – Myjava · **82**
 - [Mzdový/á účtovník/čka](https://haszno.com/hu/allasok/kulso/547885) – Myjava · **82**
 
 ## SAMTEK, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/594812) – Dolná 1256, Myjava · **77**
+- [Vodič/ka (C) / skladník/skladníčka – jedna zmena – voľné víkendy](https://haszno.com/hu/allasok/kulso/594812) – Dolná 1256, Myjava · **73**
 - [Odborný predajca/predajkyňa – voda, kúrenie, plyn, sanita (Myjava)](https://haszno.com/hu/allasok/kulso/594554) – M. Marečka 1670/123, Myjava · **77**
 
 ## SEISA Europe, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Operátor/Operátorka výroby stentov (jednozmenná prevádzka)](https://haszno.com/hu/allasok/kulso/595078) – Priemyselná 4, Myjava · **74**
+- [Operátor/Operátorka výroby stentov (jednozmenná prevádzka)](https://haszno.com/hu/allasok/kulso/595078) – Priemyselná 4, Myjava · **70**
 
 ## SMARTSHOP 4ka (1)
 

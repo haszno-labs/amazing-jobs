@@ -1,16 +1,13 @@
 # Thailand – Thaiföld
 
-16 open jobs · 12 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+14 open jobs · 10 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Strada Inc. – Thailand · **78** · 🆕
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Bjak – Thailand · remote · **74** · 🆕
-- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Cloudbeds – Thailand · remote · **78** · 🆕
-- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Cloudbeds – Thailand · remote · **76** · 🆕
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Osotspa – Thailand · **73** · 🆕
 
 ## Bjak (1)
 
@@ -29,16 +26,16 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **76** · 🆕
-- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78** · 🆕
+- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **76**
+- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78**
 - [Customer Support Coach – Integrations](https://haszno.com/hu/allasok/kulso/439148) – Thailand · remote · **69**
 
 ## Datadog (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **77**
-- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **82**
+- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **77**
 
 ## Halter (1)
 
@@ -50,7 +47,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **73** · 🆕
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **73**
 
 ## Recruitment CoSourcing (1)
 
@@ -64,26 +61,14 @@ Haszno Score: **70**/100
 
 - [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **70**
 
-## STelligence Co., Ltd. (1)
-
-Haszno Score: **73**/100
-
-- [Account Manager](https://haszno.com/hu/allasok/kulso/431677) – Thailand · **73**
-
 ## Strada Inc. (1)
 
 Haszno Score: **78**/100
 
 - [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **78** · 🆕
 
-## Talance (1)
-
-Haszno Score: **65**/100
-
-- [Head of Data and AI](https://haszno.com/hu/allasok/kulso/431699) – Thailand · **65**
-
 ## Welo Global (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Bellatrix\: English &gt; Thai Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508682) – Thailand · remote · **81**
+- [Bellatrix\: English &gt; Thai Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508682) – Thailand · remote · **76**

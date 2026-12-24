@@ -1,12 +1,8 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-78 open jobs · 39 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+78 open jobs · 39 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Lakovač v Dubnici nad Váhom s priemernou mzdou až 1450€ mesačne](https://haszno.com/hu/allasok/kulso/636629) – SYNERGIE – Dubnica nad Váhom · **76** · 🆕
 
 ## APIS Plastic Slovakia s.r.o. (3)
 
@@ -155,9 +151,9 @@ Haszno Score: **69**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/545776) – Dubnica nad Váhom, okres Ilava · **69**
+- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/545776) – Dubnica nad Váhom, okres Ilava · **65**
 
 ## Matador Group (2)
 
@@ -168,10 +164,10 @@ Haszno Score: **67**/100
 
 ## Mesto Dubnica nad Váhom (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Príslušník / príslušníčka Mestskej polície](https://haszno.com/hu/allasok/kulso/594821) – Dubnica nad Váhom · **69**
-- [Vedúci /vedúca oddelenia informačných technológií](https://haszno.com/hu/allasok/kulso/594810) – Bratislavská 434, Dubnica nad Váhom · **67**
+- [Príslušník / príslušníčka Mestskej polície](https://haszno.com/hu/allasok/kulso/594821) – Dubnica nad Váhom · **65**
+- [Vedúci /vedúca oddelenia informačných technológií](https://haszno.com/hu/allasok/kulso/594810) – Bratislavská 434, Dubnica nad Váhom · **63**
 - [Odborný/á referent/ka vymáhania pohľadávok](https://haszno.com/hu/allasok/kulso/594551) – Bratislavská 434, Dubnica nad Váhom · **69**
 
 ## ODIMON s. r. o. (4)
@@ -212,9 +208,9 @@ Haszno Score: **73**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Lakovač/ka s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/554190) – Dubnica nad Váhom · **74**
+- [Lakovač/ka s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/554190) – Dubnica nad Váhom · **72**
 
 ## SAVYZA, s. r. o. (2)
 
@@ -233,13 +229,13 @@ Haszno Score: **67**/100
 
 ## STV Machinery a. s. (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Ustavovač na zvarovni](https://haszno.com/hu/allasok/kulso/609080) – Továrenská 1, Dubnica nad Váhom · **76**
 - [IT špecialista / IT administrátor (m/ž) junior v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585458) – Továrenská 1, Dubnica nad Váhom · **71**
 - [Senior IT špecialista / IT administrátor (m/ž) v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585457) – Továrenská 1, Dubnica nad Váhom · **71**
 - [Viazač bremien / viazačka bremien (obslužné činnosti)](https://haszno.com/hu/allasok/kulso/575096) – Továrenská 1, Dubnica nad Váhom · **74**
-- [Zámočník - montážnik](https://haszno.com/hu/allasok/kulso/574717) – Továrenská, Dubnica nad Váhom · **74**
+- [Zámočník - montážnik](https://haszno.com/hu/allasok/kulso/574717) – Továrenská, Dubnica nad Váhom · **71**
 - [CNC frézar/frézarka - 5 osé frézy (nástupný bonus 1000 Eur)](https://haszno.com/hu/allasok/kulso/565288) – Továrenská 1, Dubnica nad Váhom · **74**
 - [Natierač-ka/Lakovač-ka (nástupný bonus 600 EUR)](https://haszno.com/hu/allasok/kulso/565287) – Dubnica nad Váhom · **74**
 - [CNC sústružník/CNC sústružníčka (nástupný bonus 600 eur)](https://haszno.com/hu/allasok/kulso/557639) – Továrenská, Dubnica nad Váhom · **74**
@@ -249,15 +245,15 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Lakovač v Dubnici nad Váhom s priemernou mzdou až 1450€ mesačne](https://haszno.com/hu/allasok/kulso/636629) – Dubnica nad Váhom · **76** · 🆕
+- [Lakovač v Dubnici nad Váhom s priemernou mzdou až 1450€ mesačne](https://haszno.com/hu/allasok/kulso/636629) – Dubnica nad Váhom · **76**
 - [Lakovač v Dubnici nad Váhom s priemernou mzdou 1450€ mesačne](https://haszno.com/hu/allasok/kulso/579172) – Dubnica nad Váhom · **71**
 
 ## Talent Solutions, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [CNC frézar/CNC frézarka](https://haszno.com/hu/allasok/kulso/557064) – Dubnica nad Váhom · **80**
-- [Hľadáme CNC horizontára / horizontárku s praxou.](https://haszno.com/hu/allasok/kulso/554501) – Dubnica nad Váhom · **84**
+- [Hľadáme CNC horizontára / horizontárku s praxou.](https://haszno.com/hu/allasok/kulso/554501) – Dubnica nad Váhom · **82**
 
 ## TSS Group a. s. (5)
 
@@ -271,9 +267,9 @@ Haszno Score: **74**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Osobný bankár/bankárka Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/576798) – Dubnica nad Váhom · **78**
+- [Osobný bankár/bankárka Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/576798) – Dubnica nad Váhom · **75**
 
 ## WHC Slovakia s.r.o. (1)
 

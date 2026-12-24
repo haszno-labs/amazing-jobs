@@ -24,9 +24,9 @@ Haszno Score: **81**/100
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
+- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **71**
 
 ## Beck And Partners Kft. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **76**/100
 
 ## Eszak Ferr Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Betanított munkára munkavállaló](https://haszno.com/hu/allasok/kulso/366674) – Miskolc · **73**
+- [Betanított munkára munkavállaló](https://haszno.com/hu/allasok/kulso/366674) – Miskolc · **70**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -142,7 +142,7 @@ Haszno Score: **81**/100
 
 ## Mind-Diák Iskolaszövetkezet (9)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **76**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **80**
@@ -150,7 +150,7 @@ Haszno Score: **79**/100
 - [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **80**
 - [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **80**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **80**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **80**
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **78**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **78**
 
@@ -199,9 +199,9 @@ Haszno Score: **86**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **80**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **78**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434498) – Miskolc · **78**
 
 ## Shinwa Magyarország Precizios Korlátolt Felelősségű Társaság (1)
@@ -212,9 +212,9 @@ Haszno Score: **69**/100
 
 ## Simpsec Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **73**
+- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **71**
 
 ## Ten Pao Electronics Hungary Kft. (1)
 

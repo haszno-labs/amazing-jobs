@@ -13,9 +13,9 @@ Haszno Score: **70**/100
 
 ## BILLA s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Špecialista oddelenia (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/576567) – Stará Turá · **80**
+- [Špecialista oddelenia (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/576567) – Stará Turá · **77**
 - [Obchodný pracovník (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/575182) – Stará Turá · **80**
 
 ## BizLink Industry Slovakia spol. s r. o. (2)
@@ -47,17 +47,17 @@ Haszno Score: **74**/100
 
 ## EYKON s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [HR Generalist](https://haszno.com/hu/allasok/kulso/582503) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **79**
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/582503) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **75**
 - [Finance Controller - Production site](https://haszno.com/hu/allasok/kulso/581966) – Námestie doktora Alberta Schweitzera 194, Stará Turá · **79**
 
 ## Honeywell Technologies (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Stážista/ka - podpora pre technické oddelenie](https://haszno.com/hu/allasok/kulso/610867) – Nám. Dr. A. Schweitzera, Stará Turá · **74**
-- [Senior inžinier vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/595103) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
+- [Senior inžinier vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/595103) – Námestie doktora Alberta Schweitzera, Stará Turá · **65**
 - [Nastavovač vstrekolisov / Technik ISC](https://haszno.com/hu/allasok/kulso/592565) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Manipulačný pracovník/čka](https://haszno.com/hu/allasok/kulso/592561) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Senior Supervízor Výroby](https://haszno.com/hu/allasok/kulso/579070) – Nám. Dr. A. Schweitzera, Stará Turá · **71**

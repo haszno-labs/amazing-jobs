@@ -1,6 +1,6 @@
 # Georgia – Grúzia
 
-5 open jobs · 4 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+4 open jobs · 3 companies · Haszno Score 82/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 - [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Tether Operations Limited – Georgia · **88** · 🆕
 - [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Pavebank – Georgia · **81** · 🆕
 - [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Pavebank – Georgia · **81** · 🆕
-
-## Improvado (1)
-
-Haszno Score: **70**/100
-
-- [AI Full-Stack Engineer (Platform team)](https://haszno.com/hu/allasok/kulso/431649) – Georgia · **70**
 
 ## Mindrift (1)
 

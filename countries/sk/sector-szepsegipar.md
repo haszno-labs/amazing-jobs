@@ -1,12 +1,8 @@
 # Beauty – Szépségipar · Slovakia – Szlovákia
 
-8 open jobs · 7 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+8 open jobs · 7 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – GOLDEN ROYAL Group, s.r.o. – Vodná 8, Košice · **80** · 🆕
 
 ## Dobre a zdravo a.s. (2)
 
@@ -25,7 +21,7 @@ Haszno Score: **55**/100
 
 Haszno Score: **80**/100
 
-- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **80** · 🆕
+- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **80**
 
 ## L´ORÉAL Slovensko s. r. o. (1)
 
@@ -47,6 +43,6 @@ Haszno Score: **65**/100
 
 ## TARGET Executive Search (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **72**
+- [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **70**

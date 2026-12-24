@@ -1,13 +1,12 @@
 # Vecsés · Hungary – Magyarország
 
-23 open jobs · 16 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+23 open jobs · 16 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Dynamit Nobel Defence Hungary Zrt. – Vecsés · **78** · 🆕
-- [Bolti dolgozó- Vecsés, Fő u. 244. (7,6,4 órás munkaidőben)](https://haszno.com/hu/allasok/kulso/644063) – Lidl – Vecsés · **84** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -66,7 +65,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **84**/100
 
-- [Bolti dolgozó- Vecsés, Fő u. 244. (7,6,4 órás munkaidőben)](https://haszno.com/hu/allasok/kulso/644063) – Vecsés · **84** · 🆕
+- [Bolti dolgozó- Vecsés, Fő u. 244. (7,6,4 órás munkaidőben)](https://haszno.com/hu/allasok/kulso/644063) – Vecsés · **84**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -88,9 +87,9 @@ Haszno Score: **71**/100
 
 ## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **87**/100
 
-- [Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/371034) – Vecsés · **90**
+- [Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/371034) – Vecsés · **87**
 
 ## Prohuman Zrt. (1)
 

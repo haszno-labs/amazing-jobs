@@ -1,14 +1,8 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-73 open jobs · 44 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+72 open jobs · 43 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – ČSOB Finančná skupina – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
-- [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Oliver Juraj Fekiač – Banskobystrický kraj · **71** · 🆕
-- [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – SWAN, a.s. – Banskobystrický kraj · **78** · 🆕
 
 ## ADOS MEDICUS, s.r.o. (1)
 
@@ -36,9 +30,9 @@ Haszno Score: **69**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Lietajúci Farmaceut/Lietajúca Farmaceutka (M/Ž) - Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/554357) – Banskobystrický kraj · **76**
+- [Lietajúci Farmaceut/Lietajúca Farmaceutka (M/Ž) - Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/554357) – Banskobystrický kraj · **74**
 
 ## Centrum podporných služieb BBSK (2)
 
@@ -57,7 +51,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76** · 🆕
+- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76**
 
 ## Förch Slovensko s.r.o. (1)
 
@@ -104,9 +98,9 @@ Haszno Score: **66**/100
 
 ## JPF Czech s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Výkonný riaditeľ/ka pre riadenie a rozvoj firiem](https://haszno.com/hu/allasok/kulso/576502) – Banskobystrický kraj · **78**
+- [Výkonný riaditeľ/ka pre riadenie a rozvoj firiem](https://haszno.com/hu/allasok/kulso/576502) – Banskobystrický kraj · **75**
 
 ## Lekárne Dr.Max (2)
 
@@ -136,7 +130,7 @@ Haszno Score: **71**/100
 - [HR manažér/ka](https://haszno.com/hu/allasok/kulso/543300) – Banskobystrický kraj · **72**
 - [Elektrikár/ka - údržbár/ka výrobných zariadení](https://haszno.com/hu/allasok/kulso/542904) – Banskobystrický kraj · **72**
 - [Vedúci/vedúca oddelenia analytickej chémie](https://haszno.com/hu/allasok/kulso/542889) – Banskobystrický kraj · **72**
-- [Špecialista/špecialistka údržby](https://haszno.com/hu/allasok/kulso/542885) – Banskobystrický kraj · **74**
+- [Špecialista/špecialistka údržby](https://haszno.com/hu/allasok/kulso/542885) – Banskobystrický kraj · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 
@@ -154,15 +148,15 @@ Haszno Score: **75**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **72**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **70**
 
 ## Oliver Juraj Fekiač (1)
 
 Haszno Score: **71**/100
 
-- [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Banskobystrický kraj · **71** · 🆕
+- [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Banskobystrický kraj · **71**
 
 ## Persona Grata HR s.r.o. (2)
 
@@ -197,9 +191,9 @@ Haszno Score: **80**/100
 
 ## SDS - Smart Delivery Service SK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Hľadáme Obchodného manažéra pre región Banskej Bystrice - Rozvíjajte svoju kariéru v dynamickej a rastúcej spoločnosti!](https://haszno.com/hu/allasok/kulso/594898) – Banskobystrický kraj · **74**
+- [Hľadáme Obchodného manažéra pre región Banskej Bystrice - Rozvíjajte svoju kariéru v dynamickej a rastúcej spoločnosti!](https://haszno.com/hu/allasok/kulso/594898) – Banskobystrický kraj · **70**
 
 ## Skupina Metrostav (2)
 
@@ -236,7 +230,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **78**/100
 
-- [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – Banskobystrický kraj · **78** · 🆕
+- [Regional Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/633278) – Banskobystrický kraj · **78**
 
 ## SYNERGIE (2)
 
@@ -281,21 +275,15 @@ Haszno Score: **78**/100
 
 ## WorldOffice RS s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **71**
-
-## Z - TRADE SK s. r. o. (1)
-
-Haszno Score: **71**/100
-
-- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **71**
+- [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **69**
 
 ## Záchranná zdravotná služba Bratislava (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Lekár záchrannej zdravotnej služby](https://haszno.com/hu/allasok/kulso/595147) – Banskobystrický kraj · **71**
+- [Lekár záchrannej zdravotnej služby](https://haszno.com/hu/allasok/kulso/595147) – Banskobystrický kraj · **67**
 
 ## Zeppelin SK s.r.o. (1)
 

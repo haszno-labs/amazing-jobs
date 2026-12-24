@@ -1,6 +1,6 @@
 # Námestovo · Slovakia – Szlovákia
 
-21 open jobs · 11 companies · Haszno Score 76/100
+21 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@ Haszno Score: **76**/100
 
 ## DSI DATA, a. s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Servisný technik pre telekomunikácie v okrese Námestovo](https://haszno.com/hu/allasok/kulso/576656) – Námestovo · **70**
+- [Servisný technik pre telekomunikácie v okrese Námestovo](https://haszno.com/hu/allasok/kulso/576656) – Námestovo · **67**
 
 ## ELMAR - SK, s.r.o. (2)
 
@@ -38,14 +38,14 @@ Haszno Score: **64**/100
 
 ## HERN s.r.o. (6)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/557645) – Kliňanská cesta, Námestovo · **82**
+- [Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/557645) – Kliňanská cesta, Námestovo · **79**
 - [Špecialista údržby - elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/552391) – Kliňanská cesta 564, Námestovo · **84**
 - [Operátor CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/550036) – Námestovo · **84**
 - [Operátor na zváracom robote (m/ž)](https://haszno.com/hu/allasok/kulso/550035) – Kliňanská cesta 564, Námestovo · **84**
 - [Operátor CNC stroja v nástrojárni - nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/550032) – Kliňanská cesta 564, Námestovo · **84**
-- [Majster údržby (m/ž) – veďte svoj tím s platom od 1 750 €](https://haszno.com/hu/allasok/kulso/548586) – Námestovo · **84**
+- [Majster údržby (m/ž) – veďte svoj tím s platom od 1 750 €](https://haszno.com/hu/allasok/kulso/548586) – Námestovo · **82**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
@@ -76,6 +76,6 @@ Haszno Score: **81**/100
 
 ## Žilinský samosprávny kraj (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Riaditeľ/riaditeľka Gymnázia Antona Bernoláka, Námestovo](https://haszno.com/hu/allasok/kulso/576767) – Ulica Mieru, Námestovo · **74**
+- [Riaditeľ/riaditeľka Gymnázia Antona Bernoláka, Námestovo](https://haszno.com/hu/allasok/kulso/576767) – Ulica Mieru, Námestovo · **71**

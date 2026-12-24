@@ -10,7 +10,7 @@ Haszno Score: **76**/100
 
 - [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **73**
 - [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **73**
-- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
+- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **75**
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
 
@@ -49,10 +49,10 @@ Haszno Score: **71**/100
 
 ## Dúbravská oáza pokoja a oddychu n.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Opatrovateľ/opatrovateľka (aj bez kurzu, ale s preukazateľnou praxou)](https://haszno.com/hu/allasok/kulso/576675) – Plachého 3640/1d, Dúbravka · **72**
-- [Pomocný kuchár/ka](https://haszno.com/hu/allasok/kulso/576672) – Plachého 3640/1d, Dúbravka · **72**
+- [Opatrovateľ/opatrovateľka (aj bez kurzu, ale s preukazateľnou praxou)](https://haszno.com/hu/allasok/kulso/576675) – Plachého 3640/1d, Dúbravka · **69**
+- [Pomocný kuchár/ka](https://haszno.com/hu/allasok/kulso/576672) – Plachého 3640/1d, Dúbravka · **69**
 
 ## HardWood VetCare j. s. a. (2)
 
@@ -77,7 +77,7 @@ Haszno Score: **79**/100
 - [Mechanik / Mechanička ( Mechanická montáž automatizačných liniek )](https://haszno.com/hu/allasok/kulso/579357) – Drobného 25A, Dúbravka · **77**
 - [Konštruktér/ Konštruktérka (medior)](https://haszno.com/hu/allasok/kulso/579241) – Drobného 25A, Dúbravka · **77**
 - [Programátor/Programátorka riadiacich systémov PLC (medior)](https://haszno.com/hu/allasok/kulso/566274) – Drobného, Dúbravka · **80**
-- [Programátor/Programátorka riadiacich systémov PLC (junior)](https://haszno.com/hu/allasok/kulso/554207) – Drobného, Dúbravka · **82**
+- [Programátor/Programátorka riadiacich systémov PLC (junior)](https://haszno.com/hu/allasok/kulso/554207) – Drobného, Dúbravka · **80**
 
 ## Miestny úrad mestská časť Bratislava-Dúbravka (1)
 

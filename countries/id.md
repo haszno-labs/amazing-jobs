@@ -1,22 +1,20 @@
 # Indonesia – Indonézia
 
-15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+13 open jobs · 11 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Lifted (an Upwork Company) – Indonesia · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Bjak – Indonesia · **80** · 🆕
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Bjak – Indonesia · **80** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Shippit – Indonesia · **73** · 🆕
 
 ## Bjak (2)
 
 Haszno Score: **80**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **80** · 🆕
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **80** · 🆕
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **80**
 
 ## Codekeeper (1)
 
@@ -58,7 +56,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **73** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **73**
 - [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **73**
 
 ## Tether Operations Limited (1)
@@ -72,13 +70,6 @@ Haszno Score: **88**/100
 Haszno Score: **70**/100
 
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **70**
-
-## Vurke Inc (2)
-
-Haszno Score: **78**/100
-
-- [LLM Engineer](https://haszno.com/hu/allasok/kulso/431666) – Indonesia · **78**
-- [Application Security Engineer](https://haszno.com/hu/allasok/kulso/431654) – Indonesia · **78**
 
 ## Wego Pte Ltd (1)
 

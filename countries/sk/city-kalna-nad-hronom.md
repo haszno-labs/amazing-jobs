@@ -1,12 +1,8 @@
 # Kalná nad Hronom · Slovakia – Szlovákia
 
-22 open jobs · 3 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+22 open jobs · 3 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Zámočník I Zvárač (m/ž)](https://haszno.com/hu/allasok/kulso/633296) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **84** · 🆕
 
 ## I&amp;C Energo a. s. organizačná zložka (2)
 
@@ -25,7 +21,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Zámočník I Zvárač (m/ž)](https://haszno.com/hu/allasok/kulso/633296) – Kalná nad Hronom · **84** · 🆕
+- [Zámočník I Zvárač (m/ž)](https://haszno.com/hu/allasok/kulso/633296) – Kalná nad Hronom · **84**
 - [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/592818) – Kalná nad Hronom · **77**
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/590402) – Kalná nad Hronom · **79**
 - [ICT Architekt - SAP (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/585527) – Kalná nad Hronom · **77**

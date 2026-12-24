@@ -12,9 +12,9 @@ Haszno Score: **66**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Farmaceut/Farmaceutka (M/Ž) - Prievidza](https://haszno.com/hu/allasok/kulso/554345) – Prievidza · **76**
+- [Farmaceut/Farmaceutka (M/Ž) - Prievidza](https://haszno.com/hu/allasok/kulso/554345) – Prievidza · **74**
 
 ## Bistro.sk, s. r. o. (1)
 
@@ -54,9 +54,9 @@ Haszno Score: **82**/100
 
 ## DSI DATA, a. s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **70**
+- [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **67**
 
 ## DUKE s.r.o. (1)
 
@@ -141,21 +141,21 @@ Haszno Score: **72**/100
 
 ## LIND MOBLER SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Šič/ka/Krajčír/ka (Prievidza)](https://haszno.com/hu/allasok/kulso/576887) – Ciglianska cesta, Prievidza · **80**
+- [Šič/ka/Krajčír/ka (Prievidza)](https://haszno.com/hu/allasok/kulso/576887) – Ciglianska cesta, Prievidza · **77**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Manažér stavby/Manažérka stavby \| Priemyselný projekt \| Nástup ASAP](https://haszno.com/hu/allasok/kulso/576470) – Prievidza · **80**
+- [Manažér stavby/Manažérka stavby \| Priemyselný projekt \| Nástup ASAP](https://haszno.com/hu/allasok/kulso/576470) – Prievidza · **77**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Team Leader / vedenie tímu (SZČO) – Prievidza, nástup ihneď (p623)](https://haszno.com/hu/allasok/kulso/594948) – Prievidza · **79**
+- [Team Leader / vedenie tímu (SZČO) – Prievidza, nástup ihneď (p623)](https://haszno.com/hu/allasok/kulso/594948) – Prievidza · **75**
 
 ## Michal Kurbel - KOVOMK (2)
 
@@ -190,9 +190,9 @@ Haszno Score: **80**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **77**
+- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **73**
 
 ## PIPE CONTROL s.r.o. (1)
 
@@ -216,9 +216,9 @@ Haszno Score: **72**/100
 
 ## REMAX Techreality (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Realitný maklér/ka REMAX v Prievidzi – získaj pre seba hodnotné zaškolenie, podporu skúseného tímu a zázemie úspešnej kancelárie](https://haszno.com/hu/allasok/kulso/595102) – Prievidza, Gustáva Švéniho, Prievidza · **66**
+- [Realitný maklér/ka REMAX v Prievidzi – získaj pre seba hodnotné zaškolenie, podporu skúseného tímu a zázemie úspešnej kancelárie](https://haszno.com/hu/allasok/kulso/595102) – Prievidza, Gustáva Švéniho, Prievidza · **62**
 
 ## SASI group, s. r. o. (1)
 
@@ -228,10 +228,10 @@ Haszno Score: **66**/100
 
 ## Scheuch s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **77**
-- [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **80**
+- [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **78**
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
 
 ## Strojárne Prievidza s.r.o. (1)

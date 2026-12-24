@@ -1,12 +1,8 @@
 # Education – Oktatás · Hungary – Magyarország
 
-73 open jobs · 59 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+74 open jobs · 59 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – CATL Debrecen – Debrecen · **76** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -38,9 +34,9 @@ Haszno Score: **75**/100
 
 ## Bps Tanulok Egyesulete (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **73**
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **71**
 
 ## Brit Magyar Oktatasert Alapítvány (1)
 
@@ -76,7 +72,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76** · 🆕
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76**
 
 ## Ceglédi Tankerületi Központ (1)
 
@@ -108,11 +104,12 @@ Haszno Score: **70**/100
 
 - [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **70**
 
-## Dél-Budai Tankerületi Központ (1)
+## Dél-Budai Tankerületi Központ (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **77**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **80**
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **80**
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 
@@ -165,9 +162,9 @@ Haszno Score: **70**/100
 
 ## Idesüss Bölcsőde (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **66**
+- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **64**
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 
@@ -209,10 +206,10 @@ Haszno Score: **76**/100
 
 ## Közép-Pesti Tankerületi Központ (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [gyógypedagógus (tanulásban akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451874) – Hungary · **67**
-- [gyógypedagógus (értelmileg akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451873) – Hungary · **67**
+- [gyógypedagógus (tanulásban akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451874) – Hungary · **65**
+- [gyógypedagógus (értelmileg akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451873) – Hungary · **65**
 
 ## Krka Magyarország Kft. (1)
 
@@ -247,9 +244,9 @@ Haszno Score: **83**/100
 
 ## Mohácsi Tankerületi Központ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **69**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **67**
 
 ## Mol Nyrt. (1)
 

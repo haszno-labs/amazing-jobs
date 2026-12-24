@@ -1,13 +1,12 @@
 # Japan – Japán
 
-36 open jobs · 20 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+34 open jobs · 19 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Acquia, Inc. – Japan · remote · **81** · 🆕
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – One World Global Services – Japan · **77** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -91,20 +90,13 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **77** · 🆕
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **77**
 
 ## Precision Medicine Group (1)
 
 Haszno Score: **83**/100
 
 - [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83**
-
-## ReachExt K.K. (2)
-
-Haszno Score: **70**/100
-
-- [Lead Consultant - MFG Functional Consultant](https://haszno.com/hu/allasok/kulso/431735) – Japan · **70**
-- [PMO - NVI Infrastructure Industry](https://haszno.com/hu/allasok/kulso/431711) – Japan · **70**
 
 ## SAP (1)
 
@@ -126,9 +118,9 @@ Haszno Score: **70**/100
 
 ## Twilio (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **80**
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **75**
 - [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
 - [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
 - [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**

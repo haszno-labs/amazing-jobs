@@ -1,16 +1,18 @@
 # Singapore – Szingapúr
 
-47 open jobs · 37 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+47 open jobs · 36 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – User Experience Researchers Pte Ltd – Singapore · **81** · 🆕
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – TikTok – Singapore · **65** · 🆕
+- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Crowdstrike – Singapore · **77** · 🆕
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Chainguard – Singapore · remote · **82** · 🆕
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Bjak – Singapore · remote · **74** · 🆕
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Bjak – Singapore · remote · **74** · 🆕
-- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Zscaler – Singapore · remote · **83** · 🆕
 
 ## Airalo (1)
 
@@ -49,10 +51,11 @@ Haszno Score: **82**/100
 
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82** · 🆕
 
-## Crowdstrike (1)
+## Crowdstrike (2)
 
 Haszno Score: **77**/100
 
+- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77** · 🆕
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **77**
 
 ## Customer.io (1)
@@ -79,13 +82,12 @@ Haszno Score: **80**/100
 
 - [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **80**
 
-## FPT Asia Pacific Pte Ltd (3)
+## FPT Asia Pacific Pte Ltd (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **83**
 - [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **83**
-- [G45 - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/431662) – Singapore · **76**
 
 ## GitLab (3)
 
@@ -180,12 +182,6 @@ Haszno Score: **77**/100
 
 - [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **77**
 
-## Quinnox Solutions (1)
-
-Haszno Score: **65**/100
-
-- [Senior System Engineer](https://haszno.com/hu/allasok/kulso/431743) – Singapore · **65**
-
 ## Reddit (3)
 
 Haszno Score: **77**/100
@@ -200,17 +196,11 @@ Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
 
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - English (Singapore)](https://haszno.com/hu/allasok/kulso/431723) – Singapore · **70**
-
 ## Sea (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/507590) – Singapore · **63**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/507590) – Singapore · **61**
 
 ## Temporal Technologies (1)
 
@@ -226,20 +216,27 @@ Haszno Score: **65**/100
 
 ## Twilio (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **80**
 - [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **78**
-- [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **78**
+- [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **73**
 
-## User Experience Researchers Pte Ltd (1)
+## User Experience Researchers Pte Ltd (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **78**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **81** · 🆕
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **81**
+
+## Vertis Digital (1)
+
+Haszno Score: **73**/100
+
+- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73** · 🆕
 
 ## Zscaler (1)
 
 Haszno Score: **83**/100
 
-- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Singapore · remote · **83** · 🆕
+- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Singapore · remote · **83**

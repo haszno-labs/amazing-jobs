@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-29 open jobs · 24 companies · Haszno Score 72/100
+29 open jobs · 24 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,7 +22,7 @@ Haszno Score: **76**/100
 
 - [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **73**
 - [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **73**
-- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **78**
+- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **75**
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
 
@@ -64,9 +64,9 @@ Haszno Score: **67**/100
 
 ## Mestská časť Bratislava-Petržalka (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **69**
+- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **65**
 
 ## MIDESTA s.r.o. (1)
 

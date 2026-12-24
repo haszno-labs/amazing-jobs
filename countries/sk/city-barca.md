@@ -1,12 +1,8 @@
 # Barca · Slovakia – Szlovákia
 
-19 open jobs · 10 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+19 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – KOSIT a.s. – Barca · **84** · 🆕
 
 ## DACHSER Slovakia a. s. (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **84**/100
 
-- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – Barca · **84** · 🆕
+- [Technik/čka merania a regulácie](https://haszno.com/hu/allasok/kulso/636671) – Barca · **84**
 
 ## Load Control International SK s. r. o. (1)
 
@@ -58,9 +54,9 @@ Haszno Score: **77**/100
 
 ## Uniconn Technology Slovakia s. r. o. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **72**
+- [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **69**
 - [Operátor / Operátorka výroby pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/574943) – Bahýľova, Barca · **70**
 - [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **72**
 - [Project Quality Lead](https://haszno.com/hu/allasok/kulso/567096) – Bahýľova 1658, Barca · **72**

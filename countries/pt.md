@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-46 open jobs · 33 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+45 open jobs · 32 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – EDP S.A. – Portugalia · **74** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Fusion Consulting – Portugal · **77** · 🆕
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Tether Operations Limited – Portugal · **88** · 🆕
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Gopuff – Portugal · **73** · 🆕
 
 ## Accenture (1)
 
@@ -36,9 +35,9 @@ Haszno Score: **74**/100
 
 ## BNP Paribas CIB (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **66**
+- [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **64**
 
 ## Capital on Tap (2)
 
@@ -84,21 +83,15 @@ Haszno Score: **71**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71**
 
-## Devoteam (1)
-
-Haszno Score: **70**/100
-
-- [Creative Tech \| Solution Architect](https://haszno.com/hu/allasok/kulso/431809) – Portugal · **70**
-
 ## EDP S.A. (6)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **74** · 🆕
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **72**
-- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/557719) – Portugalia · **72**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 
 ## EverAI (2)
@@ -138,7 +131,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **73** · 🆕
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **73**
 
 ## HAVI (1)
 
@@ -213,7 +206,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **88**/100
 
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **88** · 🆕
+- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **88**
 
 ## TLG Global (1)
 

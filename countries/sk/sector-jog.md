@@ -1,15 +1,8 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-28 open jobs · 24 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+28 open jobs · 24 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Deloitte – Bratislava · **64** · 🆕
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – NMG Pharma GmbH – Zavarská 10H, Trnava · **82** · 🆕
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – NMG Pharma GmbH – Zavarská 10H, Trnava · **82** · 🆕
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Johnson &amp; Johnson MedTech – Bratislava · **73** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -19,9 +12,9 @@ Haszno Score: **75**/100
 
 ## Alternex s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **66**
+- [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **62**
 
 ## Amazon Europe (1)
 
@@ -52,7 +45,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **64**/100
 
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64** · 🆕
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64**
 
 ## Evolveum s. r. o. (1)
 
@@ -76,7 +69,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **73** · 🆕
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **73**
 
 ## Kyndryl Services Slovensko, spol. s r.o. (1)
 
@@ -86,9 +79,9 @@ Haszno Score: **71**/100
 
 ## MagnaPharm SK s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **76**
+- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **72**
 
 ## Manuvia, a. s. (2)
 
@@ -113,14 +106,14 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **82** · 🆕
-- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **82** · 🆕
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/636661) – Zavarská 10H, Trnava · **82**
+- [Junior Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/635966) – Zavarská 10H, Trnava · **82**
 
 ## Siemens Healthcare s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **68**
+- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **66**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
@@ -130,10 +123,10 @@ Haszno Score: **63**/100
 
 ## SLOVNAFT, a.s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **72**
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
+- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **70**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **63**
 
 ## TramaTM s. r. o. (1)
 
@@ -143,9 +136,9 @@ Haszno Score: **74**/100
 
 ## UNIQA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Compliance špecialist(k)a](https://haszno.com/hu/allasok/kulso/576529) – Krasovského 3986/15, Petržalka, Bratislava · **72**
+- [Compliance špecialist(k)a](https://haszno.com/hu/allasok/kulso/576529) – Krasovského 3986/15, Petržalka, Bratislava · **69**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

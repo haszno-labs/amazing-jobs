@@ -31,9 +31,9 @@ Haszno Score: **66**/100
 
 ## GOYA Vitality s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Plavčík / plavčíčka s obsluhou baru – wellness GOYA Vitality Hotel \| Kaštieľ vo Voderadoch](https://haszno.com/hu/allasok/kulso/594905) – Voderady 250, Voderady · **69**
+- [Plavčík / plavčíčka s obsluhou baru – wellness GOYA Vitality Hotel \| Kaštieľ vo Voderadoch](https://haszno.com/hu/allasok/kulso/594905) – Voderady 250, Voderady · **65**
 - [Denná(ý) recepčná(ý) / Nočná(ý) recepčná(ý) pre kaštieľ Voderady](https://haszno.com/hu/allasok/kulso/584495) – Voderady 250, Voderady · **69**
 - [Marketing &amp; Sales manažér pre Kaštieľ Voderady M/Ž](https://haszno.com/hu/allasok/kulso/582425) – Voderady 250, Voderady · **69**
 
@@ -56,9 +56,9 @@ Haszno Score: **72**/100
 
 ## KNP s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Manažér logistiky, skladu a expedície](https://haszno.com/hu/allasok/kulso/576507) – Voderady · **75**
+- [Manažér logistiky, skladu a expedície](https://haszno.com/hu/allasok/kulso/576507) – Voderady · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -74,10 +74,10 @@ Haszno Score: **80**/100
 
 ## POSS-SLPC s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **71**
-- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **82**
+- [Sales representative](https://haszno.com/hu/allasok/kulso/576472) – Voderady pri Trnave, Voderady · **79**
 
 ## WaterRows s.r.o. (3)
 

@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-81 open jobs · 57 companies · Haszno Score 74/100
+81 open jobs · 57 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,10 +69,10 @@ Haszno Score: **64**/100
 
 ## DEVICE s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Stavbyvedúci - Pozemné stavby](https://haszno.com/hu/allasok/kulso/595306) – Senec · **71**
-- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **80**
+- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/554361) – Senec · **78**
 
 ## DHL Group (2)
 
@@ -114,9 +114,9 @@ Haszno Score: **75**/100
 
 ## Family Dental Care s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Zubný lekár - Family Dental Care - Senec](https://haszno.com/hu/allasok/kulso/594787) – Senec · **69**
+- [Zubný lekár - Family Dental Care - Senec](https://haszno.com/hu/allasok/kulso/594787) – Senec · **65**
 
 ## GEBRÜDER WEISS, s r.o. (1)
 
@@ -138,9 +138,9 @@ Haszno Score: **82**/100
 
 ## HOPI SK s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Business Development Manager (M/Ž)](https://haszno.com/hu/allasok/kulso/595075) – Diaľničná cesta, Senec · **79**
+- [Business Development Manager (M/Ž)](https://haszno.com/hu/allasok/kulso/595075) – Diaľničná cesta, Senec · **75**
 - [Špeditér/ -ka pre medzinárodnú dopravu - junior](https://haszno.com/hu/allasok/kulso/579315) – Senec · **79**
 - [Špeditér/ -ka pre medzinárodnú dopravu](https://haszno.com/hu/allasok/kulso/579110) – Senec · **79**
 
@@ -164,9 +164,9 @@ Haszno Score: **77**/100
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Skladník na 1 zmenu - VZV](https://haszno.com/hu/allasok/kulso/556173) – Senec · **76**
+- [Skladník na 1 zmenu - VZV](https://haszno.com/hu/allasok/kulso/556173) – Senec · **74**
 
 ## KUEHNE + NAGEL, s. r. o. (2)
 
@@ -184,9 +184,9 @@ Haszno Score: **71**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Pracovník/Pracovníčka skladu Senec](https://haszno.com/hu/allasok/kulso/595128) – Diaľničná cesta, Senec · **71**
+- [Pracovník/Pracovníčka skladu Senec](https://haszno.com/hu/allasok/kulso/595128) – Diaľničná cesta, Senec · **67**
 
 ## Lepšia Práca (2)
 
@@ -197,12 +197,12 @@ Haszno Score: **71**/100
 
 ## LOGISTEED Slovakia s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Obchodník pre logistiku](https://haszno.com/hu/allasok/kulso/580613) – Diaľničná cesta 12, Senec · **73**
 - [Key Account Manager](https://haszno.com/hu/allasok/kulso/580612) – Diaľničná cesta 12, Senec · **73**
 - [Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/580611) – Diaľničná cesta 12, Senec · **71**
-- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **74**
+- [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **71**
 
 ## LUMAX, s. r. o. (1)
 
@@ -231,9 +231,9 @@ Haszno Score: **72**/100
 
 ## Mesto Senec - Mestský úrad (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/554497) – Hviezdoslavova 55, Senec · **71**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/554497) – Hviezdoslavova 55, Senec · **69**
 
 ## METRO Cash &amp; Carry SR s. r. o. (1)
 
@@ -278,9 +278,9 @@ Haszno Score: **67**/100
 
 ## Smart Packing Services, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Hľadáme administratívnu pracovníčku s účtovníckymi znalosťami](https://haszno.com/hu/allasok/kulso/575429) – Senec · **67**
+- [Hľadáme administratívnu pracovníčku s účtovníckymi znalosťami](https://haszno.com/hu/allasok/kulso/575429) – Senec · **64**
 
 ## Stavebniny DEK s.r.o. (3)
 
@@ -354,9 +354,9 @@ Haszno Score: **73**/100
 
 ## Všeobecná zdravotná poisťovňa, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Poradca/poradkyňa klienta - Senec (Zástup MD/RD)](https://haszno.com/hu/allasok/kulso/576633) – Senec · **74**
+- [Poradca/poradkyňa klienta - Senec (Zástup MD/RD)](https://haszno.com/hu/allasok/kulso/576633) – Senec · **71**
 
 ## Welding Unit s.r.o. (1)
 

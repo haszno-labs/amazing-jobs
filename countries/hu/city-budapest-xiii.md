@@ -1,18 +1,14 @@
 # Budapest XIII. · Hungary – Magyarország
 
-17 open jobs · 1 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+17 open jobs · 1 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82** · 🆕
 
 ## Mind-Diák Iskolaszövetkezet (17)
 
 Haszno Score: **78**/100
 
-- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82** · 🆕
+- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/605825) – Budapest XIII. · **78**
 - [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Budapest XIII. · **82**
 - [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Budapest XIII. · **80**
@@ -27,5 +23,5 @@ Haszno Score: **78**/100
 - [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/562058) – Budapest XIII. · **78**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/562055) – Budapest XIII. · **82**
 - [Adatrögzítő](https://haszno.com/hu/allasok/kulso/562054) – Budapest XIII. · **75**
-- [Sales Excellence Intern - Italian Speaker](https://haszno.com/hu/allasok/kulso/559959) – Budapest XIII. · **82**
+- [Sales Excellence Intern - Italian Speaker](https://haszno.com/hu/allasok/kulso/559959) – Budapest XIII. · **80**
 - [Sales Operations Logistics Specialist Intern](https://haszno.com/hu/allasok/kulso/559943) – Budapest XIII. · **80**

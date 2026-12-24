@@ -27,9 +27,9 @@ Haszno Score: **75**/100
 
 ## Reģ. Nr. 40900041769 (4)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Virsseržants /bocmanis (jūras spēkos)](https://haszno.com/hu/allasok/kulso/589483) – Malta · **60**
 - [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589482) – Malta · **60**
 - [Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589481) – Malta · **60**
-- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **62**
+- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **60**

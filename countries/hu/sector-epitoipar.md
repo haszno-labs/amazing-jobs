@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-310 open jobs · 222 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+311 open jobs · 223 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – STRABAG – Budapest · **80** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/641844) – Village Service Center Kft. – Alsónémedi · **81** · 🆕
@@ -22,14 +22,6 @@
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/641897) – Profession Services – Hungary · **80** · 🆕
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **81** · 🆕
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/629752) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Projektvezető (Villamos kivitelezés)](https://haszno.com/hu/allasok/kulso/629828) – Amper Kft. – Dunaújváros · **81** · 🆕
-- [Kőműves](https://haszno.com/hu/allasok/kulso/629850) – Grin Bau Kft. – Mohacs · **81** · 🆕
-- [Műszerész](https://haszno.com/hu/allasok/kulso/629756) – Edvin Electric Kft. – Százhalombatta · **78** · 🆕
-- [Ács-állványozó](https://haszno.com/hu/allasok/kulso/629759) – Grin Bau Kft. – Mohacs · **81** · 🆕
-- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/629762) – Amper Kft. – Dunaújváros · **81** · 🆕
-- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Koto Autohaz Kft. – Kaposvár · **78** · 🆕
-- [Hegesztő/Hegesztőrobot operátor](https://haszno.com/hu/allasok/kulso/629765) – Kupmet Kft. – Hajdúböszörmény · **78** · 🆕
-- [Víz-, gáz- és fűtési csőhálózat szerelő](https://haszno.com/hu/allasok/kulso/629887) – Domi Kft. – Hungary · **70** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -37,6 +29,12 @@ Haszno Score: **80**/100
 
 - [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/490880) – Székesfehérvár · **80**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/490879) – Székesfehérvár · **80**
+
+## AFRY (1)
+
+Haszno Score: **75**/100
+
+- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **75**
 
 ## Agc Glass Hungary Kft. (1)
 
@@ -66,8 +64,8 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Projektvezető (Villamos kivitelezés)](https://haszno.com/hu/allasok/kulso/629828) – Dunaújváros · **81** · 🆕
-- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/629762) – Dunaújváros · **81** · 🆕
+- [Projektvezető (Villamos kivitelezés)](https://haszno.com/hu/allasok/kulso/629828) – Dunaújváros · **81**
+- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/629762) – Dunaújváros · **81**
 
 ## Antker Bau Kft. (1)
 
@@ -77,10 +75,10 @@ Haszno Score: **65**/100
 
 ## Aqua Filt Viz és Uszodatechnikai Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **76**
-- [Szerelő](https://haszno.com/hu/allasok/kulso/484023) – Sopron · **76**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **74**
+- [Szerelő](https://haszno.com/hu/allasok/kulso/484023) – Sopron · **74**
 
 ## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -133,9 +131,9 @@ Haszno Score: **75**/100
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
+- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **71**
 
 ## Bauapp Kft. (1)
 
@@ -327,7 +325,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Víz-, gáz- és fűtési csőhálózat szerelő](https://haszno.com/hu/allasok/kulso/629887) – Hungary · **70** · 🆕
+- [Víz-, gáz- és fűtési csőhálózat szerelő](https://haszno.com/hu/allasok/kulso/629887) – Hungary · **70**
 
 ## Drv Zrt. (1)
 
@@ -370,7 +368,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Műszerész](https://haszno.com/hu/allasok/kulso/629756) – Százhalombatta · **78** · 🆕
+- [Műszerész](https://haszno.com/hu/allasok/kulso/629756) – Százhalombatta · **78**
 
 ## Egis Gyogyszergyar Zrt. (1)
 
@@ -436,10 +434,10 @@ Haszno Score: **73**/100
 
 ## Faerch Group (2)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **65**
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/492136) – Hungary · **57**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **63**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/492136) – Hungary · **55**
 
 ## Ferropharma Kft. (1)
 
@@ -511,9 +509,9 @@ Haszno Score: **61**/100
 
 ## Gomep Ipari és Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kőműves](https://haszno.com/hu/allasok/kulso/484026) – Lajosmizse · **73**
+- [Kőműves](https://haszno.com/hu/allasok/kulso/484026) – Lajosmizse · **71**
 
 ## Grandvision Hungary Kft. (1)
 
@@ -525,8 +523,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Kőműves](https://haszno.com/hu/allasok/kulso/629850) – Mohacs · **81** · 🆕
-- [Ács-állványozó](https://haszno.com/hu/allasok/kulso/629759) – Mohacs · **81** · 🆕
+- [Kőműves](https://haszno.com/hu/allasok/kulso/629850) – Mohacs · **81**
+- [Ács-állványozó](https://haszno.com/hu/allasok/kulso/629759) – Mohacs · **81**
 
 ## Grundfos Holding A (1)
 
@@ -672,9 +670,9 @@ Haszno Score: **73**/100
 
 ## Kisero Energiaszolgaltato Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kazángépész](https://haszno.com/hu/allasok/kulso/484143) – Sajobabony · **73**
+- [Kazángépész](https://haszno.com/hu/allasok/kulso/484143) – Sajobabony · **71**
 
 ## Kite Zrt. (1)
 
@@ -710,7 +708,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **78** · 🆕
+- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **78**
 
 ## Kronospan (1)
 
@@ -729,7 +727,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Hegesztő/Hegesztőrobot operátor](https://haszno.com/hu/allasok/kulso/629765) – Hajdúböszörmény · **78** · 🆕
+- [Hegesztő/Hegesztőrobot operátor](https://haszno.com/hu/allasok/kulso/629765) – Hajdúböszörmény · **78**
 
 ## Kv Cad Kft. (1)
 
@@ -772,9 +770,9 @@ Haszno Score: **74**/100
 
 ## Libri (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **65**
+- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **63**
 
 ## Luckympex Kft. (1)
 
@@ -802,11 +800,11 @@ Haszno Score: **64**/100
 
 ## Mateco Hungary Kft. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **86**
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **76**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **74**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
@@ -905,7 +903,7 @@ Haszno Score: **82**/100
 - [Diákmunka - Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/507699) – Budapest · **80**
 - [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **78**
 - [Diákmunka - Villamosmérnök gyakornok (Napelemes területen)](https://haszno.com/hu/allasok/kulso/442398) – Szodliget · **78**
-- [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/371025) – Budapest 2. ker. · **90**
+- [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/371025) – Budapest 2. ker. · **87**
 - [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – Szentendre · **83**
 - [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
 - [Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/353869) – Budapest X. kerület · **87**
@@ -1172,7 +1170,7 @@ Haszno Score: **79**/100
 
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/601464) – Hungary · **77**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **85**
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/484024) – Tata · **80**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/484024) – Tata · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467524) – Szigetszentmiklós · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434465) – Pécs · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434455) – Lajosmizse · **78**
@@ -1209,9 +1207,9 @@ Haszno Score: **80**/100
 
 ## Svip Sajobabonyi Vegyipari Park Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kőműves](https://haszno.com/hu/allasok/kulso/484146) – Sajobabony · **73**
+- [Kőműves](https://haszno.com/hu/allasok/kulso/484146) – Sajobabony · **71**
 
 ## Sz L Bau Kft. (1)
 
@@ -1252,9 +1250,9 @@ Haszno Score: **78**/100
 
 ## TAPI (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/524047) – Hungary · **62**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/524047) – Hungary · **60**
 
 ## Tarcsai Transport Kft. (1)
 
@@ -1306,10 +1304,10 @@ Haszno Score: **76**/100
 
 ## Top-Estate Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Ingatlanüzemeltetési menedzser](https://haszno.com/hu/allasok/kulso/619627) – Telki · **78**
-- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **73**
+- [Karbantartási és üzemeltetési szakember](https://haszno.com/hu/allasok/kulso/492138) – Hungary · **71**
 
 ## Trans Sped Kft. (1)
 
@@ -1364,15 +1362,15 @@ Haszno Score: **75**/100
 
 ## Városgazda XVIII. kerület Nonprofit Zrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Villanyszerelő (Budapest 18. kerület)](https://haszno.com/hu/allasok/kulso/492137) – Budapest · **68**
+- [Villanyszerelő (Budapest 18. kerület)](https://haszno.com/hu/allasok/kulso/492137) – Budapest · **66**
 
 ## Vektor Auto Szerviz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Autószerelők, autóvillamossági szerelők](https://haszno.com/hu/allasok/kulso/484020) – Vertesszolos · **73**
+- [Autószerelők, autóvillamossági szerelők](https://haszno.com/hu/allasok/kulso/484020) – Vertesszolos · **71**
 
 ## Veolia (4)
 
@@ -1403,9 +1401,9 @@ Haszno Score: **83**/100
 
 ## VESZ-MONT 2000 Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Expert gépész tervezőmérnök](https://haszno.com/hu/allasok/kulso/506057) – Hungary · **85**
+- [Expert gépész tervezőmérnök](https://haszno.com/hu/allasok/kulso/506057) – Hungary · **83**
 
 ## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
 

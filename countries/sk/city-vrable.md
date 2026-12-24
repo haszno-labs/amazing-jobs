@@ -20,9 +20,9 @@ Haszno Score: **68**/100
 
 ## CESAM, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hľadáme montážneho operátora/operátorku protipožiarnej techniky](https://haszno.com/hu/allasok/kulso/594814) – Vráble · **77**
+- [Hľadáme montážneho operátora/operátorku protipožiarnej techniky](https://haszno.com/hu/allasok/kulso/594814) – Vráble · **73**
 - [Pridaj sa medzi šikovných operátorov/operátorky strojov](https://haszno.com/hu/allasok/kulso/581865) – Hlavná 1795/58, Vráble · **77**
 
 ## ČSOB Finančná skupina (1)
@@ -51,9 +51,9 @@ Haszno Score: **73**/100
 
 ## Formel D Slovakia s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Hľadáme šikovného vodiča VZV (m/ž)](https://haszno.com/hu/allasok/kulso/594882) – Vráble · **75**
+- [Hľadáme šikovného vodiča VZV (m/ž)](https://haszno.com/hu/allasok/kulso/594882) – Vráble · **71**
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
@@ -110,9 +110,9 @@ Haszno Score: **71**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Senior Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/576454) – Vráble · **82**
+- [Senior Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/576454) – Vráble · **79**
 
 ## QLF Slovakia s. r. o. (1)
 

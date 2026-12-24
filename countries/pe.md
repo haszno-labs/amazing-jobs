@@ -1,14 +1,24 @@
 # Peru
 
-16 open jobs · 9 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+20 open jobs · 12 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – BairesDev – Cajamarca, Peru · remote · **78** · 🆕
+- [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Partner Service SAC – Peru · **85** · 🆕
+- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Peru · **85** · 🆕
+- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Konecta Brasil – Peru · **77** · 🆕
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Atento – Peru · **75** · 🆕
-- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Partner Service SAC – Peru · **83** · 🆕
+- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Partner Service SAC – Peru · **85** · 🆕
 - [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – SGS – Peru · **77** · 🆕
+
+## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
+
+Haszno Score: **85**/100
+
+- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – Peru · **85** · 🆕
 
 ## Atento (1)
 
@@ -16,11 +26,23 @@ Haszno Score: **75**/100
 
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **75** · 🆕
 
+## BairesDev (1)
+
+Haszno Score: **78**/100
+
+- [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **78** · 🆕
+
 ## Blacksmith Agency (1)
 
 Haszno Score: **72**/100
 
 - [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **72**
+
+## Konecta Brasil (1)
+
+Haszno Score: **77**/100
+
+- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **77** · 🆕
 
 ## Marketeros Agencia (1)
 
@@ -45,11 +67,12 @@ Haszno Score: **69**/100
 - [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **65**
 - [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **75**
 
-## Partner Service SAC (1)
+## Partner Service SAC (2)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **83** · 🆕
+- [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **85** · 🆕
+- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **85** · 🆕
 
 ## Perform (1)
 

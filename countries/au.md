@@ -1,16 +1,16 @@
 # Australia – Ausztrália
 
-55 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+54 open jobs · 39 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – MedHealth – Australia · **70** · 🆕
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – AsiaLocalize – Australia · **73** · 🆕
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Humanforce – Melbourne, Victoria, Australia · **69** · 🆕
 - [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Airlock Digital – Australia · **70** · 🆕
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – LINC Education – Australia · **73** · 🆕
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – One World Global Services – Australia · **77** · 🆕
-- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – LINC Education – Australia · **73** · 🆕
 
 ## Actian (1)
 
@@ -50,6 +50,12 @@ Haszno Score: **81**/100
 - [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **80**
 - [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **82**
 
+## AsiaLocalize (1)
+
+Haszno Score: **73**/100
+
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **73** · 🆕
+
 ## Axon (1)
 
 Haszno Score: **82**/100
@@ -76,9 +82,9 @@ Haszno Score: **73**/100
 
 ## Collibra (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **77**
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **72**
 - [Senior Customer Support Engineer](https://haszno.com/hu/allasok/kulso/435415) – Australia · remote · **73**
 
 ## Cresta (2)
@@ -101,12 +107,6 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
-
-## Edge Lending Solutions (1)
-
-Haszno Score: **65**/100
-
-- [Financial Services Specialist - Cryptocurrency Division](https://haszno.com/hu/allasok/kulso/431760) – Australia · **65**
 
 ## Elevenlabs (1)
 
@@ -131,12 +131,6 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Solutions Consultant, APAC](https://haszno.com/hu/allasok/kulso/427198) – Australia · remote · **73**
-
-## Geotab (1)
-
-Haszno Score: **73**/100
-
-- [Solutions Engineer - Australia](https://haszno.com/hu/allasok/kulso/410322) – Australia · remote · **73**
 
 ## GitLab (3)
 
@@ -181,7 +175,13 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **73** · 🆕
-- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **73** · 🆕
+- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **73**
+
+## MedHealth (1)
+
+Haszno Score: **70**/100
+
+- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **70** · 🆕
 
 ## Nash (1)
 
@@ -193,20 +193,14 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77** · 🆕
-
-## OutsourcedIn (1)
-
-Haszno Score: **68**/100
-
-- [Digital Marketing Manager – End-to-End Lead/Funnel](https://haszno.com/hu/allasok/kulso/431664) – Australia · **68**
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77**
 
 ## Scale-X Solutions (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **73**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **73**
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **68**
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **68**
 
 ## Shura (1)
 

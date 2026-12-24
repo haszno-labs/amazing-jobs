@@ -1,12 +1,8 @@
 # Topoľčany · Slovakia – Szlovákia
 
-55 open jobs · 30 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+55 open jobs · 30 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – ČSOB Finančná skupina – Topoľčany · **74** · 🆕
 
 ## AB-COM, s.r.o. (1)
 
@@ -49,13 +45,13 @@ Haszno Score: **73**/100
 - [Hyza Spracovateľ/ka mäsa, kostí - Ukrajina - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565412) – Hyza a.s., Odbojárov, Topoľčany · **74**
 - [Hyza Pracovník/čka do výroby - trojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565401) – Odbojárov 2279/37, Topoľčany · **72**
 - [Hyza Pracovník/čka do výroby - dvojzmenná prevádzka - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565400) – Odbojárov 2279/37, Topoľčany · **72**
-- [Mechanik / Mechanička osobných a nákladných vozidiel, Topoľčany](https://haszno.com/hu/allasok/kulso/556031) – Topoľčany · **74**
+- [Mechanik / Mechanička osobných a nákladných vozidiel, Topoľčany](https://haszno.com/hu/allasok/kulso/556031) – Topoľčany · **72**
 
 ## ČSOB Finančná skupina (1)
 
 Haszno Score: **74**/100
 
-- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – Topoľčany · **74** · 🆕
+- [Poradca senior - ČSOB Topoľčany (M/Ž)](https://haszno.com/hu/allasok/kulso/636624) – Topoľčany · **74**
 
 ## Diamo SK s.r.o. (1)
 
@@ -96,7 +92,7 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (12)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/544183) – Topolčany · **71**
 - [Špecialista/-tka funkčnej bezpečnosti](https://haszno.com/hu/allasok/kulso/544182) – Topolčany · **69**
@@ -107,8 +103,8 @@ Haszno Score: **73**/100
 - [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **74**
 - [Expert/ka na architektúru elektronických systémov](https://haszno.com/hu/allasok/kulso/543520) – Topolčany · **74**
 - [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **74**
-- [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **76**
-- [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **74**
+- [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **74**
+- [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **72**
 - [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **76**
 
 ## Manuvia, a. s. (2)
@@ -120,11 +116,11 @@ Haszno Score: **69**/100
 
 ## Pankl Automotive Slovakia s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Junior/ka Inžinier/ka kvality](https://haszno.com/hu/allasok/kulso/576506) – Topoľčany · **78**
-- [Inžinier/Inžinierka dodávateľskej a procesnej kvality](https://haszno.com/hu/allasok/kulso/576505) – Topoľčany · **80**
-- [Programátor/ Programátorka CNC strojov](https://haszno.com/hu/allasok/kulso/576504) – Topoľčany · **80**
+- [Junior/ka Inžinier/ka kvality](https://haszno.com/hu/allasok/kulso/576506) – Topoľčany · **75**
+- [Inžinier/Inžinierka dodávateľskej a procesnej kvality](https://haszno.com/hu/allasok/kulso/576505) – Topoľčany · **77**
+- [Programátor/ Programátorka CNC strojov](https://haszno.com/hu/allasok/kulso/576504) – Topoľčany · **77**
 
 ## ProSmart s.r.o. (1)
 
@@ -152,9 +148,9 @@ Haszno Score: **84**/100
 
 ## TOP Grafit, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [CNC sústružník / sústružníčka](https://haszno.com/hu/allasok/kulso/595098) – Topoľčany · **72**
+- [CNC sústružník / sústružníčka](https://haszno.com/hu/allasok/kulso/595098) – Topoľčany · **68**
 
 ## TOPDENT, s. r. o. (1)
 
@@ -188,10 +184,10 @@ Haszno Score: **77**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Poradca/Poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555321) – Topoľčany · **78**
-- [Osobný poradca/poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555320) – Topoľčany · **80**
+- [Poradca/Poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555321) – Topoľčany · **76**
+- [Osobný poradca/poradkyňa klienta Topoľčany](https://haszno.com/hu/allasok/kulso/555320) – Topoľčany · **78**
 
 ## Welding, s.r.o. (3)
 

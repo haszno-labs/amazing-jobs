@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-38 open jobs · 22 companies · Haszno Score 74/100
+38 open jobs · 22 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,14 +12,14 @@ Haszno Score: **67**/100
 
 ## ALPHA Slovakia s. r. o. (10)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Technik údržby - elektrikár](https://haszno.com/hu/allasok/kulso/609180) – Bánovce nad Bebravou · **76**
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/609179) – Bánovce nad Bebravou · **76**
 - [Denný majster/ka - Lakovňa](https://haszno.com/hu/allasok/kulso/587159) – Bánovce nad Bebravou · **69**
 - [Denný majster/ka - Montáž](https://haszno.com/hu/allasok/kulso/585855) – Bánovce nad Bebravou · **69**
 - [Technik/čka BOZP a PO](https://haszno.com/hu/allasok/kulso/582046) – Bánovce nad Bebravou · **71**
-- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/576848) – Bánovce nad Bebravou · **74**
+- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/576848) – Bánovce nad Bebravou · **71**
 - [Nákupca/Nákupkyňa granulátu a plastových dielov](https://haszno.com/hu/allasok/kulso/576421) – Bánovce nad Bebravou · **71**
 - [Tím líder/ka - R2 oprava lakovaných dielov](https://haszno.com/hu/allasok/kulso/575758) – Bánovce nad Bebravou · **71**
 - [Operátor/Operátorka výroby - práca na 3 zmeny](https://haszno.com/hu/allasok/kulso/567028) – Bánovce nad Bebravou · **74**
@@ -63,18 +63,18 @@ Haszno Score: **72**/100
 
 ## Hörmann Automotive Slovakia s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Inžinier / Inžinierka kvality - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/595116) – Bánovce nad Bebravou · **77**
-- [Kontrolór/ka kvality - 3D meranie – nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/595085) – Bánovce nad Bebravou · **77**
+- [Inžinier / Inžinierka kvality - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/595116) – Bánovce nad Bebravou · **73**
+- [Kontrolór/ka kvality - 3D meranie – nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/595085) – Bánovce nad Bebravou · **73**
 - [Pridajte sa k nám ako Hlavný/á Účtovník/čka a získajte nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/579211) – Partizánska 73, Bánovce nad Bebravou · **77**
 - [Operátor/Operátorka CNC strojov - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/578860) – Bánovce nad Bebravou · **82**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **80**
+- [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **77**
 
 ## International Mobility Slovakia s. r. o. (1)
 
@@ -134,9 +134,9 @@ Haszno Score: **69**/100
 
 ## SAVYZA, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [9,70€ – 10,50€hod. \| Hľadáme šikovných ľudí na dlhodobú spoluprácu! Nástup v Januári !](https://haszno.com/hu/allasok/kulso/574784) – Bánovce nad Bebravou · **69**
+- [9,70€ – 10,50€hod. \| Hľadáme šikovných ľudí na dlhodobú spoluprácu! Nástup v Januári !](https://haszno.com/hu/allasok/kulso/574784) – Bánovce nad Bebravou · **65**
 
 ## STEELAG Bánovce s.r.o. (1)
 
@@ -146,8 +146,8 @@ Haszno Score: **72**/100
 
 ## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Procesný inžinier/Procesná inžinierka pre úspešnú spoločnosť](https://haszno.com/hu/allasok/kulso/554202) – Bánovce nad Bebravou · **80**
-- [Nástrojár/Nástrojárka pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554200) – Bánovce nad Bebravou · **82**
-- [Nastavovač/Nastavovačka strižných strojov pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554198) – Bánovce nad Bebravou · **82**
+- [Procesný inžinier/Procesná inžinierka pre úspešnú spoločnosť](https://haszno.com/hu/allasok/kulso/554202) – Bánovce nad Bebravou · **78**
+- [Nástrojár/Nástrojárka pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554200) – Bánovce nad Bebravou · **80**
+- [Nastavovač/Nastavovačka strižných strojov pre stabilnú spoločnosť](https://haszno.com/hu/allasok/kulso/554198) – Bánovce nad Bebravou · **80**

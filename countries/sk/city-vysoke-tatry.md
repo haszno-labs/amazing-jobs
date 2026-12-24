@@ -1,21 +1,16 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-27 open jobs · 18 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+27 open jobs · 18 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Grand Hotel Kempinski High Tatras – Štrbské Pleso, Vysoké Tatry · **72** · 🆕
-- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – VPS Vysoké Tatry, s.r.o. – Vysoké Tatry · **76** · 🆕
-
 ## APLEND, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Prevádzkový/á manažér/ka Rezort Starý Smokovec](https://haszno.com/hu/allasok/kulso/579446) – Koliba Kamzík, Starý Smokovec, Vysoké Tatry · **77**
 - [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **77**
-- [Kuchár/ka v reštauráciach spoločbosti APLEND, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554498) – Vysoké Tatry · **82**
+- [Kuchár/ka v reštauráciach spoločbosti APLEND, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554498) – Vysoké Tatry · **80**
 
 ## COOP Jednota Bratislava - vidiek, spotrebné družstvo (1)
 
@@ -39,7 +34,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Štrbské Pleso, Vysoké Tatry · **72** · 🆕
+- [Nočný recepčný / Nočná recepčná pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/641145) – Štrbské Pleso, Vysoké Tatry · **72**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
 
@@ -56,9 +51,9 @@ Haszno Score: **71**/100
 
 ## KONTAKT M, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Barman/barmanka - čašník/čašníčka](https://haszno.com/hu/allasok/kulso/594808) – Stará Lesná, Vysoké Tatry · **72**
+- [Barman/barmanka - čašník/čašníčka](https://haszno.com/hu/allasok/kulso/594808) – Stará Lesná, Vysoké Tatry · **68**
 
 ## LONIK, s.r.o. (1)
 
@@ -95,23 +90,23 @@ Haszno Score: **70**/100
 
 ## Tatry mountain resorts, a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Pracovník/pracovníčka v gastre - reštaurácie Panoráma alebo Pizza &amp; Pasta, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554917) – Vysoké Tatry · **82**
-- [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **82**
+- [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **80**
 
 ## TRINITY HOTELS, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **73**
-- [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **82**
+- [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **79**
 
 ## VPS Vysoké Tatry, s.r.o. (2)
 
 Haszno Score: **77**/100
 
-- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **76** · 🆕
+- [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **76**
 - [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **78**
 
 ## ZAR, a.s. (1)

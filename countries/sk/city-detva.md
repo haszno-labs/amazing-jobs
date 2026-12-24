@@ -1,6 +1,6 @@
 # Detva · Slovakia – Szlovákia
 
-23 open jobs · 11 companies · Haszno Score 74/100
+23 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,11 +12,11 @@ Haszno Score: **66**/100
 
 ## CELPO a.s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Technický riaditeľ/Technická riaditeľka](https://haszno.com/hu/allasok/kulso/591759) – Celpo a.s., Areál PPS, Detva · **77**
 - [Mechatronik/mechatronička baliacich liniek](https://haszno.com/hu/allasok/kulso/565015) – Celpo a.s., Areál PPS, Detva · **80**
-- [Pracovník baliacej linky/Pracovníčka baliacej linky](https://haszno.com/hu/allasok/kulso/564300) – Celpo a.s., Areál PPS, Detva · **75**
+- [Pracovník baliacej linky/Pracovníčka baliacej linky](https://haszno.com/hu/allasok/kulso/564300) – Celpo a.s., Areál PPS, Detva · **71**
 
 ## Chropynska Slovakia a. s. (5)
 
@@ -64,10 +64,10 @@ Haszno Score: **79**/100
 
 ## Slavia Medical 3, s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594861) – Detva · **65**
-- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/594829) – Detva · **63**
+- [Farmaceut - odborný zástupca príp. farmaceut v nesieťovej lekárni](https://haszno.com/hu/allasok/kulso/594861) – Detva · **61**
+- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/594829) – Detva · **59**
 
 ## Slovenská produkcia a priemysel s. r. o. (2)
 

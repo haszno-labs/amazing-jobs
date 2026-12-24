@@ -1,6 +1,6 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-34 open jobs · 24 companies · Haszno Score 71/100
+34 open jobs · 24 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,9 +40,9 @@ Haszno Score: **70**/100
 
 ## DELTA med, spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Zubný/á lekár/ka](https://haszno.com/hu/allasok/kulso/576828) – Staré Grunty 7a, Karlova Ves · **67**
+- [Zubný/á lekár/ka](https://haszno.com/hu/allasok/kulso/576828) – Staré Grunty 7a, Karlova Ves · **64**
 
 ## Depaul Slovensko, n.o. (1)
 
@@ -85,22 +85,22 @@ Haszno Score: **72**/100
 
 ## NEW VELO s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **74**
+- [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **72**
 
 ## Odyssey44 a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **82**
-- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **82**
+- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **80**
+- [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **80**
 
 ## SKYLEX, s. r. o., advokátska kancelária (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [M&amp;A advokát / advokátka \| SKYLEX](https://haszno.com/hu/allasok/kulso/592483) – Westend Gate, Dúbravská cesta, Karlova Ves · **66**
+- [M&amp;A advokát / advokátka \| SKYLEX](https://haszno.com/hu/allasok/kulso/592483) – Westend Gate, Dúbravská cesta, Karlova Ves · **62**
 
 ## Slovenská technická univerzita - Fakulta elektrotechniky a informatiky (1)
 
@@ -141,9 +141,9 @@ Haszno Score: **77**/100
 
 ## TURINI s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Predavač/predavačka](https://haszno.com/hu/allasok/kulso/594860) – Riviéra, Karlova Ves · **67**
+- [Predavač/predavačka](https://haszno.com/hu/allasok/kulso/594860) – Riviéra, Karlova Ves · **63**
 - [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/588398) – Riviéra, Karlova Ves · **67**
 
 ## Univerzita Komenského v Bratislave, Rektorát (1)

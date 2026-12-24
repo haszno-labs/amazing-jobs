@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-46 open jobs · 31 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+47 open jobs · 32 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – AlertMedia – Ireland · remote · **78** · 🆕
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – 8 West Consulting – Ireland · **70** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Zeelo – Ireland · **70** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Wrike – Ireland · **80** · 🆕
@@ -21,6 +22,12 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Technical Manager (Ireland)](https://haszno.com/hu/allasok/kulso/455587) – Ireland · remote · **75**
+
+## AlertMedia (1)
+
+Haszno Score: **78**/100
+
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **78** · 🆕
 
 ## AlphaSense (1)
 
@@ -115,9 +122,9 @@ Haszno Score: **77**/100
 
 ## Grifols (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **70**
+- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **65**
 
 ## HealthHero (1)
 

@@ -1,14 +1,14 @@
 # Púchov · Slovakia – Szlovákia
 
-20 open jobs · 12 companies · Haszno Score 75/100
+20 open jobs · 12 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Zootechnik/Chovateľ oviec - Púchov, Ilava m/ž](https://haszno.com/hu/allasok/kulso/576678) – Horenická Hôrka, Lednické Rovne, Púchov · **72**
+- [Zootechnik/Chovateľ oviec - Púchov, Ilava m/ž](https://haszno.com/hu/allasok/kulso/576678) – Horenická Hôrka, Lednické Rovne, Púchov · **69**
 
 ## Continental Tires Slovakia, s.r.o. (7)
 
@@ -42,9 +42,9 @@ Haszno Score: **72**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Bezpečnostný pracovník na obchodné prevádzky Púchov](https://haszno.com/hu/allasok/kulso/595000) – Púchov · **69**
+- [Bezpečnostný pracovník na obchodné prevádzky Púchov](https://haszno.com/hu/allasok/kulso/595000) – Púchov · **65**
 
 ## Leadec s. r. o. (3)
 
@@ -56,9 +56,9 @@ Haszno Score: **70**/100
 
 ## Mäsokombinát Púchov, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **77**
+- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **74**
 
 ## PIMA, s.r.o. (1)
 

@@ -1,13 +1,8 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-112 open jobs · 88 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+112 open jobs · 88 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Brightpick s. r. o. – Plynárenská 4937/6, Ružinov · **74** · 🆕
-- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
 
 ## A3 Soft s.r.o. (2)
 
@@ -18,9 +13,9 @@ Haszno Score: **79**/100
 
 ## ABB Robotics Slovakia s. r. o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **78**
+- [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **76**
 
 ## Aduco, s. r. o. (1)
 
@@ -122,7 +117,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **74**/100
 
-- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **74** · 🆕
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/640581) – Plynárenská 4937/6, Ružinov · **74**
 
 ## Bytkomfort - Servis, s.r.o. (1)
 
@@ -171,11 +166,11 @@ Haszno Score: **67**/100
 
 ## DSI DATA, a. s. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Servisný technik pre telekomunikácie v okrese Žilina](https://haszno.com/hu/allasok/kulso/608958) – Žilina · **72**
-- [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **70**
-- [Servisný technik pre telekomunikácie v okrese Námestovo](https://haszno.com/hu/allasok/kulso/576656) – Námestovo · **70**
+- [Servisný technik pre telekomunikácie v okrese Prievidza](https://haszno.com/hu/allasok/kulso/576657) – Prievidza · **67**
+- [Servisný technik pre telekomunikácie v okrese Námestovo](https://haszno.com/hu/allasok/kulso/576656) – Námestovo · **67**
 
 ## EKOPLAST RA s.r.o. (1)
 
@@ -209,10 +204,10 @@ Haszno Score: **71**/100
 
 ## FIRE PREVENTION s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **82**
-- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **82**
+- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **80**
+- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **80**
 
 ## GOLEM TECH,s.r.o. (2)
 
@@ -266,10 +261,10 @@ Haszno Score: **77**/100
 
 ## KLIMAK SERVICE, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Servisný technik - elektrotechnik (M/Ž)](https://haszno.com/hu/allasok/kulso/594959) – Južná trieda 74, Košice · **79**
-- [Chladiar - Servisný technik (M/Ž)](https://haszno.com/hu/allasok/kulso/594953) – Štúrova 165, Kynek, Nitra · **79**
+- [Servisný technik - elektrotechnik (M/Ž)](https://haszno.com/hu/allasok/kulso/594959) – Južná trieda 74, Košice · **75**
+- [Chladiar - Servisný technik (M/Ž)](https://haszno.com/hu/allasok/kulso/594953) – Štúrova 165, Kynek, Nitra · **75**
 
 ## LiftTechnik s.r.o. (1)
 
@@ -305,25 +300,25 @@ Haszno Score: **74**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Elektroúdržbár/ka vstrekolisov (s dopravou)](https://haszno.com/hu/allasok/kulso/588126) – Čab · **79**
-- [Servisný technik/Servisná technička (§22) \| Bratislava](https://haszno.com/hu/allasok/kulso/576605) – Bratislava · **80**
+- [Servisný technik/Servisná technička (§22) \| Bratislava](https://haszno.com/hu/allasok/kulso/576605) – Bratislava · **77**
 
 ## Manuvia, a. s. (4)
 
 Haszno Score: **74**/100
 
-- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Bratislavský kraj · **76** · 🆕
+- [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Bratislavský kraj · **76**
 - [Servisný technik technológií na úpravu vody (m/ž)](https://haszno.com/hu/allasok/kulso/615958) – Žilinský kraj · **76**
 - [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
 - [Elektroúdržbár m,ž – údržba a opravy zariadení až po 2000 Eur](https://haszno.com/hu/allasok/kulso/545384) – Košice · **71**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Elektroúdržbár - §22 Veľká Ida (p1092)](https://haszno.com/hu/allasok/kulso/566387) – Veľká Ida · **82**
+- [Elektroúdržbár - §22 Veľká Ida (p1092)](https://haszno.com/hu/allasok/kulso/566387) – Veľká Ida · **79**
 
 ## Mountfield SK, s.r.o. (1)
 
@@ -339,9 +334,9 @@ Haszno Score: **56**/100
 
 ## Muehlbauer Technologies s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Servisný technik obrábacích technológií](https://haszno.com/hu/allasok/kulso/567095) – Nitra · **79**
+- [Servisný technik obrábacích technológií](https://haszno.com/hu/allasok/kulso/567095) – Nitra · **75**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -418,10 +413,10 @@ Haszno Score: **79**/100
 
 ## RM Gastro - JAZ s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Chladiarenský a servisný technik Gastro zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576853) – Rybárska 1, Nové Mesto nad Váhom · **80**
-- [Servisný technik GASTRO zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576852) – Rybárska 1, Nové Mesto nad Váhom · **80**
+- [Chladiarenský a servisný technik Gastro zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576853) – Rybárska 1, Nové Mesto nad Váhom · **77**
+- [Servisný technik GASTRO zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576852) – Rybárska 1, Nové Mesto nad Váhom · **77**
 
 ## ROTHLEHNER pracovné plošiny s.r.o. (1)
 
@@ -451,9 +446,9 @@ Haszno Score: **82**/100
 
 ## SEW-EURODRIVE SK s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Servisný technik - elektronik, elektrotechnik](https://haszno.com/hu/allasok/kulso/578910) – Bernolákovo · **80**
+- [Servisný technik - elektronik, elektrotechnik](https://haszno.com/hu/allasok/kulso/578910) – Bernolákovo · **77**
 
 ## Siemens Slovensko (1)
 
@@ -525,9 +520,9 @@ Haszno Score: **75**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **71**
+- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **67**
 
 ## TRIGON Consulting s.r.o. (1)
 
@@ -543,11 +538,11 @@ Haszno Score: **75**/100
 
 ## VEDOS, s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Strojník/čka - dispečer/ka betonárky v Prešove](https://haszno.com/hu/allasok/kulso/587176) – Prešovský kraj · **79**
-- [Strojník - dispečer betonárky v Košiciach](https://haszno.com/hu/allasok/kulso/553891) – Košický kraj · **84**
-- [Vodič/Vodička - strojník/strojníčka betón pumpa 47-56](https://haszno.com/hu/allasok/kulso/553889) – Prešovský kraj, Košický kraj · **84**
+- [Strojník - dispečer betonárky v Košiciach](https://haszno.com/hu/allasok/kulso/553891) – Košický kraj · **82**
+- [Vodič/Vodička - strojník/strojníčka betón pumpa 47-56](https://haszno.com/hu/allasok/kulso/553889) – Prešovský kraj, Košický kraj · **82**
 
 ## Volvo Car Slovakia s. r. o. (1)
 

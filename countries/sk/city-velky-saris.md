@@ -59,7 +59,7 @@ Haszno Score: **77**/100
 
 ## TAVEX s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Zásobovač - logistik dopravy](https://haszno.com/hu/allasok/kulso/576676) – Železničná 18, Veľký Šariš · **74**
-- [Zástupca vedúceho výroby, majster výroby, technický manažér, konštruktér](https://haszno.com/hu/allasok/kulso/576643) – Veľký Šariš, Železničná, Veľký Šariš · **76**
+- [Zásobovač - logistik dopravy](https://haszno.com/hu/allasok/kulso/576676) – Železničná 18, Veľký Šariš · **71**
+- [Zástupca vedúceho výroby, majster výroby, technický manažér, konštruktér](https://haszno.com/hu/allasok/kulso/576643) – Veľký Šariš, Železničná, Veľký Šariš · **73**

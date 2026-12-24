@@ -18,9 +18,9 @@ Haszno Score: **63**/100
 
 ## Duálna akadémia,z.z.p.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **71**
+- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **69**
 
 ## EMPIRE SK s. r. o. (1)
 
@@ -42,9 +42,9 @@ Haszno Score: **77**/100
 
 ## International House Bratislava, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **80**
+- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **78**
 
 ## IT - svet mladých, o.z. (5)
 
@@ -54,7 +54,7 @@ Haszno Score: **72**/100
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **71**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **71**
 - [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579017) – Nitra · **71**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **76**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **74**
 
 ## Jazyková škola LUKRA (1)
 
@@ -128,13 +128,13 @@ Haszno Score: **79**/100
 
 ## Veselá veda Slovensko o.z. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**
 - [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **69**
 - [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **71**
 - [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **71**
-- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **76**
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
 
 ## Welo Global (3)
 

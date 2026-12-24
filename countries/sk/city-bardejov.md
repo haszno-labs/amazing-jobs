@@ -111,9 +111,9 @@ Haszno Score: **64**/100
 
 ## Richard Matušovský (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Hľadáme spoľahlivého pracovníka do skladu s nástupom ihneď](https://haszno.com/hu/allasok/kulso/594877) – Bardejov · **64**
+- [Hľadáme spoľahlivého pracovníka do skladu s nástupom ihneď](https://haszno.com/hu/allasok/kulso/594877) – Bardejov · **60**
 
 ## RIKOMA s. r. o. (1)
 

@@ -6,9 +6,9 @@
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Részmunkaidős virágkötő](https://haszno.com/hu/allasok/kulso/484017) – Budapest · **73**
+- [Részmunkaidős virágkötő](https://haszno.com/hu/allasok/kulso/484017) – Budapest · **71**
 
 ## Agroprodukt Zrt. (1)
 

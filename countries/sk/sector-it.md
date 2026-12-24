@@ -1,18 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-514 open jobs · 233 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+514 open jobs · 233 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
-- [Finančný analytik/finančná analytička so zameraním na Power BI](https://haszno.com/hu/allasok/kulso/641137) – Talent Solutions, s.r.o. – Bratislava · **86** · 🆕
-- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Manuvia, a. s. – Slovakia · **70** · 🆕
-- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Manuvia, a. s. – Žilina · **78** · 🆕
-- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Manuvia, a. s. – Slovakia · **68** · 🆕
-- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – GOPAS SR, a.s. – Dr. Vladimíra Clementisa, Bratislava · **79** · 🆕
-- [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – BTCS Slovakia s. r. o. – Bottova 1, Bratislava · **78** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -65,11 +59,11 @@ Haszno Score: **79**/100
 
 ## Aliter Technologies, a.s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [IT Administrator](https://haszno.com/hu/allasok/kulso/594559) – Bratislava · **68**
 - [ICT Consultant ( VMware)](https://haszno.com/hu/allasok/kulso/584433) – Bratislava · **76**
-- [Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/576829) – Bratislava · **71**
+- [Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/576829) – Bratislava · **68**
 
 ## Alma Career Slovakia s. r. o. (pôvodne Profesia, spol. s r.o.) (2)
 
@@ -110,9 +104,9 @@ Haszno Score: **62**/100
 
 ## ASBIS SK spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [IT System and security administrator/ka v IT distribúcii](https://haszno.com/hu/allasok/kulso/576556) – Tuhovská, Vajnory, Bratislava · **67**
+- [IT System and security administrator/ka v IT distribúcii](https://haszno.com/hu/allasok/kulso/576556) – Tuhovská, Vajnory, Bratislava · **64**
 
 ## Asseco Central Europe, a.s. (3)
 
@@ -157,9 +151,9 @@ Haszno Score: **76**/100
 
 ## AZOWO s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [QA - Tester / Testerka Aplikácií](https://haszno.com/hu/allasok/kulso/578915) – Mudroňova 20, Bratislava · **71**
+- [QA - Tester / Testerka Aplikácií](https://haszno.com/hu/allasok/kulso/578915) – Mudroňova 20, Bratislava · **68**
 
 ## BairesDev (2)
 
@@ -182,16 +176,16 @@ Haszno Score: **74**/100
 
 ## Binary Confidence s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [SOC Analyst Junior](https://haszno.com/hu/allasok/kulso/576799) – Bottova 2a, Bratislava · **81**
+- [SOC Analyst Junior](https://haszno.com/hu/allasok/kulso/576799) – Bottova 2a, Bratislava · **78**
 
 ## BizLink Industry Slovakia spol. s r. o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [SAP FiCo Consultant](https://haszno.com/hu/allasok/kulso/579031) – Remote work · **75**
-- [AI &amp; Big Data Engineer](https://haszno.com/hu/allasok/kulso/555716) – Slovakia · remote · **78**
+- [AI &amp; Big Data Engineer](https://haszno.com/hu/allasok/kulso/555716) – Slovakia · remote · **76**
 
 ## Bolder Slovakia s. r. o. (2)
 
@@ -208,9 +202,9 @@ Haszno Score: **61**/100
 
 ## Bratislavské centrum služieb (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [IT špecialista\*ka/ školiteľ\*ka pre mestské organizácie](https://haszno.com/hu/allasok/kulso/548605) – Miletičova 21, Bratislava · **72**
+- [IT špecialista\*ka/ školiteľ\*ka pre mestské organizácie](https://haszno.com/hu/allasok/kulso/548605) – Miletičova 21, Bratislava · **70**
 
 ## Brightpick s. r. o. (1)
 
@@ -228,7 +222,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **73**/100
 
-- [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – Bottova 1, Bratislava · **78** · 🆕
+- [Senior Developer - Digital Wealth &amp; Brokerage](https://haszno.com/hu/allasok/kulso/639179) – Bottova 1, Bratislava · **78**
 - [Senior Python Developer – Quantitative Trading Systems](https://haszno.com/hu/allasok/kulso/585727) – Bottova, Bratislava · **71**
 - [Senior Custody Developer (office 3 days a week)](https://haszno.com/hu/allasok/kulso/576832) – Bottova 1, Bratislava · **71**
 - [Senior IT Workplace Support Engineer](https://haszno.com/hu/allasok/kulso/576774) – Bottova 1/1, Bratislava · **71**
@@ -242,14 +236,14 @@ Haszno Score: **77**/100
 
 ## Caterpillar Slovakia, s. r. o. (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Mobile Automation Test Engineer](https://haszno.com/hu/allasok/kulso/633595) – Košice · **76**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/595202) – Košice · **67**
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/595115) – Košice · **71**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/595115) – Košice · **67**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/582496) – Košice · **71**
 - [Business Intelligence Analyst - PowerBI and Tableau](https://haszno.com/hu/allasok/kulso/555878) – Košice · **71**
-- [Senior Automation Test Engineer](https://haszno.com/hu/allasok/kulso/552739) – Košice · **76**
+- [Senior Automation Test Engineer](https://haszno.com/hu/allasok/kulso/552739) – Košice · **74**
 
 ## Centila, s. r. o. (1)
 
@@ -391,7 +385,7 @@ Haszno Score: **82**/100
 - [Principal Python Engineer](https://haszno.com/hu/allasok/kulso/545206) – Bratislava · **79**
 - [AI SERVICES - Senior DevOps Engineer in Košice](https://haszno.com/hu/allasok/kulso/545053) – Košice · **80**
 - [AI SERVICES - Senior DevOps Engineer in Bratislava](https://haszno.com/hu/allasok/kulso/545052) – Bratislava · **80**
-- [SAP Change &amp; Transformation Manager](https://haszno.com/hu/allasok/kulso/544836) – Bratislava · **86**
+- [SAP Change &amp; Transformation Manager](https://haszno.com/hu/allasok/kulso/544836) – Bratislava · **84**
 
 ## DHA a.s. (1)
 
@@ -476,18 +470,18 @@ Haszno Score: **73**/100
 
 ## Erste Digital GmbH (19)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Student Part-time Software Engineer (all humans) \#java \#payments](https://haszno.com/hu/allasok/kulso/595036) – Košice · **67**
-- [Data Engineer (Controlling &amp; Management Reporting) (all humans)](https://haszno.com/hu/allasok/kulso/595035) – Bratislava · **67**
-- [Senior Platform Engineer – Citrix (SRE &amp; Reliability Focus) (all humans)](https://haszno.com/hu/allasok/kulso/595034) – Bratislava · **67**
-- [Site Reliability Engineer (SRE) - Oracle Database Platform (all humans)](https://haszno.com/hu/allasok/kulso/595033) – Bratislava · **67**
-- [Site Reliability Engineer (SRE) - Open Source Databases (all humans)](https://haszno.com/hu/allasok/kulso/595032) – Bratislava · **67**
-- [Backup Platform SRE Engineer (all humans)](https://haszno.com/hu/allasok/kulso/595031) – Bratislava · **67**
-- [Site Reliability Engineer (SRE) - Oracle Database Platform (all humans)](https://haszno.com/hu/allasok/kulso/595030) – Košice · **67**
-- [Site Reliability Engineer (SRE) - Open Source Databases (all humans)](https://haszno.com/hu/allasok/kulso/595029) – Košice · **67**
-- [Senior DevOps Engineer – Oracle Platform (all humans)](https://haszno.com/hu/allasok/kulso/595028) – Košice · **67**
-- [Senior DevOps Engineer - PostgreSQL Platform (Open Source) (all humans)](https://haszno.com/hu/allasok/kulso/595027) – Košice · **67**
+- [Student Part-time Software Engineer (all humans) \#java \#payments](https://haszno.com/hu/allasok/kulso/595036) – Košice · **63**
+- [Data Engineer (Controlling &amp; Management Reporting) (all humans)](https://haszno.com/hu/allasok/kulso/595035) – Bratislava · **63**
+- [Senior Platform Engineer – Citrix (SRE &amp; Reliability Focus) (all humans)](https://haszno.com/hu/allasok/kulso/595034) – Bratislava · **63**
+- [Site Reliability Engineer (SRE) - Oracle Database Platform (all humans)](https://haszno.com/hu/allasok/kulso/595033) – Bratislava · **63**
+- [Site Reliability Engineer (SRE) - Open Source Databases (all humans)](https://haszno.com/hu/allasok/kulso/595032) – Bratislava · **63**
+- [Backup Platform SRE Engineer (all humans)](https://haszno.com/hu/allasok/kulso/595031) – Bratislava · **63**
+- [Site Reliability Engineer (SRE) - Oracle Database Platform (all humans)](https://haszno.com/hu/allasok/kulso/595030) – Košice · **63**
+- [Site Reliability Engineer (SRE) - Open Source Databases (all humans)](https://haszno.com/hu/allasok/kulso/595029) – Košice · **63**
+- [Senior DevOps Engineer – Oracle Platform (all humans)](https://haszno.com/hu/allasok/kulso/595028) – Košice · **63**
+- [Senior DevOps Engineer - PostgreSQL Platform (Open Source) (all humans)](https://haszno.com/hu/allasok/kulso/595027) – Košice · **63**
 - [Senior DevOps Engineer – Oracle Platform (all humans)](https://haszno.com/hu/allasok/kulso/592481) – Bratislava, Bratislavský kraj · **67**
 - [Senior Full Stack Software Engineer (all humans)](https://haszno.com/hu/allasok/kulso/592283) – Bratislava, Bratislavský kraj · **67**
 - [IT Operations Specialist (all humans)](https://haszno.com/hu/allasok/kulso/592278) – Košice, Košický kraj · **67**
@@ -508,7 +502,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **61**/100
 
-- [Global Web Producer (m/f/n)](https://haszno.com/hu/allasok/kulso/594924) – Bratislava · **59**
+- [Global Web Producer (m/f/n)](https://haszno.com/hu/allasok/kulso/594924) – Bratislava · **55**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594755) – Košice · **59**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594744) – Bratislava · **59**
 - [Cybersecurity Enthusiast Wanted! (m/f/n)](https://haszno.com/hu/allasok/kulso/594743) – Žilina · **59**
@@ -526,7 +520,7 @@ Haszno Score: **61**/100
 - [Senior C++ Software Developer with Python (m/f/n)](https://haszno.com/hu/allasok/kulso/566116) – Bratislava · **62**
 - [Experienced C++ Software Engineer - Linux &amp; Security (m/f/n)](https://haszno.com/hu/allasok/kulso/556708) – Bratislava · **62**
 - [Agile Test Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/555312) – Bratislava · **59**
-- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **73**
+- [Frontend Developer (m/f/n)](https://haszno.com/hu/allasok/kulso/552201) – Bratislava · **71**
 - [Software Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/548243) – Bratislava · **64**
 - [Java Streaming Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/546543) – Bratislava · **64**
 
@@ -591,9 +585,9 @@ Haszno Score: **82**/100
 
 ## Fpt Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Fullstack Developer (React / Python / SQL / Snowflake) (m/f/d)](https://haszno.com/hu/allasok/kulso/554503) – Košice · **70**
+- [Fullstack Developer (React / Python / SQL / Snowflake) (m/f/d)](https://haszno.com/hu/allasok/kulso/554503) – Košice · **68**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (4)
 
@@ -636,9 +630,9 @@ Haszno Score: **76**/100
 
 ## GoodCall Slovakia s.r.o (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [IT Security Specialist \| Cyber Security &amp; GRC](https://haszno.com/hu/allasok/kulso/554060) – Bratislava · **84**
+- [IT Security Specialist \| Cyber Security &amp; GRC](https://haszno.com/hu/allasok/kulso/554060) – Bratislava · **82**
 
 ## GoodWill Recruitment, s.r.o. (3)
 
@@ -652,7 +646,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **79**/100
 
-- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – Dr. Vladimíra Clementisa, Bratislava · **79** · 🆕
+- [IT technik](https://haszno.com/hu/allasok/kulso/639180) – Dr. Vladimíra Clementisa, Bratislava · **79**
 
 ## Grafton Slovakia s.r.o. (5)
 
@@ -666,9 +660,9 @@ Haszno Score: **82**/100
 
 ## Greyson Consulting s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Medior IT Analytik](https://haszno.com/hu/allasok/kulso/576579) – Bratislava · **77**
+- [Medior IT Analytik](https://haszno.com/hu/allasok/kulso/576579) – Bratislava · **74**
 
 ## GrowMind, a.s. (1)
 
@@ -693,7 +687,7 @@ Haszno Score: **76**/100
 - [Expert Data Engineer (m/f)](https://haszno.com/hu/allasok/kulso/567093) – Bratislava · **72**
 - [SAP FI consultant (m/f)](https://haszno.com/hu/allasok/kulso/567007) – Bratislava · **76**
 - [Senior Pricing Data Analyst (m/f)](https://haszno.com/hu/allasok/kulso/562252) – Bratislava · **74**
-- [Software Developer SAP Platform (m/f)](https://haszno.com/hu/allasok/kulso/556470) – Bratislava · **74**
+- [Software Developer SAP Platform (m/f)](https://haszno.com/hu/allasok/kulso/556470) – Bratislava · **72**
 - [Senior SAP Consultant OtC (m/f)](https://haszno.com/hu/allasok/kulso/550031) – Bratislava · **78**
 - [Senior Data Engineer / Solutions Architect (m/f)](https://haszno.com/hu/allasok/kulso/549723) – Bratislava · **76**
 - [Sr BI Developer (m/f)](https://haszno.com/hu/allasok/kulso/548771) – Bratislava · **78**
@@ -739,16 +733,16 @@ Haszno Score: **81**/100
 
 ## Innovatrics, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Head of IT](https://haszno.com/hu/allasok/kulso/587860) – Biometrics House, Jurská, Bratislava · **77**
-- [Linux System Administrator](https://haszno.com/hu/allasok/kulso/552582) – Biometrics House, Jurská, Bratislava · **86**
+- [Linux System Administrator](https://haszno.com/hu/allasok/kulso/552582) – Biometrics House, Jurská, Bratislava · **84**
 
 ## Inphinity s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Test Automation Engineer (TypeScript)](https://haszno.com/hu/allasok/kulso/594949) – Slovakia · remote · **64**
+- [Test Automation Engineer (TypeScript)](https://haszno.com/hu/allasok/kulso/594949) – Slovakia · remote · **60**
 
 ## Intercable Automotive Solutions Slovakia s. r. o. (1)
 
@@ -833,10 +827,10 @@ Haszno Score: **82**/100
 
 ## Lear Corporation (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Plavecký Štvrtok · **69**
-- [IT Specialist](https://haszno.com/hu/allasok/kulso/575441) – Plavecký Štvrtok · **72**
+- [IT Specialist](https://haszno.com/hu/allasok/kulso/575441) – Plavecký Štvrtok · **69**
 
 ## LEKOS - Internet a televízia (1)
 
@@ -893,12 +887,12 @@ Haszno Score: **71**/100
 
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - /m/ž/](https://haszno.com/hu/allasok/kulso/576316) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **74**
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/576314) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
-- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - m/ž](https://haszno.com/hu/allasok/kulso/555719) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **76**
-- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/555718) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **76**
+- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - m/ž](https://haszno.com/hu/allasok/kulso/555719) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **74**
+- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/555718) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 
@@ -912,9 +906,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **70** · 🆕
-- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Žilina · **78** · 🆕
-- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **68** · 🆕
+- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **70**
+- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Žilina · **78**
+- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **68**
 - [Technical Lead (m/f) -JAVA 8-21, React, Azure/AWS -GLOBAL project](https://haszno.com/hu/allasok/kulso/545784) – Bratislava · **69**
 - [Senior Specialist Client Services (m/f) - SCCM, MS Intune, M365](https://haszno.com/hu/allasok/kulso/545205) – Bratislava · **73**
 - [IT technik pre monitoring (m/ž)](https://haszno.com/hu/allasok/kulso/545061) – Bratislava · **76**
@@ -981,9 +975,9 @@ Haszno Score: **82**/100
 
 ## Ministerstvo vnútra SR (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Špecialista kybernetickej bezpečnosti - CSIRT (Kybernetická bezpečnosť/Cybersecurity)](https://haszno.com/hu/allasok/kulso/595093) – Pribinova 2, Bratislava · **67**
+- [Špecialista kybernetickej bezpečnosti - CSIRT (Kybernetická bezpečnosť/Cybersecurity)](https://haszno.com/hu/allasok/kulso/595093) – Pribinova 2, Bratislava · **63**
 
 ## Motherson SAS Automotive Systems and Technologies Slovakia s.r.o. (1)
 
@@ -1057,9 +1051,9 @@ Haszno Score: **77**/100
 
 ## Nokia Slovakia, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Software Development Intern\: Network Infrastructure &amp; IP Networks (m/f)](https://haszno.com/hu/allasok/kulso/576854) – Bratislava · **65**
+- [Software Development Intern\: Network Infrastructure &amp; IP Networks (m/f)](https://haszno.com/hu/allasok/kulso/576854) – Bratislava · **62**
 
 ## NonStop Consulting Ltd (9)
 
@@ -1092,9 +1086,9 @@ Haszno Score: **76**/100
 
 ## Offer experts s. r. o. (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Administrátor Microsoft Intune – iOS a Android](https://haszno.com/hu/allasok/kulso/594842) – Slovakia · remote · **71**
+- [Administrátor Microsoft Intune – iOS a Android](https://haszno.com/hu/allasok/kulso/594842) – Slovakia · remote · **67**
 - [IT systémový administrátor/konzultant/ka](https://haszno.com/hu/allasok/kulso/594473) – Slovakia · remote · **73**
 - [IT vmware konzultant/ka](https://haszno.com/hu/allasok/kulso/588475) – Bratislava · **73**
 - [IT Security Specialist / Consultant](https://haszno.com/hu/allasok/kulso/588346) – Bratislava · **71**
@@ -1193,7 +1187,7 @@ Haszno Score: **74**/100
 - [Automatizovaný tester/ka (kontrakt)](https://haszno.com/hu/allasok/kulso/591798) – Bratislava · **73**
 - [Python Engineer Senior](https://haszno.com/hu/allasok/kulso/591018) – Bratislava · **75**
 - [IT Support Administrátor (Linux)](https://haszno.com/hu/allasok/kulso/578904) – Bratislava · **74**
-- [IT Analytik RestAPI](https://haszno.com/hu/allasok/kulso/576879) – Bratislava · **74**
+- [IT Analytik RestAPI](https://haszno.com/hu/allasok/kulso/576879) – Bratislava · **71**
 - [ABAP Developer/ka](https://haszno.com/hu/allasok/kulso/576351) – Bratislava · **74**
 - [Security Architect](https://haszno.com/hu/allasok/kulso/574807) – Bratislava · **72**
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/567040) – Bratislava · **78**
@@ -1234,7 +1228,7 @@ Haszno Score: **70**/100
 - [IT Support / 2nd Level](https://haszno.com/hu/allasok/kulso/596018) – Remote work · **66**
 - [Product Owner Credit Card Processing Platform Infrastructure and Security Operations](https://haszno.com/hu/allasok/kulso/590248) – Nitra · **72**
 - [Penetration Tester - Junior (m/f/d)](https://haszno.com/hu/allasok/kulso/587133) – Remote work · **67**
-- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **75**
+- [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **73**
 
 ## Raiffeisen Processing Centre (RPC) (3)
 
@@ -1301,17 +1295,17 @@ Haszno Score: **71**/100
 
 ## Siemens Healthcare s. r. o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Microsoft365 Cybersecurity Expert (f/m/d) - Hybrid - Bratislava/Košice](https://haszno.com/hu/allasok/kulso/594954) – Remote work · **61**
+- [Microsoft365 Cybersecurity Expert (f/m/d) - Hybrid - Bratislava/Košice](https://haszno.com/hu/allasok/kulso/594954) – Remote work · **57**
 - [DevOps Cloud Engineer for Smart Remote Services (m/f/d) - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/588184) – Remote work · **61**
 - [Medior ServiceNow Developer (m/f/d) - Hybrid - Bratislava/Žilina/Košice/Budapešť](https://haszno.com/hu/allasok/kulso/567272) – Remote work · **64**
 
 ## Siemens Slovensko (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Tester (ž/m)](https://haszno.com/hu/allasok/kulso/555872) – Žilina · **64**
+- [Tester (ž/m)](https://haszno.com/hu/allasok/kulso/555872) – Žilina · **62**
 
 ## SIMMONS Slovakia, s. r. o. (1)
 
@@ -1386,9 +1380,9 @@ Haszno Score: **60**/100
 
 ## SOFTIP, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Junior IT Support \| Podpora koncových používateľov](https://haszno.com/hu/allasok/kulso/594668) – Harmanec · **72**
+- [Junior IT Support \| Podpora koncových používateľov](https://haszno.com/hu/allasok/kulso/594668) – Harmanec · **68**
 
 ## SOITRON, s.r.o. (3)
 
@@ -1456,15 +1450,15 @@ Haszno Score: **71**/100
 
 ## Swiss Re (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **71**
+- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **67**
 - [Lead Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/592632) – Twin City B, Mlynské nivy, Bratislava · **75**
 - [Data Engineer / Group Sustainability/](https://haszno.com/hu/allasok/kulso/585152) – Twin City B, Mlynské nivy, Bratislava · **75**
 - [Technical Architect](https://haszno.com/hu/allasok/kulso/582016) – Twin City B, Mlynské nivy, Bratislava · **73**
-- [Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/576835) – Twin City B, Mlynské nivy, Bratislava · **74**
-- [Kubernetes Platform Engineer](https://haszno.com/hu/allasok/kulso/576486) – Twin City B, Mlynské nivy, Bratislava · **74**
-- [Cloud Engineer - Managed Application Platform](https://haszno.com/hu/allasok/kulso/567046) – Twin City B, Mlynské nivy, Bratislava · **78**
+- [Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/576835) – Twin City B, Mlynské nivy, Bratislava · **71**
+- [Kubernetes Platform Engineer](https://haszno.com/hu/allasok/kulso/576486) – Twin City B, Mlynské nivy, Bratislava · **71**
+- [Cloud Engineer - Managed Application Platform](https://haszno.com/hu/allasok/kulso/567046) – Twin City B, Mlynské nivy, Bratislava · **75**
 - [IT Resilience Technical Engineer (Hybrid option)](https://haszno.com/hu/allasok/kulso/557846) – Mlynské nivy 12, Bratislava · **75**
 
 ## SYNOT Games SK s. r. o. (2)
@@ -1484,10 +1478,10 @@ Haszno Score: **82**/100
 
 Haszno Score: **83**/100
 
-- [Finančný analytik/finančná analytička so zameraním na Power BI](https://haszno.com/hu/allasok/kulso/641137) – Bratislava · **86** · 🆕
+- [Finančný analytik/finančná analytička so zameraním na Power BI](https://haszno.com/hu/allasok/kulso/641137) – Bratislava · **86**
 - [Penetration Tester – Full Environment Testing](https://haszno.com/hu/allasok/kulso/592612) – District Nitra · **81**
 - [Lead Java Developer (Spring Boot, React)](https://haszno.com/hu/allasok/kulso/588029) – Bratislava · **77**
-- [Java Engineering Team Lead (Bratislava, German B2)](https://haszno.com/hu/allasok/kulso/576629) – Bratislava · **86**
+- [Java Engineering Team Lead (Bratislava, German B2)](https://haszno.com/hu/allasok/kulso/576629) – Bratislava · **83**
 - [SCCM / Intune Administrator (Windows Client)](https://haszno.com/hu/allasok/kulso/567301) – Bratislava · **86**
 
 ## Tatra banka, a.s. (7)
@@ -1496,7 +1490,7 @@ Haszno Score: **80**/100
 
 - [Senior Backend Developer (M/Ž) (Java / Quarkus / JBoss / AWS)](https://haszno.com/hu/allasok/kulso/594754) – Bratislava · **79**
 - [Scrum Master (M/Ž) s focusom na Delivery](https://haszno.com/hu/allasok/kulso/585645) – Bratislava · **77**
-- [Fullstack Developer (M/Ž) (Angular + Java)](https://haszno.com/hu/allasok/kulso/575445) – Bratislava · **80**
+- [Fullstack Developer (M/Ž) (Angular + Java)](https://haszno.com/hu/allasok/kulso/575445) – Bratislava · **77**
 - [Senior Backend Developer (M/Ž) (Java / Quarkus / JBoss / AWS)](https://haszno.com/hu/allasok/kulso/575053) – Bratislava · **82**
 - [Senior Backend Developer / Analytik pre digitálne kanály Tatra banky (M/Ž)](https://haszno.com/hu/allasok/kulso/575045) – Bratislava · **82**
 - [Senior IT architekt (M/Ž)](https://haszno.com/hu/allasok/kulso/555314) – Bratislava · **77**
@@ -1510,16 +1504,16 @@ Haszno Score: **75**/100
 
 ## TECHNOGYM E.E., s. r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [IT Technician/IT technik (m/ž)](https://haszno.com/hu/allasok/kulso/556336) – Malý Krtíš · **74**
+- [IT Technician/IT technik (m/ž)](https://haszno.com/hu/allasok/kulso/556336) – Malý Krtíš · **72**
 
 ## TESCO STORES SR, a.s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **70**
-- [Špecialista/Ka Predaja TESCO Mobile pre Tesco Zlaté Piesky](https://haszno.com/hu/allasok/kulso/576493) – Bratislava · **70**
+- [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **67**
+- [Špecialista/Ka Predaja TESCO Mobile pre Tesco Zlaté Piesky](https://haszno.com/hu/allasok/kulso/576493) – Bratislava · **67**
 - [Špecialista/ka predaja TESCO MOBILE pre Tesco Trnava](https://haszno.com/hu/allasok/kulso/556922) – Trnava · **70**
 
 ## TH SOFT, s.r.o. (1)
@@ -1556,10 +1550,10 @@ Haszno Score: **70**/100
 
 ## UNIQA (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [IT Administrátor/ka – Senior](https://haszno.com/hu/allasok/kulso/575739) – Krasovského 3986/15, Petržalka, Bratislava · **69**
-- [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **76**
+- [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **74**
 
 ## UNIQA CZ (1)
 
@@ -1582,17 +1576,17 @@ Haszno Score: **73**/100
 
 ## Unlimit Recruitment, s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [IT Security Specialist s nemčinou (m/ž)](https://haszno.com/hu/allasok/kulso/594910) – Bratislava · **79**
+- [IT Security Specialist s nemčinou (m/ž)](https://haszno.com/hu/allasok/kulso/594910) – Bratislava · **75**
 - [Backup &amp; Recovery Engineer – Platform SRE](https://haszno.com/hu/allasok/kulso/588447) – Bratislava · **79**
 - [Cyber Security Analyst – SOC &amp; Threat Hunting](https://haszno.com/hu/allasok/kulso/580669) – Bratislava · **79**
 
 ## valYOU s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Účtovanie ťa baví, rutina nie? Poď k nám. Menej faktúr, viac vplyvu ako funguje ERP.](https://haszno.com/hu/allasok/kulso/594965) – Bratislava IV · **66**
+- [Účtovanie ťa baví, rutina nie? Poď k nám. Menej faktúr, viac vplyvu ako funguje ERP.](https://haszno.com/hu/allasok/kulso/594965) – Bratislava IV · **62**
 
 ## VEDOS, s.r.o. (1)
 
@@ -1615,13 +1609,13 @@ Haszno Score: **56**/100
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (5)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Senior Kubernetes Systems Engineer - m/ž](https://haszno.com/hu/allasok/kulso/555478) – Slovakia · remote · **77**
-- [Cloud Monitoring DevOps - m/ž](https://haszno.com/hu/allasok/kulso/553562) – Slovakia · remote · **82**
-- [Cloud inžinier so zameraním na AWS Landing Zone/Networking - m/ž](https://haszno.com/hu/allasok/kulso/553561) – Slovakia · remote · **84**
-- [Senior OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/553435) – Slovakia · remote · **84**
-- [Expert OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/552750) – Slovakia · remote · **86**
+- [Cloud Monitoring DevOps - m/ž](https://haszno.com/hu/allasok/kulso/553562) – Slovakia · remote · **80**
+- [Cloud inžinier so zameraním na AWS Landing Zone/Networking - m/ž](https://haszno.com/hu/allasok/kulso/553561) – Slovakia · remote · **82**
+- [Senior OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/553435) – Slovakia · remote · **82**
+- [Expert OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/552750) – Slovakia · remote · **84**
 
 ## Všeobecná zdravotná poisťovňa, a. s. (1)
 
@@ -1639,9 +1633,9 @@ Haszno Score: **78**/100
 
 ## YMS, a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [IT Biznis Analytik/Analytička](https://haszno.com/hu/allasok/kulso/594943) – Hornopotočná 1, Trnava · **77**
+- [IT Biznis Analytik/Analytička](https://haszno.com/hu/allasok/kulso/594943) – Hornopotočná 1, Trnava · **73**
 - [IT projektový manažér (m/ž)](https://haszno.com/hu/allasok/kulso/588054) – Trnava · **77**
 
 ## Zbor väzenskej a justičnej stráže (1)

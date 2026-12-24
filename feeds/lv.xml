@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T13:11:39.057Z</updated>
+  <updated>2026-12-24T02:54:58.489Z</updated>
+  <entry>
+    <title>Legal Counsel – Revpanda</title>
+    <id>https://haszno.com/hu/allasok/kulso/647988</id>
+    <link href="https://haszno.com/hu/allasok/kulso/647988"/>
+    <published>2026-12-23T21:27:43.000Z</published>
+    <updated>2026-12-23T21:27:43.000Z</updated>
+    <summary>Latvia · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>Ēku un apsaimniekojamās teritorijas pārzinis – Reģ. Nr. 90009115622</title>
     <id>https://haszno.com/hu/allasok/kulso/635964</id>
@@ -397,13 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-22T00:00:00.000Z</updated>
     <summary>Jūrmala · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>Speciālais pedagogs – Reģ. Nr. 90009118031</title>
-    <id>https://haszno.com/hu/allasok/kulso/635915</id>
-    <link href="https://haszno.com/hu/allasok/kulso/635915"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Ozolnieki · Haszno Score 62/100</summary>
   </entry>
 </feed>

@@ -1,20 +1,20 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-27 open jobs · 19 companies · Haszno Score 77/100
+27 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ALPHA Slovakia s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/576848) – Bánovce nad Bebravou · **74**
+- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/576848) – Bánovce nad Bebravou · **71**
 
 ## Arcos FM SK, s.r.o. (Saller Group) (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Správca budov/spolupracovník Facility managementu (m/ž)](https://haszno.com/hu/allasok/kulso/552588) – Toryská 5, Košice - mestská časť Západ · **82**
+- [Správca budov/spolupracovník Facility managementu (m/ž)](https://haszno.com/hu/allasok/kulso/552588) – Toryská 5, Košice - mestská časť Západ · **80**
 
 ## BAM - EKO a.s. (1)
 
@@ -72,9 +72,9 @@ Haszno Score: **82**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Property/facility manager s technickým záberom](https://haszno.com/hu/allasok/kulso/594918) – Bratislava · **79**
+- [Property/facility manager s technickým záberom](https://haszno.com/hu/allasok/kulso/594918) – Bratislava · **75**
 - [Vedúci/Vedúca pobočky \| Facility Management](https://haszno.com/hu/allasok/kulso/588090) – Prešovský kraj, Košický kraj · **79**
 
 ## PERSONALITY, s.r.o. (1)

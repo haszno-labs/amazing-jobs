@@ -1,12 +1,8 @@
 # Petržalka · Slovakia – Szlovákia
 
-124 open jobs · 80 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+124 open jobs · 80 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – REHAU Industries s.r.o. – Kopčianska 82a, Petržalka · **80** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -22,9 +18,9 @@ Haszno Score: **60**/100
 
 ## AGEL SK a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Pracovná ponuka pre skladníka/skladníčku - AGEL Lab, Bratislava](https://haszno.com/hu/allasok/kulso/595056) – AGEL LAB, Údernícka, Petržalka · **79**
+- [Pracovná ponuka pre skladníka/skladníčku - AGEL Lab, Bratislava](https://haszno.com/hu/allasok/kulso/595056) – AGEL LAB, Údernícka, Petržalka · **75**
 - [Staňte sa súčasťou nášho tímu ako lekár/lekárka pre genetickú ambulanciu - AGEL Gen, Bratislava](https://haszno.com/hu/allasok/kulso/578317) – AGEL LAB, Údernícka, Petržalka · **84**
 
 ## AGEM COMPUTERS, spol. s r.o. (1)
@@ -35,9 +31,9 @@ Haszno Score: **66**/100
 
 ## ATALIAN SK s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Vodár / Kúrenár / Inštalatér - Bratislava](https://haszno.com/hu/allasok/kulso/576817) – Einsteinova, Petržalka · **72**
+- [Vodár / Kúrenár / Inštalatér - Bratislava](https://haszno.com/hu/allasok/kulso/576817) – Einsteinova, Petržalka · **69**
 - [Upratovač - Bratislava](https://haszno.com/hu/allasok/kulso/565657) – Einsteinova, Petržalka · **70**
 
 ## ATRON s.r.o. (1)
@@ -80,9 +76,9 @@ Haszno Score: **77**/100
 
 ## BAVARIA Bratislava s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Predajca/Predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/595069) – Panónska cesta, Petržalka · **66**
+- [Predajca/Predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/595069) – Panónska cesta, Petržalka · **62**
 
 ## Bilingválne gymnázium C. S. LEWISA (1)
 
@@ -98,9 +94,9 @@ Haszno Score: **79**/100
 
 ## Bystrá škôlka s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Učiteľka v súkromnej MŠ / Petržalka](https://haszno.com/hu/allasok/kulso/576816) – Petržalka · **69**
+- [Učiteľka v súkromnej MŠ / Petržalka](https://haszno.com/hu/allasok/kulso/576816) – Petržalka · **66**
 
 ## Bytový podnik Petržalka s.r.o. (1)
 
@@ -202,9 +198,9 @@ Haszno Score: **71**/100
 
 ## HBK Metal k. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Zvárač/zváračka so skúsenosťami - posilni náš tím odborníkov](https://haszno.com/hu/allasok/kulso/576841) – Gogoľova 18, Petržalka · **67**
+- [Zvárač/zváračka so skúsenosťami - posilni náš tím odborníkov](https://haszno.com/hu/allasok/kulso/576841) – Gogoľova 18, Petržalka · **64**
 
 ## IMPA Bratislava, a.s. (1)
 
@@ -234,7 +230,7 @@ Haszno Score: **78**/100
 - [Relationship Manager - banking](https://haszno.com/hu/allasok/kulso/578878) – Digital Park, Einsteinova, Petržalka · **76**
 - [Senior Travel Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/578333) – Digital Park I, Petržalka · **82**
 - [Treasury Manager](https://haszno.com/hu/allasok/kulso/574842) – Digital Park, Einsteinova, Petržalka · **76**
-- [Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/555896) – Digital Park I, Petržalka · **82**
+- [Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/555896) – Digital Park I, Petržalka · **80**
 
 ## Invest Ness s. r. o. (1)
 
@@ -306,11 +302,11 @@ Haszno Score: **74**/100
 
 ## Mestská časť Bratislava-Petržalka (7)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Terénny sociálny pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/609148) – Petržalka · **74**
 - [Montážny technik zabezpečovacej techniky (m/ž)](https://haszno.com/hu/allasok/kulso/588416) – Petržalka · **71**
-- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **69**
+- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **65**
 - [Učiteľ/ka Materská škola Lietavská 1 alebo Lachova 31](https://haszno.com/hu/allasok/kulso/581920) – Petržalka · **69**
 - [Učiteľ/ka Materská škola Ševčenkova 35 - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/567162) – Petržalka · **72**
 - [Učiteľ/ka Materská škola Ševčenkova 35](https://haszno.com/hu/allasok/kulso/567160) – Petržalka · **72**
@@ -381,7 +377,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – Kopčianska 82a, Petržalka · **80** · 🆕
+- [Referent/ka logistiky a administratívy - recepcia](https://haszno.com/hu/allasok/kulso/639177) – Kopčianska 82a, Petržalka · **80**
 - [Technická podpora predaja/projektantov/ky pre oblasť TZB](https://haszno.com/hu/allasok/kulso/623064) – Kopčianska 82a, Petržalka · **84**
 
 ## SALESIANER MIETTEX s. r. o. (4)
@@ -431,9 +427,9 @@ Haszno Score: **77**/100
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Bratislava Petržalka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594987) – Petržalka · **79**
+- [Bratislava Petržalka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594987) – Petržalka · **75**
 
 ## Spojená škola, Pankúchova 6, Bratislava (1)
 
@@ -462,9 +458,9 @@ Haszno Score: **66**/100
 
 ## Stredná odborná škola (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Učiteľ/učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575428) – Farského, Petržalka · **67**
+- [Učiteľ/učiteľka anglického jazyka](https://haszno.com/hu/allasok/kulso/575428) – Farského, Petržalka · **64**
 
 ## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (2)
 
@@ -497,7 +493,7 @@ Haszno Score: **72**/100
 
 - [AML/Sanctions Manager](https://haszno.com/hu/allasok/kulso/579442) – Krasovského 15, Petržalka · **69**
 - [Pension Product Development Manager SK](https://haszno.com/hu/allasok/kulso/556838) – Krasovského 15, Petržalka · **72**
-- [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **76**
+- [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **74**
 
 ## Veolia Energia Slovensko, a. s. (3)
 
@@ -509,10 +505,10 @@ Haszno Score: **75**/100
 
 ## VERMONT Services Slovakia s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Asistent/ka predaja Karl Lagerfeld Aupark](https://haszno.com/hu/allasok/kulso/552745) – Einsteinova, Petržalka · **74**
-- [Asistent/ka predaja Camel Active Aupark](https://haszno.com/hu/allasok/kulso/552743) – Einsteinova, Petržalka · **74**
+- [Asistent/ka predaja Karl Lagerfeld Aupark](https://haszno.com/hu/allasok/kulso/552745) – Einsteinova, Petržalka · **72**
+- [Asistent/ka predaja Camel Active Aupark](https://haszno.com/hu/allasok/kulso/552743) – Einsteinova, Petržalka · **72**
 
 ## Viera - Láska - Nádej, o.z. (1)
 
@@ -522,9 +518,9 @@ Haszno Score: **65**/100
 
 ## Základná škola, Pankúchova 4, Bratislava (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/554203) – Základná škola Pankúchova 4, Pankúchova, Petržalka · **62**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/554203) – Základná škola Pankúchova 4, Pankúchova, Petržalka · **60**
 
 ## Zemegula, s.r.o. (1)
 

@@ -6,9 +6,9 @@
 
 ## agere, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Zdravotná sestra v ADOS](https://haszno.com/hu/allasok/kulso/594878) – Zlaté Moravce · **64**
+- [Zdravotná sestra v ADOS](https://haszno.com/hu/allasok/kulso/594878) – Zlaté Moravce · **60**
 
 ## ARRIVA (1)
 
@@ -36,16 +36,16 @@ Haszno Score: **68**/100
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Lisiar/ka](https://haszno.com/hu/allasok/kulso/578928) – Továrenská 54, Zlaté Moravce · **76**
+- [Lisiar/ka](https://haszno.com/hu/allasok/kulso/578928) – Továrenská 54, Zlaté Moravce · **73**
 - [Nástrojár senior/ka](https://haszno.com/hu/allasok/kulso/578925) – Továrenská 54, Zlaté Moravce · **75**
 
 ## ELYTS Services s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Operátor / nastavovač transferových lisov (m/ž)](https://haszno.com/hu/allasok/kulso/553758) – Zlaté Moravce · **74**
+- [Operátor / nastavovač transferových lisov (m/ž)](https://haszno.com/hu/allasok/kulso/553758) – Zlaté Moravce · **72**
 
 ## Estamp Slovakia s.r.o. (2)
 
@@ -100,9 +100,9 @@ Haszno Score: **80**/100
 
 ## NOVOPRINT SLOVENSKO s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **72**
+- [Knihár / Knihárka - polygrafický priemysel](https://haszno.com/hu/allasok/kulso/594881) – Robotnícka 4, Zlaté Moravce · **68**
 
 ## Sika Automotive Slovakia s.r.o. (1)
 

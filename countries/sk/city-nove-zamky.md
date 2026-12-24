@@ -124,9 +124,9 @@ Haszno Score: **69**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Farmaceut/ka - Nové Zámky](https://haszno.com/hu/allasok/kulso/595138) – Nové Zámky · **71**
+- [Farmaceut/ka - Nové Zámky](https://haszno.com/hu/allasok/kulso/595138) – Nové Zámky · **67**
 
 ## MAN Truck &amp; Bus Slovakia s.r.o. (1)
 
@@ -142,9 +142,9 @@ Haszno Score: **77**/100
 
 ## MEMOLAK s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Technológ](https://haszno.com/hu/allasok/kulso/594741) – Nové Zámky · **72**
+- [Technológ](https://haszno.com/hu/allasok/kulso/594741) – Nové Zámky · **68**
 
 ## MENSAJERO s. r. o. (1)
 
@@ -198,10 +198,10 @@ Haszno Score: **74**/100
 
 ## OSRAM, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [CNC Frézar / Frézarka](https://haszno.com/hu/allasok/kulso/585728) – Nové Zámky · **77**
-- [Mechanik/mechanička strojov a zariadení – zriaďovač/zriaďovačka](https://haszno.com/hu/allasok/kulso/576860) – Nové Zámky · **80**
+- [Mechanik/mechanička strojov a zariadení – zriaďovač/zriaďovačka](https://haszno.com/hu/allasok/kulso/576860) – Nové Zámky · **77**
 
 ## PEKAREŇ JURAJ OREMUS spol. s r.o. (1)
 
@@ -230,9 +230,9 @@ Haszno Score: **71**/100
 
 ## QUICK TRANS s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Samostatný mechanik/autoelektrikár áut do 3,5 tony m/ž](https://haszno.com/hu/allasok/kulso/576562) – Nové Zámky · **75**
+- [Samostatný mechanik/autoelektrikár áut do 3,5 tony m/ž](https://haszno.com/hu/allasok/kulso/576562) – Nové Zámky · **72**
 
 ## S.R.WELDINGSTEEL (2)
 
@@ -255,11 +255,11 @@ Haszno Score: **70**/100
 
 ## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Špecialista / Špecialistka kvality a systémového manažmentu](https://haszno.com/hu/allasok/kulso/585535) – Nové Zámky · **79**
 - [Obchodný zástupca / Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/585525) – Nové Zámky · **79**
-- [Účtovníčka / účtovník pre medzinárodnú spoločnosť v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/576564) – Nové Zámky · **82**
+- [Účtovníčka / účtovník pre medzinárodnú spoločnosť v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/576564) – Nové Zámky · **79**
 
 ## TEDi Betriebs s.r.o. (1)
 
@@ -275,9 +275,9 @@ Haszno Score: **82**/100
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Staňte sa súčasťou nášho tímu na kontrole kvality - Nové Zámky](https://haszno.com/hu/allasok/kulso/576294) – Nové Zámky · **79**
+- [Staňte sa súčasťou nášho tímu na kontrole kvality - Nové Zámky](https://haszno.com/hu/allasok/kulso/576294) – Nové Zámky · **75**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

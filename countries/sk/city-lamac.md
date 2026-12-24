@@ -1,12 +1,8 @@
 # Lamač · Slovakia – Szlovákia
 
-18 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+18 open jobs · 9 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – SIESTA REAL ESTATE s. r. o. – Borinská 10, Lamač · **65** · 🆕
 
 ## CINRE s. r. o. (5)
 
@@ -49,13 +45,13 @@ Haszno Score: **80**/100
 
 Haszno Score: **65**/100
 
-- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **65** · 🆕
+- [Chyžná v ubytovni](https://haszno.com/hu/allasok/kulso/633371) – Borinská 10, Lamač · **65**
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Bratislava Lamač, Bory, Dúbravka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594986) – Lamač · **79**
+- [Bratislava Lamač, Bory, Dúbravka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594986) – Lamač · **75**
 
 ## Súkromná základná škola s materskou školou Marie Montessori (1)
 

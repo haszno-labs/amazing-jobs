@@ -1,12 +1,8 @@
 # Trenčín · Slovakia – Szlovákia
 
-148 open jobs · 99 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+148 open jobs · 99 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Manuvia, a. s. – Trenčín · **76** · 🆕
 
 ## Advokátska kancelária JUDr. Andrej Opet, s. r. o. (1)
 
@@ -84,9 +80,9 @@ Haszno Score: **74**/100
 
 ## CSSK s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **64**
+- [Team Leader/ka pre upratovacie služby](https://haszno.com/hu/allasok/kulso/594804) – Trenčín · **60**
 
 ## DL Lauko, s.r.o. (1)
 
@@ -96,9 +92,9 @@ Haszno Score: **72**/100
 
 ## ELINPRA, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Elektrikár / Elektromontér – stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/554646) – Trenčín · **79**
+- [Elektrikár / Elektromontér – stabilná práca v regióne](https://haszno.com/hu/allasok/kulso/554646) – Trenčín · **77**
 
 ## EXIsport, s.r.o. (2)
 
@@ -192,9 +188,9 @@ Haszno Score: **77**/100
 
 ## HIGA, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Administratívny referent/referentka](https://haszno.com/hu/allasok/kulso/576653) – Bratislavská 121, Zlatovce, Trenčín · **77**
+- [Administratívny referent/referentka](https://haszno.com/hu/allasok/kulso/576653) – Bratislavská 121, Zlatovce, Trenčín · **74**
 
 ## Hospic Milosrdných sestier (1)
 
@@ -222,9 +218,9 @@ Haszno Score: **79**/100
 
 ## iStyle s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **80**
+- [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **78**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
@@ -234,9 +230,9 @@ Haszno Score: **71**/100
 
 ## KERAMING a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Stavebný/á pracovník/čka - Murár/ka / Maliar/ka / Tesár/ka](https://haszno.com/hu/allasok/kulso/594869) – Trenčín · **70**
+- [Stavebný/á pracovník/čka - Murár/ka / Maliar/ka / Tesár/ka](https://haszno.com/hu/allasok/kulso/594869) – Trenčín · **66**
 
 ## Konštrukta - Galvanizovňa s.r.o. (1)
 
@@ -300,7 +296,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **74**/100
 
-- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Trenčín · **76** · 🆕
+- [Prémium bankár/ka (m/ž) - až 12 platov navyše na odmenách](https://haszno.com/hu/allasok/kulso/636615) – Trenčín · **76**
 - [Servisný technik slaboprúdových elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545399) – Trenčín, Trenčiansky kraj · **71**
 
 ## mBank S.A., pobočka zahraničnej banky (2)
@@ -406,9 +402,9 @@ Haszno Score: **80**/100
 
 ## Personal service, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Všeobecný lekár (m/ž) – okolie Trenčína](https://haszno.com/hu/allasok/kulso/585700) – Trenčín · **77**
+- [Všeobecný lekár (m/ž) – okolie Trenčína](https://haszno.com/hu/allasok/kulso/585700) – Trenčín · **73**
 
 ## Poke House Trenčín s. r. o. (1)
 
@@ -436,9 +432,9 @@ Haszno Score: **68**/100
 
 ## Rental Real Estate Properties s.r.o., organizačná zložka v SR (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Asistentka a sekretárka](https://haszno.com/hu/allasok/kulso/553584) – Trenčín · **77**
+- [Asistentka a sekretárka](https://haszno.com/hu/allasok/kulso/553584) – Trenčín · **75**
 
 ## REWA-TECH, s.r.o. (2)
 
@@ -455,11 +451,11 @@ Haszno Score: **71**/100
 
 ## Slovenské elektrárne, a.s. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/575199) – Trenčín · **82**
-- [Projektant (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/554356) – Trenčín · **82**
-- [Inžinier projektov (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/554347) – Trenčín · **82**
+- [Projektant (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/554356) – Trenčín · **80**
+- [Inžinier projektov (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/554347) – Trenčín · **80**
 
 ## SPIRIT s.r.o. (1)
 
@@ -507,24 +503,24 @@ Haszno Score: **81**/100
 
 ## TERNO real estate s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/578975) – Trenčín · **79**
-- [Predavač Pokladník (M/Ž) Terno - Trenčín](https://haszno.com/hu/allasok/kulso/576681) – Trenčín · **82**
-- [KRAJ potravín Predavač Pokladník (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/576679) – Trenčín · **82**
+- [Predavač Pokladník (M/Ž) Terno - Trenčín](https://haszno.com/hu/allasok/kulso/576681) – Trenčín · **79**
+- [KRAJ potravín Predavač Pokladník (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/576679) – Trenčín · **79**
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Trenčín](https://haszno.com/hu/allasok/kulso/555069) – Trenčín · **82**
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Pomocný Pracovník/čka na upratovanie pre Tesco Trenčín](https://haszno.com/hu/allasok/kulso/553413) – Trenčín · **72**
+- [Pomocný Pracovník/čka na upratovanie pre Tesco Trenčín](https://haszno.com/hu/allasok/kulso/553413) – Trenčín · **70**
 
 ## TIMM SLOVAKIA s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Technicko - obchodný špecialista/ka junior](https://haszno.com/hu/allasok/kulso/576630) – Nozdrkovce, Trenčín · **75**
+- [Technicko - obchodný špecialista/ka junior](https://haszno.com/hu/allasok/kulso/576630) – Nozdrkovce, Trenčín · **72**
 
 ## Trenčianske múzeum v Trenčíne (1)
 
@@ -586,9 +582,9 @@ Haszno Score: **75**/100
 
 ## Veeser Plastic Slovakia k.s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Nástrojár/ka](https://haszno.com/hu/allasok/kulso/595080) – Bratislavská 517, Trenčín · **69**
+- [Nástrojár/ka](https://haszno.com/hu/allasok/kulso/595080) – Bratislavská 517, Trenčín · **65**
 - [Disponent/ka](https://haszno.com/hu/allasok/kulso/588425) – Bratislavská 517, Trenčín · **69**
 
 ## Veselá veda Slovensko o.z. (1)
@@ -608,10 +604,10 @@ Haszno Score: **77**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Osobný poradca/poradkyňa klienta Trenčín - Legionárska](https://haszno.com/hu/allasok/kulso/578948) – Trenčín · **75**
-- [Poradca/Poradkyňa klienta Trenčín - Legionárska](https://haszno.com/hu/allasok/kulso/576871) – Trenčín · **76**
+- [Poradca/Poradkyňa klienta Trenčín - Legionárska](https://haszno.com/hu/allasok/kulso/576871) – Trenčín · **73**
 
 ## WELL IN s.r.o. (1)
 

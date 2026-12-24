@@ -45,9 +45,9 @@ Haszno Score: **84**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **71**
+- [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/524049) – Hungary · remote · **69**
 
 ## DATAPAO (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **76**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **78**
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **75**
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **88**
 
 ## OPSWAT (2)

@@ -51,19 +51,19 @@ Haszno Score: **70**/100
 
 ## SATUR TRAVEL a.s. (5)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Speváčka / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/556325) – Cyprus, Grécko, Turecko · **84**
-- [Plavecký tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554346) – Cyprus, Grécko, Turecko · **84**
-- [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **84**
-- [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **84**
-- [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **84**
+- [Speváčka / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/556325) – Cyprus, Grécko, Turecko · **82**
+- [Plavecký tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554346) – Cyprus, Grécko, Turecko · **82**
+- [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **82**
+- [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **82**
+- [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **82**
 
 ## Sumsub (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **78**
+- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **73**
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 

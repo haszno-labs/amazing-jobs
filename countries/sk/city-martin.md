@@ -1,14 +1,8 @@
 # Martin · Slovakia – Szlovákia
 
-65 open jobs · 52 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+65 open jobs · 52 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Lepšia Práca – Martin · **56** · 🆕
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/639163) – ČSOB Finančná skupina – Martin · **76** · 🆕
-- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
@@ -57,15 +51,15 @@ Haszno Score: **67**/100
 
 ## CORADO - SOAT, spol. s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Pracovník bezpečnostnej služby Martin](https://haszno.com/hu/allasok/kulso/553742) – Martin · **67**
+- [Pracovník bezpečnostnej služby Martin](https://haszno.com/hu/allasok/kulso/553742) – Martin · **65**
 
 ## ČSOB Finančná skupina (1)
 
 Haszno Score: **76**/100
 
-- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/639163) – Martin · **76** · 🆕
+- [Reprezentant ČSOB Poisťovne pre Martin (M/Ž)](https://haszno.com/hu/allasok/kulso/639163) – Martin · **76**
 
 ## Daffer spol. s r.o. (1)
 
@@ -147,7 +141,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **56**/100
 
-- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Martin · **56** · 🆕
+- [Kuriér donášky jedla pre Bistro.sk, nábor robíme pre celé Slovensko (Martin Šrank)](https://haszno.com/hu/allasok/kulso/641133) – Martin · **56**
 
 ## LEXUM Slovakia s.r.o. (1)
 
@@ -181,9 +175,9 @@ Haszno Score: **77**/100
 
 ## Mesto Martin (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **69**
+- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **66**
 
 ## MIKONA TRADE, j.s.a. (1)
 
@@ -211,9 +205,9 @@ Haszno Score: **67**/100
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Študenti/tky - Brigádnici/čky - NEW YORKER - Martin - OC Galeria (Predavač/ka)](https://haszno.com/hu/allasok/kulso/576603) – Martin · **80**
+- [Študenti/tky - Brigádnici/čky - NEW YORKER - Martin - OC Galeria (Predavač/ka)](https://haszno.com/hu/allasok/kulso/576603) – Martin · **77**
 
 ## OMPS, s. r. o. (2)
 
@@ -232,7 +226,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76** · 🆕
+- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **72**
 
 ## SLOVCLEAN a.s. (1)
@@ -331,6 +325,6 @@ Haszno Score: **67**/100
 
 ## Zberné suroviny Žilina a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Vodič/ka nákladného motorového vozidla Martin](https://haszno.com/hu/allasok/kulso/553741) – Martin · **80**
+- [Vodič/ka nákladného motorového vozidla Martin](https://haszno.com/hu/allasok/kulso/553741) – Martin · **78**

@@ -1,17 +1,13 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 103 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+164 open jobs · 103 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Teva – Veszprém · **65** · 🆕
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Medicare Zrt. – Veszprém · **85** · 🆕
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. – Torokkoppany · **78** · 🆕
-- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Szent Borbala Otthon Nonprofit Kozhasznu Kft. – Komlo · **78** · 🆕
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Lsm Empatia Kft. – Hungary · **70** · 🆕
-- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – AWO-Sozialdienst Rostock gGmbH – Und · **71** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -53,7 +49,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **71** · 🆕
+- [Heilerzieher (m/w/d) als kitaübergreifender Springer](https://haszno.com/hu/allasok/kulso/644062) – Und · **71**
 
 ## B Braun Avitum Hungary Zrt. (1)
 
@@ -164,9 +160,9 @@ Haszno Score: **78**/100
 
 ## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Betegszállítói munkakör](https://haszno.com/hu/allasok/kulso/484022) – Hatvan · **73**
+- [Betegszállítói munkakör](https://haszno.com/hu/allasok/kulso/484022) – Hatvan · **71**
 
 ## Diaverum Hungary Kft. (1)
 
@@ -313,9 +309,9 @@ Haszno Score: **78**/100
 
 ## Jozsefvarosi Szent Kozma Egeszsegugyi (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **70**
+- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **68**
 - [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/450657) – Kozpont · **68**
 - [Pszichiátriai szakorvos](https://haszno.com/hu/allasok/kulso/450653) – Kozpont · **68**
 - [Addiktológiai szakorvos](https://haszno.com/hu/allasok/kulso/450649) – Kozpont · **68**
@@ -357,7 +353,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Torokkoppany · **78** · 🆕
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Torokkoppany · **78**
 
 ## Koros Plazma Kft. (1)
 
@@ -387,7 +383,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **70** · 🆕
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **70**
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
@@ -496,9 +492,9 @@ Haszno Score: **73**/100
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Logopédus](https://haszno.com/hu/allasok/kulso/490962) – Nogradsipek · **73**
+- [Logopédus](https://haszno.com/hu/allasok/kulso/490962) – Nogradsipek · **71**
 
 ## Pernix Pharma Kft. (1)
 
@@ -546,9 +542,9 @@ Haszno Score: **75**/100
 
 ## Santen (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **60**
+- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **58**
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 
@@ -591,7 +587,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **78** · 🆕
+- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **78**
 
 ## Szent Damjan Gorogkatolikus Kórház (10)
 

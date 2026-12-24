@@ -1,17 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-52 open jobs · 40 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+52 open jobs · 40 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Vm Car Mobility Kft. – Székesfehérvár · **78** · 🆕
 - [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Mav Palyamukodtetesi Zrt. – Székesfehérvár · **85** · 🆕
 - [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – B N Magyarország Kft. – Nagykanizsa · **83** · 🆕
-- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Hungarocontrol Zrt. – Budapest XVIII. kerület · **77** · 🆕
-- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – ITS Kft. – Budapest XXII. kerület · **82** · 🆕
-- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – ITS Kft. – Budapest XI. kerület · **79** · 🆕
 
 ## Accor (1)
 
@@ -120,9 +117,9 @@ Haszno Score: **78**/100
 
 ## Green Shield Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/484021) – Hungary · **68**
+- [Vagyonőr](https://haszno.com/hu/allasok/kulso/484021) – Hungary · **66**
 
 ## Guardians (1)
 
@@ -140,14 +137,14 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **77** · 🆕
+- [Takarító](https://haszno.com/hu/allasok/kulso/644067) – Budapest XVIII. kerület · **77**
 
 ## ITS Kft. (3)
 
 Haszno Score: **75**/100
 
-- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **82** · 🆕
-- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **79** · 🆕
+- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **82**
+- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **79**
 - [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **64**
 
 ## Langved Kft. (1)
@@ -164,10 +161,10 @@ Haszno Score: **78**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **82**
-- [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **85**
+- [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **80**
+- [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **83**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

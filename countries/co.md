@@ -1,11 +1,13 @@
 # Colombia – Kolumbia
 
-35 open jobs · 23 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+37 open jobs · 25 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – TripleTen – Colombia · **75** · 🆕
+- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Vozy – Colombia · **70** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Mercado Libre – Bogotá, Capital District, Colombia · **69** · 🆕
 - [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – The Auctus Group – Colombia · **70** · 🆕
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Stefanini – Colombia · **77** · 🆕
@@ -44,9 +46,9 @@ Haszno Score: **70**/100
 
 ## Five9 (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **77**
+- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **72**
 
 ## Fortive (1)
 
@@ -56,9 +58,9 @@ Haszno Score: **80**/100
 
 ## Foundever (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **80**
+- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **75**
 
 ## GoGlobal (1)
 
@@ -134,9 +136,9 @@ Haszno Score: **75**/100
 
 ## Siigo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **70**
+- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **65**
 
 ## Softtek (1)
 
@@ -156,8 +158,20 @@ Haszno Score: **70**/100
 
 - [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **70** · 🆕
 
+## TripleTen (1)
+
+Haszno Score: **75**/100
+
+- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75** · 🆕
+
 ## Ualá (1)
 
 Haszno Score: **70**/100
 
 - [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **70**
+
+## Vozy (1)
+
+Haszno Score: **70**/100
+
+- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **70** · 🆕

@@ -10,9 +10,9 @@
 
 ## Columbus (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **68**
+- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **66**
 
 ## Danaher (1)
 
@@ -52,9 +52,9 @@ Haszno Score: **75**/100
 
 ## Rebuild (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [ESPA Lead](https://haszno.com/hu/allasok/kulso/616165) – Danemarca · remote · **69**
+- [ESPA Lead](https://haszno.com/hu/allasok/kulso/616165) – Danemarca · remote · **66**
 
 ## Skillbourg (2)
 

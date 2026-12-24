@@ -1,13 +1,8 @@
 # Malacky · Slovakia – Szlovákia
 
-66 open jobs · 41 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+66 open jobs · 41 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/636655) – SYNERGIE – Malacky · **76** · 🆕
-- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/636630) – SYNERGIE – Malacky · **76** · 🆕
 
 ## A-Centrum (1)
 
@@ -62,9 +57,9 @@ Haszno Score: **69**/100
 
 ## D.A. PRESS, spol. s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **62**
+- [Vodič nočnej zmeny](https://haszno.com/hu/allasok/kulso/553563) – Martina Benku 56, Malacky · **60**
 
 ## Danucem Slovensko a.s. (1)
 
@@ -99,10 +94,10 @@ Haszno Score: **62**/100
 
 ## Forbo Siegling s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/576554) – Malacky · **78**
-- [Asistent/Asistentka prepravných dokumentov](https://haszno.com/hu/allasok/kulso/574722) – Malacky · **80**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/576554) – Malacky · **75**
+- [Asistent/Asistentka prepravných dokumentov](https://haszno.com/hu/allasok/kulso/574722) – Malacky · **77**
 
 ## FYTOPHARMA, a. s. (1)
 
@@ -112,18 +107,18 @@ Haszno Score: **64**/100
 
 ## HÍLEK a spol. a.s. Senica (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Autoklampiar / autoklampiarka](https://haszno.com/hu/allasok/kulso/576635) – Malacky · **80**
-- [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576580) – Malacky · **80**
-- [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576577) – Malacky · **80**
+- [Autoklampiar / autoklampiarka](https://haszno.com/hu/allasok/kulso/576635) – Malacky · **77**
+- [Autoelektrikár - diagnostik/ diagnostička](https://haszno.com/hu/allasok/kulso/576580) – Malacky · **77**
+- [Automechanik / automechanička](https://haszno.com/hu/allasok/kulso/576577) – Malacky · **77**
 
 ## IDEAL Automotive Malacky, s. r. o. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Leader disponentov](https://haszno.com/hu/allasok/kulso/608948) – Malacky · **76**
-- [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **71**
+- [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **67**
 - [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **71**
 - [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **74**
 - [Hľadáme skúseného nástrojára / nástrojárku foriem a prípravkov](https://haszno.com/hu/allasok/kulso/565788) – Malacky · **74**
@@ -187,9 +182,9 @@ Haszno Score: **77**/100
 
 ## NAFTA Production s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **69**
+- [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **65**
 - [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **69**
 
 ## NAY a.s. (1)
@@ -237,16 +232,16 @@ Haszno Score: **66**/100
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Malacky - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594990) – Malacky · **79**
+- [Malacky - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594990) – Malacky · **75**
 
 ## SYNERGIE (2)
 
 Haszno Score: **76**/100
 
-- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/636655) – Malacky · **76** · 🆕
-- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/636630) – Malacky · **76** · 🆕
+- [Automechanik v Malackách so mzdou od 1 850 € mesačne](https://haszno.com/hu/allasok/kulso/636655) – Malacky · **76**
+- [Autoelektrikár v Malackách so mzdou od 2 000 € mesačne](https://haszno.com/hu/allasok/kulso/636630) – Malacky · **76**
 
 ## Takko Fashion Slovakia s. r. o. (1)
 

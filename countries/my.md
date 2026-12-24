@@ -1,14 +1,15 @@
 # Malaysia – Malajzia
 
-14 open jobs · 11 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Streamline Studios – Malaysia · **70** · 🆕
+- [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – SEAhub Asia – Malaysia · **73** · 🆕
+- [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – SEAhub Asia – Malaysia · **73** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Bjak – Malaysia · **80** · 🆕
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Pavebank – Malaysia · **81** · 🆕
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Bjak – Malaysia · **80** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -16,12 +17,6 @@ Haszno Score: **77**/100
 
 - [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **77**
 - [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **77**
-
-## Arvion Services (1)
-
-Haszno Score: **65**/100
-
-- [Client Retention Specialist \| FX &amp; CFDs Industry \| Work From Home](https://haszno.com/hu/allasok/kulso/431691) – Malaysia · **65**
 
 ## Berlitz (1)
 
@@ -34,7 +29,7 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **80** · 🆕
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **80** · 🆕
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **80**
 
 ## CoinGecko (1)
 
@@ -58,7 +53,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **81**/100
 
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **81** · 🆕
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **81**
 
 ## Productive Playhouse (2)
 
@@ -72,6 +67,19 @@ Haszno Score: **77**/100
 Haszno Score: **80**/100
 
 - [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Malaysia · **80**
+
+## SEAhub Asia (2)
+
+Haszno Score: **73**/100
+
+- [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **73** · 🆕
+- [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **73** · 🆕
+
+## Streamline Studios (1)
+
+Haszno Score: **70**/100
+
+- [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Malaysia · **70** · 🆕
 
 ## TP-Link USA Corporation (1)
 

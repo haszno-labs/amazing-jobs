@@ -1,14 +1,14 @@
 # Agriculture – Mezőgazdaság · Slovakia – Szlovákia
 
-15 open jobs · 12 companies · Haszno Score 73/100
+15 open jobs · 12 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## DUNEA, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Farmár (m/ž)](https://haszno.com/hu/allasok/kulso/576884) – Dunajská Streda · **80**
+- [Farmár (m/ž)](https://haszno.com/hu/allasok/kulso/576884) – Dunajská Streda · **77**
 
 ## EXATA GROUP, a.s. (3)
 
@@ -50,9 +50,9 @@ Haszno Score: **70**/100
 
 ## Roľnícke podielnícke družstvo Zuberec (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Veterinárny lekár / Veterinárna lekárka – hovädzí dobytok](https://haszno.com/hu/allasok/kulso/576519) – Družstevná 414, Zuberec · **70**
+- [Veterinárny lekár / Veterinárna lekárka – hovädzí dobytok](https://haszno.com/hu/allasok/kulso/576519) – Družstevná 414, Zuberec · **67**
 
 ## SANAGRO a.s. (1)
 
@@ -62,9 +62,9 @@ Haszno Score: **77**/100
 
 ## Tatra Forest Slovakia, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Asistent/ka farmárskeho obchodu a návštevníckeho centra](https://haszno.com/hu/allasok/kulso/576761) – Obchod Humno Farma Východná, Východná · **75**
+- [Asistent/ka farmárskeho obchodu a návštevníckeho centra](https://haszno.com/hu/allasok/kulso/576761) – Obchod Humno Farma Východná, Východná · **72**
 
 ## Útulok Tuláčik (2)
 

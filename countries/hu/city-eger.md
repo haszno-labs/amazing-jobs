@@ -34,9 +34,9 @@ Haszno Score: **70**/100
 
 ## Hesi Sutoipari Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Pék- és sütőipari termékgyártó munkatársak](https://haszno.com/hu/allasok/kulso/484016) – Eger · **73**
+- [Pék- és sütőipari termékgyártó munkatársak](https://haszno.com/hu/allasok/kulso/484016) – Eger · **71**
 
 ## Humán Centrum Kft. (2)
 

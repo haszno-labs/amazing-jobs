@@ -69,9 +69,9 @@ Haszno Score: **77**/100
 
 ## Chargeblast (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **75**
+- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **73**
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
@@ -226,9 +226,9 @@ Haszno Score: **81**/100
 
 ## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **87**/100
 
-- [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **90**
+- [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 
 ## Nestlé USA (1)
 

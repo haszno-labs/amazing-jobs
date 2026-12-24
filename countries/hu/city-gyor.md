@@ -144,9 +144,9 @@ Haszno Score: **73**/100
 
 ## Hire-One Kft (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **85**
+- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **83**
 
 ## Intersnack Magyarország Kft. (2)
 
@@ -187,10 +187,10 @@ Haszno Score: **80**/100
 
 ## Mateco Hungary Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **76**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **74**
 
 ## Matusz Vad Zrt. (3)
 

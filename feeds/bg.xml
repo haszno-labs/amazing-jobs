@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T22:09:02.688Z</updated>
+  <updated>2026-12-24T02:54:58.489Z</updated>
   <entry>
     <title>Country Manager_Hungary – Ucha.se / Уча.се</title>
     <id>https://haszno.com/hu/allasok/kulso/645239</id>
@@ -29,6 +29,22 @@
     <published>2026-12-23T02:50:16.000Z</published>
     <updated>2026-12-23T02:50:16.000Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Бръснар в барбършоп Зевс Варна – ЗЕВСКЛАБ ЕООД</title>
+    <id>https://haszno.com/hu/allasok/kulso/645369</id>
+    <link href="https://haszno.com/hu/allasok/kulso/645369"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Варна · Haszno Score 59/100</summary>
+  </entry>
+  <entry>
+    <title>Търговски представител – Денислав ЕАД</title>
+    <id>https://haszno.com/hu/allasok/kulso/645368</id>
+    <link href="https://haszno.com/hu/allasok/kulso/645368"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Варна · Haszno Score 64/100</summary>
   </entry>
   <entry>
     <title>Оператор, център за обаждания с испански език – TELUS Digital Bulgaria</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-22T00:00:00.000Z</updated>
     <summary>Казанлък · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>Монтажник на метални конструкции – София – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/606186</id>
-    <link href="https://haszno.com/hu/allasok/kulso/606186"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>Комисионер (мъже/жени) – Пловдив – АЛФА КОНСУЛТ БЪЛГАРИЯ ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/606185</id>
-    <link href="https://haszno.com/hu/allasok/kulso/606185"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Пловдив · Haszno Score 64/100</summary>
   </entry>
 </feed>

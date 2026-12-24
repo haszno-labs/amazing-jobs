@@ -1,12 +1,8 @@
 # Humenné · Slovakia – Szlovákia
 
-20 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+20 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Manuvia, a. s. – Humenné, okres Humenné · **76** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (3)
 
@@ -48,15 +44,15 @@ Haszno Score: **75**/100
 
 ## Lepšia Práca (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Oftalmológ (PATRIX Quality s.r.o.)](https://haszno.com/hu/allasok/kulso/594979) – Snina, Humenné, Humenné · **69**
+- [Oftalmológ (PATRIX Quality s.r.o.)](https://haszno.com/hu/allasok/kulso/594979) – Snina, Humenné, Humenné · **65**
 
 ## Manuvia, a. s. (1)
 
 Haszno Score: **76**/100
 
-- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **76** · 🆕
+- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **76**
 
 ## MECOM GROUP s.r.o. (1)
 

@@ -9,8 +9,8 @@
 Haszno Score: **75**/100
 
 - [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **73**
-- [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **78**
-- [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **76**
+- [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **76**
+- [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **74**
 - [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **74**
 - [Supply Chain Manager, Capacity Execution, AMXL EU Supply…](https://haszno.com/hu/allasok/kulso/612853) – Luxemburg · **74**
 - [Analyst, EU STEP FO, EU STEP Fulfillment Optimization](https://haszno.com/hu/allasok/kulso/612852) – Luxemburg · **78**
@@ -48,13 +48,13 @@ Haszno Score: **78**/100
 
 ## CACEIS Bank (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [CDD - Regulatory Reporting Officer H/F](https://haszno.com/hu/allasok/kulso/621335) – Luxemburg · **77**
 - [STAGE - Fund Accountant - Private Equity &amp; Real Estate…](https://haszno.com/hu/allasok/kulso/621334) – Luxemburg · **77**
 - [CDD - Client Operations Officer - CSO - Fund Distribution…](https://haszno.com/hu/allasok/kulso/621333) – Luxemburg · **79**
 - [STAGE - Chargé de développement IT H/F](https://haszno.com/hu/allasok/kulso/618086) – Luxemburg · **77**
-- [VIE - Collateral Management Officer H/F](https://haszno.com/hu/allasok/kulso/616157) – Luxemburg · **80**
+- [VIE - Collateral Management Officer H/F](https://haszno.com/hu/allasok/kulso/616157) – Luxemburg · **77**
 - [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **80**
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **80**
 - [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
@@ -213,7 +213,7 @@ Haszno Score: **82**/100
 
 ## Talent Quanta (11)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/622138) – Luxemburg · **71**
 - [Lead Senior Backend Software Engineer](https://haszno.com/hu/allasok/kulso/622135) – Luxemburg · **71**
@@ -224,5 +224,5 @@ Haszno Score: **73**/100
 - [Customer Support Specialist – Luxembourg](https://haszno.com/hu/allasok/kulso/616462) – Luxemburg · remote · **73**
 - [Java Developer – Luxembourg](https://haszno.com/hu/allasok/kulso/616459) – Luxemburg · remote · **73**
 - [Data Engineer – Luxembourg](https://haszno.com/hu/allasok/kulso/616457) – Luxemburg · remote · **73**
-- [Back-Office Migration Specialist (Operations)](https://haszno.com/hu/allasok/kulso/616162) – Luxemburg · **74**
-- [QA Kondor+ Automation Test Engineer](https://haszno.com/hu/allasok/kulso/616158) – Luxemburg · remote · **76**
+- [Back-Office Migration Specialist (Operations)](https://haszno.com/hu/allasok/kulso/616162) – Luxemburg · **71**
+- [QA Kondor+ Automation Test Engineer](https://haszno.com/hu/allasok/kulso/616158) – Luxemburg · remote · **73**

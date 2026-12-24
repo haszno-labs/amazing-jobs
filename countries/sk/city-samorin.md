@@ -25,14 +25,14 @@ Haszno Score: **80**/100
 
 ## CBG MR, spol. s r.o. (7)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Krupiér / krupiérka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/576760) – Šamorín · **69**
 - [Čašníčka / Čašník](https://haszno.com/hu/allasok/kulso/575169) – Šamorín · **72**
 - [Kuchár / kuchárka](https://haszno.com/hu/allasok/kulso/575159) – Šamorín · **72**
 - [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/575150) – Šamorín · **72**
 - [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/575144) – Šamorín · **70**
-- [Recepčná/recepčný v kasíne Admiral](https://haszno.com/hu/allasok/kulso/574719) – Šamorín · **74**
+- [Recepčná/recepčný v kasíne Admiral](https://haszno.com/hu/allasok/kulso/574719) – Šamorín · **71**
 - [Krupiér/krupierka v kasíne - krupiérsky kurz](https://haszno.com/hu/allasok/kulso/566237) – Šamorín · **72**
 
 ## Coca-Cola HBC Česko a Slovensko, s.r.o. (1)
@@ -67,9 +67,9 @@ Haszno Score: **66**/100
 
 ## IBS - SECURITY, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Ochrana kasína](https://haszno.com/hu/allasok/kulso/552763) – Šamorín · **69**
+- [Ochrana kasína](https://haszno.com/hu/allasok/kulso/552763) – Šamorín · **67**
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
@@ -79,15 +79,15 @@ Haszno Score: **67**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Farmaceut/ka - Šamorín](https://haszno.com/hu/allasok/kulso/595137) – Šamorín · **71**
+- [Farmaceut/ka - Šamorín](https://haszno.com/hu/allasok/kulso/595137) – Šamorín · **67**
 
 ## MEVIS Slovakia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Operátor/ka automatického stroja - zabezpečená doprava](https://haszno.com/hu/allasok/kulso/595005) – Šamorín · **72**
+- [Operátor/ka automatického stroja - zabezpečená doprava](https://haszno.com/hu/allasok/kulso/595005) – Šamorín · **68**
 
 ## Prisma Engineering s.r.o. (1)
 

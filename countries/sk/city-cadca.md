@@ -1,6 +1,6 @@
 # Čadca · Slovakia – Szlovákia
 
-15 open jobs · 13 companies · Haszno Score 74/100
+15 open jobs · 13 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **76**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Operátor/operátorka výroby a balenia](https://haszno.com/hu/allasok/kulso/576509) – Čadca · **80**
+- [Operátor/operátorka výroby a balenia](https://haszno.com/hu/allasok/kulso/576509) – Čadca · **77**
 
 ## Manuvia, a. s. (2)
 

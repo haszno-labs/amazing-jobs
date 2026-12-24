@@ -1,6 +1,6 @@
 # Ivanka pri Dunaji · Slovakia – Szlovákia
 
-18 open jobs · 12 companies · Haszno Score 68/100
+18 open jobs · 12 companies · Haszno Score 67/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,13 +12,13 @@ Haszno Score: **77**/100
 
 ## METRO Cash &amp; Carry SR s. r. o. (6)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **59**
+- [Brigáda pre študentov - vychystávač tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/594926) – Ivanka pri Dunaji · **55**
 - [Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/582416) – Ivanka pri Dunaji · **59**
 - [Brigáda pre študentov - Pokladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/576766) – Ivanka pri Dunaji · **59**
 - [Vedúci zmeny - oddelenie mäsa (m/ž)](https://haszno.com/hu/allasok/kulso/576762) – Ivanka pri Dunaji · **59**
-- [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/574785) – Ivanka pri Dunaji · **59**
+- [Vychystávač tovaru (m/ž) - poobedné zmeny](https://haszno.com/hu/allasok/kulso/574785) – Ivanka pri Dunaji · **55**
 - [Senior Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/566313) – Ivanka pri Dunaji · **62**
 
 ## MIMI trans, s.r.o. (1)
@@ -29,9 +29,9 @@ Haszno Score: **65**/100
 
 ## MSD Company, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Cenár - prípravár /ka a technická podpora B2B v oblasti TZB, Klimatizácie, Tepelné čerpadlá](https://haszno.com/hu/allasok/kulso/576794) – Ivanka pri Dunaji · **64**
+- [Cenár - prípravár /ka a technická podpora B2B v oblasti TZB, Klimatizácie, Tepelné čerpadlá](https://haszno.com/hu/allasok/kulso/576794) – Ivanka pri Dunaji · **60**
 
 ## Obec Ivanka pri Dunaji (1)
 

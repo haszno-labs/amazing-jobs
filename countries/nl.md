@@ -1,15 +1,16 @@
 # Netherlands – Hollandia
 
-153 open jobs · 50 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – commercetools – Netherlands · **73** · 🆕
+- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Mozilla – Netherlands · **77** · 🆕
 - [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Alea – Netherlands · **70** · 🆕
 - [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Qblox – Netherlands · **75** · 🆕
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Horizon3.ai – Netherlands · remote · **82** · 🆕
-- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Arkipel – Netherlands · **70** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -19,10 +20,10 @@ Haszno Score: **77**/100
 
 ## Akodomus B.V. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/576489) – Montfoort, Holandsko · **72**
-- [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/547864) – Montfoort, Holandsko · **72**
+- [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/576489) – Montfoort, Holandsko · **69**
+- [Elektrikár / Elektrikárka modulárna výstavba / práca v zahraničí / Holandsko](https://haszno.com/hu/allasok/kulso/547864) – Montfoort, Holandsko · **69**
 - [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/545360) – Utrecht, Holandsko · **72**
 - [Skladníčka / Skladník práca v zahraničí / Holandsko ASAP](https://haszno.com/hu/allasok/kulso/544599) – Utrecht, Holandsko · **72**
 
@@ -36,7 +37,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **70** · 🆕
+- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **70**
 
 ## ATENA (2)
 
@@ -73,6 +74,12 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/435855) – Netherlands · **68**
+
+## commercetools (1)
+
+Haszno Score: **73**/100
+
+- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **73** · 🆕
 
 ## COVEBO WORK OFFICE SP. Z O.O. (10)
 
@@ -116,11 +123,11 @@ Haszno Score: **75**/100
 
 ## Eming BV (8)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [Workshop Carpenter](https://haszno.com/hu/allasok/kulso/581945) – Eindhoven, Netherlands · **85**
+- [Workshop Carpenter](https://haszno.com/hu/allasok/kulso/581945) – Eindhoven, Netherlands · **81**
 - [Welder TIG stainless steel](https://haszno.com/hu/allasok/kulso/581789) – Vaassen, Netherlands · **85**
-- [Workshop Carpenter](https://haszno.com/hu/allasok/kulso/548020) – Eindhoven, Netherlands · **85**
+- [Workshop Carpenter](https://haszno.com/hu/allasok/kulso/548020) – Eindhoven, Netherlands · **81**
 - [Welder TIG stainless steel](https://haszno.com/hu/allasok/kulso/548017) – Vaassen, Netherlands · **85**
 - [CNC miller Heidenhain or Fanuc Holland](https://haszno.com/hu/allasok/kulso/547893) – Middelburg, Netherlands · **88**
 - [CNC Press Brake Operators Holland](https://haszno.com/hu/allasok/kulso/547884) – Vaassen, Netherlands · **88**
@@ -250,13 +257,14 @@ Haszno Score: **70**/100
 
 - [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **70**
 
-## Mozilla (3)
+## Mozilla (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77** · 🆕
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **77**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **77**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **72**
 
 ## OKX (2)
 
@@ -300,12 +308,6 @@ Haszno Score: **73**/100
 
 - [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **73**
 
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/431733) – Netherlands · **70**
-
 ## Sagius Uitzenders BV (3)
 
 Haszno Score: **75**/100
@@ -322,10 +324,10 @@ Haszno Score: **75**/100
 
 ## T.W.S Tig Welding Support B.V. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Zámočník – Zvárač TIG/MIG - Holandsko - Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/595132) – Holandsko · **69**
-- [Zámočník – Zvárač TIG/MIG - Holandsko - Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/549376) – Holandsko · **69**
+- [Zámočník – Zvárač TIG/MIG - Holandsko - Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/595132) – Holandsko · **65**
+- [Zámočník – Zvárač TIG/MIG - Holandsko - Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/549376) – Holandsko · **65**
 
 ## Tatry job group s. r. o. (1)
 
@@ -341,7 +343,7 @@ Haszno Score: **66**/100
 
 ## Universal Consulting s.r.o. (26)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Práca v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/595043) – Netherlands · **65**
 - [Hľadáte výborne platenú prácu v Holandsku? \| Order picker - Hollander \| Mzda od 16,93 €h + príplatky \| Garancia hodín \| UC](https://haszno.com/hu/allasok/kulso/594505) – Holandsko · **79**
@@ -361,14 +363,14 @@ Haszno Score: **76**/100
 - [Práca s cibuľkami kvetov \| Stačia ti základy AJ \| Kúsok od Amsterdamu \| CZ koordinátorka na mieste \| nástup ešte pred Vianocami \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/548965) – Holandsko · **79**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548937) – Netherlands · **74**
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/548743) – Netherlands · **69**
-- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/548589) – Netherlands · **76**
+- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/548589) – Netherlands · **74**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| kozmetika, oblečenie, umelecké produkty \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548580) – Holandsko · **79**
 - [Sklady - Amsterdam \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/548205) – Amsterdam, Holandsko · **79**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547877) – Holandsko · **79**
 - [Sklady/haly/skleníky - Amsterdam a okolie \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| UC](https://haszno.com/hu/allasok/kulso/547858) – Amsterdam, Holandsko · **82**
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/547665) – Netherlands · **72**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/547296) – Netherlands · **74**
-- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547293) – Netherlands · **76**
+- [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547293) – Netherlands · **74**
 
 ## Veeam Software (2)
 
@@ -403,13 +405,13 @@ Haszno Score: **67**/100
 
 ## werken bij Careyn (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **70**
+- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **65**
 
 ## Zscaler (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **85**
-- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **85**
+- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **83**

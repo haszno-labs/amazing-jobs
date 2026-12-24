@@ -1,14 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-24 open jobs · 21 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+23 open jobs · 20 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – ExtraHop – United Arab Emirates · remote · **80** · 🆕
 - [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – ExtraHop Networks – United Arab Emirates · **75** · 🆕
-- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – Tufin – United Arab Emirates · **73** · 🆕
 
 ## 115 Ventures (2)
 
@@ -131,10 +130,4 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **73** · 🆕
-
-## Vurke Inc (1)
-
-Haszno Score: **78**/100
-
-- [MLOps Engineer](https://haszno.com/hu/allasok/kulso/431696) – United Arab Emirates · **78**
+- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **73**

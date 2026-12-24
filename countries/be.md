@@ -1,15 +1,14 @@
 # Belgium
 
-208 open jobs · 29 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+207 open jobs · 28 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Esko – Belgium · **77** · 🆕
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Umicore – Belgia · **74** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Fusion Consulting – Belgium · **77** · 🆕
-- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – KPMG Australia – Belgium · **70** · 🆕
 
 ## AB InBev (11)
 
@@ -19,8 +18,8 @@ Haszno Score: **80**/100
 - [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **77**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **77**
 - [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **79**
-- [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **82**
-- [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **82**
+- [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **79**
+- [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **79**
 - [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **82**
 - [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **80**
 - [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **80**
@@ -48,10 +47,10 @@ Haszno Score: **65**/100
 
 ## Car Specialist, s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **74**
-- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **74**
+- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **72**
+- [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **72**
 
 ## Colruyt Group (29)
 
@@ -60,7 +59,7 @@ Haszno Score: **72**/100
 - [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **69**
 - [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **69**
 - [Menuisier/monteur](https://haszno.com/hu/allasok/kulso/618094) – Belgia · **67**
-- [Boucher (Nuit) Délidis Gierle](https://haszno.com/hu/allasok/kulso/616164) – Belgia · **72**
+- [Boucher (Nuit) Délidis Gierle](https://haszno.com/hu/allasok/kulso/616164) – Belgia · **69**
 - [Boucher Sint-Gillis-Waas](https://haszno.com/hu/allasok/kulso/556136) – Belgia · **72**
 - [Boucher Lokeren](https://haszno.com/hu/allasok/kulso/556133) – Belgia · **72**
 - [Treasury &amp; Working Capital Analyst](https://haszno.com/hu/allasok/kulso/556132) – Belgia · **72**
@@ -159,7 +158,7 @@ Haszno Score: **73**/100
 - [Technical Fellow](https://haszno.com/hu/allasok/kulso/621332) – Belgia · **69**
 - [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/618084) – Belgia · **69**
 - [Self-Driving Labs Engineer - Automation &amp; Systems…](https://haszno.com/hu/allasok/kulso/618033) – Belgia · **69**
-- [Director, Drug Product](https://haszno.com/hu/allasok/kulso/616089) – Belgia · **74**
+- [Director, Drug Product](https://haszno.com/hu/allasok/kulso/616089) – Belgia · **71**
 - [Director, Project Management](https://haszno.com/hu/allasok/kulso/610970) – Belgia · **74**
 - [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/610969) – Belgia · **76**
 - [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **74**
@@ -188,7 +187,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **70** · 🆕
+- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **70**
 
 ## MMbau SK, s. r. o. (1)
 
@@ -198,16 +197,16 @@ Haszno Score: **67**/100
 
 ## MOOSE PROJECTS BV (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **77**
+- [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **74**
 
 ## Mozilla (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **77**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
 
 ## Proximus (3)
 
@@ -234,12 +233,6 @@ Haszno Score: **69**/100
 - [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – Belgia · **74**
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
-
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [Search Engine Evaluator - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/431740) – Belgium · **70**
 
 ## Skillbourg (43)
 
@@ -317,7 +310,7 @@ Haszno Score: **68**/100
 
 ## Umicore (25)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74** · 🆕
 - [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **69**
@@ -326,11 +319,11 @@ Haszno Score: **73**/100
 - [Werkvoorbereider onderhoud](https://haszno.com/hu/allasok/kulso/617937) – Belgia · **69**
 - [Procesoperator Cobaltgroep (nachtploeg ) 1](https://haszno.com/hu/allasok/kulso/617798) – Belgia · **69**
 - [Coach Onderhoud](https://haszno.com/hu/allasok/kulso/617625) – Belgia · **69**
-- [QESH Adviseur Leidinggevende](https://haszno.com/hu/allasok/kulso/614229) – Belgia · **72**
-- [Preventieadviseur-arbeidsveiligheid](https://haszno.com/hu/allasok/kulso/614228) – Belgia · **72**
-- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/614226) – Belgia · **72**
-- [Mechanisch Onderhoudstechnicus - meerdere plaatsen](https://haszno.com/hu/allasok/kulso/614224) – Belgia · **72**
-- [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **72**
+- [QESH Adviseur Leidinggevende](https://haszno.com/hu/allasok/kulso/614229) – Belgia · **69**
+- [Preventieadviseur-arbeidsveiligheid](https://haszno.com/hu/allasok/kulso/614228) – Belgia · **69**
+- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/614226) – Belgia · **69**
+- [Mechanisch Onderhoudstechnicus - meerdere plaatsen](https://haszno.com/hu/allasok/kulso/614224) – Belgia · **69**
+- [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **69**
 - [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
 - [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **74**
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **74**

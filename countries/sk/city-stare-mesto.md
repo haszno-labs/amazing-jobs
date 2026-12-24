@@ -1,12 +1,8 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-31 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+31 open jobs · 27 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Mr. Mo 420 s. r. o. – Staré Mesto · **69** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -88,10 +84,10 @@ Haszno Score: **72**/100
 
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Predajný asistent / Predajná asistentka](https://haszno.com/hu/allasok/kulso/556174) – Hviezdoslavovo námestie 225/26, Staré Mesto · **78**
-- [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **80**
+- [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **78**
 
 ## Huawei Technologies (Czech) s.r.o. (1)
 
@@ -115,7 +111,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **69**/100
 
-- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Staré Mesto · **69** · 🆕
+- [Predajca / Predajkyňa](https://haszno.com/hu/allasok/kulso/639178) – Staré Mesto · **69**
 
 ## Múzeum mesta Bratislavy (1)
 

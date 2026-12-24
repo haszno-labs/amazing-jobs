@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T21:11:35.765Z</updated>
+  <updated>2026-12-24T02:54:58.489Z</updated>
+  <entry>
+    <title>Ejecutivo PYME – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R</title>
+    <id>https://haszno.com/hu/allasok/kulso/647979</id>
+    <link href="https://haszno.com/hu/allasok/kulso/647979"/>
+    <published>2026-12-23T21:27:44.000Z</published>
+    <updated>2026-12-23T21:27:44.000Z</updated>
+    <summary>Mexico · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Security Engineer (MXC) – AlertMedia</title>
+    <id>https://haszno.com/hu/allasok/kulso/647404</id>
+    <link href="https://haszno.com/hu/allasok/kulso/647404"/>
+    <published>2026-12-23T18:32:04.000Z</published>
+    <updated>2026-12-23T18:32:04.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Backend Developer .NET – SQL – Consultec-TI</title>
     <id>https://haszno.com/hu/allasok/kulso/643311</id>
@@ -371,8 +387,8 @@
     <id>https://haszno.com/hu/allasok/kulso/533471</id>
     <link href="https://haszno.com/hu/allasok/kulso/533471"/>
     <published>2026-12-20T02:46:23.000Z</published>
-    <updated>2026-12-20T02:46:23.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
+    <updated>2026-12-24T02:54:58.489Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Contador Público Certificado (Senior Accountant), Mexico – Palmstreet</title>
@@ -389,21 +405,5 @@
     <published>2026-12-20T01:52:53.000Z</published>
     <updated>2026-12-20T01:52:53.000Z</updated>
     <summary>Mexico · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Case Manager (Personal Injury) - Latin America – Kenny Habetz Injury Law</title>
-    <id>https://haszno.com/hu/allasok/kulso/529618</id>
-    <link href="https://haszno.com/hu/allasok/kulso/529618"/>
-    <published>2026-12-19T22:50:09.000Z</published>
-    <updated>2026-12-19T22:50:09.000Z</updated>
-    <summary>Mexico · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>GTM Engineer – Nixtla</title>
-    <id>https://haszno.com/hu/allasok/kulso/529621</id>
-    <link href="https://haszno.com/hu/allasok/kulso/529621"/>
-    <published>2026-12-19T22:49:48.000Z</published>
-    <updated>2026-12-19T22:49:48.000Z</updated>
-    <summary>Mexico · Haszno Score 75/100</summary>
   </entry>
 </feed>

@@ -1,8 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-33 open jobs · 19 companies · Haszno Score 76/100
+34 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – KPMG Global Services Hungary – Budapest, Hungary · **89** · 🆕
 
 ## ASC Global (1)
 
@@ -53,6 +57,12 @@ Haszno Score: **56**/100
 
 - [Hungarian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/214242) – Hungary · remote · **46**
 - [Pavement Condition Index (PCI) Survey &amp; Annotation Specialist – Freelance AI Tra](https://haszno.com/hu/allasok/kulso/214190) – Hungary · remote · **66**
+
+## KPMG Global Services Hungary (1)
+
+Haszno Score: **89**/100
+
+- [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – Budapest, Hungary · **89** · 🆕
 
 ## Lifted (an Upwork Company) (1)
 

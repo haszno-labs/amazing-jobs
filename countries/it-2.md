@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,105 open jobs · 1,073 companies · Haszno Score 67/100 · 🆕 65 new in 24 h
+4,104 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -358,7 +358,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **71**/100
 
-- [operaio addetto alla cementazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/636633) – provincia di Bologna · **72** · 🆕
+- [operaio addetto alla cementazione (M/F/NB)](https://haszno.com/hu/allasok/kulso/636633) – provincia di Bologna · **72**
 - [Addetto al montaggio (M/F/NB)](https://haszno.com/hu/allasok/kulso/616007) – provincia di Bologna · **70**
 
 ## Randstad Filiale di Castelfranco Veneto (1)
@@ -473,7 +473,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [ADDETTO MANUTENZIONE MECCANICA (f/m/nb)](https://haszno.com/hu/allasok/kulso/636635) – provincia di Varese · **69** · 🆕
+- [ADDETTO MANUTENZIONE MECCANICA (f/m/nb)](https://haszno.com/hu/allasok/kulso/636635) – provincia di Varese · **69**
 
 ## Randstad Filiale di Gavardo (6)
 
@@ -521,7 +521,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **67**/100
 
-- [Addetto mensa (m/f/nb)](https://haszno.com/hu/allasok/kulso/636634) – provincia di Valle d'Aosta · **67** · 🆕
+- [Addetto mensa (m/f/nb)](https://haszno.com/hu/allasok/kulso/636634) – provincia di Valle d'Aosta · **67**
 
 ## Randstad Filiale di Lamezia Terme (1)
 
@@ -668,7 +668,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **59**/100
 
-- [ADDETTO ALLA LOGISTICA E GESTIONALI (F/M/NB)](https://haszno.com/hu/allasok/kulso/632564) – provincia di Alessandria · **59** · 🆕
+- [ADDETTO ALLA LOGISTICA E GESTIONALI (F/M/NB)](https://haszno.com/hu/allasok/kulso/632564) – provincia di Alessandria · **59**
 
 ## Randstad Filiale di Oderzo (1)
 
@@ -760,7 +760,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **57**/100
 
-- [ADDETTO ALLE PULIZIE CHIUSDINO (F/M/NB)](https://haszno.com/hu/allasok/kulso/638775) – provincia di Siena · **57** · 🆕
+- [ADDETTO ALLE PULIZIE CHIUSDINO (F/M/NB)](https://haszno.com/hu/allasok/kulso/638775) – provincia di Siena · **57**
 
 ## Randstad Filiale di Reggio Emilia Technical (1)
 
@@ -1227,7 +1227,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **67**/100
 
-- [PAYROLL SPECIALIST](https://haszno.com/hu/allasok/kulso/634381) – provincia di Lecco · **62** · 🆕
+- [PAYROLL SPECIALIST](https://haszno.com/hu/allasok/kulso/634381) – provincia di Lecco · **62**
 - [Night Auditor / Portiere di Notte](https://haszno.com/hu/allasok/kulso/623082) – provincia di Lecco · **72**
 
 ## Randstad Talent Selection Lucca (3)
@@ -1386,7 +1386,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [Operatori Socio Sanitari (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/632563) – provincia di Ravenna · **74** · 🆕
+- [Operatori Socio Sanitari (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/632563) – provincia di Ravenna · **74**
 - [INFERMIER (m/f/nb) per importante ospedale privato a Cotignola](https://haszno.com/hu/allasok/kulso/566025) – provincia di Ravenna · **74**
 - [INFERMIERI (m/f/nb) per importante ospedale privato a Reggio Emilia](https://haszno.com/hu/allasok/kulso/565767) – provincia di Reggio Emilia · **74**
 - [INFERMIERI (m/f/nb) per importante ospedale privato a Reggio Emilia](https://haszno.com/hu/allasok/kulso/565503) – provincia di Ravenna · **74**
@@ -1466,7 +1466,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [OSS per servizio di integrazione scolastica](https://haszno.com/hu/allasok/kulso/638776) – provincia di Vicenza · **69** · 🆕
+- [OSS per servizio di integrazione scolastica](https://haszno.com/hu/allasok/kulso/638776) – provincia di Vicenza · **69**
 
 ## Randstad Unit Sourcing Specialist Medical Milano (1)
 
@@ -1512,7 +1512,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **59**/100
 
-- [CAPO FORNO TRATTAMENTI TERMICI](https://haszno.com/hu/allasok/kulso/636649) – Dello (BS) · **59** · 🆕
+- [CAPO FORNO TRATTAMENTI TERMICI](https://haszno.com/hu/allasok/kulso/636649) – Dello (BS) · **59**
 
 ## Relizont Filiale di Merate (1)
 
@@ -1570,7 +1570,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **72**/100
 
-- [Programmatore CNC](https://haszno.com/hu/allasok/kulso/632565) – Castelnovo ne' Monti (RE) · **72** · 🆕
+- [Programmatore CNC](https://haszno.com/hu/allasok/kulso/632565) – Castelnovo ne' Monti (RE) · **72**
 - [Farmacista](https://haszno.com/hu/allasok/kulso/620267) – Salsomaggiore Terme (PR) · **72**
 
 ## Relizont Filiale di Verona (1)
@@ -2000,7 +2000,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **61**/100
 
-- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/632570) – provincia di Benevento · **60** · 🆕
+- [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/632570) – provincia di Benevento · **60**
 - [MANUTENTORE/TRICE ELETTROMECCANICO/A](https://haszno.com/hu/allasok/kulso/621387) – provincia di Avellino · **62**
 - [ELETTRAUTO IN TIROCINIO](https://haszno.com/hu/allasok/kulso/621384) – provincia di Benevento · **60**
 - [CARROZZIERE/A](https://haszno.com/hu/allasok/kulso/615998) – provincia di Benevento · **60**
@@ -2067,7 +2067,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **57**/100
 
-- [OPERAIO / A METALMECCANICO - ANCHE SENZA ESPERIENZA](https://haszno.com/hu/allasok/kulso/640555) – Brenna (CO) · **57** · 🆕
+- [OPERAIO / A METALMECCANICO - ANCHE SENZA ESPERIENZA](https://haszno.com/hu/allasok/kulso/640555) – Brenna (CO) · **57**
 
 ## Synergie Filiale di Castano Primo (MI) (2)
 
@@ -2089,7 +2089,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **67**/100
 
-- [SISTEMISTA JUNIOR – BARCELLONA POZZO DI GOTTO (ME)](https://haszno.com/hu/allasok/kulso/640552) – Barcellona Pozzo di Gotto (ME) · **62** · 🆕
+- [SISTEMISTA JUNIOR – BARCELLONA POZZO DI GOTTO (ME)](https://haszno.com/hu/allasok/kulso/640552) – Barcellona Pozzo di Gotto (ME) · **62**
 - [Capo Area e Capo Squadra-SIRACUSA](https://haszno.com/hu/allasok/kulso/557401) – Priolo Gargallo (SR) · **72**
 
 ## Synergie Filiale di Cernusco sul Naviglio (3)
@@ -2216,7 +2216,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **66**/100
 
-- [ELETTRICISTA SENIOR](https://haszno.com/hu/allasok/kulso/632572) – Legnano (MI) · **62** · 🆕
+- [ELETTRICISTA SENIOR](https://haszno.com/hu/allasok/kulso/632572) – Legnano (MI) · **62**
 - [CUOCO/A](https://haszno.com/hu/allasok/kulso/612363) – Rho (MI) · **70**
 
 ## Synergie Filiale di Magenta (1)
@@ -2281,7 +2281,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **61**/100
 
-- [STAGE IMPIEGATA/O AMMINISTRATIVA/O – BACK OFFICE](https://haszno.com/hu/allasok/kulso/641923) – Piove di Sacco (PD) · **60** · 🆕
+- [STAGE IMPIEGATA/O AMMINISTRATIVA/O – BACK OFFICE](https://haszno.com/hu/allasok/kulso/641923) – Piove di Sacco (PD) · **60**
 - [ADDETTO/A ALL'ASSEMBLAGGIO DI SCHEDE ELETTRONICHE](https://haszno.com/hu/allasok/kulso/620059) – provincia di Venezia · **62**
 
 ## Synergie Filiale di Palazzolo (2)
@@ -2345,7 +2345,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **61**/100
 
-- [OPERAIO/A METALMECCANICO - CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/632571) – Cornaredo (MI) · **61** · 🆕
+- [OPERAIO/A METALMECCANICO - CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/632571) – Cornaredo (MI) · **61**
 
 ## Synergie Filiale di Rivarolo Canavese (1)
 
@@ -2486,7 +2486,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **59**/100
 
-- [STAGE HR RECRUITER PER STAFF INTERNO](https://haszno.com/hu/allasok/kulso/640551) – provincia di Vicenza · **59** · 🆕
+- [STAGE HR RECRUITER PER STAFF INTERNO](https://haszno.com/hu/allasok/kulso/640551) – provincia di Vicenza · **59**
 
 ## Synergie Italia Divisione Permanent Bergamasco (1)
 
@@ -2498,10 +2498,10 @@ Haszno Score: **59**/100
 
 Haszno Score: **65**/100
 
-- [AUTISTA C-CQC ADDETTO/A ALLO SPURGO](https://haszno.com/hu/allasok/kulso/640554) – provincia di Ferrara · **62** · 🆕
-- [MAGAZZINIERE CON PATENTINO DEL MULETTO - SETTORE LEGNO](https://haszno.com/hu/allasok/kulso/640553) – Pandino (CR) · **64** · 🆕
-- [ADDETTO/A ALLA PRODUZIONE DI BANCALI IN LEGNO](https://haszno.com/hu/allasok/kulso/640550) – Pandino (CR) · **64** · 🆕
-- [ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE)](https://haszno.com/hu/allasok/kulso/632573) – Quarto d'Altino (VE) · **62** · 🆕
+- [AUTISTA C-CQC ADDETTO/A ALLO SPURGO](https://haszno.com/hu/allasok/kulso/640554) – provincia di Ferrara · **62**
+- [MAGAZZINIERE CON PATENTINO DEL MULETTO - SETTORE LEGNO](https://haszno.com/hu/allasok/kulso/640553) – Pandino (CR) · **64**
+- [ADDETTO/A ALLA PRODUZIONE DI BANCALI IN LEGNO](https://haszno.com/hu/allasok/kulso/640550) – Pandino (CR) · **64**
+- [ADDETTA/O AL LAVAGGIO STOVIGLIE - QUARTO D'ALTINO (VE)](https://haszno.com/hu/allasok/kulso/632573) – Quarto d'Altino (VE) · **62**
 - [OPERAIO/OPERAIA METALMECCANICO/A JUNIOR](https://haszno.com/hu/allasok/kulso/621363) – Lecco (LC) · **64**
 - [Buyer Estero - Addetto/a Acquisti Internazionali](https://haszno.com/hu/allasok/kulso/620268) – provincia di Latina · **74**
 - [UN/A CAPO TURNO FONDERIA](https://haszno.com/hu/allasok/kulso/618808) – Bedizzole (BS) · **64**
@@ -2762,6 +2762,6 @@ Haszno Score: **71**/100
 
 ## Zscaler (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Senior Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/484781) – Italy · remote · **85**
+- [Senior Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/484781) – Italy · remote · **83**
