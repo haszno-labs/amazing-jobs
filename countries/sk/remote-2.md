@@ -1,43 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,485 open jobs · 1,264 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+3,477 open jobs · 1,262 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Guestbook (1)
-
-Haszno Score: **71**/100
-
-- [Regional Development Manager, EMEA (Consultant)](https://haszno.com/hu/allasok/kulso/111701) – remote · **71**
-
-## The OE Agency (1)
-
-Haszno Score: **74**/100
-
-- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/442768) – remote · **74**
-
-## The Platform Group AG (1)
-
-Haszno Score: **79**/100
-
-- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **79**
-
-## The Really Great Teacher Company (2)
-
-Haszno Score: **73**/100
-
-- [Online Swedish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/392024) – remote · **74**
-- [Online Dutch Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/283344) – remote · **71**
-
-## The Shelf (1)
-
-Haszno Score: **71**/100
-
-- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
 
 ## The Studio (4)
 

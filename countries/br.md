@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-243 open jobs · 142 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+243 open jobs · 142 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Assessor de Investimentos Fee Fixo \| 100% Remoto, de qualquer lugar](https://haszno.com/hu/allasok/kulso/657408) – Fatorial Investimentos AAI – Brazil · **70** · 🆕
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Exadel – Brazil · **73** · 🆕
@@ -21,8 +21,6 @@
 - [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Atlas Governance – Brazil · **70** · 🆕
 - [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Inetum – Brazil · **77** · 🆕
 - [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Montreal \| Tecnologia e Inovação – Brazil · **70** · 🆕
-- [Controller Financeiro](https://haszno.com/hu/allasok/kulso/643355) – Trakto – Brazil · **70** · 🆕
-- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – iFood – Brazil · **61** · 🆕
 
 ## 3Y Health (1)
 
@@ -525,7 +523,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **61**/100
 
-- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **61** · 🆕
+- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **61**
 
 ## INDT INNOVATION &amp; TECH SERVICES (1)
 
@@ -871,7 +869,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Controller Financeiro](https://haszno.com/hu/allasok/kulso/643355) – Brazil · **70** · 🆕
+- [Controller Financeiro](https://haszno.com/hu/allasok/kulso/643355) – Brazil · **70**
 
 ## TRM Labs (2)
 

@@ -130,12 +130,12 @@ Haszno Score: **75**/100
 
 ## Beck And Partners Kft. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **85**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/619764) – Kerekegyhaza · **85**
 - [FINANCE AND OPERATIONS DIRECTOR](https://haszno.com/hu/allasok/kulso/589112) – Hungary · **77**
-- [Teljes körű könyvelő](https://haszno.com/hu/allasok/kulso/490943) – Tata · **80**
+- [Teljes körű könyvelő](https://haszno.com/hu/allasok/kulso/490943) – Tata · **78**
 
 ## Biggeorge Property Nyrt. (2)
 
@@ -244,9 +244,9 @@ Haszno Score: **82**/100
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Financial Controlling Manager](https://haszno.com/hu/allasok/kulso/375412) – Dunaharaszti · **83**
+- [Financial Controlling Manager](https://haszno.com/hu/allasok/kulso/375412) – Dunaharaszti · **80**
 
 ## Coface (1)
 
@@ -372,7 +372,7 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **72**
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **80**
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
 - [Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)](https://haszno.com/hu/allasok/kulso/442317) – Mosonmagyaróvár · **78**
 - [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **67**
 
@@ -611,9 +611,9 @@ Haszno Score: **76**/100
 
 ## Itech Consult AG (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Projektleiter Operational Risk](https://haszno.com/hu/allasok/kulso/499251) – Hungary · **72**
+- [Projektleiter Operational Risk](https://haszno.com/hu/allasok/kulso/499251) – Hungary · **70**
 - [Data Scientist Retail Banking](https://haszno.com/hu/allasok/kulso/450630) – Hungary · **70**
 
 ## Itk Holding Zrt. (1)
@@ -768,10 +768,10 @@ Haszno Score: **72**/100
 
 ## Magyar Nemzeti Bank (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior kockázatkezelő](https://haszno.com/hu/allasok/kulso/507723) – Budapest · **76**
-- [Portfóliókezelő](https://haszno.com/hu/allasok/kulso/499249) – Budapest · **81**
+- [Portfóliókezelő](https://haszno.com/hu/allasok/kulso/499249) – Budapest · **79**
 
 ## Magyar Posta Zrt. (2)
 
@@ -857,9 +857,9 @@ Haszno Score: **80**/100
 
 ## MiniCRM Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Accountant - German Speaking (Austrian GAAP)](https://haszno.com/hu/allasok/kulso/645976) – Budapest · **81**
+- [Accountant - German Speaking (Austrian GAAP)](https://haszno.com/hu/allasok/kulso/645976) – Budapest · **84**
 
 ## Mkb Bank Nyrt (2)
 
@@ -1040,7 +1040,7 @@ Haszno Score: **81**/100
 
 - [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Nyíregyháza · **88**
 - [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/589151) – Budapest · **88**
-- [KISVÁLLALATI TANÁCSADÓ - GÖDÖLLŐ](https://haszno.com/hu/allasok/kulso/499247) – Gödöllő · **88**
+- [KISVÁLLALATI TANÁCSADÓ - GÖDÖLLŐ](https://haszno.com/hu/allasok/kulso/499247) – Gödöllő · **86**
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **86**
 - [LAKOSSÁGI TANÁCSADÓ - TATABÁNYA](https://haszno.com/hu/allasok/kulso/426249) – Tatabánya · **81**
 - [KISVÁLLALATI TANÁCSADÓ - SALGÓTARJÁN](https://haszno.com/hu/allasok/kulso/426098) – Salgótarján · **86**

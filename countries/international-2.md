@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,473 open jobs · 1,682 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
+5,465 open jobs · 1,680 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -692,7 +692,7 @@ Haszno Score: **74**/100
 - [Cybersecurity Expert](https://haszno.com/hu/allasok/kulso/385552) – remote · **81**
 - [Media Programmer (Audio, Video, Graphics &amp; 3D)](https://haszno.com/hu/allasok/kulso/385551) – remote · **81**
 - [Puzzle Solver (Coding)](https://haszno.com/hu/allasok/kulso/384390) – remote · **81**
-- [Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/377044) – remote · **79**
+- [Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/377044) – remote · **76**
 - [Pediatric Hospitalist](https://haszno.com/hu/allasok/kulso/368734) – remote · **71**
 - [Internal Medicine Hospitalist](https://haszno.com/hu/allasok/kulso/368719) – remote · **71**
 - [Cardiologist](https://haszno.com/hu/allasok/kulso/362476) – remote · **76**
@@ -1037,15 +1037,14 @@ Haszno Score: **77**/100
 - [Ivalua Solution Architect](https://haszno.com/hu/allasok/kulso/511392) – remote · **76**
 - [Ivalua Consultant](https://haszno.com/hu/allasok/kulso/511390) – remote · **78**
 
-## Modash OÜ (5)
+## Modash OÜ (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior Product Data Engineer (remote, Europe)](https://haszno.com/hu/allasok/kulso/444196) – remote · **69**
 - [Enterprise SDR](https://haszno.com/hu/allasok/kulso/319243) – remote · **73**
 - [Sales &amp; CS Enablement Lead](https://haszno.com/hu/allasok/kulso/313983) – remote · **73**
 - [Technical Customer Success Manager, Europe](https://haszno.com/hu/allasok/kulso/192374) – remote · **71**
-- [VP of Marketing](https://haszno.com/hu/allasok/kulso/2331) – remote · **67**
 
 ## Modena Allergy &amp; Asthma (1)
 
@@ -1951,9 +1950,9 @@ Haszno Score: **74**/100
 
 ## Pahle GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [E-Commerce &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/492198) – Groß-Gerau, Remote · **74**
+- [E-Commerce &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/492198) – Groß-Gerau, Remote · **72**
 
 ## Paired (3)
 
@@ -3438,11 +3437,11 @@ Haszno Score: **78**/100
 
 ## SEIDOR (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Enterprise Architect l European Commission - Remote in EU](https://haszno.com/hu/allasok/kulso/567841) – remote · **80**
 - [Service Delivery Manager – European Institutions \| Remote (EU)](https://haszno.com/hu/allasok/kulso/551693) – remote · **82**
-- [Lead Business Analyst - Near site - Brussels / Luxembourg - European Commission](https://haszno.com/hu/allasok/kulso/492614) – remote · **78**
+- [Lead Business Analyst - Near site - Brussels / Luxembourg - European Commission](https://haszno.com/hu/allasok/kulso/492614) – remote · **76**
 - [Lead test automation specialist - Near site - Brussels / Luxembourg - European C](https://haszno.com/hu/allasok/kulso/483582) – remote · **76**
 - [IS tester - Far site - Brussels (Remote work allowed anywhere in EU territory)](https://haszno.com/hu/allasok/kulso/279977) – remote · **73**
 
@@ -3877,9 +3876,9 @@ Haszno Score: **69**/100
 
 ## Sourceful Information Technology Services (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/445936) – remote · **76**
+- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/445936) – remote · **73**
 
 ## SourceWhale Ltd. (1)
 
@@ -5107,10 +5106,10 @@ Haszno Score: **66**/100
 
 ## Trimble (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **67**
-- [Mid-Level Java Software Engineer](https://haszno.com/hu/allasok/kulso/142616) – Hungary, Portugal, Spain · remote · **70**
+- [Mid-Level Java Software Engineer](https://haszno.com/hu/allasok/kulso/142616) – Hungary, Portugal, Spain · remote · **66**
 
 ## Trindent Consulting (1)
 
@@ -5929,15 +5928,16 @@ Haszno Score: **68**/100
 
 - [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **68**
 
-## Web Redefine (5)
+## Web Redefine (6)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
-- [General Operation Intern](https://haszno.com/hu/allasok/kulso/657391) – Remote (worldwide) · **75** · 🆕
-- [Marketing Intern](https://haszno.com/hu/allasok/kulso/657379) – Remote (worldwide) · **75** · 🆕
-- [Sales Management Intern](https://haszno.com/hu/allasok/kulso/657376) – Remote (worldwide) · **75** · 🆕
-- [Lead Generation Intern](https://haszno.com/hu/allasok/kulso/657374) – Remote (worldwide) · **75** · 🆕
-- [Social Media Management Intern](https://haszno.com/hu/allasok/kulso/657370) – Remote (worldwide) · **75** · 🆕
+- [Global SEO Intern](https://haszno.com/hu/allasok/kulso/658493) – remote · **78** · 🆕
+- [Sales Management Intern](https://haszno.com/hu/allasok/kulso/658492) – remote · **80** · 🆕
+- [Marketing Intern](https://haszno.com/hu/allasok/kulso/658491) – remote · **78** · 🆕
+- [Social Media Management Intern](https://haszno.com/hu/allasok/kulso/658490) – remote · **80** · 🆕
+- [Lead Generation Intern](https://haszno.com/hu/allasok/kulso/658489) – remote · **80** · 🆕
+- [General Operation Intern](https://haszno.com/hu/allasok/kulso/658488) – remote · **78** · 🆕
 
 ## WebIndia Inc. (1)
 

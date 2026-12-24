@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-66 open jobs · 51 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+67 open jobs · 52 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
 - [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Anton Paar USA – Australia · **70** · 🆕
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
@@ -192,6 +193,12 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Melbourne, Victoria, Australia · **69** · 🆕
+
+## IAG (1)
+
+Haszno Score: **75**/100
+
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **75** · 🆕
 
 ## infisical (1)
 

@@ -172,9 +172,9 @@ Haszno Score: **69**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **68**
 
 ## DP World (2)
 
@@ -333,9 +333,9 @@ Haszno Score: **76**/100
 
 ## Nestlé (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **80**
+- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **75**
 
 ## Nestle Enterprises SA (1)
 

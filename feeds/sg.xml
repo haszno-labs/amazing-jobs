@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T14:11:33.834Z</updated>
+  <updated>2026-12-24T15:11:31.370Z</updated>
+  <entry>
+    <title>Machine Learning Engineer – Changi Airport Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/658708</id>
+    <link href="https://haszno.com/hu/allasok/kulso/658708"/>
+    <published>2026-12-24T14:43:49.722Z</published>
+    <updated>2026-12-24T14:43:49.722Z</updated>
+    <summary>Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start – TikTok</title>
+    <id>https://haszno.com/hu/allasok/kulso/658704</id>
+    <link href="https://haszno.com/hu/allasok/kulso/658704"/>
+    <published>2026-12-24T14:43:49.714Z</published>
+    <updated>2026-12-24T14:43:49.714Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
   <entry>
     <title>AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start – TikTok</title>
     <id>https://haszno.com/hu/allasok/kulso/658093</id>
@@ -211,8 +227,8 @@
     <id>https://haszno.com/hu/allasok/kulso/539289</id>
     <link href="https://haszno.com/hu/allasok/kulso/539289"/>
     <published>2026-12-20T14:42:22.131Z</published>
-    <updated>2026-12-23T11:11:58.666Z</updated>
-    <summary>Haszno Score 72/100</summary>
+    <updated>2026-12-24T15:11:31.370Z</updated>
+    <summary>Haszno Score 67/100</summary>
   </entry>
   <entry>
     <title>Senior Institutional Business Development – Nethermind</title>
@@ -389,21 +405,5 @@
     <published>2026-12-15T11:37:03.000Z</published>
     <updated>2026-12-24T14:11:33.834Z</updated>
     <summary>remote · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
-    <title>Lead Data Engineer - Distributed Processing Platform (Singapore, SG) – Capgemini Technology Services</title>
-    <id>https://haszno.com/hu/allasok/kulso/452109</id>
-    <link href="https://haszno.com/hu/allasok/kulso/452109"/>
-    <published>2026-12-15T06:33:45.000Z</published>
-    <updated>2026-12-15T06:33:45.000Z</updated>
-    <summary>Singapore · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Regional Alliance Manager – Ping Identity</title>
-    <id>https://haszno.com/hu/allasok/kulso/447921</id>
-    <link href="https://haszno.com/hu/allasok/kulso/447921"/>
-    <published>2026-12-14T22:19:29.000Z</published>
-    <updated>2026-12-14T22:19:29.000Z</updated>
-    <summary>Singapore · Haszno Score 70/100</summary>
   </entry>
 </feed>

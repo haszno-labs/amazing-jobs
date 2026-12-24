@@ -1,13 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+52 open jobs · 30 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
-- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Tesco Global Zrt. – Budaörs · remote · **85** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -86,9 +85,9 @@ Haszno Score: **73**/100
 
 ## Lagermax Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **78**
+- [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **75**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
@@ -173,7 +172,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **79**/100
 
-- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **85** · 🆕
+- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **85**
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **80**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **80**
 - [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **78**

@@ -1,12 +1,8 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 28 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+39 open jobs · 28 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Mav Palyamukodtetesi Zrt. – Nyíregyháza · **81** · 🆕
 
 ## Aktual Bau Kft. (1)
 
@@ -16,9 +12,9 @@ Haszno Score: **70**/100
 
 ## Axpel Composite Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **70**
+- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **66**
 
 ## Bonduelle (1)
 
@@ -35,9 +31,9 @@ Haszno Score: **77**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **80**
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
 
 ## Erste Group Bank (1)
 
@@ -89,7 +85,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **81** · 🆕
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **81**
 
 ## Mf Credit Kft. (1)
 

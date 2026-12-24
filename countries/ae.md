@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-26 open jobs · 24 companies · Haszno Score 73/100
+26 open jobs · 24 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **65**/100
 
 ## Al-Futtaim (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **65**
+- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **60**
 
 ## Armada (1)
 

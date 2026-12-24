@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,711 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
+3,703 open jobs · 1,297 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -757,10 +757,10 @@ Haszno Score: **66**/100
 
 ## Trimble (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **67**
-- [Mid-Level Java Software Engineer](https://haszno.com/hu/allasok/kulso/142616) – Hungary, Portugal, Spain · remote · **70**
+- [Mid-Level Java Software Engineer](https://haszno.com/hu/allasok/kulso/142616) – Hungary, Portugal, Spain · remote · **66**
 
 ## Trindent Consulting (1)
 

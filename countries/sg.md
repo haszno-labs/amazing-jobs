@@ -1,11 +1,13 @@
 # Singapore – Szingapúr
 
-55 open jobs · 41 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+57 open jobs · 42 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
+- [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – TikTok – Singapore · **68** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Sea – Singapore · **66** · 🆕
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
@@ -57,6 +59,12 @@ Haszno Score: **76**/100
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82**
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/460680) – Singapore · **70**
 
+## Changi Airport Group (1)
+
+Haszno Score: **65**/100
+
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **65** · 🆕
+
 ## Crowdstrike (2)
 
 Haszno Score: **77**/100
@@ -84,9 +92,9 @@ Haszno Score: **65**/100
 
 ## EY (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **72**
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **67**
 
 ## Filigran (1)
 
@@ -232,10 +240,11 @@ Haszno Score: **75**/100
 
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **75**
 
-## TikTok (2)
+## TikTok (3)
 
 Haszno Score: **68**/100
 
+- [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **68** · 🆕
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68** · 🆕
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **68** · 🆕
 

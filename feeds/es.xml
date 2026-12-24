@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T14:11:33.834Z</updated>
+  <updated>2026-12-24T15:11:31.370Z</updated>
+  <entry>
+    <title>AI Engineer - Remote (Spain) – Lifebit</title>
+    <id>https://haszno.com/hu/allasok/kulso/658707</id>
+    <link href="https://haszno.com/hu/allasok/kulso/658707"/>
+    <published>2026-12-24T14:43:49.721Z</published>
+    <updated>2026-12-24T14:43:49.721Z</updated>
+    <summary>Barcelona, Catalonia, Spain · remote · Haszno Score 71/100</summary>
+  </entry>
   <entry>
     <title>Consultor/a Senior de Negocio (Teletrabajo) – Grupo NS</title>
     <id>https://haszno.com/hu/allasok/kulso/657521</id>
@@ -397,13 +405,5 @@
     <published>2026-12-21T00:00:00.000Z</published>
     <updated>2026-12-21T00:00:00.000Z</updated>
     <summary>Riudellots de la Selva, Catalonia, Spain · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Ingenierx IA – Vitae Consultores</title>
-    <id>https://haszno.com/hu/allasok/kulso/639771</id>
-    <link href="https://haszno.com/hu/allasok/kulso/639771"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Vigo, Galicia, Spain · Haszno Score 67/100</summary>
   </entry>
 </feed>

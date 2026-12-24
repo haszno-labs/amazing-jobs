@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-324 open jobs · 184 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
+324 open jobs · 184 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Copper CRM – Canada · **70** · 🆕
 - [Senior Lead, Talent Programs / Responsable principal(e) Programmes de gestion de](https://haszno.com/hu/allasok/kulso/657380) – Healthcare Excellence Canada – Canada · **70** · 🆕
@@ -32,8 +32,6 @@
 - [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Jobber – Canada · remote · **74** · 🆕
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Workleap – Canada · remote · **76** · 🆕
 - [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – YouSet – Canada · **73** · 🆕
-- [Manager / Director, Supply Chain &amp; Materials Management (ERP Modernization)](https://haszno.com/hu/allasok/kulso/643365) – IT Advantage – Canada · **73** · 🆕
-- [Migration Solutions Engineer](https://haszno.com/hu/allasok/kulso/643366) – gaiia – Canada · **75** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -443,7 +441,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Migration Solutions Engineer](https://haszno.com/hu/allasok/kulso/643366) – Canada · **75** · 🆕
+- [Migration Solutions Engineer](https://haszno.com/hu/allasok/kulso/643366) – Canada · **75**
 
 ## GE Vernova (1)
 
@@ -602,7 +600,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Director / Senior Manager, Clinical Informatics](https://haszno.com/hu/allasok/kulso/643369) – Canada · **73**
-- [Manager / Director, Supply Chain &amp; Materials Management (ERP Modernization)](https://haszno.com/hu/allasok/kulso/643365) – Canada · **73** · 🆕
+- [Manager / Director, Supply Chain &amp; Materials Management (ERP Modernization)](https://haszno.com/hu/allasok/kulso/643365) – Canada · **73**
 - [Clinical Program Manager](https://haszno.com/hu/allasok/kulso/637969) – Canada · **73**
 
 ## J.D. Power (1)

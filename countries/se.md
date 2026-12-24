@@ -1,13 +1,25 @@
 # Sweden – Svédország
 
-10,880 open jobs · 2,419 companies · Haszno Score 77/100 · 🆕 370 new in 24 h
+10,892 open jobs · 2,421 companies · Haszno Score 77/100 · 🆕 382 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (370)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (382)
 
+- [Senior Roll-out Project Manager Digital Identification &amp; Access Solutions](https://haszno.com/hu/allasok/kulso/658177) – Hykmann Global Business Solutions AB – Lund · **88** · 🆕
+- [Stockholm](https://haszno.com/hu/allasok/kulso/658176) – Galiano Invest AB – Södertälje · **75** · 🆕
+- [Solution Architect Integration, Inventory Manage &amp; Retail Systems(POS)](https://haszno.com/hu/allasok/kulso/658175) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [KFC i MOS Söker Medarbetare](https://haszno.com/hu/allasok/kulso/658174) – NSP Gallus AB – Solna · **78** · 🆕
+- [Senior Solution Architect E-commerce, Omnichannel &amp; Order Management](https://haszno.com/hu/allasok/kulso/658173) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [API Integration Specialist API Management, Azure &amp; GenAI/LLM Integration](https://haszno.com/hu/allasok/kulso/658172) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [Lead Lineage Technical Data Lineage, OpenLineage &amp; Data Governance](https://haszno.com/hu/allasok/kulso/658178) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [Lineage Engineer Technical Data Lineage, Metadata &amp; Data Governance](https://haszno.com/hu/allasok/kulso/658179) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [Senior Data Engineer Data Pipelines, OpenLineage &amp; Apache Kafka](https://haszno.com/hu/allasok/kulso/658180) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [Senior System Developer / Systems Specialist C\#, SQL &amp; Microservices](https://haszno.com/hu/allasok/kulso/658181) – Hykmann Global Business Solutions AB – Göteborg · **88** · 🆕
+- [Certification Engineer Vehicle Homologation &amp; Regulatory Compliance](https://haszno.com/hu/allasok/kulso/658182) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
+- [Senior System Developer Java, Kubernetes &amp; Cloud Native Technologies](https://haszno.com/hu/allasok/kulso/658183) – Hykmann Global Business Solutions AB – Sundsvall · **86** · 🆕
 - [Fullstackutvecklare till Umeå](https://haszno.com/hu/allasok/kulso/657483) – Cygni, part of Accenture – Sweden · **70** · 🆕
 - [SE - Senior Accountant (Remote - Swedish Market)](https://haszno.com/hu/allasok/kulso/657527) – Job&amp;Talent – Sweden · **75** · 🆕
 - [Lastbilschaufför CE](https://haszno.com/hu/allasok/kulso/656005) – Nordiska Bemanningsgruppen AB – Södertälje · **80** · 🆕
@@ -36,19 +48,7 @@
 - [Noggrann och händig maskinoperatör!](https://haszno.com/hu/allasok/kulso/654833) – Pauder &amp; People Bemanning AB – Laholm · **82** · 🆕
 - [Elektriker med inriktning mot industri](https://haszno.com/hu/allasok/kulso/654832) – Pauder &amp; People Bemanning AB – Halmstad · **82** · 🆕
 - [Vi söker nu en engagerad laser- och kantpressoperatör till Caretec!](https://haszno.com/hu/allasok/kulso/654831) – Flodin Rekrytering &amp; Bemanning AB – Nässjö · **82** · 🆕
-- [Servicetekniker i Falun, Borlänge eller Gävle med omnejd](https://haszno.com/hu/allasok/kulso/654846) – Constant Clean Aktiebolag – Sweden · **61** · 🆕
-- [Marknadskommunikatör / Content Creator](https://haszno.com/hu/allasok/kulso/654847) – Badhuset i Jönköping AB – Jönköping · **77** · 🆕
-- [Kock](https://haszno.com/hu/allasok/kulso/654848) – SH i Norrköping AB – Norrköping · **77** · 🆕
-- [Biträdande förvaltningschef till Strömsunds kommun](https://haszno.com/hu/allasok/kulso/654849) – Experis AB – Strömsund · **82** · 🆕
-- [Säljare / telefonförsäljare i Stockholm \| Garantilön + provision utan tak](https://haszno.com/hu/allasok/kulso/653571) – Rosenfeldt &amp; Partners AB – Stockholm · **82** · 🆕
-- [Säljare mot Norge - ren svenska räcker \| Garantilön + provision](https://haszno.com/hu/allasok/kulso/653570) – Rosenfeldt &amp; Partners AB – Stockholm · **80** · 🆕
-- [Taxiförare Bolt &amp; Uber](https://haszno.com/hu/allasok/kulso/653569) – Arduve AB – Sweden · **65** · 🆕
-- [Företagssäljare Kommunikationsbyrån](https://haszno.com/hu/allasok/kulso/653572) – Kommunikationsbyrån i Väst AB – Trollhättan · **77** · 🆕
-- [Engineer – Functional Safety &amp; Instrumentation](https://haszno.com/hu/allasok/kulso/653573) – Veritaz AB – Finspång · **86** · 🆕
-- [Sektionschef Anläggningsförvaltning](https://haszno.com/hu/allasok/kulso/650898) – Sjöfartsverket – Norrköping · **74** · 🆕
-- [Legitimerad Djursjukskötare eller Djurvårdare nivå 3](https://haszno.com/hu/allasok/kulso/650899) – ER VETERINÄR I LINKÖPING AB – Linköping · **75** · 🆕
-- [Undersköterska till Socialförvaltningen på Korttiden](https://haszno.com/hu/allasok/kulso/650900) – Varbergs kommun – Varberg · **74** · 🆕
-- … 330 more, marked 🆕 in the company list (all parts)
+- … 342 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -6538,6 +6538,12 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Säsongsanställd kyrkogårdsarbetare – Gagnefs pastorat](https://haszno.com/hu/allasok/kulso/606127) – Gagnef · **69**
+
+## Galiano Invest AB (1)
+
+Haszno Score: **75**/100
+
+- [Stockholm](https://haszno.com/hu/allasok/kulso/658176) – Södertälje · **75** · 🆕
 
 ## Gällivare kommun (12)
 

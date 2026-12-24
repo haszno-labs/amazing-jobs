@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-310 open jobs · 44 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+311 open jobs · 45 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -234,6 +234,12 @@ Haszno Score: **69**/100
 Haszno Score: **81**/100
 
 - [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **81**
+
+## Navy Federal Credit Union (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
 
 ## ÖBB (27)
 

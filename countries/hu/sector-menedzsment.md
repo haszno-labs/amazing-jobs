@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-503 open jobs · 316 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+507 open jobs · 319 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Management Assistant (all genders, fixed-term, 2 years)](https://haszno.com/hu/allasok/kulso/658695) – Boston Consulting Group (BCG) – Budapest · remote · **74** · 🆕
 - [Senior Manager Customer Data Centre &amp; CRM](https://haszno.com/hu/allasok/kulso/657119) – Tessero – Budapest · **78** · 🆕
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/655427) – Canonical – Budapest · remote · **77** · 🆕
 - [Data Management Risk Lead](https://haszno.com/hu/allasok/kulso/655421) – VOIS – Budapest · remote · **78** · 🆕
@@ -23,9 +24,6 @@
 - [Product Manager - Equipment Solutions (EQS)](https://haszno.com/hu/allasok/kulso/641739) – ESAB Corporation – Budapest · **78** · 🆕
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
 - [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Grafton – Recruitment · **77** · 🆕
-- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Jobcapital Kft. – Zalaegerszeg · **81** · 🆕
-- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – wherewework Jobs – Törökbálint · **78** · 🆕
-- [Intézményvezető](https://haszno.com/hu/allasok/kulso/641782) – Magyar Maltai Szeretetszolgalat Egyesulet Nydr – Fertod · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -124,9 +122,9 @@ Haszno Score: **73**/100
 
 ## AstraZeneca (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Product Specialist – Onco-Hemotalogy – Budapest](https://haszno.com/hu/allasok/kulso/539282) – Budapest · **78**
+- [Product Specialist – Onco-Hemotalogy – Budapest](https://haszno.com/hu/allasok/kulso/539282) – Budapest · **73**
 
 ## Atlas HXM (1)
 
@@ -136,9 +134,9 @@ Haszno Score: **86**/100
 
 ## Axpel Composite Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **70**
+- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **66**
 
 ## B N Magyarország Kft. (1)
 
@@ -271,6 +269,12 @@ Haszno Score: **67**/100
 - [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **64**
 - [Project management trainee](https://haszno.com/hu/allasok/kulso/486078) – Budapest, , Hungary · **64**
 - [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/450741) – Hungary · **75**
+
+## Boston Consulting Group (BCG) (1)
+
+Haszno Score: **74**/100
+
+- [Management Assistant (all genders, fixed-term, 2 years)](https://haszno.com/hu/allasok/kulso/658695) – Budapest · remote · **74** · 🆕
 
 ## BT Group (2)
 
@@ -934,7 +938,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **81** · 🆕
+- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **81**
 
 ## Johnson Controls (1)
 
@@ -1047,9 +1051,9 @@ Haszno Score: **69**/100
 
 ## Kraken (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **68**
+- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **63**
 
 ## Kromberg és Schubert Kft. (1)
 
@@ -1126,7 +1130,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Intézményvezető](https://haszno.com/hu/allasok/kulso/641782) – Fertod · **78** · 🆕
+- [Intézményvezető](https://haszno.com/hu/allasok/kulso/641782) – Fertod · **78**
 
 ## Magyar Nemzeti Bank (1)
 
@@ -1275,6 +1279,12 @@ Haszno Score: **80**/100
 - [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Budapest XI. · **82**
 - [Üzemeltetési koordinátor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507712) – Hungary · **72**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Taksony · **88**
+
+## MiniCRM Zrt. (1)
+
+Haszno Score: **84**/100
+
+- [P&amp;C Operations Specialist](https://haszno.com/hu/allasok/kulso/658692) – Budapest · remote · **84**
 
 ## Modern Alomhazak Kft. (1)
 
@@ -1425,6 +1435,12 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/499341) – Budapest · **76**
+
+## OEC Clinical Research Sites (1)
+
+Haszno Score: **77**/100
+
+- [Study Coordinator](https://haszno.com/hu/allasok/kulso/658694) – Budapest · **77**
 
 ## Oeko Tex AG (1)
 
@@ -1644,9 +1660,9 @@ Haszno Score: **67**/100
 
 ## RTL Magyarország (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Integrated Campaign Team Leader](https://haszno.com/hu/allasok/kulso/539273) – Hungary · **61**
+- [Integrated Campaign Team Leader](https://haszno.com/hu/allasok/kulso/539273) – Hungary · **56**
 
 ## Samsonite Hungaria Kft. (1)
 
@@ -1720,11 +1736,12 @@ Haszno Score: **78**/100
 
 - [Business analyst](https://haszno.com/hu/allasok/kulso/601333) – Budapest · **78**
 
-## Siemens Healthineers (1)
+## Siemens Healthineers (2)
 
-Haszno Score: **66**/100
+Haszno Score: **75**/100
 
-- [(Senior) Product Manager (f/m/d) Treatment Delivery Systems](https://haszno.com/hu/allasok/kulso/462757) – Hungary · remote · **66**
+- [Senior Executive Associate](https://haszno.com/hu/allasok/kulso/658691) – Budapest · **80**
+- [(Senior) Product Manager (f/m/d) Treatment Delivery Systems](https://haszno.com/hu/allasok/kulso/462757) – Hungary · remote · **69**
 
 ## Smarthome Kft. (1)
 
@@ -1746,11 +1763,11 @@ Haszno Score: **81**/100
 
 ## Spar Magyarország Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Bicske · **85**
 - [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Bicske · **85**
-- [Beruházási projektvezető főmunkatárs](https://haszno.com/hu/allasok/kulso/143047) – Bicske · **75**
+- [Beruházási projektvezető főmunkatárs](https://haszno.com/hu/allasok/kulso/143047) – Bicske · **71**
 
 ## Specitec SA (1)
 
@@ -2035,7 +2052,7 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **80**
-- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **78** · 🆕
+- [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **78**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **78**
 
 ## Wise (6)

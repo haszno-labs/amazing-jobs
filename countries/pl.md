@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-582 open jobs · 74 companies · Haszno Score 74/100 · 🆕 35 new in 24 h
+582 open jobs · 74 companies · Haszno Score 74/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
@@ -40,7 +40,6 @@
 - [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Lux Med – Polonia · **74** · 🆕
 - [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Lux Med – Polonia · **74** · 🆕
 - [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Ehvert Engineering Inc. – Poland · **78** · 🆕
-- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Digital Forms – Poland · **77** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -239,7 +238,7 @@ Haszno Score: **77**/100
 
 - [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **77**
 - [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **77**
-- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **77** · 🆕
+- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **77**
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **77**
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **77**
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **77**

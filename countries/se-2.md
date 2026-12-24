@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,880 open jobs · 2,419 companies · Haszno Score 77/100 · 🆕 370 new in 24 h
+10,892 open jobs · 2,421 companies · Haszno Score 77/100 · 🆕 382 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1322,6 +1322,21 @@ Haszno Score: **72**/100
 - [Platschef, Vetlanda](https://haszno.com/hu/allasok/kulso/607870) – Vetlanda · **72**
 - [Servicetekniker SlangExpress, Malmö](https://haszno.com/hu/allasok/kulso/575687) – Malmö · **72**
 - [Butikssäljare/servicetekniker, Visby](https://haszno.com/hu/allasok/kulso/542524) – Gotland · **72**
+
+## Hykmann Global Business Solutions AB (10)
+
+Haszno Score: **86**/100
+
+- [Senior System Developer Java, Kubernetes &amp; Cloud Native Technologies](https://haszno.com/hu/allasok/kulso/658183) – Sundsvall · **86** · 🆕
+- [Certification Engineer Vehicle Homologation &amp; Regulatory Compliance](https://haszno.com/hu/allasok/kulso/658182) – Stockholm · **86** · 🆕
+- [Senior System Developer / Systems Specialist C\#, SQL &amp; Microservices](https://haszno.com/hu/allasok/kulso/658181) – Göteborg · **88** · 🆕
+- [Senior Data Engineer Data Pipelines, OpenLineage &amp; Apache Kafka](https://haszno.com/hu/allasok/kulso/658180) – Stockholm · **86** · 🆕
+- [Lineage Engineer Technical Data Lineage, Metadata &amp; Data Governance](https://haszno.com/hu/allasok/kulso/658179) – Stockholm · **86** · 🆕
+- [Lead Lineage Technical Data Lineage, OpenLineage &amp; Data Governance](https://haszno.com/hu/allasok/kulso/658178) – Stockholm · **86** · 🆕
+- [Senior Roll-out Project Manager Digital Identification &amp; Access Solutions](https://haszno.com/hu/allasok/kulso/658177) – Lund · **88** · 🆕
+- [Solution Architect Integration, Inventory Manage &amp; Retail Systems(POS)](https://haszno.com/hu/allasok/kulso/658175) – Stockholm · **86** · 🆕
+- [Senior Solution Architect E-commerce, Omnichannel &amp; Order Management](https://haszno.com/hu/allasok/kulso/658173) – Stockholm · **86** · 🆕
+- [API Integration Specialist API Management, Azure &amp; GenAI/LLM Integration](https://haszno.com/hu/allasok/kulso/658172) – Stockholm · **86** · 🆕
 
 ## Hylte kommun (2)
 
@@ -6543,11 +6558,12 @@ Haszno Score: **80**/100
 - [Client Service Manager](https://haszno.com/hu/allasok/kulso/605905) – Stockholm · **80**
 - [Fältsäljare för Tele2 - Stockholm](https://haszno.com/hu/allasok/kulso/605848) – Stockholm · **80**
 
-## NSP Gallus AB (1)
+## NSP Gallus AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [KFC Söker Medarbetare](https://haszno.com/hu/allasok/kulso/636283) – Mölndal · **75**
+- [KFC i MOS Söker Medarbetare](https://haszno.com/hu/allasok/kulso/658174) – Solna · **78** · 🆕
+- [KFC Söker Medarbetare](https://haszno.com/hu/allasok/kulso/636283) – Mölndal · **78**
 
 ## Nurrse Bemanning AB (4)
 
@@ -6866,35 +6882,3 @@ Haszno Score: **80**/100
 - [Industrielektriker sökes till kundföretag i Hylte Kommun](https://haszno.com/hu/allasok/kulso/634750) – Hylte · **80**
 - [Montör till kundföretag i Halmstad!](https://haszno.com/hu/allasok/kulso/634600) – Halmstad · **80**
 - [Lagermedarbetare sökes i Halmstad!](https://haszno.com/hu/allasok/kulso/634518) – Halmstad · **80**
-
-## OnePartnerGroup Jönköping AB (14)
-
-Haszno Score: **82**/100
-
-- [Maskinbyggare till Maskin Mekano](https://haszno.com/hu/allasok/kulso/632899) – Jönköping · **82**
-- [Technical Sales Support till Daimler Buses](https://haszno.com/hu/allasok/kulso/632740) – Vetlanda · **82**
-- [Larmtekniker till Yxhage](https://haszno.com/hu/allasok/kulso/632727) – Jönköping · **82**
-- [Fukttekniker till Ocab](https://haszno.com/hu/allasok/kulso/632648) – Jönköping · **82**
-- [Montör till kundföretag i Nässjö](https://haszno.com/hu/allasok/kulso/632499) – Nässjö · **82**
-- [Laseroperatör](https://haszno.com/hu/allasok/kulso/610445) – Jönköping · **82**
-- [Felsökare/testoperatör sökes till Kitron](https://haszno.com/hu/allasok/kulso/610355) – Jönköping · **82**
-- [Maskinoperatör till Nobia](https://haszno.com/hu/allasok/kulso/607742) – Jönköping · **82**
-- [Lagerarbetare till Kitron](https://haszno.com/hu/allasok/kulso/607638) – Jönköping · **82**
-- [Montör Nobia](https://haszno.com/hu/allasok/kulso/607307) – Jönköping · **82**
-- [Truckförare till Nobia](https://haszno.com/hu/allasok/kulso/607241) – Jönköping · **82**
-- [Vill du vara med och göra skillnad bakom kulisserna på OnePartnerGroup?](https://haszno.com/hu/allasok/kulso/607190) – Jönköping · **82**
-- [Vill du vara med och göra skillnad bakom kulisserna på OnePartnerGroup?](https://haszno.com/hu/allasok/kulso/607154) – Stockholm · **82**
-- [Svetsare till kundföretag](https://haszno.com/hu/allasok/kulso/607103) – Jönköping · **82**
-
-## OnePartnerGroup Mitt AB (1)
-
-Haszno Score: **77**/100
-
-- [Elektronikmontör till kvällsskift](https://haszno.com/hu/allasok/kulso/615799) – Karlskoga · **77**
-
-## OnePartnerGroup Norr AB (2)
-
-Haszno Score: **80**/100
-
-- [Affärsutvecklare till Yours kommunikationsbyrå i Luleå](https://haszno.com/hu/allasok/kulso/586780) – Luleå · **80**
-- [Maskinsäljare till Lantmännen Maskin i Luleå](https://haszno.com/hu/allasok/kulso/583945) – Luleå · **80**

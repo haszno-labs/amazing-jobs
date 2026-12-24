@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-309 open jobs · 208 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+309 open jobs · 208 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Festo – Budapest · **80** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Eszo Kft. – Ercsi · **78** · 🆕
@@ -13,7 +13,6 @@
 - [Munkaelőkészítő](https://haszno.com/hu/allasok/kulso/650774) – Leier Hungaria Kft. – Janossomorja · **83** · 🆕
 - [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Ge Vernova Hungary Kft. – Veresegyhaz · **85** · 🆕
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Rheinmetall – Zalaegerszeg · **80** · 🆕
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Dynamit Nobel Defence Hungary Zrt. – Vecsés · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -23,12 +22,12 @@ Haszno Score: **81**/100
 
 ## Adecco Kft. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Tiszaújváros · **85**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Tiszaújváros · **85**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **77**
-- [Csomagoló](https://haszno.com/hu/allasok/kulso/490948) – Nagyigmand · **80**
+- [Csomagoló](https://haszno.com/hu/allasok/kulso/490948) – Nagyigmand · **78**
 
 ## Aero Space Power Kft. (1)
 
@@ -366,7 +365,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **78** · 🆕
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **78**
 
 ## E S T M Kft. (2)
 
@@ -377,9 +376,9 @@ Haszno Score: **79**/100
 
 ## Ecopro Bm Hungary Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **78**
+- [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **75**
 
 ## Ecseri Kft. (1)
 
@@ -769,9 +768,9 @@ Haszno Score: **76**/100
 
 ## Magyar Kozut Nonprofit Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Díjellenőrzési koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/499406) – Budapest · **83**
+- [Díjellenőrzési koordinációs munkatárs](https://haszno.com/hu/allasok/kulso/499406) – Budapest · **81**
 
 ## Magyar Vagon Vasuti Kft. (1)
 
@@ -878,9 +877,9 @@ Haszno Score: **78**/100
 
 ## Musashi Hungary Fuzesabony Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/490920) – Fuzesabony · **73**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/490920) – Fuzesabony · **71**
 
 ## MŰISZ Iskolaszövetkezet (4)
 
@@ -936,12 +935,12 @@ Haszno Score: **74**/100
 
 ## Opus Titasz Zrt. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/641795) – Berettyoujfalu · **83**
 - [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **81**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **83**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490909) – Balmazujvaros · **83**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **81**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490909) – Balmazujvaros · **81**
 
 ## OSI International Holding GmbH (1)
 

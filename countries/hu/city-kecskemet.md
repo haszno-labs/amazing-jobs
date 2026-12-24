@@ -125,10 +125,10 @@ Haszno Score: **82**/100
 
 ## Meta Hungary Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83**
-- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **81**
+- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
 ## Mobis Hungary Kft. (1)
 

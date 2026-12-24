@@ -314,10 +314,10 @@ Haszno Score: **76**/100
 
 ## INFUSE (2)
 
-Haszno Score: **43**/100
+Haszno Score: **41**/100
 
 - [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **43**
-- [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **42**
+- [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **39**
 
 ## Instructure (1)
 
@@ -333,9 +333,9 @@ Haszno Score: **68**/100
 
 ## Interspar (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **68**
+- [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **65**
 
 ## Irems Hungary Kft. (1)
 
@@ -345,10 +345,10 @@ Haszno Score: **65**/100
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **90**
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **83**
+- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **81**
 
 ## Kdb Bank Europa Zrt. (1)
 

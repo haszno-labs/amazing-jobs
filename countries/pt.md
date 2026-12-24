@@ -159,9 +159,9 @@ Haszno Score: **73**/100
 
 ## HAVI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **68**
 
 ## ICON (1)
 

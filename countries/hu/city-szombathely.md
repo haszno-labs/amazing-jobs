@@ -1,12 +1,8 @@
 # Szombathely · Hungary – Magyarország
 
-22 open jobs · 19 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+22 open jobs · 19 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -28,9 +24,9 @@ Haszno Score: **71**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **79**
 
 ## Faerch Group (2)
 
@@ -49,7 +45,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85** · 🆕
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85**
 
 ## Jabil Circuit Magyarország Kft. (1)
 
@@ -102,10 +98,10 @@ Haszno Score: **81**/100
 
 ## Tdk Hungary Components Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **81**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **76**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **74**
 
 ## Villkasz Kft. (1)
 

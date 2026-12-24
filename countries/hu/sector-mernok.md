@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-214 open jobs · 144 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+214 open jobs · 144 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Hardware Verification Intern - Solutions Engineering](https://haszno.com/hu/allasok/kulso/650801) – Arm Hungary Kft. – Hungary · **77** · 🆕
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/650802) – Arm Hungary Kft. – Hungary · **77** · 🆕
@@ -12,10 +12,6 @@
 - [EHS mérnök (Környezetvédelem)](https://haszno.com/hu/allasok/kulso/645980) – Bonafarm Csoport – Dalmand · **80** · 🆕
 - [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Mars – Greater Szeged Area · **75** · 🆕
 - [Diplomás validáló (Mikrobiológia)](https://haszno.com/hu/allasok/kulso/650750) – Synlab Hungary Kft. – Budapest · **83** · 🆕
-- [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Mav Palyamukodtetesi Zrt. – Fonyod · **85** · 🆕
-- [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – wherewework Jobs – Miskolc · **82** · 🆕
-- [Business Engineer Market Operations](https://haszno.com/hu/allasok/kulso/650727) – Itech Consult AG – Hungary · **77** · 🆕
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
 
 ## Accelleron (1)
 
@@ -294,7 +290,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **85**/100
 
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85** · 🆕
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85**
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Jaszarokszallas · **85**
 
 ## GE Vernova (1)
@@ -385,9 +381,9 @@ Haszno Score: **78**/100
 
 ## Hydro Extrusion Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
+- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **79**
 
 ## Ipackchem Kft. (2)
 
@@ -400,7 +396,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Business Engineer Market Operations](https://haszno.com/hu/allasok/kulso/650727) – Hungary · **77** · 🆕
+- [Business Engineer Market Operations](https://haszno.com/hu/allasok/kulso/650727) – Hungary · **77**
 
 ## J Star Motion Hungary Kft. (1)
 
@@ -496,7 +492,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Fonyod · **85** · 🆕
+- [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Fonyod · **85**
 - [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/459011) – Budapest · **78**
 - [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/459010) – Budapest · **78**
 
@@ -625,10 +621,10 @@ Haszno Score: **92**/100
 
 ## Profession Services (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **70**
-- [Műszaki Igazgató](https://haszno.com/hu/allasok/kulso/375239) – Zanka · **75**
+- [Műszaki Igazgató](https://haszno.com/hu/allasok/kulso/375239) – Zanka · **72**
 - [Elektronikai technikus](https://haszno.com/hu/allasok/kulso/276583) – Hungary · **67**
 
 ## Prohuman Zrt. (1)
@@ -789,9 +785,9 @@ Haszno Score: **67**/100
 
 ## Tipographic Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/490998) – Hungary · **70**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/490998) – Hungary · **68**
 
 ## Top Notch Consultancy (1)
 
@@ -903,15 +899,15 @@ Haszno Score: **67**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **82**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **84**
 
 ## wherewework Jobs (1)
 
 Haszno Score: **82**/100
 
-- [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – Miskolc · **82** · 🆕
+- [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – Miskolc · **82**
 
 ## Wise (2)
 

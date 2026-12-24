@@ -130,9 +130,9 @@ Haszno Score: **62**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **79**
 
 ## Észak-Pesti Tankerületi Központ (1)
 
@@ -257,9 +257,9 @@ Haszno Score: **83**/100
 
 ## Mohácsi Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **67**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **62**
 
 ## Mol Nyrt. (1)
 

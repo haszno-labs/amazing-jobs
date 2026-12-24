@@ -1,17 +1,10 @@
 # United States – Egyesült Államok
 
-3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 379 new in 24 h
+3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 370 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Rentokil Initial (2)
-
-Haszno Score: **68**/100
-
-- [Senior Manager, CX Solution Strategy &amp; Design](https://haszno.com/hu/allasok/kulso/525754) – United States · **68**
-- [Senior Analyst, CX Solution Design](https://haszno.com/hu/allasok/kulso/525746) – United States · **68**
 
 ## Republic Services (3)
 
@@ -1373,7 +1366,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/643361) – United States · **77** · 🆕
+- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/643361) – United States · **77**
 - [Software Engineer, Privileged Access Management and Proxies](https://haszno.com/hu/allasok/kulso/631228) – United States · **77**
 - [Documentation Platform Engineer](https://haszno.com/hu/allasok/kulso/427176) – United States · remote · **73**
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/427168) – United States · remote · **73**
@@ -2346,7 +2339,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/643349) – United States · **70** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/643349) – United States · **70**
 
 ## Upstart (1)
 

@@ -892,7 +892,7 @@ Haszno Score: **83**/100
 Haszno Score: **58**/100
 
 - [Responsabil ambalare comenzi online](https://haszno.com/hu/allasok/kulso/616234) – București · **59**
-- [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **68**
+- [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **66**
 - [Instructor de Inot &amp; Salvamar – 40% din fiecare abonament](https://haszno.com/hu/allasok/kulso/616072) – București · **47**
 - [Director Vanzari](https://haszno.com/hu/allasok/kulso/613998) – Craiova · **62**
 - [ASISTENT MANAGER](https://haszno.com/hu/allasok/kulso/613265) – Oradea · **50**
@@ -2474,11 +2474,11 @@ Haszno Score: **74**/100
 
 ## Lugera (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Specialist Administrare Asigurari](https://haszno.com/hu/allasok/kulso/612442) – București · **72**
 - [Team Leader – Productie Cablaje](https://haszno.com/hu/allasok/kulso/608074) – Brașov · **72**
-- [Controlor Calitate Depozit FMCG - Stefanestii de Jos](https://haszno.com/hu/allasok/kulso/547642) – București · **72**
+- [Controlor Calitate Depozit FMCG - Stefanestii de Jos](https://haszno.com/hu/allasok/kulso/547642) – București · **70**
 
 ## LUGERA &amp; MAKLER SRL (10)
 
@@ -2863,9 +2863,9 @@ Haszno Score: **82**/100
 
 ## NN Asigurari (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Ofițer Calitatea Printării și distribuție](https://haszno.com/hu/allasok/kulso/612933) – București · **69**
+- [Ofițer Calitatea Printării și distribuție](https://haszno.com/hu/allasok/kulso/612933) – București · **67**
 
 ## NN Romania (1)
 

@@ -72,9 +72,9 @@ Haszno Score: **65**/100
 
 ## Salfa Rent (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **61**
+- [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
 
 ## Solenis (1)
 

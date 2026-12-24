@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,160 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 31 new in 24 h
+4,159 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3463,13 +3463,12 @@ Haszno Score: **69**/100
 
 - [Magazziniere App.te alle Categorie Protette L.68/99](https://haszno.com/hu/allasok/kulso/618370) – provincia di Perugia · **69**
 
-## Gi Group SpA Filiale di Pesaro (12)
+## Gi Group SpA Filiale di Pesaro (11)
 
 Haszno Score: **70**/100
 
 - [OPERAIO GENERICO](https://haszno.com/hu/allasok/kulso/658168) – provincia di Pesaro Urbino · **64** · 🆕
 - [ADDETTO/A AL MAGAZZINO](https://haszno.com/hu/allasok/kulso/618725) – provincia di Pesaro Urbino · **64**
-- [OPERAIO GENERICO](https://haszno.com/hu/allasok/kulso/618723) – provincia di Pesaro Urbino · **64**
 - [ADDETTO/A ALLA POSA DI SERRAMENTI (PVC, ALLUMINIO, LEGNO) E FACCIATE CONTINUE](https://haszno.com/hu/allasok/kulso/618721) – provincia di Pesaro Urbino · **64**
 - [Trasfertista Addetto/a al Montaggio Scaffalature](https://haszno.com/hu/allasok/kulso/618669) – provincia di Pesaro Urbino · **74**
 - [ADDETTO/A CARICO MACCHINARIO - FINE LINEA](https://haszno.com/hu/allasok/kulso/618668) – provincia di Pesaro Urbino · **64**
@@ -6803,9 +6802,9 @@ Haszno Score: **59**/100
 
 ## Prima (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software / Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/510821) – Italy · remote · **73**
+- [Software / Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/510821) – Italy · remote · **68**
 
 ## Quince (1)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-371 open jobs · 212 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+371 open jobs · 212 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
 - [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/655423) – WorldQuant – Budapest · **78** · 🆕
@@ -23,9 +23,6 @@
 - [Webáruházi munkatárs](https://haszno.com/hu/allasok/kulso/650763) – Selexa Kft. – Budapest · **78** · 🆕
 - [Customer Data Engineer Manager](https://haszno.com/hu/allasok/kulso/643075) – Tessero – Budapest · **78** · 🆕
 - [Junior Data Analyst](https://haszno.com/hu/allasok/kulso/650862) – Swisslinx AG – Hungary · **75** · 🆕
-- [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – wherewework Jobs – Törökbálint · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -144,8 +141,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Hungary · **77** · 🆕
-- [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Hungary · **77** · 🆕
+- [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Hungary · **77**
+- [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Hungary · **77**
 - [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **80**
 - [IT Service delivery- és projektmenedzser (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/484122) – Hungary · **70**
 - [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/475802) – Hungary · **70**
@@ -443,9 +440,9 @@ Haszno Score: **72**/100
 
 ## Eszfk Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [BI csoportvezető](https://haszno.com/hu/allasok/kulso/499326) – Budapest · **76**
+- [BI csoportvezető](https://haszno.com/hu/allasok/kulso/499326) – Budapest · **74**
 
 ## EUROAPI (2)
 
@@ -893,9 +890,9 @@ Haszno Score: **80**/100
 
 ## Mol It Digital Gbs Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [IT Business Partner](https://haszno.com/hu/allasok/kulso/499328) – Budapest · **73**
+- [IT Business Partner](https://haszno.com/hu/allasok/kulso/499328) – Budapest · **71**
 
 ## MONTANA Tudásmenedzsment Kft. (1)
 
@@ -1202,9 +1199,9 @@ Haszno Score: **76**/100
 
 ## Stadler Szolnok Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **83**
+- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **81**
 
 ## Supercharge (3)
 
@@ -1389,15 +1386,15 @@ Haszno Score: **71**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **82**
+- [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **84**
 
 ## wherewework Jobs (1)
 
 Haszno Score: **80**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **80** · 🆕
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **80**
 
 ## Wise (5)
 

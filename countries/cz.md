@@ -5531,9 +5531,9 @@ Haszno Score: **67**/100
 
 ## DevCors (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Senior QA Lead \| dej testování celé firmy jednu tvář](https://haszno.com/hu/allasok/kulso/544881) – Praha · **64**
+- [Senior QA Lead \| dej testování celé firmy jednu tvář](https://haszno.com/hu/allasok/kulso/544881) – Praha · **60**
 
 ## DGF a.s. (1)
 

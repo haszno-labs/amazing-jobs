@@ -1,14 +1,13 @@
 # Netherlands – Hollandia
 
-154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – commercetools – Netherlands · **73** · 🆕
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Mozilla – Netherlands · **77** · 🆕
-- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Alea – Netherlands · **70** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -29,7 +28,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **70** · 🆕
+- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **70**
 
 ## Arkipel (1)
 

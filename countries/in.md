@@ -1,11 +1,12 @@
 # India
 
-249 open jobs · 169 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+250 open jobs · 169 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – Abbott – India · **77** · 🆕
 - [Senior Spark QA Engineer](https://haszno.com/hu/allasok/kulso/657482) – InfraCloud – India · **73** · 🆕
 - [Growth Associate, Mar-tech](https://haszno.com/hu/allasok/kulso/657486) – WebEngage – India · **75** · 🆕
@@ -552,9 +553,9 @@ Haszno Score: **73**/100
 
 ## Info Origin Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gen. AI Developer (Python+AI)](https://haszno.com/hu/allasok/kulso/509789) – India · **73**
+- [Gen. AI Developer (Python+AI)](https://haszno.com/hu/allasok/kulso/509789) – India · **68**
 
 ## Infopro Learning (1)
 
@@ -562,11 +563,12 @@ Haszno Score: **70**/100
 
 - [Contract - Learning Project Analyst (part-time) \| Remote, India \| Open to India-](https://haszno.com/hu/allasok/kulso/643397) – India · **70**
 
-## Infosys (1)
+## Infosys (2)
 
-Haszno Score: **59**/100
+Haszno Score: **67**/100
 
-- [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – India · **59**
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **72** · 🆕
+- [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – India · **62**
 
 ## Infoway Group (1)
 

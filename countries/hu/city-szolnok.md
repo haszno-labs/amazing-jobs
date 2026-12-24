@@ -24,10 +24,10 @@ Haszno Score: **78**/100
 
 ## Daniella Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/523530) – Szolnok · **86**
-- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **81**
+- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **79**
 
 ## Fressnapf Hungaria Kft. (1)
 
@@ -43,9 +43,9 @@ Haszno Score: **75**/100
 
 ## JYSK (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **78**
+- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **76**
 
 ## Kaiser Food Kft. (1)
 
@@ -125,9 +125,9 @@ Haszno Score: **81**/100
 
 ## Stadler Szolnok Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **83**
+- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **81**
 - [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **81**
 
 ## Szollak Kft. (1)

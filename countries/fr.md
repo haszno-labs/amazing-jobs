@@ -1,6 +1,6 @@
 # France – Franciaország
 
-647 open jobs · 75 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
+648 open jobs · 76 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -280,6 +280,12 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **77**
+
+## Galadrim (1)
+
+Haszno Score: **69**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/658701) – Paris, Île-de-France, France · **69**
 
 ## GitLab (2)
 

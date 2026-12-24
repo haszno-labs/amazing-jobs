@@ -1,8 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 57 companies · Haszno Score 76/100
+64 open jobs · 58 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – WHC Ltd – Hungary · **75** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -339,6 +343,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
+
+## WHC Ltd (1)
+
+Haszno Score: **75**/100
+
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75** · 🆕
 
 ## Yadimen Consulting Limited (1)
 

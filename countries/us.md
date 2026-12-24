@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 379 new in 24 h
+3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 370 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (379)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (370)
 
 - [Software Engineer, AI (Early Career)](https://haszno.com/hu/allasok/kulso/658092) – Ande – New York, NY · **69** · 🆕
 - [Sales Executive, Campground &amp; RV Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657372) – Grondia (CampOne GmbH) – United States · **81** · 🆕
@@ -48,7 +48,7 @@
 - [Solution Architect - US](https://haszno.com/hu/allasok/kulso/657476) – Stardog – United States · **70** · 🆕
 - [Managing Editor (Freelance)](https://haszno.com/hu/allasok/kulso/657478) – Contently – United States · **73** · 🆕
 - [Data Architect](https://haszno.com/hu/allasok/kulso/657477) – Great Plains Communications – United States · **70** · 🆕
-- … 339 more, marked 🆕 in the company list (all parts)
+- … 330 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -3805,7 +3805,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Implementation Database Specialist](https://haszno.com/hu/allasok/kulso/643347) – United States · **70** · 🆕
+- [Implementation Database Specialist](https://haszno.com/hu/allasok/kulso/643347) – United States · **70**
 
 ## EDB (13)
 
@@ -4342,7 +4342,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Data Specialist](https://haszno.com/hu/allasok/kulso/643367) – United States · **70** · 🆕
+- [Data Specialist](https://haszno.com/hu/allasok/kulso/643367) – United States · **70**
 
 ## Fanatics (6)
 
@@ -4440,7 +4440,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **81**/100
 
-- [Copy Writer](https://haszno.com/hu/allasok/kulso/643348) – United States · **81** · 🆕
+- [Copy Writer](https://haszno.com/hu/allasok/kulso/643348) – United States · **81**
 - [Senior Copy Writer](https://haszno.com/hu/allasok/kulso/637973) – United States · **81**
 
 ## Fin (2)
@@ -5138,7 +5138,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Regional Sales Director, Federal Civilian](https://haszno.com/hu/allasok/kulso/643364) – United States · **80** · 🆕
+- [Regional Sales Director, Federal Civilian](https://haszno.com/hu/allasok/kulso/643364) – United States · **80**
 - [Senior Automation Engineer, IT](https://haszno.com/hu/allasok/kulso/638134) – United States · **80**
 - [Strategic Account Executive - Texas](https://haszno.com/hu/allasok/kulso/626953) – United States · **80**
 - [New Business Account Executive - East](https://haszno.com/hu/allasok/kulso/626861) – United States · **80**
@@ -7746,7 +7746,7 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Sr Software Engineer](https://haszno.com/hu/allasok/kulso/643385) – United States · **77**
-- [DreamWorks Technology - Senior AI Software Engineer](https://haszno.com/hu/allasok/kulso/643351) – United States · **77** · 🆕
+- [DreamWorks Technology - Senior AI Software Engineer](https://haszno.com/hu/allasok/kulso/643351) – United States · **77**
 - [Freelance Editorial Distribution Specialist](https://haszno.com/hu/allasok/kulso/643324) – United States · **77** · 🆕
 - [Inventory Control Analyst](https://haszno.com/hu/allasok/kulso/525693) – United States · **72**
 
@@ -9091,7 +9091,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/652417) – Nebraska, United States · **73** · 🆕
+- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/652417) – Nebraska, United States · **73**
 
 ## Prove (1)
 
@@ -9216,7 +9216,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Senior Manager of Brand Sales - Sales Go to Market](https://haszno.com/hu/allasok/kulso/643359) – United States · **70** · 🆕
+- [Senior Manager of Brand Sales - Sales Go to Market](https://haszno.com/hu/allasok/kulso/643359) – United States · **70**
 
 ## Quantazone (1)
 
@@ -9516,3 +9516,10 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Mental Health Physician](https://haszno.com/hu/allasok/kulso/529717) – United States · **65**
+
+## Rentokil Initial (2)
+
+Haszno Score: **68**/100
+
+- [Senior Manager, CX Solution Strategy &amp; Design](https://haszno.com/hu/allasok/kulso/525754) – United States · **68**
+- [Senior Analyst, CX Solution Design](https://haszno.com/hu/allasok/kulso/525746) – United States · **68**

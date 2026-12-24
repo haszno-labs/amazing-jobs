@@ -10346,9 +10346,9 @@ Haszno Score: **65**/100
 
 ## Reas.cz (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **64**
+- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
 
 ## Rebiere s.r.o. (1)
 

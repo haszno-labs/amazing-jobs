@@ -49,9 +49,9 @@ Haszno Score: **84**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **83**
+- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **81**
 
 ## Mbh Bank Nyrt. (4)
 

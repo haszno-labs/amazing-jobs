@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,296 open jobs · 2,283 companies · Haszno Score 71/100 · 🆕 124 new in 24 h
+4,297 open jobs · 2,284 companies · Haszno Score 71/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -96,10 +96,10 @@ Haszno Score: **68**/100
 
 ## OneTwoSocial (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Social Media Manager\*in (all genders)](https://haszno.com/hu/allasok/kulso/492195) – Munich · **71**
-- [Werkstudent\*in Social Media/Performance Marketing (all genders)](https://haszno.com/hu/allasok/kulso/492193) – Munich · **71**
+- [Senior Social Media Manager\*in (all genders)](https://haszno.com/hu/allasok/kulso/492195) – Munich · **69**
+- [Werkstudent\*in Social Media/Performance Marketing (all genders)](https://haszno.com/hu/allasok/kulso/492193) – Munich · **69**
 
 ## ONLINESTAVBA, s.r.o. (1)
 
@@ -189,9 +189,9 @@ Haszno Score: **65**/100
 
 ## Options Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Vertriebsassistenz (m/f/d) für eine Privatbank](https://haszno.com/hu/allasok/kulso/492199) – Frankfurt am Main · **64**
+- [Vertriebsassistenz (m/f/d) für eine Privatbank](https://haszno.com/hu/allasok/kulso/492199) – Frankfurt am Main · **62**
 
 ## OPTITOOL GmbH (1)
 
@@ -1053,6 +1053,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Project Success Coach (Coach en gestión de éxito de proyectos)](https://haszno.com/hu/allasok/kulso/456248) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **68**
+
+## ProBio (1)
+
+Haszno Score: **86**/100
+
+- [Business Development Manager, Biologics and GCT (CDMO)](https://haszno.com/hu/allasok/kulso/658711) – Europe; Remote in Europe · **86** · 🆕
 
 ## ProcuVia AG (1)
 
@@ -2791,11 +2797,11 @@ Haszno Score: **65**/100
 
 ## Smartly (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Machine Learning Engineer, AI Platform](https://haszno.com/hu/allasok/kulso/492203) – Berliini, Berliini, Saksa · **71**
-- [Senior Software Engineer - AI Platform](https://haszno.com/hu/allasok/kulso/492202) – Berlin, Germany · **73**
-- [Senior Engineering Manager, Ad Performance Recommendation](https://haszno.com/hu/allasok/kulso/492201) – Berlin, Berlin, Germany · **73**
+- [Senior Machine Learning Engineer, AI Platform](https://haszno.com/hu/allasok/kulso/492203) – Berliini, Berliini, Saksa · **69**
+- [Senior Software Engineer - AI Platform](https://haszno.com/hu/allasok/kulso/492202) – Berlin, Germany · **71**
+- [Senior Engineering Manager, Ad Performance Recommendation](https://haszno.com/hu/allasok/kulso/492201) – Berlin, Berlin, Germany · **71**
 
 ## smartmicro (2)
 
@@ -4216,9 +4222,9 @@ Haszno Score: **70**/100
 
 ## TOPAS GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Commercial Operations Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/492204) – Kernen · **72**
+- [Commercial Operations Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/492204) – Kernen · **70**
 
 ## TopDog Law LLC (2)
 
@@ -4299,9 +4305,9 @@ Haszno Score: **65**/100
 
 ## Trimble (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior UI / UX Engineer](https://haszno.com/hu/allasok/kulso/492550) – Brazil, Canada · **70**
+- [Senior UI / UX Engineer](https://haszno.com/hu/allasok/kulso/492550) – Brazil, Canada · **68**
 
 ## TriNext GmbH (1)
 
@@ -4938,9 +4944,9 @@ Haszno Score: **68**/100
 
 ## Viking EMEA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Customer Service Representative (Serbian Language)](https://haszno.com/hu/allasok/kulso/492191) – Bad Oldesloe · **72**
+- [Customer Service Representative (Serbian Language)](https://haszno.com/hu/allasok/kulso/492191) – Bad Oldesloe · **70**
 
 ## Village Capital (1)
 
@@ -5258,9 +5264,9 @@ Haszno Score: **71**/100
 
 ## wige SOLUTIONS GmbH &amp; Co. KG (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Werkstudent\:in - Human Resources (m/w/d)](https://haszno.com/hu/allasok/kulso/492205) – Meckenheim · **72**
+- [Werkstudent\:in - Human Resources (m/w/d)](https://haszno.com/hu/allasok/kulso/492205) – Meckenheim · **70**
 
 ## Wilcore Technologies, Inc. (1)
 

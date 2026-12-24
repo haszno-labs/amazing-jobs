@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
+4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 81 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (83)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
 
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – Samsara – United Kingdom · **77** · 🆕
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – Samsara – United Kingdom · **77** · 🆕
@@ -48,7 +48,7 @@
 - [V07025 Structures Engineer](https://haszno.com/hu/allasok/kulso/651008) – Outsource UK – Prestwick · **78** · 🆕
 - [Financial Analyst - Educate2trade Ltd](https://haszno.com/hu/allasok/kulso/651011) – eFinancialCareers – London · **76** · 🆕
 - [Associate Director/Senior Associate, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/651010) – eFinancialCareers – London · **76** · 🆕
-- … 43 more, marked 🆕 in the company list (all parts)
+- … 41 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -609,7 +609,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Content Designer](https://haszno.com/hu/allasok/kulso/643358) – United Kingdom · **73** · 🆕
+- [Content Designer](https://haszno.com/hu/allasok/kulso/643358) – United Kingdom · **73**
 - [Planning and Scheduling Lead](https://haszno.com/hu/allasok/kulso/533855) – United Kingdom · **68**
 
 ## Anderson Recruitment Ltd (1)
@@ -2582,8 +2582,8 @@ Haszno Score: **76**/100
 - [Risk and Finance Domain Director - SMBC](https://haszno.com/hu/allasok/kulso/565704) – London · **72**
 - [Associate Director - Products &amp; Structuring - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/553714) – London · **74**
 - [Academy Talent &amp; Partnership Lead - Quilter](https://haszno.com/hu/allasok/kulso/550064) – London · **72**
-- [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **74**
-- [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **74**
+- [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **72**
+- [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **72**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549308) – Birmingham · **78**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549307) – London · **78**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549306) – Edinburgh · **78**
@@ -4080,7 +4080,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **73** · 🆕
+- [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **73**
 - [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **73**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/626932) – United Kingdom · **73**
 

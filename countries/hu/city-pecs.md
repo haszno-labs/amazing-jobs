@@ -1,12 +1,8 @@
 # Pécs · Hungary – Magyarország
 
-42 open jobs · 33 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+42 open jobs · 33 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Magyar Allamkincstar – Pécs · **88** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -122,7 +118,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **88**/100
 
-- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **88** · 🆕
+- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **88**
 
 ## Novochem Agro Kft. (1)
 

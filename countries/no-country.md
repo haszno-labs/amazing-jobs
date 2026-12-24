@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-4,296 open jobs · 2,283 companies · Haszno Score 71/100 · 🆕 124 new in 24 h
+4,297 open jobs · 2,284 companies · Haszno Score 71/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (124)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
 
 - [Creative Strategist im E-Commerce (m/w/d)](https://haszno.com/hu/allasok/kulso/657373) – MATOLUX GMBH – Austria, Germany · **81** · 🆕
 - [Sales Manager (m/w/d) – Dein Ehrgeiz zählt, nicht Dein Lebenslauf](https://haszno.com/hu/allasok/kulso/657377) – BOTIMMO AG – Germany, Switzerland · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Working Student People &amp; Talent (m/w/d)](https://haszno.com/hu/allasok/kulso/657221) – Alpineeagle – Aschheim, Bavaria · **74** · 🆕
 - [Senior Artificial Intelligence Software Engineer](https://haszno.com/hu/allasok/kulso/652416) – Alaska Airlines – SeaTac, WA · **71** · 🆕
 - [Project Manager - Maritime Situational Awareness (MSA) (d/f/m)](https://haszno.com/hu/allasok/kulso/657229) – Project Q – Berlin-Mitte · **80** · 🆕
-- … 84 more, marked 🆕 in the company list (all parts)
+- … 81 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -744,9 +744,9 @@ Haszno Score: **73**/100
 
 ## Alphapet Ventures GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/492555) – Germany · **73**
+- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/492555) – Germany · **71**
 
 ## AlphaSense (2)
 
@@ -1175,9 +1175,9 @@ Haszno Score: **65**/100
 
 ## Armanino LLP (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Manager, Pigment Services](https://haszno.com/hu/allasok/kulso/492552) – Canada · **65**
+- [Senior Manager, Pigment Services](https://haszno.com/hu/allasok/kulso/492552) – Canada · **63**
 
 ## Armaturenfabrik Franz Schneider GmbH + Co. KG. (1)
 
@@ -1791,9 +1791,9 @@ Haszno Score: **68**/100
 
 ## Beech Valley Solutions (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Equity Administration Expert - AI Training](https://haszno.com/hu/allasok/kulso/492551) – United States · **72**
+- [Equity Administration Expert - AI Training](https://haszno.com/hu/allasok/kulso/492551) – United States · **70**
 - [Medical Coding &amp; Billing Expert - AI Training](https://haszno.com/hu/allasok/kulso/492401) – United States · **72**
 - [Corporate &amp; M&amp;A Paralegal Expert - AI Training](https://haszno.com/hu/allasok/kulso/485464) – United States · **70**
 - [External Audit Expert, Controls Testing - AI Training](https://haszno.com/hu/allasok/kulso/481415) – United States · **70**
@@ -2155,7 +2155,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **90**/100
 
-- [SEO Consultant (Freelance) \| Maranello](https://haszno.com/hu/allasok/kulso/654889) – Remote, Global · **94** · 🆕
+- [SEO Consultant (Freelance) \| Maranello](https://haszno.com/hu/allasok/kulso/654889) – Remote, Global · **94**
 - [Media Buyer Team Lead (FB) \| Partner Company](https://haszno.com/hu/allasok/kulso/654876) – Remote, Europe; Remote, Ukraine · **96**
 - [Media Buyer (FB) (Freelance) \| Partner Company](https://haszno.com/hu/allasok/kulso/654875) – Remote, Europe; Remote, Ukraine · **92**
 - [C&amp;B Specialist \| Head Office](https://haszno.com/hu/allasok/kulso/654872) – Remote, Global · **94**
@@ -2164,7 +2164,7 @@ Haszno Score: **90**/100
 - [Middle DevOps \| TechCore](https://haszno.com/hu/allasok/kulso/634771) – Remote, Europe; Remote, Ukraine · **94**
 - [Customer Support (Part-time)](https://haszno.com/hu/allasok/kulso/634765) – Remote, Global · **96**
 - [VIP Quality Specialist \| Partner Company](https://haszno.com/hu/allasok/kulso/604717) – Remote, Europe; Remote, Ukraine · **94**
-- [User Acquisition Manager (Google Ads) \| Inspirio](https://haszno.com/hu/allasok/kulso/604716) – Remote, Europe; Remote, Global; Remote, Ukraine · **87**
+- [User Acquisition Manager (Google Ads) \| Inspirio](https://haszno.com/hu/allasok/kulso/604716) – Remote, Europe; Remote, Global; Remote, Ukraine · **83**
 - [User Acquisition Manager \| Brainer](https://haszno.com/hu/allasok/kulso/604715) – Remote, Europe; Remote, Global; Remote, Ukraine · **83**
 - [User Acquisition Manager](https://haszno.com/hu/allasok/kulso/604714) – Remote, Europe; Remote, Global; Remote, Ukraine · **91**
 - [SEO Co-Partnership \| YEEP](https://haszno.com/hu/allasok/kulso/604713) – Kyiv, Ukraine; Remote, Global; Remote, Ukraine · **87**
@@ -2195,9 +2195,9 @@ Haszno Score: **75**/100
 
 ## Boston Consulting Group (BCG) (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [BCG Platinion \| Senior AI Tech Architect - AI Platforms](https://haszno.com/hu/allasok/kulso/579984) – Nashville, TN · **73**
+- [BCG Platinion \| Senior AI Tech Architect - AI Platforms](https://haszno.com/hu/allasok/kulso/579984) – Nashville, TN · **76**
 
 ## Boston Scientific (2)
 
@@ -4117,7 +4117,7 @@ Haszno Score: **79**/100
 - [Manager AI Expert F/H](https://haszno.com/hu/allasok/kulso/641203) – Mechouar, Casablanca-Settat, Morocco · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641202) – Inglewood, CA · **80** · 🆕
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641200) – Atlanta, GA · **80**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/639775) – Honolulu, HI · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/639775) – Honolulu, HI · **80**
 - [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618218) – Greater Ceske Budejovice Area · **80**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618215) – Nashville, TN · **80**
 - [Senior OpenAI Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618214) – Atlanta, GA · **78**
@@ -4595,9 +4595,9 @@ Haszno Score: **65**/100
 
 ## EKIN IMMOBILIEN (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Social Media Manager &amp; Videograf (m/w/d) - Vollzeit](https://haszno.com/hu/allasok/kulso/492192) – Schwerte · **64**
+- [Social Media Manager &amp; Videograf (m/w/d) - Vollzeit](https://haszno.com/hu/allasok/kulso/492192) – Schwerte · **62**
 
 ## ekipa GmbH (1)
 
@@ -4752,9 +4752,9 @@ Haszno Score: **73**/100
 
 ## encosa energy GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Head of Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/492206) – Munich · **79**
+- [Head of Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/492206) – Munich · **77**
 
 ## Endalia (1)
 
@@ -4893,9 +4893,9 @@ Haszno Score: **75**/100
 
 ## ERS Railways GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [IT Operations Specialist (m/w/d)\* Logistikbranche](https://haszno.com/hu/allasok/kulso/492200) – Hamburg · **74**
+- [IT Operations Specialist (m/w/d)\* Logistikbranche](https://haszno.com/hu/allasok/kulso/492200) – Hamburg · **72**
 
 ## Escala 24x7 (1)
 
@@ -5099,9 +5099,9 @@ Haszno Score: **70**/100
 
 ## Exclusively Remote (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Technical Business Analyst](https://haszno.com/hu/allasok/kulso/492554) – South Africa · **68**
+- [Technical Business Analyst](https://haszno.com/hu/allasok/kulso/492554) – South Africa · **66**
 
 ## Executive Language Training (1)
 
@@ -5752,9 +5752,9 @@ Haszno Score: **68**/100
 
 ## Gauder GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Founders Associate - Fluent German &amp; English (m/f/d)](https://haszno.com/hu/allasok/kulso/492194) – Berlin · **79**
+- [Founders Associate - Fluent German &amp; English (m/f/d)](https://haszno.com/hu/allasok/kulso/492194) – Berlin · **77**
 
 ## Gauntlet Networks (1)
 
@@ -5865,11 +5865,11 @@ Haszno Score: **70**/100
 
 ## GenScript (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Sales Account Manager, North Germany](https://haszno.com/hu/allasok/kulso/600808) – Europe; Remote in Europe · **85**
 - [Inside Sales, Midlands biotech](https://haszno.com/hu/allasok/kulso/600807) – Europe · remote · **85**
-- [Inside Sales, French speaking](https://haszno.com/hu/allasok/kulso/600806) – Europe · remote · **92**
+- [Inside Sales, French speaking](https://haszno.com/hu/allasok/kulso/600806) – Europe · remote · **89**
 
 ## Getaway Travel Agency (11)
 
@@ -6790,10 +6790,10 @@ Haszno Score: **65**/100
 
 ## Ideematec Deutschland GmbH (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Elektroingenieur / Elektrotechniker (gn) \| Steuerungstechnik für Solar-Tracker](https://haszno.com/hu/allasok/kulso/637836) – Wallerfing · **80**
-- [Entwicklungsingenieur Solar Tracker Design (gn)](https://haszno.com/hu/allasok/kulso/492197) – Wallerfing · **75**
+- [Entwicklungsingenieur Solar Tracker Design (gn)](https://haszno.com/hu/allasok/kulso/492197) – Wallerfing · **73**
 
 ## idnow (1)
 
@@ -7795,10 +7795,10 @@ Haszno Score: **73**/100
 
 ## KlimaInvest Green Concepts (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Manager\:in IT &amp; Analytics (m/w/d)](https://haszno.com/hu/allasok/kulso/492213) – Hamburg · **67**
-- [Werkstudent\:in Administration Ökostrom (m/w/d)](https://haszno.com/hu/allasok/kulso/492196) – Hamburg · **67**
+- [Werkstudent\:in Administration Ökostrom (m/w/d)](https://haszno.com/hu/allasok/kulso/492196) – Hamburg · **65**
 
 ## KLM Royal Dutch Airlines (34)
 
@@ -8157,9 +8157,9 @@ Haszno Score: **65**/100
 
 ## LegalMatch.com (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Digital Marketing Specialist - AI &amp; Automation](https://haszno.com/hu/allasok/kulso/492553) – Philippines · **65**
+- [Digital Marketing Specialist - AI &amp; Automation](https://haszno.com/hu/allasok/kulso/492553) – Philippines · **63**
 
 ## Legartis Technology AG (1)
 
@@ -9610,8 +9610,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Research and Science Editor](https://haszno.com/hu/allasok/kulso/644673) – Remote - Europe · **82** · 🆕
-- [Editorial Partnerships Lead](https://haszno.com/hu/allasok/kulso/644666) – Remote - Europe · **82** · 🆕
+- [Research and Science Editor](https://haszno.com/hu/allasok/kulso/644673) – Remote - Europe · **82**
+- [Editorial Partnerships Lead](https://haszno.com/hu/allasok/kulso/644666) – Remote - Europe · **82**
 - [Technical Project Manager (Managed Kubernetes)](https://haszno.com/hu/allasok/kulso/594729) – Remote - Europe · **77**
 - [Technical Program Manager - IP Backbone](https://haszno.com/hu/allasok/kulso/594727) – Remote - Europe; Remote - United States · **69**
 - [Site Selection Manager, Nordics](https://haszno.com/hu/allasok/kulso/594726) – Finland; Remote - Europe; Sweden · **80**
