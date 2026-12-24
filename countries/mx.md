@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-96 open jobs · 59 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
+96 open jobs · 59 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Evernest – Mexico · **75** · 🆕
 - [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Evernest – Mexico · **75** · 🆕
@@ -18,7 +18,6 @@
 - [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Consultec-TI – Mexico · **73** · 🆕
 - [AI Engineer - Mexico](https://haszno.com/hu/allasok/kulso/643383) – Bizmoni Corp. – Mexico · **81** · 🆕
 - [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Respond.io – Mexico · **80** · 🆕
-- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Trend Micro – Mexico · **70** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -363,7 +362,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **70** · 🆕
+- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **70**
 
 ## Truelogic (1)
 

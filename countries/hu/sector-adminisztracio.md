@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-340 open jobs · 234 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+342 open jobs · 235 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@ Haszno Score: **80**/100
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **76**
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
@@ -1510,6 +1510,13 @@ Haszno Score: **85**/100
 Haszno Score: **73**/100
 
 - [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **73**
+
+## World Health Organization (2)
+
+Haszno Score: **78**/100
+
+- [HR Specialist (Policy)](https://haszno.com/hu/allasok/kulso/654117) – Budapest · **78**
+- [HR Officer (Policy)](https://haszno.com/hu/allasok/kulso/654115) – Budapest · **78**
 
 ## Zebra Neo Kft. (1)
 

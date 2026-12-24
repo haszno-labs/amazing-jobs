@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,428 open jobs · 999 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
+4,429 open jobs · 1,000 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3223,6 +3223,12 @@ Haszno Score: **83**/100
 
 - [Senior Gross Margin Analyst](https://haszno.com/hu/allasok/kulso/610992) – London · **83**
 
+## Graylog (1)
+
+Haszno Score: **75**/100
+
+- [Renewal Specialist - Europe](https://haszno.com/hu/allasok/kulso/654140) – UK Only · remote · **75**
+
 ## Greencore (6)
 
 Haszno Score: **75**/100
@@ -4671,9 +4677,9 @@ Haszno Score: **78**/100
 
 ## M3 USA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Panel Content Manager](https://haszno.com/hu/allasok/kulso/486510) – UK Only · remote · **69**
+- [Panel Content Manager](https://haszno.com/hu/allasok/kulso/486510) – UK Only · remote · **64**
 
 ## Macildowie Recruitment and Retention (5)
 
@@ -5672,13 +5678,13 @@ Haszno Score: **72**/100
 
 ## NVIDIA (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **78**
 - [Senior Account Manager, Agentic AI Cyber Platform — UK&amp;I](https://haszno.com/hu/allasok/kulso/569212) – United Kingdom · **77**
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – United Kingdom · **77**
 - [Corporate Communications Specialist, EMEA](https://haszno.com/hu/allasok/kulso/569184) – United Kingdom · **77**
-- [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **74**
+- [Manager, Solutions Architecture - FSI Solution Architect Manager](https://haszno.com/hu/allasok/kulso/501937) – UK Only · remote · **69**
 
 ## Nxtgen Recruitment (14)
 

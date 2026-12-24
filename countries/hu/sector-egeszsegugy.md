@@ -466,9 +466,9 @@ Haszno Score: **63**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **83**
+- [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **80**
 
 ## Nograd Varmegyei Szent Lazar Kórház (1)
 

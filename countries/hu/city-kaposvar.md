@@ -6,9 +6,9 @@
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **76**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 

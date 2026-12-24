@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-190 open jobs · 121 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+191 open jobs · 121 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,11 +294,12 @@ Haszno Score: **69**/100
 - [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **69**
 - [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **69**
 
-## Grafton Recruitment (1)
+## Grafton Recruitment (2)
 
 Haszno Score: **76**/100
 
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **76**
+- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **74**
+- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **78**
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 

@@ -1,10 +1,10 @@
 # China – Kína
 
-37 open jobs · 31 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+37 open jobs · 31 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
@@ -18,7 +18,6 @@
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – Danaher – China · **77** · 🆕
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – ChinaNetCenter - The leading CDN &amp; IDC provider in China – Xiamen, Fujian, China · **58** · 🆕
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – Amgen – China · **77** · 🆕
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – Fortive – China · **80** · 🆕
 
 ## ABB (1)
 
@@ -112,7 +111,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **80** · 🆕
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **80**
 
 ## Gilead Sciences (1)
 

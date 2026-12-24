@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,113 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 139 new in 24 h
+6,121 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 140 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,17 +117,17 @@ Haszno Score: **71**/100
 
 ## think about IT GmbH (9)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Ausbildung zum Fachinformatiker für Systemintegration (m/w/d)](https://haszno.com/hu/allasok/kulso/488981) – Krefeld · **77**
-- [IT-Administrator mit Schwerpunkt IT-Security (m/w/d)](https://haszno.com/hu/allasok/kulso/488979) – Krefeld · **79**
-- [Pre-Sales Consultant Datacenter (m/w/d)](https://haszno.com/hu/allasok/kulso/488977) – Bochum · **79**
-- [IT-Systemelektroniker (m/w/d)](https://haszno.com/hu/allasok/kulso/488976) – Bochum · **79**
-- [IT-System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/488975) – Bochum · **79**
-- [Senior IT Administrator (m/w/d)](https://haszno.com/hu/allasok/kulso/488974) – Bochum · **79**
-- [Senior Microsoft AI &amp; Copilot Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/488973) – Nuremberg · **79**
-- [Senior Azure Cloud Platform Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/488972) – Nuremberg · **79**
-- [IT-Teamleiter (m/w/d)](https://haszno.com/hu/allasok/kulso/488971) – Krefeld · **79**
+- [Ausbildung zum Fachinformatiker für Systemintegration (m/w/d)](https://haszno.com/hu/allasok/kulso/488981) – Krefeld · **75**
+- [IT-Administrator mit Schwerpunkt IT-Security (m/w/d)](https://haszno.com/hu/allasok/kulso/488979) – Krefeld · **77**
+- [Pre-Sales Consultant Datacenter (m/w/d)](https://haszno.com/hu/allasok/kulso/488977) – Bochum · **77**
+- [IT-Systemelektroniker (m/w/d)](https://haszno.com/hu/allasok/kulso/488976) – Bochum · **77**
+- [IT-System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/488975) – Bochum · **77**
+- [Senior IT Administrator (m/w/d)](https://haszno.com/hu/allasok/kulso/488974) – Bochum · **77**
+- [Senior Microsoft AI &amp; Copilot Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/488973) – Nuremberg · **77**
+- [Senior Azure Cloud Platform Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/488972) – Nuremberg · **77**
+- [IT-Teamleiter (m/w/d)](https://haszno.com/hu/allasok/kulso/488971) – Krefeld · **77**
 
 ## Think Cell (2)
 
@@ -2056,9 +2056,9 @@ Haszno Score: **58**/100
 
 ## XpertsOne (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Teamleiter (m/w/d) im Finanzvertrieb (German Speaking)](https://haszno.com/hu/allasok/kulso/488992) – Celle · **67**
+- [Teamleiter (m/w/d) im Finanzvertrieb (German Speaking)](https://haszno.com/hu/allasok/kulso/488992) – Celle · **65**
 - [Teamleiter (m/w/d) im Finanzvertrieb (German Speaking)](https://haszno.com/hu/allasok/kulso/439307) – Celle · **65**
 
 ## XPO (1)
@@ -2176,12 +2176,12 @@ Haszno Score: **68**/100
 
 ## Z3 Industries GmbH (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Founding Robotics Engineer - Simulation / RL](https://haszno.com/hu/allasok/kulso/488986) – Stuttgart · **77**
-- [Founding Robotics Engineer - Manipulation](https://haszno.com/hu/allasok/kulso/488985) – Stuttgart · **77**
-- [Founding Robotics Engineer - Navigation and Safety](https://haszno.com/hu/allasok/kulso/488984) – Stuttgart · **81**
-- [Founding Software Engineer -Data Science and Agentic Workflows](https://haszno.com/hu/allasok/kulso/488982) – Stuttgart · **77**
+- [Founding Robotics Engineer - Simulation / RL](https://haszno.com/hu/allasok/kulso/488986) – Stuttgart · **75**
+- [Founding Robotics Engineer - Manipulation](https://haszno.com/hu/allasok/kulso/488985) – Stuttgart · **75**
+- [Founding Robotics Engineer - Navigation and Safety](https://haszno.com/hu/allasok/kulso/488984) – Stuttgart · **79**
+- [Founding Software Engineer -Data Science and Agentic Workflows](https://haszno.com/hu/allasok/kulso/488982) – Stuttgart · **75**
 
 ## Zaden Technologies (2)
 

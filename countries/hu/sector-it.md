@@ -1,12 +1,12 @@
 # IT · Hungary – Magyarország
 
-370 open jobs · 208 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+368 open jobs · 209 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
-- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652625) – ecosio – Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **80** · 🆕
+- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – EY – Budapest · **82** · 🆕
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
 - [Senior Fullstack Developer - Scam Prevention](https://haszno.com/hu/allasok/kulso/650799) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/650800) – Instructure Hungary Kft. – Hungary · **75** · 🆕
@@ -24,7 +24,6 @@
 - [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – wherewework Jobs – Törökbálint · **80** · 🆕
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Formlabs – Budapest, Hungary · **96** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -226,7 +225,7 @@ Haszno Score: **91**/100
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **93**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **95**
 - [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/599165) – Budapest · **91**
-- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **95**
+- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
 
 ## Bosch Group (12)
 
@@ -237,7 +236,7 @@ Haszno Score: **72**/100
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Hungary · **77**
 - [Linux Szerver gyakornok](https://haszno.com/hu/allasok/kulso/517787) – Budapest, , Hungary · **66**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **72**
-- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **66**
+- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **64**
 - [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/469553) – Budapest, , Hungary · **64**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/392328) – Hungary · **75**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/392327) – Hungary · **75**
@@ -391,11 +390,10 @@ Haszno Score: **70**/100
 
 - [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **70**
 
-## ecosio (3)
+## ecosio (2)
 
 Haszno Score: **79**/100
 
-- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652625) – Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **80** · 🆕
 - [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
 - [Solutions Engineer - EDI/e-invoicing (f/m/d)](https://haszno.com/hu/allasok/kulso/477275) – Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **73**
 
@@ -473,6 +471,12 @@ Haszno Score: **73**/100
 
 - [Helyszíni IT támogató mérnök](https://haszno.com/hu/allasok/kulso/442360) – Jászfényszaru · **73**
 
+## EY (1)
+
+Haszno Score: **82**/100
+
+- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **82** · 🆕
+
 ## Fachhochschule Nordwestschweiz (1)
 
 Haszno Score: **77**/100
@@ -495,7 +499,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **91**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **96** · 🆕
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **96**
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/604611) – Budapest · **96**
 - [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/604607) – Budapest, Hungary · **98**
 - [Senior C++ Software Engineer, 3D Desktop Application](https://haszno.com/hu/allasok/kulso/373187) – Budapest, Hungary · **93**
@@ -1005,9 +1009,9 @@ Haszno Score: **70**/100
 
 ## Profession Services (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **80**
+- [Rendszergazda](https://haszno.com/hu/allasok/kulso/491021) – Hungary · **78**
 
 ## Prozenda Hungary Kft. (1)
 
@@ -1329,12 +1333,10 @@ Haszno Score: **70**/100
 
 - [Development Engineer - Data Science](https://haszno.com/hu/allasok/kulso/450706) – Hungary · **70**
 
-## Veeva Systems (6)
+## Veeva Systems (4)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/351676) – Hungary · remote · **75**
-- [IT Consultant - Solutions Architect - Veeva Promomats](https://haszno.com/hu/allasok/kulso/351669) – Hungary · remote · **75**
 - [Lead Consultant / Project Manager - Quality Cloud](https://haszno.com/hu/allasok/kulso/351645) – Hungary · remote · **80**
 - [Team Manager - X-pages - Technical Services](https://haszno.com/hu/allasok/kulso/351639) – Hungary · remote · **80**
 - [IT Consultant - System Analyst - Veeva Promomats](https://haszno.com/hu/allasok/kulso/334829) – Hungary · remote · **80**

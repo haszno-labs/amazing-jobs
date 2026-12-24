@@ -1,11 +1,12 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-172 open jobs · 119 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+172 open jobs · 119 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Theseus Solutions – Budapest · **73** · 🆕
 - [Ügyfélszolgálatos](https://haszno.com/hu/allasok/kulso/650867) – Mao Direkt Import Kft. – Hungary · **73** · 🆕
 - [Automotive Technical Help Desk Engineer - French Speaker](https://haszno.com/hu/allasok/kulso/648025) – MSX International – Hungary · remote · **72** · 🆕
 - [Back Office és Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/650868) – Gepdepo Hu Kft. – Budapest · **81** · 🆕
@@ -694,6 +695,12 @@ Haszno Score: **79**/100
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **72**
 - [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **80**
 
+## Theseus Solutions (1)
+
+Haszno Score: **73**/100
+
+- [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Budapest · **73** · 🆕
+
 ## Trans Sped Container Logistic Kft. (1)
 
 Haszno Score: **73**/100
@@ -724,12 +731,6 @@ Haszno Score: **68**/100
 Haszno Score: **76**/100
 
 - [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **76**
-
-## Veeva Systems (1)
-
-Haszno Score: **75**/100
-
-- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/351660) – Hungary · remote · **75**
 
 ## VELUX (3)
 

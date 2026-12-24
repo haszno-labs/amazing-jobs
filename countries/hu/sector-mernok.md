@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-216 open jobs · 146 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+215 open jobs · 145 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Hardware Verification Intern - Solutions Engineering](https://haszno.com/hu/allasok/kulso/650801) – Arm Hungary Kft. – Hungary · **77** · 🆕
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/650802) – Arm Hungary Kft. – Hungary · **77** · 🆕
@@ -20,7 +20,6 @@
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/641830) – Assist Trend Kft. – Labatlan · **78** · 🆕
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Furge Diak Iskolaszövetkezet – Jaszarokszallas · **85** · 🆕
 - [Szerviztechnikus – biztonságtechnikai rendszerek](https://haszno.com/hu/allasok/kulso/641874) – Szenzortechnika Kft. – Hungary · **70** · 🆕
-- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Johnson Electric Hungary Kft. – Hatvan · **78** · 🆕
 
 ## Accelleron (1)
 
@@ -423,7 +422,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **78** · 🆕
+- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **78**
 
 ## Jost Hungaria Kft. (1)
 
@@ -866,12 +865,6 @@ Haszno Score: **71**/100
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/450674) – Hungary · **70**
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/450673) – Hungary · **70**
 - [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/450672) – Hungary · **70**
-
-## Veeva Systems (1)
-
-Haszno Score: **75**/100
-
-- [Senior Consultant - Veeva Safety - Managed Services](https://haszno.com/hu/allasok/kulso/351641) – Hungary · remote · **75**
 
 ## Veolia (8)
 

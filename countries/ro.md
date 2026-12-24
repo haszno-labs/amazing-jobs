@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,899 open jobs · 497 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+1,899 open jobs · 497 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
 - [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Bosch Group – Romania · **77** · 🆕
@@ -25,14 +25,6 @@
 - [SEKOIA Platform Engineer](https://haszno.com/hu/allasok/kulso/645441) – Atos – Timișoara · **78** · 🆕
 - [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Software Mind – Romania · **77** · 🆕
 - [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – QUICK SMART CONSTRUCT S.R.L. – București · **69** · 🆕
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Regnology – Romania · **73** · 🆕
-- [Electrician (795)](https://haszno.com/hu/allasok/kulso/633319) – Delgaz Grid SA – Piatra-Neamț · **82** · 🆕
-- [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Libra Internet Bank – Timișoara · **80** · 🆕
-- [Tear Down Technician / Tehnician Analiza si Demontare](https://haszno.com/hu/allasok/kulso/633321) – THYSSENKRUPP BILSTEIN S.A. – Sibiu · **72** · 🆕
-- [Test Engineer / Validation Engineer](https://haszno.com/hu/allasok/kulso/633322) – THYSSENKRUPP BILSTEIN S.A. – Sibiu · **76** · 🆕
-- [Prototype shop Technician / Engineer](https://haszno.com/hu/allasok/kulso/633323) – THYSSENKRUPP BILSTEIN S.A. – Sibiu · **74** · 🆕
-- [Electrician montator](https://haszno.com/hu/allasok/kulso/633324) – Weidmuller – Baia Mare · **70** · 🆕
-- [Proiectant inginer electric](https://haszno.com/hu/allasok/kulso/633325) – Weidmuller – Baia Mare · **70** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1066,7 +1058,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **80**/100
 
-- [Electrician (795)](https://haszno.com/hu/allasok/kulso/633319) – Piatra-Neamț · **82** · 🆕
+- [Electrician (795)](https://haszno.com/hu/allasok/kulso/633319) – Piatra-Neamț · **82**
 - [Electrician (606)](https://haszno.com/hu/allasok/kulso/613146) – Iași (Iași) · **67**
 - [Electrician Exploatare Sisteme de Măsurare Inteligentă (669)](https://haszno.com/hu/allasok/kulso/612642) – Suceava · **82**
 - [Operator Distribuție Gaze Naturale (1752)](https://haszno.com/hu/allasok/kulso/612640) – Timișoara · **82**
@@ -2114,9 +2106,9 @@ Haszno Score: **66**/100
 
 ## IMOBILIARE NAPO CASA REAL ESTATE SRL (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **79**
+- [Manager de Vânzări](https://haszno.com/hu/allasok/kulso/548069) – Cluj-Napoca · **77**
 
 ## Inditex (2)
 
@@ -2400,7 +2392,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **79**/100
 
-- [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Timișoara · **80** · 🆕
+- [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Timișoara · **80**
 - [Reporting Specialist - Divizia Administrarea Riscurilor](https://haszno.com/hu/allasok/kulso/612950) – București · **78**
 
 ## LIBRA INTERNET BANK SA (1)
@@ -2787,9 +2779,9 @@ Haszno Score: **71**/100
 
 ## MR. D.I.Y. ROMANIA S.R.L. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [CONSILIER VANZARI \| GRAND ARENA + 4 ORASE \| MR.DIY](https://haszno.com/hu/allasok/kulso/612934) – București · **55**
+- [CONSILIER VANZARI \| GRAND ARENA + 4 ORASE \| MR.DIY](https://haszno.com/hu/allasok/kulso/612934) – București · **53**
 - [Asistent Store Manager \| COLOSSEUM \| MR.DIY](https://haszno.com/hu/allasok/kulso/608073) – București · **65**
 
 ## MR. INSTALATOR S.R.L. (1)
@@ -3301,7 +3293,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **73** · 🆕
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **73**
 
 ## Remote Labs SRL (24)
 
@@ -3912,10 +3904,10 @@ Haszno Score: **75**/100
 
 ## Superbet (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Reprezentant Vanzari (Casier) – Job National](https://haszno.com/hu/allasok/kulso/610959) – Roman · **72**
-- [Customer Support Agent - Shift Work](https://haszno.com/hu/allasok/kulso/548071) – București · **74**
+- [Customer Support Agent - Shift Work](https://haszno.com/hu/allasok/kulso/548071) – București · **72**
 
 ## SUPERCOM SA (1)
 
@@ -4020,9 +4012,9 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [Prototype shop Technician / Engineer](https://haszno.com/hu/allasok/kulso/633323) – Sibiu · **74** · 🆕
-- [Test Engineer / Validation Engineer](https://haszno.com/hu/allasok/kulso/633322) – Sibiu · **76** · 🆕
-- [Tear Down Technician / Tehnician Analiza si Demontare](https://haszno.com/hu/allasok/kulso/633321) – Sibiu · **72** · 🆕
+- [Prototype shop Technician / Engineer](https://haszno.com/hu/allasok/kulso/633323) – Sibiu · **74**
+- [Test Engineer / Validation Engineer](https://haszno.com/hu/allasok/kulso/633322) – Sibiu · **76**
+- [Tear Down Technician / Tehnician Analiza si Demontare](https://haszno.com/hu/allasok/kulso/633321) – Sibiu · **72**
 
 ## TIAB (1)
 
@@ -4276,8 +4268,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Proiectant inginer electric](https://haszno.com/hu/allasok/kulso/633325) – Baia Mare · **70** · 🆕
-- [Electrician montator](https://haszno.com/hu/allasok/kulso/633324) – Baia Mare · **70** · 🆕
+- [Proiectant inginer electric](https://haszno.com/hu/allasok/kulso/633325) – Baia Mare · **70**
+- [Electrician montator](https://haszno.com/hu/allasok/kulso/633324) – Baia Mare · **70**
 
 ## Wipro (59)
 
@@ -4390,7 +4382,7 @@ Haszno Score: **74**/100
 - [Inginer Structurist / Structural Engineer - (12 000 RON NET)](https://haszno.com/hu/allasok/kulso/613037) – București · **74**
 - [Avocat Definitiv Contract Colaborare (2700 Euro BRUT)](https://haszno.com/hu/allasok/kulso/613036) – București · **74**
 - [Interior Designer (6000 RON NET)](https://haszno.com/hu/allasok/kulso/612931) – București · **74**
-- [Call Center Representative (3500 RON NET + Comision)](https://haszno.com/hu/allasok/kulso/548070) – București · **74**
+- [Call Center Representative (3500 RON NET + Comision)](https://haszno.com/hu/allasok/kulso/548070) – București · **72**
 
 ## Zentiva (21)
 

@@ -1060,9 +1060,9 @@ Haszno Score: **67**/100
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Hentes (Paks)](https://haszno.com/hu/allasok/kulso/491020) – Paks · **76**
+- [Hentes (Paks)](https://haszno.com/hu/allasok/kulso/491020) – Paks · **74**
 
 ## Rheinmetall (2)
 

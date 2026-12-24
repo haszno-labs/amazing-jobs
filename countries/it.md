@@ -1,13 +1,17 @@
 # Italy – Olaszország
 
-4,106 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
+4,110 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Elettricista per Sistemi di Sicurezza e Videosorveglianza](https://haszno.com/hu/allasok/kulso/653566) – NHRG Agenzia per il lavoro - Filiale di Vicenza – Udine (UD) · **72** · 🆕
+- [Operaio/a per montaggi elettrici](https://haszno.com/hu/allasok/kulso/653565) – NHRG Agenzia per il lavoro - Filiale di Pordenone – Portogruaro (VE) · **70** · 🆕
+- [Operaio/a turnista tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/653564) – NHRG Agenzia per il lavoro - Filiale di Vicenza – Castelgomberto (VI) · **72** · 🆕
+- [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/653563) – NHRG Agenzia per il lavoro - Filiale di Vicenza – Lonigo (VI) · **72** · 🆕
 - [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Iziwork SpA – Montelabbate (PU) · **76** · 🆕
 - [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Iziwork SpA – Ascoli Piceno (AP) · **76** · 🆕
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – LeTueLezioni – Italy · **77** · 🆕
@@ -5777,10 +5781,11 @@ Haszno Score: **71**/100
 - [Addetto/a Ufficio Acquisti – Caselle di Selvazzano](https://haszno.com/hu/allasok/kulso/548666) – Selvazzano Dentro (PD) · **72**
 - [Back-office pasticceria – Caselle di Selvazzano (PD)](https://haszno.com/hu/allasok/kulso/548665) – Selvazzano Dentro (PD) · **70**
 
-## NHRG Agenzia per il lavoro - Filiale di Pordenone (3)
+## NHRG Agenzia per il lavoro - Filiale di Pordenone (4)
 
 Haszno Score: **70**/100
 
+- [Operaio/a per montaggi elettrici](https://haszno.com/hu/allasok/kulso/653565) – Portogruaro (VE) · **70** · 🆕
 - [OPERAIO/A APPARTENENTE ALLE CATEGORIE PROTETTE (L. 68/99) con patentino del muletto](https://haszno.com/hu/allasok/kulso/614190) – Pordenone (PN) · **70**
 - [Operaio/a per montaggi meccanici](https://haszno.com/hu/allasok/kulso/614031) – Portogruaro (VE) · **70**
 - [Operaio/a per pickng PART TIME](https://haszno.com/hu/allasok/kulso/612077) – Vigasio (VR) · **70**
@@ -5807,12 +5812,15 @@ Haszno Score: **65**/100
 - [Operaio/a addetta al confezionamento](https://haszno.com/hu/allasok/kulso/556881) – Treviso Provincia · **70**
 - [RESPONSABILE DI LINEA DI CONFEZIONAMENTO.](https://haszno.com/hu/allasok/kulso/556393) – Treviso Provincia · **60**
 
-## NHRG Agenzia per il lavoro - Filiale di Vicenza (2)
+## NHRG Agenzia per il lavoro - Filiale di Vicenza (5)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/565901) – Lonigo (VI) · **70**
-- [ADDETTO/A ALLO STAMPAGGIO tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/555154) – Castelgomberto (VI) · **70**
+- [Elettricista per Sistemi di Sicurezza e Videosorveglianza](https://haszno.com/hu/allasok/kulso/653566) – Udine (UD) · **72** · 🆕
+- [Operaio/a turnista tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/653564) – Castelgomberto (VI) · **72** · 🆕
+- [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/653563) – Lonigo (VI) · **72** · 🆕
+- [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/565901) – Lonigo (VI) · **72**
+- [ADDETTO/A ALLO STAMPAGGIO tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/555154) – Castelgomberto (VI) · **72**
 
 ## Oasi Lavoro Bologna (1)
 

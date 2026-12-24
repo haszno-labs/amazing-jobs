@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-564 open jobs · 64 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
+564 open jobs · 64 companies · Haszno Score 74/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
@@ -44,7 +44,6 @@
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Docplanner – Poland · remote · **78** · 🆕
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Parexel – Poland · **80** · 🆕
-- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Strada – Poland · **80** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -888,7 +887,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **80** · 🆕
+- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **80**
 - [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **80**
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)

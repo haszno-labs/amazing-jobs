@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,180 open jobs · 397 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
+1,182 open jobs · 398 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2513,10 +2513,11 @@ Haszno Score: **54**/100
 - [Lasteaiaõpetaja](https://haszno.com/hu/allasok/kulso/612906) – Estonia · **54**
 - [Eripedagoog](https://haszno.com/hu/allasok/kulso/612627) – Estonia · **54**
 
-## Tallinna Kivimäe Põhikool (2)
+## Tallinna Kivimäe Põhikool (3)
 
-Haszno Score: **49**/100
+Haszno Score: **51**/100
 
+- [Eripedagoog](https://haszno.com/hu/allasok/kulso/653567) – Estonia · **54**
 - [Logopeed](https://haszno.com/hu/allasok/kulso/616044) – Estonia · **49**
 - [Sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/611137) – Estonia · **49**
 
@@ -2896,6 +2897,12 @@ Haszno Score: **49**/100
 - [Kutseõpetaja (sõidukitehnoloogia, keretööd)](https://haszno.com/hu/allasok/kulso/612046) – Estonia · **49**
 - [Kutseõpetaja (CNC-metallitöötlus)](https://haszno.com/hu/allasok/kulso/612043) – Estonia · **49**
 - [Eesti keele (teise keelena) õpetaja](https://haszno.com/hu/allasok/kulso/592525) – Estonia · **49**
+
+## Tallinna Tondi Kool (1)
+
+Haszno Score: **46**/100
+
+- [Logopeed](https://haszno.com/hu/allasok/kulso/653568) – Estonia · **46**
 
 ## Tallinna Tõnismäe Reaalkool (1)
 

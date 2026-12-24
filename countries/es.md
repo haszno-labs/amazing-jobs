@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
+162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
@@ -20,8 +20,6 @@
 - [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – knowmad mood – Spain · **77** · 🆕
 - [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – SCI Serviclients – Spain · **70** · 🆕
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Productive Playhouse – Spain · **77** · 🆕
-- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Productive Playhouse – Spain · **77** · 🆕
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Fusion Consulting – Spain · **77** · 🆕
 
 ## 1NCE (1)
 
@@ -166,7 +164,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **77** · 🆕
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **77** · 🆕
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **77**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **77**
 
@@ -325,7 +323,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77** · 🆕
+- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77**
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77** · 🆕
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **77**
 

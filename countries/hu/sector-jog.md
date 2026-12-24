@@ -1,8 +1,14 @@
 # Legal – Jog · Hungary – Magyarország
 
-62 open jobs · 56 companies · Haszno Score 77/100
+63 open jobs · 57 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Abacus Medicine Group (1)
+
+Haszno Score: **76**/100
+
+- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **76**
 
 ## ABBYY (1)
 
@@ -183,10 +189,10 @@ Haszno Score: **70**/100
 
 ## Magyar Kozut Nonprofit Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **81**
-- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **81**
+- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **78**
+- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **78**
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 

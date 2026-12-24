@@ -1,6 +1,6 @@
 # France – Franciaország
 
-630 open jobs · 65 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
+629 open jobs · 65 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -271,12 +271,11 @@ Haszno Score: **70**/100
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70** · 🆕
 
-## Harmattan AI (2)
+## Harmattan AI (1)
 
 Haszno Score: **76**/100
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **76** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – Paris, Île-de-France, France · **76**
 
 ## Horizon3.ai (1)
 

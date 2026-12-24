@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-362 open jobs · 227 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+362 open jobs · 227 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,7 +166,7 @@ Haszno Score: **87**/100
 - [Műszakvezető-Logisztika területre (Export)](https://haszno.com/hu/allasok/kulso/599218) – Maklár · **88**
 - [Beszerzési Minőségbiztosítási Mérnök - autóipari terület \| Purchasing Quality Engineer - automotive area](https://haszno.com/hu/allasok/kulso/599212) – Miskolc · **88**
 - [Logisztikai gyakornok](https://haszno.com/hu/allasok/kulso/599211) – Hatvan · **80**
-- [Műszakvezető Logisztika területre (Import)](https://haszno.com/hu/allasok/kulso/599208) – Maklár · **92**
+- [Műszakvezető Logisztika területre (Import)](https://haszno.com/hu/allasok/kulso/599208) – Maklár · **88**
 - [Logisztikai gyakornok - Onboarding területre](https://haszno.com/hu/allasok/kulso/599204) – Budapest · **90**
 - [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **84**
 - [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-497 open jobs · 314 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
+499 open jobs · 314 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – K H Bank Zrt. – Kapuvar · **88** · 🆕
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Cushman Wakefield Kft. – Hungary · **77** · 🆕
@@ -27,6 +27,7 @@
 - [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Hun Trade Kft. – Budapest · **78** · 🆕
 - [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Spar Magyarország Kft. – Bicske · **85** · 🆕
 - [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Ihi Magyarország Zrt. – Budapest · **85** · 🆕
+- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Castrol – Hungary - Budapest · **89** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -316,10 +317,11 @@ Haszno Score: **70**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/629795) – Hungary · **70**
 
-## Castrol (4)
+## Castrol (5)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Hungary - Budapest · **89** · 🆕
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **76** · 🆕
 - [Credit and Trade Loan Analyst](https://haszno.com/hu/allasok/kulso/641735) – Budapest · **74**
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Hungary - Budapest · **91**
@@ -1422,9 +1424,9 @@ Haszno Score: **70**/100
 
 ## Nyiri Ugyvedi Iroda (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/499341) – Budapest · **78**
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/499341) – Budapest · **76**
 
 ## Oeko Tex AG (1)
 
@@ -2017,10 +2019,11 @@ Haszno Score: **75**/100
 
 - [Egészségbiztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/261360) – Budapest · **75**
 
-## wherewework Jobs (2)
+## wherewework Jobs (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **80**
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **78** · 🆕
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **78**
 

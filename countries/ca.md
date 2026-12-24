@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-281 open jobs · 148 companies · Haszno Score 75/100 · 🆕 43 new in 24 h
+281 open jobs · 148 companies · Haszno Score 75/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
 - [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Dropbox – Canada · **77** · 🆕
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Miratech – Canada · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Enterprise Solutions Inc. – Mississauga, Ontario, Canada · **81** · 🆕
 - [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Language Trainers – Canada · **70** · 🆕
 - [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – StackAdapt – Canada · remote · **78** · 🆕
-- … 3 more, marked 🆕 in the company list (all parts)
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -449,7 +449,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **75** · 🆕
+- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **75**
 
 ## Instacart (24)
 

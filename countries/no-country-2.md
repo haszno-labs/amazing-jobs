@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-6,113 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 139 new in 24 h
+6,121 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 140 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2** · [3](no-country-3.md)
+
+## IFA by Lopesan Hotels (1)
+
+Haszno Score: **64**/100
+
+- [(Junior) Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/456038) – Schönefeld · **64**
 
 ## iFAKT GmbH (2)
 
@@ -832,8 +838,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **83**/100
 
-- [Produktmanager (m/w/d) Hardware](https://haszno.com/hu/allasok/kulso/637831) – Lahnau · **86** · 🆕
-- [Product Owner (m/w/d) Hardware](https://haszno.com/hu/allasok/kulso/637830) – Lahnau · **82** · 🆕
+- [Produktmanager (m/w/d) Hardware](https://haszno.com/hu/allasok/kulso/637831) – Lahnau · **86**
+- [Product Owner (m/w/d) Hardware](https://haszno.com/hu/allasok/kulso/637830) – Lahnau · **82**
 - [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/609297) – Wetzlar · **82**
 
 ## Janus Henderson Investors (1)
@@ -905,8 +911,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [V108C Personal Injury Case Manager VIII](https://haszno.com/hu/allasok/kulso/638151) – Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States · **77** · 🆕
-- [V108C Personal Injury Case Manager I](https://haszno.com/hu/allasok/kulso/638129) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77** · 🆕
+- [V108C Personal Injury Case Manager VIII](https://haszno.com/hu/allasok/kulso/638151) – Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States · **77**
+- [V108C Personal Injury Case Manager I](https://haszno.com/hu/allasok/kulso/638129) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77**
 - [V108C Personal Injury Case Manager IV](https://haszno.com/hu/allasok/kulso/638004) – Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States · **77** · 🆕
 - [V108C Personal Injury Case Manager VII](https://haszno.com/hu/allasok/kulso/626922) – Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States · **77**
 - [V108C Personal Injury Case Manager III](https://haszno.com/hu/allasok/kulso/626832) – Argentina, Brazil, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, South Africa, United States · **77**
@@ -1623,10 +1629,10 @@ Haszno Score: **73**/100
 
 ## KplusA Communications GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Ausbildung zum Marketingkaufmann / -frau (m/w/d)](https://haszno.com/hu/allasok/kulso/488990) – Düsseldorf · **77**
-- [Praktikant/in Social Media &amp; Online Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/488989) – Düsseldorf · **77**
+- [Ausbildung zum Marketingkaufmann / -frau (m/w/d)](https://haszno.com/hu/allasok/kulso/488990) – Düsseldorf · **75**
+- [Praktikant/in Social Media &amp; Online Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/488989) – Düsseldorf · **75**
 
 ## KPMG US (1)
 
@@ -2469,9 +2475,9 @@ Haszno Score: **73**/100
 
 ## Main-Taunus-Kreis (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Fachsystemadministrator und Verfahrensverantwortlichen (w/m/d) für die zentrale LS](https://haszno.com/hu/allasok/kulso/488969) – Hofheim · **66**
+- [Fachsystemadministrator und Verfahrensverantwortlichen (w/m/d) für die zentrale LS](https://haszno.com/hu/allasok/kulso/488969) – Hofheim · **64**
 
 ## Majjara (1)
 
@@ -3826,7 +3832,7 @@ Haszno Score: **77**/100
 - [Senior AI Infrastructure Systems Engineer (R&amp;D / GPU / AI)](https://haszno.com/hu/allasok/kulso/594714) – Remote - Europe · **73**
 - [Regional Operational Excellence Manager EMEA](https://haszno.com/hu/allasok/kulso/594713) – Remote - Europe · **80**
 - [Process Automation Specialist](https://haszno.com/hu/allasok/kulso/594712) – Amsterdam, Netherlands; Remote - Europe · **82**
-- [Head of Mechanical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594711) – Remote - Europe · **82**
+- [Head of Mechanical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594711) – Remote - Europe · **80**
 - [Head of Electrical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594710) – Remote - Europe · **80**
 - [Head of DC Facility Operations North Europe](https://haszno.com/hu/allasok/kulso/594709) – Remote - Europe · **80**
 - [Enterprise Applications Engineer](https://haszno.com/hu/allasok/kulso/594708) – Amsterdam, Netherlands; Remote - Europe · **77**
@@ -6010,9 +6016,9 @@ Haszno Score: **78**/100
 
 ## Projektron GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Netzwerkadministration](https://haszno.com/hu/allasok/kulso/488988) – Berlin · **74**
+- [Netzwerkadministration](https://haszno.com/hu/allasok/kulso/488988) – Berlin · **72**
 
 ## Prokuras (2)
 
@@ -8994,9 +9000,9 @@ Haszno Score: **65**/100
 
 ## Swiss Life Select (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Senior Sales Consultant - Vollzeit (German Speaking)](https://haszno.com/hu/allasok/kulso/488991) – Freiburg · **69**
+- [Senior Sales Consultant - Vollzeit (German Speaking)](https://haszno.com/hu/allasok/kulso/488991) – Freiburg · **67**
 - [Senior Sales Consultant - Vollzeit (German Speaking)](https://haszno.com/hu/allasok/kulso/439306) – Freiburg · **67**
 
 ## Swissitsecuritygroup (1)
@@ -9144,9 +9150,9 @@ Haszno Score: **65**/100
 
 ## T.HH GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Consultant Digitalisierung, KI &amp; Business Solutions (m/w/d)](https://haszno.com/hu/allasok/kulso/488987) – Norderstedt · **74**
+- [Consultant Digitalisierung, KI &amp; Business Solutions (m/w/d)](https://haszno.com/hu/allasok/kulso/488987) – Norderstedt · **72**
 
 ## TAAS Partners (1)
 

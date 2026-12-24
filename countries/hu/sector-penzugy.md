@@ -1,11 +1,13 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-338 open jobs · 199 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+340 open jobs · 200 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Bunge Zrt. – Budapest · **75** · 🆕
 - [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Envision Pharma Kft. – Hungary · **70** · 🆕
 - [Planning Specialist (Korean Speaking)](https://haszno.com/hu/allasok/kulso/650860) – Lg Electronics Magyar Kft. – Hungary · **70** · 🆕
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – CapsLock – Hungary · remote · **85** · 🆕
@@ -166,10 +168,10 @@ Haszno Score: **73**/100
 
 ## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575285) – Budapest · **85**
-- [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/507666) – Budapest · **78**
+- [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/507666) – Budapest · **76**
 
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
 
@@ -183,10 +185,11 @@ Haszno Score: **83**/100
 
 - [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **83**
 
-## Bunge Zrt. (2)
+## Bunge Zrt. (3)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **75** · 🆕
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **85** · 🆕
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **85** · 🆕
 
@@ -475,9 +478,9 @@ Haszno Score: **77**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **68**
+- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **70**
 
 ## Grant Thornton (1)
 
@@ -772,6 +775,12 @@ Haszno Score: **79**/100
 
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **78**
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/341207) – Siófok · **80**
+
+## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
+
+Haszno Score: **85**/100
+
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **85** · 🆕
 
 ## Marshmallow (1)
 

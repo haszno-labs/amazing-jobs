@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-2,860 open jobs · 1,364 companies · Haszno Score 74/100 · 🆕 384 new in 24 h
+2,860 open jobs · 1,364 companies · Haszno Score 74/100 · 🆕 361 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (384)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (361)
 
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/653397) – Amoha Recruitment Services LLC – Chicago, IL · remote · **85** · 🆕
 - [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/652417) – Protective Life – Nebraska, United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Client Success Manager](https://haszno.com/hu/allasok/kulso/652686) – Madaket Health – United States · **70** · 🆕
 - [Sales Executive](https://haszno.com/hu/allasok/kulso/652695) – CareerPaths NW – United States · **73** · 🆕
 - [Senior Finance Analyst, DataFin AI Transformation](https://haszno.com/hu/allasok/kulso/652697) – Lumen Technologies – United States · **75** · 🆕
-- … 344 more, marked 🆕 in the company list (all parts)
+- … 321 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -133,7 +133,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [TPO - Account Executive](https://haszno.com/hu/allasok/kulso/638130) – United States · **70** · 🆕
+- [TPO - Account Executive](https://haszno.com/hu/allasok/kulso/638130) – United States · **70**
 
 ## Abax Health (1)
 
@@ -526,7 +526,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Evictions Manager](https://haszno.com/hu/allasok/kulso/638117) – United States · **70** · 🆕
+- [Evictions Manager](https://haszno.com/hu/allasok/kulso/638117) – United States · **70**
 
 ## American Bureau of Shipping (1)
 
@@ -1885,7 +1885,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Trauma Registrar (Per Diem, Days)](https://haszno.com/hu/allasok/kulso/638128) – United States · **73** · 🆕
+- [Trauma Registrar (Per Diem, Days)](https://haszno.com/hu/allasok/kulso/638128) – United States · **73**
 
 ## Clera (7)
 
@@ -2031,7 +2031,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Research Analyst, Custom Insights &amp; Strategy](https://haszno.com/hu/allasok/kulso/638147) – United States · **70** · 🆕
+- [Research Analyst, Custom Insights &amp; Strategy](https://haszno.com/hu/allasok/kulso/638147) – United States · **70**
 
 ## Collectively (1)
 
@@ -2328,11 +2328,11 @@ Haszno Score: **70**/100
 
 ## Cupix (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Account Executive -Remote](https://haszno.com/hu/allasok/kulso/602886) – United States · **75**
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/517139) – United States · **75**
-- [Account Executive](https://haszno.com/hu/allasok/kulso/489309) – United States · **75**
+- [Account Executive -Remote](https://haszno.com/hu/allasok/kulso/602886) – United States · **77**
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/517139) – United States · **77**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/489309) – United States · **77**
 
 ## CustomerGauge company (1)
 
@@ -2404,7 +2404,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Sr. Specialist Solutions Architect - AI Natives](https://haszno.com/hu/allasok/kulso/638123) – United States · **77** · 🆕
+- [Sr. Specialist Solutions Architect - AI Natives](https://haszno.com/hu/allasok/kulso/638123) – United States · **77**
 
 ## Datadog (9)
 
@@ -2504,7 +2504,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/638119) – United States · **70** · 🆕
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/638119) – United States · **70**
 
 ## Demandbase, Inc. (3)
 
@@ -3839,7 +3839,7 @@ Haszno Score: **66**/100
 Haszno Score: **79**/100
 
 - [Regional Sales Director, Federal Civilian](https://haszno.com/hu/allasok/kulso/643364) – United States · **80** · 🆕
-- [Senior Automation Engineer, IT](https://haszno.com/hu/allasok/kulso/638134) – United States · **80** · 🆕
+- [Senior Automation Engineer, IT](https://haszno.com/hu/allasok/kulso/638134) – United States · **80**
 - [Strategic Account Executive - Texas](https://haszno.com/hu/allasok/kulso/626953) – United States · **80**
 - [New Business Account Executive - East](https://haszno.com/hu/allasok/kulso/626861) – United States · **80**
 - [Staff Product Manager, Secrets Manager](https://haszno.com/hu/allasok/kulso/598424) – United States · **80**
@@ -3887,7 +3887,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Data Product Owner](https://haszno.com/hu/allasok/kulso/638115) – United States · **70** · 🆕
+- [Data Product Owner](https://haszno.com/hu/allasok/kulso/638115) – United States · **70**
 
 ## GM Financial (1)
 
@@ -3917,7 +3917,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Sales, Procurement &amp; Inventory Coordinator](https://haszno.com/hu/allasok/kulso/638126) – United States · **70** · 🆕
+- [Sales, Procurement &amp; Inventory Coordinator](https://haszno.com/hu/allasok/kulso/638126) – United States · **70**
 
 ## Gradient Labs (1)
 
@@ -3989,7 +3989,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Early Childhood Programs - Lead](https://haszno.com/hu/allasok/kulso/638120) – United States · **77** · 🆕
+- [Early Childhood Programs - Lead](https://haszno.com/hu/allasok/kulso/638120) – United States · **77**
 - [Healthcare Financial Transformation - Automation &amp; Analytics - Consultant](https://haszno.com/hu/allasok/kulso/626923) – United States · **77**
 
 ## Guideline (1)
@@ -5012,7 +5012,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [IT Project Manager](https://haszno.com/hu/allasok/kulso/638139) – United States · **77** · 🆕
+- [IT Project Manager](https://haszno.com/hu/allasok/kulso/638139) – United States · **77**
 - [Logistician](https://haszno.com/hu/allasok/kulso/626933) – United States · **77**
 - [Senior Transmission Line Engineer](https://haszno.com/hu/allasok/kulso/622417) – United States · **77**
 - [Access Management Infrastructure Engineer-Junior](https://haszno.com/hu/allasok/kulso/609584) – United States · **77**
@@ -5867,7 +5867,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Sr. Manager, IT Strategy and Planning Lead](https://haszno.com/hu/allasok/kulso/638149) – United States · **75** · 🆕
+- [Sr. Manager, IT Strategy and Planning Lead](https://haszno.com/hu/allasok/kulso/638149) – United States · **75**
 
 ## Neolytix (1)
 
@@ -6484,7 +6484,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [SOX Intern Summer 2027 (6 months)](https://haszno.com/hu/allasok/kulso/638121) – United States · **77** · 🆕
+- [SOX Intern Summer 2027 (6 months)](https://haszno.com/hu/allasok/kulso/638121) – United States · **77**
 
 ## Particle41 (1)
 
@@ -7268,7 +7268,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Senior Product Manager – Multidisciplinary Therapy Solutions](https://haszno.com/hu/allasok/kulso/638127) – United States · **75** · 🆕
+- [Senior Product Manager – Multidisciplinary Therapy Solutions](https://haszno.com/hu/allasok/kulso/638127) – United States · **75**
 
 ## Revance (1)
 
@@ -7298,14 +7298,14 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/638145) – United States · **75** · 🆕
-- [Junior Frontend Developer](https://haszno.com/hu/allasok/kulso/638141) – United States · **75** · 🆕
-- [Junior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/638138) – United States · **75** · 🆕
-- [Junior Backend Developer](https://haszno.com/hu/allasok/kulso/638137) – United States · **75** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/638135) – United States · **75** · 🆕
-- [React Engineer](https://haszno.com/hu/allasok/kulso/638133) – United States · **75** · 🆕
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/638132) – United States · **75** · 🆕
-- [Node.js Engineer](https://haszno.com/hu/allasok/kulso/638131) – United States · **75** · 🆕
+- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/638145) – United States · **75**
+- [Junior Frontend Developer](https://haszno.com/hu/allasok/kulso/638141) – United States · **75**
+- [Junior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/638138) – United States · **75**
+- [Junior Backend Developer](https://haszno.com/hu/allasok/kulso/638137) – United States · **75**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/638135) – United States · **75**
+- [React Engineer](https://haszno.com/hu/allasok/kulso/638133) – United States · **75**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/638132) – United States · **75**
+- [Node.js Engineer](https://haszno.com/hu/allasok/kulso/638131) – United States · **75**
 
 ## RFA (2)
 
@@ -8587,7 +8587,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **73** · 🆕
+- [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **73**
 - [Actuarial Associate II](https://haszno.com/hu/allasok/kulso/631294) – United States · **73**
 
 ## The Suddath Companies (1)

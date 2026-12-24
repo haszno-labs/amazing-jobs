@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-454 open jobs · 272 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+453 open jobs · 271 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 - [Üzletkötő, területi képviselő](https://haszno.com/hu/allasok/kulso/650761) – By Tomorrow Kereskedelmi Kft. – Hungary · **70** · 🆕
@@ -28,7 +28,6 @@
 - [Junior területi képviselő](https://haszno.com/hu/allasok/kulso/641803) – Beck And Partners Kft. – Heves · **85** · 🆕
 - [Marketing sales vezető](https://haszno.com/hu/allasok/kulso/650834) – Q Pharma Kft. – Budapest · **78** · 🆕
 - [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Rossmann Magyarország Kft. – Eger · **88** · 🆕
-- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Phoenix Pharma Zrt. – Hungary · **70** · 🆕
 
 ## ABB (2)
 
@@ -1309,7 +1308,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Hungary · **70** · 🆕
+- [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Hungary · **70**
 
 ## Plantart Kft. (1)
 
@@ -1753,12 +1752,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/516033) – Lakitelek · **73**
-
-## Veeva Systems (1)
-
-Haszno Score: **75**/100
-
-- [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/351651) – Hungary · remote · **75**
 
 ## Velux Magyarország Lkr Kft. (1)
 

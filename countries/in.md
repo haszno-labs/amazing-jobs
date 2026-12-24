@@ -1,10 +1,10 @@
 # India
 
-168 open jobs · 126 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
+168 open jobs · 126 companies · Haszno Score 74/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – Zact – India · **75** · 🆕
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – Alimentiv – India · **80** · 🆕
@@ -38,7 +38,6 @@
 - [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – Duratuf Products Pvt. Ltd. – India · **81** · 🆕
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – Axalta – India · **70** · 🆕
 - [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – Ergomed – India · **80** · 🆕
-- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – Sprinto – India · **77** · 🆕
 
 ## 30 Sundays (1)
 
@@ -714,7 +713,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **77** · 🆕
+- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **77**
 
 ## SproutsAI, Inc. (1)
 

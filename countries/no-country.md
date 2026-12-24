@@ -1,13 +1,21 @@
 # Country not given – Ország nincs megadva
 
-6,113 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 139 new in 24 h
+6,121 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 140 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md) · [3](no-country-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (139)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (140)
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654136) – Deloitte – Huntsville, AL · **80** · 🆕
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/654135) – Deloitte – Tallahassee, FL · **78** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654134) – Deloitte – El Segundo, CA · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654133) – Deloitte – Fresno, CA · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654132) – Deloitte – Davenport, IA · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654131) – Deloitte – Stamford, CT · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654130) – Deloitte – Houston, TX · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654129) – Deloitte – San Antonio, TX · **80** · 🆕
 - [Senior Artificial Intelligence Software Engineer](https://haszno.com/hu/allasok/kulso/652416) – Alaska Airlines – SeaTac, WA · **71** · 🆕
 - [Director of Customer Experience](https://haszno.com/hu/allasok/kulso/652624) – Smartcat – Costa Rica, Portugal, Spain, United Kingdom, United States · **80** · 🆕
 - [SENIOR QA ENGINEER – TEST AUTOMATION (F/M/D)](https://haszno.com/hu/allasok/kulso/652633) – CHARACTERS CONNECTION LTD – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **83** · 🆕
@@ -40,15 +48,7 @@
 - [Senior Business Consultant Payments (m/w/d)](https://haszno.com/hu/allasok/kulso/652448) – Objectway – EBERSBERG · **73** · 🆕
 - [Associate Director of Creative Strategy (German Fluency)](https://haszno.com/hu/allasok/kulso/652704) – Darkroom – Argentina, Brazil, Colombia, Portugal, Spain · **77** · 🆕
 - [Product Manager - Internal Tools and AI](https://haszno.com/hu/allasok/kulso/652721) – Wave Mobile Money – Burkina Faso, Canada, Côte d'Ivoire, Ghana, Kenya, Senegal, Spain, United Kingdom, United States · **70** · 🆕
-- [Lead Designer](https://haszno.com/hu/allasok/kulso/652724) – Darkroom – Argentina, Brazil, Colombia, Portugal, Spain · **77** · 🆕
-- [Forward Deployed Engagement Lead (Germany)](https://haszno.com/hu/allasok/kulso/652471) – Lyric – DACH · **76** · 🆕
-- [Forward Deployed Solution Strategist (Germany)](https://haszno.com/hu/allasok/kulso/652470) – Lyric – DACH · **74** · 🆕
-- [Design Verification Engineer](https://haszno.com/hu/allasok/kulso/647826) – DataAnnotation – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **73** · 🆕
-- [JR-243552 Salesforce Technical Business Analyst](https://haszno.com/hu/allasok/kulso/647834) – Customertimes – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **80** · 🆕
-- [Device Engineer](https://haszno.com/hu/allasok/kulso/647839) – DataAnnotation – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **73** · 🆕
-- [Android Personal Account Rater](https://haszno.com/hu/allasok/kulso/647848) – Turing – Afghanistan, Algeria, Angola, Armenia, Azerbaijan, Bahrain, Bangladesh, Benin, Bhutan, Botswana, British Indian Ocean Territory, Brunei Darussalam, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroo · **75** · 🆕
-- [Teamleiter Mechanik / KFZ Meister (m/w/d)](https://haszno.com/hu/allasok/kulso/647642) – Auto1Group · **68** · 🆕
-- … 99 more, marked 🆕 in the company list (all parts)
+- … 100 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -5309,9 +5309,9 @@ Haszno Score: **65**/100
 
 ## Cupix (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Product Led Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/481362) – Canada, United States · **73**
+- [Product Led Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/481362) – Canada, United States · **75**
 
 ## CUREosity GmbH (1)
 
@@ -5742,10 +5742,19 @@ Haszno Score: **61**/100
 
 - [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **61**
 
-## Deloitte (20)
+## Deloitte (29)
 
 Haszno Score: **79**/100
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654136) – Huntsville, AL · **80** · 🆕
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/654135) – Tallahassee, FL · **78** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654134) – El Segundo, CA · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654133) – Fresno, CA · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654132) – Davenport, IA · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654131) – Stamford, CT · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654130) – Houston, TX · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654129) – San Antonio, TX · **80** · 🆕
+- [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/654127) – Arlington, VA · **80**
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/644051) – Honolulu, HI · **78** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641209) – Louisville, KY · **80** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641207) – Jersey City, NJ · **80** · 🆕
@@ -6513,11 +6522,10 @@ Haszno Score: **74**/100
 
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **74**
 
-## EER Poland (2)
+## EER Poland (1)
 
 Haszno Score: **80**/100
 
-- [IT Service Dispatcher / Coordinator - Remote](https://haszno.com/hu/allasok/kulso/647999) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **80** · 🆕
 - [IT Administrator](https://haszno.com/hu/allasok/kulso/647991) – Argentina, Colombia · **80** · 🆕
 
 ## Efficioconsulting (2)
@@ -7751,7 +7759,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Freelance Meeting Booker (SDR), Denmark](https://haszno.com/hu/allasok/kulso/638122) – Denmark, Finland · **70** · 🆕
+- [Freelance Meeting Booker (SDR), Denmark](https://haszno.com/hu/allasok/kulso/638122) – Denmark, Finland · **70**
 
 ## FlowFuse (1)
 
@@ -8250,7 +8258,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Digital Analytics Leader](https://haszno.com/hu/allasok/kulso/638150) – Brazil, Chile, Colombia, Mexico · **80** · 🆕
+- [Digital Analytics Leader](https://haszno.com/hu/allasok/kulso/638150) – Brazil, Chile, Colombia, Mexico · **80**
 - [Global Leader - Business Continuity &amp; Resiliency](https://haszno.com/hu/allasok/kulso/500900) – United States · **75**
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/485428) – United States · **73**
 - [Customer Supply Excellence Associate](https://haszno.com/hu/allasok/kulso/464740) – United States · **73**
@@ -9718,9 +9726,3 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Product Manager, Power Solutions](https://haszno.com/hu/allasok/kulso/500785) – United States · **65**
-
-## IFA by Lopesan Hotels (1)
-
-Haszno Score: **64**/100
-
-- [(Junior) Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/456038) – Schönefeld · **64**

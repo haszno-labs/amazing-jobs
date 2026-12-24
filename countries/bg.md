@@ -1,13 +1,13 @@
 # Bulgaria – Bulgária
 
-1,302 open jobs · 464 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,303 open jobs · 465 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Продавач-консултант магазин](https://haszno.com/hu/allasok/kulso/653467) – Радиян 8 ООД – София · **59** · 🆕
 - [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Ucha.se / Уча.се – Bulgaria · remote · **81** · 🆕
-- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Medtronic – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -321,7 +321,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **77**/100
 
-- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **77** · 🆕
+- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **77**
 
 ## MV Reinigungsservice GmbH (1)
 
@@ -2863,6 +2863,12 @@ Haszno Score: **54**/100
 Haszno Score: **44**/100
 
 - [ШОФЬОР КАТЕГОРИЯ C+E – ВЪТРЕШНО СОФИЯ](https://haszno.com/hu/allasok/kulso/553641) – София · **44**
+
+## Радиян 8 ООД (1)
+
+Haszno Score: **59**/100
+
+- [Продавач-консултант магазин](https://haszno.com/hu/allasok/kulso/653467) – София · **59** · 🆕
 
 ## Райкомерс Инженеринг АД (1)
 

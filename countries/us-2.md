@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-2,860 open jobs · 1,364 companies · Haszno Score 74/100 · 🆕 384 new in 24 h
+2,860 open jobs · 1,364 companies · Haszno Score 74/100 · 🆕 361 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -95,9 +95,9 @@ Haszno Score: **77**/100
 
 ## YNAB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Relentlessly Curious Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/504773) – USA · **65**
+- [Relentlessly Curious Payments Operations Specialist](https://haszno.com/hu/allasok/kulso/504773) – USA · **63**
 
 ## Yubico (3)
 

@@ -1,10 +1,10 @@
 # Germany – Németország
 
-1,744 open jobs · 694 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
+1,744 open jobs · 694 companies · Haszno Score 76/100 · 🆕 234 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (242)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (234)
 
 - [Senior SAP Basis Administrator SAP S/4 HANA (w/m/d) (Mobiles Arbeiten, DE)](https://haszno.com/hu/allasok/kulso/652675) – Bechtle UK – Germany · **73** · 🆕
 - [Intern in Global Brand &amp; Partnerships at Allianz SE (m/f/d)](https://haszno.com/hu/allasok/kulso/651066) – Allianz – Germania · **74** · 🆕
@@ -46,7 +46,7 @@
 - [Staff Backend Software Engineer](https://haszno.com/hu/allasok/kulso/652476) – Matchmatch – Berlin · **76** · 🆕
 - [Incident Response Lead](https://haszno.com/hu/allasok/kulso/652475) – Artemis – Remote, Remote · **73** · 🆕
 - [DACH Enterprise Account Executive \| AI AppSec](https://haszno.com/hu/allasok/kulso/652474) – Escape – Germany · **71** · 🆕
-- … 202 more, marked 🆕 in the company list (all parts)
+- … 194 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (6)
 
@@ -1829,7 +1829,7 @@ Haszno Score: **84**/100
 Haszno Score: **80**/100
 
 - [Referent Produkt- und Marktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/643105) – Frankfurt am Main · **80** · 🆕
-- [Head of Produkt- und Marktentwicklung Bestandsgeschäft (m/w/d)](https://haszno.com/hu/allasok/kulso/637827) – Frankfurt am Main · **80** · 🆕
+- [Head of Produkt- und Marktentwicklung Bestandsgeschäft (m/w/d)](https://haszno.com/hu/allasok/kulso/637827) – Frankfurt am Main · **80**
 
 ## GENUINE Beauty GmbH (1)
 
@@ -2086,7 +2086,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Projektleiter TGA / Fachplaner HLS (m/w/d)](https://haszno.com/hu/allasok/kulso/637825) – Bremen · **74** · 🆕
+- [Projektleiter TGA / Fachplaner HLS (m/w/d)](https://haszno.com/hu/allasok/kulso/637825) – Bremen · **74**
 
 ## Hirehire (1)
 
@@ -2549,7 +2549,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **79**/100
 
-- [Anwendungsadministrator/-berater (w/m/d) für HR-Lösungen](https://haszno.com/hu/allasok/kulso/637828) – Leipzig · **79** · 🆕
+- [Anwendungsadministrator/-berater (w/m/d) für HR-Lösungen](https://haszno.com/hu/allasok/kulso/637828) – Leipzig · **79**
 
 ## Legora (1)
 
@@ -2975,7 +2975,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Working Student GTM &amp; Outreach (f/m/x)](https://haszno.com/hu/allasok/kulso/638142) – Germany · **70** · 🆕
+- [Working Student GTM &amp; Outreach (f/m/x)](https://haszno.com/hu/allasok/kulso/638142) – Germany · **70**
 
 ## Mindpeak (1)
 
@@ -3185,7 +3185,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [Talent Operations &amp; Enablement Partner](https://haszno.com/hu/allasok/kulso/634272) – Germany · remote · **89** · 🆕
+- [Talent Operations &amp; Enablement Partner](https://haszno.com/hu/allasok/kulso/634272) – Germany · remote · **89**
 - [Deployment Strategist \| Remote \| Europe](https://haszno.com/hu/allasok/kulso/610194) – Berlin, Germany · remote · **89**
 - [Mid-Market Account Executive DACH](https://haszno.com/hu/allasok/kulso/568924) – Germany · **78**
 - [Renewals Manager - Remote](https://haszno.com/hu/allasok/kulso/518864) – Germany · remote · **86**
@@ -3285,7 +3285,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Werkstudent\:in Customer Support (w/d/m)](https://haszno.com/hu/allasok/kulso/638124) – Germany · **78** · 🆕
+- [Werkstudent\:in Customer Support (w/d/m)](https://haszno.com/hu/allasok/kulso/638124) – Germany · **78**
 
 ## nerdly (1)
 
@@ -4259,7 +4259,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **86**/100
 
-- [Analyst / Associate QIS Markets Solutions](https://haszno.com/hu/allasok/kulso/637826) – Frankfurt am Main · **86** · 🆕
+- [Analyst / Associate QIS Markets Solutions](https://haszno.com/hu/allasok/kulso/637826) – Frankfurt am Main · **86**
 
 ## Solarize (2)
 
@@ -4984,7 +4984,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Fullstack Developer (w/m/d)](https://haszno.com/hu/allasok/kulso/637829) – Nuremberg · **77** · 🆕
+- [Fullstack Developer (w/m/d)](https://haszno.com/hu/allasok/kulso/637829) – Nuremberg · **77**
 
 ## Vivenu (2)
 

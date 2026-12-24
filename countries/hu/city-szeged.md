@@ -1,11 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-42 open jobs · 37 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+43 open jobs · 38 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
 - [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/650876) – Yettel Hungary – Szeged · **77** · 🆕
 
 ## Alarm Trade Kft. (1)
@@ -92,6 +93,12 @@ Haszno Score: **84**/100
 
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
+
+## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
+
+Haszno Score: **85**/100
+
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **85** · 🆕
 
 ## Mbh Bank Nyrt. (1)
 
