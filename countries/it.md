@@ -1,13 +1,15 @@
 # Italy – Olaszország
 
-4,104 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 4 new in 24 h
+4,106 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Iziwork SpA – Montelabbate (PU) · **76** · 🆕
+- [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Iziwork SpA – Ascoli Piceno (AP) · **76** · 🆕
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – LeTueLezioni – Italy · **77** · 🆕
 - [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Ecolab Inc. – Italy · **88** · 🆕
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Lexroom – Italy · remote · **84** · 🆕
@@ -1941,16 +1943,16 @@ Haszno Score: **78**/100
 
 ## Datadog (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **82**
+- [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **77**
 - [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **77**
 
 ## Deloitte (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **65**
+- [Experienced - Software Engineer- NextHub Bari](https://haszno.com/hu/allasok/kulso/523520) – Italy · **67**
 
 ## Dinamica Jobs - Agenzia per il Lavoro 7 (1)
 
@@ -2794,9 +2796,9 @@ Haszno Score: **69**/100
 
 ## EverAI (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **80**
+- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Italy)](https://haszno.com/hu/allasok/kulso/405800) – Italy · remote · **71**
 
 ## Evonik Industries AG (1)
@@ -4149,10 +4151,12 @@ Haszno Score: **70**/100
 
 - [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70**
 
-## Iziwork SpA (41)
+## Iziwork SpA (43)
 
 Haszno Score: **75**/100
 
+- [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Montelabbate (PU) · **76** · 🆕
+- [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Ascoli Piceno (AP) · **76** · 🆕
 - [Retrattilista](https://haszno.com/hu/allasok/kulso/618802) – Nogarole Rocca (VR) · **76**
 - [Commesso](https://haszno.com/hu/allasok/kulso/617737) – Viterbo (VT) · **74**
 - [Commesso](https://haszno.com/hu/allasok/kulso/614047) – Altavilla Vicentina (VI) · **74**

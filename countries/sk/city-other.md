@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,661 open jobs
+1,668 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -529,13 +529,14 @@
 
 - [Riadiaci/riadiaca letovej prevádzky - ATCO (stanovište TWR Žilina)](https://haszno.com/hu/allasok/kulso/608717) – Letové prevádzkové služby Slovenskej republiky, štátny podnik – Letisko Žilina, Dolný Hričov, Dolný Hričov · **74**
 - [Inšpektor/ka kvality - pre ľudí z okolia Hričova - bez dopravy!](https://haszno.com/hu/allasok/kulso/574870) – EDYMAX Job Management a.s. – Bratislavská, Dolný Hričov · **80**
-- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **78**
-- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **78**
+- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **80**
+- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **80**
 - [Vodič/vodička sk. C ( možnosť zárobku do 2 200€ )](https://haszno.com/hu/allasok/kulso/582298) – LIBEX, s.r.o. – Dolný Hričov · **75**
 - [Skladník/Skladníčka Dolný Hričov](https://haszno.com/hu/allasok/kulso/590343) – Raben Logistics Slovakia s. r. o. – Dolný Hričov · **54**
 
-## Dolný Kubín-Brezovec (1)
+## Dolný Kubín-Brezovec (2)
 
+- [Zodpovedný farmaceut/Zodpovedná farmaceutka – stabilná práca PO–PIA + nástupný bonus](https://haszno.com/hu/allasok/kulso/650946) – EC Pharmacies s. r. o. – Medicentrum, Odbojárov, Dolný Kubín-Brezovec · **76**
 - [Farmaceut/farmaceutka – stabilná práca PO–PIA + nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/591017) – EC Pharmacies s. r. o. – Medicentrum, Odbojárov, Dolný Kubín-Brezovec · **71**
 
 ## Dolný Kubín-Mokraď (4)
@@ -547,9 +548,9 @@
 
 ## Dolný Lieskov (3)
 
+- [Pomocný pracovník na pásovú pílu (m/ž)](https://haszno.com/hu/allasok/kulso/650965) – RAVEN a. s. – Tŕstie, Dolný Lieskov · **74**
 - [Správca/správkyňa domácnosti](https://haszno.com/hu/allasok/kulso/567293) – RAVEN a. s. – Dolný Lieskov · **72**
 - [Obchodný zástupca pre predaj mäsa a mäsových výrobkov (m/ž)](https://haszno.com/hu/allasok/kulso/548938) – RAVEN a. s. – Tŕstie, Dolný Lieskov · **74**
-- [Pomocný pracovník na pásovú pílu (m/ž)](https://haszno.com/hu/allasok/kulso/582432) – RAVEN a. s. – Tŕstie, Dolný Lieskov · **69**
 
 ## Dolný Lieskov-Tŕstie (1)
 
@@ -878,6 +879,10 @@
 ## Hranovnica (1)
 
 - [Predavačka potravín](https://haszno.com/hu/allasok/kulso/582095) – ALLINMARKET, s.r.o. – Slovenského národného povstania, Hranovnica · **70**
+
+## Hriňová (1)
+
+- [Operátor / operátorka výroby](https://haszno.com/hu/allasok/kulso/650957) – KOLIBA Trade, s.r.o. – Hriňová · **77**
 
 ## Hrnčiarovce nad Parnou (2)
 
@@ -1482,6 +1487,10 @@
 - [kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/578921) – Liptovské dvory, s.r.o. – Liptovský Ján · **77**
 - [Hľadáme nadšenú pomocnú silu do našej kuchyne – pridaj sa k nášmu tímu a zaži kulinárske dobrodružstvo!](https://haszno.com/hu/allasok/kulso/578912) – Liptovské dvory, s.r.o. – Hotel Liptovský dvor, Liptovský Ján · **77**
 - [Prevádzkar / recepčný (m/ž)](https://haszno.com/hu/allasok/kulso/582376) – BeeCapital s. r. o. – Liptovský Ján · **64**
+
+## Liptovský Mikuláš-Liptovská Ondrašová (1)
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/651036) – Domov pre seniorov Golden Age – Golden Age, Mincova, Liptovský Mikuláš-Liptovská Ondrašová · **74**
 
 ## Liptovský Mikuláš-Staré Mesto (1)
 
@@ -2288,6 +2297,10 @@
 
 - [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – WELLCORE, s.r.o – Obec Pruské, Pruské · **72**
 
+## Púchov-Horné Kočkovce (1)
+
+- [Interná účtovníčka / skladová hospodárka](https://haszno.com/hu/allasok/kulso/651043) – Panakei Slovakia, s.r.o. – Trenčianska 1279/29, Púchov-Horné Kočkovce · **77**
+
 ## Pusté Úľany (1)
 
 - [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/587966) – Van Leeuwen Production Slovakia s.r.o. – Pusté Úľany · **74**
@@ -2525,8 +2538,9 @@
 
 - [Sanitár/sanitárka na operačnej sále](https://haszno.com/hu/allasok/kulso/574848) – AGEL SK a.s. – Gynpor, s.r.o. – Galád Ján MUDr., Slovenského národného povstania, Sliač-Rybáre - stred · **80**
 
-## Slovenská Ľupča (6)
+## Slovenská Ľupča (7)
 
+- [Predajca oddelenia predaja s potenciálom na obchodného manažéra Slovenská Ľupča (m/ž)](https://haszno.com/hu/allasok/kulso/651053) – RAVEN a. s. – Slovenská Ľupča, Slovenská Ľupča · **74**
 - [Skladník/čka na zákazke (stavba)](https://haszno.com/hu/allasok/kulso/574608) – IS - Industry Solutions, a.s. – Slovenská Ľupča · **75**
 - [Referent/ka verejného obstarávania](https://haszno.com/hu/allasok/kulso/592381) – Správa Národného parku Nízke Tatry so sídlom v Banskej Bystrici – Slovenská Ľupča · **69**
 - [Ekonóm(ka)učtovník(čka)](https://haszno.com/hu/allasok/kulso/592352) – Správa Národného parku Nízke Tatry so sídlom v Banskej Bystrici – Slovenská Ľupča · **71**
@@ -2576,6 +2590,10 @@
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/556920) – NÁRUČ Senior &amp; Junior – Centrum sociálnych služieb NÁRUČ Senior &amp; Junior Solčany, 1. mája, Solčany · **74**
 - [Sestra s náborovým príplatkom](https://haszno.com/hu/allasok/kulso/594687) – NÁRUČ Senior &amp; Junior – 1. mája 1, Solčany · **69**
 - [Opatrovateľ/ka - Solčany](https://haszno.com/hu/allasok/kulso/595071) – NÁRUČ Senior &amp; Junior – 1. mája 47/42, Solčany · **65**
+
+## Spišská Belá (1)
+
+- [Pracovník pohrebnej služby](https://haszno.com/hu/allasok/kulso/651045) – Pohrebné a kamenárske služby Paciga s.r.o. – Spišská Belá · **77**
 
 ## Spišská Nová Ves-Tarča (2)
 
@@ -2690,8 +2708,9 @@
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Štvrtok na Ostrove a okolie](https://haszno.com/hu/allasok/kulso/555479) – TERNO real estate s.r.o. – Štvrtok na Ostrove · **79**
 - [Hľadáme skúseného vodiča kamiónu pre stabilnú prácu v našej firme](https://haszno.com/hu/allasok/kulso/588471) – Stav-Shop s. r. o. – Štvrtok na Ostrove · **66**
 
-## Sučany (5)
+## Sučany (6)
 
+- [Administratívno marketingový pracovník](https://haszno.com/hu/allasok/kulso/650962) – BEST Auto Slovakia s. r. o. – Ulica priemyselná 2292/22, Sučany · **71**
 - [Lead Strategic Buyer (Fluent German &amp; English)](https://haszno.com/hu/allasok/kulso/580615) – KraussMaffei Technologies, spol. s r.o. – KraussMaffei Technologies, Ulica priemyselná, Sučany · **74**
 - [Lakýrnik/Lakýrnička](https://haszno.com/hu/allasok/kulso/582562) – KraussMaffei Technologies, spol. s r.o. – Ulica priemyselná, Sučany · **69**
 - [Lekár zdravotníckeho zariadenia - vhodné aj pre absolventa](https://haszno.com/hu/allasok/kulso/579246) – Zbor väzenskej a justičnej stráže – Sučany · **59**
@@ -3025,12 +3044,12 @@
 
 ## Vajnory (8)
 
+- [Vodič (VP "C,E" ) Bratislava s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/651131) – RAVEN a. s. – Pri starom letisku 2, Vajnory · **76**
 - [Skladník - rušňovodič Bratislava s nástupným bonusom až do výšky 1500 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/575437) – RAVEN a. s. – Pri starom letisku 2, Vajnory · **71**
 - [Predajca predajného oddelenia Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/548954) – RAVEN a. s. – Pri starom letisku 2, Vajnory · **71**
 - [Facility &amp; Property manažér (M/Ž)](https://haszno.com/hu/allasok/kulso/579199) – VI GROUP, spol. s r.o. – Roľnícka, Vajnory · **67**
 - [Procesný inžinier (m/ž) \| Process Engineer](https://haszno.com/hu/allasok/kulso/582172) – SRS Group s.r.o. – Pri majeri, Vajnory · **72**
 - [Prijímací technik/Prijímacia technička - klampiarska dielňa (m/ž)](https://haszno.com/hu/allasok/kulso/588414) – Summit Motors Bratislava, spol. s.r.o. – Tuhovská 9, Vajnory · **74**
-- [Vodič (VP "C,E" ) Bratislava s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/592767) – RAVEN a. s. – Pri starom letisku 2, Vajnory · **71**
 - [Skladník Bratislava s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/576285) – RAVEN a. s. – Pri starom letisku 2, Vajnory · **69**
 - [Špecialista/ka technickej a obchodnej podpory](https://haszno.com/hu/allasok/kulso/581953) – Loxone Slovakia s. r. o. – Rybničná 38U, Vajnory · **60**
 

@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-173 open jobs · 121 companies · Haszno Score 73/100
+174 open jobs · 122 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,6 +129,12 @@ Haszno Score: **67**/100
 
 - [Sociálny - komunitný pracovník/čka](https://haszno.com/hu/allasok/kulso/574672) – Banská Bystrica · **67**
 
+## CODERAMA s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Customer Incident Management Engineer](https://haszno.com/hu/allasok/kulso/650950) – Banská Bystrica · **74**
+
 ## COOP Jednota (1)
 
 Haszno Score: **62**/100
@@ -237,9 +243,9 @@ Haszno Score: **62**/100
 
 ## Finančné riaditeľstvo SR (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Banská Bystrica · **72**
+- [Analytik / Analytička, oddelenie analýz daňových rizík, odbor analýz a prognóz, sekcia boja proti podvodom](https://haszno.com/hu/allasok/kulso/608791) – Banská Bystrica · **74**
 
 ## Fio banka, a. s., pobočka zahraničnej banky (1)
 

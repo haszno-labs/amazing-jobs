@@ -354,9 +354,9 @@ Haszno Score: **66**/100
 
 ## Deloitte (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **63**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **65**
 
 ## Demeters s.r.o. (1)
 
@@ -468,10 +468,11 @@ Haszno Score: **74**/100
 
 - [Data Security Analyst](https://haszno.com/hu/allasok/kulso/594578) – Remote work · **74**
 
-## ESFIA, s.r.o. (2)
+## ESFIA, s.r.o. (3)
 
 Haszno Score: **81**/100
 
+- [Vývojár výkonovej elektroniky](https://haszno.com/hu/allasok/kulso/651034) – Slovakia · remote · **82**
 - [PLC Programátor](https://haszno.com/hu/allasok/kulso/639181) – Slovakia · remote · **82**
 - [Elektroprojektant](https://haszno.com/hu/allasok/kulso/574924) – Slovakia · remote · **80**
 
@@ -707,6 +708,12 @@ Haszno Score: **60**/100
 
 - [Test Automation Engineer (TypeScript)](https://haszno.com/hu/allasok/kulso/594949) – Slovakia · remote · **60**
 
+## INSTALMONT SK, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Koordinátor (dispečer) havarijných výjazdov](https://haszno.com/hu/allasok/kulso/651050) – Slovakia · remote · **69**
+
 ## iubenda (1)
 
 Haszno Score: **66**/100
@@ -733,10 +740,11 @@ Haszno Score: **70**/100
 - [Microsoft 365 Solutions Architect (Remote-friendly)](https://haszno.com/hu/allasok/kulso/592213) – Remote work · **69**
 - [Senior Information Technology (IT) Project Manager (Remote-friendly)](https://haszno.com/hu/allasok/kulso/592210) – Remote work · **71**
 
-## KLARSTEIN (Berlin Brands Group) (2)
+## KLARSTEIN (Berlin Brands Group) (3)
 
 Haszno Score: **75**/100
 
+- [Customer Support Agent for Czech Republic](https://haszno.com/hu/allasok/kulso/651038) – Remote work · **76**
 - [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **74**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**
 
@@ -1210,10 +1218,11 @@ Haszno Score: **76**/100
 
 - [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **76**
 
-## RAVEN a. s. (2)
+## RAVEN a. s. (3)
 
 Haszno Score: **68**/100
 
+- [Výkonný manažér/manažérka pre rôzne oblasti riadenia](https://haszno.com/hu/allasok/kulso/651137) – Slovakia · **68**
 - [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/636656) – Slovakia · **68**
 - [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/636654) – Slovakia · **68**
 

@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-107 open jobs · 65 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+106 open jobs · 65 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -220,16 +220,15 @@ Haszno Score: **70**/100
 
 - [Certified Public Accountant (Work from Home)](https://haszno.com/hu/allasok/kulso/533963) – Philippines · **70**
 
-## LevelUp (6)
+## LevelUp (5)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **82**
 - [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **84**
 - [Senior Salesforce (Sales Cloud) Administrator \[2651-385317\]](https://haszno.com/hu/allasok/kulso/533877) – Philippines · **77**
 - [Video Editor](https://haszno.com/hu/allasok/kulso/533453) – Philippines · remote · **84**
 - [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/533448) – Philippines · remote · **84**
-- [Inside Sales Rep](https://haszno.com/hu/allasok/kulso/422921) – Philippines · remote · **75**
 
 ## Lightspeed Commerce (2)
 
@@ -327,12 +326,12 @@ Haszno Score: **70**/100
 
 ## RFA (4)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520856) – Philippines · remote · **80**
-- [Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520854) – Philippines · remote · **80**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/520850) – Philippines · remote · **80**
-- [SOC Analyst](https://haszno.com/hu/allasok/kulso/520842) – Philippines · remote · **80**
+- [Senior Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520856) – Philippines · remote · **75**
+- [Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520854) – Philippines · remote · **75**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/520850) – Philippines · remote · **75**
+- [SOC Analyst](https://haszno.com/hu/allasok/kulso/520842) – Philippines · remote · **75**
 
 ## Rundoo (1)
 
@@ -441,10 +440,10 @@ Haszno Score: **70**/100
 
 ## Who Gives A Crap (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **70**
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **78**
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **73**
 - [Payroll Coordinator (6 Months FTC)](https://haszno.com/hu/allasok/kulso/439145) – Philippines · remote · **69**
 
 ## Worldclassly (2)

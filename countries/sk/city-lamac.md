@@ -1,6 +1,6 @@
 # Lamač · Slovakia – Szlovákia
 
-18 open jobs · 9 companies · Haszno Score 74/100
+19 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,6 +40,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC BORY MALL v Bratislave](https://haszno.com/hu/allasok/kulso/567192) – Bory Mall, Lamač · **80**
+
+## SG Auto s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Senior Sales Manažér / ka](https://haszno.com/hu/allasok/kulso/651048) – Hodonínska 9, Lamač · **69**
 
 ## SIESTA REAL ESTATE s. r. o. (1)
 

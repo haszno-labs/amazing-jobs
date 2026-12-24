@@ -1,6 +1,6 @@
 # Chile
 
-10 open jobs · 6 companies · Haszno Score 72/100
+11 open jobs · 7 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,9 +26,9 @@ Haszno Score: **72**/100
 
 ## Deloitte (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **59**
+- [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **61**
 
 ## Mindrift (3)
 
@@ -37,6 +37,12 @@ Haszno Score: **77**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **77**
+
+## Perform (1)
+
+Haszno Score: **74**/100
+
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **74**
 
 ## Salfa Rent (1)
 

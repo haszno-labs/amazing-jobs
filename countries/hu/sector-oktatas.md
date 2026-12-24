@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-78 open jobs · 60 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+78 open jobs · 61 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -145,6 +145,12 @@ Haszno Score: **64**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/451875) – Hungary · **64**
 
+## Fortes Education (1)
+
+Haszno Score: **71**/100
+
+- [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Dömös · **71**
+
 ## Furge Diak Iskolaszövetkezet (3)
 
 Haszno Score: **81**/100
@@ -210,12 +216,11 @@ Haszno Score: **73**/100
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **80**
 - [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
 
-## Kecskemeti Szakkepzesi Centrum (2)
+## Kecskemeti Szakkepzesi Centrum (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **76**
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **71**
 
 ## Közép-Pesti Tankerületi Központ (2)
 

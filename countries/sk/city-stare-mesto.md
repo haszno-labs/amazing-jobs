@@ -1,8 +1,14 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-31 open jobs · 27 companies · Haszno Score 72/100
+32 open jobs · 28 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **80**
 
 ## AGEL SK a.s. (1)
 

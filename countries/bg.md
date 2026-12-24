@@ -131,9 +131,9 @@ Haszno Score: **56**/100
 
 ## Deloitte (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Conversational AI developer \| Bulgaria](https://haszno.com/hu/allasok/kulso/523514) – Bulgaria · **72**
+- [Conversational AI developer \| Bulgaria](https://haszno.com/hu/allasok/kulso/523514) – Bulgaria · **74**
 
 ## Deye Neue Energie GmbH (1)
 
@@ -187,9 +187,9 @@ Haszno Score: **61**/100
 
 ## EverAI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **80**
+- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **75**
 
 ## felmo Operations GmbH &amp; Co. KG (1)
 

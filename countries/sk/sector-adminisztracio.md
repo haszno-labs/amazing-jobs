@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-513 open jobs · 394 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+519 open jobs · 399 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -659,6 +659,12 @@ Haszno Score: **71**/100
 
 - [Recruiter technical professions (English + PL/HU/RO/ES/CZ/SK)](https://haszno.com/hu/allasok/kulso/582574) – Liptovský Mikuláš · **71**
 
+## Finančné riaditeľstvo SR (1)
+
+Haszno Score: **76**/100
+
+- [Referent/referentka ochrany objektov, Colný úrad Bratislava](https://haszno.com/hu/allasok/kulso/651042) – Bratislava · **76**
+
 ## First Class Management s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -1070,11 +1076,23 @@ Haszno Score: **80**/100
 
 - [HR Generalist (m/ž)](https://haszno.com/hu/allasok/kulso/575394) – Rajecká Lesná · **80**
 
+## KOLIBA HORECA s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Administratívny pracovník / pracovníčka - obchodná a zákaznícka podpora](https://haszno.com/hu/allasok/kulso/650958) – Zvolen · **82**
+
 ## KONEX ELEKTRO s.r.o. (1)
 
 Haszno Score: **80**/100
 
 - [Obchodno-technický/á referent/ka odbytu](https://haszno.com/hu/allasok/kulso/544416) – Dopravná 1, Košice · **80**
+
+## KOOPERATIVA, d.s.s., a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Špecialista Back Office, Middle Office a Reportingu (M/Ž)](https://haszno.com/hu/allasok/kulso/650968) – Mlynské nivy, Bratislava · **79**
 
 ## KOPEX TRANS s.r.o. (1)
 
@@ -1306,9 +1324,9 @@ Haszno Score: **74**/100
 
 ## Mesto Martin (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **66**
+- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **69**
 
 ## Mesto Poprad (1)
 
@@ -1505,10 +1523,11 @@ Haszno Score: **67**/100
 
 - [Junior realitný maklér / Asistent realitnej kancelárie Nestor Capital](https://haszno.com/hu/allasok/kulso/581981) – Košická 58, Ružinov, Bratislava · **67**
 
-## NEW YORKER Slovakia, s.r.o. (6)
+## NEW YORKER Slovakia, s.r.o. (7)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Asistent/ka predaja - skladnik/ca NEW YORKER - OC Laugaricio Trenčín](https://haszno.com/hu/allasok/kulso/651039) – Trenčiansky kraj · **84**
 - [Asistent/ka predaja - NEW YORKER - Nitra (OC Mlyny)](https://haszno.com/hu/allasok/kulso/609122) – Nitra · **80**
 - [Asistent/ka predaja - NEW YORKER - Bratislava - Stanica NIVY](https://haszno.com/hu/allasok/kulso/578242) – Bratislava · **80**
 - [Asistent/ka predaja - New Yorker - Nitra (OC PROMENADA MALL)](https://haszno.com/hu/allasok/kulso/574846) – Nitra · **78**
@@ -1717,6 +1736,12 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **80**
+
+## PRO Business Solutions s.r.o. (1)
+
+Haszno Score: **90**/100
+
+- [Senior HR Specialist – Global HR Processes, Digitalisation &amp; AI (m,f)](https://haszno.com/hu/allasok/kulso/650959) – Bratislava · **90**
 
 ## Pro Diagnostic Group, a.s. (1)
 
@@ -2260,6 +2285,12 @@ Haszno Score: **67**/100
 Haszno Score: **82**/100
 
 - [Administratívna pracovníčka - Nitra](https://haszno.com/hu/allasok/kulso/567105) – Nitra · **82**
+
+## TRINITY HOTELS, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [HR manažér/ka - TRINITY Hotels &amp; Resorts](https://haszno.com/hu/allasok/kulso/651141) – Slnečné jazerá - sever, Senec · **82**
 
 ## Trnavský samosprávny kraj (2)
 

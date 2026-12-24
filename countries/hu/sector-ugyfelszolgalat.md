@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-174 open jobs · 121 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+172 open jobs · 119 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -565,12 +565,6 @@ Haszno Score: **70**/100
 
 - [Customer service representative](https://haszno.com/hu/allasok/kulso/400962) – Budapest · **70**
 
-## Photel Zrt. (1)
-
-Haszno Score: **79**/100
-
-- [Szlovén nyelvű ügyfélszolgálatos](https://haszno.com/hu/allasok/kulso/2786) – Hungary · remote · **79**
-
 ## Pilatus Flugzeugwerke AG (1)
 
 Haszno Score: **63**/100
@@ -711,12 +705,6 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [German-speaking Customer Service &amp; Technical Support](https://haszno.com/hu/allasok/kulso/484032) – Budapest · **81**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/434428) – Kecskemét · **65**
 
 ## Uni Smart Iskolaszövetkezet (1)
 

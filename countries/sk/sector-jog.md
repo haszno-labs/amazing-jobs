@@ -43,9 +43,9 @@ Haszno Score: **74**/100
 
 ## Deloitte (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **64**
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
 
 ## Evolveum s. r. o. (1)
 
@@ -67,9 +67,9 @@ Haszno Score: **76**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **73**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **76**
 
 ## Kyndryl Services Slovensko, spol. s r.o. (1)
 

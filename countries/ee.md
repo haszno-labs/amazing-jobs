@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,172 open jobs · 394 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
+1,180 open jobs · 397 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -386,10 +386,11 @@ Haszno Score: **53**/100
 - [Vanemsidetehnik](https://haszno.com/hu/allasok/kulso/612427) – Estonia · **49**
 - [Vanemraamatupidaja-palgaarvestaja](https://haszno.com/hu/allasok/kulso/592136) – Estonia · remote · **60**
 
-## Coop Eesti Keskühistu (14)
+## Coop Eesti Keskühistu (15)
 
 Haszno Score: **53**/100
 
+- [Logistikakeskuse allüksuse juht](https://haszno.com/hu/allasok/kulso/651023) – Estonia · **56**
 - [Kvaliteedikontroller (jaheladu)](https://haszno.com/hu/allasok/kulso/612316) – Estonia · **51**
 - [Puu-ja juurvilja toodete kaubapaigutaja](https://haszno.com/hu/allasok/kulso/612147) – Estonia · **51**
 - [Komplekteerija (jaheladu)](https://haszno.com/hu/allasok/kulso/612144) – Estonia · **51**
@@ -629,6 +630,12 @@ Haszno Score: **61**/100
 
 - [Finants- ja IT-direktor, juhatuse liige](https://haszno.com/hu/allasok/kulso/592255) – Estonia · remote · **60**
 - [Arendus- ja äriprotsesside juht](https://haszno.com/hu/allasok/kulso/590486) – Tallinn · remote · **62**
+
+## Eventus Ehitus OÜ (1)
+
+Haszno Score: **59**/100
+
+- [Ehitusprojektide eelarvestaja](https://haszno.com/hu/allasok/kulso/651028) – Estonia · remote · **59**
 
 ## EverAI (1)
 
@@ -1003,10 +1010,11 @@ Haszno Score: **54**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **54**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **54**
 
-## Kaitseressursside Amet (70)
+## Kaitseressursside Amet (71)
 
 Haszno Score: **53**/100
 
+- [Hambaarst](https://haszno.com/hu/allasok/kulso/651021) – Estonia · **56**
 - [Rahandus- ja eelarveosakonna juhataja](https://haszno.com/hu/allasok/kulso/636392) – Estonia · **56**
 - [Transpordisektsiooni sektsiooniveebel](https://haszno.com/hu/allasok/kulso/616048) – Estonia · **54**
 - [Raketimeeskonna ülem](https://haszno.com/hu/allasok/kulso/616047) – Estonia · **51**
@@ -1447,6 +1455,12 @@ Haszno Score: **57**/100
 - [Biorafineerimise valdkonna järeltöötluse protsessiinsener](https://haszno.com/hu/allasok/kulso/611862) – Estonia · **57**
 - [Biorafineerimise valdkonna juhtivteadur](https://haszno.com/hu/allasok/kulso/591682) – Estonia · **57**
 
+## Metsaserv OÜ (1)
+
+Haszno Score: **59**/100
+
+- [Erametsaoksjoni portaali juht](https://haszno.com/hu/allasok/kulso/651027) – Estonia · remote · **59**
+
 ## Mindrift (3)
 
 Haszno Score: **77**/100
@@ -1561,6 +1575,12 @@ Haszno Score: **55**/100
 - [Delivery Leads in Strategic Enterprise Data](https://haszno.com/hu/allasok/kulso/591579) – Estonia · **56**
 - [Private Banking Operations Specialists - Swedish-speaking](https://haszno.com/hu/allasok/kulso/590487) – Estonia · **56**
 - [Business Analyst in Data Quality Management](https://haszno.com/hu/allasok/kulso/590323) – Estonia · **56**
+
+## NORDIC INVESTMENT BANK (1)
+
+Haszno Score: **59**/100
+
+- [(Senior) Integrity Analyst](https://haszno.com/hu/allasok/kulso/651022) – Estonia · **59**
 
 ## Nords AS (1)
 
@@ -1819,10 +1839,11 @@ Haszno Score: **60**/100
 - [Õigusosakonna peaspetsialist](https://haszno.com/hu/allasok/kulso/615971) – Tallinn · remote · **62**
 - [Toiduosakonna turukorralduse valdkonna nõunik](https://haszno.com/hu/allasok/kulso/611211) – Estonia · remote · **57**
 
-## Registrite ja Infosüsteemide Keskus (2)
+## Registrite ja Infosüsteemide Keskus (3)
 
-Haszno Score: **53**/100
+Haszno Score: **56**/100
 
+- [Hankejuht](https://haszno.com/hu/allasok/kulso/651026) – Tallinn · remote · **62**
 - [Arvestusspetsialist](https://haszno.com/hu/allasok/kulso/636397) – Tallinn · remote · **62**
 - [MASINAÕPPE ARENDAJA](https://haszno.com/hu/allasok/kulso/590484) – Estonia · **44**
 
@@ -3021,10 +3042,12 @@ Haszno Score: **52**/100
 - [Lennutegevuse osakonna vaneminspektor](https://haszno.com/hu/allasok/kulso/612707) – Estonia · **49**
 - [Projektijuht](https://haszno.com/hu/allasok/kulso/590330) – Estonia · **54**
 
-## Tripod Grupp OÜ (2)
+## Tripod Grupp OÜ (4)
 
-Haszno Score: **53**/100
+Haszno Score: **54**/100
 
+- [Ostu- ja tarneahelajuht](https://haszno.com/hu/allasok/kulso/651025) – Estonia · **54**
+- [Haldus- ja tehnikajuht](https://haszno.com/hu/allasok/kulso/651024) – Estonia · **54**
 - [Varahalduse digilahenduste ja protsessijuhtimise üksuse juht](https://haszno.com/hu/allasok/kulso/636390) – Estonia · **54**
 - [Tööohutusspetsialist](https://haszno.com/hu/allasok/kulso/592073) – Estonia · **52**
 

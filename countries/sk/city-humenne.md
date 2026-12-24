@@ -1,6 +1,6 @@
 # Humenné · Slovakia – Szlovákia
 
-20 open jobs · 16 companies · Haszno Score 74/100
+21 open jobs · 17 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,6 +41,12 @@ Haszno Score: **59**/100
 Haszno Score: **75**/100
 
 - [CNC obrábač – brúska / horizontka (m,ž) - práca na zmeny](https://haszno.com/hu/allasok/kulso/579392) – Humenné · **75**
+
+## KOGAL STEEL s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Zámočník](https://haszno.com/hu/allasok/kulso/650954) – Humenné · **73**
 
 ## Lepšia Práca (1)
 

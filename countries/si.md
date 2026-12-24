@@ -719,10 +719,10 @@ Haszno Score: **61**/100
 
 ## Kuehne+Nagel d.o.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/548537) – Zgornji Brnik · **57**
-- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/543702) – Zgornji Brnik · **60**
+- [Skladiščnik v farmacevtskem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/548537) – Zgornji Brnik · **59**
+- [Skladiščnik v pretočnem skladišču (m/ž)](https://haszno.com/hu/allasok/kulso/543702) – Zgornji Brnik · **62**
 
 ## Lagardère Travel Retail Slovenia d.o.o. (2)
 

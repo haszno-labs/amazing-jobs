@@ -1,14 +1,15 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-132 open jobs · 98 companies · Haszno Score 75/100
+133 open jobs · 98 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 108 REAL ESTATE Slovakia s. r. o. (1)
+## 108 REAL ESTATE Slovakia s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Industrial konzultant/ka – Junior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/609174) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **71**
+- [Industrial konzultant/ka – Senior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/651046) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **74**
+- [Industrial konzultant/ka – Junior pozícia pre priemyselné a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/609174) – Jurkovičova Tepláreň, Bottova, Staré Mesto, Bratislava · **74**
 
 ## adapa Slovakia Trebisov s.r.o. (1)
 

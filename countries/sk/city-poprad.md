@@ -1,6 +1,6 @@
 # Poprad · Slovakia – Szlovákia
 
-98 open jobs · 70 companies · Haszno Score 73/100
+99 open jobs · 71 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -143,9 +143,9 @@ Haszno Score: **64**/100
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Hľadáme skúseného obchodného zástupcu pre dynamický tím na predaj LKW dielov.](https://haszno.com/hu/allasok/kulso/633488) – Poprad · **72**
+- [Hľadáme skúseného obchodného zástupcu pre dynamický tím na predaj LKW dielov.](https://haszno.com/hu/allasok/kulso/633488) – Poprad · **74**
 
 ## J.R.G. s.r.o. (1)
 
@@ -439,6 +439,12 @@ Haszno Score: **72**/100
 Haszno Score: **60**/100
 
 - [Vedúci strediska predaja automobilov](https://haszno.com/hu/allasok/kulso/595259) – Poprad, Partizánska, Poprad-Priemyselný obvod - západ · **60**
+
+## Záložňa Breva (1)
+
+Haszno Score: **74**/100
+
+- [Pomocná pracovná sila na predajni v Poprade, nástupný plat v čistom od 930 €](https://haszno.com/hu/allasok/kulso/651031) – Poprad · **74**
 
 ## Železnice Slovenskej republiky (1)
 

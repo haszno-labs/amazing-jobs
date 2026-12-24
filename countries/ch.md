@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-225 open jobs · 29 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+222 open jobs · 27 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,13 +73,6 @@ Haszno Score: **75**/100
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/576857) – Schweiz · **75**
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **75**
 
-## Eth (2)
-
-Haszno Score: **63**/100
-
-- [Cleanroom Fabrication Engineer at the Quantum Device Lab](https://haszno.com/hu/allasok/kulso/434443) – Zurich · **63**
-- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/434431) – Zurich · **63**
-
 ## FOXJOBS AG (1)
 
 Haszno Score: **74**/100
@@ -103,12 +96,6 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
-
-## Nemensis AG (1)
-
-Haszno Score: **63**/100
-
-- [Senior Process Engineer Biotech Manufacturing](https://haszno.com/hu/allasok/kulso/434446) – Switzerland · **63**
 
 ## Nestlé (33)
 
@@ -315,9 +302,9 @@ Haszno Score: **70**/100
 
 ## Tenable (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **78**
+- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **73**
 
 ## TT Transport AG (1)
 

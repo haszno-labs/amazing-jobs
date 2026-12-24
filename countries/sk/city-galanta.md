@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-46 open jobs · 36 companies · Haszno Score 72/100
+47 open jobs · 37 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **64**/100
 
 - [Operátor strojov na ohýbanie betonárskej ocele](https://haszno.com/hu/allasok/kulso/591008) – Priemyselná, Galanta · **64**
+
+## Autoprofit, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Servisný poradca / poradkyňa](https://haszno.com/hu/allasok/kulso/650966) – Šalská, Galanta · **79**
 
 ## AVA-STAV s.r.o. (3)
 

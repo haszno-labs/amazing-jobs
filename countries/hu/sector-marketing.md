@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-192 open jobs · 123 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+192 open jobs · 123 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
 - [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Horvath – Jozsef · **70** · 🆕
@@ -16,7 +16,6 @@
 - [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/648567) – Formlabs – Budapest, Hungary · **94** · 🆕
 - [Field Marketing Specialist (Events)](https://haszno.com/hu/allasok/kulso/648547) – Formlabs – Budapest, Hungary · **88** · 🆕
 - [Event Marketing Manager](https://haszno.com/hu/allasok/kulso/648546) – Formlabs – Budapest, Hungary · **94** · 🆕
-- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Four Seasons – Budapest · **74** · 🆕
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Four Seasons – Budapest · **74** · 🆕
 - [Brand Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/633721) – Henkel – Budapest · **78** · 🆕
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – ADAMA Ltd. – Budapest · **88** · 🆕
@@ -233,9 +232,9 @@ Haszno Score: **73**/100
 
 ## Erste Group Bank (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [PR gyakornok](https://haszno.com/hu/allasok/kulso/435572) – Hungary · **73**
+- [PR gyakornok](https://haszno.com/hu/allasok/kulso/435572) – Hungary · **68**
 
 ## Etyeki Tuzep Kft. (1)
 
@@ -280,7 +279,7 @@ Haszno Score: **74**/100
 
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/644091) – Budapest · **74**
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/644081) – Budapest · **74**
-- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **74** · 🆕
+- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **74**
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **74** · 🆕
 
 ## Furge Diak Iskolaszövetkezet (1)
@@ -572,9 +571,9 @@ Haszno Score: **64**/100
 
 ## OPSWAT (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior AI Engineer, Marketing](https://haszno.com/hu/allasok/kulso/407665) – Hungary · **63**
+- [Senior AI Engineer, Marketing](https://haszno.com/hu/allasok/kulso/407665) – Hungary · **58**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -789,9 +788,9 @@ Haszno Score: **81**/100
 
 ## Voodoo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/407667) – Hungary · remote · **71**
+- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/407667) – Hungary · remote · **66**
 
 ## WHC Heads (2)
 

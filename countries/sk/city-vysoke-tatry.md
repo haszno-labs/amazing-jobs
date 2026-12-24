@@ -1,6 +1,6 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-27 open jobs · 18 companies · Haszno Score 74/100
+28 open jobs · 18 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -95,10 +95,11 @@ Haszno Score: **81**/100
 - [Pracovník/pracovníčka v gastre - reštaurácie Panoráma alebo Pizza &amp; Pasta, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554917) – Vysoké Tatry · **82**
 - [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **80**
 
-## TRINITY HOTELS, s.r.o. (2)
+## TRINITY HOTELS, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/651140) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **82**
 - [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **73**
 - [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **79**
 

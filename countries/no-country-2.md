@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,169 open jobs · 3,175 companies · Haszno Score 71/100 · 🆕 106 new in 24 h
+6,175 open jobs · 3,176 companies · Haszno Score 71/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -801,9 +801,9 @@ Haszno Score: **65**/100
 
 ## IQ Technologies for Earth and Space GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Marktentwicklung Green-Tech – Fokus B2B (m/w/d)](https://haszno.com/hu/allasok/kulso/488998) – Berlin · **72**
+- [Marktentwicklung Green-Tech – Fokus B2B (m/w/d)](https://haszno.com/hu/allasok/kulso/488998) – Berlin · **70**
 
 ## IQVIA (6)
 
@@ -2529,10 +2529,10 @@ Haszno Score: **68**/100
 
 ## Lupa Pets (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Deployment Specialist](https://haszno.com/hu/allasok/kulso/489012) – Munich · **67**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/489011) – Munich · **67**
+- [Deployment Specialist](https://haszno.com/hu/allasok/kulso/489012) – Munich · **65**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/489011) – Munich · **65**
 
 ## Lux Point Partners (1)
 
@@ -4924,7 +4924,7 @@ Haszno Score: **68**/100
 - [Dura-Line Information Security Officer - Remote, US (Knoxville, TN, US, 37934)](https://haszno.com/hu/allasok/kulso/517119) – United States · **68**
 - [Information Security Coordinator - Vestolit (Tlalnepantla, MEX, MX, 54040)](https://haszno.com/hu/allasok/kulso/517114) – Mexico, United States · **68**
 
-## Orcrist Technologies (2)
+## orcristtechnologies (2)
 
 Haszno Score: **69**/100
 
@@ -7157,10 +7157,10 @@ Haszno Score: **68**/100
 
 ## Rhoda Ai (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/489002) – Munich, Germany · **69**
-- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/489001) – Munich, Germany · **71**
+- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/489002) – Munich, Germany · **67**
+- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/489001) – Munich, Germany · **69**
 
 ## Rhythm Energy (1)
 
@@ -9808,10 +9808,15 @@ Haszno Score: **77**/100
 - [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443618) – Berlin · **77**
 - [Projektassistenz für Softwareprojekte (m/w/d) \| Teilzeit/Vollzeit](https://haszno.com/hu/allasok/kulso/443617) – Berlin · **77**
 
-## TenneT (47)
+## TenneT (52)
 
 Haszno Score: **64**/100
 
+- [Primair Engineer](https://haszno.com/hu/allasok/kulso/652379) · **66** · 🆕
+- [Projectleider](https://haszno.com/hu/allasok/kulso/652359) · **66** · 🆕
+- [Project Planner](https://haszno.com/hu/allasok/kulso/652332) · **66** · 🆕
+- [IT Architect – Microsoft Automation Platforms &amp; Agentic…](https://haszno.com/hu/allasok/kulso/652331) · **66** · 🆕
+- [Medior Strategy Advisor](https://haszno.com/hu/allasok/kulso/651076) · **66** · 🆕
 - [Stage Meetmethodes geo-elektrische bodemeigenschappen](https://haszno.com/hu/allasok/kulso/620050) · **61**
 - [Senior Data Management Specialist](https://haszno.com/hu/allasok/kulso/617867) · **61**
 - [Teamlead Data &amp; BI](https://haszno.com/hu/allasok/kulso/617861) · **61**

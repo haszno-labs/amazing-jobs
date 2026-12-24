@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-53 open jobs · 40 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+52 open jobs · 39 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,12 +53,6 @@ Haszno Score: **86**/100
 Haszno Score: **73**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **73**
-
-## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
-
-Haszno Score: **71**/100
-
-- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/409259) – Budapest · **71**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 

@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-124 open jobs · 80 companies · Haszno Score 73/100
+125 open jobs · 80 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,16 +294,17 @@ Haszno Score: **81**/100
 
 ## Mercurius Pro, o. c. p., a. s. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **74**
-- [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/574571) – Krasovského 13, Petržalka · **74**
-- [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/574570) – Krasovského 13, Petržalka · **74**
+- [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **76**
+- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **76**
+- [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/574570) – Krasovského 13, Petržalka · **76**
 
-## Mestská časť Bratislava-Petržalka (7)
+## Mestská časť Bratislava-Petržalka (8)
 
 Haszno Score: **71**/100
 
+- [Učiteľ/ka Materská škola Röntgenova 16 - zástup počas dlhodobej PN](https://haszno.com/hu/allasok/kulso/651037) – Petržalka · **74**
 - [Terénny sociálny pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/609148) – Petržalka · **74**
 - [Montážny technik zabezpečovacej techniky (m/ž)](https://haszno.com/hu/allasok/kulso/588416) – Petržalka · **71**
 - [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **65**

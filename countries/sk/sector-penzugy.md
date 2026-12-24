@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-277 open jobs · 130 companies · Haszno Score 74/100
+279 open jobs · 130 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,10 +134,11 @@ Haszno Score: **80**/100
 
 - [Audítor kvality](https://haszno.com/hu/allasok/kulso/574656) – Constellium Automotive Žilina, s.r.o., Gbeľany · **80**
 
-## CORWIN SK a.s. (1)
+## CORWIN SK a.s. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
+- [Accountant](https://haszno.com/hu/allasok/kulso/651052) – Bratislava · **70**
 - [Finance Controller](https://haszno.com/hu/allasok/kulso/594526) – Bratislava · **65**
 
 ## Covestro (2)
@@ -200,11 +201,11 @@ Haszno Score: **79**/100
 
 ## Deloitte (3)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **59**
-- [Manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576366) – Bratislava · **62**
-- [Senior manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576354) – Bratislava · **62**
+- [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **61**
+- [Manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576366) – Bratislava · **64**
+- [Senior manažér/ka v tíme Deals (Due diligence, M&amp;A)](https://haszno.com/hu/allasok/kulso/576354) – Bratislava · **64**
 
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
@@ -212,10 +213,11 @@ Haszno Score: **77**/100
 
 - [Audítor dodávateľov / Audítorka dodávateľov](https://haszno.com/hu/allasok/kulso/581882) – Pálenica 53/79, Liptovský Hrádok · **77**
 
-## Dentsply Sirona Slovakia s. r. o. (3)
+## Dentsply Sirona Slovakia s. r. o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Continuous Improvement - Financial Analyst](https://haszno.com/hu/allasok/kulso/650953) – Bratislava · **76**
 - [Accounts Receivable Collections Specialist with German language](https://haszno.com/hu/allasok/kulso/591848) – Einsteinova 33, Petržalka, Bratislava · **71**
 - [Accounts Receivable Collections Specialist I with Spanish language](https://haszno.com/hu/allasok/kulso/591609) – Einsteinova 33, Petržalka, Bratislava · **71**
 - [Accounts Receivable Collections Specialist II with Spanish language](https://haszno.com/hu/allasok/kulso/588441) – Einsteinova 33, Petržalka, Bratislava · **71**

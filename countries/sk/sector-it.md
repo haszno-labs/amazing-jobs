@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-513 open jobs · 232 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+515 open jobs · 233 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -604,11 +604,12 @@ Haszno Score: **71**/100
 
 - [Operátor (IT eszközök) – Operátor/ka (IT zariadení)](https://haszno.com/hu/allasok/kulso/585711) – Osada Reviczkého 38, Gúta · **71**
 
-## Gamanet Corp. s. r. o. (1)
+## Gamanet Corp. s. r. o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [IT Admin](https://haszno.com/hu/allasok/kulso/633559) – Zátišie, Bratislava · **79**
+- [Senior C\#/.NET Developer](https://haszno.com/hu/allasok/kulso/651134) – Zátišie, Bratislava · **82**
+- [IT Admin](https://haszno.com/hu/allasok/kulso/633559) – Zátišie, Bratislava · **82**
 
 ## GeoServices, s. r. o. (1)
 
@@ -1048,6 +1049,12 @@ Haszno Score: **81**/100
 Haszno Score: **77**/100
 
 - [Architekt/Architektka pre vývoj a prevádzku systémov (DevOps Architekt)](https://haszno.com/hu/allasok/kulso/591758) – Bratislava · **77**
+
+## Nexi Central Europe, a.s. (1)
+
+Haszno Score: **83**/100
+
+- [Graduate Program 2027 \| Operations, IT, Risk Governance &amp; Compliance](https://haszno.com/hu/allasok/kulso/651049) – Bratislava · **83**
 
 ## Nokia Slovakia, a.s. (1)
 

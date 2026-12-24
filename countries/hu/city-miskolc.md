@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-70 open jobs · 35 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+63 open jobs · 31 companies · Haszno Score 80/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,12 +83,6 @@ Haszno Score: **76**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76**
 
-## Eszak Ferr Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Betanított munkára munkavállaló](https://haszno.com/hu/allasok/kulso/366674) – Miskolc · **65**
-
 ## Finance Sales Hungary Kft. (1)
 
 Haszno Score: **72**/100
@@ -126,13 +120,12 @@ Haszno Score: **73**/100
 
 - [Kazánkezelő](https://haszno.com/hu/allasok/kulso/532544) – Miskolc · **73**
 
-## Joyson Safety Systems Hungary Kft. (3)
+## Joyson Safety Systems Hungary Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **81**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **84**
-- [Minőségellenőrzési mérnök](https://haszno.com/hu/allasok/kulso/72644) – Miskolc · **67**
 
 ## Ketoil BT (1)
 
@@ -140,12 +133,11 @@ Haszno Score: **79**/100
 
 - [Töltőállomás kezelő, shop eladó](https://haszno.com/hu/allasok/kulso/522978) – Miskolc · **79**
 
-## Magyar Allamkincstar (2)
+## Magyar Allamkincstar (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **81**
-- [Felülvizsgálati és ellenőrzési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/375257) – Miskolc · **76**
 
 ## Mind-Diák Iskolaszövetkezet (9)
 
@@ -161,12 +153,6 @@ Haszno Score: **78**/100
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **78**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **78**
 
-## Momax (1)
-
-Haszno Score: **60**/100
-
-- [Raktárvezető](https://haszno.com/hu/allasok/kulso/324311) – Miskolc · **60**
-
 ## Mvm Emasz Aramhalozati Kft. (1)
 
 Haszno Score: **72**/100
@@ -178,12 +164,6 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **73**
-
-## Penny Market Kft. (1)
-
-Haszno Score: **69**/100
-
-- [ÜZLETVEZETŐ (MISKOLC, ILONA U.)](https://haszno.com/hu/allasok/kulso/79999) – Miskolc · **69**
 
 ## Pepco Hungary Kft. (1)
 
@@ -204,18 +184,11 @@ Haszno Score: **81**/100
 - [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **83**
 - [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **78**
 
-## Shell Hungary Kereskedelmi Zrt. (2)
+## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **78**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/434498) – Miskolc · **73**
-
-## Shinwa Magyarország Precizios Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **64**/100
-
-- [Fejlesztő technikus](https://haszno.com/hu/allasok/kulso/72819) – Miskolc · **64**
 
 ## Simpsec Kereskedelmi és Szolgáltató Kft. (1)
 

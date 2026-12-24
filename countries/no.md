@@ -28,9 +28,9 @@ Haszno Score: **71**/100
 
 ## Genius Sports (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **74**
+- [Lead Officiating Manager – Norway (SAOT)](https://haszno.com/hu/allasok/kulso/476576) – Norway · remote · **69**
 
 ## Horizon3.ai (1)
 
@@ -61,6 +61,6 @@ Haszno Score: **63**/100
 
 ## Zscaler (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **83**
+- [Commercial Account Executive](https://haszno.com/hu/allasok/kulso/468221) – Norway · remote · **78**

@@ -1,10 +1,19 @@
 # Czechia – Csehország
 
-7,495 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,496 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## INDUS PRAHA, spol. s r.o. (4)
+
+Haszno Score: **62**/100
+
+- [bezpečnostní pracovník](https://haszno.com/hu/allasok/kulso/636147) – Vyškov · **62**
+- [Bezpečnostní pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/635969) – Popůvky · **62**
+- [Bezpečnostní pracovník](https://haszno.com/hu/allasok/kulso/558393) – Brno · **62**
+- [Bezpečnostní pracovník](https://haszno.com/hu/allasok/kulso/558392) – Brno · **62**
 
 ## Industrial Engineering s.r.o. (1)
 
@@ -4138,10 +4147,13 @@ Haszno Score: **62**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **62**
 
-## ManpowerGroup s.r.o. (319)
+## ManpowerGroup s.r.o. (320)
 
 Haszno Score: **79**/100
 
+- [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – Kraj Vysočina · **84** · 🆕
+- [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – Plzeňský kraj · **82** · 🆕
+- [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – Jihočeský kraj · **82** · 🆕
 - [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – Olomoucký kraj · **82**
 - [Servisní technik elektro – budoucí Team Leader](https://haszno.com/hu/allasok/kulso/614962) – Královéhradecký kraj · **84**
 - [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/606102) – Královéhradecký kraj · **84**
@@ -4204,7 +4216,6 @@ Haszno Score: **79**/100
 - [Výpomoc ve skladu - 190 Kč/hod.](https://haszno.com/hu/allasok/kulso/545031) – Středočeský kraj · **71**
 - [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **73**
 - [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **75**
-- [EHS Specialista](https://haszno.com/hu/allasok/kulso/545027) – Kraj Vysočina · **75**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **73**
 - [Operátor výroby \| okres Benešov](https://haszno.com/hu/allasok/kulso/545025) – Středočeský kraj · **75**
 - [Projektant energetických staveb \| vhodné i pro absolventy](https://haszno.com/hu/allasok/kulso/545024) – Moravskoslezský kraj · **75**
@@ -4213,7 +4224,6 @@ Haszno Score: **79**/100
 - [Operátor výroby - přípravna letadel \| Mošnov \| Mzda až 37 000 Kč](https://haszno.com/hu/allasok/kulso/545021) – Moravskoslezský kraj · **75**
 - [Mistr dopravních staveb - Brno](https://haszno.com/hu/allasok/kulso/545020) – Jihomoravský kraj · **75**
 - [Statik - pozemní stavby](https://haszno.com/hu/allasok/kulso/544819) – Jihomoravský kraj · **73**
-- [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/544818) – Jihočeský kraj · **73**
 - [Supervisor skladu](https://haszno.com/hu/allasok/kulso/544816) – Středočeský kraj · **73**
 - [Práce v potravinářské výrobě - Olomouc \| Nástup ihned \| Až 40 000 Kč](https://haszno.com/hu/allasok/kulso/544815) – Olomoucký kraj · **73**
 - [New projects leader](https://haszno.com/hu/allasok/kulso/544814) – Středočeský kraj · **73**
@@ -10397,27 +10407,3 @@ Haszno Score: **71**/100
 
 - [STRÁŽNÝ/Á](https://haszno.com/hu/allasok/kulso/563739) – Liberec · **68**
 - [SPECIALISTA/KA dohledu a evidence](https://haszno.com/hu/allasok/kulso/563738) – Liberec · **73**
-
-## REXXAM CZECH s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Administrativní pracovník – SALES ASSISTANT MANAGER](https://haszno.com/hu/allasok/kulso/561939) – Přeštice · **72**
-
-## Rezidence Orlík, a.s. (1)
-
-Haszno Score: **62**/100
-
-- [Pomoc v kuchyni, obsluha myčky](https://haszno.com/hu/allasok/kulso/561819) – Kozárovice · **62**
-
-## Rezidence Vitalis, z.ú. (1)
-
-Haszno Score: **60**/100
-
-- [Kuchař/kuchařka](https://haszno.com/hu/allasok/kulso/563956) – Pňov-Předhradí · **60**
-
-## ŘEZNICTVÍ A UZENÁŘSTVÍ Vladimír Goldšmíd, s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Řezník](https://haszno.com/hu/allasok/kulso/561385) – Charvatce · **65**

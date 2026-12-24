@@ -1,10 +1,34 @@
 # Czechia – Csehország
 
-7,495 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,496 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## REXXAM CZECH s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Administrativní pracovník – SALES ASSISTANT MANAGER](https://haszno.com/hu/allasok/kulso/561939) – Přeštice · **72**
+
+## Rezidence Orlík, a.s. (1)
+
+Haszno Score: **62**/100
+
+- [Pomoc v kuchyni, obsluha myčky](https://haszno.com/hu/allasok/kulso/561819) – Kozárovice · **62**
+
+## Rezidence Vitalis, z.ú. (1)
+
+Haszno Score: **60**/100
+
+- [Kuchař/kuchařka](https://haszno.com/hu/allasok/kulso/563956) – Pňov-Předhradí · **60**
+
+## ŘEZNICTVÍ A UZENÁŘSTVÍ Vladimír Goldšmíd, s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Řezník](https://haszno.com/hu/allasok/kulso/561385) – Charvatce · **65**
 
 ## Řeznictví H+H, s.r.o. (2)
 

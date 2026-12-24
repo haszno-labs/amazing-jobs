@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-72 open jobs · 43 companies · Haszno Score 73/100
+74 open jobs · 45 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -189,6 +189,12 @@ Haszno Score: **80**/100
 
 - [Obchodný zástupca / Obchodná zástupkyňa (Striker) pre Lučenec a okolie (okr. VK, DT, RS, PT)](https://haszno.com/hu/allasok/kulso/633649) – Banskobystrický kraj · **80**
 
+## RSBA, s.r.o (1)
+
+Haszno Score: **77**/100
+
+- [Supervízor / Supervízorka upratovacích služieb – Zvolen](https://haszno.com/hu/allasok/kulso/651143) – Banskobystrický kraj · **77**
+
 ## SDS - Smart Delivery Service SK, s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -278,6 +284,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **69**
+
+## Z - TRADE SK s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **71**
 
 ## Záchranná zdravotná služba Bratislava (1)
 

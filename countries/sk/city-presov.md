@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-178 open jobs · 105 companies · Haszno Score 73/100
+181 open jobs · 107 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -258,12 +258,13 @@ Haszno Score: **70**/100
 - [Vodič/Vodička](https://haszno.com/hu/allasok/kulso/576639) – Prešov · **67**
 - [CNC Operátor/Programátor (m/ž)](https://haszno.com/hu/allasok/kulso/562258) – Jilemnického 8770/3d, Prešov · **72**
 
-## HURKA s.r.o. (2)
+## HURKA s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Pracovník/čka expedície tovaru](https://haszno.com/hu/allasok/kulso/608802) – Na Tablách 1, Prešov · **78**
-- [Predavač/ka mäsa a mäsových výrobkov Prešov](https://haszno.com/hu/allasok/kulso/582451) – Prešov · **75**
+- [Vedúci / vedúca expedície – Mäsovýroba Pečovská](https://haszno.com/hu/allasok/kulso/651035) – Na Tablách 14022/1, Nižná Šebastová, Prešov · **84**
+- [Pracovník/čka expedície tovaru](https://haszno.com/hu/allasok/kulso/608802) – Na Tablách 1, Prešov · **80**
+- [Predavač/ka mäsa a mäsových výrobkov Prešov](https://haszno.com/hu/allasok/kulso/582451) – Prešov · **77**
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
@@ -502,6 +503,12 @@ Haszno Score: **84**/100
 
 - [Osobný bankár - Prešov (M/Ž)](https://haszno.com/hu/allasok/kulso/549864) – Prešov · **84**
 
+## PROENERGS s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Hlavná účtovníčka / Hlavný účtovník](https://haszno.com/hu/allasok/kulso/650947) – Prešov · **77**
+
 ## PROPLUSCO spol. s r. o. (1)
 
 Haszno Score: **78**/100
@@ -619,6 +626,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Chief accountant / Accounting manager](https://haszno.com/hu/allasok/kulso/579160) – Budovateľská 38, Prešov · **78**
+
+## TESADENT s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
 
 ## TJ-Legal, s. r. o. (1)
 

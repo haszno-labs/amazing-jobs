@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-129 open jobs · 73 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+127 open jobs · 71 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@ Haszno Score: **59**/100
 Haszno Score: **82**/100
 
 - [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **82**
-
-## Accenture Korlátolt Felelősségű Tarsasag (1)
-
-Haszno Score: **71**/100
-
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **71**
 
 ## Adecco Kft. (2)
 
@@ -431,12 +425,6 @@ Haszno Score: **84**/100
 Haszno Score: **73**/100
 
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **73**
-
-## Swibeco SA (1)
-
-Haszno Score: **60**/100
-
-- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/434429) – Hungary · **60**
 
 ## T a M trans spedition, s.r.o. (1)
 

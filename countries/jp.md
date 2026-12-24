@@ -1,6 +1,6 @@
 # Japan – Japán
 
-34 open jobs · 19 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+32 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,13 +33,6 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [【コーポレートポジション】研究開発起点とした事業・組織を管理部門から支え牽引～Beyond Next Ventures タレントネットワーク](https://haszno.com/hu/allasok/kulso/435845) – Japan · **65**
-
-## Canonical (2)
-
-Haszno Score: **74**/100
-
-- [Embedded Linux Consultant - Japan](https://haszno.com/hu/allasok/kulso/422953) – Japan · remote · **74**
-- [Embedded Devices Software Solution Sales Director (Japan)](https://haszno.com/hu/allasok/kulso/422939) – Japan · remote · **74**
 
 ## Cohere (1)
 

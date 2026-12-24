@@ -1,11 +1,14 @@
 # Poland – Lengyelország
 
-566 open jobs · 69 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
+567 open jobs · 67 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
+- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
+- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
+- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Allegro – Polonia · **74** · 🆕
 - [Elektromechanik / Elektromechaniczka utrzymania ruchu…](https://haszno.com/hu/allasok/kulso/645413) – LPP – Polonia · **74** · 🆕
 - [Kierownik – Kierowniczka Salonu / Sinsay / Wroclavia /…](https://haszno.com/hu/allasok/kulso/645414) – LPP – Polonia · **74** · 🆕
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Stand Alone…](https://haszno.com/hu/allasok/kulso/645415) – LPP – Polonia · **74** · 🆕
@@ -74,10 +77,13 @@ Haszno Score: **79**/100
 - [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **83**
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/468236) – Poland · remote · **74**
 
-## Allegro (52)
+## Allegro (55)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74** · 🆕
+- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **76** · 🆕
+- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **78** · 🆕
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **74**
 - [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Polonia · **76**
 - [Senior Machine Learning Engineer - Data Platform](https://haszno.com/hu/allasok/kulso/622134) – Polonia · **75**
@@ -223,12 +229,6 @@ Haszno Score: **77**/100
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **77**
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **77**
 
-## Distro (1)
-
-Haszno Score: **73**/100
-
-- [Senior Global Human Resources Specialist - Poland](https://haszno.com/hu/allasok/kulso/376209) – Poland · remote · **73**
-
 ## Docplanner (3)
 
 Haszno Score: **76**/100
@@ -257,10 +257,10 @@ Haszno Score: **78**/100
 
 ## Elevenlabs (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **80**
-- [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **80**
+- [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **75**
+- [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **75**
 - [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **80**
 
 ## EverAI (2)
@@ -304,12 +304,6 @@ Haszno Score: **77**/100
 Haszno Score: **79**/100
 
 - [Group AI Engineer](https://haszno.com/hu/allasok/kulso/585707) – Poľsko · **79**
-
-## Horizon3.ai (1)
-
-Haszno Score: **75**/100
-
-- [Senior Sales Engineer, CEE](https://haszno.com/hu/allasok/kulso/380370) – Poland · remote · **75**
 
 ## Housecall Pro (1)
 

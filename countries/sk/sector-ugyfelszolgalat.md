@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-45 open jobs · 35 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+46 open jobs · 35 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,10 +102,11 @@ Haszno Score: **78**/100
 - [Intern for Client Services UK team (for students only)](https://haszno.com/hu/allasok/kulso/609006) – Plynárenská 7, Ružinov, Bratislava · **78**
 - [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78**
 
-## KLARSTEIN (Berlin Brands Group) (3)
+## KLARSTEIN (Berlin Brands Group) (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Customer Support Agent for Czech Republic](https://haszno.com/hu/allasok/kulso/651038) – Remote work · **76**
 - [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **76** · 🆕
 - [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **74**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**

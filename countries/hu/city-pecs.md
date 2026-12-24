@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-46 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+42 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,12 +173,11 @@ Haszno Score: **81**/100
 
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **81**
 
-## Shell Hungary Kereskedelmi Zrt. (2)
+## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **80**
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/434465) – Pécs · **73**
 
 ## Si Energy Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -198,24 +197,11 @@ Haszno Score: **83**/100
 
 - [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **83**
 
-## Szermann Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/72659) – Pécs · **64**
-
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
 Haszno Score: **76**/100
 
 - [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **76**
-
-## Trenkwalder (2)
-
-Haszno Score: **65**/100
-
-- [Betanított gépkezelő](https://haszno.com/hu/allasok/kulso/434472) – Pécs · **65**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/434464) – Pécs · **65**
 
 ## Tundental Fogaszati Bt. (1)
 

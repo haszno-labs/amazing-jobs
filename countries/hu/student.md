@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-552 open jobs · 121 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
+550 open jobs · 121 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,7 +120,7 @@ Haszno Score: **87**/100
 - [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **86**
 - [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **88**
 
-## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
+## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (1)
 
 Haszno Score: **85**/100
 
@@ -291,10 +291,10 @@ Haszno Score: **82**/100
 
 ## Erste Group Bank (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Bankfióki tanácsadó - Kálvin tér](https://haszno.com/hu/allasok/kulso/443594) – Hungary · **73**
-- [PR gyakornok](https://haszno.com/hu/allasok/kulso/435572) – Hungary · **73**
+- [PR gyakornok](https://haszno.com/hu/allasok/kulso/435572) – Hungary · **68**
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/416132) – Nyíregyháza · **81**
 
 ## Észak-Budapesti Tankerületi Központ (1)
@@ -659,7 +659,7 @@ Haszno Score: **64**/100
 
 - [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **64**
 
-## Mind-Diák Iskolaszövetkezet (149)
+## Mind-Diák Iskolaszövetkezet (148)
 
 Haszno Score: **78**/100
 
@@ -801,7 +801,6 @@ Haszno Score: **78**/100
 - [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **78**
 - [Karbantartási és üzemeltetési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459092) – Hungary · **70**
 - [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **70**
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/434376) – Taksony · **73**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **86**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Taksony · **88**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **88**
@@ -932,9 +931,9 @@ Haszno Score: **75**/100
 
 - [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **75**
 
-## Pannon Work Iskolaszövetkezet (11)
+## Pannon Work Iskolaszövetkezet (10)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **85**
 - [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **85**
@@ -946,7 +945,6 @@ Haszno Score: **78**/100
 - [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/450792) – Sárvár · **78**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **78**
 - [Pénztáros diákmunka](https://haszno.com/hu/allasok/kulso/450659) – Sopron · **78**
-- [Primark Aréna Mall-ruhabolti kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/434448) – Hungary · **63**
 
 ## Pannondiak Iskolaszövetkezet (1)
 

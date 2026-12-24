@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T02:54:58.489Z</updated>
+  <updated>2026-12-24T07:11:32.319Z</updated>
+  <entry>
+    <title>Clinical Specialist - TAVR - AU – Anteris Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/652056</id>
+    <link href="https://haszno.com/hu/allasok/kulso/652056"/>
+    <published>2026-12-24T02:56:29.000Z</published>
+    <updated>2026-12-24T02:56:29.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>Injury Management Specialist – MedHealth</title>
     <id>https://haszno.com/hu/allasok/kulso/647866</id>
@@ -283,24 +291,24 @@
     <id>https://haszno.com/hu/allasok/kulso/520851</id>
     <link href="https://haszno.com/hu/allasok/kulso/520851"/>
     <published>2026-12-19T02:50:04.000Z</published>
-    <updated>2026-12-22T07:55:44.694Z</updated>
-    <summary>remote · Haszno Score 85/100</summary>
+    <updated>2026-12-24T07:11:32.319Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Implementation Specialist – WorkWave</title>
     <id>https://haszno.com/hu/allasok/kulso/520866</id>
     <link href="https://haszno.com/hu/allasok/kulso/520866"/>
     <published>2026-12-19T02:49:06.000Z</published>
-    <updated>2026-12-19T02:49:06.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
+    <updated>2026-12-24T07:11:32.319Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Technical Support Engineer, APAC – Socket</title>
     <id>https://haszno.com/hu/allasok/kulso/520895</id>
     <link href="https://haszno.com/hu/allasok/kulso/520895"/>
     <published>2026-12-19T02:47:35.000Z</published>
-    <updated>2026-12-23T11:11:58.666Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
+    <updated>2026-12-24T07:11:32.319Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Automation and AI Engineer – Chrysos Corporation</title>
@@ -397,13 +405,5 @@
     <published>2026-12-14T03:19:42.000Z</published>
     <updated>2026-12-21T07:50:30.873Z</updated>
     <summary>remote · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Forward Deployed Engineer (AI Agent) – Cresta</title>
-    <id>https://haszno.com/hu/allasok/kulso/435412</id>
-    <link href="https://haszno.com/hu/allasok/kulso/435412"/>
-    <published>2026-12-14T03:19:40.000Z</published>
-    <updated>2026-12-21T07:50:30.873Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
   </entry>
 </feed>

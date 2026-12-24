@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-4 open jobs · 4 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+4 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## EverAI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **80**
+- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **75**
 
 ## PHOENIX Business Services (1)
 

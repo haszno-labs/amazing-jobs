@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-451 open jobs · 237 companies · Haszno Score 75/100
+455 open jobs · 239 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -383,9 +383,9 @@ Haszno Score: **76**/100
 
 ## Deloitte (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **62**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **64**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)
 
@@ -435,6 +435,12 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Key Account Manager/ka FMCG](https://haszno.com/hu/allasok/kulso/608719) – Bratislava · **81**
+
+## ESET, spol. s r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
 
 ## EU Poultry s.r.o. (1)
 
@@ -788,9 +794,9 @@ Haszno Score: **80**/100
 
 ## KOLIBA HORECA s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [E-commerce špecialista/špecialistka - správca/správkyňa e-shopov](https://haszno.com/hu/allasok/kulso/585313) – Zvolen · **72**
+- [E-commerce špecialista/špecialistka - správca/správkyňa e-shopov](https://haszno.com/hu/allasok/kulso/585313) – Zvolen · **75**
 
 ## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (1)
 
@@ -941,9 +947,9 @@ Haszno Score: **80**/100
 
 ## Mercurius Pro, o. c. p., a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **74**
+- [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **76**
 
 ## MERKURY SHOP s.r.o. (9)
 
@@ -974,10 +980,11 @@ Haszno Score: **67**/100
 
 - [Hľadáš brigádu pred Vianocami ? Mzda od 1100 Eur Balenie na e-shop v Piešťanoch ! Možné výplaty každý týždeň. S nástupom ihned'](https://haszno.com/hu/allasok/kulso/585657) – Piešťany · **67**
 
-## Modivo Slovakia, s. r. o. (18)
+## Modivo Slovakia, s. r. o. (19)
 
 Haszno Score: **71**/100
 
+- [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
 - [Asistent/ka predaja v predajni Worldbox Bory Bratislava 20 hodín týždenne (m/ž)](https://haszno.com/hu/allasok/kulso/633384) – Bratislava · **74**
 - [Asistent/ka predaja v predajni BOARDRIDERS 20/30.hod. - Bratislava Eurovea (m/ž)](https://haszno.com/hu/allasok/kulso/608453) – Bratislava · **74**
 - [Brigáda v predajni obuvi CCC Trenčín- ranné, poobedné a víkendové zmeny](https://haszno.com/hu/allasok/kulso/592489) – Trenčín · **63**
@@ -1276,6 +1283,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Manažér/ka predajne Victoria´s Secret](https://haszno.com/hu/allasok/kulso/592590) – Aupark, Einsteinova, Petržalka · **72**
+
+## SG Auto s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Senior Sales Manažér / ka](https://haszno.com/hu/allasok/kulso/651048) – Hodonínska 9, Lamač · **69**
 
 ## Shoebox Slovakia s. r. o. (1)
 
@@ -1584,9 +1597,9 @@ Haszno Score: **74**/100
 
 ## VERY GOODIES SK s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **66**
+- [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **69**
 
 ## Volvo Car Slovakia s. r. o. (1)
 
@@ -1625,10 +1638,11 @@ Haszno Score: **82**/100
 
 - [Predajný poradca nábytku Möbelix Šamorín](https://haszno.com/hu/allasok/kulso/554499) – Bratislavský kraj · **82**
 
-## Záložňa Breva (3)
+## Záložňa Breva (4)
 
 Haszno Score: **74**/100
 
+- [Pomocná pracovná sila na predajni v Poprade, nástupný plat v čistom od 930 €](https://haszno.com/hu/allasok/kulso/651031) – Poprad · **74**
 - [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **74**
 - [Pomocná pracovná sila na predajni v Banskej Bystrici, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/578338) – Banská Bystrica · **74**
 - [Pomocná pracovná sila na predajni v Košiciach, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/549541) – Košice · **74**

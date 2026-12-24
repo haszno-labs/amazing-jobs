@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+152 open jobs · 49 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -95,17 +95,11 @@ Haszno Score: **79**/100
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **79**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **79**
 
-## Datadog (1)
-
-Haszno Score: **75**/100
-
-- [Enterprise Sales Engineer - Benelux](https://haszno.com/hu/allasok/kulso/371825) – Netherlands · remote · **75**
-
 ## Deloitte (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **78**
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **80**
 
 ## Duijndam Works (2)
 
@@ -265,12 +259,11 @@ Haszno Score: **77**/100
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **72**
 
-## OKX (2)
+## OKX (1)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **74**
-- [Assistant VIP Relationship Manager - Western Europe](https://haszno.com/hu/allasok/kulso/380373) – Netherlands · remote · **72**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 

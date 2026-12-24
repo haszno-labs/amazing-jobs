@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-28 open jobs · 27 companies · Haszno Score 72/100
+29 open jobs · 27 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -95,10 +95,11 @@ Haszno Score: **68**/100
 
 - [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **68**
 
-## Modivo Slovakia, s. r. o. (1)
+## Modivo Slovakia, s. r. o. (2)
 
 Haszno Score: **72**/100
 
+- [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
 - [Zástupca/kyňa vedúcej predajne značky Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/553739) – Lučenec · **72**
 
 ## Moja Srdcovka (1)

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-230 open jobs · 151 companies · Haszno Score 71/100
+234 open jobs · 155 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -190,6 +190,12 @@ Haszno Score: **79**/100
 - [Zubná sestra / zubný asistent / zubná asistentka – Dentalcenter Bratislava (m/ž)](https://haszno.com/hu/allasok/kulso/575752) – Nevädzová 6, Bratislava · **77**
 - [Zubná sestra / zubný asistent / zubná asistentka – Dentalcenter Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/575361) – Nitra · **80**
 
+## DELTA med, spol. s r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Dentálna/y hygienička/ik](https://haszno.com/hu/allasok/kulso/650949) – Bratislava IV, Bratislava · **70**
+
 ## DENTAL CLINIC GOLD s.r.o. (1)
 
 Haszno Score: **68**/100
@@ -261,6 +267,12 @@ Haszno Score: **62**/100
 Haszno Score: **64**/100
 
 - [Zdravotná sestra v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/588064) – Hrachovište 256, Hrachovište · **64**
+
+## Domov pre seniorov Golden Age (1)
+
+Haszno Score: **74**/100
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/651036) – Golden Age, Mincova, Liptovský Mikuláš-Liptovská Ondrašová · **74**
 
 ## Domov pri kríži (1)
 
@@ -550,6 +562,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/554497) – Hviezdoslavova 55, Senec · **69**
+
+## Mestská časť Bratislava-Petržalka (1)
+
+Haszno Score: **74**/100
+
+- [Učiteľ/ka Materská škola Röntgenova 16 - zástup počas dlhodobej PN](https://haszno.com/hu/allasok/kulso/651037) – Petržalka · **74**
 
 ## Národný ústav detských chorôb (1)
 
@@ -881,6 +899,12 @@ Haszno Score: **59**/100
 Haszno Score: **69**/100
 
 - [Neurológ/Neurologička – súkromná ambulancia bez časového tlaku](https://haszno.com/hu/allasok/kulso/590306) – Bratislava · **69**
+
+## TESADENT s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
 
 ## TOPDENT, s. r. o. (1)
 

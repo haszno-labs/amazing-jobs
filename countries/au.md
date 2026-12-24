@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-54 open jobs · 39 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+54 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Anteris Technologies – Australia · remote · **81** · 🆕
 - [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – MedHealth – Australia · **70** · 🆕
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – AsiaLocalize – Australia · **73** · 🆕
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Humanforce – Melbourne, Victoria, Australia · **69** · 🆕
@@ -34,6 +35,12 @@ Haszno Score: **70**/100
 Haszno Score: **83**/100
 
 - [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **83**
+
+## Anteris Technologies (1)
+
+Haszno Score: **81**/100
+
+- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **81** · 🆕
 
 ## APM (1)
 
@@ -209,9 +216,9 @@ Haszno Score: **70**/100
 
 ## Socket (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **76**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **71**
 
 ## St Trinity \| Liviti (2)
 
@@ -240,22 +247,21 @@ Haszno Score: **82**/100
 
 - [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **82**
 
-## UpGuard (3)
+## UpGuard (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
 - [Staff Security Engineer (Product &amp; Cloud)](https://haszno.com/hu/allasok/kulso/439176) – Australia · remote · **73**
-- [Director of Customer Success, APAC](https://haszno.com/hu/allasok/kulso/422920) – Australia · remote · **69**
 
 ## WorkWave (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **83**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **78**
 
 ## Zscaler (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **85**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **80**

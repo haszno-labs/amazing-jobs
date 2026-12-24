@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-90 open jobs · 73 companies · Haszno Score 72/100
+92 open jobs · 75 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,6 +117,12 @@ Haszno Score: **70**/100
 
 - [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **70**
 
+## CORIS-BRATISLAVA, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **79**
+
 ## D66 s.r.o (1)
 
 Haszno Score: **77**/100
@@ -196,6 +202,12 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Manažér/ka showroomu pánskej módy Justin Paukin \| Bratislava](https://haszno.com/hu/allasok/kulso/576613) – Jarabinková 6, Ružinov · **64**
+
+## Kanal1 Group s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Kameraman/Strihač/Technik](https://haszno.com/hu/allasok/kulso/650956) – Gagarinova 10A, Ružinov · **74**
 
 ## KTM CENTRAL EAST EUROPE s.r.o. (2)
 

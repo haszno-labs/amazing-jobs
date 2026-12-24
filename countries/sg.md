@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-47 open jobs · 36 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+46 open jobs · 35 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,9 +14,9 @@
 
 ## Airalo (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **83**
+- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **78**
 
 ## Binance (1)
 
@@ -36,12 +36,6 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **65**
-
-## CertiK (1)
-
-Haszno Score: **78**/100
-
-- [Business Development Manager - Singapore](https://haszno.com/hu/allasok/kulso/422930) – Singapore · remote · **78**
 
 ## Chainguard (1)
 
@@ -202,9 +196,9 @@ Haszno Score: **61**/100
 
 ## Temporal Technologies (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **80**
+- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **75**
 
 ## TikTok (1)
 

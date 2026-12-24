@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-455 open jobs · 266 companies · Haszno Score 74/100
+456 open jobs · 267 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -746,6 +746,12 @@ Haszno Score: **80**/100
 Haszno Score: **65**/100
 
 - [Obsluha CNC strojov M/Ž](https://haszno.com/hu/allasok/kulso/594875) – Modra · **65**
+
+## KOLIBA Trade, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Operátor / operátorka výroby](https://haszno.com/hu/allasok/kulso/650957) – Hriňová · **77**
 
 ## KOMPOZITUM s.r.o. (2)
 

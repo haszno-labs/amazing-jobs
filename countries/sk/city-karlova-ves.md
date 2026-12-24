@@ -40,9 +40,9 @@ Haszno Score: **70**/100
 
 ## DELTA med, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Zubný/á lekár/ka](https://haszno.com/hu/allasok/kulso/576828) – Staré Grunty 7a, Karlova Ves · **64**
+- [Zubný/á lekár/ka](https://haszno.com/hu/allasok/kulso/576828) – Staré Grunty 7a, Karlova Ves · **67**
 
 ## Depaul Slovensko, n.o. (1)
 

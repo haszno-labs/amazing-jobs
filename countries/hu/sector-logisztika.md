@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-365 open jobs · 229 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+362 open jobs · 227 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -707,10 +707,11 @@ Haszno Score: **76**/100
 
 - [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **76**
 
-## JYSK (1)
+## JYSK (2)
 
 Haszno Score: **70**/100
 
+- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – Ecser · **70**
 - [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – Ecser · **70**
 
 ## KÉSZENLÉTI RENDŐRSÉG (1)
@@ -819,12 +820,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Logisztikai munkatárs (német nyelvtudással)](https://haszno.com/hu/allasok/kulso/307877) – Kazincbarcika · **70**
-
-## Lipoti Pekseg Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/434486) – Kecskemét · **68**
 
 ## Lotte Infracell Hungary Kft. (1)
 
@@ -973,12 +968,11 @@ Haszno Score: **78**/100
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **78**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **78**
 
-## Momax (2)
+## Momax (1)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
 - [Eladó-raktáros](https://haszno.com/hu/allasok/kulso/392454) – Nagykanizsa · **73**
-- [Raktárvezető](https://haszno.com/hu/allasok/kulso/324311) – Miskolc · **60**
 
 ## Msci Kft. (1)
 
@@ -1358,16 +1352,15 @@ Haszno Score: **46**/100
 
 - [Gondok-B jogosítványos sofőr-Megváltozott munkaképességű](https://haszno.com/hu/allasok/kulso/457487) – Hungary · **46**
 
-## Trenkwalder (6)
+## Trenkwalder (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **77**
 - [Targoncás , darus anyagmozgató](https://haszno.com/hu/allasok/kulso/619756) – Hungary · **69**
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Dunaharaszti · **77**
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/490960) – Kallo · **72**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/490930) – Turkeve · **72**
-- [Materials Planner](https://haszno.com/hu/allasok/kulso/434425) – Hungary · **57**
 
 ## Unix Auto Kft. (1)
 
@@ -1501,12 +1494,6 @@ Haszno Score: **90**/100
 Haszno Score: **60**/100
 
 - [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/464374) – Hungary · **60**
-
-## Yolofood Hungary Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Ételfutár (Budapest és körzete)](https://haszno.com/hu/allasok/kulso/316143) – Budapest · **65**
 
 ## Z+D Nagykereskedelmi és Diszkont Kft. (1)
 

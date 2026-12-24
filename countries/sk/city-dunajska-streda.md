@@ -1,6 +1,6 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-87 open jobs · 47 companies · Haszno Score 76/100
+88 open jobs · 48 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,6 +121,12 @@ Haszno Score: **78**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/585290) – Mliečany, Dunajská Streda · **81**
 - [Kontrolór kvality v potravinárskej výrobe](https://haszno.com/hu/allasok/kulso/579350) – Mliečany, Dunajská Streda · **75**
+
+## Inter Cars Slovenská republika s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme predajcu pre predaj náhradných dielov pre nákladné vozidlá pre oblasť západného Slovenska.](https://haszno.com/hu/allasok/kulso/650960) – Dunajská Streda · **84**
 
 ## KAMIONSERVIS s.r.o. (1)
 

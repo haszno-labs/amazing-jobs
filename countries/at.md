@@ -527,6 +527,6 @@ Haszno Score: **70**/100
 
 ## Zscaler (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **83**
+- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/468222) – Austria · remote · **78**

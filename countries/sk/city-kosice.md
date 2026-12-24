@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-503 open jobs · 238 companies · Haszno Score 74/100
+504 open jobs · 239 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,6 +85,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Pracovník/čka distribúcie vp sk. C](https://haszno.com/hu/allasok/kulso/594658) – Košice-Dargovských hrdinov, Košice · **75**
+
+## ARCH&amp;CRAFTS s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Architekt /Projektant podzemných stavieb](https://haszno.com/hu/allasok/kulso/651041) – Werferova 1, Košice · **79**
 
 ## Arcondis Solutions s.r.o. (1)
 
@@ -725,9 +731,9 @@ Haszno Score: **74**/100
 
 ## HURKA s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Predavač/ka mäsa a mäsových výrobkov, prevádzka Košice, ul.Toryská](https://haszno.com/hu/allasok/kulso/582005) – Toryská, Košice · **75**
+- [Predavač/ka mäsa a mäsových výrobkov, prevádzka Košice, ul.Toryská](https://haszno.com/hu/allasok/kulso/582005) – Toryská, Košice · **77**
 
 ## i4Industry s.r.o. (1)
 

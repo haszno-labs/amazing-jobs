@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-81 open jobs · 57 companies · Haszno Score 73/100
+82 open jobs · 58 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -325,6 +325,12 @@ Haszno Score: **66**/100
 Haszno Score: **69**/100
 
 - [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **69**
+
+## TRINITY HOTELS, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [HR manažér/ka - TRINITY Hotels &amp; Resorts](https://haszno.com/hu/allasok/kulso/651141) – Slnečné jazerá - sever, Senec · **82**
 
 ## TVM Transport &amp; Logistics s. r. o. (2)
 

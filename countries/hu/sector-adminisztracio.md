@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-345 open jobs · 236 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+340 open jobs · 234 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -781,9 +781,9 @@ Haszno Score: **88**/100
 - [Két fő gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575279) – Heréd · **88**
 - [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575273) – Lőrinci · **88**
 
-## Magyar Allamkincstar (16)
+## Magyar Allamkincstar (13)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **88** · 🆕
 - [RFP közbeszerzés ellenőrzési referens (Debrecen)](https://haszno.com/hu/allasok/kulso/641794) – Debrecen · **88** · 🆕
@@ -798,9 +798,6 @@ Haszno Score: **81**/100
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **81**
 - [RFP közbeszerzés ellenőrzési referens (Budapest)](https://haszno.com/hu/allasok/kulso/459113) – Budapest · **81**
 - [Államháztartási hatósági referens](https://haszno.com/hu/allasok/kulso/459054) – Budapest · **86**
-- [Felülvizsgálati és ellenőrzési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/375257) – Miskolc · **76**
-- [MFP pályázati referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/375256) – Kecskemét · **76**
-- [HR kontrolling szakértő](https://haszno.com/hu/allasok/kulso/72736) – Budapest · **69**
 
 ## Magyar Kereskedelmi és Iparkamara (1)
 
@@ -819,12 +816,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **77**
-
-## Magyarországi Rendezvenyszervezok és Szolgaltatok Szovetsege (1)
-
-Haszno Score: **57**/100
-
-- [Főtitkár](https://haszno.com/hu/allasok/kulso/218815) – Budapest · **57**
 
 ## Mam Hungaria Kft. (1)
 
@@ -1287,12 +1278,6 @@ Haszno Score: **86**/100
 - [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **88** · 🆕
 - [Asszisztens](https://haszno.com/hu/allasok/kulso/540861) – Budapest · **88**
 - [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **83**
-
-## Szermann Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/72659) – Pécs · **64**
 
 ## Szido Kft. (1)
 

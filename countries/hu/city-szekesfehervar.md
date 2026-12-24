@@ -1,11 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-72 open jobs · 50 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+72 open jobs · 50 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 - [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Vm Car Mobility Kft. – Székesfehérvár · **78** · 🆕
 - [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Mav Palyamukodtetesi Zrt. – Székesfehérvár · **85** · 🆕
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Ki Takarit Kft. – Székesfehérvár · **78** · 🆕
@@ -131,6 +132,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
+
+## Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) (1)
+
+Haszno Score: **81**/100
+
+- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **81** · 🆕
 
 ## K H Bank Zrt. (1)
 
@@ -302,12 +309,6 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **70**
-
-## Videoton Holding Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Karbantartó csoportvezető](https://haszno.com/hu/allasok/kulso/434356) – Székesfehérvár · **68**
 
 ## Vm Car Mobility Kft. (1)
 

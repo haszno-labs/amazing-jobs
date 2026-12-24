@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-6,169 open jobs · 3,175 companies · Haszno Score 71/100 · 🆕 106 new in 24 h
+6,175 open jobs · 3,176 companies · Haszno Score 71/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -315,10 +315,10 @@ Haszno Score: **79**/100
 
 ## Think Cell (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Software Engineer in Test (f/m/d)](https://haszno.com/hu/allasok/kulso/626623) · **68**
-- [Working Student - Product (f/m/d)](https://haszno.com/hu/allasok/kulso/489000) · **65**
+- [Working Student - Product (f/m/d)](https://haszno.com/hu/allasok/kulso/489000) · **63**
 
 ## thinkcellsoftware (2)
 
@@ -468,9 +468,9 @@ Haszno Score: **68**/100
 
 ## Titan Wealth Holdings Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Financial Planner](https://haszno.com/hu/allasok/kulso/496453) – United Kingdom · **73**
+- [Financial Planner](https://haszno.com/hu/allasok/kulso/496453) – United Kingdom · **76**
 
 ## Tive (1)
 
@@ -1162,7 +1162,7 @@ Haszno Score: **67**/100
 
 ## væridion (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Team Lead Fuselage, Doors &amp; Windows (all genders)](https://haszno.com/hu/allasok/kulso/568925) – Munich HQ · **78**
 - [(Senior) Project Manager – Grant Projects (all genders)](https://haszno.com/hu/allasok/kulso/516925) – Munich HQ · **78**
@@ -1170,7 +1170,7 @@ Haszno Score: **78**/100
 - [Senior Structures Materials &amp; Processes Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516923) – Munich HQ · **80**
 - [Senior High Voltage Systems Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516922) – Munich HQ · **78**
 - [Senior BMS Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516921) – Munich HQ · **80**
-- [Business Development Manager – Dual Use (all genders)](https://haszno.com/hu/allasok/kulso/489004) – Munich HQ · **75**
+- [Business Development Manager – Dual Use (all genders)](https://haszno.com/hu/allasok/kulso/489004) – Munich HQ · **73**
 
 ## Vahan (1)
 

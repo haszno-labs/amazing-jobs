@@ -1,13 +1,16 @@
 # Czechia – Csehország
 
-7,495 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 3 new in 24 h
+7,496 open jobs · 4,382 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
+- [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – ManpowerGroup s.r.o. – Plzeňský kraj · **82** · 🆕
+- [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – ManpowerGroup s.r.o. – Jihočeský kraj · **82** · 🆕
 - [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Solvertech – Zašová · **69** · 🆕
 - [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – DeepScout – Praha · **69** · 🆕
 - [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Via Tempia – Říčany u Prahy · **69** · 🆕
@@ -5140,9 +5143,9 @@ Haszno Score: **67**/100
 
 ## Deloitte (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **78**
+- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **80**
 
 ## Deloitte Advisory s.r.o. (1)
 
@@ -10716,12 +10719,3 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [chemik/chemička výroby chemických vláken](https://haszno.com/hu/allasok/kulso/558943) – Lovosice · **65**
-
-## INDUS PRAHA, spol. s r.o. (4)
-
-Haszno Score: **62**/100
-
-- [bezpečnostní pracovník](https://haszno.com/hu/allasok/kulso/636147) – Vyškov · **62**
-- [Bezpečnostní pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/635969) – Popůvky · **62**
-- [Bezpečnostní pracovník](https://haszno.com/hu/allasok/kulso/558393) – Brno · **62**
-- [Bezpečnostní pracovník](https://haszno.com/hu/allasok/kulso/558392) – Brno · **62**

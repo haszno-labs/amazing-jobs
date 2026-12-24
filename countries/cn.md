@@ -98,9 +98,9 @@ Haszno Score: **75**/100
 
 ## Deloitte (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **76**
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **78**
 
 ## Ergomed (1)
 

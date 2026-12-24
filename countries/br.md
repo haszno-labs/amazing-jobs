@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-180 open jobs · 116 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+179 open jobs · 116 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,10 +135,10 @@ Haszno Score: **81**/100
 
 ## Brafton (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **80**
-- [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **78**
+- [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **73**
 - [Paid Search Specialist (PPC) - Brazil](https://haszno.com/hu/allasok/kulso/468445) – Brazil · remote · **73**
 
 ## Brivia (1)
@@ -320,10 +320,10 @@ Haszno Score: **80**/100
 
 ## Flex (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **79** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **81**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **76**
 
 ## Fortive (3)
 
@@ -354,12 +354,12 @@ Haszno Score: **68**/100
 
 ## GitLab (6)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **81**
 - [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **81**
-- [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **81**
-- [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **81**
+- [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **76**
+- [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **76**
 - [Manager, Solutions Architects LATAM](https://haszno.com/hu/allasok/kulso/427160) – Brazil · remote · **78**
 - [Solutions Architect, LATAM](https://haszno.com/hu/allasok/kulso/427158) – Brazil · remote · **78**
 
@@ -696,10 +696,10 @@ Haszno Score: **70**/100
 
 ## TRM Labs (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **84**
-- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **78**
+- [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **79**
+- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **73**
 
 ## Truelogic (2)
 
@@ -768,7 +768,7 @@ Haszno Score: **76**/100
 - [Technical Manager - Platform Services Mobile Foundations](https://haszno.com/hu/allasok/kulso/525132) – Brazil · remote · **78**
 - [Senior Salesforce Engineer \| Resellers Team](https://haszno.com/hu/allasok/kulso/500313) – Brazil · remote · **73**
 
-## Welo Global (7)
+## Welo Global (6)
 
 Haszno Score: **77**/100
 
@@ -778,7 +778,6 @@ Haszno Score: **77**/100
 - [Brazilian Subject Matter Expert in Sports](https://haszno.com/hu/allasok/kulso/491969) – Brazil · remote · **80**
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/439158) – Brazil · remote · **74**
 - [English to Portuguese (Brazil) Linguist for Patent](https://haszno.com/hu/allasok/kulso/439156) – Brazil · remote · **76**
-- [Andromeda Delta - Audio Transcription Rater V2 - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/422908) – Brazil · remote · **74**
 
 ## Zeitview (1)
 

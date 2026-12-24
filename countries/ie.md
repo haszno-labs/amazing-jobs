@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – AlertMedia – Ireland · remote · **78** · 🆕
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – AlertMedia – Ireland · remote · **80** · 🆕
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – 8 West Consulting – Ireland · **70** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Zeelo – Ireland · **70** · 🆕
 
@@ -24,9 +24,9 @@ Haszno Score: **75**/100
 
 ## AlertMedia (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **78** · 🆕
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **80** · 🆕
 
 ## AlphaSense (1)
 

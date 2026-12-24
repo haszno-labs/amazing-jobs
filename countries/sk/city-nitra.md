@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-349 open jobs · 182 companies · Haszno Score 73/100
+350 open jobs · 182 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -105,10 +105,11 @@ Haszno Score: **71**/100
 
 - [Farmaceut / farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/585647) – Nitra · **71**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (3)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (4)
 
 Haszno Score: **72**/100
 
+- [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/651033) – Nitra · **72**
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/581990) – Nitra · **69**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **74**
 - [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/545788) – Nitra · **72**

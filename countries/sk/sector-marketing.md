@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-830 open jobs · 494 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+835 open jobs · 498 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,6 +50,12 @@ Haszno Score: **67**/100
 Haszno Score: **67**/100
 
 - [Montážní dělník – čistá práce, moderní hala, výborná dopravní dostupnost](https://haszno.com/hu/allasok/kulso/549581) – Tuřanka 1460, Slatina · **67**
+
+## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **80**
 
 ## Advokátska kancelária PROFICIO, s.r.o. (1)
 
@@ -302,6 +308,12 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [BENU brand marketing teamleader](https://haszno.com/hu/allasok/kulso/575183) – Bratislava · **76**
+
+## BEST Auto Slovakia s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Administratívno marketingový pracovník](https://haszno.com/hu/allasok/kulso/650962) – Ulica priemyselná 2292/22, Sučany · **71**
 
 ## Best Hotel Properties (1)
 
@@ -560,9 +572,9 @@ Haszno Score: **73**/100
 
 ## Deloitte (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **63**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **65**
 
 ## Demeters s.r.o. (1)
 
@@ -678,10 +690,11 @@ Haszno Score: **66**/100
 
 - [Pracovník e-shopu na balenie a prípravu objednávok v sklade](https://haszno.com/hu/allasok/kulso/588328) – Kpt. Uhra 2366/7, Galanta · **66**
 
-## EC Pharmacies s. r. o. (1)
+## EC Pharmacies s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Zodpovedný farmaceut/Zodpovedná farmaceutka – stabilná práca PO–PIA + nástupný bonus](https://haszno.com/hu/allasok/kulso/650946) – Medicentrum, Odbojárov, Dolný Kubín-Brezovec · **76**
 - [Farmaceut/farmaceutka – stabilná práca PO–PIA + nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/591017) – Medicentrum, Odbojárov, Dolný Kubín-Brezovec · **71**
 
 ## EDYMAX Job Management a.s. (3)
@@ -1205,9 +1218,9 @@ Haszno Score: **68**/100
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Dolný Hričov · **78**
+- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Dolný Hričov · **80**
 
 ## International Mobility Slovakia s. r. o. (2)
 
@@ -1822,6 +1835,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Príslušník/ príslušníčka mestskej polície, 2 miesta na priamy výkon služby, 1 miesto na administratívnu prácu na priestupkovom oddelení](https://haszno.com/hu/allasok/kulso/592825) – Liptovský Mikuláš · **69**
+
+## Mesto Martin (1)
+
+Haszno Score: **74**/100
+
+- [Referent(ka) prípravy a realizácie stavieb](https://haszno.com/hu/allasok/kulso/650963) – Námestie Svetozára Hurbana Vajanského, Martin · **74**
 
 ## Mesto Žilina (1)
 
@@ -3141,6 +3160,12 @@ Haszno Score: **73**/100
 - [Autoelektrikár/ka - diagnostika elektronických systémov vozidiel - príležitosť aj pre absolventov](https://haszno.com/hu/allasok/kulso/556328) – Volvo Car Košice, Valaliky · **74**
 - [Operátor/ka údržby - príležitosť pre absolventov naštartovať kariéru](https://haszno.com/hu/allasok/kulso/555735) – Volvo Car Košice, Valaliky · **74**
 - [Absolventi technických odborov - príležitosť naštartovať svoju kariéru!](https://haszno.com/hu/allasok/kulso/550084) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76**
+
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
+
+Haszno Score: **80**/100
+
+- [Team Leader/Leaderka právneho poradenstva pre Retail](https://haszno.com/hu/allasok/kulso/650945) – Bratislava · **80**
 
 ## VVISS spol. s r.o. (1)
 

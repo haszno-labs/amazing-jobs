@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-45 open jobs · 31 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+46 open jobs · 31 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – R/GA – Argentina · remote · **76** · 🆕
 - [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Enterprise Management Solutions, Inc. – Argentina · **78** · 🆕
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Pomelo – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
 - [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – EMCD – Argentina · **78** · 🆕
@@ -158,11 +159,12 @@ Haszno Score: **69**/100
 
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
 
-## R/GA (1)
+## R/GA (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **73**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **76**
 
 ## Silver.dev (2)
 

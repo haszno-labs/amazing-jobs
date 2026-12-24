@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+160 open jobs · 63 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,12 +100,6 @@ Haszno Score: **75**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **75**
 
-## Distro (1)
-
-Haszno Score: **73**/100
-
-- [Senior Global Human Resources Specialist - Spain](https://haszno.com/hu/allasok/kulso/376207) – Spain · remote · **73**
-
 ## Docplanner (3)
 
 Haszno Score: **76**/100
@@ -138,9 +132,9 @@ Haszno Score: **73**/100
 
 - [Customer Success Manager I \| Spain](https://haszno.com/hu/allasok/kulso/410089) – Spain · remote · **73**
 
-## Fever (9)
+## Fever (8)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **82**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **82**
@@ -150,7 +144,6 @@ Haszno Score: **75**/100
 - [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/435180) – Spain · remote · **73**
 - [Client Director, Sponsorship Sales](https://haszno.com/hu/allasok/kulso/422655) – Spain · remote · **71**
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/422654) – Spain · remote · **73**
-- [Cyber Incident Response Manager](https://haszno.com/hu/allasok/kulso/380371) – Spain · remote · **71**
 
 ## Finsolutia (1)
 
@@ -437,9 +430,9 @@ Haszno Score: **77**/100
 
 ## Superside (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **77**
+- [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **72**
 
 ## TECDATA ENGINEERING (3)
 

@@ -28,9 +28,9 @@ Haszno Score: **73**/100
 
 ## Deloitte (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **74**
+- [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **76**
 
 ## MegaGroup Tradeholding B.V. (1)
 

@@ -67,9 +67,9 @@ Haszno Score: **84**/100
 
 ## Deloitte AG (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **72**
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74**
 
 ## Diligent Governance Hungary Kft. (1)
 

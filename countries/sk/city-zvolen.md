@@ -1,6 +1,6 @@
 # Zvolen · Slovakia – Szlovákia
 
-98 open jobs · 52 companies · Haszno Score 74/100
+99 open jobs · 52 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,11 +126,12 @@ Haszno Score: **74**/100
 
 - [Nová kaviareň, nová príležitosť! Hľadáme čašníčku/čašníka do KNAR Caffe vo Zvolene](https://haszno.com/hu/allasok/kulso/581755) – Námestie SNP 2497, Zvolen · **74**
 
-## KOLIBA HORECA s.r.o. (1)
+## KOLIBA HORECA s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
-- [E-commerce špecialista/špecialistka - správca/správkyňa e-shopov](https://haszno.com/hu/allasok/kulso/585313) – Zvolen · **72**
+- [Administratívny pracovník / pracovníčka - obchodná a zákaznícka podpora](https://haszno.com/hu/allasok/kulso/650958) – Zvolen · **82**
+- [E-commerce špecialista/špecialistka - správca/správkyňa e-shopov](https://haszno.com/hu/allasok/kulso/585313) – Zvolen · **75**
 
 ## KRONOSPAN, s.r.o. (3)
 

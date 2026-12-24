@@ -1,14 +1,8 @@
 # Vietnam – Vietnám
 
-4 open jobs · 4 companies · Haszno Score 76/100
+3 open jobs · 3 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## CertiK (1)
-
-Haszno Score: **78**/100
-
-- [Business Development Associate - Vietnam](https://haszno.com/hu/allasok/kulso/422931) – Vietnam · remote · **78**
 
 ## ITR VN (1)
 

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 105 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+166 open jobs · 106 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -191,12 +191,6 @@ Haszno Score: **86**/100
 
 - [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **86**
 
-## Enelis Zrt. (1)
-
-Haszno Score: **56**/100
-
-- [Gyógyszertári rendszertanácsadó-Északnyugat/ Délnyugat Magyarország](https://haszno.com/hu/allasok/kulso/87640) – Hungary · **56**
-
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
 Haszno Score: **88**/100
@@ -315,6 +309,12 @@ Haszno Score: **78**/100
 
 - [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **78**
 
+## Johnson &amp; Johnson MedTech (1)
+
+Haszno Score: **78**/100
+
+- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **78**
+
 ## Jozsefvarosi Szent Kozma Egeszsegugyi (4)
 
 Haszno Score: **68**/100
@@ -392,6 +392,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **70**
+
+## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
+
+Haszno Score: **71**/100
+
+- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **71**
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 

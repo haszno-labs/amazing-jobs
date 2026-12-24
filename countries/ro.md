@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,897 open jobs · 495 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
+1,898 open jobs · 496 companies · Haszno Score 73/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
+- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
 - [Buyer](https://haszno.com/hu/allasok/kulso/645427) – Siemens Energy – București · **76** · 🆕
 - [ServiceNow Platform Architect](https://haszno.com/hu/allasok/kulso/645428) – Schaeffler – Brașov · **82** · 🆕
 - [Senior SCADA Commissioning Engineer (Power Systems)](https://haszno.com/hu/allasok/kulso/645429) – Siemens Energy – București · **76** · 🆕
@@ -45,8 +46,7 @@
 - [Operator CNC - STRUNG - FANUC - Piese de serie](https://haszno.com/hu/allasok/kulso/633337) – TEAMLAND SRL – București · **82** · 🆕
 - [STORE MANAGER-INDUSTRIA BEAUTY](https://haszno.com/hu/allasok/kulso/633338) – TEAMLAND SRL – Timișoara · **84** · 🆕
 - [Mecanic intretinere utilaje - Sector 2](https://haszno.com/hu/allasok/kulso/633339) – TEAMLAND SRL – București · **80** · 🆕
-- [Stivuitorist - Sector 6](https://haszno.com/hu/allasok/kulso/633340) – TEAMLAND SRL – București · **78** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -182,7 +182,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **75**/100
 
-- [REFERENT EXPORT](https://haszno.com/hu/allasok/kulso/633424) – București · **75** · 🆕
+- [REFERENT EXPORT](https://haszno.com/hu/allasok/kulso/633424) – București · **75**
 
 ## AGROPARTNERS S.R.L. (1)
 
@@ -485,10 +485,10 @@ Haszno Score: **72**/100
 
 ## Aurora Multimarket (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Lucrator Comercial - Buzau](https://haszno.com/hu/allasok/kulso/612843) – Buzău · **74**
-- [Agent Securitate (Bacău - Izvoare)](https://haszno.com/hu/allasok/kulso/548076) – Bacău · **72**
+- [Agent Securitate (Bacău - Izvoare)](https://haszno.com/hu/allasok/kulso/548076) – Bacău · **70**
 
 ## AUTO AS INTERNATIONAL SRL (8)
 
@@ -1149,7 +1149,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **69**/100
 
-- [Auditor Intern](https://haszno.com/hu/allasok/kulso/633343) – Cluj-Napoca · **69** · 🆕
+- [Auditor Intern](https://haszno.com/hu/allasok/kulso/633343) – Cluj-Napoca · **69**
 
 ## DJILI-SOY (1)
 
@@ -1329,13 +1329,13 @@ Haszno Score: **76**/100
 
 ## Eaton (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Operations Excellence Manager](https://haszno.com/hu/allasok/kulso/613582) – Arad · **78**
 - [LSD Network Scheduler](https://haszno.com/hu/allasok/kulso/566196) – Arad · **78**
 - [Sustaining Engineer](https://haszno.com/hu/allasok/kulso/565304) – Arad · **78**
 - [Data Management Specialist](https://haszno.com/hu/allasok/kulso/565303) – Arad · **74**
-- [Production Planner](https://haszno.com/hu/allasok/kulso/548080) – Sârbi (Bihor) · **80**
+- [Production Planner](https://haszno.com/hu/allasok/kulso/548080) – Sârbi (Bihor) · **78**
 
 ## ECO WOOD SRL (1)
 
@@ -1500,7 +1500,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **59**/100
 
-- [Consultant asigurari si servicii financiare – PART-TIME / FULL-TIME](https://haszno.com/hu/allasok/kulso/633423) – București · remote · **59** · 🆕
+- [Consultant asigurari si servicii financiare – PART-TIME / FULL-TIME](https://haszno.com/hu/allasok/kulso/633423) – București · remote · **59**
 
 ## ENGIE Servicii S.R.L. (4)
 
@@ -2625,9 +2625,9 @@ Haszno Score: **73**/100
 
 ## Masabi (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **74**
+- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **76**
 
 ## MATECO S.R.L. (1)
 
@@ -3481,7 +3481,7 @@ Haszno Score: **75**/100
 
 ## S.C. SANADOR S.R.L. (25)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Asistent Medical Radiologie - RX](https://haszno.com/hu/allasok/kulso/621933) – București · **69**
 - [Medic medicina de urgenta- Ambulanta](https://haszno.com/hu/allasok/kulso/621930) – București · **69**
@@ -3502,11 +3502,11 @@ Haszno Score: **69**/100
 - [Asistent Medical - Sala Angiografie](https://haszno.com/hu/allasok/kulso/618863) – București · **65**
 - [Operator Call Center Full Time](https://haszno.com/hu/allasok/kulso/618862) – București · **69**
 - [Manager Control Financiar](https://haszno.com/hu/allasok/kulso/618860) – București · **69**
-- [Asistent Medical Radioterapie](https://haszno.com/hu/allasok/kulso/548286) – București · **74**
-- [Asistent Medical Radiologie-RMN - Contract colaborare](https://haszno.com/hu/allasok/kulso/548285) – București · **74**
-- [Asistent medical generalist - Recoltare](https://haszno.com/hu/allasok/kulso/548081) – București · **74**
-- [INFIRMIER / INFIRMIERA SECTIE SPITAL](https://haszno.com/hu/allasok/kulso/548078) – București · **64**
-- [SPECIALIST MANAGEMENTUL TIMPULUI](https://haszno.com/hu/allasok/kulso/548077) – București · **64**
+- [Asistent Medical Radioterapie](https://haszno.com/hu/allasok/kulso/548286) – București · **72**
+- [Asistent Medical Radiologie-RMN - Contract colaborare](https://haszno.com/hu/allasok/kulso/548285) – București · **72**
+- [Asistent medical generalist - Recoltare](https://haszno.com/hu/allasok/kulso/548081) – București · **72**
+- [INFIRMIER / INFIRMIERA SECTIE SPITAL](https://haszno.com/hu/allasok/kulso/548078) – București · **62**
+- [SPECIALIST MANAGEMENTUL TIMPULUI](https://haszno.com/hu/allasok/kulso/548077) – București · **62**
 - [Medic Medicină de Urgență / Medicină Generală cu Atestat](https://haszno.com/hu/allasok/kulso/547839) – București · **74**
 
 ## S.C.PayPoint Services SRL (1)
@@ -3672,7 +3672,7 @@ Haszno Score: **73**/100
 - [Adjunct șef raion Pauza Mică Alba Iulia](https://haszno.com/hu/allasok/kulso/553805) – Alba Iulia · **74**
 - [Șef Recepție Marfă Braila](https://haszno.com/hu/allasok/kulso/553803) – Brăila · **72**
 - [Șofer Oradea](https://haszno.com/hu/allasok/kulso/550153) – Oradea · **74**
-- [Operator SEAP](https://haszno.com/hu/allasok/kulso/548079) – Pantelimon (Ilfov) · **74**
+- [Operator SEAP](https://haszno.com/hu/allasok/kulso/548079) – Pantelimon (Ilfov) · **72**
 
 ## SENIC COM SRL (1)
 
@@ -3931,6 +3931,12 @@ Haszno Score: **77**/100
 
 - [Mecanic Auto – Utilaje Grele / Autospeciale](https://haszno.com/hu/allasok/kulso/612749) – București · **77**
 
+## SUPERDIET CLINIC SRL (1)
+
+Haszno Score: **73**/100
+
+- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – București · **73** · 🆕
+
 ## TARŢA DARIS-MARK PERSOANĂ FIZICĂ AUTORIZATĂ (1)
 
 Haszno Score: **57**/100
@@ -3960,8 +3966,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Stivuitorist - Reach Truck - Sector 2](https://haszno.com/hu/allasok/kulso/633421) – București · **82** · 🆕
-- [Operator Productie/Stivuitorist - Sector 2](https://haszno.com/hu/allasok/kulso/633342) – București · **82** · 🆕
+- [Stivuitorist - Reach Truck - Sector 2](https://haszno.com/hu/allasok/kulso/633421) – București · **82**
+- [Operator Productie/Stivuitorist - Sector 2](https://haszno.com/hu/allasok/kulso/633342) – București · **82**
 - [Operator productie - Fabrica lactate Sector 2](https://haszno.com/hu/allasok/kulso/633341) – București · **82** · 🆕
 - [Stivuitorist - Sector 6](https://haszno.com/hu/allasok/kulso/633340) – București · **78** · 🆕
 - [Mecanic intretinere utilaje - Sector 2](https://haszno.com/hu/allasok/kulso/633339) – București · **80** · 🆕
@@ -4158,7 +4164,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Key Accounts Sales Manager](https://haszno.com/hu/allasok/kulso/633422) – București · **77** · 🆕
+- [Key Accounts Sales Manager](https://haszno.com/hu/allasok/kulso/633422) – București · **77**
 
 ## UNIX Auto (1)
 

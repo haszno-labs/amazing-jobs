@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-349 open jobs · 214 companies · Haszno Score 72/100
+353 open jobs · 216 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,12 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **73**
+
+## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Právny asistent/ka](https://haszno.com/hu/allasok/kulso/650967) – Námestie Martina Benku, Staré Mesto · **80**
 
 ## Advokátska kancelária PROFICIO, s.r.o. (1)
 
@@ -158,10 +164,11 @@ Haszno Score: **76**/100
 - [Bridádnik/čka na čistenie výrobných priestorov](https://haszno.com/hu/allasok/kulso/580655) – Bošany · **71**
 - [Hľadáme šikovnú pravú ruku na projekty](https://haszno.com/hu/allasok/kulso/574628) – Bošany · **80**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
+- [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/651033) – Nitra · **72**
 - [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/587969) – Levice · **67**
 
 ## BILLA s.r.o. (20)
@@ -266,6 +273,12 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **70**
+
+## CORIS-BRATISLAVA, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **79**
 
 ## Covestro (1)
 
@@ -828,10 +841,11 @@ Haszno Score: **72**/100
 
 - [Staň sa súčasťou nášho tímu! Dlhodobá platená stáž pre študentov a študentky v automotive sektore](https://haszno.com/hu/allasok/kulso/575067) – Košice · **72**
 
-## Modivo Slovakia, s. r. o. (5)
+## Modivo Slovakia, s. r. o. (6)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
 - [Príležitosť pre študentov (m/ž)\: Asistent predaja v HalfPrice Avion](https://haszno.com/hu/allasok/kulso/594992) – Bratislava · **65**
 - [Brigáda v predajni obuvi CCC Trenčín- ranné, poobedné a víkendové zmeny](https://haszno.com/hu/allasok/kulso/592489) – Trenčín · **63**
 - [Príležitosť pre študentov (m/ž) Asistent predaja v HalfPrice Bory Mall](https://haszno.com/hu/allasok/kulso/592353) – Bratislava · **69**

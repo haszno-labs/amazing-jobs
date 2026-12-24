@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-23 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+22 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -118,12 +118,6 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **77**
-
-## Sayari (1)
-
-Haszno Score: **73**/100
-
-- [Field Intelligence Analyst (Remote, UAE)](https://haszno.com/hu/allasok/kulso/422878) – United Arab Emirates · remote · **73**
 
 ## Tufin (1)
 

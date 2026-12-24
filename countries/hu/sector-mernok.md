@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-223 open jobs · 148 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
+216 open jobs · 146 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -526,7 +526,7 @@ Haszno Score: **62**/100
 
 - [Üzemmérnök - Kameratechnika, akkumulátorösszeszerelő üzemben](https://haszno.com/hu/allasok/kulso/443604) – Hungary · **62**
 
-## Mind-Diák Iskolaszövetkezet (8)
+## Mind-Diák Iskolaszövetkezet (7)
 
 Haszno Score: **79**/100
 
@@ -536,7 +536,6 @@ Haszno Score: **79**/100
 - [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **76**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **80**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Veresegyhaz · **78**
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/434376) – Taksony · **73**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **88**
 
 ## MOL Group (3)
@@ -726,12 +725,6 @@ Haszno Score: **90**/100
 
 - [Műszaki Koordinátor](https://haszno.com/hu/allasok/kulso/583625) – Budapest · **90**
 
-## Shinwa Magyarország Precizios Korlátolt Felelősségű Társaság (1)
-
-Haszno Score: **64**/100
-
-- [Fejlesztő technikus](https://haszno.com/hu/allasok/kulso/72819) – Miskolc · **64**
-
 ## Siemens Mobility Korlátolt Felelősségű Társaság (3)
 
 Haszno Score: **76**/100
@@ -801,12 +794,6 @@ Haszno Score: **78**/100
 
 - [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **78**
 
-## Textron (1)
-
-Haszno Score: **60**/100
-
-- [Avionic Technician / Business Jet experienced](https://haszno.com/hu/allasok/kulso/434445) – Aviation · **60**
-
 ## thyssenkrupp (1)
 
 Haszno Score: **65**/100
@@ -831,15 +818,14 @@ Haszno Score: **76**/100
 
 - [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **76**
 
-## Trenkwalder (5)
+## Trenkwalder (4)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/641837) – Balassagyarmat · **77**
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **77**
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/490959) – Balassagyarmat · **72**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/475772) – Tiszakecske · **70**
-- [Field Service Engineer – EMEA (Self‑Employed)](https://haszno.com/hu/allasok/kulso/434439) – Hungary · **57**
 
 ## TRIGO (1)
 
@@ -872,9 +858,9 @@ Haszno Score: **79**/100
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **81**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**
 
-## Vat Vakuumventile AG (9)
+## Vat Vakuumventile AG (6)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **77**
 - [ML/AI Validation Engineer](https://haszno.com/hu/allasok/kulso/450705) – Hungary · **70**
@@ -882,9 +868,6 @@ Haszno Score: **69**/100
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/450674) – Hungary · **70**
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/450673) – Hungary · **70**
 - [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/450672) – Hungary · **70**
-- [Development Engineer - Control Systems](https://haszno.com/hu/allasok/kulso/434447) – Hungary · **65**
-- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/434442) – Hungary · **65**
-- [Head of Engineering](https://haszno.com/hu/allasok/kulso/434413) – Hungary · **65**
 
 ## Veeva Systems (1)
 
@@ -976,10 +959,10 @@ Haszno Score: **75**/100
 
 ## Yanfeng (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **76**
-- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **78**
+- [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **74**
+- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **76**
 
 ## ZEISS Group (1)
 

@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-44 open jobs · 38 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+42 open jobs · 37 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,12 +74,6 @@ Haszno Score: **71**/100
 
 - [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **71**
 
-## Helo Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/434508) – Szeged · **68**
-
 ## Kovacs Autoalkatresz Kft. (1)
 
 Haszno Score: **73**/100
@@ -99,12 +93,11 @@ Haszno Score: **84**/100
 - [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
 
-## Mbh Bank Nyrt. (2)
+## Mbh Bank Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
 - [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **81**
-- [Jelzálog tanácsadó - Szeged (Kölcsey Fiók)](https://haszno.com/hu/allasok/kulso/72677) – Szeged · **69**
 
 ## Mercarius Kft. (2)
 

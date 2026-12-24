@@ -1,13 +1,13 @@
 # Mexico – Mexikó
 
-94 open jobs · 57 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+90 open jobs · 57 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R – Mexico · **70** · 🆕
-- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – AlertMedia – Mexico · remote · **78** · 🆕
+- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – AlertMedia – Mexico · remote · **80** · 🆕
 - [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Consultec-TI – Mexico · **73** · 🆕
 - [AI Engineer - Mexico](https://haszno.com/hu/allasok/kulso/643383) – Bizmoni Corp. – Mexico · **81** · 🆕
 - [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Respond.io – Mexico · **80** · 🆕
@@ -23,9 +23,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **78** · 🆕
-- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **80**
-- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **76**
+- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **80** · 🆕
+- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **82**
+- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **73**
 
 ## ALTEN (2)
 
@@ -74,21 +74,17 @@ Haszno Score: **81**/100
 
 ## Brafton (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Full Stack Developer (Frontend-Focused) - Mexico](https://haszno.com/hu/allasok/kulso/520887) – Mexico · remote · **78**
+- [Full Stack Developer (Frontend-Focused) - Mexico](https://haszno.com/hu/allasok/kulso/520887) – Mexico · remote · **73**
 
-## Caylent (7)
+## Caylent (3)
 
 Haszno Score: **71**/100
 
 - [Web Automation Test Engineer](https://haszno.com/hu/allasok/kulso/491972) – Mexico · remote · **73**
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/443402) – Mexico · remote · **69**
 - [Principal Cloud Software Architect](https://haszno.com/hu/allasok/kulso/443400) – Mexico · remote · **71**
-- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/422882) – Mexico · remote · **73**
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/422880) – Mexico · remote · **71**
-- [Senior Revenue Forecasting &amp; Operations Business Partner](https://haszno.com/hu/allasok/kulso/422879) – Mexico · remote · **71**
-- [Senior IT Engineer](https://haszno.com/hu/allasok/kulso/422874) – Mexico · remote · **71**
 
 ## Consultec-TI (2)
 

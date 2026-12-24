@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-91 open jobs · 49 companies · Haszno Score 73/100
+92 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -204,6 +204,12 @@ Haszno Score: **69**/100
 Haszno Score: **79**/100
 
 - [Projektový manažér/manažérka – pozemné stavby](https://haszno.com/hu/allasok/kulso/587783) – Trenčiansky kraj · **79**
+
+## NEW YORKER Slovakia, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Asistent/ka predaja - skladnik/ca NEW YORKER - OC Laugaricio Trenčín](https://haszno.com/hu/allasok/kulso/651039) – Trenčiansky kraj · **84**
 
 ## PARADIGMA, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-372 open jobs · 208 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+368 open jobs · 208 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -469,12 +469,11 @@ Haszno Score: **73**/100
 
 - [Helyszíni IT támogató mérnök](https://haszno.com/hu/allasok/kulso/442360) – Jászfényszaru · **73**
 
-## Fachhochschule Nordwestschweiz (2)
+## Fachhochschule Nordwestschweiz (1)
 
 Haszno Score: **77**/100
 
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fhnw · **77** · 🆕
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/572004) – Fhnw · **77**
 
 ## Fivesky (1)
 
@@ -1165,14 +1164,13 @@ Haszno Score: **81**/100
 - [AWS Cloud Architect](https://haszno.com/hu/allasok/kulso/44102) – Budapest, Budapest, Hungary · **79**
 - [AI/ML Solutions Architect](https://haszno.com/hu/allasok/kulso/44100) – Budapest, Budapest, Hungary · **79**
 
-## Snapsoft Informatikai és Szolgáltató Kft. (5)
+## Snapsoft Informatikai és Szolgáltató Kft. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [AI/ML Solutions Architect](https://haszno.com/hu/allasok/kulso/515896) – Hungary · **72**
 - [AWS Cloud Engineer](https://haszno.com/hu/allasok/kulso/467533) – Hungary · **70**
 - [AWS Cloud Architect](https://haszno.com/hu/allasok/kulso/467393) – Hungary · **70**
-- [Engineering Manager (AWS cloud)](https://haszno.com/hu/allasok/kulso/268424) – Hungary · **62**
 - [AWS Cloud Architect (LATAM)](https://haszno.com/hu/allasok/kulso/268281) – Hungary · **67**
 
 ## Speechify (1)
@@ -1275,16 +1273,14 @@ Haszno Score: **78**/100
 
 - [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **78**
 
-## Tulip Interfaces (6)
+## Tulip Interfaces (4)
 
-Haszno Score: **81**/100
+Haszno Score: **91**/100
 
 - [Solutions Engineer - Life Sciences - EMEA](https://haszno.com/hu/allasok/kulso/595966) – Budapest, Hungary · **89**
 - [IT Engineer](https://haszno.com/hu/allasok/kulso/595965) – Budapest, Hungary · **91**
 - [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/595964) – Budapest, Hungary · **91**
 - [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/595963) – Budapest, Hungary · **91**
-- [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/434389) – Hungary · **63**
-- [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/434385) – Hungary · **63**
 
 ## Turbine Ltd. (1)
 
@@ -1306,9 +1302,9 @@ Haszno Score: **78**/100
 
 ## Unisys (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **85**
+- [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **82**
 
 ## Unix Auto Kft. (2)
 

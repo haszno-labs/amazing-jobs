@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-65 open jobs · 52 companies · Haszno Score 72/100
+66 open jobs · 52 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,11 +173,12 @@ Haszno Score: **77**/100
 
 - [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **77**
 
-## Mesto Martin (1)
+## Mesto Martin (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **66**
+- [Referent(ka) prípravy a realizácie stavieb](https://haszno.com/hu/allasok/kulso/650963) – Námestie Svetozára Hurbana Vajanského, Martin · **74**
+- [Referent/ka stavebného úradu](https://haszno.com/hu/allasok/kulso/578936) – Martin · **69**
 
 ## MIKONA TRADE, j.s.a. (1)
 

@@ -1,8 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-702 open jobs · 358 companies · Haszno Score 74/100
+704 open jobs · 360 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -359,6 +363,12 @@ Haszno Score: **59**/100
 
 - [Identity and Access Management Engineer](https://haszno.com/hu/allasok/kulso/555589) – Bratislava · **59**
 
+## CODERAMA s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Customer Incident Management Engineer](https://haszno.com/hu/allasok/kulso/650950) – Banská Bystrica · **74**
+
 ## Comextrans, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -391,9 +401,9 @@ Haszno Score: **77**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/596038) – Bratislava · **65**
+- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **74** · 🆕
 - [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/592286) – Bratislava · **69**
 
 ## CVTI SR (2)
@@ -1034,6 +1044,12 @@ Haszno Score: **81**/100
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **81**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594490) – Bratislava · **81**
 - [Site HSE Manager (Project Košice)](https://haszno.com/hu/allasok/kulso/588502) – Košice · **81**
+
+## Kanal1 Group s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Kameraman/Strihač/Technik](https://haszno.com/hu/allasok/kulso/650956) – Gagarinova 10A, Ružinov · **74**
 
 ## KÄRCHER Slovakia, s.r.o. (1)
 
