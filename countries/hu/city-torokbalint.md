@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-21 open jobs · 10 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+22 open jobs · 10 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,10 +69,11 @@ Haszno Score: **78**/100
 - [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **78**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **78**
 
-## Yettel Hungary (7)
+## Yettel Hungary (8)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **78**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **80**
 - [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **76**
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **77**

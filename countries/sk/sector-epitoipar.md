@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-113 open jobs · 89 companies · Haszno Score 74/100
+112 open jobs · 88 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -151,12 +151,6 @@ Haszno Score: **81**/100
 - [Vodič/-ka domiešavača - betón pumpy/čerpadla](https://haszno.com/hu/allasok/kulso/581766) – Košický kraj · **79**
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/575265) – Lietavská Lúčka · **82**
 - [Elektrikár (m/ž) pre naše betonárske prevádzky, Košice](https://haszno.com/hu/allasok/kulso/547886) – Košice · **84**
-
-## Deutsche Telekom IT Solutions Slovakia (1)
-
-Haszno Score: **73**/100
-
-- [SAP Architect with German (m/f/d)](https://haszno.com/hu/allasok/kulso/411026) – Slovakia · remote · **73**
 
 ## Diebold Nixdorf (1)
 

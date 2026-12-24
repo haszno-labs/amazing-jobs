@@ -43,9 +43,9 @@ Haszno Score: **76**/100
 
 ## Envirotis Holding Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **86**
+- [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **81**
 
 ## Extor Energy Zrt. (1)
 
@@ -171,14 +171,14 @@ Haszno Score: **80**/100
 
 ## Tesco Global Zrt. (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **85** · 🆕
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **80**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **80**
 - [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **78**
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **78**
-- [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **78**
+- [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **75**
 
 ## Tesco Magyarország (2)
 

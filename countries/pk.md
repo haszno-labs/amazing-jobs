@@ -1,11 +1,12 @@
 # Pakistan – Pakisztán
 
-17 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+18 open jobs · 12 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Mashreq – Pakistan · **77** · 🆕
 - [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Any Where Talent – Pakistan · **70** · 🆕
 - [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Contour Software – Lahore, Punjab, Pakistan · **72** · 🆕
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Motive – Pakistan · **77** · 🆕
@@ -54,11 +55,12 @@ Haszno Score: **65**/100
 
 - [Short Form Video Editor (100% Remote)](https://haszno.com/hu/allasok/kulso/456313) – Pakistan · **65**
 
-## Mashreq (2)
+## Mashreq (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **77**
+- [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77** · 🆕
+- [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **72**
 - [AVP - NeoCorp Cash Technical (OBDX).MGN Pak - CIBG Technology.MIT - PAKCOE](https://haszno.com/hu/allasok/kulso/464732) – Pakistan · **70**
 
 ## Motive (3)

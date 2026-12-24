@@ -1,24 +1,14 @@
 # Japan – Japán
 
-36 open jobs · 22 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+34 open jobs · 20 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Acquia, Inc. – Japan · remote · **81** · 🆕
-
-## 11\:11 Systems (1)
-
-Haszno Score: **68**/100
-
-- [Sr Enterprise Solutions Manager](https://haszno.com/hu/allasok/kulso/439687) – Japan · **68**
 
 ## Acquia, Inc. (1)
 
 Haszno Score: **81**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81** · 🆕
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81**
 
 ## Akamai Technologies (9)
 
@@ -91,12 +81,6 @@ Haszno Score: **83**/100
 
 - [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83**
 
-## Qedma (1)
-
-Haszno Score: **65**/100
-
-- [Lead Quantum Applications Researcher - Japan](https://haszno.com/hu/allasok/kulso/439566) – Japan · **65**
-
 ## Rimini Street, Inc (1)
 
 Haszno Score: **76**/100
@@ -117,9 +101,9 @@ Haszno Score: **71**/100
 
 ## Sonatus (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **70**
+- [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **68**
 
 ## Sysdig (1)
 

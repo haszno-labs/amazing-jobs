@@ -1,17 +1,10 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Ihro Transport &amp; Logistik s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
-- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
 
 ## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
 
@@ -4316,12 +4309,12 @@ Haszno Score: **65**/100
 
 ## Mancala Gaming s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Paralegal / Legal Specialist](https://haszno.com/hu/allasok/kulso/544383) – Praha · **75**
-- [Account Manager (Thailand/China/Philippines)](https://haszno.com/hu/allasok/kulso/543280) – Czechia · remote · **78**
+- [Account Manager (Thailand/China/Philippines)](https://haszno.com/hu/allasok/kulso/543280) – Czechia · remote · **75**
 - [Office IT Administrator / L1 IT Support Specialist](https://haszno.com/hu/allasok/kulso/542142) – Praha · **80**
-- [Promo Manager](https://haszno.com/hu/allasok/kulso/540879) – Praha · **84**
+- [Promo Manager](https://haszno.com/hu/allasok/kulso/540879) – Praha · **82**
 
 ## MANDÍK, a.s. (1)
 
@@ -6026,10 +6019,10 @@ Haszno Score: **57**/100
 
 ## mime digital (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **63**
-- [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **72**
+- [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **69**
 
 ## Mindrift (1)
 
@@ -10394,3 +10387,15 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **75**
+
+## Red Hat Czech s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**
+
+## REDAL AKTIV CZ s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **62**

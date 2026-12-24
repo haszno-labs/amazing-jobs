@@ -1,25 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,724 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
+3,711 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Star Information Systems (1)
-
-Haszno Score: **75**/100
-
-- [Sales Lead - Europe &amp; UK](https://haszno.com/hu/allasok/kulso/425806) – remote · **75**
-
-## Start To Finish Consulting GmbH (2)
-
-Haszno Score: **84**/100
-
-- [Media Buyer / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/480018) – remote · **84**
-- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/466891) – remote · **84**
 
 ## Startup Talents (24)
 
@@ -81,12 +68,6 @@ Haszno Score: **80**/100
 - [Talent Management Manager - USA, Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/406639) – remote · **79**
 - [Senior QA Engineer - Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/159622) – remote · **82**
 - [Senior Legal Counsel (EMEA)](https://haszno.com/hu/allasok/kulso/10554) – remote · **78**
-
-## Storyteller (1)
-
-Haszno Score: **70**/100
-
-- [Junior QA Engineer](https://haszno.com/hu/allasok/kulso/433331) – remote · **70**
 
 ## Strada (5)
 
@@ -648,12 +629,6 @@ Haszno Score: **73**/100
 
 - [Sales Director (ITS Sector)](https://haszno.com/hu/allasok/kulso/392012) – remote · **73**
 
-## Timefold (1)
-
-Haszno Score: **63**/100
-
-- [Senior Sales Development Representative (EMEA)](https://haszno.com/hu/allasok/kulso/168921) – remote · **63**
-
 ## Timeleft (2)
 
 Haszno Score: **74**/100
@@ -809,16 +784,15 @@ Haszno Score: **64**/100
 - [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **64**
 - [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **64**
 
-## TRM Labs (6)
+## TRM Labs (5)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76**
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **73**
 - [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **69**
 - [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **69**
 - [Senior / Staff Threat Intelligence Analyst, Hacks](https://haszno.com/hu/allasok/kulso/354382) – remote · **68**
-- [Customer Success Manager, Public Sector EMEA (French Speaking)](https://haszno.com/hu/allasok/kulso/324953) – remote · **66**
 
 ## TrueCommerce (1)
 
@@ -1026,10 +1000,11 @@ Haszno Score: **71**/100
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **71**
 
-## Valsoft Corporation (4)
+## Valsoft Corporation (5)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **85** · 🆕
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **74**
 - [Accountant (m/f/d), Germany focus - Remote (Europe)](https://haszno.com/hu/allasok/kulso/3492) – remote · **71**
 - [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/2372) – remote · **72**
@@ -1111,6 +1086,12 @@ Haszno Score: **80**/100
 - [Customer Success Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/2479) – remote · **76**
 - [Account Partner - Veeva Basics (Existing Customers)](https://haszno.com/hu/allasok/kulso/2208) – remote · **76**
 
+## Vega (1)
+
+Haszno Score: **73**/100
+
+- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **73** · 🆕
+
 ## Velixo (1)
 
 Haszno Score: **75**/100
@@ -1119,9 +1100,9 @@ Haszno Score: **75**/100
 
 ## Velsera (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **66**
+- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **69**
 
 ## Vencomatic Group (1)
 
@@ -1365,7 +1346,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **86**
+- [Junior Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/492572) – remote · **84**
 - [Senior Azure Security Consultant (all genders)](https://haszno.com/hu/allasok/kulso/489334) – remote · **84**
 - [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
@@ -1463,7 +1444,7 @@ Haszno Score: **76**/100
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/442789) – remote · **74**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **81**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
-- [English to Georgian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375018) – remote · **74**
+- [English to Georgian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375018) – remote · **71**
 - [English to Maltese Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368720) – remote · **76**
 - [English to Armenian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368718) – remote · **76**
 - [English to Kyrgyz Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368714) – remote · **76**
@@ -1722,12 +1703,6 @@ Haszno Score: **73**/100
 - [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **78**
 - [HR Business Partner (m/f/d) - Remote](https://haszno.com/hu/allasok/kulso/299864) – remote · **72**
 - [HR Business Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/299786) – remote · **68**
-
-## XION (1)
-
-Haszno Score: **65**/100
-
-- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/2784) – remote · **65**
 
 ## Xperteez Technology (7)
 

@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [AI / Agent Engineer](https://haszno.com/hu/allasok/kulso/655975) – UNIQA CZ – Brno, South Moravia, Czech Republic · **76** · 🆕
 - [ZKUŠEBNÍ TECHNIK / COP TECHNIK (m/ž)](https://haszno.com/hu/allasok/kulso/653470) – HOFMANN WIZARD s.r.o. – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **84** · 🆕
@@ -15,7 +15,6 @@
 - [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – ManpowerGroup s.r.o. – Plzeňský kraj · **82** · 🆕
 - [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – ManpowerGroup s.r.o. – Jihočeský kraj · **82** · 🆕
-- [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Solvertech – Zašová · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -4398,10 +4397,10 @@ Haszno Score: **72**/100
 
 ## CLEEVIO (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [AI Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/545515) – Praha · **63**
-- [Forward Deployed Product Manager](https://haszno.com/hu/allasok/kulso/544880) – Praha · **67**
+- [Forward Deployed Product Manager](https://haszno.com/hu/allasok/kulso/544880) – Praha · **63**
 
 ## CLIA s.r.o. (1)
 
@@ -5336,9 +5335,9 @@ Haszno Score: **65**/100
 
 ## Děti v obraze (1)
 
-Haszno Score: **54**/100
+Haszno Score: **50**/100
 
-- [Obchodník / obchodnice do mateřských škol \| Na provizi](https://haszno.com/hu/allasok/kulso/545246) – Praha · **54**
+- [Obchodník / obchodnice do mateřských škol \| Na provizi](https://haszno.com/hu/allasok/kulso/545246) – Praha · **50**
 
 ## Dětská psychiatrická nemocnice Opařany (6)
 
@@ -10618,9 +10617,9 @@ Haszno Score: **65**/100
 
 ## IDOP + MIDOM s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **75**
+- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **72**
 
 ## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
 
@@ -10666,3 +10665,10 @@ Haszno Score: **54**/100
 Haszno Score: **60**/100
 
 - [kuchař/kuchařka - specialista na autentickou mexickou kuchyni](https://haszno.com/hu/allasok/kulso/558896) – Turnov · **60**
+
+## Ihro Transport &amp; Logistik s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
+- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**

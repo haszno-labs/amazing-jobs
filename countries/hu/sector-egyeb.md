@@ -1,14 +1,13 @@
 # Other – Egyéb · Hungary – Magyarország
 
-115 open jobs · 67 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+117 open jobs · 69 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Grafton Recruitment – Budapest · **76** · 🆕
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **76** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -71,6 +70,12 @@ Haszno Score: **79**/100
 - [!Most Wanted!](https://haszno.com/hu/allasok/kulso/44107) – Budapest, Budapest, Magyarország · **76**
 - [Future Contract Projects](https://haszno.com/hu/allasok/kulso/44106) – Budapest, Budapest, Magyarország · **81**
 
+## Bluprintx (1)
+
+Haszno Score: **95**/100
+
+- [Adobe Workfront &amp; Workfront Fusion Contractor](https://haszno.com/hu/allasok/kulso/658131) – Budapest, Hungary · remote · **95**
+
 ## BMW Group (1)
 
 Haszno Score: **75**/100
@@ -81,7 +86,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **76** · 🆕
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **76**
 
 ## Bosch (1)
 
@@ -124,6 +129,12 @@ Haszno Score: **62**/100
 Haszno Score: **67**/100
 
 - [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **67**
+
+## Darwin Recruitment (1)
+
+Haszno Score: **76**/100
+
+- [MES/Ignition (Polish) - Hungary](https://haszno.com/hu/allasok/kulso/658074) – Budapest · remote · **76**
 
 ## Decathlon (2)
 
@@ -249,9 +260,9 @@ Haszno Score: **69**/100
 
 ## Klinikum Oldenburg gGmbH (1)
 
-Haszno Score: **55**/100
+Haszno Score: **50**/100
 
-- [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **55**
+- [Professur „Gynäkologie und Geburtshilfe“ (W3)](https://haszno.com/hu/allasok/kulso/538699) – Hungary · **50**
 
 ## Komfort Bazis Kft. (1)
 
@@ -377,9 +388,9 @@ Haszno Score: **70**/100
 
 ## Rudi Transport Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **80**
+- [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **75**
 
 ## Semmelweis University (1)
 

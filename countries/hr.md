@@ -1,14 +1,8 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 73/100
+10 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## BYD North America (1)
-
-Haszno Score: **68**/100
-
-- [Campaign and Event Specialist CRO](https://haszno.com/hu/allasok/kulso/439644) – Croatia · **68**
 
 ## EverAI (1)
 
@@ -36,9 +30,9 @@ Haszno Score: **77**/100
 
 ## Newfire Global Partners (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **73**
+- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **68**
 
 ## Productive Playhouse (1)
 
@@ -61,6 +55,6 @@ Haszno Score: **68**/100
 
 ## Zscaler (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Senior Technical Writer](https://haszno.com/hu/allasok/kulso/491718) – Croatia · remote · **83**
+- [Senior Technical Writer](https://haszno.com/hu/allasok/kulso/491718) – Croatia · remote · **81**

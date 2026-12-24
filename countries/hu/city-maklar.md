@@ -1,12 +1,8 @@
 # Maklár · Hungary – Magyarország
 
-18 open jobs · 3 companies · Haszno Score 88/100 · 🆕 1 new in 24 h
+18 open jobs · 3 companies · Haszno Score 88/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – wherewework Jobs – Maklár · **82** · 🆕
 
 ## Bosch (15)
 
@@ -39,4 +35,4 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **82** · 🆕
+- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **82**

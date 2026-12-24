@@ -2417,10 +2417,11 @@ Haszno Score: **58**/100
 
 - [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **58**
 
-## SUPER ZOO (2)
+## SUPER ZOO (3)
 
 Haszno Score: **67**/100
 
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **68** · 🆕
 - [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **66**
 - [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **68**
 
@@ -5181,10 +5182,12 @@ Haszno Score: **79**/100
 
 - [Správca bytových domov – Bratislava](https://haszno.com/hu/allasok/kulso/651029) – Trebišovská 3, Bratislava · **79**
 
-## VSE (11)
+## VSE (13)
 
 Haszno Score: **70**/100
 
+- [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – Košice · **74** · 🆕
+- [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – Košice · **74** · 🆕
 - [Technický dozor investora - VN/NN (m/ž)](https://haszno.com/hu/allasok/kulso/588268) – Košice · **69**
 - [Vedúci tímu dátových technológií (m/ž) – Bratislava](https://haszno.com/hu/allasok/kulso/576459) – Bratislava · **71**
 - [Vedúci tímu dátových technológií (m/ž) – Košice](https://haszno.com/hu/allasok/kulso/576458) – Mlynská 837/31, Košice · **71**

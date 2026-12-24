@@ -1,12 +1,8 @@
 # Szolnok · Hungary – Magyarország
 
-31 open jobs · 25 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+31 open jobs · 25 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Lpp Hungary Kft. – Szolnok · **85** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -59,15 +55,15 @@ Haszno Score: **78**/100
 
 ## Lospiti Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **71**
 
 ## Lpp Hungary Kft. (1)
 
 Haszno Score: **85**/100
 
-- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **85** · 🆕
+- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **85**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -154,9 +150,9 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **72**
+- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **70**
 
 ## World Express Freight Kft. (1)
 

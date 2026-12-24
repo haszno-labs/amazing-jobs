@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 28 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+39 open jobs · 28 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,9 +81,9 @@ Haszno Score: **78**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **83**
+- [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **81**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -99,9 +99,9 @@ Haszno Score: **75**/100
 
 ## Michelin Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **73**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **71**
 
 ## Minczer Laszlo Ferenc (1)
 
@@ -141,10 +141,10 @@ Haszno Score: **76**/100
 
 ## Opus Titasz Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/491005) – Nyíregyháza · **83**
-- [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **83**
+- [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/491005) – Nyíregyháza · **81**
+- [Üzemeltetési támogató](https://haszno.com/hu/allasok/kulso/491004) – Nyíregyháza · **81**
 
 ## Raiffeisen Bank Zrt. (5)
 
@@ -164,9 +164,9 @@ Haszno Score: **80**/100
 
 ## Stettin Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Projektvezető](https://haszno.com/hu/allasok/kulso/491002) – Nyíregyháza · **78**
+- [Projektvezető](https://haszno.com/hu/allasok/kulso/491002) – Nyíregyháza · **76**
 
 ## Tpa Hu Kft. (1)
 

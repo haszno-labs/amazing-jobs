@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,984 open jobs · 1,201 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+1,980 open jobs · 1,199 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2306,14 +2306,6 @@ Haszno Score: **79**/100
 
 - [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **82**
 - [Affiliate Manager (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/455572) – Serbia · remote · **75**
-
-## Evotym (3)
-
-Haszno Score: **70**/100
-
-- [Technical Support Engineer (B2B Fintech / Payments)](https://haszno.com/hu/allasok/kulso/439651) – Serbia · **70**
-- [Automation Manager](https://haszno.com/hu/allasok/kulso/439567) – Serbia · **70**
-- [Fraud Prevention Officer (Card Acquiring)](https://haszno.com/hu/allasok/kulso/439511) – Serbia · **70**
 
 ## Evropa Lek Pharma d.o.o. (2)
 
@@ -5128,12 +5120,6 @@ Haszno Score: **60**/100
 Haszno Score: **57**/100
 
 - [Samostalni knjigovođa](https://haszno.com/hu/allasok/kulso/546629) – Novi Sad · **57**
-
-## Panda Drum (1)
-
-Haszno Score: **68**/100
-
-- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/439654) – Serbia · **68**
 
 ## Pansport d.o.o. (1)
 

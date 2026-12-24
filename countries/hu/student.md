@@ -1,19 +1,16 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-548 open jobs · 122 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+550 open jobs · 123 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
 - [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Furge Diak Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – MŰISZ Iskolaszövetkezet – Szigetszentmiklós · **85** · 🆕
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
-- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Job Force Iskolaszövetkezet – Veszprém · **81** · 🆕
-- [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Job Force Iskolaszövetkezet – Pápa · **81** · 🆕
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Furge Diak Iskolaszövetkezet – Jaszarokszallas · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -48,9 +45,9 @@ Haszno Score: **78**/100
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [KONYHAI KISEGÍTŐ](https://haszno.com/hu/allasok/kulso/537781) – Hungary · **77**
+- [KONYHAI KISEGÍTŐ](https://haszno.com/hu/allasok/kulso/537781) – Hungary · **72**
 
 ## Bács-Kiskun Megyei Kormányhivatal (1)
 
@@ -278,10 +275,10 @@ Haszno Score: **77**/100
 
 ## Envirotis Holding Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **78**
-- [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **86**
+- [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **81**
 
 ## Erste Group Bank (2)
 
@@ -353,7 +350,7 @@ Haszno Score: **81**/100
 
 - [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **85**
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85** · 🆕
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Jaszarokszallas · **85** · 🆕
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Jaszarokszallas · **85**
 - [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Debrecen · **85** · 🆕
 - [Beszerzési gyakornok (olasz nyelvtudással)](https://haszno.com/hu/allasok/kulso/589161) – Budapest · **85**
 - [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **78**
@@ -361,7 +358,7 @@ Haszno Score: **81**/100
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/499309) – Budapest · **80**
 - [HR toborzási gyakornok](https://haszno.com/hu/allasok/kulso/499308) – Budapest · **80**
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/491000) – Petnehaza · **80**
-- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/490938) – Jaszarokszallas · **80**
+- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/490938) – Jaszarokszallas · **78**
 - [HR Support Intern (French speaking)](https://haszno.com/hu/allasok/kulso/475699) – Budapest · **78**
 - [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **78**
 - [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/450778) – Kecskemét · **78**
@@ -445,8 +442,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **81** · 🆕
-- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **81** · 🆕
+- [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **81**
+- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **81**
 - [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **68**
 
 ## Joker Karrier Iskolaszövetkezet (1)
@@ -547,7 +544,7 @@ Haszno Score: **82**/100
 - [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **82**
 - [Culture &amp; Engagement vezető](https://haszno.com/hu/allasok/kulso/575331) – Budapest · **84**
 - [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **84**
-- [Raktári dolgozó - Göngyöleg terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/523529) – Hungary · **76**
+- [Raktári dolgozó - Göngyöleg terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/523529) – Hungary · **71**
 - [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **84**
 - [Bolti dolgozó - Hajdúszoboszló, Dózsa György út 62. (6,4 órás munkarend)](https://haszno.com/hu/allasok/kulso/497707) – Hajdúszoboszló · **77**
 - [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **77**
@@ -640,7 +637,7 @@ Haszno Score: **86**/100
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/548155) – Budapest · **90**
 - [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **84**
 - [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **92**
-- [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **80**
+- [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **75**
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **83**
 - [Számviteli kiemelt szakértő](https://haszno.com/hu/allasok/kulso/474168) – Hungary · **75**
 - [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **77**
@@ -987,7 +984,7 @@ Haszno Score: **80**/100
 - [Gyakornok \| PT-2 Központi Bemi Raktár és Szerszámélező \| Technikai Szolgáltatások](https://haszno.com/hu/allasok/kulso/500510) – Hungary · **77**
 - [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **75**
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/500508) – Hungary · **75**
-- [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **80**
+- [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **75**
 - [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **73**
 - [Raktári szemléző - Diákmunka](https://haszno.com/hu/allasok/kulso/475861) – Maglod · **81**
@@ -1129,8 +1126,8 @@ Haszno Score: **77**/100
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **85**
 - [Élménypark műszakvezető - Diákmunka](https://haszno.com/hu/allasok/kulso/601432) – Hungary · **77**
 - [Recepciós, játék irányító - Diákmunka](https://haszno.com/hu/allasok/kulso/601412) – Hungary · **77**
-- [Éttermi munkatárs hamburgeres gyorsétteremben – Móricz Zsigmond körtér - Diákmunka](https://haszno.com/hu/allasok/kulso/499418) – Hungary · **72**
-- [Éttermi munkatárs hamburgeres gyorsétteremben – Csepel - Diákmunka](https://haszno.com/hu/allasok/kulso/499417) – Hungary · **80**
+- [Éttermi munkatárs hamburgeres gyorsétteremben – Móricz Zsigmond körtér - Diákmunka](https://haszno.com/hu/allasok/kulso/499418) – Hungary · **70**
+- [Éttermi munkatárs hamburgeres gyorsétteremben – Csepel - Diákmunka](https://haszno.com/hu/allasok/kulso/499417) – Hungary · **78**
 - [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/499405) – Hungary · **72**
 - [Recruiter gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/475786) – Budapest · **78**
 
@@ -1159,6 +1156,13 @@ Haszno Score: **85**/100
 Haszno Score: **83**/100
 
 - [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **83**
+
+## Volga Partners (2)
+
+Haszno Score: **79**/100
+
+- [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **80**
+- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **78**
 
 ## WHC Diák Iskolaszövetkezet (2)
 

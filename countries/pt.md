@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-53 open jobs · 39 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+51 open jobs · 38 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -130,13 +130,6 @@ Haszno Score: **73**/100
 
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
-
-## Evotym (2)
-
-Haszno Score: **70**/100
-
-- [Sales Manager (Crypto Payments)](https://haszno.com/hu/allasok/kulso/439626) – Portugal · **70**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/439547) – Portugal · **70**
 
 ## FARFETCH (1)
 

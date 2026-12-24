@@ -1,14 +1,12 @@
 # Tatabánya · Hungary – Magyarország
 
-22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – KEYENCE CORPORATION – Tatabánya · **78** · 🆕
-- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Vertes Ker Kft. – Tatabánya · **83** · 🆕
-- [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Vertes Ker Kft. – Tatabánya · **83** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -120,9 +118,9 @@ Haszno Score: **78**/100
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Területi értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/490952) – Tatabánya · **81**
+- [Területi értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/490952) – Tatabánya · **79**
 
 ## Versigent (1)
 
@@ -134,5 +132,5 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Tatabánya · **83** · 🆕
-- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Tatabánya · **83** · 🆕
+- [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Tatabánya · **83**
+- [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Tatabánya · **83**

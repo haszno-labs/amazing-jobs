@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Cabtec Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **76**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **74**
 
 ## Interspar (1)
 

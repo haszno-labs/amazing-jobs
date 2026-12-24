@@ -1,10 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,486 open jobs · 2,077 companies · Haszno Score 73/100
+4,487 open jobs · 2,077 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mestský úrad Veľký Šariš (1)
+
+Haszno Score: **69**/100
+
+- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **69**
 
 ## METICON, a.s. (1)
 
@@ -5711,10 +5717,11 @@ Haszno Score: **79**/100
 
 - [Správca bytových domov – Bratislava](https://haszno.com/hu/allasok/kulso/651029) – Trebišovská 3, Bratislava · **79**
 
-## VSE (9)
+## VSE (10)
 
 Haszno Score: **70**/100
 
+- [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – Košice · **74** · 🆕
 - [Technický dozor investora - VN/NN (m/ž)](https://haszno.com/hu/allasok/kulso/588268) – Košice · **69**
 - [Vedúci tímu dátových technológií (m/ž) – Bratislava](https://haszno.com/hu/allasok/kulso/576459) – Bratislava · **71**
 - [Vedúci tímu dátových technológií (m/ž) – Košice](https://haszno.com/hu/allasok/kulso/576458) – Mlynská 837/31, Košice · **71**

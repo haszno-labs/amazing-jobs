@@ -6026,10 +6026,11 @@ Haszno Score: **67**/100
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **63**
 - [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
 
-## Lenovo (Slovakia) s.r.o. (9)
+## Lenovo (Slovakia) s.r.o. (10)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Bratislava · **84** · 🆕
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/633558) – Bratislava · **82**
 - [LGFS Sales Support Specialist](https://haszno.com/hu/allasok/kulso/594823) – Bratislava · **73**
 - [Program Management Intern](https://haszno.com/hu/allasok/kulso/594607) – Bratislava · **79**

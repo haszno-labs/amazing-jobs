@@ -1,12 +1,8 @@
 # Thailand – Thaiföld
 
-17 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+17 open jobs · 13 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Strada Inc. – Thailand · **78** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -68,9 +64,9 @@ Haszno Score: **70**/100
 
 ## Rippling (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **70**
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **65**
 
 ## RWS Group (1)
 
@@ -82,7 +78,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **78** · 🆕
+- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **78**
 
 ## Welo Global (1)
 

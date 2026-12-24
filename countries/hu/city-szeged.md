@@ -194,9 +194,9 @@ Haszno Score: **80**/100
 
 ## Sherry Tavasz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **78**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **75**
 
 ## Sole Mizo Zrt. (1)
 

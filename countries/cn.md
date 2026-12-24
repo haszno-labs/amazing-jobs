@@ -1,15 +1,15 @@
 # China – Kína
 
-41 open jobs · 33 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+43 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Airbnb – Beijing, China · **74** · 🆕
+- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – Syneos Health India Private Limited – China · **88** · 🆕
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – TCL.Online Services Incorporated – Wuhan, Hubei, China · **69** · 🆕
-- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – RMG Talent – China · **80** · 🆕
 
 ## ABB (1)
 
@@ -35,6 +35,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77**
+
+## Airbnb (1)
+
+Haszno Score: **74**/100
+
+- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **74** · 🆕
 
 ## Amgen (2)
 
@@ -133,9 +139,9 @@ Haszno Score: **58**/100
 
 ## Hudl (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/491946) – China · remote · **71**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/491946) – China · remote · **69**
 
 ## Orange Connex (1)
 
@@ -159,7 +165,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **80** · 🆕
+- [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **80**
 
 ## STEMCELL Technologies Inc. (1)
 
@@ -167,11 +173,17 @@ Haszno Score: **78**/100
 
 - [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **78**
 
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **88**/100
+
+- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88** · 🆕
+
 ## TCL.Online Services Incorporated (1)
 
 Haszno Score: **69**/100
 
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – Wuhan, Hubei, China · **69** · 🆕
+- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – Wuhan, Hubei, China · **69**
 
 ## Traveloka (1)
 

@@ -1,10 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,486 open jobs · 2,077 companies · Haszno Score 73/100
+4,487 open jobs · 2,077 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – VSE – Košice · **74** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -8364,9 +8368,3 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **67**
-
-## Mestský úrad Veľký Šariš (1)
-
-Haszno Score: **69**/100
-
-- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **69**

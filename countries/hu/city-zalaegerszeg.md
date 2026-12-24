@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-31 open jobs · 19 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+31 open jobs · 19 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,9 +70,9 @@ Haszno Score: **88**/100
 
 ## Pernix Pharma Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **73**
+- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **71**
 
 ## Praktiker (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **78**/100
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **76**
+- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **74**
 
 ## Rheinmetall (8)
 
@@ -93,7 +93,7 @@ Haszno Score: **76**/100
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80** · 🆕
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80** · 🆕
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80** · 🆕
-- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **80**
+- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **78**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **75**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **75**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **75**
@@ -107,9 +107,9 @@ Haszno Score: **81**/100
 
 ## Trend Phone Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **73**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **71**
 
 ## Trenkwalder (3)
 

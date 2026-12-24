@@ -1,8 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-174 open jobs · 122 companies · Haszno Score 73/100
+175 open jobs · 123 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – SUPER ZOO – Banská Bystrica · **68** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -651,6 +655,12 @@ Haszno Score: **66**/100
 Haszno Score: **77**/100
 
 - [Lekár na oddelení funkčnej diagnostiky](https://haszno.com/hu/allasok/kulso/554655) – Cesta k nemocnici, Banská Bystrica · **77**
+
+## SUPER ZOO (1)
+
+Haszno Score: **68**/100
+
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **68** · 🆕
 
 ## Tatra banka, a.s. (2)
 

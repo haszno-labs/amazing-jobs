@@ -1,8 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-505 open jobs · 240 companies · Haszno Score 74/100
+507 open jobs · 240 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – VSE – Košice · **74** · 🆕
+- [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – VSE – Košice · **74** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -1604,10 +1609,12 @@ Haszno Score: **75**/100
 
 - [Florista/ka, aranžér/ka](https://haszno.com/hu/allasok/kulso/587767) – Košice · **75**
 
-## VSE (7)
+## VSE (9)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – Košice · **74** · 🆕
+- [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – Košice · **74** · 🆕
 - [Technický dozor investora - VN/NN (m/ž)](https://haszno.com/hu/allasok/kulso/588268) – Košice · **69**
 - [Vedúci tímu dátových technológií (m/ž) – Košice](https://haszno.com/hu/allasok/kulso/576458) – Mlynská 837/31, Košice · **71**
 - [Vedúci tímu AI (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/574743) – Košice · **69**

@@ -28,9 +28,9 @@ Haszno Score: **80**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **70**
+- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **68**
 
 ## Kfc (1)
 

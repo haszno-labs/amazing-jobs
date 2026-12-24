@@ -1,8 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-456 open jobs · 239 companies · Haszno Score 75/100
+457 open jobs · 239 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – SUPER ZOO – Banská Bystrica · **68** · 🆕
 
 ## 1.day s.r.o. (3)
 
@@ -1383,10 +1387,11 @@ Haszno Score: **77**/100
 
 - [Senior Business Development Manager (Defence)](https://haszno.com/hu/allasok/kulso/576561) – Slovakia · remote · **77**
 
-## SUPER ZOO (2)
+## SUPER ZOO (3)
 
 Haszno Score: **67**/100
 
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **68** · 🆕
 - [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **66**
 - [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **68**
 

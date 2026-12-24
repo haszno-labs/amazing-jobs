@@ -1,19 +1,18 @@
 # Türkiye – Törökország
 
-14 open jobs · 9 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+14 open jobs · 9 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Simplyright GmbH – Turkey · **83** · 🆕
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Bentego – Istanbul, Türkiye · remote · **73** · 🆕
 
 ## Bentego (1)
 
 Haszno Score: **73**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **73** · 🆕
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/637761) – Istanbul, Türkiye · remote · **73**
 
 ## Concentrix (1)
 

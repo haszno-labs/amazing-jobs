@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T10:53:22.670Z</updated>
+  <updated>2026-12-24T14:11:33.834Z</updated>
+  <entry>
+    <title>Consultor/a Senior de Negocio (Teletrabajo) – Grupo NS</title>
+    <id>https://haszno.com/hu/allasok/kulso/657521</id>
+    <link href="https://haszno.com/hu/allasok/kulso/657521"/>
+    <published>2026-12-24T12:31:09.000Z</published>
+    <updated>2026-12-24T12:31:09.000Z</updated>
+    <summary>Spain · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Forward Deployed Engineer, AI &amp; Automation - EMEA Urology – Boston Scientific</title>
     <id>https://haszno.com/hu/allasok/kulso/653399</id>
@@ -37,6 +45,14 @@
     <published>2026-12-24T00:59:39.000Z</published>
     <updated>2026-12-24T00:59:39.000Z</updated>
     <summary>Spain · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Waiters and Waitresses | Palma de Mallorca (Seasonal) – Palma Management S.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/658162</id>
+    <link href="https://haszno.com/hu/allasok/kulso/658162"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>MEGA PARK II, Carretera Arenal, 52, Palma, Spain · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>#6 - NYB - Infrastructure SME – Manbau</title>
@@ -389,21 +405,5 @@
     <published>2026-12-21T00:00:00.000Z</published>
     <updated>2026-12-21T00:00:00.000Z</updated>
     <summary>Vigo, Galicia, Spain · Haszno Score 67/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer - Machine Learning LLM – Client Server</title>
-    <id>https://haszno.com/hu/allasok/kulso/625001</id>
-    <link href="https://haszno.com/hu/allasok/kulso/625001"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Humanes de Madrid, Community of Madrid, Spain · remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer - Machine Learning LLM – Client Server</title>
-    <id>https://haszno.com/hu/allasok/kulso/613218</id>
-    <link href="https://haszno.com/hu/allasok/kulso/613218"/>
-    <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-23T01:44:33.277Z</updated>
-    <summary>Madrid, Community of Madrid, Spain · remote · Haszno Score 76/100</summary>
   </entry>
 </feed>

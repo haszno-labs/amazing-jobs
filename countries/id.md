@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-16 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+15 open jobs · 13 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,12 +50,6 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80** · 🆕
-
-## PT Otto Menara Globalindo (1)
-
-Haszno Score: **65**/100
-
-- [Sales Executive (Palembang)](https://haszno.com/hu/allasok/kulso/439557) – Indonesia · **65**
 
 ## PT.Bina Kompetisi Indonesia (1)
 

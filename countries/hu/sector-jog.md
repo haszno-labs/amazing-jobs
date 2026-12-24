@@ -117,9 +117,9 @@ Haszno Score: **73**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **81**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **79**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 
@@ -159,9 +159,9 @@ Haszno Score: **66**/100
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **81**
+- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **79**
 
 ## L'Oréal (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **70**/100
 
 ## Magyar Allami Operahaz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **70**
+- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **67**
 
 ## Magyar Kozut Nonprofit Zrt. (2)
 

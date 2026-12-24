@@ -1,19 +1,18 @@
 # Ireland – Írország
 
-47 open jobs · 32 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+47 open jobs · 32 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – AlertMedia – Ireland · remote · **80** · 🆕
-- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – 8 West Consulting – Ireland · **70** · 🆕
 
 ## 8 West Consulting (1)
 
 Haszno Score: **70**/100
 
-- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **70** · 🆕
+- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **70**
 
 ## Ajax Systems (1)
 

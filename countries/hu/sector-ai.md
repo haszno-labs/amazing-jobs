@@ -79,7 +79,7 @@ Haszno Score: **65**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
 
-## Ewor (1)
+## EWOR (1)
 
 Haszno Score: **89**/100
 

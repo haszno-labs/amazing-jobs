@@ -1,14 +1,13 @@
 # Marketing · Hungary – Magyarország
 
-191 open jobs · 121 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+193 open jobs · 122 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
 - [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Horvath – Jozsef · **70** · 🆕
-- [Visual Merchandise Budapest – WestEnd store](https://haszno.com/hu/allasok/kulso/650827) – MANGO – Budapest · **73** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -157,12 +156,13 @@ Haszno Score: **70**/100
 
 - [Medical Marketing &amp; Administrative Assistant](https://haszno.com/hu/allasok/kulso/178411) – Budapest · **70**
 
-## DEPT® (14)
+## DEPT® (15)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **88**
-- [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **90**
+- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **78**
+- [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **84**
+- [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **86**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **95**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602996) – Budapest · **84**
 - [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **86**
@@ -238,7 +238,7 @@ Haszno Score: **78**/100
 
 ## Formlabs (14)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/648567) – Budapest, Hungary · **94**
 - [Senior Event Marketing Specialist](https://haszno.com/hu/allasok/kulso/648555) – Budapest, Hungary · **92**
@@ -247,7 +247,7 @@ Haszno Score: **87**/100
 - [Event Marketing Manager](https://haszno.com/hu/allasok/kulso/648546) – Budapest, Hungary · **94**
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/633714) – Budapest · **85**
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Budapest, Hungary · **98**
-- [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **96**
+- [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **93**
 - [Digital Community &amp; Growth Specialist](https://haszno.com/hu/allasok/kulso/191154) – Budapest, Hungary · **84**
 - [Trade Show Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44043) – Budapest, Hungary · **75**
 - [Social Media and Community Operations Specialist](https://haszno.com/hu/allasok/kulso/44035) – Budapest, Hungary · **80**
@@ -448,7 +448,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Visual Merchandise Budapest – WestEnd store](https://haszno.com/hu/allasok/kulso/650827) – Budapest · **73** · 🆕
+- [Visual Merchandise Budapest – WestEnd store](https://haszno.com/hu/allasok/kulso/650827) – Budapest · **73**
 
 ## MarketFully (1)
 
@@ -787,6 +787,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Marketing és értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/349623) – Budapest · **75**
+
+## WP Media (1)
+
+Haszno Score: **75**/100
+
+- [Copywriter](https://haszno.com/hu/allasok/kulso/657113) – Budapest · remote · **75**
 
 ## Xeropan (1)
 

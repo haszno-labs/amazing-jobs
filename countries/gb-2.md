@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,492 open jobs · 1,038 companies · Haszno Score 77/100 · 🆕 73 new in 24 h
+4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -424,10 +424,10 @@ Haszno Score: **84**/100
 
 ## Rithum (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **80**
-- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **78**
+- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **76**
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/393212) – United Kingdom · remote · **73**
 
 ## Ritz Recruitment Ltd (2)
@@ -626,17 +626,20 @@ Haszno Score: **77**/100
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/612394) – London · **76**
 - [Principal Architect (Salesforce) - Enterprise level](https://haszno.com/hu/allasok/kulso/611996) – London · **76**
 
-## Samsara (8)
+## Samsara (11)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **80**
-- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **78**
-- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **78**
-- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **80**
-- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **78**
-- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **78**
-- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **76**
+- [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77** · 🆕
+- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77** · 🆕
+- [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **77** · 🆕
+- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **78**
+- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **76**
+- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **76**
+- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **78**
+- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **76**
+- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **76**
+- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **74**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/455567) – United Kingdom · remote · **73**
 
 ## Sanderson (2)
@@ -1172,6 +1175,12 @@ Haszno Score: **75**/100
 
 - [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **75**
 
+## Sweetcarolinatravels (1)
+
+Haszno Score: **73**/100
+
+- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **73** · 🆕
+
 ## Swoogo (1)
 
 Haszno Score: **70**/100
@@ -1349,7 +1358,7 @@ Haszno Score: **81**/100
 Haszno Score: **88**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **93**
+- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **91**
 - [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **81**
 
 ## Teya (1)
@@ -1390,10 +1399,11 @@ Haszno Score: **65**/100
 
 - [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **65**
 
-## The Ardonagh Group (1)
+## The Ardonagh Group (2)
 
 Haszno Score: **75**/100
 
+- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **75** · 🆕
 - [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **75**
 
 ## The Automobile Association (3)
@@ -1926,7 +1936,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **77** · 🆕
+- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **77**
 
 ## TXP Technology x People (1)
 
@@ -2435,9 +2445,9 @@ Haszno Score: **69**/100
 
 ## Workera AI (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **64**
+- [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **67**
 
 ## Workstreet (1)
 

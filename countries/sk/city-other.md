@@ -2513,7 +2513,7 @@
 
 ## Slatina (Olt) (1)
 
-- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – ADECCO RESURSE UMANE SRL – Slatina (Olt) · **84**
+- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – ADECCO RESURSE UMANE SRL – Slatina (Olt) · **82**
 
 ## Sliač (1)
 

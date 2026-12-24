@@ -1,8 +1,12 @@
 # Belgium
 
-212 open jobs · 33 companies · Haszno Score 73/100
+213 open jobs · 34 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – EMW, Inc. – Belgium · **78** · 🆕
 
 ## AB InBev (11)
 
@@ -121,6 +125,12 @@ Haszno Score: **73**/100
 - [Product Manager Grid Flex Investment](https://haszno.com/hu/allasok/kulso/549465) – Belgia · **74**
 - [Senior Designer Protection, Automation &amp; Control](https://haszno.com/hu/allasok/kulso/549464) – Belgia · **74**
 - [Asset Manager Substations &amp; GridFlex Coordinator](https://haszno.com/hu/allasok/kulso/543028) – Belgia · **74**
+
+## EMW, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **78** · 🆕
 
 ## Esko (1)
 

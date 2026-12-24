@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T12:11:44.834Z</updated>
+  <updated>2026-12-24T14:11:33.834Z</updated>
   <entry>
     <title>Clinical Trial Associate – ICON</title>
     <id>https://haszno.com/hu/allasok/kulso/652710</id>
@@ -351,22 +351,6 @@
     <summary>Portugal · Haszno Score 81/100</summary>
   </entry>
   <entry>
-    <title>Data Engineer – Evotym</title>
-    <id>https://haszno.com/hu/allasok/kulso/439547</id>
-    <link href="https://haszno.com/hu/allasok/kulso/439547"/>
-    <published>2026-12-14T12:43:26.000Z</published>
-    <updated>2026-12-14T12:43:26.000Z</updated>
-    <summary>Portugal · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Sales Manager (Crypto Payments) – Evotym</title>
-    <id>https://haszno.com/hu/allasok/kulso/439626</id>
-    <link href="https://haszno.com/hu/allasok/kulso/439626"/>
-    <published>2026-12-14T11:46:29.000Z</published>
-    <updated>2026-12-14T11:46:29.000Z</updated>
-    <summary>Portugal · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
     <title>Land Management Specialist – EDP S.A.</title>
     <id>https://haszno.com/hu/allasok/kulso/557720</id>
     <link href="https://haszno.com/hu/allasok/kulso/557720"/>
@@ -405,5 +389,21 @@
     <published>2026-12-11T12:57:43.000Z</published>
     <updated>2026-12-11T12:57:43.000Z</updated>
     <summary>Portugal · Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>Gestor de Melhoria Contínua &amp; Go-To-Market Técnica – NOS</title>
+    <id>https://haszno.com/hu/allasok/kulso/622076</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622076"/>
+    <published>2026-12-02T01:25:34.000Z</published>
+    <updated>2026-12-02T01:25:34.000Z</updated>
+    <summary>Portugalia · Haszno Score 64/100</summary>
+  </entry>
+  <entry>
+    <title>EDP Professional Internship_Subestações-Engenharia Norte – EDP S.A.</title>
+    <id>https://haszno.com/hu/allasok/kulso/622120</id>
+    <link href="https://haszno.com/hu/allasok/kulso/622120"/>
+    <published>2026-12-01T19:55:56.000Z</published>
+    <updated>2026-12-01T19:55:56.000Z</updated>
+    <summary>Portugalia · Haszno Score 69/100</summary>
   </entry>
 </feed>

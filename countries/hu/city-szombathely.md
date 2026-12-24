@@ -22,9 +22,9 @@ Haszno Score: **75**/100
 
 ## Domofire Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gyártás technikus](https://haszno.com/hu/allasok/kulso/491028) – Szombathely · **73**
+- [Gyártás technikus](https://haszno.com/hu/allasok/kulso/491028) – Szombathely · **71**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 

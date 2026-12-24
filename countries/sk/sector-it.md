@@ -1,8 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-516 open jobs · 233 companies · Haszno Score 73/100
+516 open jobs · 234 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – VSE – Košice · **74** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -31,9 +35,9 @@ Haszno Score: **80**/100
 
 ## ADECCO RESURSE UMANE SRL (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – Slatina (Olt) · **84**
+- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – Slatina (Olt) · **82**
 
 ## Aduco, s. r. o. (1)
 
@@ -366,12 +370,11 @@ Haszno Score: **80**/100
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
 
-## Deutsche Telekom IT Solutions Slovakia (2)
+## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
 - [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **65**
-- [Industrial AI Cloud DevOps Engineer (Senior) + Sign on Bonus 3000 eur (m/f/d)](https://haszno.com/hu/allasok/kulso/437126) – Slovakia · remote · **75**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
 
@@ -1614,6 +1617,12 @@ Haszno Score: **81**/100
 - [Cloud inžinier so zameraním na AWS Landing Zone/Networking - m/ž](https://haszno.com/hu/allasok/kulso/553561) – Slovakia · remote · **82**
 - [Senior OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/553435) – Slovakia · remote · **82**
 - [Expert OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/552750) – Slovakia · remote · **84**
+
+## VSE (1)
+
+Haszno Score: **74**/100
+
+- [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – Košice · **74** · 🆕
 
 ## Všeobecná zdravotná poisťovňa, a. s. (1)
 

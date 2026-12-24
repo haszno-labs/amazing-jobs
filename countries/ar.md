@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-52 open jobs · 34 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **73** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – R/GA – Argentina · remote · **76** · 🆕
 - [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Enterprise Management Solutions, Inc. – Argentina · **78** · 🆕
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Pomelo – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
@@ -196,6 +197,12 @@ Haszno Score: **63**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
 
+## Sweetcarolinatravels (1)
+
+Haszno Score: **73**/100
+
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **73** · 🆕
+
 ## The Ward Law Group (1)
 
 Haszno Score: **73**/100
@@ -230,6 +237,6 @@ Haszno Score: **56**/100
 
 ## Youtooz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **73**
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **68**

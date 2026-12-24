@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T07:11:32.319Z</updated>
+  <updated>2026-12-24T14:11:33.834Z</updated>
+  <entry>
+    <title>Senior Agentic AI Reliability Engineer – Description Ciklum</title>
+    <id>https://haszno.com/hu/allasok/kulso/657436</id>
+    <link href="https://haszno.com/hu/allasok/kulso/657436"/>
+    <published>2026-12-24T12:52:57.000Z</published>
+    <updated>2026-12-24T12:52:57.000Z</updated>
+    <summary>Poland · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Product Owner – RubyPlay</title>
+    <id>https://haszno.com/hu/allasok/kulso/657495</id>
+    <link href="https://haszno.com/hu/allasok/kulso/657495"/>
+    <published>2026-12-24T12:37:17.000Z</published>
+    <updated>2026-12-24T12:37:17.000Z</updated>
+    <summary>Poland · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>Operations Process Leader – Allegro</title>
     <id>https://haszno.com/hu/allasok/kulso/652312</id>
@@ -389,21 +405,5 @@
     <published>2026-12-22T23:59:14.000Z</published>
     <updated>2026-12-22T23:59:14.000Z</updated>
     <summary>Poland · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>iOS Developer (Mid) – Digital Forms</title>
-    <id>https://haszno.com/hu/allasok/kulso/627017</id>
-    <link href="https://haszno.com/hu/allasok/kulso/627017"/>
-    <published>2026-12-22T22:52:59.000Z</published>
-    <updated>2026-12-22T22:52:59.000Z</updated>
-    <summary>Poland · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Business Analyst – Knowit Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/622344</id>
-    <link href="https://haszno.com/hu/allasok/kulso/622344"/>
-    <published>2026-12-22T16:57:14.000Z</published>
-    <updated>2026-12-22T16:57:14.000Z</updated>
-    <summary>Poland · Haszno Score 75/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-155 open jobs · 51 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,10 +60,10 @@ Haszno Score: **75**/100
 
 ## Chainguard (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **77**
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **77**
+- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **72**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **80**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **82**
 
@@ -132,12 +132,6 @@ Haszno Score: **74**/100
 - [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/606079) – Holandsko · **76**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **71**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **71**
-
-## Forta (1)
-
-Haszno Score: **65**/100
-
-- [Online GZ-Psycholoog](https://haszno.com/hu/allasok/kulso/439554) – Netherlands · **65**
 
 ## GitLab (6)
 
@@ -415,7 +409,7 @@ Haszno Score: **65**/100
 
 ## Zscaler (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **85**
+- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **83**
 - [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **83**

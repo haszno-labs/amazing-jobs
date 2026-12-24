@@ -1,20 +1,24 @@
 # Georgia – Grúzia
 
-6 open jobs · 5 companies · Haszno Score 77/100
+6 open jobs · 5 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Crystalia Glass – Georgia · **73** · 🆕
+
+## Crystalia Glass (1)
+
+Haszno Score: **73**/100
+
+- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **73** · 🆕
 
 ## EverAI (1)
 
 Haszno Score: **70**/100
 
 - [Affiliate Manager (Remote - Georgia)](https://haszno.com/hu/allasok/kulso/452208) – Georgia · **70**
-
-## Journi (1)
-
-Haszno Score: **65**/100
-
-- [Enterprise Disaster Recovery &amp; Cyber Resilience Specialist](https://haszno.com/hu/allasok/kulso/439620) – Georgia · **65**
 
 ## Mindrift (1)
 

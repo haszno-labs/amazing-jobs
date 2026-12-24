@@ -1,6 +1,6 @@
 # Armenia – Örményország
 
-8 open jobs · 6 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+7 open jobs · 5 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,12 +31,6 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Affiliate Manager (Remote - Armenia)](https://haszno.com/hu/allasok/kulso/452230) – Armenia · **70**
-
-## Improvado (1)
-
-Haszno Score: **68**/100
-
-- [AI Full-Stack Engineer (Platform team)](https://haszno.com/hu/allasok/kulso/439539) – Armenia · **68**
 
 ## Mindrift (3)
 

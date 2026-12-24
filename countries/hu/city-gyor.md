@@ -1,13 +1,12 @@
 # Győr · Hungary – Magyarország
 
-66 open jobs · 49 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+66 open jobs · 49 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Otp Ingatlanpont Kft. – Győr · **86** · 🆕
-- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Unix Auto Kft. – Győr · **85** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -118,9 +117,9 @@ Haszno Score: **78**/100
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/490897) – Győr · **65**
+- [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/490897) – Győr · **63**
 
 ## Gyori Szakkepzesi Centrum (3)
 
@@ -304,9 +303,9 @@ Haszno Score: **91**/100
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **81**
+- [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **79**
 
 ## Tk Accelis Materials Hungary Zrt. (1)
 
@@ -318,4 +317,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **85** · 🆕
+- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **85**

@@ -1,12 +1,8 @@
 # Denmark – Dánia
 
-15 open jobs · 14 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+15 open jobs · 14 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – MegaGroup Tradeholding B.V. – Denmark · **73** · 🆕
 
 ## Columbus (1)
 
@@ -20,7 +16,7 @@ Haszno Score: **72**/100
 
 - [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **72**
 
-## databricks (1)
+## Databricks (1)
 
 Haszno Score: **73**/100
 
@@ -42,7 +38,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **73** · 🆕
+- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **73**
 
 ## niederwieser (1)
 

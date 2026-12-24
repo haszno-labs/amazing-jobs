@@ -36,9 +36,9 @@ Haszno Score: **79**/100
 
 ## Fiege (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **70**
+- [Junior HR Business Partner](https://haszno.com/hu/allasok/kulso/375338) – Szigetszentmiklós · **67**
 
 ## Filtrona Filters Kft. (1)
 

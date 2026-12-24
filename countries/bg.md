@@ -1,11 +1,26 @@
 # Bulgaria – Bulgária
 
-1,309 open jobs · 470 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,322 open jobs · 470 companies · Haszno Score 58/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Международен шофьор](https://haszno.com/hu/allasok/kulso/658167) – ВИП ЛОГИСТИК БГ ЕООД – Варна · **59** · 🆕
+- [Международен шофьор](https://haszno.com/hu/allasok/kulso/658166) – К З Т - ЗЛАТАНОВИ ООД – Пловдив · **62** · 🆕
+- [Монтажник на индустриални покриви в чужбина](https://haszno.com/hu/allasok/kulso/658165) – ПРОМЕГА ЕООД – Bulgaria · **51** · 🆕
+- [Оператор, център за обаждания с казахски език](https://haszno.com/hu/allasok/kulso/655997) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с немски език](https://haszno.com/hu/allasok/kulso/655996) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с румънски език](https://haszno.com/hu/allasok/kulso/655995) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с полски език](https://haszno.com/hu/allasok/kulso/655994) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Технически Ръководител - Строителен обект](https://haszno.com/hu/allasok/kulso/655993) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
+- [Оператор, център за обаждания с нидерландски (холандски) език](https://haszno.com/hu/allasok/kulso/655992) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с руски език](https://haszno.com/hu/allasok/kulso/655991) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания със сръбски език](https://haszno.com/hu/allasok/kulso/655990) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с узбекски език](https://haszno.com/hu/allasok/kulso/655989) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с турски език](https://haszno.com/hu/allasok/kulso/655988) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [Оператор, център за обаждания с френски език](https://haszno.com/hu/allasok/kulso/655987) – TELUS Digital Bulgaria – София · **64** · 🆕
+- [LEAN EXPERT](https://haszno.com/hu/allasok/kulso/655986) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
 - [Продавач-консултант магазин](https://haszno.com/hu/allasok/kulso/653467) – Радиян 8 ООД – София · **59** · 🆕
 - [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Ucha.se / Уча.се – Bulgaria · remote · **81** · 🆕
 
@@ -32,12 +47,6 @@ Haszno Score: **62**/100
 - [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
 - [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
 
-## Avenga (1)
-
-Haszno Score: **70**/100
-
-- [Senior Node.js Engineer](https://haszno.com/hu/allasok/kulso/439649) – Bulgaria · **70**
-
 ## Ay-Packing GmbH (1)
 
 Haszno Score: **59**/100
@@ -62,10 +71,12 @@ Haszno Score: **57**/100
 
 - [Международен шофьор с категория C+E в Европа](https://haszno.com/hu/allasok/kulso/544427) – Bulgaria · **57**
 
-## Bulwork First IT/ ITES Recruitment Agency (42)
+## Bulwork First IT/ ITES Recruitment Agency (44)
 
 Haszno Score: **58**/100
 
+- [Технически Ръководител - Строителен обект](https://haszno.com/hu/allasok/kulso/655993) – София · **64** · 🆕
+- [LEAN EXPERT](https://haszno.com/hu/allasok/kulso/655986) – София · **64** · 🆕
 - [Финансов консултант – инвестиции и спестявания](https://haszno.com/hu/allasok/kulso/636186) – София · **64**
 - [German-Speaking Microsoft Dynamics 365 CRM Developer](https://haszno.com/hu/allasok/kulso/636185) – Варна · **64**
 - [Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/636184) – Варна · **64**
@@ -108,12 +119,6 @@ Haszno Score: **58**/100
 - [Azure AI Platform Engineer](https://haszno.com/hu/allasok/kulso/543411) – София · **64**
 - [LEAD ACCOUNTANT - AI, AUTOMATION &amp; PROCESS EXCELLENCE](https://haszno.com/hu/allasok/kulso/543178) – Пловдив · **56**
 - [СТАРШИ СЧЕТОВОДИТЕЛ - AI, АВТОМАТИЗАЦИЯ И ОПТИМИЗАЦИЯ НА СЧЕТОВОДНИ ПРОЦЕСИ](https://haszno.com/hu/allasok/kulso/541879) – София · **54**
-
-## BYD North America (1)
-
-Haszno Score: **68**/100
-
-- [Marketing Expert](https://haszno.com/hu/allasok/kulso/439648) – Bulgaria · **68**
 
 ## Car King Ltd (1)
 
@@ -477,10 +482,20 @@ Haszno Score: **49**/100
 
 - [Механици на камиони и автобуси – Нидерландия \| 660 € нето/седмица – All Inclusive](https://haszno.com/hu/allasok/kulso/546141) – Bulgaria · **49**
 
-## TELUS Digital Bulgaria (17)
+## TELUS Digital Bulgaria (27)
 
 Haszno Score: **64**/100
 
+- [Оператор, център за обаждания с казахски език](https://haszno.com/hu/allasok/kulso/655997) – София · **64** · 🆕
+- [Оператор, център за обаждания с немски език](https://haszno.com/hu/allasok/kulso/655996) – София · **64** · 🆕
+- [Оператор, център за обаждания с румънски език](https://haszno.com/hu/allasok/kulso/655995) – София · **64** · 🆕
+- [Оператор, център за обаждания с полски език](https://haszno.com/hu/allasok/kulso/655994) – София · **64** · 🆕
+- [Оператор, център за обаждания с нидерландски (холандски) език](https://haszno.com/hu/allasok/kulso/655992) – София · **64** · 🆕
+- [Оператор, център за обаждания с руски език](https://haszno.com/hu/allasok/kulso/655991) – София · **64** · 🆕
+- [Оператор, център за обаждания със сръбски език](https://haszno.com/hu/allasok/kulso/655990) – София · **64** · 🆕
+- [Оператор, център за обаждания с узбекски език](https://haszno.com/hu/allasok/kulso/655989) – София · **64** · 🆕
+- [Оператор, център за обаждания с турски език](https://haszno.com/hu/allasok/kulso/655988) – София · **64** · 🆕
+- [Оператор, център за обаждания с френски език](https://haszno.com/hu/allasok/kulso/655987) – София · **64** · 🆕
 - [Оператор, център за обаждания с испански език](https://haszno.com/hu/allasok/kulso/640350) – София · **64**
 - [Оператор, център за обаждания с датски език](https://haszno.com/hu/allasok/kulso/638766) – София · **64**
 - [Оператор, център за обаждания с иврит](https://haszno.com/hu/allasok/kulso/638764) – София · **64**
@@ -1201,6 +1216,12 @@ Haszno Score: **57**/100
 Haszno Score: **54**/100
 
 - [Майстор на хлебни изделия](https://haszno.com/hu/allasok/kulso/552325) – Несебър · **54**
+
+## ВИП ЛОГИСТИК БГ ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Международен шофьор](https://haszno.com/hu/allasok/kulso/658167) – Варна · **59** · 🆕
 
 ## Вип плюс МЛТ ЕООД (2)
 
@@ -2018,10 +2039,11 @@ Haszno Score: **57**/100
 
 - [Помощник кухня, заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/555769) – Асеновград · **57**
 
-## К З Т - ЗЛАТАНОВИ ООД (2)
+## К З Т - ЗЛАТАНОВИ ООД (3)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
+- [Международен шофьор](https://haszno.com/hu/allasok/kulso/658166) – Пловдив · **62** · 🆕
 - [Специалист образна диагностика](https://haszno.com/hu/allasok/kulso/552500) – Пловдив · **57**
 - [Специалист образна диагностика](https://haszno.com/hu/allasok/kulso/547744) – Пловдив · **57**
 
@@ -2860,6 +2882,12 @@ Haszno Score: **54**/100
 Haszno Score: **59**/100
 
 - [Търговски представители HoReCa](https://haszno.com/hu/allasok/kulso/541904) – София · **59**
+
+## ПРОМЕГА ЕООД (1)
+
+Haszno Score: **51**/100
+
+- [Монтажник на индустриални покриви в чужбина](https://haszno.com/hu/allasok/kulso/658165) – Bulgaria · **51** · 🆕
 
 ## Пропърти ФМ ООД (1)
 

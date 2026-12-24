@@ -33,9 +33,9 @@ Haszno Score: **77**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **77**
+- [Hebrew Language Project Contributor](https://haszno.com/hu/allasok/kulso/538074) – Israel · **72**
 
 ## TSMG (1)
 

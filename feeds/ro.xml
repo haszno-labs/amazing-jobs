@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T10:53:22.670Z</updated>
+  <updated>2026-12-24T14:11:33.834Z</updated>
+  <entry>
+    <title>Junior Software Developer (SAP ABAP) - German speaker – SAP Fioneer</title>
+    <id>https://haszno.com/hu/allasok/kulso/657559</id>
+    <link href="https://haszno.com/hu/allasok/kulso/657559"/>
+    <published>2026-12-24T12:21:48.000Z</published>
+    <updated>2026-12-24T12:21:48.000Z</updated>
+    <summary>Romania · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Curier livrare mâncare – scuter și telefon asigurate – QUICK BITE EXPRESS S.R.L.</title>
     <id>https://haszno.com/hu/allasok/kulso/654916</id>
@@ -397,13 +405,5 @@
     <published>2026-12-23T06:39:10.000Z</published>
     <updated>2026-12-23T06:39:10.000Z</updated>
     <summary>București · remote · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>REFERENT EXPORT – AGRIMOL TRADE SRL</title>
-    <id>https://haszno.com/hu/allasok/kulso/633424</id>
-    <link href="https://haszno.com/hu/allasok/kulso/633424"/>
-    <published>2026-12-23T06:33:18.000Z</published>
-    <updated>2026-12-23T06:33:18.000Z</updated>
-    <summary>București · Haszno Score 75/100</summary>
   </entry>
 </feed>

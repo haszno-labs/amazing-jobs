@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-369 open jobs · 210 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+371 open jobs · 212 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,9 +47,9 @@ Haszno Score: **65**/100
 
 ## Adecco Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Data analyst](https://haszno.com/hu/allasok/kulso/499332) – Budapest · **80**
+- [Data analyst](https://haszno.com/hu/allasok/kulso/499332) – Budapest · **78**
 
 ## Adverteyes (1)
 
@@ -208,6 +208,12 @@ Haszno Score: **75**/100
 - [Senior Data Engineer, Vice President](https://haszno.com/hu/allasok/kulso/629835) – Hungary · **75**
 - [Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)](https://haszno.com/hu/allasok/kulso/571913) – Hungary · **75**
 
+## Bluprintx (1)
+
+Haszno Score: **81**/100
+
+- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **81**
+
 ## Bosch (16)
 
 Haszno Score: **91**/100
@@ -254,9 +260,9 @@ Haszno Score: **70**/100
 
 ## Camunda (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **72**
+- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **74**
 
 ## Capgemini Magyarország Kft. (2)
 
@@ -610,9 +616,9 @@ Haszno Score: **80**/100
 
 ## Hydro Extrusion Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Database Quality and Integration Tester](https://haszno.com/hu/allasok/kulso/499330) – Budapest · **76**
+- [Database Quality and Integration Tester](https://haszno.com/hu/allasok/kulso/499330) – Budapest · **74**
 
 ## Idomsoft Zrt. (1)
 
@@ -678,9 +684,9 @@ Haszno Score: **70**/100
 
 ## Keler Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tesztmenedzser](https://haszno.com/hu/allasok/kulso/499331) – Budapest · **73**
+- [Tesztmenedzser](https://haszno.com/hu/allasok/kulso/499331) – Budapest · **71**
 
 ## KFS GROUP (1)
 
@@ -1037,15 +1043,15 @@ Haszno Score: **70**/100
 
 ## Qualysoft (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Server Operations Engineer](https://haszno.com/hu/allasok/kulso/538702) – Hungary · **68**
+- [Server Operations Engineer](https://haszno.com/hu/allasok/kulso/538702) – Hungary · **63**
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/499329) – Budapest · **83**
+- [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/499329) – Budapest · **81**
 
 ## Randstad Hungary (2)
 
@@ -1237,6 +1243,12 @@ Haszno Score: **83**/100
 - [IT Solution Architect - Integrációs fókusz (GYM)](https://haszno.com/hu/allasok/kulso/629776) – Budapest · **88**
 - [MEDIOR SCRUM MASTER (NK)](https://haszno.com/hu/allasok/kulso/324371) – Budapest · **78**
 
+## TechnoLynx (1)
+
+Haszno Score: **73**/100
+
+- [Junior Software R&amp;D Engineer](https://haszno.com/hu/allasok/kulso/658079) – Budapest · remote · **73**
+
 ## Techwave Hungary (1)
 
 Haszno Score: **73**/100
@@ -1311,9 +1323,9 @@ Haszno Score: **71**/100
 
 ## Uniqa Insurance Group AG Magyarországi Fióktelepe (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/375345) – Budapest · **78**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/375345) – Budapest · **75**
 
 ## Unisys (1)
 

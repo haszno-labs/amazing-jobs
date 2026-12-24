@@ -1,8 +1,14 @@
 # Chile
 
-14 open jobs · 10 companies · Haszno Score 71/100
+17 open jobs · 11 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Imagemaker – Chile · **73** · 🆕
+- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Imagemaker – Chile · **73** · 🆕
+- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Imagemaker – Chile · **73** · 🆕
 
 ## BairesDev (1)
 
@@ -35,6 +41,14 @@ Haszno Score: **61**/100
 Haszno Score: **70**/100
 
 - [Representante Agente de Viajes](https://haszno.com/hu/allasok/kulso/460659) – Chile · **70**
+
+## Imagemaker (3)
+
+Haszno Score: **73**/100
+
+- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Chile · **73** · 🆕
+- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Chile · **73** · 🆕
+- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Chile · **73** · 🆕
 
 ## Mindrift (3)
 

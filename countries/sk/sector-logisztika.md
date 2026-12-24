@@ -1,8 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-133 open jobs · 98 companies · Haszno Score 75/100
+134 open jobs · 98 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Lenovo (Slovakia) s.r.o. – Bratislava · **84** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -331,10 +335,11 @@ Haszno Score: **78**/100
 
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
 
-## Lenovo (Slovakia) s.r.o. (1)
+## Lenovo (Slovakia) s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Bratislava · **84** · 🆕
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/633558) – Bratislava · **82**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (1)

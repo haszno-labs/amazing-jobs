@@ -1,22 +1,10 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## Red Hat Czech s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**
-
-## REDAL AKTIV CZ s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **62**
 
 ## ReDIam, s.r.o. (1)
 
@@ -1561,7 +1549,7 @@ Haszno Score: **69**/100
 - [Inbound Sales Consultant](https://haszno.com/hu/allasok/kulso/545243) – Praha · **67**
 - [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **69**
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/543795) – Czechia · remote · **69**
-- [AI Staff UX Designer](https://haszno.com/hu/allasok/kulso/543279) – Praha · **72**
+- [AI Staff UX Designer](https://haszno.com/hu/allasok/kulso/543279) – Praha · **69**
 
 ## SHYYKO s.r.o. (1)
 
@@ -2298,7 +2286,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Zašová · **69** · 🆕
+- [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Zašová · **69**
 
 ## SOMI-CNC s.r.o. (1)
 
@@ -5023,9 +5011,9 @@ Haszno Score: **68**/100
 
 ## Trigema a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Data Engineer (m/f)](https://haszno.com/hu/allasok/kulso/540878) – Praha · **79**
+- [Data Engineer (m/f)](https://haszno.com/hu/allasok/kulso/540878) – Praha · **77**
 
 ## TRIMILL, a.s. (1)
 

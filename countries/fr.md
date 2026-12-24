@@ -1,11 +1,12 @@
 # France – Franciaország
 
-648 open jobs · 75 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
+647 open jobs · 75 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (90)
 
+- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – Les Bijoux de Paloma – France · **70** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Harmattan AI – Paris, Île-de-France, France · **76** · 🆕
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Orange S.A. France – Franta · **74** · 🆕
 - [Optimisation conjointe des déploiements réseau &amp; stratégies…](https://haszno.com/hu/allasok/kulso/651056) – Orange S.A. France – Franta · **74** · 🆕
@@ -45,7 +46,6 @@
 - [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/651183) – Orange S.A. France – Franta · **74** · 🆕
 - [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/651184) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/651187) – Orange S.A. France – Franta · **74** · 🆕
-- [Stage - Chargé de Mécénat Culturel F/H](https://haszno.com/hu/allasok/kulso/651189) – Orange S.A. France – Franta · **74** · 🆕
 - … 50 more, marked 🆕 in the company list (all parts)
 
 ## 360Learning (1)
@@ -196,7 +196,7 @@ Haszno Score: **68**/100
 
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **68**
 
-## Dougs (6)
+## Dougs (5)
 
 Haszno Score: **73**/100
 
@@ -205,7 +205,6 @@ Haszno Score: **73**/100
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **72**
 - [Comptable Conseil H/F](https://haszno.com/hu/allasok/kulso/448016) – France · **70**
 - [Collaborateur comptable PME H/F](https://haszno.com/hu/allasok/kulso/443822) – France · **70**
-- [Fiscaliste confirmé H/F](https://haszno.com/hu/allasok/kulso/439509) – France · **70**
 
 ## DriiveMe (4)
 
@@ -261,6 +260,12 @@ Haszno Score: **72**/100
 - [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/452272) – France · **70**
 - [Mid/Senior Talent Acquisition Specialist (Remote - France)](https://haszno.com/hu/allasok/kulso/405805) – France · remote · **71**
 
+## Excelya (1)
+
+Haszno Score: **70**/100
+
+- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **70**
+
 ## Filigran (4)
 
 Haszno Score: **79**/100
@@ -269,12 +274,6 @@ Haszno Score: **79**/100
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
-
-## Fortil (1)
-
-Haszno Score: **68**/100
-
-- [Chef de projet Système Ferroviaire (H/F)](https://haszno.com/hu/allasok/kulso/439627) – France · **68**
 
 ## Fusion Consulting (1)
 
@@ -308,7 +307,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70** · 🆕
+- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70**
 
 ## Harmattan AI (1)
 
@@ -364,6 +363,12 @@ Haszno Score: **79**/100
 Haszno Score: **70**/100
 
 - [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – France · **70**
+
+## Les Bijoux de Paloma (1)
+
+Haszno Score: **70**/100
+
+- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **70** · 🆕
 
 ## Les Sens Automobiles (1)
 
@@ -553,12 +558,6 @@ Haszno Score: **81**/100
 - [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84**
 - [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**
 - [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **84**
-
-## Ma-domiciliation.fr (1)
-
-Haszno Score: **65**/100
-
-- [Stage PPI Élève-Avocat H/F, droit des sociétés (janvier à juin 2027)](https://haszno.com/hu/allasok/kulso/439664) – France · **65**
 
 ## marcus evans (1)
 
@@ -973,9 +972,9 @@ Haszno Score: **78**/100
 
 ## Samsara (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **78**
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **76**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**
 
 ## Semperis (1)

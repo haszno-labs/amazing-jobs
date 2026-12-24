@@ -1,15 +1,23 @@
 # Colombia – Kolumbia
 
-48 open jobs · 35 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+48 open jobs · 35 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – The Intern Group – Colombia · **70** · 🆕
+- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Colombia · **85** · 🆕
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – TripleTen – Colombia · **75** · 🆕
 - [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Vozy – Colombia · **70** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Mercado Libre – Bogotá, Capital District, Colombia · **69** · 🆕
 - [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – The Auctus Group – Colombia · **70** · 🆕
+
+## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
+
+Haszno Score: **85**/100
+
+- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **85** · 🆕
 
 ## Applaudo (1)
 
@@ -49,9 +57,9 @@ Haszno Score: **70**/100
 
 ## ESM Prep (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **70**
+- [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **65**
 
 ## Five9 (1)
 
@@ -198,11 +206,11 @@ Haszno Score: **70**/100
 
 - [Field Sales &amp; Operations Representative](https://haszno.com/hu/allasok/kulso/452242) – Colombia · **70**
 
-## Thrust Aviation (1)
+## The Intern Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/439646) – Colombia · **68**
+- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **70** · 🆕
 
 ## Trakii (1)
 
@@ -215,12 +223,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75** · 🆕
-
-## Twilio (1)
-
-Haszno Score: **70**/100
-
-- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/439629) – Colombia · **70**
 
 ## Ualá (1)
 

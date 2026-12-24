@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-21 open jobs · 19 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+20 open jobs · 18 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – Job Mobz – South Africa · **73** · 🆕
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – Exclusively Remote – South Africa · **73** · 🆕
 - [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – 1Nebula – South Africa · **70** · 🆕
 
@@ -26,18 +27,6 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **70**
-
-## Citywire Financial Publishers Ltd (1)
-
-Haszno Score: **73**/100
-
-- [Investment Reporter (Contractor)](https://haszno.com/hu/allasok/kulso/439638) – South Africa · **73**
-
-## COREnglish (1)
-
-Haszno Score: **65**/100
-
-- [Online English Teacher](https://haszno.com/hu/allasok/kulso/439647) – South Africa · **65**
 
 ## Danaher (1)
 
@@ -80,6 +69,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **75**
+
+## Job Mobz (1)
+
+Haszno Score: **73**/100
+
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **73** · 🆕
 
 ## JWC Distribution Inc. (1)
 

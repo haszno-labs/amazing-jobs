@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-585 open jobs · 73 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
+582 open jobs · 74 companies · Haszno Score 74/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
+- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
+- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
 - [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Allegro – Polonia · **74** · 🆕
@@ -39,9 +41,6 @@
 - [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Lux Med – Polonia · **74** · 🆕
 - [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Ehvert Engineering Inc. – Poland · **78** · 🆕
 - [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Digital Forms – Poland · **77** · 🆕
-- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Digital Forms – Poland · **77** · 🆕
-- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Digital Forms – Poland · **77** · 🆕
-- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Docplanner – Poland · remote · **78** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -228,28 +227,28 @@ Haszno Score: **83**/100
 
 - [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **83**
 
+## Description Ciklum (1)
+
+Haszno Score: **75**/100
+
+- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **75** · 🆕
+
 ## Digital Forms (6)
 
 Haszno Score: **77**/100
 
-- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **77** · 🆕
-- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **77** · 🆕
+- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **77**
+- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **77**
 - [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **77** · 🆕
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **77**
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **77**
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **77**
 
-## Digital Zone (1)
-
-Haszno Score: **65**/100
-
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/439650) – Poland · **65**
-
 ## Docplanner (3)
 
 Haszno Score: **76**/100
 
-- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Poland · remote · **78** · 🆕
+- [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Poland · remote · **78**
 - [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **78**
 - [Senior Engineering Manager – Payments (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/459842) – Poland · remote · **73**
 
@@ -273,11 +272,11 @@ Haszno Score: **78**/100
 
 ## Elevenlabs (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **75**
 - [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **75**
-- [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **80**
+- [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **75**
 
 ## EverAI (2)
 
@@ -286,16 +285,13 @@ Haszno Score: **77**/100
 - [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **78**
 - [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **75**
 
-## Evotym (6)
+## Evotym (3)
 
 Haszno Score: **70**/100
 
 - [Senior Talent Sourcer (Fintech)](https://haszno.com/hu/allasok/kulso/448054) – Poland · **70**
 - [Sales Manager (Acquiring)](https://haszno.com/hu/allasok/kulso/448000) – Poland · **70**
 - [Middle Recruiter AI oriented](https://haszno.com/hu/allasok/kulso/447981) – Poland · **70**
-- [Business Account Manager](https://haszno.com/hu/allasok/kulso/439640) – Poland · **70**
-- [Sales Manager (B2B Payments)](https://haszno.com/hu/allasok/kulso/439625) – Poland · **70**
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/439540) – Poland · **70**
 
 ## Exerizon (1)
 
@@ -440,10 +436,10 @@ Haszno Score: **74**/100
 
 ## Logz.io (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **76**
-- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **76**
+- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **74**
+- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **74**
 - [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/456342) – Poland · **68**
 - [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/452172) – Poland · **68**
 
@@ -750,9 +746,9 @@ Haszno Score: **69**/100
 
 ## OSW Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **73**
+- [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **68**
 
 ## Panda Drum (1)
 
@@ -841,11 +837,10 @@ Haszno Score: **81**/100
 - [Ekspertka/Ekspert ds. jakości sprzedaży](https://haszno.com/hu/allasok/kulso/544008) – Polonia · **84**
 - [Specjalistka/Specjalista ds. klientów indywidualnych w…](https://haszno.com/hu/allasok/kulso/544003) – Polonia · **84**
 
-## PubNub (4)
+## PubNub (3)
 
 Haszno Score: **72**/100
 
-- [Developer Advocate, Blocks.ai](https://haszno.com/hu/allasok/kulso/388957) – Poland · remote · **71**
 - [Developer Onboarding &amp; Activation Manager](https://haszno.com/hu/allasok/kulso/388955) – Poland · remote · **71**
 - [Developer Content Marketing Manager](https://haszno.com/hu/allasok/kulso/388954) – Poland · remote · **73**
 - [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/388949) – Poland · remote · **71**
@@ -885,11 +880,17 @@ Haszno Score: **68**/100
 - [Senior Rekruter IT (k/m)](https://haszno.com/hu/allasok/kulso/611066) – Polonia · **72**
 - [Junior Programista Full-Stack (k/m)](https://haszno.com/hu/allasok/kulso/611064) – Polonia · remote · **72**
 
+## RubyPlay (1)
+
+Haszno Score: **70**/100
+
+- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **70** · 🆕
+
 ## Samsara (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **78**
+- [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **76**
 - [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/456297) – Poland · **70**
 
 ## SIGL\:IO (1)

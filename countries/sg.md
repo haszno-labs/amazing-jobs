@@ -1,15 +1,16 @@
 # Singapore – Szingapúr
 
-55 open jobs · 40 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+55 open jobs · 41 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – TikTok – Singapore · **68** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Sea – Singapore · **66** · 🆕
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – User Experience Researchers Pte Ltd – Singapore · **81** · 🆕
-- [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – TikTok – Singapore · **65** · 🆕
+- [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – TikTok – Singapore · **68** · 🆕
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Crowdstrike – Singapore · **77** · 🆕
 
 ## Airalo (1)
@@ -71,9 +72,15 @@ Haszno Score: **71**/100
 
 ## D2L (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **68**
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **71**
+
+## Elliott Moss Consulting (1)
+
+Haszno Score: **65**/100
+
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **65**
 
 ## EY (1)
 
@@ -150,12 +157,11 @@ Haszno Score: **66**/100
 
 - [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Singapore · **66**
 
-## Motional (2)
+## Motional (1)
 
 Haszno Score: **73**/100
 
 - [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **73**
-- [Principal Software Engineer - Remote Vehicle Assistance](https://haszno.com/hu/allasok/kulso/427197) – Singapore · remote · **73**
 
 ## Nethermind (1)
 
@@ -214,12 +220,11 @@ Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
 
-## Sea (2)
+## Sea (1)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/507590) – Singapore · **64**
 
 ## Temporal Technologies (1)
 
@@ -227,11 +232,12 @@ Haszno Score: **75**/100
 
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **75**
 
-## TikTok (1)
+## TikTok (2)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **65** · 🆕
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68** · 🆕
+- [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **68** · 🆕
 
 ## Twilio (3)
 

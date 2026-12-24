@@ -1,11 +1,13 @@
 # Australia – Ausztrália
 
-66 open jobs · 51 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+66 open jobs · 51 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
+- [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Anton Paar USA – Australia · **70** · 🆕
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Pont3 Pty Ltd – Australia · **78** · 🆕
@@ -43,6 +45,12 @@ Haszno Score: **83**/100
 Haszno Score: **81**/100
 
 - [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **81** · 🆕
+
+## Anton Paar USA (1)
+
+Haszno Score: **70**/100
+
+- [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Australia · **70** · 🆕
 
 ## Armada (3)
 
@@ -94,12 +102,6 @@ Haszno Score: **73**/100
 
 - [Strategic Partnerships Manager](https://haszno.com/hu/allasok/kulso/464700) – Australia · **73**
 
-## Cognizant (1)
-
-Haszno Score: **70**/100
-
-- [Adoption and Experience Senior Principal Consultant](https://haszno.com/hu/allasok/kulso/439669) – Australia · **70**
-
 ## Collibra (2)
 
 Haszno Score: **73**/100
@@ -142,9 +144,9 @@ Haszno Score: **75**/100
 
 ## EXL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **77**
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **72**
 
 ## Expo Centric (1)
 
@@ -157,12 +159,6 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Senior Service Delivery Coordinator](https://haszno.com/hu/allasok/kulso/476836) – Australia · remote · **77**
-
-## Fieldguide (1)
-
-Haszno Score: **73**/100
-
-- [Solutions Consultant, APAC](https://haszno.com/hu/allasok/kulso/427198) – Australia · remote · **73**
 
 ## GAMURS Group (1)
 
@@ -184,6 +180,12 @@ Haszno Score: **78**/100
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **83**
 - [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/456410) – Australia · **73**
 - [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/439103) – Australia · remote · **76**
+
+## Grondia (CampOne GmbH) (1)
+
+Haszno Score: **81**/100
+
+- [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **81** · 🆕
 
 ## Humanforce (1)
 

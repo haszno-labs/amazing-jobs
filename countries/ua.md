@@ -1,12 +1,8 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+23 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – OSW Group – Ukraine · **73** · 🆕
 
 ## Binance (2)
 
@@ -34,12 +30,11 @@ Haszno Score: **70**/100
 
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **70**
 
-## CommIT (2)
+## CommIT (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **77**
-- [Senior Database Administrator (PostgreSQL and MySQL Focus)](https://haszno.com/hu/allasok/kulso/439674) – Ukraine · **70**
 
 ## Description Ciklum (1)
 
@@ -49,10 +44,10 @@ Haszno Score: **75**/100
 
 ## EverAI (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82**
-- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **80**
+- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **75**
 
 ## Fluent Trade Technologies (1)
 
@@ -96,7 +91,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **73** · 🆕
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **73**
 
 ## Pearl (1)
 

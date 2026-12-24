@@ -1,13 +1,19 @@
 # Italy – Olaszország
 
-4,154 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 25 new in 24 h
+4,160 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [INFERMIERI CENE](https://haszno.com/hu/allasok/kulso/658171) – Attal Group Filiale di Bari – Cene (BG) · **62** · 🆕
+- [ADDETTO/ADDETTA TAGLIO LASER](https://haszno.com/hu/allasok/kulso/658170) – Gi Group SpA Filiale di Porto Sant'Elpidio (FM) – provincia di Fermo · **62** · 🆕
+- [LAUREATO LAUREATA IN ECONOMIA OTTIMO EXCEL](https://haszno.com/hu/allasok/kulso/658169) – Gi Group SpA Filiale di Bologna Masini – provincia di Bologna · **62** · 🆕
+- [OPERAIO GENERICO](https://haszno.com/hu/allasok/kulso/658168) – Gi Group SpA Filiale di Pesaro – provincia di Pesaro Urbino · **64** · 🆕
+- [ADDETTO/A alle PULIZIE](https://haszno.com/hu/allasok/kulso/655985) – MisterTemp' Agenzia per il Lavoro HQ – Treviso (TV) · **72** · 🆕
+- [ADDETTA/O ALLA SEGRETERIA D'UFFICIO](https://haszno.com/hu/allasok/kulso/655984) – MisterTemp' Agenzia per il Lavoro HQ – Venezia (VE) · **62** · 🆕
 - [VILLA DI TIRANO- ADDETTO/A MACELLERIA](https://haszno.com/hu/allasok/kulso/654867) – Elasio Filiale di Milano – provincia di Sondrio · **60** · 🆕
 - [PROGRAMMATORE/ ATTREZZISTA CNC](https://haszno.com/hu/allasok/kulso/654866) – Randstad Filiale di Montecchio Permanent – provincia di Vicenza · **62** · 🆕
 - [TECNICO SERVICE TRASFERTISTA](https://haszno.com/hu/allasok/kulso/654865) – Randstad Filiale di Montecchio Permanent – provincia di Vicenza · **62** · 🆕
@@ -1686,10 +1692,11 @@ Haszno Score: **72**/100
 - [Elettricista Senior – Responsabile Squadra](https://haszno.com/hu/allasok/kulso/556223) – Busca (CN) · **72**
 - [Tecnico Installatore e Manutentore HVAC](https://haszno.com/hu/allasok/kulso/552866) – Marene (CN) · **72**
 
-## Attal Group Filiale di Bari (3)
+## Attal Group Filiale di Bari (4)
 
 Haszno Score: **65**/100
 
+- [INFERMIERI CENE](https://haszno.com/hu/allasok/kulso/658171) – Cene (BG) · **62** · 🆕
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/641925) – Bari (BA) · **62**
 - [ADDETTI VENDITA](https://haszno.com/hu/allasok/kulso/548662) – Massafra (TA) · **62**
 - [SALDATORE](https://haszno.com/hu/allasok/kulso/545426) – Bari (BA) · **72**
@@ -2953,10 +2960,11 @@ Haszno Score: **70**/100
 - [CUOCO/A](https://haszno.com/hu/allasok/kulso/544746) – provincia di Biella · **74**
 - [CAPOCUOCO](https://haszno.com/hu/allasok/kulso/544517) – provincia di Biella · **74**
 
-## Gi Group SpA Filiale di Bologna Masini (3)
+## Gi Group SpA Filiale di Bologna Masini (4)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
+- [LAUREATO LAUREATA IN ECONOMIA OTTIMO EXCEL](https://haszno.com/hu/allasok/kulso/658169) – provincia di Bologna · **62** · 🆕
 - [Posizione C - Modellistica Qualità dell'Aria](https://haszno.com/hu/allasok/kulso/565524) – provincia di Bologna · **72**
 - [MANUTENTORI ELETTROMECCANICI](https://haszno.com/hu/allasok/kulso/557262) – provincia di Bologna · **62**
 - [Addetti/e cassa, scaffali e reparti](https://haszno.com/hu/allasok/kulso/547252) – provincia di Bologna · **72**
@@ -3455,10 +3463,11 @@ Haszno Score: **69**/100
 
 - [Magazziniere App.te alle Categorie Protette L.68/99](https://haszno.com/hu/allasok/kulso/618370) – provincia di Perugia · **69**
 
-## Gi Group SpA Filiale di Pesaro (11)
+## Gi Group SpA Filiale di Pesaro (12)
 
 Haszno Score: **70**/100
 
+- [OPERAIO GENERICO](https://haszno.com/hu/allasok/kulso/658168) – provincia di Pesaro Urbino · **64** · 🆕
 - [ADDETTO/A AL MAGAZZINO](https://haszno.com/hu/allasok/kulso/618725) – provincia di Pesaro Urbino · **64**
 - [OPERAIO GENERICO](https://haszno.com/hu/allasok/kulso/618723) – provincia di Pesaro Urbino · **64**
 - [ADDETTO/A ALLA POSA DI SERRAMENTI (PVC, ALLUMINIO, LEGNO) E FACCIATE CONTINUE](https://haszno.com/hu/allasok/kulso/618721) – provincia di Pesaro Urbino · **64**
@@ -3523,10 +3532,11 @@ Haszno Score: **72**/100
 - [DOCENTE DI INGLESE - Pordenone](https://haszno.com/hu/allasok/kulso/618422) – provincia di Pordenone · **72**
 - [JUNIOR Project Manager Sistemi Informativi](https://haszno.com/hu/allasok/kulso/546040) – provincia di Pordenone · **72**
 
-## Gi Group SpA Filiale di Porto Sant'Elpidio (FM) (3)
+## Gi Group SpA Filiale di Porto Sant'Elpidio (FM) (4)
 
 Haszno Score: **62**/100
 
+- [ADDETTO/ADDETTA TAGLIO LASER](https://haszno.com/hu/allasok/kulso/658170) – provincia di Fermo · **62** · 🆕
 - [IMPIANTISTA TERMOIDRAULICO](https://haszno.com/hu/allasok/kulso/617159) – provincia di Macerata · **62**
 - [ELETTRICISTA CIVILE/INDUSTRIALE](https://haszno.com/hu/allasok/kulso/616425) – provincia di Macerata · **62**
 - [OPERAI/OPERAIE DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/549048) – provincia di Fermo · **62**
@@ -5772,10 +5782,12 @@ Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **77**
 
-## MisterTemp' Agenzia per il Lavoro HQ (10)
+## MisterTemp' Agenzia per il Lavoro HQ (12)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
+- [ADDETTO/A alle PULIZIE](https://haszno.com/hu/allasok/kulso/655985) – Treviso (TV) · **72** · 🆕
+- [ADDETTA/O ALLA SEGRETERIA D'UFFICIO](https://haszno.com/hu/allasok/kulso/655984) – Venezia (VE) · **62** · 🆕
 - [ADDETTO SERVICE](https://haszno.com/hu/allasok/kulso/654862) – Pianiga (VE) · **64** · 🆕
 - [ESTRUSIONISTA](https://haszno.com/hu/allasok/kulso/654861) – San Biagio di Callalta (TV) · **64** · 🆕
 - [MAGAZZINIERE SENIOR](https://haszno.com/hu/allasok/kulso/654860) – Pianiga (VE) · **66** · 🆕

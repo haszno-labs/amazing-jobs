@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-35 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+36 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,9 +35,9 @@ Haszno Score: **80**/100
 
 ## foodora (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **72**
+- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **67**
 
 ## GE HealthCare (1)
 
@@ -131,10 +131,11 @@ Haszno Score: **79**/100
 - [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **77**
 - [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **80**
 
-## Volga Partners (1)
+## Volga Partners (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **80**
 - [Freelance Transcriptionist \| Hungarian Language (Task-Based)](https://haszno.com/hu/allasok/kulso/309313) – Hungary · remote · **79**
 
 ## Welo Global (1)

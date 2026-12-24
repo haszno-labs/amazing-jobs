@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-23 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+22 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,12 +55,6 @@ Haszno Score: **83**/100
 Haszno Score: **58**/100
 
 - [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **58**
-
-## Harvey (1)
-
-Haszno Score: **73**/100
-
-- [Legal Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/427199) – South Korea · remote · **73**
 
 ## Karrot (1)
 
