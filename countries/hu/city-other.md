@@ -868,7 +868,7 @@
 - [Head of Customer Operations](https://haszno.com/hu/allasok/kulso/603522) – Castrol – Hungary - Budapest · **82**
 - [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Castrol – Hungary - Budapest · **84**
 - [Senior Customer Service Representative Romanian Speaking](https://haszno.com/hu/allasok/kulso/603525) – Castrol – Hungary - Budapest · **82**
-- [Transport Manager EMEA](https://haszno.com/hu/allasok/kulso/603527) – Castrol – Hungary - Budapest · **84**
+- [Transport Manager EMEA](https://haszno.com/hu/allasok/kulso/603527) – Castrol – Hungary - Budapest · **80**
 - [Customer Service Representative (Regional Key Account Management) - German speaking - Fixed Term](https://haszno.com/hu/allasok/kulso/603519) – Castrol – Hungary - Budapest · **80**
 - [3rd party Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603517) – Castrol – Hungary - Budapest · **80**
 - [Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603526) – Castrol – Hungary - Budapest · **82**
@@ -1252,7 +1252,7 @@
 
 - [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Zalaco Zrt – Marcali · **85**
 - [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Cégcsoport\: Bonafarm Csoport – Marcali · **80**
-- [Gépkezelő technikus - Marcali](https://haszno.com/hu/allasok/kulso/490992) – Energofish Kft. – Marcali · **73**
+- [Gépkezelő technikus - Marcali](https://haszno.com/hu/allasok/kulso/490992) – Energofish Kft. – Marcali · **71**
 - [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Drv Zrt. – Marcali · **78**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Ziehl Abegg Kft. – Marcali · **78**
 - [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Humán Centrum Kft. – Marcali · **72**
@@ -1722,7 +1722,7 @@
 
 ## Siófok (12)
 
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **81** · 🆕
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **81**
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **81**
 - [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **81**
 - [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Plazs Nyar Kft. – Siófok · **81**

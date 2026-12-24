@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-172 open jobs · 119 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+172 open jobs · 119 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Theseus Solutions – Budapest · **73** · 🆕
 - [Ügyfélszolgálatos](https://haszno.com/hu/allasok/kulso/650867) – Mao Direkt Import Kft. – Hungary · **73** · 🆕
@@ -14,7 +14,6 @@
 - [Energetikai tanácsadó és ügyfélkapcsolati munkatársak](https://haszno.com/hu/allasok/kulso/650873) – Neu Zrt. – Hungary · **70** · 🆕
 - [Postai ügyfélszolgálati ügyintéző/Kiosztó-leszámoló-rovatoló](https://haszno.com/hu/allasok/kulso/650874) – Magyar Posta Zrt. – Monor · **85** · 🆕
 - [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/650876) – Yettel Hungary – Szeged · **77** · 🆕
-- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – MŰISZ Iskolaszövetkezet – Budaörs · **85** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -478,7 +477,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85** · 🆕
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
 - [Kérdőívezés telefonon](https://haszno.com/hu/allasok/kulso/371032) – Debrecen · **74**
 - [Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/371029) – Budapest 2. ker. · **87**
 - [Customer Service Representative – On-Site Customer Support](https://haszno.com/hu/allasok/kulso/362435) – Debrecen · **83**

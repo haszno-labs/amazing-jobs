@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,847 open jobs · 2,407 companies · Haszno Score 77/100 · 🆕 1,466 new in 24 h
+10,847 open jobs · 2,407 companies · Haszno Score 77/100 · 🆕 1,431 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -494,8 +494,8 @@ Haszno Score: **82**/100
 - [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Trelleborg!](https://haszno.com/hu/allasok/kulso/636550) – Trelleborg · **82** · 🆕
 - [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Malmö!](https://haszno.com/hu/allasok/kulso/636534) – Malmö · **82** · 🆕
 - [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Enköping!](https://haszno.com/hu/allasok/kulso/636513) – Enköping · **82** · 🆕
-- [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Trollhättan!](https://haszno.com/hu/allasok/kulso/634732) – Trollhättan · **82** · 🆕
-- [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Göteborg!](https://haszno.com/hu/allasok/kulso/634718) – Göteborg · **82** · 🆕
+- [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Trollhättan!](https://haszno.com/hu/allasok/kulso/634732) – Trollhättan · **82**
+- [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Göteborg!](https://haszno.com/hu/allasok/kulso/634718) – Göteborg · **82**
 - [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Borås!](https://haszno.com/hu/allasok/kulso/634714) – Borås · **82** · 🆕
 - [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Jönköping!](https://haszno.com/hu/allasok/kulso/634707) – Jönköping · **82** · 🆕
 - [Sjuksköterskor sökes till uppdrag i kommunen sommaren 2027 i Gotland!](https://haszno.com/hu/allasok/kulso/634685) – Gotland · **82** · 🆕
@@ -1424,8 +1424,8 @@ Haszno Score: **74**/100
 - [HR-partner, Teknik- och fastighetsförvaltningen](https://haszno.com/hu/allasok/kulso/636302) – Umeå · **74** · 🆕
 - [Lärare i fritidshem, Östermalmsskolan](https://haszno.com/hu/allasok/kulso/636299) – Umeå · **74** · 🆕
 - [Lärare i fritidshem, Ersängsskolan F-3](https://haszno.com/hu/allasok/kulso/636293) – Umeå · **74** · 🆕
-- [Fysioterapeuter - äldreomsorgen, grundlön + 3000 kronor/vecka](https://haszno.com/hu/allasok/kulso/634737) – Umeå · **76** · 🆕
-- [Arbetsterapeuter - äldreomsorgen, grundlön + 3000 kronor/vecka](https://haszno.com/hu/allasok/kulso/634719) – Umeå · **76** · 🆕
+- [Fysioterapeuter - äldreomsorgen, grundlön + 3000 kronor/vecka](https://haszno.com/hu/allasok/kulso/634737) – Umeå · **76**
+- [Arbetsterapeuter - äldreomsorgen, grundlön + 3000 kronor/vecka](https://haszno.com/hu/allasok/kulso/634719) – Umeå · **76**
 - [Erfarna fysioterapeuter inom LSS, grundlön + 28 000 kr bonus/månad](https://haszno.com/hu/allasok/kulso/632738) – Umeå · **76**
 - [Nya fysioterapeuter inom LSS, grundlön + 12 000 kr bonus/månad](https://haszno.com/hu/allasok/kulso/632730) – Umeå · **76**
 - [Personlig assistent till ett litet barn i en aktiv och kärleksfull familj](https://haszno.com/hu/allasok/kulso/632721) – Umeå · **74**
@@ -3263,8 +3263,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Montör tillsvidare i Upplands Väsby](https://haszno.com/hu/allasok/kulso/634747) – Upplands Väsby · **80** · 🆕
-- [Montör tillsvidare i Stockholm](https://haszno.com/hu/allasok/kulso/634736) – Stockholm · **80** · 🆕
+- [Montör tillsvidare i Upplands Väsby](https://haszno.com/hu/allasok/kulso/634747) – Upplands Väsby · **80**
+- [Montör tillsvidare i Stockholm](https://haszno.com/hu/allasok/kulso/634736) – Stockholm · **80**
 - [Montör tillsvidare till Kitron Eltech i Kungsängen](https://haszno.com/hu/allasok/kulso/632507) – Upplands-Bro · **80**
 - [Montör tillsvidare i Solna](https://haszno.com/hu/allasok/kulso/632466) – Solna · **80**
 

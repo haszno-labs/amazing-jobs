@@ -1,16 +1,15 @@
 # Singapore – Szingapúr
 
-46 open jobs · 35 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+46 open jobs · 35 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – User Experience Researchers Pte Ltd – Singapore · **81** · 🆕
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – TikTok – Singapore · **65** · 🆕
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Crowdstrike – Singapore · **77** · 🆕
-- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Chainguard – Singapore · remote · **82** · 🆕
 
 ## Airalo (1)
 
@@ -41,7 +40,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82** · 🆕
+- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82**
 
 ## Crowdstrike (2)
 

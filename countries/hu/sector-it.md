@@ -632,9 +632,9 @@ Haszno Score: **65**/100
 
 ## Instructure (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/44082) – Budapest, Hungary · remote · **81**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/44082) – Budapest, Hungary · remote · **76**
 - [Senior Software Engineer - Platform Identity (Hybrid)](https://haszno.com/hu/allasok/kulso/44078) – Budapest, Hungary · remote · **89**
 
 ## Instructure Hungary Kft. (2)

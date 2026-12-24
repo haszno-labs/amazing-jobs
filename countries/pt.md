@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-44 open jobs · 31 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+44 open jobs · 31 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – ICON – Portugal · **75** · 🆕
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – EDP S.A. – Portugalia · **74** · 🆕
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Fusion Consulting – Portugal · **77** · 🆕
 
 ## Accenture (1)
 
@@ -124,7 +123,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **77** · 🆕
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **77**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **77**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **77**
 

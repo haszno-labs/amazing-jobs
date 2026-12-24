@@ -1,10 +1,10 @@
 # Peru
 
-21 open jobs · 12 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+21 open jobs · 12 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – BairesDev – Cajamarca, Peru · remote · **78** · 🆕
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Partner Service SAC – Peru · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Konecta Brasil – Peru · **77** · 🆕
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Atento – Peru · **75** · 🆕
 - [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Partner Service SAC – Peru · **85** · 🆕
-- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – SGS – Peru · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -93,4 +92,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – Peru · **77** · 🆕
+- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – Peru · **77**

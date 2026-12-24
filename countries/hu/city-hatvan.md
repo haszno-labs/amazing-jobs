@@ -18,7 +18,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **89**/100
 
-- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **95**
+- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **93**
 - [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **88**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/599228) – Hatvan · **88**
 - [PLC- és robotprogramozó gyakornok](https://haszno.com/hu/allasok/kulso/599224) – Hatvan · **86**
@@ -37,11 +37,11 @@ Haszno Score: **89**/100
 
 ## Bosch Group (4)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **64**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **64**
-- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **66**
+- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **64**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/452802) – Hatvan, , Hungary · **64**
 
 ## Delogist Kft. (1)

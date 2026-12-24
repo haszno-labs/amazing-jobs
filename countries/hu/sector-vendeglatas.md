@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-202 open jobs · 90 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+202 open jobs · 90 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Four Seasons – Budapest · **76** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Sapex Duett Kft. – Hajdusamson · **78** · 🆕
@@ -14,7 +14,6 @@
 - [Üzletvezető - Pultos](https://haszno.com/hu/allasok/kulso/650883) – Cafe Lucida Kft. – Budapest · **78** · 🆕
 - [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – JLL – Budapest · **76** · 🆕
 - [Gyorséttermi munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/641805) – Multi Job Iskolaszövetkezet – Hungary · **70** · 🆕
-- [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -358,7 +357,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **85** · 🆕
+- [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **85**
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Budapest · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - World Mall](https://haszno.com/hu/allasok/kulso/629711) – Budapest · **85**
 - [Pizza Hut diákmunka – forró pizzák, laza hangulat - XX. kerület](https://haszno.com/hu/allasok/kulso/629710) – Budapest · **85**

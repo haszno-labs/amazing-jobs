@@ -1,20 +1,10 @@
 # Country not given – Ország nincs megadva
 
-6,121 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 140 new in 24 h
+6,120 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 129 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
-
-## The Exploration Company (5)
-
-Haszno Score: **77**/100
-
-- [Contract Manager](https://haszno.com/hu/allasok/kulso/516883) – Munich, Germany or Bordeaux, France · **82**
-- [Mechanical Analyses Engineer](https://haszno.com/hu/allasok/kulso/488949) – Munich, Germany · **77**
-- [Procurement Manager -ECLSS/TCS](https://haszno.com/hu/allasok/kulso/488948) – Munich, Germany · **77**
-- [Intern- GNC](https://haszno.com/hu/allasok/kulso/488947) – Munich, Germany · **75**
-- [Integration Hall Coordinator](https://haszno.com/hu/allasok/kulso/460306) – Munich, Germany · **73**
 
 ## The Freelance Firm, LLC (1)
 
@@ -1008,9 +998,9 @@ Haszno Score: **71**/100
 
 ## Valoron GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Pilotanlagenbetrieb &amp; Engineering (Verfahrenstechnik / Anlagen- / Maschinenbau (w/m/d))](https://haszno.com/hu/allasok/kulso/488968) – Garching · **72**
+- [Pilotanlagenbetrieb &amp; Engineering (Verfahrenstechnik / Anlagen- / Maschinenbau (w/m/d))](https://haszno.com/hu/allasok/kulso/488968) – Garching · **70**
 
 ## Valsoft Corporation (3)
 
@@ -1202,9 +1192,9 @@ Haszno Score: **63**/100
 
 ## Vesoma (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Project Manager - Applied AI](https://haszno.com/hu/allasok/kulso/488946) – Munich · **71**
+- [Project Manager - Applied AI](https://haszno.com/hu/allasok/kulso/488946) – Munich · **69**
 
 ## Vessel Advisors (2)
 
@@ -1407,9 +1397,9 @@ Haszno Score: **71**/100
 
 ## volders GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Performance Marketing (m/w/d) – Elternzeitvertretung](https://haszno.com/hu/allasok/kulso/488958) – Berlin, Berlin, Germany · **72**
+- [Senior Performance Marketing (m/w/d) – Elternzeitvertretung](https://haszno.com/hu/allasok/kulso/488958) – Berlin, Berlin, Germany · **70**
 
 ## VOLENTUM Deutschland GmbH (2)
 

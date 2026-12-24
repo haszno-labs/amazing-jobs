@@ -1,10 +1,10 @@
 # France – Franciaország
 
-629 open jobs · 65 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
+629 open jobs · 65 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (90)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Harmattan AI – Paris, Île-de-France, France · **76** · 🆕
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Orange S.A. France – Franta · **74** · 🆕
@@ -46,7 +46,7 @@
 - [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/651184) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/651187) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de Mécénat Culturel F/H](https://haszno.com/hu/allasok/kulso/651189) – Orange S.A. France – Franta · **74** · 🆕
-- … 53 more, marked 🆕 in the company list (all parts)
+- … 50 more, marked 🆕 in the company list (all parts)
 
 ## Accenture France (1)
 
@@ -233,7 +233,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78** · 🆕
+- [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
@@ -242,7 +242,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **77** · 🆕
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **77**
 
 ## GitLab (2)
 
@@ -294,7 +294,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **77** · 🆕
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **77**
 
 ## Kolecto (1)
 

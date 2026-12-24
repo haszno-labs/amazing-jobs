@@ -1,12 +1,8 @@
 # Georgia – Grúzia
 
-4 open jobs · 3 companies · Haszno Score 82/100 · 🆕 1 new in 24 h
+4 open jobs · 3 companies · Haszno Score 82/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Tether Operations Limited – Georgia · **88** · 🆕
 
 ## Mindrift (1)
 
@@ -25,4 +21,4 @@ Haszno Score: **81**/100
 
 Haszno Score: **88**/100
 
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Georgia · **88** · 🆕
+- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Georgia · **88**

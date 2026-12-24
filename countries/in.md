@@ -1,10 +1,10 @@
 # India
 
-168 open jobs · 126 companies · Haszno Score 74/100 · 🆕 32 new in 24 h
+169 open jobs · 127 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – Zact – India · **75** · 🆕
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – Alimentiv – India · **80** · 🆕
@@ -20,7 +20,7 @@
 - [Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/647948) – Selector – India · **70** · 🆕
 - [Vue JS \| India \| Offshore](https://haszno.com/hu/allasok/kulso/647958) – Photon Interactive UK Limited – India · **83** · 🆕
 - [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – RWS Group – India · **77** · 🆕
-- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – Tarini Consulting – India · **70** · 🆕
+- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – Tarini Consulting – India · **73** · 🆕
 - [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – Photon Interactive UK Limited – India · **83** · 🆕
 - [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Concept Reply US – Kochi, Kerala, India · **73** · 🆕
 - [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – Forbes – India · **73** · 🆕
@@ -35,9 +35,6 @@
 - [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – Mactores – India · **73** · 🆕
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – Lingaro – India · **77** · 🆕
 - [INDIA - Management Services Division , Manager](https://haszno.com/hu/allasok/kulso/638047) – YCP – India · **70** · 🆕
-- [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – Duratuf Products Pvt. Ltd. – India · **81** · 🆕
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – Axalta – India · **70** · 🆕
-- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – Ergomed – India · **80** · 🆕
 
 ## 30 Sundays (1)
 
@@ -106,7 +103,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – India · **70** · 🆕
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – India · **70**
 
 ## Bayard Vacations (1)
 
@@ -149,6 +146,12 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/623054) – India · remote · **78**
+
+## Clixxo Broadband Private Limited (1)
+
+Haszno Score: **83**/100
+
+- [Software Developer – VoIP &amp; Asterisk Focus (Backend)](https://haszno.com/hu/allasok/kulso/654669) – Noida, Uttar Pradesh, India · **83**
 
 ## Codal (1)
 
@@ -234,7 +237,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – India · **81** · 🆕
+- [Outbound Lead Development Representative (LDR) – National](https://haszno.com/hu/allasok/kulso/638089) – India · **81**
 
 ## Ebiquity (1)
 
@@ -254,7 +257,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **80** · 🆕
+- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **80**
 
 ## ERIC Robotics (1)
 
@@ -741,9 +744,9 @@ Haszno Score: **77**/100
 
 ## Tarini Consulting (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – India · **70** · 🆕
+- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – India · **73** · 🆕
 
 ## Teladoc Health (1)
 

@@ -51,12 +51,11 @@ Haszno Score: **78**/100
 
 - [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **78**
 
-## Adverteyes (2)
+## Adverteyes (1)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **81** · 🆕
-- [Client Partner](https://haszno.com/hu/allasok/kulso/2794) – Hungary · remote · **72**
 
 ## Advocate Business Consulting Informatikai Kft. (2)
 
@@ -1093,9 +1092,9 @@ Haszno Score: **62**/100
 
 ## Festo (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **69**
+- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **72**
 
 ## Finance And More Kft. (1)
 
@@ -1173,9 +1172,9 @@ Haszno Score: **65**/100
 
 ## FOXPOST SRO. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Hub Manager](https://haszno.com/hu/allasok/kulso/550184) – Hungary · **73**
+- [Hub Manager](https://haszno.com/hu/allasok/kulso/550184) – Hungary · **76**
 
 ## Földi Nikolett EV (1)
 

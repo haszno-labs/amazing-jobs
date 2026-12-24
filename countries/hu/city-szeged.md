@@ -59,9 +59,9 @@ Haszno Score: **83**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **80**
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **78**
 
 ## Griffsoft Zrt. (1)
 

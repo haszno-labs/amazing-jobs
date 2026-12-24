@@ -214,10 +214,10 @@ Haszno Score: **71**/100
 
 ## REVEL Robotics (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Product Design Engineer, Wearables](https://haszno.com/hu/allasok/kulso/564651) – Praha · **74**
-- [Creative Content Specialist](https://haszno.com/hu/allasok/kulso/543283) – Praha · **72**
+- [Creative Content Specialist](https://haszno.com/hu/allasok/kulso/543283) – Praha · **69**
 - [Finance &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/543277) – Praha · **72**
 
 ## REVER PLUS s.r.o. (2)
@@ -1438,9 +1438,9 @@ Haszno Score: **71**/100
 
 ## Seznam.cz, a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Manažer platformy Daktela a AI automatizace](https://haszno.com/hu/allasok/kulso/544885) – Praha · **75**
+- [Manažer platformy Daktela a AI automatizace](https://haszno.com/hu/allasok/kulso/544885) – Praha · **71**
 - [Senior Product Manager - Sklik](https://haszno.com/hu/allasok/kulso/543515) – Praha · **75**
 
 ## SFS Haus, s.r.o. (1)
@@ -2206,9 +2206,9 @@ Haszno Score: **75**/100
 
 ## SoftwareOne (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Associate Support Engineer](https://haszno.com/hu/allasok/kulso/543505) – Praha · **66**
+- [Associate Support Engineer](https://haszno.com/hu/allasok/kulso/543505) – Praha · **69**
 
 ## Sokal group s.r.o. (5)
 

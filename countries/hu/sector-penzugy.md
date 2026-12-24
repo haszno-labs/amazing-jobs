@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-340 open jobs · 200 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+342 open jobs · 202 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
 - [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Bunge Zrt. – Budapest · **75** · 🆕
 - [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Envision Pharma Kft. – Hungary · **70** · 🆕
@@ -438,6 +439,12 @@ Haszno Score: **67**/100
 Haszno Score: **76**/100
 
 - [Logisztikai kontroller](https://haszno.com/hu/allasok/kulso/434432) – Maglod · **76**
+
+## FOXPOST SRO. (1)
+
+Haszno Score: **88**/100
+
+- [Pénzügyi és Számviteli koordinátor](https://haszno.com/hu/allasok/kulso/654659) – Budapest · **88**
 
 ## Fressnapf Deutschland (2)
 
@@ -1093,6 +1100,12 @@ Haszno Score: **73**/100
 - [AI Finance Engineer](https://haszno.com/hu/allasok/kulso/611980) – Budapest · **76**
 - [Junior Cloud Engineer - Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/537767) – Hungary · **64**
 
+## Schaeffler (1)
+
+Haszno Score: **82**/100
+
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82** · 🆕
+
 ## SGS (2)
 
 Haszno Score: **90**/100
@@ -1226,8 +1239,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [AR Accountant](https://haszno.com/hu/allasok/kulso/595961) – Budapest, Hungary · **100**
-- [AP Accountant](https://haszno.com/hu/allasok/kulso/595960) – Budapest, Hungary · **100**
+- [AR Accountant](https://haszno.com/hu/allasok/kulso/595961) – Budapest, Hungary · **98**
+- [AP Accountant](https://haszno.com/hu/allasok/kulso/595960) – Budapest, Hungary · **98**
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/523509) – Hungary · **72**
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/499389) – Hungary · **70**
 - [AP Accountant](https://haszno.com/hu/allasok/kulso/499388) – Hungary · **70**

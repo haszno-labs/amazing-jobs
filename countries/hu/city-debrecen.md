@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-105 open jobs · 67 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+106 open jobs · 68 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
 - [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
 - [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
 - [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – CEE Chamber – Debrecen · **76** · 🆕
@@ -370,6 +371,12 @@ Haszno Score: **76**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **79**
 - [Gépkezelő, karbantartó](https://haszno.com/hu/allasok/kulso/87533) – Debrecen · **72**
+
+## Schaeffler (1)
+
+Haszno Score: **82**/100
+
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82** · 🆕
 
 ## Schaeffler Debrecen Kft. (2)
 

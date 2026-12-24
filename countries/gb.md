@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,429 open jobs · 1,000 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
+4,432 open jobs · 1,003 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (83)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
 
+- [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Caralex Recruitment Limited – Exeter, England, UK · **77** · 🆕
 - [Marketing Campaigns Manager (Remote, GB, REMOTE)](https://haszno.com/hu/allasok/kulso/652632) – Amey – United Kingdom · **70** · 🆕
 - [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – CenturyLink – United Kingdom · **67** · 🆕
 - [Freelance Drupal Developers (m/f/d), remote\: multilingual website for an interna](https://haszno.com/hu/allasok/kulso/652696) – B-works – United Kingdom · **77** · 🆕
@@ -47,8 +48,7 @@
 - [Quant Researcher - Macro; Futures / FX - Man Group plc](https://haszno.com/hu/allasok/kulso/651019) – eFinancialCareers – London · **74** · 🆕
 - [Temp/Contract, Research Analyst, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/651104) – eFinancialCareers – London · **76** · 🆕
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/651106) – eFinancialCareers – London · **72** · 🆕
-- [Vice President / Director, Leveraged Finance Debt Advisory](https://haszno.com/hu/allasok/kulso/651105) – eFinancialCareers – London · **78** · 🆕
-- … 43 more, marked 🆕 in the company list (all parts)
+- … 38 more, marked 🆕 in the company list (all parts)
 
 ## 2i Recruit Ltd (2)
 
@@ -83,8 +83,8 @@ Haszno Score: **84**/100
 - [Client Onboarding Manager-FTC](https://haszno.com/hu/allasok/kulso/298215) – London · **84**
 - [Senior Credit Analyst](https://haszno.com/hu/allasok/kulso/259431) – London · **90**
 - [Engineering Lead - Security](https://haszno.com/hu/allasok/kulso/162181) – London · **84**
-- [Senior Product Manager - Mobile](https://haszno.com/hu/allasok/kulso/162180) – London · **81**
-- [Regional Director, Client Engagement](https://haszno.com/hu/allasok/kulso/162179) – London · **75**
+- [Senior Product Manager - Mobile](https://haszno.com/hu/allasok/kulso/162180) – London · **76**
+- [Regional Director, Client Engagement](https://haszno.com/hu/allasok/kulso/162179) – London · **70**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/162178) – London · remote · **82**
 - [Senior Product Manager (Platform &amp; Developer Experience)](https://haszno.com/hu/allasok/kulso/162177) – London · remote · **84**
 - [Sales Director](https://haszno.com/hu/allasok/kulso/162176) – London · **80**
@@ -1518,6 +1518,12 @@ Haszno Score: **73**/100
 
 - [Mortgage Advisor](https://haszno.com/hu/allasok/kulso/565460) – Chippenham · **73**
 
+## Caralex Recruitment Limited (1)
+
+Haszno Score: **77**/100
+
+- [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Exeter, England, UK · **77** · 🆕
+
 ## Career Legal (1)
 
 Haszno Score: **71**/100
@@ -1642,9 +1648,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **79**/100
 
-- [Senior Manager, Customer Success Management - EMEA/APJ](https://haszno.com/hu/allasok/kulso/642619) – United Kingdom · remote · **82** · 🆕
-- [Senior Manager, Professional Services - EMEA](https://haszno.com/hu/allasok/kulso/642618) – United Kingdom · remote · **80** · 🆕
-- [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – United Kingdom · remote · **80** · 🆕
+- [Senior Manager, Customer Success Management - EMEA/APJ](https://haszno.com/hu/allasok/kulso/642619) – United Kingdom · remote · **82**
+- [Senior Manager, Professional Services - EMEA](https://haszno.com/hu/allasok/kulso/642618) – United Kingdom · remote · **80**
+- [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – United Kingdom · remote · **80**
 - [Public Sector Account Executive - UK](https://haszno.com/hu/allasok/kulso/491724) – United Kingdom · remote · **78**
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/388945) – United Kingdom · remote · **73**
 
@@ -2178,6 +2184,12 @@ Haszno Score: **79**/100
 - [Major Account Manager (UK)](https://haszno.com/hu/allasok/kulso/484780) – United Kingdom · remote · **82**
 - [Principal GSI Partner Manager - Accenture (EMEA)](https://haszno.com/hu/allasok/kulso/468241) – United Kingdom · remote · **77**
 - [Director, Enterprise Sales (Public Sector)](https://haszno.com/hu/allasok/kulso/438901) – United Kingdom · remote · **77**
+
+## DataX Connect (1)
+
+Haszno Score: **73**/100
+
+- [Regional MEP Lead](https://haszno.com/hu/allasok/kulso/654672) – Newcastle Upon Tyne, England, UK · **73**
 
 ## Davenham Switchgear Ltd (2)
 
@@ -2959,7 +2971,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **85**/100
 
-- [Field Service Engineer - UK Remote](https://haszno.com/hu/allasok/kulso/637296) – United Kingdom · remote · **85** · 🆕
+- [Field Service Engineer - UK Remote](https://haszno.com/hu/allasok/kulso/637296) – United Kingdom · remote · **85**
 
 ## Fortive (2)
 
@@ -3943,7 +3955,7 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **73** · 🆕
-- [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **73** · 🆕
+- [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **73**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/626932) – United Kingdom · **73**
 
 ## IMPRESSION RECRUITMENT LIMITED (1)
@@ -6533,7 +6545,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **80**/100
 
-- [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **80** · 🆕
+- [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **80**
 - [Clinical Lead Project Manager](https://haszno.com/hu/allasok/kulso/622414) – United Kingdom · **80**
 
 ## Purchasing Professionals Ltd (1)

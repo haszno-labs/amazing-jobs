@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-281 open jobs · 148 companies · Haszno Score 75/100 · 🆕 42 new in 24 h
+281 open jobs · 148 companies · Haszno Score 75/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Dropbox – Canada · **77** · 🆕
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Miratech – Canada · **77** · 🆕
@@ -44,9 +44,6 @@
 - [Director, Client Sales &amp; Insights - Home Durables](https://haszno.com/hu/allasok/kulso/638026) – Circana – Canada · **80** · 🆕
 - [Spécialiste du service à la clientèle bilingue](https://haszno.com/hu/allasok/kulso/638038) – YouSet – Canada · **73** · 🆕
 - [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Enterprise Solutions Inc. – Mississauga, Ontario, Canada · **81** · 🆕
-- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Language Trainers – Canada · **70** · 🆕
-- [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – StackAdapt – Canada · remote · **78** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -521,7 +518,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **70**/100
 
-- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **70** · 🆕
+- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **70**
 
 ## League (1)
 
@@ -572,9 +569,9 @@ Haszno Score: **65**/100
 
 ## LocalEyes (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **80**
+- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **75**
 
 ## Long View Systems (3)
 
@@ -847,8 +844,8 @@ Haszno Score: **60**/100
 
 Haszno Score: **76**/100
 
-- [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **76** · 🆕
-- [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **78** · 🆕
+- [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **76**
+- [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **78**
 - [Quality Engineer](https://haszno.com/hu/allasok/kulso/533459) – Canada · remote · **78**
 - [Account Manager, Quebec](https://haszno.com/hu/allasok/kulso/504370) – Canada · remote · **73**
 
@@ -1044,7 +1041,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **70** · 🆕
+- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **70**
 
 ## YouSet (4)
 

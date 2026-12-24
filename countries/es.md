@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 14 new in 24 h
+163 open jobs · 65 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
@@ -17,9 +17,6 @@
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Docplanner – Spain · remote · **78** · 🆕
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – OGA.ai – Camas, Andalusia, Spain · **69** · 🆕
 - [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – knowmad mood – Spain · **77** · 🆕
-- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – knowmad mood – Spain · **77** · 🆕
-- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – SCI Serviclients – Spain · **70** · 🆕
-- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Productive Playhouse – Spain · **77** · 🆕
 
 ## 1NCE (1)
 
@@ -95,6 +92,12 @@ Haszno Score: **76**/100
 
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **76**
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **76**
+
+## COMEXI GROUP (1)
+
+Haszno Score: **69**/100
+
+- [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **69**
 
 ## Cross River (1)
 
@@ -233,7 +236,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **77** · 🆕
+- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **77**
 - [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **77** · 🆕
 
 ## Lightspeed Commerce (2)
@@ -324,7 +327,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77**
-- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77** · 🆕
+- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77**
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **77**
 
 ## Remote Labs SRL (10)
@@ -358,7 +361,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **70** · 🆕
+- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **70**
 
 ## SDG Group (1)
 

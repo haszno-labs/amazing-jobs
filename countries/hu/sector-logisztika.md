@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-362 open jobs · 227 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
+364 open jobs · 229 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Procurement Operations Manager](https://haszno.com/hu/allasok/kulso/650733) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650850) – Mao Direkt Import Kft. – Hungary · **73** · 🆕
@@ -25,7 +25,6 @@
 - [Beszerzési asszisztens](https://haszno.com/hu/allasok/kulso/641771) – Spar Magyarország Kft. – Bicske · **85** · 🆕
 - [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Stanley Electric Hungary Kft. – Gyöngyös · **83** · 🆕
 - [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Meh Zrt. – Szombathely · **81** · 🆕
-- [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/648566) – Formlabs – Budapest, Hungary · **98** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -214,9 +213,9 @@ Haszno Score: **73**/100
 
 ## Castrol (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Transport Manager EMEA](https://haszno.com/hu/allasok/kulso/603527) – Hungary - Budapest · **84**
+- [Transport Manager EMEA](https://haszno.com/hu/allasok/kulso/603527) – Hungary - Budapest · **80**
 - [Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603526) – Hungary - Budapest · **82**
 - [3rd party Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603517) – Hungary - Budapest · **80**
 
@@ -423,7 +422,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **98**/100
 
-- [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/648566) – Budapest, Hungary · **98** · 🆕
+- [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/648566) – Budapest, Hungary · **98**
 
 ## Fox Transfers Kft. (1)
 
@@ -1202,6 +1201,12 @@ Haszno Score: **69**/100
 
 - [Purchasing assistant](https://haszno.com/hu/allasok/kulso/129117) – Jászberény · **69**
 
+## Schaeffler (1)
+
+Haszno Score: **84**/100
+
+- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **84**
+
 ## Sezako Hungary Kft. (1)
 
 Haszno Score: **83**/100
@@ -1219,6 +1224,12 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **78**
+
+## SOFMEDICA Life-saving Innovation (1)
+
+Haszno Score: **75**/100
+
+- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/654658) – Budapest · **75**
 
 ## Sole Mizo Zrt. (1)
 

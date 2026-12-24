@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-453 open jobs · 271 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+454 open jobs · 271 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 - [Üzletkötő, területi képviselő](https://haszno.com/hu/allasok/kulso/650761) – By Tomorrow Kereskedelmi Kft. – Hungary · **70** · 🆕
@@ -27,7 +27,6 @@
 - [HoReCa Értékesítési Képviselő - Nyugat-Magyarország](https://haszno.com/hu/allasok/kulso/641899) – Culligan Hungary Kft. – Hungary · **75** · 🆕
 - [Junior területi képviselő](https://haszno.com/hu/allasok/kulso/641803) – Beck And Partners Kft. – Heves · **85** · 🆕
 - [Marketing sales vezető](https://haszno.com/hu/allasok/kulso/650834) – Q Pharma Kft. – Budapest · **78** · 🆕
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Rossmann Magyarország Kft. – Eger · **88** · 🆕
 
 ## ABB (2)
 
@@ -47,12 +46,6 @@ Haszno Score: **88**/100
 Haszno Score: **85**/100
 
 - [Területi értékesítési képviselő (Kelet-Magyarország)](https://haszno.com/hu/allasok/kulso/645364) – Budapest · **85**
-
-## Adverteyes (1)
-
-Haszno Score: **72**/100
-
-- [Client Partner](https://haszno.com/hu/allasok/kulso/2794) – Hungary · remote · **72**
 
 ## AetherCore (1)
 
@@ -1482,12 +1475,13 @@ Haszno Score: **74**/100
 
 Haszno Score: **88**/100
 
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **88** · 🆕
+- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **88**
 
-## Sandoz Hungária (1)
+## Sandoz Hungária (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Medical Sales Representative (Bp. VI.,VII., VIII.,X.,XIII.)](https://haszno.com/hu/allasok/kulso/654662) – Budapest · **80**
 - [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **78**
 
 ## Sanofi (2)
@@ -1551,6 +1545,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Promoter](https://haszno.com/hu/allasok/kulso/276629) – Budapest · **75**
+
+## SoftwareOne (1)
+
+Haszno Score: **78**/100
+
+- [Senior Partner Business Development Manager](https://haszno.com/hu/allasok/kulso/654660) – Budapest · **78**
 
 ## SOLARKIT (1)
 

@@ -1,12 +1,8 @@
 # Eger · Hungary – Magyarország
 
-16 open jobs · 12 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+16 open jobs · 12 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Rossmann Magyarország Kft. – Eger · **88** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -82,4 +78,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **88**/100
 
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **88** · 🆕
+- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **88**

@@ -1,18 +1,10 @@
 # United States – Egyesült Államok
 
-2,860 open jobs · 1,364 companies · Haszno Score 74/100 · 🆕 361 new in 24 h
+2,860 open jobs · 1,364 companies · Haszno Score 74/100 · 🆕 347 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## WorkWave (3)
-
-Haszno Score: **83**/100
-
-- [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **85** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573040) – United States · remote · **85**
-- [Account Executive - SMB Sales](https://haszno.com/hu/allasok/kulso/520863) – United States · remote · **80**
 
 ## Worldly (1)
 

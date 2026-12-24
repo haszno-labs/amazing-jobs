@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-499 open jobs · 314 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+500 open jobs · 315 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [IP Portfolio Manager](https://haszno.com/hu/allasok/kulso/654665) – Semmelweis Technology Transfer Center – Budapest · **75** · 🆕
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – K H Bank Zrt. – Kapuvar · **88** · 🆕
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Cushman Wakefield Kft. – Hungary · **77** · 🆕
 - [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/650719) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
@@ -244,9 +245,9 @@ Haszno Score: **74**/100
 
 ## Bosch (12)
 
-Haszno Score: **92**/100
+Haszno Score: **91**/100
 
-- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **95**
+- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **93**
 - [Analízis Gyakornok](https://haszno.com/hu/allasok/kulso/599241) – Budapest · **95**
 - [Projektmenedzsment gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599219) – Miskolc · **86**
 - [NPI Projekt vezető \| NPI Project Leader](https://haszno.com/hu/allasok/kulso/599217) – Hatvan · **86**
@@ -261,10 +262,10 @@ Haszno Score: **92**/100
 
 ## Bosch Group (4)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Analízis Gyakornok](https://haszno.com/hu/allasok/kulso/517788) – Budapest, , Hungary · **66**
-- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **66**
+- [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **64**
 - [Project management trainee](https://haszno.com/hu/allasok/kulso/486078) – Budapest, , Hungary · **64**
 - [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/450741) – Hungary · **75**
 
@@ -694,9 +695,9 @@ Haszno Score: **83**/100
 
 ## FOXPOST SRO. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Hub Manager](https://haszno.com/hu/allasok/kulso/550184) – Hungary · **73**
+- [Hub Manager](https://haszno.com/hu/allasok/kulso/550184) – Hungary · **76**
 
 ## Fressnapf International Business Services (1)
 
@@ -1696,6 +1697,12 @@ Haszno Score: **90**/100
 
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **90**
 
+## Semmelweis Technology Transfer Center (1)
+
+Haszno Score: **75**/100
+
+- [IP Portfolio Manager](https://haszno.com/hu/allasok/kulso/654665) – Budapest · **75** · 🆕
+
 ## Sensirion AG (1)
 
 Haszno Score: **66**/100
@@ -2029,9 +2036,9 @@ Haszno Score: **79**/100
 
 ## Wise (6)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Senior Operations Solutions Specialist](https://haszno.com/hu/allasok/kulso/577460) – Budapest · **87**
+- [Senior Operations Solutions Specialist](https://haszno.com/hu/allasok/kulso/577460) – Budapest · **84**
 - [Payment Operations Team Lead (Global Processing)](https://haszno.com/hu/allasok/kulso/577459) – Budapest · **89**
 - [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **84**
 - [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/577451) – Budapest · **82**

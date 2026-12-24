@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-176 open jobs · 113 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+176 open jobs · 113 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [AI Engineer - Brazil](https://haszno.com/hu/allasok/kulso/647872) – Bizmoni Corp. – Brazil · **81** · 🆕
 - [Profissional de Engenharia de Instrumentação](https://haszno.com/hu/allasok/kulso/647874) – Radix – Brazil · **73** · 🆕
@@ -20,11 +20,6 @@
 - [Pessoa Product Designer Pleno](https://haszno.com/hu/allasok/kulso/643396) – FCamara – Brazil · **80** · 🆕
 - [Analista de CRM](https://haszno.com/hu/allasok/kulso/637980) – MedSênior Brasil – Brazil · **70** · 🆕
 - [Analista QA Junior](https://haszno.com/hu/allasok/kulso/638053) – MTP Métodos e Tecnologia – Brasil – Brazil · **70** · 🆕
-- [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – AIR – Brazil · **77** · 🆕
-- [CAS \| Especialista de Estratégia de TI - Foco em IA](https://haszno.com/hu/allasok/kulso/638080) – Sicredi – Brazil · **70** · 🆕
-- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Flex – Sorocaba, São Paulo, Brazil · **79** · 🆕
-- [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – AIR – Brazil · **77** · 🆕
-- [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – AIR – Brazil · **77** · 🆕
 
 ## 3Y Health (1)
 
@@ -56,9 +51,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **77** · 🆕
-- [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **77** · 🆕
-- [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **77** · 🆕
+- [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **77**
+- [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **77**
+- [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **77**
 - [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **77**
 - [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **77**
 
@@ -322,7 +317,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **79** · 🆕
+- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **79**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **76**
 
 ## Fortive (3)
@@ -619,7 +614,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [CAS \| Especialista de Estratégia de TI - Foco em IA](https://haszno.com/hu/allasok/kulso/638080) – Brazil · **70** · 🆕
+- [CAS \| Especialista de Estratégia de TI - Foco em IA](https://haszno.com/hu/allasok/kulso/638080) – Brazil · **70**
 
 ## SPUN (1)
 

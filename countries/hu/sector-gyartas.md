@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-308 open jobs · 208 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+309 open jobs · 208 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Festo – Budapest · **80** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Eszo Kft. – Ercsi · **78** · 🆕
 - [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
 - [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
@@ -18,7 +19,6 @@
 - [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – wherewework Jobs – Miskolc · **82** · 🆕
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Henkel – Környe · **80** · 🆕
 - [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – wherewework Jobs – Maklár · **82** · 🆕
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Aero Space Power Kft. – Kisvarda · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -39,7 +39,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **78** · 🆕
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **78**
 
 ## Agroradoc Kft. (1)
 
@@ -421,9 +421,9 @@ Haszno Score: **76**/100
 
 ## Energofish Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépkezelő technikus - Marcali](https://haszno.com/hu/allasok/kulso/490992) – Marcali · **73**
+- [Gépkezelő technikus - Marcali](https://haszno.com/hu/allasok/kulso/490992) – Marcali · **71**
 
 ## Ereco Zrt. (1)
 
@@ -449,11 +449,12 @@ Haszno Score: **80**/100
 
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **80**
 
-## Festo (1)
+## Festo (2)
 
-Haszno Score: **69**/100
+Haszno Score: **76**/100
 
-- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **69**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **80** · 🆕
+- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **72**
 
 ## Festo Am Kft. (1)
 
@@ -1308,9 +1309,9 @@ Haszno Score: **76**/100
 
 ## Vem Metal Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **73**
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **71**
 
 ## Veolia (1)
 

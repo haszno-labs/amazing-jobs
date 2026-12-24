@@ -1,12 +1,12 @@
 # Italy – Olaszország
 
-4,110 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+4,110 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Elettricista per Sistemi di Sicurezza e Videosorveglianza](https://haszno.com/hu/allasok/kulso/653566) – NHRG Agenzia per il lavoro - Filiale di Vicenza – Udine (UD) · **72** · 🆕
 - [Operaio/a per montaggi elettrici](https://haszno.com/hu/allasok/kulso/653565) – NHRG Agenzia per il lavoro - Filiale di Pordenone – Portogruaro (VE) · **70** · 🆕
@@ -16,8 +16,6 @@
 - [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Iziwork SpA – Ascoli Piceno (AP) · **76** · 🆕
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – LeTueLezioni – Italy · **77** · 🆕
 - [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Ecolab Inc. – Italy · **88** · 🆕
-- [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Lexroom – Italy · remote · **84** · 🆕
-- [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Lexroom – Italy · remote · **84** · 🆕
 
 ## AB Lavoro (12)
 
@@ -4502,8 +4500,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84** · 🆕
-- [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84** · 🆕
+- [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84**
+- [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **77**

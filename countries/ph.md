@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-110 open jobs · 65 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
+110 open jobs · 65 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Evernest – Philippines · **75** · 🆕
 - [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Evernest – Philippines · **75** · 🆕
@@ -24,9 +24,6 @@
 - [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – ASG Company – Philippines · **70** · 🆕
 - [Lead Generation Executive](https://haszno.com/hu/allasok/kulso/643356) – Pubity Group Ltd – Philippines · **78** · 🆕
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Outsource Recruiter – Philippines · **70** · 🆕
-- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Forcepoint – Philippines · **75** · 🆕
-- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – SupportNinja – Philippines · **70** · 🆕
-- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Remote Workmate – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -163,7 +160,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **75** · 🆕
+- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **75**
 
 ## Fortive (1)
 
@@ -336,7 +333,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **70** · 🆕
+- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **70**
 
 ## RFA (4)
 
@@ -399,7 +396,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **70** · 🆕
+- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **70**
 
 ## TAO Solutions (1)
 
