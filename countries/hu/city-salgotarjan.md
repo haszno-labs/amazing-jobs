@@ -68,9 +68,9 @@ Haszno Score: **74**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - SALGÓTARJÁN](https://haszno.com/hu/allasok/kulso/426098) – Salgótarján · **83**
+- [KISVÁLLALATI TANÁCSADÓ - SALGÓTARJÁN](https://haszno.com/hu/allasok/kulso/426098) – Salgótarján · **86**
 
 ## Tedi Arukereskedelmi Kft. (2)
 

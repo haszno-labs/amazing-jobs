@@ -1,11 +1,12 @@
 # Hatvan · Hungary – Magyarország
 
-27 open jobs · 9 companies · Haszno Score 83/100 · 🆕 1 new in 24 h
+28 open jobs · 10 companies · Haszno Score 82/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Delogist Kft. – Hatvan · **78** · 🆕
 - [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Johnson Electric Hungary Kft. – Hatvan · **78** · 🆕
 
 ## Beck And Partners Kft. (1)
@@ -43,6 +44,12 @@ Haszno Score: **66**/100
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **66**
 - [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **66**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/452802) – Hatvan, , Hungary · **64**
+
+## Delogist Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **78** · 🆕
 
 ## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
 

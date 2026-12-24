@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-61 open jobs · 55 companies · Haszno Score 77/100
+62 open jobs · 56 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **92**/100
 Haszno Score: **84**/100
 
 - [Senior Counsel, Employment Law](https://haszno.com/hu/allasok/kulso/599777) – Hungary; Poland; Portugal; South Africa · **84**
+
+## Baker Mckenzie Switzerland AG (1)
+
+Haszno Score: **70**/100
+
+- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **70**
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
@@ -105,9 +111,9 @@ Haszno Score: **73**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **76**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **81**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 
@@ -208,9 +214,9 @@ Haszno Score: **83**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **73**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
 
 ## Millenaris Nonprofit Kft. (1)
 
@@ -324,9 +330,9 @@ Haszno Score: **68**/100
 
 ## Vois (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **65**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
 
 ## Yadimen Consulting Limited (1)
 

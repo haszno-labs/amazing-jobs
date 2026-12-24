@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
+162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Manbau – Spain · **70** · 🆕
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Initium Software – Spain · **80** · 🆕
@@ -18,10 +18,6 @@
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Productive Playhouse – Spain · **77** · 🆕
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Productive Playhouse – Spain · **77** · 🆕
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Fusion Consulting – Spain · **77** · 🆕
-- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Tusclasesparticulares – Spain · **77** · 🆕
-- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – SoSafe – Spain · **77** · 🆕
-- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – IRIUM – Spain · **77** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Verint – Spain · **73** · 🆕
 
 ## 1NCE (1)
 
@@ -222,7 +218,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **77** · 🆕
+- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **77**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **77**
 
 ## ITproposal (1)
@@ -437,7 +433,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **77** · 🆕
+- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **77**
 
 ## Superside (1)
 
@@ -465,7 +461,7 @@ Haszno Score: **77**/100
 
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **77** · 🆕
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **77** · 🆕
-- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **77** · 🆕
+- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **77**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **77**
 
 ## Valdera (1)
@@ -478,7 +474,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **73** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **73**
 
 ## Vitae Consultores (1)
 

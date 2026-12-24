@@ -1,19 +1,26 @@
 # Törökbálint · Hungary – Magyarország
 
-20 open jobs · 9 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+21 open jobs · 10 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – wherewework Jobs – Törökbálint · **80** · 🆕
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – wherewework Jobs – Törökbálint · **78** · 🆕
+- [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Biogastro Kft. – Törökbálint · **78** · 🆕
 
 ## Argento Kft. (1)
 
 Haszno Score: **75**/100
 
 - [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **75**
+
+## Biogastro Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Törökbálint · **78** · 🆕
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 

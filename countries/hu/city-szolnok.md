@@ -90,10 +90,10 @@ Haszno Score: **70**/100
 
 ## Magyar Vagon Vasuti Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **76**
-- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
+- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
 
 ## Obsitos Clean Team Kft. (2)
 

@@ -1,16 +1,15 @@
 # Australia – Ausztrália
 
-54 open jobs · 39 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+54 open jobs · 39 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – MedHealth – Australia · **70** · 🆕
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – AsiaLocalize – Australia · **73** · 🆕
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Humanforce – Melbourne, Victoria, Australia · **69** · 🆕
 - [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Airlock Digital – Australia · **70** · 🆕
-- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – LINC Education – Australia · **73** · 🆕
 
 ## Actian (1)
 
@@ -174,7 +173,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **73** · 🆕
+- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **73**
 - [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **73**
 
 ## MedHealth (1)

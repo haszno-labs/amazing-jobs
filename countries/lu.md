@@ -119,12 +119,12 @@ Haszno Score: **74**/100
 - [INTERNSHIP Customer Service Specialist - Levante (starting…](https://haszno.com/hu/allasok/kulso/556948) – Luxemburg · **74**
 - [INTERNSHIP Junior Category Planning Specialist (starting…](https://haszno.com/hu/allasok/kulso/556947) – Luxemburg · **74**
 - [INTERNSHIP Junior HRBP Global Marketing (starting from…](https://haszno.com/hu/allasok/kulso/556945) – Luxemburg · **76**
-- [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/548486) – Luxemburg · **76**
-- [INTERNSHIP Cocoa Value Chain Analyst (Starting from March)](https://haszno.com/hu/allasok/kulso/548485) – Luxemburg · **76**
-- [North America Light Convergence Project Manager](https://haszno.com/hu/allasok/kulso/548308) – Luxemburg · **76**
-- [INTERNSHIP Business Intelligence &amp; Data Analyst (Starting…](https://haszno.com/hu/allasok/kulso/548307) – Luxemburg · **76**
-- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/548306) – Luxemburg · **76**
-- [Tax Senior Coordinator](https://haszno.com/hu/allasok/kulso/548302) – Luxemburg · **78**
+- [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/548486) – Luxemburg · **74**
+- [INTERNSHIP Cocoa Value Chain Analyst (Starting from March)](https://haszno.com/hu/allasok/kulso/548485) – Luxemburg · **74**
+- [North America Light Convergence Project Manager](https://haszno.com/hu/allasok/kulso/548308) – Luxemburg · **74**
+- [INTERNSHIP Business Intelligence &amp; Data Analyst (Starting…](https://haszno.com/hu/allasok/kulso/548307) – Luxemburg · **74**
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/548306) – Luxemburg · **74**
+- [Tax Senior Coordinator](https://haszno.com/hu/allasok/kulso/548302) – Luxemburg · **76**
 - [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **76**
 - [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **76**
 - [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **78**

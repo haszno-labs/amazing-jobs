@@ -1,10 +1,10 @@
 # China – Kína
 
-37 open jobs · 31 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+37 open jobs · 31 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
@@ -19,8 +19,6 @@
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – ChinaNetCenter - The leading CDN &amp; IDC provider in China – Xiamen, Fujian, China · **58** · 🆕
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – Amgen – China · **77** · 🆕
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – Fortive – China · **80** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – STEMCELL Technologies Inc. – China · **78** · 🆕
-- [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – Abbott – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -32,7 +30,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **77** · 🆕
+- [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **77**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **77**
 
 ## AbbVie (1)
@@ -162,7 +160,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **78** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **78**
 
 ## TCL.Online Services Incorporated (1)
 

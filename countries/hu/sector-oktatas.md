@@ -1,8 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-74 open jobs · 59 companies · Haszno Score 74/100
+78 open jobs · 60 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Furge Diak Iskolaszövetkezet – Bicske · **85** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -141,10 +145,11 @@ Haszno Score: **64**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/451875) – Hungary · **64**
 
-## Furge Diak Iskolaszövetkezet (2)
+## Furge Diak Iskolaszövetkezet (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **85** · 🆕
 - [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **80**
 - [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **78**
 
@@ -159,6 +164,14 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **70**
+
+## Harmonia Alapfoku Muveszeti Iskola (3)
+
+Haszno Score: **81**/100
+
+- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **81**
+- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **81**
+- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **81**
 
 ## Idesüss Bölcsőde (1)
 
@@ -180,9 +193,9 @@ Haszno Score: **78**/100
 
 ## International Testing Agency Sportfioktelepe (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **73**
+- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **78**
 
 ## Jozsefvarosi (1)
 
@@ -199,10 +212,10 @@ Haszno Score: **73**/100
 
 ## Kecskemeti Szakkepzesi Centrum (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **76**
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **76**
+- [Matematikatanár](https://haszno.com/hu/allasok/kulso/434456) – Kecskemét · **71**
 
 ## Közép-Pesti Tankerületi Központ (2)
 
@@ -282,9 +295,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **88**
+- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **83**
 
 ## Reformatus Szeretetszolgalat (1)
 

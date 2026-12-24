@@ -1,18 +1,16 @@
 # Belgium
 
-207 open jobs · 28 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+207 open jobs · 28 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Esko – Belgium · **77** · 🆕
-- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Umicore – Belgia · **74** · 🆕
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Fusion Consulting – Belgium · **77** · 🆕
 
 ## AB InBev (11)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **79**
 - [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **77**
@@ -22,8 +20,8 @@ Haszno Score: **80**/100
 - [Graduate Recruitment &amp; Assessment Coordinator](https://haszno.com/hu/allasok/kulso/614231) – Belgia · **79**
 - [Innovation Intern](https://haszno.com/hu/allasok/kulso/611146) – Belgia · **82**
 - [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **80**
-- [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **80**
-- [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **82**
+- [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **78**
+- [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **80**
 - [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **82**
 
 ## Alan (2)
@@ -126,7 +124,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **77** · 🆕
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **77**
 
 ## Horizon3.ai (1)
 
@@ -312,7 +310,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74** · 🆕
+- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74**
 - [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **69**
 - [Facilitair medewerker ploegen](https://haszno.com/hu/allasok/kulso/617940) – Belgia · **71**
 - [Werkmeester Utilities](https://haszno.com/hu/allasok/kulso/617939) – Belgia · **71**
@@ -326,7 +324,7 @@ Haszno Score: **72**/100
 - [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **69**
 - [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
 - [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **74**
-- [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **74**
+- [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **72**
 - [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**
 - [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **74**
 - [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**

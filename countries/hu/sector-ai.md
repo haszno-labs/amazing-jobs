@@ -1,8 +1,12 @@
 # AI – MI · Hungary – Magyarország
 
-37 open jobs · 28 companies · Haszno Score 78/100
+38 open jobs · 29 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Cheppers Szolgáltató Zrt. – Budapest · **78** · 🆕
 
 ## Axelera AI (1)
 
@@ -42,6 +46,12 @@ Haszno Score: **64**/100
 Haszno Score: **84**/100
 
 - [Senior Software Engineer \| Release Quality (AI-Native)](https://haszno.com/hu/allasok/kulso/603514) – Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine · **84**
+
+## Cheppers Szolgáltató Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **78** · 🆕
 
 ## Cloudbeds (1)
 

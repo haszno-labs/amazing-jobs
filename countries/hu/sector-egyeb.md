@@ -1,19 +1,15 @@
 # Other – Egyéb · Hungary – Magyarország
 
-130 open jobs · 74 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+129 open jobs · 73 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Grafton Recruitment – Budapest · **74** · 🆕
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **76** · 🆕
 - [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Komfort Bazis Kft. – Veszprém · **78** · 🆕
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Bkk Zrt. – Hungary · **77** · 🆕
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Bkk Zrt. – Hungary · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -29,9 +25,9 @@ Haszno Score: **82**/100
 
 ## Accenture Korlátolt Felelősségű Tarsasag (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **76**
+- [Job Listing](https://haszno.com/hu/allasok/kulso/434390) – Hungary · **71**
 
 ## Adecco Kft. (2)
 
@@ -78,10 +74,10 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **77** · 🆕
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **77** · 🆕
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **77** · 🆕
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **77** · 🆕
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **77**
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **77**
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **77**
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **77**
 - [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80**
 
 ## BlackBelt (2)
@@ -359,9 +355,9 @@ Haszno Score: **80**/100
 
 ## Nestle Enterprises SA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **70**
+- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **65**
 
 ## Nestlé USA (1)
 
@@ -438,9 +434,9 @@ Haszno Score: **73**/100
 
 ## Swibeco SA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/434429) – Hungary · **65**
+- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/434429) – Hungary · **60**
 
 ## T a M trans spedition, s.r.o. (1)
 
@@ -502,12 +498,6 @@ Haszno Score: **61**/100
 Haszno Score: **80**/100
 
 - [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **80**
-
-## Wise Payments Limited Magyarországi (1)
-
-Haszno Score: **70**/100
-
-- [BAAM Control Specialist](https://haszno.com/hu/allasok/kulso/366683) – Hungary · **70**
 
 ## Wolt (1)
 

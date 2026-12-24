@@ -1,15 +1,14 @@
 # Malaysia – Malajzia
 
-16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+16 open jobs · 12 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [3D Rigger](https://haszno.com/hu/allasok/kulso/647974) – Streamline Studios – Malaysia · **70** · 🆕
 - [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – SEAhub Asia – Malaysia · **73** · 🆕
 - [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – SEAhub Asia – Malaysia · **73** · 🆕
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Bjak – Malaysia · **80** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -28,7 +27,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **80** · 🆕
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **80**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **80**
 
 ## CoinGecko (1)

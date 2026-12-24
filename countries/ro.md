@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,897 open jobs · 495 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+1,897 open jobs · 495 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/645427) – Siemens Energy – București · **76** · 🆕
 - [ServiceNow Platform Architect](https://haszno.com/hu/allasok/kulso/645428) – Schaeffler – Brașov · **82** · 🆕
@@ -46,7 +46,7 @@
 - [STORE MANAGER-INDUSTRIA BEAUTY](https://haszno.com/hu/allasok/kulso/633338) – TEAMLAND SRL – Timișoara · **84** · 🆕
 - [Mecanic intretinere utilaje - Sector 2](https://haszno.com/hu/allasok/kulso/633339) – TEAMLAND SRL – București · **80** · 🆕
 - [Stivuitorist - Sector 6](https://haszno.com/hu/allasok/kulso/633340) – TEAMLAND SRL – București · **78** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -3279,7 +3279,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – Arad · **77** · 🆕
+- [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – Arad · **77**
 
 ## RECRUITIFY &amp; TRAINIFY S.R.L. (1)
 

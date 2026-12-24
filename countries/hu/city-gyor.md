@@ -1,11 +1,12 @@
 # Győr · Hungary – Magyarország
 
-62 open jobs · 47 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+66 open jobs · 49 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Otp Ingatlanpont Kft. – Győr · **86** · 🆕
 - [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Unix Auto Kft. – Győr · **85** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
@@ -136,6 +137,14 @@ Haszno Score: **75**/100
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **70**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
 
+## Harmonia Alapfoku Muveszeti Iskola (3)
+
+Haszno Score: **81**/100
+
+- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **81**
+- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **81**
+- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **81**
+
 ## Hilti Group (1)
 
 Haszno Score: **73**/100
@@ -157,9 +166,9 @@ Haszno Score: **78**/100
 
 ## Kfc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **75**
+- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **70**
 
 ## Kodano Kft. (1)
 
@@ -249,6 +258,12 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **75**
+
+## Otp Ingatlanpont Kft. (1)
+
+Haszno Score: **86**/100
+
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **86** · 🆕
 
 ## Pannon Viz Zrt. (1)
 

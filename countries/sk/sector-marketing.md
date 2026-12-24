@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-831 open jobs · 495 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+830 open jobs · 494 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3141,12 +3141,6 @@ Haszno Score: **73**/100
 - [Autoelektrikár/ka - diagnostika elektronických systémov vozidiel - príležitosť aj pre absolventov](https://haszno.com/hu/allasok/kulso/556328) – Volvo Car Košice, Valaliky · **74**
 - [Operátor/ka údržby - príležitosť pre absolventov naštartovať kariéru](https://haszno.com/hu/allasok/kulso/555735) – Volvo Car Košice, Valaliky · **74**
 - [Absolventi technických odborov - príležitosť naštartovať svoju kariéru!](https://haszno.com/hu/allasok/kulso/550084) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76**
-
-## Voodoo (1)
-
-Haszno Score: **71**/100
-
-- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/433825) – Slovakia · remote · **71**
 
 ## VVISS spol. s r.o. (1)
 

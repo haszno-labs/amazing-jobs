@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-19 open jobs · 14 companies · Haszno Score 79/100
+19 open jobs · 14 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **75**/100
 
 ## Bodrogi Bau Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/434487) – Békéscsaba · **76**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/434487) – Békéscsaba · **71**
 
 ## Cool Airconditional Nyrt. (1)
 
@@ -55,30 +55,30 @@ Haszno Score: **84**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **88**
+- [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **83**
 
 ## Mbh Bank Nyrt. (4)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **88**
 - [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **81**
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **83**
-- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **83**
+- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **78**
+- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **78**
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/434489) – Békéscsaba · **76**
+- [Műszaki ellenőr](https://haszno.com/hu/allasok/kulso/434489) – Békéscsaba · **71**
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **85**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **80**
 
 ## UniCredit Group (1)
 

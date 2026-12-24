@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-94 open jobs · 57 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+94 open jobs · 57 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R – Mexico · **70** · 🆕
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – AlertMedia – Mexico · remote · **78** · 🆕
@@ -12,7 +12,6 @@
 - [AI Engineer - Mexico](https://haszno.com/hu/allasok/kulso/643383) – Bizmoni Corp. – Mexico · **81** · 🆕
 - [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Respond.io – Mexico · **80** · 🆕
 - [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Trend Micro – Mexico · **70** · 🆕
-- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Infios – Mexico · **70** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -169,7 +168,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **70** · 🆕
+- [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **70**
 
 ## INFUSE (1)
 

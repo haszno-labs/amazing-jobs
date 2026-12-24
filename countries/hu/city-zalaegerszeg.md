@@ -1,11 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-30 open jobs · 19 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+31 open jobs · 19 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Rheinmetall – Zalaegerszeg · **80** · 🆕
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Rheinmetall – Zalaegerszeg · **80** · 🆕
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Rheinmetall – Zalaegerszeg · **80** · 🆕
 - [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Jobcapital Kft. – Zalaegerszeg · **81** · 🆕
@@ -85,10 +86,11 @@ Haszno Score: **76**/100
 
 - [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **76**
 
-## Rheinmetall (7)
+## Rheinmetall (8)
 
 Haszno Score: **76**/100
 
+- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80** · 🆕
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80** · 🆕
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80** · 🆕
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **80**

@@ -1,27 +1,22 @@
 # South Korea – Dél-Korea
 
-21 open jobs · 12 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+21 open jobs · 12 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – Danaher – South Korea · **77** · 🆕
-- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – Bjak – South Korea · **80** · 🆕
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – Bjak – South Korea · **80** · 🆕
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – Bjak – South Korea · **80** · 🆕
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – Bjak – South Korea · **80** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – Bjak – South Korea · **80** · 🆕
 
 ## Bjak (6)
 
 Haszno Score: **80**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **80** · 🆕
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **80** · 🆕
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80** · 🆕
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **80** · 🆕
-- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **80** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **80**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **80**
+- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80**
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **80**
+- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **80**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **80**
 
 ## Cohere (1)

@@ -1,12 +1,14 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 103 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+165 open jobs · 105 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Szep és Ep Fog Fogaszati Kft. – Hungary · **73** · 🆕
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Teva – Veszprém · **65** · 🆕
+- [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Biogastro Kft. – Törökbálint · **78** · 🆕
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Medicare Zrt. – Veszprém · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
@@ -74,6 +76,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **65**
+
+## Biogastro Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Törökbálint · **78** · 🆕
 
 ## Biolife Plazma Hungary Kft. (1)
 
@@ -172,10 +180,10 @@ Haszno Score: **70**/100
 
 ## Dovex Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
-- [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **70**
-- [Orvoslátogató – Kelet-Magyarországi területre](https://haszno.com/hu/allasok/kulso/276555) – Hungary · **70**
+- [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **83**
+- [Orvoslátogató – Kelet-Magyarországi területre](https://haszno.com/hu/allasok/kulso/276555) – Hungary · **65**
 
 ## Egis Pharmaceuticals PLC (1)
 
@@ -185,9 +193,9 @@ Haszno Score: **86**/100
 
 ## Enelis Zrt. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Gyógyszertári rendszertanácsadó-Északnyugat/ Délnyugat Magyarország](https://haszno.com/hu/allasok/kulso/87640) – Hungary · **61**
+- [Gyógyszertári rendszertanácsadó-Északnyugat/ Délnyugat Magyarország](https://haszno.com/hu/allasok/kulso/87640) – Hungary · **56**
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
@@ -204,9 +212,9 @@ Haszno Score: **78**/100
 
 ## Ezust Evek Idosek Otthona Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **78**
+- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **73**
 
 ## Fagron Magyarország Kft. (1)
 
@@ -259,9 +267,9 @@ Haszno Score: **70**/100
 
 ## Goodwill Pharma Nyrt. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **67**
+- [Orvoslátogató / szakorvoslátogató](https://haszno.com/hu/allasok/kulso/218891) – Hungary · **62**
 
 ## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
 
@@ -610,6 +618,12 @@ Haszno Score: **78**/100
 
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Budapest · **78**
 
+## Szep és Ep Fog Fogaszati Kft. (1)
+
+Haszno Score: **73**/100
+
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Hungary · **73** · 🆕
+
 ## Tech People Hungary Kft. (1)
 
 Haszno Score: **85**/100
@@ -679,11 +693,10 @@ Haszno Score: **70**/100
 
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **70**
 
-## Vision Recruitment Kft. (4)
+## Vision Recruitment Kft. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/538696) – Hungary · remote · **71**
-- [Laboratóriumi Vezető](https://haszno.com/hu/allasok/kulso/499267) – Hungary · **72**
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
 - [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **67**

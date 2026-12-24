@@ -1,20 +1,19 @@
 # Hong Kong SAR China – Hongkong KKT
 
-11 open jobs · 7 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+11 open jobs · 7 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
 - [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – NXP Semiconductors – Hong Kong · **70** · 🆕
-- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Agilent Technologies – Hong Kong · **67** · 🆕
 
 ## Agilent Technologies (1)
 
 Haszno Score: **67**/100
 
-- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **67** · 🆕
+- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **67**
 
 ## Animoca Brands Limited (1)
 

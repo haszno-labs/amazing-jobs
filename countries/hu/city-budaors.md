@@ -1,8 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 30 companies · Haszno Score 79/100
+53 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Tesco Global Zrt. – Budaörs · remote · **85** · 🆕
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – MŰISZ Iskolaszövetkezet – Budaörs · **85** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -62,10 +67,10 @@ Haszno Score: **73**/100
 
 ## Kfc (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **75**
-- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **75**
+- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **70**
+- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **70**
 
 ## Lagermax Autotranszport Kft. (1)
 
@@ -114,10 +119,10 @@ Haszno Score: **85**/100
 
 ## Metro Kereskedelmi Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **76**
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **73**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
 
 ## METRO Magyarország (1)
 
@@ -133,10 +138,11 @@ Haszno Score: **78**/100
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **80**
 
-## MŰISZ Iskolaszövetkezet (1)
+## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85** · 🆕
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **80**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
@@ -147,10 +153,10 @@ Haszno Score: **73**/100
 
 ## Obi Hungary Retail Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/316142) – Budaörs · **73**
-- [Osztályvezető - Budaörs](https://haszno.com/hu/allasok/kulso/316141) – Budaörs · **73**
+- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/316142) – Budaörs · **68**
+- [Osztályvezető - Budaörs](https://haszno.com/hu/allasok/kulso/316141) – Budaörs · **68**
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
@@ -164,10 +170,11 @@ Haszno Score: **80**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **80**
 
-## Tesco Global Zrt. (5)
+## Tesco Global Zrt. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **85** · 🆕
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **80**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **80**
 - [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **78**
@@ -200,7 +207,7 @@ Haszno Score: **92**/100
 
 ## Veolia Energia Magyarország Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **78**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **78**

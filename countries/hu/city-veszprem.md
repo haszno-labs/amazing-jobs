@@ -1,11 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-33 open jobs · 29 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+34 open jobs · 30 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Commit Smart Kft. – Veszprém · **78** · 🆕
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Teva – Veszprém · **65** · 🆕
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Job Force Iskolaszövetkezet – Veszprém · **81** · 🆕
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Medicare Zrt. – Veszprém · **85** · 🆕
@@ -29,6 +30,12 @@ Haszno Score: **85**/100
 
 - [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **85**
 
+## Commit Smart Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **78** · 🆕
+
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
 Haszno Score: **81**/100
@@ -50,9 +57,9 @@ Haszno Score: **79**/100
 
 ## Kfc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **75**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **70**
 
 ## Komfort Bazis Kft. (1)
 
@@ -122,9 +129,9 @@ Haszno Score: **80**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **83**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **78**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

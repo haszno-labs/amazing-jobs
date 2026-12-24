@@ -1,39 +1,10 @@
 # United States – Egyesült Államok
 
-2,879 open jobs · 1,388 companies · Haszno Score 74/100 · 🆕 411 new in 24 h
+2,879 open jobs · 1,388 companies · Haszno Score 74/100 · 🆕 279 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Washington University in St. Louis (2)
-
-Haszno Score: **73**/100
-
-- [Assistant Vice Chancellor for State Relations - Office of Government and Communi](https://haszno.com/hu/allasok/kulso/631193) – United States · **73** · 🆕
-- [Grants Financial Analyst II - Department of Medicine](https://haszno.com/hu/allasok/kulso/609509) – United States · **73**
-
-## We Are Rosie (1)
-
-Haszno Score: **70**/100
-
-- [B2B Content Writer, Growth Marketing](https://haszno.com/hu/allasok/kulso/573395) – United States · **70**
-
-## Wealth Enhancement (1)
-
-Haszno Score: **70**/100
-
-- [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **70**
-
-## webAI (5)
-
-Haszno Score: **79**/100
-
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/621150) – United States · remote · **80**
-- [Peer to Peer Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621143) – United States · remote · **80**
-- [CRDT Software Engineer - Product](https://haszno.com/hu/allasok/kulso/621138) – United States · remote · **78**
-- [Edge Network Software Engineer](https://haszno.com/hu/allasok/kulso/621135) – United States · remote · **78**
-- [Mission Integration Engineer, Mobile](https://haszno.com/hu/allasok/kulso/621131) – United States · remote · **80**
 
 ## WebPT (1)
 
@@ -107,7 +78,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Healthcare Technical Sales Supervisor (Remote U.S.)](https://haszno.com/hu/allasok/kulso/631179) – United States · **70** · 🆕
+- [Healthcare Technical Sales Supervisor (Remote U.S.)](https://haszno.com/hu/allasok/kulso/631179) – United States · **70**
 
 ## Women Donors Network (1)
 
@@ -119,8 +90,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Sales Operations Manager](https://haszno.com/hu/allasok/kulso/631324) – United States · **73** · 🆕
-- [In-Home Sales Representative](https://haszno.com/hu/allasok/kulso/631232) – United States · **73** · 🆕
+- [Sales Operations Manager](https://haszno.com/hu/allasok/kulso/631324) – United States · **73**
+- [In-Home Sales Representative](https://haszno.com/hu/allasok/kulso/631232) – United States · **73**
 - [Home Improvement Inside Sales Rep](https://haszno.com/hu/allasok/kulso/626834) – United States · **73**
 
 ## Woolpert (1)

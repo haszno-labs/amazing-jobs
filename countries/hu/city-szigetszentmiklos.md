@@ -1,8 +1,12 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-19 open jobs · 16 companies · Haszno Score 77/100
+20 open jobs · 16 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – MŰISZ Iskolaszövetkezet – Szigetszentmiklós · **85** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -60,10 +64,11 @@ Haszno Score: **78**/100
 
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **78**
 
-## MŰISZ Iskolaszövetkezet (2)
+## MŰISZ Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
+- [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **85** · 🆕
 - [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **80**
 - [Diákmunka - Supply Chain Intern](https://haszno.com/hu/allasok/kulso/507691) – Szigetszentmiklós · **80**
 

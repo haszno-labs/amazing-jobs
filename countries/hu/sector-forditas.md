@@ -1,11 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-34 open jobs · 20 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+35 open jobs · 20 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – TransPerfect – Hungary · remote · **81** · 🆕
 - [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – KPMG Global Services Hungary – Budapest, Hungary · **89** · 🆕
 
 ## ASC Global (1)
@@ -95,9 +96,9 @@ Haszno Score: **77**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **81**
+- [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **78**
 
 ## Sanofi (1)
 
@@ -117,10 +118,11 @@ Haszno Score: **87**/100
 
 - [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/44069) – Budapest · remote · **87**
 
-## TransPerfect (1)
+## TransPerfect (2)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
+- [Freelancer \| Simplified Chinese into Hungarian for MTPE and Proofreading in Auto](https://haszno.com/hu/allasok/kulso/650380) – Hungary · remote · **81** · 🆕
 - [Freelance Linguists Needed – Simplified Chinese &gt; Hungarian \| MTPE &amp; Proofreadin](https://haszno.com/hu/allasok/kulso/1631) – Hungary · remote · **72**
 
 ## TSMG (2)

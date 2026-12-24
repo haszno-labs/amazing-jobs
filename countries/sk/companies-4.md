@@ -4688,12 +4688,6 @@ Haszno Score: **77**/100
 
 - [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **77**
 
-## Vix Technology (1)
-
-Haszno Score: **56**/100
-
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/433826) – Slovakia · **56**
-
 ## VM PROJEKT, s.r.o. (5)
 
 Haszno Score: **77**/100
@@ -4819,12 +4813,6 @@ Haszno Score: **64**/100
 Haszno Score: **75**/100
 
 - [Technický obchodník / technická obchodníčka, ktorým zákazník verí](https://haszno.com/hu/allasok/kulso/544838) – Budovateľská 13, Mazorníkovo, Brezno · **75**
-
-## Voodoo (1)
-
-Haszno Score: **71**/100
-
-- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/433825) – Slovakia · remote · **71**
 
 ## Vortech s.r.o. (1)
 
@@ -5526,12 +5514,6 @@ Haszno Score: **68**/100
 - [SK - Vedenie obchodného domu v zácviku](https://haszno.com/hu/allasok/kulso/549336) – Slovakia · **61**
 - [SK - Predajca oddelenia kuchýň (m/ž)](https://haszno.com/hu/allasok/kulso/549149) – BRATISLAVA, Bratislava · **69**
 - [Servírka/čašník v reštaurácii XXXLutz - Bratislava](https://haszno.com/hu/allasok/kulso/548956) – Bratislava · **69**
-
-## Yanfeng (1)
-
-Haszno Score: **61**/100
-
-- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **61**
 
 ## Yanfeng International Automotive Technology Slovakia s.r.o. (3)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,799 open jobs · 2,401 companies · Haszno Score 77/100 · 🆕 2,000 new in 24 h
+10,799 open jobs · 2,401 companies · Haszno Score 77/100 · 🆕 1,993 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

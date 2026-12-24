@@ -1556,12 +1556,6 @@ Haszno Score: **69**/100
 
 - [Hľadáme realitného makléra](https://haszno.com/hu/allasok/kulso/567077) – Slovakia · remote · **69**
 
-## Vix Technology (1)
-
-Haszno Score: **56**/100
-
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/433826) – Slovakia · **56**
-
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (7)
 
 Haszno Score: **80**/100
@@ -1573,12 +1567,6 @@ Haszno Score: **80**/100
 - [Cloud inžinier so zameraním na AWS Landing Zone/Networking - m/ž](https://haszno.com/hu/allasok/kulso/553561) – Slovakia · remote · **82**
 - [Senior OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/553435) – Slovakia · remote · **82**
 - [Expert OpenShift Platform Engineer - m/ž](https://haszno.com/hu/allasok/kulso/552750) – Slovakia · remote · **84**
-
-## Voodoo (1)
-
-Haszno Score: **71**/100
-
-- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/433825) – Slovakia · remote · **71**
 
 ## VVISS spol. s r.o. (1)
 
@@ -1635,12 +1623,6 @@ Haszno Score: **71**/100
 Haszno Score: **61**/100
 
 - [SK - Vedenie obchodného domu v zácviku](https://haszno.com/hu/allasok/kulso/549336) – Slovakia · **61**
-
-## Yanfeng (1)
-
-Haszno Score: **61**/100
-
-- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **61**
 
 ## Zberné suroviny Žilina a.s. (1)
 

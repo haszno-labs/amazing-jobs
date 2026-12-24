@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,799 open jobs · 2,401 companies · Haszno Score 77/100 · 🆕 2,000 new in 24 h
+10,799 open jobs · 2,401 companies · Haszno Score 77/100 · 🆕 1,993 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2,000)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,993)
 
 - [Senior Resurskoordinator / Team Lead inom AI och IT](https://haszno.com/hu/allasok/kulso/645380) – Maxitech AB – Stockholm · **82** · 🆕
 - [Configuration Manager](https://haszno.com/hu/allasok/kulso/645379) – Ericsson AB – Stockholm · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Erfaren projektledare till vägprojekt](https://haszno.com/hu/allasok/kulso/641931) – Trafikverket – Uppsala · **74** · 🆕
 - [Kollektivtrafik strateg](https://haszno.com/hu/allasok/kulso/641930) – Randstad AB – Uppsala · **82** · 🆕
 - [Junior Ekonomiassistent](https://haszno.com/hu/allasok/kulso/641929) – Randstad AB – Göteborg · **82** · 🆕
-- … 1,960 more, marked 🆕 in the company list (all parts)
+- … 1,953 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1201,7 +1201,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **81**/100
 
-- [Assistent sökes till trevlig kvinna i Bälinge](https://haszno.com/hu/allasok/kulso/633060) – Uppsala · **82** · 🆕
+- [Assistent sökes till trevlig kvinna i Bälinge](https://haszno.com/hu/allasok/kulso/633060) – Uppsala · **82**
 - [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/632945) – Skövde · **82** · 🆕
 - [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/608595) – Tibro · **82**
 - [Trygg och erfaren personlig assistent sökes till ungdom](https://haszno.com/hu/allasok/kulso/608370) – Uppsala · **82**
@@ -2261,7 +2261,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Distributionsförare](https://haszno.com/hu/allasok/kulso/633058) – Haninge · **75** · 🆕
+- [Distributionsförare](https://haszno.com/hu/allasok/kulso/633058) – Haninge · **75**
 
 ## Balkefors &amp; Ponsiluoma Aktiebolag (1)
 
@@ -2363,7 +2363,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Executive Assistant, Nordics](https://haszno.com/hu/allasok/kulso/631204) – Sweden · **77** · 🆕
+- [Executive Assistant, Nordics](https://haszno.com/hu/allasok/kulso/631204) – Sweden · **77**
 
 ## Bemannia AB (publ.) (11)
 
@@ -5280,7 +5280,7 @@ Haszno Score: **82**/100
 - [SHE-specialist inom miljö och arbetsmiljö \| Örnsköldsvik](https://haszno.com/hu/allasok/kulso/634749) – Örnsköldsvik · **82** · 🆕
 - [Senior Kvalitetskoordinator \| Industriverksamhet \| Örnsköldsvik](https://haszno.com/hu/allasok/kulso/634552) – Örnsköldsvik · **82** · 🆕
 - [Svetsare till Uddcomb](https://haszno.com/hu/allasok/kulso/634409) – Karlskrona · **82** · 🆕
-- [Junior operativ Inköpare \| Industriverksamhet \| Örnsköldsvik](https://haszno.com/hu/allasok/kulso/633055) – Örnsköldsvik · **82** · 🆕
+- [Junior operativ Inköpare \| Industriverksamhet \| Örnsköldsvik](https://haszno.com/hu/allasok/kulso/633055) – Örnsköldsvik · **82**
 - [Learning Coordinator till Epiroc \| Örebro](https://haszno.com/hu/allasok/kulso/615595) – Örebro · **84**
 - [Driftledare VA till SBVT i Östra Göinge](https://haszno.com/hu/allasok/kulso/615467) – Östra Göinge · **82**
 - [Marknads- och säljkoordinator till Scandia Pumps](https://haszno.com/hu/allasok/kulso/610760) – Kungsbacka · **82**

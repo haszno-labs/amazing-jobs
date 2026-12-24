@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-133 open jobs · 99 companies · Haszno Score 75/100
+132 open jobs · 98 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -613,12 +613,6 @@ Haszno Score: **82**/100
 Haszno Score: **56**/100
 
 - [Vodič kamióna – pomocný pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/582171) – Slovakia · **56**
-
-## Yanfeng (1)
-
-Haszno Score: **61**/100
-
-- [Logistics Coordinator](https://haszno.com/hu/allasok/kulso/433827) – Slovakia · **61**
 
 ## ZF (1)
 

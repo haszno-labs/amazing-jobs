@@ -1,16 +1,15 @@
 # Netherlands – Hollandia
 
-154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+154 open jobs · 50 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – commercetools – Netherlands · **73** · 🆕
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Mozilla – Netherlands · **77** · 🆕
 - [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Alea – Netherlands · **70** · 🆕
 - [Solution Architect - Quantum Error Correction (customer-facing)](https://haszno.com/hu/allasok/kulso/638076) – Qblox – Netherlands · **75** · 🆕
-- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Horizon3.ai – Netherlands · remote · **82** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -183,7 +182,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **78**/100
 
-- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82** · 🆕
+- [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82**
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82**
 - [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **75**
 - [Commercial Account Executive, DACH](https://haszno.com/hu/allasok/kulso/405810) – Netherlands · remote · **73**

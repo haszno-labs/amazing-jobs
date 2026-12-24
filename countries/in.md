@@ -1,10 +1,10 @@
 # India
 
-168 open jobs · 126 companies · Haszno Score 75/100 · 🆕 35 new in 24 h
+168 open jobs · 126 companies · Haszno Score 75/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Simform – Ahmedabad, Gujarat, India · **75** · 🆕
 - [AI-Powered B2B Lead Generation &amp; Cold Email Automation Specialist](https://haszno.com/hu/allasok/kulso/647862) – Business Financial Group – India · **70** · 🆕
@@ -36,11 +36,6 @@
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – Axalta – India · **70** · 🆕
 - [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – Ergomed – India · **80** · 🆕
 - [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – Sprinto – India · **77** · 🆕
-- [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – Fortive – India · **80** · 🆕
-- [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – Refold AI – India · **73** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – Refold AI – India · **73** · 🆕
-- [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – Abbott – India · **77** · 🆕
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/631338) – Verint – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -58,7 +53,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **77**/100
 
-- [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **77** · 🆕
+- [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **77**
 
 ## Accenture in India (1)
 
@@ -255,9 +250,9 @@ Haszno Score: **80**/100
 
 ## ERIC Robotics (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Freelancer Talent Panel](https://haszno.com/hu/allasok/kulso/368333) – India · **70**
+- [Freelancer Talent Panel](https://haszno.com/hu/allasok/kulso/368333) – India · **67**
 
 ## EXL (7)
 
@@ -306,7 +301,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **80** · 🆕
+- [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **80**
 - [Financial Reporting](https://haszno.com/hu/allasok/kulso/573534) – India · **80**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573423) – India · **80**
 
@@ -636,8 +631,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – India · **73** · 🆕
-- [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – India · **73** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – India · **73**
+- [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – India · **73**
 
 ## Rubrik (1)
 
@@ -784,7 +779,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/631338) – India · **73** · 🆕
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/631338) – India · **73**
 
 ## Vertis Digital (1)
 

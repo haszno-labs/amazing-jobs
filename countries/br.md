@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-180 open jobs · 116 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+180 open jobs · 116 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [AI Engineer - Brazil](https://haszno.com/hu/allasok/kulso/647872) – Bizmoni Corp. – Brazil · **81** · 🆕
 - [Profissional de Engenharia de Instrumentação](https://haszno.com/hu/allasok/kulso/647874) – Radix – Brazil · **73** · 🆕
@@ -25,17 +25,6 @@
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Flex – Sorocaba, São Paulo, Brazil · **79** · 🆕
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – AIR – Brazil · **77** · 🆕
 - [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – AIR – Brazil · **77** · 🆕
-- [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – CHENUT, OLIVEIRA, SANTIAGO - SOCIEDADE DE ADVOGADOS – Brazil · **70** · 🆕
-- [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Addvisor – Brazil · **70** · 🆕
-- [Analista de Treinamento](https://haszno.com/hu/allasok/kulso/631196) – 5C Company LLC – Brazil · **81** · 🆕
-- [\[Fiscal\] Analista Fiscal Pleno](https://haszno.com/hu/allasok/kulso/631198) – Contabilizei – Brazil · **75** · 🆕
-- [Pessoa Assistente de Customer Success (Remoto) - Afirmativa para PcD - 7872](https://haszno.com/hu/allasok/kulso/631210) – Starian – Brazil · **70** · 🆕
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/631224) – Combine Global Recruitment – Brazil · **75** · 🆕
-- [\[Tecnologia\] Designer de Produto Senior](https://haszno.com/hu/allasok/kulso/631234) – Contabilizei – Brazil · **75** · 🆕
-- [Desenvolvedor Full Stack- São Paulo](https://haszno.com/hu/allasok/kulso/631238) – UNIAO SOCIAL CAMILIANA – Brazil · **70** · 🆕
-- [Desenvolvedor(a) de Software Delphi \* Todo o Brasil](https://haszno.com/hu/allasok/kulso/631246) – IOB – Brazil · **70** · 🆕
-- [Corporate Account Executive (Remote, BRA)](https://haszno.com/hu/allasok/kulso/631281) – Crowdstrike – Brazil · **77** · 🆕
-- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Alimentiv – Brazil · remote · **85** · 🆕
 
 ## 3Y Health (1)
 
@@ -48,13 +37,13 @@ Haszno Score: **82**/100
 Haszno Score: **81**/100
 
 - [Quality Analyst](https://haszno.com/hu/allasok/kulso/631364) – Brazil · **81**
-- [Analista de Treinamento](https://haszno.com/hu/allasok/kulso/631196) – Brazil · **81** · 🆕
+- [Analista de Treinamento](https://haszno.com/hu/allasok/kulso/631196) – Brazil · **81**
 
 ## Addvisor (1)
 
 Haszno Score: **70**/100
 
-- [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Brazil · **70** · 🆕
+- [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Brazil · **70**
 
 ## AE Studio (2)
 
@@ -84,7 +73,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **85** · 🆕
+- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **85**
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/468443) – Brazil · remote · **78**
 - [Talent Acquisition Specialist (1year Limited Term)](https://haszno.com/hu/allasok/kulso/468441) – Brazil · remote · **76**
 
@@ -191,7 +180,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – Brazil · **70** · 🆕
+- [Advogado(a) Sênior – Direito do Trabalho Estratégico \| Home office](https://haszno.com/hu/allasok/kulso/631183) – Brazil · **70**
 
 ## CI&amp;T (2)
 
@@ -210,7 +199,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **75**/100
 
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/631224) – Brazil · **75** · 🆕
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/631224) – Brazil · **75**
 
 ## Conduent (3)
 
@@ -224,8 +213,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [\[Tecnologia\] Designer de Produto Senior](https://haszno.com/hu/allasok/kulso/631234) – Brazil · **75** · 🆕
-- [\[Fiscal\] Analista Fiscal Pleno](https://haszno.com/hu/allasok/kulso/631198) – Brazil · **75** · 🆕
+- [\[Tecnologia\] Designer de Produto Senior](https://haszno.com/hu/allasok/kulso/631234) – Brazil · **75**
+- [\[Fiscal\] Analista Fiscal Pleno](https://haszno.com/hu/allasok/kulso/631198) – Brazil · **75**
 - [\[Infra e Suporte\] Analista de Suporte Sênior](https://haszno.com/hu/allasok/kulso/551624) – Brazil · **75**
 - [\[Expert\] Consultor Fiscal Pleno - Foco no Atendimento](https://haszno.com/hu/allasok/kulso/533873) – Brazil · **75**
 
@@ -233,7 +222,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Corporate Account Executive (Remote, BRA)](https://haszno.com/hu/allasok/kulso/631281) – Brazil · **77** · 🆕
+- [Corporate Account Executive (Remote, BRA)](https://haszno.com/hu/allasok/kulso/631281) – Brazil · **77**
 
 ## Darkroom (1)
 
@@ -459,7 +448,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Desenvolvedor(a) de Software Delphi \* Todo o Brasil](https://haszno.com/hu/allasok/kulso/631246) – Brazil · **70** · 🆕
+- [Desenvolvedor(a) de Software Delphi \* Todo o Brasil](https://haszno.com/hu/allasok/kulso/631246) – Brazil · **70**
 
 ## KeyNest (1)
 
@@ -660,7 +649,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Pessoa Assistente de Customer Success (Remoto) - Afirmativa para PcD - 7872](https://haszno.com/hu/allasok/kulso/631210) – Brazil · **70** · 🆕
+- [Pessoa Assistente de Customer Success (Remoto) - Afirmativa para PcD - 7872](https://haszno.com/hu/allasok/kulso/631210) – Brazil · **70**
 
 ## Stefanini (1)
 
@@ -723,7 +712,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Desenvolvedor Full Stack- São Paulo](https://haszno.com/hu/allasok/kulso/631238) – Brazil · **70** · 🆕
+- [Desenvolvedor Full Stack- São Paulo](https://haszno.com/hu/allasok/kulso/631238) – Brazil · **70**
 
 ## USA The Nature Conservancy (1)
 

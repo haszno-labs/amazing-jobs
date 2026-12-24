@@ -66,9 +66,9 @@ Haszno Score: **72**/100
 
 ## Fovarosi Vizmuvek Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **83**
+- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **78**
 
 ## Gyhg Nonprofit Kft. (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **71**/100
 
 ## Staphyt Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **75**
+- [Szántóföldi kísérletvezető agronómus GEP / GLP / Vetőmag](https://haszno.com/hu/allasok/kulso/226506) – Alsonana · **70**
 
 ## Syngenta Group (1)
 
