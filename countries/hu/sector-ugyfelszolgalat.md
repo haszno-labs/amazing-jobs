@@ -579,9 +579,9 @@ Haszno Score: **71**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **73**
+- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **75**
 
 ## Profession Services (1)
 

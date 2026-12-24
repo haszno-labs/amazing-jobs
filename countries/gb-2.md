@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,428 open jobs · 997 companies · Haszno Score 77/100 · 🆕 80 new in 24 h
+4,428 open jobs · 999 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -793,9 +793,9 @@ Haszno Score: **83**/100
 
 ## Synthesia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **76**
+- [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **74**
 
 ## Sytner Group (9)
 
@@ -842,9 +842,9 @@ Haszno Score: **81**/100
 
 ## Talogy (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533999) – United Kingdom · **77**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533999) – United Kingdom · **72**
 
 ## Tate &amp; Harriss - Property Recruitment (1)
 
@@ -2160,12 +2160,6 @@ Haszno Score: **76**/100
 - [Store Manager](https://haszno.com/hu/allasok/kulso/557172) – Scarborough · **74**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/557022) – Weymouth · **74**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/554690) – Chester · **78**
-
-## Zenzero Solutions Ltd (1)
-
-Haszno Score: **73**/100
-
-- [Business Central Technical Sales](https://haszno.com/hu/allasok/kulso/435867) – United Kingdom · **73**
 
 ## Zenzo Digital (1)
 

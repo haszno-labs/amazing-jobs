@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-22 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+21 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,12 +58,11 @@ Haszno Score: **80**/100
 
 - [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **80**
 
-## DataRobot (2)
+## DataRobot (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **78**
-- [Territory Account Manager - Renewals &amp; Expansion](https://haszno.com/hu/allasok/kulso/435812) – United Arab Emirates · **68**
 
 ## Emirates Airlines (1)
 

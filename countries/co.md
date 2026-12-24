@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-37 open jobs · 25 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+38 open jobs · 26 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,15 @@ Haszno Score: **73**/100
 
 ## Aprende Institute (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **75**
+- [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **70**
+
+## Auxis (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/653393) – Bogotá, Capital District, Colombia · **71**
 
 ## Check Point Software (1)
 
@@ -113,9 +119,9 @@ Haszno Score: **75**/100
 
 ## Peak Support (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **70**
+- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **65**
 
 ## Publicis Groupe (9)
 

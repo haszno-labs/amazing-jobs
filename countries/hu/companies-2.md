@@ -523,12 +523,6 @@ Haszno Score: **86**/100
 - [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **84**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
-## Prinzhorn Holding GmbH (1)
-
-Haszno Score: **63**/100
-
-- [Kereskedelmi képviselő - Dunántúl terület](https://haszno.com/hu/allasok/kulso/435573) – Hungary · **63**
-
 ## Prizma Work Kft. (1)
 
 Haszno Score: **78**/100
@@ -568,17 +562,17 @@ Haszno Score: **77**/100
 
 ## Prodiák Iskolaszövetkezet (11)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
-- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **90**
-- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **90**
-- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **73**
-- [Gyakornok \| PT-2 Központi Bemi Raktár és Szerszámélező \| Technikai Szolgáltatások](https://haszno.com/hu/allasok/kulso/500510) – Hungary · **75**
-- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **73**
-- [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/500508) – Hungary · **73**
-- [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **78**
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **73**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **90**
+- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **92**
+- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **92**
+- [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **75**
+- [Gyakornok \| PT-2 Központi Bemi Raktár és Szerszámélező \| Technikai Szolgáltatások](https://haszno.com/hu/allasok/kulso/500510) – Hungary · **77**
+- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **75**
+- [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/500508) – Hungary · **75**
+- [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **80**
+- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **68**
 - [Raktári szemléző - Diákmunka](https://haszno.com/hu/allasok/kulso/475861) – Maglod · **76**
 
@@ -854,12 +848,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **70**
-
-## Randstad (1)
-
-Haszno Score: **51**/100
-
-- [client partner](https://haszno.com/hu/allasok/kulso/435576) – Hungary · **51**
 
 ## Randstad Hungary (7)
 
@@ -2623,9 +2611,9 @@ Haszno Score: **71**/100
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **68**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
-## Thermo Fisher Scientific (8)
+## Thermo Fisher Scientific (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82**
 - [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **80**
@@ -2634,7 +2622,6 @@ Haszno Score: **73**/100
 - [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **80**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**
 - [(Senior) Project Manager - Internal Medicine](https://haszno.com/hu/allasok/kulso/462754) – Hungary · **67**
-- [Technical Sales Specialist - LPE/LCD](https://haszno.com/hu/allasok/kulso/407666) – Hungary · **62**
 
 ## Thermo Silver Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -3578,12 +3565,6 @@ Haszno Score: **78**/100
 
 - [Létesítménykarbantartó mérnök](https://haszno.com/hu/allasok/kulso/341170) – Kornye · **78**
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **78**
-
-## Voodoo (1)
-
-Haszno Score: **66**/100
-
-- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/407667) – Hungary · remote · **66**
 
 ## Vorosvar Kft. (1)
 

@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,129 open jobs · 3,519 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+10,137 open jobs · 3,522 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,503)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,495)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,362 | 5 |
+| [Bratislava](sk/city-bratislava.md) | 2,368 | 8 |
 | [Košice](sk/city-kosice.md) | 504 |  |
 | [Nitra](sk/city-nitra.md) | 350 |  |
 | [Trnava](sk/city-trnava.md) | 270 |  |
@@ -101,22 +101,22 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,668 |  |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 375 |  |
+| [Other places – Többi település](sk/city-other.md) | 1,669 |  |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 1 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 353 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,484 |  |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,037 |  |
-| [Marketing](sk/sector-marketing.md) | 835 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,485 |  |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,041 | 3 |
+| [Marketing](sk/sector-marketing.md) | 837 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 704 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 | 2 |
 | [IT](sk/sector-it.md) | 515 | 1 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 |  |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 455 |  |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 456 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 279 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 133 |  |
@@ -131,11 +131,15 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – CloudTalk – Slovakia · remote · **73** · 🆕
+- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Canonical – Bratislava · remote · **79** · 🆕
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – CloudTalk – Bratislava · remote · **77** · 🆕
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Canonical – Bratislava · remote · **77** · 🆕
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – ESET, spol. s r.o. – Bratislava · **76** · 🆕
 - [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
 - [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – KLARSTEIN (Berlin Brands Group) – Bratislava · remote · **76** · 🆕
 - [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕

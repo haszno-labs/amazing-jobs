@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,668 open jobs
+1,669 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3367,8 +3367,9 @@
 
 - [Zámečník – Zábřeh na Moravě \| 260 Kč/hod. netto \| ranní směny](https://haszno.com/hu/allasok/kulso/549718) – P&amp;P Construction s.r.o. – Zábřeh na Moravě, Zábřeh · **82**
 
-## Záhorská Bystrica (1)
+## Záhorská Bystrica (2)
 
+- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/653352) – MARKÍZA - SLOVAKIA, spol. s r.o. – Záhorská Bystrica · **73**
 - [Farmaceutický laborant/tka - Záhorská bystrica](https://haszno.com/hu/allasok/kulso/587933) – KKRE prvá správcovská, s.r.o. – Záhorská Bystrica · **77**
 
 ## Záhorská Ves (1)

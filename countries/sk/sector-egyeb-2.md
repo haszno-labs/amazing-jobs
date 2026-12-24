@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,484 open jobs · 2,076 companies · Haszno Score 73/100
+4,485 open jobs · 2,077 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1119,6 +1119,12 @@ Haszno Score: **77**/100
 Haszno Score: **79**/100
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/578883) – Lipany · **79**
+
+## Orange (1)
+
+Haszno Score: **72**/100
+
+- [Digital Optimization Specialist (ž/m)](https://haszno.com/hu/allasok/kulso/653351) – Bratislava · **72**
 
 ## Orange Slovensko, a.s. (1)
 

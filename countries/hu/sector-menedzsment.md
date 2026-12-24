@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-499 open jobs · 316 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+497 open jobs · 314 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – K H Bank Zrt. – Kapuvar · **88** · 🆕
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Cushman Wakefield Kft. – Hungary · **77** · 🆕
@@ -27,7 +27,6 @@
 - [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Hun Trade Kft. – Budapest · **78** · 🆕
 - [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Spar Magyarország Kft. – Bicske · **85** · 🆕
 - [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Ihi Magyarország Zrt. – Budapest · **85** · 🆕
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -61,12 +60,6 @@ Haszno Score: **78**/100
 
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/629733) – Hungary · **77**
 - [Product Operations Coordinator](https://haszno.com/hu/allasok/kulso/459087) – Budapest · **78**
-
-## adm-Indicia (1)
-
-Haszno Score: **57**/100
-
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/407668) – Hungary · **57**
 
 ## Agigent Zrt. (1)
 
@@ -427,11 +420,11 @@ Haszno Score: **81**/100
 
 ## Delivery Hero (5)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Vendor Operations Coordinator - German speaking](https://haszno.com/hu/allasok/kulso/610260) – Budapest · **97**
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/563893) – Budapest · **88**
-- [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/563883) – Budapest · **93**
+- [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/563883) – Budapest · **90**
 - [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/563861) – Budapest · **84**
 - [Senior POS Integration Specialist](https://haszno.com/hu/allasok/kulso/563859) – Budapest · **88**
 
@@ -662,12 +655,6 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/583505) – Budapest · **78**
-
-## Ford Motor Company (1)
-
-Haszno Score: **62**/100
-
-- [FCSD Zone Manager](https://haszno.com/hu/allasok/kulso/407662) – Hungary · **62**
 
 ## Formlabs (1)
 
@@ -941,7 +928,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81** · 🆕
+- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81**
 
 ## Jobcapital Kft. (1)
 

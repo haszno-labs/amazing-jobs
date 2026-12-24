@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-968 open jobs
+969 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -417,6 +417,10 @@
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Trenkwalder – Celldomolk · **72**
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Rossmann HU – Celldomolk · **72**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Wewalka Kft. – Celldomolk · **75**
+
+## Croatia - Remote (1)
+
+- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
 
 ## Croatia; Czech Republic; Hungary; Poland; Romania; Slovenia (1)
 
@@ -1142,7 +1146,7 @@
 
 ## Kőszeg (3)
 
-- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Prodiák Iskolaszövetkezet – Kőszeg · **90**
+- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Prodiák Iskolaszövetkezet – Kőszeg · **92**
 - [Bolti dolgozó - Kőszeg, Cáki u. 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644113) – Lidl – Kőszeg · **84**
 - [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/491034) – Kromberg és Schubert Kft. – Kőszeg · **78**
 
@@ -1495,8 +1499,8 @@
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/491016) – Duna Aszfalt Zrt. – Paks · **81**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Duna Aszfalt Zrt. – Paks · **81**
 - [Hentes (Paks)](https://haszno.com/hu/allasok/kulso/491020) – Real Hungaria Élelmiszer Kft. – Paks · **76**
-- [Építőmérnök](https://haszno.com/hu/allasok/kulso/491022) – Beck And Partners Kft. – Paks · **80**
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/491023) – Beck And Partners Kft. – Paks · **80**
+- [Építőmérnök](https://haszno.com/hu/allasok/kulso/491022) – Beck And Partners Kft. – Paks · **78**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/491023) – Beck And Partners Kft. – Paks · **78**
 - [Junior desktop szakértő](https://haszno.com/hu/allasok/kulso/341227) – Mvm Informatika Zrt. – Paks · **78**
 - [Árufeltöltő/Pénztáros](https://haszno.com/hu/allasok/kulso/564019) – Mind-Diák Iskolaszövetkezet – Paks · **75**
 - [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Medicare Zrt. – Paks · **80**

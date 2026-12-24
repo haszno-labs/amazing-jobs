@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-339 open jobs · 200 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+338 open jobs · 199 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -151,12 +151,6 @@ Haszno Score: **75**/100
 - [Analyst, Sustainable Investing Research and Analytics, BlackRock Investment Institute](https://haszno.com/hu/allasok/kulso/601397) – Hungary · **77**
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Hungary · **77**
 - [Payroll Operations Associate](https://haszno.com/hu/allasok/kulso/499307) – Hungary · **72**
-
-## BMW Group (1)
-
-Haszno Score: **68**/100
-
-- [Specialist Insurance Retail Area Manager](https://haszno.com/hu/allasok/kulso/407664) – Hungary · remote · **68**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
@@ -781,9 +775,9 @@ Haszno Score: **79**/100
 
 ## Marshmallow (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Supplier Payments Associate (Claims Finance)](https://haszno.com/hu/allasok/kulso/378553) – Budapest · remote · **87**
+- [Supplier Payments Associate (Claims Finance)](https://haszno.com/hu/allasok/kulso/378553) – Budapest · remote · **84**
 
 ## Matusz Vad Zrt. (1)
 

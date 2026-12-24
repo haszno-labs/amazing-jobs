@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-45 open jobs · 32 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+44 open jobs · 31 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – ICON – Portugal · **75** · 🆕
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – EDP S.A. – Portugalia · **74** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Fusion Consulting – Portugal · **77** · 🆕
 
@@ -83,6 +84,12 @@ Haszno Score: **71**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71**
 
+## EDP (1)
+
+Haszno Score: **73**/100
+
+- [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **73**
+
 ## EDP S.A. (6)
 
 Haszno Score: **73**/100
@@ -100,12 +107,6 @@ Haszno Score: **73**/100
 
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
-
-## Evotym (1)
-
-Haszno Score: **70**/100
-
-- [Chief Operating Officer](https://haszno.com/hu/allasok/kulso/435908) – Portugal · **70**
 
 ## FARFETCH (1)
 
@@ -139,6 +140,12 @@ Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **73**
 
+## ICON (1)
+
+Haszno Score: **75**/100
+
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **75** · 🆕
+
 ## Inetum (1)
 
 Haszno Score: **77**/100
@@ -150,12 +157,6 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **73**
-
-## LUZA Group (1)
-
-Haszno Score: **73**/100
-
-- [Infrastructure Systems Administrator](https://haszno.com/hu/allasok/kulso/435906) – Portugal · **73**
 
 ## Mindrift (1)
 
@@ -174,12 +175,6 @@ Haszno Score: **64**/100
 Haszno Score: **76**/100
 
 - [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **76**
-
-## SDG Group (1)
-
-Haszno Score: **68**/100
-
-- [Big Data Architect](https://haszno.com/hu/allasok/kulso/435882) – Portugal · **68**
 
 ## SingleStore (1)
 

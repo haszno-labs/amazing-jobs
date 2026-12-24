@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T07:11:32.319Z</updated>
+  <updated>2026-12-24T08:11:34.574Z</updated>
+  <entry>
+    <title>Global Sales Productivity Lead – Dropbox</title>
+    <id>https://haszno.com/hu/allasok/kulso/652664</id>
+    <link href="https://haszno.com/hu/allasok/kulso/652664"/>
+    <published>2026-12-24T05:40:55.000Z</published>
+    <updated>2026-12-24T05:40:55.000Z</updated>
+    <summary>Canada · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Back-End Java Engineer (CX domain) – Miratech</title>
+    <id>https://haszno.com/hu/allasok/kulso/652688</id>
+    <link href="https://haszno.com/hu/allasok/kulso/652688"/>
+    <published>2026-12-24T04:44:57.000Z</published>
+    <updated>2026-12-24T04:44:57.000Z</updated>
+    <summary>Canada · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Senior AI Platform Developer – MaintainX</title>
     <id>https://haszno.com/hu/allasok/kulso/652060</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T03:04:53.000Z</published>
     <updated>2026-12-23T03:04:53.000Z</updated>
     <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Database Developer, PL/SQL – Banyan Software</title>
-    <id>https://haszno.com/hu/allasok/kulso/630782</id>
-    <link href="https://haszno.com/hu/allasok/kulso/630782"/>
-    <published>2026-12-23T03:03:58.000Z</published>
-    <updated>2026-12-23T03:03:58.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Software Engineer, Developer Experience – Instacart</title>
-    <id>https://haszno.com/hu/allasok/kulso/630785</id>
-    <link href="https://haszno.com/hu/allasok/kulso/630785"/>
-    <published>2026-12-23T02:58:20.000Z</published>
-    <updated>2026-12-23T02:58:20.000Z</updated>
-    <summary>remote · Haszno Score 80/100</summary>
   </entry>
 </feed>

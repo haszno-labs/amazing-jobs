@@ -1,11 +1,12 @@
 # France – Franciaország
 
-629 open jobs · 65 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
+630 open jobs · 65 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
 
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Harmattan AI – Paris, Île-de-France, France · **76** · 🆕
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Orange S.A. France – Franta · **74** · 🆕
 - [Optimisation conjointe des déploiements réseau &amp; stratégies…](https://haszno.com/hu/allasok/kulso/651056) – Orange S.A. France – Franta · **74** · 🆕
 - [CDD - Data Scientist F/H](https://haszno.com/hu/allasok/kulso/651057) – Orange S.A. France – Franta · **74** · 🆕
@@ -45,8 +46,7 @@
 - [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/651184) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/651187) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de Mécénat Culturel F/H](https://haszno.com/hu/allasok/kulso/651189) – Orange S.A. France – Franta · **74** · 🆕
-- [OWF - Stage Assistant(e) Manager de Projet Process &amp;…](https://haszno.com/hu/allasok/kulso/651190) – Orange S.A. France – Franta · **74** · 🆕
-- … 52 more, marked 🆕 in the company list (all parts)
+- … 53 more, marked 🆕 in the company list (all parts)
 
 ## Accenture France (1)
 
@@ -185,11 +185,11 @@ Haszno Score: **68**/100
 
 ## Dougs (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **77**
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77**
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **77**
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **72**
 
 ## Dust (14)
 
@@ -271,11 +271,12 @@ Haszno Score: **70**/100
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70** · 🆕
 
-## Harmattan AI (1)
+## Harmattan AI (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – Paris, Île-de-France, France · **73**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **76** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/539823) – Paris, Île-de-France, France · **76**
 
 ## Horizon3.ai (1)
 
@@ -952,9 +953,9 @@ Haszno Score: **75**/100
 
 ## SproClub (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **70**
+- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **65**
 
 ## Talent Quanta (3)
 

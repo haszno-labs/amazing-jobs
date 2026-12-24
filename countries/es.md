@@ -1,11 +1,15 @@
 # Spain – Spanyolország
 
-160 open jobs · 63 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+162 open jobs · 64 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
+- [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – ICON – Spain · **75** · 🆕
+- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Rentokil Initial – Spain · **73** · 🆕
 - [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Manbau – Spain · **70** · 🆕
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Initium Software – Spain · **80** · 🆕
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Tusclasesparticulares – Spain · **77** · 🆕
@@ -71,15 +75,21 @@ Haszno Score: **76**/100
 
 ## Baufest (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **75**
+- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **70**
 
 ## Bjak (1)
 
 Haszno Score: **74**/100
 
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **74**
+
+## Boston Scientific (1)
+
+Haszno Score: **78**/100
+
+- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 
 ## Client Server (2)
 
@@ -145,32 +155,27 @@ Haszno Score: **76**/100
 - [Client Director, Sponsorship Sales](https://haszno.com/hu/allasok/kulso/422655) – Spain · remote · **71**
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/422654) – Spain · remote · **73**
 
-## Finsolutia (1)
-
-Haszno Score: **65**/100
-
-- [Asesor/a Financiero/a Hipotecario/a en Málaga (100% remoto)](https://haszno.com/hu/allasok/kulso/435928) – Spain · **65**
-
 ## Fistrek (1)
 
 Haszno Score: **75**/100
 
 - [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **75**
 
-## Fusion Consulting (3)
+## Fusion Consulting (4)
 
 Haszno Score: **77**/100
 
+- [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **77** · 🆕
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **77** · 🆕
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **77**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **77**
 
 ## GitLab (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **83**
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **80**
+- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **75**
 - [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **78**
 
 ## Grafana Labs (4)
@@ -194,6 +199,12 @@ Haszno Score: **63**/100
 
 - [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575368) – Španielsko, Portugalsko · **63**
 
+## ICON (1)
+
+Haszno Score: **75**/100
+
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – Spain · **75** · 🆕
+
 ## Inetum (1)
 
 Haszno Score: **77**/100
@@ -213,12 +224,6 @@ Haszno Score: **77**/100
 
 - [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **77**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **77**
-
-## ITproposal (1)
-
-Haszno Score: **65**/100
-
-- [Nutanix Engineer / Networking IT Support Engineer - Ceuta and Melilla](https://haszno.com/hu/allasok/kulso/435884) – Spain · **65**
 
 ## Job&amp;Talent (1)
 
@@ -338,6 +343,12 @@ Haszno Score: **81**/100
 - [Cybersecurity Engineer – Spain](https://haszno.com/hu/allasok/kulso/618396) – Spania · remote · **79**
 - [Fractional Technical Writer – Spain](https://haszno.com/hu/allasok/kulso/557470) – Spania · remote · **82**
 - [Business Development Manager (Spain &amp; Portugal) – Spain](https://haszno.com/hu/allasok/kulso/557452) – Spania · remote · **82**
+
+## Rentokil Initial (1)
+
+Haszno Score: **73**/100
+
+- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **73** · 🆕
 
 ## Santander (1)
 

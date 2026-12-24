@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-567 open jobs · 67 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
+564 open jobs · 64 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -152,10 +152,10 @@ Haszno Score: **73**/100
 
 ## Avenga (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **77**
-- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **77**
+- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **72**
 
 ## Bjak (1)
 
@@ -202,9 +202,9 @@ Haszno Score: **78**/100
 
 ## CommIT (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **77**
+- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **72**
 
 ## ContactLink Solutions (1)
 
@@ -270,12 +270,6 @@ Haszno Score: **77**/100
 - [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **78**
 - [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **75**
 
-## Evotym (1)
-
-Haszno Score: **70**/100
-
-- [Chief Financial Officer](https://haszno.com/hu/allasok/kulso/435924) – Poland · **70**
-
 ## EY (1)
 
 Haszno Score: **75**/100
@@ -327,12 +321,6 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **70**
-
-## IS-Wireless (1)
-
-Haszno Score: **65**/100
-
-- [C++ Software Developer](https://haszno.com/hu/allasok/kulso/435907) – Poland · **65**
 
 ## Jamf (1)
 
@@ -877,12 +865,6 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **77**
-
-## Sourceful Information Technology Services (1)
-
-Haszno Score: **68**/100
-
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/435878) – Poland · **68**
 
 ## Sphera (1)
 

@@ -56,9 +56,9 @@ Haszno Score: **79**/100
 
 ## Cloudflare (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **73**
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **68**
 
 ## CXC (1)
 

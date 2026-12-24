@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-47 open jobs · 32 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+45 open jobs · 30 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,12 +71,6 @@ Haszno Score: **69**/100
 
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **69**
 
-## Dexcom (1)
-
-Haszno Score: **70**/100
-
-- [Distributor Manager - Channel Excellence (MedTech)](https://haszno.com/hu/allasok/kulso/435810) – Ireland · **70**
-
 ## Dr.Shane Cadden (2)
 
 Haszno Score: **71**/100
@@ -124,12 +118,6 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **65**
-
-## HealthHero (1)
-
-Haszno Score: **65**/100
-
-- [Remote GP Republic of Ireland](https://haszno.com/hu/allasok/kulso/435797) – Ireland · **65**
 
 ## Huntress (4)
 

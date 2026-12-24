@@ -121,9 +121,9 @@ Haszno Score: **78**/100
 
 ## Market Leaders (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **70**
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **65**
 
 ## Michael Page (1)
 

@@ -146,8 +146,8 @@ Haszno Score: **76**/100
 - [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Hungary · **77**
 - [Ingatlangazdálkodási projektmenedzser](https://haszno.com/hu/allasok/kulso/507609) – Hungary · **72**
 - [Faipari kalkulátor](https://haszno.com/hu/allasok/kulso/507608) – Hungary · **72**
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/491023) – Paks · **80**
-- [Építőmérnök](https://haszno.com/hu/allasok/kulso/491022) – Paks · **80**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/491023) – Paks · **78**
+- [Építőmérnök](https://haszno.com/hu/allasok/kulso/491022) – Paks · **78**
 
 ## Belső-Pesti Tankerületi Központ (1)
 
@@ -978,9 +978,9 @@ Haszno Score: **65**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
-- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **90**
+- [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **92**
 
 ## Profession Services (6)
 

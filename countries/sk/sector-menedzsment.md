@@ -1,8 +1,14 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,037 open jobs · 523 companies · Haszno Score 74/100
+1,041 open jobs · 525 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – CloudTalk – Slovakia · remote · **73** · 🆕
+- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Canonical – Bratislava · remote · **79** · 🆕
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Canonical – Bratislava · remote · **77** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -542,6 +548,13 @@ Haszno Score: **79**/100
 - [Konštruktér - projektant nosných konštrukcií stavieb - Nová pobočka v Ružomberku](https://haszno.com/hu/allasok/kulso/582513) – Hviezdoslavova, Ružomberok · **77**
 - [Konštruktér - projektant nosných konštrukcií stavieb](https://haszno.com/hu/allasok/kulso/565292) – Senecká cesta 1A, Šamorín · **80**
 
+## Canonical (2)
+
+Haszno Score: **78**/100
+
+- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **79** · 🆕
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **77** · 🆕
+
 ## CAPEXUS SK s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -643,6 +656,12 @@ Haszno Score: **60**/100
 - [Business Continuity Manager](https://haszno.com/hu/allasok/kulso/593888) – Bratislava · **59**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/576498) – Bratislava · **59**
 - [Service Delivery Manager](https://haszno.com/hu/allasok/kulso/567288) – Bratislava · **62**
+
+## CloudTalk (1)
+
+Haszno Score: **73**/100
+
+- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – Slovakia · remote · **73** · 🆕
 
 ## CODERAMA s. r. o. (1)
 
@@ -1950,10 +1969,11 @@ Haszno Score: **69**/100
 
 - [Facility Costing Manager](https://haszno.com/hu/allasok/kulso/587180) – Bratislava · **69**
 
-## MARKÍZA - SLOVAKIA, spol. s r.o. (3)
+## MARKÍZA - SLOVAKIA, spol. s r.o. (4)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/653352) – Záhorská Bystrica · **73**
 - [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/623062) – Bratislava · **72**
 - [Digital Traffic Manager (m/ž)](https://haszno.com/hu/allasok/kulso/592609) – Bratislava · **67**
 - [News Content Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/557518) – Bratislavský kraj · **68**

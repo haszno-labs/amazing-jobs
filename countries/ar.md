@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-46 open jobs · 31 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+45 open jobs · 30 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,9 +50,9 @@ Haszno Score: **82**/100
 
 ## DHNN (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **70**
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **65**
 
 ## Elevenlabs (1)
 
@@ -98,12 +98,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73**
-
-## Improvado (1)
-
-Haszno Score: **70**/100
-
-- [VP of Engineering](https://haszno.com/hu/allasok/kulso/435932) – Argentina · **70**
 
 ## Kenny Habetz Injury Law (1)
 

@@ -1,13 +1,8 @@
 # Kaposvár · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+21 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -32,8 +27,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81** · 🆕
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **81** · 🆕
+- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81**
+- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **81**
 
 ## Jetwing Hungary Kft. (1)
 

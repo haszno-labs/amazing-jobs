@@ -1,18 +1,10 @@
 # Sweden – Svédország
 
-10,843 open jobs · 2,405 companies · Haszno Score 77/100 · 🆕 2,019 new in 24 h
+10,842 open jobs · 2,404 companies · Haszno Score 77/100 · 🆕 1,942 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
-
-## Svenska Teknikingenjörer Sting AB (3)
-
-Haszno Score: **80**/100
-
-- [Beräkningsingenjör](https://haszno.com/hu/allasok/kulso/552227) – Trollhättan · **80**
-- [Senior PLC Programmerare](https://haszno.com/hu/allasok/kulso/552226) – Trollhättan · **80**
-- [Erfaren Elkraftskonstruktör](https://haszno.com/hu/allasok/kulso/552225) – Trollhättan · **80**
 
 ## Svenska Trygghetslösningar AB (1)
 
@@ -120,7 +112,7 @@ Haszno Score: **82**/100
 
 - [Senior Projektchef](https://haszno.com/hu/allasok/kulso/639126) – Stockholm · **82** · 🆕
 - [Arbetsledare med affärsfokus](https://haszno.com/hu/allasok/kulso/639119) – Södertälje · **82** · 🆕
-- [Mätningstekniker](https://haszno.com/hu/allasok/kulso/633005) – Sollefteå · **82** · 🆕
+- [Mätningstekniker](https://haszno.com/hu/allasok/kulso/633005) – Sollefteå · **82**
 - [Arbetsledare](https://haszno.com/hu/allasok/kulso/632883) – Härnösand · **82** · 🆕
 - [Vägarbetare](https://haszno.com/hu/allasok/kulso/606847) – Uppsala · **82**
 - [Arbetsledare](https://haszno.com/hu/allasok/kulso/580303) – Norrköping · **82**
@@ -218,7 +210,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Truckförare](https://haszno.com/hu/allasok/kulso/633035) – Nässjö · **77** · 🆕
+- [Truckförare](https://haszno.com/hu/allasok/kulso/633035) – Nässjö · **77**
 
 ## Swedish Embedded AB (1)
 
@@ -441,8 +433,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633023) – Göteborg · **82** · 🆕
-- [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633017) – Göteborg · **82** · 🆕
+- [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633023) – Göteborg · **82**
+- [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633017) – Göteborg · **82**
 - [Vi söker provvakt](https://haszno.com/hu/allasok/kulso/574244) – Lidköping · **82**
 - [Lärare i kemi och fysik för laborationer på plats i Vänersborg](https://haszno.com/hu/allasok/kulso/574241) – Vänersborg · **82**
 - [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574237) – Strömstad · **82**
@@ -696,7 +688,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Arbetsledare Borås](https://haszno.com/hu/allasok/kulso/632974) – Borås · **80** · 🆕
+- [Arbetsledare Borås](https://haszno.com/hu/allasok/kulso/632974) – Borås · **80**
 - [Säsongsarbete inom grönyteskötsel - Linköping](https://haszno.com/hu/allasok/kulso/577584) – Linköping · **80**
 - [Säsongsarbete - yrkesarbetare grönyteskötsel Helsingborg](https://haszno.com/hu/allasok/kulso/577579) – Helsingborg · **80**
 
@@ -710,7 +702,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Legitimerad läkare till Testmottagningen.se](https://haszno.com/hu/allasok/kulso/633028) – Stockholm · **77** · 🆕
+- [Legitimerad läkare till Testmottagningen.se](https://haszno.com/hu/allasok/kulso/633028) – Stockholm · **77**
 
 ## thansen AB (3)
 
@@ -895,8 +887,8 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Undersköterska till Hemtjänst öar- Där varje dag gör skillnad!](https://haszno.com/hu/allasok/kulso/633090) – Tjörn · **72**
-- [Lärare årskurs 4-6, Myggenäs Skola](https://haszno.com/hu/allasok/kulso/633033) – Tjörn · **72** · 🆕
-- [Omvårdnadspersonal till Kvarnbacken trygghetsboende](https://haszno.com/hu/allasok/kulso/633019) – Tjörn · **72** · 🆕
+- [Lärare årskurs 4-6, Myggenäs Skola](https://haszno.com/hu/allasok/kulso/633033) – Tjörn · **72**
+- [Omvårdnadspersonal till Kvarnbacken trygghetsboende](https://haszno.com/hu/allasok/kulso/633019) – Tjörn · **72**
 - [Projektledare exploatering med helhetsansvar till Tjörns kommun](https://haszno.com/hu/allasok/kulso/583970) – Tjörn · **72**
 
 ## TNG Group AB (16)
@@ -2350,7 +2342,7 @@ Haszno Score: **74**/100
 - [Gustavslundskolan söker elevassistent](https://haszno.com/hu/allasok/kulso/639122) – Växjö · **74** · 🆕
 - [Sandsbro skola söker elevassistent](https://haszno.com/hu/allasok/kulso/636207) – Växjö · **74** · 🆕
 - [Gustavslundskolan söker mellanstadielärare](https://haszno.com/hu/allasok/kulso/636197) – Växjö · **74** · 🆕
-- [Biträdande avdelningschef inom Arbete och välfärd till Växjö kommun](https://haszno.com/hu/allasok/kulso/632973) – Växjö · **74** · 🆕
+- [Biträdande avdelningschef inom Arbete och välfärd till Växjö kommun](https://haszno.com/hu/allasok/kulso/632973) – Växjö · **74**
 - [Nu söker vi lärare i fritidshem till våra grundskolor](https://haszno.com/hu/allasok/kulso/610663) – Växjö · **74**
 - [Lärare i spanska till Lammhults skola](https://haszno.com/hu/allasok/kulso/586795) – Växjö · **74**
 - [Samordnare till Centrum hemtjänst](https://haszno.com/hu/allasok/kulso/584271) – Växjö · **74**
@@ -2559,7 +2551,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **72**/100
 
-- [VD](https://haszno.com/hu/allasok/kulso/633010) – Alvesta · **72** · 🆕
+- [VD](https://haszno.com/hu/allasok/kulso/633010) – Alvesta · **72**
 - [Industrielektriker](https://haszno.com/hu/allasok/kulso/608615) – Borås · **72**
 - [Industrielektriker](https://haszno.com/hu/allasok/kulso/580566) – Avesta · **72**
 

@@ -1,6 +1,6 @@
 # Kenya
 
-3 open jobs · 3 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+2 open jobs · 2 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **83**/100
 
 - [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **83**
-
-## Medecins Sans Frontieres (Doctors Without Borders) (1)
-
-Haszno Score: **70**/100
-
-- [Gynecology/Obstetrics - Volunteer Medical Specialist](https://haszno.com/hu/allasok/kulso/435843) – Kenya · **70**
 
 ## Socomec Group (1)
 

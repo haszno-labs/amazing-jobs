@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T07:11:32.319Z</updated>
+  <updated>2026-12-24T08:11:34.574Z</updated>
   <entry>
     <title>Medic oftalmolog – SUPERDIET CLINIC SRL</title>
     <id>https://haszno.com/hu/allasok/kulso/651054</id>
@@ -13,6 +13,14 @@
     <published>2026-12-24T05:55:51.000Z</published>
     <updated>2026-12-24T05:55:51.000Z</updated>
     <summary>București · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>SAP Intralogistics to Demand (I2D) Functional Consultant – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/652726</id>
+    <link href="https://haszno.com/hu/allasok/kulso/652726"/>
+    <published>2026-12-24T00:53:23.000Z</published>
+    <updated>2026-12-24T00:53:23.000Z</updated>
+    <summary>Romania · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Buyer – Siemens Energy</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T05:43:25.000Z</published>
     <updated>2026-12-23T05:43:25.000Z</updated>
     <summary>Arad · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Product Owner / Orthodontic Domain BA – DXC Luxoft</title>
-    <id>https://haszno.com/hu/allasok/kulso/623121</id>
-    <link href="https://haszno.com/hu/allasok/kulso/623121"/>
-    <published>2026-12-22T20:08:02.000Z</published>
-    <updated>2026-12-22T20:08:02.000Z</updated>
-    <summary>Romania · remote · Haszno Score 78/100</summary>
   </entry>
 </feed>

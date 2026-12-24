@@ -1,6 +1,6 @@
 # Japan – Japán
 
-32 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+31 open jobs · 17 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,12 +27,6 @@ Haszno Score: **77**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **77**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **77**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **77**
-
-## Beyond Next Ventures (1)
-
-Haszno Score: **65**/100
-
-- [【コーポレートポジション】研究開発起点とした事業・組織を管理部門から支え牽引～Beyond Next Ventures タレントネットワーク](https://haszno.com/hu/allasok/kulso/435845) – Japan · **65**
 
 ## Cohere (1)
 

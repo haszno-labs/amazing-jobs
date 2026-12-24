@@ -1,11 +1,13 @@
 # Egypt – Egyiptom
 
-5 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+7 open jobs · 6 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Robusta Technology Group – Egypt · **70** · 🆕
+- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – DigiHyre – Egypt · **70** · 🆕
 - [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – RayaCX – Egypt · **70** · 🆕
 
 ## Dentsply Sirona (1)
@@ -13,6 +15,12 @@
 Haszno Score: **70**/100
 
 - [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **70**
+
+## DigiHyre (1)
+
+Haszno Score: **70**/100
+
+- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **70** · 🆕
 
 ## Docusign (2)
 
@@ -32,3 +40,9 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **70** · 🆕
+
+## Robusta Technology Group (1)
+
+Haszno Score: **70**/100
+
+- [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **70** · 🆕

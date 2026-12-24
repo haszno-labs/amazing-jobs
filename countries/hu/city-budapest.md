@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,316 open jobs · 608 companies · Haszno Score 79/100 · 🆕 56 new in 24 h
+1,318 open jobs · 609 companies · Haszno Score 79/100 · 🆕 55 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Four Seasons – Budapest · **76** · 🆕
 - [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Prohuman Zrt. – Budapest · **88** · 🆕
@@ -46,7 +46,7 @@
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/650795) – Helpers Finance Kft. – Budapest · **78** · 🆕
 - [Újságíró-szerkesztő – mezőgazdaság, erdészet, vadászat](https://haszno.com/hu/allasok/kulso/650832) – Agroinform Media Kft. – Budapest · **78** · 🆕
 - [Marketing asszisztens](https://haszno.com/hu/allasok/kulso/650833) – Fivess Kft. – Budapest · **78** · 🆕
-- … 16 more, marked 🆕 in the company list (all parts)
+- … 15 more, marked 🆕 in the company list (all parts)
 
 ## A.P. Moller - Maersk (1)
 
@@ -984,7 +984,7 @@ Haszno Score: **86**/100
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/563893) – Budapest · **88**
 - [Head of Sales](https://haszno.com/hu/allasok/kulso/563890) – Budapest · **86**
 - [Vendor Operations Team Lead - Czech speaker](https://haszno.com/hu/allasok/kulso/563887) – Budapest · **90**
-- [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/563883) – Budapest · **93**
+- [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/563883) – Budapest · **90**
 - [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/563882) – Budapest · **93**
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/563877) – Budapest · **89**
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **97**
@@ -998,6 +998,12 @@ Haszno Score: **86**/100
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/517789) – Budapest, , Hungary · **66**
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/469556) – Budapest, , Hungary · **64**
 - [Service Operations Coordinator - English speaker](https://haszno.com/hu/allasok/kulso/452803) – Budapest, , Hungary · **64**
+
+## Delta Group Nyrt. (1)
+
+Haszno Score: **83**/100
+
+- [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **83**
 
 ## DEPT® (24)
 
@@ -2683,11 +2689,11 @@ Haszno Score: **70**/100
 
 ## Marshmallow (4)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Customer Care Executive (25th January start)](https://haszno.com/hu/allasok/kulso/462227) – Budapest · **91**
 - [Claims Customer Service Specialist](https://haszno.com/hu/allasok/kulso/407148) – Budapest · **89**
-- [Supplier Payments Associate (Claims Finance)](https://haszno.com/hu/allasok/kulso/378553) – Budapest · remote · **87**
+- [Supplier Payments Associate (Claims Finance)](https://haszno.com/hu/allasok/kulso/378553) – Budapest · remote · **84**
 - [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **88**
 
 ## Masped Logisztika Kft. (1)
@@ -3252,7 +3258,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Tudományos kutató](https://haszno.com/hu/allasok/kulso/650839) – Budapest · **70** · 🆕
+- [Tudományos kutató](https://haszno.com/hu/allasok/kulso/650839) – Budapest · **70**
 
 ## Orszagos Onkologiai Intézet (1)
 
@@ -3260,10 +3266,11 @@ Haszno Score: **70**/100
 
 - [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/450753) – Budapest · **70**
 
-## OTP Bank (4)
+## OTP Bank (5)
 
 Haszno Score: **85**/100
 
+- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **86**
 - [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **88**
 - [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **86**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **88**

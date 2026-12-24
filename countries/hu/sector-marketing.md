@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-192 open jobs · 123 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+190 open jobs · 121 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
 - [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Horvath – Jozsef · **70** · 🆕
@@ -20,7 +20,6 @@
 - [Brand Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/633721) – Henkel – Budapest · **78** · 🆕
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – ADAMA Ltd. – Budapest · **88** · 🆕
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Opella – Budapest · **76** · 🆕
-- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Meta Hungary Kft. – Kecskemét · **83** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -229,12 +228,6 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **73**
-
-## Erste Group Bank (1)
-
-Haszno Score: **68**/100
-
-- [PR gyakornok](https://haszno.com/hu/allasok/kulso/435572) – Hungary · **68**
 
 ## Etyeki Tuzep Kft. (1)
 
@@ -483,7 +476,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83** · 🆕
+- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83**
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **81**
 
 ## Mind-Diák Iskolaszövetkezet (7)
@@ -569,11 +562,11 @@ Haszno Score: **64**/100
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **76** · 🆕
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **52**
 
-## OPSWAT (1)
+## OTP Bank (1)
 
-Haszno Score: **58**/100
+Haszno Score: **86**/100
 
-- [Senior AI Engineer, Marketing](https://haszno.com/hu/allasok/kulso/407665) – Hungary · **58**
+- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **86**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -785,12 +778,6 @@ Haszno Score: **68**/100
 Haszno Score: **81**/100
 
 - [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **81**
-
-## Voodoo (1)
-
-Haszno Score: **66**/100
-
-- [2D/UI Artist - Midcore Game](https://haszno.com/hu/allasok/kulso/407667) – Hungary · remote · **66**
 
 ## WHC Heads (2)
 

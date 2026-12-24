@@ -4037,9 +4037,9 @@ Haszno Score: **62**/100
 
 ## Mailkit s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager – E-mailing](https://haszno.com/hu/allasok/kulso/544888) – Czechia · remote · **74**
+- [Business Development Manager – E-mailing](https://haszno.com/hu/allasok/kulso/544888) – Czechia · remote · **70**
 
 ## MAJOR Konstruktor s.r.o. (4)
 
@@ -9497,9 +9497,9 @@ Haszno Score: **71**/100
 
 ## Proficio (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Hledá se Client Success Manager](https://haszno.com/hu/allasok/kulso/544887) – Praha · **64**
+- [Hledá se Client Success Manager](https://haszno.com/hu/allasok/kulso/544887) – Praha · **60**
 
 ## Profil Plus s.r.o. (1)
 

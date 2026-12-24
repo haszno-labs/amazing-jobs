@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
 
+## SENIOR CLUB STRIEBORNICA (1)
+
+Haszno Score: **64**/100
+
+- [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/582184) – Senior club Striebornica, Moravany nad Váhom · **64**
+
 ## SENIOR DOBRÁ NIVA n.o. (1)
 
 Haszno Score: **66**/100

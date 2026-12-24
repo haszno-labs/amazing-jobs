@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-216 open jobs · 146 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+216 open jobs · 146 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Hardware Verification Intern - Solutions Engineering](https://haszno.com/hu/allasok/kulso/650801) – Arm Hungary Kft. – Hungary · **77** · 🆕
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/650802) – Arm Hungary Kft. – Hungary · **77** · 🆕
@@ -21,8 +21,6 @@
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Furge Diak Iskolaszövetkezet – Jaszarokszallas · **85** · 🆕
 - [Szerviztechnikus – biztonságtechnikai rendszerek](https://haszno.com/hu/allasok/kulso/641874) – Szenzortechnika Kft. – Hungary · **70** · 🆕
 - [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Johnson Electric Hungary Kft. – Hatvan · **78** · 🆕
-- [Tudományos kutató](https://haszno.com/hu/allasok/kulso/650839) – Orszagos Nepegeszsegugyi Intézet – Budapest · **70** · 🆕
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – J Star Motion Hungary Kft. – Kaposvár · **81** · 🆕
 
 ## Accelleron (1)
 
@@ -413,7 +411,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **81** · 🆕
+- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **81**
 
 ## Jabil Circuit Hungary Contract Manufacturing Services Ltd. (1)
 
@@ -591,7 +589,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Tudományos kutató](https://haszno.com/hu/allasok/kulso/650839) – Budapest · **70** · 🆕
+- [Tudományos kutató](https://haszno.com/hu/allasok/kulso/650839) – Budapest · **70**
 
 ## Orszagos Onkologiai Intézet (1)
 
@@ -632,9 +630,9 @@ Haszno Score: **77**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
-- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **90**
+- [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **92**
 
 ## Profession Services (3)
 

@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-13 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+13 open jobs · 12 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,9 +40,9 @@ Haszno Score: **73**/100
 
 ## niederwieser (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **70**
+- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **65**
 
 ## Palo Alto Networks (1)
 

@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,732 open jobs · 1,297 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
+3,724 open jobs · 1,296 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,19 +8,15 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 [1](remote.md) · **2**
 
-## Startup Talents (27)
+## Startup Talents (22)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Senior Devops Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425829) – remote · **78**
-- [Technical Lead Developer (Remote EU)](https://haszno.com/hu/allasok/kulso/425827) – remote · **69**
 - [Senior Rust Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425825) – remote · **76**
-- [Backend Engineer (Golang - Python)](https://haszno.com/hu/allasok/kulso/425821) – remote · **73**
 - [Principal Software Engineer Europe](https://haszno.com/hu/allasok/kulso/425820) – remote · **80**
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/425819) – remote · **80**
 - [Senior Backend Engineer - Hyperliquid ecosystem](https://haszno.com/hu/allasok/kulso/425817) – remote · **78**
-- [Senior Backend/Blockchain developer](https://haszno.com/hu/allasok/kulso/425816) – remote · **75**
-- [Lead Developer](https://haszno.com/hu/allasok/kulso/425815) – remote · **75**
 - [Principal Solutions Engineer](https://haszno.com/hu/allasok/kulso/425814) – remote · **78**
 - [Senior Backend Engineer - Hyperliquid](https://haszno.com/hu/allasok/kulso/425813) – remote · **80**
 - [Senior Core Systems Engineer](https://haszno.com/hu/allasok/kulso/425812) – remote · **80**
@@ -36,7 +32,6 @@ Haszno Score: **78**/100
 - [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **74**
 - [Business Development Lead Europe (UK or Remote)](https://haszno.com/hu/allasok/kulso/425798) – remote · **76**
 - [Senior Backend Engineer (Stellar ecosystem)](https://haszno.com/hu/allasok/kulso/425797) – remote · **80**
-- [Engineering Manager (Golang - Python)](https://haszno.com/hu/allasok/kulso/425791) – remote · **73**
 - [Web3 Product Manager](https://haszno.com/hu/allasok/kulso/425790) – remote · **78**
 - [Rust Smart Contract Engineer](https://haszno.com/hu/allasok/kulso/419607) – remote · **82**
 
@@ -226,11 +221,12 @@ Haszno Score: **62**/100
 
 - [Oracle Data Integrator (ODI)](https://haszno.com/hu/allasok/kulso/442801) – remote · **62**
 
-## Synthesia (1)
+## Synthesia (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Engineering Director](https://haszno.com/hu/allasok/kulso/631905) – Europe · remote · **69**
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/653400) – Europe · remote · **67**
+- [Engineering Director](https://haszno.com/hu/allasok/kulso/631905) – Europe · remote · **67**
 
 ## Synthlane Technologies Private Limited (1)
 
@@ -1309,10 +1305,10 @@ Haszno Score: **69**/100
 
 ## Volga Partners (11)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **82**
-- [AI Language Specialist \| Spanish L2 Expertise](https://haszno.com/hu/allasok/kulso/369434) – remote · **82**
+- [AI Language Specialist \| Spanish L2 Expertise](https://haszno.com/hu/allasok/kulso/369434) – remote · **79**
 - [Professional &amp; Technical SME \| AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/286929) – remote · **75**
 - [AI Evaluators, T1 \| Real Estate SME - Real Estate Agent/Broker](https://haszno.com/hu/allasok/kulso/279976) – remote · **77**
 - [U.S. Gov. SME - AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/278155) – remote · **75**
@@ -1505,12 +1501,6 @@ Haszno Score: **87**/100
 Haszno Score: **63**/100
 
 - [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **63**
-
-## WEP Clinical (1)
-
-Haszno Score: **68**/100
-
-- [Medical Director - All European Countries](https://haszno.com/hu/allasok/kulso/409023) – remote · **68**
 
 ## WeRobot - Beyond digital (2)
 

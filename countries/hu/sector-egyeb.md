@@ -398,9 +398,9 @@ Haszno Score: **76**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **73**
+- [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
 
 ## Rail clinic s.r.o. (1)
 

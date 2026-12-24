@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-307 open jobs · 41 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+308 open jobs · 42 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – PKE – Vienna, Austria · **69** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/645401) – SPAR Österreich – Austria · **76** · 🆕
 - [Verkäufer Allrounder (m/w/d) 15-25 Std./Wo](https://haszno.com/hu/allasok/kulso/645403) – SPAR Österreich – Austria · **76** · 🆕
 - [Backoffice - Versicherungsmakler (m/w/d) VZ od. TZ ab…](https://haszno.com/hu/allasok/kulso/645404) – SPAR Österreich – Austria · **78** · 🆕
@@ -279,6 +280,12 @@ Haszno Score: **78**/100
 - [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565168) – Molln, Rakúsko · **78**
 - [Obkladač/pokladanie dlažby](https://haszno.com/hu/allasok/kulso/565166) – Grieskirchen, Rakúsko · **80**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/560012) – Haag am Hausruck, Rakúsko · **80**
+
+## PKE (1)
+
+Haszno Score: **69**/100
+
+- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **69** · 🆕
 
 ## Pytloun Hotels Management s.r.o. (3)
 

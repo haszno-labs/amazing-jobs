@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-13 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+14 open jobs · 12 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – Exclusively Remote – South Africa · **73** · 🆕
 - [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – 1Nebula – South Africa · **70** · 🆕
 
 ## 1Nebula (1)
@@ -25,6 +26,12 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **70**
+
+## Exclusively Remote (1)
+
+Haszno Score: **73**/100
+
+- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **73** · 🆕
 
 ## INFUSE (1)
 
@@ -59,10 +66,10 @@ Haszno Score: **77**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **77**
-- [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **77**
+- [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **72**
 
 ## QuickTeam (1)
 
@@ -72,6 +79,6 @@ Haszno Score: **70**/100
 
 ## TMA Proactive Partners (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **70**
+- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **65**

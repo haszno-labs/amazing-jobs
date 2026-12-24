@@ -151,9 +151,9 @@ Haszno Score: **78**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **90**
 
 ## Raben Trans European Hungary Kft. (1)
 

@@ -179,9 +179,9 @@ Haszno Score: **96**/100
 
 ## Bosch Group (4)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **71**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **66**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
 - [Administration Specialist for Home Comfort](https://haszno.com/hu/allasok/kulso/486079) – Budapest, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
@@ -1123,9 +1123,9 @@ Haszno Score: **78**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **88**
+- [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **90**
 
 ## Prohuman Zrt. (4)
 

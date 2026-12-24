@@ -31,9 +31,9 @@ Haszno Score: **74**/100
 
 ## Datadog (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **77**
+- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **72**
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **77**
 
 ## Halter (1)

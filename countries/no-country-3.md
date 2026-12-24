@@ -1,194 +1,10 @@
 # Country not given – Ország nincs megadva
 
-6,175 open jobs · 3,176 companies · Haszno Score 71/100 · 🆕 112 new in 24 h
+6,113 open jobs · 3,146 companies · Haszno Score 71/100 · 🆕 139 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · [2](no-country-2.md) · **3**
-
-## Terac (6)
-
-Haszno Score: **69**/100
-
-- [Medical Billing Professionals\: Interview on Payment Posting Workflows](https://haszno.com/hu/allasok/kulso/517269) – United States · **70**
-- [Professional Researchers\: Interview on Day-to-Day Project Evolution](https://haszno.com/hu/allasok/kulso/517182) – United States · **70**
-- [Outbound Sales Specialists\: Interview on Pipeline Building](https://haszno.com/hu/allasok/kulso/485592) – United States · **68**
-- [Business Decision Makers\: Survey on B2B Payment Solutions](https://haszno.com/hu/allasok/kulso/485564) – United Kingdom · **68**
-- [Finance Sales Professionals\: Paid Interview for Business Development](https://haszno.com/hu/allasok/kulso/485507) – United States · **68**
-- [LLM and Data Engineers\: Interview on AI-Native Development](https://haszno.com/hu/allasok/kulso/485475) – United States · **68**
-
-## Terracon (1)
-
-Haszno Score: **68**/100
-
-- [Senior Transportation Engineer](https://haszno.com/hu/allasok/kulso/521288) – United States · **68**
-
-## Tester Work (1)
-
-Haszno Score: **73**/100
-
-- [QA Testers wanted in Singapore!](https://haszno.com/hu/allasok/kulso/489215) – Singapore · **73**
-
-## Tether Operations Limited (8)
-
-Haszno Score: **82**/100
-
-- [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **83**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **83**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/513176) – United Kingdom · **83**
-- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/485516) – United Arab Emirates · **81**
-- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/485423) – Brazil · **81**
-- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/481353) – Germany · **81**
-- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/472758) – Berlin · **84**
-- [Head of AI Expansion](https://haszno.com/hu/allasok/kulso/468849) – United Arab Emirates · **81**
-
-## Texas Health Resources (1)
-
-Haszno Score: **65**/100
-
-- [Director Cybersecurity Risk &amp; Assurance](https://haszno.com/hu/allasok/kulso/513328) – United States · **65**
-
-## Textilwerk (2)
-
-Haszno Score: **68**/100
-
-- [Professional Shopware Full Stack Backend Developer (m/w/d) - 100% Remote](https://haszno.com/hu/allasok/kulso/468896) – Germany · **68**
-- [Senior DevOps Engineer (m/w/d) - 100% Remote](https://haszno.com/hu/allasok/kulso/468892) – Germany · **68**
-
-## Teya (2)
-
-Haszno Score: **73**/100
-
-- [CR Agent](https://haszno.com/hu/allasok/kulso/452288) – Czechia · **73**
-- [Graduate Credit &amp; Strategy Analyst](https://haszno.com/hu/allasok/kulso/452248) – United Kingdom · **73**
-
-## Thakral One (1)
-
-Haszno Score: **65**/100
-
-- [AI Coding and Data Quality Engineering Analyst](https://haszno.com/hu/allasok/kulso/464775) – India · **65**
-
-## Thales (2)
-
-Haszno Score: **74**/100
-
-- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **80**
-- [Sr. Product Manager - Bot Management](https://haszno.com/hu/allasok/kulso/443987) – United States · **68**
-
-## That! Company (1)
-
-Haszno Score: **70**/100
-
-- [Google Ads - SEM/PPC Pro - Remote Contract](https://haszno.com/hu/allasok/kulso/647957) – Canada, United Kingdom, United States · **70** · 🆕
-
-## Thatch (1)
-
-Haszno Score: **65**/100
-
-- [Design Engineer](https://haszno.com/hu/allasok/kulso/489146) – United States · **65**
-
-## The Access Group (1)
-
-Haszno Score: **65**/100
-
-- [SMB Account Executive\: Hospitality, Food and Beverage](https://haszno.com/hu/allasok/kulso/443863) – United States · **65**
-
-## The Ardonagh Group (1)
-
-Haszno Score: **66**/100
-
-- [Placement Support Executive -Remote](https://haszno.com/hu/allasok/kulso/481316) – United Kingdom · **66**
-
-## The Athletic (1)
-
-Haszno Score: **65**/100
-
-- [Manager, Account Management](https://haszno.com/hu/allasok/kulso/492453) – Canada, United States · **65**
-
-## The Bar Brother (1)
-
-Haszno Score: **65**/100
-
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/492448) – Poland · **65**
-
-## The Bonadio Group (1)
-
-Haszno Score: **65**/100
-
-- [Learning Experience Developer](https://haszno.com/hu/allasok/kulso/489260) – United States · **65**
-
-## The CE Shop (2)
-
-Haszno Score: **67**/100
-
-- [Specialized Trades - Account Executive, Firms](https://haszno.com/hu/allasok/kulso/492396) – United States · **68**
-- [Canadian French Translation Reviser](https://haszno.com/hu/allasok/kulso/485434) – Canada · **66**
-
-## The Center for Shared AI Prosperity (1)
-
-Haszno Score: **65**/100
-
-- [Research Strategist](https://haszno.com/hu/allasok/kulso/452183) – United States · **65**
-
-## The Chicago School (1)
-
-Haszno Score: **65**/100
-
-- [Adjunct Dissertation Chair- International Psychology- Online Campus](https://haszno.com/hu/allasok/kulso/500875) – United States · **65**
-
-## The Church of Jesus Christ of Latter-day Saints (1)
-
-Haszno Score: **73**/100
-
-- [Communications Specialist - BYU-Pathway Worldwide (Part-time, Student Employee)](https://haszno.com/hu/allasok/kulso/489205) – United States · **73**
-
-## The Cigna Group (2)
-
-Haszno Score: **70**/100
-
-- [Evening Shift - 24/7 Clinical Support Behavioral Licensed Clinician - Evernorth](https://haszno.com/hu/allasok/kulso/500838) – United States · **70**
-- [QA Automation Engineer -EviCore - Remote](https://haszno.com/hu/allasok/kulso/492510) – United States · **70**
-
-## The Config Team (1)
-
-Haszno Score: **63**/100
-
-- [SAP Production Planning (SAP PP) Specialist](https://haszno.com/hu/allasok/kulso/485497) – United Kingdom · **63**
-
-## The Consultant Agency (1)
-
-Haszno Score: **65**/100
-
-- [Video Editor](https://haszno.com/hu/allasok/kulso/468964) – Philippines, Vietnam · **65**
-
-## The COOL Company (1)
-
-Haszno Score: **70**/100
-
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/569169) – Ethiopia · **70**
-
-## The Emmes Company, LLC (18)
-
-Haszno Score: **78**/100
-
-- [Sr. Clinical Research Associate](https://haszno.com/hu/allasok/kulso/468946) – United States · **78**
-- [Senior Project Leader](https://haszno.com/hu/allasok/kulso/456406) – United States · **78**
-- [Biostatistician](https://haszno.com/hu/allasok/kulso/456405) – United States · **78**
-- [Senior Informaticist - HIS (Clinical Systems) - Essex Management](https://haszno.com/hu/allasok/kulso/456346) – United States · **78**
-- [Sr. Contracts Manager- Clinical Site Contracting](https://haszno.com/hu/allasok/kulso/456302) – United States · **78**
-- [Sr. Business Application Administrator (Costpoint SME)](https://haszno.com/hu/allasok/kulso/456289) – Colombia, Panama, United States · **78**
-- [Sr. Data Surveillance Specialist](https://haszno.com/hu/allasok/kulso/456270) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **78**
-- [Associate Clinical Data Manager](https://haszno.com/hu/allasok/kulso/456261) – United States · **78**
-- [Project Leader - Vaccines &amp; Infectious Diseases](https://haszno.com/hu/allasok/kulso/456258) – United States · **78**
-- [Associate Director, Customer Success (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/456255) – United States · **78**
-- [Director, Scientific Statistical and Data Coordinating Center](https://haszno.com/hu/allasok/kulso/452252) – United States · **78**
-- [Project Manager](https://haszno.com/hu/allasok/kulso/452194) – United States · **78**
-- [Clinical Data Manager](https://haszno.com/hu/allasok/kulso/452157) – United States · **78**
-- [Government Sector Sr. In-House CRA](https://haszno.com/hu/allasok/kulso/452123) – United States · **78**
-- [Senior Biostatistician Manager](https://haszno.com/hu/allasok/kulso/452096) – United States · **78**
-- [Senior Global Project Manager](https://haszno.com/hu/allasok/kulso/448039) – Brazil, Colombia, Mexico, Panama · **78**
-- [Principal Clinical Data Manager](https://haszno.com/hu/allasok/kulso/447866) – United States · **78**
-- [Associate Director of Business Development - CRO Services &amp; Software Solutions (](https://haszno.com/hu/allasok/kulso/443839) – Singapore, South Korea · **78**
 
 ## The Exploration Company (5)
 
@@ -788,9 +604,9 @@ Haszno Score: **82**/100
 
 ## Tufin (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Channel Marketing Manager - Canada](https://haszno.com/hu/allasok/kulso/533872) – Canada, United States · **73**
+- [Channel Marketing Manager - Canada](https://haszno.com/hu/allasok/kulso/533872) – Canada, United States · **68**
 - [Inside Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/509267) – Italy · **68**
 
 ## Turing (1)
@@ -826,12 +642,6 @@ Haszno Score: **69**/100
 
 - [Consultant für Informationssicherheit (gn\*)](https://haszno.com/hu/allasok/kulso/508953) – Cologne · **69**
 - [(Senior) Consultant für Business Continuity Management (gn\*)](https://haszno.com/hu/allasok/kulso/504587) – Cologne · **69**
-
-## Twenty One Capital, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Corporate Development Analyst](https://haszno.com/hu/allasok/kulso/435994) – United States · **73**
 
 ## Twenty20 Systems (1)
 
@@ -954,13 +764,12 @@ Haszno Score: **68**/100
 - [Senior Manager, Fraud](https://haszno.com/hu/allasok/kulso/447896) – United States · **68**
 - [Treasury Manager](https://haszno.com/hu/allasok/kulso/447876) – United States · **68**
 
-## Unilever (3)
+## Unilever (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Territory Sales Officer](https://haszno.com/hu/allasok/kulso/496501) – India · **72**
 - [Senior Regional Sales Manager, Foods - Southeast/UNFI Naturals](https://haszno.com/hu/allasok/kulso/489161) – United States · **72**
-- [Key Account Manager Commercial Chains](https://haszno.com/hu/allasok/kulso/435942) – France · **70**
 
 ## Unio Digital (1)
 
@@ -1196,12 +1005,6 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [Senior Programmer Analyst (AI Solutions)](https://haszno.com/hu/allasok/kulso/477328) – India · **71**
-
-## Valnet Tech Sites (1)
-
-Haszno Score: **65**/100
-
-- [Android Police - News Writer](https://haszno.com/hu/allasok/kulso/435817) – Canada, United States · **65**
 
 ## Valoron GmbH (1)
 
@@ -1786,6 +1589,12 @@ Haszno Score: **68**/100
 
 - [Technical Support Product Advisor](https://haszno.com/hu/allasok/kulso/464629) – United States · **68**
 
+## Wave Mobile Money (1)
+
+Haszno Score: **70**/100
+
+- [Product Manager - Internal Tools and AI](https://haszno.com/hu/allasok/kulso/652721) – Burkina Faso, Canada, Côte d'Ivoire, Ghana, Kenya, Senegal, Spain, United Kingdom, United States · **70** · 🆕
+
 ## wayunit GmbH (1)
 
 Haszno Score: **73**/100
@@ -1855,10 +1664,11 @@ Haszno Score: **74**/100
 - [MSR Project - Portuguese (Brazil) Culture Expert](https://haszno.com/hu/allasok/kulso/443942) – Brazil · **73**
 - [Generative AI Analyst \| Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/443935) – Bulgaria · **73**
 
-## Welocalize (5)
+## Welocalize (6)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
+- [Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/652694) – China, South Korea · **80** · 🆕
 - [Instructional Designer](https://haszno.com/hu/allasok/kulso/609567) – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **80**
 - [English Maps Trainer(India)](https://haszno.com/hu/allasok/kulso/456347) – India · **73**
 - [Urdu Ads Quality Rater](https://haszno.com/hu/allasok/kulso/452282) – India · **53**
@@ -2159,15 +1969,14 @@ Haszno Score: **68**/100
 - [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/460623) – Belize, Bolivia, Chile, Ecuador, Guatemala, Guyana, Honduras, Mexico, Paraguay, Suriname · **68**
 - [Senior Cloud Engineer - R4318](https://haszno.com/hu/allasok/kulso/460586) – Belize, Bolivia, Chile, Ecuador, Guatemala, Guyana, Honduras, Mexico, Paraguay, Suriname · **68**
 
-## Worldwide Clinical Trials (5)
+## Worldwide Clinical Trials (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Senior Project Manager - Cardiovascular/Obesity](https://haszno.com/hu/allasok/kulso/626909) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domin · **77**
 - [Associate Director, Digital Marketing US/UK](https://haszno.com/hu/allasok/kulso/551679) – United Kingdom, United States · **77**
 - [Senior Clinical Research Associate - Cardiology (US, Central)](https://haszno.com/hu/allasok/kulso/517235) – United States · **72**
 - [Organizational Development &amp; Training Manager](https://haszno.com/hu/allasok/kulso/468975) – United States · **70**
-- [Transparency and Disclosure Specialist (Serbia/India)](https://haszno.com/hu/allasok/kulso/435872) – India, Serbia · **70**
 
 ## WorleyParsons (1)
 
@@ -2489,12 +2298,6 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Paid Marketing Specialist](https://haszno.com/hu/allasok/kulso/517134) – Pakistan · **73**
-
-## Zillow (1)
-
-Haszno Score: **70**/100
-
-- [Senior HR Business Partner, Customer Fulfillment Engineering](https://haszno.com/hu/allasok/kulso/435962) – United States · **70**
 
 ## Zillow Group (1)
 

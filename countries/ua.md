@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-23 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+21 open jobs · 17 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,12 +54,6 @@ Haszno Score: **81**/100
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82**
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **80**
 
-## Evotym (1)
-
-Haszno Score: **70**/100
-
-- [Key Account Manager (iGaming)](https://haszno.com/hu/allasok/kulso/435920) – Ukraine · **70**
-
 ## Fluent Trade Technologies (1)
 
 Haszno Score: **78**/100
@@ -71,12 +65,6 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **76**
-
-## Hivestack (1)
-
-Haszno Score: **65**/100
-
-- [Junior Frontend Developer](https://haszno.com/hu/allasok/kulso/435854) – Ukraine · **65**
 
 ## Kyivstar (1)
 

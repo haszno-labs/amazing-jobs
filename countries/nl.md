@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-152 open jobs · 49 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+149 open jobs · 47 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,12 +68,6 @@ Haszno Score: **79**/100
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **80**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **82**
 
-## Clever Recruiting (1)
-
-Haszno Score: **68**/100
-
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/435855) – Netherlands · **68**
-
 ## commercetools (1)
 
 Haszno Score: **73**/100
@@ -139,13 +133,6 @@ Haszno Score: **74**/100
 - [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/606079) – Holandsko · **76**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **71**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **71**
-
-## Forta (2)
-
-Haszno Score: **68**/100
-
-- [Online GZ-psycholoog](https://haszno.com/hu/allasok/kulso/435921) – Netherlands · **68**
-- [Online Klinisch psycholoog](https://haszno.com/hu/allasok/kulso/435863) – Netherlands · **68**
 
 ## GitLab (6)
 
@@ -366,9 +353,9 @@ Haszno Score: **75**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **77**
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **72**
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **80**
 
 ## VluchtelingenWerk \| Vrijwilligers (1)

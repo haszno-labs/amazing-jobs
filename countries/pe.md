@@ -1,6 +1,6 @@
 # Peru
 
-20 open jobs · 12 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+21 open jobs · 12 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,10 +26,11 @@ Haszno Score: **75**/100
 
 - [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **75** · 🆕
 
-## BairesDev (1)
+## BairesDev (2)
 
 Haszno Score: **78**/100
 
+- [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **78**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **78** · 🆕
 
 ## Blacksmith Agency (1)

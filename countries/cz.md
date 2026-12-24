@@ -6719,9 +6719,9 @@ Haszno Score: **62**/100
 
 ## Edmund (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [🤖 AI Engineer pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540880) – Praha · **72**
+- [🤖 AI Engineer pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540880) – Praha · **70**
 - [Customer Success Lead pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540873) – Praha · **72**
 
 ## EDSCHA AUTOMOTIVE KAMENICE s.r.o. (3)

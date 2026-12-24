@@ -1,14 +1,16 @@
 # IT · Hungary – Magyarország
 
-368 open jobs · 208 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+370 open jobs · 208 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652625) – ecosio – Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **80** · 🆕
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
 - [Senior Fullstack Developer - Scam Prevention](https://haszno.com/hu/allasok/kulso/650799) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/650800) – Instructure Hungary Kft. – Hungary · **75** · 🆕
+- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – ecosio – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
 - [Junior](https://haszno.com/hu/allasok/kulso/650803) – Silent Signal Informaciobiztonsagi Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Fullstack Engineer - Scam Prevention](https://haszno.com/hu/allasok/kulso/650805) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/650806) – Arm Hungary Kft. – Hungary · **77** · 🆕
@@ -389,10 +391,12 @@ Haszno Score: **70**/100
 
 - [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **70**
 
-## ecosio (1)
+## ecosio (3)
 
-Haszno Score: **73**/100
+Haszno Score: **79**/100
 
+- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652625) – Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **80** · 🆕
+- [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85** · 🆕
 - [Solutions Engineer - EDI/e-invoicing (f/m/d)](https://haszno.com/hu/allasok/kulso/477275) – Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **73**
 
 ## Egis Gyogyszergyar Zrt. (1)

@@ -1,12 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-835 open jobs · 498 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+837 open jobs · 499 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – dunnhumby – Bratislava · **76** · 🆕
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – CloudTalk – Bratislava · remote · **77** · 🆕
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – ESET, spol. s r.o. – Bratislava · **76** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -470,6 +471,12 @@ Haszno Score: **74**/100
 
 - [Technický/á pracovník/čka - koordinátor/ka odstávkových prác, Duslo, a.s.](https://haszno.com/hu/allasok/kulso/608797) – Administratívna budova, ev.č. 1236, okres Šaľa · **74**
 
+## CloudTalk (1)
+
+Haszno Score: **77**/100
+
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **77** · 🆕
+
 ## COFIDIS SA, pobočka zahraničnej banky (1)
 
 Haszno Score: **75**/100
@@ -675,7 +682,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76**
 
 ## DYNAMIK HOLDING, a.s. (2)
 
@@ -767,10 +774,11 @@ Haszno Score: **67**/100
 
 - [Sociálna pracovníčka / sociálny pracovník pre terénnu prácu a krízovú intervenciu](https://haszno.com/hu/allasok/kulso/585266) – Bratislava · **67**
 
-## ESET, spol. s r.o. (4)
+## ESET, spol. s r.o. (5)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76** · 🆕
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – Bratislava · **64**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/567135) – Bratislava · **62**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **64**

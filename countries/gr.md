@@ -1,8 +1,12 @@
 # Greece – Görögország
 
-7 open jobs · 5 companies · Haszno Score 78/100
+8 open jobs · 6 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Μητροπολιτικό Κολλέγιο – Greece · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -35,3 +39,9 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Menu Growth Senior Specialist](https://haszno.com/hu/allasok/kulso/44020) – Belgrade, Serbia; Budapest, Hungary; Zagreb, Croatia · **75**
+
+## Μητροπολιτικό Κολλέγιο (1)
+
+Haszno Score: **70**/100
+
+- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **70** · 🆕

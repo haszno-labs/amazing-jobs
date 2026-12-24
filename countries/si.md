@@ -1,6 +1,6 @@
 # Slovenia – Szlovénia
 
-1,047 open jobs · 147 companies · Haszno Score 61/100 · 🆕 1 new in 24 h
+1,046 open jobs · 146 companies · Haszno Score 61/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,12 +109,6 @@ Haszno Score: **62**/100
 - [Gasilec - varnostnik (m/ž)](https://haszno.com/hu/allasok/kulso/548354) – Ljubljana · **59**
 - [Maser v Atlantisu (m/ž)](https://haszno.com/hu/allasok/kulso/548353) – Ljubljana · **59**
 - [Pripravljalec hrane (m/ž)](https://haszno.com/hu/allasok/kulso/547004) – Ljubljana · **62**
-
-## BYD North America (1)
-
-Haszno Score: **68**/100
-
-- [Social Media &amp; PR Specialist](https://haszno.com/hu/allasok/kulso/435816) – Slovenia · **68**
 
 ## Cablex d.o.o. (1)
 

@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,303 open jobs · 465 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,302 open jobs · 464 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,12 +31,6 @@ Haszno Score: **62**/100
 - [Автомонтьори на Товарни автомобили / Германия](https://haszno.com/hu/allasok/kulso/556053) – Bulgaria · **62**
 - [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
 - [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
-
-## Avenga (1)
-
-Haszno Score: **70**/100
-
-- [Senior .NET Engineer](https://haszno.com/hu/allasok/kulso/435895) – Bulgaria · **70**
 
 ## Ay-Packing GmbH (1)
 

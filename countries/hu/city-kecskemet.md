@@ -1,12 +1,8 @@
 # Kecskemét · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+41 open jobs · 31 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Meta Hungary Kft. – Kecskemét · **83** · 🆕
 
 ## ABB (1)
 
@@ -131,7 +127,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **82**/100
 
-- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83** · 🆕
+- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83**
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **81**
 
 ## Mobis Hungary Kft. (1)

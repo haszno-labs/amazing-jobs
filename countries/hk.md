@@ -1,11 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-11 open jobs · 7 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+12 open jobs · 8 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Comply365 – Hong Kong · **70** · 🆕
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
 - [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – NXP Semiconductors – Hong Kong · **70** · 🆕
 
@@ -30,6 +31,12 @@ Haszno Score: **77**/100
 - [Global Product Marketing Lead](https://haszno.com/hu/allasok/kulso/443395) – Hong Kong SAR China · remote · **73**
 - [Product Manager - Community Strategy](https://haszno.com/hu/allasok/kulso/443393) – Hong Kong SAR China · remote · **75**
 - [Macro Research Analyst](https://haszno.com/hu/allasok/kulso/443391) – Hong Kong SAR China · remote · **75**
+
+## Comply365 (1)
+
+Haszno Score: **70**/100
+
+- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Hong Kong · **70** · 🆕
 
 ## Madison Pearl (1)
 

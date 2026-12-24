@@ -4147,9 +4147,9 @@ Haszno Score: **71**/100
 
 ## ISS International SpA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **70**
+- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **65**
 
 ## Iziwork SpA (43)
 
@@ -4522,9 +4522,9 @@ Haszno Score: **72**/100
 
 ## Magna Financial (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **70**
+- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **65**
 
 ## Manpower - 881 Core Onsite (2)
 

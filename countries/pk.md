@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-13 open jobs · 11 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+13 open jobs · 11 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## AceCPAs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **75**
+- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **70**
 
 ## Any Where Talent (1)
 
@@ -32,9 +32,9 @@ Haszno Score: **75**/100
 
 ## Founder Institute (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **71**
+- [Support &amp; Marketing Associate for Startup Accelerator](https://haszno.com/hu/allasok/kulso/477352) – Pakistan · **73**
 
 ## HR Ways (1)
 

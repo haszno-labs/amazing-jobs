@@ -303,10 +303,11 @@ Haszno Score: **68**/100
 - [Mobilný technik – Bratislava](https://haszno.com/hu/allasok/kulso/574725) – Bratislavský kraj · **67**
 - [Mobilný technik – Martin / Žilina](https://haszno.com/hu/allasok/kulso/574724) – Žilina · **67**
 
-## MARKÍZA - SLOVAKIA, spol. s r.o. (4)
+## MARKÍZA - SLOVAKIA, spol. s r.o. (5)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/653352) – Záhorská Bystrica · **73**
 - [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/623062) – Bratislava · **72**
 - [Digital Traffic Manager (m/ž)](https://haszno.com/hu/allasok/kulso/592609) – Bratislava · **67**
 - [News Content Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/557518) – Bratislavský kraj · **68**
@@ -3348,6 +3349,12 @@ Haszno Score: **77**/100
 Haszno Score: **79**/100
 
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/578883) – Lipany · **79**
+
+## Orange (1)
+
+Haszno Score: **72**/100
+
+- [Digital Optimization Specialist (ž/m)](https://haszno.com/hu/allasok/kulso/653351) – Bratislava · **72**
 
 ## Orange Slovensko, a.s. (19)
 
@@ -6756,9 +6763,3 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Sociálny pracovník, inštruktor sociálnej rehabilitácie](https://haszno.com/hu/allasok/kulso/592337) – Banská Bystrica · **64**
-
-## SENIOR CLUB STRIEBORNICA (1)
-
-Haszno Score: **64**/100
-
-- [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/582184) – Senior club Striebornica, Moravany nad Váhom · **64**

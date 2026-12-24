@@ -190,9 +190,9 @@ Haszno Score: **77**/100
 
 ## Z1 Tech (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **70**
+- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **65**
 
 ## 友邦科技 (1)
 

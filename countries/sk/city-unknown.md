@@ -284,6 +284,12 @@ Haszno Score: **69**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **69**
 
+## CloudTalk (1)
+
+Haszno Score: **73**/100
+
+- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – Slovakia · remote · **73** · 🆕
+
 ## CODERAMA s. r. o. (3)
 
 Haszno Score: **75**/100

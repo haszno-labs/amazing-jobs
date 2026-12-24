@@ -1,11 +1,18 @@
 # Mexico – Mexikó
 
-90 open jobs · 57 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+96 open jobs · 59 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Evernest – Mexico · **75** · 🆕
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Evernest – Mexico · **75** · 🆕
+- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Evernest – Mexico · **75** · 🆕
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Evernest – Mexico · **75** · 🆕
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Evernest – Mexico · **75** · 🆕
+- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Virtual Construction Assistants – Mexico · **70** · 🆕
+- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – ICON – Mexico · **75** · 🆕
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R – Mexico · **70** · 🆕
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – AlertMedia – Mexico · remote · **80** · 🆕
 - [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Consultec-TI – Mexico · **73** · 🆕
@@ -136,6 +143,16 @@ Haszno Score: **82**/100
 
 - [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Mexico · remote · **82**
 
+## Evernest (5)
+
+Haszno Score: **75**/100
+
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **75** · 🆕
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **75** · 🆕
+- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **75** · 🆕
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **75** · 🆕
+- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **75** · 🆕
+
 ## Five9 (1)
 
 Haszno Score: **80**/100
@@ -153,6 +170,12 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **80**
+
+## ICON (1)
+
+Haszno Score: **75**/100
+
+- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **75** · 🆕
 
 ## Illumina (1)
 
@@ -235,9 +258,9 @@ Haszno Score: **70**/100
 
 ## Onebeat (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **70**
+- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **65**
 
 ## Orb Group (1)
 
@@ -360,11 +383,11 @@ Haszno Score: **77**/100
 
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **77**
 
-## Veralto (1)
+## Virtual Construction Assistants (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [HR Process Owner](https://haszno.com/hu/allasok/kulso/435862) – Mexico · **65**
+- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **70** · 🆕
 
 ## Welo Global (5)
 

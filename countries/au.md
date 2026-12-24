@@ -1,11 +1,14 @@
 # Australia – Ausztrália
 
-54 open jobs · 40 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+56 open jobs · 42 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
+- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Pont3 Pty Ltd – Australia · **78** · 🆕
 - [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Anteris Technologies – Australia · remote · **81** · 🆕
 - [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – MedHealth – Australia · **70** · 🆕
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – AsiaLocalize – Australia · **73** · 🆕
@@ -41,12 +44,6 @@ Haszno Score: **83**/100
 Haszno Score: **81**/100
 
 - [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **81** · 🆕
-
-## APM (1)
-
-Haszno Score: **65**/100
-
-- [Rehabilitation Consultant](https://haszno.com/hu/allasok/kulso/435860) – Australia · **65**
 
 ## Armada (3)
 
@@ -201,6 +198,18 @@ Haszno Score: **77**/100
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77**
 
+## Permhunt (1)
+
+Haszno Score: **70**/100
+
+- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **70** · 🆕
+
+## Pont3 Pty Ltd (1)
+
+Haszno Score: **78**/100
+
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **78** · 🆕
+
 ## Scale-X Solutions (2)
 
 Haszno Score: **68**/100
@@ -246,6 +255,12 @@ Haszno Score: **78**/100
 Haszno Score: **82**/100
 
 - [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **82**
+
+## TeraRecon, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **78** · 🆕
 
 ## UpGuard (2)
 

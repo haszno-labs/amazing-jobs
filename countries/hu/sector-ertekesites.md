@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-457 open jobs · 275 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+454 open jobs · 272 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 - [Üzletkötő, területi képviselő](https://haszno.com/hu/allasok/kulso/650761) – By Tomorrow Kereskedelmi Kft. – Hungary · **70** · 🆕
@@ -29,7 +29,6 @@
 - [Marketing sales vezető](https://haszno.com/hu/allasok/kulso/650834) – Q Pharma Kft. – Budapest · **78** · 🆕
 - [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Rossmann Magyarország Kft. – Eger · **88** · 🆕
 - [Patikahálózati Key Account Manager (KAM) (Szimpatika tanácsadó)](https://haszno.com/hu/allasok/kulso/641877) – Phoenix Pharma Zrt. – Hungary · **70** · 🆕
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/641887) – Colibri Kft. – Hungary · **70** · 🆕
 
 ## ABB (2)
 
@@ -317,7 +316,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/641887) – Hungary · **70** · 🆕
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/641887) – Hungary · **70**
 
 ## Comnica Kft. (1)
 
@@ -386,6 +385,12 @@ Haszno Score: **85**/100
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/563877) – Budapest · **89**
 - [Quick Commerce Marketplace Experience Lead](https://haszno.com/hu/allasok/kulso/563857) – Budapest · **84**
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/469556) – Budapest, , Hungary · **64**
+
+## Delta Group Nyrt. (1)
+
+Haszno Score: **83**/100
+
+- [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **83**
 
 ## Devop.One (1)
 
@@ -698,12 +703,6 @@ Haszno Score: **62**/100
 Haszno Score: **70**/100
 
 - [Sales &amp; Expert Representative (Pharmacy)](https://haszno.com/hu/allasok/kulso/185828) – Budapest · **70**
-
-## Harman (1)
-
-Haszno Score: **62**/100
-
-- [Sales Operations](https://haszno.com/hu/allasok/kulso/407663) – Hungary · **62**
 
 ## Hell Energy Magyarország Kft. (2)
 
@@ -1356,12 +1355,6 @@ Haszno Score: **86**/100
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **89**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
-## Prinzhorn Holding GmbH (1)
-
-Haszno Score: **63**/100
-
-- [Kereskedelmi képviselő - Dunántúl terület](https://haszno.com/hu/allasok/kulso/435573) – Hungary · **63**
-
 ## PRO Business Solutions s.r.o. (1)
 
 Haszno Score: **82**/100
@@ -1382,9 +1375,9 @@ Haszno Score: **69**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **73**
+- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **75**
 
 ## Profession Hu Kft. (1)
 
@@ -1446,12 +1439,6 @@ Haszno Score: **88**/100
 - [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Berettyoujfalu · **88**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **88**
 - [PROJEKTFINANSZÍROZÁSI ÜZLETKÖTŐ](https://haszno.com/hu/allasok/kulso/499253) – Budapest · **88**
-
-## Randstad (1)
-
-Haszno Score: **51**/100
-
-- [client partner](https://haszno.com/hu/allasok/kulso/435576) – Hungary · **51**
 
 ## Rapko Door Kft. (2)
 
@@ -1708,12 +1695,6 @@ Haszno Score: **81**/100
 - [Területi értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/490952) – Tatabánya · **81**
 - [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **81**
 - [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **81**
-
-## Thermo Fisher Scientific (1)
-
-Haszno Score: **62**/100
-
-- [Technical Sales Specialist - LPE/LCD](https://haszno.com/hu/allasok/kulso/407666) – Hungary · **62**
 
 ## thyssenkrupp (1)
 

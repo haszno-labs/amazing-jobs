@@ -1004,10 +1004,11 @@ Haszno Score: **69**/100
 
 - [Barman , barista, čašník, čašníčka](https://haszno.com/hu/allasok/kulso/575026) – Volgogradská, Prešov · **69**
 
-## Alfa Laval (1)
+## Alfa Laval (2)
 
-Haszno Score: **61**/100
+Haszno Score: **68**/100
 
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
 ## Alfacable Slovakia s. r. o. (1)
@@ -3820,6 +3821,13 @@ Haszno Score: **70**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa pre Maďarsko (západná časť)](https://haszno.com/hu/allasok/kulso/595158) – Pri Šajbách 1, Bratislava · **70**
 
+## Canonical (2)
+
+Haszno Score: **78**/100
+
+- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **79** · 🆕
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **77** · 🆕
+
 ## capco (2)
 
 Haszno Score: **77**/100
@@ -4549,6 +4557,13 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/526268) – Slovakia · remote · **69**
+
+## CloudTalk (2)
+
+Haszno Score: **75**/100
+
+- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – Slovakia · remote · **73** · 🆕
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **77** · 🆕
 
 ## Človek v ohrození, n.o. (1)
 
@@ -6582,7 +6597,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76** · 🆕
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76**
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (2)
 
