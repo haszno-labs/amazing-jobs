@@ -36,9 +36,9 @@ Haszno Score: **70**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **76**
+- [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **73**
 
 ## Equi Sound Kft. (1)
 

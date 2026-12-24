@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-63 open jobs · 31 companies · Haszno Score 81/100
+64 open jobs · 32 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,6 +76,12 @@ Haszno Score: **76**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76**
 
+## DHL Supply Chain (1)
+
+Haszno Score: **78**/100
+
+- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **78**
+
 ## Finance Sales Hungary Kft. (1)
 
 Haszno Score: **80**/100
@@ -115,10 +121,10 @@ Haszno Score: **73**/100
 
 ## Joyson Safety Systems Hungary Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **78**
-- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **81**
+- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
 
 ## Ketoil BT (1)
 

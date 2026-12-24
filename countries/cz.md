@@ -5086,9 +5086,9 @@ Haszno Score: **58**/100
 
 ## Dáváme (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Junior Key Account Manager (péče o klienty a upsell)](https://haszno.com/hu/allasok/kulso/544877) – Praha · **64**
+- [Junior Key Account Manager (péče o klienty a upsell)](https://haszno.com/hu/allasok/kulso/544877) – Praha · **60**
 
 ## DAVATHORS, s.r.o. (1)
 
@@ -6389,9 +6389,9 @@ Haszno Score: **75**/100
 
 ## Dronetag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Facility &amp; Office Manager – srdce našeho firemního zázemí](https://haszno.com/hu/allasok/kulso/544878) – Praha · **64**
+- [Facility &amp; Office Manager – srdce našeho firemního zázemí](https://haszno.com/hu/allasok/kulso/544878) – Praha · **60**
 
 ## DRUMEL a Co. s.r.o. (1)
 
@@ -7127,7 +7127,7 @@ Haszno Score: **75**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **73**
 - [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **70**
-- [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **77**
+- [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **73**
 - [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **77**
 - [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **77**
 - [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **77**

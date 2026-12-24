@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **75**
+- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **78**
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-144 open jobs · 88 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+144 open jobs · 88 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – XTRM – Philippines · **70** · 🆕
 - [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Staffing for Doctors – Philippines · **77** · 🆕
@@ -26,7 +26,6 @@
 - [CRO &amp; Google Analytics Specialist](https://haszno.com/hu/allasok/kulso/647945) – The Ad Firm – Philippines · **70** · 🆕
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/647967) – Expedock – Philippines · **75** · 🆕
 - [IT Systems &amp; Database Administrator](https://haszno.com/hu/allasok/kulso/648013) – TAO Solutions – Philippines · **70** · 🆕
-- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Circle of Greatness – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -118,7 +117,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Philippines · **70** · 🆕
+- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Philippines · **70**
 
 ## ClickUp (1)
 

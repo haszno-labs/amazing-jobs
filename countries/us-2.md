@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 356 new in 24 h
+3,636 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 342 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -575,7 +575,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Agent Manager](https://haszno.com/hu/allasok/kulso/647428) – United States · remote · **73** · 🆕
+- [Agent Manager](https://haszno.com/hu/allasok/kulso/647428) – United States · remote · **73**
 
 ## SHY Aviation (1)
 
@@ -2120,7 +2120,7 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Senior CSA Estimator - Data Center Construction](https://haszno.com/hu/allasok/kulso/643395) – United States · **77**
-- [Senior Cost Manager / Quantity Surveyor - Industrial](https://haszno.com/hu/allasok/kulso/643314) – United States · **77** · 🆕
+- [Senior Cost Manager / Quantity Surveyor - Industrial](https://haszno.com/hu/allasok/kulso/643314) – United States · **77**
 - [Procurement Lead, Program Advisory Director](https://haszno.com/hu/allasok/kulso/525713) – United States · **72**
 - [Sr. Project Manager - MEP Construction REMOTE](https://haszno.com/hu/allasok/kulso/525588) – United States · **72**
 

@@ -97,9 +97,9 @@ Haszno Score: **70**/100
 
 ## Hanon Systems Hungary Kft. Szekesfehervar (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **70**
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **66**
 
 ## Harman Becker Kft. (2)
 

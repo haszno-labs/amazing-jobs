@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-67 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+68 open jobs · 51 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,6 +77,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **75**
+
+## Deutsche Bahn (1)
+
+Haszno Score: **77**/100
+
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **77**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -284,9 +290,9 @@ Haszno Score: **80**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **88**
+- [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **86**
 
 ## Prodiák Iskolaszövetkezet (1)
 

@@ -1,18 +1,18 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-303 open jobs · 218 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+304 open jobs · 219 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82** · 🆕
 - [Sportszervező,gokartkarbantartó](https://haszno.com/hu/allasok/kulso/650735) – Rabocsiring Logisztika Zrt. – Mariapocs · **81** · 🆕
 - [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Otp Ingatlanpont Kft. – Győr · **86** · 🆕
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Rheinmetall – Zalaegerszeg · **80** · 🆕
 - [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/650777) – Kuka Hungaria Kft. – Fuzesgyarmat · **83** · 🆕
 - [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – STRABAG – Budapest · **80** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/641844) – Village Service Center Kft. – Alsónémedi · **81** · 🆕
-- [Tehergépjármű szerelő (márkaszerviz)](https://haszno.com/hu/allasok/kulso/641845) – Village Service Center Kft. – Alsónémedi · **81** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -370,9 +370,9 @@ Haszno Score: **76**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Építésvezető (Site Manager)](https://haszno.com/hu/allasok/kulso/143036) – Budapest · **73**
+- [Építésvezető (Site Manager)](https://haszno.com/hu/allasok/kulso/143036) – Budapest · **69**
 
 ## Erv Eszakmagyarorszagi Regionalis Vizmuvek Zrt. (1)
 
@@ -744,9 +744,9 @@ Haszno Score: **76**/100
 
 ## Leier (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/540337) – Hungary · **74**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/540337) – Hungary · **69**
 
 ## Libri (1)
 
@@ -855,6 +855,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **78**
+
+## MOL Group (1)
+
+Haszno Score: **82**/100
+
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82** · 🆕
 
 ## Molnar (1)
 
@@ -1379,7 +1385,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Tehergépjármű szerelő (márkaszerviz)](https://haszno.com/hu/allasok/kulso/641845) – Alsónémedi · **81** · 🆕
+- [Tehergépjármű szerelő (márkaszerviz)](https://haszno.com/hu/allasok/kulso/641845) – Alsónémedi · **81**
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/641844) – Alsónémedi · **81** · 🆕
 
 ## Volta Energy Solutions Hungary Kft. (1)

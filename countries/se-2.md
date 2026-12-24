@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,892 open jobs · 2,421 companies · Haszno Score 77/100 · 🆕 258 new in 24 h
+10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 190 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,9 +167,9 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Doktorandplats i freds- och utvecklingsforskning med fokus på beredskap](https://haszno.com/hu/allasok/kulso/640417) – Göteborg · **74** · 🆕
-- [Doctoral student in Peace and Development Research focusing on human rights](https://haszno.com/hu/allasok/kulso/640388) – Göteborg · **74** · 🆕
-- [Doctoral student in Peace and Development Research on war preparedness](https://haszno.com/hu/allasok/kulso/640374) – Göteborg · **74** · 🆕
+- [Doktorandplats i freds- och utvecklingsforskning med fokus på beredskap](https://haszno.com/hu/allasok/kulso/640417) – Göteborg · **74**
+- [Doctoral student in Peace and Development Research focusing on human rights](https://haszno.com/hu/allasok/kulso/640388) – Göteborg · **74**
+- [Doctoral student in Peace and Development Research on war preparedness](https://haszno.com/hu/allasok/kulso/640374) – Göteborg · **74**
 - [Doktorandplats i freds- och utvecklingsforskning om mänskliga rättigheter](https://haszno.com/hu/allasok/kulso/638939) – Göteborg · **74**
 - [Biomedicinsk analytiker](https://haszno.com/hu/allasok/kulso/632728) – Göteborg · **74**
 - [Gästföreläsare i dokumentation, visualisering och analys](https://haszno.com/hu/allasok/kulso/608323) – Göteborg · **74**
@@ -697,7 +697,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Distriktssäljare till Foodbroker – Västra Stockholm](https://haszno.com/hu/allasok/kulso/640373) – Stockholm · **77** · 🆕
+- [Distriktssäljare till Foodbroker – Västra Stockholm](https://haszno.com/hu/allasok/kulso/640373) – Stockholm · **77**
 
 ## Heimstaden Sweden AB (2)
 
@@ -812,7 +812,7 @@ Haszno Score: **74**/100
 Haszno Score: **82**/100
 
 - [Junior Trädgårdsarbetare - Hemfrid Stockholm 2027](https://haszno.com/hu/allasok/kulso/640426) – Stockholm · **82**
-- [Trädgårdsarbetare - Hemfrid Stockholm 2027](https://haszno.com/hu/allasok/kulso/640425) – Stockholm · **82** · 🆕
+- [Trädgårdsarbetare - Hemfrid Stockholm 2027](https://haszno.com/hu/allasok/kulso/640425) – Stockholm · **82**
 - [Medarbetare till serviceteam i Göteborg!](https://haszno.com/hu/allasok/kulso/605910) – Göteborg · **82**
 - [Senior IFS Application Specialist &amp; Developer](https://haszno.com/hu/allasok/kulso/586752) – Stockholm · **82**
 - [Städare i privata bostäder på 85% - Kungsbacka](https://haszno.com/hu/allasok/kulso/584101) – Göteborg · **82**
@@ -1049,7 +1049,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Pizzabagare sökes till HOVERLA AB](https://haszno.com/hu/allasok/kulso/640401) – Nacka · **75** · 🆕
+- [Pizzabagare sökes till HOVERLA AB](https://haszno.com/hu/allasok/kulso/640401) – Nacka · **75**
 
 ## Höga Kusten destinationsutveckling AB (1)
 
@@ -1140,7 +1140,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Senior Teknisk Säljare Stål](https://haszno.com/hu/allasok/kulso/640369) – Grums · **82** · 🆕
+- [Senior Teknisk Säljare Stål](https://haszno.com/hu/allasok/kulso/640369) – Grums · **82**
 - [VD industribolag](https://haszno.com/hu/allasok/kulso/615881) – Stockholm · **82**
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/610563) – Stockholm · **82**
 - [Kollega med fokus på Interim och Executive Search](https://haszno.com/hu/allasok/kulso/610440) – Stockholm · **82**
@@ -1323,10 +1323,12 @@ Haszno Score: **72**/100
 - [Servicetekniker SlangExpress, Malmö](https://haszno.com/hu/allasok/kulso/575687) – Malmö · **72**
 - [Butikssäljare/servicetekniker, Visby](https://haszno.com/hu/allasok/kulso/542524) – Gotland · **72**
 
-## Hykmann Global Business Solutions AB (10)
+## Hykmann Global Business Solutions AB (12)
 
 Haszno Score: **86**/100
 
+- [Senior Software Architect Embedded Systems, IoT &amp; Cloud Integration](https://haszno.com/hu/allasok/kulso/659350) – Landskrona · **86** · 🆕
+- [Equipment Engineer / Project Leader Manufacturing Engineering](https://haszno.com/hu/allasok/kulso/659349) – Skövde · **86** · 🆕
 - [Senior System Developer Java, Kubernetes &amp; Cloud Native Technologies](https://haszno.com/hu/allasok/kulso/658183) – Sundsvall · **86** · 🆕
 - [Certification Engineer Vehicle Homologation &amp; Regulatory Compliance](https://haszno.com/hu/allasok/kulso/658182) – Stockholm · **86** · 🆕
 - [Senior System Developer / Systems Specialist C\#, SQL &amp; Microservices](https://haszno.com/hu/allasok/kulso/658181) – Göteborg · **88** · 🆕
@@ -1467,12 +1469,12 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Medarbetare till Food, IKEA Stockholm Gallerian &amp; Mall of Scandinavia](https://haszno.com/hu/allasok/kulso/640419) – Stockholm · **74** · 🆕
-- [Medarbetare till Customer Fulfilment (Logistik), IKEA Stockholm Barkarby](https://haszno.com/hu/allasok/kulso/640412) – Järfälla · **74** · 🆕
-- [Team Leader Customer Fulfilment (Logistik), IKEA Stockholm Barkarby](https://haszno.com/hu/allasok/kulso/640400) – Järfälla · **74** · 🆕
-- [Medarbetare till Logistik, IKEA Örebro](https://haszno.com/hu/allasok/kulso/640392) – Örebro · **74** · 🆕
-- [Medarbetare till restaurangen, IKEA Food Örebro](https://haszno.com/hu/allasok/kulso/640389) – Örebro · **74** · 🆕
-- [Medarbetare till Customer Experience/Sälj, IKEA Örebro](https://haszno.com/hu/allasok/kulso/640384) – Örebro · **74** · 🆕
+- [Medarbetare till Food, IKEA Stockholm Gallerian &amp; Mall of Scandinavia](https://haszno.com/hu/allasok/kulso/640419) – Stockholm · **74**
+- [Medarbetare till Customer Fulfilment (Logistik), IKEA Stockholm Barkarby](https://haszno.com/hu/allasok/kulso/640412) – Järfälla · **74**
+- [Team Leader Customer Fulfilment (Logistik), IKEA Stockholm Barkarby](https://haszno.com/hu/allasok/kulso/640400) – Järfälla · **74**
+- [Medarbetare till Logistik, IKEA Örebro](https://haszno.com/hu/allasok/kulso/640392) – Örebro · **74**
+- [Medarbetare till restaurangen, IKEA Food Örebro](https://haszno.com/hu/allasok/kulso/640389) – Örebro · **74**
+- [Medarbetare till Customer Experience/Sälj, IKEA Örebro](https://haszno.com/hu/allasok/kulso/640384) – Örebro · **74**
 - [Senior B2B Generalist, IKEA RCMP - Haparanda/Luleå](https://haszno.com/hu/allasok/kulso/634492) – Haparanda · **74**
 - [Är du en kökssäljare? Eller sugen på att bli det? IKEA Umeå](https://haszno.com/hu/allasok/kulso/608635) – Umeå · **74**
 - [Driftledare Customer Fulfilment (logistik) sales Co-worker, IKEA Umeå](https://haszno.com/hu/allasok/kulso/608630) – Umeå · **74**
@@ -1941,7 +1943,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **80**/100
 
-- [Delivery Executive](https://haszno.com/hu/allasok/kulso/640403) – Helsingborg · **80** · 🆕
+- [Delivery Executive](https://haszno.com/hu/allasok/kulso/640403) – Helsingborg · **80**
 - [IT Tekniker](https://haszno.com/hu/allasok/kulso/586623) – Örebro · **80**
 
 ## Ivetofta Sparbank i Bromölla (2)
@@ -2821,10 +2823,10 @@ Haszno Score: **82**/100
 - [Kvalitetsingenjör – Verksamhetsutveckling och Informationsstyrning](https://haszno.com/hu/allasok/kulso/640458) – Linköping · **82**
 - [Projektledare R&amp;D](https://haszno.com/hu/allasok/kulso/640456) – Linköping · **82**
 - [Systemingenjör inom radar- och sensorsystem](https://haszno.com/hu/allasok/kulso/640447) – Göteborg · **82**
-- [Konsult inom Life Science](https://haszno.com/hu/allasok/kulso/640415) – Malmö · **82** · 🆕
-- [Projektledare](https://haszno.com/hu/allasok/kulso/640411) – Malmö · **82** · 🆕
-- [Valideringsingenjör Life Science](https://haszno.com/hu/allasok/kulso/640408) – Malmö · **82** · 🆕
-- [Kvalitetsingenjör MedTech](https://haszno.com/hu/allasok/kulso/640405) – Malmö · **82** · 🆕
+- [Konsult inom Life Science](https://haszno.com/hu/allasok/kulso/640415) – Malmö · **82**
+- [Projektledare](https://haszno.com/hu/allasok/kulso/640411) – Malmö · **82**
+- [Valideringsingenjör Life Science](https://haszno.com/hu/allasok/kulso/640408) – Malmö · **82**
+- [Kvalitetsingenjör MedTech](https://haszno.com/hu/allasok/kulso/640405) – Malmö · **82**
 - [Projektledare investeringsprojekt, Life Science](https://haszno.com/hu/allasok/kulso/636603) – Solna · **82**
 - [Projektledare Investeringsprojekt, Life Science](https://haszno.com/hu/allasok/kulso/636591) – Södertälje · **82**
 - [Konsult inom Life Science](https://haszno.com/hu/allasok/kulso/636579) – Södertälje · **82**
@@ -2997,7 +2999,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [Semestervikarier till Umeå mejeri](https://haszno.com/hu/allasok/kulso/640402) – Umeå · **82** · 🆕
+- [Semestervikarier till Umeå mejeri](https://haszno.com/hu/allasok/kulso/640402) – Umeå · **82**
 - [Verkstadsarbetare till kund i Göteborg](https://haszno.com/hu/allasok/kulso/634668) – Göteborg · **82**
 - [Maskinoperatör](https://haszno.com/hu/allasok/kulso/632638) – Piteå · **82**
 - [Montörer till försvarsindustrin](https://haszno.com/hu/allasok/kulso/615493) – Örnsköldsvik · **82**
@@ -3333,7 +3335,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Socionom till Psykiatripartners i Linköping](https://haszno.com/hu/allasok/kulso/640364) – Linköping · **82** · 🆕
+- [Socionom till Psykiatripartners i Linköping](https://haszno.com/hu/allasok/kulso/640364) – Linköping · **82**
 - [Barnläkare för digitalt arbete](https://haszno.com/hu/allasok/kulso/634593) – Stockholm · **82**
 - [Allmänspecialister och ST i allmänmedicin för digitalt arbete - Blekinge](https://haszno.com/hu/allasok/kulso/578141) – Stockholm · **82**
 - [Psykiatriker till krys digitala tjänst](https://haszno.com/hu/allasok/kulso/578138) – Stockholm · **82**
@@ -4039,8 +4041,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Butikssäljare - Skara](https://haszno.com/hu/allasok/kulso/640398) – Skara · **74** · 🆕
-- [Butikssäljare - Alingsås](https://haszno.com/hu/allasok/kulso/640397) – Alingsås · **74** · 🆕
+- [Butikssäljare - Skara](https://haszno.com/hu/allasok/kulso/640398) – Skara · **74**
+- [Butikssäljare - Alingsås](https://haszno.com/hu/allasok/kulso/640397) – Alingsås · **74**
 - [Butikssäljare - timvikariat - Upplands Väsby](https://haszno.com/hu/allasok/kulso/619890) – Upplands Väsby · **74**
 - [Butikssäljare - vikariat - Uppsala Gottsunda](https://haszno.com/hu/allasok/kulso/619888) – Uppsala · **74**
 - [Supply Chain Planner / Varuplanerare](https://haszno.com/hu/allasok/kulso/619887) – Örebro · **74**
@@ -5757,7 +5759,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Kommersiell Chef](https://haszno.com/hu/allasok/kulso/640418) – Luleå · **74** · 🆕
+- [Kommersiell Chef](https://haszno.com/hu/allasok/kulso/640418) – Luleå · **74**
 - [Projektingenjör med inriktning KMA till NCC – Vattenkraft](https://haszno.com/hu/allasok/kulso/638889) – Östersund · **74**
 - [Platschef till NCC - Anläggning, Vattenkraft](https://haszno.com/hu/allasok/kulso/638880) – Östersund · **74**
 - [Beläggningsarbetare till maskinlag](https://haszno.com/hu/allasok/kulso/634716) – Mjölby · **74**
@@ -6223,10 +6225,10 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Operativ Chef till logistikbolag](https://haszno.com/hu/allasok/kulso/640396) – Stockholm · **82** · 🆕
-- [Informationssäkerhetskonsult till Neonic](https://haszno.com/hu/allasok/kulso/640394) – Stockholm · **82** · 🆕
-- [SENIOR OT-SÄKERHETSKONSULT TILL NEONIC](https://haszno.com/hu/allasok/kulso/640391) – Stockholm · **82** · 🆕
-- [Fullstackutvecklare till Innovativt techbolag](https://haszno.com/hu/allasok/kulso/640390) – Stockholm · **82** · 🆕
+- [Operativ Chef till logistikbolag](https://haszno.com/hu/allasok/kulso/640396) – Stockholm · **82**
+- [Informationssäkerhetskonsult till Neonic](https://haszno.com/hu/allasok/kulso/640394) – Stockholm · **82**
+- [SENIOR OT-SÄKERHETSKONSULT TILL NEONIC](https://haszno.com/hu/allasok/kulso/640391) – Stockholm · **82**
+- [Fullstackutvecklare till Innovativt techbolag](https://haszno.com/hu/allasok/kulso/640390) – Stockholm · **82**
 - [Senior Embeddedutvecklare C/C++](https://haszno.com/hu/allasok/kulso/575504) – Stockholm · **82**
 
 ## Nordifa AB (1)

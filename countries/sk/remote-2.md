@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,471 open jobs · 1,260 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+3,469 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## ThreatDown (1)
-
-Haszno Score: **72**/100
-
-- [Principal Software Engineer (MacOS) - Remote EU](https://haszno.com/hu/allasok/kulso/2499) – remote · **72**
 
 ## ThriveCart (1)
 
@@ -205,9 +199,9 @@ Haszno Score: **77**/100
 
 ## TS Imagine (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **75**
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **72**
 
 ## TSMG (3)
 
@@ -421,7 +415,7 @@ Haszno Score: **80**/100
 
 - [Consultant - Clinical Operations (Remote - Europe)](https://haszno.com/hu/allasok/kulso/654624) – remote · **80**
 - [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **83**
-- [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **83**
+- [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **80**
 - [Consultant - Marketing Software](https://haszno.com/hu/allasok/kulso/351683) – remote · **80**
 - [Manager Data Extraction - OpenData EMEA](https://haszno.com/hu/allasok/kulso/351679) – remote · **82**
 - [Senior Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351675) – remote · **80**
@@ -572,12 +566,6 @@ Haszno Score: **71**/100
 Haszno Score: **67**/100
 
 - [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
-
-## Vial (1)
-
-Haszno Score: **67**/100
-
-- [Manager - Strategy and Operations](https://haszno.com/hu/allasok/kulso/2771) – remote · **67**
 
 ## vialytics (1)
 

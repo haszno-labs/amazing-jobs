@@ -1,10 +1,10 @@
 # Peru
 
-32 open jobs · 16 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+32 open jobs · 16 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – GEA Internacional – Peru · **77** · 🆕
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – GEA Internacional – Peru · **77** · 🆕
@@ -14,8 +14,6 @@
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Partner Service SAC – Peru · **85** · 🆕
 - [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Peru · **85** · 🆕
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Konecta Brasil – Peru · **77** · 🆕
-- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Atento – Peru · **75** · 🆕
-- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Partner Service SAC – Peru · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -27,7 +25,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **75**/100
 
-- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **75** · 🆕
+- [Todo Remoto! Sólo Lunes A Sabado! Con o Sin Experiencia Call Center/ Gana +S/200](https://haszno.com/hu/allasok/kulso/643316) – Peru · **75**
 
 ## BairesDev (2)
 
@@ -107,7 +105,7 @@ Haszno Score: **85**/100
 
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **85** · 🆕
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **85** · 🆕
-- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **85** · 🆕
+- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **85**
 
 ## Perform (1)
 

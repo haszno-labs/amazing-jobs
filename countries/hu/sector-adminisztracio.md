@@ -494,9 +494,9 @@ Haszno Score: **77**/100
 
 ## Formlabs (1)
 
-Haszno Score: **91**/100
+Haszno Score: **87**/100
 
-- [Senior Recruiter](https://haszno.com/hu/allasok/kulso/155325) – Budapest, Hungary · **91**
+- [Senior Recruiter](https://haszno.com/hu/allasok/kulso/155325) – Budapest, Hungary · **87**
 
 ## Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona (1)
 
@@ -663,10 +663,10 @@ Haszno Score: **78**/100
 
 ## Indotek Group (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Jogi asszisztens](https://haszno.com/hu/allasok/kulso/178519) – Budapest · **70**
-- [Process Development Associate / Folyamatfejlesztő Munkatárs másolata](https://haszno.com/hu/allasok/kulso/143220) – Hungary · **62**
+- [Process Development Associate / Folyamatfejlesztő Munkatárs másolata](https://haszno.com/hu/allasok/kulso/143220) – Hungary · **58**
 
 ## Instructure (1)
 
@@ -700,9 +700,9 @@ Haszno Score: **73**/100
 
 ## Joyson Safety Systems Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **81**
+- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
 
 ## Jozsefvarosi Gazdalkodasi Központ Zrt. (1)
 
@@ -1281,9 +1281,9 @@ Haszno Score: **78**/100
 
 ## Syngenta (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **61**
+- [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **56**
 
 ## Syngenta Group (2)
 

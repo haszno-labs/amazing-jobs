@@ -102,11 +102,11 @@ Haszno Score: **81**/100
 
 ## Adobe (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Financial Accountant (Serbian Speaker)](https://haszno.com/hu/allasok/kulso/547274) – București · **78**
-- [Senior Product Designer, AI-powered Experiences, Adobe…](https://haszno.com/hu/allasok/kulso/547272) – București · **76**
-- [Software Engineer - Big Data, Compute Data Distiller -…](https://haszno.com/hu/allasok/kulso/547270) – București · **78**
+- [Financial Accountant (Serbian Speaker)](https://haszno.com/hu/allasok/kulso/547274) – București · **80**
+- [Senior Product Designer, AI-powered Experiences, Adobe…](https://haszno.com/hu/allasok/kulso/547272) – București · **78**
+- [Software Engineer - Big Data, Compute Data Distiller -…](https://haszno.com/hu/allasok/kulso/547270) – București · **80**
 
 ## ADP (11)
 
@@ -2064,7 +2064,7 @@ Haszno Score: **67**/100
 
 ## HRS Romania (13)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Designer/ Project manager - solutii electrice](https://haszno.com/hu/allasok/kulso/547834) – București · **72**
 - [Key Account Manager - Gaiming](https://haszno.com/hu/allasok/kulso/547833) – București · **76**
@@ -2078,7 +2078,7 @@ Haszno Score: **74**/100
 - [Business Analyst- Banking](https://haszno.com/hu/allasok/kulso/547645) – București · **72**
 - [Front Desk Executive](https://haszno.com/hu/allasok/kulso/547644) – București · **76**
 - [Project Manager – Fit-Out](https://haszno.com/hu/allasok/kulso/547643) – București · **76**
-- [Inginer Coordonator / Sef de Echipa Santier](https://haszno.com/hu/allasok/kulso/547639) – București · **74**
+- [Inginer Coordonator / Sef de Echipa Santier](https://haszno.com/hu/allasok/kulso/547639) – București · **72**
 
 ## IAR SA (1)
 
@@ -3830,16 +3830,16 @@ Haszno Score: **69**/100
 
 ## Skillbourg (20)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Python Developer](https://haszno.com/hu/allasok/kulso/621473) – Cluj-Napoca · remote · **73**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/621466) – București · remote · **73**
-- [Junior Sales Representative – Romania](https://haszno.com/hu/allasok/kulso/547469) – București · **80**
-- [Account Executive – Romania](https://haszno.com/hu/allasok/kulso/547468) – București · **82**
-- [Marketing Coordinator – Romania](https://haszno.com/hu/allasok/kulso/547467) – București · **82**
-- [Growth Marketing Manager – Romania](https://haszno.com/hu/allasok/kulso/547466) – București · **82**
-- [Senior Enterprise Sales Manager – Romania](https://haszno.com/hu/allasok/kulso/547465) – București · **82**
-- [Senior Product Marketing Manager – Romania](https://haszno.com/hu/allasok/kulso/547464) – București · **82**
+- [Junior Sales Representative – Romania](https://haszno.com/hu/allasok/kulso/547469) – București · **78**
+- [Account Executive – Romania](https://haszno.com/hu/allasok/kulso/547468) – București · **80**
+- [Marketing Coordinator – Romania](https://haszno.com/hu/allasok/kulso/547467) – București · **80**
+- [Growth Marketing Manager – Romania](https://haszno.com/hu/allasok/kulso/547466) – București · **80**
+- [Senior Enterprise Sales Manager – Romania](https://haszno.com/hu/allasok/kulso/547465) – București · **80**
+- [Senior Product Marketing Manager – Romania](https://haszno.com/hu/allasok/kulso/547464) – București · **80**
 - [Junior Recruiter – Romania](https://haszno.com/hu/allasok/kulso/547463) – București · **82**
 - [Customer Onboarding Specialist – Romania](https://haszno.com/hu/allasok/kulso/547462) – București · **82**
 - [Senior Technical Recruiter – Romania](https://haszno.com/hu/allasok/kulso/547461) – București · **82**
@@ -4087,9 +4087,9 @@ Haszno Score: **72**/100
 
 ## TONLANOR HOLDING S.R.L. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [VIP Weekend manager ( iGaming )](https://haszno.com/hu/allasok/kulso/547633) – București · **73**
+- [VIP Weekend manager ( iGaming )](https://haszno.com/hu/allasok/kulso/547633) – București · **71**
 
 ## TORMAN s.r.o. (1)
 

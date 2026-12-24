@@ -1,41 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,697 open jobs · 1,296 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
+3,695 open jobs · 1,294 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Startup Talents (24)
-
-Haszno Score: **79**/100
-
-- [Backend Engineer (Golang - Python)](https://haszno.com/hu/allasok/kulso/654609) – remote · **78**
-- [Engineering Manager (Golang - Python)](https://haszno.com/hu/allasok/kulso/654608) – remote · **78**
-- [Senior Devops Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425829) – remote · **78**
-- [Senior Rust Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425825) – remote · **76**
-- [Principal Software Engineer Europe](https://haszno.com/hu/allasok/kulso/425820) – remote · **80**
-- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/425819) – remote · **80**
-- [Senior Backend Engineer - Hyperliquid ecosystem](https://haszno.com/hu/allasok/kulso/425817) – remote · **78**
-- [Principal Solutions Engineer](https://haszno.com/hu/allasok/kulso/425814) – remote · **78**
-- [Senior Backend Engineer - Hyperliquid](https://haszno.com/hu/allasok/kulso/425813) – remote · **80**
-- [Senior Core Systems Engineer](https://haszno.com/hu/allasok/kulso/425812) – remote · **80**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/425810) – remote · **78**
-- [Revenue Operations Manager](https://haszno.com/hu/allasok/kulso/425809) – remote · **80**
-- [Lead Mobile Engineer](https://haszno.com/hu/allasok/kulso/425808) – remote · **80**
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/425807) – remote · **82**
-- [Principal Engineer](https://haszno.com/hu/allasok/kulso/425805) – remote · **82**
-- [Senior Rust/C++ Backend Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425804) – remote · **78**
-- [Head of Ecosystem (Solana)](https://haszno.com/hu/allasok/kulso/425803) – remote · **78**
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/425802) – remote · **74**
-- [Senior Validator Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425801) – remote · **80**
-- [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **74**
-- [Business Development Lead Europe (UK or Remote)](https://haszno.com/hu/allasok/kulso/425798) – remote · **76**
-- [Senior Backend Engineer (Stellar ecosystem)](https://haszno.com/hu/allasok/kulso/425797) – remote · **80**
-- [Web3 Product Manager](https://haszno.com/hu/allasok/kulso/425790) – remote · **78**
-- [Rust Smart Contract Engineer](https://haszno.com/hu/allasok/kulso/419607) – remote · **82**
 
 ## SteinCares (1)
 
@@ -341,6 +312,12 @@ Haszno Score: **68**/100
 - [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in](https://haszno.com/hu/allasok/kulso/463274) – remote · **69**
 - [Head of User Acquisition - Europe-based candidate only](https://haszno.com/hu/allasok/kulso/233137) – remote · **68**
 - [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **66**
+
+## talixo (1)
+
+Haszno Score: **77**/100
+
+- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **77** · 🆕
 
 ## Talogy (2)
 
@@ -830,9 +807,9 @@ Haszno Score: **77**/100
 
 ## TS Imagine (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **75**
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **72**
 
 ## TSMG (3)
 
@@ -1047,7 +1024,7 @@ Haszno Score: **80**/100
 
 - [Consultant - Clinical Operations (Remote - Europe)](https://haszno.com/hu/allasok/kulso/654624) – remote · **80**
 - [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **83**
-- [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **83**
+- [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **80**
 - [Consultant - Marketing Software](https://haszno.com/hu/allasok/kulso/351683) – remote · **80**
 - [Manager Data Extraction - OpenData EMEA](https://haszno.com/hu/allasok/kulso/351679) – remote · **82**
 - [Senior Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351675) – remote · **80**
@@ -1204,12 +1181,6 @@ Haszno Score: **71**/100
 Haszno Score: **67**/100
 
 - [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
-
-## Vial (1)
-
-Haszno Score: **67**/100
-
-- [Manager - Strategy and Operations](https://haszno.com/hu/allasok/kulso/2771) – remote · **67**
 
 ## vialytics (1)
 
@@ -1650,13 +1621,13 @@ Haszno Score: **73**/100
 
 ## Worldwide Clinical Trials (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **80**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **80**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
-- [Senior Associate II, TMF Operations - EMEA- Fixed term- Remote](https://haszno.com/hu/allasok/kulso/377038) – remote · **69**
+- [Senior Associate II, TMF Operations - EMEA- Fixed term- Remote](https://haszno.com/hu/allasok/kulso/377038) – remote · **66**
 - [Senior Project Manager - CNS (Central/Eastern Europe)](https://haszno.com/hu/allasok/kulso/351667) – remote · **75**
 - [Category Vendor Manager (Europe/LATAM)](https://haszno.com/hu/allasok/kulso/300769) – remote · **75**
 - [Manager, Regulatory Affairs (Europe)](https://haszno.com/hu/allasok/kulso/266728) – remote · **75**

@@ -1,13 +1,12 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-205 open jobs · 92 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+205 open jobs · 92 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Four Seasons – Budapest · **76** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Sapex Duett Kft. – Hajdusamson · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -479,9 +478,9 @@ Haszno Score: **70**/100
 
 ## Munka Mindenkinek Szocialis Szövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/490983) – Zalakaros · **73**
+- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/490983) – Zalakaros · **71**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -608,7 +607,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **78** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **78**
 
 ## Sodexo Services Kft. (1)
 

@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-310 open jobs · 209 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+311 open jobs · 210 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -391,6 +391,12 @@ Haszno Score: **79**/100
 - [Hatóanyaggyártó üzemi szenior technológus](https://haszno.com/hu/allasok/kulso/475693) – Budapest · **78**
 - [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/459151) – Fót · **83**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/276556) – Budapest · **75**
+
+## Egis Pharmaceuticals PLC (1)
+
+Haszno Score: **88**/100
+
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **88**
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -1282,10 +1288,10 @@ Haszno Score: **66**/100
 
 ## Valeo (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **70**
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **70**
+- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 

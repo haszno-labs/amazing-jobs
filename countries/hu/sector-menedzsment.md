@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-509 open jobs · 321 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+510 open jobs · 321 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Management Assistant (all genders, fixed-term, 2 years)](https://haszno.com/hu/allasok/kulso/658695) – Boston Consulting Group (BCG) – Budapest · remote · **74** · 🆕
 - [Senior Manager Customer Data Centre &amp; CRM](https://haszno.com/hu/allasok/kulso/657119) – Tessero – Budapest · **78** · 🆕
@@ -23,7 +23,6 @@
 - [Global Business Process Owner LimS](https://haszno.com/hu/allasok/kulso/650748) – Solvias AG – Hungary · **70** · 🆕
 - [Product Manager - Equipment Solutions (EQS)](https://haszno.com/hu/allasok/kulso/641739) – ESAB Corporation – Budapest · **78** · 🆕
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Mind-Diák Iskolaszövetkezet – Taksony · **85** · 🆕
-- [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Grafton – Recruitment · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -33,11 +32,11 @@ Haszno Score: **81**/100
 
 ## ABBYY (3)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Manager, Data Assurance](https://haszno.com/hu/allasok/kulso/253233) – Budapest, Hungary (Hybrid) · **88**
 - [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/253231) – Budapest, Hungary (Hybrid) · **92**
-- [Product Owner](https://haszno.com/hu/allasok/kulso/155316) – Budapest, Hungary (Hybrid) · **88**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/155316) – Budapest, Hungary (Hybrid) · **84**
 
 ## Accelleron (1)
 
@@ -256,7 +255,7 @@ Haszno Score: **91**/100
 - [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **92**
 - [Ebike Battery Project Manager /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599201) – Miskolc · **92**
 - [Trainee for Competitor analysis](https://haszno.com/hu/allasok/kulso/599190) – Budapest · **90**
-- [Lab Digitalization Team Lead](https://haszno.com/hu/allasok/kulso/599189) – Budapest · **95**
+- [Lab Digitalization Team Lead](https://haszno.com/hu/allasok/kulso/599189) – Budapest · **92**
 - [Lead MAE projekt koordinátor \| Lead MAE project coordinator](https://haszno.com/hu/allasok/kulso/599187) – Miskolc · **95**
 - [eAxle Transmission Validation Team Leader](https://haszno.com/hu/allasok/kulso/599181) – Budapest · **95**
 - [Project management trainee](https://haszno.com/hu/allasok/kulso/599160) – Budapest · **93**
@@ -360,10 +359,11 @@ Haszno Score: **68**/100
 
 - [Senior FP&amp;A Analyst - all genders](https://haszno.com/hu/allasok/kulso/475864) – Hungary · **68**
 
-## Citi (1)
+## Citi (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Operational Center Analyst - Citi Security &amp; Investigative Services](https://haszno.com/hu/allasok/kulso/659357) – Budapest · **78**
 - [Operations Support Analyst](https://haszno.com/hu/allasok/kulso/659288) – Budapest · **80**
 
 ## Civil Zrt. (1)
@@ -758,7 +758,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Recruitment · **77** · 🆕
+- [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Recruitment · **77**
 
 ## Greenpeace (1)
 
@@ -1093,10 +1093,10 @@ Haszno Score: **80**/100
 
 ## Lpp Hungary Kft. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
-- [Shift leader Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375319) – Budapest · **75**
+- [Shift leader Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375319) – Budapest · **72**
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **80**
 - [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **80**
 
@@ -1763,9 +1763,9 @@ Haszno Score: **70**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Projektasszisztens munkatárs](https://haszno.com/hu/allasok/kulso/499230) – Budapest · **81**
+- [Projektasszisztens munkatárs](https://haszno.com/hu/allasok/kulso/499230) – Budapest · **79**
 
 ## Spar Magyarország Kft. (3)
 

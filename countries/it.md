@@ -1,13 +1,15 @@
 # Italy – Olaszország
 
-4,159 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 31 new in 24 h
+4,161 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Addetto allo stampaggio](https://haszno.com/hu/allasok/kulso/659343) – Iziwork SpA – Castelli Calepio (BG) · **74** · 🆕
+- [Operaio di Produzione](https://haszno.com/hu/allasok/kulso/659342) – Iziwork SpA – Castelli Calepio (BG) · **74** · 🆕
 - [INFERMIERI CENE](https://haszno.com/hu/allasok/kulso/658171) – Attal Group Filiale di Bari – Cene (BG) · **62** · 🆕
 - [ADDETTO/ADDETTA TAGLIO LASER](https://haszno.com/hu/allasok/kulso/658170) – Gi Group SpA Filiale di Porto Sant'Elpidio (FM) – provincia di Fermo · **62** · 🆕
 - [LAUREATO LAUREATA IN ECONOMIA OTTIMO EXCEL](https://haszno.com/hu/allasok/kulso/658169) – Gi Group SpA Filiale di Bologna Masini – provincia di Bologna · **62** · 🆕
@@ -38,7 +40,6 @@
 - [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/653563) – NHRG Agenzia per il lavoro - Filiale di Vicenza – Lonigo (VI) · **72** · 🆕
 - [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Iziwork SpA – Montelabbate (PU) · **76** · 🆕
 - [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Iziwork SpA – Ascoli Piceno (AP) · **76** · 🆕
-- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – LeTueLezioni – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
 
@@ -4241,10 +4242,12 @@ Haszno Score: **65**/100
 
 - [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **65**
 
-## Iziwork SpA (43)
+## Iziwork SpA (45)
 
 Haszno Score: **75**/100
 
+- [Addetto allo stampaggio](https://haszno.com/hu/allasok/kulso/659343) – Castelli Calepio (BG) · **74** · 🆕
+- [Operaio di Produzione](https://haszno.com/hu/allasok/kulso/659342) – Castelli Calepio (BG) · **74** · 🆕
 - [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Montelabbate (PU) · **76** · 🆕
 - [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Ascoli Piceno (AP) · **76** · 🆕
 - [Retrattilista](https://haszno.com/hu/allasok/kulso/618802) – Nogarole Rocca (VR) · **76**
@@ -4585,7 +4588,7 @@ Haszno Score: **52**/100
 
 Haszno Score: **75**/100
 
-- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **77** · 🆕
+- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **77**
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **77**
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **72**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **72**

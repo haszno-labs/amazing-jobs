@@ -89,9 +89,9 @@ Haszno Score: **79**/100
 
 ## Deloitte (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **80**
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **75**
 
 ## Duijndam Works (2)
 

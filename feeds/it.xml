@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T14:11:33.834Z</updated>
+  <updated>2026-12-24T17:11:32.124Z</updated>
+  <entry>
+    <title>Addetto allo stampaggio – Iziwork SpA</title>
+    <id>https://haszno.com/hu/allasok/kulso/659343</id>
+    <link href="https://haszno.com/hu/allasok/kulso/659343"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Castelli Calepio (BG) · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Operaio di Produzione – Iziwork SpA</title>
+    <id>https://haszno.com/hu/allasok/kulso/659342</id>
+    <link href="https://haszno.com/hu/allasok/kulso/659342"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Castelli Calepio (BG) · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>INFERMIERI CENE – Attal Group Filiale di Bari</title>
     <id>https://haszno.com/hu/allasok/kulso/658171</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Caronno Pertusella (VA) · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>OPERAIO / A METALMECCANICO - ANCHE SENZA ESPERIENZA – Synergie Filiale di Cantù</title>
-    <id>https://haszno.com/hu/allasok/kulso/640555</id>
-    <link href="https://haszno.com/hu/allasok/kulso/640555"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Brenna (CO) · Haszno Score 57/100</summary>
-  </entry>
-  <entry>
-    <title>AUTISTA C-CQC ADDETTO/A ALLO SPURGO – Synergie Sede</title>
-    <id>https://haszno.com/hu/allasok/kulso/640554</id>
-    <link href="https://haszno.com/hu/allasok/kulso/640554"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>provincia di Ferrara · Haszno Score 62/100</summary>
   </entry>
 </feed>

@@ -41,9 +41,9 @@ Haszno Score: **75**/100
 
 ## adesso Schweiz AG (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **76**
+- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **71**
 
 ## autocentrum gmbh (3)
 

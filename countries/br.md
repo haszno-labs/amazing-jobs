@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-244 open jobs · 142 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
+245 open jobs · 143 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – Adobe – California, Pará, Brazil · **78** · 🆕
 - [Assessor de Investimentos Fee Fixo \| 100% Remoto, de qualquer lugar](https://haszno.com/hu/allasok/kulso/657408) – Fatorial Investimentos AAI – Brazil · **70** · 🆕
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Exadel – Brazil · **73** · 🆕
 - [TikTok Shop &amp; E-Commerce Growth Lead](https://haszno.com/hu/allasok/kulso/657454) – We Clone You – Brazil · **73** · 🆕
@@ -18,7 +19,6 @@
 - [AI Outcomes Principal (AI Frontier Consultant)](https://haszno.com/hu/allasok/kulso/647901) – Sedona Digital – Brazil · **70** · 🆕
 - [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – The Faculty – Brazil · **70** · 🆕
 - [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – ARVORE – Brazil · **70** · 🆕
-- [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Atlas Governance – Brazil · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -38,6 +38,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Brazil · **70**
+
+## Adobe (1)
+
+Haszno Score: **78**/100
+
+- [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – California, Pará, Brazil · **78** · 🆕
 
 ## AE Studio (2)
 
@@ -107,7 +113,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Brazil · **70** · 🆕
+- [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Brazil · **70**
 
 ## Aurengrowth (25)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-325 open jobs · 184 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+325 open jobs · 184 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Copper CRM – Canada · **70** · 🆕
 - [Senior Lead, Talent Programs / Responsable principal(e) Programmes de gestion de](https://haszno.com/hu/allasok/kulso/657380) – Healthcare Excellence Canada – Canada · **70** · 🆕
@@ -30,7 +30,6 @@
 - [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – National General Management Corp – Canada · **78** · 🆕
 - [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Jobber – Canada · remote · **74** · 🆕
 - [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Jobber – Canada · remote · **74** · 🆕
-- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Workleap – Canada · remote · **76** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -1229,7 +1228,7 @@ Haszno Score: **75**/100
 
 - [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80** · 🆕
 - [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77** · 🆕
-- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76** · 🆕
+- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **72**
 - [Channel Account Manager - ShareGate](https://haszno.com/hu/allasok/kulso/460128) – Canada · remote · **71**
 - [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/460117) – Canada · remote · **73**

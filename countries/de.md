@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,269 open jobs · 950 companies · Haszno Score 75/100 · 🆕 154 new in 24 h
+2,269 open jobs · 950 companies · Haszno Score 75/100 · 🆕 145 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (154)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (145)
 
 - [Immobilienverwalter (m/w/d) – Quereinstieg in die Softwareberatung &amp; den Vertrie](https://haszno.com/hu/allasok/kulso/657371) – etg24 GmbH – Germany · **83** · 🆕
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/657388) – MiViA GmbH – Germany · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/657213) – Makersite GmbH – Germany · **88** · 🆕
 - [Principal Cyber Strategy &amp; Architecture Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/657214) – NVISO – Frankfurt am Main · **80** · 🆕
 - [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/657215) – Xometryeurope – Munich · **78** · 🆕
-- … 114 more, marked 🆕 in the company list (all parts)
+- … 105 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -757,7 +757,7 @@ Haszno Score: **87**/100
 
 - [(Senior) Machine Learning Engineer, Robot Learning (m/f/d)](https://haszno.com/hu/allasok/kulso/647662) – Munich · **90** · 🆕
 - [(Senior) Robotics Vision &amp; Perception Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/647661) – Munich · **88** · 🆕
-- [Forward Deployed Robotics Engineer – Hardware, Software &amp; Customer Installations (m/f/d)](https://haszno.com/hu/allasok/kulso/643099) – Munich · **84** · 🆕
+- [Forward Deployed Robotics Engineer – Hardware, Software &amp; Customer Installations (m/f/d)](https://haszno.com/hu/allasok/kulso/643099) – Munich · **84**
 
 ## Bausch Health US, LLC (1)
 
@@ -1196,7 +1196,7 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [Softwareentwickler Die Siedler Online (m/w/d)](https://haszno.com/hu/allasok/kulso/647671) – Regensburg, Bayern, Deutschland · **80** · 🆕
-- [Softwareentwickler Die Siedler Online (m/w/d)](https://haszno.com/hu/allasok/kulso/643102) – Regensburg · **80** · 🆕
+- [Softwareentwickler Die Siedler Online (m/w/d)](https://haszno.com/hu/allasok/kulso/643102) – Regensburg · **80**
 - [Systemadministrator Windows (m/w/d)](https://haszno.com/hu/allasok/kulso/630985) – Regensburg, Bayern, Deutschland · **80**
 - [Systemadministrator Windows (m/w/d)](https://haszno.com/hu/allasok/kulso/622245) – Regensburg · **80**
 
@@ -2116,7 +2116,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Head of Software Sales, Life Science Modeling Software (f/m/d)](https://haszno.com/hu/allasok/kulso/643303) – Germany · **78** · 🆕
+- [Head of Software Sales, Life Science Modeling Software (f/m/d)](https://haszno.com/hu/allasok/kulso/643303) – Germany · **78**
 
 ## ETENIA, s.r.o. (2)
 
@@ -3451,7 +3451,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **79**/100
 
-- [Technischer Produktmanager (m/w/d) Energiesysteme](https://haszno.com/hu/allasok/kulso/643101) – Essen · **84** · 🆕
+- [Technischer Produktmanager (m/w/d) Energiesysteme](https://haszno.com/hu/allasok/kulso/643101) – Essen · **84**
 - [Leiter Produkt- und Portfoliomanagement Heiztechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/447672) – Würzburg · **73**
 
 ## LECARE (1)
@@ -3545,7 +3545,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Data Annotation Contributor - EEA Based](https://haszno.com/hu/allasok/kulso/643100) – Berlin, Remote · **79** · 🆕
+- [Data Annotation Contributor - EEA Based](https://haszno.com/hu/allasok/kulso/643100) – Berlin, Remote · **79**
 
 ## Lightspeed Commerce (1)
 
@@ -4127,7 +4127,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Social Media &amp; Content Creator – Fashion (m/f/d)](https://haszno.com/hu/allasok/kulso/643096) – Düsseldorf · **72** · 🆕
+- [Social Media &amp; Content Creator – Fashion (m/f/d)](https://haszno.com/hu/allasok/kulso/643096) – Düsseldorf · **72**
 
 ## Moss (1)
 
@@ -6349,7 +6349,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **81**/100
 
-- [PHP Engineer (gn)](https://haszno.com/hu/allasok/kulso/643298) – Germany · **81** · 🆕
+- [PHP Engineer (gn)](https://haszno.com/hu/allasok/kulso/643298) – Germany · **81**
 - [Senior Flutter Engineer (gn)](https://haszno.com/hu/allasok/kulso/626949) – Germany · **81**
 
 ## ticket i/O (1)
@@ -6557,8 +6557,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Chief of Staff to the CBO (w/m/d)](https://haszno.com/hu/allasok/kulso/643098) – Munich · **72** · 🆕
-- [Senior Manager\:in Regulatorik &amp; Informationssicherheit (w/m/d)](https://haszno.com/hu/allasok/kulso/643097) – Munich · **72** · 🆕
+- [Chief of Staff to the CBO (w/m/d)](https://haszno.com/hu/allasok/kulso/643098) – Munich · **72**
+- [Senior Manager\:in Regulatorik &amp; Informationssicherheit (w/m/d)](https://haszno.com/hu/allasok/kulso/643097) – Munich · **72**
 - [Founders Associate (w/m/d)](https://haszno.com/hu/allasok/kulso/637789) – Munich · **72**
 - [Senior Security Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/637786) – Berlin · **74**
 

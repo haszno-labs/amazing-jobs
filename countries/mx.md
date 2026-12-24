@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-132 open jobs · 79 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+132 open jobs · 79 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – We Clone You – Mexico · **73** · 🆕
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – We Clone You – Mexico · **73** · 🆕
@@ -18,7 +18,6 @@
 - [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – ICON – Mexico · **75** · 🆕
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R – Mexico · **70** · 🆕
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – AlertMedia – Mexico · remote · **80** · 🆕
-- [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Consultec-TI – Mexico · **73** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -141,7 +140,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Mexico · **73** · 🆕
+- [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Mexico · **73**
 - [QA Analyst](https://haszno.com/hu/allasok/kulso/626829) – Mexico · **73**
 
 ## DaCodes (1)

@@ -675,9 +675,9 @@ Haszno Score: **75**/100
 
 ## K H Bank Zrt. Ict (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [alkalmazás infrastruktúra üzemeltető](https://haszno.com/hu/allasok/kulso/143081) – Budapest · **70**
+- [alkalmazás infrastruktúra üzemeltető](https://haszno.com/hu/allasok/kulso/143081) – Budapest · **66**
 
 ## Keler Zrt. (1)
 
@@ -1205,10 +1205,10 @@ Haszno Score: **81**/100
 
 ## Supercharge (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **80**
-- [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **83**
+- [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **80**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **84**
 
 ## Swiss Medical Services Kft. (3)

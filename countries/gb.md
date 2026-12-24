@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 79 new in 24 h
+4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
 
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – Samsara – United Kingdom · **77** · 🆕
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – Samsara – United Kingdom · **77** · 🆕
@@ -48,7 +48,7 @@
 - [V07025 Structures Engineer](https://haszno.com/hu/allasok/kulso/651008) – Outsource UK – Prestwick · **78** · 🆕
 - [Financial Analyst - Educate2trade Ltd](https://haszno.com/hu/allasok/kulso/651011) – eFinancialCareers – London · **76** · 🆕
 - [Associate Director/Senior Associate, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/651010) – eFinancialCareers – London · **76** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
+- … 38 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -2317,7 +2317,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **80** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **80**
 - [Manager, AI and Prompting, Digital Procurement](https://haszno.com/hu/allasok/kulso/544905) – Manchester · **76**
 
 ## Dennis and Robinson T/A Paula Rosa Manhattan (1)
@@ -3554,9 +3554,9 @@ Haszno Score: **79**/100
 
 ## Hawk-Eye Innovations (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Treasury &amp; Accounts Receivable](https://haszno.com/hu/allasok/kulso/563817) – Basingstoke · remote · **87**
+- [Treasury &amp; Accounts Receivable](https://haszno.com/hu/allasok/kulso/563817) – Basingstoke · remote · **84**
 - [Senior Software Architect](https://haszno.com/hu/allasok/kulso/563815) – United Kingdom · remote · **78**
 
 ## Hawksworth (2)

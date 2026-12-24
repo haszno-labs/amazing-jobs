@@ -72,9 +72,9 @@ Haszno Score: **78**/100
 
 ## Best Beauty Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Marketing &amp; Brand Coordinator](https://haszno.com/hu/allasok/kulso/375368) – Budapest · **78**
+- [Marketing &amp; Brand Coordinator](https://haszno.com/hu/allasok/kulso/375368) – Budapest · **75**
 
 ## BioTech Usa Kft (2)
 

@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-344 open jobs · 203 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+344 open jobs · 203 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
@@ -15,7 +15,6 @@
 - [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – ADAMA Ltd. – Budapest · **84** · 🆕
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Bunge Zrt. – Budapest · **85** · 🆕
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Bunge Zrt. – Budapest · **85** · 🆕
-- [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Grafton – Recruitment · **77** · 🆕
 
 ## ABBYY (13)
 
@@ -484,7 +483,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Recruitment · **77** · 🆕
+- [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Recruitment · **77**
 
 ## Grafton Recruitment (1)
 
@@ -514,9 +513,9 @@ Haszno Score: **70**/100
 
 ## Hawk-Eye Innovations (1)
 
-Haszno Score: **89**/100
+Haszno Score: **86**/100
 
-- [Senior Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/563816) – Hungary, Budapest · remote · **89**
+- [Senior Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/563816) – Hungary, Budapest · remote · **86**
 
 ## Helpers Finance Kft. (1)
 
@@ -593,9 +592,9 @@ Haszno Score: **73**/100
 
 ## Img Solution Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/499392) – Budapest · **78**
+- [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/499392) – Budapest · **76**
 
 ## Intersnack Magyarország Kft. (1)
 

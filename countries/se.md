@@ -1,13 +1,20 @@
 # Sweden – Svédország
 
-10,892 open jobs · 2,421 companies · Haszno Score 77/100 · 🆕 258 new in 24 h
+10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 190 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (258)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (190)
 
+- [Lokalvårdare](https://haszno.com/hu/allasok/kulso/659347) – George Städfirma AB – Järfälla · **70** · 🆕
+- [Change Manager – IT Transformation &amp; Category Planning System](https://haszno.com/hu/allasok/kulso/659346) – Veritaz AB – Göteborg · **82** · 🆕
+- [Financial Controller – Technical Administration Year-End Close](https://haszno.com/hu/allasok/kulso/659345) – Veritaz AB – Höganäs · **84** · 🆕
+- [Production Engineer – CNC Machining &amp; Programming](https://haszno.com/hu/allasok/kulso/659344) – Veritaz AB – Vänersborg · **82** · 🆕
+- [Erfaren B2B-säljare - med hög intjäningspotential](https://haszno.com/hu/allasok/kulso/659348) – Smith, Sienna – Sweden · **64** · 🆕
+- [Equipment Engineer / Project Leader Manufacturing Engineering](https://haszno.com/hu/allasok/kulso/659349) – Hykmann Global Business Solutions AB – Skövde · **86** · 🆕
+- [Senior Software Architect Embedded Systems, IoT &amp; Cloud Integration](https://haszno.com/hu/allasok/kulso/659350) – Hykmann Global Business Solutions AB – Landskrona · **86** · 🆕
 - [Senior Roll-out Project Manager Digital Identification &amp; Access Solutions](https://haszno.com/hu/allasok/kulso/658177) – Hykmann Global Business Solutions AB – Lund · **88** · 🆕
 - [Stockholm](https://haszno.com/hu/allasok/kulso/658176) – Galiano Invest AB – Södertälje · **75** · 🆕
 - [Solution Architect Integration, Inventory Manage &amp; Retail Systems(POS)](https://haszno.com/hu/allasok/kulso/658175) – Hykmann Global Business Solutions AB – Stockholm · **86** · 🆕
@@ -41,14 +48,7 @@
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/654840) – Getdet AB – Stockholm · **78** · 🆕
 - [Operationssjuksköterska sökes till operation i Växjö mar](https://haszno.com/hu/allasok/kulso/654839) – Sanandum AB – Växjö · **80** · 🆕
 - [Sjuksköterska sökes till akutmottagning i Visby jan–mar](https://haszno.com/hu/allasok/kulso/654838) – Sanandum AB – Gotland · **80** · 🆕
-- [Kassapersonal](https://haszno.com/hu/allasok/kulso/654837) – ICV Restaurang AB – Upplands Väsby · **76** · 🆕
-- [Jobba Som Fältsäljare](https://haszno.com/hu/allasok/kulso/654836) – Getdet AB – Stockholm · **78** · 🆕
-- [Arbetsterapeut till Alvita hemsjukvård,heltid, Tillsvidare anställning](https://haszno.com/hu/allasok/kulso/654835) – ALVITA CARE AB – Västerås · **77** · 🆕
-- [CAM Engineer till UFAB](https://haszno.com/hu/allasok/kulso/654834) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
-- [Noggrann och händig maskinoperatör!](https://haszno.com/hu/allasok/kulso/654833) – Pauder &amp; People Bemanning AB – Laholm · **82** · 🆕
-- [Elektriker med inriktning mot industri](https://haszno.com/hu/allasok/kulso/654832) – Pauder &amp; People Bemanning AB – Halmstad · **82** · 🆕
-- [Vi söker nu en engagerad laser- och kantpressoperatör till Caretec!](https://haszno.com/hu/allasok/kulso/654831) – Flodin Rekrytering &amp; Bemanning AB – Nässjö · **82** · 🆕
-- … 218 more, marked 🆕 in the company list (all parts)
+- … 150 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -934,7 +934,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Kökspersonal sökes till kvarterskrog](https://haszno.com/hu/allasok/kulso/640406) – Göteborg · **70** · 🆕
+- [Kökspersonal sökes till kvarterskrog](https://haszno.com/hu/allasok/kulso/640406) – Göteborg · **70**
 
 ## Aktiebolag Lindex (1)
 
@@ -1911,7 +1911,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Restaurangchef på restaurang Logen](https://haszno.com/hu/allasok/kulso/640377) – Varberg · **78** · 🆕
+- [Restaurangchef på restaurang Logen](https://haszno.com/hu/allasok/kulso/640377) – Varberg · **78**
 - [Driftansvarig Vinhuset](https://haszno.com/hu/allasok/kulso/638819) – Varberg · **78**
 
 ## Astani Wear AB (5)
@@ -2230,7 +2230,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [HSE-ingenjör](https://haszno.com/hu/allasok/kulso/640355) – Avesta · **69** · 🆕
+- [HSE-ingenjör](https://haszno.com/hu/allasok/kulso/640355) – Avesta · **69**
 
 ## Badhuset i Jönköping AB (1)
 
@@ -3397,7 +3397,7 @@ Haszno Score: **83**/100
 Haszno Score: **80**/100
 
 - [CALZEDONIA söker butikssäljare till Väla Centrum i Helsingborg!](https://haszno.com/hu/allasok/kulso/640479) – Helsingborg · **80**
-- [CALZEDONIA söker butikssäljare till Nordstan!](https://haszno.com/hu/allasok/kulso/640381) – Göteborg · **80** · 🆕
+- [CALZEDONIA söker butikssäljare till Nordstan!](https://haszno.com/hu/allasok/kulso/640381) – Göteborg · **80**
 - [INTIMISSIMI söker butikssäljare till Gallerian!](https://haszno.com/hu/allasok/kulso/634585) – Stockholm · **80**
 
 ## Camai Consulting AB (1)
@@ -4544,7 +4544,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [En erfaren lunch kock Till Drottninggatan](https://haszno.com/hu/allasok/kulso/640410) – Stockholm · **77** · 🆕
+- [En erfaren lunch kock Till Drottninggatan](https://haszno.com/hu/allasok/kulso/640410) – Stockholm · **77**
 
 ## Dryckeskonsult Sverige AB (1)
 
@@ -5023,7 +5023,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **69**/100
 
-- [Förskollärare](https://haszno.com/hu/allasok/kulso/640361) – Jönköping · **69** · 🆕
+- [Förskollärare](https://haszno.com/hu/allasok/kulso/640361) – Jönköping · **69**
 
 ## EquiSafe AB (1)
 
@@ -5272,7 +5272,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/640424) – Göteborg · **79** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/640424) – Göteborg · **79**
 
 ## Euromaster Aktiebolag (2)
 
@@ -6664,6 +6664,12 @@ Haszno Score: **80**/100
 Haszno Score: **75**/100
 
 - [Administrative Assistant](https://haszno.com/hu/allasok/kulso/580126) – Boden · **75**
+
+## George Städfirma AB (1)
+
+Haszno Score: **70**/100
+
+- [Lokalvårdare](https://haszno.com/hu/allasok/kulso/659347) – Järfälla · **70** · 🆕
 
 ## Get Skills AB (2)
 

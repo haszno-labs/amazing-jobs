@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-370 open jobs · 232 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+374 open jobs · 235 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/657117) – DEPT® – Budapest · **80** · 🆕
 - [Procurement Operations Manager](https://haszno.com/hu/allasok/kulso/650733) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
@@ -17,8 +17,6 @@
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Delogist Kft. – Hatvan · **78** · 🆕
 - [Raktárvezető](https://haszno.com/hu/allasok/kulso/650738) – Melinda Steel Kft. – Budapest · **81** · 🆕
 - [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – TAKKT Group – Budapest · **78** · 🆕
-- [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/650854) – Matusz Vad Zrt. – Budapest · **85** · 🆕
-- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – A.P. Moller - Maersk – Budapest · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -30,7 +28,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **75** · 🆕
+- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **75**
 
 ## ABBYY (1)
 
@@ -303,11 +301,23 @@ Haszno Score: **83**/100
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/602995) – Budapest · **84**
 - [Media Planner](https://haszno.com/hu/allasok/kulso/602981) – Budapest · **84**
 
+## Deutsche Bahn (1)
+
+Haszno Score: **77**/100
+
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **77**
+
 ## Dhl Express Hungary Forwarding And Services LLC (1)
 
 Haszno Score: **65**/100
 
 - [Raktáros Munkatárs](https://haszno.com/hu/allasok/kulso/515952) – Hungary · **65**
+
+## DHL Supply Chain (1)
+
+Haszno Score: **78**/100
+
+- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **78**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (3)
 
@@ -323,6 +333,13 @@ Haszno Score: **72**/100
 
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/507744) – Budapest · **78**
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/307919) – Hungary · **65**
+
+## DPD (2)
+
+Haszno Score: **79**/100
+
+- [Depó raktáros (XV. kerület)](https://haszno.com/hu/allasok/kulso/659880) – Budapest · **78**
+- [HUB raktáros (XV. kerület)](https://haszno.com/hu/allasok/kulso/659879) – Budapest · **80**
 
 ## Dr. Répási Gábor e.v. (1)
 
@@ -868,7 +885,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/650854) – Budapest · **85** · 🆕
+- [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/650854) – Budapest · **85**
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **88**
 - [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/500497) – Budapest · **81**
 
@@ -1408,11 +1425,11 @@ Haszno Score: **85**/100
 
 ## Veolia (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **95**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **95**
-- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **76**
+- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **71**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/474164) – Hungary · **69**
 
 ## Veolia \| Water Tech (1)

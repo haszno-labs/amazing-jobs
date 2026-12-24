@@ -291,9 +291,9 @@ Haszno Score: **84**/100
 
 ## Swiss Automotive Group AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **65**
+- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **63**
 
 ## Tmf Magyarország Kft. (2)
 
@@ -358,6 +358,6 @@ Haszno Score: **84**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **75**
+- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **72**

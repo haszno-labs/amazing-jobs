@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-582 open jobs · 74 companies · Haszno Score 74/100 · 🆕 34 new in 24 h
+582 open jobs · 74 companies · Haszno Score 74/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
@@ -39,7 +39,6 @@
 - [Dentysta / Dentystka (endodoncja)](https://haszno.com/hu/allasok/kulso/645464) – Lux Med – Polonia · **74** · 🆕
 - [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Lux Med – Polonia · **74** · 🆕
 - [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Lux Med – Polonia · **74** · 🆕
-- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Ehvert Engineering Inc. – Poland · **78** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -267,7 +266,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **78** · 🆕
+- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **78**
 
 ## Elevenlabs (3)
 

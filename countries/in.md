@@ -1,10 +1,10 @@
 # India
 
-251 open jobs · 170 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+251 open jobs · 170 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
@@ -39,7 +39,6 @@
 - [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – Tarini Consulting – India · **73** · 🆕
 - [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – Photon Interactive UK Limited – India · **83** · 🆕
 - [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Concept Reply US – Kochi, Kerala, India · **73** · 🆕
-- [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – Forbes – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -422,7 +421,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – India · **73** · 🆕
+- [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – India · **73**
 
 ## Fortive (4)
 

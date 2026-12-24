@@ -142,9 +142,9 @@ Haszno Score: **56**/100
 
 ## Deloitte (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Conversational AI developer \| Bulgaria](https://haszno.com/hu/allasok/kulso/523514) – Bulgaria · **74**
+- [Conversational AI developer \| Bulgaria](https://haszno.com/hu/allasok/kulso/523514) – Bulgaria · **69**
 
 ## Deye Neue Energie GmbH (1)
 
