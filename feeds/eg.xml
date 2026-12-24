@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/eg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T08:11:34.574Z</updated>
+  <updated>2026-12-24T10:53:22.670Z</updated>
   <entry>
     <title>Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire – Robusta Technology Group</title>
     <id>https://haszno.com/hu/allasok/kulso/652636</id>
@@ -61,5 +61,13 @@
     <published>2026-12-19T18:45:51.000Z</published>
     <updated>2026-12-23T21:11:35.765Z</updated>
     <summary>Egypt · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Full-Stack Engineer - React Native, Next.js, Backend, Product Engineering – Supaapps</title>
+    <id>https://haszno.com/hu/allasok/kulso/443930</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443930"/>
+    <published>2026-12-14T16:43:57.000Z</published>
+    <updated>2026-12-14T16:43:57.000Z</updated>
+    <summary>Egypt · Haszno Score 65/100</summary>
   </entry>
 </feed>

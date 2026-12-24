@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-704 open jobs · 360 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+701 open jobs · 359 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -492,9 +492,9 @@ Haszno Score: **71**/100
 
 ## DP World (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **80**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **82**
 
 ## Dr. Alex Aesthetics (2)
 
@@ -890,14 +890,6 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Project Engineer](https://haszno.com/hu/allasok/kulso/595110) – Košice · **71**
-
-## HOFMANN WIZARD s.r.o. (3)
-
-Haszno Score: **79**/100
-
-- [Servisní technik (M/Ž)](https://haszno.com/hu/allasok/kulso/546525) – Plzeň - město · **77**
-- [Technik kontroly (m/ž) \| až 50 000 Kč \| zaškolení \| v dosahu MHD](https://haszno.com/hu/allasok/kulso/545772) – Plzeň - město · **79**
-- [Podlahový technik - Česko a Evropa (50 000 - 65 000 Kč)](https://haszno.com/hu/allasok/kulso/545569) – Východní, Praha 6 · **82**
 
 ## Honeywell Technologies (2)
 

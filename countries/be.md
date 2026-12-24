@@ -1,12 +1,8 @@
 # Belgium
 
-207 open jobs · 28 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+211 open jobs · 32 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Esko – Belgium · **77** · 🆕
 
 ## AB InBev (11)
 
@@ -36,6 +32,18 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **74**
+
+## Bekaert (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager - Offshore Operations (Hamme, BE)](https://haszno.com/hu/allasok/kulso/447900) – Belgium · **70**
+
+## CapsLock (1)
+
+Haszno Score: **73**/100
+
+- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/464701) – Belgium · **73**
 
 ## Capyx (1)
 
@@ -118,7 +126,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **77** · 🆕
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **77**
+
+## Fortil (1)
+
+Haszno Score: **68**/100
+
+- [Ingénieur calculs mécaniques (H/F)](https://haszno.com/hu/allasok/kulso/447956) – Belgium · **68**
 
 ## Fusion Consulting (1)
 
@@ -205,6 +219,12 @@ Haszno Score: **75**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
+
+## Netcompany (1)
+
+Haszno Score: **68**/100
+
+- [Social Media &amp; Editorial Specialist (Afternoon Shift)](https://haszno.com/hu/allasok/kulso/464631) – Belgium · **68**
 
 ## Proximus (3)
 

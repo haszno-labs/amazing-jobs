@@ -63,9 +63,9 @@ Haszno Score: **72**/100
 
 ## Auto Palace Delpest Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **76**
+- [Ügyfélszolgálati koordinátor](https://haszno.com/hu/allasok/kulso/475885) – Budapest · **78**
 
 ## Avl (1)
 
@@ -75,9 +75,9 @@ Haszno Score: **65**/100
 
 ## Bebusch Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **76**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **78**
 
 ## Beck And Partners Kft. (1)
 
@@ -132,10 +132,10 @@ Haszno Score: **76**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (3)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Önkiszolgáló kasszákhoz segítő Szigetszentmiklóson](https://haszno.com/hu/allasok/kulso/499401) – Szigetszentmiklós · **80**
-- [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/499399) – Hungary · **72**
+- [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/499399) – Hungary · **64**
 - [Diszpécser diákmunka Újpesten](https://haszno.com/hu/allasok/kulso/349666) – Hungary · **67**
 
 ## Concentrix (6)
@@ -201,9 +201,9 @@ Haszno Score: **78**/100
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **79**
+- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **81**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
@@ -250,9 +250,9 @@ Haszno Score: **84**/100
 
 ## FoxPost Hungary (1)
 
-Haszno Score: **62**/100
+Haszno Score: **70**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **62**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **70**
 
 ## Földi Nikolett EV (1)
 
@@ -406,10 +406,10 @@ Haszno Score: **89**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [CC E-csatorna munkatárs](https://haszno.com/hu/allasok/kulso/459116) – Hungary · **73**
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **78**
+- [CC E-csatorna munkatárs](https://haszno.com/hu/allasok/kulso/459116) – Hungary · **70**
+- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **75**
 
 ## Menton Jobs Kft. (1)
 
@@ -419,9 +419,9 @@ Haszno Score: **77**/100
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **78**
+- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **76**
 
 ## Merck Life Science Kft. (1)
 
@@ -431,7 +431,7 @@ Haszno Score: **70**/100
 
 ## Mind-Diák Iskolaszövetkezet (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Vevőtámogatási gyakornok (Customer Support Intern)](https://haszno.com/hu/allasok/kulso/605826) – Budapest II. · **80**
 - [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Budapest XI. · **82**
@@ -440,7 +440,7 @@ Haszno Score: **78**/100
 - [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564016) – Budapest XXII. · **77**
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Országos · **70**
 - [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **80**
-- [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **77**
+- [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **69**
 
 ## MOL Group (2)
 
@@ -490,9 +490,9 @@ Haszno Score: **64**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **76**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 
@@ -567,9 +567,9 @@ Haszno Score: **70**/100
 
 ## Pilatus Flugzeugwerke AG (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Director Customer Support](https://haszno.com/hu/allasok/kulso/484068) – Hungary · **63**
+- [Senior Director Customer Support](https://haszno.com/hu/allasok/kulso/484068) – Hungary · **65**
 
 ## Prezi (1)
 
@@ -609,9 +609,9 @@ Haszno Score: **75**/100
 
 ## Rudi Transport Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Biatorbágy · **69**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Biatorbágy · **72**
 
 ## Sales Consulting (1)
 

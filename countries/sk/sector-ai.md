@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-56 open jobs · 36 companies · Haszno Score 73/100
+57 open jobs · 37 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -227,6 +227,12 @@ Haszno Score: **59**/100
 Haszno Score: **69**/100
 
 - [AI Platform Engineer (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/574741) – Košice · **69**
+
+## Welo Global (1)
+
+Haszno Score: **68**/100
+
+- [Generative AI Analyst \| Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/444007) – Slovakia · **68**
 
 ## Západoslovenská energetika, a.s. (1)
 

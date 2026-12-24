@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-22 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+25 open jobs · 23 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,6 +14,12 @@ Haszno Score: **72**/100
 
 - [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **73**
 - [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **71**
+
+## A2SV (Africa to Silicon Valley) (1)
+
+Haszno Score: **65**/100
+
+- [Talent Placement Specialist](https://haszno.com/hu/allasok/kulso/452192) – United Arab Emirates · **65**
 
 ## Al-Futtaim (1)
 
@@ -29,9 +35,9 @@ Haszno Score: **73**/100
 
 ## Binance (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Deputy Regulatory Compliance Officer - ADGM](https://haszno.com/hu/allasok/kulso/491998) – United Arab Emirates · remote · **77**
+- [Deputy Regulatory Compliance Officer - ADGM](https://haszno.com/hu/allasok/kulso/491998) – United Arab Emirates · remote · **75**
 - [MLRO - ADGM](https://haszno.com/hu/allasok/kulso/443394) – United Arab Emirates · remote · **73**
 
 ## Brain Co. (1)
@@ -66,9 +72,9 @@ Haszno Score: **80**/100
 
 ## DataRobot (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **78**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **73**
 
 ## Emirates Airlines (1)
 
@@ -123,6 +129,18 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **77**
+
+## Reap HR Consultancy (1)
+
+Haszno Score: **65**/100
+
+- [Recruitment Internship for Fresh Graduate / Work Experience Trainee - Remote Job](https://haszno.com/hu/allasok/kulso/452265) – United Arab Emirates · **65**
+
+## techcarrot (1)
+
+Haszno Score: **76**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **76**
 
 ## Tufin (1)
 

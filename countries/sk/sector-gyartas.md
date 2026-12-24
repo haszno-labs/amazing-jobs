@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-456 open jobs · 267 companies · Haszno Score 74/100
+455 open jobs · 266 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@ Haszno Score: **73**/100
 
 - [Pomocný/á operátor/ka hĺbkotlače na potlač obalového materiálu](https://haszno.com/hu/allasok/kulso/595104) – Cukrovarská 8/32, Trebišov · **73**
 - [Operátor/ka laminovacieho stroja](https://haszno.com/hu/allasok/kulso/595100) – Cukrovarská 8/32, Trebišov · **73**
-
-## ADECCO spol.s r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Operátor přípravy pro výrobu - dotované závodní stravování, bonus po zaučení 15 000 Kč](https://haszno.com/hu/allasok/kulso/549580) – Tuřanka 1460, Slatina · **67**
 
 ## ADELE s.r.o. (1)
 

@@ -36,9 +36,9 @@ Haszno Score: **78**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **76**/100
+Haszno Score: **70**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **76**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
 
 ## Bds Sport Hu Kft. (1)
 
@@ -137,10 +137,10 @@ Haszno Score: **78**/100
 
 ## DP World (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **82**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **82**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **84**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -267,9 +267,9 @@ Haszno Score: **81**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **78**
+- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **75**
 
 ## Medicare Zrt. (3)
 
@@ -380,16 +380,16 @@ Haszno Score: **82**/100
 
 ## Schaeffler Debrecen Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/475774) – Debrecen · **79**
-- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/475773) – Debrecen · **79**
+- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/475774) – Debrecen · **81**
+- [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/475773) – Debrecen · **81**
 
 ## Schaeffler Motion Technologies Debrecen Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Recruitment professional](https://haszno.com/hu/allasok/kulso/475788) – Debrecen · **76**
+- [Recruitment professional](https://haszno.com/hu/allasok/kulso/475788) – Debrecen · **78**
 
 ## Shoprenter Kft. (1)
 

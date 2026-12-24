@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,182 open jobs · 398 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
+1,183 open jobs · 399 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,9 +55,9 @@ Haszno Score: **54**/100
 
 ## Alasniidu lasteaed (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Õpetaja](https://haszno.com/hu/allasok/kulso/590375) – Harku vald · **62**
+- [Õpetaja](https://haszno.com/hu/allasok/kulso/590375) – Harku vald · **59**
 
 ## Alliance for Recruitment (2)
 
@@ -195,9 +195,9 @@ Haszno Score: **51**/100
 
 ## BENU Apteek (1)
 
-Haszno Score: **52**/100
+Haszno Score: **49**/100
 
-- [Karjavälja ja Mustakivi Keskuse BENU apteegi proviisor või farmatseut](https://haszno.com/hu/allasok/kulso/592120) – Estonia · **52**
+- [Karjavälja ja Mustakivi Keskuse BENU apteegi proviisor või farmatseut](https://haszno.com/hu/allasok/kulso/592120) – Estonia · **49**
 
 ## Berner Eesti OÜ (1)
 
@@ -733,10 +733,10 @@ Haszno Score: **62**/100
 
 ## Genius Sports (2)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Operations Senior Project Manager](https://haszno.com/hu/allasok/kulso/633251) – Estonia · remote · **62**
-- [Junior Digital Marketing Analyst (Programmatic)](https://haszno.com/hu/allasok/kulso/592043) – Estonia · remote · **60**
+- [Operations Senior Project Manager](https://haszno.com/hu/allasok/kulso/633251) – Estonia · remote · **64**
+- [Junior Digital Marketing Analyst (Programmatic)](https://haszno.com/hu/allasok/kulso/592043) – Estonia · remote · **62**
 
 ## GKR Trade OÜ (1)
 
@@ -770,9 +770,9 @@ Haszno Score: **46**/100
 
 ## Grafton Estonia OÜ (1)
 
-Haszno Score: **52**/100
+Haszno Score: **49**/100
 
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/592457) – Estonia · **52**
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/592457) – Estonia · **49**
 
 ## Haapsalu ja Läänemaa Muuseumid SA (1)
 
@@ -1003,12 +1003,12 @@ Haszno Score: **57**/100
 
 ## JYSK Linnen\`n Furniture OÜ (4)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
-- [Müüja - laotöötaja Pärnu JYSK (0,75 koormus)](https://haszno.com/hu/allasok/kulso/611258) – Estonia · **51**
-- [Osakonna Vastutav - Viljandi (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/605772) – Estonia · **56**
-- [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **54**
-- [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **54**
+- [Müüja - laotöötaja Pärnu JYSK (0,75 koormus)](https://haszno.com/hu/allasok/kulso/611258) – Estonia · **49**
+- [Osakonna Vastutav - Viljandi (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/605772) – Estonia · **54**
+- [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **52**
+- [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **52**
 
 ## Kaitseressursside Amet (71)
 
@@ -1519,11 +1519,11 @@ Haszno Score: **46**/100
 
 ## Narva Haigla SA\* (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Tervisejuht](https://haszno.com/hu/allasok/kulso/612908) – Narva · **67**
-- [Tervisejuht](https://haszno.com/hu/allasok/kulso/591671) – Narva · **72**
-- [Anestesioloog](https://haszno.com/hu/allasok/kulso/590320) – Narva · **72**
+- [Tervisejuht](https://haszno.com/hu/allasok/kulso/612908) – Narva · **65**
+- [Tervisejuht](https://haszno.com/hu/allasok/kulso/591671) – Narva · **70**
+- [Anestesioloog](https://haszno.com/hu/allasok/kulso/590320) – Narva · **70**
 
 ## NATO Küberkaitsekoostöö Keskus (1)
 
@@ -1849,9 +1849,9 @@ Haszno Score: **56**/100
 
 ## Relax Gaming Ltd (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/590472) – Estonia · remote · **70**
+- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/590472) – Estonia · remote · **67**
 
 ## Respectus Capital AS (1)
 
@@ -3154,6 +3154,12 @@ Haszno Score: **55**/100
 Haszno Score: **46**/100
 
 - [Müüja-klienditeenindaja](https://haszno.com/hu/allasok/kulso/613007) – Estonia · **46**
+
+## W9R Limited OÜ (1)
+
+Haszno Score: **76**/100
+
+- [Senior AI Product Owner / Product Builder (expert only , German language AT LEAS](https://haszno.com/hu/allasok/kulso/447953) – Estonia · **76**
 
 ## Watel GmbH (1)
 

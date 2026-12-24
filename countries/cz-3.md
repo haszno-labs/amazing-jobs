@@ -1,10 +1,48 @@
 # Czechia – Csehország
 
-7,589 open jobs · 4,435 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
+7,601 open jobs · 4,437 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Red Hat Czech s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**
+
+## REDAL AKTIV CZ s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **62**
+
+## ReDIam, s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Praktická sestra nebo Všeobecná sestra](https://haszno.com/hu/allasok/kulso/562542) – Havířov · **65**
+
+## REDTRANS CZ s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Dispečer mezinárodní dopravy -Spediter (m/ž)](https://haszno.com/hu/allasok/kulso/560834) – Teplice · **62**
+
+## Refael Taragan Chech Republic s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Kuchaři (kromě šéfkuchařů), pomocní kuchaři](https://haszno.com/hu/allasok/kulso/563139) – Praha · **65**
+- [Provozní manažer / Operations Manager – VIP Catering &amp; Kitchen Management - úvazek 0,5](https://haszno.com/hu/allasok/kulso/563138) – Praha · **65**
+
+## Regatta build s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/562858) – Kuřim · **65**
+- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/561649) – Kuřim · **65**
 
 ## RegioJet a.s. (2)
 
@@ -983,9 +1021,9 @@ Haszno Score: **68**/100
 
 ## SAP (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Junior Machine Learning Engineer – Enterprise Performance Management](https://haszno.com/hu/allasok/kulso/639772) – Brno, South Moravia, Czech Republic · **74**
+- [Junior Machine Learning Engineer – Enterprise Performance Management](https://haszno.com/hu/allasok/kulso/639772) – Brno, South Moravia, Czech Republic · **76**
 
 ## SAP Services s.r.o. (1)
 
@@ -4220,6 +4258,12 @@ Haszno Score: **67**/100
 - [OBCHODNÍ ZÁSTUPCE/ZÁSTUPKYNĚ](https://haszno.com/hu/allasok/kulso/560307) – Czechia · **65**
 - [STROJNÍK STAVEBNÍCH STROJŮ - bagrista](https://haszno.com/hu/allasok/kulso/560304) – Mníšek · **68**
 
+## Teya (1)
+
+Haszno Score: **73**/100
+
+- [CR Agent](https://haszno.com/hu/allasok/kulso/452288) – Czechia · **73**
+
 ## TGS nástroje-stroje-technologické služby spol. s r.o. (4)
 
 Haszno Score: **63**/100
@@ -6075,7 +6119,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **69**/100
 
-- [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Říčany u Prahy · **69** · 🆕
+- [Vedoucí provozu mezinárodního e-shopu](https://haszno.com/hu/allasok/kulso/635967) – Říčany u Prahy · **69**
 
 ## ViaRoute s.r.o. (1)
 

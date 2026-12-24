@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-11 open jobs · 7 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+13 open jobs · 8 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,6 +41,13 @@ Haszno Score: **77**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **77**
+
+## Productive Playhouse (2)
+
+Haszno Score: **70**/100
+
+- [Bilingual Project Contributor (Persian (Farsi) / English)](https://haszno.com/hu/allasok/kulso/452140) – Turkey · **70**
+- [Persian (Farsi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/447865) – Turkey · **70**
 
 ## Simplyright GmbH (2)
 

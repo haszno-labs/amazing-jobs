@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-150 open jobs · 48 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+154 open jobs · 51 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -132,6 +132,12 @@ Haszno Score: **74**/100
 - [Montéri vzduchotechniky, Holandsko, od 3200 do 3450 Eur netto TPP, resp. 32-36 Eur/h SZČO, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/606079) – Holandsko · **76**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/592704) – Holandsko · **71**
 - [Inštalatér, Holandsko, od 3190 Eur mesačne netto TPP, štart 4.1.2027](https://haszno.com/hu/allasok/kulso/549159) – Holandsko · **71**
+
+## Forta (1)
+
+Haszno Score: **65**/100
+
+- [Online GZ-Psycholoog](https://haszno.com/hu/allasok/kulso/439554) – Netherlands · **65**
 
 ## GitLab (6)
 
@@ -306,6 +312,12 @@ Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **75**
 
+## Spikeup AI (1)
+
+Haszno Score: **65**/100
+
+- [Volunteer Marketing Lead (Part-time)](https://haszno.com/hu/allasok/kulso/460516) – Netherlands · **65**
+
 ## T.W.S Tig Welding Support B.V. (2)
 
 Haszno Score: **65**/100
@@ -318,6 +330,13 @@ Haszno Score: **65**/100
 Haszno Score: **62**/100
 
 - [Obľúbené firmy na zimnú sezónu v Holandsku štartujú svoju sezónu](https://haszno.com/hu/allasok/kulso/591647) – Holandsko · **62**
+
+## Trengo (2)
+
+Haszno Score: **68**/100
+
+- [Sales Development Representative - UK Market](https://haszno.com/hu/allasok/kulso/452236) – Netherlands · **68**
+- [Account Executive (Outbound) - Spanish Speaking](https://haszno.com/hu/allasok/kulso/452227) – Netherlands · **68**
 
 ## Umbrellia s. r. o. (1)
 

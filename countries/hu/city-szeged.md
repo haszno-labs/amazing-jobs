@@ -47,9 +47,9 @@ Haszno Score: **85**/100
 
 ## Divian Mega Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Betanított munkatárs](https://haszno.com/hu/allasok/kulso/484166) – Szeged · **71**
+- [Betanított munkatárs](https://haszno.com/hu/allasok/kulso/484166) – Szeged · **73**
 
 ## E Hungary Zrt. (1)
 
@@ -71,9 +71,9 @@ Haszno Score: **78**/100
 
 ## Hansa Invest Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **71**
+- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **73**
 
 ## Kovacs Autoalkatresz Kft. (1)
 
@@ -102,16 +102,16 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **81**
+- [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **78**
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **78**
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **75**
+- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **76**
+- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **73**
 
 ## Metrans Szeged Kft. (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **77**/100
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **76**
+- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **78**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -153,9 +153,9 @@ Haszno Score: **76**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **76**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
 
 ## Pappas Auto Magyarország Kft. (1)
 
@@ -201,16 +201,16 @@ Haszno Score: **78**/100
 
 ## Sole Mizo Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **71**
+- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **73**
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **81**
-- [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **74**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **83**
+- [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **76**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
@@ -226,9 +226,9 @@ Haszno Score: **73**/100
 
 ## Szent Gyorgyi Albert Agora (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **63**
+- [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **65**
 
 ## Xeronext Kft. (1)
 

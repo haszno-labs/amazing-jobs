@@ -1,11 +1,12 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – KEYENCE CORPORATION – Tatabánya · **78** · 🆕
 - [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Vertes Ker Kft. – Tatabánya · **83** · 🆕
 - [Telephelyi szerelő](https://haszno.com/hu/allasok/kulso/641829) – Vertes Ker Kft. – Tatabánya · **83** · 🆕
 
@@ -29,9 +30,9 @@ Haszno Score: **78**/100
 
 ## Graboplast Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **71**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **73**
 
 ## Grundfos Magyarország Kft. (1)
 
@@ -41,15 +42,21 @@ Haszno Score: **78**/100
 
 ## Hr Fix Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **71**
+- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **73**
 
 ## K H Bank Zrt. (1)
 
 Haszno Score: **88**/100
 
 - [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – Tatabánya · **88**
+
+## KEYENCE CORPORATION (1)
+
+Haszno Score: **78**/100
+
+- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **78** · 🆕
 
 ## Magyar Allamkincstar (1)
 

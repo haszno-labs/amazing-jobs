@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-564 open jobs · 64 companies · Haszno Score 74/100 · 🆕 38 new in 24 h
+585 open jobs · 73 companies · Haszno Score 74/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
@@ -43,7 +43,6 @@
 - [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Digital Forms – Poland · **77** · 🆕
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Docplanner – Poland · remote · **78** · 🆕
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
-- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Parexel – Poland · **80** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -136,6 +135,12 @@ Haszno Score: **74**/100
 - [Senior Manager, Product &amp; Engineering](https://haszno.com/hu/allasok/kulso/543781) – Polonia · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/543576) – Polonia · **76**
 
+## AMD (1)
+
+Haszno Score: **70**/100
+
+- [Compiler Performance Engineer](https://haszno.com/hu/allasok/kulso/456243) – Poland · **70**
+
 ## Appfire (1)
 
 Haszno Score: **76**/100
@@ -149,12 +154,13 @@ Haszno Score: **73**/100
 - [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Poland · **73**
 - [Delivery Owner (Senior Project Manager)](https://haszno.com/hu/allasok/kulso/622411) – Poland · **73**
 
-## Avenga (2)
+## Avenga (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **77**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **72**
+- [Senior AI Engineer (AI Agents &amp; Consulting)](https://haszno.com/hu/allasok/kulso/447992) – Poland · **70**
 
 ## Bjak (1)
 
@@ -205,6 +211,12 @@ Haszno Score: **72**/100
 
 - [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **72**
 
+## Conduent (1)
+
+Haszno Score: **70**/100
+
+- [Medical Services Specialist with Czech and English Language (100% Remote)](https://haszno.com/hu/allasok/kulso/452215) – Poland · **70**
+
 ## ContactLink Solutions (1)
 
 Haszno Score: **77**/100
@@ -227,6 +239,12 @@ Haszno Score: **77**/100
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **77**
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **77**
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **77**
+
+## Digital Zone (1)
+
+Haszno Score: **65**/100
+
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/439650) – Poland · **65**
 
 ## Docplanner (3)
 
@@ -269,11 +287,34 @@ Haszno Score: **77**/100
 - [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **78**
 - [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **75**
 
+## Evotym (6)
+
+Haszno Score: **70**/100
+
+- [Senior Talent Sourcer (Fintech)](https://haszno.com/hu/allasok/kulso/448054) – Poland · **70**
+- [Sales Manager (Acquiring)](https://haszno.com/hu/allasok/kulso/448000) – Poland · **70**
+- [Middle Recruiter AI oriented](https://haszno.com/hu/allasok/kulso/447981) – Poland · **70**
+- [Business Account Manager](https://haszno.com/hu/allasok/kulso/439640) – Poland · **70**
+- [Sales Manager (B2B Payments)](https://haszno.com/hu/allasok/kulso/439625) – Poland · **70**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/439540) – Poland · **70**
+
+## Exerizon (1)
+
+Haszno Score: **65**/100
+
+- [Senior Mobile Engineer (Swift and/or Kotlin)](https://haszno.com/hu/allasok/kulso/447967) – Poland · **65**
+
 ## EY (1)
 
 Haszno Score: **75**/100
 
 - [Senior\_ka w zespole Tax Advisory Support EY Advantage (Łódź, PL, 92-332)](https://haszno.com/hu/allasok/kulso/602923) – Poland · **75**
+
+## Fool's Theory (1)
+
+Haszno Score: **68**/100
+
+- [Lighting Artist (Regular/Senior, Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/447979) – Poland · **68**
 
 ## Fusion Consulting (2)
 
@@ -349,6 +390,12 @@ Haszno Score: **74**/100
 - [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **74**
 - [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **76**
 
+## Kingfisher (1)
+
+Haszno Score: **65**/100
+
+- [Sourcing Specialist](https://haszno.com/hu/allasok/kulso/456242) – Poland · **65**
+
 ## Knowit Group (4)
 
 Haszno Score: **75**/100
@@ -366,9 +413,9 @@ Haszno Score: **77**/100
 
 ## Ledgebrook (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **77**
+- [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **73**
 
 ## Lingaro (17)
 
@@ -392,12 +439,14 @@ Haszno Score: **74**/100
 - [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/410090) – Poland · remote · **75**
 - [Fullstack Data Scientist - freelancer](https://haszno.com/hu/allasok/kulso/393213) – Poland · remote · **73**
 
-## Logz.io (2)
+## Logz.io (4)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
 - [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **76**
 - [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **76**
+- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/456342) – Poland · **68**
+- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/452172) – Poland · **68**
 
 ## LPP (109)
 
@@ -662,11 +711,12 @@ Haszno Score: **80**/100
 
 - [Mid-Market Account Executive Rest of Region](https://haszno.com/hu/allasok/kulso/518848) – Poland · remote · **80**
 
-## Nagarro (1)
+## Nagarro (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **80** · 🆕
+- [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/464600) – Poland · **73**
 
 ## OpenAI (1)
 
@@ -705,11 +755,17 @@ Haszno Score: **73**/100
 
 - [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **73**
 
+## Panda Drum (1)
+
+Haszno Score: **68**/100
+
+- [Talent and UGC Coordinator](https://haszno.com/hu/allasok/kulso/447952) – Poland · **68**
+
 ## Parexel (1)
 
 Haszno Score: **80**/100
 
-- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **80** · 🆕
+- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **80**
 
 ## PKO Bank Polski (70)
 
@@ -830,11 +886,18 @@ Haszno Score: **68**/100
 - [Senior Rekruter IT (k/m)](https://haszno.com/hu/allasok/kulso/611066) – Polonia · **72**
 - [Junior Programista Full-Stack (k/m)](https://haszno.com/hu/allasok/kulso/611064) – Polonia · remote · **72**
 
-## Samsara (1)
+## Samsara (2)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **78**
+- [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/456297) – Poland · **70**
+
+## SIGL\:IO (1)
+
+Haszno Score: **65**/100
+
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/456282) – Poland · **65**
 
 ## Skillbourg (18)
 
@@ -859,11 +922,12 @@ Haszno Score: **74**/100
 - [Mobile Developer (React Native) – Poland](https://haszno.com/hu/allasok/kulso/617052) – Polonia · remote · **73**
 - [Fractional Recruitment Consultant – Poland](https://haszno.com/hu/allasok/kulso/617048) – Polonia · remote · **75**
 
-## Software Mind (1)
+## Software Mind (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **77**
+- [\[ISO\] Senior Software Engineer with AI experience (.NET+ React)](https://haszno.com/hu/allasok/kulso/456212) – Poland · **70**
 
 ## Sphera (1)
 
@@ -911,17 +975,18 @@ Haszno Score: **80**/100
 
 ## Vonage (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **75**
-- [Senior Creative Director](https://haszno.com/hu/allasok/kulso/388938) – Poland · remote · **71**
+- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **73**
+- [Senior Creative Director](https://haszno.com/hu/allasok/kulso/388938) – Poland · remote · **69**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **81**
 - [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **59**
+- [Generative AI Analyst \| Ukrainian (Poland)](https://haszno.com/hu/allasok/kulso/460671) – Poland · **73**
 
 ## Welocalize (1)
 

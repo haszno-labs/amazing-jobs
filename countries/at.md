@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-308 open jobs · 42 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+310 open jobs · 44 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -268,6 +268,12 @@ Haszno Score: **71**/100
 - [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74**
 - [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74**
 
+## Philips (1)
+
+Haszno Score: **68**/100
+
+- [Account Manager Healthcare Informatics - Austria (all genders)](https://haszno.com/hu/allasok/kulso/464657) – Austria · **68**
+
 ## pi-jobs GmbH (8)
 
 Haszno Score: **78**/100
@@ -474,6 +480,12 @@ Haszno Score: **59**/100
 - [Kamnosek (m/ž)](https://haszno.com/hu/allasok/kulso/553402) – Avstrija, Graz · **59**
 - [Delavec v kovinarski industriji (m/ž)](https://haszno.com/hu/allasok/kulso/553398) – Avstrija, Salzburg · **59**
 - [Elektrikar za hišne inštalacije m/ž](https://haszno.com/hu/allasok/kulso/548802) – Graz, Lipnica, Bad Radkersburg z okolico · **59**
+
+## TSMG (1)
+
+Haszno Score: **73**/100
+
+- [German Conversation Data Collection Participant](https://haszno.com/hu/allasok/kulso/464632) – Austria · **73**
 
 ## Vienna Insurance Group AG (1)
 

@@ -1,6 +1,6 @@
 # Peru
 
-21 open jobs · 12 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+27 open jobs · 16 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,17 +38,43 @@ Haszno Score: **72**/100
 
 - [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **72**
 
-## Konecta Brasil (1)
+## GEA Internacional (2)
 
-Haszno Score: **77**/100
+Haszno Score: **70**/100
+
+- [¡Gana desde Casa! Asesor Comercial / Sin Experiencia - Gana más de S/1800 / Bono](https://haszno.com/hu/allasok/kulso/464643) – Peru · **70**
+- [¡Trabajo R.E.M.O.T.O! Asesores Telefonicos C/SIN Exp Atención al cliente - Lima](https://haszno.com/hu/allasok/kulso/464618) – Peru · **70**
+
+## Getaway Travel Agency (1)
+
+Haszno Score: **70**/100
+
+- [Representante de Atención al Cliente en Viajes (Remoto)](https://haszno.com/hu/allasok/kulso/460655) – Peru · **70**
+
+## Konecta Brasil (2)
+
+Haszno Score: **74**/100
 
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **77** · 🆕
+- [Lima Teletrabajo Atención por chat part Time Solo 4hrs turno tarde - Con o sin e](https://haszno.com/hu/allasok/kulso/447895) – Peru · **70**
+
+## Los Portales (1)
+
+Haszno Score: **65**/100
+
+- [Asesor Call center / Remoto](https://haszno.com/hu/allasok/kulso/452128) – Peru · **65**
 
 ## Marketeros Agencia (1)
 
 Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
+
+## MDY (1)
+
+Haszno Score: **68**/100
+
+- [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/456283) – Peru · **68**
 
 ## Mindrift (2)
 

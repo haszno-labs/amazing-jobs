@@ -16,9 +16,9 @@ Haszno Score: **73**/100
 
 ## BMW Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **80**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **75**
 
 ## Bosch (2)
 
@@ -81,9 +81,9 @@ Haszno Score: **70**/100
 
 ## Milsped Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Raktári koordinátor / Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/475726) – Vecsés · **71**
+- [Raktári koordinátor / Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/475726) – Vecsés · **73**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-46 open jobs · 35 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+50 open jobs · 37 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,11 +36,24 @@ Haszno Score: **65**/100
 
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **65**
 
-## Chainguard (1)
+## Capgemini Technology Services (1)
 
-Haszno Score: **82**/100
+Haszno Score: **70**/100
+
+- [Lead Data Engineer - Distributed Processing Platform (Singapore, SG)](https://haszno.com/hu/allasok/kulso/452109) – Singapore · **70**
+
+## CenturyLink (1)
+
+Haszno Score: **70**/100
+
+- [Sr IT Engineer (HOME, SG)](https://haszno.com/hu/allasok/kulso/460554) – Singapore · **70**
+
+## Chainguard (2)
+
+Haszno Score: **76**/100
 
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82**
+- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/460680) – Singapore · **70**
 
 ## Crowdstrike (2)
 
@@ -75,10 +88,10 @@ Haszno Score: **80**/100
 
 ## FPT Asia Pacific Pte Ltd (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **83**
-- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **83**
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **81**
+- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **81**
 
 ## GitLab (3)
 
@@ -167,11 +180,12 @@ Haszno Score: **67**/100
 
 - [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **67**
 
-## Ping Identity (1)
+## Ping Identity (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **77**
+- [Regional Alliance Manager](https://haszno.com/hu/allasok/kulso/447921) – Singapore · **70**
 
 ## Reddit (3)
 

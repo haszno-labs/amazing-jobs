@@ -1,13 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-22 open jobs · 19 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+22 open jobs · 19 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
-- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Meh Zrt. – Szombathely · **81** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -74,7 +73,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **81** · 🆕
+- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **81**
 
 ## Pepco Hungary Kft. (1)
 

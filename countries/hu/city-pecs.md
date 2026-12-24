@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-42 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+42 open jobs · 33 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,10 +10,10 @@
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **74**
-- [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **74**
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **76**
+- [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **76**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
@@ -77,9 +77,9 @@ Haszno Score: **73**/100
 
 ## Harman (1)
 
-Haszno Score: **60**/100
+Haszno Score: **56**/100
 
-- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **60**
+- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **56**
 
 ## Harman Becker Kft. (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **76**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **81**
+- [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **78**
 
 ## Korber Group (1)
 
@@ -193,15 +193,15 @@ Haszno Score: **70**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **83**
+- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **78**
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **76**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **78**
 
 ## Tundental Fogaszati Bt. (1)
 

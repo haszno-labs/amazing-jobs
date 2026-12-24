@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-31 open jobs · 25 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+31 open jobs · 25 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,9 +48,9 @@ Haszno Score: **75**/100
 
 ## JYSK (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **76**
+- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **78**
 
 ## Kaiser Food Kft. (1)
 
@@ -143,9 +143,9 @@ Haszno Score: **75**/100
 
 ## Szolnok Megyei Jogu Varos Onkormanyzata (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/484062) – Szolnok · **71**
+- [Vezérigazgató](https://haszno.com/hu/allasok/kulso/484062) – Szolnok · **73**
 
 ## Tpa Hu Kft. (1)
 

@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-12 open jobs · 8 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+15 open jobs · 10 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,16 @@ Haszno Score: **67**/100
 
 ## Animoca Brands Limited (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **74**
+- [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **76**
+
+## Apex CRO (2)
+
+Haszno Score: **68**/100
+
+- [UX/UI Designer (Web &amp; Landing Pages)](https://haszno.com/hu/allasok/kulso/456239) – Hong Kong · **68**
+- [Conversion Rate Optimization (CRO) Specialist](https://haszno.com/hu/allasok/kulso/447884) – Hong Kong · **68**
 
 ## Binance (5)
 
@@ -55,6 +62,12 @@ Haszno Score: **70**/100
 Haszno Score: **79**/100
 
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **79** · 🆕
+
+## The Hong Kong Jockey Club (1)
+
+Haszno Score: **65**/100
+
+- [Executive Manager, Club-wide Data Office (Platform &amp; Solutions) (HK)](https://haszno.com/hu/allasok/kulso/447941) – Hong Kong · **65**
 
 ## Zscaler (1)
 

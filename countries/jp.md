@@ -1,12 +1,18 @@
 # Japan – Japán
 
-31 open jobs · 17 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+34 open jobs · 20 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Acquia, Inc. – Japan · remote · **81** · 🆕
+
+## 11\:11 Systems (1)
+
+Haszno Score: **68**/100
+
+- [Sr Enterprise Solutions Manager](https://haszno.com/hu/allasok/kulso/439687) – Japan · **68**
 
 ## Acquia, Inc. (1)
 
@@ -85,17 +91,29 @@ Haszno Score: **83**/100
 
 - [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83**
 
+## Qedma (1)
+
+Haszno Score: **65**/100
+
+- [Lead Quantum Applications Researcher - Japan](https://haszno.com/hu/allasok/kulso/439566) – Japan · **65**
+
+## Rimini Street, Inc (1)
+
+Haszno Score: **76**/100
+
+- [Sr. Solutions Architect](https://haszno.com/hu/allasok/kulso/460591) – Japan · **76**
+
 ## SAP (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **75**
+- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **77**
 
 ## Sayari (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Field Intelligence Analyst (Tokyo)](https://haszno.com/hu/allasok/kulso/439146) – Japan · remote · **73**
+- [Field Intelligence Analyst (Tokyo)](https://haszno.com/hu/allasok/kulso/439146) – Japan · remote · **71**
 
 ## Sonatus (1)
 

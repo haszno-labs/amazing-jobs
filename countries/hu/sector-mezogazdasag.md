@@ -6,9 +6,9 @@
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Részmunkaidős virágkötő](https://haszno.com/hu/allasok/kulso/484017) – Budapest · **71**
+- [Részmunkaidős virágkötő](https://haszno.com/hu/allasok/kulso/484017) – Budapest · **73**
 
 ## Agroprodukt Zrt. (1)
 
@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **75**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **71**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
@@ -78,9 +78,9 @@ Haszno Score: **78**/100
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **76**
+- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **79**
 
 ## Hevizi Szent Andras Reumakorhaz és Gyogyfurdo (1)
 
@@ -122,9 +122,9 @@ Haszno Score: **76**/100
 
 ## Sasdi Agro Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Mezőgazdasági gépszerelő](https://haszno.com/hu/allasok/kulso/484129) – Sasd · **71**
+- [Mezőgazdasági gépszerelő](https://haszno.com/hu/allasok/kulso/484129) – Sasd · **73**
 
 ## Staphyt Hungary Kft. (1)
 

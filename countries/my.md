@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-16 open jobs · 12 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+17 open jobs · 13 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,6 +29,12 @@ Haszno Score: **80**/100
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **80**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **80**
+
+## Blueprint (1)
+
+Haszno Score: **70**/100
+
+- [Direct Response Copywriter](https://haszno.com/hu/allasok/kulso/439560) – Malaysia · **70**
 
 ## CoinGecko (1)
 

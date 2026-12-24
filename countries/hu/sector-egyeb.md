@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-127 open jobs · 71 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+114 open jobs · 66 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,15 +29,6 @@ Haszno Score: **81**/100
 
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **82**
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **80**
-
-## ADHR GROUP Cento (4)
-
-Haszno Score: **63**/100
-
-- [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/548866) – Castello d'Argile (BO) · **62**
-- [ADDETTO ALL'ASSEMBLAGGIO](https://haszno.com/hu/allasok/kulso/548659) – Castello d'Argile (BO) · **64**
-- [OPERAIO METALMECCANICO](https://haszno.com/hu/allasok/kulso/548482) – Pieve di Cento (BO) · **62**
-- [MAGAZZINIERE JUNIOR](https://haszno.com/hu/allasok/kulso/548050) – San Giovanni in Persiceto (BO) · **62**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -83,9 +74,9 @@ Haszno Score: **79**/100
 
 ## BMW Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **80**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **75**
 
 ## Bonafarm Csoport (1)
 
@@ -177,10 +168,10 @@ Haszno Score: **70**/100
 
 ## DP World (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **82**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **82**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **84**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
@@ -194,17 +185,11 @@ Haszno Score: **78**/100
 
 - [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **78**
 
-## Etjca SpA Bologna (1)
-
-Haszno Score: **62**/100
-
-- [ADDETTO / A RICERCA E SVILUPPO IN STAGE](https://haszno.com/hu/allasok/kulso/544515) – Zola Predosa (BO) · **62**
-
 ## Generali (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **80**
+- [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/575313) – Budapest · **82**
 
 ## Gondozási Központ Szentendre (1)
 
@@ -238,17 +223,6 @@ Haszno Score: **78**/100
 - [Ügyviteli munkatárs](https://haszno.com/hu/allasok/kulso/645367) – Hungary · **76**
 - [Roncsolásmentes anyagvizsgáló](https://haszno.com/hu/allasok/kulso/559969) – Veresegyház · **75**
 - [Számlakezelési munkatárs](https://haszno.com/hu/allasok/kulso/559964) – Budapest III. · **82**
-
-## Humangest SpA Filiale di Bologna (6)
-
-Haszno Score: **62**/100
-
-- [ADDETTO/A AL PORTIERATO - MINERBIO (BO)](https://haszno.com/hu/allasok/kulso/549983) – Minerbio (BO) · **60**
-- [MANUTENTORE ELETTROMECCANICO – GRANAROLO (BO)](https://haszno.com/hu/allasok/kulso/548878) – Granarolo dell'Emilia (BO) · **64**
-- [OPERAIO DI PRODUZIONE - CASTENASO (BO)](https://haszno.com/hu/allasok/kulso/548271) – Castenaso (BO) · **62**
-- [ADDETTO/A ALLE PULIZIE - BOLOGNA (BO)](https://haszno.com/hu/allasok/kulso/547626) – Bologna (BO) · **62**
-- [ADDETTO/A ALLE PULIZIE - BOLOGNA (BO)](https://haszno.com/hu/allasok/kulso/547608) – Bologna (BO) · **62**
-- [ADDETTO/A ALLE PULIZIE - BOLOGNA (BO)](https://haszno.com/hu/allasok/kulso/547247) – Bologna (BO) · **62**
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
@@ -371,18 +345,6 @@ Haszno Score: **81**/100
 
 - [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **81**
 
-## Orienta Filiale di Ferrara (1)
-
-Haszno Score: **62**/100
-
-- [RESPONSABILE SALA-RISTORANTE](https://haszno.com/hu/allasok/kulso/547621) – Bologna (BO) · **62**
-
-## Orienta Filiale di Roma Labicana (1)
-
-Haszno Score: **70**/100
-
-- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **70**
-
 ## Pokorny industries s.r.o. (2)
 
 Haszno Score: **75**/100
@@ -392,9 +354,9 @@ Haszno Score: **75**/100
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **76**
+- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **73**
 
 ## Prodiák Iskolaszövetkezet (1)
 
@@ -422,9 +384,9 @@ Haszno Score: **84**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **73**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **75**
 
 ## T a M trans spedition, s.r.o. (1)
 

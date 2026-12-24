@@ -12,9 +12,9 @@ Haszno Score: **82**/100
 
 ## Acps Automotive Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **76**
+- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **78**
 
 ## Bács-Kiskun Megyei Kormányhivatal (1)
 
@@ -100,22 +100,22 @@ Haszno Score: **75**/100
 
 ## Kesz Ipari Technologiak Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **71**
+- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **73**
 
 ## Leadec Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/475697) – Kecskemét · **74**
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/475696) – Kecskemét · **74**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/475697) – Kecskemét · **76**
+- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/475696) – Kecskemét · **76**
 
 ## Lear Corporation Hungary Kft. Kecskemet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **76**
+- [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **73**
 
 ## Mercedes-Benz Group (1)
 
@@ -144,9 +144,9 @@ Haszno Score: **85**/100
 
 ## Pizza Forte Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **74**
+- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **76**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -174,9 +174,9 @@ Haszno Score: **81**/100
 
 ## Szucs Pal (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **63**
+- [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **65**
 
 ## Trenkwalder (3)
 
@@ -196,6 +196,6 @@ Haszno Score: **88**/100
 
 ## Zavita Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gépkocsivezető-áruszállító](https://haszno.com/hu/allasok/kulso/484115) – Kecskemét · **71**
+- [Gépkocsivezető-áruszállító](https://haszno.com/hu/allasok/kulso/484115) – Kecskemét · **73**

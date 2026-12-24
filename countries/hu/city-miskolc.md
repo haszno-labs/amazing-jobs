@@ -25,9 +25,9 @@ Haszno Score: **76**/100
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **71**
+- [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **73**
 
 ## Beck And Partners Kft. (1)
 
@@ -122,10 +122,10 @@ Haszno Score: **73**/100
 
 ## Joyson Safety Systems Hungary Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **81**
-- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **84**
+- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **78**
+- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **81**
 
 ## Ketoil BT (1)
 
@@ -173,9 +173,9 @@ Haszno Score: **83**/100
 
 ## Pizzavas Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **71**
+- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **73**
 
 ## Prohuman Zrt. (2)
 
@@ -192,9 +192,9 @@ Haszno Score: **78**/100
 
 ## Simpsec Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **71**
+- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **73**
 
 ## Ten Pao Electronics Hungary Kft. (1)
 
@@ -217,9 +217,9 @@ Haszno Score: **71**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **81**/100
+Haszno Score: **85**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **81**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **85**
 
 ## wherewework Jobs (3)
 

@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-7 open jobs · 6 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+8 open jobs · 7 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,3 +46,9 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **70** · 🆕
+
+## Supaapps (1)
+
+Haszno Score: **65**/100
+
+- [Senior Full-Stack Engineer - React Native, Next.js, Backend, Product Engineering](https://haszno.com/hu/allasok/kulso/443930) – Egypt · **65**

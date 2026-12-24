@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 57 companies · Haszno Score 77/100
+63 open jobs · 57 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **70**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **76**/100
+Haszno Score: **70**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **76**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
 
 ## Beck And Partners Kft. (2)
 
@@ -99,15 +99,15 @@ Haszno Score: **80**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **86**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **88**
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **78**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **73**
 
 ## Elektronika Kft. (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **70**/100
 
 ## Integritas Hatosag (1)
 
-Haszno Score: **81**/100
+Haszno Score: **75**/100
 
-- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **81**
+- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **75**
 
 ## Kav Nonprofit Kft. (1)
 
@@ -226,9 +226,9 @@ Haszno Score: **78**/100
 
 ## Millenaris Nonprofit Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **72**
+- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **69**
 
 ## Mol Nyrt. (1)
 
@@ -334,7 +334,7 @@ Haszno Score: **68**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **68**
 
-## Vois (1)
+## VOIS (1)
 
 Haszno Score: **70**/100
 

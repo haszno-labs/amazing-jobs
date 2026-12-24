@@ -2908,17 +2908,11 @@ Haszno Score: **79**/100
 
 - [Všeobecný lekár pre dospelých](https://haszno.com/hu/allasok/kulso/578862) – Moldava nad Bodvou · **79**
 
-## HOFMANN WIZARD s.r.o. (9)
+## HOFMANN WIZARD s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Technicko-obchodní poradce](https://haszno.com/hu/allasok/kulso/546526) – Plzeň - město · **81**
-- [Servisní technik (M/Ž)](https://haszno.com/hu/allasok/kulso/546525) – Plzeň - město · **77**
-- [Strategický nákupčí (M/Ž)](https://haszno.com/hu/allasok/kulso/546521) – Plzeň - město · **79**
-- [Apretér - brusič](https://haszno.com/hu/allasok/kulso/546356) – Plzeň - město · **77**
 - [️TECHNOLOG (m/ž) \| 50 - 60 000 Kč \| FLEXIBILNÍ PRACOVNÍ DOBA️](https://haszno.com/hu/allasok/kulso/546343) – Opava · **79**
-- [Technik kontroly (m/ž) \| až 50 000 Kč \| zaškolení \| v dosahu MHD](https://haszno.com/hu/allasok/kulso/545772) – Plzeň - město · **79**
-- [Podlahový technik - Česko a Evropa (50 000 - 65 000 Kč)](https://haszno.com/hu/allasok/kulso/545569) – Východní, Praha 6 · **82**
 - [Elektromechanik (m/ž) – technika, která má opravdu rozměry](https://haszno.com/hu/allasok/kulso/545558) – Teplice, Okres Teplice · **82**
 - [Manažer logistiky s němčinou (m/ž)](https://haszno.com/hu/allasok/kulso/545555) – Teplice, Okres Teplice · **82**
 

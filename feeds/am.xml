@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/am.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-23T18:11:34.998Z</updated>
+  <updated>2026-12-24T10:53:22.670Z</updated>
   <entry>
     <title>Java Engineer – Codeex</title>
     <id>https://haszno.com/hu/allasok/kulso/641752</id>
@@ -45,5 +45,29 @@
     <published>2026-12-20T16:44:36.000Z</published>
     <updated>2026-12-20T16:44:36.000Z</updated>
     <summary>Armenia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>React Native Engineer – Aether</title>
+    <id>https://haszno.com/hu/allasok/kulso/456329</id>
+    <link href="https://haszno.com/hu/allasok/kulso/456329"/>
+    <published>2026-12-15T10:00:26.000Z</published>
+    <updated>2026-12-15T10:00:26.000Z</updated>
+    <summary>Armenia · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Affiliate Manager (Remote - Armenia) – EverAI</title>
+    <id>https://haszno.com/hu/allasok/kulso/452230</id>
+    <link href="https://haszno.com/hu/allasok/kulso/452230"/>
+    <published>2026-12-15T03:05:25.000Z</published>
+    <updated>2026-12-15T03:05:25.000Z</updated>
+    <summary>Armenia · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>AI Full-Stack Engineer (Platform team) – Improvado</title>
+    <id>https://haszno.com/hu/allasok/kulso/439539</id>
+    <link href="https://haszno.com/hu/allasok/kulso/439539"/>
+    <published>2026-12-14T12:46:56.000Z</published>
+    <updated>2026-12-14T12:46:56.000Z</updated>
+    <summary>Armenia · Haszno Score 68/100</summary>
   </entry>
 </feed>

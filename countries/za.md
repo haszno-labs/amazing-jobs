@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-14 open jobs · 12 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+18 open jobs · 16 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,6 +26,30 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **70**
+
+## Citywire Financial Publishers Ltd (1)
+
+Haszno Score: **73**/100
+
+- [Investment Reporter (Contractor)](https://haszno.com/hu/allasok/kulso/439638) – South Africa · **73**
+
+## COREnglish (1)
+
+Haszno Score: **65**/100
+
+- [Online English Teacher](https://haszno.com/hu/allasok/kulso/439647) – South Africa · **65**
+
+## DeARX (1)
+
+Haszno Score: **65**/100
+
+- [Senior Full Stack Engineer .NET, Angular, Cloud Architecture (12-Month Contract](https://haszno.com/hu/allasok/kulso/447872) – South Africa · **65**
+
+## DotActiv (1)
+
+Haszno Score: **65**/100
+
+- [C++ Software Developer](https://haszno.com/hu/allasok/kulso/464703) – South Africa · **65**
 
 ## Exclusively Remote (1)
 

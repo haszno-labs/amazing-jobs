@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,303 open jobs · 465 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,308 open jobs · 469 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,6 +31,12 @@ Haszno Score: **62**/100
 - [Автомонтьори на Товарни автомобили / Германия](https://haszno.com/hu/allasok/kulso/556053) – Bulgaria · **62**
 - [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
 - [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
+
+## Avenga (1)
+
+Haszno Score: **70**/100
+
+- [Senior Node.js Engineer](https://haszno.com/hu/allasok/kulso/439649) – Bulgaria · **70**
 
 ## Ay-Packing GmbH (1)
 
@@ -102,6 +108,12 @@ Haszno Score: **58**/100
 - [Azure AI Platform Engineer](https://haszno.com/hu/allasok/kulso/543411) – София · **64**
 - [LEAD ACCOUNTANT - AI, AUTOMATION &amp; PROCESS EXCELLENCE](https://haszno.com/hu/allasok/kulso/543178) – Пловдив · **56**
 - [СТАРШИ СЧЕТОВОДИТЕЛ - AI, АВТОМАТИЗАЦИЯ И ОПТИМИЗАЦИЯ НА СЧЕТОВОДНИ ПРОЦЕСИ](https://haszno.com/hu/allasok/kulso/541879) – София · **54**
+
+## BYD North America (1)
+
+Haszno Score: **68**/100
+
+- [Marketing Expert](https://haszno.com/hu/allasok/kulso/439648) – Bulgaria · **68**
 
 ## Car King Ltd (1)
 
@@ -185,6 +197,13 @@ Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **75**
 
+## Evotym (2)
+
+Haszno Score: **70**/100
+
+- [Junior / Middle Recruiter (Agency Recruitment)](https://haszno.com/hu/allasok/kulso/448034) – Bulgaria · **70**
+- [Fraud Prevention Specialist (Chargebacks &amp; Disputes)](https://haszno.com/hu/allasok/kulso/448002) – Bulgaria · **70**
+
 ## felmo Operations GmbH &amp; Co. KG (1)
 
 Haszno Score: **61**/100
@@ -223,9 +242,9 @@ Haszno Score: **70**/100
 
 ## Hopper (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **76**
+- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **74**
 
 ## HUMAN POWER BG LTD (15)
 
@@ -387,9 +406,9 @@ Haszno Score: **54**/100
 
 ## SAP (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **61**
+- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **63**
 
 ## SCT-LTD (1)
 
@@ -479,6 +498,12 @@ Haszno Score: **64**/100
 Haszno Score: **81**/100
 
 - [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **81** · 🆕
+
+## Welo Global (1)
+
+Haszno Score: **73**/100
+
+- [Generative AI Analyst \| Bulgarian (Bulgaria)](https://haszno.com/hu/allasok/kulso/443935) – Bulgaria · **73**
 
 ## YD Express GmbH (1)
 
@@ -582,9 +607,9 @@ Haszno Score: **57**/100
 
 ## АГЕНЦИЯ ПЪТНА ИНФРАСТРУКТУРА (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Главен експерт](https://haszno.com/hu/allasok/kulso/547134) – Кърджали · **57**
+- [Главен експерт](https://haszno.com/hu/allasok/kulso/547134) – Кърджали · **54**
 
 ## АГЛИКА ТРЕЙД ООД (1)
 
@@ -867,11 +892,11 @@ Haszno Score: **54**/100
 
 ## АТОМЕНЕРГОРЕМОНТ АД (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Автомонтьор (авто - електро инсталации)](https://haszno.com/hu/allasok/kulso/555904) – Козлодуй · **62**
-- [Автокранист – I степен, над 16 тона](https://haszno.com/hu/allasok/kulso/555903) – Козлодуй · **62**
-- [Заварчик](https://haszno.com/hu/allasok/kulso/555900) – Козлодуй · **62**
+- [Автомонтьор (авто - електро инсталации)](https://haszno.com/hu/allasok/kulso/555904) – Козлодуй · **60**
+- [Автокранист – I степен, над 16 тона](https://haszno.com/hu/allasok/kulso/555903) – Козлодуй · **60**
+- [Заварчик](https://haszno.com/hu/allasok/kulso/555900) – Козлодуй · **60**
 
 ## Аутлет Мебели ООД (1)
 
@@ -1361,12 +1386,12 @@ Haszno Score: **57**/100
 
 ## ДЖОБ ДЖЪНГЪЛ ЕООД (4)
 
-Haszno Score: **55**/100
+Haszno Score: **53**/100
 
-- [МАШИНЕН ОПЕРАТОР В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544424) – София · **52**
-- [ОПАКОВЧИК НА КЛИЕНТСКИ ПОРЪЧКИ](https://haszno.com/hu/allasok/kulso/544423) – София · **52**
-- [Шофьор-снабдител на пожарогасители](https://haszno.com/hu/allasok/kulso/544421) – София · **62**
-- [ОБЩ РАБОТНИК В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544039) – София · **52**
+- [МАШИНЕН ОПЕРАТОР В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544424) – София · **50**
+- [ОПАКОВЧИК НА КЛИЕНТСКИ ПОРЪЧКИ](https://haszno.com/hu/allasok/kulso/544423) – София · **50**
+- [Шофьор-снабдител на пожарогасители](https://haszno.com/hu/allasok/kulso/544421) – София · **60**
+- [ОБЩ РАБОТНИК В ПРОИЗВОДСТВО](https://haszno.com/hu/allasok/kulso/544039) – София · **50**
 
 ## Ди Ар Ен ЕООД (2)
 
@@ -1419,15 +1444,15 @@ Haszno Score: **54**/100
 
 ## ДН Консултинг ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Брокер на недвижими имоти - Отдел Наеми](https://haszno.com/hu/allasok/kulso/555301) – Пловдив · **57**
+- [Брокер на недвижими имоти - Отдел Наеми](https://haszno.com/hu/allasok/kulso/555301) – Пловдив · **54**
 
 ## Доверие Имоти ЕООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Брокер на Недвижими имоти Продажби](https://haszno.com/hu/allasok/kulso/555163) – Пловдив · **57**
+- [Брокер на Недвижими имоти Продажби](https://haszno.com/hu/allasok/kulso/555163) – Пловдив · **54**
 
 ## ДОГУШ ЕООД (1)
 
@@ -1513,12 +1538,12 @@ Haszno Score: **54**/100
 
 ## Ей Ти Ейч Ар ЕООД (4)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [SPA &amp; Wellness Мениджър](https://haszno.com/hu/allasok/kulso/548726) – Банско · **59**
-- [Housekeeping Мениджър](https://haszno.com/hu/allasok/kulso/548725) – Банско · **59**
-- [Педиатър](https://haszno.com/hu/allasok/kulso/545316) – Пловдив · **59**
-- [Педиатър](https://haszno.com/hu/allasok/kulso/545315) – София · **59**
+- [SPA &amp; Wellness Мениджър](https://haszno.com/hu/allasok/kulso/548726) – Банско · **57**
+- [Housekeeping Мениджър](https://haszno.com/hu/allasok/kulso/548725) – Банско · **57**
+- [Педиатър](https://haszno.com/hu/allasok/kulso/545316) – Пловдив · **57**
+- [Педиатър](https://haszno.com/hu/allasok/kulso/545315) – София · **57**
 
 ## ЕЙЧ АР БИЗНЕС ПАРТНЕР ЕООД (29)
 
@@ -1817,9 +1842,9 @@ Haszno Score: **54**/100
 
 ## Златен клас 1996 ООД (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [ПРОДАВАЧ-КОНСУЛТАНТ - 6 часа](https://haszno.com/hu/allasok/kulso/548128) – София · **62**
+- [ПРОДАВАЧ-КОНСУЛТАНТ - 6 часа](https://haszno.com/hu/allasok/kulso/548128) – София · **59**
 
 ## ИВЕЛ-ИВАН ВЕЛЬОВСКИ 2009 ЕООД (5)
 

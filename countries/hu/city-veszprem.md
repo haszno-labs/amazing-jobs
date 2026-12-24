@@ -38,9 +38,9 @@ Haszno Score: **78**/100
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **81**
+- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **83**
 
 ## Job Force Iskolaszövetkezet (1)
 
@@ -111,9 +111,9 @@ Haszno Score: **76**/100
 
 ## OPSWAT (1)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **80**
 
 ## Persped Kft. (1)
 
@@ -141,9 +141,9 @@ Haszno Score: **80**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **83**
+- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **78**
 
 ## Teva (1)
 

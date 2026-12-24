@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-515 open jobs · 233 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+516 open jobs · 233 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -370,10 +370,11 @@ Haszno Score: **80**/100
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
 
-## Deutsche Telekom IT Solutions Slovakia (1)
+## Deutsche Telekom IT Solutions Slovakia (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
+- [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **65**
 - [Industrial AI Cloud DevOps Engineer (Senior) + Sign on Bonus 3000 eur (m/f/d)](https://haszno.com/hu/allasok/kulso/437126) – Slovakia · remote · **75**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
@@ -1271,9 +1272,9 @@ Haszno Score: **64**/100
 
 ## SAP (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **80**
+- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **82**
 
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (2)
 

@@ -1,14 +1,13 @@
 # Ireland – Írország
 
-45 open jobs · 30 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+46 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – AlertMedia – Ireland · remote · **80** · 🆕
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – 8 West Consulting – Ireland · **70** · 🆕
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Zeelo – Ireland · **70** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -134,6 +133,12 @@ Haszno Score: **76**/100
 
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544049) – Northern Ireland · **76**
 
+## Juice Exchange, LLC (1)
+
+Haszno Score: **73**/100
+
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/460607) – Ireland · **73**
+
 ## Montu UK (2)
 
 Haszno Score: **70**/100
@@ -203,4 +208,4 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **70** · 🆕
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **70**

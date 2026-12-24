@@ -1,6 +1,6 @@
 # France – Franciaország
 
-629 open jobs · 65 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
+645 open jobs · 72 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -115,10 +115,11 @@ Haszno Score: **76**/100
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **76**
 - [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **71**
 
-## Algolia (1)
+## Algolia (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
+- [Director, Engineering, AI Search](https://haszno.com/hu/allasok/kulso/444009) – France · **68**
 - [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **71**
 
 ## ASI ® (1)
@@ -183,13 +184,25 @@ Haszno Score: **68**/100
 
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **68**
 
-## Dougs (3)
+## Dougs (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **77**
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77**
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **72**
+- [Comptable Conseil H/F](https://haszno.com/hu/allasok/kulso/448016) – France · **70**
+- [Collaborateur comptable PME H/F](https://haszno.com/hu/allasok/kulso/443822) – France · **70**
+- [Fiscaliste confirmé H/F](https://haszno.com/hu/allasok/kulso/439509) – France · **70**
+
+## DriiveMe (4)
+
+Haszno Score: **70**/100
+
+- [Chauffeur / Convoyeur indépendant à Angoulême](https://haszno.com/hu/allasok/kulso/460686) – France · **70**
+- [Chauffeur / Convoyeur indépendant à Bagneux](https://haszno.com/hu/allasok/kulso/460684) – France · **70**
+- [Chauffeur / Convoyeur indépendant à Châlons-en-Champagne](https://haszno.com/hu/allasok/kulso/460661) – France · **70**
+- [Chauffeur / Convoyeur indépendant à Vannes](https://haszno.com/hu/allasok/kulso/460654) – France · **70**
 
 ## Dust (14)
 
@@ -222,11 +235,18 @@ Haszno Score: **69**/100
 
 - [Ingénieure / Ingénieur IA](https://haszno.com/hu/allasok/kulso/567321) – Villeurbanne, Auvergne-Rhône-Alpes, France · **69**
 
-## EverAI (2)
+## Eureka Education (1)
 
-Haszno Score: **73**/100
+Haszno Score: **65**/100
+
+- [Formateur(trice) Indépendant(e) en FOAD – Responsable d'Établissement Touristiqu](https://haszno.com/hu/allasok/kulso/448046) – France · **65**
+
+## EverAI (3)
+
+Haszno Score: **72**/100
 
 - [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **75**
+- [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/452272) – France · **70**
 - [Mid/Senior Talent Acquisition Specialist (Remote - France)](https://haszno.com/hu/allasok/kulso/405805) – France · remote · **71**
 
 ## Filigran (4)
@@ -237,6 +257,12 @@ Haszno Score: **79**/100
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
 - [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
+
+## Fortil (1)
+
+Haszno Score: **68**/100
+
+- [Chef de projet Système Ferroviaire (H/F)](https://haszno.com/hu/allasok/kulso/439627) – France · **68**
 
 ## Fusion Consulting (1)
 
@@ -251,11 +277,12 @@ Haszno Score: **75**/100
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **74**
 - [Senior Professional Services Project Manager, Paris](https://haszno.com/hu/allasok/kulso/405801) – France · remote · **76**
 
-## Golden Hire (1)
+## Golden Hire (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **75**
+- [Conseiller Commercial - Freelance H/F](https://haszno.com/hu/allasok/kulso/443826) – France · **68**
 
 ## Grafana Labs (3)
 
@@ -292,9 +319,15 @@ Haszno Score: **77**/100
 
 ## Intuitive (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **77**
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **75**
+
+## Invisible Technologies (1)
+
+Haszno Score: **53**/100
+
+- [German Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/444008) – France · **53**
 
 ## Kolecto (1)
 
@@ -313,6 +346,12 @@ Haszno Score: **79**/100
 Haszno Score: **70**/100
 
 - [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – France · **70**
+
+## Les Sens Automobiles (1)
+
+Haszno Score: **65**/100
+
+- [Téléprospecteur automobile (H/F) - Freelance - 100% Télétravail](https://haszno.com/hu/allasok/kulso/448029) – France · **65**
 
 ## Lightspeed Commerce (2)
 
@@ -496,6 +535,12 @@ Haszno Score: **81**/100
 - [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84**
 - [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**
 - [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **84**
+
+## Ma-domiciliation.fr (1)
+
+Haszno Score: **65**/100
+
+- [Stage PPI Élève-Avocat H/F, droit des sociétés (janvier à juin 2027)](https://haszno.com/hu/allasok/kulso/439664) – France · **65**
 
 ## marcus evans (1)
 
@@ -949,6 +994,12 @@ Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **75**
 - [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **75**
+
+## Spie batignolles (1)
+
+Haszno Score: **65**/100
+
+- [SB - ConstructionIDF - Chargé d'études de prix H/F - BOYER](https://haszno.com/hu/allasok/kulso/464624) – France · **65**
 
 ## SproClub (1)
 

@@ -1,11 +1,12 @@
 # AI – MI · Hungary – Magyarország
 
-39 open jobs · 30 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+41 open jobs · 31 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – WorldQuant – Budapest · **80** · 🆕
 - [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Cheppers Szolgáltató Zrt. – Budapest · **78** · 🆕
 
 ## Axelera AI (1)
@@ -65,10 +66,11 @@ Haszno Score: **84**/100
 
 - [(Senior) Data Scientist - GenAI](https://haszno.com/hu/allasok/kulso/563754) – Budapest · **84**
 
-## Deloitte AG (1)
+## Deloitte AG (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **80**
 - [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **74**
 
 ## Diligent Governance Hungary Kft. (1)
@@ -125,10 +127,10 @@ Haszno Score: **82**/100
 
 ## OPSWAT (2)
 
-Haszno Score: **83**/100
+Haszno Score: **79**/100
 
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
-- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **82**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **80**
+- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **78**
 
 ## Poland and Central-Eastern Europe (2)
 
@@ -175,9 +177,9 @@ Haszno Score: **71**/100
 
 ## Ujhaz (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **63**
+- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **65**
 
 ## Vat Vakuumventile AG (1)
 
@@ -196,3 +198,9 @@ Haszno Score: **80**/100
 Haszno Score: **81**/100
 
 - [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **81**
+
+## WorldQuant (1)
+
+Haszno Score: **80**/100
+
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **80** · 🆕

@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-38 open jobs · 26 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+45 open jobs · 32 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,11 +65,18 @@ Haszno Score: **75**/100
 
 - [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **75**
 
+## Getaway Travel Agency (2)
+
+Haszno Score: **70**/100
+
+- [Representante de Atención al Cliente en Viajes (Remoto)](https://haszno.com/hu/allasok/kulso/460657) – Colombia · **70**
+- [Representante Agente de Viajes](https://haszno.com/hu/allasok/kulso/460651) – Colombia · **70**
+
 ## GoGlobal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **78**
+- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **75**
 
 ## Gorilla Logic (2)
 
@@ -155,17 +162,47 @@ Haszno Score: **77**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77**
 
+## Teamwork Corporate (1)
+
+Haszno Score: **65**/100
+
+- [SAP MM Senior Consultant – AMS L2/L3 (Remote, Colombia)](https://haszno.com/hu/allasok/kulso/460602) – Colombia · **65**
+
 ## The Auctus Group (1)
 
 Haszno Score: **70**/100
 
 - [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **70** · 🆕
 
+## The Global Talent Co. (1)
+
+Haszno Score: **70**/100
+
+- [Field Sales &amp; Operations Representative](https://haszno.com/hu/allasok/kulso/452242) – Colombia · **70**
+
+## Thrust Aviation (1)
+
+Haszno Score: **68**/100
+
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/439646) – Colombia · **68**
+
+## Trakii (1)
+
+Haszno Score: **65**/100
+
+- [Fractional CTO](https://haszno.com/hu/allasok/kulso/447983) – Colombia · **65**
+
 ## TripleTen (1)
 
 Haszno Score: **75**/100
 
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75** · 🆕
+
+## Twilio (1)
+
+Haszno Score: **70**/100
+
+- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/439629) – Colombia · **70**
 
 ## Ualá (1)
 

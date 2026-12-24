@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-4 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+8 open jobs · 6 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,11 +8,25 @@
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Saige Consulting - Europe – Vilnius, Vilniaus, Lithuania · **73** · 🆕
 
-## EverAI (1)
+## EverAI (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **75**
+- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/464676) – Lithuania · **70**
+
+## Evotym (2)
+
+Haszno Score: **70**/100
+
+- [Business Account Manager](https://haszno.com/hu/allasok/kulso/448019) – Lithuania · **70**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/448009) – Lithuania · **70**
+
+## Girteka (1)
+
+Haszno Score: **65**/100
+
+- [Transporto Operacijų Specialistas (-ė) (nuotolinis darbas naktimis, patirtis neb](https://haszno.com/hu/allasok/kulso/452114) – Lithuania · **65**
 
 ## PHOENIX Business Services (1)
 

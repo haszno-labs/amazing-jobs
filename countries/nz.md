@@ -1,12 +1,18 @@
 # New Zealand – Új-Zéland
 
-11 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+14 open jobs · 7 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Datacom – Wellington, New Zealand · **78** · 🆕
+
+## Cluey Learning (1)
+
+Haszno Score: **65**/100
+
+- [Online Secondary Tutor](https://haszno.com/hu/allasok/kulso/448018) – New Zealand · **65**
 
 ## Datacom (5)
 
@@ -17,6 +23,18 @@ Haszno Score: **71**/100
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **76**
 - [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **61**
 - [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **63**
+
+## Dispensed (1)
+
+Haszno Score: **65**/100
+
+- [Consulting Nurse](https://haszno.com/hu/allasok/kulso/452098) – New Zealand · **65**
+
+## Everlab (1)
+
+Haszno Score: **65**/100
+
+- [NZ Registered Doctor - Preventive healthcare - Remote](https://haszno.com/hu/allasok/kulso/448037) – New Zealand · **65**
 
 ## Halter (4)
 

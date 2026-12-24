@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-13 open jobs · 11 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+14 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@
 
 ## AceCPAs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **70**
+- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **65**
 
 ## Any Where Talent (1)
 
@@ -46,6 +46,12 @@ Haszno Score: **70**/100
 Haszno Score: **85**/100
 
 - [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **85**
+
+## Lime Software Logics (1)
+
+Haszno Score: **65**/100
+
+- [Short Form Video Editor (100% Remote)](https://haszno.com/hu/allasok/kulso/456313) – Pakistan · **65**
 
 ## Mashreq (1)
 

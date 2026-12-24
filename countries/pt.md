@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-44 open jobs · 31 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+52 open jobs · 38 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,12 @@ Haszno Score: **76**/100
 
 - [Sr Clinical Research Associate (Portugal)](https://haszno.com/hu/allasok/kulso/422674) – Portugal · remote · **76**
 
+## BIG SALES (1)
+
+Haszno Score: **65**/100
+
+- [Sales Representative - Portugal](https://haszno.com/hu/allasok/kulso/464641) – Portugal · **65**
+
 ## Bjak (1)
 
 Haszno Score: **74**/100
@@ -41,16 +47,22 @@ Haszno Score: **64**/100
 
 ## Capital on Tap (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **73**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **75**
+- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **71**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **73**
 
 ## Cloudbeds (1)
 
 Haszno Score: **76**/100
 
 - [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **76**
+
+## Coalition (1)
+
+Haszno Score: **68**/100
+
+- [Senior Threat Intelligence Engineer](https://haszno.com/hu/allasok/kulso/460552) – Portugal · **68**
 
 ## Codit (1)
 
@@ -83,6 +95,18 @@ Haszno Score: **71**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71**
 
+## Devoteam (1)
+
+Haszno Score: **70**/100
+
+- [Nearshore Sector \| Whoz Business Analyst and Administrator](https://haszno.com/hu/allasok/kulso/464628) – Portugal · **70**
+
+## Dremio (1)
+
+Haszno Score: **65**/100
+
+- [Staff Software Engineer - Query Planner &amp; Reflections](https://haszno.com/hu/allasok/kulso/447870) – Portugal · **65**
+
 ## EDP (1)
 
 Haszno Score: **73**/100
@@ -106,6 +130,13 @@ Haszno Score: **73**/100
 
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
+
+## Evotym (2)
+
+Haszno Score: **70**/100
+
+- [Sales Manager (Crypto Payments)](https://haszno.com/hu/allasok/kulso/439626) – Portugal · **70**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/439547) – Portugal · **70**
 
 ## FARFETCH (1)
 
@@ -163,6 +194,12 @@ Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **77**
 
+## Nimber (1)
+
+Haszno Score: **65**/100
+
+- [Junior DevOps](https://haszno.com/hu/allasok/kulso/456404) – Portugal · **65**
+
 ## NOS (1)
 
 Haszno Score: **64**/100
@@ -171,9 +208,9 @@ Haszno Score: **64**/100
 
 ## SAP (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **76**
+- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **78**
 
 ## SingleStore (1)
 
@@ -186,6 +223,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **75**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **81**/100
+
+- [CRA - Future roles (Portugal)](https://haszno.com/hu/allasok/kulso/443908) – Portugal · **81**
 
 ## TAP Air Portugal (4)
 

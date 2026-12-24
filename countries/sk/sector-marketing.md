@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-837 open jobs · 499 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+835 open jobs · 497 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,12 +45,6 @@ Haszno Score: **63**/100
 Haszno Score: **67**/100
 
 - [Brigáda pre študentov aj DPČ (popri inej práci) - Action Šamorín](https://haszno.com/hu/allasok/kulso/578944) – Šamorín · **67**
-
-## ADECCO spol.s r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Montážní dělník – čistá práce, moderní hala, výborná dopravní dostupnost](https://haszno.com/hu/allasok/kulso/549581) – Tuřanka 1460, Slatina · **67**
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -141,9 +135,9 @@ Haszno Score: **64**/100
 
 ## Aleph (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **73**
+- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **75**
 
 ## Alexia Clinic s.r.o. (1)
 
@@ -2093,9 +2087,9 @@ Haszno Score: **79**/100
 
 ## Oniverse (1)
 
-Haszno Score: **56**/100
+Haszno Score: **64**/100
 
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **56**
+- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **64**
 
 ## Opačitý &amp; Hurtoň s.r.o. (1)
 
@@ -3078,12 +3072,6 @@ Haszno Score: **67**/100
 Haszno Score: **71**/100
 
 - [Hľadáme skúseného čašníka/čku do príjemného tímu](https://haszno.com/hu/allasok/kulso/608940) – Sládkovičova 37, Banská Bystrica · **71**
-
-## UVECTO d.o.o. (1)
-
-Haszno Score: **62**/100
-
-- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **62**
 
 ## V + V JASNÁ, s.r.o. (1)
 

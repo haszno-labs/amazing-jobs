@@ -1,10 +1,10 @@
 # China – Kína
 
-37 open jobs · 31 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+40 open jobs · 33 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
@@ -12,9 +12,6 @@
 - [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – RMG Talent – China · **80** · 🆕
 - [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – Ergomed – China · **80** · 🆕
 - [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – ContactLink Solutions – China · **77** · 🆕
-- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – 友邦科技 – Chengdu, Sichuan, China · **73** · 🆕
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – AbbVie – China · **75** · 🆕
-- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – Gilead Sciences – China · **70** · 🆕
 
 ## ABB (1)
 
@@ -33,7 +30,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **75** · 🆕
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **75**
 
 ## Agilent Technologies (1)
 
@@ -98,6 +95,12 @@ Haszno Score: **78**/100
 
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **78**
 
+## Dentsply Sirona (1)
+
+Haszno Score: **68**/100
+
+- [销售代表 (China Home Office, CN, NA)](https://haszno.com/hu/allasok/kulso/460551) – China · **68**
+
 ## Ergomed (1)
 
 Haszno Score: **80**/100
@@ -110,11 +113,18 @@ Haszno Score: **80**/100
 
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **80**
 
+## GE Vernova (2)
+
+Haszno Score: **70**/100
+
+- [Lead Supplier Quality Engineer – Generator](https://haszno.com/hu/allasok/kulso/460503) – China · **70**
+- [Asia Pacific Regional Logistics Leader](https://haszno.com/hu/allasok/kulso/456244) – China · **70**
+
 ## Gilead Sciences (1)
 
 Haszno Score: **70**/100
 
-- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **70** · 🆕
+- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **70**
 
 ## HSBC (1)
 
@@ -136,9 +146,9 @@ Haszno Score: **54**/100
 
 ## Palmstreet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **73**
+- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **71**
 
 ## PeopleScope (Asia) (1)
 
@@ -194,7 +204,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **73** · 🆕
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **73**
 
 ## 立邦中国 (1)
 

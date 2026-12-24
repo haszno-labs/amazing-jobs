@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,899 open jobs · 497 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+1,904 open jobs · 501 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Curier livrare mâncare – scuter și telefon asigurate](https://haszno.com/hu/allasok/kulso/654916) – QUICK BITE EXPRESS S.R.L. – Cluj-Napoca · **65** · 🆕
 - [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
 - [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Bosch Group – Romania · **77** · 🆕
 - [Buyer](https://haszno.com/hu/allasok/kulso/645427) – Siemens Energy – București · **76** · 🆕
@@ -102,11 +103,11 @@ Haszno Score: **81**/100
 
 ## Adobe (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Financial Accountant (Serbian Speaker)](https://haszno.com/hu/allasok/kulso/547274) – București · **76**
-- [Senior Product Designer, AI-powered Experiences, Adobe…](https://haszno.com/hu/allasok/kulso/547272) – București · **74**
-- [Software Engineer - Big Data, Compute Data Distiller -…](https://haszno.com/hu/allasok/kulso/547270) – București · **76**
+- [Financial Accountant (Serbian Speaker)](https://haszno.com/hu/allasok/kulso/547274) – București · **78**
+- [Senior Product Designer, AI-powered Experiences, Adobe…](https://haszno.com/hu/allasok/kulso/547272) – București · **76**
+- [Software Engineer - Big Data, Compute Data Distiller -…](https://haszno.com/hu/allasok/kulso/547270) – București · **78**
 
 ## ADP (11)
 
@@ -1542,6 +1543,12 @@ Haszno Score: **69**/100
 - [INGINER ELECTRICIAN – Proiectare PV/BESS](https://haszno.com/hu/allasok/kulso/621693) – Ploiești · **69**
 - [Sales Representative B2B- Ploiesti](https://haszno.com/hu/allasok/kulso/621692) – Ploiești · **69**
 
+## Eskimi (1)
+
+Haszno Score: **68**/100
+
+- [Business Development Manager - Romania](https://haszno.com/hu/allasok/kulso/439679) – Romania · **68**
+
 ## Espit Ventures LTD (1)
 
 Haszno Score: **62**/100
@@ -1572,11 +1579,12 @@ Haszno Score: **77**/100
 
 - [Tehnician Chimist – Laborator Vitamine \| HPLC](https://haszno.com/hu/allasok/kulso/616076) – București · **77**
 
-## EverAI (3)
+## EverAI (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **82**
+- [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/464606) – Romania · **70**
 - [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Romania)](https://haszno.com/hu/allasok/kulso/405802) – Romania · remote · **71**
 
@@ -2117,6 +2125,12 @@ Haszno Score: **50**/100
 - [REPREZENTANT VANZARI](https://haszno.com/hu/allasok/kulso/618561) – Constanța · **50**
 - [REPREZENTANT VANZARI](https://haszno.com/hu/allasok/kulso/618560) – Timișoara · **50**
 
+## Inetum (1)
+
+Haszno Score: **70**/100
+
+- [Cobol Developer with French](https://haszno.com/hu/allasok/kulso/460593) – Romania · **70**
+
 ## Infopro Digital Automotive (1)
 
 Haszno Score: **69**/100
@@ -2352,11 +2366,11 @@ Haszno Score: **77**/100
 
 ## LEONI (11)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Specialist Production Planning Production Facility (m/f/d)](https://haszno.com/hu/allasok/kulso/613388) – Arad · **72**
 - [Tehnician Mentenanță Automatizări (m/f/d)](https://haszno.com/hu/allasok/kulso/613384) – Arad · **72**
-- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **81**
+- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **83**
 - [Lead Specialist Production Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/566151) – Beiu · **72**
 - [Segment Leader (m/f/d)](https://haszno.com/hu/allasok/kulso/566150) – Arad · **72**
 - [Operator cablaje auto (m/f/d)](https://haszno.com/hu/allasok/kulso/566149) – Beiu · **74**
@@ -2364,7 +2378,7 @@ Haszno Score: **73**/100
 - [Tehnician Mentenanță (m/f/d)](https://haszno.com/hu/allasok/kulso/564353) – Beiuș · **72**
 - [Lead Specialist Operations Quality (m/f/d)](https://haszno.com/hu/allasok/kulso/564349) – Arad · **72**
 - [Specialist Technical Maintenance Production Facility](https://haszno.com/hu/allasok/kulso/564348) – Arad · **72**
-- [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **76**
+- [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **78**
 
 ## Leroy Merlin Romania (4)
 
@@ -2920,6 +2934,12 @@ Haszno Score: **77**/100
 
 - [Technical Support/ Field Service Specialist](https://haszno.com/hu/allasok/kulso/608763) – Bistrița (Bistrița-Năsăud) · **77**
 
+## NTT DATA (1)
+
+Haszno Score: **70**/100
+
+- [Service Desk Agent with German (part-time, remote) (Bucuresti, B, RO)](https://haszno.com/hu/allasok/kulso/456397) – Romania · **70**
+
 ## NX CARGO-PARTNER ROMANIA S.R.L. (1)
 
 Haszno Score: **71**/100
@@ -3222,6 +3242,12 @@ Haszno Score: **77**/100
 
 - [BUSINESS DEVELOPMENT SPECIALIST](https://haszno.com/hu/allasok/kulso/612451) – București · **77**
 
+## QUICK BITE EXPRESS S.R.L. (1)
+
+Haszno Score: **65**/100
+
+- [Curier livrare mâncare – scuter și telefon asigurate](https://haszno.com/hu/allasok/kulso/654916) – Cluj-Napoca · **65** · 🆕
+
 ## QUICK SMART CONSTRUCT S.R.L. (1)
 
 Haszno Score: **69**/100
@@ -3336,11 +3362,11 @@ Haszno Score: **72**/100
 
 ## Retele Electrice (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Inginer Mentenanță Specializată - București](https://haszno.com/hu/allasok/kulso/621828) – București · **67**
-- [Electrician Înaltă Tensiune - Arad](https://haszno.com/hu/allasok/kulso/548059) – Arad · **72**
-- [Electrician Înaltă Tensiune - Tulcea](https://haszno.com/hu/allasok/kulso/548058) – Tulcea · **72**
+- [Electrician Înaltă Tensiune - Arad](https://haszno.com/hu/allasok/kulso/548059) – Arad · **70**
+- [Electrician Înaltă Tensiune - Tulcea](https://haszno.com/hu/allasok/kulso/548058) – Tulcea · **70**
 
 ## RINA Hotels (1)
 
@@ -4130,7 +4156,7 @@ Haszno Score: **78**/100
 - [Export Sales Manager – EMEA](https://haszno.com/hu/allasok/kulso/616389) – București · **77**
 - [Project Manager - Energy](https://haszno.com/hu/allasok/kulso/613986) – București · **84**
 - [Inginer ofertare piese schimb](https://haszno.com/hu/allasok/kulso/613908) – Cluj-Napoca · **80**
-- [Mecanic Întreținere Utilaje Industriale](https://haszno.com/hu/allasok/kulso/548060) – București · **82**
+- [Mecanic Întreținere Utilaje Industriale](https://haszno.com/hu/allasok/kulso/548060) – București · **80**
 
 ## U.S. Embassy Bucharest (1)
 
@@ -4386,26 +4412,26 @@ Haszno Score: **74**/100
 
 ## Zentiva (21)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Master Data Specialist](https://haszno.com/hu/allasok/kulso/555800) – București · **74**
-- [Quality Assurance Operations Manager](https://haszno.com/hu/allasok/kulso/555799) – București · **76**
-- [Supply Planner](https://haszno.com/hu/allasok/kulso/555798) – București · **76**
-- [SPECIALIST LOGISTICA](https://haszno.com/hu/allasok/kulso/555797) – București · **62**
-- [Pharma Production Operator](https://haszno.com/hu/allasok/kulso/555231) – București · **72**
-- [Validation Specialist](https://haszno.com/hu/allasok/kulso/555230) – București · **74**
-- [Mecanic Intretinere Tehnica](https://haszno.com/hu/allasok/kulso/555229) – București · **74**
-- [Portfolio Project Manager](https://haszno.com/hu/allasok/kulso/555228) – București · **78**
-- [Pharma Warehouse Operator](https://haszno.com/hu/allasok/kulso/555227) – București · **74**
-- [Shop Floor Planner &amp; SAP Specialist](https://haszno.com/hu/allasok/kulso/555226) – București · **74**
-- [EHS Coordinator](https://haszno.com/hu/allasok/kulso/555225) – București · **74**
-- [Market Analyst – B2B Organization](https://haszno.com/hu/allasok/kulso/555224) – București · **76**
-- [Quality Documentation Specialist](https://haszno.com/hu/allasok/kulso/555223) – București · **74**
-- [Financial Controller](https://haszno.com/hu/allasok/kulso/555218) – București · **74**
-- [Packaging Program Manager (PPWR Compliance &amp; Transformation)](https://haszno.com/hu/allasok/kulso/554749) – București · **78**
-- [Specialist Asigurarea Calității](https://haszno.com/hu/allasok/kulso/554748) – București · **74**
-- [Electromechanic](https://haszno.com/hu/allasok/kulso/554747) – București · **74**
-- [Manager Microbiologie](https://haszno.com/hu/allasok/kulso/554746) – București · **64**
-- [Qualified Person](https://haszno.com/hu/allasok/kulso/554745) – București · **76**
-- [SAP Dispatcher](https://haszno.com/hu/allasok/kulso/546673) – București · **76**
-- [Quality Control Specialist](https://haszno.com/hu/allasok/kulso/546672) – București · **74**
+- [Master Data Specialist](https://haszno.com/hu/allasok/kulso/555800) – București · **72**
+- [Quality Assurance Operations Manager](https://haszno.com/hu/allasok/kulso/555799) – București · **74**
+- [Supply Planner](https://haszno.com/hu/allasok/kulso/555798) – București · **74**
+- [SPECIALIST LOGISTICA](https://haszno.com/hu/allasok/kulso/555797) – București · **60**
+- [Pharma Production Operator](https://haszno.com/hu/allasok/kulso/555231) – București · **70**
+- [Validation Specialist](https://haszno.com/hu/allasok/kulso/555230) – București · **72**
+- [Mecanic Intretinere Tehnica](https://haszno.com/hu/allasok/kulso/555229) – București · **72**
+- [Portfolio Project Manager](https://haszno.com/hu/allasok/kulso/555228) – București · **76**
+- [Pharma Warehouse Operator](https://haszno.com/hu/allasok/kulso/555227) – București · **72**
+- [Shop Floor Planner &amp; SAP Specialist](https://haszno.com/hu/allasok/kulso/555226) – București · **72**
+- [EHS Coordinator](https://haszno.com/hu/allasok/kulso/555225) – București · **72**
+- [Market Analyst – B2B Organization](https://haszno.com/hu/allasok/kulso/555224) – București · **74**
+- [Quality Documentation Specialist](https://haszno.com/hu/allasok/kulso/555223) – București · **72**
+- [Financial Controller](https://haszno.com/hu/allasok/kulso/555218) – București · **72**
+- [Packaging Program Manager (PPWR Compliance &amp; Transformation)](https://haszno.com/hu/allasok/kulso/554749) – București · **76**
+- [Specialist Asigurarea Calității](https://haszno.com/hu/allasok/kulso/554748) – București · **72**
+- [Electromechanic](https://haszno.com/hu/allasok/kulso/554747) – București · **72**
+- [Manager Microbiologie](https://haszno.com/hu/allasok/kulso/554746) – București · **62**
+- [Qualified Person](https://haszno.com/hu/allasok/kulso/554745) – București · **74**
+- [SAP Dispatcher](https://haszno.com/hu/allasok/kulso/546673) – București · **74**
+- [Quality Control Specialist](https://haszno.com/hu/allasok/kulso/546672) – București · **72**

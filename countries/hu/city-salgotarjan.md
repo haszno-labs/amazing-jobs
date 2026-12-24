@@ -30,9 +30,9 @@ Haszno Score: **81**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Salgótarján · **83**
+- [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Salgótarján · **80**
 
 ## Meh Zrt. (1)
 
@@ -54,9 +54,9 @@ Haszno Score: **78**/100
 
 ## Orszagos Rendor Fokapitanysag (1)
 
-Haszno Score: **73**/100
+Haszno Score: **67**/100
 
-- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **73**
+- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **67**
 
 ## Pepco Hungary Kft. (3)
 

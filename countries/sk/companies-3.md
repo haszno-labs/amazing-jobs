@@ -1756,9 +1756,9 @@ Haszno Score: **66**/100
 
 ## Mondelēz International (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **71**
+- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **73**
 
 ## Mondi SCP, a.s. (2)
 
@@ -3265,9 +3265,9 @@ Haszno Score: **62**/100
 
 ## Oniverse (1)
 
-Haszno Score: **56**/100
+Haszno Score: **64**/100
 
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **56**
+- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **64**
 
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 
@@ -3987,6 +3987,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Regionálny manažér/manažérka predaja región Liptov, Spiš, Gemer, Šariš, Zemplín](https://haszno.com/hu/allasok/kulso/585122) – Žilinský kraj, Prešovský kraj, Košický kraj · **70**
+
+## Perle (1)
+
+Haszno Score: **65**/100
+
+- [Expert Audio Transcriber, Slovak](https://haszno.com/hu/allasok/kulso/460495) – Slovakia · **65**
 
 ## PERLIČKA TN s.r.o. (1)
 
@@ -6491,9 +6497,9 @@ Haszno Score: **77**/100
 
 ## SAP (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **80**
+- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **82**
 
 ## SAPIENTIA, s.r.o. (2)
 
@@ -6757,9 +6763,3 @@ Haszno Score: **71**/100
 
 - [HR koordinátor pre zariadenia sociálnych služieb Senevida (m/ž)](https://haszno.com/hu/allasok/kulso/579407) – Hodská, Galanta · **69**
 - [Zdravotná sestra (m/ž) v Galante – bez nočných zmien](https://haszno.com/hu/allasok/kulso/556581) – Galanta · **72**
-
-## Senior centrum BB, n. o. (1)
-
-Haszno Score: **64**/100
-
-- [Sociálny pracovník, inštruktor sociálnej rehabilitácie](https://haszno.com/hu/allasok/kulso/592337) – Banská Bystrica · **64**

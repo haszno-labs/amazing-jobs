@@ -1,13 +1,12 @@
 # Switzerland – Svájc
 
-222 open jobs · 27 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+227 open jobs · 31 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Universit T – Bern · **70** · 🆕
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Workiva – Switzerland · **75** · 🆕
 
 ## ABB (20)
 
@@ -54,6 +53,13 @@ Haszno Score: **79**/100
 - [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 
+## Bundesamt für Bauten und Logistik BBL (2)
+
+Haszno Score: **68**/100
+
+- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/456306) – Switzerland · **68**
+- [ICT-System-Ingenieur/-in Expert (819) (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/452190) – Switzerland · **68**
+
 ## Cloudflare (1)
 
 Haszno Score: **68**/100
@@ -73,6 +79,12 @@ Haszno Score: **75**/100
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/576857) – Schweiz · **75**
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **75**
 
+## Expleo Technology (1)
+
+Haszno Score: **65**/100
+
+- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/507695) – Switzerland · **65**
+
 ## FOXJOBS AG (1)
 
 Haszno Score: **74**/100
@@ -91,11 +103,23 @@ Haszno Score: **82**/100
 
 - [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Switzerland · remote · **82**
 
+## Keller Executive Search (1)
+
+Haszno Score: **68**/100
+
+- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/443903) – Switzerland · **68**
+
 ## Keyrock (1)
 
 Haszno Score: **76**/100
 
 - [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
+
+## Nemensis AG (1)
+
+Haszno Score: **65**/100
+
+- [Process Engineer Cleaning Validation](https://haszno.com/hu/allasok/kulso/450644) – Switzerland · **65**
 
 ## Nestlé (33)
 
@@ -357,7 +381,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **75** · 🆕
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **75**
 
 ## yellowshark AG (2)
 

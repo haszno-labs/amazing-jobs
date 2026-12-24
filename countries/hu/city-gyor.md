@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Asmpt Magyarország Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/129070) – Győr · **66**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/129070) – Győr · **69**
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -81,9 +81,9 @@ Haszno Score: **75**/100
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **79**
+- [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **81**
 
 ## Eto Futball Kft. (1)
 
@@ -196,10 +196,10 @@ Haszno Score: **80**/100
 
 ## Mateco Hungary Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **74**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **76**
 
 ## Matusz Vad Zrt. (3)
 

@@ -38,9 +38,9 @@ Haszno Score: **78**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **83**
+- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **81**
 
 ## Kfc (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **75**/100
 
 ## Kometa Zrt. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **66**
+- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **69**
 
 ## Koto Autohaz Kft. (1)
 
@@ -105,9 +105,9 @@ Haszno Score: **73**/100
 
 ## Szigeti Co Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **71**
+- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **73**
 
 ## Vem Metal Kft. (1)
 

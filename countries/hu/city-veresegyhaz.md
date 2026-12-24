@@ -11,9 +11,9 @@
 
 ## Butter Layers Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **66**
+- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **69**
 
 ## Ge Vernova Hungary Kft. (3)
 

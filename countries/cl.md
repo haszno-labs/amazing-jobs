@@ -1,6 +1,6 @@
 # Chile
 
-11 open jobs · 7 companies · Haszno Score 72/100
+12 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,6 +29,12 @@ Haszno Score: **72**/100
 Haszno Score: **61**/100
 
 - [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **61**
+
+## Getaway Travel Agency (1)
+
+Haszno Score: **70**/100
+
+- [Representante Agente de Viajes](https://haszno.com/hu/allasok/kulso/460659) – Chile · **70**
 
 ## Mindrift (3)
 

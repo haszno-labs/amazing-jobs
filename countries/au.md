@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-56 open jobs · 42 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+64 open jobs · 49 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,6 +71,12 @@ Haszno Score: **73**/100
 
 - [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **73**
 
+## Capgemini Technology Services (1)
+
+Haszno Score: **70**/100
+
+- [Senior Forward Deployed Engineer (Sydney, AU)](https://haszno.com/hu/allasok/kulso/452101) – Australia · **70**
+
 ## Chrysos Corporation (1)
 
 Haszno Score: **63**/100
@@ -82,6 +88,18 @@ Haszno Score: **63**/100
 Haszno Score: **73**/100
 
 - [Strategic Solutions Engineer](https://haszno.com/hu/allasok/kulso/435414) – Australia · remote · **73**
+
+## CMAC Group UK Limited (1)
+
+Haszno Score: **73**/100
+
+- [Strategic Partnerships Manager](https://haszno.com/hu/allasok/kulso/464700) – Australia · **73**
+
+## Cognizant (1)
+
+Haszno Score: **70**/100
+
+- [Adoption and Experience Senior Principal Consultant](https://haszno.com/hu/allasok/kulso/439669) – Australia · **70**
 
 ## Collibra (2)
 
@@ -119,9 +137,15 @@ Haszno Score: **75**/100
 
 ## EXL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **75**
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **77**
+
+## Expo Centric (1)
+
+Haszno Score: **65**/100
+
+- [AU HR and Payroll Admin (Xero) WFH](https://haszno.com/hu/allasok/kulso/456328) – Australia · **65**
 
 ## ExtraHop (1)
 
@@ -135,12 +159,25 @@ Haszno Score: **73**/100
 
 - [Solutions Consultant, APAC](https://haszno.com/hu/allasok/kulso/427198) – Australia · remote · **73**
 
-## GitLab (3)
+## GAMURS Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **65**/100
+
+- [Hefty (WoW Forever) – Content Creator](https://haszno.com/hu/allasok/kulso/464659) – Australia · **65**
+
+## Getaway Travel Agency (1)
+
+Haszno Score: **70**/100
+
+- [Travel Coordinator Work From Anywhere](https://haszno.com/hu/allasok/kulso/460642) – Australia · **70**
+
+## GitLab (4)
+
+Haszno Score: **78**/100
 
 - [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **81**
 - [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **83**
+- [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/456410) – Australia · **73**
 - [Senior Solutions Architect (Australia)](https://haszno.com/hu/allasok/kulso/439103) – Australia · remote · **76**
 
 ## Humanforce (1)
@@ -261,6 +298,12 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **78** · 🆕
+
+## The HR Ally (1)
+
+Haszno Score: **65**/100
+
+- [Salesforce Solution Architect (BAU &amp; Enhancements)](https://haszno.com/hu/allasok/kulso/456267) – Australia · **65**
 
 ## UpGuard (2)
 

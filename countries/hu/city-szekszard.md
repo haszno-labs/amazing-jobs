@@ -66,10 +66,10 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **83**
-- [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **78**
+- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **80**
+- [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **75**
 
 ## Mikro Roll Kft. (1)
 
@@ -110,6 +110,6 @@ Haszno Score: **85**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **81**/100
 
-- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **73**
+- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **81**

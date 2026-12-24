@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T09:11:32.259Z</updated>
+  <updated>2026-12-24T10:53:22.670Z</updated>
   <entry>
     <title>Associate Director, Program Management – R/GA</title>
     <id>https://haszno.com/hu/allasok/kulso/652069</id>
@@ -211,8 +211,8 @@
     <id>https://haszno.com/hu/allasok/kulso/537547</id>
     <link href="https://haszno.com/hu/allasok/kulso/537547"/>
     <published>2026-12-20T09:15:46.000Z</published>
-    <updated>2026-12-22T13:11:50.447Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
+    <updated>2026-12-24T10:53:22.670Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>Senior Software Engineer – R/GA</title>
@@ -303,12 +303,60 @@
     <summary>Haszno Score 63/100</summary>
   </entry>
   <entry>
+    <title>Marketing Program Manager – Trafilea</title>
+    <id>https://haszno.com/hu/allasok/kulso/460628</id>
+    <link href="https://haszno.com/hu/allasok/kulso/460628"/>
+    <published>2026-12-15T16:47:19.000Z</published>
+    <updated>2026-12-15T16:47:19.000Z</updated>
+    <summary>Argentina · Haszno Score 68/100</summary>
+  </entry>
+  <entry>
     <title>The Mobile First Company - Senior/Staff Mobile Engineer – Silver.dev</title>
     <id>https://haszno.com/hu/allasok/kulso/460066</id>
     <link href="https://haszno.com/hu/allasok/kulso/460066"/>
     <published>2026-12-15T13:42:15.000Z</published>
     <updated>2026-12-22T14:12:01.919Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Partners Success Manager – Humand</title>
+    <id>https://haszno.com/hu/allasok/kulso/447945</id>
+    <link href="https://haszno.com/hu/allasok/kulso/447945"/>
+    <published>2026-12-14T22:02:42.000Z</published>
+    <updated>2026-12-14T22:02:42.000Z</updated>
+    <summary>Argentina · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Sr. Talent Acquisition – Humand</title>
+    <id>https://haszno.com/hu/allasok/kulso/447998</id>
+    <link href="https://haszno.com/hu/allasok/kulso/447998"/>
+    <published>2026-12-14T21:15:21.000Z</published>
+    <updated>2026-12-14T21:15:21.000Z</updated>
+    <summary>Argentina · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Executive Assistant - Part Time - Remote – WallStreetQuants</title>
+    <id>https://haszno.com/hu/allasok/kulso/448001</id>
+    <link href="https://haszno.com/hu/allasok/kulso/448001"/>
+    <published>2026-12-14T21:13:48.000Z</published>
+    <updated>2026-12-14T21:13:48.000Z</updated>
+    <summary>Argentina · Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>Data Engineer Senior dl – Mutt Data</title>
+    <id>https://haszno.com/hu/allasok/kulso/443939</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443939"/>
+    <published>2026-12-14T16:43:55.000Z</published>
+    <updated>2026-12-14T16:43:55.000Z</updated>
+    <summary>Argentina · Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Data Engineer Lead dl – Mutt Data</title>
+    <id>https://haszno.com/hu/allasok/kulso/443984</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443984"/>
+    <published>2026-12-14T16:43:49.000Z</published>
+    <updated>2026-12-14T16:43:49.000Z</updated>
+    <summary>Argentina · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Senior Product Manager, Ad Tech – Newsweek</title>
@@ -357,13 +405,5 @@
     <published>2026-12-06T12:27:14.000Z</published>
     <updated>2026-12-06T12:27:14.000Z</updated>
     <summary>Argentina · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Ads Quality Rater - Spanish (Argentina) – Welocalize</title>
-    <id>https://haszno.com/hu/allasok/kulso/79671</id>
-    <link href="https://haszno.com/hu/allasok/kulso/79671"/>
-    <published>2026-11-19T19:30:32.000Z</published>
-    <updated>2026-11-19T19:30:32.000Z</updated>
-    <summary>remote · Haszno Score 56/100</summary>
   </entry>
 </feed>

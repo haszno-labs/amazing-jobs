@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-14 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+16 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,6 +42,12 @@ Haszno Score: **78**/100
 
 - [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **78**
 
+## Lever (1)
+
+Haszno Score: **68**/100
+
+- [Work From Home to Promote Sustainable Food (Thailand)](https://haszno.com/hu/allasok/kulso/443974) – Thailand · **68**
+
 ## Osotspa (1)
 
 Haszno Score: **73**/100
@@ -59,6 +65,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **70**
+
+## RWS Group (1)
+
+Haszno Score: **70**/100
+
+- [AI Data Specialist - Thai](https://haszno.com/hu/allasok/kulso/460592) – Thailand · **70**
 
 ## Strada Inc. (1)
 

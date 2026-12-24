@@ -1,12 +1,18 @@
 # Indonesia – Indonézia
 
-13 open jobs · 11 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+16 open jobs · 14 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Lifted (an Upwork Company) – Indonesia · **80** · 🆕
+
+## Alpha Iota BPO (1)
+
+Haszno Score: **65**/100
+
+- [Indonesia marketing executive/junior media buyer](https://haszno.com/hu/allasok/kulso/464687) – Indonesia · **65**
 
 ## Bjak (2)
 
@@ -45,6 +51,12 @@ Haszno Score: **80**/100
 
 - [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80** · 🆕
 
+## PT Otto Menara Globalindo (1)
+
+Haszno Score: **65**/100
+
+- [Sales Executive (Palembang)](https://haszno.com/hu/allasok/kulso/439557) – Indonesia · **65**
+
 ## PT.Bina Kompetisi Indonesia (1)
 
 Haszno Score: **70**/100
@@ -75,3 +87,9 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **81**
+
+## World Animal Protection (1)
+
+Haszno Score: **65**/100
+
+- [Project Administrator (Investing in Others)](https://haszno.com/hu/allasok/kulso/464682) – Indonesia · **65**

@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
 
+## Senior centrum BB, n. o. (1)
+
+Haszno Score: **64**/100
+
+- [Sociálny pracovník, inštruktor sociálnej rehabilitácie](https://haszno.com/hu/allasok/kulso/592337) – Banská Bystrica · **64**
+
 ## SENIOR CLUB STRIEBORNICA (1)
 
 Haszno Score: **64**/100
@@ -4500,12 +4506,6 @@ Haszno Score: **66**/100
 
 - [Architekt/ka, urbanista/ka](https://haszno.com/hu/allasok/kulso/585373) – Námestie Svetozára Hurbana Vajanského, Martin · **66**
 
-## UVECTO d.o.o. (1)
-
-Haszno Score: **62**/100
-
-- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **62**
-
 ## V + V JASNÁ, s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -5504,12 +5504,13 @@ Haszno Score: **72**/100
 
 - [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **72**
 
-## Welo Global (3)
+## Welo Global (4)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
+- [Generative AI Analyst \| Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/444007) – Slovakia · **68**
 - [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
 
 ## WERCHEM, spol. s r.o. (2)

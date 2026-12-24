@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,669 open jobs
+1,658 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2103,15 +2103,6 @@
 
 - [Svářeč 135 – až 320 Kč/hod. čistého + Náborový bonus 15.000 kč + ubytování!](https://haszno.com/hu/allasok/kulso/579325) – P&amp;P Construction s.r.o. – Plzeň · **77**
 
-## Plzeň - město (6)
-
-- [Senior specialista plánování logistiky a kapacit \| NJ \| 50% home office](https://haszno.com/hu/allasok/kulso/547294) – ADECCO spol.s r.o. – Plzeň - město · **74**
-- [Technik kontroly (m/ž) \| až 50 000 Kč \| zaškolení \| v dosahu MHD](https://haszno.com/hu/allasok/kulso/545772) – HOFMANN WIZARD s.r.o. – Plzeň - město · **79**
-- [Apretér - brusič](https://haszno.com/hu/allasok/kulso/546356) – HOFMANN WIZARD s.r.o. – Plzeň - město · **77**
-- [Technicko-obchodní poradce](https://haszno.com/hu/allasok/kulso/546526) – HOFMANN WIZARD s.r.o. – Plzeň - město · **81**
-- [Servisní technik (M/Ž)](https://haszno.com/hu/allasok/kulso/546525) – HOFMANN WIZARD s.r.o. – Plzeň - město · **77**
-- [Strategický nákupčí (M/Ž)](https://haszno.com/hu/allasok/kulso/546521) – HOFMANN WIZARD s.r.o. – Plzeň - město · **79**
-
 ## Pobedim (1)
 
 - [Predavačka potravín](https://haszno.com/hu/allasok/kulso/578327) – Jozef Žitňanský - ŽJ auto a pneuservis – Pobedim 434, Pobedim · **62**
@@ -2520,12 +2511,6 @@
 - [Logistický inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/594825) – POLYTEC Composites Slovakia s.r.o. – POLYTEC COMPOSITES Slovakia s.r.o., Veľkoúľanská, Sládkovičovo · **73**
 - [Zubný lekár/ zubná lekárka](https://haszno.com/hu/allasok/kulso/609235) – ASCENDENS s. r. o. – J. Dalloša 1354/30, Sládkovičovo · **62**
 
-## Slatina (3)
-
-- [Pracovník kovovýroby – moderní technologie, klimatizovaná hala](https://haszno.com/hu/allasok/kulso/548964) – ADECCO spol.s r.o. – Tuřanka 1460, Slatina · **71**
-- [Montážní dělník – čistá práce, moderní hala, výborná dopravní dostupnost](https://haszno.com/hu/allasok/kulso/549581) – ADECCO spol.s r.o. – Tuřanka 1460, Slatina · **67**
-- [Operátor přípravy pro výrobu - dotované závodní stravování, bonus po zaučení 15 000 Kč](https://haszno.com/hu/allasok/kulso/549580) – ADECCO spol.s r.o. – Tuřanka 1460, Slatina · **67**
-
 ## Slatina (Olt) (1)
 
 - [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – ADECCO RESURSE UMANE SRL – Slatina (Olt) · **84**
@@ -2813,10 +2798,6 @@
 
 - [Obsluha do gastro stredísk vo Vrátnej doline](https://haszno.com/hu/allasok/kulso/585326) – OMNITRADE, a.s. – Vrátna, Terchová-Vrátna · **74**
 - [Kuchár/kuchárka - horský hotel, Vrátna Dolina](https://haszno.com/hu/allasok/kulso/588117) – Vrátna Dolina, s.r.o. – Terchová-Vrátna · **72**
-
-## Teren (1)
-
-- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – UVECTO d.o.o. – Komenda, Teren · **62**
 
 ## Tešedíkovo (2)
 
@@ -3274,10 +3255,6 @@
 ## Východná (1)
 
 - [Asistent/ka farmárskeho obchodu a návštevníckeho centra](https://haszno.com/hu/allasok/kulso/576761) – Tatra Forest Slovakia, s.r.o. – Obchod Humno Farma Východná, Východná · **72**
-
-## Východní (1)
-
-- [Podlahový technik - Česko a Evropa (50 000 - 65 000 Kč)](https://haszno.com/hu/allasok/kulso/545569) – HOFMANN WIZARD s.r.o. – Východní, Praha 6 · **82**
 
 ## Vyhne (2)
 

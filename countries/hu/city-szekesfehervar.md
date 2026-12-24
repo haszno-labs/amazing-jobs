@@ -34,15 +34,15 @@ Haszno Score: **78**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **76**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
 
 ## Axial Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **83**
+- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **81**
 
 ## Beck And Partners Kft. (1)
 
@@ -165,9 +165,9 @@ Haszno Score: **84**/100
 
 ## Magyar Kiraly Management Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/129049) – Székesfehérvár · **66**
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/129049) – Székesfehérvár · **69**
 
 ## Magyar Posta Zrt. (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88**
+- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **85**
 
 ## Medicare Zrt. (2)
 
@@ -268,9 +268,9 @@ Haszno Score: **80**/100
 
 ## Spektrum (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **86**
+- [CIS Technician, GIU Baseline Stabilisation](https://haszno.com/hu/allasok/kulso/585407) – Székesfehérvár, Hungary · **84**
 
 ## Stx Horseboxes Kft. (1)
 

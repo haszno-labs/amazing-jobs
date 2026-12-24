@@ -1,16 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,485 open jobs · 2,077 companies · Haszno Score 73/100
+4,482 open jobs · 2,076 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## Mestský úrad Veľký Šariš (1)
-
-Haszno Score: **69**/100
-
-- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **69**
 
 ## METICON, a.s. (1)
 

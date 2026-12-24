@@ -1,19 +1,18 @@
 # Ukraine – Ukrajna
 
-21 open jobs · 17 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+23 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – OSW Group – Ukraine · **73** · 🆕
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Sigma Software – Ukraine · **75** · 🆕
 
 ## Binance (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **84**
+- [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **82**
 - [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **73**
 
 ## Boosta (2)
@@ -35,11 +34,12 @@ Haszno Score: **70**/100
 
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **70**
 
-## CommIT (1)
+## CommIT (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **77**
+- [Senior Database Administrator (PostgreSQL and MySQL Focus)](https://haszno.com/hu/allasok/kulso/439674) – Ukraine · **70**
 
 ## Description Ciklum (1)
 
@@ -78,6 +78,12 @@ Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **77**
 
+## Mint Group (1)
+
+Haszno Score: **68**/100
+
+- [Search Engine Optimization (SEO) Specialist](https://haszno.com/hu/allasok/kulso/464595) – Ukraine · **68**
+
 ## Nextiva (2)
 
 Haszno Score: **77**/100
@@ -101,7 +107,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **75** · 🆕
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **75**
 
 ## Solidgate (1)
 

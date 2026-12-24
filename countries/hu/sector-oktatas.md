@@ -76,9 +76,9 @@ Haszno Score: **76**/100
 
 ## Ceglédi Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **67**
+- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **64**
 
 ## Cloudbeds (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **80**/100
 
 ## DATAPAO (1)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **91**
+- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **89**
 
 ## Debreceni Nemzetkozi Iskola (1)
 
@@ -214,9 +214,9 @@ Haszno Score: **73**/100
 
 ## Kecskemeti Szakkepzesi Centrum (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **76**
+- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **73**
 
 ## Közép-Pesti Tankerületi Központ (2)
 
@@ -351,9 +351,9 @@ Haszno Score: **73**/100
 
 ## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **72**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **67**
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 

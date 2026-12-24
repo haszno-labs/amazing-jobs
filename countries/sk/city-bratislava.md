@@ -3983,9 +3983,9 @@ Haszno Score: **66**/100
 
 ## Mondelēz International (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **71**
+- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **73**
 
 ## Monilogi s.r.o. (1)
 
@@ -4396,9 +4396,9 @@ Haszno Score: **79**/100
 
 ## Oniverse (1)
 
-Haszno Score: **56**/100
+Haszno Score: **64**/100
 
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **56**
+- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **64**
 
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 
@@ -5249,9 +5249,9 @@ Haszno Score: **77**/100
 
 ## SAP (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **80**
+- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **82**
 
 ## SAPIENTIA, s.r.o. (2)
 

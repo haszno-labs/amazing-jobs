@@ -536,9 +536,9 @@ Haszno Score: **64**/100
 
 ## Mondelēz International (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **71**
+- [Taste The Future - Graduate Program in Finance (m/f/x)](https://haszno.com/hu/allasok/kulso/581943) – Bratislava · **73**
 
 ## Moxymind s. r. o. (1)
 

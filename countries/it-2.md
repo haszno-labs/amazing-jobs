@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,110 open jobs · 1,072 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+4,153 open jobs · 1,083 companies · Haszno Score 67/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -642,6 +642,13 @@ Haszno Score: **60**/100
 Haszno Score: **69**/100
 
 - [operaio magazziniere in giornata (m,f,nb)](https://haszno.com/hu/allasok/kulso/616504) – provincia di Vicenza · **69**
+
+## Randstad Filiale di Montecchio Permanent (2)
+
+Haszno Score: **62**/100
+
+- [PROGRAMMATORE/ ATTREZZISTA CNC](https://haszno.com/hu/allasok/kulso/654866) – provincia di Vicenza · **62** · 🆕
+- [TECNICO SERVICE TRASFERTISTA](https://haszno.com/hu/allasok/kulso/654865) – provincia di Vicenza · **62** · 🆕
 
 ## Randstad Filiale di Monza (10)
 
@@ -1929,10 +1936,11 @@ Haszno Score: **70**/100
 - [Addetto/a al magazzino e picking](https://haszno.com/hu/allasok/kulso/546412) – Nogarole Rocca (VR) · **70**
 - [Operaio/a alimentare](https://haszno.com/hu/allasok/kulso/546411) – Nogarole Rocca (VR) · **70**
 
-## Staff S.p.A. Filiale GDO (3)
+## Staff S.p.A. Filiale GDO (4)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
+- [ADDETTO/A REPARTO MACELLERIA GDO](https://haszno.com/hu/allasok/kulso/654855) – Omegna (VB) · **62** · 🆕
 - [ADDETTO/A BANCO GASTRONOMIA](https://haszno.com/hu/allasok/kulso/620266) – Capriate San Gervasio (BG) · **62**
 - [ADDETTO/A AL BANCO MACELLERIA](https://haszno.com/hu/allasok/kulso/620265) – Treviglio (BG) · **62**
 - [ADDETTO/A MACELLERIA](https://haszno.com/hu/allasok/kulso/620244) – Bedizzole (BS) · **60**
@@ -2623,11 +2631,12 @@ Haszno Score: **61**/100
 - [ADDETTI ALLA FORATURA E LAVORAZIONE MANUALE METALLI](https://haszno.com/hu/allasok/kulso/547045) – Lusigliè (TO) · **60**
 - [IMPIEGATO/A LOGISTICO CON LINGUA INGLESE](https://haszno.com/hu/allasok/kulso/545830) – Lusigliè (TO) · **62**
 
-## Sysdig (1)
+## Sysdig (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **77**
+- [Senior Software Engineer (Monitor Ingestion team)](https://haszno.com/hu/allasok/kulso/443904) – Italy · **70**
 
 ## TECHNOALPIN EAST EUROPE, s.r.o. (1)
 

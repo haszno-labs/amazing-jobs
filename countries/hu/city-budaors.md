@@ -1,11 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 29 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+52 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Tesco Global Zrt. – Budaörs · remote · **85** · 🆕
 
 ## Adecco Kft. (1)
@@ -71,6 +72,12 @@ Haszno Score: **70**/100
 - [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **70**
 - [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **70**
 
+## Kontron Hungary (1)
+
+Haszno Score: **77**/100
+
+- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **77** · 🆕
+
 ## Lagermax Autotranszport Kft. (1)
 
 Haszno Score: **73**/100
@@ -112,9 +119,9 @@ Haszno Score: **88**/100
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **85**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **83**
 
 ## Metro Kereskedelmi Kft. (2)
 
@@ -152,9 +159,9 @@ Haszno Score: **73**/100
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **76**
+- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **73**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -182,11 +189,11 @@ Haszno Score: **78**/100
 
 ## UPS (3)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **78**
-- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **66**
+- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **70**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **68**
 
 ## Veolia (4)
 

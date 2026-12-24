@@ -1,10 +1,48 @@
 # Czechia – Csehország
 
-7,589 open jobs · 4,435 companies · Haszno Score 67/100 · 🆕 9 new in 24 h
+7,601 open jobs · 4,437 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Ihro Transport &amp; Logistik s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
+- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
+
+## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
+
+Haszno Score: **50**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**
+
+## Ildrit Bajrami (1)
+
+Haszno Score: **54**/100
+
+- [pracovník/pracovnice pro přípravu rychlého občerstvení](https://haszno.com/hu/allasok/kulso/561046) – Hodonín · **54**
+
+## ILGO Trade s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559092) – Olomouc · **76**
+- [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559091) – Olomouc · **76**
+
+## iLikeToMoveit s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Stěhováci – manipulační pracovníci](https://haszno.com/hu/allasok/kulso/564076) – Praha · **64**
+
+## ILOVSKA - COMPANY s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [\* Pomocní pracovníci ve výrobě](https://haszno.com/hu/allasok/kulso/561929) – Děčín · **68**
 
 ## IMAL PRAHA s.r.o. (2)
 
@@ -6071,6 +6109,12 @@ Haszno Score: **65**/100
 
 - [montážní dělník při stavbě dětských hřišť](https://haszno.com/hu/allasok/kulso/563629) – Turnov · **65**
 
+## Mirantis (1)
+
+Haszno Score: **73**/100
+
+- [Senior Kubernetes Software Engineer](https://haszno.com/hu/allasok/kulso/447986) – Czechia · **73**
+
 ## MIREA denní stacionář, o.p.s. (1)
 
 Haszno Score: **58**/100
@@ -10350,41 +10394,3 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **75**
-
-## Red Hat Czech s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**
-
-## REDAL AKTIV CZ s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **62**
-
-## ReDIam, s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Praktická sestra nebo Všeobecná sestra](https://haszno.com/hu/allasok/kulso/562542) – Havířov · **65**
-
-## REDTRANS CZ s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dispečer mezinárodní dopravy -Spediter (m/ž)](https://haszno.com/hu/allasok/kulso/560834) – Teplice · **62**
-
-## Refael Taragan Chech Republic s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Kuchaři (kromě šéfkuchařů), pomocní kuchaři](https://haszno.com/hu/allasok/kulso/563139) – Praha · **65**
-- [Provozní manažer / Operations Manager – VIP Catering &amp; Kitchen Management - úvazek 0,5](https://haszno.com/hu/allasok/kulso/563138) – Praha · **65**
-
-## Regatta build s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/562858) – Kuřim · **65**
-- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/561649) – Kuřim · **65**

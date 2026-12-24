@@ -1,10 +1,86 @@
 # United Kingdom – Egyesült Királyság
 
-4,432 open jobs · 1,003 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+4,472 open jobs · 1,029 companies · Haszno Score 77/100 · 🆕 75 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
+
+## Rekroot (2)
+
+Haszno Score: **75**/100
+
+- [Accounts Semi Senior](https://haszno.com/hu/allasok/kulso/554560) – Solihull · **74**
+- [Accounts &amp; Audit Semi Senior](https://haszno.com/hu/allasok/kulso/554557) – Solihull · **76**
+
+## Remedy Recruitment Group (5)
+
+Haszno Score: **76**/100
+
+- [Behaviour Mentor](https://haszno.com/hu/allasok/kulso/621809) – East London · **74**
+- [Year 1 Class Teacher](https://haszno.com/hu/allasok/kulso/616251) – East London · **80**
+- [1\:1 SEMH Teaching Assistant](https://haszno.com/hu/allasok/kulso/616124) – East London · **76**
+- [SEMH Teaching Assistant](https://haszno.com/hu/allasok/kulso/614305) – East London · **78**
+- [Speech and Language Therapist](https://haszno.com/hu/allasok/kulso/565205) – East London · **74**
+
+## Rendall &amp; Rittner (2)
+
+Haszno Score: **71**/100
+
+- [Resident Service Manager](https://haszno.com/hu/allasok/kulso/613413) – London · **72**
+- [Strategic Operations Manager](https://haszno.com/hu/allasok/kulso/554976) – London · **70**
+
+## Resourcery Group (1)
+
+Haszno Score: **75**/100
+
+- [Billing Controller](https://haszno.com/hu/allasok/kulso/557317) – Liverpool · **75**
+
+## Retail Jobs UK Limited (1)
+
+Haszno Score: **79**/100
+
+- [Assistant Store Manager, Fashion Penzance](https://haszno.com/hu/allasok/kulso/613508) – Penzance · **79**
+
+## RGB Recruitment (3)
+
+Haszno Score: **71**/100
+
+- [Working Site Supervisor](https://haszno.com/hu/allasok/kulso/606238) – Okehampton · **72**
+- [Principal Civil Engineer](https://haszno.com/hu/allasok/kulso/557301) – Longbridge · **72**
+- [Principal Civil Engineer](https://haszno.com/hu/allasok/kulso/557298) – Bristol · **70**
+
+## RGH-Global (2)
+
+Haszno Score: **72**/100
+
+- [Senior IFA Administrator](https://haszno.com/hu/allasok/kulso/565957) – Chesterfield · **72**
+- [IFA Administrator](https://haszno.com/hu/allasok/kulso/565842) – Belfast · **72**
+
+## Richard Abson Group (1)
+
+Haszno Score: **69**/100
+
+- [General Sales Manager](https://haszno.com/hu/allasok/kulso/557308) – Manchester · **69**
+
+## RIGHT MATCH RECRUITMENT GROUP LIMITED (4)
+
+Haszno Score: **84**/100
+
+- [Process Operator](https://haszno.com/hu/allasok/kulso/618381) – South East London · **84**
+- [Multi-Skilled Shift Engineer](https://haszno.com/hu/allasok/kulso/618378) – Rainham · **86**
+- [Deputy Manager](https://haszno.com/hu/allasok/kulso/617421) – Canterbury · **82**
+- [Deputy Manager](https://haszno.com/hu/allasok/kulso/617353) – Ilford · **82**
+
+## Right Now Group (5)
+
+Haszno Score: **78**/100
+
+- [Airfreight Operator](https://haszno.com/hu/allasok/kulso/612984) – West Drayton · **76**
+- [Air Import Operator](https://haszno.com/hu/allasok/kulso/610993) – Feltham · **78**
+- [Time Critical Export Operator](https://haszno.com/hu/allasok/kulso/610979) – West Drayton · **78**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/554825) – Hounslow · **78**
+- [Cargo Warehouse Operative](https://haszno.com/hu/allasok/kulso/554711) – Hounslow · **78**
 
 ## Rise Technical Recruitment Limited (36)
 
@@ -415,6 +491,12 @@ Haszno Score: **73**/100
 
 - [People Manager - FTC](https://haszno.com/hu/allasok/kulso/618681) – Ascot · **73**
 
+## Silver Cloud (1)
+
+Haszno Score: **68**/100
+
+- [Commercial Growth Lead - HiBob](https://haszno.com/hu/allasok/kulso/464713) – United Kingdom · **68**
+
 ## Silveray (1)
 
 Haszno Score: **71**/100
@@ -456,9 +538,9 @@ Haszno Score: **85**/100
 
 ## Skillsoft (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Acquisition Account Executive](https://haszno.com/hu/allasok/kulso/459852) – United Kingdom · remote · **73**
+- [Acquisition Account Executive](https://haszno.com/hu/allasok/kulso/459852) – United Kingdom · remote · **71**
 
 ## Skyblue Solutions (2)
 
@@ -755,6 +837,12 @@ Haszno Score: **82**/100
 
 - [Developer Relations Engineer (London, UK)](https://haszno.com/hu/allasok/kulso/533178) – United Kingdom · remote · **82**
 
+## Support Revolution (1)
+
+Haszno Score: **65**/100
+
+- [Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/460515) – United Kingdom · **65**
+
 ## Surecall Recruitment (1)
 
 Haszno Score: **69**/100
@@ -941,9 +1029,9 @@ Haszno Score: **73**/100
 
 ## Terac (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **75**
+- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **77**
 
 ## Terry Parris Associates Ltd (1)
 
@@ -958,6 +1046,12 @@ Haszno Score: **88**/100
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **93**
 - [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **81**
+
+## Teya (1)
+
+Haszno Score: **73**/100
+
+- [Graduate Credit &amp; Strategy Analyst](https://haszno.com/hu/allasok/kulso/452248) – United Kingdom · **73**
 
 ## Thames Water Utilities Limited (21)
 
@@ -993,9 +1087,9 @@ Haszno Score: **65**/100
 
 ## The Ardonagh Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **73**
+- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **75**
 
 ## The Automobile Association (3)
 
@@ -1076,9 +1170,9 @@ Haszno Score: **69**/100
 
 ## The Gambling Commission (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Senior HR Operations Manager](https://haszno.com/hu/allasok/kulso/557672) – Birmingham · **66**
+- [Senior HR Operations Manager](https://haszno.com/hu/allasok/kulso/557672) – Birmingham · **63**
 
 ## The Graduate (2)
 
@@ -1285,12 +1379,13 @@ Haszno Score: **82**/100
 - [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **82** · 🆕
 - [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **82** · 🆕
 
-## TJX (2)
+## TJX (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
+- [Senior Finance Analyst](https://haszno.com/hu/allasok/kulso/464615) – United Kingdom · **70**
 
 ## TLTP Education (7)
 
@@ -1503,11 +1598,11 @@ Haszno Score: **77**/100
 
 ## Turner &amp; Townsend (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **74**
-- [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **74**
-- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **70**
+- [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **76**
+- [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **76**
+- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **72**
 
 ## Turning Point (8)
 
@@ -1834,9 +1929,9 @@ Haszno Score: **79**/100
 
 ## Waterworks (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Commercial Sales Consultant](https://haszno.com/hu/allasok/kulso/476568) – United Kingdom · remote · **66**
+- [Commercial Sales Consultant](https://haszno.com/hu/allasok/kulso/476568) – United Kingdom · remote · **68**
 
 ## Wax Lyrical (1)
 

@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,041 open jobs · 525 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+1,039 open jobs · 523 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,12 +45,6 @@ Haszno Score: **80**/100
 - [Junior AI Business Analyst (Bratislava or Kosice office)](https://haszno.com/hu/allasok/kulso/567087) – Bratislava · **80**
 - [Senior Business Consultant](https://haszno.com/hu/allasok/kulso/555885) – Bratislava · **82**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/555884) – Bratislava · **80**
-
-## ADECCO spol.s r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Senior specialista plánování logistiky a kapacit \| NJ \| 50% home office](https://haszno.com/hu/allasok/kulso/547294) – Plzeň - město · **74**
 
 ## ADOS MEDICUS, s.r.o. (1)
 
@@ -111,9 +105,9 @@ Haszno Score: **80**/100
 
 ## Aleph (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **57**
+- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **59**
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -1413,12 +1407,6 @@ Haszno Score: **78**/100
 
 - [Junior elektoprojektant pre stanice VVN (dôkladné školenie pod dohľadom skúseného kolegu)](https://haszno.com/hu/allasok/kulso/574961) – Košice · **78**
 - [Senior projektový inžinier - elektrické stanice](https://haszno.com/hu/allasok/kulso/574955) – Košice · **78**
-
-## HOFMANN WIZARD s.r.o. (1)
-
-Haszno Score: **79**/100
-
-- [Strategický nákupčí (M/Ž)](https://haszno.com/hu/allasok/kulso/546521) – Plzeň - město · **79**
 
 ## Honeywell Technologies (1)
 

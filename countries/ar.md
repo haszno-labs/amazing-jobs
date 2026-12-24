@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-45 open jobs · 30 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+51 open jobs · 34 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,9 +44,9 @@ Haszno Score: **73**/100
 
 ## CookUnity (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **82**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **84**
 
 ## DHNN (1)
 
@@ -99,6 +99,13 @@ Haszno Score: **73**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73**
 
+## Humand (2)
+
+Haszno Score: **70**/100
+
+- [Sr. Talent Acquisition](https://haszno.com/hu/allasok/kulso/447998) – Argentina · **70**
+- [Partners Success Manager](https://haszno.com/hu/allasok/kulso/447945) – Argentina · **70**
+
 ## Kenny Habetz Injury Law (1)
 
 Haszno Score: **68**/100
@@ -130,6 +137,13 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **73**
+
+## Mutt Data (2)
+
+Haszno Score: **68**/100
+
+- [Data Engineer Lead dl](https://haszno.com/hu/allasok/kulso/443984) – Argentina · **68**
+- [Data Engineer Senior dl](https://haszno.com/hu/allasok/kulso/443939) – Argentina · **68**
 
 ## Newsweek (5)
 
@@ -186,6 +200,18 @@ Haszno Score: **63**/100
 Haszno Score: **73**/100
 
 - [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **73**
+
+## Trafilea (1)
+
+Haszno Score: **68**/100
+
+- [Marketing Program Manager](https://haszno.com/hu/allasok/kulso/460628) – Argentina · **68**
+
+## WallStreetQuants (1)
+
+Haszno Score: **65**/100
+
+- [Executive Assistant - Part Time - Remote](https://haszno.com/hu/allasok/kulso/448001) – Argentina · **65**
 
 ## Welo Global (3)
 

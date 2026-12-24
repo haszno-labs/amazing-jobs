@@ -1,8 +1,14 @@
 # Croatia – Horvátország
 
-8 open jobs · 8 companies · Haszno Score 73/100
+10 open jobs · 9 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## BYD North America (1)
+
+Haszno Score: **68**/100
+
+- [Campaign and Event Specialist CRO](https://haszno.com/hu/allasok/kulso/439644) – Croatia · **68**
 
 ## EverAI (1)
 
@@ -40,11 +46,12 @@ Haszno Score: **64**/100
 
 - [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **64**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **63**/100
+Haszno Score: **68**/100
 
 - [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Croatia · remote · **63**
+- [Generative AI Analyst \| Croatian (Croatian)](https://haszno.com/hu/allasok/kulso/443968) – Croatia · **73**
 
 ## Zscaler (1)
 
