@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-227 open jobs · 152 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+227 open jobs · 152 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Vat Vakuumventile AG – Hungary · **77** · 🆕
@@ -18,7 +18,6 @@
 - [Hardware Verification Intern - Solutions Engineering](https://haszno.com/hu/allasok/kulso/650801) – Arm Hungary Kft. – Hungary · **77** · 🆕
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/650802) – Arm Hungary Kft. – Hungary · **77** · 🆕
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/650804) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
-- [EHS mérnök (Környezetvédelem)](https://haszno.com/hu/allasok/kulso/645980) – Bonafarm Csoport – Dalmand · **80** · 🆕
 
 ## Accelleron (1)
 
@@ -95,7 +94,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [EHS mérnök (Környezetvédelem)](https://haszno.com/hu/allasok/kulso/645980) – Dalmand · **80** · 🆕
+- [EHS mérnök (Környezetvédelem)](https://haszno.com/hu/allasok/kulso/645980) – Dalmand · **80**
 
 ## Bonafarm Zrt. (1)
 

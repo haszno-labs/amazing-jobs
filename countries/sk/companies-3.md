@@ -5840,9 +5840,9 @@ Haszno Score: **68**/100
 
 ## REMA SLOVAKIA s. r. o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Špecialista/špecialistka logistiky](https://haszno.com/hu/allasok/kulso/566461) – Nová Polhora · **65**
+- [Špecialista/špecialistka logistiky](https://haszno.com/hu/allasok/kulso/566461) – Nová Polhora · **60**
 - [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/555323) – Nová Polhora · **67**
 - [Operátorka/operátor k výrobným zariadeniam (raziaci lis/vstrekolis)](https://haszno.com/hu/allasok/kulso/555322) – Nová Polhora · **69**
 

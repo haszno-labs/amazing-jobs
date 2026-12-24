@@ -1,11 +1,14 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-527 open jobs · 332 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+530 open jobs · 332 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – ABBYY – Budapest · remote · **78** · 🆕
+- [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/664474) – ABBYY – Budapest · remote · **78** · 🆕
+- [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/664471) – ABBYY – Budapest · remote · **76** · 🆕
 - [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – TIENS Europe Region – Budapest · **75** · 🆕
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – ABBYY – Budapest · remote · **80** · 🆕
 - [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/663237) – ABBYY – Budapest · remote · **80** · 🆕
@@ -43,10 +46,13 @@ Haszno Score: **81**/100
 
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
 
-## ABBYY (5)
+## ABBYY (8)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
+- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – Budapest · remote · **78** · 🆕
+- [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/664474) – Budapest · remote · **78** · 🆕
+- [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/664471) – Budapest · remote · **76** · 🆕
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – Budapest · remote · **80** · 🆕
 - [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/663237) – Budapest · remote · **80** · 🆕
 - [Manager, Data Assurance](https://haszno.com/hu/allasok/kulso/253233) – Budapest, Hungary (Hybrid) · **88**
@@ -678,9 +684,9 @@ Haszno Score: **80**/100
 
 ## EY (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Manager - Forensics &amp; Integrity Services](https://haszno.com/hu/allasok/kulso/527309) – Budapest · **76**
+- [Manager - Forensics &amp; Integrity Services](https://haszno.com/hu/allasok/kulso/527309) – Budapest · **71**
 - [Audit Manager](https://haszno.com/hu/allasok/kulso/523512) – Hungary · **65**
 
 ## Ey Ernst Young AG (1)
@@ -1001,9 +1007,9 @@ Haszno Score: **81**/100
 
 ## Johnson Controls (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **78**
+- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **73**
 
 ## Jozsefvarosi Gazdalkodasi Központ Zrt. (2)
 
@@ -1972,9 +1978,9 @@ Haszno Score: **69**/100
 
 ## Thermo Fisher Scientific (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **72**
+- [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **67**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**
 - [(Senior) Project Manager - Internal Medicine](https://haszno.com/hu/allasok/kulso/462754) – Hungary · **67**
 

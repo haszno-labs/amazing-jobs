@@ -2714,9 +2714,9 @@ Haszno Score: **84**/100
 
 ## REMA SLOVAKIA s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Špecialista/špecialistka logistiky](https://haszno.com/hu/allasok/kulso/566461) – Nová Polhora · **65**
+- [Špecialista/špecialistka logistiky](https://haszno.com/hu/allasok/kulso/566461) – Nová Polhora · **60**
 
 ## Revol TT Consulting s.r.o. (1)
 
@@ -3422,10 +3422,10 @@ Haszno Score: **72**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **79**
+- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **74**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 

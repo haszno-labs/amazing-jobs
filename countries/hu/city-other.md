@@ -443,7 +443,7 @@
 
 ## Dalmand (1)
 
-- [EHS mérnök (Környezetvédelem)](https://haszno.com/hu/allasok/kulso/645980) – Bonafarm Csoport – Dalmand · **80** · 🆕
+- [EHS mérnök (Környezetvédelem)](https://haszno.com/hu/allasok/kulso/645980) – Bonafarm Csoport – Dalmand · **80**
 
 ## Detk (1)
 
@@ -900,7 +900,7 @@
 
 ## Janossomorja (2)
 
-- [Munkaelőkészítő](https://haszno.com/hu/allasok/kulso/650774) – Leier Hungaria Kft. – Janossomorja · **83** · 🆕
+- [Munkaelőkészítő](https://haszno.com/hu/allasok/kulso/650774) – Leier Hungaria Kft. – Janossomorja · **83**
 - [Munkavédelmi specialista](https://haszno.com/hu/allasok/kulso/475779) – Dr Oetker Kft. – Janossomorja · **73**
 
 ## Jaszarokszallas (8)
@@ -1587,7 +1587,7 @@
 
 ## Püspökladány (1)
 
-- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Johnson Controls – Püspökladány · **78**
+- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Johnson Controls – Püspökladány · **73**
 
 ## Rabahidveg (6)
 

@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-28 open jobs · 26 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+29 open jobs · 27 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dalil Information Technology \| UAE – Dubai, United Arab Emirates · **71** · 🆕
 - [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Bain &amp; Company – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71** · 🆕
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – BlackStone eIT – United Arab Emirates · **75** · 🆕
 
@@ -77,6 +78,12 @@ Haszno Score: **73**/100
 
 - [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **73**
 
+## Dalil Information Technology \| UAE (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **71** · 🆕
+
 ## Databricks (1)
 
 Haszno Score: **80**/100
@@ -97,9 +104,9 @@ Haszno Score: **57**/100
 
 ## Etihad (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
+- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **66**
 
 ## EverAI (1)
 

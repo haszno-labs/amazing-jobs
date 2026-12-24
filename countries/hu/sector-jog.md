@@ -1,19 +1,21 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 58 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+67 open jobs · 58 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – ABBYY – Budapest · remote · **80** · 🆕
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – WHC Ltd – Hungary · **75** · 🆕
 
-## Abacus Medicine Group (1)
+## Abacus Medicine Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **78** · 🆕
 - [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **76**
 
 ## ABBYY (2)
@@ -277,9 +279,9 @@ Haszno Score: **69**/100
 
 ## Rendszerinformatika Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **70**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **66**
 
 ## Rheinmetall (1)
 

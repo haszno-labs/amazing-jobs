@@ -215,11 +215,11 @@ Haszno Score: **70**/100
 
 ## Dust (14)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **89**
 - [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **91**
-- [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **91**
+- [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **88**
 - [Senior Technical Solutions Engineer](https://haszno.com/hu/allasok/kulso/381720) – Paris · **88**
 - [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **82**
 - [Partner Account Manager, Solution Partners](https://haszno.com/hu/allasok/kulso/162197) – Paris · **77**
@@ -246,9 +246,9 @@ Haszno Score: **75**/100
 
 ## Esker (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Ingénieure / Ingénieur IA](https://haszno.com/hu/allasok/kulso/567321) – Villeurbanne, Auvergne-Rhône-Alpes, France · **69**
+- [Ingénieure / Ingénieur IA](https://haszno.com/hu/allasok/kulso/567321) – Villeurbanne, Auvergne-Rhône-Alpes, France · **64**
 
 ## Eureka Education (1)
 

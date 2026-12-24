@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-370 open jobs · 232 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+370 open jobs · 232 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Leltározó - diákmunka](https://haszno.com/hu/allasok/kulso/660578) – Pannon Work Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Melon Hr Technology Kft. – Debrecen · **88** · 🆕
@@ -21,7 +21,6 @@
 - [Sofőr betonszállító mixer autóra](https://haszno.com/hu/allasok/kulso/650736) – Rabocsiring Logisztika Zrt. – Mariapocs · **81** · 🆕
 - [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Soroksári Buci Pékség – Budapest · **80** · 🆕
 - [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Soroksári Buci Pékség – Budapest · **80** · 🆕
-- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Delogist Kft. – Hatvan · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -290,7 +289,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **78** · 🆕
+- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **78**
 
 ## Delut Kft. (1)
 
@@ -701,10 +700,10 @@ Haszno Score: **77**/100
 
 ## JLR (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Buyer](https://haszno.com/hu/allasok/kulso/567064) – Budapest · **78**
-- [Off-Cycle Buyer](https://haszno.com/hu/allasok/kulso/567063) – Budapest · **78**
+- [Senior Buyer](https://haszno.com/hu/allasok/kulso/567064) – Budapest · **73**
+- [Off-Cycle Buyer](https://haszno.com/hu/allasok/kulso/567063) – Budapest · **73**
 
 ## Jost Hungaria Kft. (1)
 

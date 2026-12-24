@@ -1408,7 +1408,7 @@
 
 - [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – ZF – Levice-Géňa · **71**
 - [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/579270) – ZF – Levice-Géňa · **71**
-- [Obrábač kovov so skúsenosťami - s nástupným bonusom 1000 € (m.ž.](https://haszno.com/hu/allasok/kulso/566462) – ZF – Levice-Géňa · **65**
+- [Obrábač kovov so skúsenosťami - s nástupným bonusom 1000 € (m.ž.](https://haszno.com/hu/allasok/kulso/566462) – ZF – Levice-Géňa · **60**
 
 ## Levoča (8)
 
@@ -1830,7 +1830,7 @@
 - [Operátor/operátorka výroby](https://haszno.com/hu/allasok/kulso/555323) – REMA SLOVAKIA s. r. o. – Nová Polhora · **67**
 - [Operátorka/operátor k výrobným zariadeniam (raziaci lis/vstrekolis)](https://haszno.com/hu/allasok/kulso/555322) – REMA SLOVAKIA s. r. o. – Nová Polhora · **69**
 - [Vodič/ka skupina B na denné rozvozy Nová Polhora](https://haszno.com/hu/allasok/kulso/587848) – Helpol Trans s.r.o. – Nová Polhora · **75**
-- [Špecialista/špecialistka logistiky](https://haszno.com/hu/allasok/kulso/566461) – REMA SLOVAKIA s. r. o. – Nová Polhora · **65**
+- [Špecialista/špecialistka logistiky](https://haszno.com/hu/allasok/kulso/566461) – REMA SLOVAKIA s. r. o. – Nová Polhora · **60**
 
 ## Nováky (4)
 

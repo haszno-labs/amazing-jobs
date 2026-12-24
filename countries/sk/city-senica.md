@@ -1,6 +1,6 @@
 # Senica · Slovakia – Szlovákia
 
-43 open jobs · 23 companies · Haszno Score 75/100
+43 open jobs · 23 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,12 +146,12 @@ Haszno Score: **72**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (7)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **79**
+- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **74**
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **79**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **83**

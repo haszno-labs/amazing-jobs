@@ -1,11 +1,12 @@
 # India
 
-246 open jobs · 165 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+248 open jobs · 167 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Solvative – Ahmedabad, Gujarat, India · remote · **73** · 🆕
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Accenture in India – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Solytics Partners – Pune Division, Maharashtra, India · **73** · 🆕
 - [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – Lux Decor Collection – India · **70** · 🆕
@@ -33,7 +34,6 @@
 - [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – Zact – India · **75** · 🆕
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – Alimentiv – India · **80** · 🆕
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – Eurofins – India · **77** · 🆕
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Simform – Ahmedabad, Gujarat, India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -605,6 +605,12 @@ Haszno Score: **77**/100
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **77**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **77**
 
+## Litmus7 (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664507) – Trivandrum, Kerala, India · **71**
+
 ## LiveRamp (1)
 
 Haszno Score: **75**/100
@@ -893,13 +899,19 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Ahmedabad, Gujarat, India · **75** · 🆕
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Ahmedabad, Gujarat, India · **75**
 
 ## SkyCell AG (1)
 
 Haszno Score: **81**/100
 
 - [2nd Level Support Specialist](https://haszno.com/hu/allasok/kulso/626965) – India · **81**
+
+## Solvative (1)
+
+Haszno Score: **73**/100
+
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **73** · 🆕
 
 ## Solytics Partners (1)
 

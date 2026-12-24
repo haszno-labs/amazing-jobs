@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 121 new in 24 h
+10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 114 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
 
 - [A la carte kock](https://haszno.com/hu/allasok/kulso/662707) – Pelles Burgare i Sverige AB – Sweden · **65** · 🆕
 - [Taxi driver](https://haszno.com/hu/allasok/kulso/662706) – New Transport AB – Nacka · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Lagerchef till verksamhet i Linköping](https://haszno.com/hu/allasok/kulso/656002) – Nordiska Bemanningsgruppen AB – Linköping · **82** · 🆕
 - [Drifttekniker - Inom Rakel till LFV / Bromma](https://haszno.com/hu/allasok/kulso/656001) – Poolia AB – Stockholm · **82** · 🆕
 - [Systemingenjör inom kritisk infrastruktur till LFV](https://haszno.com/hu/allasok/kulso/656000) – Poolia AB – Stockholm · **82** · 🆕
-- … 81 more, marked 🆕 in the company list (all parts)
+- … 74 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -3124,8 +3124,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Bartender-sökes till Shelby in sthlm som öppnar 2027](https://haszno.com/hu/allasok/kulso/645378) – Stockholm · **78** · 🆕
-- [KOCK SÖKES TILL RESTAURANG SHELBY IN STHLM SOM ÖPPNAR 2027](https://haszno.com/hu/allasok/kulso/645377) – Stockholm · **78** · 🆕
+- [Bartender-sökes till Shelby in sthlm som öppnar 2027](https://haszno.com/hu/allasok/kulso/645378) – Stockholm · **78**
+- [KOCK SÖKES TILL RESTAURANG SHELBY IN STHLM SOM ÖPPNAR 2027](https://haszno.com/hu/allasok/kulso/645377) – Stockholm · **78**
 
 ## Broshans Barber AB (1)
 
@@ -5061,7 +5061,7 @@ Haszno Score: **83**/100
 
 - [Cloud-Native Software Developer](https://haszno.com/hu/allasok/kulso/650941) – Stockholm · **84** · 🆕
 - [Senior Developer in Test Orchestration](https://haszno.com/hu/allasok/kulso/650940) – Stockholm · **84** · 🆕
-- [Configuration Manager](https://haszno.com/hu/allasok/kulso/645379) – Stockholm · **84** · 🆕
+- [Configuration Manager](https://haszno.com/hu/allasok/kulso/645379) – Stockholm · **84**
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/639098) – Stockholm · **82**
 - [Entry Level\: DPD Developer](https://haszno.com/hu/allasok/kulso/636506) – Stockholm · **82**
 - [Business Development Manager \| Early Career Program](https://haszno.com/hu/allasok/kulso/633098) – Stockholm · **82**
@@ -6816,8 +6816,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Teamledare solinstallatör](https://haszno.com/hu/allasok/kulso/645376) – Varberg · **78** · 🆕
-- [Elektriker solenergi](https://haszno.com/hu/allasok/kulso/645375) – Varberg · **76** · 🆕
+- [Teamledare solinstallatör](https://haszno.com/hu/allasok/kulso/645376) – Varberg · **78**
+- [Elektriker solenergi](https://haszno.com/hu/allasok/kulso/645375) – Varberg · **76**
 
 ## God Assistans i Mitt AB (7)
 

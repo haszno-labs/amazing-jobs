@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 348 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 336 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## RegEd (1)
-
-Haszno Score: **75**/100
-
-- [Data Architect](https://haszno.com/hu/allasok/kulso/643374) – United States · **75**
 
 ## Regeneron (1)
 
@@ -507,9 +501,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Producer](https://haszno.com/hu/allasok/kulso/652095) – United States · remote · **78** · 🆕
-- [Senior Analytics Manager](https://haszno.com/hu/allasok/kulso/652091) – United States · remote · **76** · 🆕
-- [Senior Director of Product](https://haszno.com/hu/allasok/kulso/652089) – United States · remote · **76** · 🆕
+- [Producer](https://haszno.com/hu/allasok/kulso/652095) – United States · remote · **78**
+- [Senior Analytics Manager](https://haszno.com/hu/allasok/kulso/652091) – United States · remote · **76**
+- [Senior Director of Product](https://haszno.com/hu/allasok/kulso/652089) – United States · remote · **76**
 
 ## Scout (1)
 
@@ -1046,7 +1040,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Commercial SDR - US](https://haszno.com/hu/allasok/kulso/647843) – United States · **77** · 🆕
+- [Commercial SDR - US](https://haszno.com/hu/allasok/kulso/647843) – United States · **77**
 
 ## SQA Services, Inc. (1)
 
@@ -3136,7 +3130,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/652096) – United States · remote · **77** · 🆕
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/652096) – United States · remote · **77**
 
 ## Zepz (1)
 

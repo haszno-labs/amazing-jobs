@@ -1,11 +1,16 @@
 # Austria – Ausztria
 
-312 open jobs · 46 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+316 open jobs · 46 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – SPAR Österreich – Austria · **76** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – SPAR Österreich – Austria · **76** · 🆕
+- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – SPAR Österreich – Austria · **76** · 🆕
+- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – SPAR Österreich – Austria · **74** · 🆕
+- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – SPAR Österreich – Austria · **74** · 🆕
 - [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Dedalus – Austria · **73** · 🆕
 - [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – PKE – Vienna, Austria · **69** · 🆕
 
@@ -340,10 +345,15 @@ Haszno Score: **70**/100
 
 - [Technik/technička NDT, pracovník/pracovníčka akreditovaného laboratória](https://haszno.com/hu/allasok/kulso/594811) – Rakúsko · **70**
 
-## SPAR Österreich (110)
+## SPAR Österreich (114)
 
 Haszno Score: **74**/100
 
+- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74** · 🆕
+- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74** · 🆕
+- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **76** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – Austria · **76** · 🆕
+- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **76** · 🆕
 - [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – Austria · **76**
 - [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – Austria · **76**
 - [Doppellehre Einzelhandel mit Schwerpunkt Lebensmittel und…](https://haszno.com/hu/allasok/kulso/645409) – Austria · **74**
@@ -352,7 +362,6 @@ Haszno Score: **74**/100
 - [Experte InStore Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/645405) – Austria · **74**
 - [Backoffice - Versicherungsmakler (m/w/d) VZ od. TZ ab…](https://haszno.com/hu/allasok/kulso/645404) – Austria · **78**
 - [Verkäufer Allrounder (m/w/d) 15-25 Std./Wo](https://haszno.com/hu/allasok/kulso/645403) – Austria · **76**
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/645401) – Austria · **76**
 - [Verkäufer Obst und Gemüse (m/w/d) 20 Std./Wo in…](https://haszno.com/hu/allasok/kulso/633431) – Austria · **76**
 - [Koch für die Fleisch- und Wurstabteilung (m/w/d) 15-38,5…](https://haszno.com/hu/allasok/kulso/633430) – Austria · **76**
 - [Stellvertretende Filialleitung SPAR (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/633429) – Austria · **76**
@@ -445,13 +454,13 @@ Haszno Score: **74**/100
 - [Mitarbeiter Lebensmittel / Trockensortiment (m/w/d), 38,5…](https://haszno.com/hu/allasok/kulso/546472) – Austria · **72**
 - [Mitarbeiter Verkauf Lebensmittel (m/w/d) 30 Std.-38,5…](https://haszno.com/hu/allasok/kulso/546471) – Austria · **72**
 - [Mitarbeiter Verkauf Feinkost (m/w/d) 15 bis 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/546470) – Austria · **72**
-- [Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR Mattle,…](https://haszno.com/hu/allasok/kulso/546469) – Austria · **74**
-- [Mitarbeiter Frischdienst (m/w/d), 20 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546468) – Austria · **76**
-- [Mitarbeiter Security (m/w/d)](https://haszno.com/hu/allasok/kulso/546467) – Austria · **76**
-- [Mitarbeiter Frischdienst (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546466) – Austria · **76**
-- [Koch (m/w/d), 40 Std./Woche, IM48G](https://haszno.com/hu/allasok/kulso/546465) – Austria · **76**
-- [Berufspraktikant Employer Branding (m/w/d)](https://haszno.com/hu/allasok/kulso/546464) – Austria · **74**
-- [Mitarbeiter Lager (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546463) – Austria · **76**
+- [Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR Mattle,…](https://haszno.com/hu/allasok/kulso/546469) – Austria · **72**
+- [Mitarbeiter Frischdienst (m/w/d), 20 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546468) – Austria · **74**
+- [Mitarbeiter Security (m/w/d)](https://haszno.com/hu/allasok/kulso/546467) – Austria · **74**
+- [Mitarbeiter Frischdienst (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546466) – Austria · **74**
+- [Koch (m/w/d), 40 Std./Woche, IM48G](https://haszno.com/hu/allasok/kulso/546465) – Austria · **74**
+- [Berufspraktikant Employer Branding (m/w/d)](https://haszno.com/hu/allasok/kulso/546464) – Austria · **72**
+- [Mitarbeiter Lager (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546463) – Austria · **74**
 - [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **74**
 - [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **76**
 

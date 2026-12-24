@@ -456,9 +456,9 @@ Haszno Score: **62**/100
 
 ## JobWave s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Zámočník – Zvárač MIG/MAG \| Trnava](https://haszno.com/hu/allasok/kulso/566457) – Trnava · **67**
+- [Zámočník – Zvárač MIG/MAG \| Trnava](https://haszno.com/hu/allasok/kulso/566457) – Trnava · **62**
 
 ## JYSK s.r.o. (1)
 

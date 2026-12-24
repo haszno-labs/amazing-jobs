@@ -205,11 +205,11 @@ Haszno Score: **70**/100
 
 ## Budapest Fovaros Kormanyhivatala (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **85**
 - [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **86**
-- [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **85**
+- [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **83**
 - [Piacfelügyeleti ügyintéző](https://haszno.com/hu/allasok/kulso/459063) – Budapest · **83**
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (1)

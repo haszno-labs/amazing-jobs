@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-160 open jobs · 54 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+161 open jobs · 55 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,6 +12,12 @@
 - [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Rebootmonkey – Netherlands · **75** · 🆕
 - [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Alfa1 Group – Netherlands · **73** · 🆕
 - [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Rebootmonkey – Netherlands · **75** · 🆕
+
+## ABN AMRO Bank N.V. (1)
+
+Haszno Score: **83**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664505) – Amsterdam, North Holland, Netherlands · **83**
 
 ## Akamai Technologies (1)
 

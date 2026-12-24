@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,274 open jobs · 951 companies · Haszno Score 75/100 · 🆕 131 new in 24 h
+2,274 open jobs · 951 companies · Haszno Score 75/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
 
 - [(Junior) Campaign Manager (m/w/d) – remote](https://haszno.com/hu/allasok/kulso/661984) – StudySmarter – Germany · **77** · 🆕
 - [Projektmanager – Projektportfolio &amp; Prozessmanagement (PMO) (m/w/d)](https://haszno.com/hu/allasok/kulso/661996) – Heimatwurzeln – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Account Manager - Critical Infrastructure](https://haszno.com/hu/allasok/kulso/657555) – Vertiv – Germany · **75** · 🆕
 - [Senior Performance Marketer, Google Ads (m/w/d)](https://haszno.com/hu/allasok/kulso/657172) – Hypofriend GmbH – Berlin · **86** · 🆕
 - [Senior Projektingenieur\:in Umspannwerke/ Netzanschluss](https://haszno.com/hu/allasok/kulso/657173) – Luxera Energy GmbH – Munich · **79** · 🆕
-- … 91 more, marked 🆕 in the company list (all parts)
+- … 90 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -5871,7 +5871,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **81**/100
 
-- [Senior Product Marketing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/647636) – Berlin, Remote · **82** · 🆕
+- [Senior Product Marketing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/647636) – Berlin, Remote · **82**
 - [Senior Solutions Consultant (Value Engineering) (m/w/d)](https://haszno.com/hu/allasok/kulso/647635) – Berlin, Remote · **80** · 🆕
 
 ## Spread Group (1)

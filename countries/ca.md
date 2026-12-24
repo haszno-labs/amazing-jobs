@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-329 open jobs · 185 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+329 open jobs · 185 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Thomson Reuters – Toronto, Ontario, Canada · **78** · 🆕
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Thomson Reuters – Toronto, Ontario, Canada · **80** · 🆕
@@ -30,7 +30,6 @@
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Miratech – Canada · **77** · 🆕
 - [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – MaintainX – Canada · remote · **80** · 🆕
 - [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Workleap – Canada · remote · **80** · 🆕
-- [Deal Manager, Commercialization &amp; Pricing \| Canada \| Remote](https://haszno.com/hu/allasok/kulso/652097) – Grafana Labs – Canada · remote · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -485,7 +484,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Deal Manager, Commercialization &amp; Pricing \| Canada \| Remote](https://haszno.com/hu/allasok/kulso/652097) – Canada · remote · **78** · 🆕
+- [Deal Manager, Commercialization &amp; Pricing \| Canada \| Remote](https://haszno.com/hu/allasok/kulso/652097) – Canada · remote · **78**
 
 ## Grondia (CampOne GmbH) (1)
 
@@ -657,9 +656,9 @@ Haszno Score: **75**/100
 
 ## LG2 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Développeur·euse IA appliquée](https://haszno.com/hu/allasok/kulso/527320) – Montreal, Quebec, Canada · **69**
+- [Développeur·euse IA appliquée](https://haszno.com/hu/allasok/kulso/527320) – Montreal, Quebec, Canada · **64**
 
 ## Lightspeed Commerce (12)
 

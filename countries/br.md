@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-250 open jobs · 146 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+251 open jobs · 146 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -388,9 +388,9 @@ Haszno Score: **73**/100
 
 ## EY (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **74**
+- [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **69**
 
 ## Fastly (1)
 
@@ -527,11 +527,12 @@ Haszno Score: **69**/100
 - [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **70**
 - [Especialista Microsoft Dynamics 365 (CRM) - Remoto](https://haszno.com/hu/allasok/kulso/452112) – Brazil · **68**
 
-## iFood (1)
+## iFood (2)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **61**
+- [Staff Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/664503) – Brazil · **64**
+- [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **64**
 
 ## INDT INNOVATION &amp; TECH SERVICES (1)
 

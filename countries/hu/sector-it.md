@@ -1483,9 +1483,9 @@ Haszno Score: **82**/100
 
 ## x1F (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **77**
+- [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **72**
 
 ## Yettel Hungary (2)
 

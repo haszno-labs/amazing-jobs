@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,500 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+4,501 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Esko – Bristol, England, UK · remote · **78** · 🆕
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663831) – Esko – Belfast, Northern Ireland, UK · remote · **78** · 🆕
@@ -32,7 +32,6 @@
 - [Marketing Campaigns Manager (Remote, GB, REMOTE)](https://haszno.com/hu/allasok/kulso/652632) – Amey – United Kingdom · **70** · 🆕
 - [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – CenturyLink – United Kingdom · **67** · 🆕
 - [Freelance Drupal Developers (m/f/d), remote\: multilingual website for an interna](https://haszno.com/hu/allasok/kulso/652696) – B-works – United Kingdom · **77** · 🆕
-- [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/647840) – GitLab – United Kingdom · **80** · 🆕
 
 ## 1st Central (1)
 
@@ -3252,7 +3251,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **79**/100
 
-- [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/647840) – United Kingdom · **80** · 🆕
+- [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/647840) – United Kingdom · **80**
 - [Staff Backend Engineer (Go), Application Lifecycle](https://haszno.com/hu/allasok/kulso/620912) – United Kingdom · remote · **83**
 - [Backend Engineer (Ruby), AI Engineering\: AI Catalog](https://haszno.com/hu/allasok/kulso/572736) – United Kingdom · remote · **83**
 - [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/518300) – UK Only · remote · **83**
@@ -3434,11 +3433,12 @@ Haszno Score: **83**/100
 
 - [Criminal Duty Solicitor](https://haszno.com/hu/allasok/kulso/621511) – Manchester · **83**
 
-## Harnham (1)
+## Harnham (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Senior AI Engineer - Investment Intelligence Platform](https://haszno.com/hu/allasok/kulso/644044) – London Area, United Kingdom · **73**
+- [AI Engineer - Hedge Fund](https://haszno.com/hu/allasok/kulso/664508) – London Area, United Kingdom · **76**
+- [Senior AI Engineer - Investment Intelligence Platform](https://haszno.com/hu/allasok/kulso/644044) – London Area, United Kingdom · **76**
 
 ## Harnham - Data &amp; Analytics Recruitment (21)
 
@@ -4612,9 +4612,9 @@ Haszno Score: **71**/100
 
 ## LaunchDarkly (1)
 
-Haszno Score: **89**/100
+Haszno Score: **86**/100
 
-- [EMEA Partner &amp; Alliances Lead](https://haszno.com/hu/allasok/kulso/585518) – London, England, United Kingdom; Remote - EMEA · **89**
+- [EMEA Partner &amp; Alliances Lead](https://haszno.com/hu/allasok/kulso/585518) – London, England, United Kingdom; Remote - EMEA · **86**
 
 ## LAW CHOICE RECRUITMENT (2)
 

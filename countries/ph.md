@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-140 open jobs · 87 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+140 open jobs · 87 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Staff Outsource Solutions – Philippines · **78** · 🆕
 - [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – XTRM – Philippines · **70** · 🆕
@@ -19,7 +19,6 @@
 - [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Satellite Office – Philippines · **75** · 🆕
 - [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Satellite Office – Philippines · **75** · 🆕
 - [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – RecruitNest Consulting – Philippines · **70** · 🆕
-- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -561,7 +560,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **78** · 🆕
+- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **78**
 
 ## Verified First (1)
 

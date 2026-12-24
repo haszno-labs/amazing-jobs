@@ -1,12 +1,8 @@
 # Hatvan · Hungary – Magyarország
 
-28 open jobs · 10 companies · Haszno Score 82/100 · 🆕 1 new in 24 h
+28 open jobs · 10 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Delogist Kft. – Hatvan · **78** · 🆕
 
 ## Beck And Partners Kft. (1)
 
@@ -48,7 +44,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **78** · 🆕
+- [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **78**
 
 ## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
 

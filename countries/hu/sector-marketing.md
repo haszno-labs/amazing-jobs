@@ -1,11 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-193 open jobs · 123 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+194 open jobs · 124 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Chicago House Athletic Club – Budapest · **73** · 🆕
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
 
 ## ADAMA Ltd. (1)
@@ -120,6 +121,12 @@ Haszno Score: **87**/100
 Haszno Score: **71**/100
 
 - [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **71**
+
+## Chicago House Athletic Club (1)
+
+Haszno Score: **73**/100
+
+- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **73** · 🆕
 
 ## Cib Bank Zrt. (3)
 

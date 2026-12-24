@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-470 open jobs · 281 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+470 open jobs · 281 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/660601) – Wast Bet Trans Kft. – Hungary · **70** · 🆕
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
@@ -19,7 +19,6 @@
 - [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – KEYENCE CORPORATION – Tatabánya · **78** · 🆕
 - [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 - [Üzletkötő, területi képviselő](https://haszno.com/hu/allasok/kulso/650761) – By Tomorrow Kereskedelmi Kft. – Hungary · **70** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Kramp – Budapest · **75** · 🆕
 
 ## ABB (2)
 
@@ -843,9 +842,9 @@ Haszno Score: **69**/100
 
 ## Jh Janser Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kereskedelmi képviselő](https://haszno.com/hu/allasok/kulso/499285) – Budapest · **73**
+- [Kereskedelmi képviselő](https://haszno.com/hu/allasok/kulso/499285) – Budapest · **71**
 
 ## Job Force Iskolaszövetkezet (2)
 
@@ -862,11 +861,11 @@ Haszno Score: **68**/100
 
 ## Johnson Controls (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/652386) – Budapest · **84**
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **84**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **80**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **75**
 
 ## Jonas Software UK &amp; Europe (1)
 
@@ -974,7 +973,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Budapest · **75** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Budapest · **75**
 
 ## Kv Kereskedelmi Kft. (1)
 

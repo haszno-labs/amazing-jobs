@@ -1,12 +1,8 @@
 # Győr · Hungary – Magyarország
 
-65 open jobs · 48 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+65 open jobs · 48 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Otp Ingatlanpont Kft. – Győr · **86** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -256,7 +252,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **86**/100
 
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **86** · 🆕
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **86**
 
 ## Pannon Viz Zrt. (1)
 

@@ -1,12 +1,8 @@
 # Other – Egyéb · Hungary – Magyarország
 
-126 open jobs · 75 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+126 open jobs · 75 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Grafton Recruitment – Budapest · **76** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -223,7 +219,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **76** · 🆕
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **76**
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **78**
 
 ## Groupama (1)
