@@ -1,26 +1,18 @@
 # Romania – Románia
 
-1,906 open jobs · 502 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+1,907 open jobs · 503 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Alstom – Cluj-Napoca · **74** · 🆕
 - [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – CommIT – Romania · **77** · 🆕
+- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – BRIDGENG CONSTRUCTION S.R.L. – Oradea · **69** · 🆕
 - [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – SAP Fioneer – Romania · **73** · 🆕
 - [Curier livrare mâncare – scuter și telefon asigurate](https://haszno.com/hu/allasok/kulso/654916) – QUICK BITE EXPRESS S.R.L. – Cluj-Napoca · **65** · 🆕
 - [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
 - [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Bosch Group – Romania · **77** · 🆕
-- [Buyer](https://haszno.com/hu/allasok/kulso/645427) – Siemens Energy – București · **76** · 🆕
-- [ServiceNow Platform Architect](https://haszno.com/hu/allasok/kulso/645428) – Schaeffler – Brașov · **82** · 🆕
-- [Senior SCADA Commissioning Engineer (Power Systems)](https://haszno.com/hu/allasok/kulso/645429) – Siemens Energy – București · **76** · 🆕
-- [Substation Solution Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/645430) – Siemens Energy – București · **74** · 🆕
-- [Mechanical Techn.](https://haszno.com/hu/allasok/kulso/645431) – Schaeffler – Brașov · **82** · 🆕
-- [Mechanical Eng.](https://haszno.com/hu/allasok/kulso/645432) – Schaeffler – Brașov · **84** · 🆕
-- [IT Security Governance &amp; Risk Professional](https://haszno.com/hu/allasok/kulso/645433) – Schaeffler – Brașov · **82** · 🆕
-- [Intern - Tech Support Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/645434) – Honeywell – București · **78** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/645435) – DXC Luxoft – București · **74** · 🆕
-- [Mulesoft Engineer](https://haszno.com/hu/allasok/kulso/645436) – DXC Luxoft – Romania · remote · **78** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -231,6 +223,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
+- [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Cluj-Napoca · **74** · 🆕
 - [Senior Project Contract Manager](https://haszno.com/hu/allasok/kulso/623135) – București · **76**
 - [Supply Chain Graduate with German](https://haszno.com/hu/allasok/kulso/623133) – Cluj-Napoca · **76**
 - [Global Buyer Transport &amp; Logistics](https://haszno.com/hu/allasok/kulso/613834) – Cluj-Napoca · **72**
@@ -238,7 +231,6 @@ Haszno Score: **74**/100
 - [Network &amp; Telecom System Design Leader](https://haszno.com/hu/allasok/kulso/613739) – București · **74**
 - [Ariba SCC Key User with French](https://haszno.com/hu/allasok/kulso/613738) – Cluj-Napoca · **74**
 - [HR Administration Senior Analyst with French](https://haszno.com/hu/allasok/kulso/613736) – Cluj-Napoca · **74**
-- [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/613734) – Cluj-Napoca · **72**
 - [Buyer with English/German](https://haszno.com/hu/allasok/kulso/613730) – Cluj-Napoca · **72**
 - [Material Planner Associate with French](https://haszno.com/hu/allasok/kulso/613672) – Cluj-Napoca · **74**
 - [Telecom Technician](https://haszno.com/hu/allasok/kulso/613656) – București · **74**
@@ -637,6 +629,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Senior Graphic Designer \| Brand Identity &amp; Creative Design](https://haszno.com/hu/allasok/kulso/608708) – Brașov · **71**
+
+## BRIDGENG CONSTRUCTION S.R.L. (1)
+
+Haszno Score: **69**/100
+
+- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – Oradea · **69** · 🆕
 
 ## BRITISH AMERICAN TOBACCO (ROMANIA) TRADING SRL (2)
 
@@ -1233,8 +1231,8 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [SAP Application Support Engineer (SD/MM/EWM, Sales /…](https://haszno.com/hu/allasok/kulso/645438) – București · **78**
-- [Mulesoft Engineer](https://haszno.com/hu/allasok/kulso/645436) – Romania · remote · **78** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/645435) – București · **74** · 🆕
+- [Mulesoft Engineer](https://haszno.com/hu/allasok/kulso/645436) – Romania · remote · **78**
+- [Product Designer](https://haszno.com/hu/allasok/kulso/645435) – București · **74**
 - [DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623127) – Romania · remote · **78**
 - [Regular DevOps Engineer / Developer](https://haszno.com/hu/allasok/kulso/623124) – Romania · remote · **78**
 - [Onsite Project Manager](https://haszno.com/hu/allasok/kulso/623123) – Romania · remote · **78**
@@ -2015,7 +2013,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Intern - Tech Support Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/645434) – București · **78** · 🆕
+- [Intern - Tech Support Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/645434) – București · **78**
 - [Product Management Lead m/f/d](https://haszno.com/hu/allasok/kulso/612208) – București · **78**
 - [Intern Bachelors - Chemical Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/565944) – București · **78**
 - [Sr Technical Support Professional (m/f/d)](https://haszno.com/hu/allasok/kulso/565939) – București · **74**
@@ -2710,13 +2708,13 @@ Haszno Score: **77**/100
 
 ## Microsoft (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Technical Support Advisor](https://haszno.com/hu/allasok/kulso/612207) – București · **76**
 - [Business Program Management IC3](https://haszno.com/hu/allasok/kulso/565681) – București · **74**
 - [Services Customer Operations Manager (S-COM)](https://haszno.com/hu/allasok/kulso/565680) – București · **74**
 - [Technical Support Advisory IC4](https://haszno.com/hu/allasok/kulso/565677) – București · **72**
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/554447) – București · **72**
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/554447) – București · **67**
 - [Group Manager\: Services – Customer Operation Manager](https://haszno.com/hu/allasok/kulso/554444) – București · **74**
 - [Senior Labour Relations Consultant](https://haszno.com/hu/allasok/kulso/553622) – București · **74**
 - [Services Customer Operations Manager (S-COM)](https://haszno.com/hu/allasok/kulso/553620) – București · **74**
@@ -3596,10 +3594,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [IT Security Governance &amp; Risk Professional](https://haszno.com/hu/allasok/kulso/645433) – Brașov · **82** · 🆕
-- [Mechanical Eng.](https://haszno.com/hu/allasok/kulso/645432) – Brașov · **84** · 🆕
-- [Mechanical Techn.](https://haszno.com/hu/allasok/kulso/645431) – Brașov · **82** · 🆕
-- [ServiceNow Platform Architect](https://haszno.com/hu/allasok/kulso/645428) – Brașov · **82** · 🆕
+- [IT Security Governance &amp; Risk Professional](https://haszno.com/hu/allasok/kulso/645433) – Brașov · **82**
+- [Mechanical Eng.](https://haszno.com/hu/allasok/kulso/645432) – Brașov · **84**
+- [Mechanical Techn.](https://haszno.com/hu/allasok/kulso/645431) – Brașov · **82**
+- [ServiceNow Platform Architect](https://haszno.com/hu/allasok/kulso/645428) – Brașov · **82**
 - [Machine Learning &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/612123) – Brașov · **80**
 - [Muncitor scularie](https://haszno.com/hu/allasok/kulso/565447) – Brașov · **74**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/562493) – Brașov · **82**
@@ -3731,9 +3729,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Substation Solution Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/645430) – București · **74** · 🆕
-- [Senior SCADA Commissioning Engineer (Power Systems)](https://haszno.com/hu/allasok/kulso/645429) – București · **76** · 🆕
-- [Buyer](https://haszno.com/hu/allasok/kulso/645427) – București · **76** · 🆕
+- [Substation Solution Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/645430) – București · **74**
+- [Senior SCADA Commissioning Engineer (Power Systems)](https://haszno.com/hu/allasok/kulso/645429) – București · **76**
+- [Buyer](https://haszno.com/hu/allasok/kulso/645427) – București · **76**
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/612126) – București · **74**
 - [Project Execution &amp; Operational Excellence Specialist](https://haszno.com/hu/allasok/kulso/612125) – București · **74**
 - [Project Execution &amp; Operational Excellence Specialist (with…](https://haszno.com/hu/allasok/kulso/612124) – București · **74**
@@ -3815,7 +3813,7 @@ Haszno Score: **74**/100
 - [Industrial Cybersecurity Expert for Critical Infrastructure](https://haszno.com/hu/allasok/kulso/550011) – București · **74**
 - [Finance Controller Global Mobility Management](https://haszno.com/hu/allasok/kulso/546678) – București · **74**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/546677) – București · **76**
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/546676) – București · **76**
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/546676) – București · **74**
 
 ## SIGNAL IDUNA ASIGURARI S.A. (2)
 
@@ -4234,8 +4232,8 @@ Haszno Score: **77**/100
 - [Junior Marketing Data Analyst](https://haszno.com/hu/allasok/kulso/554455) – București · **74**
 - [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/553621) – București · **76**
 - [Manager, People applications](https://haszno.com/hu/allasok/kulso/550012) – București · remote · **74**
-- [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/546675) – București · **80**
-- [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/546674) – București · **80**
+- [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/546675) – București · **78**
+- [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/546674) – București · **78**
 - [Associate Account Executive, Commercial Inside Sales…](https://haszno.com/hu/allasok/kulso/544238) – București · **80**
 - [Sales Development Representative, Channel](https://haszno.com/hu/allasok/kulso/544237) – București · **76**
 - [Senior Sales Development Representative, with French…](https://haszno.com/hu/allasok/kulso/544236) – București · **78**
@@ -4301,9 +4299,9 @@ Haszno Score: **70**/100
 
 ## Wipro (59)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Clerical Support Assistant (Part-Time, 10 hrs/week,…](https://haszno.com/hu/allasok/kulso/555949) – Timișoara · **74**
+- [Clerical Support Assistant (Part-Time, 10 hrs/week,…](https://haszno.com/hu/allasok/kulso/555949) – Timișoara · **69**
 - [PR2PO Buyer with English/ French](https://haszno.com/hu/allasok/kulso/555948) – București · **74**
 - [PR to PO Buyer with English/Spanish/German, Hybrid](https://haszno.com/hu/allasok/kulso/555947) – București · **76**
 - [T&amp;E Helpdesk Officer with Italian, Timisoara](https://haszno.com/hu/allasok/kulso/555811) – Timișoara · **74**
@@ -4361,7 +4359,7 @@ Haszno Score: **75**/100
 - [Sr. Customer Care Representative with Dutch (full remote)](https://haszno.com/hu/allasok/kulso/554601) – Romania · remote · **76**
 - [Customer Support Representative with French (Romania, full…](https://haszno.com/hu/allasok/kulso/554110) – Romania · remote · **76**
 - [HR Admin with Spanish](https://haszno.com/hu/allasok/kulso/553809) – Timișoara · **74**
-- [Buyer RFX &amp; Contract Admin, Bucharest or Timisoara](https://haszno.com/hu/allasok/kulso/546671) – Timișoara · **76**
+- [Buyer RFX &amp; Contract Admin, Bucharest or Timisoara](https://haszno.com/hu/allasok/kulso/546671) – Timișoara · **74**
 
 ## WORKING AT HEIGHT TRAINING CENTER SRL (1)
 
@@ -4435,5 +4433,5 @@ Haszno Score: **72**/100
 - [Electromechanic](https://haszno.com/hu/allasok/kulso/554747) – București · **72**
 - [Manager Microbiologie](https://haszno.com/hu/allasok/kulso/554746) – București · **62**
 - [Qualified Person](https://haszno.com/hu/allasok/kulso/554745) – București · **74**
-- [SAP Dispatcher](https://haszno.com/hu/allasok/kulso/546673) – București · **74**
-- [Quality Control Specialist](https://haszno.com/hu/allasok/kulso/546672) – București · **72**
+- [SAP Dispatcher](https://haszno.com/hu/allasok/kulso/546673) – București · **72**
+- [Quality Control Specialist](https://haszno.com/hu/allasok/kulso/546672) – București · **70**

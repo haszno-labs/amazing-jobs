@@ -598,7 +598,7 @@ Haszno Score: **73**/100
 - [Montatore meccanico](https://haszno.com/hu/allasok/kulso/555761) – provincia di Treviso · **74**
 - [Financial Controller - Sostituzione maternità](https://haszno.com/hu/allasok/kulso/555760) – provincia di Bologna · **74**
 - [Addetto/a pulizie camere hotel](https://haszno.com/hu/allasok/kulso/555759) – provincia di Udine · **74**
-- [Operaio/a Macchinista Vetro - 3 Turni CC](https://haszno.com/hu/allasok/kulso/555758) – provincia di Verona · **76**
+- [Operaio/a Macchinista Vetro - 3 Turni CC](https://haszno.com/hu/allasok/kulso/555758) – provincia di Verona · **71**
 - [Contabile Junior](https://haszno.com/hu/allasok/kulso/555757) – provincia di Monza e della Brianza · **74**
 - [Proposta STD - operai trasfertisti](https://haszno.com/hu/allasok/kulso/555580) – provincia di Venezia · **76**
 - [Operatore CNC\_settore motociclistico](https://haszno.com/hu/allasok/kulso/555579) – provincia di Bologna · **74**
@@ -2021,7 +2021,7 @@ Haszno Score: **67**/100
 - [TECNICO DI LABORATORIO](https://haszno.com/hu/allasok/kulso/555751) – Capriate San Gervasio (BG) · **64**
 - [Magazziniere - Azienda Produttiva](https://haszno.com/hu/allasok/kulso/555434) – Pomezia (RM) · **72**
 - [ADDETTO/A AL PICKING](https://haszno.com/hu/allasok/kulso/554663) – Verona (VR) · **62**
-- [MAGAZZINIERE MULETTISTA](https://haszno.com/hu/allasok/kulso/554213) – Fermo Provincia · **62**
+- [MAGAZZINIERE MULETTISTA](https://haszno.com/hu/allasok/kulso/554213) – Fermo Provincia · **57**
 - [GESTORE SMALL BUSINESS](https://haszno.com/hu/allasok/kulso/552537) – Bergamo (BG) · **62**
 - [GESTORE SMALL BUSINESS](https://haszno.com/hu/allasok/kulso/552536) – Cittadella (PD) · **62**
 - [Commerciale Food HO.RE.CA.](https://haszno.com/hu/allasok/kulso/552374) – Genova (GE) · **74**
@@ -4502,13 +4502,13 @@ Haszno Score: **57**/100
 
 ## La Soluzione spa Filiale di Verona (5)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [ADDETTO/A VENDITA – REPARTI ELETTRONICA ED ELETTRODOMESTICI](https://haszno.com/hu/allasok/kulso/621674) – Padova (PD) · **64**
 - [TECNICO COMMERCIALE NOLEGGIO](https://haszno.com/hu/allasok/kulso/618354) – Brescia (BS) · **64**
 - [ADDETTO/A VENDITA – REPARTI ELETTRONICA ED ELETTRODOMESTICI](https://haszno.com/hu/allasok/kulso/618280) – Vicenza (VI) · **64**
 - [ADDETTO/A VENDITA – REPARTO ELETTRODOMESTICI](https://haszno.com/hu/allasok/kulso/618128) – Udine (UD) · **64**
-- [CUSTOMER SERVICE LOGISTICA](https://haszno.com/hu/allasok/kulso/557521) – Peschiera Borromeo (MI) · **64**
+- [CUSTOMER SERVICE LOGISTICA](https://haszno.com/hu/allasok/kulso/557521) – Peschiera Borromeo (MI) · **59**
 
 ## LavoroMio S.p.A. - Filiale di Bergamo (1)
 

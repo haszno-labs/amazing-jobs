@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,274 open jobs · 951 companies · Haszno Score 75/100 · 🆕 159 new in 24 h
+2,274 open jobs · 951 companies · Haszno Score 75/100 · 🆕 157 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (159)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (157)
 
 - [(Junior) Campaign Manager (m/w/d) – remote](https://haszno.com/hu/allasok/kulso/661984) – StudySmarter – Germany · **77** · 🆕
 - [Projektmanager – Projektportfolio &amp; Prozessmanagement (PMO) (m/w/d)](https://haszno.com/hu/allasok/kulso/661996) – Heimatwurzeln – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Account Manager - Critical Infrastructure](https://haszno.com/hu/allasok/kulso/657555) – Vertiv – Germany · **75** · 🆕
 - [Senior Performance Marketer, Google Ads (m/w/d)](https://haszno.com/hu/allasok/kulso/657172) – Hypofriend GmbH – Berlin · **86** · 🆕
 - [Senior Projektingenieur\:in Umspannwerke/ Netzanschluss](https://haszno.com/hu/allasok/kulso/657173) – Luxera Energy GmbH – Munich · **79** · 🆕
-- … 119 more, marked 🆕 in the company list (all parts)
+- … 117 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -751,8 +751,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **87**/100
 
-- [(Senior) Machine Learning Engineer, Robot Learning (m/f/d)](https://haszno.com/hu/allasok/kulso/647662) – Munich · **90** · 🆕
-- [(Senior) Robotics Vision &amp; Perception Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/647661) – Munich · **88** · 🆕
+- [(Senior) Machine Learning Engineer, Robot Learning (m/f/d)](https://haszno.com/hu/allasok/kulso/647662) – Munich · **90**
+- [(Senior) Robotics Vision &amp; Perception Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/647661) – Munich · **88**
 - [Forward Deployed Robotics Engineer – Hardware, Software &amp; Customer Installations (m/f/d)](https://haszno.com/hu/allasok/kulso/643099) – Munich · **84**
 
 ## Bausch Health US, LLC (1)
@@ -791,7 +791,7 @@ Haszno Score: **73**/100
 - [Werkstudent Product &amp; e-Shop (w/m/d)](https://haszno.com/hu/allasok/kulso/608995) – Germania · **74**
 - [Pharmazeut im Praktikum Quality Management Health Care…](https://haszno.com/hu/allasok/kulso/608990) – Germania · **74**
 - [Detailed Scheduler (all genders)](https://haszno.com/hu/allasok/kulso/557341) – Germania · **78**
-- [Pharmareferent Dermatologie - Region Mainz / Siegen /…](https://haszno.com/hu/allasok/kulso/557339) – Germania · **72**
+- [Pharmareferent Dermatologie - Region Mainz / Siegen /…](https://haszno.com/hu/allasok/kulso/557339) – Germania · **67**
 - [Financial Accountant - Czech Republic (all genders)](https://haszno.com/hu/allasok/kulso/557335) – Germania · **76**
 - [Pharmazeut im Praktikum für Wirksamkeitstests von…](https://haszno.com/hu/allasok/kulso/549288) – Germania · **72**
 - [Detailed Scheduler (w/m/d)](https://haszno.com/hu/allasok/kulso/545473) – Germania · **76**

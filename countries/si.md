@@ -1731,11 +1731,11 @@ Haszno Score: **57**/100
 
 ## UVECTO d.o.o. (5)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Full stack razvijalec (m/ž)](https://haszno.com/hu/allasok/kulso/639242) – Komenda · **64**
 - [Vzdrževalec / Operativni sodelavec (m/ž)](https://haszno.com/hu/allasok/kulso/578280) – Komenda · **64**
-- [Vzdrževalec / Operativni sodelavec (m/ž)](https://haszno.com/hu/allasok/kulso/552716) – Komenda · **59**
+- [Vzdrževalec / Operativni sodelavec (m/ž)](https://haszno.com/hu/allasok/kulso/552716) – Komenda · **54**
 - [Skladiščni manipulant (m/ž)](https://haszno.com/hu/allasok/kulso/548342) – Kamnik · **59**
 - [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **62**
 

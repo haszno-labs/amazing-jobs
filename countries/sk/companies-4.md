@@ -2011,6 +2011,12 @@ Haszno Score: **75**/100
 - [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/566469) – Automobilová, Zavar · **74**
 - [Hľadáme novú posilu na pozíciu team leader na montáž (m/ž)](https://haszno.com/hu/allasok/kulso/566468) – Automobilová 1, Trnava · **74**
 
+## STENG Brno s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Statik / konstruktér - junior i teamleader](https://haszno.com/hu/allasok/kulso/662704) – Ječná 1321, Brno-Řečkovice a Mokrá Hora · **77** · 🆕
+
 ## Stengl a.s. (2)
 
 Haszno Score: **73**/100

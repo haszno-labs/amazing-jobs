@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-523 open jobs · 330 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+525 open jobs · 330 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – ABBYY – Budapest · remote · **80** · 🆕
+- [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/663237) – ABBYY – Budapest · remote · **80** · 🆕
 - [Senior Product Manager - Fully Remote Job](https://haszno.com/hu/allasok/kulso/662158) – Openprovider – Bulgaria, Croatia, Greece, Hungary, Lithuania, Morocco, Poland, Portugal, Serbia, Ukraine · **70** · 🆕
 - [Delivery Manager (Datacenter Field Services) - Hungary](https://haszno.com/hu/allasok/kulso/662162) – Rebootmonkey – Hungary · **70** · 🆕
 - [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Finance Sales Hungary Kft. – Veszprém · **83** · 🆕
@@ -33,8 +35,6 @@
 - [Head of KYC Operations - EMEA](https://haszno.com/hu/allasok/kulso/650720) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. – Érd · **83** · 🆕
 - [Analyst](https://haszno.com/hu/allasok/kulso/650722) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
-- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Castrol – Budapest · **76** · 🆕
-- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – EUROAPI – Budapest · **74** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -42,10 +42,12 @@ Haszno Score: **81**/100
 
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
 
-## ABBYY (3)
+## ABBYY (5)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
+- [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – Budapest · remote · **80** · 🆕
+- [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/663237) – Budapest · remote · **80** · 🆕
 - [Manager, Data Assurance](https://haszno.com/hu/allasok/kulso/253233) – Budapest, Hungary (Hybrid) · **88**
 - [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/253231) – Budapest, Hungary (Hybrid) · **92**
 - [Product Owner](https://haszno.com/hu/allasok/kulso/155316) – Budapest, Hungary (Hybrid) · **84**
@@ -365,7 +367,7 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/653607) – Hungary - Budapest · **89**
-- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **76** · 🆕
+- [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **76**
 - [Credit and Trade Loan Analyst](https://haszno.com/hu/allasok/kulso/641735) – Budapest · **74**
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Hungary - Budapest · **89**
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/523507) – Hungary · **63**
@@ -646,7 +648,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **74**/100
 
-- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **74** · 🆕
+- [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **74**
 
 ## Eurofins (1)
 
@@ -1326,9 +1328,9 @@ Haszno Score: **84**/100
 
 ## Modern Alomhazak Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Operatív vezető](https://haszno.com/hu/allasok/kulso/150138) – Érd · **70**
+- [Operatív vezető](https://haszno.com/hu/allasok/kulso/150138) – Érd · **66**
 
 ## Mohu Mol Hulladekgazdalkodasi Zrt. (2)
 

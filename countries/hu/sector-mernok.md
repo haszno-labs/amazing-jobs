@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-225 open jobs · 150 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+226 open jobs · 151 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -798,6 +798,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Zaměřovací technik a montér stínicí techniky pro maďarský trh (m/ž)](https://haszno.com/hu/allasok/kulso/552567) – Budapešť, Maďarsko · **77**
+
+## Strama-MPS (1)
+
+Haszno Score: **75**/100
+
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **75**
 
 ## Swietelsky Magyarország Kft. (1)
 

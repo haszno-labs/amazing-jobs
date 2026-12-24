@@ -1426,10 +1426,10 @@ Haszno Score: **69**/100
 
 ## Randstad Unit Finance Bologna (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/617326) – provincia di Bologna · **72**
-- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/554522) – provincia di Frosinone · **72**
+- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/554522) – provincia di Frosinone · **67**
 
 ## Randstad Unit Finance Milano (4)
 
@@ -1781,10 +1781,10 @@ Haszno Score: **59**/100
 
 ## Staff S.p.A. Filiale di Bergamo (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Picking / magazzino](https://haszno.com/hu/allasok/kulso/577771) – Albano Sant'Alessandro (BG) · **72**
-- [Operai/e ciclo continuo](https://haszno.com/hu/allasok/kulso/552523) – Verdellino (BG) · **70**
+- [Operai/e ciclo continuo](https://haszno.com/hu/allasok/kulso/552523) – Verdellino (BG) · **65**
 
 ## Staff S.p.A. Filiale di Busto Arsizio (2)
 

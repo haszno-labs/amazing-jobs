@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-45 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+46 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,10 +135,11 @@ Haszno Score: **88**/100
 
 - [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/660508) – Kecskemét · **88**
 
-## Mercedes-Benz Group (1)
+## Mercedes-Benz Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **80**
 - [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **82**
 
 ## Meta Hungary Kft. (2)

@@ -1,12 +1,44 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,712 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
+3,721 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## StackandCo (2)
+
+Haszno Score: **76**/100
+
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/654606) – remote · **76**
+- [Senior Software Engineer - GenAI](https://haszno.com/hu/allasok/kulso/419609) – remote · **76**
+
+## Staff Outsource Solutions (1)
+
+Haszno Score: **70**/100
+
+- [(Philippines) Bilingual SSDI Attorney (U.S. Bar Licensed)](https://haszno.com/hu/allasok/kulso/67228) – remote · **70**
+
+## Stape (1)
+
+Haszno Score: **70**/100
+
+- [Email &amp; Lifecycle Marketing Specialist](https://haszno.com/hu/allasok/kulso/305337) – remote · **70**
+
+## Star Information Systems (1)
+
+Haszno Score: **75**/100
+
+- [Sales Lead - Europe &amp; UK](https://haszno.com/hu/allasok/kulso/425806) – remote · **75**
+
+## Start To Finish Consulting GmbH (2)
+
+Haszno Score: **84**/100
+
+- [Media Buyer / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/480018) – remote · **84**
+- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/466891) – remote · **84**
 
 ## Startup Talents (24)
 
@@ -1640,9 +1672,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **74**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **76**
 
 ## World Council of Churches (1)
 

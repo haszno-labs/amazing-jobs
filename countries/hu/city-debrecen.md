@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-108 open jobs · 70 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+109 open jobs · 71 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -420,6 +420,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **73**
+
+## Strama-MPS (1)
+
+Haszno Score: **75**/100
+
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **75**
 
 ## Szigno Team Kereskedelmi és Szolgáltató Kft. (2)
 

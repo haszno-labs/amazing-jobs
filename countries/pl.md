@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-583 open jobs · 75 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+583 open jobs · 75 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – tesa – Poland · **73** · 🆕
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
@@ -12,19 +12,6 @@
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
 - [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Allegro – Polonia · **74** · 🆕
-- [Elektromechanik / Elektromechaniczka utrzymania ruchu…](https://haszno.com/hu/allasok/kulso/645413) – LPP – Polonia · **74** · 🆕
-- [Kierownik – Kierowniczka Salonu / Sinsay / Wroclavia /…](https://haszno.com/hu/allasok/kulso/645414) – LPP – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Stand Alone…](https://haszno.com/hu/allasok/kulso/645415) – LPP – Polonia · **74** · 🆕
-- [PO Lidera – Liderki Zmiany / Cropp / Focus Mall / Piotrków…](https://haszno.com/hu/allasok/kulso/645416) – LPP – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645417) – LPP – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Comfy Park…](https://haszno.com/hu/allasok/kulso/645418) – LPP – Polonia · **74** · 🆕
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / Reserved / Brama…](https://haszno.com/hu/allasok/kulso/645419) – LPP – Polonia · **74** · 🆕
-- [Lider – Liderka Zmiany 1 etat / 0,75 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645420) – LPP – Polonia · **74** · 🆕
-- [Lider – Liderka Zmiany / Sinsay / Karuzela Świebodzin /…](https://haszno.com/hu/allasok/kulso/645421) – LPP – Polonia · **74** · 🆕
-- [PO Lidera – Liderki Zmiany / Sinsay / Gemini Park /…](https://haszno.com/hu/allasok/kulso/645422) – LPP – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – LPP – Polonia · **74** · 🆕
-- [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – LPP – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – LPP – Polonia · **74** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -431,19 +418,19 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **74** · 🆕
-- [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – Polonia · **74** · 🆕
-- [PO Lidera – Liderki Zmiany / Sinsay / Gemini Park /…](https://haszno.com/hu/allasok/kulso/645422) – Polonia · **74** · 🆕
-- [Lider – Liderka Zmiany / Sinsay / Karuzela Świebodzin /…](https://haszno.com/hu/allasok/kulso/645421) – Polonia · **74** · 🆕
-- [Lider – Liderka Zmiany 1 etat / 0,75 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645420) – Polonia · **74** · 🆕
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / Reserved / Brama…](https://haszno.com/hu/allasok/kulso/645419) – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Comfy Park…](https://haszno.com/hu/allasok/kulso/645418) – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645417) – Polonia · **74** · 🆕
-- [PO Lidera – Liderki Zmiany / Cropp / Focus Mall / Piotrków…](https://haszno.com/hu/allasok/kulso/645416) – Polonia · **74** · 🆕
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Stand Alone…](https://haszno.com/hu/allasok/kulso/645415) – Polonia · **74** · 🆕
-- [Kierownik – Kierowniczka Salonu / Sinsay / Wroclavia /…](https://haszno.com/hu/allasok/kulso/645414) – Polonia · **74** · 🆕
-- [Elektromechanik / Elektromechaniczka utrzymania ruchu…](https://haszno.com/hu/allasok/kulso/645413) – Polonia · **74** · 🆕
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **74**
+- [Lider – Liderka Zmiany / CH Janki / Janki](https://haszno.com/hu/allasok/kulso/645425) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Janki /…](https://haszno.com/hu/allasok/kulso/645423) – Polonia · **74**
+- [PO Lidera – Liderki Zmiany / Sinsay / Gemini Park /…](https://haszno.com/hu/allasok/kulso/645422) – Polonia · **74**
+- [Lider – Liderka Zmiany / Sinsay / Karuzela Świebodzin /…](https://haszno.com/hu/allasok/kulso/645421) – Polonia · **74**
+- [Lider – Liderka Zmiany 1 etat / 0,75 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645420) – Polonia · **74**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / Reserved / Brama…](https://haszno.com/hu/allasok/kulso/645419) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,25 etatu / Sinsay / Comfy Park…](https://haszno.com/hu/allasok/kulso/645418) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/645417) – Polonia · **74**
+- [PO Lidera – Liderki Zmiany / Cropp / Focus Mall / Piotrków…](https://haszno.com/hu/allasok/kulso/645416) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Stand Alone…](https://haszno.com/hu/allasok/kulso/645415) – Polonia · **74**
+- [Kierownik – Kierowniczka Salonu / Sinsay / Wroclavia /…](https://haszno.com/hu/allasok/kulso/645414) – Polonia · **74**
+- [Elektromechanik / Elektromechaniczka utrzymania ruchu…](https://haszno.com/hu/allasok/kulso/645413) – Polonia · **74**
 - [Affiliate Specialist](https://haszno.com/hu/allasok/kulso/621981) – Polonia · **69**
 - [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/621980) – Polonia · **69**
 - [Database Administrator / Database Automation and IaC/Kraków](https://haszno.com/hu/allasok/kulso/621979) – Polonia · **69**
@@ -531,15 +518,15 @@ Haszno Score: **71**/100
 - [Category Manager (Pets)](https://haszno.com/hu/allasok/kulso/549996) – Polonia · **72**
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Rypin /…](https://haszno.com/hu/allasok/kulso/549995) – Polonia · **72**
 - [Lider – Liderka Zmiany / Sinsay / Będzin A Centrum / Będzin…](https://haszno.com/hu/allasok/kulso/549994) – Polonia · **72**
-- [Sprzedawca – Sprzedawczyni 0,75/0,5 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/546670) – Polonia · **74**
-- [Category Manager (Toys)](https://haszno.com/hu/allasok/kulso/546669) – Polonia · **74**
-- [Category Manager – Sinsay Quick Home &amp; Accessories](https://haszno.com/hu/allasok/kulso/546668) – Polonia · **74**
-- [E-commerce Researcher (Sinsay Quick Home &amp; ACC)](https://haszno.com/hu/allasok/kulso/546667) – Polonia · **74**
-- [Lider / Liderka ds. Utrzymania Ruchu](https://haszno.com/hu/allasok/kulso/546666) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni 0,75 etatu / Cropp / Libero /…](https://haszno.com/hu/allasok/kulso/546665) – Polonia · **74**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Fabryka…](https://haszno.com/hu/allasok/kulso/546664) – Polonia · **74**
-- [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **74**
-- [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,75/0,5 etatu / Sinsay / Retail…](https://haszno.com/hu/allasok/kulso/546670) – Polonia · **72**
+- [Category Manager (Toys)](https://haszno.com/hu/allasok/kulso/546669) – Polonia · **72**
+- [Category Manager – Sinsay Quick Home &amp; Accessories](https://haszno.com/hu/allasok/kulso/546668) – Polonia · **72**
+- [E-commerce Researcher (Sinsay Quick Home &amp; ACC)](https://haszno.com/hu/allasok/kulso/546667) – Polonia · **72**
+- [Lider / Liderka ds. Utrzymania Ruchu](https://haszno.com/hu/allasok/kulso/546666) – Polonia · **72**
+- [Sprzedawca - Sprzedawczyni 0,75 etatu / Cropp / Libero /…](https://haszno.com/hu/allasok/kulso/546665) – Polonia · **72**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Fabryka…](https://haszno.com/hu/allasok/kulso/546664) – Polonia · **72**
+- [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **72**
+- [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **72**
 
 ## Lux Med (113)
 

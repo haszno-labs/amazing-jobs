@@ -1,12 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-510 open jobs · 242 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+511 open jobs · 243 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – FACH centrum Košice, s.r.o. – Rastislavova, Košice · **75** · 🆕
 - [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – VSE – Košice · **74** · 🆕
 - [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – VSE – Košice · **74** · 🆕
 
@@ -545,6 +546,12 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [Vodič(ka) nákladného vozidla (C), strojník (čka) stavebných strojov](https://haszno.com/hu/allasok/kulso/566323) – Košice · **80**
+
+## FACH centrum Košice, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – Rastislavova, Košice · **75** · 🆕
 
 ## FaxCopy a.s. (1)
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T20:11:41.258Z</updated>
+  <updated>2026-12-24T21:11:36.010Z</updated>
   <entry>
     <title>Senior Transfer Pricing Consultant – EY</title>
     <id>https://haszno.com/hu/allasok/kulso/662180</id>
@@ -93,6 +93,22 @@
     <published>2026-12-24T07:23:52.619Z</published>
     <updated>2026-12-24T07:23:52.619Z</updated>
     <summary>Bratislava · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Operátor výroby – FACH centrum Košice, s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/662705</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662705"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Rastislavova, Košice · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Statik / konstruktér - junior i teamleader – STENG Brno s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/662704</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662704"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Ječná 1321, Brno-Řečkovice a Mokrá Hora · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Demand &amp; Supply Planner – Lenovo (Slovakia) s.r.o.</title>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Šoltésovej 420/2, Považská Bystrica · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Interná účtovníčka / skladová hospodárka – Panakei Slovakia, s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/651043</id>
-    <link href="https://haszno.com/hu/allasok/kulso/651043"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Trenčianska 1279/29, Púchov-Horné Kočkovce · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Referent/referentka ochrany objektov, Colný úrad Bratislava – Finančné riaditeľstvo SR</title>
-    <id>https://haszno.com/hu/allasok/kulso/651042</id>
-    <link href="https://haszno.com/hu/allasok/kulso/651042"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Bratislava · Haszno Score 76/100</summary>
   </entry>
 </feed>

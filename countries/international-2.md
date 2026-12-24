@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,477 open jobs · 1,683 companies · Haszno Score 73/100 · 🆕 76 new in 24 h
+5,486 open jobs · 1,686 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,8 +39,8 @@ Haszno Score: **66**/100
 - [Equity Analyst - Fully Remote \| Upto $250/hr](https://haszno.com/hu/allasok/kulso/494050) – remote · **61**
 - [Gastroenterology Physician - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/494022) – remote · **61**
 - [Finance Operations Expert - Evaluator](https://haszno.com/hu/allasok/kulso/494018) – remote · **79**
-- [FP&amp;A Expert - Corporate Finance](https://haszno.com/hu/allasok/kulso/494015) – remote · **78**
-- [Clinical Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494014) – remote · **83**
+- [FP&amp;A Expert - Corporate Finance](https://haszno.com/hu/allasok/kulso/494015) – remote · **76**
+- [Clinical Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494014) – remote · **81**
 - [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/484456) – remote · **66**
 - [Business Consultant - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/484455) – remote · **66**
 - [Financial Reporting Specialist - Remote \| Up to $100/hr](https://haszno.com/hu/allasok/kulso/484453) – remote · **66**
@@ -1036,11 +1036,10 @@ Haszno Score: **77**/100
 - [Ivalua Solution Architect](https://haszno.com/hu/allasok/kulso/511392) – remote · **76**
 - [Ivalua Consultant](https://haszno.com/hu/allasok/kulso/511390) – remote · **78**
 
-## Modash OÜ (2)
+## Modash OÜ (1)
 
 Haszno Score: **73**/100
 
-- [Enterprise SDR](https://haszno.com/hu/allasok/kulso/319243) – remote · **73**
 - [Sales &amp; CS Enablement Lead](https://haszno.com/hu/allasok/kulso/313983) – remote · **73**
 
 ## Model N (1)
@@ -1468,9 +1467,9 @@ Haszno Score: **77**/100
 
 ## Norgress (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Client Services Representative](https://haszno.com/hu/allasok/kulso/502302) – remote · **71**
+- [Client Services Representative](https://haszno.com/hu/allasok/kulso/502302) – remote · **69**
 
 ## Norman Alex (1)
 
@@ -1934,11 +1933,10 @@ Haszno Score: **70**/100
 
 - [IMS Security Expert](https://haszno.com/hu/allasok/kulso/266741) – remote · **70**
 
-## P95 (2)
+## P95 (1)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
-- [AI Engineer, European Union (remote, full-time)](https://haszno.com/hu/allasok/kulso/297855) – remote · **66**
 - [Clinical AI Engineer](https://haszno.com/hu/allasok/kulso/293846) – remote · **68**
 
 ## Pack.com (1)
@@ -2361,8 +2359,8 @@ Haszno Score: **76**/100
 - [Brand Partnerships Intern (Commercial &amp; Sales)](https://haszno.com/hu/allasok/kulso/519267) – remote · **76**
 - [Influencer Management &amp; Influencer Marketing Coordinator](https://haszno.com/hu/allasok/kulso/519263) – remote · **78**
 - [Influencer Management &amp; PR Intern](https://haszno.com/hu/allasok/kulso/510113) – remote · **78**
-- [Communications &amp; Social Media Intern](https://haszno.com/hu/allasok/kulso/495441) – remote · **76**
-- [Founder's Associate Intern (Strategy &amp; Operations)](https://haszno.com/hu/allasok/kulso/495440) – remote · **76**
+- [Communications &amp; Social Media Intern](https://haszno.com/hu/allasok/kulso/495441) – remote · **74**
+- [Founder's Associate Intern (Strategy &amp; Operations)](https://haszno.com/hu/allasok/kulso/495440) – remote · **74**
 - [CTO Office Intern (AI, Technology &amp; Automation)](https://haszno.com/hu/allasok/kulso/493343) – remote · **74**
 
 ## Post To Profit (MANNEKIN) (1)
@@ -3569,9 +3567,9 @@ Haszno Score: **69**/100
 
 ## Settled Love (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Matchmaker (Remote)](https://haszno.com/hu/allasok/kulso/489324) – remote · **69**
+- [Matchmaker (Remote)](https://haszno.com/hu/allasok/kulso/489324) – remote · **71**
 
 ## SGS (2)
 
@@ -5029,9 +5027,9 @@ Haszno Score: **81**/100
 
 ## Toumana Consulting (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Business Development &amp; Partnerships Associate](https://haszno.com/hu/allasok/kulso/489322) – remote · **73**
+- [Business Development &amp; Partnerships Associate](https://haszno.com/hu/allasok/kulso/489322) – remote · **75**
 
 ## TraceLink (2)
 
@@ -5297,9 +5295,9 @@ Haszno Score: **74**/100
 
 ## TutorSpace GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Kundenbetreuung (Customer Support/Success) (m/w/d)](https://haszno.com/hu/allasok/kulso/496234) – Berlin, Remote · **79**
+- [Kundenbetreuung (Customer Support/Success) (m/w/d)](https://haszno.com/hu/allasok/kulso/496234) – Berlin, Remote · **77**
 
 ## TVM Transport &amp; Logistics s. r. o. (1)
 
@@ -6274,9 +6272,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **74**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **76**
 
 ## World Council of Churches (1)
 

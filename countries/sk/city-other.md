@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,659 open jobs
+1,660 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -249,6 +249,10 @@
 - [Nastavovač a operátor CNC vysekávačky m/ž](https://haszno.com/hu/allasok/kulso/590259) – BEGE s.r.o. – Brezová pod Bradlom · **73**
 - [Operátor / operátorka CNC laserového páliaceho stroja Mazak a Trumpf](https://haszno.com/hu/allasok/kulso/590258) – BEGE s.r.o. – Brezová pod Bradlom · **75**
 - [Nastavovač - operátor CNC ohýbačky trubiek m/ž](https://haszno.com/hu/allasok/kulso/590256) – BEGE s.r.o. – Brezová pod Bradlom · **73**
+
+## Brno-Řečkovice a Mokrá Hora (1)
+
+- [Statik / konstruktér - junior i teamleader](https://haszno.com/hu/allasok/kulso/662704) – STENG Brno s.r.o. – Ječná 1321, Brno-Řečkovice a Mokrá Hora · **77** · 🆕
 
 ## Brno-Slatina (2)
 

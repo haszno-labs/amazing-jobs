@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,900 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 122 new in 24 h
+10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -628,7 +628,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Butiksansvarig till Hasselbacken Kött &amp; Chark i Stora Saluhallen](https://haszno.com/hu/allasok/kulso/645392) – Göteborg · **77** · 🆕
+- [Butiksansvarig till Hasselbacken Kött &amp; Chark i Stora Saluhallen](https://haszno.com/hu/allasok/kulso/645392) – Göteborg · **77**
 
 ## Hässleholms kommun (12)
 
@@ -5003,7 +5003,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Senior AI Admin inom Linux och AI-infrastruktur](https://haszno.com/hu/allasok/kulso/645391) – Stockholm · **82** · 🆕
+- [Senior AI Admin inom Linux och AI-infrastruktur](https://haszno.com/hu/allasok/kulso/645391) – Stockholm · **82**
 - [Senior MLOps Architect inom AI och plattformsutveckling](https://haszno.com/hu/allasok/kulso/645389) – Stockholm · **82** · 🆕
 - [Senior AI Business Analyst inom AI och verksamhetsutveckling](https://haszno.com/hu/allasok/kulso/645384) – Stockholm · **82** · 🆕
 - [Senior Enterprise / Application Architect inom AI och IT-arkitektur](https://haszno.com/hu/allasok/kulso/645383) – Stockholm · **82** · 🆕
@@ -5615,7 +5615,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Operations Specialist, Media Intelligence - Stockholm or Copenhagen](https://haszno.com/hu/allasok/kulso/645393) – Stockholm · **81** · 🆕
+- [Operations Specialist, Media Intelligence - Stockholm or Copenhagen](https://haszno.com/hu/allasok/kulso/645393) – Stockholm · **81**
 
 ## Myrins Textil AB (1)
 
@@ -5798,10 +5798,16 @@ Haszno Score: **73**/100
 - [Stålsakkunnig till segment eldistribution](https://haszno.com/hu/allasok/kulso/543124) – Örebro · **69**
 - [Projektchef inom industri och energi, Civil West](https://haszno.com/hu/allasok/kulso/543036) – Göteborg · **69**
 
-## NDP IT AB (9)
+## NDP IT AB (15)
 
 Haszno Score: **83**/100
 
+- [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **82** · 🆕
+- [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **82** · 🆕
+- [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **82** · 🆕
+- [Elkonstruktör – Fordonsintegration och kraftsystem](https://haszno.com/hu/allasok/kulso/662714) – Halmstad · **82** · 🆕
+- [Senior Elektronikingenjör – Industriella styrsystem och avancerad produktio](https://haszno.com/hu/allasok/kulso/662713) – Stockholm · **82** · 🆕
+- [Projektledare / Utbildningskoordinator](https://haszno.com/hu/allasok/kulso/662712) – Karlskrona · **82** · 🆕
 - [2 st Kvalitetsingenjörer 1-3 års erfarenhet till BAE Systems Bofors i Karls](https://haszno.com/hu/allasok/kulso/541938) – Karlskoga · **82**
 - [Security Manager \| Try &amp; Hire](https://haszno.com/hu/allasok/kulso/541891) – Stockholm · **84**
 - [Operativ inköpare](https://haszno.com/hu/allasok/kulso/541888) – Karlskrona · **82**
@@ -5903,6 +5909,12 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Inköpare med erfarenhet av Relex](https://haszno.com/hu/allasok/kulso/541272) – Stockholm · **81**
+
+## New Transport AB (1)
+
+Haszno Score: **73**/100
+
+- [Taxi driver](https://haszno.com/hu/allasok/kulso/662706) – Nacka · **73** · 🆕
 
 ## NEW YORKER Sverige Kommanditbolag (1)
 
@@ -6877,11 +6889,3 @@ Haszno Score: **80**/100
 
 - [Maskinoperatör](https://haszno.com/hu/allasok/kulso/584193) – Gislaved · **80**
 - [Processtekniker till ITW](https://haszno.com/hu/allasok/kulso/575492) – Gislaved · **80**
-
-## OnePartnerGroup Halland AB (3)
-
-Haszno Score: **80**/100
-
-- [Industrielektriker sökes till kundföretag i Hylte Kommun](https://haszno.com/hu/allasok/kulso/634750) – Hylte · **80**
-- [Montör till kundföretag i Halmstad!](https://haszno.com/hu/allasok/kulso/634600) – Halmstad · **80**
-- [Lagermedarbetare sökes i Halmstad!](https://haszno.com/hu/allasok/kulso/634518) – Halmstad · **80**

@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## One World Global Services (1)
+
+Haszno Score: **77**/100
+
+- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
+
+## Onobar Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/619761) – Budapest · **78**
+
 ## Opella (3)
 
 Haszno Score: **66**/100
@@ -449,9 +461,9 @@ Haszno Score: **73**/100
 
 ## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **73**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **68**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
 
@@ -1462,10 +1474,12 @@ Haszno Score: **58**/100
 
 - [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **58**
 
-## SAP (5)
+## SAP (7)
 
 Haszno Score: **75**/100
 
+- [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76** · 🆕
+- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **78**
 - [Application Engineer - Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/641732) – Budapest · **78**
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – Budapest · **78**
 - [AI Adoption &amp; Change Lead](https://haszno.com/hu/allasok/kulso/611981) – Budapest · **78**
@@ -2175,6 +2189,12 @@ Haszno Score: **78**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/243319) – Hungary · remote · **80**
 - [Senior Payroll Specialist (Hungarian Payroll)](https://haszno.com/hu/allasok/kulso/2111) – Hungary · remote · **76**
+
+## Strama-MPS (1)
+
+Haszno Score: **75**/100
+
+- [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **75**
 
 ## Straumann Group (1)
 

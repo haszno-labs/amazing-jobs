@@ -1,12 +1,11 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-470 open jobs · 280 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+469 open jobs · 280 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
-- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662121) – Growmodo GmbH – Albania, Argentina, Belarus, Brazil, Chile, Colombia, Croatia, Czechia, Ecuador, Egypt, Estonia, Guatemala, Honduras, Hungary, Malaysia, Mexico, Moldova, Montenegro, Morocco, North Macedonia, Peru, Ph · **78** · 🆕
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/660601) – Wast Bet Trans Kft. – Hungary · **70** · 🆕
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Lpp Hungary Kft. – Pécs · **85** · 🆕
@@ -314,9 +313,9 @@ Haszno Score: **70**/100
 
 ## Comnica Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Key Account Manager](https://haszno.com/hu/allasok/kulso/499287) – Budapest · **73**
+- [Key Account Manager](https://haszno.com/hu/allasok/kulso/499287) – Budapest · **71**
 
 ## Computacenter (2)
 
@@ -687,11 +686,10 @@ Haszno Score: **77**/100
 
 - [Sales Order Coordinator (French or German speaking)](https://haszno.com/hu/allasok/kulso/619779) – Recruitment · **77**
 
-## Growmodo GmbH (2)
+## Growmodo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662121) – Albania, Argentina, Belarus, Brazil, Chile, Colombia, Croatia, Czechia, Ecuador, Egypt, Estonia, Guatemala, Honduras, Hungary, Malaysia, Mexico, Moldova, Montenegro, Morocco, North Macedonia, Peru, Ph · **78** · 🆕
 - [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/551271) – Budapest · remote · **75**
 
 ## Guess Hungary Kft. (2)

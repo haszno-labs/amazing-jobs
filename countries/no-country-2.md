@@ -1,18 +1,10 @@
 # Country not given – Ország nincs megadva
 
-4,318 open jobs · 2,290 companies · Haszno Score 71/100 · 🆕 135 new in 24 h
+4,323 open jobs · 2,289 companies · Haszno Score 71/100 · 🆕 139 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
-
-## Nucleus Financial (3)
-
-Haszno Score: **68**/100
-
-- [Senior Manager of AI Engineering](https://haszno.com/hu/allasok/kulso/521352) – United Kingdom · **68**
-- [Senior Manager - Incident Management](https://haszno.com/hu/allasok/kulso/521341) – United Kingdom · **68**
-- [AI Developer](https://haszno.com/hu/allasok/kulso/517109) – United Kingdom · **68**
 
 ## Nuitée (7)
 
@@ -1613,9 +1605,9 @@ Haszno Score: **73**/100
 
 ## RapidSOS (1)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
-- [Senior Software Engineer, AI](https://haszno.com/hu/allasok/kulso/600291) – Europe (Remote) · **87**
+- [Senior Software Engineer, AI](https://haszno.com/hu/allasok/kulso/600291) – Europe (Remote) · **89**
 
 ## Rasmussen University (1)
 

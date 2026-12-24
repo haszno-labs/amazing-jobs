@@ -1,11 +1,12 @@
 # India
 
-244 open jobs · 165 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+246 open jobs · 165 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Accenture in India – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Solytics Partners – Pune Division, Maharashtra, India · **73** · 🆕
 - [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – Lux Decor Collection – India · **70** · 🆕
 - [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – First Advantage – India · **75** · 🆕
@@ -65,11 +66,12 @@ Haszno Score: **77**/100
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – India · **77** · 🆕
 - [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **77**
 
-## Accenture in India (1)
+## Accenture in India (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Bengaluru, Karnataka, India · **73**
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Hyderabad, Telangana, India · **76** · 🆕
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Bengaluru, Karnataka, India · **76**
 
 ## Adapts (2)
 
@@ -128,10 +130,10 @@ Haszno Score: **65**/100
 
 ## Archer (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **76**
-- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **76**
+- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **71**
 
 ## Arcturus Consulting Services (1)
 
@@ -274,9 +276,9 @@ Haszno Score: **73**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **63**
+- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **58**
 
 ## Cornerstone OnDemand (1)
 
@@ -347,13 +349,14 @@ Haszno Score: **65**/100
 
 - [Media Analyst](https://haszno.com/hu/allasok/kulso/533996) – India · **65**
 
-## Ecolab (3)
+## Ecolab (4)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **78**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **74**
-- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **74**
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/663269) – Bengaluru East, Karnataka, India · **76**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **80**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **76**
+- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **76**
 
 ## Ergomed (1)
 
@@ -401,9 +404,9 @@ Haszno Score: **75**/100
 
 ## Flexiple (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **75**
+- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **70**
 
 ## Flix (1)
 
@@ -662,10 +665,10 @@ Haszno Score: **75**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **78**
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **71**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **80**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **73**
 
 ## Motive (2)
 

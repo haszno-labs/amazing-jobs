@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,496 open jobs · 1,041 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+4,497 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/663277) – NewDay – London Area, United Kingdom · **73** · 🆕
 - [UK Oxbridge Former Admissions Officer](https://haszno.com/hu/allasok/kulso/661995) – Crimson Education – United Kingdom · **78** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – Sweetcarolinatravels – United Kingdom · **75** · 🆕
 - [Global C&amp;I Lead, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/662077) – Generation UK &amp; Ireland – United Kingdom · **75** · 🆕
@@ -30,7 +31,6 @@
 - [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – CenturyLink – United Kingdom · **67** · 🆕
 - [Freelance Drupal Developers (m/f/d), remote\: multilingual website for an interna](https://haszno.com/hu/allasok/kulso/652696) – B-works – United Kingdom · **77** · 🆕
 - [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/647840) – GitLab – United Kingdom · **80** · 🆕
-- [ML/AI Engineer](https://haszno.com/hu/allasok/kulso/646000) – Lloyds Banking Group – Manchester, England, UK · **82** · 🆕
 - [Junior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/645278) – Frontier Economics – London Area, United Kingdom · remote · **69** · 🆕
 - [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – Smartkarma – United Kingdom · **70** · 🆕
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647915) – Mozilla – United Kingdom · **77** · 🆕
@@ -38,7 +38,6 @@
 - [Principal Fire Engineer](https://haszno.com/hu/allasok/kulso/648009) – Bailey Partnership – United Kingdom · **70** · 🆕
 - [Fractional Game Producer](https://haszno.com/hu/allasok/kulso/648004) – Exient – United Kingdom · **70** · 🆕
 - [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – Vanden Recycling – United Kingdom · **70** · 🆕
-- [General Manager](https://haszno.com/hu/allasok/kulso/650996) – K.A.G. Recruitment Consultancy Ltd – Bilston · **84** · 🆕
 
 ## 1st Central (1)
 
@@ -2410,9 +2409,9 @@ Haszno Score: **70**/100
 
 ## Dust (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Technical Solutions Engineer, Pre-Sales (UK)](https://haszno.com/hu/allasok/kulso/162201) – London · **88**
+- [Technical Solutions Engineer, Pre-Sales (UK)](https://haszno.com/hu/allasok/kulso/162201) – London · **84**
 - [Sales Manager, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162195) – London · **84**
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/162194) – London · **84**
 - [GTM Lead, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162192) – London · **84**
@@ -4400,7 +4399,7 @@ Haszno Score: **77**/100
 Haszno Score: **84**/100
 
 - [Shift Engineer](https://haszno.com/hu/allasok/kulso/650998) – Burton-on-Trent · **84**
-- [General Manager](https://haszno.com/hu/allasok/kulso/650996) – Bilston · **84** · 🆕
+- [General Manager](https://haszno.com/hu/allasok/kulso/650996) – Bilston · **84**
 
 ## K3 Advisory Group (1)
 
@@ -4772,7 +4771,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **84**/100
 
-- [ML/AI Engineer](https://haszno.com/hu/allasok/kulso/646000) – Manchester, England, UK · **82** · 🆕
+- [ML/AI Engineer](https://haszno.com/hu/allasok/kulso/646000) – Manchester, England, UK · **82**
 - [Advice Outcome Testing Assistant Manager](https://haszno.com/hu/allasok/kulso/548362) – Edinburgh · **86**
 
 ## LMA Recruitment (2)
@@ -5690,6 +5689,12 @@ Haszno Score: **71**/100
 
 - [Associate HR Business Partner](https://haszno.com/hu/allasok/kulso/618311) – Holmfirth · **71**
 
+## NewDay (1)
+
+Haszno Score: **73**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/663277) – London Area, United Kingdom · **73** · 🆕
+
 ## Newsweek (1)
 
 Haszno Score: **80**/100
@@ -6032,9 +6037,9 @@ Haszno Score: **74**/100
 
 ## PA Consulting (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555820) – Belfast, Northern Ireland, UK · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555820) – Belfast, Northern Ireland, UK · **68**
 
 ## Page Group (3)
 

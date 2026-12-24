@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 440 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 432 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -747,7 +747,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [AI Engineer, Knowledge Systems](https://haszno.com/hu/allasok/kulso/644698) – New York, NY · remote · **73** · 🆕
+- [AI Engineer, Knowledge Systems](https://haszno.com/hu/allasok/kulso/644698) – New York, NY · remote · **73**
 
 ## Skillable (1)
 
@@ -2582,9 +2582,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/647392) – United States · remote · **82** · 🆕
-- [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/647389) – United States · remote · **82** · 🆕
-- [Support Specialist](https://haszno.com/hu/allasok/kulso/647386) – United States · remote · **82** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/647392) – United States · remote · **82**
+- [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/647389) – United States · remote · **82**
+- [Support Specialist](https://haszno.com/hu/allasok/kulso/647386) – United States · remote · **82**
 
 ## VG Systems LLC, A HUBZone Company (3)
 
@@ -3213,7 +3213,7 @@ Haszno Score: **78**/100
 
 - [Enterprise Solution Engineer (Pre-Sales)](https://haszno.com/hu/allasok/kulso/652057) – United States · remote · **80** · 🆕
 - [Enterprise Account Executive - Central](https://haszno.com/hu/allasok/kulso/652054) – United States · remote · **82** · 🆕
-- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/647393) – United States · remote · **82** · 🆕
+- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/647393) – United States · remote · **82**
 - [Managing Director, Enterprise Transformation Office - Retail and Hospitality](https://haszno.com/hu/allasok/kulso/508712) – United States · remote · **73**
 - [Global Benefits Manager](https://haszno.com/hu/allasok/kulso/508699) – United States · remote · **75**
 

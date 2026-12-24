@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-996 open jobs
+995 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -573,7 +573,7 @@
 - [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Kfc – Érd · **70**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Koncz Medikids Kft. – Érd · **73**
 - [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/358216) – Prohuman Zrt. – Érd · **78**
-- [Operatív vezető](https://haszno.com/hu/allasok/kulso/150138) – Modern Alomhazak Kft. – Érd · **70**
+- [Operatív vezető](https://haszno.com/hu/allasok/kulso/150138) – Modern Alomhazak Kft. – Érd · **66**
 
 ## Erdőhorváti (1)
 
@@ -1552,10 +1552,6 @@
 
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/491000) – Furge Diak Iskolaszövetkezet – Petnehaza · **78**
 
-## Ph (1)
-
-- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/662121) – Growmodo GmbH – Albania, Argentina, Belarus, Brazil, Chile, Colombia, Croatia, Czechia, Ecuador, Egypt, Estonia, Guatemala, Honduras, Hungary, Malaysia, Mexico, Moldova, Montenegro, Morocco, North Macedonia, Peru, Ph · **78** · 🆕
-
 ## Pilisjaszfalu (1)
 
 - [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/349634) – Eduforyou Szakkepzo Iskola és Technikum – Pilisjaszfalu · **75**
@@ -1868,7 +1864,7 @@
 
 ## Tápiógyörgye (1)
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Pest Megyei Borostyán Egyesített Szociális Intézmény – Tápiógyörgye · **73**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Pest Megyei Borostyán Egyesített Szociális Intézmény – Tápiógyörgye · **68**
 
 ## Taplanszentkereszt (1)
 

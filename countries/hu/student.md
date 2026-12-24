@@ -992,9 +992,9 @@ Haszno Score: **68**/100
 
 ## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **73**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **68**
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 

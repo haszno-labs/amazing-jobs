@@ -1,8 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-455 open jobs · 266 companies · Haszno Score 74/100
+456 open jobs · 267 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – FACH centrum Košice, s.r.o. – Rastislavova, Košice · **75** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -383,6 +387,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Pracovník strojárskej výroby – CNC (m/ž)](https://haszno.com/hu/allasok/kulso/582367) – Priemyselná, Sučany · **69**
+
+## FACH centrum Košice, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – Rastislavova, Košice · **75** · 🆕
 
 ## Fagor Ederlan Slovensko, a.s. (1)
 

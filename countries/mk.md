@@ -7,13 +7,13 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Cloud &amp; AI First Engineer](https://haszno.com/hu/allasok/kulso/657502) – Init Norway – North Macedonia · **75** · 🆕
-- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – CapsLock – North Macedonia · **76** · 🆕
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – CapsLock – North Macedonia · **80** · 🆕
 
 ## CapsLock (1)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
-- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – North Macedonia · **76** · 🆕
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – North Macedonia · **80** · 🆕
 
 ## Init Norway (2)
 

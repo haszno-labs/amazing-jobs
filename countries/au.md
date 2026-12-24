@@ -133,9 +133,9 @@ Haszno Score: **73**/100
 
 ## Deccan AI (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
+- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **74**
 
 ## Elevenlabs (1)
 

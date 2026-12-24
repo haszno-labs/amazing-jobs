@@ -1,14 +1,26 @@
 # Sweden – Svédország
 
-10,900 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 122 new in 24 h
+10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (122)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
 
+- [A la carte kock](https://haszno.com/hu/allasok/kulso/662707) – Pelles Burgare i Sverige AB – Sweden · **65** · 🆕
+- [Taxi driver](https://haszno.com/hu/allasok/kulso/662706) – New Transport AB – Nacka · **73** · 🆕
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Grafana Labs – Stockholm, Stockholm County, Sweden · remote · **78** · 🆕
+- [Kock till restaurang på norra Öland](https://haszno.com/hu/allasok/kulso/662708) – sandvikfood handelsbolag – Borgholm · **74** · 🆕
+- [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – CAPPA i Stockholm AB – Stockholm · **73** · 🆕
+- [Pizzabagare till Norra Öland](https://haszno.com/hu/allasok/kulso/662710) – sandvikfood handelsbolag – Borgholm · **67** · 🆕
+- [Servitris/Servitör till Sandviks Kvarn](https://haszno.com/hu/allasok/kulso/662711) – sandvikfood handelsbolag – Borgholm · **67** · 🆕
+- [Projektledare / Utbildningskoordinator](https://haszno.com/hu/allasok/kulso/662712) – NDP IT AB – Karlskrona · **82** · 🆕
+- [Senior Elektronikingenjör – Industriella styrsystem och avancerad produktio](https://haszno.com/hu/allasok/kulso/662713) – NDP IT AB – Stockholm · **82** · 🆕
+- [Elkonstruktör – Fordonsintegration och kraftsystem](https://haszno.com/hu/allasok/kulso/662714) – NDP IT AB – Halmstad · **82** · 🆕
+- [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – NDP IT AB – Lund · **82** · 🆕
+- [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – NDP IT AB – Stockholm · **82** · 🆕
+- [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – NDP IT AB – Stockholm · **82** · 🆕
 - [Lokalvårdare](https://haszno.com/hu/allasok/kulso/659347) – George Städfirma AB – Järfälla · **70** · 🆕
 - [Change Manager – IT Transformation &amp; Category Planning System](https://haszno.com/hu/allasok/kulso/659346) – Veritaz AB – Göteborg · **82** · 🆕
 - [Financial Controller – Technical Administration Year-End Close](https://haszno.com/hu/allasok/kulso/659345) – Veritaz AB – Höganäs · **84** · 🆕
@@ -36,19 +48,7 @@
 - [Lagerchef till verksamhet i Linköping](https://haszno.com/hu/allasok/kulso/656002) – Nordiska Bemanningsgruppen AB – Linköping · **82** · 🆕
 - [Drifttekniker - Inom Rakel till LFV / Bromma](https://haszno.com/hu/allasok/kulso/656001) – Poolia AB – Stockholm · **82** · 🆕
 - [Systemingenjör inom kritisk infrastruktur till LFV](https://haszno.com/hu/allasok/kulso/656000) – Poolia AB – Stockholm · **82** · 🆕
-- [Byggnadsplåtslagare](https://haszno.com/hu/allasok/kulso/655999) – Konsar Entreprenad AB – Sweden · **65** · 🆕
-- [Undersköterska till Kolla vård- och omsorgsboende i Kungsbacka kommun](https://haszno.com/hu/allasok/kulso/655998) – Kungsbacka kommun – Kungsbacka · **74** · 🆕
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656006) – ProActive Q Res. Nordic AB – Stockholm · **78** · 🆕
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656007) – ProActive Q Res. Nordic AB – Örebro · **78** · 🆕
-- [Vi söker glada industrimedarbetare i Falkenberg](https://haszno.com/hu/allasok/kulso/656008) – Pauder &amp; People Bemanning AB – Falkenberg · **84** · 🆕
-- [Taxiförare](https://haszno.com/hu/allasok/kulso/654845) – Haninge Taxi AB – Sweden · **65** · 🆕
-- [Sjuksköterska sökes till kommunal korttidsverksamhet i Västerås jan–mar](https://haszno.com/hu/allasok/kulso/654844) – Sanandum AB – Västerås · **80** · 🆕
-- [Sjuksköterska sökes till medicinsk akutvård och stroke i Hudiksvall feb–mar](https://haszno.com/hu/allasok/kulso/654843) – Sanandum AB – Hudiksvall · **80** · 🆕
-- [Operationssjuksköterska sökes till operation i Hudiksvall feb–mar](https://haszno.com/hu/allasok/kulso/654842) – Sanandum AB – Hudiksvall · **80** · 🆕
-- [Grillpersona](https://haszno.com/hu/allasok/kulso/654841) – ICV Restaurang AB – Upplands Väsby · **73** · 🆕
-- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/654840) – Getdet AB – Stockholm · **78** · 🆕
-- [Operationssjuksköterska sökes till operation i Växjö mar](https://haszno.com/hu/allasok/kulso/654839) – Sanandum AB – Växjö · **80** · 🆕
-- … 82 more, marked 🆕 in the company list (all parts)
+- … 91 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -3446,6 +3446,12 @@ Haszno Score: **81**/100
 - [Operationssjuksköterska - Capio Ortho Center Göteborg](https://haszno.com/hu/allasok/kulso/542421) – Göteborg · **82**
 - [Rehabassisten till Capio Geriatrik Dalen](https://haszno.com/hu/allasok/kulso/542170) – Stockholm · **82**
 - [Digital Experience Manager till Marknadsavdelningen](https://haszno.com/hu/allasok/kulso/541620) – Göteborg · **82**
+
+## CAPPA i Stockholm AB (1)
+
+Haszno Score: **73**/100
+
+- [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – Stockholm · **73** · 🆕
 
 ## Capus AB (3)
 

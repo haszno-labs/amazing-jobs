@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-302 open jobs · 202 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+303 open jobs · 202 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -807,10 +807,11 @@ Haszno Score: **83**/100
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Kisber · **88**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Uri · **74**
 
-## Mercedes-Benz Group (1)
+## Mercedes-Benz Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **74**/100
 
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **80**
 - [Gyakornok a karosszériaüzem területén](https://haszno.com/hu/allasok/kulso/457485) – Hungary · **67**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)

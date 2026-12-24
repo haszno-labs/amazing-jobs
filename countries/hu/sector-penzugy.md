@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-355 open jobs · 209 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+356 open jobs · 210 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Sr. Manager, Treasury](https://haszno.com/hu/allasok/kulso/660402) – ABBYY – Budapest · remote · **80** · 🆕
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
@@ -23,7 +23,6 @@
 - [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Envision Pharma Kft. – Hungary · **70** · 🆕
 - [Planning Specialist (Korean Speaking)](https://haszno.com/hu/allasok/kulso/650860) – Lg Electronics Magyar Kft. – Hungary · **70** · 🆕
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – CapsLock – Hungary · remote · **85** · 🆕
-- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – ADAMA Ltd. – Budapest · **84** · 🆕
 
 ## ABBYY (14)
 
@@ -54,7 +53,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **84**/100
 
-- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **84** · 🆕
+- [Controlling and Accounting Manager - Hungary](https://haszno.com/hu/allasok/kulso/644156) – Budapest · **84**
 
 ## Adecco Kft. (1)
 
@@ -309,6 +308,12 @@ Haszno Score: **78**/100
 
 - [Senior Statutory Accountant](https://haszno.com/hu/allasok/kulso/572071) – Hungary · **77**
 - [Junior Finance Talent Pool - Budapest](https://haszno.com/hu/allasok/kulso/467460) – Budapest · **78**
+
+## Darwin Recruitment (1)
+
+Haszno Score: **76**/100
+
+- [SAP FI/CO &amp; Finance Lead (Czech/Slovak)](https://haszno.com/hu/allasok/kulso/663235) – Budapest · remote · **76**
 
 ## Delivery Hero (3)
 
@@ -753,9 +758,9 @@ Haszno Score: **63**/100
 
 ## Leggett &amp; Platt (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **80**
+- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **78**
 
 ## Leitner Leitner Audit Kft. (1)
 

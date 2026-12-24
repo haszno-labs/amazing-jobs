@@ -1904,10 +1904,10 @@ Haszno Score: **58**/100
 
 ## Leggett &amp; Platt (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Procurement Manager - Indirect &amp; Operations (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/567849) – Hungary · remote · **78**
-- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **80**
+- [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/494666) – Hungary · remote · **78**
 - [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/492573) – Hungary · remote · **76**
 
 ## Leicon Kft. (1)
@@ -2245,10 +2245,10 @@ Haszno Score: **55**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **63**
-- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **53**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **65**
+- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **55**
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (2)
 

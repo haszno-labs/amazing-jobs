@@ -1,8 +1,14 @@
 # Luxembourg – Luxemburg
 
-153 open jobs · 14 companies · Haszno Score 74/100
+155 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Ferrero International S.A. – Luxemburg · **76** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – ClimateCamp – Luxemburg · **78** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – ClimateCamp – Luxemburg · **78** · 🆕
 
 ## Amazon (22)
 
@@ -72,6 +78,13 @@ Haszno Score: **70**/100
 - [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **70**
 - [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **70**
 
+## ClimateCamp (2)
+
+Haszno Score: **78**/100
+
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78** · 🆕
+
 ## Deloitte (1)
 
 Haszno Score: **68**/100
@@ -82,6 +95,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **76** · 🆕
 - [Packaging Ice Cream Division Manager](https://haszno.com/hu/allasok/kulso/622131) – Luxemburg · **73**
 - [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622036) – Luxemburg · **73**
 - [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/622035) – Luxemburg · **73**
@@ -123,7 +137,6 @@ Haszno Score: **74**/100
 - [INTERNSHIP Cocoa Value Chain Analyst (Starting from March)](https://haszno.com/hu/allasok/kulso/548485) – Luxemburg · **74**
 - [North America Light Convergence Project Manager](https://haszno.com/hu/allasok/kulso/548308) – Luxemburg · **74**
 - [INTERNSHIP Business Intelligence &amp; Data Analyst (Starting…](https://haszno.com/hu/allasok/kulso/548307) – Luxemburg · **74**
-- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/548306) – Luxemburg · **74**
 - [Tax Senior Coordinator](https://haszno.com/hu/allasok/kulso/548302) – Luxemburg · **76**
 - [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **76**
 - [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **76**

@@ -562,6 +562,12 @@ Haszno Score: **77**/100
 
 - [Špecialista/ka fakturácie, zmluvnej agendy a komunikácie s úradmi (DE/AT) – Nemecký jazyk C1](https://haszno.com/hu/allasok/kulso/556477) – Vlčie hrdlo, Bratislava · **77**
 
+## FACH centrum Košice, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – Rastislavova, Košice · **75** · 🆕
+
 ## Fagor Ederlan Slovensko, a.s. (3)
 
 Haszno Score: **76**/100

@@ -1,11 +1,12 @@
 # AI – MI · Hungary – Magyarország
 
-45 open jobs · 35 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+46 open jobs · 36 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – SAP – Budapest · **76** · 🆕
 - [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – McKinsey &amp; Company – Budapest · remote · **75** · 🆕
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Esko – Budapest · remote · **80** · 🆕
 - [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Idak Food Group AG – Hungary · **70** · 🆕
@@ -171,6 +172,12 @@ Haszno Score: **84**/100
 Haszno Score: **73**/100
 
 - [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **73**
+
+## SAP (1)
+
+Haszno Score: **76**/100
+
+- [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76** · 🆕
 
 ## SEON (1)
 

@@ -505,9 +505,9 @@ Haszno Score: **83**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **53**
+- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **55**
 
 ## MŰISZ Iskolaszövetkezet (5)
 
