@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-4,306 open jobs · 2,285 companies · Haszno Score 71/100 · 🆕 105 new in 24 h
+4,307 open jobs · 2,286 companies · Haszno Score 71/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Nuvemshop (1)
+
+Haszno Score: **65**/100
+
+- [Especialista em SEO e Operações com IA](https://haszno.com/hu/allasok/kulso/477319) – Brazil · **65**
 
 ## nuwacom GmbH (1)
 
@@ -3745,9 +3751,9 @@ Haszno Score: **68**/100
 
 ## Tekkr (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Product Engineer - Tekkr Network](https://haszno.com/hu/allasok/kulso/492150) – Berlin · **70**
+- [Product Engineer - Tekkr Network](https://haszno.com/hu/allasok/kulso/492150) – Berlin · **68**
 
 ## TELEKOM HELLENIC BUSINESS SOLUTIONS SA (1)
 
@@ -4312,9 +4318,9 @@ Haszno Score: **65**/100
 
 ## Trimble (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Senior UI / UX Engineer](https://haszno.com/hu/allasok/kulso/492550) – Brazil, Canada · **68**
+- [Senior UI / UX Engineer](https://haszno.com/hu/allasok/kulso/492550) – Brazil, Canada · **71**
 
 ## TriNext GmbH (1)
 
@@ -5586,10 +5592,10 @@ Haszno Score: **68**/100
 
 ## ZAUBAR (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Full-Stack Engineer (AI-Native) (m/f/d)](https://haszno.com/hu/allasok/kulso/492244) – Berlin · **69**
-- [UI/UX &amp; Communication Designer (AI-Native, Design &amp; Code) (m/f/d)](https://haszno.com/hu/allasok/kulso/492149) – Berlin · **67**
+- [UI/UX &amp; Communication Designer (AI-Native, Design &amp; Code) (m/f/d)](https://haszno.com/hu/allasok/kulso/492149) – Berlin · **65**
 
 ## Zayo Group (1)
 

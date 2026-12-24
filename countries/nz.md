@@ -1,12 +1,8 @@
 # New Zealand – Új-Zéland
 
-14 open jobs · 7 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+14 open jobs · 7 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Datacom – Wellington, New Zealand · **78** · 🆕
 
 ## Cluey Learning (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **78** · 🆕
+- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **78**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **76**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **76**
 - [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **61**

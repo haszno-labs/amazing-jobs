@@ -1,11 +1,13 @@
 # AI – MI · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+44 open jobs · 34 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Esko – Budapest · remote · **80** · 🆕
+- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Idak Food Group AG – Hungary · **70** · 🆕
 - [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – WorldQuant – Budapest · **80** · 🆕
 - [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Cheppers Szolgáltató Zrt. – Budapest · **78** · 🆕
 
@@ -79,6 +81,12 @@ Haszno Score: **65**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
 
+## Esko (1)
+
+Haszno Score: **80**/100
+
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80** · 🆕
+
 ## EWOR (1)
 
 Haszno Score: **89**/100
@@ -111,6 +119,12 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/37) – Hungary · remote · **77**
+
+## Idak Food Group AG (1)
+
+Haszno Score: **70**/100
+
+- [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Hungary · **70** · 🆕
 
 ## Lifelancer (1)
 

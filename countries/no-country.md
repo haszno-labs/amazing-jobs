@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,306 open jobs · 2,285 companies · Haszno Score 71/100 · 🆕 105 new in 24 h
+4,307 open jobs · 2,286 companies · Haszno Score 71/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2587,6 +2587,12 @@ Haszno Score: **70**/100
 
 - [2027 Summer Internship Program - AI Healthcare Operations](https://haszno.com/hu/allasok/kulso/489173) – United States · **70**
 - [2027 Summer Internship Program - Member Experience and Insights](https://haszno.com/hu/allasok/kulso/489170) – United States · **70**
+
+## Carex Consulting Group (1)
+
+Haszno Score: **75**/100
+
+- [Software &amp; Regulatory Lead (SaMD)](https://haszno.com/hu/allasok/kulso/660441) – Madison, WI · **75**
 
 ## Cargill (1)
 
@@ -6488,9 +6494,9 @@ Haszno Score: **70**/100
 
 ## Hexcel Corporation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [CMM Programmer/ Metrologist](https://haszno.com/hu/allasok/kulso/545079) · **65**
+- [CMM Programmer/ Metrologist](https://haszno.com/hu/allasok/kulso/545079) · **60**
 
 ## HHL Leipzig Graduate School of Management (1)
 
@@ -7796,9 +7802,9 @@ Haszno Score: **73**/100
 
 ## Klaus Bauer Kabel GmbH &amp; Co.KG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [IT- und ERP-Anwendungsbetreuer](https://haszno.com/hu/allasok/kulso/492148) – Goslar · **74**
+- [IT- und ERP-Anwendungsbetreuer](https://haszno.com/hu/allasok/kulso/492148) – Goslar · **72**
 
 ## KLBX Services GmbH (1)
 
@@ -10047,9 +10053,3 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/477236) – United States · **65**
-
-## Nuvemshop (1)
-
-Haszno Score: **65**/100
-
-- [Especialista em SEO e Operações com IA](https://haszno.com/hu/allasok/kulso/477319) – Brazil · **65**

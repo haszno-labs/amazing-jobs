@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-123 open jobs · 73 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+124 open jobs · 74 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,9 +114,9 @@ Haszno Score: **77**/100
 
 ## BYD (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **75**
+- [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **70**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -395,9 +395,9 @@ Haszno Score: **75**/100
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **73**
+- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **68**
 
 ## Prodiák Iskolaszövetkezet (1)
 
@@ -483,6 +483,12 @@ Haszno Score: **88**/100
 Haszno Score: **61**/100
 
 - [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **61**
+
+## wherewework Jobs (1)
+
+Haszno Score: **80**/100
+
+- [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **80**
 
 ## Wipro (1)
 

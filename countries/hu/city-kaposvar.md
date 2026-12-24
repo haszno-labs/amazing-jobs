@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 77/100
+21 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,10 +18,10 @@ Haszno Score: **78**/100
 
 ## Fusetech Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Áruátvevő/Raktáros](https://haszno.com/hu/allasok/kulso/442405) – Kaposvár · **79**
-- [Sajtoló üzem supervisor](https://haszno.com/hu/allasok/kulso/87612) – Kaposvár · **72**
+- [Áruátvevő/Raktáros](https://haszno.com/hu/allasok/kulso/442405) – Kaposvár · **74**
+- [Sajtoló üzem supervisor](https://haszno.com/hu/allasok/kulso/87612) – Kaposvár · **67**
 
 ## J Star Motion Hungary Kft. (2)
 
@@ -50,9 +50,9 @@ Haszno Score: **75**/100
 
 ## Kite Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Műhelyszerelő](https://haszno.com/hu/allasok/kulso/341206) – Kaposvár · **75**
+- [Műhelyszerelő](https://haszno.com/hu/allasok/kulso/341206) – Kaposvár · **70**
 
 ## Kometa Zrt. (1)
 
@@ -74,9 +74,9 @@ Haszno Score: **84**/100
 
 ## Luckympex Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/442408) – Kaposvár · **73**
+- [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/442408) – Kaposvár · **68**
 
 ## Magyar Allamkincstar (2)
 
@@ -99,9 +99,9 @@ Haszno Score: **85**/100
 
 ## Spg Sportcikk Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Eladó-szaktanácsadó](https://haszno.com/hu/allasok/kulso/442413) – Kaposvár · **73**
+- [Eladó-szaktanácsadó](https://haszno.com/hu/allasok/kulso/442413) – Kaposvár · **68**
 
 ## Szigeti Co Kft. (1)
 

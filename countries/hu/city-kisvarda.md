@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## Hada Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gépjármű-vezető (Kisvárda)](https://haszno.com/hu/allasok/kulso/442423) – Kisvarda · **73**
+- [Gépjármű-vezető (Kisvárda)](https://haszno.com/hu/allasok/kulso/442423) – Kisvarda · **68**
 
 ## K H Bank Zrt. (3)
 
@@ -32,9 +32,9 @@ Haszno Score: **78**/100
 
 ## Master Good Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Kisvarda · **78**
+- [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Kisvarda · **73**
 
 ## Szent Damjan Gorogkatolikus Kórház (10)
 

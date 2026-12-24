@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+4,501 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2360,7 +2360,7 @@ Haszno Score: **78**/100
 
 ## WINGSTOP UK&amp;I (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78**
@@ -2368,7 +2368,7 @@ Haszno Score: **77**/100
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **76**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **74**
 - [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **78**
-- [Crew Member](https://haszno.com/hu/allasok/kulso/541687) – Crawley · **76**
+- [Crew Member](https://haszno.com/hu/allasok/kulso/541687) – Crawley · **71**
 
 ## Wise Monkey Recruitment ltd (1)
 
@@ -2509,11 +2509,13 @@ Haszno Score: **71**/100
 
 - [Legal Operations and Contracts Manager](https://haszno.com/hu/allasok/kulso/405828) – United Kingdom · remote · **71**
 
-## Xe.com (1)
+## Xe.com (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/654671) – London, England, UK · **75**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/660438) – London, England, UK · **78**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/660437) – London, England, UK · **78**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/654671) – London, England, UK · **78**
 
 ## XPERT RECRUITMENT SOLUTIONS LIMITED (1)
 

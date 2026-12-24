@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 76/100
+15 open jobs · 12 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **78**/100
 
 ## Roto Elzett Certa Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Ehs mérnök](https://haszno.com/hu/allasok/kulso/442320) – Sopron · **73**
+- [Ehs mérnök](https://haszno.com/hu/allasok/kulso/442320) – Sopron · **68**
 
 ## Sopron Holding Vagyonkezelo Zrt. (2)
 
@@ -62,10 +62,10 @@ Haszno Score: **70**/100
 
 ## Tedi Arukereskedelmi Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **80**
-- [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **80**
+- [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **75**
+- [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **75**
 
 ## The HEINEKEN Company (1)
 

@@ -148,10 +148,10 @@ Haszno Score: **75**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **72**
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **64**
+- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **59**
 
 ## Carrier (1)
 
@@ -173,9 +173,9 @@ Haszno Score: **69**/100
 
 ## Coexya (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **65**
+- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **60**
 
 ## Comextrans, s.r.o. (1)
 
@@ -354,9 +354,9 @@ Haszno Score: **53**/100
 
 ## Kolecto (1)
 
-Haszno Score: **53**/100
+Haszno Score: **48**/100
 
-- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **53**
+- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **48**
 
 ## Kong Inc. (1)
 

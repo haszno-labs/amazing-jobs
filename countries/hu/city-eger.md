@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-17 open jobs · 13 companies · Haszno Score 79/100
+17 open jobs · 13 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,15 +18,15 @@ Haszno Score: **77**/100
 
 ## Emerson Automation Fcp Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Eger · **78**
+- [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Eger · **73**
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Eger · **70**
+- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Eger · **65**
 
 ## Hesi Sutoipari Kft. (1)
 
@@ -57,22 +57,22 @@ Haszno Score: **78**/100
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **86**
-- [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **81**
+- [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **76**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Vállalkozói ügyfélkapcsolati tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/87552) – Eger · **74**
+- [Vállalkozói ügyfélkapcsolati tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/87552) – Eger · **69**
 
 ## Pandora Ekszer Magyarország Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **75**
+- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **70**
 
 ## Rossmann HU (1)
 

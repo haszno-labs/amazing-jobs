@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,457 open jobs · 1,677 companies · Haszno Score 73/100 · 🆕 79 new in 24 h
+5,460 open jobs · 1,677 companies · Haszno Score 73/100 · 🆕 81 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
 
 - [Strategic consulting Manager – Customer Operations &amp; Sales](https://haszno.com/hu/allasok/kulso/657751) – Customer Analytics International – remote · **76** · 🆕
 - [Global SEO Intern](https://haszno.com/hu/allasok/kulso/658493) – Web Redefine – remote · **78** · 🆕
@@ -22,7 +22,11 @@
 - [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – Valsoft Corporation – remote · **85** · 🆕
 - [Global Curriculum Designer, Digital Learning Solutions (12-month Fixed-term/Remo](https://haszno.com/hu/allasok/kulso/656025) – Generation UK &amp; Ireland – remote · **78** · 🆕
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/656026) – MillTech – remote · **74** · 🆕
+- [Intern Product Designer (AI Prototyping)](https://haszno.com/hu/allasok/kulso/660071) – MasterBorn – remote · **85** · 🆕
+- [Junior Product Designer](https://haszno.com/hu/allasok/kulso/660051) – MasterBorn – remote · **85** · 🆕
 - [Trust &amp; Safety Legal Operations Specialist - EMEA Remote](https://haszno.com/hu/allasok/kulso/656028) – Hugging Face – remote · **81** · 🆕
+- [Customer Success Manager - Video Games - Remote](https://haszno.com/hu/allasok/kulso/660309) – Keywords Studios Plc – remote · **90** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – Tangible – remote · **76** · 🆕
 - [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – talixo – remote · **77** · 🆕
 - [Full Stack Engineer (FX)](https://haszno.com/hu/allasok/kulso/656031) – MillTech – remote · **74** · 🆕
 - [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/653876) – ecosio – remote · **85** · 🆕
@@ -44,11 +48,7 @@
 - [SENIOR AI SOFTWARE ENGINEER – KOTLIN/JAVA (F/M/D)](https://haszno.com/hu/allasok/kulso/648029) – CHARACTERS CONNECTION LTD – remote · **88** · 🆕
 - [Executive Assistant - Bookkeeping Support](https://haszno.com/hu/allasok/kulso/646543) – Veta Virtual – remote · **82** · 🆕
 - [Data Engineer (First Data Hire)](https://haszno.com/hu/allasok/kulso/654593) – Alguna – remote · **78** · 🆕
-- [IT Service Dispatcher / Coordinator - Remote](https://haszno.com/hu/allasok/kulso/654078) – EER Poland – remote · **85** · 🆕
-- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – Vantive Health LLC – remote · **87** · 🆕
-- [Technical Services Consultant](https://haszno.com/hu/allasok/kulso/654516) – Magnetic Group – remote · **76** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/650373) – Hype HR – remote · **80** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
+- … 41 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -537,12 +537,12 @@ Haszno Score: **75**/100
 
 ## Alignerr (19)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Portuguese (Portugal) Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494828) – remote · **78**
-- [Italian Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494820) – remote · **78**
-- [German Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494817) – remote · **78**
-- [French Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494807) – remote · **78**
+- [Portuguese (Portugal) Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494828) – remote · **76**
+- [Italian Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494820) – remote · **76**
+- [German Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494817) – remote · **76**
+- [French Workspace Evaluator\: Gmail and Google Workspace AI Review](https://haszno.com/hu/allasok/kulso/494807) – remote · **76**
 - [AI Data Quality Analyst](https://haszno.com/hu/allasok/kulso/266773) – remote · **75**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/266772) – remote · **75**
 - [Cinematography Analysis](https://haszno.com/hu/allasok/kulso/266769) – remote · **75**
@@ -4492,9 +4492,9 @@ Haszno Score: **76**/100
 
 ## Foundant Technologies (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Technical Support Representative - EMEA](https://haszno.com/hu/allasok/kulso/490504) – remote · **71**
+- [Technical Support Representative - EMEA](https://haszno.com/hu/allasok/kulso/490504) – remote · **73**
 
 ## Foundever (2)
 
@@ -5111,11 +5111,11 @@ Haszno Score: **66**/100
 
 ## HHHUB, UAB (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Account Manager – High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/494035) – remote · **77**
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/128710) – remote · **76**
-- [Senior Sales Executive - High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/2728) – remote · **74**
+- [Account Manager – High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/494035) – remote · **79**
+- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/128710) – remote · **74**
+- [Senior Sales Executive - High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/2728) – remote · **72**
 
 ## Hiflylabs (4)
 
@@ -6450,10 +6450,11 @@ Haszno Score: **68**/100
 
 - [Senior UI Artist - 6 Month FTC/Freelance, Electric Square](https://haszno.com/hu/allasok/kulso/492190) – Germany, Remote · **68**
 
-## Keywords Studios Plc (1)
+## Keywords Studios Plc (2)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
+- [Customer Success Manager - Video Games - Remote](https://haszno.com/hu/allasok/kulso/660309) – remote · **90** · 🆕
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/385555) – remote · **84**
 
 ## Kimberly-Clark (1)
@@ -7153,11 +7154,13 @@ Haszno Score: **76**/100
 - [Account Manager](https://haszno.com/hu/allasok/kulso/319241) – remote · **74**
 - [Software Development Engineer in Test (SDET)](https://haszno.com/hu/allasok/kulso/39) – remote · **70**
 
-## MasterBorn (1)
+## MasterBorn (3)
 
-Haszno Score: **69**/100
+Haszno Score: **81**/100
 
-- [Junior Backend Developer (Node.js)](https://haszno.com/hu/allasok/kulso/1955) – remote · **69**
+- [Intern Product Designer (AI Prototyping)](https://haszno.com/hu/allasok/kulso/660071) – remote · **85** · 🆕
+- [Junior Product Designer](https://haszno.com/hu/allasok/kulso/660051) – remote · **85** · 🆕
+- [Junior Backend Developer (Node.js)](https://haszno.com/hu/allasok/kulso/1955) – remote · **72**
 
 ## MateHR (1)
 

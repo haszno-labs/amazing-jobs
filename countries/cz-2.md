@@ -4379,24 +4379,24 @@ Haszno Score: **79**/100
 - [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/545357) – Kraj Vysočina · **73**
 - [Kontrolor kvality \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/545356) – Jihomoravský kraj · **82**
 - [Provozní elektrikář \| Vyškov](https://haszno.com/hu/allasok/kulso/545355) – Jihomoravský kraj · **80**
-- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| Ústí nad Labem \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545151) – Ústecký kraj · **75**
-- [Obchodní zástupce / Obchodní manažer pro Severní Čechy](https://haszno.com/hu/allasok/kulso/545150) – Ústecký kraj · **75**
-- [Řidič autojeřábu - nadstandardní benefity!](https://haszno.com/hu/allasok/kulso/545149) – Olomoucký kraj · **75**
-- [Inženýr výroby a automatizace](https://haszno.com/hu/allasok/kulso/545148) – Plzeňský kraj · **75**
-- [Referent kvality](https://haszno.com/hu/allasok/kulso/545147) – Kraj Vysočina · **73**
-- [Technický dokumentarista](https://haszno.com/hu/allasok/kulso/545146) – Plzeňský kraj · **77**
-- [Senior Quality Engineer \| Greenfield projekt v automotive](https://haszno.com/hu/allasok/kulso/545145) – Ústecký kraj · **73**
-- [Facility Coordinator \| Rozjezd nového logisticko-výrobního centra \| Chomutov](https://haszno.com/hu/allasok/kulso/545144) – Ústecký kraj · **73**
-- [Specialista celních deklarací s angličtinou](https://haszno.com/hu/allasok/kulso/545143) – Jihomoravský kraj · **75**
-- [Project Launch Engineer \| Nové projekty v automotive \| Žatec](https://haszno.com/hu/allasok/kulso/545142) – Ústecký kraj · **73**
-- [Team Leader výroby vlaků \| Staňte se součástí nového mezinárodního projektu](https://haszno.com/hu/allasok/kulso/545141) – Moravskoslezský kraj · **73**
-- [Účetní](https://haszno.com/hu/allasok/kulso/545140) – Pardubický kraj · **75**
-- [Koordinátor dopravy](https://haszno.com/hu/allasok/kulso/545139) – Kraj Vysočina · **75**
-- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545138) – Plzeňský kraj · **75**
-- [Supervizor výroby pro mezinárodní projekt](https://haszno.com/hu/allasok/kulso/545137) – Moravskoslezský kraj · **73**
-- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/545134) – Kraj Vysočina · **75**
-- [Mechanik/ servisní technik výrobních linek, Praha](https://haszno.com/hu/allasok/kulso/545037) – Praha · **75**
-- [Operátor výroby \| Seřizovač strojů](https://haszno.com/hu/allasok/kulso/545036) – Ústecký kraj · **75**
+- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| Ústí nad Labem \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545151) – Ústecký kraj · **70**
+- [Obchodní zástupce / Obchodní manažer pro Severní Čechy](https://haszno.com/hu/allasok/kulso/545150) – Ústecký kraj · **70**
+- [Řidič autojeřábu - nadstandardní benefity!](https://haszno.com/hu/allasok/kulso/545149) – Olomoucký kraj · **70**
+- [Inženýr výroby a automatizace](https://haszno.com/hu/allasok/kulso/545148) – Plzeňský kraj · **70**
+- [Referent kvality](https://haszno.com/hu/allasok/kulso/545147) – Kraj Vysočina · **68**
+- [Technický dokumentarista](https://haszno.com/hu/allasok/kulso/545146) – Plzeňský kraj · **72**
+- [Senior Quality Engineer \| Greenfield projekt v automotive](https://haszno.com/hu/allasok/kulso/545145) – Ústecký kraj · **68**
+- [Facility Coordinator \| Rozjezd nového logisticko-výrobního centra \| Chomutov](https://haszno.com/hu/allasok/kulso/545144) – Ústecký kraj · **68**
+- [Specialista celních deklarací s angličtinou](https://haszno.com/hu/allasok/kulso/545143) – Jihomoravský kraj · **70**
+- [Project Launch Engineer \| Nové projekty v automotive \| Žatec](https://haszno.com/hu/allasok/kulso/545142) – Ústecký kraj · **68**
+- [Team Leader výroby vlaků \| Staňte se součástí nového mezinárodního projektu](https://haszno.com/hu/allasok/kulso/545141) – Moravskoslezský kraj · **68**
+- [Účetní](https://haszno.com/hu/allasok/kulso/545140) – Pardubický kraj · **70**
+- [Koordinátor dopravy](https://haszno.com/hu/allasok/kulso/545139) – Kraj Vysočina · **70**
+- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545138) – Plzeňský kraj · **70**
+- [Supervizor výroby pro mezinárodní projekt](https://haszno.com/hu/allasok/kulso/545137) – Moravskoslezský kraj · **68**
+- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/545134) – Kraj Vysočina · **70**
+- [Mechanik/ servisní technik výrobních linek, Praha](https://haszno.com/hu/allasok/kulso/545037) – Praha · **70**
+- [Operátor výroby \| Seřizovač strojů](https://haszno.com/hu/allasok/kulso/545036) – Ústecký kraj · **70**
 - [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545034) – Blatnice pod Svatým Antonínkem · **75**
 - [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545033) – Blatnice pod Svatým Antonínkem · **75**
 - [Stavbyvedoucí pozemních staveb \| Zlínsko](https://haszno.com/hu/allasok/kulso/545032) – Zlínský kraj · **75**
@@ -4593,7 +4593,7 @@ Haszno Score: **79**/100
 - [Dělník v textilní výrobě \| Brno \| 13.–14. plat](https://haszno.com/hu/allasok/kulso/543337) – Jihomoravský kraj · **80**
 - [Operátor skladu \| Brno \| 13. - 14. plat](https://haszno.com/hu/allasok/kulso/543336) – Jihomoravský kraj · **82**
 - [Elektrotechnik - oživovač - 1 směna](https://haszno.com/hu/allasok/kulso/543335) – Pardubický kraj · **82**
-- [Plánovač výroby, Vsetín](https://haszno.com/hu/allasok/kulso/543334) – Zlínský kraj · **80**
+- [Plánovač výroby, Vsetín](https://haszno.com/hu/allasok/kulso/543334) – Zlínský kraj · **75**
 - [Konstruktér Junior i Senior](https://haszno.com/hu/allasok/kulso/543333) – Kraj Vysočina · **82**
 - [Operátor výroby - až 40 000,-](https://haszno.com/hu/allasok/kulso/543332) – Královéhradecký kraj · **82**
 - [Projektant elektro silnoproud](https://haszno.com/hu/allasok/kulso/543331) – Moravskoslezský kraj · **84**

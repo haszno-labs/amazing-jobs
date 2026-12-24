@@ -31,9 +31,9 @@ Haszno Score: **79**/100
 
 ## Hovany Csoport (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **68**
+- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **73**
 
 ## Koros Plazma Kft. (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **78**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **80**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **85**
 
 ## UniCredit Group (1)
 

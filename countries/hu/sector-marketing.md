@@ -264,9 +264,9 @@ Haszno Score: **74**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/499356) – Budapest · **80**
+- [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/499356) – Budapest · **78**
 
 ## Futureal Shared Services Partnership C V Magyarországi Fioktelepe (1)
 
@@ -344,9 +344,9 @@ Haszno Score: **44**/100
 
 ## Intergal Development Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Senior Interior Designer -Senior Belsőépítész Tervező](https://haszno.com/hu/allasok/kulso/218752) – Budapest · **70**
+- [Senior Interior Designer -Senior Belsőépítész Tervező](https://haszno.com/hu/allasok/kulso/218752) – Budapest · **75**
 
 ## Intersnack Magyarország Kft. (1)
 
@@ -550,7 +550,7 @@ Haszno Score: **62**/100
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **76**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **47**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
 Haszno Score: **86**/100
 

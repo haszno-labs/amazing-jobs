@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-20 open jobs · 18 companies · Haszno Score 79/100
+20 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,9 +36,9 @@ Haszno Score: **75**/100
 
 ## Investrest Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **73**
+- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **68**
 
 ## Kek Madar Alapítvány (1)
 
@@ -66,41 +66,41 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **80**
+- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **75**
 - [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **75**
 
 ## Mikro Roll Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **78**
+- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **73**
 
 ## Obi Hungary Retail Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/442437) – Szekszárd · **76**
+- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/442437) – Szekszárd · **71**
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **86**
+- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **81**
 
 ## Rapko Door Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **83**
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **83**
+- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **78**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **78**
 
 ## Samsonite Hungaria Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **75**
+- [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **70**
 
 ## Tolna Megyei Kormányhivatal (1)
 

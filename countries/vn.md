@@ -1,8 +1,14 @@
 # Vietnam – Vietnám
 
-4 open jobs · 4 companies · Haszno Score 74/100
+5 open jobs · 5 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## Cosmox (1)
+
+Haszno Score: **75**/100
+
+- [Compliance Specialist](https://haszno.com/hu/allasok/kulso/660435) – Ho Chi Minh City, Vietnam · **75**
 
 ## ITR VN (1)
 

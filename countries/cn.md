@@ -1,15 +1,14 @@
 # China – Kína
 
-43 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+44 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Airbnb – Beijing, China · **74** · 🆕
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – Syneos Health India Private Limited – China · **88** · 🆕
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
 
 ## ABB (1)
 
@@ -67,10 +66,11 @@ Haszno Score: **77**/100
 
 - [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **77**
 
-## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
+## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
+- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **60**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **58**
 - [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **70**
 
@@ -227,4 +227,4 @@ Haszno Score: **69**/100
 
 Haszno Score: **65**/100
 
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **65** · 🆕
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **65**

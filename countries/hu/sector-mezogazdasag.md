@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-27 open jobs · 25 companies · Haszno Score 75/100
+26 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,21 +54,15 @@ Haszno Score: **73**/100
 
 ## Faber Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **70**
+- [Kertészeti helyszíni vezető](https://haszno.com/hu/allasok/kulso/218764) – Budapest · **75**
 
 ## Flex (1)
 
 Haszno Score: **72**/100
 
 - [Kertgondnok](https://haszno.com/hu/allasok/kulso/471166) – Hungary · **72**
-
-## Fovarosi Vizmuvek Zrt. (1)
-
-Haszno Score: **78**/100
-
-- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **78**
 
 ## Gyhg Nonprofit Kft. (1)
 

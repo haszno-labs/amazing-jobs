@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,636 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 342 new in 24 h
+3,636 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 334 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (342)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (334)
 
 - [Software Engineer, AI (Early Career)](https://haszno.com/hu/allasok/kulso/658092) – Ande – New York, NY · **69** · 🆕
 - [Sales Executive, Campground &amp; RV Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657372) – Grondia (CampOne GmbH) – United States · **81** · 🆕
@@ -48,7 +48,7 @@
 - [Solution Architect - US](https://haszno.com/hu/allasok/kulso/657476) – Stardog – United States · **70** · 🆕
 - [Managing Editor (Freelance)](https://haszno.com/hu/allasok/kulso/657478) – Contently – United States · **73** · 🆕
 - [Data Architect](https://haszno.com/hu/allasok/kulso/657477) – Great Plains Communications – United States · **70** · 🆕
-- … 302 more, marked 🆕 in the company list (all parts)
+- … 294 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -4537,8 +4537,8 @@ Haszno Score: **78**/100
 
 - [Manager, Cloud Onboarding Architects](https://haszno.com/hu/allasok/kulso/652106) – United States · remote · **78** · 🆕
 - [Manager, Sales Engineering Specialists](https://haszno.com/hu/allasok/kulso/652099) – United States · remote · **78** · 🆕
-- [Developer Experience Program Manager](https://haszno.com/hu/allasok/kulso/647418) – United States · remote · **78** · 🆕
-- [Global Alliance Lead, Capgemini](https://haszno.com/hu/allasok/kulso/647414) – United States · remote · **78** · 🆕
+- [Developer Experience Program Manager](https://haszno.com/hu/allasok/kulso/647418) – United States · remote · **78**
+- [Global Alliance Lead, Capgemini](https://haszno.com/hu/allasok/kulso/647414) – United States · remote · **78**
 
 ## Flagstar Bank (2)
 
@@ -5844,9 +5844,9 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Principal Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/647925) – United States · **75** · 🆕
-- [Director, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/647419) – United States · remote · **76** · 🆕
-- [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/647415) – United States · remote · **80** · 🆕
-- [Director of Commercial Marketing](https://haszno.com/hu/allasok/kulso/647413) – United States · remote · **74** · 🆕
+- [Director, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/647419) – United States · remote · **76**
+- [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/647415) – United States · remote · **80**
+- [Director of Commercial Marketing](https://haszno.com/hu/allasok/kulso/647413) – United States · remote · **74**
 - [Director, FP&amp;A - Product &amp; Operations](https://haszno.com/hu/allasok/kulso/622342) – United States · **75**
 
 ## Imagine Pediatrics (1)
@@ -5871,7 +5871,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [RVP of Sales, Enterprise](https://haszno.com/hu/allasok/kulso/647421) – United States · remote · **75** · 🆕
+- [RVP of Sales, Enterprise](https://haszno.com/hu/allasok/kulso/647421) – United States · remote · **75**
 
 ## IMPLAN Group LLC (1)
 
@@ -8359,7 +8359,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Security Architect](https://haszno.com/hu/allasok/kulso/647417) – United States · remote · **78** · 🆕
+- [Security Architect](https://haszno.com/hu/allasok/kulso/647417) – United States · remote · **78**
 - [Talent Management Specialist](https://haszno.com/hu/allasok/kulso/533446) – United States · remote · **78**
 - [Senior Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/439139) – United States · remote · **71**
 

@@ -1,10 +1,10 @@
 # India
 
-251 open jobs · 170 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+251 open jobs · 170 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
@@ -38,7 +38,6 @@
 - [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – RWS Group – India · **77** · 🆕
 - [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – Tarini Consulting – India · **73** · 🆕
 - [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – Photon Interactive UK Limited – India · **83** · 🆕
-- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Concept Reply US – Kochi, Kerala, India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -245,15 +244,15 @@ Haszno Score: **74**/100
 
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Business Development Associate](https://haszno.com/hu/allasok/kulso/524061) – India · **75**
+- [Business Development Associate](https://haszno.com/hu/allasok/kulso/524061) – India · **70**
 
 ## CodeX Lancers (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Sr. Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/524052) – India · **67**
+- [Sr. Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/524052) – India · **62**
 
 ## Cognisol (1)
 
@@ -271,7 +270,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **73** · 🆕
+- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **73**
 
 ## CONFIDENTIAL (1)
 

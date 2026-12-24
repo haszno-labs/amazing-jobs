@@ -1,8 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 78/100
+45 open jobs · 34 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Lpp Hungary Kft. – Pécs · **85** · 🆕
+- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Raiffeisen Bank Zrt. – Pécs · **88** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -61,9 +66,9 @@ Haszno Score: **73**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Pécs · **70**
+- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/442434) – Pécs · **65**
 
 ## H Penta Kft. (1)
 
@@ -108,10 +113,11 @@ Haszno Score: **65**/100
 
 - [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **65**
 
-## Lpp Hungary Kft. (1)
+## Lpp Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **85** · 🆕
 - [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **78**
 
 ## Magyar Allamkincstar (1)
@@ -122,11 +128,11 @@ Haszno Score: **88**/100
 
 ## Novochem Agro Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **70**
+- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **75**
 
-## OTP Bank (1)
+## Otp Bank Nyrt. (1)
 
 Haszno Score: **78**/100
 
@@ -157,6 +163,12 @@ Haszno Score: **90**/100
 Haszno Score: **78**/100
 
 - [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **78**
+
+## Raiffeisen Bank Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **88** · 🆕
 
 ## Schneider Autohaz Kft. (1)
 

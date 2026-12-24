@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-20 open jobs · 16 companies · Haszno Score 77/100
+20 open jobs · 16 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **78**/100
 
 ## Eco Tech Vision Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/218853) – Szigetszentmiklós · **70**
+- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/218853) – Szigetszentmiklós · **75**
 
 ## Express Luck Europe Electric Kft. (2)
 
@@ -70,9 +70,9 @@ Haszno Score: **82**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Eladó-pénztáros (Szigetszentmiklós)](https://haszno.com/hu/allasok/kulso/171059) – Szigetszentmiklós · **78**
+- [Eladó-pénztáros (Szigetszentmiklós)](https://haszno.com/hu/allasok/kulso/171059) – Szigetszentmiklós · **73**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **78**/100
 
 ## Sport Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **70**
+- [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **75**
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 

@@ -1,8 +1,13 @@
 # Kecskemét · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 78/100
+45 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
 
 ## ABB (1)
 
@@ -43,10 +48,10 @@ Haszno Score: **78**/100
 
 ## Duvenbeck Immo Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **81**
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **73**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **78**
 - [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **73**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
@@ -60,6 +65,13 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **73**
+
+## Euronics Vorosko Kft. (2)
+
+Haszno Score: **83**/100
+
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **83** · 🆕
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **83** · 🆕
 
 ## Freudenberg Sealing Technologies Kft. (1)
 
@@ -116,6 +128,12 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **73**
+
+## Magyar Allamkincstar (1)
+
+Haszno Score: **88**/100
+
+- [Értékpapír-forgalmazási referens (Kecskemét)](https://haszno.com/hu/allasok/kulso/660508) – Kecskemét · **88**
 
 ## Mercedes-Benz Group (1)
 

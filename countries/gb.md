@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+4,501 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1935,9 +1935,9 @@ Haszno Score: **67**/100
 
 ## Codec (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545076) – United Kingdom · **68**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545076) – United Kingdom · **63**
 
 ## Colibri Digital (1)
 
@@ -2765,10 +2765,10 @@ Haszno Score: **70**/100
 
 ## Ergomed (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Manager Study Start Up and Regulatory Affairs](https://haszno.com/hu/allasok/kulso/403540) – UK Only · remote · **73**
-- [Study Start Up and Regulatory Affairs Specialist/Senior SSU &amp; RA Specialist role- Europe](https://haszno.com/hu/allasok/kulso/403538) – UK Only · remote · **76**
+- [Study Start Up and Regulatory Affairs Specialist/Senior SSU &amp; RA Specialist role- Europe](https://haszno.com/hu/allasok/kulso/403538) – UK Only · remote · **73**
 
 ## Ernest Gordon Recruitment Limited (32)
 

@@ -1,11 +1,13 @@
 # Szeged · Hungary – Magyarország
 
-45 open jobs · 40 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+47 open jobs · 41 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Mind-Diák Iskolaszövetkezet – Szeged · **85** · 🆕
+- [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Melon Hr Technology Kft. – Szeged · **88** · 🆕
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
 - [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Antikvárium.hu Kft. – Szeged · **79** · 🆕
 
@@ -89,9 +91,9 @@ Haszno Score: **73**/100
 
 ## Kovacs Autoalkatresz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **73**
+- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **78**
 
 ## Linartech Autoszalon Kft. (1)
 
@@ -118,12 +120,18 @@ Haszno Score: **78**/100
 
 - [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **78**
 
+## Melon Hr Technology Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **88** · 🆕
+
 ## Mercarius Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **76**
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **73**
+- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **78**
+- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **75**
 
 ## Metrans Szeged Kft. (1)
 
@@ -137,10 +145,11 @@ Haszno Score: **80**/100
 
 - [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **80**
 
-## Mind-Diák Iskolaszövetkezet (3)
+## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **85** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **77**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **75**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **80**

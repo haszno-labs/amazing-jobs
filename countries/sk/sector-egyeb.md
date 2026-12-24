@@ -700,9 +700,9 @@ Haszno Score: **74**/100
 
 ## Annsam AB (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **82**
+- [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **77**
 
 ## ANRICO, s.r.o. (1)
 

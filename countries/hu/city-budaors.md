@@ -1,11 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 30 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+53 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
 
 ## Adecco Kft. (1)
@@ -79,9 +80,9 @@ Haszno Score: **77**/100
 
 ## Lagermax Autotranszport Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **73**
+- [Márkareferens Részlegvezető](https://haszno.com/hu/allasok/kulso/459085) – Budaörs · **78**
 
 ## Lagermax Hungaria Kft. (1)
 
@@ -110,17 +111,18 @@ Haszno Score: **80**/100
 - [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
 - [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **74**
 
-## Melon Hr Technology Kft. (1)
+## Melon Hr Technology Kft. (2)
 
 Haszno Score: **88**/100
 
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88** · 🆕
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **81**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **83**
 
 ## Metro Kereskedelmi Kft. (2)
 
@@ -158,9 +160,9 @@ Haszno Score: **73**/100
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **73**
+- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **68**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

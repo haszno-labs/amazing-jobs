@@ -1,11 +1,13 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 58 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+66 open jobs · 58 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – ABBYY – Budapest · remote · **80** · 🆕
+- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – WHC Ltd – Hungary · **75** · 🆕
 
 ## Abacus Medicine Group (1)
@@ -14,10 +16,11 @@ Haszno Score: **76**/100
 
 - [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **76**
 
-## ABBYY (1)
+## ABBYY (2)
 
-Haszno Score: **92**/100
+Haszno Score: **86**/100
 
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **80** · 🆕
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **92**
 
 ## Atlas HXM (1)
@@ -133,9 +136,9 @@ Haszno Score: **83**/100
 
 ## Howmet Kofem Kft. Shared Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **73**
+- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **69**
 
 ## HSP Group (1)
 
@@ -200,9 +203,9 @@ Haszno Score: **78**/100
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **71**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **74**
 
 ## Magyar Posta Zrt. (1)
 
@@ -240,10 +243,11 @@ Haszno Score: **81**/100
 
 - [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **81**
 
-## MŰISZ Iskolaszövetkezet (1)
+## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
+- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **85** · 🆕
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 
 ## Nestlé USA (1)
@@ -279,9 +283,9 @@ Haszno Score: **70**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **75**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **70**
 
 ## SEON (1)
 

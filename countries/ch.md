@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-227 open jobs · 31 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+227 open jobs · 31 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,9 @@ Haszno Score: **68**/100
 
 ## CXC (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **61**
+- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **56**
 
 ## Daheim bleiben AG (2)
 
@@ -157,7 +157,7 @@ Haszno Score: **72**/100
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **74**
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **69**
 
 ## Neural Concept (1)
 

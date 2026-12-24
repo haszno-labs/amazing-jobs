@@ -3832,9 +3832,9 @@ Haszno Score: **75**/100
 
 ## ManpowerGroup s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Operátor automatického broušení \| Práce v Německu (Lipsko)](https://haszno.com/hu/allasok/kulso/545152) – Německo · **73**
+- [Operátor automatického broušení \| Práce v Německu (Lipsko)](https://haszno.com/hu/allasok/kulso/545152) – Německo · **68**
 
 ## MARIX s.r.o. (1)
 

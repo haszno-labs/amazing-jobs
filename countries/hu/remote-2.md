@@ -1,12 +1,41 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,695 open jobs · 1,294 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+3,699 open jobs · 1,294 companies · Haszno Score 73/100 · 🆕 62 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Startup Talents (24)
+
+Haszno Score: **79**/100
+
+- [Backend Engineer (Golang - Python)](https://haszno.com/hu/allasok/kulso/654609) – remote · **78**
+- [Engineering Manager (Golang - Python)](https://haszno.com/hu/allasok/kulso/654608) – remote · **78**
+- [Senior Devops Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425829) – remote · **78**
+- [Senior Rust Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425825) – remote · **76**
+- [Principal Software Engineer Europe](https://haszno.com/hu/allasok/kulso/425820) – remote · **80**
+- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/425819) – remote · **80**
+- [Senior Backend Engineer - Hyperliquid ecosystem](https://haszno.com/hu/allasok/kulso/425817) – remote · **78**
+- [Principal Solutions Engineer](https://haszno.com/hu/allasok/kulso/425814) – remote · **78**
+- [Senior Backend Engineer - Hyperliquid](https://haszno.com/hu/allasok/kulso/425813) – remote · **80**
+- [Senior Core Systems Engineer](https://haszno.com/hu/allasok/kulso/425812) – remote · **80**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/425810) – remote · **78**
+- [Revenue Operations Manager](https://haszno.com/hu/allasok/kulso/425809) – remote · **80**
+- [Lead Mobile Engineer](https://haszno.com/hu/allasok/kulso/425808) – remote · **80**
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/425807) – remote · **82**
+- [Principal Engineer](https://haszno.com/hu/allasok/kulso/425805) – remote · **82**
+- [Senior Rust/C++ Backend Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425804) – remote · **78**
+- [Head of Ecosystem (Solana)](https://haszno.com/hu/allasok/kulso/425803) – remote · **78**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/425802) – remote · **74**
+- [Senior Validator Engineer (Remote - EU)](https://haszno.com/hu/allasok/kulso/425801) – remote · **80**
+- [IC Layout Senior Engineer](https://haszno.com/hu/allasok/kulso/425799) – remote · **74**
+- [Business Development Lead Europe (UK or Remote)](https://haszno.com/hu/allasok/kulso/425798) – remote · **76**
+- [Senior Backend Engineer (Stellar ecosystem)](https://haszno.com/hu/allasok/kulso/425797) – remote · **80**
+- [Web3 Product Manager](https://haszno.com/hu/allasok/kulso/425790) – remote · **78**
+- [Rust Smart Contract Engineer](https://haszno.com/hu/allasok/kulso/419607) – remote · **82**
 
 ## SteinCares (1)
 
@@ -333,10 +362,11 @@ Haszno Score: **72**/100
 - [Head of Technical Content](https://haszno.com/hu/allasok/kulso/331159) – remote · **73**
 - [Marketing Analytics Specialist - Paid Acquisition](https://haszno.com/hu/allasok/kulso/185234) – remote · **71**
 
-## Tangible (3)
+## Tangible (4)
 
 Haszno Score: **76**/100
 
+- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **76** · 🆕
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **78**
 - [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
@@ -734,10 +764,10 @@ Haszno Score: **66**/100
 
 ## Trimble (2)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **67**
-- [Mid-Level Java Software Engineer](https://haszno.com/hu/allasok/kulso/142616) – Hungary, Portugal, Spain · remote · **66**
+- [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **70**
+- [Mid-Level Java Software Engineer](https://haszno.com/hu/allasok/kulso/142616) – Hungary, Portugal, Spain · remote · **69**
 
 ## Trindent Consulting (1)
 

@@ -124,9 +124,9 @@ Haszno Score: **79**/100
 
 ## Versigent (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **65**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **60**
 
 ## Vertes Ker Kft. (2)
 

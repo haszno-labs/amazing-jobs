@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-245 open jobs · 143 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
+246 open jobs · 143 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -247,10 +247,11 @@ Haszno Score: **68**/100
 - [Value Stream Leader / Product Leader \| Contract Intelligence](https://haszno.com/hu/allasok/kulso/469022) – Brazil · **68**
 - [Desenvolvedor(a) Front End Sênior](https://haszno.com/hu/allasok/kulso/468848) – Brazil · **68**
 
-## Codex (1)
+## Codex (2)
 
-Haszno Score: **57**/100
+Haszno Score: **65**/100
 
+- [Executivo(a) de Negócios com Foco em Infraestrutura](https://haszno.com/hu/allasok/kulso/660440) – Porto Alegre, Rio Grande do Sul, Brazil · **72**
 - [Desenvolvedor(a) Back-end Sênior](https://haszno.com/hu/allasok/kulso/524059) – Brazil · **57**
 
 ## Combine Global Recruitment (2)

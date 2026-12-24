@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,636 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 342 new in 24 h
+3,636 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 334 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2964,7 +2964,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Account Manager, Supply Chain ESG](https://haszno.com/hu/allasok/kulso/647420) – United States · remote · **77** · 🆕
+- [Account Manager, Supply Chain ESG](https://haszno.com/hu/allasok/kulso/647420) – United States · remote · **77**
 
 ## Worldwide Clinical Trials (4)
 

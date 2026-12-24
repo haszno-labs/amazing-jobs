@@ -1,24 +1,24 @@
 # Komárom · Hungary – Magyarország
 
-18 open jobs · 10 companies · Haszno Score 78/100
+18 open jobs · 10 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Civil Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
+- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **78**
 
 ## Cloud Network Technology Kft. (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **78**
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **78**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **83**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
-- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **80**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **75**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **71**
 
@@ -30,22 +30,22 @@ Haszno Score: **68**/100
 
 ## Kfc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/442373) – Komárom · **70**
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/442373) – Komárom · **65**
 
 ## McDonald's (1)
 
-Haszno Score: **55**/100
+Haszno Score: **50**/100
 
-- [VENDÉGÉLMÉNY MANAGER KOMÁROM](https://haszno.com/hu/allasok/kulso/248624) – Komárom · **55**
+- [VENDÉGÉLMÉNY MANAGER KOMÁROM](https://haszno.com/hu/allasok/kulso/248624) – Komárom · **50**
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **85**
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **85**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **80**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

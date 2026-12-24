@@ -6112,9 +6112,9 @@ Haszno Score: **72**/100
 
 ## Symprove (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **60**
+- [Marketér pro český trh se zaměřením na influencer marketing a UGC](https://haszno.com/hu/allasok/kulso/545242) – Bratislava · **55**
 
 ## SYNERGIE (8)
 
