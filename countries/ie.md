@@ -1,12 +1,8 @@
 # Ireland – Írország
 
-47 open jobs · 32 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+47 open jobs · 32 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – AlertMedia – Ireland · remote · **80** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **80** · 🆕
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **80**
 
 ## AlphaSense (1)
 

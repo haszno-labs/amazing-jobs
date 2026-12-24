@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,161 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 32 new in 24 h
+4,162 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – ShopFully – Italy · remote · **76** · 🆕
 - [Addetto allo stampaggio](https://haszno.com/hu/allasok/kulso/659343) – Iziwork SpA – Castelli Calepio (BG) · **74** · 🆕
 - [Operaio di Produzione](https://haszno.com/hu/allasok/kulso/659342) – Iziwork SpA – Castelli Calepio (BG) · **74** · 🆕
 - [INFERMIERI CENE](https://haszno.com/hu/allasok/kulso/658171) – Attal Group Filiale di Bari – Cene (BG) · **62** · 🆕

@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-124 open jobs · 74 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+125 open jobs · 74 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -197,9 +197,9 @@ Haszno Score: **50**/100
 
 ## Envirotis Holding Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **78**
+- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **73**
 
 ## Farkasgyepűi Tüdőgyógyintézet (1)
 
@@ -316,6 +316,12 @@ Haszno Score: **92**/100
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
 
+## MAVIR Hungarian Transmission Operator Co. (1)
+
+Haszno Score: **77**/100
+
+- [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **77**
+
 ## Mind-Diák Iskolaszövetkezet (11)
 
 Haszno Score: **79**/100
@@ -364,9 +370,9 @@ Haszno Score: **65**/100
 
 ## Nestlé USA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **73**
+- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **68**
 
 ## NTU International A/S (1)
 
@@ -392,12 +398,6 @@ Haszno Score: **75**/100
 
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/585361) – Maďarsko · **75**
 - [Obchodní zástupce pro Maďarsko](https://haszno.com/hu/allasok/kulso/548209) – Maďarsko · **75**
-
-## Porsche Hungaria Kereskedelmi Kft. (1)
-
-Haszno Score: **68**/100
-
-- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **68**
 
 ## Prodiák Iskolaszövetkezet (1)
 
@@ -484,10 +484,11 @@ Haszno Score: **61**/100
 
 - [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **61**
 
-## wherewework Jobs (1)
+## wherewework Jobs (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Demand planning intern](https://haszno.com/hu/allasok/kulso/661744) – Budapest · remote · **82**
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **80**
 
 ## Wipro (1)

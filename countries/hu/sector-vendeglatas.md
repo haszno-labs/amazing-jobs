@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-205 open jobs · 92 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+203 open jobs · 91 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -278,12 +278,6 @@ Haszno Score: **76**/100
 
 - [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **76**
 
-## Investrest Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **68**
-
 ## ISS International Hungary Kft. (1)
 
 Haszno Score: **88**/100
@@ -316,9 +310,9 @@ Haszno Score: **88**/100
 - [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
 - [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **88**
 
-## Kfc (26)
+## Kfc (25)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/572103) – Budapest · **77**
 - [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/572102) – Budapest · **77**
@@ -343,7 +337,6 @@ Haszno Score: **72**/100
 - [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **70**
 - [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **70**
 - [Éttermi munkatárs - Maglód Auchan](https://haszno.com/hu/allasok/kulso/442389) – Maglod · **70**
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/442373) – Komárom · **65**
 - [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **70**
 - [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **70**
 

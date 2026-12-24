@@ -2942,11 +2942,11 @@ Haszno Score: **71**/100
 
 ## Best Hotel Properties (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Čašník / čašníčka pre DoubleTree by Hilton Košice](https://haszno.com/hu/allasok/kulso/581899) – Košice · **69**
 - [Barman / Barmanka pre Grand Hotel River Park, a Luxury Collection Hotel](https://haszno.com/hu/allasok/kulso/576608) – Bratislava · **69**
-- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **67**
+- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **62**
 
 ## Bestka, o.z. (1)
 

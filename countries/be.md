@@ -194,7 +194,7 @@ Haszno Score: **73**/100
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **72**
 - [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **74**
 - [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/549298) – Belgia · **74**
-- [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **72**
+- [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **67**
 - [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/549287) – Belgia · **72**
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **76**
 - [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/545680) – Belgia · **76**

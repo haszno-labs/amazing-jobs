@@ -597,7 +597,7 @@
 
 ## Dubovce (1)
 
-- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Poľnohospodárske družstvo Dubovce – Vlčkovany, Dubovce · **53**
+- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Poľnohospodárske družstvo Dubovce – Vlčkovany, Dubovce · **48**
 
 ## Dubové-Turčianske Teplice (1)
 

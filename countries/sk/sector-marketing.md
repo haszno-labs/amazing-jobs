@@ -312,9 +312,9 @@ Haszno Score: **71**/100
 
 ## Best Hotel Properties (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **67**
+- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **62**
 
 ## Bestka, o.z. (1)
 

@@ -1,6 +1,6 @@
 # Kisvarda · Hungary – Magyarország
 
-17 open jobs · 6 companies · Haszno Score 79/100
+16 open jobs · 5 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **78**/100
 
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Kisvarda · **78**
-
-## Hada Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gépjármű-vezető (Kisvárda)](https://haszno.com/hu/allasok/kulso/442423) – Kisvarda · **68**
 
 ## K H Bank Zrt. (3)
 

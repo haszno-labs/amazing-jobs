@@ -1,13 +1,13 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-177 open jobs · 121 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+175 open jobs · 120 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – Otp Bank Nyrt. – Tapolca · **88** · 🆕
+- [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – OTP Bank – Tapolca · **88** · 🆕
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – VELUX – Budapest · **80** · 🆕
 - [Ügyfélszolgálati munkatárs (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/660541) – Jab Josef Anstoetz Kg Magyarországi Kozvetlen Kereskedelmi Kepviselete – Budapest · **70** · 🆕
 - [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Theseus Solutions – Budapest · **73** · 🆕
@@ -21,12 +21,6 @@
 Haszno Score: **73**/100
 
 - [Recepciós/Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/515956) – Budapest · **73**
-
-## Adecco Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Senior Ügyfélkapcsolati Specialista](https://haszno.com/hu/allasok/kulso/442379) – Salgótarján · **73**
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -58,9 +52,9 @@ Haszno Score: **78**/100
 
 ## Arconic (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Service Desk Support](https://haszno.com/hu/allasok/kulso/443595) – Hungary · remote · **72**
+- [Service Desk Support](https://haszno.com/hu/allasok/kulso/443595) – Hungary · remote · **67**
 
 ## Auto Palace Delpest Kft. (1)
 
@@ -251,9 +245,9 @@ Haszno Score: **84**/100
 
 ## FoxPost Hungary (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **70**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/443592) – Hungary · **65**
 
 ## Földi Nikolett EV (1)
 
@@ -562,9 +556,9 @@ Haszno Score: **73**/100
 
 - [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **73**
 
-## Otp Bank Nyrt. (7)
+## OTP Bank (6)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
 - [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – Tapolca · **88** · 🆕
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/585213) – Törökszentmiklós · **86**
@@ -572,7 +566,6 @@ Haszno Score: **84**/100
 - [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **88**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **88**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **86**
-- [Vállalkozói ügyfélkapcsolati tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/87552) – Eger · **69**
 
 ## Percepta (1)
 
@@ -690,9 +683,9 @@ Haszno Score: **83**/100
 
 ## Szigethalmi Polgármesteri Hivatal (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Ipar-kereskedelmi ügyintéző és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/443598) – Hungary · **72**
+- [Ipar-kereskedelmi ügyintéző és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/443598) – Hungary · **67**
 
 ## The HEINEKEN Company (1)
 

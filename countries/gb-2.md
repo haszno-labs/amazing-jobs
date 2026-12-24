@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,501 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+4,500 open jobs · 1,043 companies · Haszno Score 77/100 · 🆕 61 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1923,7 +1923,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74** · 🆕
+- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **76**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
 - [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **76**
@@ -2389,8 +2389,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **76** · 🆕
-- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **78** · 🆕
+- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **76**
+- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **78**
 - [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **76**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **74**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **74**
@@ -2509,13 +2509,11 @@ Haszno Score: **71**/100
 
 - [Legal Operations and Contracts Manager](https://haszno.com/hu/allasok/kulso/405828) – United Kingdom · remote · **71**
 
-## Xe.com (3)
+## Xe.com (1)
 
 Haszno Score: **78**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/660438) – London, England, UK · **78**
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/660437) – London, England, UK · **78**
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/654671) – London, England, UK · **78**
 
 ## XPERT RECRUITMENT SOLUTIONS LIMITED (1)
 

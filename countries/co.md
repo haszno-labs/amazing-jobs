@@ -1,16 +1,15 @@
 # Colombia – Kolumbia
 
-48 open jobs · 35 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+48 open jobs · 35 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – The Intern Group – Colombia · **70** · 🆕
 - [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Colombia · **85** · 🆕
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – TripleTen – Colombia · **75** · 🆕
 - [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Vozy – Colombia · **70** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Mercado Libre – Bogotá, Capital District, Colombia · **69** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -133,7 +132,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **69**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **69** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **69**
 
 ## Mindrift (3)
 

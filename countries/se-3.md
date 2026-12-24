@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 151 new in 24 h
+10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 128 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -894,7 +894,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Sommarens viktigaste jobb – och chansen att ProvBo i Piteå](https://haszno.com/hu/allasok/kulso/641927) – Piteå · **76** · 🆕
+- [Sommarens viktigaste jobb – och chansen att ProvBo i Piteå](https://haszno.com/hu/allasok/kulso/641927) – Piteå · **76**
 - [Administratör till planeringsenheten](https://haszno.com/hu/allasok/kulso/634507) – Piteå · **74**
 - [Biträdande avdelningschef grundskola](https://haszno.com/hu/allasok/kulso/633043) – Piteå · **74**
 - [Grundskollärare åk 4-6 till Porsnässkolan](https://haszno.com/hu/allasok/kulso/607973) – Piteå · **74**
@@ -1623,10 +1623,10 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641942) – Stockholm · **82** · 🆕
-- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641940) – Göteborg · **82** · 🆕
-- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641936) – Malmö · **82** · 🆕
-- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641934) – Helsingborg · **82** · 🆕
+- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641942) – Stockholm · **82**
+- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641940) – Göteborg · **82**
+- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641936) – Malmö · **82**
+- [Signalsäkerhetsgranskare, Järnväg](https://haszno.com/hu/allasok/kulso/641934) – Helsingborg · **82**
 - [Teknikansvarig/Ledande projektör Signal](https://haszno.com/hu/allasok/kulso/634459) – Stockholm · **82**
 - [Teknikansvarig/Ledande projektör Signal](https://haszno.com/hu/allasok/kulso/634454) – Göteborg · **82**
 - [Teknikansvarig/Ledande projektör Signal](https://haszno.com/hu/allasok/kulso/634443) – Helsingborg · **82**
@@ -1649,9 +1649,9 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [Analytiker](https://haszno.com/hu/allasok/kulso/641939) – Uppsala · **82** · 🆕
-- [Kollektivtrafik strateg](https://haszno.com/hu/allasok/kulso/641930) – Uppsala · **82** · 🆕
-- [Junior Ekonomiassistent](https://haszno.com/hu/allasok/kulso/641929) – Göteborg · **82** · 🆕
+- [Analytiker](https://haszno.com/hu/allasok/kulso/641939) – Uppsala · **82**
+- [Kollektivtrafik strateg](https://haszno.com/hu/allasok/kulso/641930) – Uppsala · **82**
+- [Junior Ekonomiassistent](https://haszno.com/hu/allasok/kulso/641929) – Göteborg · **82**
 - [Kundansvarig - deltid](https://haszno.com/hu/allasok/kulso/640503) – Borås · **82**
 - [Arkivansvarig](https://haszno.com/hu/allasok/kulso/636509) – Hässleholm · **82**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/634709) – Göteborg · **82**
@@ -4279,9 +4279,9 @@ Haszno Score: **82**/100
 
 Haszno Score: **82**/100
 
-- [Senior C++ Developer – Sensor Signal Processing for Automated Driving](https://haszno.com/hu/allasok/kulso/641941) – Södertälje · **84** · 🆕
-- [Junior Supply Chain &amp; Procurement Consultant](https://haszno.com/hu/allasok/kulso/641937) – Lund · **80** · 🆕
-- [Supplier Management Analyst](https://haszno.com/hu/allasok/kulso/641933) – Lund · **82** · 🆕
+- [Senior C++ Developer – Sensor Signal Processing for Automated Driving](https://haszno.com/hu/allasok/kulso/641941) – Södertälje · **84**
+- [Junior Supply Chain &amp; Procurement Consultant](https://haszno.com/hu/allasok/kulso/641937) – Lund · **80**
+- [Supplier Management Analyst](https://haszno.com/hu/allasok/kulso/641933) – Lund · **82**
 
 ## Skogsstyrelsen (5)
 
@@ -4569,7 +4569,7 @@ Haszno Score: **82**/100
 - [Tekniker kundsupport fjärrstyrda undervattensfarkoster (Linköping/Motala)](https://haszno.com/hu/allasok/kulso/641961) – Motala · **82**
 - [Säkerhetsanalytiker SOC/SIEM med Splunk-vana (Kalmar)](https://haszno.com/hu/allasok/kulso/641958) – Kalmar · **82**
 - [Provningsingenjör aktiv säkerhet i fordon (Göteborg)](https://haszno.com/hu/allasok/kulso/641954) – Göteborg · **82**
-- [Nätverksingenjör Cisco och Fortinet för storskalig utrullning (Stockholm)](https://haszno.com/hu/allasok/kulso/641949) – Stockholm · **82** · 🆕
+- [Nätverksingenjör Cisco och Fortinet för storskalig utrullning (Stockholm)](https://haszno.com/hu/allasok/kulso/641949) – Stockholm · **82**
 - [Erfaren SOC-analytiker övervakning och detektion (Stockholm)](https://haszno.com/hu/allasok/kulso/640480) – Stockholm · **82**
 - [Ansvarig för fabrikens industrialiseringsplan (Järfälla)](https://haszno.com/hu/allasok/kulso/640464) – Järfälla · **82**
 - [IT-systemingenjör för fartyg och ubåtar (Lund)](https://haszno.com/hu/allasok/kulso/640454) – Lund · **82**

@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,307 open jobs · 2,286 companies · Haszno Score 71/100 · 🆕 105 new in 24 h
+4,308 open jobs · 2,287 companies · Haszno Score 71/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -225,6 +225,12 @@ Haszno Score: **77**/100
 - [Leiter Finanzen (m/w/d)](https://haszno.com/hu/allasok/kulso/508945) – Erfurt · **77**
 - [Produktmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/508940) – Erfurt · **77**
 - [Personalreferent (m/w/d)](https://haszno.com/hu/allasok/kulso/508936) – Erfurt · **77**
+
+## OPTORG (1)
+
+Haszno Score: **69**/100
+
+- [Generative AI Specialist](https://haszno.com/hu/allasok/kulso/661758) – Prefecture of Casablanca, Casablanca-Settat, Morocco · **69** · 🆕
 
 ## Optum (1)
 
@@ -572,9 +578,9 @@ Haszno Score: **65**/100
 
 ## Peak Design (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Sales Operations Coordinator - Remote, Europe](https://haszno.com/hu/allasok/kulso/590292) – Eastern Europe - Remote · **87**
+- [Sales Operations Coordinator - Remote, Europe](https://haszno.com/hu/allasok/kulso/590292) – Eastern Europe - Remote · **84**
 
 ## Pearmill (1)
 
@@ -3200,10 +3206,10 @@ Haszno Score: **65**/100
 
 ## Statista (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [API Consultant - Technical Sales (m/f/d)](https://haszno.com/hu/allasok/kulso/525365) – Hamburg or Berlin · **78**
-- [B2B Performance Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/496241) – Hamburg or Berlin · **77**
+- [B2B Performance Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/496241) – Hamburg or Berlin · **75**
 
 ## Steampunk (1)
 
@@ -3329,10 +3335,10 @@ Haszno Score: **64**/100
 
 ## Sumo Logic (2)
 
-Haszno Score: **66**/100
+Haszno Score: **70**/100
 
-- [Senior Field Marketing Manager](https://haszno.com/hu/allasok/kulso/489275) – United States · **66**
-- [Regional Sales Director - West](https://haszno.com/hu/allasok/kulso/489121) – United States · **66**
+- [Senior Field Marketing Manager](https://haszno.com/hu/allasok/kulso/489275) – United States · **70**
+- [Regional Sales Director - West](https://haszno.com/hu/allasok/kulso/489121) – United States · **70**
 
 ## Sumsub (2)
 
@@ -3594,9 +3600,9 @@ Haszno Score: **65**/100
 
 ## Target (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)](https://haszno.com/hu/allasok/kulso/536148) – remote · **75**
+- [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)](https://haszno.com/hu/allasok/kulso/536148) – remote · **70**
 
 ## TAUBER Unternehmensgruppe (1)
 
@@ -4773,9 +4779,9 @@ Haszno Score: **75**/100
 
 ## Venice.ai (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Token Engineer](https://haszno.com/hu/allasok/kulso/582495) – Remote- International · **84**
+- [Token Engineer](https://haszno.com/hu/allasok/kulso/582495) – Remote- International · **81**
 
 ## Venon Solutions (2)
 
@@ -5111,9 +5117,9 @@ Haszno Score: **71**/100
 
 ## Voy (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Senior Product Designer, Growth (Germany)](https://haszno.com/hu/allasok/kulso/496240) · **58**
+- [Senior Product Designer, Growth (Germany)](https://haszno.com/hu/allasok/kulso/496240) · **56**
 
 ## Voyageur Group (1)
 

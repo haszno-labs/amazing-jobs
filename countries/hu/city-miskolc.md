@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-68 open jobs · 33 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+68 open jobs · 32 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -162,12 +162,6 @@ Haszno Score: **78**/100
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **78**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **78**
 
-## Mvm Emasz Aramhalozati Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Kivitelezési csoportvezető](https://haszno.com/hu/allasok/kulso/87556) – Miskolc · **67**
-
 ## Nivokerites Kft. (1)
 
 Haszno Score: **73**/100
@@ -230,10 +224,11 @@ Haszno Score: **85**/100
 
 - [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **85**
 
-## wherewework Jobs (6)
+## wherewework Jobs (7)
 
 Haszno Score: **81**/100
 
+- [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **80**
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **82**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **82**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/660393) – Miskolc · **80**

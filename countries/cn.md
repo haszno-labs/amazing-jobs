@@ -187,9 +187,9 @@ Haszno Score: **69**/100
 
 ## Traveloka (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **65**
+- [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **60**
 
 ## Watts Water Technologies (1)
 

@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+21 open jobs · 20 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,12 +121,6 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Területi értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/490952) – Tatabánya · **79**
-
-## Versigent (1)
-
-Haszno Score: **60**/100
-
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/442371) – Tatabánya · **60**
 
 ## Vertes Ker Kft. (2)
 

@@ -67,10 +67,10 @@ Haszno Score: **76**/100
 
 ## Debreceni Javítóintézet (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **80**
-- [Takarító](https://haszno.com/hu/allasok/kulso/416133) – Hungary · **65**
+- [Takarító](https://haszno.com/hu/allasok/kulso/416133) – Hungary · **60**
 
 ## Debreceni Tankerületi Központ (1)
 
@@ -92,9 +92,9 @@ Haszno Score: **81**/100
 
 ## Flex (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Hungary · **77**
+- [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Hungary · **72**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
@@ -167,9 +167,9 @@ Haszno Score: **85**/100
 
 ## Mezőkövesdi Tankerületi Központ (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **64**
+- [takarító](https://haszno.com/hu/allasok/kulso/443601) – Hungary · **59**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 

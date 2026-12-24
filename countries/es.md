@@ -1,13 +1,14 @@
 # Spain – Spanyolország
 
-183 open jobs · 76 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+184 open jobs · 77 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
 - [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Grupo NS – Spain · **73** · 🆕
+- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Veeam Software – Spain · remote · **80** · 🆕
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – ICON – Spain · **75** · 🆕
@@ -542,6 +543,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Chemical Procurement Specialist](https://haszno.com/hu/allasok/kulso/455595) – Spain · remote · **73**
+
+## Veeam Software (1)
+
+Haszno Score: **80**/100
+
+- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Spain · remote · **80** · 🆕
 
 ## Veeva Systems (1)
 

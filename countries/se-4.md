@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 151 new in 24 h
+10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 128 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -720,10 +720,10 @@ Haszno Score: **82**/100
 - [Besiktningsingenjör Lyft till Östersund!](https://haszno.com/hu/allasok/kulso/641955) – Östersund · **82**
 - [Besiktningsingenjör Tryck till Norrköping!](https://haszno.com/hu/allasok/kulso/641953) – Norrköping · **82**
 - [Ingenjör för entreprenadbesiktning K3/R3! Sundsvall eller Örnsköldsvik](https://haszno.com/hu/allasok/kulso/641950) – Sundsvall · **82**
-- [Sektionschef till tryck/provning Stenungsund!](https://haszno.com/hu/allasok/kulso/641948) – Stenungsund · **82** · 🆕
-- [Lokalvårdare](https://haszno.com/hu/allasok/kulso/641946) – Älmhult · **82** · 🆕
-- [Kliniskt ansvarig psykolog till Modigo Lund](https://haszno.com/hu/allasok/kulso/641945) – Lund · **82** · 🆕
-- [Skadetekniker till Sandströms Center Västberga](https://haszno.com/hu/allasok/kulso/641944) – Stockholm · **82** · 🆕
+- [Sektionschef till tryck/provning Stenungsund!](https://haszno.com/hu/allasok/kulso/641948) – Stenungsund · **82**
+- [Lokalvårdare](https://haszno.com/hu/allasok/kulso/641946) – Älmhult · **82**
+- [Kliniskt ansvarig psykolog till Modigo Lund](https://haszno.com/hu/allasok/kulso/641945) – Lund · **82**
+- [Skadetekniker till Sandströms Center Västberga](https://haszno.com/hu/allasok/kulso/641944) – Stockholm · **82**
 - [Farmaceut till DOZ Apotek Åkersberga](https://haszno.com/hu/allasok/kulso/619811) – Österåker · **82**
 - [Besiktningstekniker- Varberg](https://haszno.com/hu/allasok/kulso/575471) – Varberg · **82**
 - [Apotekschef till DOZ Apotek i Norrtälje, Danskes Gränd](https://haszno.com/hu/allasok/kulso/542497) – Norrtälje · **82**
@@ -1060,8 +1060,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Specialist elteknik med inriktning kontaktledningsanläggningen](https://haszno.com/hu/allasok/kulso/641943) – Göteborg · **74** · 🆕
-- [Erfaren projektledare till vägprojekt](https://haszno.com/hu/allasok/kulso/641931) – Uppsala · **74** · 🆕
+- [Specialist elteknik med inriktning kontaktledningsanläggningen](https://haszno.com/hu/allasok/kulso/641943) – Göteborg · **74**
+- [Erfaren projektledare till vägprojekt](https://haszno.com/hu/allasok/kulso/641931) – Uppsala · **74**
 - [Huvudprojektledare Mälarbanan (delsträcka Huvudsta - Duvbo)](https://haszno.com/hu/allasok/kulso/640379) – Solna · **74**
 - [Senior Systemutvecklare - var med och utveckla viktiga lösningar](https://haszno.com/hu/allasok/kulso/640359) – Borlänge · **74**
 - [Specialist Spårutformning till Trafikverket](https://haszno.com/hu/allasok/kulso/639028) – Göteborg · **74**
@@ -3081,7 +3081,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [Gårdsarbetare till Lantbruksföretag](https://haszno.com/hu/allasok/kulso/641935) – Mörbylånga · **69** · 🆕
+- [Gårdsarbetare till Lantbruksföretag](https://haszno.com/hu/allasok/kulso/641935) – Mörbylånga · **69**
 
 ## WMK Entreprenad AB (1)
 

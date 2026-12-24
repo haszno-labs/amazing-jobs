@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-374 open jobs · 215 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+375 open jobs · 216 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Swissquote Bank SA – Hungary · **70** · 🆕
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
@@ -23,8 +23,6 @@
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/650808) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – EUROAPI – Budapest · **76** · 🆕
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Adverteyes – Hungary · remote · **73** · 🆕
-- [Webáruházi munkatárs](https://haszno.com/hu/allasok/kulso/650763) – Selexa Kft. – Budapest · **78** · 🆕
-- [Customer Data Engineer Manager](https://haszno.com/hu/allasok/kulso/643075) – Tessero – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -132,12 +130,6 @@ Haszno Score: **70**/100
 
 - [Controlling Data Analyst](https://haszno.com/hu/allasok/kulso/450700) – Hungary · **70**
 - [Senior End-User Computing Developer](https://haszno.com/hu/allasok/kulso/450617) – Hungary · **70**
-
-## Baromfi Coop Kft. (1)
-
-Haszno Score: **65**/100
-
-- [IT Service &amp; Delivery Expert](https://haszno.com/hu/allasok/kulso/276605) – Nyirkercs · **65**
 
 ## Beck And Partners Kft. (6)
 
@@ -335,6 +327,12 @@ Haszno Score: **62**/100
 Haszno Score: **73**/100
 
 - [Senior Szolgáltatásmenedzser](https://haszno.com/hu/allasok/kulso/532432) – Budapest · **73**
+
+## Darwin Recruitment (1)
+
+Haszno Score: **76**/100
+
+- [SAP MM/Manufacturing (French) - Hungary](https://haszno.com/hu/allasok/kulso/661740) – Budapest · remote · **76**
 
 ## DATAPAO (1)
 
@@ -744,9 +742,9 @@ Haszno Score: **92**/100
 
 ## Larkin Lane Films, LLC (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [IT Lead](https://haszno.com/hu/allasok/kulso/540335) – Hungary · **75**
+- [IT Lead](https://haszno.com/hu/allasok/kulso/540335) – Hungary · **70**
 
 ## Libri Bookline Zrt. (1)
 
@@ -910,9 +908,9 @@ Haszno Score: **85**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **68**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **63**
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (2)
 
@@ -967,6 +965,12 @@ Haszno Score: **75**/100
 Haszno Score: **72**/100
 
 - [Informatikai rendszerszervező](https://haszno.com/hu/allasok/kulso/79898) – Budapest · **72**
+
+## Neuron Automation (1)
+
+Haszno Score: **75**/100
+
+- [Embedded Software Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/661742) – Budapest · **75**
 
 ## Nhsz Tatabanya Zrt. (1)
 
@@ -1112,7 +1116,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Webáruházi munkatárs](https://haszno.com/hu/allasok/kulso/650763) – Budapest · **78** · 🆕
+- [Webáruházi munkatárs](https://haszno.com/hu/allasok/kulso/650763) – Budapest · **78**
 
 ## Sentec AG (1)
 
@@ -1276,7 +1280,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Customer Data Engineer Manager](https://haszno.com/hu/allasok/kulso/643075) – Budapest · **78** · 🆕
+- [Customer Data Engineer Manager](https://haszno.com/hu/allasok/kulso/643075) – Budapest · **78**
 
 ## Tester Work (1)
 
@@ -1286,9 +1290,9 @@ Haszno Score: **70**/100
 
 ## Tether Operations Limited (2)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **91**
+- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **86**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **91**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (1)

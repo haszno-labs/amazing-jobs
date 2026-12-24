@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 151 new in 24 h
+10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 128 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (151)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (128)
 
 - [Lokalvårdare](https://haszno.com/hu/allasok/kulso/659347) – George Städfirma AB – Järfälla · **70** · 🆕
 - [Change Manager – IT Transformation &amp; Category Planning System](https://haszno.com/hu/allasok/kulso/659346) – Veritaz AB – Göteborg · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/654840) – Getdet AB – Stockholm · **78** · 🆕
 - [Operationssjuksköterska sökes till operation i Växjö mar](https://haszno.com/hu/allasok/kulso/654839) – Sanandum AB – Växjö · **80** · 🆕
 - [Sjuksköterska sökes till akutmottagning i Visby jan–mar](https://haszno.com/hu/allasok/kulso/654838) – Sanandum AB – Gotland · **80** · 🆕
-- … 111 more, marked 🆕 in the company list (all parts)
+- … 88 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2388,7 +2388,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Bolagscontroller till kund i Göteborg](https://haszno.com/hu/allasok/kulso/641947) – Göteborg · **82** · 🆕
+- [Bolagscontroller till kund i Göteborg](https://haszno.com/hu/allasok/kulso/641947) – Göteborg · **82**
 - [Ekonomiassistent till större verksamhet i Göteborg](https://haszno.com/hu/allasok/kulso/636204) – Göteborg · **84**
 - [Systemadministratör till Täby kommun](https://haszno.com/hu/allasok/kulso/610804) – Täby · **82**
 - [6 stycken IT-supporttekniker till konsultuppdrag i Norrköping!](https://haszno.com/hu/allasok/kulso/610614) – Norrköping · **82**
@@ -4797,7 +4797,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Elgiganten Falkenberg söker Sales Advisor](https://haszno.com/hu/allasok/kulso/641928) – Falkenberg · **74** · 🆕
+- [Elgiganten Falkenberg söker Sales Advisor](https://haszno.com/hu/allasok/kulso/641928) – Falkenberg · **74**
 - [Elgiganten Falkenberg söker Department Manager Sales](https://haszno.com/hu/allasok/kulso/632614) – Falkenberg · **74**
 - [HR Business Partner med fokus på rekrytering och Employer Branding](https://haszno.com/hu/allasok/kulso/615724) – Stockholm · **74**
 - [Elgiganten Gallerian söker Sales Advisor](https://haszno.com/hu/allasok/kulso/575584) – Stockholm · **74**

@@ -200,14 +200,14 @@ Haszno Score: **73**/100
 
 ## Joxfy s. r. o. (12)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Jednoduchá výroba a balenie croissantov, škoricových roliek a iného pečiva. Zárobok až 2895€ + nadčasy. Pre páry a aj bez praxe! Stačí ti základná AJ.](https://haszno.com/hu/allasok/kulso/591025) – Netherlands · **63**
 - [Práca v sklade DPD! Zarob až 3 183€ mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Práca aj počas decembra.](https://haszno.com/hu/allasok/kulso/582394) – Holandsko · **71**
 - [Je čas zarobiť viac! Práca v sklade so sladkosťami, drogériou, potravinami a nápojmi. Pracuj na 3 zmeny a zarábaj bomby. Mzda až do 3550€ mesačne!](https://haszno.com/hu/allasok/kulso/582390) – Holandsko · **71**
 - [Vyber si sklad podľa seba! Kozmetika, oblečenie či elektronika? Práca v Holandsku so mzdou až 3183€ Aj pre páry, bez praxe. Neváhaj a poď si zarobiť.](https://haszno.com/hu/allasok/kulso/574699) – Netherlands · **66**
-- [Top ponuka! Sklady s oblečením módnych značiek ZARA, BERSHKA, PULL&amp;BEAR a STRADIVARIUS – zarob až 3 183 € mesačne! Teplý sklad, vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549571) – Holandsko · **67**
-- [Práca v sklade DPD! Zarob až 3 183 € mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549570) – Holandsko · **67**
+- [Top ponuka! Sklady s oblečením módnych značiek ZARA, BERSHKA, PULL&amp;BEAR a STRADIVARIUS – zarob až 3 183 € mesačne! Teplý sklad, vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549571) – Holandsko · **62**
+- [Práca v sklade DPD! Zarob až 3 183 € mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Vhodné aj pre páry.](https://haszno.com/hu/allasok/kulso/549570) – Holandsko · **62**
 - [NAJŠIRŠÍ VÝBER PRÁCE V HOLANDSKU – SKLADY AJ PEKÁRENSKÁ VÝROBA! Januárové nástupy, NOVÁ VYŠŠIA MZDA! Vianoce si uži doma, prácu si zabezpeč už dnes!](https://haszno.com/hu/allasok/kulso/549152) – Netherlands · **68**
 - [Jednoduchá výroba a balenie croissantov, škoricových roliek a iného pečiva. Zárobok až 2895€ + nadčasy. Pre páry a aj bez praxe! Stačí ti základná AJ.](https://haszno.com/hu/allasok/kulso/548754) – Netherlands · **63**
 - [Práca v sklade DPD! Zarob až 3 183€ mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Práca aj počas decembra.](https://haszno.com/hu/allasok/kulso/548188) – Holandsko · **71**

@@ -1,12 +1,34 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,473 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
+3,478 open jobs · 1,260 companies · Haszno Score 73/100 · 🆕 69 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## The Really Great Teacher Company (2)
+
+Haszno Score: **73**/100
+
+- [Online Swedish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/392024) – remote · **74**
+- [Online Dutch Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/283344) – remote · **71**
+
+## The Shelf (1)
+
+Haszno Score: **71**/100
+
+- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
+
+## The Studio (4)
+
+Haszno Score: **76**/100
+
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **79**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
+- [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **81**
+- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **70**
 
 ## Thomson Reuters (1)
 
@@ -287,15 +309,15 @@ Haszno Score: **78**/100
 
 ## ULTRA Recruitment (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **73**
+- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **75**
 
 ## Unisys (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/494669) – remote · **83**
+- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/494669) – remote · **81**
 
 ## Uniting People (1)
 

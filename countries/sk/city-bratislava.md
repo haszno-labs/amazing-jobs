@@ -805,10 +805,10 @@ Haszno Score: **76**/100
 
 ## Best Hotel Properties (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Barman / Barmanka pre Grand Hotel River Park, a Luxury Collection Hotel](https://haszno.com/hu/allasok/kulso/576608) – Bratislava · **69**
-- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **67**
+- [Bar Manager (m/f) – A Unique Opportunity to Launch a Brand-New Cocktail Bar at Sheraton Bratislava Hotel](https://haszno.com/hu/allasok/kulso/549579) – Bratislava · **62**
 
 ## Bestka, o.z. (1)
 
@@ -5835,9 +5835,9 @@ Haszno Score: **66**/100
 
 ## Solver IT s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Programátor Java/Backend/WEB a full stack.](https://haszno.com/hu/allasok/kulso/549585) – Bratislava · **70**
+- [Programátor Java/Backend/WEB a full stack.](https://haszno.com/hu/allasok/kulso/549585) – Bratislava · **65**
 
 ## Sora An s. r. o. (1)
 

@@ -1,12 +1,8 @@
 # Lithuania – Litvánia
 
-8 open jobs · 6 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+8 open jobs · 6 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Saige Consulting - Europe – Vilnius, Vilniaus, Lithuania · **73** · 🆕
 
 ## EverAI (2)
 
@@ -38,7 +34,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Vilnius, Vilniaus, Lithuania · **73** · 🆕
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/643085) – Vilnius, Vilniaus, Lithuania · **73**
 
 ## Welo Global (1)
 

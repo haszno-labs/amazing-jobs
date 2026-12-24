@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-361 open jobs · 251 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+359 open jobs · 249 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [SME Account Referent](https://haszno.com/hu/allasok/kulso/660605) – Leaseplan Hungaria Zrt. – Budapest · **78** · 🆕
 - [Titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/660562) – Orszagos Mentoszolgalat – Budapest · **70** · 🆕
@@ -16,7 +16,6 @@
 - [Fogászati asszisztens](https://haszno.com/hu/allasok/kulso/650746) – Szep és Ep Fog Fogaszati Kft. – Hungary · **73** · 🆕
 - [Data Operative (maternity cover)](https://haszno.com/hu/allasok/kulso/650707) – Cushman Wakefield Kft. – Hungary · **77** · 🆕
 - [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Antikvárium.hu Kft. – Szeged · **79** · 🆕
-- [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **85** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -146,9 +145,9 @@ Haszno Score: **74**/100
 
 ## Belső-Pesti Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/443597) – Hungary · **67**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/443597) – Hungary · **62**
 
 ## Belváros Lipótváros Egészségügyi Szolgálat (1)
 
@@ -358,12 +357,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Végrehajtó Irodai asszisztens](https://haszno.com/hu/allasok/kulso/400902) – Debrecen · **70**
-
-## Dr Orkenyi Eva Kozjegyzoi Irodaja (1)
-
-Haszno Score: **57**/100
-
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/248631) – Salgótarján · **57**
 
 ## Dr Racz Zoltan Ugyvedi Iroda (1)
 
@@ -1094,12 +1087,6 @@ Haszno Score: **78**/100
 
 - [HR vezető](https://haszno.com/hu/allasok/kulso/400879) – Budapest · **78**
 
-## Obi Hungary Retail Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/442437) – Szekszárd · **71**
-
 ## Obudai Egyesitett (1)
 
 Haszno Score: **70**/100
@@ -1304,7 +1291,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **84**/100
 
-- [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Rabahidveg · **85** · 🆕
+- [HR Analyst](https://haszno.com/hu/allasok/kulso/650783) – Rabahidveg · **85**
 - [Német nyelvű ügyintéző](https://haszno.com/hu/allasok/kulso/392437) – Rabahidveg · **83**
 
 ## Street Kitchen Kft. (1)

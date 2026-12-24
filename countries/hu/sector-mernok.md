@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-227 open jobs · 152 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+225 open jobs · 150 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -151,12 +151,6 @@ Haszno Score: **80**/100
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **78**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
-
-## Comfidence Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Felelős műszaki vezető (telekommunikációs terület)](https://haszno.com/hu/allasok/kulso/442439) – Hungary · **60**
 
 ## Continental Dohanyipari Zrt. (1)
 
@@ -723,17 +717,11 @@ Haszno Score: **69**/100
 - [Szenior kutató-fejlesztő analitikus](https://haszno.com/hu/allasok/kulso/506055) – Hungary · **63**
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/163960) – Budapest · **75**
 
-## Roto Elzett Certa Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Ehs mérnök](https://haszno.com/hu/allasok/kulso/442320) – Sopron · **68**
-
 ## Sanofi (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [R&amp;D Business Process Specialist](https://haszno.com/hu/allasok/kulso/551283) – Hungary · **75**
+- [R&amp;D Business Process Specialist](https://haszno.com/hu/allasok/kulso/551283) – Hungary · **70**
 - [Domain Engineer](https://haszno.com/hu/allasok/kulso/537762) – Hungary · **72**
 
 ## Savaria Dent Kft. (1)

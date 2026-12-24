@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-29 open jobs · 11 companies · Haszno Score 82/100 · 🆕 1 new in 24 h
+28 open jobs · 10 companies · Haszno Score 82/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,12 +79,6 @@ Haszno Score: **83**/100
 Haszno Score: **83**/100
 
 - [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **83**
-
-## Tesco Global Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Áruházvezető helyettes - Teljes munkaidő](https://haszno.com/hu/allasok/kulso/442348) – Hatvan · **73**
 
 ## wherewework Jobs (1)
 

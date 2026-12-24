@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-132 open jobs · 79 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+132 open jobs · 79 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – We Clone You – Mexico · **73** · 🆕
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – We Clone You – Mexico · **73** · 🆕
@@ -17,7 +17,6 @@
 - [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Virtual Construction Assistants – Mexico · **70** · 🆕
 - [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – ICON – Mexico · **75** · 🆕
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R – Mexico · **70** · 🆕
-- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – AlertMedia – Mexico · remote · **80** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -35,7 +34,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **80** · 🆕
+- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **80**
 - [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **82**
 - [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **73**
 

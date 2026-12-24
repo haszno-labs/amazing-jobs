@@ -1,14 +1,13 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [AI / Agent Engineer](https://haszno.com/hu/allasok/kulso/655975) – UNIQA CZ – Brno, South Moravia, Czech Republic · **76** · 🆕
 - [ZKUŠEBNÍ TECHNIK / COP TECHNIK (m/ž)](https://haszno.com/hu/allasok/kulso/653470) – HOFMANN WIZARD s.r.o. – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **84** · 🆕
 - [CNC brusič](https://haszno.com/hu/allasok/kulso/653469) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **84** · 🆕
 - [CNC seřizovač (M/Ž)](https://haszno.com/hu/allasok/kulso/653468) – HOFMANN WIZARD s.r.o. – Turnov · **84** · 🆕
@@ -467,8 +466,8 @@ Haszno Score: **69**/100
 
 - [Nástrojař/ka - montáž a kompletace nástrojů](https://haszno.com/hu/allasok/kulso/579998) – Okres České Budějovice · **74**
 - [Obsluha drátořezu](https://haszno.com/hu/allasok/kulso/579997) – Okres České Budějovice · **76**
-- [Montážní dělník – čistá práce, moderní hala, výborná dopravní dostupnost](https://haszno.com/hu/allasok/kulso/549581) – Tuřanka 1460, Slatina · **67**
-- [Operátor přípravy pro výrobu - dotované závodní stravování, bonus po zaučení 15 000 Kč](https://haszno.com/hu/allasok/kulso/549580) – Tuřanka 1460, Slatina · **67**
+- [Montážní dělník – čistá práce, moderní hala, výborná dopravní dostupnost](https://haszno.com/hu/allasok/kulso/549581) – Tuřanka 1460, Slatina · **62**
+- [Operátor přípravy pro výrobu - dotované závodní stravování, bonus po zaučení 15 000 Kč](https://haszno.com/hu/allasok/kulso/549580) – Tuřanka 1460, Slatina · **62**
 - [Koordinátor asistenčních služeb s němčinou a angličtinou](https://haszno.com/hu/allasok/kulso/549568) – Moravskoslezský kraj · **67**
 - [Konstruktér, Ostrava](https://haszno.com/hu/allasok/kulso/549563) – Moravskoslezský kraj · **65**
 - [Hledáme usměvavé posily do našeho stánku v OC Kolín](https://haszno.com/hu/allasok/kulso/549367) – Okres Kolín · **63**
@@ -10672,3 +10671,9 @@ Haszno Score: **65**/100
 
 - [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
 - [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
+
+## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
+
+Haszno Score: **50**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**

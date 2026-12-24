@@ -1353,9 +1353,9 @@ Haszno Score: **72**/100
 
 ## Solver IT s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Programátor Java/Backend/WEB a full stack.](https://haszno.com/hu/allasok/kulso/549585) – Bratislava · **70**
+- [Programátor Java/Backend/WEB a full stack.](https://haszno.com/hu/allasok/kulso/549585) – Bratislava · **65**
 
 ## SOR SLOVAKIA, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-17 open jobs · 13 companies · Haszno Score 78/100
+15 open jobs · 11 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Eger · **73**
-
-## Futar Hr Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Étel- és Csomagfutár (Eger, Miskolc)](https://haszno.com/hu/allasok/kulso/442349) – Eger · **65**
 
 ## Hesi Sutoipari Kft. (1)
 
@@ -61,12 +55,6 @@ Haszno Score: **81**/100
 
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **86**
 - [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Eger · **76**
-
-## Otp Bank Nyrt. (1)
-
-Haszno Score: **69**/100
-
-- [Vállalkozói ügyfélkapcsolati tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/87552) – Eger · **69**
 
 ## Pandora Ekszer Magyarország Kft. (1)
 

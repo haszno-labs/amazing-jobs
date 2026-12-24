@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 7 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
-
-Haszno Score: **50**/100
-
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**
 
 ## Ildrit Bajrami (1)
 
@@ -6646,9 +6640,9 @@ Haszno Score: **70**/100
 
 ## MSD (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **69**
+- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **71**
 
 ## MSD Czech Republic s.r.o. (2)
 
@@ -9096,9 +9090,9 @@ Haszno Score: **68**/100
 
 ## Plavec Media (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [🚀 Office &amp; Project Coordinator](https://haszno.com/hu/allasok/kulso/544874) – Praha · **64**
+- [🚀 Office &amp; Project Coordinator](https://haszno.com/hu/allasok/kulso/544874) – Praha · **60**
 
 ## Play'N'Grow s.r.o. (1)
 
@@ -9526,7 +9520,7 @@ Haszno Score: **77**/100
 - [Servisní technik - bankovní techniky](https://haszno.com/hu/allasok/kulso/549173) – Žižkov, Praha · **79**
 - [Produktový manažer pro stomatologické přístroje](https://haszno.com/hu/allasok/kulso/549172) – Žižkov, Praha · **77**
 - [Skladník náhradních dílů \| Automotive](https://haszno.com/hu/allasok/kulso/549170) – Průhonice · **77**
-- [Graphic Designer – AI &amp; Creative Marketing](https://haszno.com/hu/allasok/kulso/549164) – Okres Ostrava · **73**
+- [Graphic Designer – AI &amp; Creative Marketing](https://haszno.com/hu/allasok/kulso/549164) – Okres Ostrava · **68**
 - [Specialista kvality / QMS Specialista](https://haszno.com/hu/allasok/kulso/549163) – Libeň, Praha · **73**
 - [Skladník - jedna směna](https://haszno.com/hu/allasok/kulso/549157) – Praha - západ · **77**
 - [Skladový manipulant – jednosměnný provoz](https://haszno.com/hu/allasok/kulso/549155) – Tuřany, Brno · **77**
@@ -9580,7 +9574,7 @@ Haszno Score: **77**/100
 - [Finanční účetní - možnost zkráceného úvazku](https://haszno.com/hu/allasok/kulso/548015) – Zličín, Praha · **77**
 - [Specialista nákupního oddělení junior](https://haszno.com/hu/allasok/kulso/548014) – Jirny · **81**
 - [Pracovník výroby zakázkového bednění – mzda 44 000 - 50 000 Kč, 13. plat](https://haszno.com/hu/allasok/kulso/548011) – Praha - západ · **77**
-- [Technicko-obchodní referent](https://haszno.com/hu/allasok/kulso/548008) – Brno - město · **75**
+- [Technicko-obchodní referent](https://haszno.com/hu/allasok/kulso/548008) – Brno - město · **70**
 - [Obchodní a projektový manažer/ka – Digital Signage](https://haszno.com/hu/allasok/kulso/548007) – Libeň, Praha · **73**
 - [Marketingový manažer/ka](https://haszno.com/hu/allasok/kulso/547875) – Vinohrady, Praha · **77**
 - [Externí Stavbyvedoucí/Stavební technik – spolupráce na IČO](https://haszno.com/hu/allasok/kulso/547874) – Okres Přerov · **77**
@@ -10399,3 +10393,9 @@ Haszno Score: **65**/100
 Haszno Score: **62**/100
 
 - [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **62**
+
+## ReDIam, s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Praktická sestra nebo Všeobecná sestra](https://haszno.com/hu/allasok/kulso/562542) – Havířov · **65**

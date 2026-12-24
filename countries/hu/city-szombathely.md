@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-22 open jobs · 19 companies · Haszno Score 77/100
+21 open jobs · 18 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,12 +102,6 @@ Haszno Score: **78**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **81**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **74**
-
-## Villkasz Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Gépkocsivezető - darukezelő](https://haszno.com/hu/allasok/kulso/87646) – Szombathely · **64**
 
 ## Vitra Factory Kft. (1)
 

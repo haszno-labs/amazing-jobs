@@ -1,12 +1,8 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-31 open jobs · 19 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+28 open jobs · 17 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Rheinmetall – Zalaegerszeg · **80** · 🆕
 
 ## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -25,12 +21,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **77**
-
-## Futar Hr Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Étel- és Csomagfutár (Zalaegerszeg, Veszprém, Pápa, Nagykanizsa,)](https://haszno.com/hu/allasok/kulso/442473) – Zalaegerszeg · **65**
 
 ## Integrity Maganklinika Kft. (4)
 
@@ -59,7 +49,7 @@ Haszno Score: **82**/100
 
 - [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **82**
 
-## Otp Bank Nyrt. (1)
+## OTP Bank (1)
 
 Haszno Score: **88**/100
 
@@ -83,18 +73,17 @@ Haszno Score: **74**/100
 
 - [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **74**
 
-## Rheinmetall (8)
+## Rheinmetall (7)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
-- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80** · 🆕
+- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80**
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80**
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **78**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **70**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **70**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **70**
-- [IMS Manager](https://haszno.com/hu/allasok/kulso/87669) – Zalaegerszeg · **61**
 
 ## Teya (1)
 
@@ -121,12 +110,6 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **80**
-
-## Zala Pamaty Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Polcszervizes](https://haszno.com/hu/allasok/kulso/442476) – Zalaegerszeg · **68**
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 

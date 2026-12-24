@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,501 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+4,500 open jobs · 1,043 companies · Haszno Score 77/100 · 🆕 61 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
 
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – Samsara – United Kingdom · **77** · 🆕
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – Samsara – United Kingdom · **77** · 🆕
@@ -20,6 +20,7 @@
 - [Enterprise Security Engineer](https://haszno.com/hu/allasok/kulso/657551) – MillTech – United Kingdom · **75** · 🆕
 - [Customer Success Executive](https://haszno.com/hu/allasok/kulso/657562) – Iron Mountain – United Kingdom · **73** · 🆕
 - [Art Editor, Horse &amp; Hound](https://haszno.com/hu/allasok/kulso/657563) – Future PLC – United Kingdom · **81** · 🆕
+- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – Laminar Projects – United Kingdom · remote · **76** · 🆕
 - [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Caralex Recruitment Limited – Exeter, England, UK · **77** · 🆕
 - [Marketing Campaigns Manager (Remote, GB, REMOTE)](https://haszno.com/hu/allasok/kulso/652632) – Amey – United Kingdom · **70** · 🆕
 - [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – CenturyLink – United Kingdom · **67** · 🆕
@@ -47,8 +48,7 @@
 - [Inside Sales Representative - Nordics](https://haszno.com/hu/allasok/kulso/647162) – OpenSpace – United Kingdom · remote · **72** · 🆕
 - [V07025 Structures Engineer](https://haszno.com/hu/allasok/kulso/651008) – Outsource UK – Prestwick · **78** · 🆕
 - [Financial Analyst - Educate2trade Ltd](https://haszno.com/hu/allasok/kulso/651011) – eFinancialCareers – London · **76** · 🆕
-- [Associate Director/Senior Associate, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/651010) – eFinancialCareers – London · **76** · 🆕
-- … 38 more, marked 🆕 in the company list (all parts)
+- … 21 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -951,8 +951,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Chef - Bank](https://haszno.com/hu/allasok/kulso/651118) – London · **76** · 🆕
-- [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/651116) – Brentwood · **76** · 🆕
+- [Chef - Bank](https://haszno.com/hu/allasok/kulso/651118) – London · **76**
+- [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/651116) – Brentwood · **76**
 - [Night Nurse RGN](https://haszno.com/hu/allasok/kulso/633265) – Uckfield · **78**
 - [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/621794) – Ashington · **76**
 - [Kitchen Assistant - Bank - Care Home](https://haszno.com/hu/allasok/kulso/621793) – Shrewsbury · **76**
@@ -2064,7 +2064,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Store Manager - College Green Bristol](https://haszno.com/hu/allasok/kulso/651123) – Bristol · **78** · 🆕
+- [Store Manager - College Green Bristol](https://haszno.com/hu/allasok/kulso/651123) – Bristol · **78**
 - [Barista Maestro Lincoln Valentine](https://haszno.com/hu/allasok/kulso/621649) – Lincoln · **80**
 - [Barista](https://haszno.com/hu/allasok/kulso/617723) – Northampton · **78**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/617722) – Exeter · **78**
@@ -2391,7 +2391,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **89**/100
 
-- [Customer Support Escalation Specialist](https://haszno.com/hu/allasok/kulso/657169) – Remote - European Union; Remote - Latin America &amp; the Caribbean; Remote - United Kingdom · **89** · 🆕
+- [Customer Support Escalation Specialist](https://haszno.com/hu/allasok/kulso/657169) – Remote - European Union; Remote - Latin America &amp; the Caribbean; Remote - United Kingdom · **89**
 
 ## Diverse Recruitment Group (2)
 
@@ -2516,13 +2516,13 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Japanese Speaking Accountant - Financial Services - Michael Page](https://haszno.com/hu/allasok/kulso/651122) – London · **76** · 🆕
-- [Senior Operational Risk Analyst - Universities Superannuation Scheme Limited](https://haszno.com/hu/allasok/kulso/651121) – London · **78** · 🆕
-- [Senior Business Analyst - Regulatory Reporting](https://haszno.com/hu/allasok/kulso/651120) – London · **78** · 🆕
-- [External Communications, PR, and Media Relations, Asset Management, London](https://haszno.com/hu/allasok/kulso/651119) – London · **76** · 🆕
-- [C++ Developer Low-Latency Trading London £250k - £1mil](https://haszno.com/hu/allasok/kulso/651117) – London · **74** · 🆕
-- [Head of Data Platform Engineering](https://haszno.com/hu/allasok/kulso/651115) – London · **80** · 🆕
-- [Process Modelling - BA - Private Equity - TWE46799](https://haszno.com/hu/allasok/kulso/651114) – London · **76** · 🆕
+- [Japanese Speaking Accountant - Financial Services - Michael Page](https://haszno.com/hu/allasok/kulso/651122) – London · **76**
+- [Senior Operational Risk Analyst - Universities Superannuation Scheme Limited](https://haszno.com/hu/allasok/kulso/651121) – London · **78**
+- [Senior Business Analyst - Regulatory Reporting](https://haszno.com/hu/allasok/kulso/651120) – London · **78**
+- [External Communications, PR, and Media Relations, Asset Management, London](https://haszno.com/hu/allasok/kulso/651119) – London · **76**
+- [C++ Developer Low-Latency Trading London £250k - £1mil](https://haszno.com/hu/allasok/kulso/651117) – London · **74**
+- [Head of Data Platform Engineering](https://haszno.com/hu/allasok/kulso/651115) – London · **80**
+- [Process Modelling - BA - Private Equity - TWE46799](https://haszno.com/hu/allasok/kulso/651114) – London · **76**
 - [Associate](https://haszno.com/hu/allasok/kulso/651113) – London · **74** · 🆕
 - [C++ Engineer — Low Latency Trading Systems](https://haszno.com/hu/allasok/kulso/651112) – London · **72** · 🆕
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/651111) – London · **78** · 🆕
@@ -4234,9 +4234,9 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651129) – Northern Ireland · **74** · 🆕
-- [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651128) – Blackburn · **74** · 🆕
-- [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651127) – Luton · **74** · 🆕
+- [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651129) – Northern Ireland · **74**
+- [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651128) – Blackburn · **74**
+- [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651127) – Luton · **74**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/617060) – Aberdeenshire · **76**
 - [Market Research Field Interviewer Paid per Shift Car Required](https://haszno.com/hu/allasok/kulso/617059) – Doncaster · **76**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/617058) – Aberdeenshire · **76**
@@ -4512,7 +4512,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/651125) – Truro · **74** · 🆕
+- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/651125) – Truro · **74**
 - [Assistant Restaurant General Manager](https://haszno.com/hu/allasok/kulso/608659) – Andover · **74**
 - [Team Member](https://haszno.com/hu/allasok/kulso/554249) – Ipswich · **72**
 - [Team Member](https://haszno.com/hu/allasok/kulso/554247) – Airdrie · **72**
@@ -4604,6 +4604,12 @@ Haszno Score: **67**/100
 - [Junior Product Manager (UK Based)](https://haszno.com/hu/allasok/kulso/524898) – United Kingdom · remote · **42**
 - [Senior Paid Media Manager (UK Based)](https://haszno.com/hu/allasok/kulso/524894) – United Kingdom · remote · **80**
 - [Events Manager Growth (UK Based](https://haszno.com/hu/allasok/kulso/524889) – United Kingdom · remote · **78**
+
+## Laminar Projects (1)
+
+Haszno Score: **76**/100
+
+- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **76** · 🆕
 
 ## Lancaster University (6)
 

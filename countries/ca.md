@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-325 open jobs · 184 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+327 open jobs · 185 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,8 @@
 - [Tigrinya Medical Interpreter](https://haszno.com/hu/allasok/kulso/657549) – GLS – Canada · **73** · 🆕
 - [Freelancer, Program Specialist and Subject Matter Expert - Health &amp; Physical Ed](https://haszno.com/hu/allasok/kulso/657560) – Nelson Education LTD – Canada · **81** · 🆕
 - [Freelancer, Content Producer - Health and Physical Education (9-12)](https://haszno.com/hu/allasok/kulso/657565) – Nelson Education LTD – Canada · **81** · 🆕
+- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – AVIDA – Canada · remote · **76** · 🆕
+- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – PointClickCare – Canada · remote · **78** · 🆕
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – D2L – Canada · remote · **80** · 🆕
 - [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – D2L – Canada · remote · **80** · 🆕
 - [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Dropbox – Canada · **77** · 🆕
@@ -28,8 +30,6 @@
 - [Sales Broker, Personal Lines](https://haszno.com/hu/allasok/kulso/647903) – Mitchell &amp; Whale Insurance Brokers – Canada · **70** · 🆕
 - [Senior Software Engineer, AI Automation](https://haszno.com/hu/allasok/kulso/647931) – Coalition – Canada · **75** · 🆕
 - [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – National General Management Corp – Canada · **78** · 🆕
-- [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Jobber – Canada · remote · **74** · 🆕
-- [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Jobber – Canada · remote · **74** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -122,6 +122,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Senior Manager, Learning Development &amp; Solutions](https://haszno.com/hu/allasok/kulso/448036) – Canada · **70**
+
+## AVIDA (1)
+
+Haszno Score: **76**/100
+
+- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **76** · 🆕
 
 ## Banyan Software (1)
 
@@ -611,8 +617,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **74**/100
 
-- [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Canada · remote · **74** · 🆕
-- [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Canada · remote · **74** · 🆕
+- [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Canada · remote · **74**
+- [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Canada · remote · **74**
 - [Staff Product Manager, Fintech New Bets](https://haszno.com/hu/allasok/kulso/602422) – Canada · remote · **74**
 - [Senior Product Manager, Customer Experience](https://haszno.com/hu/allasok/kulso/573019) – Canada · remote · **74**
 
@@ -915,10 +921,11 @@ Haszno Score: **70**/100
 
 - [Language Lead - French (Canada)](https://haszno.com/hu/allasok/kulso/464783) – Canada · **70**
 
-## PointClickCare (3)
+## PointClickCare (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **78** · 🆕
 - [Event Manager (Canada)](https://haszno.com/hu/allasok/kulso/602781) – Canada · **77**
 - [Ai Solution Engineer - (Technology Support)](https://haszno.com/hu/allasok/kulso/455854) – Canada · remote · **77**
 - [Canada Sales - Talent Community](https://haszno.com/hu/allasok/kulso/455853) – Canada · remote · **75**
@@ -1069,9 +1076,9 @@ Haszno Score: **75**/100
 
 ## Tata Consultancy Services (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **63**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **58**
 
 ## Tekion (1)
 

@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-20 open jobs · 18 companies · Haszno Score 77/100
+18 open jobs · 16 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **75**
-
-## Investrest Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Pizza készítő munkatárs](https://haszno.com/hu/allasok/kulso/442440) – Szekszárd · **68**
 
 ## Kek Madar Alapítvány (1)
 
@@ -76,12 +70,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **73**
-
-## Obi Hungary Retail Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/442437) – Szekszárd · **71**
 
 ## Pepco Hungary Kft. (1)
 

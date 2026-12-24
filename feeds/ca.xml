@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T17:55:20.181Z</updated>
+  <updated>2026-12-24T19:11:54.269Z</updated>
   <entry>
     <title>Partner Manager – Copper CRM</title>
     <id>https://haszno.com/hu/allasok/kulso/657375</id>
@@ -85,6 +85,22 @@
     <published>2026-12-24T12:20:32.000Z</published>
     <updated>2026-12-24T12:20:32.000Z</updated>
     <summary>Canada · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Personal Trainer – AVIDA</title>
+    <id>https://haszno.com/hu/allasok/kulso/661499</id>
+    <link href="https://haszno.com/hu/allasok/kulso/661499"/>
+    <published>2026-12-24T12:11:03.000Z</published>
+    <updated>2026-12-24T12:11:03.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>(Canada) Learning Designer – PointClickCare</title>
+    <id>https://haszno.com/hu/allasok/kulso/661514</id>
+    <link href="https://haszno.com/hu/allasok/kulso/661514"/>
+    <published>2026-12-24T11:10:51.000Z</published>
+    <updated>2026-12-24T11:10:51.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Commercial Counsel – D2L</title>
@@ -389,21 +405,5 @@
     <published>2026-12-23T10:57:47.000Z</published>
     <updated>2026-12-23T10:57:47.000Z</updated>
     <summary>Canada · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Spécialiste du service à la clientèle bilingue – YouSet</title>
-    <id>https://haszno.com/hu/allasok/kulso/638038</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638038"/>
-    <published>2026-12-23T10:46:07.000Z</published>
-    <updated>2026-12-23T10:46:07.000Z</updated>
-    <summary>Canada · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering – Enterprise Solutions Inc.</title>
-    <id>https://haszno.com/hu/allasok/kulso/635311</id>
-    <link href="https://haszno.com/hu/allasok/kulso/635311"/>
-    <published>2026-12-23T10:42:19.009Z</published>
-    <updated>2026-12-23T10:42:19.009Z</updated>
-    <summary>Mississauga, Ontario, Canada · Haszno Score 81/100</summary>
   </entry>
 </feed>

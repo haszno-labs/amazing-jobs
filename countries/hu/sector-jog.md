@@ -88,9 +88,9 @@ Haszno Score: **77**/100
 
 ## Chargeblast (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **73**
+- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **68**
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
@@ -252,9 +252,9 @@ Haszno Score: **86**/100
 
 ## Nestlé USA (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **78**
+- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **73**
 
 ## Pannonjob Kft. (2)
 
@@ -338,9 +338,9 @@ Haszno Score: **78**/100
 
 ## Vodafone (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **68**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **63**
 
 ## VOIS (1)
 

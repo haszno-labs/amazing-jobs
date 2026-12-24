@@ -1813,9 +1813,9 @@ Haszno Score: **74**/100
 
 ## Poľnohospodárske družstvo Dubovce (1)
 
-Haszno Score: **53**/100
+Haszno Score: **48**/100
 
-- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Vlčkovany, Dubovce · **53**
+- [Pracovník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549354) – Vlčkovany, Dubovce · **48**
 
 ## Poľnohospodárske družstvo Krásin (1)
 

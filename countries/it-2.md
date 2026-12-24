@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,161 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 32 new in 24 h
+4,162 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1692,10 +1692,11 @@ Haszno Score: **66**/100
 - [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542011) – Vicenza · **66**
 - [AREA MANAGER PER CONTRATTI LUCE E GAS](https://haszno.com/hu/allasok/kulso/542010) – Viterbo · **66**
 
-## ShopFully (1)
+## ShopFully (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
+- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – Italy · remote · **76** · 🆕
 - [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – Italy · remote · **80**
 
 ## Sicuritalia (4)

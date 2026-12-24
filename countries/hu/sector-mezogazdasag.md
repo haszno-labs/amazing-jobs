@@ -128,9 +128,9 @@ Haszno Score: **70**/100
 
 ## Syngenta Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **67**
+- [Vetőmag üzemi folyamat támogató munkatárs](https://haszno.com/hu/allasok/kulso/443593) – Hungary · **62**
 
 ## Szoza Plusz Kft. (1)
 

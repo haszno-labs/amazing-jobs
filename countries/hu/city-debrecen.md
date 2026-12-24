@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-111 open jobs · 71 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+108 open jobs · 70 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -384,12 +384,11 @@ Haszno Score: **74**/100
 
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - DEBRECEN](https://haszno.com/hu/allasok/kulso/129075) – Debrecen · **74**
 
-## Saubermacher Kristaly Kft. (2)
+## Saubermacher Kristaly Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **79**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **79**
-- [Gépkezelő, karbantartó](https://haszno.com/hu/allasok/kulso/87533) – Debrecen · **67**
 
 ## Schaeffler (1)
 
@@ -436,12 +435,6 @@ Haszno Score: **81**/100
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81**
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81**
 
-## Tarcsai Transport Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Lakatos](https://haszno.com/hu/allasok/kulso/442336) – Debrecen · **68**
-
 ## Trans Sped Kft. (1)
 
 Haszno Score: **69**/100
@@ -455,12 +448,11 @@ Haszno Score: **81**/100
 - [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83**
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **78**
 
-## Trenkwalder (2)
+## Trenkwalder (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **77** · 🆕
-- [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/442334) – Debrecen · **65**
 
 ## University of Debrecen (1)
 

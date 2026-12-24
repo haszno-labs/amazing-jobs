@@ -550,7 +550,7 @@ Haszno Score: **62**/100
 - [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **76**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **47**
 
-## Otp Bank Nyrt. (1)
+## OTP Bank (1)
 
 Haszno Score: **86**/100
 
@@ -570,9 +570,9 @@ Haszno Score: **72**/100
 
 ## PENNY Hungary (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **67**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **70**
 
 ## Pharma Print Kft. (1)
 

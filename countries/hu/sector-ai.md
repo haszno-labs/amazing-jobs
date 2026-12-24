@@ -1,11 +1,12 @@
 # AI – MI · Hungary – Magyarország
 
-44 open jobs · 34 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+45 open jobs · 35 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – McKinsey &amp; Company – Budapest · remote · **75** · 🆕
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Esko – Budapest · remote · **80** · 🆕
 - [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Idak Food Group AG – Hungary · **70** · 🆕
 - [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – WorldQuant – Budapest · **80** · 🆕
@@ -131,6 +132,12 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
+
+## McKinsey &amp; Company (1)
+
+Haszno Score: **75**/100
+
+- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **75** · 🆕
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

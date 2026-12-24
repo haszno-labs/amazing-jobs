@@ -1,11 +1,12 @@
 # India
 
-251 open jobs · 170 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
+252 open jobs · 170 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [Sr. Specialist, AI Engineering](https://haszno.com/hu/allasok/kulso/661757) – MSD – Hyderabad, Telangana, India · **76** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – Abbott – India · **77** · 🆕
@@ -178,9 +179,9 @@ Haszno Score: **65**/100
 
 ## Bristol Myers Squibb (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/525345) – India · remote · **77**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/525345) – India · remote · **72**
 
 ## BrowserStack (1)
 
@@ -562,10 +563,10 @@ Haszno Score: **70**/100
 
 ## Infosys (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **72** · 🆕
-- [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – India · **62**
+- [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – India · **57**
 
 ## Infoway Group (1)
 
@@ -690,13 +691,14 @@ Haszno Score: **56**/100
 
 - [Senior ML Engineer](https://haszno.com/hu/allasok/kulso/507585) – India · **56**
 
-## MSD (3)
+## MSD (4)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Associate Specialist, - AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/551257) – India · **66**
-- [Associate Specialist - AI Engineer, Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525342) – India · **61**
-- [Associate Specialist, AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525337) – India · **68**
+- [Sr. Specialist, AI Engineering](https://haszno.com/hu/allasok/kulso/661757) – Hyderabad, Telangana, India · **76** · 🆕
+- [Associate Specialist, - AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/551257) – India · **63**
+- [Associate Specialist - AI Engineer, Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525342) – India · **63**
+- [Associate Specialist, AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525337) – India · **65**
 
 ## Nagarro (1)
 

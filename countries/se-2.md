@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 151 new in 24 h
+10,899 open jobs · 2,422 companies · Haszno Score 77/100 · 🆕 128 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2271,7 +2271,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Gymnasielärare 15% i Geografi](https://haszno.com/hu/allasok/kulso/641932) – Solna · **70** · 🆕
+- [Gymnasielärare 15% i Geografi](https://haszno.com/hu/allasok/kulso/641932) – Solna · **70**
 - [Matematik och Fysik](https://haszno.com/hu/allasok/kulso/615598) – Solna · **70**
 
 ## Jokkmokks kommun (1)
@@ -5408,7 +5408,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Studentmedarbetare inom rekrytering till Movement Software](https://haszno.com/hu/allasok/kulso/641938) – Göteborg · **82** · 🆕
+- [Studentmedarbetare inom rekrytering till Movement Software](https://haszno.com/hu/allasok/kulso/641938) – Göteborg · **82**
 - [AI &amp; Data Engineer till KomMa Group](https://haszno.com/hu/allasok/kulso/615763) – Göteborg · **82**
 - [AI Tech Lead till KomMa Group](https://haszno.com/hu/allasok/kulso/610319) – Göteborg · **82**
 - [Account Executive till Empori](https://haszno.com/hu/allasok/kulso/608178) – Göteborg · **82**

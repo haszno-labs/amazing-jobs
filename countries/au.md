@@ -1,14 +1,15 @@
 # Australia – Ausztrália
 
-67 open jobs · 52 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+68 open jobs · 52 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
 - [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Anton Paar USA – Australia · **70** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Kinsta – Australia · remote · **80** · 🆕
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Pont3 Pty Ltd – Australia · **78** · 🆕
@@ -223,10 +224,11 @@ Haszno Score: **67**/100
 
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **67**
 
-## Kinsta (1)
+## Kinsta (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **80** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **75**
 
 ## LINC Education (2)

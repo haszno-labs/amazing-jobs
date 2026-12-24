@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T17:11:32.124Z</updated>
+  <updated>2026-12-24T19:11:54.269Z</updated>
+  <entry>
+    <title>Senior Data Analyst – ShopFully</title>
+    <id>https://haszno.com/hu/allasok/kulso/661243</id>
+    <link href="https://haszno.com/hu/allasok/kulso/661243"/>
+    <published>2026-12-24T13:10:54.000Z</published>
+    <updated>2026-12-24T13:10:54.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Addetto allo stampaggio – Iziwork SpA</title>
     <id>https://haszno.com/hu/allasok/kulso/659343</id>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Montefelcino (PU) · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>OPERAIO/OPERAIA DI PRODUZIONE – SETTORE CARTOTECNICO – Openjobmetis Filiale di Rho</title>
-    <id>https://haszno.com/hu/allasok/kulso/640556</id>
-    <link href="https://haszno.com/hu/allasok/kulso/640556"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Caronno Pertusella (VA) · Haszno Score 59/100</summary>
   </entry>
 </feed>

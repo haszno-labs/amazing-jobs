@@ -1,13 +1,14 @@
 # Country not given – Ország nincs megadva
 
-4,307 open jobs · 2,286 companies · Haszno Score 71/100 · 🆕 105 new in 24 h
+4,308 open jobs · 2,287 companies · Haszno Score 71/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (105)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
+- [Generative AI Specialist](https://haszno.com/hu/allasok/kulso/661758) – OPTORG – Prefecture of Casablanca, Casablanca-Settat, Morocco · **69** · 🆕
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/659874) – Deloitte – Tampa, FL · **78** · 🆕
 - [AI/ML Platform &amp; Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/659234) – Peraton – Chantilly, VA · **80** · 🆕
 - [Creative Strategist im E-Commerce (m/w/d)](https://haszno.com/hu/allasok/kulso/657373) – MATOLUX GMBH – Austria, Germany · **81** · 🆕
@@ -47,8 +48,7 @@
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654130) – Deloitte – Houston, TX · **80** · 🆕
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/654129) – Deloitte – San Antonio, TX · **80** · 🆕
 - [Agentic Databricks Engineer – Data Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/657216) – Ultratendency – Magdeburg, Saxony-Anhalt · **74** · 🆕
-- [Working Student People &amp; Talent (m/w/d)](https://haszno.com/hu/allasok/kulso/657221) – Alpineeagle – Aschheim, Bavaria · **74** · 🆕
-- … 65 more, marked 🆕 in the company list (all parts)
+- … 66 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -1123,10 +1123,10 @@ Haszno Score: **66**/100
 
 ## Arctory (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Entrepreneur in Residence – Marketing &amp; Events Internship (m/w/d)](https://haszno.com/hu/allasok/kulso/492146) – Munich · **71**
-- [Entrepreneur in Residence – Customer Success Internship (m/w/d)](https://haszno.com/hu/allasok/kulso/492145) – Munich · **71**
+- [Entrepreneur in Residence – Marketing &amp; Events Internship (m/w/d)](https://haszno.com/hu/allasok/kulso/492146) – Munich · **69**
+- [Entrepreneur in Residence – Customer Success Internship (m/w/d)](https://haszno.com/hu/allasok/kulso/492145) – Munich · **69**
 
 ## Ardap Care GmbH (1)
 
@@ -1264,9 +1264,9 @@ Haszno Score: **69**/100
 
 ## Ascendis Pharma (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Associate Scientist Data Integrity (w/m/d)](https://haszno.com/hu/allasok/kulso/496244) – Heidelberg, Germany · **68**
+- [Associate Scientist Data Integrity (w/m/d)](https://haszno.com/hu/allasok/kulso/496244) – Heidelberg, Germany · **66**
 
 ## ASG (2)
 
@@ -2087,9 +2087,9 @@ Haszno Score: **68**/100
 
 ## Blue Cross Blue Shield of Massachusetts (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/525339) · **65**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/525339) · **60**
 
 ## Blue River Technology (1)
 
@@ -2127,7 +2127,7 @@ Haszno Score: **72**/100
 
 - [Product Lead (m/w/d) – Consumer Apps, Growth &amp; AI](https://haszno.com/hu/allasok/kulso/439328) – Gräfelfing · **72**
 
-## Bold (1)
+## BOLD (1)
 
 Haszno Score: **65**/100
 
@@ -4795,10 +4795,10 @@ Haszno Score: **75**/100
 
 ## Energyexemplarllc (2)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/496238) · **61**
-- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/496237) · **61**
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/496238) · **59**
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/496237) · **59**
 
 ## Enerithm Technology GmbH (1)
 
@@ -7170,9 +7170,9 @@ Haszno Score: **68**/100
 
 ## Intersnack Group GmbH &amp; Co. KG (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Senior Finance Transformation Advisor](https://haszno.com/hu/allasok/kulso/496242) – Düsseldorf, Nordrhein-Westfalen, Germany · **81**
+- [Senior Finance Transformation Advisor](https://haszno.com/hu/allasok/kulso/496242) – Düsseldorf, Nordrhein-Westfalen, Germany · **79**
 - [Senior Business Transformation Analyst – Quality Management](https://haszno.com/hu/allasok/kulso/476991) – Düsseldorf, Nordrhein-Westfalen, Germany · **77**
 
 ## Interstates Companies (1)
@@ -7854,9 +7854,9 @@ Haszno Score: **64**/100
 - [business product analyst level 3](https://haszno.com/hu/allasok/kulso/556287) · **64**
 - [Production Preparation Engineer (PPE)](https://haszno.com/hu/allasok/kulso/556286) · **64**
 - [Adviseur Compliance](https://haszno.com/hu/allasok/kulso/555533) · **64**
-- [Fuel Operator C-module – KLM Tankdienst Schiphol](https://haszno.com/hu/allasok/kulso/547277) · **68**
-- [Business Product Analyst](https://haszno.com/hu/allasok/kulso/547276) · **66**
-- [Employee Operational Assignment PS](https://haszno.com/hu/allasok/kulso/547275) · **66**
+- [Fuel Operator C-module – KLM Tankdienst Schiphol](https://haszno.com/hu/allasok/kulso/547277) · **66**
+- [Business Product Analyst](https://haszno.com/hu/allasok/kulso/547276) · **64**
+- [Employee Operational Assignment PS](https://haszno.com/hu/allasok/kulso/547275) · **64**
 
 ## knowbe4 (1)
 
@@ -8014,9 +8014,9 @@ Haszno Score: **75**/100
 
 ## Kratzert Gruppe (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Mitarbeiter/in Personal (m/w/d)](https://haszno.com/hu/allasok/kulso/492144) – Düsseldorf · **64**
+- [Mitarbeiter/in Personal (m/w/d)](https://haszno.com/hu/allasok/kulso/492144) – Düsseldorf · **62**
 
 ## KraussMaffei Technologies, spol. s r.o. (1)
 
@@ -9826,9 +9826,9 @@ Haszno Score: **73**/100
 
 ## NICE (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Senior AI Product Engineer](https://haszno.com/hu/allasok/kulso/496239) · **58**
+- [Senior AI Product Engineer](https://haszno.com/hu/allasok/kulso/496239) · **56**
 
 ## Nightingale's List (3)
 

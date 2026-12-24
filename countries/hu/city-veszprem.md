@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-36 open jobs · 32 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+35 open jobs · 31 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,12 +99,6 @@ Haszno Score: **83**/100
 Haszno Score: **80**/100
 
 - [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **80**
-
-## Mav Szemelyszallitasi Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Karbantartó (Veszprém)](https://haszno.com/hu/allasok/kulso/442459) – Veszprém · **71**
 
 ## Medicare Zrt. (1)
 

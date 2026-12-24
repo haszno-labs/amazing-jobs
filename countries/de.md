@@ -1,11 +1,12 @@
 # Germany – Németország
 
-2,269 open jobs · 950 companies · Haszno Score 75/100 · 🆕 145 new in 24 h
+2,270 open jobs · 951 companies · Haszno Score 75/100 · 🆕 136 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (145)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (136)
 
+- [Business Travel Consultant (Germany-Remote)](https://haszno.com/hu/allasok/kulso/661242) – TripActions – Germany · remote · **78** · 🆕
 - [Immobilienverwalter (m/w/d) – Quereinstieg in die Softwareberatung &amp; den Vertrie](https://haszno.com/hu/allasok/kulso/657371) – etg24 GmbH – Germany · **83** · 🆕
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/657388) – MiViA GmbH – Germany · **78** · 🆕
 - [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/657413) – Samsara – Germany · **77** · 🆕
@@ -45,8 +46,7 @@
 - [Account Executive, Commercial](https://haszno.com/hu/allasok/kulso/656628) – Vercel – Germany · remote · **80** · 🆕
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/657213) – Makersite GmbH – Germany · **88** · 🆕
 - [Principal Cyber Strategy &amp; Architecture Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/657214) – NVISO – Frankfurt am Main · **80** · 🆕
-- [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/657215) – Xometryeurope – Munich · **78** · 🆕
-- … 105 more, marked 🆕 in the company list (all parts)
+- … 96 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -482,7 +482,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Senior Solutions Engineer - DACH](https://haszno.com/hu/allasok/kulso/647670) – Remote-Germany · **78** · 🆕
+- [Senior Solutions Engineer - DACH](https://haszno.com/hu/allasok/kulso/647670) – Remote-Germany · **78**
 
 ## Anaplan (1)
 
@@ -1071,10 +1071,10 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Kundenbetreuer\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643094) – Münster · **76** · 🆕
-- [Marketing Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643093) – Münster · **76** · 🆕
-- [Customer Success Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643092) – Münster · **76** · 🆕
-- [Werkstudent\*in (m/w/d) - Marketing](https://haszno.com/hu/allasok/kulso/643091) – Münster · **76** · 🆕
+- [Kundenbetreuer\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643094) – Münster · **76**
+- [Marketing Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643093) – Münster · **76**
+- [Customer Success Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/643092) – Münster · **76**
+- [Werkstudent\*in (m/w/d) - Marketing](https://haszno.com/hu/allasok/kulso/643091) – Münster · **76**
 
 ## Cashlink (1)
 
@@ -1195,7 +1195,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Softwareentwickler Die Siedler Online (m/w/d)](https://haszno.com/hu/allasok/kulso/647671) – Regensburg, Bayern, Deutschland · **80** · 🆕
+- [Softwareentwickler Die Siedler Online (m/w/d)](https://haszno.com/hu/allasok/kulso/647671) – Regensburg, Bayern, Deutschland · **80**
 - [Softwareentwickler Die Siedler Online (m/w/d)](https://haszno.com/hu/allasok/kulso/643102) – Regensburg · **80**
 - [Systemadministrator Windows (m/w/d)](https://haszno.com/hu/allasok/kulso/630985) – Regensburg, Bayern, Deutschland · **80**
 - [Systemadministrator Windows (m/w/d)](https://haszno.com/hu/allasok/kulso/622245) – Regensburg · **80**
@@ -1244,7 +1244,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [AI Translation Quality Reviewer - French &amp; Italian (Independent Contractor)](https://haszno.com/hu/allasok/kulso/647672) – Germany, Remote · **73** · 🆕
+- [AI Translation Quality Reviewer - French &amp; Italian (Independent Contractor)](https://haszno.com/hu/allasok/kulso/647672) – Germany, Remote · **73**
 
 ## Clovirtualfashion (1)
 
@@ -2047,7 +2047,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Team Lead Sales - New Venture (w/m/d)](https://haszno.com/hu/allasok/kulso/647669) – Berlin · **76** · 🆕
+- [Team Lead Sales - New Venture (w/m/d)](https://haszno.com/hu/allasok/kulso/647669) – Berlin · **76**
 - [Digital Marketing Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/602594) – Berlin · **76**
 - [Marketing Technology Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/602593) – Berlin · **76**
 - [Praktikant\:in (w/m/d) - für Integration und Deutschsprachlehre](https://haszno.com/hu/allasok/kulso/602592) – Berlin · **80**
@@ -3470,7 +3470,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Technical Delivery Lead, EMEA](https://haszno.com/hu/allasok/kulso/647668) – Munich · **73** · 🆕
+- [Technical Delivery Lead, EMEA](https://haszno.com/hu/allasok/kulso/647668) – Munich · **73**
 
 ## Lemon Markets (4)
 
@@ -3543,9 +3543,9 @@ Haszno Score: **74**/100
 
 ## Lightly AG (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Data Annotation Contributor - EEA Based](https://haszno.com/hu/allasok/kulso/643100) – Berlin, Remote · **79**
+- [Data Annotation Contributor - EEA Based](https://haszno.com/hu/allasok/kulso/643100) – Berlin, Remote · **82**
 
 ## Lightspeed Commerce (1)
 
@@ -5872,7 +5872,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Tech Recruiter (m/f/d)](https://haszno.com/hu/allasok/kulso/647667) – Munich · **75** · 🆕
+- [Tech Recruiter (m/f/d)](https://haszno.com/hu/allasok/kulso/647667) – Munich · **75**
 
 ## Stackfuel (4)
 
@@ -6454,6 +6454,12 @@ Haszno Score: **72**/100
 - [SEO Specialist](https://haszno.com/hu/allasok/kulso/472822) – Remote job, Remote · **68**
 - [Director, Business Development (Corporate)](https://haszno.com/hu/allasok/kulso/456021) – Munich · **76**
 
+## TripActions (1)
+
+Haszno Score: **78**/100
+
+- [Business Travel Consultant (Germany-Remote)](https://haszno.com/hu/allasok/kulso/661242) – Germany · remote · **78** · 🆕
+
 ## trolleymaker gmbh (1)
 
 Haszno Score: **76**/100
@@ -6702,9 +6708,9 @@ Haszno Score: **69**/100
 
 ## VM Recruitment s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Remeselné práce \| Nemecko \| od 2 570€ až 3 000€ mesačne, v čistom \| nemecká zmluva \| aj bez znalosti jazyka \| zadarmo ubytovanie](https://haszno.com/hu/allasok/kulso/549584) – Nemecko · **73**
+- [Remeselné práce \| Nemecko \| od 2 570€ až 3 000€ mesačne, v čistom \| nemecká zmluva \| aj bez znalosti jazyka \| zadarmo ubytovanie](https://haszno.com/hu/allasok/kulso/549584) – Nemecko · **68**
 
 ## Voize (4)
 

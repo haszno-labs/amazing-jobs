@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-75 open jobs · 52 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+74 open jobs · 52 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -300,12 +300,11 @@ Haszno Score: **79**/100
 
 - [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **79**
 
-## Trimetrik Kft. (3)
+## Trimetrik Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **81**
-- [Fröccsöntő operátor](https://haszno.com/hu/allasok/kulso/442306) – Székesfehérvár · **71**
 - [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **76**
 
 ## Vertes Ker Kft. (1)

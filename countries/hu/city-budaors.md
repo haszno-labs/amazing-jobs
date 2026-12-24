@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-53 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+52 open jobs · 29 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,12 +157,6 @@ Haszno Score: **83**/100
 Haszno Score: **73**/100
 
 - [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **73**
-
-## Porsche Hungaria Kereskedelmi Kft. (1)
-
-Haszno Score: **68**/100
-
-- [MOON e-mobility gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/171058) – Budaörs · **68**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
