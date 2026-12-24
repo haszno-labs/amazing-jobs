@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-52 open jobs · 38 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+53 open jobs · 39 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,6 +205,12 @@ Haszno Score: **65**/100
 Haszno Score: **64**/100
 
 - [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
+
+## Nutrium (1)
+
+Haszno Score: **68**/100
+
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/468865) – Portugal · **68**
 
 ## SAP (1)
 

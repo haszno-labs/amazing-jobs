@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-128 open jobs · 76 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+131 open jobs · 78 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,9 +129,9 @@ Haszno Score: **70**/100
 
 ## Caylent (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Web Automation Test Engineer](https://haszno.com/hu/allasok/kulso/491972) – Mexico · remote · **73**
+- [Web Automation Test Engineer](https://haszno.com/hu/allasok/kulso/491972) – Mexico · remote · **71**
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/443402) – Mexico · remote · **69**
 - [Principal Cloud Software Architect](https://haszno.com/hu/allasok/kulso/443400) – Mexico · remote · **71**
 
@@ -150,10 +150,10 @@ Haszno Score: **75**/100
 
 ## Dandy (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **80**
-- [Senior Manager, Customer Expansion](https://haszno.com/hu/allasok/kulso/491977) – Mexico · remote · **75**
+- [Senior Manager, Customer Expansion](https://haszno.com/hu/allasok/kulso/491977) – Mexico · remote · **73**
 
 ## DIDI Global (1)
 
@@ -239,9 +239,9 @@ Haszno Score: **75**/100
 
 ## Illumina (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **70**
+- [CRM Senior Programmer Analyst](https://haszno.com/hu/allasok/kulso/598599) – Mexico · **73**
 
 ## Imperative Logistics (1)
 
@@ -305,11 +305,12 @@ Haszno Score: **80**/100
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **78**
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **82**
 
-## micro1 (1)
+## micro1 (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **78**
+- [Registered Nurse (Mexico)](https://haszno.com/hu/allasok/kulso/464743) – Mexico · **73**
 
 ## Mindrift (4)
 
@@ -358,6 +359,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **65**
+
+## Oportun (1)
+
+Haszno Score: **68**/100
+
+- [Manager, Strategic Sourcing (R14402)](https://haszno.com/hu/allasok/kulso/468923) – Mexico · **68**
 
 ## Orb Group (1)
 
@@ -468,6 +475,12 @@ Haszno Score: **77**/100
 - [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **77**
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **77**
 
+## Tech9 (1)
+
+Haszno Score: **65**/100
+
+- [Senior Fullstack Engineer (.Net)](https://haszno.com/hu/allasok/kulso/472980) – Mexico · **65**
+
 ## The Nielsen Company (1)
 
 Haszno Score: **73**/100
@@ -506,13 +519,13 @@ Haszno Score: **70**/100
 
 ## Welo Global (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **81**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **80**
 - [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **76**
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/500314) – Mexico · remote · **78**
-- [Associate Quality Analyst - Generative AI Data Quality](https://haszno.com/hu/allasok/kulso/491980) – Mexico · remote · **78**
+- [Associate Quality Analyst - Generative AI Data Quality](https://haszno.com/hu/allasok/kulso/491980) – Mexico · remote · **76**
 
 ## Zaelab (1)
 

@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-140 open jobs · 85 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+143 open jobs · 88 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -352,6 +352,12 @@ Haszno Score: **75**/100
 
 - [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Philippines · **75**
 
+## Offshore 247 Pty Ltd (1)
+
+Haszno Score: **73**/100
+
+- [Sales Advisor / Course Enrolment Closer](https://haszno.com/hu/allasok/kulso/468901) – Philippines · **73**
+
 ## Okta (1)
 
 Haszno Score: **71**/100
@@ -387,6 +393,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Sales Operations Associate](https://haszno.com/hu/allasok/kulso/460582) – Philippines · **73**
+
+## Peoplegig (1)
+
+Haszno Score: **65**/100
+
+- [Microsoft Dynamics 365 Finance and Operations (D365 F&amp;O) Support Analyst](https://haszno.com/hu/allasok/kulso/464745) – Philippines · **65**
 
 ## Perle (1)
 
@@ -501,6 +513,12 @@ Haszno Score: **80**/100
 
 - [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **80**
 - [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **80**
+
+## Staffing for Doctors (1)
+
+Haszno Score: **68**/100
+
+- [Virtual Clinical Triage &amp; PA Specialist](https://haszno.com/hu/allasok/kulso/464734) – Philippines · **68**
 
 ## STAFFVIRTUAL (2)
 

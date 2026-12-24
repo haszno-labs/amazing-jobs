@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-360 open jobs · 226 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+360 open jobs · 226 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Procurement Operations Manager](https://haszno.com/hu/allasok/kulso/650733) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650850) – Mao Direkt Import Kft. – Hungary · **73** · 🆕
@@ -23,7 +23,6 @@
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Tesco Global Zrt. – Budaörs · remote · **85** · 🆕
 - [Logisztikai és raktári koordinátor](https://haszno.com/hu/allasok/kulso/641770) – Ananda Hungary Kft. – Székesfehérvár · **78** · 🆕
 - [Beszerzési asszisztens](https://haszno.com/hu/allasok/kulso/641771) – Spar Magyarország Kft. – Bicske · **85** · 🆕
-- [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Stanley Electric Hungary Kft. – Gyöngyös · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -125,11 +124,11 @@ Haszno Score: **75**/100
 
 ## Bardi Auto Zrt. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **82**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **82**
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **72**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **67**
 - [Kiszállító(Gödöllő)](https://haszno.com/hu/allasok/kulso/459133) – Gödöllő · **83**
 
 ## Beck And Partners Kft. (3)
@@ -813,15 +812,15 @@ Haszno Score: **70**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (7)
 
-Haszno Score: **74**/100
+Haszno Score: **81**/100
 
-- [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Hungary · **77**
-- [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **77**
-- [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Tata · **77**
-- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **70**
+- [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Hungary · **85**
+- [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **85**
+- [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Tata · **85**
+- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **78**
 - [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/459139) – Budapest · **78**
-- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **70**
-- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **70**
+- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **78**
+- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **78**
 
 ## Magyar Posta Zrt. (3)
 
@@ -909,7 +908,7 @@ Haszno Score: **73**/100
 
 ## Mind-Diák Iskolaszövetkezet (20)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Budapest XVII. · **80**
 - [Procurement gyakornok](https://haszno.com/hu/allasok/kulso/577479) – Budapest IX. · **82**
@@ -928,7 +927,7 @@ Haszno Score: **76**/100
 - [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **80**
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559955) – Budapest XXIII. · **75**
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **78**
-- [Logisztikai gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507734) – Hungary · **64**
+- [Logisztikai gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507734) – Hungary · **72**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **80**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **86**
 
@@ -966,9 +965,9 @@ Haszno Score: **77**/100
 
 ## Muller Drogeria Magyarország Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tehergépjármű-vezető](https://haszno.com/hu/allasok/kulso/491056) – Letenye · **73**
+- [Tehergépjármű-vezető](https://haszno.com/hu/allasok/kulso/491056) – Letenye · **71**
 
 ## MŰISZ Iskolaszövetkezet (7)
 
@@ -1028,9 +1027,9 @@ Haszno Score: **67**/100
 
 ## P &amp; P Pékáru Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Logisztikai asszisztens](https://haszno.com/hu/allasok/kulso/536698) – Hungary · **75**
+- [Logisztikai asszisztens](https://haszno.com/hu/allasok/kulso/536698) – Hungary · **70**
 
 ## Pack.com (1)
 
@@ -1237,7 +1236,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Gyöngyös · **83** · 🆕
+- [Beszerző (elektronikai gyártás)](https://haszno.com/hu/allasok/kulso/641804) – Gyöngyös · **83**
 
 ## Starjobs Magyarország Kft. (1)
 

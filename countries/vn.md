@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-3 open jobs · 3 companies · Haszno Score 75/100
+4 open jobs · 4 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **75**/100
 
 - [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **75**
+
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - Vietnamese (Vietnam)](https://haszno.com/hu/allasok/kulso/464757) – Vietnam · **70**
 
 ## Sava Meta (1)
 

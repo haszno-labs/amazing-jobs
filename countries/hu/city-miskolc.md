@@ -1,15 +1,14 @@
 # Miskolc · Hungary – Magyarország
 
-63 open jobs · 31 companies · Haszno Score 80/100 · 🆕 4 new in 24 h
+63 open jobs · 31 companies · Haszno Score 81/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – wherewework Jobs – Miskolc · **80** · 🆕
 - [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – wherewework Jobs – Miskolc · **82** · 🆕
 - [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – wherewework Jobs – Miskolc · **82** · 🆕
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Hell Energy Magyarország Kft. – Miskolc · **83** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -85,9 +84,9 @@ Haszno Score: **76**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **80**/100
 
-- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **72**
+- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **80**
 
 ## Fogarasi Ép-Gépész Kft. (1)
 
@@ -105,7 +104,7 @@ Haszno Score: **53**/100
 
 Haszno Score: **83**/100
 
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **83** · 🆕
+- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **83**
 
 ## Humán Centrum Kft. (2)
 

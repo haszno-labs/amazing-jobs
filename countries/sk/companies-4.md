@@ -6,6 +6,13 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
 
+## Senior Care Galanta, n.o. (2)
+
+Haszno Score: **71**/100
+
+- [HR koordinátor pre zariadenia sociálnych služieb Senevida (m/ž)](https://haszno.com/hu/allasok/kulso/579407) – Hodská, Galanta · **69**
+- [Zdravotná sestra (m/ž) v Galante – bez nočných zmien](https://haszno.com/hu/allasok/kulso/556581) – Galanta · **72**
+
 ## Senior centrum BB, n. o. (1)
 
 Haszno Score: **64**/100
@@ -164,6 +171,12 @@ Haszno Score: **63**/100
 
 - [Zubný lekár/zubná lekárka v Shvets Dental Clinic](https://haszno.com/hu/allasok/kulso/582075) – Drieňová 1G, Ružinov · **59**
 - [Zubný asistent / Zdravotná sestra](https://haszno.com/hu/allasok/kulso/555474) – Drieňová 1g, Bratislava · **67**
+
+## Siemens (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **76**
 
 ## Siemens Healthcare s. r. o. (7)
 
@@ -1032,10 +1045,14 @@ Haszno Score: **79**/100
 
 - [Chcete zarábať až 1600 EUR? Pridajte sa k nám ako operátor výroby v Sládkovičove s ubytovaním a dopravou zdarma!](https://haszno.com/hu/allasok/kulso/546367) – Sládkovičovo · **79**
 
-## SLOVNAFT, a.s. (16)
+## SLOVNAFT, a.s. (20)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
+- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
+- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
+- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**
 - [Kontrolór/Kontrolórka výkonov údržbárskych prác](https://haszno.com/hu/allasok/kulso/633539) – Bratislava · **72**
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – Bratislava · **72**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72**
@@ -1050,8 +1067,8 @@ Haszno Score: **69**/100
 - [Retail Fuel Analytik/Analytička Senior](https://haszno.com/hu/allasok/kulso/554059) – Bratislava · **70**
 - [Group Optimization Analyst](https://haszno.com/hu/allasok/kulso/549719) – Bratislava · **72**
 - [Credit Management – Global Process Owner](https://haszno.com/hu/allasok/kulso/547707) – Bratislava · **72**
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **63**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **61**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **63**
 
 ## SLOVNORMAL, s.r.o. (4)
 
@@ -3672,9 +3689,9 @@ Haszno Score: **71**/100
 
 ## Torsus (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **61**
+- [Customer Service Specialist](https://haszno.com/hu/allasok/kulso/536658) – Slovakia · **56**
 
 ## Torsus Slovakia, s. r. o. (12)
 
@@ -4285,9 +4302,9 @@ Haszno Score: **71**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **69**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **72**
 
 ## UNIQA Group Services (18)
 
@@ -4310,7 +4327,7 @@ Haszno Score: **63**/100
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **62**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/556039) – Nitra · **62**
 - [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **78**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **66**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **61**
 
 ## UNIQA Mgr. Erich Makai (1)
 

@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-14 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+17 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,10 +22,11 @@ Haszno Score: **70**/100
 
 - [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **70** · 🆕
 
-## Contour Software (2)
+## Contour Software (3)
 
 Haszno Score: **75**/100
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655969) – Islamabad, Islāmābād, Pakistan · **76**
 - [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Lahore, Punjab, Pakistan · **72** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **78**
 
@@ -53,18 +54,20 @@ Haszno Score: **65**/100
 
 - [Short Form Video Editor (100% Remote)](https://haszno.com/hu/allasok/kulso/456313) – Pakistan · **65**
 
-## Mashreq (1)
+## Mashreq (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **77**
+- [AVP - NeoCorp Cash Technical (OBDX).MGN Pak - CIBG Technology.MIT - PAKCOE](https://haszno.com/hu/allasok/kulso/464732) – Pakistan · **70**
 
-## Motive (2)
+## Motive (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **77** · 🆕
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **77**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/468925) – Pakistan · **70**
 
 ## Productive Playhouse (1)
 

@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,726 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
+3,724 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Staff Outsource Solutions (1)
-
-Haszno Score: **67**/100
-
-- [(Philippines) Bilingual SSDI Attorney (U.S. Bar Licensed)](https://haszno.com/hu/allasok/kulso/67228) – remote · **67**
-
-## Stape (1)
-
-Haszno Score: **70**/100
-
-- [Email &amp; Lifecycle Marketing Specialist](https://haszno.com/hu/allasok/kulso/305337) – remote · **70**
 
 ## Star Information Systems (1)
 
@@ -1302,9 +1290,9 @@ Haszno Score: **74**/100
 
 ## VMRay (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Analysis Engine Engineer (M/F/D)](https://haszno.com/hu/allasok/kulso/372649) – remote · **76**
+- [Analysis Engine Engineer (M/F/D)](https://haszno.com/hu/allasok/kulso/372649) – remote · **73**
 - [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **73**
 - [Pre-Sales Engineer – France &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/321720) – remote · **68**
 - [Global Head of Channel (M/F/D)](https://haszno.com/hu/allasok/kulso/313984) – remote · **73**
@@ -1474,7 +1462,7 @@ Haszno Score: **76**/100
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/442789) – remote · **74**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **81**
-- [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **79**
+- [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
 - [English to Georgian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375018) – remote · **74**
 - [English to Maltese Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368720) – remote · **76**
 - [English to Armenian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368718) – remote · **76**
@@ -1664,9 +1652,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **76**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **74**
 
 ## World Council of Churches (1)
 

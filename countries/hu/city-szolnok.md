@@ -1,13 +1,12 @@
 # Szolnok · Hungary – Magyarország
 
-31 open jobs · 25 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+31 open jobs · 25 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Lpp Hungary Kft. – Szolnok · **85** · 🆕
-- [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Fressnapf Hungaria Kft. – Szolnok · **83** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -38,7 +37,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **83**/100
 
-- [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Szolnok · **83** · 🆕
+- [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Szolnok · **83**
 
 ## Gaal Auto Kft. (1)
 

@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-16 open jobs · 12 companies · Haszno Score 78/100
+16 open jobs · 12 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,10 +43,10 @@ Haszno Score: **85**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **70**
-- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **70**
+- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **78**
+- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **78**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

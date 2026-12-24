@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-91 open jobs · 35 companies · Haszno Score 75/100
+92 open jobs · 36 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -145,6 +145,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **75**
+
+## Kanadevia Inova (1)
+
+Haszno Score: **82**/100
+
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 

@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-181 open jobs · 107 companies · Haszno Score 73/100
+182 open jobs · 108 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -302,6 +302,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Samostatný BRUNCH &amp; BISTRO kuchár/kuchárka - Vinyl caffe/Kult bistro](https://haszno.com/hu/allasok/kulso/574686) – EPERIA Shopping Mall, Arm. gen. Svobodu, Sekčov, Prešov · **69**
+
+## KRONOSPAN, s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **78**
 
 ## Lepšia Práca (3)
 

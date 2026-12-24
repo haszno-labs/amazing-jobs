@@ -1777,9 +1777,9 @@ Haszno Score: **72**/100
 
 ## Lenovo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **63**
 
 ## Lenovo (Slovakia) s.r.o. (5)
 

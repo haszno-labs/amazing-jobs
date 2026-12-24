@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Liechtenstein</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/li.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/li.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-24T12:11:44.834Z</updated>
+  <entry>
+    <title>German Conversation Data Collection Participant – TSMG</title>
+    <id>https://haszno.com/hu/allasok/kulso/468907</id>
+    <link href="https://haszno.com/hu/allasok/kulso/468907"/>
+    <published>2026-12-16T06:24:25.000Z</published>
+    <updated>2026-12-16T06:24:25.000Z</updated>
+    <summary>Liechtenstein · Haszno Score 73/100</summary>
+  </entry>
+</feed>

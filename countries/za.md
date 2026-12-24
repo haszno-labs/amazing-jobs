@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-18 open jobs · 16 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+21 open jobs · 19 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,6 +39,18 @@ Haszno Score: **65**/100
 
 - [Online English Teacher](https://haszno.com/hu/allasok/kulso/439647) – South Africa · **65**
 
+## Danaher (1)
+
+Haszno Score: **70**/100
+
+- [Regional Business Manager – ROSA &amp; Sub-Saharan Africa](https://haszno.com/hu/allasok/kulso/464788) – South Africa · **70**
+
+## David Kennedy Recruitment (1)
+
+Haszno Score: **73**/100
+
+- [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/469008) – South Africa · **73**
+
 ## DeARX (1)
 
 Haszno Score: **65**/100
@@ -56,6 +68,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **73** · 🆕
+
+## Flight Centre Travel Group (1)
+
+Haszno Score: **73**/100
+
+- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **73**
 
 ## INFUSE (1)
 

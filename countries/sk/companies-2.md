@@ -2348,7 +2348,7 @@ Haszno Score: **78**/100
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/578980) – Košice · **79**
 - [Junior Autonomous AI Systems Engineer](https://haszno.com/hu/allasok/kulso/574845) – Košice · **80**
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/549867) – Košice · **84**
-- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **71**
+- [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **66**
 
 ## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)
 
@@ -2403,9 +2403,9 @@ Haszno Score: **79**/100
 
 ## H&amp;M (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **61**
+- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **56**
 
 ## H&amp;O Group (2)
 
@@ -3531,9 +3531,9 @@ Haszno Score: **79**/100
 
 ## Imperial Brands PLC (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **69**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **64**
 
 ## IMPHACT s. r. o. (1)
 
@@ -4667,10 +4667,12 @@ Haszno Score: **75**/100
 - [Módny konzultant/ka TATUUM Bratislava](https://haszno.com/hu/allasok/kulso/579201) – Bratislava · **75**
 - [Zástupca vedúceho predajne TATUUM Bratislava](https://haszno.com/hu/allasok/kulso/579200) – Einsteinova 3541/18, Petržalka · **75**
 
-## Kanadevia Inova (5)
+## Kanadevia Inova (7)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
 - [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **82**
@@ -5516,10 +5518,11 @@ Haszno Score: **81**/100
 
 - [Špecialista/ka kvality pre stroje a zariadenia](https://haszno.com/hu/allasok/kulso/584420) – Kolárovo · **81**
 
-## KRONOSPAN, s.r.o. (8)
+## KRONOSPAN, s.r.o. (9)
 
 Haszno Score: **78**/100
 
+- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **78**
 - [Operátor/ka baliacej linky](https://haszno.com/hu/allasok/kulso/593891) – Lučenecká cesta 1335/21, Zvolen-Bučina · **79**
 - [Operátor/ka skladu hotových výrobkov s obsluhou VZV](https://haszno.com/hu/allasok/kulso/587893) – Lučenecká cesta 1335/21, Zvolen-Bučina · **79**
 - [Preberač odpadov z dreva - recyklátu zberný dvor Zbehy](https://haszno.com/hu/allasok/kulso/587867) – Zbehy obec, Zbehy · **75**
@@ -6017,10 +6020,10 @@ Haszno Score: **66**/100
 
 ## Lenovo (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
-- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **68**
+- [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **63**
 - [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**
 
 ## Lenovo (Slovakia) s.r.o. (9)

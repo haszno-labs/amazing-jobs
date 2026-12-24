@@ -1,6 +1,6 @@
 # France – Franciaország
 
-645 open jobs · 72 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
+648 open jobs · 75 companies · Haszno Score 74/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,6 +47,12 @@
 - [Stage - Chargé de communication F/H](https://haszno.com/hu/allasok/kulso/651187) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage - Chargé de Mécénat Culturel F/H](https://haszno.com/hu/allasok/kulso/651189) – Orange S.A. France – Franta · **74** · 🆕
 - … 50 more, marked 🆕 in the company list (all parts)
+
+## 360Learning (1)
+
+Haszno Score: **68**/100
+
+- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/468929) – France · **68**
 
 ## Accenture France (1)
 
@@ -146,6 +152,12 @@ Haszno Score: **68**/100
 
 - [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **72**
 - [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **64**
+
+## Carrier (1)
+
+Haszno Score: **68**/100
+
+- [Juriste Senior H/F](https://haszno.com/hu/allasok/kulso/468886) – France · **68**
 
 ## Codex (1)
 
@@ -290,7 +302,7 @@ Haszno Score: **78**/100
 
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77**
-- [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **78**
+- [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **76**
 
 ## Groupe BBL (1)
 
@@ -316,6 +328,12 @@ Haszno Score: **77**/100
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
+
+## Integrity360 (1)
+
+Haszno Score: **65**/100
+
+- [Senior Cyber Incident Response Analyst](https://haszno.com/hu/allasok/kulso/468919) – France · **65**
 
 ## Intuitive (1)
 

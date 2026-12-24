@@ -153,9 +153,9 @@ Haszno Score: **73**/100
 
 ## Hire-One Kft (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **83**
+- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **78**
 
 ## Intersnack Magyarország Kft. (2)
 
@@ -291,9 +291,9 @@ Haszno Score: **92**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **81**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **73**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **81**
 
 ## Teya (2)
 

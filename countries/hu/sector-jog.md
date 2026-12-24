@@ -153,9 +153,9 @@ Haszno Score: **75**/100
 
 ## Kav Nonprofit Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **70**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **66**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 

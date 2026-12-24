@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-23 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+24 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,10 +78,11 @@ Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **77**
 
-## Mint Group (1)
+## Mint Group (2)
 
 Haszno Score: **68**/100
 
+- [PR &amp; SMM Manager](https://haszno.com/hu/allasok/kulso/468921) – Ukraine · **68**
 - [Search Engine Optimization (SEO) Specialist](https://haszno.com/hu/allasok/kulso/464595) – Ukraine · **68**
 
 ## Nextiva (2)

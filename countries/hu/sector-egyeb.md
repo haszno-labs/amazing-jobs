@@ -1,15 +1,14 @@
 # Other – Egyéb · Hungary – Magyarország
 
-114 open jobs · 66 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+115 open jobs · 67 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Grafton Recruitment – Budapest · **76** · 🆕
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Bonafarm Csoport – Szentes · **76** · 🆕
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Komfort Bazis Kft. – Veszprém · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -185,6 +184,12 @@ Haszno Score: **78**/100
 
 - [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **78**
 
+## Farkasgyepűi Tüdőgyógyintézet (1)
+
+Haszno Score: **77**/100
+
+- [főnővér](https://haszno.com/hu/allasok/kulso/655439) – Farkasgyepü · **77**
+
 ## Generali (1)
 
 Haszno Score: **82**/100
@@ -252,7 +257,7 @@ Haszno Score: **55**/100
 
 Haszno Score: **78**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **78** · 🆕
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **78**
 
 ## Körös-Vidéki Vízügyi Igazgatóság (1)
 

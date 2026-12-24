@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,308 open jobs · 469 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,309 open jobs · 470 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -421,6 +421,12 @@ Haszno Score: **62**/100
 Haszno Score: **49**/100
 
 - [Работа в Германия – Монтаж на алуминиеви панели, щори и фасадни елементи](https://haszno.com/hu/allasok/kulso/555295) – Bulgaria · **49**
+
+## SGS (1)
+
+Haszno Score: **70**/100
+
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/464761) – Bulgaria · **70**
 
 ## ŠKODA TRANSPORTATION a.s. (1)
 

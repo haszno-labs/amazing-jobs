@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-78 open jobs · 61 companies · Haszno Score 74/100
+77 open jobs · 61 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,13 +16,12 @@ Haszno Score: **75**/100
 
 - [Utánpótlás edző](https://haszno.com/hu/allasok/kulso/226422) – Békéscsaba · **75**
 
-## Bernath Kalman Reformatus Gimnazium (5)
+## Bernath Kalman Reformatus Gimnazium (4)
 
 Haszno Score: **83**/100
 
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **85**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **85**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/499363) – Vác · **80**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **80**
 
@@ -284,15 +283,15 @@ Haszno Score: **65**/100
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gyógypedagógus (fejlesztőpedagógus)](https://haszno.com/hu/allasok/kulso/491043) – Petfurdo · **78**
+- [Gyógypedagógus (fejlesztőpedagógus)](https://haszno.com/hu/allasok/kulso/491043) – Petfurdo · **76**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Kollegium (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **78**
+- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **76**
 
 ## Prohuman Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Belgium
 
-211 open jobs · 32 companies · Haszno Score 73/100
+212 open jobs · 33 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -194,6 +194,12 @@ Haszno Score: **73**/100
 - [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/545673) – Belgia · **74**
 - [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **76**
 - [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **74**
+
+## Keystone Solutions (1)
+
+Haszno Score: **65**/100
+
+- [OCM Lead](https://haszno.com/hu/allasok/kulso/472976) – Belgium · **65**
 
 ## KPMG Australia (1)
 

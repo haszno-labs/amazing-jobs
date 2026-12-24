@@ -31,9 +31,9 @@ Haszno Score: **73**/100
 
 ## Atalian (1)
 
-Haszno Score: **52**/100
+Haszno Score: **60**/100
 
-- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **52**
+- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **60**
 
 ## B N Magyarország Kft. (1)
 
@@ -136,11 +136,11 @@ Haszno Score: **77**/100
 
 ## ITS Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **82**
 - [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **79**
-- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **64**
+- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **72**
 
 ## Langved Kft. (1)
 
@@ -235,9 +235,9 @@ Haszno Score: **68**/100
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **65**
+- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **60**
 
 ## The St Regis Budapest Hotel (2)
 

@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,368 open jobs · 928 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+2,374 open jobs · 929 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Canonical – Bratislava · remote · **79** · 🆕
 - [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – CloudTalk – Bratislava · remote · **77** · 🆕
@@ -13,7 +13,6 @@
 - [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
 - [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – KLARSTEIN (Berlin Brands Group) – Bratislava · remote · **76** · 🆕
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -131,7 +130,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78** · 🆕
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -240,10 +239,11 @@ Haszno Score: **80**/100
 - [IT Analytik/ Analytička pre digitálne riešenia a dátové procesy](https://haszno.com/hu/allasok/kulso/552243) – Bratislava · **79**
 - [Manažér nepriameho nákupu (m/ž)](https://haszno.com/hu/allasok/kulso/546365) – Bratislava · **84**
 
-## Alfa Laval (1)
+## Alfa Laval (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **78**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
 
 ## Aliter Technologies, a.s. (4)
@@ -2561,9 +2561,9 @@ Haszno Score: **79**/100
 
 ## H&amp;M (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **61**
+- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **56**
 
 ## HABERL Investment, s.r.o. (1)
 
@@ -5381,6 +5381,12 @@ Haszno Score: **67**/100
 
 - [Zubný asistent / Zdravotná sestra](https://haszno.com/hu/allasok/kulso/555474) – Drieňová 1g, Bratislava · **67**
 
+## Siemens (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **76**
+
 ## Siemens Healthcare s. r. o. (2)
 
 Haszno Score: **59**/100
@@ -5698,10 +5704,14 @@ Haszno Score: **66**/100
 
 - [Právnik](https://haszno.com/hu/allasok/kulso/579135) – Bratislava · **66**
 
-## SLOVNAFT, a.s. (14)
+## SLOVNAFT, a.s. (18)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
+- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
+- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
+- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**
 - [Kontrolór/Kontrolórka výkonov údržbárskych prác](https://haszno.com/hu/allasok/kulso/633539) – Bratislava · **72**
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – Bratislava · **72**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72**

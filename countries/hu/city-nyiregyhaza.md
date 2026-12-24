@@ -135,9 +135,9 @@ Haszno Score: **70**/100
 
 ## Obi Hungary Retail Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Lapszabász - Nyíregyháza](https://haszno.com/hu/allasok/kulso/491008) – Nyíregyháza · **78**
+- [Lapszabász - Nyíregyháza](https://haszno.com/hu/allasok/kulso/491008) – Nyíregyháza · **76**
 
 ## Opus Titasz Zrt. (2)
 

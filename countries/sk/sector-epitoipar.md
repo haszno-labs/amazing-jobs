@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-112 open jobs · 88 companies · Haszno Score 74/100
+113 open jobs · 89 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,6 +10,12 @@ Haszno Score: **79**/100
 
 - [Servisný technik/servisná technička](https://haszno.com/hu/allasok/kulso/585061) – Prešov · **77**
 - [Servisný technik/servisná technička](https://haszno.com/hu/allasok/kulso/566243) – Bratislava · **80**
+
+## ABB (1)
+
+Haszno Score: **84**/100
+
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **84**
 
 ## ABB Robotics Slovakia s. r. o. (1)
 

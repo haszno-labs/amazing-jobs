@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-125 open jobs · 80 companies · Haszno Score 73/100
+126 open jobs · 81 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -243,6 +243,12 @@ Haszno Score: **60**/100
 Haszno Score: **75**/100
 
 - [Zástupca vedúceho predajne TATUUM Bratislava](https://haszno.com/hu/allasok/kulso/579200) – Einsteinova 3541/18, Petržalka · **75**
+
+## Kanadevia Inova (1)
+
+Haszno Score: **82**/100
+
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
 
 ## Kanal1 Group s. r. o. (1)
 

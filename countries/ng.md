@@ -1,6 +1,6 @@
 # Nigeria – Nigéria
 
-6 open jobs · 4 companies · Haszno Score 69/100 · 🆕 1 new in 24 h
+7 open jobs · 5 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **70** · 🆕
+
+## RMI (1)
+
+Haszno Score: **65**/100
+
+- [Senior Associate, Electricity Planning &amp; DER Expert – Africa Energy Program (Nig](https://haszno.com/hu/allasok/kulso/472967) – Nigeria · **65**
 
 ## Trxona (1)
 

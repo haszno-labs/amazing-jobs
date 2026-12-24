@@ -48,9 +48,9 @@ Haszno Score: **78**/100
 
 ## Lidl (1)
 
-Haszno Score: **69**/100
+Haszno Score: **77**/100
 
-- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **69**
+- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **77**
 
 ## Magyar Allamkincstar (1)
 

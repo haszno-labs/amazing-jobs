@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-51 open jobs · 34 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+52 open jobs · 34 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,11 +24,12 @@ Haszno Score: **78**/100
 
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78**
 
-## Avenga (1)
+## Avenga (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **77**
+- [Principal Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/464759) – Argentina · **70**
 
 ## Baufest (1)
 
@@ -149,8 +150,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **75**
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **73**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **73**
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **71**
 - [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/443379) – Argentina · remote · **73**
 - [Magazine Designer](https://haszno.com/hu/allasok/kulso/443377) – Argentina · remote · **75**
 - [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **71**
@@ -219,7 +220,7 @@ Haszno Score: **77**/100
 
 - [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **80**
 - [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **76**
-- [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **76**
+- [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **74**
 
 ## Welocalize (1)
 

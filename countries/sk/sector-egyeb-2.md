@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,482 open jobs · 2,076 companies · Haszno Score 73/100
+4,486 open jobs · 2,077 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3587,6 +3587,14 @@ Haszno Score: **80**/100
 
 - [Senior Manažér/ka pre spoluprácu so zmluvnými servismi](https://haszno.com/hu/allasok/kulso/587088) – Banskobystrický kraj, Nitriansky kraj · **82**
 - [Senior analytik/čka](https://haszno.com/hu/allasok/kulso/564285) – Žilina · **78**
+
+## SLOVNAFT, a.s. (3)
+
+Haszno Score: **78**/100
+
+- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
+- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
+- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**
 
 ## SLOVNORMAL, s.r.o. (1)
 

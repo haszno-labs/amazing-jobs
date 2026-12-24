@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,601 open jobs · 4,437 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3855,14 +3855,14 @@ Haszno Score: **68**/100
 
 ## T-Mobile Czech Republic a.s.; Slovak Telekom a.s. (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Analytik/Analytička kybernetické bezpečnosti - SOC L1](https://haszno.com/hu/allasok/kulso/577482) – Praha · **82**
 - [Staň se specialistou/specialistkou Magenta Experience Centra v Brně!](https://haszno.com/hu/allasok/kulso/544890) – Brno · **73**
 - [Staň se specialistou prodeje a zákaznické péče v T-Mobile Jihlava ! (ž/m)](https://haszno.com/hu/allasok/kulso/543818) – Jihlava · **77**
 - [Specialista/Specialistka prodeje a zákaznické péče - T-Mobile Hradec Králové](https://haszno.com/hu/allasok/kulso/543802) – Hradec Králové · **77**
 - [Product manažer/manažerka pro kybernetickou bezpečnost - Managed Cyber Defence](https://haszno.com/hu/allasok/kulso/543293) – Praha · **79**
-- [Senior Ethical Hacker (f/m)](https://haszno.com/hu/allasok/kulso/543281) – Praha · **84**
+- [Senior Ethical Hacker (f/m)](https://haszno.com/hu/allasok/kulso/543281) – Praha · **81**
 - [Cyber Security Engineer - EDR/MDR (f/m)](https://haszno.com/hu/allasok/kulso/543270) – Praha · **80**
 
 ## T-Šperky,s.r.o. (2)
@@ -5374,6 +5374,12 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Fyzioterapeut/ka](https://haszno.com/hu/allasok/kulso/562587) – Zlín · **68**
+
+## UNIQA CZ (1)
+
+Haszno Score: **76**/100
+
+- [AI / Agent Engineer](https://haszno.com/hu/allasok/kulso/655975) – Brno, South Moravia, Czech Republic · **76** · 🆕
 
 ## Unique People spółka z ograniczoną odpowiedzialnością (2)
 

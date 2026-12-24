@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-17 open jobs · 13 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+19 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,6 +41,18 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [Senior Sales Associate, API (L3)](https://haszno.com/hu/allasok/kulso/439147) – Malaysia · remote · **66**
+
+## Nexperia (1)
+
+Haszno Score: **65**/100
+
+- [Supplier Quality Manager](https://haszno.com/hu/allasok/kulso/468908) – Malaysia · **65**
+
+## OnTheList (1)
+
+Haszno Score: **65**/100
+
+- [Ecommerce Coordinator – Malaysia](https://haszno.com/hu/allasok/kulso/468977) – Malaysia · **65**
 
 ## Oppstar Berhad (1)
 

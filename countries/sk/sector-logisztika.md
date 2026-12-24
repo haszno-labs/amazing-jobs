@@ -410,9 +410,9 @@ Haszno Score: **73**/100
 
 ## O'Reilly Auto Parts (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **67**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **62**
 
 ## ORION TRANS EUROPE s.r.o. (1)
 

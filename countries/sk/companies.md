@@ -253,6 +253,12 @@ Haszno Score: **63**/100
 - [Predavačka ABAR Tešedíkovo len z obce alebo blízkeho okolia](https://haszno.com/hu/allasok/kulso/560027) – Tešedíkovo · **63**
 - [Predavačka ABAR Velké Zálužie](https://haszno.com/hu/allasok/kulso/560026) – Veľké Zálužie · **63**
 
+## ABB (1)
+
+Haszno Score: **84**/100
+
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **84**
+
 ## ABB Robotics Slovakia s. r. o. (2)
 
 Haszno Score: **76**/100
@@ -391,7 +397,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78** · 🆕
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78**
 - [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **73**
 
 ## Adient Slovakia s.r.o. (2)
@@ -995,10 +1001,11 @@ Haszno Score: **69**/100
 
 - [Barman , barista, čašník, čašníčka](https://haszno.com/hu/allasok/kulso/575026) – Volgogradská, Prešov · **69**
 
-## Alfa Laval (2)
+## Alfa Laval (3)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **78**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
@@ -5340,7 +5347,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80** · 🆕
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
 - [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**

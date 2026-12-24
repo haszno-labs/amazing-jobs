@@ -65,9 +65,9 @@ Haszno Score: **84**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **70**
+- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **78**
 
 ## Meh Zrt. (1)
 

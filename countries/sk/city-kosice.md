@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-504 open jobs · 239 companies · Haszno Score 74/100
+505 open jobs · 240 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,6 +34,12 @@ Haszno Score: **74**/100
 Haszno Score: **61**/100
 
 - [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/595303) – Popradská, Košice · **61**
+
+## ABB (1)
+
+Haszno Score: **84**/100
+
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **84**
 
 ## AdNa, s.r.o. (1)
 

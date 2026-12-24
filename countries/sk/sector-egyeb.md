@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,482 open jobs · 2,076 companies · Haszno Score 73/100
+4,486 open jobs · 2,077 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6838,10 +6838,11 @@ Haszno Score: **73**/100
 
 - [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/609238) – Kutlíkova 17, Petržalka · **73**
 
-## KRONOSPAN, s.r.o. (4)
+## KRONOSPAN, s.r.o. (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **78**
 - [Preberač odpadov z dreva - recyklátu zberný dvor Zbehy](https://haszno.com/hu/allasok/kulso/587867) – Zbehy obec, Zbehy · **75**
 - [Strojný zámočník / údržbár (m, ž)](https://haszno.com/hu/allasok/kulso/587131) – Lučenecká cesta 1335/21, Zvolen-Bučina · **79**
 - [Pracovník / Pracovníčka požiarnej ochrany](https://haszno.com/hu/allasok/kulso/582514) – Zvolen · **79**

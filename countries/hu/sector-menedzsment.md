@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-501 open jobs · 316 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+500 open jobs · 315 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/655427) – Canonical – Budapest · remote · **77** · 🆕
 - [Data Management Risk Lead](https://haszno.com/hu/allasok/kulso/655421) – VOIS – Budapest · remote · **78** · 🆕
@@ -27,9 +27,6 @@
 - [Intézményvezető](https://haszno.com/hu/allasok/kulso/641782) – Magyar Maltai Szeretetszolgalat Egyesulet Nydr – Fertod · **78** · 🆕
 - [Alkatrész, szerviz termék manager](https://haszno.com/hu/allasok/kulso/641828) – Vertes Ker Kft. – Tatabánya · **83** · 🆕
 - [Postavezető II.](https://haszno.com/hu/allasok/kulso/650875) – Magyar Posta Zrt. – Mende · **85** · 🆕
-- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Hun Trade Kft. – Budapest · **78** · 🆕
-- [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Spar Magyarország Kft. – Bicske · **85** · 🆕
-- [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Ihi Magyarország Zrt. – Budapest · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -808,15 +805,9 @@ Haszno Score: **78**/100
 
 ## Hire-One Kft (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **83**
-
-## Hireload (1)
-
-Haszno Score: **69**/100
-
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/2787) – Hungary · remote · **69**
+- [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **78**
 
 ## Hiya (1)
 
@@ -872,7 +863,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Budapest · **78** · 🆕
+- [Import Termék manager](https://haszno.com/hu/allasok/kulso/650830) – Budapest · **78**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -890,7 +881,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Budapest · **83** · 🆕
+- [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Budapest · **83**
 
 ## INFUSE (6)
 
@@ -1265,7 +1256,7 @@ Haszno Score: **82**/100
 
 ## Mind-Diák Iskolaszövetkezet (12)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Taksony · **85** · 🆕
 - [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Budapest XIII. · **82**
@@ -1277,7 +1268,7 @@ Haszno Score: **79**/100
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/564009) – Taksony · **77**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/562055) – Budapest XIII. · **82**
 - [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Budapest XI. · **82**
-- [Üzemeltetési koordinátor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507712) – Hungary · **64**
+- [Üzemeltetési koordinátor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507712) – Hungary · **72**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Taksony · **88**
 
 ## Modern Alomhazak Kft. (1)
@@ -1752,7 +1743,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Bicske · **85** · 🆕
+- [Integráltmarketingkampány koordinátor](https://haszno.com/hu/allasok/kulso/650831) – Bicske · **85**
 - [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Bicske · **85**
 - [Beruházási projektvezető főmunkatárs](https://haszno.com/hu/allasok/kulso/143047) – Bicske · **75**
 

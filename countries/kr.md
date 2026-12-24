@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-22 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+23 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,6 +67,12 @@ Haszno Score: **73**/100
 Haszno Score: **54**/100
 
 - [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **54**
+
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - Korean (South Korea)](https://haszno.com/hu/allasok/kulso/468958) – South Korea · **70**
 
 ## Precision Medicine Group (2)
 

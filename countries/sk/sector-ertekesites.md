@@ -592,9 +592,9 @@ Haszno Score: **77**/100
 
 ## H&amp;M (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **61**
+- [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/536661) – Bratislava · **56**
 
 ## Haspo.sk s. r. o. (1)
 
@@ -685,9 +685,9 @@ Haszno Score: **74**/100
 
 ## Imperial Brands PLC (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **69**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/536664) – Slovakia · **64**
 
 ## Inalfa Roof Systems Group (1)
 
@@ -1225,9 +1225,9 @@ Haszno Score: **71**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **65**
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **60**
 
 ## Riešenia, spol. s r.o. (1)
 

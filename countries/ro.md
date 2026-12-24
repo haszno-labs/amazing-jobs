@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,904 open jobs · 501 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+1,905 open jobs · 501 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Curier livrare mâncare – scuter și telefon asigurate](https://haszno.com/hu/allasok/kulso/654916) – QUICK BITE EXPRESS S.R.L. – Cluj-Napoca · **65** · 🆕
 - [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
@@ -24,8 +24,6 @@
 - [Practicant-Logistica](https://haszno.com/hu/allasok/kulso/645439) – Airbus – Brașov · **74** · 🆕
 - [Controlor-Inspector-Calitate-Assembly](https://haszno.com/hu/allasok/kulso/645440) – Airbus – Brașov · **74** · 🆕
 - [SEKOIA Platform Engineer](https://haszno.com/hu/allasok/kulso/645441) – Atos – Timișoara · **78** · 🆕
-- [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Software Mind – Romania · **77** · 🆕
-- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – QUICK SMART CONSTRUCT S.R.L. – București · **69** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1008,11 +1006,11 @@ Haszno Score: **71**/100
 - [Sef de echipa-maistru (constructii)](https://haszno.com/hu/allasok/kulso/556439) – Brașov · **70**
 - [Fierari-betonisti(constructii)](https://haszno.com/hu/allasok/kulso/556438) – Brașov · **72**
 - [Dulgheri-constructii](https://haszno.com/hu/allasok/kulso/556437) – Brașov · **72**
-- [Operator MUSA (fabrica)](https://haszno.com/hu/allasok/kulso/548057) – Brașov · **74**
-- [Stivuitorist fabrica- Brasov](https://haszno.com/hu/allasok/kulso/547852) – Brașov · **72**
-- [Process Engineer – PUR Injection](https://haszno.com/hu/allasok/kulso/547851) – Brașov · **72**
-- [Operator CNC freza/strung-UNICATE](https://haszno.com/hu/allasok/kulso/547850) – Brașov · **74**
-- [Maseur intretinere si relaxare](https://haszno.com/hu/allasok/kulso/547843) – Miercurea Ciuc · **72**
+- [Operator MUSA (fabrica)](https://haszno.com/hu/allasok/kulso/548057) – Brașov · **72**
+- [Stivuitorist fabrica- Brasov](https://haszno.com/hu/allasok/kulso/547852) – Brașov · **70**
+- [Process Engineer – PUR Injection](https://haszno.com/hu/allasok/kulso/547851) – Brașov · **70**
+- [Operator CNC freza/strung-UNICATE](https://haszno.com/hu/allasok/kulso/547850) – Brașov · **72**
+- [Maseur intretinere si relaxare](https://haszno.com/hu/allasok/kulso/547843) – Miercurea Ciuc · **70**
 
 ## Dala HR (5)
 
@@ -1022,7 +1020,7 @@ Haszno Score: **70**/100
 - [Vanzatoare mezeluri in Tarlungeni](https://haszno.com/hu/allasok/kulso/556563) – Codlea · **70**
 - [Inginer electric- sisteme fotovoltaice](https://haszno.com/hu/allasok/kulso/556556) – Brașov · **70**
 - [Lacatus mecanic-montator in Codlea](https://haszno.com/hu/allasok/kulso/556553) – Brașov · **70**
-- [Operator productie/Muncitor necalificat](https://haszno.com/hu/allasok/kulso/547855) – Brașov · **72**
+- [Operator productie/Muncitor necalificat](https://haszno.com/hu/allasok/kulso/547855) – Brașov · **70**
 
 ## Damen Shipyards Group (1)
 
@@ -1964,9 +1962,9 @@ Haszno Score: **72**/100
 
 ## GSR GRUP SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Operator masina digitala de stantat etichete](https://haszno.com/hu/allasok/kulso/547842) – Cluj-Napoca · **77**
+- [Operator masina digitala de stantat etichete](https://haszno.com/hu/allasok/kulso/547842) – Cluj-Napoca · **75**
 
 ## HARTING (19)
 
@@ -2364,7 +2362,7 @@ Haszno Score: **77**/100
 
 - [Sef serviciu privat situatii de urgenta](https://haszno.com/hu/allasok/kulso/607184) – Ploiești · **77**
 
-## LEONI (11)
+## LEONI (12)
 
 Haszno Score: **74**/100
 
@@ -2379,6 +2377,7 @@ Haszno Score: **74**/100
 - [Lead Specialist Operations Quality (m/f/d)](https://haszno.com/hu/allasok/kulso/564349) – Arad · **72**
 - [Specialist Technical Maintenance Production Facility](https://haszno.com/hu/allasok/kulso/564348) – Arad · **72**
 - [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **78**
+- [Senior SAP Technical Project Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/473015) – Romania · **76**
 
 ## Leroy Merlin Romania (4)
 
@@ -2488,7 +2487,7 @@ Haszno Score: **72**/100
 
 ## LUGERA &amp; MAKLER SRL (10)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [HR Admin &amp; Payroll Specialist](https://haszno.com/hu/allasok/kulso/621706) – București · **83**
 - [Ajutor Bucatar/ Cofetar Junior - Bucuresti](https://haszno.com/hu/allasok/kulso/621690) – București · **75**
@@ -2499,7 +2498,7 @@ Haszno Score: **81**/100
 - [Sef Schimb - Industria Agrara](https://haszno.com/hu/allasok/kulso/607185) – Afumați (Ilfov) · **82**
 - [Contabil Senior](https://haszno.com/hu/allasok/kulso/557698) – București · **80**
 - [Manager Magazin, Manager Adjunct si Responsabil Tura- Tulcea](https://haszno.com/hu/allasok/kulso/556689) – Brăila · **80**
-- [Dispacher - Bucuresti](https://haszno.com/hu/allasok/kulso/547853) – București · **82**
+- [Dispacher - Bucuresti](https://haszno.com/hu/allasok/kulso/547853) – București · **80**
 
 ## LYONSHIELD S.R.L. (1)
 
@@ -2690,9 +2689,9 @@ Haszno Score: **69**/100
 
 ## Mesopotamia (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Store/Crew Manager-Restaurant Mesopotamia Alba Iulia](https://haszno.com/hu/allasok/kulso/547844) – Alba Iulia · **69**
+- [Store/Crew Manager-Restaurant Mesopotamia Alba Iulia](https://haszno.com/hu/allasok/kulso/547844) – Alba Iulia · **67**
 
 ## MHP (7)
 
@@ -2912,9 +2911,9 @@ Haszno Score: **73**/100
 
 ## NOV (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Asistent Atelier (Workshop Assistant)](https://haszno.com/hu/allasok/kulso/547849) – Ploiești · **69**
+- [Asistent Atelier (Workshop Assistant)](https://haszno.com/hu/allasok/kulso/547849) – Ploiești · **67**
 
 ## NOVAPANE SRL (1)
 
@@ -3089,10 +3088,10 @@ Haszno Score: **69**/100
 
 ## PERRIGO ROMÂNIA S.R.L. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Key Account Manager -Bucuresti](https://haszno.com/hu/allasok/kulso/612552) – București · **74**
-- [Reprezentant Vanzari Farma- Dolj, Gorj, Mehedinti](https://haszno.com/hu/allasok/kulso/547848) – Craiova · **72**
+- [Reprezentant Vanzari Farma- Dolj, Gorj, Mehedinti](https://haszno.com/hu/allasok/kulso/547848) – Craiova · **70**
 
 ## PET PRODUCT SRL (2)
 
@@ -3252,7 +3251,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – București · **69** · 🆕
+- [Asistent Manager](https://haszno.com/hu/allasok/kulso/636631) – București · **69**
 
 ## RABEN LOGISTICS ROMANIA S.R.L. (1)
 
@@ -3874,7 +3873,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Romania · **77** · 🆕
+- [\[VKS\] Mobile Software Engineer (React Native/TypeScript)](https://haszno.com/hu/allasok/kulso/637985) – Romania · **77**
 
 ## SOLARPRO S.R.L. (2)
 
@@ -4063,16 +4062,16 @@ Haszno Score: **67**/100
 
 ## TIRIAC AUTO (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Mecanic auto - Locatia Brasov](https://haszno.com/hu/allasok/kulso/547856) – Brașov · **69**
+- [Mecanic auto - Locatia Brasov](https://haszno.com/hu/allasok/kulso/547856) – Brașov · **67**
 
 ## TIRIAC AUTO SRL (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Achizitor Auto Rulate](https://haszno.com/hu/allasok/kulso/613923) – București · **78**
-- [Consilier Vanzari Auto Noi - Locația Brașov](https://haszno.com/hu/allasok/kulso/547854) – Brașov · **78**
+- [Consilier Vanzari Auto Noi - Locația Brașov](https://haszno.com/hu/allasok/kulso/547854) – Brașov · **76**
 
 ## TODAY WORKFORCE S.R.L. (6)
 
@@ -4099,14 +4098,14 @@ Haszno Score: **67**/100
 
 ## TP Romania (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Content Moderator - Italian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/621634) – Brașov · **71**
 - [Content Moderator - Hungarian - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/608698) – Brașov · **78**
 - [Internal- Operations Manager with Mandarin &amp; English-Brașov or Bucharest, Romania \| Work from Office](https://haszno.com/hu/allasok/kulso/556420) – București · **74**
-- [FRENCH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547847) – Brașov · **78**
-- [SPANISH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547846) – Brașov · **78**
-- [Customer Support - German - Brasov - ON SITE](https://haszno.com/hu/allasok/kulso/547845) – Brașov · **78**
+- [FRENCH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547847) – Brașov · **76**
+- [SPANISH Back Office Moderator - BRASOV Relocation \| 2 Months Free Accomodation](https://haszno.com/hu/allasok/kulso/547846) – Brașov · **76**
+- [Customer Support - German - Brasov - ON SITE](https://haszno.com/hu/allasok/kulso/547845) – Brașov · **76**
 
 ## Transavia (2)
 

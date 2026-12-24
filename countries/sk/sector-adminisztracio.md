@@ -1,13 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-519 open jobs · 399 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+519 open jobs · 399 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Adient – Bratislava · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -49,7 +48,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78** · 🆕
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -2331,13 +2330,13 @@ Haszno Score: **71**/100
 
 ## UNIQA Group Services (5)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/582090) – Nitra · **59**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **62**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **62**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/556039) – Nitra · **62**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **66**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **61**
 
 ## Universal Consulting s.r.o. (2)
 

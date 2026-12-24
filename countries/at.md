@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-310 open jobs · 44 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+310 open jobs · 44 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – PKE – Vienna, Austria · **69** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/645401) – SPAR Österreich – Austria · **76** · 🆕
@@ -18,7 +18,6 @@
 - [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – SPAR Österreich – Austria · **76** · 🆕
 - [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Red Bull GmbH – Austria · **86** · 🆕
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Red Bull GmbH – Austria · **84** · 🆕
-- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Wire – Austria · **70** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -542,7 +541,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **70** · 🆕
+- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **70**
 
 ## Zscaler (1)
 

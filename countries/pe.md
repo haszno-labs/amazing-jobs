@@ -1,6 +1,6 @@
 # Peru
 
-27 open jobs · 16 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+28 open jobs · 16 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,10 +70,11 @@ Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
 
-## MDY (1)
+## MDY (2)
 
 Haszno Score: **68**/100
 
+- [R E M O T O ! / Claro / Atención al cliente / No ventas / Turno Noche - Trabaja](https://haszno.com/hu/allasok/kulso/468990) – Peru · **68**
 - [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/456283) – Peru · **68**
 
 ## Mindrift (2)

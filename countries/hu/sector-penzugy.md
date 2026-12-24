@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-342 open jobs · 202 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+342 open jobs · 202 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
@@ -18,7 +18,6 @@
 - [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Grafton – Recruitment · **77** · 🆕
 - [Treasury Operations Specialist](https://haszno.com/hu/allasok/kulso/650731) – Bank J Safra Sarasin AG – Hungary · **77** · 🆕
 - [Lead Auditor](https://haszno.com/hu/allasok/kulso/650732) – Bank J Safra Sarasin AG – Hungary · **77** · 🆕
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/650795) – Helpers Finance Kft. – Budapest · **78** · 🆕
 
 ## ABBYY (13)
 
@@ -280,10 +279,10 @@ Haszno Score: **73**/100
 
 ## Cushman Wakefield Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
 - [Senior Statutory Accountant](https://haszno.com/hu/allasok/kulso/572071) – Hungary · **77**
-- [Junior Finance Talent Pool - Budapest](https://haszno.com/hu/allasok/kulso/467460) – Budapest · **70**
+- [Junior Finance Talent Pool - Budapest](https://haszno.com/hu/allasok/kulso/467460) – Budapest · **78**
 
 ## Delivery Hero (3)
 
@@ -519,7 +518,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **78**/100
 
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/650795) – Budapest · **78** · 🆕
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/650795) – Budapest · **78**
 
 ## High Tech Engineering Center Kft. (1)
 
@@ -633,9 +632,9 @@ Haszno Score: **73**/100
 
 ## Job Force Iskolaszövetkezet (1)
 
-Haszno Score: **60**/100
+Haszno Score: **68**/100
 
-- [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **60**
+- [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **68**
 
 ## K H Bank Zrt. (7)
 

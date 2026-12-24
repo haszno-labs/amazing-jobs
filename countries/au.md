@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-64 open jobs · 49 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+66 open jobs · 51 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
@@ -13,7 +13,6 @@
 - [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – MedHealth – Australia · **70** · 🆕
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – AsiaLocalize – Australia · **73** · 🆕
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Humanforce – Melbourne, Victoria, Australia · **69** · 🆕
-- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Airlock Digital – Australia · **70** · 🆕
 
 ## Actian (1)
 
@@ -31,7 +30,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **70** · 🆕
+- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **70**
 
 ## Alimentiv (1)
 
@@ -123,6 +122,12 @@ Haszno Score: **77**/100
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **76**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **78**
 
+## David Kennedy Recruitment (1)
+
+Haszno Score: **73**/100
+
+- [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/468995) – Australia · **73**
+
 ## Deccan AI (1)
 
 Haszno Score: **72**/100
@@ -192,6 +197,12 @@ Haszno Score: **78**/100
 
 - [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **78**
 
+## IREN (1)
+
+Haszno Score: **68**/100
+
+- [Asset and Configuration Management Manager](https://haszno.com/hu/allasok/kulso/468986) – Australia · **68**
+
 ## Jamf (1)
 
 Haszno Score: **76**/100
@@ -200,9 +211,9 @@ Haszno Score: **76**/100
 
 ## Kasada (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **69**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **67**
 
 ## Kinsta (1)
 

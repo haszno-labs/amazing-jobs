@@ -1,17 +1,15 @@
 # China – Kína
 
-40 open jobs · 33 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+41 open jobs · 33 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – 纬创软件有限公司 – Dalian, Liaoning, China · **65** · 🆕
 - [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – TCL.Online Services Incorporated – Wuhan, Hubei, China · **69** · 🆕
 - [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – RMG Talent – China · **80** · 🆕
-- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – Ergomed – China · **80** · 🆕
-- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – ContactLink Solutions – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -38,11 +36,12 @@ Haszno Score: **77**/100
 
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77**
 
-## Amgen (1)
+## Amgen (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **77**
+- [Sr Biopharmaceutical Rep-Repatha-Kunming](https://haszno.com/hu/allasok/kulso/468974) – China · **70**
 
 ## Bausch Health (1)
 
@@ -73,7 +72,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **77** · 🆕
+- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **77**
 
 ## Cummins (1)
 
@@ -105,7 +104,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **80** · 🆕
+- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **80**
 
 ## Fortive (1)
 

@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-585 open jobs · 73 companies · Haszno Score 74/100 · 🆕 37 new in 24 h
+585 open jobs · 73 companies · Haszno Score 74/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
@@ -42,7 +42,6 @@
 - [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Digital Forms – Poland · **77** · 🆕
 - [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Digital Forms – Poland · **77** · 🆕
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Docplanner – Poland · remote · **78** · 🆕
-- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Nagarro – Poland · **80** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -715,7 +714,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **80** · 🆕
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **80**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/464600) – Poland · **73**
 
 ## OpenAI (1)

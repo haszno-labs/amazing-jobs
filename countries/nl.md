@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-154 open jobs · 51 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+155 open jobs · 51 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -179,10 +179,11 @@ Haszno Score: **69**/100
 
 - [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **69**
 
-## INDG (1)
+## INDG (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Senior Creative Project Manager](https://haszno.com/hu/allasok/kulso/468902) – Netherlands · **71**
 - [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **73**
 
 ## ING Group (1)

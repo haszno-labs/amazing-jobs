@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-50 open jobs · 37 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+55 open jobs · 40 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Sea – Singapore · **66** · 🆕
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – User Experience Researchers Pte Ltd – Singapore · **81** · 🆕
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – TikTok – Singapore · **65** · 🆕
@@ -103,9 +104,9 @@ Haszno Score: **82**/100
 
 ## Grafana Labs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Strategic Channel Manager \| Asia Coverage \| Singapore Based](https://haszno.com/hu/allasok/kulso/491978) – Singapore · remote · **75**
+- [Strategic Channel Manager \| Asia Coverage \| Singapore Based](https://haszno.com/hu/allasok/kulso/491978) – Singapore · remote · **73**
 
 ## H2O.ai (1)
 
@@ -124,6 +125,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **77**
+
+## Illumina (1)
+
+Haszno Score: **68**/100
+
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/655971) – Singapore · **68**
 
 ## IO Tech Solutions Limited (1)
 
@@ -180,6 +187,12 @@ Haszno Score: **67**/100
 
 - [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **67**
 
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Language Lead - Chinese (Simplified - Singapore)](https://haszno.com/hu/allasok/kulso/468987) – Singapore · **70**
+
 ## Ping Identity (2)
 
 Haszno Score: **74**/100
@@ -201,11 +214,12 @@ Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
 
-## Sea (1)
+## Sea (2)
 
-Haszno Score: **61**/100
+Haszno Score: **65**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/507590) – Singapore · **61**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/507590) – Singapore · **64**
 
 ## Temporal Technologies (1)
 
@@ -239,6 +253,13 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73** · 🆕
+
+## Volga Partners (2)
+
+Haszno Score: **70**/100
+
+- [User Experience Study Tester - OKX Crypto Exchange](https://haszno.com/hu/allasok/kulso/473000) – Singapore · **70**
+- [Vietnam Corporate &amp; Legal Specialist (SME) - AI Evaluator, Vietnamese](https://haszno.com/hu/allasok/kulso/472993) – Singapore · **70**
 
 ## Zscaler (1)
 

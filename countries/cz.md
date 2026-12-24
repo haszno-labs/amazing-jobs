@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,601 open jobs · 4,437 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
+7,602 open jobs · 4,438 companies · Haszno Score 67/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [AI / Agent Engineer](https://haszno.com/hu/allasok/kulso/655975) – UNIQA CZ – Brno, South Moravia, Czech Republic · **76** · 🆕
 - [ZKUŠEBNÍ TECHNIK / COP TECHNIK (m/ž)](https://haszno.com/hu/allasok/kulso/653470) – HOFMANN WIZARD s.r.o. – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **84** · 🆕
 - [CNC brusič](https://haszno.com/hu/allasok/kulso/653469) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **84** · 🆕
 - [CNC seřizovač (M/Ž)](https://haszno.com/hu/allasok/kulso/653468) – HOFMANN WIZARD s.r.o. – Turnov · **84** · 🆕
@@ -15,7 +16,6 @@
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – ManpowerGroup s.r.o. – Plzeňský kraj · **82** · 🆕
 - [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – ManpowerGroup s.r.o. – Jihočeský kraj · **82** · 🆕
 - [Specialista/specialistka kybernetické bezpečnosti](https://haszno.com/hu/allasok/kulso/638768) – Solvertech – Zašová · **69** · 🆕
-- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – DeepScout – Praha · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -4398,9 +4398,9 @@ Haszno Score: **72**/100
 
 ## CLEEVIO (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [AI Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/545515) – Praha · **67**
+- [AI Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/545515) – Praha · **63**
 - [Forward Deployed Product Manager](https://haszno.com/hu/allasok/kulso/544880) – Praha · **67**
 
 ## CLIA s.r.o. (1)
@@ -5152,7 +5152,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – Praha · **69** · 🆕
+- [Lead Engineer\: Self-learning Web Extraction \| Převezmi engine, který čte každý e-shop 🧠🌐](https://haszno.com/hu/allasok/kulso/638769) – Praha · **69**
 
 ## DEEX DELIVERY EXPRESS s.r.o. (1)
 

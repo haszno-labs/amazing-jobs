@@ -1,12 +1,8 @@
 # IT · Slovakia – Szlovákia
 
-516 open jobs · 233 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+516 open jobs · 233 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Danfoss – Vrbové · **80** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -342,7 +338,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **80**/100
 
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80** · 🆕
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
 
 ## Datacomp s.r.o. (1)
 
@@ -1565,9 +1561,9 @@ Haszno Score: **72**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **69**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **72**
 
 ## UNIQA Group Services (2)
 

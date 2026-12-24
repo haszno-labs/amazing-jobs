@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-46 open jobs · 31 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+47 open jobs · 32 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,11 +104,11 @@ Haszno Score: **93**/100
 
 ## Grafana Labs (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
-- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **82**
-- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **78**
+- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **80**
+- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **76**
 - [Product Marketing Operations Manager \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405823) – Ireland · remote · **73**
 - [Senior Product Manager, App o11y \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405818) – Ireland · remote · **73**
 
@@ -159,6 +159,12 @@ Haszno Score: **72**/100
 
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **72**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **72**
+
+## ProcessUnity (1)
+
+Haszno Score: **65**/100
+
+- [Senior Technical Product Specialist - Ireland](https://haszno.com/hu/allasok/kulso/472991) – Ireland · **65**
 
 ## Rise Technical Recruitment Limited (1)
 

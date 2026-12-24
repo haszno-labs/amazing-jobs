@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-13 open jobs · 8 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+14 open jobs · 9 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,6 +33,12 @@ Haszno Score: **79**/100
 
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **82**
 - [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **75**
+
+## Kake (1)
+
+Haszno Score: **74**/100
+
+- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **74**
 
 ## Mindrift (3)
 

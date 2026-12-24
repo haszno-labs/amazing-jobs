@@ -1,12 +1,12 @@
 # Italy – Olaszország
 
-4,153 open jobs · 1,083 companies · Haszno Score 67/100 · 🆕 26 new in 24 h
+4,154 open jobs · 1,084 companies · Haszno Score 67/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [VILLA DI TIRANO- ADDETTO/A MACELLERIA](https://haszno.com/hu/allasok/kulso/654867) – Elasio Filiale di Milano – provincia di Sondrio · **60** · 🆕
 - [PROGRAMMATORE/ ATTREZZISTA CNC](https://haszno.com/hu/allasok/kulso/654866) – Randstad Filiale di Montecchio Permanent – provincia di Vicenza · **62** · 🆕
@@ -33,7 +33,6 @@
 - [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Iziwork SpA – Montelabbate (PU) · **76** · 🆕
 - [Operaio - Stampaggio plastico](https://haszno.com/hu/allasok/kulso/650893) – Iziwork SpA – Ascoli Piceno (AP) · **76** · 🆕
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – LeTueLezioni – Italy · **77** · 🆕
-- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Ecolab Inc. – Italy · **88** · 🆕
 
 ## AB Lavoro (12)
 
@@ -2290,7 +2289,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **88**/100
 
-- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **88** · 🆕
+- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **88**
 
 ## Elasio Agenzia per il Lavoro (1)
 
@@ -4220,6 +4219,12 @@ Haszno Score: **71**/100
 Haszno Score: **68**/100
 
 - [Enterprise Account Executive ( MarTech SaaS) - Italy](https://haszno.com/hu/allasok/kulso/460638) – Italy · **68**
+
+## Intuitive (1)
+
+Haszno Score: **68**/100
+
+- [Endoluminal Sales Representative](https://haszno.com/hu/allasok/kulso/468909) – Italy · **68**
 
 ## ISS International SpA (1)
 

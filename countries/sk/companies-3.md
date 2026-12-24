@@ -1427,14 +1427,15 @@ Haszno Score: **65**/100
 
 - [Vodič a závozník](https://haszno.com/hu/allasok/kulso/585474) – Ivanka pri Dunaji · **65**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/578449) – Slovakia · remote · **78**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Slovakia · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Slovakia · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Slovakia · remote · **78**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/464769) – Slovakia · **65**
 
 ## Minebea AccessSolutions Slovakia s. r. o. (14)
 
@@ -2917,9 +2918,9 @@ Haszno Score: **73**/100
 
 ## O'Reilly Auto Parts (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **67**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **62**
 
 ## O2 Financial Services s.r.o. (1)
 
@@ -5905,9 +5906,9 @@ Haszno Score: **74**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **65**
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **60**
 
 ## Reutter SK s.r.o. (4)
 
@@ -6057,9 +6058,9 @@ Haszno Score: **57**/100
 
 ## Roche (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **74**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **69**
 
 ## RockFast (1)
 
@@ -6756,10 +6757,3 @@ Haszno Score: **79**/100
 - [Servisný technik/ Servisná technička - Meracie zariadenia](https://haszno.com/hu/allasok/kulso/574860) – Šteruská cesta, Vrbové · **82**
 - [Servisný technik/ Servisná technička - IT](https://haszno.com/hu/allasok/kulso/574859) – Šteruská cesta, Vrbové · **82**
 - [Servisný/á špecialista/tka - Programovanie](https://haszno.com/hu/allasok/kulso/549549) – Vrbové · **82**
-
-## Senior Care Galanta, n.o. (2)
-
-Haszno Score: **71**/100
-
-- [HR koordinátor pre zariadenia sociálnych služieb Senevida (m/ž)](https://haszno.com/hu/allasok/kulso/579407) – Hodská, Galanta · **69**
-- [Zdravotná sestra (m/ž) v Galante – bez nočných zmien](https://haszno.com/hu/allasok/kulso/556581) – Galanta · **72**

@@ -1,6 +1,6 @@
 # Japan – Japán
 
-34 open jobs · 20 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+36 open jobs · 22 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,6 +121,12 @@ Haszno Score: **70**/100
 
 - [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **70**
 
+## Sysdig (1)
+
+Haszno Score: **70**/100
+
+- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/468942) – Japan · **70**
+
 ## Twilio (4)
 
 Haszno Score: **75**/100
@@ -129,6 +135,12 @@ Haszno Score: **75**/100
 - [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
 - [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
 - [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**
+
+## WASABIT株式会社 (1)
+
+Haszno Score: **65**/100
+
+- [Tokyo Campervans - Customer Support Specialist](https://haszno.com/hu/allasok/kulso/469038) – Japan · **65**
 
 ## Welo Global (1)
 
