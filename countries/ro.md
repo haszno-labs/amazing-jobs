@@ -1329,9 +1329,9 @@ Haszno Score: **72**/100
 
 ## Ecollim Holdings SL (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Creative strategist Romania](https://haszno.com/hu/allasok/kulso/547641) – București · remote · **69**
+- [Creative strategist Romania](https://haszno.com/hu/allasok/kulso/547641) – București · remote · **67**
 
 ## ECOVENT EXPERT S.R.L. (1)
 

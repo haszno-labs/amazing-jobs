@@ -1,8 +1,12 @@
 # Ukraine – Ukrajna
 
-23 open jobs · 18 companies · Haszno Score 75/100
+24 open jobs · 19 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Tieto – Kyiv, Kyiv City, Ukraine · **75** · 🆕
 
 ## Binance (2)
 
@@ -110,6 +114,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **77**
+
+## Tieto (1)
+
+Haszno Score: **75**/100
+
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **75** · 🆕
 
 ## Valtech (1)
 

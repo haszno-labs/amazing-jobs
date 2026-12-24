@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-42 open jobs · 33 companies · Haszno Score 77/100
+43 open jobs · 33 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -145,10 +145,11 @@ Haszno Score: **78**/100
 
 - [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **78**
 
-## Prodiák Iskolaszövetkezet (1)
+## Prodiák Iskolaszövetkezet (2)
 
 Haszno Score: **90**/100
 
+- [Kutatási asszisztens](https://haszno.com/hu/allasok/kulso/659243) – Pécs · **90**
 - [HR Gyakornok](https://haszno.com/hu/allasok/kulso/644084) – Pécs · **90**
 
 ## Raben Trans European Hungary Kft. (1)

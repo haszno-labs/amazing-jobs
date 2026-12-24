@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+42 open jobs · 32 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -144,6 +144,12 @@ Haszno Score: **77**/100
 Haszno Score: **84**/100
 
 - [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **84**
+
+## Rogue Credit Union (1)
+
+Haszno Score: **73**/100
+
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **73**
 
 ## SEON (1)
 

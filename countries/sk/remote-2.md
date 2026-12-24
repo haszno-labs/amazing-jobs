@@ -1,27 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,477 open jobs · 1,262 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+3,471 open jobs · 1,260 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Studio (4)
-
-Haszno Score: **76**/100
-
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **79**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **73**
-- [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **81**
-- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **70**
-
-## Thomson Reuters (1)
-
-Haszno Score: **74**/100
-
-- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **74**
 
 ## ThreatDown (1)
 
@@ -389,13 +374,12 @@ Haszno Score: **71**/100
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **71**
 
-## Valsoft Corporation (5)
+## Valsoft Corporation (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **85** · 🆕
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **74**
-- [Accountant (m/f/d), Germany focus - Remote (Europe)](https://haszno.com/hu/allasok/kulso/3492) – remote · **71**
 - [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/2372) – remote · **72**
 - [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/2322) – remote · **72**
 
@@ -799,9 +783,9 @@ Haszno Score: **73**/100
 
 ## Weiler Consult GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **79**
+- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **76**
 
 ## Wellio (1)
 

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-303 open jobs · 218 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+303 open jobs · 218 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Sportszervező,gokartkarbantartó](https://haszno.com/hu/allasok/kulso/650735) – Rabocsiring Logisztika Zrt. – Mariapocs · **81** · 🆕
 - [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Otp Ingatlanpont Kft. – Győr · **86** · 🆕
@@ -13,9 +13,6 @@
 - [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – STRABAG – Budapest · **80** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/641844) – Village Service Center Kft. – Alsónémedi · **81** · 🆕
 - [Tehergépjármű szerelő (márkaszerviz)](https://haszno.com/hu/allasok/kulso/641845) – Village Service Center Kft. – Alsónémedi · **81** · 🆕
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Rheinmetall – Zalaegerszeg · **80** · 🆕
-- [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Ge Vernova Hungary Kft. – Veresegyhaz · **85** · 🆕
-- [Műszakos Karbantartó](https://haszno.com/hu/allasok/kulso/641850) – Cj Foods Hungary Kft. – Dunavarsany · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -235,13 +232,13 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Műszakos Karbantartó](https://haszno.com/hu/allasok/kulso/641850) – Dunavarsany · **78** · 🆕
+- [Műszakos Karbantartó](https://haszno.com/hu/allasok/kulso/641850) – Dunavarsany · **78**
 
 ## Cloud Network Technology Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **75**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **71**
 
 ## Cool Airconditional Nyrt. (1)
 
@@ -385,9 +382,9 @@ Haszno Score: **73**/100
 
 ## Esg Holding Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **78**
+- [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **75**
 
 ## Eve Power Hungary Kft. (2)
 
@@ -447,10 +444,10 @@ Haszno Score: **70**/100
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Védterületi karbantartó](https://haszno.com/hu/allasok/kulso/524214) – Rackeve · **78**
-- [Építő- vagy építészmérnök](https://haszno.com/hu/allasok/kulso/375237) – Budapest · **81**
+- [Építő- vagy építészmérnök](https://haszno.com/hu/allasok/kulso/375237) – Budapest · **78**
 
 ## Fressnapf Deutschland (1)
 
@@ -474,7 +471,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Veresegyhaz · **85** · 🆕
+- [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Veresegyhaz · **85**
 - [hegesztő-lakatos](https://haszno.com/hu/allasok/kulso/383845) – Veresegyhaz · **78**
 
 ## Gewiss Hungaria Kft. (1)
@@ -944,9 +941,9 @@ Haszno Score: **75**/100
 
 ## Pannon Lezer Muhely Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Lézerhegesztő és hegesztőrobot kezelő](https://haszno.com/hu/allasok/kulso/490942) – Tata · **73**
+- [Lézerhegesztő és hegesztőrobot kezelő](https://haszno.com/hu/allasok/kulso/490942) – Tata · **71**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -1055,7 +1052,7 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80** · 🆕
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80** · 🆕
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80**
 
 ## Richter Gedeon Nyrt. (1)
 
@@ -1077,9 +1074,9 @@ Haszno Score: **88**/100
 
 ## Rwi Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Karbantartó csoportvezető (Velence)](https://haszno.com/hu/allasok/kulso/490872) – Velence · **73**
+- [Karbantartó csoportvezető (Velence)](https://haszno.com/hu/allasok/kulso/490872) – Velence · **71**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 

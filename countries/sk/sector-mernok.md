@@ -498,9 +498,9 @@ Haszno Score: **71**/100
 
 ## DP World (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **82**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **77**
 
 ## Dr. Alex Aesthetics (2)
 

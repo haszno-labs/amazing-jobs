@@ -1,13 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-192 open jobs · 122 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+192 open jobs · 122 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Horvath – Jozsef · **70** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -17,9 +16,9 @@ Haszno Score: **88**/100
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Kommunikációs gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/499358) – Budapest · **76**
+- [Kommunikációs gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/499358) – Budapest · **74**
 
 ## Agroinform Media Kft. (1)
 
@@ -323,7 +322,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Jozsef · **70** · 🆕
+- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Jozsef · **70**
 
 ## Humán Centrum Kft. (1)
 
@@ -667,9 +666,9 @@ Haszno Score: **61**/100
 
 ## Sports Direct (1)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
-- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **60**
+- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **63**
 
 ## Sunco.com (1)
 

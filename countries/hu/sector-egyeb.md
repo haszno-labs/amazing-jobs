@@ -1,13 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-117 open jobs · 69 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+123 open jobs · 73 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Grafton Recruitment – Budapest · **76** · 🆕
-- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Botok és Kovek Epites és Foldmunka Kft. – Szentgyorgyvolgy · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -41,6 +40,12 @@ Haszno Score: **85**/100
 
 - [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **85**
 
+## Baker McKenzie (1)
+
+Haszno Score: **77**/100
+
+- [Part-time Internship](https://haszno.com/hu/allasok/kulso/659253) – Budapest · **77**
+
 ## Banab s.r.o. (1)
 
 Haszno Score: **68**/100
@@ -53,10 +58,11 @@ Haszno Score: **83**/100
 
 - [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **83**
 
-## Bkk Zrt. (5)
+## Bkk Zrt. (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **76**
 - [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **77**
 - [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **77**
 - [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **77**
@@ -98,7 +104,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **78**/100
 
-- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **78** · 🆕
+- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **78**
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
@@ -220,6 +226,12 @@ Haszno Score: **77**/100
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **76** · 🆕
 - [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **78**
 
+## Groupama (1)
+
+Haszno Score: **78**/100
+
+- [Kármenedzser (utasbiztosítás)](https://haszno.com/hu/allasok/kulso/659292) – Budapest · **78**
+
 ## Győri Tankerületi Központ (1)
 
 Haszno Score: **80**/100
@@ -295,10 +307,11 @@ Haszno Score: **73**/100
 
 - [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **73**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (3)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
 Haszno Score: **92**/100
 
+- [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **92**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **92**
@@ -324,6 +337,12 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **78**
+
+## Monori Polgármesteri Hivatal (1)
+
+Haszno Score: **85**/100
+
+- [közterület-felügyelő](https://haszno.com/hu/allasok/kulso/659303) – Monor · **85**
 
 ## MVM (1)
 
@@ -354,6 +373,12 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **74**
+
+## Nyíregyházi Tankerületi Központ (1)
+
+Haszno Score: **75**/100
+
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **75**
 
 ## Oberbank (1)
 

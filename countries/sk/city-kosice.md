@@ -1,11 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-507 open jobs · 240 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+508 open jobs · 241 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕
 - [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – VSE – Košice · **74** · 🆕
 - [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – VSE – Košice · **74** · 🆕
 
@@ -371,6 +372,12 @@ Haszno Score: **71**/100
 
 - [Zástupca/kyňa šéfkuchára vo firemnej reštaurácii v NIPPON STEEL, Košice – férové podmienky a voľné víkendy!](https://haszno.com/hu/allasok/kulso/576724) – Košice · **71**
 - [Pridajte sa k nám ako kuchár/kuchárka do firemnej reštaurácie NIPPON STEEL, Košice – stabilná práca a víkendy voľné!](https://haszno.com/hu/allasok/kulso/576722) – Košice · **71**
+
+## Deloitte (1)
+
+Haszno Score: **80**/100
+
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
 
 ## DENTAL CLINIC GOLD s.r.o. (1)
 

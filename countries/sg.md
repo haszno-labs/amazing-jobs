@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-57 open jobs · 42 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+58 open jobs · 42 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – TikTok – Singapore · **68** · 🆕
@@ -228,10 +229,11 @@ Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
 
-## Sea (1)
+## Sea (2)
 
 Haszno Score: **66**/100
 
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **66** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66** · 🆕
 
 ## Temporal Technologies (1)

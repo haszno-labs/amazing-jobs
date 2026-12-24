@@ -1,18 +1,16 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-309 open jobs · 208 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+310 open jobs · 209 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Festo – Budapest · **80** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Eszo Kft. – Ercsi · **78** · 🆕
 - [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
 - [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
 - [Munkaelőkészítő](https://haszno.com/hu/allasok/kulso/650774) – Leier Hungaria Kft. – Janossomorja · **83** · 🆕
-- [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Ge Vernova Hungary Kft. – Veresegyhaz · **85** · 🆕
-- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Rheinmetall – Zalaegerszeg · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -61,9 +59,9 @@ Haszno Score: **73**/100
 
 ## AmRest Holdings SE (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Junior Műszakvezető - Cegléd](https://haszno.com/hu/allasok/kulso/443590) – Cegléd · **76**
+- [Junior Műszakvezető - Cegléd](https://haszno.com/hu/allasok/kulso/443590) – Cegléd · **79**
 
 ## Asmpt Magyarország Kft. (1)
 
@@ -515,7 +513,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **85**/100
 
-- [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Veresegyhaz · **85** · 🆕
+- [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Veresegyhaz · **85**
 
 ## Gestamen Kutatas Fejlesztes Zrt. (1)
 
@@ -546,6 +544,12 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
+
+## Győr-Moson-Sopron Megyei Kormányhivatal (1)
+
+Haszno Score: **85**/100
+
+- [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **85**
 
 ## H I X Ipari Gyártó és Szolgáltató Kft. (2)
 
@@ -1063,7 +1067,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80** · 🆕
+- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80**
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **78**
 
 ## Richter Gedeon Nyrt. (2)
@@ -1127,9 +1131,9 @@ Haszno Score: **85**/100
 
 ## Schwarzmuller Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Bejövőáru ellenőr](https://haszno.com/hu/allasok/kulso/490980) – Dunaharaszti · **73**
+- [Bejövőáru ellenőr](https://haszno.com/hu/allasok/kulso/490980) – Dunaharaszti · **71**
 
 ## SERVIER (1)
 

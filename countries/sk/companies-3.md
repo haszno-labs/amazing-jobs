@@ -5802,6 +5802,13 @@ Haszno Score: **66**/100
 
 - [odborný pracovník/odborná pracovníčka na oddelení podpory zdravia a výchovy k zdraviu](https://haszno.com/hu/allasok/kulso/582213) – Regionálny úrad verejného zdravotníctva so sídlom v Rožňave, Špitálska, Rožňava · **66**
 
+## Regus (2)
+
+Haszno Score: **72**/100
+
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **72**
+- [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **72**
+
 ## REHAU Industries s.r.o. (2)
 
 Haszno Score: **82**/100

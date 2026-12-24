@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-243 open jobs · 142 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+244 open jobs · 142 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Assessor de Investimentos Fee Fixo \| 100% Remoto, de qualquer lugar](https://haszno.com/hu/allasok/kulso/657408) – Fatorial Investimentos AAI – Brazil · **70** · 🆕
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Exadel – Brazil · **73** · 🆕
@@ -19,8 +19,6 @@
 - [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – The Faculty – Brazil · **70** · 🆕
 - [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – ARVORE – Brazil · **70** · 🆕
 - [Account Executive II](https://haszno.com/hu/allasok/kulso/643312) – Atlas Governance – Brazil · **70** · 🆕
-- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Inetum – Brazil · **77** · 🆕
-- [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Montreal \| Tecnologia e Inovação – Brazil · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -535,7 +533,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Brazil · **77** · 🆕
+- [Consultor (a) SAP EWM SR](https://haszno.com/hu/allasok/kulso/643329) – Brazil · **77**
 
 ## Inmetrics S/A (2)
 
@@ -635,7 +633,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Brazil · **70** · 🆕
+- [Desenvolvedor Java Júnior - Trainee (Exclusiva PcD)](https://haszno.com/hu/allasok/kulso/643343) – Brazil · **70**
 
 ## MTP Métodos e Tecnologia – Brasil (1)
 
@@ -871,10 +869,11 @@ Haszno Score: **70**/100
 
 - [Controller Financeiro](https://haszno.com/hu/allasok/kulso/643355) – Brazil · **70**
 
-## TRM Labs (2)
+## TRM Labs (3)
 
 Haszno Score: **76**/100
 
+- [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **76**
 - [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **79**
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **73**
 

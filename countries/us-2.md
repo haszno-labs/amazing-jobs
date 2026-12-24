@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 370 new in 24 h
+3,635 open jobs · 1,812 companies · Haszno Score 73/100 · 🆕 356 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -478,7 +478,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Technical Services Associate Trainee](https://haszno.com/hu/allasok/kulso/643325) – United States · **70** · 🆕
+- [Technical Services Associate Trainee](https://haszno.com/hu/allasok/kulso/643325) – United States · **70**
 
 ## Sedgwick (2)
 
@@ -1244,7 +1244,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/643346) – United States · **73** · 🆕
+- [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/643346) – United States · **73**
 
 ## Supernus Pharmaceuticals (1)
 
@@ -2692,7 +2692,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/643337) – United States · **73** · 🆕
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/643337) – United States · **73**
 
 ## Wagepoint (1)
 

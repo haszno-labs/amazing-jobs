@@ -1,12 +1,8 @@
 # Indonesia – Indonézia
 
-15 open jobs · 13 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+15 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Lifted (an Upwork Company) – Indonesia · **80** · 🆕
 
 ## Alpha Iota BPO (1)
 
@@ -49,7 +45,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80** · 🆕
+- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80**
 
 ## PT.Bina Kompetisi Indonesia (1)
 

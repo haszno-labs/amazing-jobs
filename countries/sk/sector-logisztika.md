@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-134 open jobs · 98 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+136 open jobs · 99 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,9 +109,9 @@ Haszno Score: **69**/100
 
 ## Danfoss (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **65**
 
 ## Danfoss Power Solutions a.s. (1)
 
@@ -562,10 +562,11 @@ Haszno Score: **77**/100
 
 - [Nákupca/Buyer](https://haszno.com/hu/allasok/kulso/557752) – Vinárska 26, Lužianky · **77**
 
-## TLS Logistics, s.r.o. (1)
+## TLS Logistics, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **69**/100
 
+- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **59**
 - [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
 
 ## Unomedical s.r.o. (1)
@@ -607,6 +608,12 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **79**
+
+## Wesconi s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **73**
 
 ## WHC Slovakia s.r.o. (1)
 

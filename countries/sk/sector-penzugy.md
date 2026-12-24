@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-279 open jobs · 130 companies · Haszno Score 74/100
+280 open jobs · 131 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,12 @@ Haszno Score: **82**/100
 Haszno Score: **73**/100
 
 - [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **73**
+
+## Amazon (1)
+
+Haszno Score: **78**/100
+
+- [Analyst in Tax Operations, Product Classification Services - Tax Engine](https://haszno.com/hu/allasok/kulso/658721) – Bratislava · **78**
 
 ## Amazon Europe (3)
 

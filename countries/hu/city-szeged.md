@@ -1,12 +1,13 @@
 # Szeged · Hungary – Magyarország
 
-43 open jobs · 38 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+45 open jobs · 40 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Magyarországi Kis- és Középvállalkozások Egyesülete – Szeged · **85** · 🆕
+- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Antikvárium.hu Kft. – Szeged · **79** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -19,6 +20,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **78**
+
+## Antikvárium.hu Kft. (1)
+
+Haszno Score: **79**/100
+
+- [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **79** · 🆕
 
 ## Bafu Kft. (1)
 
@@ -43,6 +50,12 @@ Haszno Score: **78**/100
 Haszno Score: **85**/100
 
 - [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **85**
+
+## DEKRA (1)
+
+Haszno Score: **77**/100
+
+- [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **77**
 
 ## Divian Mega Kft. (1)
 

@@ -1,16 +1,14 @@
 # Argentina – Argentína
 
-53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **73** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – R/GA – Argentina · remote · **76** · 🆕
 - [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Enterprise Management Solutions, Inc. – Argentina · **78** · 🆕
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Pomelo – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – EMCD – Argentina · **78** · 🆕
 
 ## Anyone AI (1)
 
@@ -65,7 +63,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **78** · 🆕
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **78**
 
 ## Enterprise Management Solutions, Inc. (1)
 
@@ -166,7 +164,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **69** · 🆕
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **69**
 
 ## R/GA (2)
 

@@ -1257,6 +1257,12 @@ Haszno Score: **70**/100
 - [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **72**
 - [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **72**
 
+## Amazon (1)
+
+Haszno Score: **78**/100
+
+- [Analyst in Tax Operations, Product Classification Services - Tax Engine](https://haszno.com/hu/allasok/kulso/658721) – Bratislava · **78**
+
 ## Amazon Europe (5)
 
 Haszno Score: **59**/100
@@ -1897,6 +1903,12 @@ Haszno Score: **70**/100
 - [Personálny konzultant s poľským jazykom \| Firemný mobil a priestor pre kariérny rast](https://haszno.com/hu/allasok/kulso/574822) – Bratislava · **74**
 - [Operátor výroby pri Žiline](https://haszno.com/hu/allasok/kulso/555874) – Žilina · **72**
 - [Elektrikár/elektrikárka – Operátor/operátorka rozvodne ( 22, 23) \| Priamo do kmeňa + ubytovanie](https://haszno.com/hu/allasok/kulso/555076) – Banská Bystrica · **71**
+
+## Atlas Copco Group (1)
+
+Haszno Score: **73**/100
+
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **73**
 
 ## Atlas Copco s. r. o. (2)
 
@@ -5345,13 +5357,13 @@ Haszno Score: **76**/100
 
 ## Danfoss (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **65**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **65**
 
 ## Danfoss Power Solutions a.s. (12)
 
@@ -5616,16 +5628,18 @@ Haszno Score: **73**/100
 
 ## Dell Technologies (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
 - [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **60**
 - [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **60**
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **66**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
 
-## Deloitte (12)
+## Deloitte (14)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
 - [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **61**
 - [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **61**
@@ -5852,7 +5866,7 @@ Haszno Score: **73**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (29)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **84**
 - [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **84**
@@ -5881,7 +5895,7 @@ Haszno Score: **80**/100
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **80**
 - [Senior Process Manager for Credit Risk and Fraud management](https://haszno.com/hu/allasok/kulso/544825) – Košice · **82**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
-- [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **70**
+- [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **65**
 - [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **78**
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
@@ -6367,9 +6381,9 @@ Haszno Score: **62**/100
 
 ## DP World (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **82**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **77**
 
 ## DP World Logistics Slovakia s. r. o. (2)
 

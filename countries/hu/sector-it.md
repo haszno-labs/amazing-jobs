@@ -1205,11 +1205,11 @@ Haszno Score: **81**/100
 
 ## Supercharge (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **80**
 - [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **83**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **87**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **84**
 
 ## Swiss Medical Services Kft. (3)
 

@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-23 open jobs · 16 companies · Haszno Score 78/100
+25 open jobs · 17 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,6 +30,13 @@ Haszno Score: **65**/100
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **66**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
+
+## CEVA Logistics (2)
+
+Haszno Score: **78**/100
+
+- [Dispatcher (Ocean)](https://haszno.com/hu/allasok/kulso/659263) – Vecsés · **78**
+- [Logistics Operations Administrator Hungary](https://haszno.com/hu/allasok/kulso/659260) – Vecsés · **78**
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 

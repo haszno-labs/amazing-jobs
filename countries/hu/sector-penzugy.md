@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-343 open jobs · 202 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+344 open jobs · 203 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,6 +64,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **70**
+
+## ALDI (1)
+
+Haszno Score: **78**/100
+
+- [GBS CI Assistant\_I2D Finance](https://haszno.com/hu/allasok/kulso/659329) – Budapest · remote · **78**
 
 ## Alpha Financial Markets Consulting (1)
 
@@ -979,9 +985,9 @@ Haszno Score: **80**/100
 
 ## Ostorosbor Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostoros · **78**
+- [Bérszámfejtő-könyvelő](https://haszno.com/hu/allasok/kulso/490915) – Ostoros · **76**
 
 ## OTP Bank (1)
 
@@ -1226,11 +1232,11 @@ Haszno Score: **65**/100
 
 ## Trenkwalder (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **72**
+- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
 - [Főkönyvelő helyettes](https://haszno.com/hu/allasok/kulso/490957) – Rétság · **70**
-- [Pénzügyi Kontroller](https://haszno.com/hu/allasok/kulso/490913) – Hungary · **64**
+- [Pénzügyi Kontroller](https://haszno.com/hu/allasok/kulso/490913) – Hungary · **62**
 
 ## Tulip Interfaces (5)
 
@@ -1360,9 +1366,9 @@ Haszno Score: **79**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **77**
+- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **75**
 
 ## Zf Chassis Modules Hungary Kft. (1)
 

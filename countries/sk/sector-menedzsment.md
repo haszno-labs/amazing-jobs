@@ -736,9 +736,9 @@ Haszno Score: **76**/100
 
 ## Danfoss (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **65**
 
 ## Danfoss Power Solutions a.s. (3)
 
@@ -777,9 +777,9 @@ Haszno Score: **84**/100
 
 ## Dell Technologies (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **66**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
 
 ## Deloitte (5)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-324 open jobs · 184 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+325 open jobs · 184 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Copper CRM – Canada · **70** · 🆕
 - [Senior Lead, Talent Programs / Responsable principal(e) Programmes de gestion de](https://haszno.com/hu/allasok/kulso/657380) – Healthcare Excellence Canada – Canada · **70** · 🆕
@@ -31,7 +31,6 @@
 - [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Jobber – Canada · remote · **74** · 🆕
 - [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Jobber – Canada · remote · **74** · 🆕
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Workleap – Canada · remote · **76** · 🆕
-- [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – YouSet – Canada · **73** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -445,9 +444,9 @@ Haszno Score: **75**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Engineer – AI and Automation](https://haszno.com/hu/allasok/kulso/522976) – Canada · remote · **80**
+- [Software Engineer – AI and Automation](https://haszno.com/hu/allasok/kulso/522976) – Canada · remote · **75**
 
 ## Global Payments (1)
 
@@ -758,10 +757,11 @@ Haszno Score: **75**/100
 - [Auction Expert (MSc. or PhD)](https://haszno.com/hu/allasok/kulso/394058) – Canada · remote · **79**
 - [Spectrum Auction Strategist (Auction Expert)](https://haszno.com/hu/allasok/kulso/369439) – Canada · remote · **71**
 
-## Miratech (3)
+## Miratech (4)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **82**
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Canada · **77** · 🆕
 - [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **77**
 - [Senior Software Development Engineer in Test](https://haszno.com/hu/allasok/kulso/468962) – Canada · **70**
@@ -1252,7 +1252,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – Canada · **73** · 🆕
+- [Bilingual Customer Service Specialist](https://haszno.com/hu/allasok/kulso/643341) – Canada · **73**
 - [Spécialiste du service à la clientèle bilingue](https://haszno.com/hu/allasok/kulso/638038) – Canada · **73**
 - [Courtier en assurance de dommages des particuliers](https://haszno.com/hu/allasok/kulso/533911) – Canada · **68**
 - [Courtier assurance auto et habitation (AMF)](https://haszno.com/hu/allasok/kulso/533910) – Canada · **68**

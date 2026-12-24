@@ -240,11 +240,11 @@ Haszno Score: **71**/100
 
 ## REVEL Robotics (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Product Design Engineer, Wearables](https://haszno.com/hu/allasok/kulso/564651) – Praha · **74**
 - [Creative Content Specialist](https://haszno.com/hu/allasok/kulso/543283) – Praha · **69**
-- [Finance &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/543277) – Praha · **72**
+- [Finance &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/543277) – Praha · **69**
 
 ## REVER PLUS s.r.o. (2)
 
@@ -3942,9 +3942,9 @@ Haszno Score: **67**/100
 
 ## TaranDM (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/543276) – Singapur · **71**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/543276) – Singapur · **68**
 
 ## targastro s.r.o. (1)
 

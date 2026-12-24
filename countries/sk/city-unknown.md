@@ -339,10 +339,10 @@ Haszno Score: **74**/100
 
 ## Danfoss (2)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **70**
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **70**
+- [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **65**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **65**
 
 ## DANTEM Slovensko s. r. o. (3)
 
@@ -354,9 +354,9 @@ Haszno Score: **61**/100
 
 ## Dell Technologies (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **66**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
 
 ## Deloitte (1)
 
@@ -647,9 +647,9 @@ Haszno Score: **80**/100
 
 ## Hedin Automotive Slovakia s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Predajca / predajkyňa jazdených vozidiel](https://haszno.com/hu/allasok/kulso/539811) – Slovakia · **63**
+- [Predajca / predajkyňa jazdených vozidiel](https://haszno.com/hu/allasok/kulso/539811) – Slovakia · **58**
 
 ## Hengstler, s.r.o. (1)
 
@@ -785,9 +785,9 @@ Haszno Score: **62**/100
 
 ## KRONOSPAN, s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Vodič vysokozdvižného vozíka - expedícia](https://haszno.com/hu/allasok/kulso/539812) – Slovakia · **64**
+- [Vodič vysokozdvižného vozíka - expedícia](https://haszno.com/hu/allasok/kulso/539812) – Slovakia · **59**
 
 ## Laboratoires Didier, UAB (1)
 

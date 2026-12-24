@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 28 companies · Haszno Score 76/100
+40 open jobs · 29 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,6 +128,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **70**
+
+## Nyíregyházi Tankerületi Központ (1)
+
+Haszno Score: **75**/100
+
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **75**
 
 ## Obi Hungary Retail Kft. (1)
 

@@ -1045,10 +1045,11 @@ Haszno Score: **79**/100
 
 - [Chcete zarábať až 1600 EUR? Pridajte sa k nám ako operátor výroby v Sládkovičove s ubytovaním a dopravou zdarma!](https://haszno.com/hu/allasok/kulso/546367) – Sládkovičovo · **79**
 
-## SLOVNAFT, a.s. (20)
+## SLOVNAFT, a.s. (21)
 
 Haszno Score: **71**/100
 
+- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78** · 🆕
 - [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
 - [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
 - [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
@@ -3504,10 +3505,11 @@ Haszno Score: **74**/100
 
 - [Team Leader špedície](https://haszno.com/hu/allasok/kulso/585449) – Sabinov · **74**
 
-## TLS Logistics, s.r.o. (1)
+## TLS Logistics, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **69**/100
 
+- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **59**
 - [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **79**
 
 ## TM Sport s.r.o. (1)
@@ -5547,10 +5549,11 @@ Haszno Score: **77**/100
 - [Technik(čka) Bozp a OPP](https://haszno.com/hu/allasok/kulso/591898) – Kračanská cesta 49, Dunajská Streda · **77**
 - [Samostatný účtovník(čka)](https://haszno.com/hu/allasok/kulso/591863) – Dunajská Streda · **77**
 
-## Wesconi s.r.o. (1)
+## Wesconi s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **73**
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/579240) – Nitriansky kraj · **77**
 
 ## WEST BUSSINES, s.r.o. (1)

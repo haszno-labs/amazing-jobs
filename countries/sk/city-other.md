@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,658 open jobs
+1,659 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -729,6 +729,10 @@
 ## Granč - Petrovce (1)
 
 - [Šéfpekár/šéfpekárka Pekárovej ženy – kvalita, receptúry, novinky](https://haszno.com/hu/allasok/kulso/585288) – SLOVNORMAL, s.r.o. – Družstevná 170, Granč - Petrovce · **77**
+
+## Greater Banska Bystrica Area (1)
+
+- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – TLS Logistics, s.r.o. – Greater Banska Bystrica Area · **59**
 
 ## Gúta (4)
 

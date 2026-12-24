@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-353 open jobs · 216 companies · Haszno Score 72/100
+354 open jobs · 217 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1404,6 +1404,12 @@ Haszno Score: **76**/100
 Haszno Score: **72**/100
 
 - [Brigáda - Vodič/ Vodička](https://haszno.com/hu/allasok/kulso/575101) – Bratislavský kraj · **72**
+
+## Wesconi s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **73**
 
 ## Wolt Slovensko s. r. o. (1)
 

@@ -1,11 +1,12 @@
 # India
 
-250 open jobs · 169 companies · Haszno Score 73/100 · 🆕 35 new in 24 h
+251 open jobs · 170 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – Abbott – India · **77** · 🆕
 - [Senior Spark QA Engineer](https://haszno.com/hu/allasok/kulso/657482) – InfraCloud – India · **73** · 🆕
@@ -39,8 +40,6 @@
 - [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – Photon Interactive UK Limited – India · **83** · 🆕
 - [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Concept Reply US – Kochi, Kerala, India · **73** · 🆕
 - [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – Forbes – India · **73** · 🆕
-- [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – HighLevel – India · **77** · 🆕
-- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Flix – Gurugram, Haryana, India · **78** · 🆕
 
 ## 30 Sundays (1)
 
@@ -417,7 +416,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **78** · 🆕
+- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **78**
 
 ## Forbes (1)
 
@@ -522,7 +521,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **77** · 🆕
+- [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **77**
 - [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **77**
 - [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **77**
 
@@ -632,6 +631,12 @@ Haszno Score: **77**/100
 
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **77**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **77**
+
+## LiveRamp (1)
+
+Haszno Score: **75**/100
+
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – Serilingampalli, Telangana, India · **75** · 🆕
 
 ## Mactores (2)
 

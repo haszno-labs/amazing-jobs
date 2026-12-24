@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-457 open jobs · 239 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+460 open jobs · 240 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Deloitte – Žilina · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕
 - [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – SUPER ZOO – Banská Bystrica · **68** · 🆕
 
 ## 1.day s.r.o. (3)
@@ -125,6 +127,12 @@ Haszno Score: **66**/100
 Haszno Score: **80**/100
 
 - [Partner Sales Manager – E-invoicing \| European Expansion (m/f)](https://haszno.com/hu/allasok/kulso/574764) – Bratislava · **80**
+
+## Atlas Copco Group (1)
+
+Haszno Score: **73**/100
+
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **73**
 
 ## Atlas Copco s. r. o. (1)
 
@@ -386,10 +394,12 @@ Haszno Score: **76**/100
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/579411) – Prešovský kraj, Košický kraj · **79**
 - [Asistent/ka v predajni (Košice)](https://haszno.com/hu/allasok/kulso/574691) – Košice · **78**
 
-## Deloitte (1)
+## Deloitte (3)
 
-Haszno Score: **64**/100
+Haszno Score: **75**/100
 
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **64**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)

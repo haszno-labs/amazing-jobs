@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-77 open jobs · 61 companies · Haszno Score 74/100
+78 open jobs · 62 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -124,9 +124,9 @@ Haszno Score: **75**/100
 
 ## Edupark Nonprofit Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **62**
+- [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **58**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -194,9 +194,9 @@ Haszno Score: **78**/100
 
 ## International Testing Agency Sportfioktelepe (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **78**
+- [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **76**
 
 ## Jozsefvarosi (1)
 
@@ -216,6 +216,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **73**
+
+## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
+
+Haszno Score: **73**/100
+
+- [Óvodai dajka](https://haszno.com/hu/allasok/kulso/659256) – Keszthely · **73**
 
 ## Közép-Pesti Tankerületi Központ (2)
 
@@ -332,9 +338,9 @@ Haszno Score: **73**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **79**
 
 ## Szaboky Adolf Altalanos és Szakkepzo (1)
 

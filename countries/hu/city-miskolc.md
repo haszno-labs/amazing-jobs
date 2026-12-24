@@ -203,9 +203,9 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **72**
+- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **70**
 
 ## Tudatos Diak Iskolaszövetkezet (1)

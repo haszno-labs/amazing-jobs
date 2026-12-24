@@ -1,6 +1,6 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-175 open jobs · 123 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+176 open jobs · 124 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -759,6 +759,12 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [Hľadáme kozmetičku/ka na prístrojové ošetrenia – klientky zabezpečíme!](https://haszno.com/hu/allasok/kulso/576462) – NUTRIADAPT - Banská Bystrica, K2 CENTRUM, Námestie Slobody, Banská Bystrica · **79**
+
+## Wesconi s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **73**
 
 ## WOODCOTE GROUP a.s. (1)
 

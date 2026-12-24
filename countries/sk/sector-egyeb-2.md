@@ -1,10 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,487 open jobs · 2,077 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+4,488 open jobs · 2,077 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mestský súd Bratislava IV (1)
+
+Haszno Score: **67**/100
+
+- [Vyšší súdny úradník/Vyššia súdna úradníčka](https://haszno.com/hu/allasok/kulso/590307) – Jarabinková 2a, Ružinov · **67**
 
 ## Mestský úrad Veľký Šariš (1)
 
@@ -3594,10 +3600,11 @@ Haszno Score: **80**/100
 - [Senior Manažér/ka pre spoluprácu so zmluvnými servismi](https://haszno.com/hu/allasok/kulso/587088) – Banskobystrický kraj, Nitriansky kraj · **82**
 - [Senior analytik/čka](https://haszno.com/hu/allasok/kulso/564285) – Žilina · **78**
 
-## SLOVNAFT, a.s. (3)
+## SLOVNAFT, a.s. (4)
 
 Haszno Score: **78**/100
 
+- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78** · 🆕
 - [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
 - [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
 - [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**

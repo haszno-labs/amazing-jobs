@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-202 open jobs · 90 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+205 open jobs · 92 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,6 +40,12 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [KONYHAI KISEGÍTŐ](https://haszno.com/hu/allasok/kulso/537781) – Hungary · **72**
+
+## AmRest Holdings SE (1)
+
+Haszno Score: **74**/100
+
+- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **74**
 
 ## Arrabona Burger Kft. (1)
 
@@ -291,11 +297,12 @@ Haszno Score: **78**/100
 
 - [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **78**
 
-## JLL (1)
+## JLL (2)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **76**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **82**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **78**
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
@@ -399,6 +406,12 @@ Haszno Score: **75**/100
 
 - [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **76**
 - [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **74**
+
+## Marriott International (1)
+
+Haszno Score: **83**/100
+
+- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **83**
 
 ## McDonald's (3)
 

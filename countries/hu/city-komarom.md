@@ -1,12 +1,8 @@
 # Komárom · Hungary – Magyarország
 
-18 open jobs · 10 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 10 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Értékesítési Menedzser (Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641819) – Profession Hu Kft. – Komárom · **70** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -16,7 +12,7 @@ Haszno Score: **83**/100
 
 ## Cloud Network Technology Kft. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **78**
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **78**
@@ -24,7 +20,7 @@ Haszno Score: **80**/100
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **80**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **75**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **71**
 
 ## Grafton Recruitment (1)
 
@@ -61,7 +57,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Értékesítési Menedzser (Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641819) – Komárom · **70** · 🆕
+- [Értékesítési Menedzser (Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641819) – Komárom · **70**
 
 ## Securitas (1)
 

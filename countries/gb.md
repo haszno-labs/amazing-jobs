@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 81 new in 24 h
+4,499 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 79 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
 
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – Samsara – United Kingdom · **77** · 🆕
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – Samsara – United Kingdom · **77** · 🆕
@@ -48,7 +48,7 @@
 - [V07025 Structures Engineer](https://haszno.com/hu/allasok/kulso/651008) – Outsource UK – Prestwick · **78** · 🆕
 - [Financial Analyst - Educate2trade Ltd](https://haszno.com/hu/allasok/kulso/651011) – eFinancialCareers – London · **76** · 🆕
 - [Associate Director/Senior Associate, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/651010) – eFinancialCareers – London · **76** · 🆕
-- … 41 more, marked 🆕 in the company list (all parts)
+- … 39 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -1783,9 +1783,9 @@ Haszno Score: **71**/100
 
 ## Citi (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Lead AI &amp; Automation Engineer (MCP &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/640339) – London, England, UK · **75** · 🆕
+- [Lead AI &amp; Automation Engineer (MCP &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/640339) – London, England, UK · **78**
 
 ## City and County Healthcare Group Ltd (1)
 
@@ -3876,7 +3876,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Lead AI Consultant](https://haszno.com/hu/allasok/kulso/643338) – United Kingdom · **70** · 🆕
+- [Lead AI Consultant](https://haszno.com/hu/allasok/kulso/643338) – United Kingdom · **70**
 
 ## Holroyd Howe (3)
 
@@ -4387,10 +4387,10 @@ Haszno Score: **83**/100
 
 ## JLL (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [PFI Technical Services Manager](https://haszno.com/hu/allasok/kulso/622380) – United Kingdom · **75**
-- [Technical service Manager](https://haszno.com/hu/allasok/kulso/443967) – United Kingdom · **68**
+- [PFI Technical Services Manager](https://haszno.com/hu/allasok/kulso/622380) – United Kingdom · **77**
+- [Technical service Manager](https://haszno.com/hu/allasok/kulso/443967) – United Kingdom · **70**
 
 ## Journey recruitment (1)
 
