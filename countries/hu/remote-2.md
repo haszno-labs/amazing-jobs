@@ -1,37 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,721 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
+3,716 open jobs · 1,302 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## StackandCo (2)
-
-Haszno Score: **76**/100
-
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/654606) – remote · **76**
-- [Senior Software Engineer - GenAI](https://haszno.com/hu/allasok/kulso/419609) – remote · **76**
-
-## Staff Outsource Solutions (1)
-
-Haszno Score: **70**/100
-
-- [(Philippines) Bilingual SSDI Attorney (U.S. Bar Licensed)](https://haszno.com/hu/allasok/kulso/67228) – remote · **70**
-
-## Stape (1)
-
-Haszno Score: **70**/100
-
-- [Email &amp; Lifecycle Marketing Specialist](https://haszno.com/hu/allasok/kulso/305337) – remote · **70**
-
-## Star Information Systems (1)
-
-Haszno Score: **75**/100
-
-- [Sales Lead - Europe &amp; UK](https://haszno.com/hu/allasok/kulso/425806) – remote · **75**
 
 ## Start To Finish Consulting GmbH (2)
 
@@ -1071,7 +1046,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **82**/100
 
-- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **87** · 🆕
+- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **87**
 - [Safety Data Analyst (m/w/d) - temporary 16 months](https://haszno.com/hu/allasok/kulso/63548) – remote · **77**
 
 ## VB Spine, LLC (1)
@@ -1579,7 +1554,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83** · 🆕
+- [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **81**

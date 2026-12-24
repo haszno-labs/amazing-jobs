@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-327 open jobs · 185 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
+329 open jobs · 185 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Thomson Reuters – Toronto, Ontario, Canada · **78** · 🆕
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Thomson Reuters – Toronto, Ontario, Canada · **80** · 🆕
 - [Senior Applied AI Engineer - Artificial Intelligence](https://haszno.com/hu/allasok/kulso/662695) – Bloomberg – Toronto, Ontario, Canada · **71** · 🆕
 - [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/662005) – Veeva Systems – Canada · **80** · 🆕
@@ -30,11 +31,6 @@
 - [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – MaintainX – Canada · remote · **80** · 🆕
 - [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Workleap – Canada · remote · **80** · 🆕
 - [Deal Manager, Commercialization &amp; Pricing \| Canada \| Remote](https://haszno.com/hu/allasok/kulso/652097) – Grafana Labs – Canada · remote · **78** · 🆕
-- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Workleap – Canada · **77** · 🆕
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/647899) – Ontinue – Canada · **70** · 🆕
-- [Sales Broker, Personal Lines](https://haszno.com/hu/allasok/kulso/647903) – Mitchell &amp; Whale Insurance Brokers – Canada · **70** · 🆕
-- [Senior Software Engineer, AI Automation](https://haszno.com/hu/allasok/kulso/647931) – Coalition – Canada · **75** · 🆕
-- [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – National General Management Corp – Canada · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -220,7 +216,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Senior Software Engineer, AI Automation](https://haszno.com/hu/allasok/kulso/647931) – Canada · **75** · 🆕
+- [Senior Software Engineer, AI Automation](https://haszno.com/hu/allasok/kulso/647931) – Canada · **75**
 
 ## Cognition+ (1)
 
@@ -774,7 +770,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Sales Broker, Personal Lines](https://haszno.com/hu/allasok/kulso/647903) – Canada · **70** · 🆕
+- [Sales Broker, Personal Lines](https://haszno.com/hu/allasok/kulso/647903) – Canada · **70**
 
 ## MNP (1)
 
@@ -812,7 +808,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – Canada · **78** · 🆕
+- [Expert(e) en sinistres, particuliers / Property Claims Adjuster](https://haszno.com/hu/allasok/kulso/647953) – Canada · **78**
 
 ## Nearform (1)
 
@@ -875,7 +871,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/647899) – Canada · **70** · 🆕
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/647899) – Canada · **70**
 
 ## OpenAI (1)
 
@@ -1109,10 +1105,12 @@ Haszno Score: **73**/100
 
 - [Math Content Teacher - Mandarin Speaking Required](https://haszno.com/hu/allasok/kulso/500352) – Canada · remote · **73**
 
-## Thomson Reuters (4)
+## Thomson Reuters (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **78** · 🆕
+- [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **80** · 🆕
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **82**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **78**
@@ -1245,7 +1243,7 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80** · 🆕
-- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77** · 🆕
+- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **72**
 - [Channel Account Manager - ShareGate](https://haszno.com/hu/allasok/kulso/460128) – Canada · remote · **71**

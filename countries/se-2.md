@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
+10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,7 +11,7 @@
 Haszno Score: **74**/100
 
 - [Enhetschef verksamhetsstöd och service, Socialförvaltning Nordost](https://haszno.com/hu/allasok/kulso/645397) – Göteborg · **74**
-- [Förvaltningsdirektör till Intraservice, Göteborgs Stad](https://haszno.com/hu/allasok/kulso/645390) – Göteborg · **74** · 🆕
+- [Förvaltningsdirektör till Intraservice, Göteborgs Stad](https://haszno.com/hu/allasok/kulso/645390) – Göteborg · **74**
 - [Timanställda sjuksköterskor till Hisingen](https://haszno.com/hu/allasok/kulso/639038) – Göteborg · **74**
 - [Lärare till Torslandaskolan anpassad grundskola](https://haszno.com/hu/allasok/kulso/638992) – Göteborg · **74**
 - [Socialsekreterare till Barn och familj 2, barn och unga i kriminalitet](https://haszno.com/hu/allasok/kulso/638931) – Göteborg · **74**
@@ -5004,9 +5004,9 @@ Haszno Score: **74**/100
 Haszno Score: **82**/100
 
 - [Senior AI Admin inom Linux och AI-infrastruktur](https://haszno.com/hu/allasok/kulso/645391) – Stockholm · **82**
-- [Senior MLOps Architect inom AI och plattformsutveckling](https://haszno.com/hu/allasok/kulso/645389) – Stockholm · **82** · 🆕
-- [Senior AI Business Analyst inom AI och verksamhetsutveckling](https://haszno.com/hu/allasok/kulso/645384) – Stockholm · **82** · 🆕
-- [Senior Enterprise / Application Architect inom AI och IT-arkitektur](https://haszno.com/hu/allasok/kulso/645383) – Stockholm · **82** · 🆕
+- [Senior MLOps Architect inom AI och plattformsutveckling](https://haszno.com/hu/allasok/kulso/645389) – Stockholm · **82**
+- [Senior AI Business Analyst inom AI och verksamhetsutveckling](https://haszno.com/hu/allasok/kulso/645384) – Stockholm · **82**
+- [Senior Enterprise / Application Architect inom AI och IT-arkitektur](https://haszno.com/hu/allasok/kulso/645383) – Stockholm · **82**
 - [Senior Resurskoordinator / Team Lead inom AI och IT](https://haszno.com/hu/allasok/kulso/645380) – Stockholm · **82** · 🆕
 - [Specialist inom Microsoft 365 och Intune till Itsy i Örebro](https://haszno.com/hu/allasok/kulso/634482) – Örebro · **82**
 - [Senior IT-säkerhetskonsult – SOC &amp; utveckling](https://haszno.com/hu/allasok/kulso/615668) – Göteborg · **82**
@@ -6820,7 +6820,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Snickare sökes](https://haszno.com/hu/allasok/kulso/645382) – Stockholm · **70** · 🆕
+- [Snickare sökes](https://haszno.com/hu/allasok/kulso/645382) – Stockholm · **70**
 
 ## Omicron Ceti Aktiebolag (1)
 

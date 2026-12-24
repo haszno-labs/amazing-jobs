@@ -495,7 +495,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **85** · 🆕
+- [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **85**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **81**
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **79**
 - [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **74**
@@ -2230,10 +2230,10 @@ Haszno Score: **62**/100
 
 ## MOL Group (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **65**
-- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **65**
+- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **67**
+- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **67**
 
 ## Monori Tankerületi Központ (3)
 
@@ -2334,10 +2334,11 @@ Haszno Score: **78**/100
 
 - [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **78**
 
-## Nagarro (9)
+## Nagarro (10)
 
 Haszno Score: **75**/100
 
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **75**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
 - [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**

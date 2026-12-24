@@ -1,27 +1,10 @@
 # United States – Egyesült Államok
 
-3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 432 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 348 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Reddit (12)
-
-Haszno Score: **81**/100
-
-- [Associate General Counsel, Tech Transactions](https://haszno.com/hu/allasok/kulso/656900) – United States · remote · **80** · 🆕
-- [Backend Engineer III, User Safety](https://haszno.com/hu/allasok/kulso/656896) – United States · remote · **84** · 🆕
-- [Engineering Manager, Ad Formats Foundation](https://haszno.com/hu/allasok/kulso/656895) – United States · remote · **84** · 🆕
-- [Engineering Manager, Brand Safety &amp; Verification](https://haszno.com/hu/allasok/kulso/656894) – United States · remote · **84** · 🆕
-- [Engineering Manager, Reddit Perspectives](https://haszno.com/hu/allasok/kulso/656893) – United States · remote · **82** · 🆕
-- [Front End Software Engineer, Consumer Engineering](https://haszno.com/hu/allasok/kulso/656892) – United States · remote · **82** · 🆕
-- [Full-Stack Software Engineer, Signals](https://haszno.com/hu/allasok/kulso/656891) – United States · remote · **84** · 🆕
-- [Director, Intellectual Property](https://haszno.com/hu/allasok/kulso/573048) – United States · remote · **80**
-- [Analytics Engineer](https://haszno.com/hu/allasok/kulso/573024) – United States · remote · **82**
-- [Manager, Business Risk and AI Automation](https://haszno.com/hu/allasok/kulso/572962) – United States · remote · **80**
-- [Engineering Manager, Ranking Platform](https://haszno.com/hu/allasok/kulso/500332) – United States · remote · **75**
-- [Principal Software Engineer, Infrastructure](https://haszno.com/hu/allasok/kulso/500328) – United States · remote · **77**
 
 ## RegEd (1)
 
@@ -324,7 +307,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Payroll Services Supervisor (Workday) - Location Flexible](https://haszno.com/hu/allasok/kulso/648011) – United States · **73** · 🆕
+- [Payroll Services Supervisor (Workday) - Location Flexible](https://haszno.com/hu/allasok/kulso/648011) – United States · **73**
 - [Workday Reporting Sr Associate](https://haszno.com/hu/allasok/kulso/638002) – United States · **73**
 
 ## RStudio (1)
@@ -351,7 +334,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Business Solutions Director](https://haszno.com/hu/allasok/kulso/647977) – United States · **70** · 🆕
+- [Business Solutions Director](https://haszno.com/hu/allasok/kulso/647977) – United States · **70**
 
 ## SafelyYou (1)
 
@@ -447,7 +430,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Lead Mechanical Engineer 1 - Nuclear](https://haszno.com/hu/allasok/kulso/647911) – United States · **73** · 🆕
+- [Lead Mechanical Engineer 1 - Nuclear](https://haszno.com/hu/allasok/kulso/647911) – United States · **73**
 
 ## Satsuma Pharmaceuticals, Inc. (2)
 
@@ -579,7 +562,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Senior ERP Manager](https://haszno.com/hu/allasok/kulso/647914) – United States · **70** · 🆕
+- [Senior ERP Manager](https://haszno.com/hu/allasok/kulso/647914) – United States · **70**
 
 ## Sentinel Blue (1)
 
@@ -603,7 +586,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Business Solutions Consultant](https://haszno.com/hu/allasok/kulso/647964) – United States · **70** · 🆕
+- [Business Solutions Consultant](https://haszno.com/hu/allasok/kulso/647964) – United States · **70**
 
 ## SGS (3)
 
@@ -1586,7 +1569,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Staff Physician, Primary Care](https://haszno.com/hu/allasok/kulso/647857) – United States · **73** · 🆕
+- [Staff Physician, Primary Care](https://haszno.com/hu/allasok/kulso/647857) – United States · **73**
 
 ## Telex LLC (1)
 
@@ -1652,7 +1635,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Associate Director, Marketing](https://haszno.com/hu/allasok/kulso/647879) – United States · **70** · 🆕
+- [Associate Director, Marketing](https://haszno.com/hu/allasok/kulso/647879) – United States · **70**
 
 ## The Center for Shared AI Prosperity (1)
 
@@ -2065,7 +2048,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Remote Travel Coordinator](https://haszno.com/hu/allasok/kulso/648020) – United States · **70** · 🆕
+- [Remote Travel Coordinator](https://haszno.com/hu/allasok/kulso/648020) – United States · **70**
 
 ## Travel With Lani (1)
 
@@ -2210,7 +2193,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Claims Representative I - Auto Physical Damage](https://haszno.com/hu/allasok/kulso/647867) – United States · **70** · 🆕
+- [Claims Representative I - Auto Physical Damage](https://haszno.com/hu/allasok/kulso/647867) – United States · **70**
 
 ## UG Solutions (1)
 
@@ -2481,7 +2464,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [AI Engineer (Agentic Marketing)](https://haszno.com/hu/allasok/kulso/657392) – United States · **73** · 🆕
-- [Global Head of Commercial Legal](https://haszno.com/hu/allasok/kulso/647889) – United States · **73** · 🆕
+- [Global Head of Commercial Legal](https://haszno.com/hu/allasok/kulso/647889) – United States · **73**
 - [Account Executive - Internet &amp; SaaS](https://haszno.com/hu/allasok/kulso/598530) – United States · **73**
 
 ## Vastian (1)
@@ -2576,7 +2559,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/647928) – United States · **70** · 🆕
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/647928) – United States · **70**
 
 ## Vesta Innovations Inc. (3)
 
@@ -2590,9 +2573,9 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [HUBZone Qualified Candidates – Part-Time Technical Writer](https://haszno.com/hu/allasok/kulso/647984) – United States · **81** · 🆕
-- [HUBZone Qualified Candidates – Part-Time Accounting Specialist](https://haszno.com/hu/allasok/kulso/647983) – United States · **81** · 🆕
-- [Senior Knowledge Management and Portal Integration Lead](https://haszno.com/hu/allasok/kulso/647982) – United States · **81** · 🆕
+- [HUBZone Qualified Candidates – Part-Time Technical Writer](https://haszno.com/hu/allasok/kulso/647984) – United States · **81**
+- [HUBZone Qualified Candidates – Part-Time Accounting Specialist](https://haszno.com/hu/allasok/kulso/647983) – United States · **81**
+- [Senior Knowledge Management and Portal Integration Lead](https://haszno.com/hu/allasok/kulso/647982) – United States · **81**
 
 ## VIATechnik Inc. (3)
 
@@ -2837,7 +2820,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/647870) – United States · **70** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/647870) – United States · **70**
 
 ## Wellhub (2)
 
@@ -2969,7 +2952,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/647941) – United States · **70** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/647941) – United States · **70**
 
 ## Wonderly (3)
 

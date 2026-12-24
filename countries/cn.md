@@ -1,14 +1,13 @@
 # China – Kína
 
-44 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+44 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Airbnb – Beijing, China · **74** · 🆕
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – Syneos Health India Private Limited – China · **88** · 🆕
-- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – PeopleScope (Asia) – China · **70** · 🆕
 
 ## ABB (1)
 
@@ -159,7 +158,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **70** · 🆕
+- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **70**
 
 ## RMG Talent (1)
 

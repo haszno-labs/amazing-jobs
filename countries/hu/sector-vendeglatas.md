@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-203 open jobs · 91 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+203 open jobs · 91 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -440,11 +440,11 @@ Haszno Score: **80**/100
 
 ## Mind-Diák Iskolaszövetkezet (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **78**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **77**
-- [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **75**
+- [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **70**
 - [Pultos](https://haszno.com/hu/allasok/kulso/565132) – Malom Központ · **73**
 - [Recepciós és iroda koordinátor](https://haszno.com/hu/allasok/kulso/564985) – Budapest XI. · **79**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **80**

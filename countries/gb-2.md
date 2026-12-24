@@ -1,17 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,497 open jobs · 1,042 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,500 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Regent College London (2)
-
-Haszno Score: **73**/100
-
-- [Lecturer in Electrical Engineering](https://haszno.com/hu/allasok/kulso/610878) – London · **72**
-- [Lecturer in Computing Science](https://haszno.com/hu/allasok/kulso/610877) – London · **74**
 
 ## Reinforced Recruitment (1)
 
@@ -569,7 +562,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **70** · 🆕
+- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **70**
 
 ## Smartsearch Recruitment (1)
 
@@ -1643,8 +1636,8 @@ Haszno Score: **77**/100
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **76**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
 - [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **76**
-- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **76**
-- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **78**
+- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **74**
+- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **76**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **78**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
 
@@ -1668,9 +1661,9 @@ Haszno Score: **73**/100
 
 ## UnderwriteMe (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **75**
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **70**
 
 ## Unisys (1)
 
@@ -1728,7 +1721,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **70** · 🆕
+- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **70**
 
 ## Varicent (2)
 

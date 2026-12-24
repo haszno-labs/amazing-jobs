@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 218 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+381 open jobs · 221 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -328,9 +328,9 @@ Haszno Score: **73**/100
 
 ## Darwin Recruitment (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [SAP MM/Manufacturing (French) - Hungary](https://haszno.com/hu/allasok/kulso/661740) – Budapest · remote · **76**
+- [SAP MM/Manufacturing (French) - Hungary](https://haszno.com/hu/allasok/kulso/661740) – Budapest · remote · **78**
 
 ## DATAPAO (1)
 
@@ -420,9 +420,9 @@ Haszno Score: **75**/100
 
 ## EPTA GROUP (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Hűtéstechnikai szerelőket keresünk - Jelentkezz adatbázisunkba!](https://haszno.com/hu/allasok/kulso/558373) – Budapest · **77**
+- [Hűtéstechnikai szerelőket keresünk - Jelentkezz adatbázisunkba!](https://haszno.com/hu/allasok/kulso/558373) – Budapest · **72**
 
 ## Ericsson (1)
 
@@ -683,6 +683,12 @@ Haszno Score: **66**/100
 
 - [alkalmazás infrastruktúra üzemeltető](https://haszno.com/hu/allasok/kulso/143081) – Budapest · **66**
 
+## Karrier Hungária (1)
+
+Haszno Score: **78**/100
+
+- [German Speaking IT Solutions Consultant](https://haszno.com/hu/allasok/kulso/663798) – Budapest · **78**
+
 ## Keler Zrt. (1)
 
 Haszno Score: **71**/100
@@ -735,6 +741,12 @@ Haszno Score: **91**/100
 Haszno Score: **65**/100
 
 - [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **65**
+
+## KTKsoft Informatikai és Tanácsadó Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Senior IT rendszerszervező -Arksys és/vagy IBM (AS/400)](https://haszno.com/hu/allasok/kulso/663799) – Budapest · **81**
 
 ## Larkin Lane Films Budapest Kft. (3)
 
@@ -950,10 +962,11 @@ Haszno Score: **70**/100
 
 - [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Hungary · **70**
 
-## Nagarro (9)
+## Nagarro (10)
 
 Haszno Score: **75**/100
 
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **75**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
 - [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**
@@ -1325,6 +1338,12 @@ Haszno Score: **69**/100
 
 - [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Hungary · **69**
 
+## Trenkwalder Hungary (1)
+
+Haszno Score: **77**/100
+
+- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/663800) – Budapest · **77**
+
 ## TRIGO (1)
 
 Haszno Score: **78**/100
@@ -1348,9 +1367,9 @@ Haszno Score: **73**/100
 
 ## Tuxera (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Junior File System &amp; Flash Translation Layer Developer](https://haszno.com/hu/allasok/kulso/558372) – Budapest · **71**
+- [Junior File System &amp; Flash Translation Layer Developer](https://haszno.com/hu/allasok/kulso/558372) – Budapest · **66**
 
 ## Uniqa Insurance Group AG Magyarországi Fióktelepe (1)
 

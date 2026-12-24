@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-160 open jobs · 54 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+160 open jobs · 54 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Flosum – Netherlands · **77** · 🆕
 - [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Keolis Nederland B.V. – Netherlands · **70** · 🆕
@@ -12,8 +12,6 @@
 - [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Rebootmonkey – Netherlands · **75** · 🆕
 - [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Alfa1 Group – Netherlands · **73** · 🆕
 - [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Rebootmonkey – Netherlands · **75** · 🆕
-- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – commercetools – Netherlands · **73** · 🆕
-- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Mozilla – Netherlands · **77** · 🆕
 
 ## Akamai Technologies (1)
 
@@ -83,7 +81,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **73** · 🆕
+- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **73**
 
 ## COVEBO WORK OFFICE SP. Z O.O. (10)
 
@@ -265,7 +263,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77** · 🆕
+- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **77**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **72**

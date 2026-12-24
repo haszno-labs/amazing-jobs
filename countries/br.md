@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-250 open jobs · 146 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
+250 open jobs · 146 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Profissional de Coordenação de Projetos (Dados)](https://haszno.com/hu/allasok/kulso/662002) – Radix – Brazil · **75** · 🆕
 - [3831\: Analista Funcional pleno](https://haszno.com/hu/allasok/kulso/662028) – mazzatech – Brazil · **75** · 🆕
@@ -22,11 +22,6 @@
 - [Senior Technical Support Engineer - Brazil](https://haszno.com/hu/allasok/kulso/657529) – Stellar Cyber – Brazil · **70** · 🆕
 - [Senior Atlassian Consultant &amp; Administrator with Power BI (BR)](https://haszno.com/hu/allasok/kulso/657537) – e-Core – Brazil · **70** · 🆕
 - [Pessoa Desenvolvedora de Software Sênior](https://haszno.com/hu/allasok/kulso/655973) – NTT DATA, Inc. – São Paulo, Brazil · remote · **77** · 🆕
-- [AI Engineer - Brazil](https://haszno.com/hu/allasok/kulso/647872) – Bizmoni Corp. – Brazil · **81** · 🆕
-- [Profissional de Engenharia de Instrumentação](https://haszno.com/hu/allasok/kulso/647874) – Radix – Brazil · **75** · 🆕
-- [AI Outcomes Principal (AI Frontier Consultant)](https://haszno.com/hu/allasok/kulso/647901) – Sedona Digital – Brazil · **70** · 🆕
-- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – The Faculty – Brazil · **70** · 🆕
-- [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – ARVORE – Brazil · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -102,7 +97,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – Brazil · **70** · 🆕
+- [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – Brazil · **70**
 
 ## Asaas (1)
 
@@ -154,9 +149,9 @@ Haszno Score: **70**/100
 
 ## BairesDev (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Brazil · remote · **73**
+- [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Cuiabá, Mato Grosso, Brazil · remote · **78**
 
 ## BeFly (1)
 
@@ -181,7 +176,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [AI Engineer - Brazil](https://haszno.com/hu/allasok/kulso/647872) – Brazil · **81** · 🆕
+- [AI Engineer - Brazil](https://haszno.com/hu/allasok/kulso/647872) – Brazil · **81**
 
 ## Brafton (3)
 
@@ -754,7 +749,7 @@ Haszno Score: **63**/100
 Haszno Score: **75**/100
 
 - [Profissional de Coordenação de Projetos (Dados)](https://haszno.com/hu/allasok/kulso/662002) – Brazil · **75** · 🆕
-- [Profissional de Engenharia de Instrumentação](https://haszno.com/hu/allasok/kulso/647874) – Brazil · **75** · 🆕
+- [Profissional de Engenharia de Instrumentação](https://haszno.com/hu/allasok/kulso/647874) – Brazil · **75**
 
 ## Reign (1)
 
@@ -790,7 +785,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [AI Outcomes Principal (AI Frontier Consultant)](https://haszno.com/hu/allasok/kulso/647901) – Brazil · **70** · 🆕
+- [AI Outcomes Principal (AI Frontier Consultant)](https://haszno.com/hu/allasok/kulso/647901) – Brazil · **70**
 
 ## Sicredi (1)
 
@@ -878,7 +873,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – Brazil · **70** · 🆕
+- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – Brazil · **70**
 
 ## TownSq (1)
 

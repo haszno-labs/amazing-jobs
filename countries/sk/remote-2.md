@@ -1,27 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,489 open jobs · 1,265 companies · Haszno Score 73/100 · 🆕 56 new in 24 h
+3,484 open jobs · 1,264 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Agile Monkeys (1)
-
-Haszno Score: **75**/100
-
-- [Senior Fullstack Engineer with React &amp; Team Lead](https://haszno.com/hu/allasok/kulso/402708) – remote · **75**
-
-## The Emmes Company, LLC (4)
-
-Haszno Score: **86**/100
-
-- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **86**
-- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **86**
-- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **86**
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **86**
 
 ## The Flex (2)
 
@@ -474,7 +459,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **82**/100
 
-- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **87** · 🆕
+- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **87**
 - [Safety Data Analyst (m/w/d) - temporary 16 months](https://haszno.com/hu/allasok/kulso/63548) – remote · **77**
 
 ## VB Spine, LLC (1)
@@ -952,7 +937,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83** · 🆕
+- [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **81**

@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
+10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
 
 - [A la carte kock](https://haszno.com/hu/allasok/kulso/662707) – Pelles Burgare i Sverige AB – Sweden · **65** · 🆕
 - [Taxi driver](https://haszno.com/hu/allasok/kulso/662706) – New Transport AB – Nacka · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Lagerchef till verksamhet i Linköping](https://haszno.com/hu/allasok/kulso/656002) – Nordiska Bemanningsgruppen AB – Linköping · **82** · 🆕
 - [Drifttekniker - Inom Rakel till LFV / Bromma](https://haszno.com/hu/allasok/kulso/656001) – Poolia AB – Stockholm · **82** · 🆕
 - [Systemingenjör inom kritisk infrastruktur till LFV](https://haszno.com/hu/allasok/kulso/656000) – Poolia AB – Stockholm · **82** · 🆕
-- … 91 more, marked 🆕 in the company list (all parts)
+- … 81 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -594,7 +594,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Fabrikschef, DOT AB](https://haszno.com/hu/allasok/kulso/645385) – Eskilstuna · **80** · 🆕
+- [Fabrikschef, DOT AB](https://haszno.com/hu/allasok/kulso/645385) – Eskilstuna · **80**
 - [Global Product Manager - Panel radiators, Purmo Group Sweden AB](https://haszno.com/hu/allasok/kulso/639009) – Markaryd · **80**
 
 ## Adecco Sweden Aktiebolag (61)
@@ -723,7 +723,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Bygg- och projektledare](https://haszno.com/hu/allasok/kulso/645387) – Örnsköldsvik · **82** · 🆕
+- [Bygg- och projektledare](https://haszno.com/hu/allasok/kulso/645387) – Örnsköldsvik · **82**
 - [Service Area Manager Bro- och anläggningskonstruktion i Region Öst](https://haszno.com/hu/allasok/kulso/633004) – Solna · **82**
 - [Senior Projektledare inom Säkerhetsskydd och Säkra IT-system](https://haszno.com/hu/allasok/kulso/619886) – Stockholm · **82**
 - [Systemutvecklare](https://haszno.com/hu/allasok/kulso/619859) – Åmål · **80**
@@ -1390,7 +1390,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Administrativ chef till Utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/645381) – Älvkarleby · **72** · 🆕
+- [Administrativ chef till Utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/645381) – Älvkarleby · **72**
 - [Kvalitetsstrateg till Utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/575676) – Älvkarleby · **72**
 - [Verksamhetsutvecklare IT och digitalisering till Utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/575657) – Älvkarleby · **72**
 

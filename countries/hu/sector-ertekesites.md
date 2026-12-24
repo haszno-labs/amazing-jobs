@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-469 open jobs · 280 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+470 open jobs · 281 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/660601) – Wast Bet Trans Kft. – Hungary · **70** · 🆕
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
@@ -20,8 +20,6 @@
 - [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 - [Üzletkötő, területi képviselő](https://haszno.com/hu/allasok/kulso/650761) – By Tomorrow Kereskedelmi Kft. – Hungary · **70** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Kramp – Budapest · **75** · 🆕
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – CEE Chamber – Debrecen · **76** · 🆕
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – CEE Chamber – Debrecen · **76** · 🆕
 
 ## ABB (2)
 
@@ -272,8 +270,8 @@ Haszno Score: **82**/100
 
 Haszno Score: **76**/100
 
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **76** · 🆕
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **76** · 🆕
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **76**
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **76**
 
 ## Cfb Consulting Zrt. (1)
 
@@ -760,6 +758,12 @@ Haszno Score: **78**/100
 
 - [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **78**
 
+## Huawei (1)
+
+Haszno Score: **83**/100
+
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/663918) – Budapest, Hungary · **83**
+
 ## Humán Centrum Kft. (3)
 
 Haszno Score: **75**/100
@@ -796,9 +800,9 @@ Haszno Score: **81**/100
 
 ## IDBC Group (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Termékmenedzser és Értékesítési Specialista](https://haszno.com/hu/allasok/kulso/558378) – Budapest · **77**
+- [Termékmenedzser és Értékesítési Specialista](https://haszno.com/hu/allasok/kulso/558378) – Budapest · **72**
 
 ## INNIO Group (1)
 

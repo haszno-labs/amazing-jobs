@@ -1,10 +1,10 @@
 # Peru
 
-36 open jobs · 16 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+36 open jobs · 16 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Partner Service SAC – Peru · **85** · 🆕
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Konecta Brasil – Peru · **77** · 🆕
@@ -15,15 +15,12 @@
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Partner Service SAC – Peru · **85** · 🆕
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – GEA Internacional – Peru · **77** · 🆕
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – BairesDev – Cajamarca, Peru · remote · **78** · 🆕
-- [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Partner Service SAC – Peru · **85** · 🆕
-- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Peru · **85** · 🆕
-- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Konecta Brasil – Peru · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
 Haszno Score: **85**/100
 
-- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – Peru · **85** · 🆕
+- [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – Peru · **85**
 
 ## Atento (1)
 
@@ -66,7 +63,7 @@ Haszno Score: **73**/100
 
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **67** · 🆕
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **77** · 🆕
-- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **77** · 🆕
+- [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **77**
 - [Lima Teletrabajo Atención por chat part Time Solo 4hrs turno tarde - Con o sin e](https://haszno.com/hu/allasok/kulso/447895) – Peru · **70**
 
 ## Los Portales (1)
@@ -112,7 +109,7 @@ Haszno Score: **85**/100
 - [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **85** · 🆕
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **85** · 🆕
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **85** · 🆕
-- [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **85** · 🆕
+- [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **85**
 - [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **85**
 
 ## Perform (1)

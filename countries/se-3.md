@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
+10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3144,7 +3144,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Generative Audio Evaluation - Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/647951) – Sweden · **77** · 🆕
+- [Generative Audio Evaluation - Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/647951) – Sweden · **77**
 
 ## Ryds Bilglas AB (2)
 
@@ -5219,7 +5219,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Vill du skapa nyfikenhet, engagemang och riktigt bra besöksmöten?](https://haszno.com/hu/allasok/kulso/645388) – Stockholm · **69** · 🆕
+- [Vill du skapa nyfikenhet, engagemang och riktigt bra besöksmöten?](https://haszno.com/hu/allasok/kulso/645388) – Stockholm · **69**
 
 ## STIL Assistans AB (3)
 

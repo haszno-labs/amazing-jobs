@@ -1,16 +1,15 @@
 # Argentina – Argentína
 
-53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – R/GA Careers Page – Argentina · **70** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – R/GA – Argentina · remote · **76** · 🆕
-- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Enterprise Management Solutions, Inc. – Argentina · **78** · 🆕
 
 ## Anyone AI (1)
 
@@ -71,7 +70,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **78** · 🆕
+- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **78**
 
 ## Grow UP HR (1)
 

@@ -1,10 +1,10 @@
 # Bulgaria – Bulgária
 
-1,321 open jobs · 469 companies · Haszno Score 58/100 · 🆕 17 new in 24 h
+1,321 open jobs · 469 companies · Haszno Score 58/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Международен шофьор](https://haszno.com/hu/allasok/kulso/658167) – ВИП ЛОГИСТИК БГ ЕООД – Варна · **59** · 🆕
 - [Международен шофьор](https://haszno.com/hu/allasok/kulso/658166) – К З Т - ЗЛАТАНОВИ ООД – Пловдив · **62** · 🆕
@@ -22,7 +22,6 @@
 - [Оператор, център за обаждания с френски език](https://haszno.com/hu/allasok/kulso/655987) – TELUS Digital Bulgaria – София · **64** · 🆕
 - [LEAN EXPERT](https://haszno.com/hu/allasok/kulso/655986) – Bulwork First IT/ ITES Recruitment Agency – София · **64** · 🆕
 - [Продавач-консултант магазин](https://haszno.com/hu/allasok/kulso/653467) – Радиян 8 ООД – София · **59** · 🆕
-- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Ucha.se / Уча.се – Bulgaria · remote · **81** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -518,7 +517,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **81**/100
 
-- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **81** · 🆕
+- [Country Manager\_Hungary](https://haszno.com/hu/allasok/kulso/645239) – Bulgaria · remote · **81**
 
 ## YD Express GmbH (1)
 

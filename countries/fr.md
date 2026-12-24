@@ -1,10 +1,10 @@
 # France – Franciaország
 
-647 open jobs · 77 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
+647 open jobs · 77 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
 
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Stage Recherche – Implémentation d'extensions d'un outil de…](https://haszno.com/hu/allasok/kulso/651180) – Orange S.A. France – Franta · **74** · 🆕
 - [Resp. coordination &amp; Performance Engins Sous-Marins F/H](https://haszno.com/hu/allasok/kulso/651181) – Orange S.A. France – Franta · **74** · 🆕
 - [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/651182) – Orange S.A. France – Franta · **74** · 🆕
-- … 53 more, marked 🆕 in the company list (all parts)
+- … 52 more, marked 🆕 in the company list (all parts)
 
 ## 360Learning (1)
 
@@ -591,14 +591,14 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **70** · 🆕
+- [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **70**
 
 ## Mirakl (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **74**
-- [AI Engineer, Agentic Software Development](https://haszno.com/hu/allasok/kulso/558385) – Bordeaux, Nouvelle-Aquitaine, France · **72**
+- [AI Engineer, Agentic Software Development](https://haszno.com/hu/allasok/kulso/558385) – Bordeaux, Nouvelle-Aquitaine, France · **67**
 - [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **74**
 
 ## Morgan McKinley (1)

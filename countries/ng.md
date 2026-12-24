@@ -1,12 +1,8 @@
 # Nigeria – Nigéria
 
-7 open jobs · 5 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
+7 open jobs · 5 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Oakheed – Nigeria · **70** · 🆕
 
 ## Cvunlocked (3)
 
@@ -26,7 +22,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **70** · 🆕
+- [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **70**
 
 ## RMI (1)
 

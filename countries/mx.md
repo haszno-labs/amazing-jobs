@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-130 open jobs · 77 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+130 open jobs · 77 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Sweetcarolinatravels – Mexico · **75** · 🆕
 - [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Guesty – Mexico · **73** · 🆕
@@ -20,7 +20,6 @@
 - [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Evernest – Mexico · **75** · 🆕
 - [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Virtual Construction Assistants – Mexico · **70** · 🆕
 - [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – ICON – Mexico · **75** · 🆕
-- [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R – Mexico · **70** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -396,7 +395,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Mexico · **70** · 🆕
+- [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Mexico · **70**
 
 ## Resolv.Global (1)
 

@@ -264,9 +264,9 @@ Haszno Score: **67**/100
 
 ## Darwin Recruitment (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Transport/Logistics (Turkish) - Hungary](https://haszno.com/hu/allasok/kulso/643066) – Budapest · remote · **76**
+- [Transport/Logistics (Turkish) - Hungary](https://haszno.com/hu/allasok/kulso/643066) – Budapest · remote · **78**
 
 ## Decathlon (1)
 
@@ -981,10 +981,10 @@ Haszno Score: **72**/100
 
 ## MOL Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **78**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **78**
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **80**
 
 ## Momax (1)
 

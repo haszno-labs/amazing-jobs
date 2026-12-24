@@ -1,10 +1,10 @@
 # Estonia – Észtország
 
-1,191 open jobs · 400 companies · Haszno Score 57/100 · 🆕 9 new in 24 h
+1,191 open jobs · 400 companies · Haszno Score 57/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/662123) – Rebootmonkey – Estonia · **75** · 🆕
 - [Internal Projects Lead](https://haszno.com/hu/allasok/kulso/662128) – Rebootmonkey – Estonia · **75** · 🆕
@@ -14,7 +14,6 @@
 - [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/662146) – Rebootmonkey – Estonia · **75** · 🆕
 - [Project Manager (Jira &amp; ISO 27001 Expertise)](https://haszno.com/hu/allasok/kulso/662147) – Rebootmonkey – Estonia · **75** · 🆕
 - [Linux Engineer - Remote](https://haszno.com/hu/allasok/kulso/662169) – Rebootmonkey – Estonia · **75** · 🆕
-- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – CapsLock – Estonia · **80** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -333,7 +332,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **80**/100
 
-- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – Estonia · **80** · 🆕
+- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – Estonia · **80**
 
 ## Centalion Estonia AS (1)
 

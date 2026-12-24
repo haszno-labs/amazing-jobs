@@ -1,18 +1,16 @@
 # Colombia – Kolumbia
 
-51 open jobs · 38 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+51 open jobs · 38 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – TeamTalent – Colombia · **60** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – The Ward Law Group – Colombia · **73** · 🆕
 - [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – The Intern Group – Colombia · **70** · 🆕
 - [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Colombia · **85** · 🆕
-- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – TripleTen – Colombia · **75** · 🆕
-- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Vozy – Colombia · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -241,7 +239,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75** · 🆕
+- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75**
 
 ## Ualá (1)
 
@@ -253,4 +251,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **70** · 🆕
+- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **70**

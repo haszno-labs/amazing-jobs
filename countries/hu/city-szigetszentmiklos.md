@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 78/100
+20 open jobs · 16 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,6 +85,12 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **75**
+
+## TR, part of the Trifast plc group (1)
+
+Haszno Score: **81**/100
+
+- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **81**
 
 ## Trenkwalder (1)
 

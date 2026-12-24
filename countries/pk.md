@@ -1,13 +1,12 @@
 # Pakistan – Pakisztán
 
-18 open jobs · 12 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+18 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Mashreq – Pakistan · **77** · 🆕
-- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Any Where Talent – Pakistan · **70** · 🆕
 
 ## AceCPAs (1)
 
@@ -19,7 +18,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **70** · 🆕
+- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **70**
 
 ## Contour Software (3)
 

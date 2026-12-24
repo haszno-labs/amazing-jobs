@@ -438,10 +438,10 @@ Haszno Score: **77**/100
 
 ## MOL Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **82**
-- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **65**
+- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **67**
 
 ## Mol Nyrt. (1)
 

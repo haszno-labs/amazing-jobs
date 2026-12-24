@@ -1,12 +1,8 @@
 # Türkiye – Törökország
 
-14 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+14 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Simplyright GmbH – Turkey · **83** · 🆕
 
 ## Bentego (1)
 
@@ -58,7 +54,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **83** · 🆕
+- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **83**
 - [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **78**
 
 ## Welo Global (1)

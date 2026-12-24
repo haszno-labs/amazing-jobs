@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-182 open jobs · 76 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+183 open jobs · 77 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
@@ -17,10 +17,6 @@
 - [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Rentokil Initial – Spain · **73** · 🆕
 - [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/659341) – Palma Management S.L. – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76** · 🆕
 - [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/658162) – Palma Management S.L. – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76** · 🆕
-- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Manbau – Spain · **70** · 🆕
-- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Initium Software – Spain · **77** · 🆕
-- [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Tusclasesparticulares – Spain · **73** · 🆕
-- [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Tusclasesparticulares – Spain · **73** · 🆕
 
 ## 1NCE (1)
 
@@ -216,6 +212,12 @@ Haszno Score: **79**/100
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **75**
 - [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **78**
 
+## Global Omnium (1)
+
+Haszno Score: **69**/100
+
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **69**
+
 ## Grafana Labs (4)
 
 Haszno Score: **75**/100
@@ -259,7 +261,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **77** · 🆕
+- [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **77**
 - [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **72**
 - [Senior Product Manager - Fintech &amp; Payments](https://haszno.com/hu/allasok/kulso/464626) – Spain · **70**
 
@@ -314,7 +316,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **70** · 🆕
+- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **70**
 
 ## Mindrift (4)
 
@@ -536,8 +538,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **73** · 🆕
-- [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **73** · 🆕
+- [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **73**
+- [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **73**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **73**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **73**
 

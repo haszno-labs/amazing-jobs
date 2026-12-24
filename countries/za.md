@@ -1,20 +1,19 @@
 # South Africa – Dél-afrikai Köztársaság
 
-20 open jobs · 18 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+20 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – Job Mobz – South Africa · **73** · 🆕
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – Exclusively Remote – South Africa · **73** · 🆕
-- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – 1Nebula – South Africa · **70** · 🆕
 
 ## 1Nebula (1)
 
 Haszno Score: **70**/100
 
-- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **70** · 🆕
+- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **70**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 

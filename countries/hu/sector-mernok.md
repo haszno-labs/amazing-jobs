@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-226 open jobs · 151 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+227 open jobs · 152 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -693,10 +693,16 @@ Haszno Score: **65**/100
 
 ## Quantum Machines (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **74**
-- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **80**
+- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **75**
+
+## Rába Automotive Holding Plc. (1)
+
+Haszno Score: **85**/100
+
+- [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Sárvár · **85**
 
 ## Reed Magyarország Kft. (1)
 

@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-525 open jobs · 330 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+527 open jobs · 332 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – TIENS Europe Region – Budapest · **75** · 🆕
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – ABBYY – Budapest · remote · **80** · 🆕
 - [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/663237) – ABBYY – Budapest · remote · **80** · 🆕
 - [Senior Product Manager - Fully Remote Job](https://haszno.com/hu/allasok/kulso/662158) – Openprovider – Bulgaria, Croatia, Greece, Hungary, Lithuania, Morocco, Poland, Portugal, Serbia, Ukraine · **70** · 🆕
@@ -1347,11 +1348,11 @@ Haszno Score: **76**/100
 
 ## MOL Group (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **82**
+- [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **84**
 - [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **78**
-- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **65**
+- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **67**
 
 ## Mol Nyrt. (3)
 
@@ -1462,9 +1463,9 @@ Haszno Score: **83**/100
 
 ## NTU International A/S (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Project Identification and Development Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558374) – Budapest · **76**
+- [Project Identification and Development Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558374) – Budapest · **71**
 
 ## Nyir Lift Kft. (1)
 
@@ -1704,10 +1705,10 @@ Haszno Score: **78**/100
 
 ## Rheinmetall (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/575340) – Várpalota · **85**
-- [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/558376) – Várpalota · **83**
+- [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/558376) – Várpalota · **78**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **70**
 
 ## Rossmann Magyarország Kft. (2)
@@ -1957,10 +1958,10 @@ Haszno Score: **78**/100
 
 ## Tessero (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Manager Customer Data Centre &amp; CRM](https://haszno.com/hu/allasok/kulso/657119) – Budapest · **78** · 🆕
-- [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **76**
+- [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **71**
 - [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **63**
 
 ## The Magnum Ice Cream Company (1)
@@ -1984,6 +1985,18 @@ Haszno Score: **76**/100
 - [Head of People &amp; Culture (all genders)](https://haszno.com/hu/allasok/kulso/619690) – Hungary · **77**
 - [Maintenance Coordinator](https://haszno.com/hu/allasok/kulso/341150) – Jászfényszaru · **75**
 - [Maintenance Supervisor / Coordinator](https://haszno.com/hu/allasok/kulso/341149) – Jászfényszaru · **75**
+
+## TIENS Europe Region (1)
+
+Haszno Score: **75**/100
+
+- [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – Budapest · **75** · 🆕
+
+## TR, part of the Trifast plc group (1)
+
+Haszno Score: **81**/100
+
+- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **81**
 
 ## Trafimax Bt. (1)
 

@@ -1,16 +1,15 @@
 # Egypt – Egyiptom
 
-9 open jobs · 8 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+9 open jobs · 8 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – webook.com – Egypt · **70** · 🆕
 - [IT Hardware Purchaser](https://haszno.com/hu/allasok/kulso/662150) – Rebootmonkey – Egypt · **75** · 🆕
 - [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Robusta Technology Group – Egypt · **70** · 🆕
 - [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – DigiHyre – Egypt · **70** · 🆕
-- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – RayaCX – Egypt · **70** · 🆕
 
 ## Dentsply Sirona (1)
 
@@ -41,7 +40,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **70** · 🆕
+- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **70**
 
 ## Rebootmonkey (1)
 

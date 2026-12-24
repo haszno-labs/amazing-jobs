@@ -1,12 +1,8 @@
 # Latvia – Lettország
 
-938 open jobs · 250 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
+938 open jobs · 250 companies · Haszno Score 60/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Revpanda – Latvia · **70** · 🆕
 
 ## Productive Playhouse (1)
 
@@ -2194,4 +2190,4 @@ Haszno Score: **57**/100
 
 Haszno Score: **70**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Latvia · **70** · 🆕
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Latvia · **70**

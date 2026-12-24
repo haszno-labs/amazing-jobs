@@ -1,12 +1,8 @@
 # South Korea – Dél-Korea
 
-22 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+22 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – Danaher – South Korea · **77** · 🆕
 
 ## Bjak (6)
 
@@ -29,7 +25,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **77** · 🆕
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **77**
 
 ## Deutsche Bank (1)
 

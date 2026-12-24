@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-59 open jobs · 43 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+59 open jobs · 43 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **70** · 🆕
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
@@ -14,7 +14,6 @@
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Sea – Singapore · **66** · 🆕
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – User Experience Researchers Pte Ltd – Singapore · **81** · 🆕
-- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Crowdstrike – Singapore · **77** · 🆕
 
 ## Airalo (1)
 
@@ -70,7 +69,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77** · 🆕
+- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **77**
 
 ## Customer.io (1)
@@ -126,9 +125,9 @@ Haszno Score: **73**/100
 
 ## H2O.ai (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **71**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **66**
 
 ## Higgsfield (1)
 

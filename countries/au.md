@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-68 open jobs · 52 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+68 open jobs · 52 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
@@ -14,8 +14,6 @@
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Pont3 Pty Ltd – Australia · **78** · 🆕
 - [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Anteris Technologies – Australia · remote · **81** · 🆕
-- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – MedHealth – Australia · **70** · 🆕
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – AsiaLocalize – Australia · **73** · 🆕
 
 ## Actian (1)
 
@@ -65,7 +63,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **73** · 🆕
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **73**
 
 ## Axon (1)
 
@@ -242,7 +240,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **70** · 🆕
+- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **70**
 
 ## Nash (1)
 

@@ -1,10 +1,10 @@
 # Slovenia – Szlovénia
 
-1,106 open jobs · 151 companies · Haszno Score 61/100 · 🆕 55 new in 24 h
+1,106 open jobs · 151 companies · Haszno Score 61/100 · 🆕 54 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
 
 - [Koordinator/ka pisarniškega poslovanja (m/ž)](https://haszno.com/hu/allasok/kulso/658164) – Anima Pet d.o.o. – Ljubljana · **59** · 🆕
 - [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – KARBA mge, d.o.o. – Ljutomer · **59** · 🆕
@@ -46,7 +46,7 @@
 - [Odgovorni vodja del (m/ž)](https://haszno.com/hu/allasok/kulso/653590) – WHC d.o.o. – Ljubljana · **64** · 🆕
 - [Vzdrževalec serviser (m/ž)](https://haszno.com/hu/allasok/kulso/653589) – WHC d.o.o. – Koper · **64** · 🆕
 - [Razvojni tehnolog (m/ž)](https://haszno.com/hu/allasok/kulso/653588) – WHC d.o.o. – Ajdovščina · **64** · 🆕
-- … 15 more, marked 🆕 in the company list (all parts)
+- … 14 more, marked 🆕 in the company list (all parts)
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -1121,7 +1121,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **77**/100
 
-- [AI Conversation Recording Contributor - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/647940) – Slovenia · **77** · 🆕
+- [AI Conversation Recording Contributor - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/647940) – Slovenia · **77**
 
 ## SALAX, D.O.O. (45)
 

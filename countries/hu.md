@@ -1,18 +1,18 @@
 # Hungary – Magyarország
 
-4,454 open jobs · 1,836 companies · Haszno Score 77/100 · 🆕 158 new in 24 h
+4,467 open jobs · 1,843 companies · Haszno Score 77/100 · 🆕 156 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,721)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,716)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,428 | 57 |
-| [Debrecen](hu/city-debrecen.md) | 109 | 9 |
+| [Budapest](hu/city-budapest.md) | 1,438 | 58 |
+| [Debrecen](hu/city-debrecen.md) | 109 | 7 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 74 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 68 | 1 |
 | [Győr](hu/city-gyor.md) | 65 | 1 |
@@ -29,8 +29,8 @@
 | [Törökbálint](hu/city-torokbalint.md) | 23 |  |
 | [Szombathely](hu/city-szombathely.md) | 21 |  |
 | [Tatabánya](hu/city-tatabanya.md) | 21 | 1 |
+| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 20 |  |
 | [Maklár](hu/city-maklar.md) | 19 |  |
-| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 19 |  |
 | [Oroszlány](hu/city-oroszlany.md) | 18 |  |
 | [Szekszárd](hu/city-szekszard.md) | 18 |  |
 | [Békéscsaba](hu/city-bekescsaba.md) | 17 |  |
@@ -41,28 +41,28 @@
 | [Üllő](hu/city-ullo.md) | 16 |  |
 | [Eger](hu/city-eger.md) | 15 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 995 | 25 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,073 | 47 |
+| [Other places – Többi település](hu/city-other.md) | 996 | 25 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,074 | 46 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 562 | 8 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 525 | 29 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 469 | 16 |
-| [IT](hu/sector-it.md) | 377 | 15 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 563 | 8 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 527 | 30 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 470 | 14 |
+| [IT](hu/sector-it.md) | 381 | 15 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 370 | 16 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 360 | 16 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 358 | 10 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 356 | 17 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 9 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 300 | 8 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 13 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 227 | 13 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 203 | 1 |
 | [Marketing](hu/sector-marketing.md) | 193 | 1 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 172 | 8 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 166 | 3 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 125 | 1 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 126 | 1 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 78 |  |
 | [Legal – Jog](hu/sector-jog.md) | 66 | 3 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 52 | 2 |
@@ -71,8 +71,9 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 25 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (158)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (156)
 
+- [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – TIENS Europe Region – Budapest · **75** · 🆕
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – SAP – Budapest · **76** · 🆕
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – ABBYY – Budapest · remote · **80** · 🆕
 - [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Festo – Budapest · **78** · 🆕
@@ -112,5 +113,4 @@
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Mind-Diák Iskolaszövetkezet – Szeged · **85** · 🆕
 - [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/660543) – Helbling Technik AG – Hungary · **73** · 🆕
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- … 118 more, marked 🆕 in [the company list](hu/companies.md)
+- … 116 more, marked 🆕 in [the company list](hu/companies.md)

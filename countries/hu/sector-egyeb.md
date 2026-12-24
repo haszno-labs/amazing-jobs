@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-125 open jobs · 74 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+126 open jobs · 75 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -138,9 +138,9 @@ Haszno Score: **67**/100
 
 ## Darwin Recruitment (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [MES/Ignition (Polish) - Hungary](https://haszno.com/hu/allasok/kulso/658074) – Budapest · remote · **76**
+- [MES/Ignition (Polish) - Hungary](https://haszno.com/hu/allasok/kulso/658074) – Budapest · remote · **78**
 
 ## Decathlon (2)
 
@@ -376,9 +376,9 @@ Haszno Score: **68**/100
 
 ## NTU International A/S (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **74**
+- [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **69**
 
 ## Nyíregyházi Tankerületi Központ (1)
 
@@ -410,6 +410,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **70**
+
+## Randstad Hungary (1)
+
+Haszno Score: **80**/100
+
+- [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **80**
 
 ## Rudi Transport Kft. (1)
 

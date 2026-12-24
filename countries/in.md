@@ -1,10 +1,10 @@
 # India
 
-246 open jobs · 165 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
+246 open jobs · 165 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Accenture in India – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Solytics Partners – Pune Division, Maharashtra, India · **73** · 🆕
@@ -34,24 +34,12 @@
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – Alimentiv – India · **80** · 🆕
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – Eurofins – India · **77** · 🆕
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Simform – Ahmedabad, Gujarat, India · **75** · 🆕
-- [AI-Powered B2B Lead Generation &amp; Cold Email Automation Specialist](https://haszno.com/hu/allasok/kulso/647862) – Business Financial Group – India · **70** · 🆕
-- [AEM Developer - Enterprise Solutions](https://haszno.com/hu/allasok/kulso/647907) – Vertis Digital – India · **73** · 🆕
-- [Principal Product Marketing Manager - India](https://haszno.com/hu/allasok/kulso/647917) – JumpCloud – India · **77** · 🆕
-- [QA Engineer Offshore](https://haszno.com/hu/allasok/kulso/647942) – Photon Interactive UK Limited – India · **83** · 🆕
-- [ProdOps Engineer - Offshore](https://haszno.com/hu/allasok/kulso/647944) – Photon Interactive UK Limited – India · **83** · 🆕
-- [Fullatack Developer\| Offshore](https://haszno.com/hu/allasok/kulso/647952) – Photon Interactive UK Limited – India · **83** · 🆕
-- [Data Architect (Data &amp; AI)\_Offshore](https://haszno.com/hu/allasok/kulso/647949) – Photon Interactive UK Limited – India · **83** · 🆕
-- [Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/647948) – Selector – India · **70** · 🆕
-- [Vue JS \| India \| Offshore](https://haszno.com/hu/allasok/kulso/647958) – Photon Interactive UK Limited – India · **83** · 🆕
-- [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – RWS Group – India · **77** · 🆕
-- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – Tarini Consulting – India · **73** · 🆕
-- [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – Photon Interactive UK Limited – India · **83** · 🆕
 
 ## 30 Sundays (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software Engineer- Applied AI](https://haszno.com/hu/allasok/kulso/558382) – Gurugram, Haryana, India · **73**
+- [Software Engineer- Applied AI](https://haszno.com/hu/allasok/kulso/558382) – Gurugram, Haryana, India · **68**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -194,7 +182,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [AI-Powered B2B Lead Generation &amp; Cold Email Automation Specialist](https://haszno.com/hu/allasok/kulso/647862) – India · **70** · 🆕
+- [AI-Powered B2B Lead Generation &amp; Cold Email Automation Specialist](https://haszno.com/hu/allasok/kulso/647862) – India · **70**
 
 ## Cellexia Ltd (1)
 
@@ -584,7 +572,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Principal Product Marketing Manager - India](https://haszno.com/hu/allasok/kulso/647917) – India · **77** · 🆕
+- [Principal Product Marketing Manager - India](https://haszno.com/hu/allasok/kulso/647917) – India · **77**
 
 ## JWC Distribution Inc. (1)
 
@@ -781,12 +769,12 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – India · **83** · 🆕
-- [Vue JS \| India \| Offshore](https://haszno.com/hu/allasok/kulso/647958) – India · **83** · 🆕
-- [Fullatack Developer\| Offshore](https://haszno.com/hu/allasok/kulso/647952) – India · **83** · 🆕
-- [Data Architect (Data &amp; AI)\_Offshore](https://haszno.com/hu/allasok/kulso/647949) – India · **83** · 🆕
-- [ProdOps Engineer - Offshore](https://haszno.com/hu/allasok/kulso/647944) – India · **83** · 🆕
-- [QA Engineer Offshore](https://haszno.com/hu/allasok/kulso/647942) – India · **83** · 🆕
+- [AEM Devs\_Offshore](https://haszno.com/hu/allasok/kulso/647963) – India · **83**
+- [Vue JS \| India \| Offshore](https://haszno.com/hu/allasok/kulso/647958) – India · **83**
+- [Fullatack Developer\| Offshore](https://haszno.com/hu/allasok/kulso/647952) – India · **83**
+- [Data Architect (Data &amp; AI)\_Offshore](https://haszno.com/hu/allasok/kulso/647949) – India · **83**
+- [ProdOps Engineer - Offshore](https://haszno.com/hu/allasok/kulso/647944) – India · **83**
+- [QA Engineer Offshore](https://haszno.com/hu/allasok/kulso/647942) – India · **83**
 
 ## Pontoon Solutions (1)
 
@@ -862,7 +850,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – India · **77** · 🆕
+- [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – India · **77**
 - [AI Language Evaluators - Tamil (India)](https://haszno.com/hu/allasok/kulso/538084) – India · **72**
 
 ## Saaki Argus and Averil Consulting (1)
@@ -893,7 +881,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/647948) – India · **70** · 🆕
+- [Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/647948) – India · **70**
 
 ## Shuru (1)
 
@@ -997,7 +985,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – India · **73** · 🆕
+- [Laravel Developer](https://haszno.com/hu/allasok/kulso/647969) – India · **73**
 
 ## Teladoc Health (1)
 
@@ -1047,7 +1035,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [AEM Developer - Enterprise Solutions](https://haszno.com/hu/allasok/kulso/647907) – India · **73** · 🆕
+- [AEM Developer - Enterprise Solutions](https://haszno.com/hu/allasok/kulso/647907) – India · **73**
 
 ## Vodafone (1)
 
