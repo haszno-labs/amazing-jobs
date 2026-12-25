@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-36 open jobs · 19 companies · Haszno Score 77/100
+36 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,7 +12,7 @@ Haszno Score: **70**/100
 
 ## Delivery Hero (8)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/610274) – Budapest · **97**
 - [Vendor Operations Coordinator - Hungarian Speaker](https://haszno.com/hu/allasok/kulso/610259) – Budapest · **97**
@@ -21,13 +21,13 @@ Haszno Score: **83**/100
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/563858) – Budapest · **95**
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/517790) – Budapest, , Hungary · **64**
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/517789) – Budapest, , Hungary · **64**
-- [Service Operations Coordinator - English speaker](https://haszno.com/hu/allasok/kulso/452803) – Budapest, , Hungary · **64**
+- [Service Operations Coordinator - English speaker](https://haszno.com/hu/allasok/kulso/452803) – Budapest, , Hungary · **59**
 
 ## Ecopro Bm Hungary Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **85**
+- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **83**
 
 ## foodora (2)
 
@@ -84,11 +84,11 @@ Haszno Score: **77**/100
 
 ## Perle (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **76**
 - [Language Lead - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388193) – Hungary · remote · **73**
-- [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **78**
+- [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **75**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 

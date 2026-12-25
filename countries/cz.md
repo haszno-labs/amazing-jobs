@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Journi – Czechia · **70** · 🆕
 - [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Kinsta – Czechia · remote · **80** · 🆕
 - [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Zone &amp;\#038; Co – Czechia · remote · **76** · 🆕
 - [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Czechia · **85** · 🆕
@@ -454,9 +455,9 @@ Haszno Score: **73**/100
 
 ## Adastra, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Python/DevSecOps Engineer - od backendu až po CI/CD a security](https://haszno.com/hu/allasok/kulso/544389) – Praha · **72**
+- [Python/DevSecOps Engineer - od backendu až po CI/CD a security](https://haszno.com/hu/allasok/kulso/544389) – Praha · **67**
 
 ## Addict Agency (1)
 
@@ -4266,9 +4267,9 @@ Haszno Score: **65**/100
 
 ## Chronicles studio (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Webdesigner pro rychlé weby a e-shopy \| Chronicles studio](https://haszno.com/hu/allasok/kulso/545521) – Czechia · remote · **67**
+- [Webdesigner pro rychlé weby a e-shopy \| Chronicles studio](https://haszno.com/hu/allasok/kulso/545521) – Czechia · remote · **64**
 
 ## Chropyňská strojírna, a.s. (1)
 
@@ -9904,7 +9905,7 @@ Haszno Score: **79**/100
 - [Automechanik/čka, autoelektrikář/ka náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546901) – Popůvky, Brno - venkov - Popůvky · **73**
 - [Obchodní zástupce pro Polsko \| Služební vůz i soukromě \| 60-80 000 Kč](https://haszno.com/hu/allasok/kulso/546900) – Ostrava, Okres Ostrava · **75**
 - [Specialista/ka logistiky \| mzda 44 689 Kč \| 27,5 dní dovolené](https://haszno.com/hu/allasok/kulso/546899) – Tlumačov · **75**
-- [Skladník s VZV (m/z)](https://haszno.com/hu/allasok/kulso/546898) – Stod · **73**
+- [Skladník s VZV (m/z)](https://haszno.com/hu/allasok/kulso/546898) – Stod · **68**
 - [Procesní inženýr – automatizovaná výroba (M/Ž)](https://haszno.com/hu/allasok/kulso/546897) – Louny, Okres Louny · **75**
 - [Senior Controller/ka](https://haszno.com/hu/allasok/kulso/546896) – Brno · **75**
 - [ŘIDIČ/KA C + E \| DENNÍ SMĚNA \| AŽ 50.000KČ](https://haszno.com/hu/allasok/kulso/546895) – Stod · **73**
@@ -10639,9 +10640,9 @@ Haszno Score: **63**/100
 
 ## IdStory (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **64**
+- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **59**
 
 ## IF FACILITY a.s. (3)
 
@@ -10675,9 +10676,3 @@ Haszno Score: **65**/100
 
 - [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
 - [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
-
-## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
-
-Haszno Score: **50**/100
-
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**

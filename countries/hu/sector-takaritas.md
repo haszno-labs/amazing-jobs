@@ -16,9 +16,9 @@ Haszno Score: **88**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **78**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -53,9 +53,9 @@ Haszno Score: **73**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **80**
 
 ## Civil Zrt. (3)
 
@@ -67,9 +67,9 @@ Haszno Score: **76**/100
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **80**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **75**
 
 ## Debreceni Tankerületi Központ (1)
 

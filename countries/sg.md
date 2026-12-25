@@ -1,13 +1,13 @@
 # Singapore – Szingapúr
 
-56 open jobs · 43 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+55 open jobs · 42 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Reddit – Singapore · remote · **84** · 🆕
-- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **70** · 🆕
+- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **73** · 🆕
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
@@ -38,12 +38,6 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **65**
-
-## Capgemini Technology Services (1)
-
-Haszno Score: **70**/100
-
-- [Lead Data Engineer - Distributed Processing Platform (Singapore, SG)](https://haszno.com/hu/allasok/kulso/452109) – Singapore · **70**
 
 ## CenturyLink (1)
 
@@ -166,9 +160,9 @@ Haszno Score: **66**/100
 
 ## Motional (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **73**
+- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **71**
 
 ## Nethermind (1)
 
@@ -208,15 +202,15 @@ Haszno Score: **70**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **77**
+- [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **75**
 
 ## Quadmark (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **70** · 🆕
+- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **73** · 🆕
 
 ## Reddit (1)
 

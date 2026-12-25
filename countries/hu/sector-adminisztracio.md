@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-348 open jobs · 241 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+349 open jobs · 242 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -218,9 +218,9 @@ Haszno Score: **78**/100
 
 ## BUDAPESTI UZSOKI UTCAI KÓRHÁZ (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Ügykezelő](https://haszno.com/hu/allasok/kulso/575297) – Budapest · **83**
+- [Ügykezelő](https://haszno.com/hu/allasok/kulso/575297) – Budapest · **78**
 
 ## Cafe Frei Kft. (1)
 
@@ -304,9 +304,9 @@ Haszno Score: **83**/100
 
 ## Delivery Hero (1)
 
-Haszno Score: **90**/100
+Haszno Score: **86**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/563896) – Budapest · **90**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/563896) – Budapest · **86**
 
 ## Devop.One (1)
 
@@ -401,9 +401,9 @@ Haszno Score: **66**/100
 
 ## Észak-Budapesti Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575321) – Budapest · **73**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575321) – Budapest · **68**
 
 ## Eto Futball Kft. (1)
 
@@ -433,10 +433,10 @@ Haszno Score: **72**/100
 
 ## Expeditors (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **78**
-- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **78**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **73**
+- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **73**
 
 ## Extor Energy Zrt. (1)
 
@@ -446,9 +446,9 @@ Haszno Score: **78**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **74**
+- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **69**
 
 ## Faerch Hungary Kft. (1)
 
@@ -555,11 +555,11 @@ Haszno Score: **70**/100
 
 - [Gyermekfelügyelő/Gyermekvédelmi asszisztens](https://haszno.com/hu/allasok/kulso/392332) – Varmegye · **70**
 
-## Gyöngyfüzér Szociális Szolgáltató Központ (1)
+## Győri Tankerületi Központ (1)
 
-Haszno Score: **47**/100
+Haszno Score: **82**/100
 
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/424544) – Hungary · **47**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
 
 ## Haier Magyarország Hutogepgyarto Kft. (1)
 
@@ -710,6 +710,12 @@ Haszno Score: **76**/100
 
 - [Közműreferens](https://haszno.com/hu/allasok/kulso/475709) – Budapest · **76**
 
+## Kaposvári Tankerületi Központ (1)
+
+Haszno Score: **78**/100
+
+- [jogi ügyintéző](https://haszno.com/hu/allasok/kulso/671718) – Kaposvár · **78**
+
 ## Karancsaljai Közös Önkormányzati Hivatal (1)
 
 Haszno Score: **83**/100
@@ -724,9 +730,9 @@ Haszno Score: **76**/100
 
 ## Kazincbarcikai Tankerületi Központ (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **80**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **75**
 
 ## Kia Hungary Kft. (1)
 
@@ -846,9 +852,9 @@ Haszno Score: **73**/100
 
 ## Magyar Tudományos Akadémia Titkársága (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **75**
+- [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **70**
 
 ## Mam Hungaria Kft. (1)
 
@@ -1106,9 +1112,9 @@ Haszno Score: **86**/100
 
 ## PENNY (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [BÉR- ÉS TB ÜGYINTÉZŐ](https://haszno.com/hu/allasok/kulso/644088) – Alsónémedi · **72**
+- [BÉR- ÉS TB ÜGYINTÉZŐ](https://haszno.com/hu/allasok/kulso/644088) – Alsónémedi · **74**
 
 ## Penny Market Kft. (2)
 
@@ -1282,9 +1288,9 @@ Haszno Score: **56**/100
 
 ## Syngenta Group (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **78**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **73**
 - [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **61**
 
 ## Synlab Hungary Kft. (1)

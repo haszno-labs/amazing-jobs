@@ -66,7 +66,7 @@ Haszno Score: **79**/100
 Haszno Score: **61**/100
 
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **78**
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76** · 🆕
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
 - [Security Monitoring Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/636673) – Bratislava · **64**
 - [Security Monitoring Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/636672) – Košice · **64**
@@ -2975,7 +2975,7 @@ Haszno Score: **66**/100
 
 ## Honeywell Technologies (9)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Stážista/ka - podpora pre technické oddelenie](https://haszno.com/hu/allasok/kulso/610867) – Nám. Dr. A. Schweitzera, Stará Turá · **74**
 - [Senior inžinier vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/595103) – Námestie doktora Alberta Schweitzera, Stará Turá · **65**
@@ -2985,7 +2985,7 @@ Haszno Score: **72**/100
 - [Stážista/ka - podpora pre logistiku](https://haszno.com/hu/allasok/kulso/576306) – Nám. Dr. A. Schweitzera, Stará Turá · **71**
 - [Stážista/ka - podpora pre účtovníctvo a controlling](https://haszno.com/hu/allasok/kulso/576303) – Nám. Dr. A. Schweitzera, Stará Turá · **71**
 - [Manažér prevádzkovej excelentnosti a neustáleho zlepšovania (HMX leader)](https://haszno.com/hu/allasok/kulso/574702) – Nám. Dr. A. Schweitzera, Stará Turá · **72**
-- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **78**
+- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **73**
 
 ## HOOK, s.r.o. (1)
 
@@ -4006,9 +4006,9 @@ Haszno Score: **80**/100
 
 ## IQVIA (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Site Activation Specialist](https://haszno.com/hu/allasok/kulso/574521) – Bratislava · **82**
+- [Site Activation Specialist](https://haszno.com/hu/allasok/kulso/574521) – Bratislava · **77**
 
 ## IRDistribution, a. s. (1)
 
@@ -4814,7 +4814,7 @@ Haszno Score: **72**/100
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Bratislave (OC Nivy)](https://haszno.com/hu/allasok/kulso/545609) – Bratislava · **71**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545608) – Námestovo · **71**
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545607) – Námestovo · **71**
-- [Pracovník prevádzky a príprava online objednávok (eFood) na skrátený úväzok (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545606) – Bratislava · **71**
+- [Pracovník prevádzky a príprava online objednávok (eFood) na skrátený úväzok (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545606) – Bratislava · **66**
 - [Pracovník prevádzky (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/545397) – Bratislava · **71**
 - [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **73**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Myjave](https://haszno.com/hu/allasok/kulso/545394) – Myjava · **71**
@@ -4824,9 +4824,9 @@ Haszno Score: **72**/100
 - [Pracovník prevádzky (m/ž) - obchodný dom v Dolnom Kubíne](https://haszno.com/hu/allasok/kulso/545389) – Dolný Kubín · **71**
 - [Pracovník prevádzky (m/ž) - obchodný dom v Myjave](https://haszno.com/hu/allasok/kulso/545380) – Myjava · **71**
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Ružomberku](https://haszno.com/hu/allasok/kulso/545228) – Ružomberok · **71**
-- [Pracovník prevádzky a príprava online objednávok (eFood) (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545227) – Bratislava · **71**
+- [Pracovník prevádzky a príprava online objednávok (eFood) (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545227) – Bratislava · **66**
 - [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **67**
-- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Rača)](https://haszno.com/hu/allasok/kulso/545219) – Bratislava · **67**
+- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Rača)](https://haszno.com/hu/allasok/kulso/545219) – Bratislava · **62**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Trenčíne (Pod Sokolice)](https://haszno.com/hu/allasok/kulso/545217) – Trenčín · **71**
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Dunajskej Strede](https://haszno.com/hu/allasok/kulso/545048) – Dunajská Streda · **74**
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/544844) – Tvrdošín · **74**
@@ -6219,7 +6219,7 @@ Haszno Score: **75**/100
 
 ## Lidl Slovenská republika, s.r.o. (14)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Tímlíderka oddelenia IT Business Consulting (ž/m)](https://haszno.com/hu/allasok/kulso/543728) – Bratislava · **70**
 - [Asistent manažéra predajne (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/543533) – Zvolen · **70**
@@ -6227,14 +6227,14 @@ Haszno Score: **71**/100
 - [Predavač - pokladník (m/ž), Karlova Ves a okolie, Bratislava](https://haszno.com/hu/allasok/kulso/543525) – Bratislava · **70**
 - [Asistent manažéra predajne (m/ž), Žilina](https://haszno.com/hu/allasok/kulso/543314) – Žilina · **72**
 - [Asistent manažéra predajne (m/ž), Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/543313) – Kysucké Nové Mesto · **72**
-- [Asistent manažéra predajne (m/ž), Turzovka](https://haszno.com/hu/allasok/kulso/543312) – Turzovka · **72**
-- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **72**
-- [Predavač - pokladník (m/ž), Šurany](https://haszno.com/hu/allasok/kulso/542894) – Šurany · **70**
+- [Asistent manažéra predajne (m/ž), Turzovka](https://haszno.com/hu/allasok/kulso/543312) – Turzovka · **67**
+- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **67**
+- [Predavač - pokladník (m/ž), Šurany](https://haszno.com/hu/allasok/kulso/542894) – Šurany · **65**
 - [Zástupca manažéra predajne (m/ž), Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/542891) – Moldava nad Bodvou · **70**
-- [Brigáda pre študenta v predajni (m/ž), Betliarska, Bratislava](https://haszno.com/hu/allasok/kulso/542888) – Bratislava · **70**
-- [Otvor s nami novú predajňu\: Predavač - pokladník (m/ž), Košťany nad Turcom](https://haszno.com/hu/allasok/kulso/541456) – Košťany nad Turcom · **70**
+- [Brigáda pre študenta v predajni (m/ž), Betliarska, Bratislava](https://haszno.com/hu/allasok/kulso/542888) – Bratislava · **65**
+- [Otvor s nami novú predajňu\: Predavač - pokladník (m/ž), Košťany nad Turcom](https://haszno.com/hu/allasok/kulso/541456) – Košťany nad Turcom · **65**
 - [Brigáda pre študenta v predajni (m/ž), Revúca](https://haszno.com/hu/allasok/kulso/541455) – Revúca · **70**
-- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **72**
+- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **67**
 
 ## Liečebňa pre dlhodobo chorých Štiavnička (3)
 

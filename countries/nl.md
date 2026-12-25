@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-160 open jobs · 54 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+158 open jobs · 53 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -151,13 +151,13 @@ Haszno Score: **77**/100
 
 ## GitLab (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **80**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
-- [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **81**
-- [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **83**
+- [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **79**
+- [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **81**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **76**
 
 ## Grafana Labs (3)
@@ -354,13 +354,6 @@ Haszno Score: **65**/100
 Haszno Score: **62**/100
 
 - [Obľúbené firmy na zimnú sezónu v Holandsku štartujú svoju sezónu](https://haszno.com/hu/allasok/kulso/591647) – Holandsko · **62**
-
-## Trengo (2)
-
-Haszno Score: **68**/100
-
-- [Sales Development Representative - UK Market](https://haszno.com/hu/allasok/kulso/452236) – Netherlands · **68**
-- [Account Executive (Outbound) - Spanish Speaking](https://haszno.com/hu/allasok/kulso/452227) – Netherlands · **68**
 
 ## Umbrellia s. r. o. (1)
 

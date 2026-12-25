@@ -1,8 +1,12 @@
 # Türkiye – Törökország
 
-13 open jobs · 9 companies · Haszno Score 76/100
+13 open jobs · 9 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – GE Vernova – Turkey · **77** · 🆕
 
 ## Bentego (1)
 
@@ -29,6 +33,12 @@ Haszno Score: **79**/100
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **82**
 - [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **75**
 
+## GE Vernova (1)
+
+Haszno Score: **77**/100
+
+- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **77** · 🆕
+
 ## Kake (1)
 
 Haszno Score: **74**/100
@@ -42,12 +52,6 @@ Haszno Score: **75**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **72**
-
-## Productive Playhouse (1)
-
-Haszno Score: **70**/100
-
-- [Bilingual Project Contributor (Persian (Farsi) / English)](https://haszno.com/hu/allasok/kulso/452140) – Turkey · **70**
 
 ## Simplyright GmbH (2)
 

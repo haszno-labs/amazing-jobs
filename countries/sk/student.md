@@ -346,11 +346,11 @@ Haszno Score: **77**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545773) – Košice · **66**
 - [Brigáda pre študentov /tky VŠ - Účtovník/čka s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545065) – Košice · **70**
-- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **78**
+- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **73**
 
 ## Dexfinity (1)
 
@@ -623,12 +623,12 @@ Haszno Score: **78**/100
 
 ## Kaufland Slovenská republika v.o.s. (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Bratislava · **72**
 - [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **67**
 - [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **67**
-- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Rača)](https://haszno.com/hu/allasok/kulso/545219) – Bratislava · **67**
+- [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Rača)](https://haszno.com/hu/allasok/kulso/545219) – Bratislava · **62**
 - [Brigádnik - študent (m/ž) - obchodný dom v Starej Ľubovni](https://haszno.com/hu/allasok/kulso/544843) – Stará Ľubovňa · **70**
 
 ## KFC - Kentucky Fried Chicken (1)
@@ -713,10 +713,10 @@ Haszno Score: **70**/100
 
 ## Lidl Slovenská republika, s.r.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **72**
-- [Brigáda pre študenta v predajni (m/ž), Betliarska, Bratislava](https://haszno.com/hu/allasok/kulso/542888) – Bratislava · **70**
+- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **67**
+- [Brigáda pre študenta v predajni (m/ž), Betliarska, Bratislava](https://haszno.com/hu/allasok/kulso/542888) – Bratislava · **65**
 - [Brigáda pre študenta v predajni (m/ž), Revúca](https://haszno.com/hu/allasok/kulso/541455) – Revúca · **70**
 
 ## Lindex Slovakia s.r.o. (1)

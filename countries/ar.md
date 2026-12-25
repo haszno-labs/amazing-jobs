@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-53 open jobs · 34 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+54 open jobs · 34 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Halter – Argentina · remote · **76** · 🆕
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Softtek – Argentina · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Spyrosoft Ltd – Argentina · **88** · 🆕
@@ -198,18 +199,19 @@ Haszno Score: **81**/100
 
 - [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **81** · 🆕
 
-## Sweetcarolinatravels (2)
+## Sweetcarolinatravels (3)
 
 Haszno Score: **75**/100
 
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **75** · 🆕
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **75** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **75** · 🆕
 
 ## The Ward Law Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **68**
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **70**
 
 ## Trafilea (1)
 

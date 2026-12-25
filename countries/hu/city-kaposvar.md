@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-18 open jobs · 16 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+20 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,6 +44,13 @@ Haszno Score: **81**/100
 Haszno Score: **81**/100
 
 - [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **81**
+
+## Kaposvári Tankerületi Központ (2)
+
+Haszno Score: **78**/100
+
+- [jogi ügyintéző](https://haszno.com/hu/allasok/kulso/671718) – Kaposvár · **78**
+- [osztályvezető](https://haszno.com/hu/allasok/kulso/671716) – Kaposvár · **78**
 
 ## Kfc (1)
 

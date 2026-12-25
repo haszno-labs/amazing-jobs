@@ -365,10 +365,10 @@ Haszno Score: **61**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
 

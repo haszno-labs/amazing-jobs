@@ -1,11 +1,12 @@
 # Georgia – Grúzia
 
-6 open jobs · 5 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://haszno.com/hu/allasok/kulso/671067) – JobRack – Georgia · **78** · 🆕
 - [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Crystalia Glass – Georgia · **73** · 🆕
 
 ## Crystalia Glass (1)
@@ -14,11 +15,11 @@ Haszno Score: **73**/100
 
 - [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **73** · 🆕
 
-## EverAI (1)
+## JobRack (1)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - Georgia)](https://haszno.com/hu/allasok/kulso/452208) – Georgia · **70**
+- [Enduring Brands - Paid Media Buyer / DTC Growth Lead (Shopify)](https://haszno.com/hu/allasok/kulso/671067) – Georgia · **78** · 🆕
 
 ## Mindrift (1)
 

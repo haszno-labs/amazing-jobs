@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-230 open jobs · 29 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+229 open jobs · 29 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,12 +58,11 @@ Haszno Score: **79**/100
 - [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 
-## Bundesamt für Bauten und Logistik BBL (2)
+## Bundesamt für Bauten und Logistik BBL (1)
 
 Haszno Score: **68**/100
 
 - [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/456306) – Switzerland · **68**
-- [ICT-System-Ingenieur/-in Expert (819) (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/452190) – Switzerland · **68**
 
 ## Cloudflare (1)
 
@@ -370,15 +369,15 @@ Haszno Score: **70**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **80**
+- [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **78**
 
 ## Workiva (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **75**
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **77**
 
 ## yellowshark AG (2)
 

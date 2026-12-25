@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,167 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+10,167 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,439)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,444)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,386 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,386 | 3 |
 | [Košice](sk/city-kosice.md) | 512 | 1 |
 | [Nitra](sk/city-nitra.md) | 350 |  |
 | [Trnava](sk/city-trnava.md) | 270 |  |
@@ -24,7 +24,7 @@
 | [Petržalka](sk/city-petrzalka.md) | 126 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 113 |  |
-| [Poprad](sk/city-poprad.md) | 100 | 1 |
+| [Poprad](sk/city-poprad.md) | 99 | 1 |
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 98 |  |
 | [Piešťany](sk/city-piestany.md) | 96 |  |
@@ -33,7 +33,7 @@
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 92 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 88 |  |
 | [Senec](sk/city-senec.md) | 82 |  |
-| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 78 |  |
+| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 79 | 1 |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 74 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 72 |  |
@@ -82,10 +82,10 @@
 | [Šurany](sk/city-surany.md) | 24 |  |
 | [Detva](sk/city-detva.md) | 23 |  |
 | [Ilava](sk/city-ilava.md) | 23 |  |
-| [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 23 | 1 |
 | [Stará Turá](sk/city-stara-tura.md) | 23 |  |
 | [Voderady](sk/city-voderady.md) | 23 |  |
 | [Jaslovské Bohunice](sk/city-jaslovske-bohunice.md) | 22 |  |
+| [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 22 | 1 |
 | [Kysucké Nové Mesto](sk/city-kysucke-nove-mesto.md) | 22 |  |
 | [Humenné](sk/city-humenne.md) | 21 |  |
 | [Námestovo](sk/city-namestovo.md) | 21 |  |
@@ -102,21 +102,21 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,662 |  |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 377 | 2 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 2 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 354 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,494 | 2 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,043 | 4 |
-| [Marketing](sk/sector-marketing.md) | 837 | 2 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,493 | 2 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,043 | 1 |
+| [Marketing](sk/sector-marketing.md) | 838 | 1 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 |  |
 | [IT](sk/sector-it.md) | 516 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 460 | 2 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 |  |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 457 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 136 |  |
@@ -131,8 +131,10 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Welo Global – Slovakia · **75** · 🆕
+- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **74** · 🆕
 - [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – BENU / PHOENIX – Poprad · **76** · 🆕
 - [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/670539) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **82** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
@@ -141,8 +143,3 @@
 - [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Deloitte – Žilina · **80** · 🆕
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕
-- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – CloudTalk – Slovakia · remote · **73** · 🆕
-- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Canonical – Bratislava · remote · **79** · 🆕
-- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – CloudTalk – Bratislava · remote · **77** · 🆕
-- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Canonical – Bratislava · remote · **77** · 🆕
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – ESET, spol. s r.o. – Bratislava · **76** · 🆕

@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-302 open jobs · 201 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+303 open jobs · 202 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -204,9 +204,9 @@ Haszno Score: **76**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/497710) – Hungary · **63**
+- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/497710) – Hungary · **65**
 
 ## Ceva Phylaxia Zrt. Ceva Sante Animale (1)
 
@@ -429,9 +429,9 @@ Haszno Score: **76**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **78**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **73**
 
 ## Festo (2)
 
@@ -484,9 +484,9 @@ Haszno Score: **69**/100
 
 ## FrieslandCampina (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **73**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **78**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
@@ -557,9 +557,9 @@ Haszno Score: **73**/100
 
 ## HAJDU Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **84**
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **79**
 - [ÜZEMELTETŐ](https://haszno.com/hu/allasok/kulso/492142) – Hungary · **70**
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
@@ -654,10 +654,10 @@ Haszno Score: **78**/100
 
 ## JYSK (2)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/526792) – Hungary · **57**
-- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/500493) – Hungary · **57**
+- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/526792) – Hungary · **59**
+- [ÁLLANDÓ ÉJSZAKÁS ONLINE-OS MŰSZAKVEZETŐ DCE 2026.12.17.](https://haszno.com/hu/allasok/kulso/500493) – Hungary · **59**
 
 ## Kaiser Food Kft. (1)
 
@@ -905,6 +905,12 @@ Haszno Score: **73**/100
 
 - [Textilipari műszaki szakértő, műszakvezető](https://haszno.com/hu/allasok/kulso/571988) – Bukkszenterzsebet · **73**
 
+## Nemzeti Adó- és Vámhivatal Dél-budapesti Adó-és Vámigazgatósága (1)
+
+Haszno Score: **83**/100
+
+- [adóellenőr I. (I/B)](https://haszno.com/hu/allasok/kulso/671750) – Budapest · **83**
+
 ## Norsk Hydro (1)
 
 Haszno Score: **80**/100
@@ -1045,10 +1051,10 @@ Haszno Score: **74**/100
 
 ## Rheinmetall (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80**
-- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **78**
+- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **77**
+- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **75**
 
 ## Richter Gedeon Nyrt. (2)
 

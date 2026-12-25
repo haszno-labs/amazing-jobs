@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-48 open jobs · 34 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+49 open jobs · 34 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Action1 – Ireland · **78** · 🆕
 - [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Trolley – Ireland · remote · **74** · 🆕
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Action1 – Ireland · **78** · 🆕
 
@@ -15,10 +16,11 @@ Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **70**
 
-## Action1 (1)
+## Action1 (2)
 
 Haszno Score: **78**/100
 
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78** · 🆕
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **78** · 🆕
 
 ## Ajax Systems (1)

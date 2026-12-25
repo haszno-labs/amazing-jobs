@@ -269,9 +269,9 @@ Haszno Score: **76**/100
 
 ## Honeywell Technologies (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **78**
+- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **73**
 
 ## HOPI SK s.r.o. (1)
 

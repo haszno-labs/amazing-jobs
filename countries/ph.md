@@ -1,11 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-139 open jobs · 87 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+138 open jobs · 87 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – ESC Corporation – Philippines · **73** · 🆕
+- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – ESC Corporation – Philippines · **73** · 🆕
 - [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Who Gives A Crap – Philippines · remote · **78** · 🆕
 - [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Fresh Prints – Philippines · remote · **78** · 🆕
@@ -140,12 +142,11 @@ Haszno Score: **78**/100
 
 - [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **78**
 
-## Cube Care (2)
+## Cube Care (1)
 
 Haszno Score: **70**/100
 
 - [Certified Public Accountant - Full Remote](https://haszno.com/hu/allasok/kulso/456340) – Philippines · **70**
-- [Email &amp; Social Media Marketing Specialist - Full-Time Remote](https://haszno.com/hu/allasok/kulso/452291) – Philippines · **70**
 
 ## Cxaidekick (1)
 
@@ -158,6 +159,13 @@ Haszno Score: **65**/100
 Haszno Score: **72**/100
 
 - [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Philippines · **72**
+
+## ESC Corporation (2)
+
+Haszno Score: **73**/100
+
+- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **73** · 🆕
+- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **73** · 🆕
 
 ## Evernest (3)
 
@@ -270,13 +278,6 @@ Haszno Score: **82**/100
 Haszno Score: **65**/100
 
 - [SEO Manager (Part-Time \| Remote)](https://haszno.com/hu/allasok/kulso/529605) – Philippines · **65**
-
-## JWC Distribution Inc. (2)
-
-Haszno Score: **78**/100
-
-- [Amazon Listing and Flat File Specialist (Remote, Philippines)](https://haszno.com/hu/allasok/kulso/452188) – Philippines · **78**
-- [Amazon Account Health and Case Management Specialist (Remote, Philippines)](https://haszno.com/hu/allasok/kulso/452187) – Philippines · **78**
 
 ## Key Media (1)
 

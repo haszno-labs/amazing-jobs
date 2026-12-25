@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,668 open jobs · 1,300 companies · Haszno Score 74/100 · 🆕 72 new in 24 h
+3,673 open jobs · 1,303 companies · Haszno Score 74/100 · 🆕 78 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -347,9 +347,9 @@ Haszno Score: **69**/100
 
 ## Team Up Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/352292) – remote · **70**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/352292) – remote · **73**
 
 ## team.blue (10)
 
@@ -725,9 +725,9 @@ Haszno Score: **70**/100
 
 ## Trindent Consulting (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **61**
+- [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **63**
 
 ## Tripledot Studios (4)
 
@@ -1147,6 +1147,12 @@ Haszno Score: **76**/100
 
 - [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/494017) – remote · **79**
 - [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/31) – remote · **72**
+
+## VGW (1)
+
+Haszno Score: **76**/100
+
+- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/671169) – remote · **76** · 🆕
 
 ## vHive (1)
 
@@ -1691,10 +1697,11 @@ Haszno Score: **63**/100
 
 - [Open job application](https://haszno.com/hu/allasok/kulso/1623) – remote · **63**
 
-## Yopeso (3)
+## Yopeso (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [SAP Finance Consultant – General Ledger &amp; Process Automation \| Germany](https://haszno.com/hu/allasok/kulso/671172) – remote · **78** · 🆕
 - [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – remote · **78** · 🆕
 - [Senior Commercial &amp; AI Solutions Partner](https://haszno.com/hu/allasok/kulso/368745) – remote · **70**
 - [Senior SAP Finance Consultant](https://haszno.com/hu/allasok/kulso/295371) – remote · **73**

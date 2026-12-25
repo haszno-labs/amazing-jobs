@@ -2294,9 +2294,9 @@ Haszno Score: **58**/100
 
 ## Avonova Hälsa AB (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **80**
+- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **75**
 
 ## AVOS auto (1)
 
@@ -2892,7 +2892,7 @@ Haszno Score: **74**/100
 
 - [Hľadáme zručného elektroúdržbára/ku do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/588412) – Priemyselná 5471 · **74**
 
-## BENU / PHOENIX (31)
+## BENU / PHOENIX (30)
 
 Haszno Score: **73**/100
 
@@ -2906,7 +2906,7 @@ Haszno Score: **73**/100
 - [Farmaceut/Farmaceutka (M/Ž) - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/582370) – Žiar nad Hronom · **71**
 - [Účtovný referent](https://haszno.com/hu/allasok/kulso/578298) – Bratislava · **78**
 - [BENU brand marketing teamleader](https://haszno.com/hu/allasok/kulso/575183) – Bratislava · **73**
-- [Pracovník s VZV GI IV (m/ž)](https://haszno.com/hu/allasok/kulso/575179) – Bratislava · **71**
+- [Pracovník s VZV GI IV (m/ž)](https://haszno.com/hu/allasok/kulso/575179) – Bratislava · **66**
 - [Farmaceut / farmaceutka - BENU Galanta](https://haszno.com/hu/allasok/kulso/575142) – Galanta · **71**
 - [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **71**
 - [Farmaceut / farmaceutka - OC PONTE Most pri Bratislave](https://haszno.com/hu/allasok/kulso/575138) – Bratislava · **71**
@@ -2915,7 +2915,6 @@ Haszno Score: **73**/100
 - [Odborný zástupca/Odborná zástupkyňa lekárne - Galanta nová lekáreň](https://haszno.com/hu/allasok/kulso/575046) – Galanta · **72**
 - [Farmaceut/Farmaceutka (M/Ž) - Košice 12 hod. zmeny - OC Galeria alebo OC Optima](https://haszno.com/hu/allasok/kulso/575006) – Košice · **74**
 - [Farmaceut/Farmaceutka (M/Ž) - Žilina](https://haszno.com/hu/allasok/kulso/575005) – Žilina · **74**
-- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/574782) – Poprad · **67**
 - [Farmaceut /Farmaceutka - nová lekáreň Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/574674) – Liptovský Mikuláš · **74**
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/574673) – Liptovský Mikuláš · **72**
 - [Farmaceut / farmaceutka - Bratislava (8./12. - hod. zmeny)](https://haszno.com/hu/allasok/kulso/574488) – Bratislava · **76**
@@ -3150,7 +3149,7 @@ Haszno Score: **77**/100
 - [Obchodný pracovník (ž/m) - Zvolen](https://haszno.com/hu/allasok/kulso/565786) – Zvolen - Delvita, Nám. SNP, Zvolen · **80**
 - [Špecialista oddelenia (ž/m) - Bratislava, Petržalka, Jantárova ul.](https://haszno.com/hu/allasok/kulso/546931) – Bratislava · **80**
 - [Špecialista oddelenia (ž/m) - Bratislava, Petržalka](https://haszno.com/hu/allasok/kulso/546926) – Bratislava · **80**
-- [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **80**
+- [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **75**
 - [Vedúci predajne (ž/m) Trainee - Prešov](https://haszno.com/hu/allasok/kulso/546377) – Prešov · **80**
 
 ## Binary Confidence s.r.o. (1)
@@ -3842,8 +3841,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **79** · 🆕
-- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **77** · 🆕
+- [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **79**
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **77**
 
 ## capco (2)
 
@@ -3904,9 +3903,9 @@ Haszno Score: **74**/100
 
 ## cargo-partner (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **69**
+- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **64**
 
 ## Cargomind (Slovakia) s.r.o. (1)
 
@@ -4580,8 +4579,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – Slovakia · remote · **73** · 🆕
-- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **77** · 🆕
+- [Product Education Manager (AI-Enabled)](https://haszno.com/hu/allasok/kulso/653359) – Slovakia · remote · **73**
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **77**
 
 ## Človek v ohrození, n.o. (1)
 
@@ -4912,10 +4911,10 @@ Haszno Score: **68**/100
 
 ## Covestro (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **74**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
 
 ## Covestro (Slovakia) Services s. r. o. (4)
 
@@ -5816,10 +5815,10 @@ Haszno Score: **61**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
 
 ## Desma Slovakia s.r.o. (1)
 
@@ -5899,7 +5898,7 @@ Haszno Score: **79**/100
 - [HR Product Manager Performance (with German) - KE](https://haszno.com/hu/allasok/kulso/544833) – Košice · **82**
 - [AI Product Manager – Intelligent Learning Experiences- BA](https://haszno.com/hu/allasok/kulso/544832) – Bratislava · **82**
 - [AI Product Manager – Intelligent Learning Experiences- KE](https://haszno.com/hu/allasok/kulso/544831) – Košice · **82**
-- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **78**
+- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **73**
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **80**
 - [Senior Process Manager for Credit Risk and Fraud management](https://haszno.com/hu/allasok/kulso/544825) – Košice · **82**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**

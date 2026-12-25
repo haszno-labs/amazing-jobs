@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T07:11:52.785Z</updated>
+  <updated>2026-12-25T08:11:32.345Z</updated>
   <entry>
     <title>Sommarjobb Skövde Slakteri – Skövde Slakteri Aktiebolag</title>
     <id>https://haszno.com/hu/allasok/kulso/670544</id>
@@ -13,6 +13,14 @@
     <published>2026-12-25T06:30:01.000Z</published>
     <updated>2026-12-25T06:30:01.000Z</updated>
     <summary>Skövde · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Application Operations Engineer / Site Reliability Engineer – Vattenfall</title>
+    <id>https://haszno.com/hu/allasok/kulso/671058</id>
+    <link href="https://haszno.com/hu/allasok/kulso/671058"/>
+    <published>2026-12-25T06:05:08.000Z</published>
+    <updated>2026-12-25T06:05:08.000Z</updated>
+    <summary>Sweden · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Pizzabagare sökes – La Linnea Pizza AB</title>
@@ -396,14 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/658173"/>
     <published>2026-12-24T14:11:46.106Z</published>
     <updated>2026-12-24T14:11:46.106Z</updated>
-    <summary>Stockholm · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>API Integration Specialist API Management, Azure &amp; GenAI/LLM Integration – Hykmann Global Business Solutions AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/658172</id>
-    <link href="https://haszno.com/hu/allasok/kulso/658172"/>
-    <published>2026-12-24T14:11:46.087Z</published>
-    <updated>2026-12-24T14:11:46.087Z</updated>
     <summary>Stockholm · Haszno Score 86/100</summary>
   </entry>
 </feed>

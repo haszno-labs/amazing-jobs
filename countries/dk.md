@@ -28,6 +28,12 @@ Haszno Score: **74**/100
 
 - [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **74**
 
+## MASCOT® WORKWEAR (1)
+
+Haszno Score: **69**/100
+
+- [Junior AI &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/671703) – Engesvang, Central Denmark Region, Denmark · **69**
+
 ## MegaGroup Tradeholding B.V. (1)
 
 Haszno Score: **73**/100
@@ -70,12 +76,6 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – Denmark · **80**
-
-## Welocalize (1)
-
-Haszno Score: **73**/100
-
-- [Danish Quality Control Specialist](https://haszno.com/hu/allasok/kulso/452275) – Denmark · **73**
 
 ## Zip (1)
 

@@ -39,11 +39,11 @@ Haszno Score: **72**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – Galanta · **82**
 - [Špecialista oddelenia (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/584540) – Galanta · **77**
-- [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **80**
+- [Obchodný pracovník (ž/m) - Galanta](https://haszno.com/hu/allasok/kulso/546537) – Galanta · **75**
 
 ## Black Swan Investment Fund 1, s. r. o. (1)
 

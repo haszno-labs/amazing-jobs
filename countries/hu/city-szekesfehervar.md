@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-73 open jobs · 51 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+74 open jobs · 52 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,6 +196,12 @@ Haszno Score: **84**/100
 
 - [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **85**
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **83**
+
+## METRO Magyarország (1)
+
+Haszno Score: **82**/100
+
+- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **82**
 
 ## Norsk Hydro (2)
 

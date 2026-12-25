@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – OTP Bank – Tapolca · **88** · 🆕
@@ -17,7 +17,6 @@
 - [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Multi Alarm Zrt. – Pécs · **78** · 🆕
 - [Információs munkatárs](https://haszno.com/hu/allasok/kulso/669338) – Porsche Inter Auto Hungaria Kft. – Budapest · **78** · 🆕
 - [Customer service officer (Budapest)](https://haszno.com/hu/allasok/kulso/654121) – Theseus Solutions – Budapest · **73** · 🆕
-- [Italian-Speaking Helpdesk Analyst](https://haszno.com/hu/allasok/kulso/660500) – Getronics Global Service Centre Zartkoruen Mukodo Reszvenytarsasag – Budapest · **78** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -149,9 +148,9 @@ Haszno Score: **73**/100
 
 ## Decathlon (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **78**
+- [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **80**
 
 ## DeutschAkademie (1)
 
@@ -280,7 +279,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Italian-Speaking Helpdesk Analyst](https://haszno.com/hu/allasok/kulso/660500) – Budapest · **78** · 🆕
+- [Italian-Speaking Helpdesk Analyst](https://haszno.com/hu/allasok/kulso/660500) – Budapest · **78**
 
 ## Global Assistance Zrt. (1)
 
@@ -697,10 +696,10 @@ Haszno Score: **75**/100
 
 ## Thermo Fisher Scientific (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82**
-- [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **78**
+- [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **73**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **67**
 - [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **80**
 

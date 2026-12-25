@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-366 open jobs · 231 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+368 open jobs · 232 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,7 +15,7 @@
 - [Társasjáték-összekészítő diákmunka](https://haszno.com/hu/allasok/kulso/660582) – Gws Szolgáltató Iskolaszövetkezet – Budapest · **83** · 🆕
 - [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Melon Hr Technology Kft. – Szeged · **88** · 🆕
 - [HUB Lead - Logistics](https://haszno.com/hu/allasok/kulso/660584) – Foxpost Kft. – Fót · **85** · 🆕
-- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/657117) – DEPT® – Budapest · **80** · 🆕
+- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/657117) – DEPT® – Budapest · **82** · 🆕
 - [Diákmunka - Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/669337) – MŰISZ Iskolaszövetkezet – Gyál · **85** · 🆕
 
 ## A Credit Kft. (1)
@@ -110,6 +110,12 @@ Haszno Score: **76**/100
 
 - [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **76**
 
+## B+N Referencia Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [Raktáros (XI.kerület)](https://haszno.com/hu/allasok/kulso/671749) – Budapest XI. kerület · **86**
+
 ## Ba Ha Ma S Kft. (1)
 
 Haszno Score: **78**/100
@@ -172,11 +178,11 @@ Haszno Score: **87**/100
 
 ## Bosch Group (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/603513) – Budapest, , Hungary · **71**
 - [Vám- és logisztikai specialista \| Customs and logistics specialist](https://haszno.com/hu/allasok/kulso/546197) – Hungary · **72**
-- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/452802) – Hatvan, , Hungary · **64**
+- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/452802) – Hatvan, , Hungary · **59**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
@@ -271,9 +277,9 @@ Haszno Score: **78**/100
 
 ## Decathlon (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **63**
+- [Logisztikia Munkatárs](https://haszno.com/hu/allasok/kulso/500499) – Hungary · **65**
 
 ## Deligo (1)
 
@@ -301,11 +307,11 @@ Haszno Score: **73**/100
 
 ## DEPT® (3)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/657117) – Budapest · **80** · 🆕
-- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/602995) – Budapest · **84**
-- [Media Planner](https://haszno.com/hu/allasok/kulso/602981) – Budapest · **84**
+- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/657117) – Budapest · **82** · 🆕
+- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/602995) – Budapest · **86**
+- [Media Planner](https://haszno.com/hu/allasok/kulso/602981) – Budapest · **86**
 
 ## Deutsche Bahn (1)
 
@@ -715,10 +721,10 @@ Haszno Score: **74**/100
 
 ## JYSK (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – Ecser · **70**
-- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – Ecser · **70**
+- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – Ecser · **72**
+- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – Ecser · **72**
 
 ## KÉSZENLÉTI RENDŐRSÉG (1)
 
@@ -801,13 +807,13 @@ Haszno Score: **78**/100
 
 ## Lidl (5)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **84**
-- [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **80**
-- [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **82**
+- [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **75**
+- [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **77**
 - [Raktári dolgozó - Göngyöleg terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/523529) – Hungary · **69**
-- [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **82**
+- [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **77**
 
 ## Lidl Magyarország (1)
 
@@ -1119,10 +1125,11 @@ Haszno Score: **70**/100
 
 - [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Hungary · **70**
 
-## Prodiák Iskolaszövetkezet (4)
+## Prodiák Iskolaszövetkezet (5)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Beszerző gyakornok](https://haszno.com/hu/allasok/kulso/671800) – Pécs · **92**
 - [Gyakornok \| PT-2 Központi Bemi Raktár és Szerszámélező \| Technikai Szolgáltatások](https://haszno.com/hu/allasok/kulso/500510) – Hungary · **74**
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/500508) – Hungary · **75**
 - [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **75**
@@ -1162,9 +1169,9 @@ Haszno Score: **74**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **70**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **67**
 
 ## Rohlik Group (6)
 
@@ -1235,9 +1242,9 @@ Haszno Score: **73**/100
 
 ## SofMedica (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/659299) – Budapest · **75**
+- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/659299) – Budapest · **78**
 
 ## SOFMEDICA Life-saving Innovation (1)
 
@@ -1455,9 +1462,9 @@ Haszno Score: **70**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **76**
+- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **71**
 
 ## WHC Heads (2)
 

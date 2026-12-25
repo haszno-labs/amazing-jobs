@@ -1,18 +1,18 @@
 # Austria – Ausztria
 
-316 open jobs · 46 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+317 open jobs · 47 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – hello again GmbH – Austria · **78** · 🆕
 - [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – SPAR Österreich – Austria · **76** · 🆕
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – SPAR Österreich – Austria · **74** · 🆕
 - [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – SPAR Österreich – Austria · **74** · 🆕
 - [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Dedalus – Austria · **73** · 🆕
-- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – PKE – Vienna, Austria · **69** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -173,6 +173,12 @@ Haszno Score: **74**/100
 
 - [Zdravotná sestra/zdravotnícky asistent/zdravotnícka asistentka, Rakúsko](https://haszno.com/hu/allasok/kulso/588371) – Rakúsko · **74**
 
+## hello again GmbH (1)
+
+Haszno Score: **78**/100
+
+- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **78** · 🆕
+
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 
 Haszno Score: **71**/100
@@ -297,7 +303,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **69** · 🆕
+- [AI Automation Engineer (m/w/d) - Digitalisierung](https://haszno.com/hu/allasok/kulso/653398) – Vienna, Austria · **69**
 
 ## Pytloun Hotels Management s.r.o. (3)
 

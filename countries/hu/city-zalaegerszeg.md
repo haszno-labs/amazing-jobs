@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-28 open jobs · 17 companies · Haszno Score 76/100
+31 open jobs · 18 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,15 @@ Haszno Score: **73**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **75**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **70**
+
+## GARTNER KG (1)
+
+Haszno Score: **77**/100
+
+- [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/671755) – Zalaegerszeg · **77**
 
 ## Integrity Maganklinika Kft. (4)
 
@@ -63,9 +69,9 @@ Haszno Score: **71**/100
 
 ## Praktiker (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **76**
+- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **71**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
@@ -73,17 +79,19 @@ Haszno Score: **74**/100
 
 - [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **74**
 
-## Rheinmetall (7)
+## Rheinmetall (9)
 
 Haszno Score: **75**/100
 
-- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80**
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80**
-- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **80**
-- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **78**
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **70**
-- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **70**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **70**
+- [Felületkezelő](https://haszno.com/hu/allasok/kulso/671751) – Zalaegerszeg · **84**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **84**
+- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **77**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **77**
+- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **77**
+- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **75**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+- [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **67**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **67**
 
 ## Teya (1)
 
@@ -113,6 +121,6 @@ Haszno Score: **80**/100
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **83**
+- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **78**

@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-305 open jobs · 215 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+306 open jobs · 215 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -341,9 +341,9 @@ Haszno Score: **73**/100
 
 ## Duna Aszfalt Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **78**
+- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **73**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Paks · **79**
 
 ## E On Del Dunantuli Aramhalozati Zrt. (1)
@@ -409,9 +409,9 @@ Haszno Score: **73**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **75**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **70**
 
 ## Fabian Kft. (1)
 
@@ -539,10 +539,10 @@ Haszno Score: **76**/100
 
 ## Győri Tankerületi Központ (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **80**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **80**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **82**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **82**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
 
@@ -591,9 +591,9 @@ Haszno Score: **80**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Gépész karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/164092) – Hungary · **70**
+- [Gépész karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/164092) – Hungary · **66**
 
 ## Icon Real Estate Management Kft. (1)
 
@@ -1048,18 +1048,19 @@ Haszno Score: **73**/100
 
 - [Épületüzemeltetési karbantartó (villamos/gépész)](https://haszno.com/hu/allasok/kulso/483994) – Budapest · **73**
 
-## Rheinmetall (2)
+## Rheinmetall (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **80**
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **80**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **84**
+- [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **77**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **77**
 
 ## Richter Gedeon Nyrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Elektrikus](https://haszno.com/hu/allasok/kulso/492141) – Hungary · **65**
+- [Elektrikus](https://haszno.com/hu/allasok/kulso/492141) – Hungary · **67**
 
 ## Rohlik Group (1)
 

@@ -1,11 +1,12 @@
 # France – Franciaország
 
-655 open jobs · 75 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+655 open jobs · 76 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
 - [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Orange S.A. France – Franta · **74** · 🆕
@@ -21,7 +22,6 @@
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – Mozilla – France · remote · **78** · 🆕
 - [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – Les Bijoux de Paloma – France · **70** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Harmattan AI – Paris, Île-de-France, France · **76** · 🆕
 
 ## 360Learning (1)
 
@@ -187,6 +187,12 @@ Haszno Score: **70**/100
 - [Chauffeur / Convoyeur indépendant à Châlons-en-Champagne](https://haszno.com/hu/allasok/kulso/460661) – France · **70**
 - [Chauffeur / Convoyeur indépendant à Vannes](https://haszno.com/hu/allasok/kulso/460654) – France · **70**
 
+## DSM (1)
+
+Haszno Score: **70**/100
+
+- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **70** · 🆕
+
 ## Dust (14)
 
 Haszno Score: **82**/100
@@ -224,12 +230,11 @@ Haszno Score: **62**/100
 
 - [Ingénieure / Ingénieur IA](https://haszno.com/hu/allasok/kulso/567321) – Villeurbanne, Auvergne-Rhône-Alpes, France · **62**
 
-## EverAI (3)
+## EverAI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **75**
-- [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/452272) – France · **70**
 - [Mid/Senior Talent Acquisition Specialist (Remote - France)](https://haszno.com/hu/allasok/kulso/405805) – France · remote · **71**
 
 ## Excelya (1)
@@ -290,7 +295,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **76** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Paris, Île-de-France, France · **76**
 
 ## Horizon3.ai (1)
 

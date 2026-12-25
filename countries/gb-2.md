@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,512 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 45 new in 24 h
+4,519 open jobs · 1,048 companies · Haszno Score 77/100 · 🆕 55 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -632,10 +632,11 @@ Haszno Score: **77**/100
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/612394) – London · **76**
 - [Principal Architect (Salesforce) - Enterprise level](https://haszno.com/hu/allasok/kulso/611996) – London · **76**
 
-## Samsara (11)
+## Samsara (12)
 
 Haszno Score: **76**/100
 
+- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77** · 🆕
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77** · 🆕
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77** · 🆕
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **77** · 🆕
@@ -1183,10 +1184,12 @@ Haszno Score: **75**/100
 
 - [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **75**
 
-## Sweetcarolinatravels (3)
+## Sweetcarolinatravels (5)
 
 Haszno Score: **75**/100
 
+- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75** · 🆕
+- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75** · 🆕
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **75** · 🆕
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **75** · 🆕
@@ -1372,12 +1375,6 @@ Haszno Score: **88**/100
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **91**
 - [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **81**
-
-## Teya (1)
-
-Haszno Score: **73**/100
-
-- [Graduate Credit &amp; Strategy Analyst](https://haszno.com/hu/allasok/kulso/452248) – United Kingdom · **73**
 
 ## Thames Water Utilities Limited (21)
 
@@ -2035,10 +2032,16 @@ Haszno Score: **69**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **78**
+- [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **76**
 - [Senior Counsel, EMEA Employment](https://haszno.com/hu/allasok/kulso/468243) – United Kingdom · remote · **71**
+
+## Veeva Systems (1)
+
+Haszno Score: **80**/100
+
+- [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – United Kingdom · **80** · 🆕
 
 ## Vendavo (1)
 
@@ -2509,6 +2512,12 @@ Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/554242) – Cambridge · **70**
 - [Assistant Project Manager - Renewables (Energy)](https://haszno.com/hu/allasok/kulso/547160) – Scotland · **76**
+
+## WSP Africa (1)
+
+Haszno Score: **70**/100
+
+- [Project Manager - Offshore Renewables (Energy)](https://haszno.com/hu/allasok/kulso/671115) – United Kingdom · **70** · 🆕
 
 ## WTW (1)
 

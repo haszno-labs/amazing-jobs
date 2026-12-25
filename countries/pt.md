@@ -104,10 +104,11 @@ Haszno Score: **71**/100
 
 - [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **71**
 
-## Devoteam (1)
+## Devoteam (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **78**
 - [Nearshore Sector \| Whoz Business Analyst and Administrator](https://haszno.com/hu/allasok/kulso/464628) – Portugal · **70**
 
 ## EDP (1)
@@ -239,13 +240,12 @@ Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **75**
 
-## TAP Air Portugal (5)
+## TAP Air Portugal (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – Portugalia · **64** · 🆕
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/557334) – Portugalia · **62**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**
 

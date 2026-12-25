@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-364 open jobs · 213 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+365 open jobs · 214 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,9 +83,15 @@ Haszno Score: **70**/100
 
 ## ALDI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [GBS CI Assistant\_I2D Finance](https://haszno.com/hu/allasok/kulso/659329) – Budapest · remote · **78**
+- [GBS CI Assistant\_I2D Finance](https://haszno.com/hu/allasok/kulso/659329) – Budapest · remote · **80**
+
+## Álmosdi Közös Önkormányzati Hivatal (1)
+
+Haszno Score: **83**/100
+
+- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/671798) – Álmosd · **83**
 
 ## Alpha Financial Markets Consulting (1)
 
@@ -194,9 +200,9 @@ Haszno Score: **68**/100
 
 ## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **71**
+- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **66**
 
 ## Budapest Fovaros Xxi Kerulet Csepeli Polgarmesteri Hivatal (1)
 
@@ -206,9 +212,9 @@ Haszno Score: **83**/100
 
 ## Budapest Főváros VI. kerület Terézvárosi Polgármesteri Hivatal (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575285) – Budapest · **85**
+- [pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575285) – Budapest · **80**
 - [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/507666) – Budapest · **71**
 
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
@@ -219,9 +225,9 @@ Haszno Score: **78**/100
 
 ## BUDAPESTI SZENT MARGIT KÓRHÁZ (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **81**
+- [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **76**
 
 ## Bunge Zrt. (3)
 
@@ -368,9 +374,9 @@ Haszno Score: **71**/100
 
 ## Duna Aszfalt Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Paks · **78**
+- [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Paks · **73**
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/491016) – Paks · **79**
 
 ## Eatrend Kft. (1)
@@ -530,10 +536,10 @@ Haszno Score: **68**/100
 
 ## Grant Thornton (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/663950) – Budapest · **80**
-- [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/575327) – Budapest · **78**
+- [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/575327) – Budapest · **73**
 
 ## Groupama Biztosito Zrt. (3)
 
@@ -1143,9 +1149,9 @@ Haszno Score: **73**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **73**
+- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **70**
 
 ## Rossmann HU (1)
 
@@ -1375,9 +1381,9 @@ Haszno Score: **81**/100
 
 ## Veolia (1)
 
-Haszno Score: **95**/100
+Haszno Score: **93**/100
 
-- [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **95**
+- [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
 
 ## VISTRA (1)
 

@@ -151,9 +151,9 @@ Haszno Score: **82**/100
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **72**
+- [Asistent manažéra predajne (m/ž), Martin](https://haszno.com/hu/allasok/kulso/541438) – Martin · **67**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 

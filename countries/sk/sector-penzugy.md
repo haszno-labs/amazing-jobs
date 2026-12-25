@@ -149,10 +149,10 @@ Haszno Score: **66**/100
 
 ## Covestro (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **74**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
 
 ## Covestro (Slovakia) Services s. r. o. (3)
 
@@ -236,9 +236,9 @@ Haszno Score: **66**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **78**
+- [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **73**
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **80**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
@@ -747,9 +747,9 @@ Haszno Score: **62**/100
 
 ## Spin Master (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **72**
+- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **67**
 
 ## Spin Master International B.V. (1)
 
@@ -914,9 +914,9 @@ Haszno Score: **82**/100
 
 ## Wolt (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **77**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **72**
 
 ## Wood &amp; Company, a.s. (4)
 

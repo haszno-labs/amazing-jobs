@@ -1,11 +1,13 @@
 # Peru
 
-37 open jobs · 16 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+38 open jobs · 16 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – GEA Internacional – Peru · **77** · 🆕
+- [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – ALMPES Contact Center – Peru · **70** · 🆕
 - [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Partner Service SAC – Peru · **85** · 🆕
 - [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Partner Service SAC – Peru · **85** · 🆕
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Partner Service SAC – Peru · **85** · 🆕
@@ -22,6 +24,12 @@
 Haszno Score: **85**/100
 
 - [Sr CRA (Level I) - FSP](https://haszno.com/hu/allasok/kulso/647868) – Peru · **85**
+
+## ALMPES Contact Center (1)
+
+Haszno Score: **70**/100
+
+- [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – Peru · **70** · 🆕
 
 ## Atento (1)
 
@@ -42,10 +50,11 @@ Haszno Score: **72**/100
 
 - [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **72**
 
-## GEA Internacional (5)
+## GEA Internacional (6)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **77** · 🆕
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **77** · 🆕
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **77** · 🆕
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **77** · 🆕
@@ -65,12 +74,6 @@ Haszno Score: **74**/100
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **67** · 🆕
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **77** · 🆕
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **77**
-
-## Los Portales (1)
-
-Haszno Score: **65**/100
-
-- [Asesor Call center / Remoto](https://haszno.com/hu/allasok/kulso/452128) – Peru · **65**
 
 ## Marketeros Agencia (1)
 

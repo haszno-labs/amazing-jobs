@@ -1,15 +1,15 @@
 # Malaysia – Malajzia
 
-18 open jobs · 14 companies · Haszno Score 74/100
+18 open jobs · 14 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Akamai Technologies (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **77**
-- [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **77**
+- [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **72**
 
 ## Berlitz (1)
 

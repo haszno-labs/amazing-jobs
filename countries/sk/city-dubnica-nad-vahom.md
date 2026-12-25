@@ -1,8 +1,12 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-78 open jobs · 39 companies · Haszno Score 73/100
+79 open jobs · 39 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **74** · 🆕
 
 ## APIS Plastic Slovakia s.r.o. (3)
 
@@ -149,10 +153,11 @@ Haszno Score: **69**/100
 - [Účtovník / Účtovníčka (m/f/d)](https://haszno.com/hu/allasok/kulso/579138) – Dubnica nad Váhom · **67**
 - [Purchasing Master Data Administration (m/f/d)](https://haszno.com/hu/allasok/kulso/575731) – Dubnica nad Váhom · **71**
 
-## Manuvia, a. s. (1)
+## Manuvia, a. s. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
+- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Dubnica nad Váhom, okres Ilava · **74** · 🆕
 - [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/545776) – Dubnica nad Váhom, okres Ilava · **65**
 
 ## Matador Group (2)

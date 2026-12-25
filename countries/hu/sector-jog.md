@@ -285,9 +285,9 @@ Haszno Score: **66**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **70**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
 
 ## SEON (1)
 

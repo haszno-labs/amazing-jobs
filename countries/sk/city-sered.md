@@ -99,9 +99,9 @@ Haszno Score: **67**/100
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **72**
+- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **67**
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 

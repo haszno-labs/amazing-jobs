@@ -191,11 +191,11 @@ Haszno Score: **71**/100
 
 ## Veolia (4)
 
-Haszno Score: **92**/100
+Haszno Score: **91**/100
 
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
-- [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **95**
+- [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **95**
 
 ## Veolia Energia Magyarország Zrt. (2)

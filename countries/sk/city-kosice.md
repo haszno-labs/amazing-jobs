@@ -245,9 +245,9 @@ Haszno Score: **76**/100
 
 ## cargo-partner (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **69**
+- [Disponent/ka námornej prepravy](https://haszno.com/hu/allasok/kulso/574523) – Košice · **64**
 
 ## Carmeuse Slovakia, s.r.o. (2)
 

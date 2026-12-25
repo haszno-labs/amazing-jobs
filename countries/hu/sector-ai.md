@@ -40,10 +40,10 @@ Haszno Score: **86**/100
 
 ## Bosch Group (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **64**
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **64**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **59**
 
 ## Cast AI (1)
 

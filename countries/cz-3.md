@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## REDAL AKTIV CZ s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **60**
+
+## ReDIam, s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Praktická sestra nebo Všeobecná sestra](https://haszno.com/hu/allasok/kulso/562542) – Havířov · **65**
 
 ## REDTRANS CZ s.r.o. (1)
 
@@ -4170,9 +4182,9 @@ Haszno Score: **62**/100
 
 ## Tepsivo s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Office Manager / Office Managerka a asistent/ka CEO](https://haszno.com/hu/allasok/kulso/542157) – Praha · **75**
+- [Office Manager / Office Managerka a asistent/ka CEO](https://haszno.com/hu/allasok/kulso/542157) – Praha · **70**
 
 ## TEPVOS, spol. s r.o. (1)
 
@@ -4239,12 +4251,6 @@ Haszno Score: **67**/100
 
 - [OBCHODNÍ ZÁSTUPCE/ZÁSTUPKYNĚ](https://haszno.com/hu/allasok/kulso/560307) – Czechia · **65**
 - [STROJNÍK STAVEBNÍCH STROJŮ - bagrista](https://haszno.com/hu/allasok/kulso/560304) – Mníšek · **68**
-
-## Teya (1)
-
-Haszno Score: **73**/100
-
-- [CR Agent](https://haszno.com/hu/allasok/kulso/452288) – Czechia · **73**
 
 ## TGS nástroje-stroje-technologické služby spol. s r.o. (4)
 

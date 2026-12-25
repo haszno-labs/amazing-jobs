@@ -908,7 +908,7 @@ Haszno Score: **78**/100
 - [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **77**
 - [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **78**
 
-## Slovenské elektrárne, a.s. (56)
+## Slovenské elektrárne, a.s. (55)
 
 Haszno Score: **79**/100
 
@@ -916,7 +916,6 @@ Haszno Score: **79**/100
 - [Zámočník I Zvárač (m/ž)](https://haszno.com/hu/allasok/kulso/633296) – Kalná nad Hronom · **84**
 - [Špecialista komunikácie - interná komunikácia \| text, foto a video (m/ž)](https://haszno.com/hu/allasok/kulso/608724) – Bratislava · **82**
 - [Biznis analytik \| HR procesy a digitalizácia (m/ž)](https://haszno.com/hu/allasok/kulso/594958) – Bratislava · **73**
-- [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/592818) – Kalná nad Hronom · **73**
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/590402) – Kalná nad Hronom · **79**
 - [Senior špecialista komunikácie - Public relations a vzťahy s médiami (m/ž)](https://haszno.com/hu/allasok/kulso/587814) – Bratislava · **77**
 - [Architekt kybernetickej bezpečnosti pre ICS (m/ž)](https://haszno.com/hu/allasok/kulso/585646) – Bratislava · **79**
@@ -1523,10 +1522,10 @@ Haszno Score: **72**/100
 
 ## Spin Master (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **76**
-- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **72**
+- [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **67**
 
 ## Spin Master International B.V. (3)
 
@@ -5561,10 +5560,11 @@ Haszno Score: **72**/100
 
 - [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **72**
 
-## Welo Global (3)
+## Welo Global (4)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Slovakia · **75** · 🆕
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
 - [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
@@ -5712,10 +5712,10 @@ Haszno Score: **74**/100
 
 ## Wolt (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **85**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **77**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **72**
 
 ## Wolt Slovensko s. r. o. (6)
 

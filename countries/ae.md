@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-29 open jobs · 27 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+27 open jobs · 25 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,6 @@ Haszno Score: **72**/100
 
 - [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **73**
 - [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **71**
-
-## A2SV (Africa to Silicon Valley) (1)
-
-Haszno Score: **65**/100
-
-- [Talent Placement Specialist](https://haszno.com/hu/allasok/kulso/452192) – United Arab Emirates · **65**
 
 ## Al-Futtaim (1)
 
@@ -149,12 +143,6 @@ Haszno Score: **76**/100
 Haszno Score: **72**/100
 
 - [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **72**
-
-## Reap HR Consultancy (1)
-
-Haszno Score: **65**/100
-
-- [Recruitment Internship for Fresh Graduate / Work Experience Trainee - Remote Job](https://haszno.com/hu/allasok/kulso/452265) – United Arab Emirates · **65**
 
 ## techcarrot (1)
 

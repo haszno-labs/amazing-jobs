@@ -20,9 +20,9 @@ Haszno Score: **78**/100
 
 ## BCI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **70**
+- [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **65**
 
 ## Blacksmith Agency (3)
 

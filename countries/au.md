@@ -1,11 +1,13 @@
 # Australia – Ausztrália
 
-70 open jobs · 56 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+71 open jobs · 56 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Merit Medical Systems, Inc. – Australia · **78** · 🆕
+- [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Permhunt – Australia · **73** · 🆕
 - [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – CAI – Australia · remote · **78** · 🆕
 - [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Halter – Australia · remote · **76** · 🆕
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Halter – Australia · remote · **76** · 🆕
@@ -91,12 +93,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **78** · 🆕
-
-## Capgemini Technology Services (1)
-
-Haszno Score: **70**/100
-
-- [Senior Forward Deployed Engineer (Sydney, AU)](https://haszno.com/hu/allasok/kulso/452101) – Australia · **70**
 
 ## Chrysos Corporation (1)
 
@@ -256,6 +252,12 @@ Haszno Score: **70**/100
 
 - [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **70**
 
+## Merit Medical Systems, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **78** · 🆕
+
 ## Nash (1)
 
 Haszno Score: **73**/100
@@ -268,11 +270,12 @@ Haszno Score: **77**/100
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77**
 
-## Permhunt (1)
+## Permhunt (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **70**
+- [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Australia · **73** · 🆕
+- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **73**
 
 ## Pont3 Pty Ltd (1)
 

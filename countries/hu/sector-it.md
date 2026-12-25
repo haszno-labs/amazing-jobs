@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-378 open jobs · 219 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+378 open jobs · 219 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Spacetek Technology AG – Hungary · **70** · 🆕
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
@@ -19,8 +19,6 @@
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
 - [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/655423) – WorldQuant – Budapest · **78** · 🆕
 - [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – EY – Budapest · **82** · 🆕
-- [Neptun rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/660501) – Magyar Testnevelesi és Sporttudomanyi Egyetem – Budapest · **78** · 🆕
-- [Senior SAP BW Support Specialist](https://haszno.com/hu/allasok/kulso/660502) – Richter Gedeon Nyrt. – Budapest · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -352,9 +350,9 @@ Haszno Score: **70**/100
 
 ## DEPT® (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **84**
+- [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **86**
 
 ## Deutsche Post Dhl Group (1)
 
@@ -704,10 +702,10 @@ Haszno Score: **72**/100
 
 ## Kong (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/2660) – Hungary · remote · **74**
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/2659) – Hungary · remote · **74**
+- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/2660) – Hungary · remote · **76**
+- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/2659) – Hungary · remote · **76**
 
 ## Kontron Hungary (1)
 
@@ -814,7 +812,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Neptun rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/660501) – Budapest · **78** · 🆕
+- [Neptun rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/660501) – Budapest · **78**
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
@@ -1099,7 +1097,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Senior SAP BW Support Specialist](https://haszno.com/hu/allasok/kulso/660502) – Budapest · **85** · 🆕
+- [Senior SAP BW Support Specialist](https://haszno.com/hu/allasok/kulso/660502) – Budapest · **85**
 
 ## Rosenberger Magyarország Kft. (2)
 

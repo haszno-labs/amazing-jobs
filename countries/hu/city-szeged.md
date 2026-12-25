@@ -17,9 +17,9 @@ Haszno Score: **75**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **78**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
 
 ## Antikvárium.hu Kft. (1)
 
@@ -41,9 +41,9 @@ Haszno Score: **73**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **80**
 
 ## Cib Bank Zrt. (1)
 
@@ -139,9 +139,9 @@ Haszno Score: **78**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **78**
+- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **73**
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
@@ -196,9 +196,9 @@ Haszno Score: **70**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **73**
+- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **70**
 
 ## Securitas (1)
 

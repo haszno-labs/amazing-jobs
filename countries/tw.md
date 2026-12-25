@@ -1,8 +1,25 @@
 # Taiwan – Tajvan
 
-2 open jobs · 2 companies · Haszno Score 76/100
+5 open jobs · 4 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Fiserv – Taiwan · **73** · 🆕
+
+## Fiserv (1)
+
+Haszno Score: **73**/100
+
+- [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Taiwan · **73** · 🆕
+
+## Molex (2)
+
+Haszno Score: **74**/100
+
+- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671702) – Xinyi District, Taipei City, Taiwan · **74**
+- [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671701) – Taipei, Taipei City, Taiwan · **74**
 
 ## Motive (1)
 

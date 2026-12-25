@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-156 open jobs · 103 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+158 open jobs · 104 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **75**
+- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **70**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -104,6 +104,12 @@ Haszno Score: **82**/100
 
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **80**
 - [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **83**
+
+## Budapesti Módszertani Szociális Központ és Intézményei (1)
+
+Haszno Score: **80**/100
+
+- [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **80**
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (2)
 
@@ -268,9 +274,9 @@ Haszno Score: **67**/100
 
 ## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **73**
+- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **68**
 
 ## Haema Plasma Kft. (1)
 
@@ -399,9 +405,9 @@ Haszno Score: **71**/100
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **75**
+- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **70**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -480,9 +486,9 @@ Haszno Score: **78**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **73**
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -532,10 +538,11 @@ Haszno Score: **73**/100
 
 - [Iskolapszichológus](https://haszno.com/hu/allasok/kulso/524116) – Keszthely · **73**
 
-## Richter Gedeon Nyrt. (3)
+## Richter Gedeon Nyrt. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **80**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **80**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **72**
 - [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **75**
@@ -554,10 +561,10 @@ Haszno Score: **78**/100
 
 ## Semmelweis University (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **84**
-- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **82**
+- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **77**
 
 ## Skin + Me (1)
 

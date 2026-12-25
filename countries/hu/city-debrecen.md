@@ -16,9 +16,9 @@
 
 ## ALDI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **80**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **77**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -104,9 +104,9 @@ Haszno Score: **79**/100
 
 ## Debreceni Javítóintézet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **80**
+- [Javítóintézeti rendész](https://haszno.com/hu/allasok/kulso/659291) – Debrecen · **75**
 
 ## Debreceni Nemzetkozi Iskola (1)
 
@@ -181,7 +181,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **85**
+- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **83**
 - [Logisztikai specialista](https://haszno.com/hu/allasok/kulso/442329) – Debrecen · **78**
 - [Tűzvédelmi specialista](https://haszno.com/hu/allasok/kulso/426145) – Debrecen · **78**
 - [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **75**

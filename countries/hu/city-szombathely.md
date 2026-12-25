@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 78/100
+21 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,10 +30,10 @@ Haszno Score: **79**/100
 
 ## Faerch Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **74**
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **78**
+- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **69**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **73**
 
 ## Faerch Hungary Kft. (1)
 

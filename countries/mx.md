@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-126 open jobs · 74 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+120 open jobs · 74 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
@@ -16,7 +17,6 @@
 - [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Veralto – Mexico · **70** · 🆕
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – We Clone You – Mexico · **73** · 🆕
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – We Clone You – Mexico · **73** · 🆕
-- [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Workera AI – Mexico · remote · **76** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -101,7 +101,7 @@ Haszno Score: **68**/100
 
 - [Training Solutions Specialist](https://haszno.com/hu/allasok/kulso/464689) – Mexico · **68**
 
-## Capgemini Technology Services (11)
+## Capgemini Technology Services (4)
 
 Haszno Score: **70**/100
 
@@ -109,13 +109,6 @@ Haszno Score: **70**/100
 - [Stress Engineer DTA - Remote (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456367) – Mexico · **70**
 - [AWS Security Engineer - Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456334) – Mexico · **70**
 - [Senior Full Stack Developer Angular + .Net (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456315) – Mexico · **70**
-- [UIPath Engineer - Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452254) – Mexico · **70**
-- [Front End Architect (Remote in México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452219) – Mexico · **70**
-- [Jira Administrator (Remote in México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452204) – Mexico · **70**
-- [IT Project Manager, Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452197) – Mexico · **70**
-- [Jr Embedded Engineer (AUTOSAR) - Remote (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452143) – Mexico · **70**
-- [UiPath Developer (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452111) – Mexico · **70**
-- [Data Engineer - Databricks (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452094) – Mexico · **70**
 
 ## Caylent (3)
 
@@ -290,11 +283,11 @@ Haszno Score: **77**/100
 
 ## Motive (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **72**
-- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **75**
-- [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **73**
+- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **73**
+- [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **71**
 
 ## Nixtla (1)
 
@@ -456,9 +449,9 @@ Haszno Score: **70**/100
 
 ## Twilio (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **77**
+- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **72**
 
 ## Veralto (1)
 
@@ -466,11 +459,12 @@ Haszno Score: **70**/100
 
 - [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **70** · 🆕
 
-## Virtual Construction Assistants (1)
+## Virtual Construction Assistants (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **70**
+- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **73** · 🆕
+- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **73**
 
 ## Volga Partners (1)
 
@@ -500,7 +494,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Mexico · remote · **76** · 🆕
+- [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Mexico · remote · **76**
 
 ## Zaelab (1)
 

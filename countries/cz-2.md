@@ -1,10 +1,16 @@
 # Czechia – Csehország
 
-7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
+
+Haszno Score: **50**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**
 
 ## Ildrit Bajrami (1)
 
@@ -438,9 +444,9 @@ Haszno Score: **63**/100
 
 ## Invity (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Social Media Lead](https://haszno.com/hu/allasok/kulso/545519) – Praha · **62**
+- [Social Media Lead](https://haszno.com/hu/allasok/kulso/545519) – Praha · **57**
 - [Head of Financial Crime (AML &amp; Fraud)](https://haszno.com/hu/allasok/kulso/543516) – Praha · **71**
 
 ## INZEP CENTRUM, s.r.o. (1)
@@ -1420,6 +1426,12 @@ Haszno Score: **60**/100
 Haszno Score: **62**/100
 
 - [Pomocní pracovníci ve výrobě jinde neuvedení](https://haszno.com/hu/allasok/kulso/560670) – Těrlicko · **62**
+
+## Journi (1)
+
+Haszno Score: **70**/100
+
+- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **70** · 🆕
 
 ## Jozef Sochuĺák Autodoprava (3)
 
@@ -4536,7 +4548,7 @@ Haszno Score: **78**/100
 - [Seřizovač strojů / 1 směna](https://haszno.com/hu/allasok/kulso/543769) – Jihočeský kraj · **79**
 - [Servisní technik /mechanik/ – zahraniční výjezdy](https://haszno.com/hu/allasok/kulso/543768) – Jihočeský kraj · **77**
 - [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/543767) – Jihomoravský kraj · **79**
-- [Specialista podpory dealerské sítě](https://haszno.com/hu/allasok/kulso/543766) – Praha · **81**
+- [Specialista podpory dealerské sítě](https://haszno.com/hu/allasok/kulso/543766) – Praha · **76**
 - [Mistr skladu \| Praha - Kněževes \| 1 směna](https://haszno.com/hu/allasok/kulso/543765) – Středočeský kraj · **77**
 - [Obsluha a programování 5-ti osého CNC frézovacího centra - bez nočních!](https://haszno.com/hu/allasok/kulso/543764) – Středočeský kraj · **79**
 - [Testing engineer](https://haszno.com/hu/allasok/kulso/543763) – Moravskoslezský kraj · **77**
@@ -6191,9 +6203,9 @@ Haszno Score: **57**/100
 
 ## MKLuzkoviny.cz (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **64**
+- [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **59**
 
 ## MKM Family Holding s.r.o. (2)
 
@@ -7887,9 +7899,9 @@ Haszno Score: **67**/100
 
 ## OKTAGON MMA (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/544873) – Praha · **64**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/544873) – Praha · **60**
 
 ## OKULA Nýrsko a.s. (3)
 
@@ -10310,9 +10322,9 @@ Haszno Score: **68**/100
 
 ## Raylyst Solar s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **75**
+- [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **72**
 
 ## RCK s.r.o. (1)
 
@@ -10387,15 +10399,3 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**
-
-## REDAL AKTIV CZ s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558477) – Czechia · **60**
-
-## ReDIam, s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Praktická sestra nebo Všeobecná sestra](https://haszno.com/hu/allasok/kulso/562542) – Havířov · **65**

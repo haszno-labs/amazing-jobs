@@ -1,13 +1,14 @@
 # Ukraine – Ukrajna
 
-25 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+26 open jobs · 19 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Tieto – Lviv, Ukraine · **78** · 🆕
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Nextiva – Ukraine · remote · **84** · 🆕
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Tieto – Kyiv, Kyiv City, Ukraine · **75** · 🆕
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Tieto – Kyiv, Kyiv City, Ukraine · **78** · 🆕
 
 ## Binance (2)
 
@@ -43,9 +44,9 @@ Haszno Score: **72**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
+- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **72**
 
 ## EverAI (2)
 
@@ -117,11 +118,12 @@ Haszno Score: **77**/100
 
 - [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **77**
 
-## Tieto (1)
+## Tieto (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **75** · 🆕
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **78** · 🆕
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **78** · 🆕
 
 ## Valtech (1)
 

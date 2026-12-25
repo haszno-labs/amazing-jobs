@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-11 open jobs · 7 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+10 open jobs · 6 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,12 +18,6 @@ Haszno Score: **71**/100
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **76**
 - [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **61**
 - [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **63**
-
-## Dispensed (1)
-
-Haszno Score: **65**/100
-
-- [Consulting Nurse](https://haszno.com/hu/allasok/kulso/452098) – New Zealand · **65**
 
 ## Everlab (1)
 

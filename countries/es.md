@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-185 open jobs · 79 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+185 open jobs · 79 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Sierra – Spain · remote · **80** · 🆕
 - [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Zone &amp;\#038; Co – Spain · remote · **78** · 🆕
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
@@ -13,7 +16,6 @@
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
 - [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Grupo NS – Spain · **73** · 🆕
 - [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Veeam Software – Spain · remote · **80** · 🆕
-- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -54,9 +56,9 @@ Haszno Score: **73**/100
 
 ## Akamai Technologies (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Spain · **77**
+- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Spain · **72**
 
 ## Alan (2)
 
@@ -73,9 +75,9 @@ Haszno Score: **70**/100
 
 ## Baufest (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **70**
+- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **75**
 
 ## Bjak (1)
 
@@ -87,7 +89,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
+- [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **78**
 
 ## Client Server (2)
 
@@ -116,9 +118,9 @@ Haszno Score: **69**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **75**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **77**
 
 ## Docplanner (3)
 
@@ -140,19 +142,11 @@ Haszno Score: **70**/100
 
 - [Conductor autónomo en Valladolid](https://haszno.com/hu/allasok/kulso/460667) – Spain · **70**
 
-## ENGIE (2)
+## EverAI (1)
 
-Haszno Score: **68**/100
-
-- [Coordinador/a de Canales Comerciales - Remoto ( Residencia Barcelona) (Barcelona](https://haszno.com/hu/allasok/kulso/452287) – Spain · **68**
-- [Coordinador/a de Canales Comerciales - Remoto ( Residencia Madrid) (Madrid, ES,](https://haszno.com/hu/allasok/kulso/452266) – Spain · **68**
-
-## EverAI (2)
-
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/455580) – Spain · remote · **75**
-- [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/452206) – Spain · **70**
 
 ## Experience IT (1)
 
@@ -522,6 +516,14 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Salesforce Operations Senior Manager](https://haszno.com/hu/allasok/kulso/476551) – Spain · remote · **72**
+
+## Sweetcarolinatravels (3)
+
+Haszno Score: **75**/100
+
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Spain · **75** · 🆕
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **75** · 🆕
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **75** · 🆕
 
 ## TECDATA ENGINEERING (3)
 

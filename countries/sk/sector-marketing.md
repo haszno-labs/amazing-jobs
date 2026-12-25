@@ -1,13 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-837 open jobs · 498 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+838 open jobs · 499 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – CloudTalk – Bratislava · remote · **77** · 🆕
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – ESET, spol. s r.o. – Bratislava · **76** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Welo Global – Slovakia · **75** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -469,7 +468,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **77** · 🆕
+- [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – Bratislava · remote · **77**
 
 ## COFIDIS SA, pobočka zahraničnej banky (1)
 
@@ -772,7 +771,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **65**/100
 
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76** · 🆕
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76**
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – Bratislava · **64**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/567135) – Bratislava · **62**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **62**
@@ -1330,10 +1329,10 @@ Haszno Score: **64**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Pracovník prevádzky a príprava online objednávok (eFood) na skrátený úväzok (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545606) – Bratislava · **71**
-- [Pracovník prevádzky a príprava online objednávok (eFood) (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545227) – Bratislava · **71**
+- [Pracovník prevádzky a príprava online objednávok (eFood) na skrátený úväzok (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545606) – Bratislava · **66**
+- [Pracovník prevádzky a príprava online objednávok (eFood) (m/ž) - Rača](https://haszno.com/hu/allasok/kulso/545227) – Bratislava · **66**
 
 ## KELLYS BICYCLES s.r.o. (1)
 
@@ -2356,9 +2355,9 @@ Haszno Score: **77**/100
 
 ## Quest Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **70**
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **68**
 
 ## R &amp; D MOLD MACHINING, s.r.o. (1)
 
@@ -3201,6 +3200,12 @@ Haszno Score: **79**/100
 Haszno Score: **79**/100
 
 - [Hľadáme kozmetičku/ka na prístrojové ošetrenia – klientky zabezpečíme!](https://haszno.com/hu/allasok/kulso/576462) – NUTRIADAPT - Banská Bystrica, K2 CENTRUM, Námestie Slobody, Banská Bystrica · **79**
+
+## Welo Global (1)
+
+Haszno Score: **75**/100
+
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Slovakia · **75** · 🆕
 
 ## WHC Slovakia s.r.o. (4)
 

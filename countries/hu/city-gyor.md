@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-65 open jobs · 48 companies · Haszno Score 78/100
+66 open jobs · 48 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,12 +131,13 @@ Haszno Score: **85**/100
 
 - [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **85**
 
-## Győri Tankerületi Központ (2)
+## Győri Tankerületi Központ (3)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **70**
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
@@ -148,9 +149,9 @@ Haszno Score: **81**/100
 
 ## Hilti Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **71**
+- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **66**
 
 ## Hire-One Kft (1)
 
@@ -244,9 +245,9 @@ Haszno Score: **76**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **73**
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
 
 ## Otp Ingatlanpont Kft. (1)
 

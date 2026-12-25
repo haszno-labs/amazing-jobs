@@ -12,9 +12,9 @@
 
 ## AmRest Holdings SE (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **74**
+- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **69**
 
 ## Bakonykarszt Zrt. (1)
 
@@ -91,9 +91,9 @@ Haszno Score: **78**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **66**
 
 ## Lidl (1)
 

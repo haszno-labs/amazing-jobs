@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 89 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+199 open jobs · 89 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,9 +48,9 @@ Haszno Score: **72**/100
 
 ## AmRest Holdings SE (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **74**
+- [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **69**
 
 ## Arrabona Burger Kft. (1)
 
@@ -179,11 +179,11 @@ Haszno Score: **76**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Budapest · **76**
-- [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **74**
-- [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **74**
+- [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **69**
+- [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **69**
 - [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **61**
 
 ## Fresh Corner Restaurants Kft. (3)
@@ -276,9 +276,9 @@ Haszno Score: **76**/100
 
 ## ISS International Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **86**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **81**
 
 ## Jetwing Hungary Kft. (1)
 
@@ -288,10 +288,10 @@ Haszno Score: **78**/100
 
 ## JLL (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **82**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **78**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **80**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **76**
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
@@ -301,10 +301,10 @@ Haszno Score: **83**/100
 
 ## KESZTHELYI KÓRHÁZ (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
-- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **88**
+- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **83**
 
 ## Kfc (26)
 
@@ -388,10 +388,10 @@ Haszno Score: **69**/100
 
 ## Mákvirág Étterem (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **74**
-- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **72**
+- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **69**
+- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **67**
 
 ## Marriott International (1)
 
@@ -422,9 +422,9 @@ Haszno Score: **80**/100
 
 ## MEININGER Hotels (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **75**
+- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **70**
 
 ## Menton Jobs Kft. (1)
 
@@ -648,9 +648,9 @@ Haszno Score: **74**/100
 
 ## UNIONE Sárvár Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – Sárvár · **81**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – Sárvár · **76**
 
 ## Vakok Allami Intezete (1)
 

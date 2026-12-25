@@ -1,17 +1,16 @@
 # Marketing · Hungary – Magyarország
 
-191 open jobs · 119 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+191 open jobs · 119 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Hungary · **75** · 🆕
 - [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Chicago House Athletic Club – Budapest · **73** · 🆕
 - [Diákmunka - Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/669271) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Lipoti Sutoipari Kft. – Tatabánya · **78** · 🆕
-- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Richter Gedeon Nyrt. – Budapest · **85** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -155,23 +154,23 @@ Haszno Score: **70**/100
 
 ## DEPT® (15)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **78**
-- [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **84**
-- [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **86**
-- [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **95**
-- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602996) – Budapest · **84**
-- [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **86**
-- [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/602989) – Budapest · **90**
-- [PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/602988) – Budapest · **84**
-- [Paid Social Lead](https://haszno.com/hu/allasok/kulso/602987) – Budapest, Skopje · **89**
-- [Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602986) – Budapest · **84**
-- [Paid Social Advertising Trainee](https://haszno.com/hu/allasok/kulso/602985) – Budapest · **93**
-- [Mid/Senior Motion Designer](https://haszno.com/hu/allasok/kulso/602982) – Budapest · **86**
-- [CRM Consultant](https://haszno.com/hu/allasok/kulso/602978) – Budapest · **86**
-- [Paid Social Lead](https://haszno.com/hu/allasok/kulso/539279) – Hungary · **63**
-- [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/539278) – Hungary · **67**
+- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **80**
+- [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**
+- [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **88**
+- [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **97**
+- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602996) – Budapest · **86**
+- [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **88**
+- [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/602989) – Budapest · **92**
+- [PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/602988) – Budapest · **86**
+- [Paid Social Lead](https://haszno.com/hu/allasok/kulso/602987) – Budapest, Skopje · **91**
+- [Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602986) – Budapest · **86**
+- [Paid Social Advertising Trainee](https://haszno.com/hu/allasok/kulso/602985) – Budapest · **95**
+- [Mid/Senior Motion Designer](https://haszno.com/hu/allasok/kulso/602982) – Budapest · **88**
+- [CRM Consultant](https://haszno.com/hu/allasok/kulso/602978) – Budapest · **88**
+- [Paid Social Lead](https://haszno.com/hu/allasok/kulso/539279) – Hungary · **65**
+- [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/539278) – Hungary · **69**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (1)
 
@@ -559,9 +558,9 @@ Haszno Score: **85**/100
 
 ## PENNY (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – Alsónémedi · **70**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – Alsónémedi · **72**
 
 ## PENNY Hungary (1)
 
@@ -619,7 +618,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **85**/100
 
-- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **85** · 🆕
+- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **85**
 
 ## Roche (2)
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,494 open jobs · 2,081 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,493 open jobs · 2,081 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2890,9 +2890,9 @@ Haszno Score: **79**/100
 
 ## Sala kommun (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **74**
+- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **69**
 
 ## Šalátovo Hormi s. r. o. (1)
 
