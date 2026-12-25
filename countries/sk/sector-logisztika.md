@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-136 open jobs · 99 companies · Haszno Score 75/100
+137 open jobs · 99 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -409,11 +409,12 @@ Haszno Score: **73**/100
 
 - [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
 
-## O'Reilly Auto Parts (1)
+## O'Reilly Auto Parts (2)
 
-Haszno Score: **62**/100
+Haszno Score: **72**/100
 
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **62**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **78**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
 
 ## ORION TRANS EUROPE s.r.o. (1)
 

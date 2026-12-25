@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,030 open jobs · 2,001 companies · Haszno Score 73/100 · 🆕 437 new in 24 h
+4,030 open jobs · 2,001 companies · Haszno Score 73/100 · 🆕 422 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,7 +166,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [(US) Learning Designer](https://haszno.com/hu/allasok/kulso/661507) – United States · remote · **78** · 🆕
+- [(US) Learning Designer](https://haszno.com/hu/allasok/kulso/661507) – United States · remote · **78**
 - [Database Analyst, Data Operations (SQL Server)](https://haszno.com/hu/allasok/kulso/631296) – United States · **77**
 - [Event Manager (US)](https://haszno.com/hu/allasok/kulso/622503) – United States · **77**
 - [VP, Technical Services &amp; Implementation Innovation](https://haszno.com/hu/allasok/kulso/602925) – United States · **77**
@@ -3887,7 +3887,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [PR Manager](https://haszno.com/hu/allasok/kulso/661508) – United States · remote · **71** · 🆕
+- [PR Manager](https://haszno.com/hu/allasok/kulso/661508) – United States · remote · **71**
 
 ## Walmart - Internal (19)
 

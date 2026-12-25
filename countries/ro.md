@@ -75,7 +75,7 @@ Haszno Score: **81**/100
 - [Reprezentant vanzari industria Pharma](https://haszno.com/hu/allasok/kulso/617289) – Cluj-Napoca · **77**
 - [Customer Support Service Assistant - Dutch](https://haszno.com/hu/allasok/kulso/616239) – București · **79**
 - [Data entry specialist](https://haszno.com/hu/allasok/kulso/613981) – București · **77**
-- [Operator alocare plăți](https://haszno.com/hu/allasok/kulso/613974) – București · **80**
+- [Operator alocare plăți](https://haszno.com/hu/allasok/kulso/613974) – București · **77**
 - [Tehnician electromecanic](https://haszno.com/hu/allasok/kulso/613912) – Brașov · **80**
 - [Accounts Payable Senior Clerk](https://haszno.com/hu/allasok/kulso/612551) – București · **82**
 - [Contabil Junior](https://haszno.com/hu/allasok/kulso/612541) – Bistrița (Bistrița-Năsăud) · **82**
@@ -1606,10 +1606,10 @@ Haszno Score: **69**/100
 
 ## Farmaciile Catena (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Farmacist – București, Ilfov](https://haszno.com/hu/allasok/kulso/621833) – București · **69**
-- [Farmacist Diriginte – Arad](https://haszno.com/hu/allasok/kulso/613922) – Arad · **72**
+- [Farmacist Diriginte – Arad](https://haszno.com/hu/allasok/kulso/613922) – Arad · **69**
 
 ## Farmexim online (1)
 
@@ -2786,9 +2786,9 @@ Haszno Score: **70**/100
 
 ## MONZA-ARES S.R.L. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Asistent Medical Generalist – Unitatea de Transfuzie Sanguina (UTS)](https://haszno.com/hu/allasok/kulso/613921) – București · **70**
+- [Asistent Medical Generalist – Unitatea de Transfuzie Sanguina (UTS)](https://haszno.com/hu/allasok/kulso/613921) – București · **67**
 - [Asistent Medical Generalist - sectii spital](https://haszno.com/hu/allasok/kulso/612448) – București · **72**
 
 ## MR. D.I.Y. ROMANIA S.R.L. (2)
@@ -4082,9 +4082,9 @@ Haszno Score: **67**/100
 
 ## TIRIAC AUTO SRL (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Achizitor Auto Rulate](https://haszno.com/hu/allasok/kulso/613923) – București · **78**
+- [Achizitor Auto Rulate](https://haszno.com/hu/allasok/kulso/613923) – București · **75**
 - [Consilier Vanzari Auto Noi - Locația Brașov](https://haszno.com/hu/allasok/kulso/547854) – Brașov · **76**
 
 ## TODAY WORKFORCE S.R.L. (6)

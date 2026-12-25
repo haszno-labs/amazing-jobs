@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-474 open jobs · 279 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+474 open jobs · 279 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -203,9 +203,9 @@ Haszno Score: **65**/100
 
 ## Bosch (2)
 
-Haszno Score: **95**/100
+Haszno Score: **94**/100
 
-- [Rexroth - Sales Hunter / Értékesítő mérnök](https://haszno.com/hu/allasok/kulso/599178) – Budapest · **95**
+- [Rexroth - Sales Hunter / Értékesítő mérnök](https://haszno.com/hu/allasok/kulso/599178) – Budapest · **92**
 - [Sales Operations &amp; Data Management Specialist](https://haszno.com/hu/allasok/kulso/599162) – Budapest · **95**
 
 ## Bosch Group (1)
@@ -578,9 +578,9 @@ Haszno Score: **67**/100
 
 ## Femi Drotker Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kereskedelmi ügyintéző - Vevőkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/515982) – Dunaújváros · **73**
+- [Kereskedelmi ügyintéző - Vevőkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/515982) – Dunaújváros · **71**
 
 ## Finance Sales Hungary Kft. (2)
 
@@ -849,9 +849,9 @@ Haszno Score: **81**/100
 
 ## Jobcapital Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sales engineer](https://haszno.com/hu/allasok/kulso/507768) – Hungary · **68**
+- [Sales engineer](https://haszno.com/hu/allasok/kulso/507768) – Hungary · **66**
 
 ## Johnson Controls (3)
 
@@ -1287,11 +1287,11 @@ Haszno Score: **69**/100
 
 ## Penny Market Kft. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [ELADÓ-PÉNZTÁROS (GÖD)](https://haszno.com/hu/allasok/kulso/546248) – Göd · **80**
 - [ELADÓ-PÉNZTÁROS (ALBERTIRSA)](https://haszno.com/hu/allasok/kulso/546247) – Albertirsa · **80**
-- [ÜZLETVEZETŐ (BALASSAGYARMAT)](https://haszno.com/hu/allasok/kulso/507770) – Balassagyarmat · **80**
+- [ÜZLETVEZETŐ (BALASSAGYARMAT)](https://haszno.com/hu/allasok/kulso/507770) – Balassagyarmat · **78**
 - [ELADÓ-PÉNZTÁROS (PÁSZTÓ)](https://haszno.com/hu/allasok/kulso/442386) – Paszto · **78**
 
 ## Pepco Hungary Kft. (24)
@@ -1349,9 +1349,9 @@ Haszno Score: **75**/100
 
 ## Pos Partner Payment Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Telesales értékesítő](https://haszno.com/hu/allasok/kulso/507769) – Budapest · **73**
+- [Telesales értékesítő](https://haszno.com/hu/allasok/kulso/507769) – Budapest · **71**
 
 ## Power Cool Kft. (1)
 
@@ -1417,11 +1417,11 @@ Haszno Score: **70**/100
 
 ## Profession Services (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Patikalátogató területi képviselő (Pest Vármegye)](https://haszno.com/hu/allasok/kulso/619649) – Pest · **77**
 - [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **72**
-- [Műszaki értékesítő (Műanyagipar)](https://haszno.com/hu/allasok/kulso/507767) – Hungary · **72**
+- [Műszaki értékesítő (Műanyagipar)](https://haszno.com/hu/allasok/kulso/507767) – Hungary · **70**
 
 ## Puppetworks Budapest Produkcios Kft. (1)
 
@@ -1478,9 +1478,9 @@ Haszno Score: **78**/100
 
 ## Reed Magyarország Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Műszaki Értékesítő – Kelet-Magyarország (Sales Engineer)](https://haszno.com/hu/allasok/kulso/164090) – Hungary · **65**
+- [Műszaki Értékesítő – Kelet-Magyarország (Sales Engineer)](https://haszno.com/hu/allasok/kulso/164090) – Hungary · **61**
 
 ## regio játék (1)
 

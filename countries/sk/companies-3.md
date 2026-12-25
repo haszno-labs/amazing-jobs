@@ -2923,11 +2923,12 @@ Haszno Score: **71**/100
 - [Pracovník / pracovníčka SBS - Dunajská Streda](https://haszno.com/hu/allasok/kulso/594514) – Galantská cesta, Dunajská Streda · **69**
 - [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
 
-## O'Reilly Auto Parts (1)
+## O'Reilly Auto Parts (2)
 
-Haszno Score: **62**/100
+Haszno Score: **72**/100
 
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **62**
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **78**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
 
 ## O2 Financial Services s.r.o. (1)
 
@@ -4983,11 +4984,11 @@ Haszno Score: **79**/100
 
 ## Pro Diagnostic Group, a.s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Finančný/á kontrolór/ka](https://haszno.com/hu/allasok/kulso/585394) – Mlynské nivy, Bratislava · **77**
 - [Asistent/ka tímu prevádzkového oddelenia](https://haszno.com/hu/allasok/kulso/553746) – Mlynské nivy, Bratislava · **80**
-- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **69**
+- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **64**
 
 ## Pro Futuro Consulting (1)
 
@@ -5817,10 +5818,11 @@ Haszno Score: **66**/100
 
 - [odborný pracovník/odborná pracovníčka na oddelení podpory zdravia a výchovy k zdraviu](https://haszno.com/hu/allasok/kulso/582213) – Regionálny úrad verejného zdravotníctva so sídlom v Rožňave, Špitálska, Rožňava · **66**
 
-## Regus (2)
+## Regus (3)
 
 Haszno Score: **72**/100
 
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **72**
 - [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **72**
 - [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **72**
 

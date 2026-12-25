@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-221 open jobs · 152 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+221 open jobs · 152 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Vat Vakuumventile AG – Hungary · **75** · 🆕
@@ -12,8 +12,6 @@
 - [TESZTAUTOMATIZÁLÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/669252) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
 - [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Mav Palyamukodtetesi Zrt. – Budapest · **85** · 🆕
 - [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Continental Dohanyipari Zrt. – Miskolc · **83** · 🆕
-- [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Nof Nonprofit Kft. – Budapest · **83** · 🆕
-- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Grafton – Recruitment · **77** · 🆕
 
 ## Accelleron (1)
 
@@ -113,7 +111,7 @@ Haszno Score: **89**/100
 - [Fejlesztőmérnök gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599188) – Miskolc · **90**
 - [Mechanical Designer at Power Electronics Engineering](https://haszno.com/hu/allasok/kulso/599182) – Budapest · **90**
 - [eAxle Validation Engineer](https://haszno.com/hu/allasok/kulso/599180) – Budapest · **90**
-- [MES Application Engineer (Manufacturing &amp; Traceability Systems)](https://haszno.com/hu/allasok/kulso/599176) – Budapest · **95**
+- [MES Application Engineer (Manufacturing &amp; Traceability Systems)](https://haszno.com/hu/allasok/kulso/599176) – Budapest · **92**
 
 ## Bosch Group (1)
 
@@ -324,7 +322,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Recruitment · **77** · 🆕
+- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Recruitment · **77**
 
 ## Green Support Kft. (1)
 
@@ -596,7 +594,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Budapest · **83** · 🆕
+- [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Budapest · **83**
 
 ## Orszagos Nepegeszsegugyi Intézet (1)
 

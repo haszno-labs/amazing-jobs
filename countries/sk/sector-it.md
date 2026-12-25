@@ -229,10 +229,10 @@ Haszno Score: **73**/100
 
 ## capco (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **76**
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **74**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **71**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **69**
 
 ## Caterpillar Slovakia, s. r. o. (6)
 
@@ -267,9 +267,9 @@ Haszno Score: **69**/100
 
 ## Cisco (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **80**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **75**
 
 ## Clarios (3)
 
@@ -450,9 +450,9 @@ Haszno Score: **75**/100
 
 ## Energotel,a.s. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **81**
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **78**
 - [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **82**
 

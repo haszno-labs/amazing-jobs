@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,966 open jobs · 2,440 companies · Haszno Score 76/100 · 🆕 102 new in 24 h
+10,966 open jobs · 2,440 companies · Haszno Score 76/100 · 🆕 99 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -744,7 +744,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **81**/100
 
-- [Vi söker glada industrimedarbetare i Falkenberg](https://haszno.com/hu/allasok/kulso/656008) – Falkenberg · **84** · 🆕
+- [Vi söker glada industrimedarbetare i Falkenberg](https://haszno.com/hu/allasok/kulso/656008) – Falkenberg · **84**
 - [Noggrann och händig maskinoperatör!](https://haszno.com/hu/allasok/kulso/654833) – Laholm · **82**
 - [Elektriker med inriktning mot industri](https://haszno.com/hu/allasok/kulso/654832) – Halmstad · **82**
 - [Vi söker medarbetare inom plock och pack till Diab i Laholm](https://haszno.com/hu/allasok/kulso/610808) – Laholm · **82**
@@ -1287,8 +1287,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656007) – Örebro · **78** · 🆕
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656006) – Stockholm · **78** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656007) – Örebro · **78**
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656006) – Stockholm · **78**
 
 ## Processbemanning Svenska AB (5)
 
@@ -2770,8 +2770,8 @@ Haszno Score: **72**/100
 - [Ekonomikonsult till Ekonomistöd, Sundsvall/Härnösand](https://haszno.com/hu/allasok/kulso/577860) – Sundsvall · **69**
 - [Ekonomikonsult till Ekonomistöd, Sundsvall/Härnösand](https://haszno.com/hu/allasok/kulso/577850) – Härnösand · **69**
 - [BI-utvecklare inom datalager och SSAS Tabular till Sussa](https://haszno.com/hu/allasok/kulso/574246) – Sundsvall · **69**
-- [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543164) – Härnösand · **69**
-- [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543125) – Sundsvall · **69**
+- [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543164) – Härnösand · **67**
+- [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543125) – Sundsvall · **67**
 - [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543115) – Örnsköldsvik · **69**
 - [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543110) – Sollefteå · **69**
 - [Sjuksköterska till Dagsjukvård Operation, Sundsvall](https://haszno.com/hu/allasok/kulso/542245) – Sundsvall · **69**
@@ -3040,9 +3040,9 @@ Haszno Score: **69**/100
 
 ## Riksteatern Stockholms län (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Riksteatern Stockholms län söker verksamhetsledare/teaterkonsulent](https://haszno.com/hu/allasok/kulso/543120) – Stockholm · **64**
+- [Riksteatern Stockholms län söker verksamhetsledare/teaterkonsulent](https://haszno.com/hu/allasok/kulso/543120) – Stockholm · **62**
 
 ## Rimab Facility Service AB (1)
 
@@ -3076,7 +3076,7 @@ Haszno Score: **80**/100
 - [Affärsinriktad teknisk specialist inom rostskyddsmålning](https://haszno.com/hu/allasok/kulso/584349) – Stockholm · **82**
 - [Gruppchef till Battericell](https://haszno.com/hu/allasok/kulso/575686) – Stockholm · **77**
 - [Chef till Battericell och avancerade material](https://haszno.com/hu/allasok/kulso/574088) – Stockholm · **77**
-- [Senior Researcher in Solid State Batteries](https://haszno.com/hu/allasok/kulso/543160) – Stockholm · **77**
+- [Senior Researcher in Solid State Batteries](https://haszno.com/hu/allasok/kulso/543160) – Stockholm · **75**
 - [Senior Business Developer Fiber-based Material development](https://haszno.com/hu/allasok/kulso/543003) – Stockholm · **79**
 - [Senior forskare inom framtida stridsflyg](https://haszno.com/hu/allasok/kulso/542757) – Stockholm · **77**
 - [Researcher in Sustainable Shipping](https://haszno.com/hu/allasok/kulso/541538) – Göteborg · **77**
@@ -3427,9 +3427,9 @@ Haszno Score: **77**/100
 
 ## Safemind (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/579980) – Stockholm, Stockholm County, Sweden · **67**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/579980) – Stockholm, Stockholm County, Sweden · **62**
 
 ## Saferoad Traffic AB (1)
 
@@ -4097,10 +4097,10 @@ Haszno Score: **70**/100
 
 ## Simrishamns kommun (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Stödpedagog](https://haszno.com/hu/allasok/kulso/543163) – Simrishamn · **69**
-- [Stödassistent](https://haszno.com/hu/allasok/kulso/543162) – Simrishamn · **69**
+- [Stödpedagog](https://haszno.com/hu/allasok/kulso/543163) – Simrishamn · **67**
+- [Stödassistent](https://haszno.com/hu/allasok/kulso/543162) – Simrishamn · **67**
 - [Enhetschef till LSS-verksamhet inom Funktionsstöd](https://haszno.com/hu/allasok/kulso/542814) – Simrishamn · **69**
 - [Sommarjobba inom vård och omsorg eller funktionsstöd](https://haszno.com/hu/allasok/kulso/542795) – Simrishamn · **69**
 - [Undersköterska med kvalitetsuppdrag - Skönadal](https://haszno.com/hu/allasok/kulso/542218) – Simrishamn · **69**

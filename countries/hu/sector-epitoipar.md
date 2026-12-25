@@ -147,13 +147,13 @@ Haszno Score: **78**/100
 
 ## Beck And Partners Kft. (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85** · 🆕
 - [Ingatlanértékesítő (Hibrid)](https://haszno.com/hu/allasok/kulso/629727) – Hungary · **77**
 - [ÉPÜLETGÉPÉSZETI PROJEKTVEZETŐ](https://haszno.com/hu/allasok/kulso/589041) – Hungary · **77**
-- [Ingatlangazdálkodási projektmenedzser](https://haszno.com/hu/allasok/kulso/507609) – Hungary · **72**
-- [Faipari kalkulátor](https://haszno.com/hu/allasok/kulso/507608) – Hungary · **72**
+- [Ingatlangazdálkodási projektmenedzser](https://haszno.com/hu/allasok/kulso/507609) – Hungary · **70**
+- [Faipari kalkulátor](https://haszno.com/hu/allasok/kulso/507608) – Hungary · **70**
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/491023) – Paks · **78**
 - [Építőmérnök](https://haszno.com/hu/allasok/kulso/491022) – Paks · **78**
 

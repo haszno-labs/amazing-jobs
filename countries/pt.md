@@ -1,16 +1,16 @@
 # Portugal – Portugália
 
-58 open jobs · 42 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+59 open jobs · 43 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Bain &amp; Company – Lisbon, Portugal · **76** · 🆕
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – TAP Air Portugal – Portugalia · **64** · 🆕
 - [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Adentis Portugal – Lisbon, Portugal · remote · **75** · 🆕
 - [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Guesty – Portugal · **73** · 🆕
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Flosum – Portugal · **77** · 🆕
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Gopuff – Portugal · remote · **74** · 🆕
 
 ## Accenture (1)
 
@@ -35,6 +35,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Sr Clinical Research Associate (Portugal)](https://haszno.com/hu/allasok/kulso/422674) – Portugal · remote · **76**
+
+## Bain &amp; Company (1)
+
+Haszno Score: **76**/100
+
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76** · 🆕
 
 ## BIG SALES (1)
 
@@ -166,7 +172,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74** · 🆕
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74**
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **73**
 
 ## Guesty (1)

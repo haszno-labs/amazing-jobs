@@ -3291,9 +3291,9 @@ Haszno Score: **69**/100
 
 ## Bloomreach (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **72**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **67**
 
 ## BMZ a.s. (1)
 
@@ -3846,10 +3846,10 @@ Haszno Score: **78**/100
 
 ## capco (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **76**
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **74**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **71**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **69**
 
 ## CAPEXUS SK s.r.o. (2)
 
@@ -4436,10 +4436,10 @@ Haszno Score: **69**/100
 
 ## Cisco (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **80**
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **80**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **75**
 
 ## City Dental Clinic s.r.o. (2)
 
@@ -7228,9 +7228,9 @@ Haszno Score: **81**/100
 
 ## Energotel,a.s. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **81**
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **78**
 - [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **82**
 - [NOC/SOC Team Leader / Vedúci/a tímu dohľadového centra (m/ž)](https://haszno.com/hu/allasok/kulso/565548) – Miletičova 7, Bratislava · **82**

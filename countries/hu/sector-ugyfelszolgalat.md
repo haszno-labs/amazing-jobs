@@ -1,18 +1,15 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – OTP Bank – Tapolca · **85** · 🆕
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – VELUX – Budapest · **80** · 🆕
 - [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Rekord Nyilaszaro Centrum Kft. – Százhalombatta · **78** · 🆕
-- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Erd és Tersege Vizikozmu Kft. – Érd · **78** · 🆕
-- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Gws Szolgáltató Iskolaszövetkezet – Tiszaug · **83** · 🆕
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Gws Szolgáltató Iskolaszövetkezet – Debrecen · **83** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -214,7 +211,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Érd · **78** · 🆕
+- [Ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/669332) – Érd · **78**
 
 ## Everbridge (2)
 
@@ -299,8 +296,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83** · 🆕
-- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Tiszaug · **83** · 🆕
+- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83**
+- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Tiszaug · **83**
 
 ## H Derma Kft. (1)
 

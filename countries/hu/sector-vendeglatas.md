@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 89 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+200 open jobs · 89 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,9 +79,9 @@ Haszno Score: **78**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **88**
+- [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **83**
 
 ## Butter Layers Kft. (1)
 
@@ -556,10 +556,11 @@ Haszno Score: **76**/100
 
 - [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **76**
 
-## Prodiák Iskolaszövetkezet (1)
+## Prodiák Iskolaszövetkezet (2)
 
-Haszno Score: **73**/100
+Haszno Score: **83**/100
 
+- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **92**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **73**
 
 ## PULLMAN (1)

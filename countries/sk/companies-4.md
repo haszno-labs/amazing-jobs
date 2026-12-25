@@ -4331,10 +4331,12 @@ Haszno Score: **71**/100
 - [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **74**
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/548769) – Krasovského 3986/15, Petržalka, Bratislava · **72**
 
-## UNIQA CZ (1)
+## UNIQA CZ (3)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
+- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **76**
+- [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **72**
 - [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
 
 ## UNIQA Group Services (18)
@@ -4804,10 +4806,10 @@ Haszno Score: **72**/100
 
 ## Vertiv (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **74**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **74**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **69**
 
 ## Vertiv Slovakia, a. s. (33)
 

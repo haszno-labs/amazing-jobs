@@ -7,7 +7,7 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dalil Information Technology \| UAE – Dubai, United Arab Emirates · **71** · 🆕
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Bain &amp; Company – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71** · 🆕
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Bain &amp; Company – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – BlackStone eIT – United Arab Emirates · **75** · 🆕
 
 ## 115 Ventures (2)
@@ -31,9 +31,9 @@ Haszno Score: **73**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71** · 🆕
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
 
 ## Binance (2)
 

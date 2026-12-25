@@ -105,9 +105,9 @@ Haszno Score: **82**/100
 
 ## Fivetran (1)
 
-Haszno Score: **93**/100
+Haszno Score: **91**/100
 
-- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **93**
+- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
 
 ## Grafana Labs (5)
 

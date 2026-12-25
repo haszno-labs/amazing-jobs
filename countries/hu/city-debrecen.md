@@ -1,17 +1,16 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Trenkwalder – Debrecen · **77** · 🆕
 - [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Auchan Mh Magyarország Kft. – Debrecen · **83** · 🆕
 - [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Melon Hr Technology Kft. – Debrecen · **88** · 🆕
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Gws Szolgáltató Iskolaszövetkezet – Debrecen · **83** · 🆕
 
 ## ALDI (1)
 
@@ -228,7 +227,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83** · 🆕
+- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83**
 
 ## Haema Plasma Kft. (1)
 

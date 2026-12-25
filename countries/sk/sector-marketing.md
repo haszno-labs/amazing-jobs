@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-840 open jobs · 499 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+841 open jobs · 499 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2387,10 +2387,11 @@ Haszno Score: **79**/100
 
 - [Špecialista/ -tka technickej prípravy výroby](https://haszno.com/hu/allasok/kulso/588272) – Veľký Slavkov · **79**
 
-## Regus (2)
+## Regus (3)
 
 Haszno Score: **72**/100
 
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **72**
 - [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **72**
 - [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **72**
 

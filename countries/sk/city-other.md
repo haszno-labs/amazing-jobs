@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,662 open jobs
+1,663 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3353,6 +3353,10 @@
 ## Zábřeh (1)
 
 - [Zámečník – Zábřeh na Moravě \| 260 Kč/hod. netto \| ranní směny](https://haszno.com/hu/allasok/kulso/549718) – P&amp;P Construction s.r.o. – Zábřeh na Moravě, Zábřeh · **80**
+
+## Záhor (1)
+
+- [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – O'Reilly Auto Parts – Záhor · **78**
 
 ## Záhorská Bystrica (2)
 

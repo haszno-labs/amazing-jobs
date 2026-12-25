@@ -834,10 +834,10 @@ Haszno Score: **71**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **82**
-- [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **90**
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **77**
+- [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **85**
 
 ## Mav Szolgáltató Központ Zrt. (5)
 

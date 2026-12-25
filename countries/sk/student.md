@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-354 open jobs · 217 companies · Haszno Score 71/100
+355 open jobs · 218 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -620,6 +620,12 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/633645) – Detva · **78**
+
+## JYSK s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **76**
 
 ## Kaufland Slovenská republika v.o.s. (5)
 

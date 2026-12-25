@@ -62,10 +62,10 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **85**
-- [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **80**
+- [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **78**
 - [Diákmunka - Supply Chain Intern](https://haszno.com/hu/allasok/kulso/507691) – Szigetszentmiklós · **80**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)

@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,495 open jobs · 2,081 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+4,498 open jobs · 2,083 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **61** · 🆕
 - [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕
 - [Si technický typ? Poď pracovať ako Zoraďovač/ka do závodu v Leviciach!](https://haszno.com/hu/allasok/kulso/673027) – INDEX NOSLUŠ s.r.o. – Levice - priemyselný park, Levice · **82** · 🆕
 - [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – BENU / PHOENIX – Poprad · **76** · 🆕
@@ -5474,6 +5475,12 @@ Haszno Score: **69**/100
 
 - [Predavač/ka v oddelení záhrady a ZOO, Bratislava, Ružinov](https://haszno.com/hu/allasok/kulso/587799) – Galvaniho 15823/9, Ružinov · **69**
 
+## HORNBACH BAUMARKT CS (1)
+
+Haszno Score: **61**/100
+
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **61** · 🆕
+
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
 
 Haszno Score: **77**/100
@@ -8351,9 +8358,3 @@ Haszno Score: **63**/100
 Haszno Score: **65**/100
 
 - [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
-
-## Mesto Trenčianske Teplice (1)
-
-Haszno Score: **62**/100
-
-- [Hlavný/á kuchár/ka v školskej jedálni pri materskej škole - zastupovanie počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/592666) – Trenčianske Teplice · **62**

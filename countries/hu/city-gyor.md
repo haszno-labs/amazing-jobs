@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-66 open jobs · 48 companies · Haszno Score 78/100
+67 open jobs · 49 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -124,6 +124,12 @@ Haszno Score: **76**/100
 - [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **76**
 - [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
 - [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
+
+## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
+
+Haszno Score: **75**/100
+
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **75**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 

@@ -142,9 +142,9 @@ Haszno Score: **73**/100
 
 ## Bosch (5)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
-- [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **90**
+- [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **86**
 - [CNC operátor](https://haszno.com/hu/allasok/kulso/599205) – Maklár · **90**
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **90**
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **93**
@@ -1140,9 +1140,9 @@ Haszno Score: **78**/100
 
 ## Stanley Electric Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Vevői minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/392331) – Gyöngyös · **81**
+- [Vevői minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/392331) – Gyöngyös · **78**
 
 ## Szebb Otthon Kft. (1)
 

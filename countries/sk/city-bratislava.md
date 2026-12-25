@@ -1,11 +1,12 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,386 open jobs · 933 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+2,388 open jobs · 935 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
 - [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
@@ -1065,9 +1066,9 @@ Haszno Score: **78**/100
 
 ## capco (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **74**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **69**
 
 ## CAPEXUS SK s.r.o. (1)
 
@@ -1196,10 +1197,10 @@ Haszno Score: **67**/100
 
 ## Cisco (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **80**
-- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **80**
+- [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **75**
 
 ## City Dental Clinic s.r.o. (2)
 
@@ -1915,9 +1916,9 @@ Haszno Score: **77**/100
 
 ## Energotel,a.s. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **81**
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **78**
 - [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **82**
 - [NOC/SOC Team Leader / Vedúci/a tímu dohľadového centra (m/ž)](https://haszno.com/hu/allasok/kulso/565548) – Miletičova 7, Bratislava · **82**
@@ -2114,10 +2115,10 @@ Haszno Score: **68**/100
 
 ## EY (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **80** · 🆕
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **78**
+- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **73**
 
 ## EY – Ernst &amp; Young (7)
 
@@ -2322,6 +2323,12 @@ Haszno Score: **69**/100
 
 - [Office &amp; projekt manažér/ka](https://haszno.com/hu/allasok/kulso/574985) – Elektrárenská, Bratislava · **69**
 
+## Frasers Group (1)
+
+Haszno Score: **71**/100
+
+- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **71**
+
 ## FREEDU - centrum vzdelávania (1)
 
 Haszno Score: **66**/100
@@ -2330,9 +2337,9 @@ Haszno Score: **66**/100
 
 ## Frequentis (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **75**
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (7)
 
@@ -3270,6 +3277,12 @@ Haszno Score: **79**/100
 Haszno Score: **66**/100
 
 - [Technický pracovník - údržbár ž/m](https://haszno.com/hu/allasok/kulso/555067) – Technická 6, Bratislava · **66**
+
+## KONE (1)
+
+Haszno Score: **80**/100
+
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80** · 🆕
 
 ## KONE Business Services (7)
 
@@ -4857,11 +4870,11 @@ Haszno Score: **81**/100
 
 ## Pro Diagnostic Group, a.s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Finančný/á kontrolór/ka](https://haszno.com/hu/allasok/kulso/585394) – Mlynské nivy, Bratislava · **77**
 - [Asistent/ka tímu prevádzkového oddelenia](https://haszno.com/hu/allasok/kulso/553746) – Mlynské nivy, Bratislava · **80**
-- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **69**
+- [Pneumológ/ Pneumologička pre dospelých](https://haszno.com/hu/allasok/kulso/539810) – Bratislava · **64**
 
 ## Pro HR (38)
 

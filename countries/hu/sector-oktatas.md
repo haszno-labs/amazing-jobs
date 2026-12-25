@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-78 open jobs · 61 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+78 open jobs · 61 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -355,9 +355,9 @@ Haszno Score: **73**/100
 
 ## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **65**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **60**
 
 ## Szent Marton Waldorf Altalanos Iskola (1)
 
@@ -385,9 +385,9 @@ Haszno Score: **73**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **80**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **75**
 
 ## wppmedia (1)
 

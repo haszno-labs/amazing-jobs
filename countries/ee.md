@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,157 open jobs · 386 companies · Haszno Score 56/100 · 🆕 8 new in 24 h
+1,158 open jobs · 387 companies · Haszno Score 56/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1433,6 +1433,12 @@ Haszno Score: **54**/100
 Haszno Score: **59**/100
 
 - [Erametsaoksjoni portaali juht](https://haszno.com/hu/allasok/kulso/651027) – Estonia · remote · **59**
+
+## Mimica (1)
+
+Haszno Score: **69**/100
+
+- [Senior/Lead AI Engineer - Remote (Europe)](https://haszno.com/hu/allasok/kulso/674141) – Estonia · remote · **69**
 
 ## Mindrift (3)
 

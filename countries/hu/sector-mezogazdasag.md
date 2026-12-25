@@ -17,9 +17,9 @@ Haszno Score: **73**/100
 
 ## Agroprodukt Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Marcalto · **73**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Marcalto · **71**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 

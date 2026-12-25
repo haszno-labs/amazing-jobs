@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,606 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Ihro Transport &amp; Logistik s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
+- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
 
 ## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
 
@@ -8550,9 +8557,9 @@ Haszno Score: **75**/100
 
 ## Pears Health Cyber s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Senior Marketing Manager pro e-commerce a výkonnostní marketing](https://haszno.com/hu/allasok/kulso/544643) – Praha · **74**
+- [Senior Marketing Manager pro e-commerce a výkonnostní marketing](https://haszno.com/hu/allasok/kulso/544643) – Praha · **70**
 
 ## Pečivo MALINOVÁ s.r.o. (1)
 
@@ -9968,7 +9975,7 @@ Haszno Score: **69**/100
 - [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **65**
 - [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **65**
 - [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **69**
-- [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **74**
+- [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **72**
 - [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **74**
 
 ## Půjčovna MARENT s. r. o. (1)
@@ -10387,15 +10394,3 @@ Haszno Score: **65**/100
 
 - [Úředníci/Úřednice ve skladech](https://haszno.com/hu/allasok/kulso/562088) – Ostrava · **65**
 - [Ostatní pomocní manipulační pracovníci (kromě výroby)](https://haszno.com/hu/allasok/kulso/561397) – Brno · **65**
-
-## Recovera Využití zdrojů a.s. (1)
-
-Haszno Score: **75**/100
-
-- [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **75**
-
-## Red Hat Czech s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**

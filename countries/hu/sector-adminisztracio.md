@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 242 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+351 open jobs · 243 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -549,9 +549,9 @@ Haszno Score: **85**/100
 
 ## Gyermekvedelmi Központ Heves (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Gyermekfelügyelő/Gyermekvédelmi asszisztens](https://haszno.com/hu/allasok/kulso/392332) – Varmegye · **70**
+- [Gyermekfelügyelő/Gyermekvédelmi asszisztens](https://haszno.com/hu/allasok/kulso/392332) – Varmegye · **67**
 
 ## Győri Tankerületi Központ (1)
 
@@ -732,6 +732,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **75**
+
+## KÉSZENLÉTI RENDŐRSÉG (1)
+
+Haszno Score: **80**/100
+
+- [leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/674157) – Budapest · **80**
 
 ## Kia Hungary Kft. (1)
 
@@ -1148,10 +1154,10 @@ Haszno Score: **77**/100
 
 ## Praktiker (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Adminisztrátor (Váci út, Budapest )](https://haszno.com/hu/allasok/kulso/632452) – Vác · **74**
-- [Regionális HR Partner (Kelet-Magyarország)](https://haszno.com/hu/allasok/kulso/157166) – Hungary · **62**
+- [Regionális HR Partner (Kelet-Magyarország)](https://haszno.com/hu/allasok/kulso/157166) – Hungary · **58**
 
 ## Prizma Work Kft. (1)
 
@@ -1312,11 +1318,11 @@ Haszno Score: **73**/100
 
 ## Szerencsejatek Zrt. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **88**
 - [Asszisztens](https://haszno.com/hu/allasok/kulso/540861) – Budapest · **86**
-- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **78**
+- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **76**
 
 ## Szido Kft. (1)
 
@@ -1457,11 +1463,11 @@ Haszno Score: **75**/100
 
 ## Veolia (3)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
 - [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**
-- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **95**
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
 
 ## Veolia ￨ Hungary (1)
 

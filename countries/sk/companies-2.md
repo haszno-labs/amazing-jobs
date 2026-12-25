@@ -519,10 +519,10 @@ Haszno Score: **62**/100
 
 ## EY (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **80** · 🆕
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **78**
+- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **73**
 
 ## EY – Ernst &amp; Young (13)
 
@@ -1301,6 +1301,12 @@ Haszno Score: **74**/100
 
 - [Asistent/ka predaja šperkov a hodiniek v OC Južanka Trenčín, FRANK s.r.o.](https://haszno.com/hu/allasok/kulso/591710) – OZC Južanka, Generála Svobodu, Trenčín-Sídlisko Juh · **74**
 
+## Frasers Group (1)
+
+Haszno Score: **71**/100
+
+- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **71**
+
 ## Freecars s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -1315,9 +1321,9 @@ Haszno Score: **66**/100
 
 ## Frequentis (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **75**
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (9)
 
@@ -3019,6 +3025,12 @@ Haszno Score: **69**/100
 - [Predavač/ka v oddelení záhrady a ZOO, Bratislava, Ružinov](https://haszno.com/hu/allasok/kulso/587799) – Galvaniho 15823/9, Ružinov · **69**
 - [Asistent/-ka oblastného riaditeľa](https://haszno.com/hu/allasok/kulso/576611) – Galvaniho 15823/9, Ružinov · **69**
 
+## HORNBACH BAUMARKT CS (1)
+
+Haszno Score: **61**/100
+
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **61** · 🆕
+
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 
 Haszno Score: **76**/100
@@ -4531,10 +4543,12 @@ Haszno Score: **65**/100
 
 - [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **65**
 
-## JYSK s.r.o. (10)
+## JYSK s.r.o. (12)
 
 Haszno Score: **79**/100
 
+- [ASISTENT/KA PREDAJA SO ZODPOVEDNOSŤOU ZA SKLAD V PREDAJNI JYSK BANSKÁ BYSTRICA 1280 EUR brutto + mesačné bonusy (plný 37,5hod. prac. úväzok / čiastočný úväzok)](https://haszno.com/hu/allasok/kulso/673614) – Banská Bystrica · **78**
+- [BRIGÁDA PRE PREDAJŇU JYSK BANSKÁ BYSTRICA, 7 EUR brutto/ hodina](https://haszno.com/hu/allasok/kulso/673613) – Banská Bystrica · **76**
 - [Manažér/ka predajne JYSK Levice 2000 EUR brutto + mesačné bonusy (plný 37,5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595240) – Levice · **75**
 - [Zástupca/kyňa manažéra predajne JYSK Stará Ľubovňa 1650 EUR brutto + bonusy (plný 37.5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595176) – Stará Ľubovňa · **75**
 - [Asistent/ka predaja v predajni JYSK Bratislava Podunajská Brána 1420 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/588461) – Bratislava · **79**
@@ -5283,11 +5297,12 @@ Haszno Score: **69**/100
 - [Obchodný zástupca (M/Ž) - Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/585249) – Trnavský kraj · **69**
 - [Obchodný zástupca (M/Ž) - Bratislavský kraj](https://haszno.com/hu/allasok/kulso/585248) – Bratislavský kraj · **69**
 
-## KONE (1)
+## KONE (2)
 
-Haszno Score: **62**/100
+Haszno Score: **73**/100
 
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **62**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80** · 🆕
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
 
 ## KONE Business Services (7)
 

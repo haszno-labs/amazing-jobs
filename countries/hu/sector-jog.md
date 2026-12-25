@@ -108,9 +108,9 @@ Haszno Score: **80**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **86**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **81**
 
 ## Egis Pharmaceuticals PLC (1)
 
@@ -223,9 +223,9 @@ Haszno Score: **70**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **78**
+- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **74**
 
 ## Merkbau Zrt. (1)
 

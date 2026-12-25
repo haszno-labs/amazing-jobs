@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,575 open jobs · 1,065 companies · Haszno Score 77/100 · 🆕 87 new in 24 h
+4,575 open jobs · 1,065 companies · Haszno Score 77/100 · 🆕 86 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (87)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
 
 - [Agentic Engineer \| Belfast \| Graduate to Mid-Level (0-5 years experience)](https://haszno.com/hu/allasok/kulso/673604) – Vantage Point Global – Belfast, Northern Ireland, UK · **73** · 🆕
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – Samsara – United Kingdom · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Sales Account Manager](https://haszno.com/hu/allasok/kulso/671823) – FindCore – Hook · **80** · 🆕
 - [Business Development Manager – Packaging](https://haszno.com/hu/allasok/kulso/671824) – FindCore – Nantwich · **80** · 🆕
 - [Key Account Manager – Logistics](https://haszno.com/hu/allasok/kulso/671825) – FindCore – Tamworth · **78** · 🆕
-- … 47 more, marked 🆕 in the company list (all parts)
+- … 46 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -2063,9 +2063,9 @@ Haszno Score: **79**/100
 
 ## Corrigan Bentley (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Road Freight Operation (Full Loads) - Feltham - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549311) – Feltham · **70**
+- [Road Freight Operation (Full Loads) - Feltham - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549311) – Feltham · **68**
 - [Air Export Operations - Global Freight Forwarder - Feltham](https://haszno.com/hu/allasok/kulso/544471) – Ashford · **67**
 
 ## Corus Consultancy (2)
@@ -3481,7 +3481,7 @@ Haszno Score: **81**/100
 - [Class 1 Driver\| B&amp;Q \| Cambuslang](https://haszno.com/hu/allasok/kulso/555487) – Glasgow · **80**
 - [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/554550) – Northampton · **80**
 - [Warehouse Trainer](https://haszno.com/hu/allasok/kulso/554549) – Runcorn · **82**
-- [Warehouse Operative](https://haszno.com/hu/allasok/kulso/549312) – Corby · **82**
+- [Warehouse Operative](https://haszno.com/hu/allasok/kulso/549312) – Corby · **80**
 - [Warehouse Operative Nights](https://haszno.com/hu/allasok/kulso/549310) – Corby · **82**
 
 ## H&amp;L Motors (2)
@@ -4688,7 +4688,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **76** · 🆕
+- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **76**
 
 ## Lancaster University (6)
 

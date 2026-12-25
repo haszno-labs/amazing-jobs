@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-350 open jobs · 182 companies · Haszno Score 73/100
+351 open jobs · 183 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -961,6 +961,12 @@ Haszno Score: **75**/100
 Haszno Score: **72**/100
 
 - [Product Owner Credit Card Processing Platform Infrastructure and Security Operations](https://haszno.com/hu/allasok/kulso/590248) – Nitra · **72**
+
+## Regus (1)
+
+Haszno Score: **72**/100
+
+- [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **72**
 
 ## ROLFES, s. r. o. (1)
 

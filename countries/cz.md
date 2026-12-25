@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,606 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Forward Deployed Engineer, Agentic Platform (Europe)](https://haszno.com/hu/allasok/kulso/674144) – Cohere – Prague, Czech Republic · remote · **76** · 🆕
 - [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Journi – Czechia · **70** · 🆕
 - [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Kinsta – Czechia · remote · **80** · 🆕
 - [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Zone &amp;\#038; Co – Czechia · remote · **76** · 🆕
@@ -2848,9 +2849,9 @@ Haszno Score: **65**/100
 
 ## BigHub s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Data Engineer / Data Engineering Lead](https://haszno.com/hu/allasok/kulso/544642) – Czechia · remote · **75**
+- [Senior Data Engineer / Data Engineering Lead](https://haszno.com/hu/allasok/kulso/544642) – Czechia · remote · **71**
 - [AI Solutions Analyst](https://haszno.com/hu/allasok/kulso/544133) – Praha · **75**
 
 ## Bílek Filtry s.r.o. (1)
@@ -4451,6 +4452,12 @@ Haszno Score: **57**/100
 
 - [Laboratorní technik/kontrolor kvality (m/ž)](https://haszno.com/hu/allasok/kulso/560718) – Tábor · **57**
 - [Provozní zámečník, údržbář](https://haszno.com/hu/allasok/kulso/560717) – Tábor · **57**
+
+## Cohere (1)
+
+Haszno Score: **76**/100
+
+- [Forward Deployed Engineer, Agentic Platform (Europe)](https://haszno.com/hu/allasok/kulso/674144) – Prague, Czech Republic · remote · **76** · 🆕
 
 ## Colognia press, a.s. (2)
 
@@ -10669,10 +10676,3 @@ Haszno Score: **54**/100
 Haszno Score: **60**/100
 
 - [kuchař/kuchařka - specialista na autentickou mexickou kuchyni](https://haszno.com/hu/allasok/kulso/558896) – Turnov · **60**
-
-## Ihro Transport &amp; Logistik s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
-- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**

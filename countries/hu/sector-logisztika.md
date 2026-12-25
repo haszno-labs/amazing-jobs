@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-368 open jobs · 232 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+369 open jobs · 232 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,9 +117,9 @@ Haszno Score: **86**/100
 
 ## Ba Ha Ma S Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Dunakeszi · **78**
+- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Dunakeszi · **76**
 
 ## Barbo Cattle Kft. (1)
 
@@ -221,10 +221,11 @@ Haszno Score: **81**/100
 - [Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603526) – Hungary - Budapest · **82**
 - [3rd party Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603517) – Hungary - Budapest · **80**
 
-## CEVA Logistics (2)
+## CEVA Logistics (3)
 
 Haszno Score: **78**/100
 
+- [Logistics Operations Professional Hungary](https://haszno.com/hu/allasok/kulso/674190) – Vecsés · **78**
 - [Dispatcher (Ocean)](https://haszno.com/hu/allasok/kulso/659263) – Vecsés · **78**
 - [Logistics Operations Administrator Hungary](https://haszno.com/hu/allasok/kulso/659260) – Vecsés · **78**
 
@@ -726,9 +727,9 @@ Haszno Score: **72**/100
 
 ## KÉSZENLÉTI RENDŐRSÉG (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [raktáros](https://haszno.com/hu/allasok/kulso/474167) – Hungary · **62**
+- [raktáros](https://haszno.com/hu/allasok/kulso/474167) – Hungary · **65**
 
 ## Kifli.hu (1)
 
@@ -762,9 +763,9 @@ Haszno Score: **72**/100
 
 ## Kozbeszerzesi és Ellatasi Foigazgatosag (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **77**
+- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **80**
 - [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **75** · 🆕
 
 ## Kpmg (1)
@@ -1178,7 +1179,7 @@ Haszno Score: **86**/100
 
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Budapest HQ · remote · **87**
 - [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Biatorbagy FC · **83**
-- [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Budapest FC · **93**
+- [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Budapest FC · **90**
 - [Inbound Operations Manager](https://haszno.com/hu/allasok/kulso/577413) – Budapest FC · **82**
 - [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/577411) – Budapest FC · **86**
 - [Fleet Team Leader Biatorbágy](https://haszno.com/hu/allasok/kulso/577410) – Biatorbagy FC · **86**

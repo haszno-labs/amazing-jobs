@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-284 open jobs · 178 companies · Haszno Score 71/100 · 🆕 40 new in 24 h
+284 open jobs · 178 companies · Haszno Score 71/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
 - [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – CloudPay – Brazil, Costa Rica · **77** · 🆕
 - [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – ALGAR – Brazil · **70** · 🆕
@@ -45,7 +45,6 @@
 - [Desenvolvedor(a) Fullstack Sênior (.NET + React)](https://haszno.com/hu/allasok/kulso/657514) – INDT INNOVATION &amp; TECH SERVICES – Brazil · **70** · 🆕
 - [Senior Technical Support Engineer - Brazil](https://haszno.com/hu/allasok/kulso/657529) – Stellar Cyber – Brazil · **70** · 🆕
 - [Senior Atlassian Consultant &amp; Administrator with Power BI (BR)](https://haszno.com/hu/allasok/kulso/657537) – e-Core – Brazil · **70** · 🆕
-- [Pessoa Desenvolvedora de Software Sênior](https://haszno.com/hu/allasok/kulso/655973) – NTT DATA, Inc. – São Paulo, Brazil · remote · **77** · 🆕
 
 ## 3Y Health (1)
 
@@ -543,9 +542,9 @@ Haszno Score: **75**/100
 
 ## FullStack (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **73**
+- [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **76**
 
 ## Genesys (2)
 
@@ -865,7 +864,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Pessoa Desenvolvedora de Software Sênior](https://haszno.com/hu/allasok/kulso/655973) – São Paulo, Brazil · remote · **77** · 🆕
+- [Pessoa Desenvolvedora de Software Sênior](https://haszno.com/hu/allasok/kulso/655973) – São Paulo, Brazil · remote · **77**
 
 ## Nuvemshop (2)
 

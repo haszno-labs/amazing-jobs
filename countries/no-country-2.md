@@ -1,10 +1,22 @@
 # Country not given – Ország nincs megadva
 
-3,442 open jobs · 1,836 companies · Haszno Score 72/100 · 🆕 106 new in 24 h
+3,446 open jobs · 1,838 companies · Haszno Score 72/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Salescode.ai (1)
+
+Haszno Score: **65**/100
+
+- [Sales Development Representa,ve (SDR)](https://haszno.com/hu/allasok/kulso/496541) – Indonesia · **65**
+
+## Salesfive Consulting GmbH (1)
+
+Haszno Score: **73**/100
+
+- [Salesforce Consultant Agentforce (m/f/x)](https://haszno.com/hu/allasok/kulso/521324) – Germany, United Kingdom · **73**
 
 ## Salesforce (5)
 
@@ -404,7 +416,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **84**/100
 
-- [Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/657171) – Frechen · **84** · 🆕
+- [Duales Studium Wirtschaftsinformatik - Data Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/657171) – Frechen · **84**
 - [Werkstudent Digital Marketing, Web &amp; Design (m/w/d) – inklusive Masterförderung](https://haszno.com/hu/allasok/kulso/622222) – Frechen · **84**
 
 ## Skillbourg (73)
@@ -1652,9 +1664,9 @@ Haszno Score: **73**/100
 
 ## ticket i/O GmbH (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Account Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504583) – Cologne · **75**
+- [Account Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504583) – Cologne · **73**
 
 ## tide (1)
 
@@ -1814,9 +1826,9 @@ Haszno Score: **71**/100
 
 ## TriNext GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Portfolio Innovation Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/504582) – Kiel · **74**
+- [Portfolio Innovation Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/504582) – Kiel · **72**
 
 ## Trinity Life Sciences (1)
 
@@ -2053,9 +2065,9 @@ Haszno Score: **65**/100
 
 ## Uplifts GmbH\: Shopify-/ CRO-Agentur (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Designer für Branding und Onlineshops (m/w/d)](https://haszno.com/hu/allasok/kulso/504578) – Düsseldorf · **79**
+- [Designer für Branding und Onlineshops (m/w/d)](https://haszno.com/hu/allasok/kulso/504578) – Düsseldorf · **77**
 
 ## Upstart (2)
 
@@ -2248,12 +2260,12 @@ Haszno Score: **80**/100
 
 ## Verve (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/626648) · **68**
 - [Director, Strategic Partnerships (DACH)](https://haszno.com/hu/allasok/kulso/626647) · **74**
 - [Senior Sales Manager - Media (m/w/d)](https://haszno.com/hu/allasok/kulso/626646) · **68**
-- [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **86**
+- [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **82**
 - [Director, Global People Processes &amp; Strategic Projects](https://haszno.com/hu/allasok/kulso/485234) · **67**
 
 ## Vessel Advisors (2)
@@ -2797,9 +2809,9 @@ Haszno Score: **71**/100
 
 ## yummy (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Brand Visual &amp; Performance Designer \[all genders\]](https://haszno.com/hu/allasok/kulso/504580) – Munich · **64**
+- [Brand Visual &amp; Performance Designer \[all genders\]](https://haszno.com/hu/allasok/kulso/504580) – Munich · **62**
 
 ## Zaden Technologies (2)
 

@@ -1,8 +1,12 @@
 # Ružinov · Slovakia – Szlovákia
 
-92 open jobs · 75 companies · Haszno Score 71/100
+93 open jobs · 76 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **61** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -178,6 +182,12 @@ Haszno Score: **69**/100
 
 - [Predavač/ka v oddelení záhrady a ZOO, Bratislava, Ružinov](https://haszno.com/hu/allasok/kulso/587799) – Galvaniho 15823/9, Ružinov · **69**
 - [Asistent/-ka oblastného riaditeľa](https://haszno.com/hu/allasok/kulso/576611) – Galvaniho 15823/9, Ružinov · **69**
+
+## HORNBACH BAUMARKT CS (1)
+
+Haszno Score: **61**/100
+
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **61** · 🆕
 
 ## JGW s.r.o. - kozmetický salón (1)
 

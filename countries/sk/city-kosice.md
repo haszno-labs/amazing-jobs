@@ -239,9 +239,9 @@ Haszno Score: **81**/100
 
 ## capco (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **76**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **71**
 
 ## cargo-partner (1)
 

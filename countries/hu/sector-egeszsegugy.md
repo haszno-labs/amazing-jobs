@@ -1,15 +1,14 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-158 open jobs · 104 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+158 open jobs · 103 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **78** · 🆕
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Vakok Allami Intezete – Budapest · **75** · 🆕
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
-- [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Beck And Partners Kft. – Hungary · **77** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -63,7 +62,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **77** · 🆕
+- [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **77**
 - [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **70**
 
 ## Bg Distribution Hungary Kft. (1)
@@ -510,20 +509,20 @@ Haszno Score: **73**/100
 
 ## Precision for Medicine (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375820) – Hungary · remote · **78**
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243405) – Hungary · remote · **78**
-- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **78**
-- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **78**
+- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **74**
+- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **74**
 
 ## Precision Medicine Group (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375727) – Hungary · remote · **78**
-- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156392) – Hungary · remote · **78**
-- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156314) – Hungary · remote · **78**
+- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156392) – Hungary · remote · **74**
+- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156314) – Hungary · remote · **74**
 
 ## PSI CRO (2)
 
@@ -559,10 +558,11 @@ Haszno Score: **78**/100
 
 - [Orvosírnok](https://haszno.com/hu/allasok/kulso/619606) – Budapest · **78**
 
-## Semmelweis University (2)
+## Semmelweis University (3)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **84**
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **84**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **77**
 
@@ -622,12 +622,6 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Budapest · **83**
-
-## Telemedi (1)
-
-Haszno Score: **73**/100
-
-- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/2745) – Hungary · remote · **73**
 
 ## Teva (2)
 

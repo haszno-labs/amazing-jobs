@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,966 open jobs · 2,440 companies · Haszno Score 76/100 · 🆕 102 new in 24 h
+10,966 open jobs · 2,440 companies · Haszno Score 76/100 · 🆕 99 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (99)
 
 - [C++ Software Developer Sensor Signal Processing for Automa - Automotive](https://haszno.com/hu/allasok/kulso/673045) – Hykmann Global Business Solutions AB – Stockholm · **84** · 🆕
 - [Rektor Affärsgymnasiet i Gävle](https://haszno.com/hu/allasok/kulso/673044) – Clockwork Bemanning &amp; Rekrytering AB – Gävle · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Sommarjobb - Vård och omsorg](https://haszno.com/hu/allasok/kulso/670548) – Strömstads kommun – Strömstad · **74** · 🆕
 - [Sommarjobb inom vården på Koster](https://haszno.com/hu/allasok/kulso/670549) – Strömstads kommun – Strömstad · **74** · 🆕
 - [Sommarjobb inom vården för dig som är under 18 år!](https://haszno.com/hu/allasok/kulso/670550) – Strömstads kommun – Strömstad · **74** · 🆕
-- … 62 more, marked 🆕 in the company list (all parts)
+- … 59 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2552,11 +2552,11 @@ Haszno Score: **80**/100
 
 ## BILDA personal i Stockholm AB (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Vikarierande lärare grundskola (F-6) på Lidingö med omnejd](https://haszno.com/hu/allasok/kulso/543167) – Lidingö · **77**
-- [Vikarierande lärare grundskola](https://haszno.com/hu/allasok/kulso/543159) – Stockholm · **77**
-- [Vikarierande lärare grundskola (F-6) i Täby med omnejd](https://haszno.com/hu/allasok/kulso/543129) – Täby · **77**
+- [Vikarierande lärare grundskola (F-6) på Lidingö med omnejd](https://haszno.com/hu/allasok/kulso/543167) – Lidingö · **75**
+- [Vikarierande lärare grundskola](https://haszno.com/hu/allasok/kulso/543159) – Stockholm · **75**
+- [Vikarierande lärare grundskola (F-6) i Täby med omnejd](https://haszno.com/hu/allasok/kulso/543129) – Täby · **75**
 - [Vårdbiträde vikarie - Hemtjänst &amp; Anpassad grundskola](https://haszno.com/hu/allasok/kulso/542539) – Stockholm · **77**
 - [Vikarierande kockar för arbete dagtid i skolor och förskolor](https://haszno.com/hu/allasok/kulso/542528) – Stockholm · **77**
 - [Vikariera som köksbiträde i skolor och förskolor](https://haszno.com/hu/allasok/kulso/542519) – Stockholm · **77**
@@ -3897,9 +3897,9 @@ Haszno Score: **69**/100
 
 ## Comsol AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [C++ Developers Geometry, Meshing, and Computations](https://haszno.com/hu/allasok/kulso/543168) – Stockholm · **72**
+- [C++ Developers Geometry, Meshing, and Computations](https://haszno.com/hu/allasok/kulso/543168) – Stockholm · **70**
 
 ## Conductus rekrytering AB (2)
 

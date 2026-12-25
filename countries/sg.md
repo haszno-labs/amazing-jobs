@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-63 open jobs · 44 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+63 open jobs · 44 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Reddit – Singapore · remote · **84** · 🆕
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **73** · 🆕
@@ -12,7 +12,6 @@
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – TikTok – Singapore · **68** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Sea – Singapore · **66** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -247,7 +246,7 @@ Haszno Score: **66**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **66**
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **66** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66**
 
 ## Temporal Technologies (1)
 

@@ -2326,10 +2326,10 @@ Haszno Score: **74**/100
 
 ## Vertiv (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **74**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **74**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **69**
 
 ## Vertiv Slovakia, a. s. (8)
 

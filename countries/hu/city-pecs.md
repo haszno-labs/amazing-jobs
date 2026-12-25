@@ -203,9 +203,9 @@ Haszno Score: **70**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **78**
+- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **76**
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 

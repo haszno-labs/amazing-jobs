@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-354 open jobs · 198 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
+355 open jobs · 198 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Head of Product](https://haszno.com/hu/allasok/kulso/670971) – Jonas Software – Canada · **78** · 🆕
 - [Directrice ou directeur, Communications](https://haszno.com/hu/allasok/kulso/670981) – Canadian Climate Institute – Canada · **70** · 🆕
@@ -33,8 +33,6 @@
 - [Tigrinya Medical Interpreter](https://haszno.com/hu/allasok/kulso/657549) – GLS – Canada · **75** · 🆕
 - [Freelancer, Program Specialist and Subject Matter Expert - Health &amp; Physical Ed](https://haszno.com/hu/allasok/kulso/657560) – Nelson Education LTD – Canada · **81** · 🆕
 - [Freelancer, Content Producer - Health and Physical Education (9-12)](https://haszno.com/hu/allasok/kulso/657565) – Nelson Education LTD – Canada · **81** · 🆕
-- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – AVIDA – Canada · remote · **76** · 🆕
-- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – PointClickCare – Canada · remote · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -132,7 +130,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **76** · 🆕
+- [Personal Trainer](https://haszno.com/hu/allasok/kulso/661499) – Canada · remote · **76**
 
 ## Banyan Software (1)
 
@@ -977,7 +975,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **78** · 🆕
+- [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **78**
 - [Event Manager (Canada)](https://haszno.com/hu/allasok/kulso/602781) – Canada · **77**
 - [Ai Solution Engineer - (Technology Support)](https://haszno.com/hu/allasok/kulso/455854) – Canada · remote · **77**
 - [Canada Sales - Talent Community](https://haszno.com/hu/allasok/kulso/455853) – Canada · remote · **75**
@@ -1172,10 +1170,11 @@ Haszno Score: **71**/100
 
 - [Math Content Teacher - Mandarin Speaking Required](https://haszno.com/hu/allasok/kulso/500352) – Canada · remote · **71**
 
-## Thomson Reuters (6)
+## Thomson Reuters (7)
 
 Haszno Score: **79**/100
 
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **78**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **78** · 🆕
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **80** · 🆕

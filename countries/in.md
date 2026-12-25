@@ -1,10 +1,10 @@
 # India
 
-261 open jobs · 180 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
+261 open jobs · 180 companies · Haszno Score 73/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [Remote Hindi Instructor (Government](https://haszno.com/hu/allasok/kulso/670945) – Berlitz – India · **75** · 🆕
 - [Senior Executive Learning Resources (LR) Marketing](https://haszno.com/hu/allasok/kulso/670958) – Sage – India · **75** · 🆕
@@ -43,7 +43,6 @@
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/657509) – Sprinto – India · **77** · 🆕
 - [IT Business Analyst II](https://haszno.com/hu/allasok/kulso/657517) – Arista Networks – India · **80** · 🆕
 - [Compliance Auditing &amp; Monitoring Analyst](https://haszno.com/hu/allasok/kulso/657548) – Danaher – India · **77** · 🆕
-- [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Rubrik – Bengaluru, Karnataka, India · **80** · 🆕
 
 ## 30 Sundays (1)
 
@@ -274,9 +273,9 @@ Haszno Score: **73**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **56**/100
+Haszno Score: **59**/100
 
-- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **56**
+- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **59**
 
 ## Cornerstone OnDemand (1)
 
@@ -401,10 +400,10 @@ Haszno Score: **72**/100
 
 ## EY (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552210) – Kochi, Kerala, India · **71**
-- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **76**
+- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **71**
 
 ## First Advantage (1)
 
@@ -837,9 +836,9 @@ Haszno Score: **70**/100
 
 ## Pfizer (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Manager AI/ML Engineer](https://haszno.com/hu/allasok/kulso/579979) – Mumbai, Maharashtra, India · **74**
+- [Manager AI/ML Engineer](https://haszno.com/hu/allasok/kulso/579979) – Mumbai, Maharashtra, India · **69**
 
 ## PHASTAR (1)
 
@@ -916,7 +915,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Bengaluru, Karnataka, India · **80** · 🆕
+- [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Bengaluru, Karnataka, India · **80**
 
 ## RWS Group (2)
 

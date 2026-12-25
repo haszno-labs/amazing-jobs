@@ -236,9 +236,9 @@ Haszno Score: **76**/100
 
 ## Bloomreach (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **72**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **67**
 
 ## BONISPOL, s.r.o. (1)
 
@@ -760,9 +760,9 @@ Haszno Score: **61**/100
 
 ## KONE (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **62**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
 
 ## KOPEMI s. r. o. (1)
 
@@ -1038,9 +1038,9 @@ Haszno Score: **69**/100
 
 ## O'Reilly Auto Parts (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **62**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
 
 ## O2 Financial Services s.r.o. (1)
 

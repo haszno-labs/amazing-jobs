@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-3,442 open jobs · 1,836 companies · Haszno Score 72/100 · 🆕 106 new in 24 h
+3,446 open jobs · 1,838 companies · Haszno Score 72/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
+- [Staff AI Engineer - Enterprise Architecture](https://haszno.com/hu/allasok/kulso/674146) – American Express – Sunrise, FL · **71** · 🆕
 - [Service Delivery Center-AI Developer-Senior](https://haszno.com/hu/allasok/kulso/673606) – EY – Dallas, TX · **78** · 🆕
 - [AI Developer/ AI Engineer](https://haszno.com/hu/allasok/kulso/673605) – Citi – Irving, TX · remote · **80** · 🆕
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/673603) – Vanguard – Malvern, PA · **76** · 🆕
@@ -47,7 +48,6 @@
 - [Middle People Analyst](https://haszno.com/hu/allasok/kulso/666357) – Company – Poland, Ukraine · **70** · 🆕
 - [Spanish Graveyard OPI Interpreters](https://haszno.com/hu/allasok/kulso/666371) – One World Global Services – Guatemala · **77** · 🆕
 - [Talent Acquisition Sales Sourcer (2-month contract / freelancer)](https://haszno.com/hu/allasok/kulso/666385) – Sysdig – Costa Rica · **77** · 🆕
-- [Platform and AI Engineer](https://haszno.com/hu/allasok/kulso/664511) – Booz Allen Hamilton – Honolulu, HI · remote · **74** · 🆕
 - … 66 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
@@ -672,6 +672,12 @@ Haszno Score: **68**/100
 
 - [M365 &amp; Identity Engineer](https://haszno.com/hu/allasok/kulso/500730) – United States · **68**
 
+## American Express (1)
+
+Haszno Score: **71**/100
+
+- [Staff AI Engineer - Enterprise Architecture](https://haszno.com/hu/allasok/kulso/674146) – Sunrise, FL · **71** · 🆕
+
 ## American Express Company (1)
 
 Haszno Score: **65**/100
@@ -942,9 +948,9 @@ Haszno Score: **65**/100
 
 ## Artefact (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Senior Deployed AI Engineer – Anthropic](https://haszno.com/hu/allasok/kulso/579981) – Greater São Paulo Area · **64**
+- [Senior Deployed AI Engineer – Anthropic](https://haszno.com/hu/allasok/kulso/579981) – Greater São Paulo Area · **59**
 
 ## Artenglück (1)
 
@@ -1004,9 +1010,9 @@ Haszno Score: **69**/100
 
 ## Assecor GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Agile Coach (m/w/d)](https://haszno.com/hu/allasok/kulso/504577) – Berlin · **74**
+- [Agile Coach (m/w/d)](https://haszno.com/hu/allasok/kulso/504577) – Berlin · **72**
 
 ## assemblean (2)
 
@@ -1703,9 +1709,9 @@ Haszno Score: **74**/100
 
 ## Boston Consulting Group (BCG) (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [BCG Platinion \| Senior AI Tech Architect - AI Platforms](https://haszno.com/hu/allasok/kulso/579984) – Nashville, TN · **76**
+- [BCG Platinion \| Senior AI Tech Architect - AI Platforms](https://haszno.com/hu/allasok/kulso/579984) – Nashville, TN · **71**
 
 ## Boston Scientific (2)
 
@@ -2111,10 +2117,11 @@ Haszno Score: **68**/100
 - [Azure AI Engineer – Managed Services - 7 positions available](https://haszno.com/hu/allasok/kulso/500769) – United States · **68**
 - [Manager, FP&amp;A](https://haszno.com/hu/allasok/kulso/492508) – United States · **68**
 
-## Censys (1)
+## Censys (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
+- [Security Researcher - Rapid Response](https://haszno.com/hu/allasok/kulso/674131) – Remote (EMEA) · **87**
 - [Senior Networking Systems Engineer- Scanning](https://haszno.com/hu/allasok/kulso/666414) – Canada, United States · **73** · 🆕
 
 ## Centene Corporation (2)
@@ -2915,9 +2922,9 @@ Haszno Score: **70**/100
 
 ## Creative Force (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Produktspezialist\:in (German-speaking)](https://haszno.com/hu/allasok/kulso/183351) – Europe, EMEA, Germany, European timezones · **62**
+- [Produktspezialist\:in (German-speaking)](https://haszno.com/hu/allasok/kulso/183351) – Europe, EMEA, Germany, European timezones · **58**
 
 ## Creator Group (1)
 
@@ -5910,13 +5917,13 @@ Haszno Score: **81**/100
 
 ## K-tronik GmbH (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Software Engineer (m/w/x) .NET / C\#](https://haszno.com/hu/allasok/kulso/582615) – Memmingen · **86**
 - [Senior Cloud Platform Engineer (m/w/x)](https://haszno.com/hu/allasok/kulso/582600) – Ottobrunn · **86**
-- [System Test Engineer - SigInt Products (m/w/d)](https://haszno.com/hu/allasok/kulso/504576) – Nuremberg · **81**
-- [Software Test Engineer (m/w/x)](https://haszno.com/hu/allasok/kulso/504575) – Nuremberg · **81**
-- [IT-Fachkraft (m/w/x)](https://haszno.com/hu/allasok/kulso/504574) – Munich · **81**
+- [System Test Engineer - SigInt Products (m/w/d)](https://haszno.com/hu/allasok/kulso/504576) – Nuremberg · **79**
+- [Software Test Engineer (m/w/x)](https://haszno.com/hu/allasok/kulso/504575) – Nuremberg · **79**
+- [IT-Fachkraft (m/w/x)](https://haszno.com/hu/allasok/kulso/504574) – Munich · **79**
 - [Softwareentwickler (m/w/x) für containerbasierte CI/CD-Testpipelines](https://haszno.com/hu/allasok/kulso/456047) – Duisburg · **79**
 
 ## K2 Space (1)
@@ -6585,11 +6592,12 @@ Haszno Score: **68**/100
 - [Post-Editors with Portuguese-Portugal (Remote for Freelancers)](https://haszno.com/hu/allasok/kulso/500794) – Portugal · **70**
 - [FRENCH COPYWRITER](https://haszno.com/hu/allasok/kulso/496529) – Belgium, France, Germany, Liechtenstein, Luxembourg, Monaco, Netherlands, Switzerland · **60**
 
-## Lockheed Martin (1)
+## Lockheed Martin (2)
 
-Haszno Score: **58**/100
+Haszno Score: **69**/100
 
-- [A/AI Machine Learning Engineering Sr - E3](https://haszno.com/hu/allasok/kulso/526277) · **58**
+- [A/AI Machine Learning Engineering - E2](https://haszno.com/hu/allasok/kulso/674142) – Orlando, FL · **76**
+- [A/AI Machine Learning Engineering Sr - E3](https://haszno.com/hu/allasok/kulso/526277) · **61**
 
 ## LOGISTEED Slovakia s. r. o. (1)
 
@@ -6730,9 +6738,9 @@ Haszno Score: **71**/100
 
 ## Manugy GmbH (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Working Student Software](https://haszno.com/hu/allasok/kulso/504581) – Cologne · **78**
+- [Working Student Software](https://haszno.com/hu/allasok/kulso/504581) – Cologne · **76**
 
 ## Marathon Health (1)
 
@@ -9018,9 +9026,9 @@ Haszno Score: **72**/100
 
 ## QESTIT (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Management Consultant Test Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/504579) – Munich · **69**
+- [Management Consultant Test Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/504579) – Munich · **67**
 
 ## QHR (1)
 
@@ -9559,6 +9567,12 @@ Haszno Score: **67**/100
 
 - [Senior Buchhalter (m/w/x)](https://haszno.com/hu/allasok/kulso/492232) – Waiblingen, Baden-Württemberg, Deutschland · **67**
 
+## Royal Caribbean Group (1)
+
+Haszno Score: **75**/100
+
+- [Lead, AI Engineer](https://haszno.com/hu/allasok/kulso/674138) – Miami, FL · **75**
+
 ## Royal KPN N.V. (6)
 
 Haszno Score: **62**/100
@@ -9741,15 +9755,3 @@ Haszno Score: **68**/100
 
 - [Brand Partnership Manager](https://haszno.com/hu/allasok/kulso/496532) – United States · **68**
 - [Promotions Director](https://haszno.com/hu/allasok/kulso/496508) – United States · **68**
-
-## Salescode.ai (1)
-
-Haszno Score: **65**/100
-
-- [Sales Development Representa,ve (SDR)](https://haszno.com/hu/allasok/kulso/496541) – Indonesia · **65**
-
-## Salesfive Consulting GmbH (1)
-
-Haszno Score: **73**/100
-
-- [Salesforce Consultant Agentforce (m/f/x)](https://haszno.com/hu/allasok/kulso/521324) – Germany, United Kingdom · **73**

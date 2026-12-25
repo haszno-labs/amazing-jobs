@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,606 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Recovera Využití zdrojů a.s. (1)
+
+Haszno Score: **75**/100
+
+- [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **75**
+
+## Red Hat Czech s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **65**
 
 ## REDAL AKTIV CZ s.r.o. (1)
 
@@ -4324,9 +4336,9 @@ Haszno Score: **68**/100
 
 ## The MAMA AI (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Outbound SDR / Business Development Specialist](https://haszno.com/hu/allasok/kulso/543272) – Praha · **67**
+- [Outbound SDR / Business Development Specialist](https://haszno.com/hu/allasok/kulso/543272) – Praha · **64**
 
 ## The Mitrans s. r. o. (1)
 

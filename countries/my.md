@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-20 open jobs · 16 companies · Haszno Score 73/100
+21 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,6 +29,12 @@ Haszno Score: **80**/100
 Haszno Score: **66**/100
 
 - [Senior Sales Associate, API (L3)](https://haszno.com/hu/allasok/kulso/439147) – Malaysia · remote · **66**
+
+## CONFIDENTIAL (1)
+
+Haszno Score: **66**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **66**
 
 ## Lever (1)
 

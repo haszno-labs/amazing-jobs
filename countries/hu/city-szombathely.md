@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 78/100
+22 open jobs · 19 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,6 +76,12 @@ Haszno Score: **83**/100
 Haszno Score: **74**/100
 
 - [Eladó-pénztáros (Szombathely)](https://haszno.com/hu/allasok/kulso/129200) – Szombathely · **74**
+
+## Prodiák Iskolaszövetkezet (1)
+
+Haszno Score: **92**/100
+
+- [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **92**
 
 ## Rapko Door Kft. (1)
 

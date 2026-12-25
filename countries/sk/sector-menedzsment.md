@@ -1,11 +1,12 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,043 open jobs · 525 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+1,044 open jobs · 525 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
@@ -484,9 +485,9 @@ Haszno Score: **77**/100
 
 ## Bloomreach (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **72**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **67**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
 
@@ -1183,9 +1184,9 @@ Haszno Score: **64**/100
 
 ## Frequentis (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **75**
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (1)
 
@@ -1702,11 +1703,12 @@ Haszno Score: **72**/100
 
 - [Senior Product &amp; System Coordinator Bratislava](https://haszno.com/hu/allasok/kulso/579027) – Digital Park II, Einsteinova, Petržalka · **72**
 
-## KONE (1)
+## KONE (2)
 
-Haszno Score: **62**/100
+Haszno Score: **73**/100
 
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **62**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80** · 🆕
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
 
 ## KONE Business Services (5)
 

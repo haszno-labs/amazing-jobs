@@ -1,6 +1,6 @@
 # Petržalka · Slovakia – Szlovákia
 
-126 open jobs · 81 companies · Haszno Score 72/100
+127 open jobs · 82 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -501,6 +501,12 @@ Haszno Score: **72**/100
 - [AML/Sanctions Manager](https://haszno.com/hu/allasok/kulso/579442) – Krasovského 15, Petržalka · **69**
 - [Pension Product Development Manager SK](https://haszno.com/hu/allasok/kulso/556838) – Krasovského 15, Petržalka · **72**
 - [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **74**
+
+## UNIQA CZ (1)
+
+Haszno Score: **76**/100
+
+- [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **76**
 
 ## Veolia Energia Slovensko, a. s. (3)
 
