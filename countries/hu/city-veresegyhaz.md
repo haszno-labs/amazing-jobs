@@ -27,7 +27,7 @@ Haszno Score: **76**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **75**
 - [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **75**
@@ -35,7 +35,7 @@ Haszno Score: **77**/100
 - [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **76**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **80**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Veresegyhaz · **78**
-- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **78**
+- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **73**
 
 ## WHC Heads (2)
 

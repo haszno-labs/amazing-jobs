@@ -1,8 +1,14 @@
 # Szombathely · Hungary – Magyarország
 
-22 open jobs · 19 companies · Haszno Score 78/100
+25 open jobs · 19 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
+- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -35,16 +41,19 @@ Haszno Score: **73**/100
 - [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **71**
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **75**
 
-## Faerch Hungary Kft. (1)
+## Faerch Hungary Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **82**/100
 
-- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **76**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83** · 🆕
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **83** · 🆕
+- [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **81**
 
-## Furge Diak Iskolaszövetkezet (1)
+## Furge Diak Iskolaszövetkezet (2)
 
 Haszno Score: **85**/100
 
+- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **85** · 🆕
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **85**
 
 ## Jabil Circuit Magyarország Kft. (1)
@@ -61,9 +70,9 @@ Haszno Score: **84**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **78**
+- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **73**
 
 ## Meh Zrt. (1)
 

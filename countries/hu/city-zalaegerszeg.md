@@ -1,14 +1,31 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-31 open jobs · 18 companies · Haszno Score 76/100
+33 open jobs · 20 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Biofilter Zrt. – Zalaegerszeg · **78** · 🆕
+- [Pénzügyi és számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/678688) – Elastic Packaging Kft. – Zalaegerszeg · **78** · 🆕
 
 ## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/467453) – Zalaegerszeg · **73**
+
+## Biofilter Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **78** · 🆕
+
+## Elastic Packaging Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Pénzügyi és számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/678688) – Zalaegerszeg · **78** · 🆕
 
 ## Euroleasing Zrt. (1)
 

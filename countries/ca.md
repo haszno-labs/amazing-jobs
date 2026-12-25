@@ -1246,9 +1246,9 @@ Haszno Score: **65**/100
 
 ## Trimble (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **78**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **75**
 
 ## Trolley (3)
 

@@ -1,14 +1,13 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 59 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+67 open jobs · 59 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – MOL Group – Budapest · **82** · 🆕
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – ABBYY – Budapest · remote · **80** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -21,7 +20,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **86**/100
 
-- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **80** · 🆕
+- [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **80**
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **92**
 
 ## Atlas HXM (1)
@@ -38,9 +37,9 @@ Haszno Score: **70**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **73**
 
 ## Beck And Partners Kft. (1)
 
@@ -118,9 +117,9 @@ Haszno Score: **71**/100
 
 ## Elektronika Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **73**
+- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **68**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -215,9 +214,9 @@ Haszno Score: **78**/100
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **70**
+- [Jogász](https://haszno.com/hu/allasok/kulso/234200) – Budapest · **75**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -271,9 +270,9 @@ Haszno Score: **80**/100
 
 ## Predl Ugyvedi Iroda (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **70**
+- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **75**
 
 ## Randstad Hungary (1)
 

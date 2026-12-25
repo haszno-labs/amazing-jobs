@@ -1,11 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-191 open jobs · 119 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+192 open jobs · 120 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Fundamenta Lakaskassza Zrt. – Budapest · **78** · 🆕
 - [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Hungary · **75** · 🆕
 - [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Chicago House Athletic Club – Budapest · **73** · 🆕
 - [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – CapsLock – Hungary · remote · **81** · 🆕
@@ -203,9 +204,9 @@ Haszno Score: **68**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **76**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **81**
 
 ## Etyeki Tuzep Kft. (1)
 
@@ -251,6 +252,12 @@ Haszno Score: **74**/100
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **74**
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **74**
 
+## Fundamenta Lakaskassza Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78** · 🆕
+
 ## Furge Diak Iskolaszövetkezet (1)
 
 Haszno Score: **78**/100
@@ -279,9 +286,9 @@ Haszno Score: **62**/100
 
 ## Hc Linear Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **76**
+- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **81**
 
 ## Henkel (1)
 
@@ -315,9 +322,9 @@ Haszno Score: **81**/100
 
 ## Hungaropharma Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **70**
+- [Digital Marketing &amp; Platform Manager](https://haszno.com/hu/allasok/kulso/234204) – Budapest · **75**
 
 ## INFUSE (1)
 
@@ -333,9 +340,9 @@ Haszno Score: **75**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **80**
+- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **85**
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
@@ -352,9 +359,9 @@ Haszno Score: **79**/100
 
 ## Keskeny és Tarsai Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **73**
+- [Digitális marketing specialista](https://haszno.com/hu/allasok/kulso/234210) – Budapest · **78**
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -408,9 +415,9 @@ Haszno Score: **80**/100
 
 ## Luxoya Paris Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **70**
+- [Online marketing specialista](https://haszno.com/hu/allasok/kulso/234203) – Budapest · **75**
 
 ## Magyar Muszaki és Kozlekedesi Muzeum (2)
 
@@ -476,9 +483,9 @@ Haszno Score: **73**/100
 
 ## Mobilredfox Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **78**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **83**
 
 ## Mokeropt Zrt. (1)
 
@@ -613,10 +620,10 @@ Haszno Score: **76**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **88**
-- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **86**
+- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **81**
 
 ## Richter Gedeon Nyrt. (1)
 
@@ -657,9 +664,9 @@ Haszno Score: **70**/100
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Marketing Manager/Senior Marketing Specialist](https://haszno.com/hu/allasok/kulso/234208) – Budapest · **70**
+- [Marketing Manager/Senior Marketing Specialist](https://haszno.com/hu/allasok/kulso/234208) – Budapest · **75**
 
 ## Sandoz Hungária (2)
 
@@ -731,9 +738,9 @@ Haszno Score: **68**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Prémium banki tanácsadó - Szabadság tér](https://haszno.com/hu/allasok/kulso/459124) – Budapest · **78**
+- [Prémium banki tanácsadó - Szabadság tér](https://haszno.com/hu/allasok/kulso/459124) – Budapest · **73**
 
 ## Unione Hotel Management Kft. (1)
 

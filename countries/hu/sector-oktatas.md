@@ -1,11 +1,14 @@
 # Education – Oktatás · Hungary – Magyarország
 
-79 open jobs · 62 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+82 open jobs · 64 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Beck And Partners Kft. – Hungary · **77** · 🆕
+- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Brit Magyar Oktatasert Alapítvány – Budapest · **83** · 🆕
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabanyai Szakkepzesi Centrum – Tatabánya · **78** · 🆕
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Szent Marton Waldorf Altalanos Iskola – Pilisborosjeno · **78** · 🆕
 - [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
@@ -17,6 +20,12 @@
 Haszno Score: **75**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **75**
+
+## Beck And Partners Kft. (1)
+
+Haszno Score: **77**/100
+
+- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Hungary · **77** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -46,11 +55,12 @@ Haszno Score: **80**/100
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83** · 🆕
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **76**
 
-## Brit Magyar Oktatasert Alapítvány (1)
+## Brit Magyar Oktatasert Alapítvány (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **70**
+- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **83** · 🆕
+- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **73**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -72,9 +82,9 @@ Haszno Score: **65**/100
 
 ## Business Class Education Centre Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **62**
+- [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **67**
 
 ## CATL Debrecen (1)
 
@@ -108,9 +118,9 @@ Haszno Score: **89**/100
 
 ## Debreceni Nemzetkozi Iskola (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **70**
+- [MYP-DP Visual Arts Teacher](https://haszno.com/hu/allasok/kulso/324401) – Debrecen · **75**
 
 ## Dél-Budai Tankerületi Központ (2)
 
@@ -121,9 +131,9 @@ Haszno Score: **80**/100
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **70**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **75**
 
 ## Eduforyou Szakkepzo Iskola és Technikum (1)
 
@@ -370,6 +380,12 @@ Haszno Score: **60**/100
 Haszno Score: **78**/100
 
 - [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Pilisborosjeno · **78** · 🆕
+
+## Tatabanyai Szakkepzesi Centrum (1)
+
+Haszno Score: **78**/100
+
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78** · 🆕
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 

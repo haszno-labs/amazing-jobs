@@ -1,14 +1,14 @@
 # Hatvan · Hungary – Magyarország
 
-27 open jobs · 10 companies · Haszno Score 83/100
+27 open jobs · 10 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **78**
+- [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **73**
 
 ## Bosch (16)
 

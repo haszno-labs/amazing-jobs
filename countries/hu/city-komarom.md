@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-16 open jobs · 8 companies · Haszno Score 80/100
+16 open jobs · 8 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,12 +14,12 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **81**
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **86**
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
 - [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **83**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **78**
-- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
+- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **78**
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **74**
 
 ## Grafton Recruitment (1)
@@ -36,9 +36,9 @@ Haszno Score: **77**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **85**
+- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **80**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **80**
 
 ## Profession Hu Kft. (1)

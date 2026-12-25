@@ -42,14 +42,14 @@ Haszno Score: **83**/100
 
 ## Rossmann Magyarország Kft. (7)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **84** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **88**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **88**
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **88**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **83**
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **83**
-- [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **86**
+- [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **81**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **81**
 
 ## Spar Magyarország Kft. (2)

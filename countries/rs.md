@@ -5564,7 +5564,7 @@ Haszno Score: **78**/100
 
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **79** · 🆕
 - [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **75**
-- [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **81**
+- [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **79**
 
 ## Predškolska ustanova Dvorištance (2)
 

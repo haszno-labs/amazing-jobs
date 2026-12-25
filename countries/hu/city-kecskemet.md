@@ -1,16 +1,16 @@
 # Kecskemét · Hungary – Magyarország
 
-50 open jobs · 34 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+52 open jobs · 34 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Trenkwalder – Kecskemét · **77** · 🆕
+- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Freudenberg Sealing Technologies Kft. – Kecskemét · **86** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Cabtec Kft. – Kecskemét · **83** · 🆕
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Trenkwalder – Kecskemét · **77** · 🆕
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
 
 ## ABB (1)
 
@@ -67,22 +67,23 @@ Haszno Score: **78**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **76**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **81**
 
 ## Euronics Vorosko Kft. (2)
 
 Haszno Score: **83**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **83** · 🆕
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **83** · 🆕
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **83**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **83**
 
-## Freudenberg Sealing Technologies Kft. (1)
+## Freudenberg Sealing Technologies Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **79**/100
 
-- [Felületbevonó operátor](https://haszno.com/hu/allasok/kulso/107867) – Kecskemét · **69**
+- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **86** · 🆕
+- [Felületbevonó operátor](https://haszno.com/hu/allasok/kulso/107867) – Kecskemét · **72**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
@@ -130,9 +131,9 @@ Haszno Score: **76**/100
 
 ## Lear Corporation Hungary Kft. Kecskemet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **73**
+- [Ehs specialista](https://haszno.com/hu/allasok/kulso/459176) – Kecskemét · **68**
 
 ## Magyar Allamkincstar (1)
 
@@ -156,9 +157,9 @@ Haszno Score: **81**/100
 
 ## Mobis Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [HR specialista](https://haszno.com/hu/allasok/kulso/234164) – Kecskemét · **70**
+- [HR specialista](https://haszno.com/hu/allasok/kulso/234164) – Kecskemét · **75**
 
 ## Padthaiwokbar Kft. (1)
 
@@ -202,10 +203,11 @@ Haszno Score: **65**/100
 
 - [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **65**
 
-## Trenkwalder (5)
+## Trenkwalder (6)
 
 Haszno Score: **76**/100
 
+- [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **77** · 🆕
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77** · 🆕
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77** · 🆕
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **77**

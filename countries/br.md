@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-279 open jobs · 180 companies · Haszno Score 72/100 · 🆕 36 new in 24 h
+279 open jobs · 180 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Hand Talk – Brazil · **70** · 🆕
 - [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Enterprise Software Solutions – Brazil · **70** · 🆕
@@ -40,8 +40,6 @@
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662082) – Sweetcarolinatravels – Brazil · **75** · 🆕
 - [SDR Especialista – Auditoria de Fretes](https://haszno.com/hu/allasok/kulso/662108) – Emiteai Solucoes em Tecnologia Ltda – Brazil · **73** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/662139) – Sweetcarolinatravels – Brazil · **75** · 🆕
-- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – VTEX – Brazil · remote · **80** · 🆕
-- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – VTEX – Brazil · remote · **76** · 🆕
 
 ## 3Y Health (1)
 
@@ -1186,8 +1184,8 @@ Haszno Score: **79**/100
 
 - [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – Brazil · remote · **80**
 - [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **80**
-- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **76** · 🆕
-- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **80** · 🆕
+- [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **76**
+- [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **80**
 - [Analytics Engineer - Campaign Intelligence](https://haszno.com/hu/allasok/kulso/602370) – Brazil · remote · **78**
 
 ## We Clone You (1)

@@ -1,8 +1,12 @@
 # Győr · Hungary – Magyarország
 
-67 open jobs · 49 companies · Haszno Score 78/100
+68 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Ceres Zrt. – Győr · **78** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -13,9 +17,9 @@ Haszno Score: **73**/100
 
 ## Arrabona Burger Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **71**
+- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **76**
 
 ## Asmpt Magyarország Kft. (1)
 
@@ -61,6 +65,12 @@ Haszno Score: **68**/100
 
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **68**
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **68**
+
+## Ceres Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **78** · 🆕
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
@@ -237,10 +247,10 @@ Haszno Score: **80**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
-- [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **80**
+- [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **78**
 
 ## Off Highway Hungary Kft. (2)
 
@@ -306,9 +316,9 @@ Haszno Score: **81**/100
 
 ## Tk Accelis Materials Hungary Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/358211) – Győr · **70**
+- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/358211) – Győr · **65**
 
 ## Unix Auto Kft. (1)
 

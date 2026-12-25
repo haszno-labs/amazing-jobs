@@ -25,9 +25,9 @@ Haszno Score: **72**/100
 
 ## Svensk Galopp AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Marknadsansvarig](https://haszno.com/hu/allasok/kulso/541271) – Upplands-Bro · **72**
+- [Marknadsansvarig](https://haszno.com/hu/allasok/kulso/541271) – Upplands-Bro · **70**
 
 ## Svensk Terrazzo-Teknik AB (2)
 
@@ -873,7 +873,7 @@ Haszno Score: **81**/100
 - [Besiktningstekniker- Varberg](https://haszno.com/hu/allasok/kulso/575471) – Varberg · **77**
 - [Apotekschef till DOZ Apotek i Norrtälje, Danskes Gränd](https://haszno.com/hu/allasok/kulso/542497) – Norrtälje · **75**
 - [Apotekschef till DOZ Apotek i Åkersberga, Pilstugetorget](https://haszno.com/hu/allasok/kulso/542468) – Österåker · **75**
-- [Besiktningsingenjör Lyft till Luleå!](https://haszno.com/hu/allasok/kulso/541267) – Luleå · **77**
+- [Besiktningsingenjör Lyft till Luleå!](https://haszno.com/hu/allasok/kulso/541267) – Luleå · **75**
 
 ## Thermia Aktiebolag (1)
 
@@ -1247,11 +1247,11 @@ Haszno Score: **70**/100
 
 ## Tranpenad AB (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Truckförare Norrköping](https://haszno.com/hu/allasok/kulso/619867) – Norrköping · **80**
-- [Robotunderhållstekniker till tillverkningsindustrin](https://haszno.com/hu/allasok/kulso/541284) – Skara · **75**
-- [Underhållstekniker sökes till kund](https://haszno.com/hu/allasok/kulso/541280) – Skara · **75**
+- [Robotunderhållstekniker till tillverkningsindustrin](https://haszno.com/hu/allasok/kulso/541284) – Skara · **73**
+- [Underhållstekniker sökes till kund](https://haszno.com/hu/allasok/kulso/541280) – Skara · **73**
 
 ## Transcom Aktiebolag (1)
 

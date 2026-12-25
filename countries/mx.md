@@ -373,10 +373,10 @@ Haszno Score: **70**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [In-House CRA II (Mexico)](https://haszno.com/hu/allasok/kulso/630849) – Mexico · remote · **85**
-- [In-House CRA I (Mexico)](https://haszno.com/hu/allasok/kulso/512769) – Mexico · remote · **80**
+- [In-House CRA I (Mexico)](https://haszno.com/hu/allasok/kulso/512769) – Mexico · remote · **78**
 
 ## Prointegrate (1)
 

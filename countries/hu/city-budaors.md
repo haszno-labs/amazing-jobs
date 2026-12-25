@@ -100,10 +100,10 @@ Haszno Score: **76**/100
 
 ## Medi Radiopharma Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
-- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **74**
+- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **69**
 
 ## Melon Hr Technology Kft. (2)
 
@@ -148,9 +148,9 @@ Haszno Score: **82**/100
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **73**
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **68**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

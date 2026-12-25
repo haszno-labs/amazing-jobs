@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-41 open jobs · 29 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+41 open jobs · 29 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,9 +29,9 @@ Haszno Score: **85**/100
 
 ## Bonduelle (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Karbantartási csoportvezető (Nyíregyháza-Nyírszőlős)](https://haszno.com/hu/allasok/kulso/459180) – Nyíregyháza · **65**
+- [Karbantartási csoportvezető (Nyíregyháza-Nyírszőlős)](https://haszno.com/hu/allasok/kulso/459180) – Nyíregyháza · **60**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (2)
 
@@ -48,15 +48,15 @@ Haszno Score: **78**/100
 
 ## Hubner H Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **70**
+- [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **75**
 
 ## Huperion Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **73**
+- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **78**
 
 ## Idomsoft Zrt. (2)
 
@@ -67,12 +67,12 @@ Haszno Score: **77**/100
 
 ## Lanzs Kft. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **78**
-- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **78**
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **78**
-- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **78**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **73**
+- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **73**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **73**
+- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **73**
 
 ## Magyar Allamkincstar (1)
 
@@ -178,9 +178,9 @@ Haszno Score: **78**/100
 
 ## Tpa Hu Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **76**
+- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **71**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

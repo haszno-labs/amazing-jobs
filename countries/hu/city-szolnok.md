@@ -18,9 +18,9 @@ Haszno Score: **86**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **78**
+- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **73**
 
 ## Daniella Kft. (2)
 
@@ -85,9 +85,9 @@ Haszno Score: **75**/100
 
 ## Magyar Vagon Vasuti Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **76**
+- [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **71**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
 
 ## OTP Bank (1)
@@ -104,11 +104,11 @@ Haszno Score: **73**/100
 
 ## Stadler Magyarország Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Szolnok · **78**
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **78**
-- [Sales Projekt Manager](https://haszno.com/hu/allasok/kulso/292382) – Szolnok · **73**
+- [Sales Projekt Manager](https://haszno.com/hu/allasok/kulso/292382) – Szolnok · **78**
 
 ## Stadler Szolnok Kft. (2)
 
@@ -119,9 +119,9 @@ Haszno Score: **80**/100
 
 ## Szollak Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **70**
+- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **75**
 
 ## Szolnok Megyei Jogu Varos Onkormanyzata (1)
 
@@ -137,9 +137,9 @@ Haszno Score: **75**/100
 
 ## Tpa Hu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **73**
+- [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **68**
 
 ## Trenkwalder (1)
 
@@ -149,6 +149,6 @@ Haszno Score: **70**/100
 
 ## World Express Freight Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Indoor sales](https://haszno.com/hu/allasok/kulso/261322) – Szolnok · **70**
+- [Indoor sales](https://haszno.com/hu/allasok/kulso/261322) – Szolnok · **65**

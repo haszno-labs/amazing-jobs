@@ -117,9 +117,9 @@ Haszno Score: **70**/100
 
 ## Twilio (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **75**
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **73**
 
 ## Vercel (1)
 

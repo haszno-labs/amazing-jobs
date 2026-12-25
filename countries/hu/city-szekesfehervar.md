@@ -1,8 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-76 open jobs · 52 companies · Haszno Score 78/100
+79 open jobs · 54 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Pannon Work Iskolaszövetkezet – Székesfehérvár · **85** · 🆕
+- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Supratec Membrane Kft. – Székesfehérvár · **78** · 🆕
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Ozon Kft. – Székesfehérvár · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -82,9 +88,9 @@ Haszno Score: **70**/100
 
 ## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **78**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **73**
 
 ## Garzon Butor Zrt. (1)
 
@@ -102,8 +108,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **76**
-- [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **78**
+- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **81**
+- [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **73**
 
 ## Howmet Aerospace (1)
 
@@ -139,9 +145,9 @@ Haszno Score: **81**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **85**
+- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **80**
 
 ## Kfc (1)
 
@@ -169,9 +175,9 @@ Haszno Score: **69**/100
 
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **78**
+- [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **83**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -205,17 +211,24 @@ Haszno Score: **76**/100
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **80**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **71**
 
-## Ozon Kft. (1)
+## Ozon Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
-- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **75**
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83** · 🆕
+- [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **78**
+
+## Pannon Work Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85** · 🆕
 
 ## Pannondiak Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **73**
+- [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **68**
 
 ## Pannonjob Kft. (12)
 
@@ -283,6 +296,12 @@ Haszno Score: **84**/100
 Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **73**
+
+## Supratec Membrane Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78** · 🆕
 
 ## Teya (1)
 

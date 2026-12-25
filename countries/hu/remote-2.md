@@ -1,48 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,676 open jobs · 1,303 companies · Haszno Score 74/100 · 🆕 71 new in 24 h
+3,668 open jobs · 1,305 companies · Haszno Score 74/100 · 🆕 71 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Storyblok (3)
-
-Haszno Score: **80**/100
-
-- [Talent Management Manager - USA, Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/406639) – remote · **79**
-- [Senior QA Engineer - Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/159622) – remote · **82**
-- [Senior Legal Counsel (EMEA)](https://haszno.com/hu/allasok/kulso/10554) – remote · **78**
-
-## Strada (5)
-
-Haszno Score: **79**/100
-
-- [Workday Director - EMEA Professional Services Leader](https://haszno.com/hu/allasok/kulso/484454) – remote · **79**
-- [SAP Payroll Implementation Manager - DACH](https://haszno.com/hu/allasok/kulso/416144) – remote · **81**
-- [Workday Presales Solution Architect, EMEA, Work from Home](https://haszno.com/hu/allasok/kulso/368705) – remote · **76**
-- [Benefits Administration Delivery Analyst German Speaker](https://haszno.com/hu/allasok/kulso/243454) – remote · **80**
-- [Client HR Tech Lead](https://haszno.com/hu/allasok/kulso/243387) – remote · **80**
-
-## Strattmont (1)
-
-Haszno Score: **59**/100
-
-- [Head of Engineering](https://haszno.com/hu/allasok/kulso/444172) – remote · **59**
-
-## Strike (1)
-
-Haszno Score: **68**/100
-
-- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **68**
-
-## Stripe (1)
-
-Haszno Score: **72**/100
-
-- [Staff Product Manager, Mobile](https://haszno.com/hu/allasok/kulso/388689) – remote · **72**
 
 ## Summa Linguae Technologies (2)
 
@@ -641,6 +605,12 @@ Haszno Score: **80**/100
 
 - [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **80**
 
+## TrafficGuard (1)
+
+Haszno Score: **71**/100
+
+- [Sales Development Representative - Remote from Eastern Europe](https://haszno.com/hu/allasok/kulso/678446) – remote · **71** · 🆕
+
 ## Translated Srl (2)
 
 Haszno Score: **81**/100
@@ -702,7 +672,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **73** · 🆕
+- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **73**
 
 ## Tremendous (1)
 
@@ -726,9 +696,9 @@ Haszno Score: **66**/100
 
 ## Trimble (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **70**
+- [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **67**
 
 ## Trindent Consulting (1)
 
@@ -1012,7 +982,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/662285) – remote · **85** · 🆕
+- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/662285) – remote · **85**
 - [Consultant - Clinical Operations (Remote - Europe)](https://haszno.com/hu/allasok/kulso/654624) – remote · **80**
 - [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **80**
 - [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **80**
@@ -1218,10 +1188,10 @@ Haszno Score: **68**/100
 
 ## Virtasant (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Director of Sales \| Europe](https://haszno.com/hu/allasok/kulso/410931) – remote · **74**
-- [Global Director of Recruiting – Growth &amp; Operations](https://haszno.com/hu/allasok/kulso/394050) – remote · **76**
+- [Global Director of Recruiting – Growth &amp; Operations](https://haszno.com/hu/allasok/kulso/394050) – remote · **73**
 - [Growth Engineer - SEO, SEM &amp; AI Search](https://haszno.com/hu/allasok/kulso/334888) – remote · **69**
 
 ## Virtuozzo (2)

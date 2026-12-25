@@ -1,34 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,449 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
+3,441 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TrackMan (1)
-
-Haszno Score: **80**/100
-
-- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **80**
-
-## Translated Srl (2)
-
-Haszno Score: **81**/100
-
-- [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **89**
-- [Localization Project Manager - EMEA](https://haszno.com/hu/allasok/kulso/111696) – remote · **73**
-
-## TransPerfect (4)
-
-Haszno Score: **76**/100
-
-- [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
-- [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
-- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **76**
-- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **76**
 
 ## Travel Diaries (1)
 
@@ -60,7 +38,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **73** · 🆕
+- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **73**
 
 ## Tremendous (1)
 
@@ -363,7 +341,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/662285) – remote · **85** · 🆕
+- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/662285) – remote · **85**
 - [Consultant - Clinical Operations (Remote - Europe)](https://haszno.com/hu/allasok/kulso/654624) – remote · **80**
 - [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **80**
 - [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **80**
@@ -569,10 +547,10 @@ Haszno Score: **68**/100
 
 ## Virtasant (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Director of Sales \| Europe](https://haszno.com/hu/allasok/kulso/410931) – remote · **74**
-- [Global Director of Recruiting – Growth &amp; Operations](https://haszno.com/hu/allasok/kulso/394050) – remote · **76**
+- [Global Director of Recruiting – Growth &amp; Operations](https://haszno.com/hu/allasok/kulso/394050) – remote · **73**
 - [Growth Engineer - SEO, SEM &amp; AI Search](https://haszno.com/hu/allasok/kulso/334888) – remote · **69**
 
 ## Virtuozzo (2)

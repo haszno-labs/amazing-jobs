@@ -739,9 +739,9 @@ Haszno Score: **70**/100
 
 ## NTT DATA North America (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **66**
+- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **64**
 
 ## Numerix (1)
 

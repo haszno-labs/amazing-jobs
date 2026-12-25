@@ -148,8 +148,8 @@ Haszno Score: **71**/100
 - [Familjebehandlare Insats utan behovsprövning (IUB)](https://haszno.com/hu/allasok/kulso/541599) – Göteborg · **67**
 - [Vill du bidra med din kunskap som stödpedagog?](https://haszno.com/hu/allasok/kulso/541550) – Göteborg · **67**
 - [Strategisk trafikplanerare](https://haszno.com/hu/allasok/kulso/541402) – Göteborg · **67**
-- [Stadsplanerare](https://haszno.com/hu/allasok/kulso/541293) – Göteborg · **69**
-- [Förskollärare till Temperaturgatan 93](https://haszno.com/hu/allasok/kulso/541290) – Göteborg · **69**
+- [Stadsplanerare](https://haszno.com/hu/allasok/kulso/541293) – Göteborg · **67**
+- [Förskollärare till Temperaturgatan 93](https://haszno.com/hu/allasok/kulso/541290) – Göteborg · **67**
 
 ## Göteborgs Kyrkliga Stadsmission Bistånd och Entreprenad AB (1)
 
@@ -1166,7 +1166,7 @@ Haszno Score: **72**/100
 Haszno Score: **68**/100
 
 - [Fastighetsekonom till HSB Malmö](https://haszno.com/hu/allasok/kulso/606849) – Malmö · **72**
-- [Fastighetsvärd till HSB Göteborg](https://haszno.com/hu/allasok/kulso/541259) – Göteborg · **67**
+- [Fastighetsvärd till HSB Göteborg](https://haszno.com/hu/allasok/kulso/541259) – Göteborg · **65**
 - [Teknisk projektledare inom fastighetsautomation](https://haszno.com/hu/allasok/kulso/540931) – Växjö · **67**
 - [Teknisk projektledare inom fastighetsautomation](https://haszno.com/hu/allasok/kulso/540927) – Jönköping · **67**
 
@@ -2561,14 +2561,14 @@ Haszno Score: **68**/100
 
 ## Karlshamns kommun (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Speciallärare till Stenbackaskolan](https://haszno.com/hu/allasok/kulso/634619) – Karlshamn · **74**
 - [Socialadministratör](https://haszno.com/hu/allasok/kulso/634493) – Karlshamn · **74**
 - [Kultursamordnare](https://haszno.com/hu/allasok/kulso/607141) – Karlshamn · **74**
 - [Enhetschef till stöd i ordinärt boende - semestervikariat](https://haszno.com/hu/allasok/kulso/587054) – Karlshamn · **69**
 - [Lärare till fritidshem och idrott och hälsa sökes till Möllegårdens skola](https://haszno.com/hu/allasok/kulso/584207) – Karlshamn · **69**
-- [Kvalitetsundersköterska till Stöd i ordinärt boende](https://haszno.com/hu/allasok/kulso/541244) – Karlshamn · **69**
+- [Kvalitetsundersköterska till Stöd i ordinärt boende](https://haszno.com/hu/allasok/kulso/541244) – Karlshamn · **67**
 
 ## Karlskoga Energi och Miljö AB (2)
 
@@ -2656,13 +2656,13 @@ Haszno Score: **71**/100
 
 ## Karlstads Universitet (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Utbildningshandläggare examen](https://haszno.com/hu/allasok/kulso/610541) – Karlstad · **74**
 - [Doktorand i datavetenskap med inriktning mot AI och energisystem](https://haszno.com/hu/allasok/kulso/606860) – Karlstad · **74**
 - [Doktorand i fysik, med fokus på kiselsolceller och deras tillämpningar](https://haszno.com/hu/allasok/kulso/575559) – Karlstad · **69**
 - [Doktorand i fysik, fokus på modellering av solenergigemenskaper](https://haszno.com/hu/allasok/kulso/574096) – Karlstad · **69**
-- [Doktorand i historia med fokus beredskap](https://haszno.com/hu/allasok/kulso/541273) – Karlstad · **69**
+- [Doktorand i historia med fokus beredskap](https://haszno.com/hu/allasok/kulso/541273) – Karlstad · **67**
 - [Fakultetshandläggare](https://haszno.com/hu/allasok/kulso/541218) – Karlstad · **69**
 
 ## Karolinska Inst (3)
@@ -3291,8 +3291,8 @@ Haszno Score: **71**/100
 - [Rektor anpassad gymnasieskola Österänggymnasiet A](https://haszno.com/hu/allasok/kulso/580258) – Kristianstad · **69**
 - [Lärare åk 1-3 till Fjälkinge skola](https://haszno.com/hu/allasok/kulso/577700) – Kristianstad · **69**
 - [Resursare till DV, inriktning autism](https://haszno.com/hu/allasok/kulso/577672) – Kristianstad · **69**
-- [Ekonomichef till omsorgsförvaltningen](https://haszno.com/hu/allasok/kulso/541268) – Kristianstad · **69**
-- [Brandingenjör](https://haszno.com/hu/allasok/kulso/541250) – Kristianstad · **69**
+- [Ekonomichef till omsorgsförvaltningen](https://haszno.com/hu/allasok/kulso/541268) – Kristianstad · **67**
+- [Brandingenjör](https://haszno.com/hu/allasok/kulso/541250) – Kristianstad · **67**
 
 ## Kristinehamns kommun (16)
 
@@ -3828,7 +3828,7 @@ Haszno Score: **71**/100
 - [Arkivarie inriktning digital informationshantering - visstidsanställning](https://haszno.com/hu/allasok/kulso/541650) – Linköping · **67**
 - [Chef med utvecklingsfokus inom datacenter IT](https://haszno.com/hu/allasok/kulso/541371) – Vänersborg · **67**
 - [Chef med nationellt fokus inom IT-säkerhet](https://haszno.com/hu/allasok/kulso/541305) – Vänersborg · **67**
-- [Chef med nationellt fokus inom IT-säkerhet](https://haszno.com/hu/allasok/kulso/541291) – Stockholm · **69**
+- [Chef med nationellt fokus inom IT-säkerhet](https://haszno.com/hu/allasok/kulso/541291) – Stockholm · **67**
 
 ## Lantmännen Biorefineries AB (3)
 
@@ -4458,7 +4458,7 @@ Haszno Score: **70**/100
 
 - [Team Lead Flygsäkerhet (Systemsäkerhet)](https://haszno.com/hu/allasok/kulso/633029) – Svedala · **72**
 - [Leveransansvarig IT-handläggare](https://haszno.com/hu/allasok/kulso/633013) – Svedala · **72**
-- [AIM Operativ specialist](https://haszno.com/hu/allasok/kulso/541252) – Stockholm · **67**
+- [AIM Operativ specialist](https://haszno.com/hu/allasok/kulso/541252) – Stockholm · **65**
 
 ## Luleå Hamn AB (1)
 
@@ -5011,9 +5011,9 @@ Haszno Score: **70**/100
 
 ## Masaki Hälsosushi AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Kock med erfarenhet av asiatisk matlagning sökes](https://haszno.com/hu/allasok/kulso/541288) – Göteborg · **70**
+- [Kock med erfarenhet av asiatisk matlagning sökes](https://haszno.com/hu/allasok/kulso/541288) – Göteborg · **68**
 
 ## Matenco Trading Aktiebolag (1)
 
@@ -5632,7 +5632,7 @@ Haszno Score: **71**/100
 - [Säkerhetsskyddsspecialist med inriktning säkerhetsskyddsavtal](https://haszno.com/hu/allasok/kulso/586595) – Karlstad · **69**
 - [Erfaren kommunikatör med kompetens inom kriskommunikation](https://haszno.com/hu/allasok/kulso/580214) – Solna · **69**
 - [Chef till Enheten för planering och uppföljning](https://haszno.com/hu/allasok/kulso/541522) – Solna · **67**
-- [Teknisk handläggare](https://haszno.com/hu/allasok/kulso/541248) – Karlstad · **69**
+- [Teknisk handläggare](https://haszno.com/hu/allasok/kulso/541248) – Karlstad · **67**
 
 ## Myndigheten För Delaktighet (2)
 
@@ -5959,9 +5959,9 @@ Haszno Score: **72**/100
 
 ## New Terms AB (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Inköpare med erfarenhet av Relex](https://haszno.com/hu/allasok/kulso/541272) – Stockholm · **76**
+- [Inköpare med erfarenhet av Relex](https://haszno.com/hu/allasok/kulso/541272) – Stockholm · **74**
 
 ## New Transport AB (1)
 

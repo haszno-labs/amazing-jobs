@@ -1337,9 +1337,9 @@ Haszno Score: **70**/100
 
 ## Code Compass 🧭 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI ML Engineer](https://haszno.com/hu/allasok/kulso/589021) – Hamburg, Germany · remote · **69**
+- [AI ML Engineer](https://haszno.com/hu/allasok/kulso/589021) – Hamburg, Germany · remote · **64**
 
 ## Code Gaia (1)
 
@@ -1609,7 +1609,7 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Senior Partner Manager - Channels (Central EMEA)](https://haszno.com/hu/allasok/kulso/516872) – Remote, Remote · **79**
-- [Senior Sales Engineer - Majors (Germany)](https://haszno.com/hu/allasok/kulso/512525) – Germany · remote · **82**
+- [Senior Sales Engineer - Majors (Germany)](https://haszno.com/hu/allasok/kulso/512525) – Germany · remote · **80**
 - [Senior Sales Engineer - Majors (Germany)](https://haszno.com/hu/allasok/kulso/485210) – Remote, Remote · **75**
 - [Senior Partner Manager - Alliances (DACH)](https://haszno.com/hu/allasok/kulso/476557) – Germany · remote · **77**
 - [Director, Enterprise Sales (Germany)](https://haszno.com/hu/allasok/kulso/438904) – Germany · remote · **77**
@@ -4379,22 +4379,22 @@ Haszno Score: **74**/100
 
 ## MY Humancapital GmbH (33)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/609337) – Dresden · **86**
 - [Software Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/609336) – Munich · **86**
 - [Projektmanager Finanzwesen SAP (m/w/d)](https://haszno.com/hu/allasok/kulso/592899) – Munich · **88**
-- [HSE Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508897) – Munich · **81**
-- [Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/508896) – Munich · **81**
-- [Sachbearbeiter Forderungsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/508895) – Munich · **81**
-- [Softwareentwickler Automatisierungstechnik SPS (m/w/d)](https://haszno.com/hu/allasok/kulso/508894) – Munich · **81**
-- [Personalsachbearbeiter (m/w/d)](https://haszno.com/hu/allasok/kulso/508893) – Munich · **83**
-- [Personalreferent HR Administration &amp; Arbeitnehmerüberlassung (m/w/d)](https://haszno.com/hu/allasok/kulso/508892) – Munich · **81**
-- [RAMS-Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508891) – Bonn · **81**
-- [Customer Service Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/508890) – Munich · **81**
-- [Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/508889) – Munich · **83**
-- [Technischer Vertriebsmitarbeiter Außendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/508887) – Munich · **83**
-- [Nachhaltigkeitsmanager (m/w/d) Leipzig](https://haszno.com/hu/allasok/kulso/508886) – Leipzig · **81**
+- [HSE Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508897) – Munich · **79**
+- [Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/508896) – Munich · **79**
+- [Sachbearbeiter Forderungsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/508895) – Munich · **79**
+- [Softwareentwickler Automatisierungstechnik SPS (m/w/d)](https://haszno.com/hu/allasok/kulso/508894) – Munich · **79**
+- [Personalsachbearbeiter (m/w/d)](https://haszno.com/hu/allasok/kulso/508893) – Munich · **81**
+- [Personalreferent HR Administration &amp; Arbeitnehmerüberlassung (m/w/d)](https://haszno.com/hu/allasok/kulso/508892) – Munich · **79**
+- [RAMS-Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508891) – Bonn · **79**
+- [Customer Service Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/508890) – Munich · **79**
+- [Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/508889) – Munich · **81**
+- [Technischer Vertriebsmitarbeiter Außendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/508887) – Munich · **81**
+- [Nachhaltigkeitsmanager (m/w/d) Leipzig](https://haszno.com/hu/allasok/kulso/508886) – Leipzig · **79**
 - [IT-Manager Vertrags- und Providermanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/508885) – Cologne · **81**
 - [IT-Systemadministrator (m/w/d) Dresden](https://haszno.com/hu/allasok/kulso/508883) – Dresden · **83**
 - [Geschäftskundenberater (m/w/d) in der Bank](https://haszno.com/hu/allasok/kulso/508882) – Munich · **83**
@@ -7324,6 +7324,6 @@ Haszno Score: **81**/100
 - [Sales Engineer - Germany](https://haszno.com/hu/allasok/kulso/665664) – Germany · remote · **83**
 - [Commercial Account Executive - Berlin](https://haszno.com/hu/allasok/kulso/630527) – Germany · remote · **83**
 - [Account Executive, Majors](https://haszno.com/hu/allasok/kulso/516735) – Germany · remote · **83**
-- [Account Executive - Enterprise](https://haszno.com/hu/allasok/kulso/512521) – Germany · remote · **85**
+- [Account Executive - Enterprise](https://haszno.com/hu/allasok/kulso/512521) – Germany · remote · **83**
 - [Senior Sales Engineer, Public Sector - Germany](https://haszno.com/hu/allasok/kulso/484787) – Germany · remote · **76**
 - [Senior Sales Engineer - Germany](https://haszno.com/hu/allasok/kulso/484782) – Germany · remote · **76**

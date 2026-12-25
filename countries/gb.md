@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
+4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 82 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (83)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
 
 - [Developer (Python)](https://haszno.com/hu/allasok/kulso/676292) – Morgan Stanley – London, England, UK · **80** · 🆕
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – watchTowr – United Kingdom · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – MRI Software – United Kingdom · **75** · 🆕
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Esko – Bristol, England, UK · remote · **78** · 🆕
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663831) – Esko – Belfast, Northern Ireland, UK · remote · **78** · 🆕
-- … 43 more, marked 🆕 in the company list (all parts)
+- … 42 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -1937,9 +1937,9 @@ Haszno Score: **79**/100
 
 ## CODA Technology Services (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **67**
+- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **62**
 
 ## Codec (1)
 

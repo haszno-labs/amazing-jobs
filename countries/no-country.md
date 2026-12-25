@@ -1522,9 +1522,9 @@ Haszno Score: **76**/100
 
 ## Bitmovin (2)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [Interim Marketing Director (Maternity Cover) - 6 months](https://haszno.com/hu/allasok/kulso/628147) – Remote - Europe · **89**
+- [Interim Marketing Director (Maternity Cover) - 6 months](https://haszno.com/hu/allasok/kulso/628147) – Remote - Europe · **87**
 - [Head of Digital Experience, Web &amp; AI Search](https://haszno.com/hu/allasok/kulso/628146) – Remote - Europe · **84**
 
 ## Bitrefill (1)
@@ -3362,9 +3362,9 @@ Haszno Score: **68**/100
 
 ## Digicel Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **73**
+- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **68**
 
 ## Digital Career Institute (1)
 
@@ -3386,9 +3386,9 @@ Haszno Score: **63**/100
 
 ## Digital Trendteam (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Praktikum im Performance-Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/508907) – Mainz · **69**
+- [Praktikum im Performance-Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/508907) – Mainz · **67**
 
 ## Dijital Team Pty Ltd (1)
 
@@ -6400,9 +6400,9 @@ Haszno Score: **71**/100
 
 ## lemon.io (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior React Full-stack Developer](https://haszno.com/hu/allasok/kulso/537976) – USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) · **69**
+- [Senior React Full-stack Developer](https://haszno.com/hu/allasok/kulso/537976) – USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) · **67**
 
 ## Lenovo (2)
 
@@ -7303,17 +7303,17 @@ Haszno Score: **77**/100
 
 ## MY Humancapital GmbH (11)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [(Senior) Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/508905) – Burghausen · **83**
-- [IT Support Specialist 2nd Level (m/w/d)](https://haszno.com/hu/allasok/kulso/508904) – Munich · **81**
-- [Konstrukteur Maschinenbau (m/w/d)](https://haszno.com/hu/allasok/kulso/508903) – Munich · **81**
-- [Technischer Redakteur (m/w/d)](https://haszno.com/hu/allasok/kulso/508902) – Munich · **81**
-- [Projektleiter Hochbau (m/w/d)](https://haszno.com/hu/allasok/kulso/508901) – Munich · **81**
-- [Private Banking Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/508900) – Ulm · **83**
-- [Sales Manager im Außendienst (m/w/d) 100% Remote](https://haszno.com/hu/allasok/kulso/508899) – Stuttgart · **81**
-- [Personalreferent HR Administration (m/w/d)](https://haszno.com/hu/allasok/kulso/508898) – Kassel · **81**
-- [Teamleiter Technischer Vertrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/508888) – Ulm · **83**
+- [(Senior) Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/508905) – Burghausen · **81**
+- [IT Support Specialist 2nd Level (m/w/d)](https://haszno.com/hu/allasok/kulso/508904) – Munich · **79**
+- [Konstrukteur Maschinenbau (m/w/d)](https://haszno.com/hu/allasok/kulso/508903) – Munich · **79**
+- [Technischer Redakteur (m/w/d)](https://haszno.com/hu/allasok/kulso/508902) – Munich · **79**
+- [Projektleiter Hochbau (m/w/d)](https://haszno.com/hu/allasok/kulso/508901) – Munich · **79**
+- [Private Banking Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/508900) – Ulm · **81**
+- [Sales Manager im Außendienst (m/w/d) 100% Remote](https://haszno.com/hu/allasok/kulso/508899) – Stuttgart · **79**
+- [Personalreferent HR Administration (m/w/d)](https://haszno.com/hu/allasok/kulso/508898) – Kassel · **79**
+- [Teamleiter Technischer Vertrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/508888) – Ulm · **81**
 - [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/508884) – Pfaffenhofen an der Ilm · **81**
 - [Application Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/508878) – Pfaffenhofen an der Ilm · **81**
 
@@ -7493,7 +7493,7 @@ Haszno Score: **77**/100
 - [Senior Software Engineer (Repository team)](https://haszno.com/hu/allasok/kulso/594722) – Amsterdam, Netherlands; Remote - Europe · **77**
 - [Senior Software Engineer (Internal Developer Platform team)](https://haszno.com/hu/allasok/kulso/594721) – Amsterdam, Netherlands; Remote - Europe · **77**
 - [Senior Software Engineer (AI Tooling Platform)](https://haszno.com/hu/allasok/kulso/594720) – Amsterdam, Netherlands; Remote - Europe · **77**
-- [Senior Software Developer\: Inference Infrastructure (Token Factory)](https://haszno.com/hu/allasok/kulso/594719) – Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom; Remote - Europe; Switzerland · **80**
+- [Senior Software Developer\: Inference Infrastructure (Token Factory)](https://haszno.com/hu/allasok/kulso/594719) – Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom; Remote - Europe; Switzerland · **77**
 - [Senior Product Analyst / Data Scientist](https://haszno.com/hu/allasok/kulso/594718) – Amsterdam, Netherlands; Remote - Europe · **69**
 - [Senior Infrastructure (Cloud) Security Engineer](https://haszno.com/hu/allasok/kulso/594717) – Remote - Europe · **69**
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/594716) – Amsterdam, Netherlands; Germany; Israel; Prague, Czech Republic; Remote - Europe; United Kingdom · **73**
@@ -7642,9 +7642,9 @@ Haszno Score: **65**/100
 
 ## Nhas City Chicken (1993) (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Development (m/w/d) – Bau &amp; Expansion](https://haszno.com/hu/allasok/kulso/508906) – Berlin · **73**
+- [Head of Development (m/w/d) – Bau &amp; Expansion](https://haszno.com/hu/allasok/kulso/508906) – Berlin · **71**
 
 ## NICE (1)
 

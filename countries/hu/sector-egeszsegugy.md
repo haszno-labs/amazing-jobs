@@ -1,11 +1,16 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-160 open jobs · 104 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+165 open jobs · 105 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **85** · 🆕
+- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75** · 🆕
+- [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Medicare Zrt. – Budapest · **88** · 🆕
+- [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Medicare Zrt. – Budapest · **88** · 🆕
+- [Egészségügyi asszisztens (határozott időre)](https://haszno.com/hu/allasok/kulso/678575) – Haema Plasma Kft. – Budapest · **83** · 🆕
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **78** · 🆕
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Vakok Allami Intezete – Budapest · **75** · 🆕
 
@@ -51,6 +56,12 @@ Haszno Score: **78**/100
 
 - [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **78**
 
+## Baptista Tevekeny Szeretet Misszio (1)
+
+Haszno Score: **75**/100
+
+- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Dombovar · **75** · 🆕
+
 ## Bar And Barber Kft. (1)
 
 Haszno Score: **65**/100
@@ -59,16 +70,16 @@ Haszno Score: **65**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **77**
-- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **70**
+- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **65**
 
 ## Bg Distribution Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **65**
+- [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **70**
 
 ## Biogastro Kft. (1)
 
@@ -98,10 +109,10 @@ Haszno Score: **92**/100
 
 ## Budapest Fovaros Kormanyhivatala (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **80**
-- [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **83**
+- [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **78**
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
@@ -111,10 +122,10 @@ Haszno Score: **80**/100
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [(szak) ápoló](https://haszno.com/hu/allasok/kulso/358221) – Budapest · **78**
-- [Ápoló - szakápoló-segédápoló](https://haszno.com/hu/allasok/kulso/358220) – Budapest · **78**
+- [(szak) ápoló](https://haszno.com/hu/allasok/kulso/358221) – Budapest · **73**
+- [Ápoló - szakápoló-segédápoló](https://haszno.com/hu/allasok/kulso/358220) – Budapest · **73**
 
 ## Carahr Ltd. (1)
 
@@ -152,13 +163,13 @@ Haszno Score: **73**/100
 
 ## Cognizant (5)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Business Quality Assurance Associate - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475744) – Budapest · **75**
-- [Delivery Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475742) – Budapest · **75**
-- [Dutch speaking Affiliate Pharmacovigilance Associate](https://haszno.com/hu/allasok/kulso/475741) – Budapest · **75**
-- [Pharmacovigilance QC Associates with French/German/Italian/Dutch/Spanish/Portuguese/Russian/Czech/Slovak](https://haszno.com/hu/allasok/kulso/475740) – Budapest · **75**
-- [Pharmacovigilance QC Associate - Italian speaker](https://haszno.com/hu/allasok/kulso/475739) – Budapest · **75**
+- [Business Quality Assurance Associate - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475744) – Budapest · **70**
+- [Delivery Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/475742) – Budapest · **70**
+- [Dutch speaking Affiliate Pharmacovigilance Associate](https://haszno.com/hu/allasok/kulso/475741) – Budapest · **70**
+- [Pharmacovigilance QC Associates with French/German/Italian/Dutch/Spanish/Portuguese/Russian/Czech/Slovak](https://haszno.com/hu/allasok/kulso/475740) – Budapest · **70**
+- [Pharmacovigilance QC Associate - Italian speaker](https://haszno.com/hu/allasok/kulso/475739) – Budapest · **70**
 
 ## Cogstate (1)
 
@@ -283,11 +294,12 @@ Haszno Score: **68**/100
 
 - [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **68**
 
-## Haema Plasma Kft. (1)
+## Haema Plasma Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **70**
+- [Egészségügyi asszisztens (határozott időre)](https://haszno.com/hu/allasok/kulso/678575) – Budapest · **83** · 🆕
+- [Egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/349537) – Debrecen · **73**
 
 ## Humán Centrum Kft. (1)
 
@@ -374,9 +386,9 @@ Haszno Score: **78**/100
 
 ## Koros Plazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **78**
+- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **73**
 
 ## Krka Magyarország Kft. (1)
 
@@ -416,14 +428,16 @@ Haszno Score: **70**/100
 
 ## Medi Radiopharma Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **74**
+- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **69**
 
-## Medicare Zrt. (12)
+## Medicare Zrt. (14)
 
 Haszno Score: **84**/100
 
+- [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Budapest · **88** · 🆕
+- [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Budapest · **88** · 🆕
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **88**
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Budapest · **88**
 - [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Budapest · **88**
@@ -539,14 +553,15 @@ Haszno Score: **72**/100
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Iskolapszichológus](https://haszno.com/hu/allasok/kulso/524116) – Keszthely · **73**
+- [Iskolapszichológus](https://haszno.com/hu/allasok/kulso/524116) – Keszthely · **78**
 
-## Richter Gedeon Nyrt. (4)
+## Richter Gedeon Nyrt. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **85** · 🆕
 - [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **80**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **80**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **72**
@@ -645,10 +660,10 @@ Haszno Score: **76**/100
 
 ## Tpa Hu Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **76**
-- [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **73**
+- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **71**
+- [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **68**
 
 ## University of Debrecen (1)
 
@@ -683,8 +698,8 @@ Haszno Score: **67**/100
 
 ## Vision Recruitment Kft. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/538696) – Hungary · remote · **64**
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
-- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **67**
+- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **72**

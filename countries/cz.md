@@ -7196,9 +7196,9 @@ Haszno Score: **73**/100
 
 ## Endpaper (1)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Founding Growth Lead \| AI-powered rollup \| Bonus + ESOP](https://haszno.com/hu/allasok/kulso/543274) – Praha · **61**
+- [Founding Growth Lead \| AI-powered rollup \| Bonus + ESOP](https://haszno.com/hu/allasok/kulso/543274) – Praha · **58**
 
 ## Enehano Solutions s.r.o. (1)
 

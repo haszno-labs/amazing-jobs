@@ -49,9 +49,9 @@ Haszno Score: **81**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **81**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **76**
 
 ## Filmex Kft. (1)
 
@@ -85,16 +85,16 @@ Haszno Score: **70**/100
 
 ## Hc Linear Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **76**
-- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **76**
+- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **81**
+- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **81**
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **75**
+- [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **70**
 
 ## Korber Group (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **75**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **75**
+- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **80**
 
 ## Padthaiwokbar Kft. (2)
 
@@ -192,9 +192,9 @@ Haszno Score: **73**/100
 
 ## Strauss Metal Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/332809) – Pécs · **70**
+- [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/332809) – Pécs · **75**
 
 ## Szerencsejatek Zrt. (1)
 

@@ -121,9 +121,9 @@ Haszno Score: **75**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **72**
+- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **67**
 - [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **59**
 
 ## Carrier (1)
@@ -140,9 +140,9 @@ Haszno Score: **72**/100
 
 ## CODiLOG (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **69**
+- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **64**
 
 ## Coexya (1)
 
@@ -249,7 +249,7 @@ Haszno Score: **79**/100
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
-- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **82**
+- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **80**
 
 ## Fusion Consulting (1)
 

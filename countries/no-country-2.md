@@ -1816,9 +1816,9 @@ Haszno Score: **73**/100
 
 ## Trimble (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Senior UI / UX Engineer](https://haszno.com/hu/allasok/kulso/492550) – Brazil, Canada · **71**
+- [Senior UI / UX Engineer](https://haszno.com/hu/allasok/kulso/492550) – Brazil, Canada · **68**
 
 ## TriNext GmbH (1)
 

@@ -112,11 +112,11 @@ Haszno Score: **72**/100
 
 ## Datacom (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **76**
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **76**
-- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **78**
+- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **73**
 
 ## David Kennedy Recruitment (1)
 

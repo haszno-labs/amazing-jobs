@@ -1,11 +1,12 @@
 # Vecsés · Hungary – Magyarország
 
-26 open jobs · 17 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+27 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Cityfood Magyarország Kft. – Vecsés · **78** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Novotransz Kft. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
@@ -43,6 +44,12 @@ Haszno Score: **78**/100
 - [Dispatcher (Ocean)](https://haszno.com/hu/allasok/kulso/659263) – Vecsés · **78**
 - [Logistics Operations Administrator Hungary](https://haszno.com/hu/allasok/kulso/659260) – Vecsés · **78**
 
+## Cityfood Magyarország Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **78** · 🆕
+
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
 Haszno Score: **78**/100
@@ -77,9 +84,9 @@ Haszno Score: **84**/100
 
 ## Menzies Aviation Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **70**
+- [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **75**
 
 ## Milsped Hungary Kft. (1)
 

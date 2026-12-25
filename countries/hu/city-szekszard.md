@@ -1,8 +1,12 @@
 # Szekszárd · Hungary – Magyarország
 
-17 open jobs · 16 companies · Haszno Score 78/100
+18 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Raiffeisen Bank Zrt. – Szekszárd · **88** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -75,6 +79,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **81**
+
+## Raiffeisen Bank Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **88** · 🆕
 
 ## Rapko Door Kft. (2)
 

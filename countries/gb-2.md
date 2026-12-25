@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
+4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 82 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1225,7 +1225,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76** · 🆕
+- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **73**
 
 ## Synergy Plus Recruitment Ltd (1)

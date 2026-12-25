@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-17 open jobs · 12 companies · Haszno Score 76/100
+17 open jobs · 12 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Fruhwald Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Bérszámfejtő és bejövő számla ellenőr](https://haszno.com/hu/allasok/kulso/93638) – Békéscsaba · **69**
+- [Bérszámfejtő és bejövő számla ellenőr](https://haszno.com/hu/allasok/kulso/93638) – Békéscsaba · **64**
 
 ## Hirschmann Car Communication Kft. (2)
 
@@ -37,9 +37,9 @@ Haszno Score: **73**/100
 
 ## Koros Plazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **78**
+- [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **73**
 
 ## Lidl (1)
 

@@ -1,11 +1,13 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-49 open jobs · 37 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+51 open jobs · 38 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – B N Magyarország Kft. – Hungary · **75** · 🆕
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Dome Facility Services Kft. – Budapest · **78** · 🆕
 - [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Festo – Budapest · **78** · 🆕
 
 ## Accor (1)
@@ -22,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **73**
+- [Guard / Őr](https://haszno.com/hu/allasok/kulso/589061) – Budapest · **68**
 
 ## Atalian (1)
 
@@ -32,11 +34,12 @@ Haszno Score: **60**/100
 
 - [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **60**
 
-## B N Magyarország Kft. (1)
+## B N Magyarország Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **81**
+- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **75** · 🆕
+- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **83**
 
 ## B+N Referencia Zrt. (2)
 
@@ -82,6 +85,12 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **75**
+
+## Dome Facility Services Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **78** · 🆕
 
 ## Elmu Halozati Eloszto Kft. (1)
 

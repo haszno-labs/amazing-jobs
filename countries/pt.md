@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-58 open jobs · 42 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+58 open jobs · 42 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **62**/100
 
 ## Connexall (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **73**
+- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **68**
 
 ## Critical Software (2)
 
