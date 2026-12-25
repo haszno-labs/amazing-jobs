@@ -1,17 +1,16 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 244 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+350 open jobs · 244 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – K H Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **81** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Uni Smart Iskolaszövetkezet – Budapest · **81** · 🆕
 - [Export és notifikációs ügyintéző](https://haszno.com/hu/allasok/kulso/678561) – Alteo Nyrt. – Kistarcsa · **83** · 🆕
 - [Analyst, People Operations (Danish or Finnish Speaker)](https://haszno.com/hu/allasok/kulso/673594) – IFF – Budapest · remote · **76** · 🆕
 - [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Medi Radiopharma Kft. – Érd · **88** · 🆕
-- [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -159,9 +158,9 @@ Haszno Score: **75**/100
 
 ## Bio-Rad Laboratories, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **75**
+- [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **70**
 
 ## Bkk Zrt. (2)
 
@@ -766,7 +765,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Budapest · **75** · 🆕
+- [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Budapest · **75**
 
 ## Kozbeszerzesi Hatosag (1)
 

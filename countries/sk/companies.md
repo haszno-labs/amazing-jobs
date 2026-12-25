@@ -1372,7 +1372,7 @@ Haszno Score: **63**/100
 
 ## ANJ Nutrition Group s. r. o. (9)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
 - [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **74**
@@ -1381,8 +1381,8 @@ Haszno Score: **74**/100
 - [Sečovce - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633377) – Sečovce · **76**
 - [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **76**
 - [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - stredné Slovensko](https://haszno.com/hu/allasok/kulso/633298) – Banskobystrický kraj · **76**
-- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **67**
-- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **67**
+- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **62**
+- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **62**
 
 ## ANJA AGROTECHNIK, s. r. o. (1)
 
@@ -1831,9 +1831,9 @@ Haszno Score: **77**/100
 
 ## ASSET FACTORY s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **62**
+- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **57**
 
 ## AT Europe s. r. o. (1)
 

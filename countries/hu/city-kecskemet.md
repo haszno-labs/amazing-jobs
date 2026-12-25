@@ -94,9 +94,9 @@ Haszno Score: **88**/100
 
 ## Hora Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **73**
+- [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **71**
 
 ## Hovany Csoport (1)
 

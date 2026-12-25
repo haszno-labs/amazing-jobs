@@ -1,12 +1,30 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,690 open jobs · 1,310 companies · Haszno Score 74/100 · 🆕 55 new in 24 h
+3,693 open jobs · 1,310 companies · Haszno Score 74/100 · 🆕 53 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## SteinCares (1)
+
+Haszno Score: **68**/100
+
+- [BD Manager - LATAM](https://haszno.com/hu/allasok/kulso/335448) – remote · **68**
+
+## Stibo Systems (1)
+
+Haszno Score: **66**/100
+
+- [Senior Specialist, Digital Copywriter](https://haszno.com/hu/allasok/kulso/466898) – remote · **66**
+
+## Stillfront (1)
+
+Haszno Score: **67**/100
+
+- [QA Automation Engineer, Mobile Games - Freelance](https://haszno.com/hu/allasok/kulso/106114) – remote · **67**
 
 ## Stoïk (1)
 
@@ -591,7 +609,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76** · 🆕
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76**
 
 ## Timeleft (1)
 
@@ -1424,7 +1442,7 @@ Haszno Score: **78**/100
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/442789) – remote · **74**
-- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **81**
+- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
 - [English to Georgian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375018) – remote · **71**
 - [English to Maltese Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368720) – remote · **76**

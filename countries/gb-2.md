@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,580 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 46 new in 24 h
+4,581 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -612,7 +612,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **75** · 🆕
+- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **75**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/477301) – United Kingdom · **68**
 - [Senior Product Manager - LLM Inference](https://haszno.com/hu/allasok/kulso/477299) – United Kingdom · **68**
 

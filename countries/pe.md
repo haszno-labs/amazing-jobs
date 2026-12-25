@@ -1,14 +1,13 @@
 # Peru
 
-73 open jobs · 15 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+73 open jobs · 15 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – GEA Internacional – Peru · **77** · 🆕
 - [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – ALMPES Contact Center – Peru · **70** · 🆕
-- [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Partner Service SAC – Peru · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **69**/100
 Haszno Score: **79**/100
 
 - [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **85**
-- [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **85** · 🆕
+- [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **85**
 - [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **85**
 - [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **85**
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **85**

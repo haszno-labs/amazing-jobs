@@ -860,9 +860,9 @@ Haszno Score: **68**/100
 
 ## MOTI s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **68**
+- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **63**
 
 ## Muehlbauer Technologies s.r.o. (3)
 

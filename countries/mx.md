@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-127 open jobs · 80 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+127 open jobs · 80 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Samsara – Mexico · **77** · 🆕
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – CEO Lawyer Personal Injury Law Firm – Mexico · **70** · 🆕
@@ -18,7 +18,6 @@
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
-- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -503,7 +502,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **77** · 🆕
+- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **77**
 
 ## We Clone You (2)
 

@@ -183,9 +183,9 @@ Haszno Score: **64**/100
 
 ## VanDrack SK s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **68**
+- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **63**
 
 ## VMD Consulting s.r.o. (1)
 

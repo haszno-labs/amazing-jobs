@@ -1,8 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-513 open jobs · 245 companies · Haszno Score 73/100
+513 open jobs · 245 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/681910) – UNIQA – Mäsiarska 432/12, Košice · **78** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -1612,9 +1616,9 @@ Haszno Score: **84**/100
 
 ## UNIQA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/585252) – Mäsiarska 432/12, Košice · **73**
+- [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/681910) – Mäsiarska 432/12, Košice · **78** · 🆕
 
 ## UNIX Auto s.r.o. (2)
 

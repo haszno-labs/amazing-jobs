@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,461 open jobs · 1,273 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+3,464 open jobs · 1,273 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -778,14 +778,14 @@ Haszno Score: **67**/100
 
 ## Welo Global (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **83**
 - [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **83**
 - [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **83**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
-- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **81**
+- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [Spanish (Spain) to English Pharmacovigilance Linguist](https://haszno.com/hu/allasok/kulso/367304) – remote · **75**
 - [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
 - [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**

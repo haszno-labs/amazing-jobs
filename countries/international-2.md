@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,410 open jobs · 1,677 companies · Haszno Score 73/100 · 🆕 93 new in 24 h
+5,413 open jobs · 1,677 companies · Haszno Score 73/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -636,7 +636,7 @@ Haszno Score: **73**/100
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/519874) – remote · **78**
 - [Medical Writer (Pharmaceutical)](https://haszno.com/hu/allasok/kulso/519869) – remote · **81**
 - [Audit and Controls Reviewer](https://haszno.com/hu/allasok/kulso/513823) – remote · **71**
-- [Cleared Recruiter](https://haszno.com/hu/allasok/kulso/513820) – remote · **78**
+- [Cleared Recruiter](https://haszno.com/hu/allasok/kulso/513820) – remote · **76**
 - [Mechanical CAD Design Expert](https://haszno.com/hu/allasok/kulso/510777) – remote · **79**
 - [FreeCAD Design Expert](https://haszno.com/hu/allasok/kulso/510776) – remote · **81**
 - [Engineering Manager, AI Platforms](https://haszno.com/hu/allasok/kulso/510759) – remote · **83**
@@ -1233,7 +1233,7 @@ Haszno Score: **78**/100
 - [SAP Consultant ERP/EWM/Utilities – Data Migration (m/w/d)](https://haszno.com/hu/allasok/kulso/165348) – remote · **78**
 - [SAP S/4HANA Utilities / IS-U Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/163433) – remote · **78**
 - [SAP Finance oder Sales (FI/CO/SD) Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/163431) – remote · **78**
-- [Migration Architekt SAP S/4HANA Utilities / IS-U (m/w/d)](https://haszno.com/hu/allasok/kulso/159990) – remote · **78**
+- [Migration Architekt SAP S/4HANA Utilities / IS-U (m/w/d)](https://haszno.com/hu/allasok/kulso/159990) – remote · **74**
 - [Senior Account Executive Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/150617) – remote · **72**
 - [Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/2324) – remote · **74**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
@@ -1717,9 +1717,9 @@ Haszno Score: **76**/100
 
 ## Ookla (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Software Engineer II - Frontend](https://haszno.com/hu/allasok/kulso/396624) – remote · **75**
+- [Software Engineer II - Frontend](https://haszno.com/hu/allasok/kulso/396624) – remote · **72**
 
 ## Oowlish Technology (1)
 
@@ -3547,10 +3547,10 @@ Haszno Score: **71**/100
 
 ## SGS (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396631) – remote · **70**
-- [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396623) – remote · **78**
+- [Global Partner &amp; Channel Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/396623) – remote · **75**
 
 ## ShopFully (1)
 
@@ -4928,7 +4928,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76** · 🆕
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76**
 
 ## Timeleft (1)
 
@@ -5998,7 +5998,7 @@ Haszno Score: **78**/100
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/442789) – remote · **74**
-- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **81**
+- [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
 - [English to Georgian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375018) – remote · **71**
 - [English to Maltese Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368720) – remote · **76**

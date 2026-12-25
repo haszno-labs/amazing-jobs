@@ -1819,9 +1819,9 @@ Haszno Score: **72**/100
 
 ## MOTI s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **68**
+- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **63**
 
 ## MOTO JAS, s.r.o. (1)
 
@@ -6646,9 +6646,9 @@ Haszno Score: **79**/100
 
 ## Schindler Dunajská Streda a. s. (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Kostolné Kračany · **65**
+- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Kostolné Kračany · **60**
 - [Montážny pracovník/Montážna pracovníčka - aj pre absolventov!](https://haszno.com/hu/allasok/kulso/581841) – Kostolné Kračany · **69**
 - [Operátor/ka práškovej lakovne](https://haszno.com/hu/allasok/kulso/581831) – Kostolné Kračany · **69**
 - [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **74**

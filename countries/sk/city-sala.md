@@ -1,20 +1,20 @@
 # Šaľa · Slovakia – Szlovákia
 
-34 open jobs · 23 companies · Haszno Score 73/100
+34 open jobs · 23 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ANJ Nutrition Group s. r. o. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
 - [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **74**
 - [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **74**
 - [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **76**
 - [Warehouse Manager – Pridajte sa k dynamickému tímu s atraktívnymi benefitmi a možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/633376) – Šaľa · **76**
-- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **67**
-- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **67**
+- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **62**
+- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **62**
 
 ## Annsam AB (1)
 

@@ -186,9 +186,9 @@ Haszno Score: **84**/100
 
 ## ASSET FACTORY s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **62**
+- [Obchodník, ktorý chce viac než len prácu \| UNIQA Trnava](https://haszno.com/hu/allasok/kulso/596047) – Trnava · **57**
 
 ## ATENA (1)
 

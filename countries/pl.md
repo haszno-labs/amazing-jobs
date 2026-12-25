@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-595 open jobs · 80 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+595 open jobs · 80 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Sphera – Poland · **77** · 🆕
 - [Global Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/680127) – AutoStore – Poland · **70** · 🆕
@@ -20,7 +20,6 @@
 - [Senior Internal Communication Specialist](https://haszno.com/hu/allasok/kulso/670667) – Allegro – Polonia · **78** · 🆕
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/670693) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Stażystka/Stażysta - analiza informacji i weryfikacja…](https://haszno.com/hu/allasok/kulso/680715) – PKO Bank Polski – Polonia · **84** · 🆕
-- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – myPOS – Poland · **70** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -689,7 +688,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – Poland · **70** · 🆕
+- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – Poland · **70**
 
 ## n8n (1)
 

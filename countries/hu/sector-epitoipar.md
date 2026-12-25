@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-296 open jobs · 208 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+297 open jobs · 208 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Reif Kft. – Hungary · **70** · 🆕
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -14,7 +15,6 @@
 - [Épületgépész projektvezetőt](https://haszno.com/hu/allasok/kulso/669355) – Hano Plan Mernoki és Tanacsado Kft. – Hungary · **73** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/669395) – Ampernet Mernoki Szolgáltató és Kereskedelmi Kft. – Detk · **83** · 🆕
 - [Épületgépész tervezőt](https://haszno.com/hu/allasok/kulso/669358) – Hano Plan Mernoki és Tanacsado Kft. – Hungary · **73** · 🆕
-- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Belotti General Kft. – Hungary · **73** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -156,7 +156,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **73** · 🆕
+- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **73**
 
 ## Bkk Zrt. (3)
 
@@ -814,10 +814,11 @@ Haszno Score: **78**/100
 
 - [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **78**
 
-## MOL Group (2)
+## MOL Group (3)
 
 Haszno Score: **82**/100
 
+- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82** · 🆕
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **82**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82**
 

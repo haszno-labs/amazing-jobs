@@ -692,14 +692,14 @@ Haszno Score: **74**/100
 
 ## ANJ Nutrition Group s. r. o. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
 - [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **74**
 - [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **76**
 - [Sečovce - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633377) – Sečovce · **76**
 - [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - stredné Slovensko](https://haszno.com/hu/allasok/kulso/633298) – Banskobystrický kraj · **76**
-- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **67**
+- [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **62**
 
 ## Annsam AB (1)
 
@@ -6045,9 +6045,9 @@ Haszno Score: **76**/100
 
 ## Ivan Pikulík (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **60**
+- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **55**
 
 ## IXPERIA s.r.o. (1)
 
@@ -6759,9 +6759,9 @@ Haszno Score: **75**/100
 
 ## KOPEMI s. r. o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **54**
+- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **49**
 
 ## Koruna, s. r. o. (2)
 

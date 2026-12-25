@@ -1,13 +1,12 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+27 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Cityfood Magyarország Kft. – Vecsés · **78** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Novotransz Kft. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -104,7 +103,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78**
 
 ## Prohuman Zrt. (1)
 

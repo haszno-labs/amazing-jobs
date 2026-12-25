@@ -1,12 +1,8 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-27 open jobs · 25 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+27 open jobs · 25 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyirsegviz Zrt. – Nyíregyháza · **81** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -122,7 +118,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81** · 🆕
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
 
 ## Pusztavami Tejszovetkezet Zrt. (1)
 

@@ -1076,9 +1076,9 @@ Haszno Score: **58**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **69**
+- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **67**
 
 ## Schaeffler Debrecen Kft. (1)
 
@@ -1262,9 +1262,9 @@ Haszno Score: **65**/100
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **78**
+- [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **76**
 
 ## Vasalat Depo Kft. (1)
 

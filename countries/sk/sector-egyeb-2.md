@@ -383,9 +383,9 @@ Haszno Score: **77**/100
 
 ## MOTI s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **68**
+- [Raňajkový kuchár-ka/zimná brigáda](https://haszno.com/hu/allasok/kulso/596042) – Liptovský Mikuláš · **63**
 
 ## MOTOKOM SLOVAKIA s. r. o. (5)
 
@@ -5475,9 +5475,9 @@ Haszno Score: **67**/100
 
 ## VanDrack SK s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **68**
+- [Hlavný elektromajster – výroba elektrických rozvádzačov](https://haszno.com/hu/allasok/kulso/596043) – Spišská Nová Ves · **63**
 
 ## Varexpres s.r.o. (1)
 

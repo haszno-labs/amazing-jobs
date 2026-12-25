@@ -14,10 +14,10 @@
 
 ## ABB (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Szerviz értékesítő mérnök - Robotika (fixed-term)](https://haszno.com/hu/allasok/kulso/524252) – Hungary · **69**
-- [Értékesítés támogató mérnök (középfeszültségű energiaelosztási termékek)](https://haszno.com/hu/allasok/kulso/462762) – Hungary · **69**
+- [Értékesítés támogató mérnök (középfeszültségű energiaelosztási termékek)](https://haszno.com/hu/allasok/kulso/462762) – Hungary · **64**
 
 ## ABBYY (2)
 
@@ -79,10 +79,10 @@ Haszno Score: **74**/100
 
 ## Aranyablak Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **76**
-- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **76**
+- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **74**
 
 ## Argento Kft. (1)
 
@@ -710,9 +710,9 @@ Haszno Score: **71**/100
 
 ## Hora Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **73**
+- [Szakáruházi tanácsadó-eladó Kecskemét](https://haszno.com/hu/allasok/kulso/516034) – Kecskemét · **71**
 
 ## Hovany Csoport (1)
 
@@ -1594,15 +1594,15 @@ Haszno Score: **78**/100
 
 ## Stanley Black &amp; Decker (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Senior Sales Manager Outdoor](https://haszno.com/hu/allasok/kulso/159987) – Hungary · remote · **73**
+- [Senior Sales Manager Outdoor](https://haszno.com/hu/allasok/kulso/159987) – Hungary · remote · **69**
 
 ## Straumann Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **66**
+- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **61**
 
 ## Sunsitive Kft. (1)
 
@@ -1777,10 +1777,10 @@ Haszno Score: **71**/100
 
 ## Veolia (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **93**
-- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **65**
+- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **60**
 
 ## VOIS (1)
 

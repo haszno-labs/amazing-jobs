@@ -1,19 +1,17 @@
 # Czechia – Csehország
 
-7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
+7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **77** · 🆕
 - [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Journi – Czechia · **70** · 🆕
 - [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Kinsta – Czechia · remote · **80** · 🆕
 - [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Zone &amp;\#038; Co – Czechia · remote · **76** · 🆕
-- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Czechia · **85** · 🆕
-- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Veeam Software – Czechia · remote · **82** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -149,7 +147,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **85**/100
 
-- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **85** · 🆕
+- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **85**
 
 ## A - Z papír, spol. s r.o. (1)
 
@@ -10676,3 +10674,10 @@ Haszno Score: **54**/100
 Haszno Score: **60**/100
 
 - [kuchař/kuchařka - specialista na autentickou mexickou kuchyni](https://haszno.com/hu/allasok/kulso/558896) – Turnov · **60**
+
+## Ihro Transport &amp; Logistik s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
+- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**

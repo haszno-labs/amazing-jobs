@@ -1,19 +1,16 @@
 # Colombia – Kolumbia
 
-60 open jobs · 43 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+60 open jobs · 43 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Abbott – Colombia · **77** · 🆕
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – The Ward Law Group – Colombia · **75** · 🆕
-- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Sweetcarolinatravels – Colombia · **75** · 🆕
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Sweetcarolinatravels – Colombia · **75** · 🆕
-- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Siigo – Colombia · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -206,7 +203,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **73** · 🆕
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **73**
 - [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
 
 ## Softtek (1)
@@ -231,8 +228,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **75** · 🆕
-- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **75** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **75**
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **75**
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75**
 
 ## TaskUs (1)

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-381 open jobs · 223 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+381 open jobs · 225 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – MVM – Budapest · **82** · 🆕
 - [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
@@ -20,7 +20,6 @@
 - [Medior Data Engineer](https://haszno.com/hu/allasok/kulso/669243) – Accenture Korlátolt Felelősségű Tarsasag – Hungary · **81** · 🆕
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Greehill Europe Kft. – Hungary · **73** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/669245) – Accenture Korlátolt Felelősségű Tarsasag – Hungary · **81** · 🆕
-- [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Bmd Rendszerhaz Kft. – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -143,9 +142,9 @@ Haszno Score: **86**/100
 
 ## Bio-Rad Laboratories, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Data Analyst - Post Market Surveillance](https://haszno.com/hu/allasok/kulso/462756) – Hungary · **73**
+- [Data Analyst - Post Market Surveillance](https://haszno.com/hu/allasok/kulso/462756) – Hungary · **68**
 
 ## Bitmist Consulting Kft. (2)
 
@@ -200,7 +199,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Budapest · **78** · 🆕
+- [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Budapest · **78**
 
 ## Bosch (16)
 
@@ -453,6 +452,12 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **72**
+
+## Esko (1)
+
+Haszno Score: **78**/100
+
+- [Senior Data Architect](https://haszno.com/hu/allasok/kulso/682438) – Budapest · **78**
 
 ## Eszfk Nonprofit Kft. (1)
 
@@ -1161,17 +1166,15 @@ Haszno Score: **65**/100
 
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/475796) – Hungary · **65**
 
-## SEON (7)
+## SEON (5)
 
-Haszno Score: **85**/100
+Haszno Score: **89**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – Budapest · **79** · 🆕
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
 - [Senior Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448562) – Budapest · remote · **92**
 - [Engineering Manager, Performance Engineering](https://haszno.com/hu/allasok/kulso/138659) – Budapest · remote · **87**
-- [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **76**
-- [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **76**
 
 ## Services It Kft. (1)
 
@@ -1263,6 +1266,12 @@ Haszno Score: **84**/100
 - [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **83**
 - [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **83**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **87**
+
+## SwiconGroup (1)
+
+Haszno Score: **75**/100
+
+- [Junior SAP Consultant](https://haszno.com/hu/allasok/kulso/682444) – Budapest · **75**
 
 ## Swiss Medical Services Kft. (3)
 

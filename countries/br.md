@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-287 open jobs · 180 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
+288 open jobs · 181 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – FullStack – Belo Horizonte, Minas Gerais, Brazil · remote · **76** · 🆕
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – AIR – Brazil · **77** · 🆕
@@ -33,12 +33,6 @@
 - [3836\: SAP SD Sênior](https://haszno.com/hu/allasok/kulso/671113) – mazzatech – Brazil · **75** · 🆕
 - [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – MJV INNOVATION – Brazil · **73** · 🆕
 - [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Welo Global – Brazil · remote · **83** · 🆕
-- [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Quality Digital – Brazil · **65** · 🆕
-- [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – AMcom – Brazil · **70** · 🆕
-- [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Grupo Boticário – Brazil · **77** · 🆕
-- [Consultor SAP PY](https://haszno.com/hu/allasok/kulso/666386) – HRin Gestão de Pessoas – Brazil · **70** · 🆕
-- [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Nuvemshop – Brazil · **75** · 🆕
-- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Hopper – Brazil · remote · **78** · 🆕
 
 ## 3Y Health (1)
 
@@ -112,6 +106,12 @@ Haszno Score: **80**/100
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/468443) – Brazil · remote · **78**
 - [Talent Acquisition Specialist (1year Limited Term)](https://haszno.com/hu/allasok/kulso/468441) – Brazil · remote · **76**
 
+## Alvarez &amp; Marsal (1)
+
+Haszno Score: **69**/100
+
+- [AI Engineer \| DC - AMP](https://haszno.com/hu/allasok/kulso/682456) – Recife, Pernambuco, Brazil · **69**
+
 ## AM53 Tech Recruitment (1)
 
 Haszno Score: **65**/100
@@ -122,7 +122,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – Brazil · **70** · 🆕
+- [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – Brazil · **70**
 
 ## Articul8 (1)
 
@@ -577,7 +577,7 @@ Haszno Score: **65**/100
 Haszno Score: **74**/100
 
 - [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Brazil · **77** · 🆕
-- [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Brazil · **77** · 🆕
+- [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Brazil · **77**
 - [Analista III de Projetos e Governança - Canal Lojas - Vaga Temporária](https://haszno.com/hu/allasok/kulso/569249) – Brazil · **72**
 - [Pessoa desenvolvedora Especialista I (Kotlin/Node.js + React) - OMNI](https://haszno.com/hu/allasok/kulso/473026) – Brazil · **70**
 
@@ -645,7 +645,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **78** · 🆕
+- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **78**
 
 ## Housecall Pro (1)
 
@@ -657,7 +657,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Consultor SAP PY](https://haszno.com/hu/allasok/kulso/666386) – Brazil · **70** · 🆕
+- [Consultor SAP PY](https://haszno.com/hu/allasok/kulso/666386) – Brazil · **70**
 
 ## Hudl (1)
 
@@ -886,7 +886,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Brazil · **75** · 🆕
+- [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Brazil · **75**
 - [Especialista em SEO e Operações com IA](https://haszno.com/hu/allasok/kulso/477319) – Brazil · **68**
 
 ## Oowlish Technology (5)
@@ -941,7 +941,7 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **65** · 🆕
-- [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **65** · 🆕
+- [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **65**
 
 ## Quartile (1)
 

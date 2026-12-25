@@ -1,13 +1,12 @@
 # Indonesia – Indonézia
 
-20 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+20 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Shiji Group – Indonesia · **70** · 🆕
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Maker Lab – Indonesia · **75** · 🆕
 
 ## Alpha Iota BPO (1)
 
@@ -63,7 +62,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **75** · 🆕
+- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **75**
 
 ## PT.Bina Kompetisi Indonesia (1)
 

@@ -1054,7 +1054,7 @@
 
 ## Kiskunlachaza (1)
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/515949) – Leier Hungaria Kft. – Kiskunlachaza · **78**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/515949) – Leier Hungaria Kft. – Kiskunlachaza · **76**
 
 ## Kistarcsa (2)
 
@@ -1366,7 +1366,7 @@
 
 ## Nagytarcsa (1)
 
-- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **78** · 🆕
+- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **78**
 
 ## Nogradsipek (1)
 

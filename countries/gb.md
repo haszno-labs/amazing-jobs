@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,580 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 46 new in 24 h
+4,581 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – Samsara – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – Samsara – United Kingdom · **77** · 🆕
@@ -46,9 +46,6 @@
 - [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – Vendavo – United Kingdom · remote · **74** · 🆕
 - [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – StackAdapt – United Kingdom · remote · **76** · 🆕
 - [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – Synthesia – United Kingdom · remote · **76** · 🆕
-- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – Runware – United Kingdom · **75** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – Anaconda – United Kingdom · **78** · 🆕
-- … 6 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -540,8 +537,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **83**/100
 
-- [Senior Staff Engineer, Android](https://haszno.com/hu/allasok/kulso/670080) – United Kingdom · remote · **83** · 🆕
-- [Senior Staff Engineer, iOS](https://haszno.com/hu/allasok/kulso/670077) – United Kingdom · remote · **83** · 🆕
+- [Senior Staff Engineer, Android](https://haszno.com/hu/allasok/kulso/670080) – United Kingdom · remote · **83**
+- [Senior Staff Engineer, iOS](https://haszno.com/hu/allasok/kulso/670077) – United Kingdom · remote · **83**
 
 ## ALS Recruiting Solutions (1)
 
@@ -617,7 +614,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – United Kingdom · **78** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – United Kingdom · **78**
 
 ## Anderson Recruitment Ltd (1)
 
@@ -1033,11 +1030,12 @@ Haszno Score: **75**/100
 - [Peripatetic Nurse RGN](https://haszno.com/hu/allasok/kulso/548827) – Northallerton · **82**
 - [Senior Care Assistant - Care Home - Bank](https://haszno.com/hu/allasok/kulso/548826) – Lancaster · **76**
 
-## Barclays (1)
+## Barclays (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Software Engineer - AI](https://haszno.com/hu/allasok/kulso/605755) – Knutsford, England, UK · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/682458) – Glasgow, Scotland, UK · **78**
+- [Software Engineer - AI](https://haszno.com/hu/allasok/kulso/605755) – Knutsford, England, UK · **76**
 
 ## Bath Spa University (2)
 
@@ -5510,9 +5508,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Disputes Expert](https://haszno.com/hu/allasok/kulso/670079) – United Kingdom · remote · **82** · 🆕
-- [Lead Product Designer, Growth](https://haszno.com/hu/allasok/kulso/670076) – United Kingdom · remote · **80** · 🆕
-- [Model Validation Senior Manager](https://haszno.com/hu/allasok/kulso/670075) – United Kingdom · remote · **78** · 🆕
+- [Disputes Expert](https://haszno.com/hu/allasok/kulso/670079) – United Kingdom · remote · **82**
+- [Lead Product Designer, Growth](https://haszno.com/hu/allasok/kulso/670076) – United Kingdom · remote · **80**
+- [Model Validation Senior Manager](https://haszno.com/hu/allasok/kulso/670075) – United Kingdom · remote · **78**
 - [Principal, Business Borrowing &amp; Underwriting](https://haszno.com/hu/allasok/kulso/642617) – United Kingdom · remote · **80**
 - [Change Partner](https://haszno.com/hu/allasok/kulso/620909) – United Kingdom · remote · **80**
 - [Change Partner, FTC](https://haszno.com/hu/allasok/kulso/620908) – United Kingdom · remote · **82**
@@ -6781,7 +6779,7 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Client Operations Coordinator, UK](https://haszno.com/hu/allasok/kulso/671137) – United Kingdom · **73** · 🆕
-- [Client Operations Coordinator, German Speaking, UK (6 months)](https://haszno.com/hu/allasok/kulso/666464) – United Kingdom · **73** · 🆕
+- [Client Operations Coordinator, German Speaking, UK (6 months)](https://haszno.com/hu/allasok/kulso/666464) – United Kingdom · **73**
 
 ## Prospero Teaching (25)
 

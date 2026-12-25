@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T21:11:31.825Z</updated>
+  <updated>2026-12-25T23:11:35.181Z</updated>
+  <entry>
+    <title>Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) – SPAR Österreich</title>
+    <id>https://haszno.com/hu/allasok/kulso/681917</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681917"/>
+    <published>2026-12-25T21:00:09.000Z</published>
+    <updated>2026-12-25T21:00:09.000Z</updated>
+    <summary>Austria · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Ferialpraktikum ANDRITZ AG Raaba (m/f/d) – Andritz Group</title>
     <id>https://haszno.com/hu/allasok/kulso/680706</id>
@@ -63,14 +71,6 @@
     <summary>Austria · Haszno Score 76/100</summary>
   </entry>
   <entry>
-    <title>Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) – SPAR Österreich</title>
-    <id>https://haszno.com/hu/allasok/kulso/663955</id>
-    <link href="https://haszno.com/hu/allasok/kulso/663955"/>
-    <published>2026-12-24T21:49:53.000Z</published>
-    <updated>2026-12-24T21:49:53.000Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
     <title>Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung… – SPAR Österreich</title>
     <id>https://haszno.com/hu/allasok/kulso/663956</id>
     <link href="https://haszno.com/hu/allasok/kulso/663956"/>
@@ -108,6 +108,14 @@
     <link href="https://haszno.com/hu/allasok/kulso/653398"/>
     <published>2026-12-24T07:42:43.414Z</published>
     <updated>2026-12-24T07:42:43.414Z</updated>
+    <summary>Vienna, Austria · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer (w/m/d). – Helvetia Insurance Austria</title>
+    <id>https://haszno.com/hu/allasok/kulso/682457</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682457"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
     <summary>Vienna, Austria · Haszno Score 69/100</summary>
   </entry>
   <entry>
@@ -397,13 +405,5 @@
     <published>2026-12-22T22:06:42.000Z</published>
     <updated>2026-12-22T22:06:42.000Z</updated>
     <summary>Austria · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Lehrling Einzelhandel mit Schwerpunkt Non-Food (m/w/d) für… – SPAR Österreich</title>
-    <id>https://haszno.com/hu/allasok/kulso/624459</id>
-    <link href="https://haszno.com/hu/allasok/kulso/624459"/>
-    <published>2026-12-22T22:06:13.000Z</published>
-    <updated>2026-12-22T22:06:13.000Z</updated>
-    <summary>Austria · Haszno Score 74/100</summary>
   </entry>
 </feed>

@@ -1,10 +1,10 @@
 # China – Kína
 
-55 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+54 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
 - [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – TransPerfect – China · **80** · 🆕
@@ -15,7 +15,6 @@
 - [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – Bjak – China · remote · **76** · 🆕
 - [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – Bjak – China · remote · **78** · 🆕
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – Bjak – China · remote · **78** · 🆕
-- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – GE HealthCare – China · **80** · 🆕
 
 ## ABB (1)
 
@@ -144,7 +143,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **80** · 🆕
+- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **80**
 
 ## Gilead Sciences (1)
 
@@ -200,12 +199,11 @@ Haszno Score: **88**/100
 
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88**
 
-## TCL.Online Services Incorporated (2)
+## TCL.Online Services Incorporated (1)
 
 Haszno Score: **72**/100
 
 - [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **72**
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – Wuhan, Hubei, China · **72**
 
 ## TransPerfect (1)
 

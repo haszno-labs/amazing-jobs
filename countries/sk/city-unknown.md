@@ -758,9 +758,9 @@ Haszno Score: **65**/100
 
 ## KOPEMI s. r. o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **54**
+- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **49**
 
 ## KOVOBEL, a.s. (1)
 

@@ -1409,9 +1409,9 @@ Haszno Score: **80**/100
 
 ## Schindler Dunajská Streda a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Kostolné Kračany · **65**
+- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Kostolné Kračany · **60**
 
 ## SECURITON Servis, spol. s r.o. (1)
 

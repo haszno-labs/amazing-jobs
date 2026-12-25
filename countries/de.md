@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,416 open jobs · 967 companies · Haszno Score 75/100 · 🆕 136 new in 24 h
+2,418 open jobs · 967 companies · Haszno Score 75/100 · 🆕 132 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (136)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (132)
 
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/679998) – Samsara – Germany · **77** · 🆕
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/679997) – Samsara – Germany · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Enterprise Sales Manager - New Business Europe (m/f/d)](https://haszno.com/hu/allasok/kulso/680064) – foodforecast – Germany · **70** · 🆕
 - [Projektmanager Process Enablement (m/w/d)](https://haszno.com/hu/allasok/kulso/680066) – OXG Glasfaser GmbH – Germany · **86** · 🆕
 - [Senior Paid Social Manager – Meta Ads (m/w/d)](https://haszno.com/hu/allasok/kulso/679807) – frisk Media GmbH – Berlin, Remote · **77** · 🆕
-- … 96 more, marked 🆕 in the company list (all parts)
+- … 92 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -246,7 +246,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Marketing Manager (EMEA) - 6 Month Contract](https://haszno.com/hu/allasok/kulso/666389) – Germany · **75** · 🆕
+- [Marketing Manager (EMEA) - 6 Month Contract](https://haszno.com/hu/allasok/kulso/666389) – Germany · **75**
 
 ## AirTaxi Express AG (1)
 
@@ -504,7 +504,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666417) – Germany · **78** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666417) – Germany · **78**
 
 ## Anaplan (2)
 
@@ -1029,9 +1029,9 @@ Haszno Score: **80**/100
 
 ## Burgermeister (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [IT-Administrator / Systemadministrator (m/w/d) – Burgermeister HQ Berlin](https://haszno.com/hu/allasok/kulso/512958) – Berlin · **73**
+- [IT-Administrator / Systemadministrator (m/w/d) – Burgermeister HQ Berlin](https://haszno.com/hu/allasok/kulso/512958) – Berlin · **71**
 - [Werkstudent (m/w/d) Recruiting Burgermeister](https://haszno.com/hu/allasok/kulso/477091) – Berlin · **67**
 
 ## Cagents (1)
@@ -2318,7 +2318,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Account Manager Neubau &amp; Projektentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/666425) – Germany · **73** · 🆕
+- [Account Manager Neubau &amp; Projektentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/666425) – Germany · **73**
 - [Account Manager Bestandsmodernisierung Wohnungswirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/657469) – Germany · **73**
 - [Manager PMI – Post-Merger-Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/637785) – Düsseldorf · **74**
 
@@ -2351,7 +2351,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Team Lead Software Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/666466) – Germany · **78** · 🆕
+- [Team Lead Software Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/666466) – Germany · **78**
 
 ## Finmid (1)
 
@@ -2473,7 +2473,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **73**/100
 
-- [Partner Portfolio Manager - Deutsche Telekom - Germany](https://haszno.com/hu/allasok/kulso/666416) – Germany · **73** · 🆕
+- [Partner Portfolio Manager - Deutsche Telekom - Germany](https://haszno.com/hu/allasok/kulso/666416) – Germany · **73**
 
 ## Founders Factory (1)
 
@@ -2842,10 +2842,11 @@ Haszno Score: **73**/100
 
 - [Senior/Leading Business Consultant Insurance (m/w/d)](https://haszno.com/hu/allasok/kulso/622201) – Munich · **73**
 
-## Heidelberg Materials (3)
+## Heidelberg Materials (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
+- [Disponent Berlin / Brandenburg (w/m/d)](https://haszno.com/hu/allasok/kulso/681934) – Germania · **74** · 🆕
 - [(Senior) Enterprise Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/622121) – Germania · **67**
 - [Tax Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/622085) – Germania · **67**
 - [Rechtsreferendar (w/m/d) (Wahlstation Arbeitsrecht) im…](https://haszno.com/hu/allasok/kulso/545894) – Germania · **70**
@@ -3534,7 +3535,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [Techniker (m/w/d) als 2nd Level &amp; Remote Support Automation &amp; Software (Markt Sc](https://haszno.com/hu/allasok/kulso/666397) – Germany · **75** · 🆕
+- [Techniker (m/w/d) als 2nd Level &amp; Remote Support Automation &amp; Software (Markt Sc](https://haszno.com/hu/allasok/kulso/666397) – Germany · **75**
 
 ## KplusA Communications GmbH (2)
 
@@ -6828,10 +6829,11 @@ Haszno Score: **77**/100
 - [Sovereign Cloud Manager](https://haszno.com/hu/allasok/kulso/504141) – Germany · remote · **80**
 - [Senior Account Executive, Enterprise (Private Accounts)](https://haszno.com/hu/allasok/kulso/468244) – Germany · remote · **73**
 
-## Velden s. r. o. (2)
+## Velden s. r. o. (3)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
+- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/681911) – Schwandorf, Nemecko · **70** · 🆕
 - [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/579359) – Zwickau, Nemecko · **65**
 - [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/548010) – Zwickau, Nemecko · **65**
 

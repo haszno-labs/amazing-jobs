@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,007 open jobs · 2,460 companies · Haszno Score 74/100 · 🆕 100 new in 24 h
+11,012 open jobs · 2,463 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1816,11 +1816,11 @@ Haszno Score: **72**/100
 
 ## Uppsala Montessori Aktiebolag (3)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **68**
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **68**
-- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **65**
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **63**
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **63**
+- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **60**
 
 ## Uppsala Stift (1)
 
@@ -1921,14 +1921,14 @@ Haszno Score: **78**/100
 
 ## VaccinDirekt i Sverige AB (14)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Jönköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595989) – Jönköping · **82**
-- [Sjuksköterskor/läkarstudenter till VaccinDirekt Karlstad-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595986) – Karlstad · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Linköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595984) – Linköping · **82**
-- [Sjuksköterskor och läkarstudenter till VaccinDirekt Umeå-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595983) – Umeå · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Uddevalla-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595980) – Uddevalla · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Sundsvall-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595978) – Sundsvall · **82**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Jönköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595989) – Jönköping · **77**
+- [Sjuksköterskor/läkarstudenter till VaccinDirekt Karlstad-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595986) – Karlstad · **77**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Linköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595984) – Linköping · **77**
+- [Sjuksköterskor och läkarstudenter till VaccinDirekt Umeå-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595983) – Umeå · **77**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Uddevalla-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595980) – Uddevalla · **77**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Sundsvall-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595978) – Sundsvall · **77**
 - [Sjuksköterska på 80-100% till VaccinDirekt Falkenberg](https://haszno.com/hu/allasok/kulso/593832) – Falkenberg · **77**
 - [Sjuksköterska på 80-100% till VaccinDirekt Stockholm - Huddinge](https://haszno.com/hu/allasok/kulso/593825) – Stockholm · **77**
 - [Sjuksköterska på 80-100% till VaccinDirekt Uppsala](https://haszno.com/hu/allasok/kulso/593819) – Uppsala · **77**
@@ -2708,9 +2708,9 @@ Haszno Score: **70**/100
 
 ## Vikbolands Taxi 160 000 Aktiebolag (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **65**
+- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **60**
 
 ## Vilhelmina kommun (1)
 

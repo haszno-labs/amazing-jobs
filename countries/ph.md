@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-138 open jobs · 87 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+138 open jobs · 87 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **83** · 🆕
@@ -20,10 +20,6 @@
 - [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Fresh Prints – Philippines · remote · **78** · 🆕
 - [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Fresh Prints – Philippines · remote · **80** · 🆕
-- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Simplex Health – Philippines · **70** · 🆕
-- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Keystone Bookkeepers – Philippines · **70** · 🆕
-- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – LEVEL – Philippines · **70** · 🆕
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Hireframe – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -253,7 +249,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **70** · 🆕
+- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **70**
 
 ## Inizio Medical (2)
 
@@ -297,13 +293,13 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **70** · 🆕
+- [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **70**
 
 ## LEVEL (1)
 
 Haszno Score: **70**/100
 
-- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **70** · 🆕
+- [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **70**
 
 ## LevelUp (5)
 
@@ -475,7 +471,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **70** · 🆕
+- [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Philippines · **70**
 
 ## Snapscale (1)
 

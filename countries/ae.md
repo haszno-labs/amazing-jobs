@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-30 open jobs · 26 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+30 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – GE Vernova – United Arab Emirates · **77** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dalil Information Technology \| UAE – Dubai, United Arab Emirates · **71** · 🆕
 
 ## 115 Ventures (2)
 
@@ -69,7 +68,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **71** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **71**
 
 ## Databricks (1)
 

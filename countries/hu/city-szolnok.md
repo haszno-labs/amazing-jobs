@@ -6,9 +6,9 @@
 
 ## Aranyablak Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **76**
+- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **74**
 
 ## B+N Referencia Zrt. (1)
 

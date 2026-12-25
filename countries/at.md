@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-322 open jobs · 49 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+323 open jobs · 50 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/681917) – SPAR Österreich – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Nachhilfeunterricht – Austria · **75** · 🆕
@@ -185,6 +186,12 @@ Haszno Score: **74**/100
 Haszno Score: **81**/100
 
 - [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **81** · 🆕
+
+## Helvetia Insurance Austria (1)
+
+Haszno Score: **69**/100
+
+- [AI Engineer (w/m/d).](https://haszno.com/hu/allasok/kulso/682457) – Vienna, Austria · **69**
 
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 
@@ -369,10 +376,10 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/681917) – Austria · **76** · 🆕
 - [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74**
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74**
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **76**
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – Austria · **76**
 - [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **76**
 - [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – Austria · **76**
 - [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – Austria · **76**
@@ -486,9 +493,9 @@ Haszno Score: **74**/100
 
 ## Sport &amp; Mode-Treff GmbH (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **64**
+- [Suche Mitarbeiter/in für ADEG Supermarkt](https://haszno.com/hu/allasok/kulso/596049) – 5453 Werfenweng, Salzburg, Österreich · **59**
 
 ## SSP Österreich GmbH (2)
 

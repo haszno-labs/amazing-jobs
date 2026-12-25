@@ -386,9 +386,9 @@ Haszno Score: **73**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82**
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **80**
 
 ## Schaeffler Debrecen Kft. (2)
 

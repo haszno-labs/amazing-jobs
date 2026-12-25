@@ -11,10 +11,10 @@ Haszno Score: **85**/100
 
 ## ABB (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Szerviz értékesítő mérnök - Robotika (fixed-term)](https://haszno.com/hu/allasok/kulso/524252) – Hungary · **69**
-- [Értékesítés támogató mérnök (középfeszültségű energiaelosztási termékek)](https://haszno.com/hu/allasok/kulso/462762) – Hungary · **69**
+- [Értékesítés támogató mérnök (középfeszültségű energiaelosztási termékek)](https://haszno.com/hu/allasok/kulso/462762) – Hungary · **64**
 
 ## Accelleron (1)
 
@@ -290,7 +290,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **73** · 🆕
+- [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Hungary · **73**
 
 ## Bepatech Kft. (1)
 
@@ -327,15 +327,15 @@ Haszno Score: **70**/100
 
 ## Bio-Rad Laboratories, Inc. (8)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
 - [Customer Service Representative – Customer Relationship Management - English-speaking](https://haszno.com/hu/allasok/kulso/490346) – Hungary · **73**
-- [Customer Service Supervisor - French-speaking - Order Management](https://haszno.com/hu/allasok/kulso/462763) – Hungary · **73**
-- [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **75**
-- [Customer Service Representative - Portuguese-speaking](https://haszno.com/hu/allasok/kulso/462760) – Hungary · **73**
-- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/462759) – Hungary · **73**
-- [Global Customer Service Process Owner](https://haszno.com/hu/allasok/kulso/462758) – Hungary · **77**
-- [Data Analyst - Post Market Surveillance](https://haszno.com/hu/allasok/kulso/462756) – Hungary · **73**
+- [Customer Service Supervisor - French-speaking - Order Management](https://haszno.com/hu/allasok/kulso/462763) – Hungary · **68**
+- [Talent Acquisition Manager, EMEA](https://haszno.com/hu/allasok/kulso/462761) – Hungary · **70**
+- [Customer Service Representative - Portuguese-speaking](https://haszno.com/hu/allasok/kulso/462760) – Hungary · **68**
+- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/462759) – Hungary · **68**
+- [Global Customer Service Process Owner](https://haszno.com/hu/allasok/kulso/462758) – Hungary · **72**
+- [Data Analyst - Post Market Surveillance](https://haszno.com/hu/allasok/kulso/462756) – Hungary · **68**
 - [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/462750) – Hungary · **73**
 
 ## BioTech Usa Kft (2)
@@ -888,9 +888,9 @@ Haszno Score: **58**/100
 
 ## Emerson (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Salesforce Marketing Cloud Administrator](https://haszno.com/hu/allasok/kulso/462751) – Hungary · **68**
+- [Salesforce Marketing Cloud Administrator](https://haszno.com/hu/allasok/kulso/462751) – Hungary · **63**
 - [Software Sales Engineer](https://haszno.com/hu/allasok/kulso/196695) – Hungary · remote · **78**
 
 ## Enlight (1)
@@ -1244,10 +1244,10 @@ Haszno Score: **67**/100
 
 ## GoTo (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **69**
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **69**
+- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **64**
 
 ## Gr Ka Financial Kft. (4)
 
@@ -2346,9 +2346,9 @@ Haszno Score: **73**/100
 
 ## Nestle Enterprises SA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **65**
+- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **63**
 
 ## Nestlé USA (2)
 
@@ -2868,9 +2868,9 @@ Haszno Score: **70**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **69**
+- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **67**
 
 ## Schneider Electric (1)
 
@@ -2948,9 +2948,9 @@ Haszno Score: **59**/100
 
 ## Siemens Healthineers (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [(Senior) Product Manager (f/m/d) Treatment Delivery Systems](https://haszno.com/hu/allasok/kulso/462757) – Hungary · remote · **69**
+- [(Senior) Product Manager (f/m/d) Treatment Delivery Systems](https://haszno.com/hu/allasok/kulso/462757) – Hungary · remote · **64**
 
 ## Silent Signal Informaciobiztonsagi Informatikai Tanacsado és Szolgáltató Kft. (1)
 
@@ -3058,9 +3058,9 @@ Haszno Score: **78**/100
 
 ## Stanley Black &amp; Decker (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Senior Sales Manager Outdoor](https://haszno.com/hu/allasok/kulso/159987) – Hungary · remote · **73**
+- [Senior Sales Manager Outdoor](https://haszno.com/hu/allasok/kulso/159987) – Hungary · remote · **69**
 
 ## Starjobs Magyarország Kft. (1)
 
@@ -3077,9 +3077,9 @@ Haszno Score: **78**/100
 
 ## Straumann Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **66**
+- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **61**
 
 ## Street Kitchen Kft. (1)
 
@@ -3283,12 +3283,12 @@ Haszno Score: **67**/100
 
 ## Thermo Fisher Scientific (4)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **67**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **67**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**
-- [(Senior) Project Manager - Internal Medicine](https://haszno.com/hu/allasok/kulso/462754) – Hungary · **67**
+- [(Senior) Project Manager - Internal Medicine](https://haszno.com/hu/allasok/kulso/462754) – Hungary · **62**
 
 ## Third-Party Job Posts (1)
 
@@ -3373,9 +3373,9 @@ Haszno Score: **67**/100
 
 ## Tresorit (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **68**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **63**
 
 ## TRIGO (1)
 
@@ -3495,7 +3495,7 @@ Haszno Score: **70**/100
 
 ## Veolia (8)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **71**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/482531) – Hungary · **69**
@@ -3504,7 +3504,7 @@ Haszno Score: **68**/100
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/479452) – Hungary · **69**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/474164) – Hungary · **69**
 - [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/464368) – Hungary · **69**
-- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **65**
+- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **60**
 
 ## Veolia \| Water Tech (2)
 
@@ -3703,10 +3703,10 @@ Haszno Score: **76**/100
 
 ## Wolt (2)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/550185) – Hungary · **64**
-- [Associate, DashOS](https://haszno.com/hu/allasok/kulso/462745) – Hungary · **61**
+- [Associate, DashOS](https://haszno.com/hu/allasok/kulso/462745) – Hungary · **56**
 
 ## World of Books (1)
 

@@ -1,10 +1,29 @@
 # Sweden – Svédország
 
-11,007 open jobs · 2,460 companies · Haszno Score 74/100 · 🆕 100 new in 24 h
+11,012 open jobs · 2,463 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Göstases AB (1)
+
+Haszno Score: **68**/100
+
+- [Kock på heltid till Göstases i Strömstad](https://haszno.com/hu/allasok/kulso/542189) – Strömstad · **68**
+
+## Göteborg Energi Aktiebolag (2)
+
+Haszno Score: **70**/100
+
+- [System/Applikationsspecialist Elhandel](https://haszno.com/hu/allasok/kulso/608163) – Göteborg · **72**
+- [Projektledare](https://haszno.com/hu/allasok/kulso/584089) – Göteborg · **67**
+
+## Göteborgs Hunddagis Dog Royal AB (1)
+
+Haszno Score: **72**/100
+
+- [Timvikarie till våra fem hunddagis](https://haszno.com/hu/allasok/kulso/578158) – Göteborg · **72**
 
 ## GÖTEBORGS KOMMUN (140)
 
@@ -3575,11 +3594,11 @@ Haszno Score: **76**/100
 
 ## Laglappen AB (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Marknadskoordinator med inriktning mot e-handel](https://haszno.com/hu/allasok/kulso/574311) – Västerås · **75**
-- [Lagermedarbetare till Laglappen – plock och pack vid behov](https://haszno.com/hu/allasok/kulso/541186) – Västerås · **75**
-- [Vi söker vår högra hand – inköp, produkter och e-handel](https://haszno.com/hu/allasok/kulso/541182) – Västerås · **75**
+- [Lagermedarbetare till Laglappen – plock och pack vid behov](https://haszno.com/hu/allasok/kulso/541186) – Västerås · **73**
+- [Vi söker vår högra hand – inköp, produkter och e-handel](https://haszno.com/hu/allasok/kulso/541182) – Västerås · **73**
 
 ## Laholms kommun (7)
 
@@ -5073,7 +5092,7 @@ Haszno Score: **81**/100
 - [Teknisk underrättelseanalytiker inom Cyber Threat Intelligence](https://haszno.com/hu/allasok/kulso/615649) – Göteborg · **84**
 - [Systemingenjör – utvecklas inom IT-säkerhet](https://haszno.com/hu/allasok/kulso/580418) – Stockholm · **77**
 - [Senior teknisk projektledare inom kommunikationssystem – Stockholm](https://haszno.com/hu/allasok/kulso/580407) – Stockholm · **77**
-- [Sales Engineer inom Drives &amp; Gears till WEG](https://haszno.com/hu/allasok/kulso/541185) – Härryda · **79**
+- [Sales Engineer inom Drives &amp; Gears till WEG](https://haszno.com/hu/allasok/kulso/541185) – Härryda · **77**
 
 ## Maxkompetens Sverige AB (5)
 
@@ -5863,10 +5882,11 @@ Haszno Score: **72**/100
 - [Stålsakkunnig till segment eldistribution](https://haszno.com/hu/allasok/kulso/543124) – Örebro · **67**
 - [Projektchef inom industri och energi, Civil West](https://haszno.com/hu/allasok/kulso/543036) – Göteborg · **67**
 
-## NDP IT AB (15)
+## NDP IT AB (16)
 
 Haszno Score: **79**/100
 
+- [Delprojektledare – Integration och verifiering (I&amp;V)](https://haszno.com/hu/allasok/kulso/681913) – Göteborg · **82** · 🆕
 - [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **82**
 - [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **82**
 - [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **82**
@@ -6692,9 +6712,9 @@ Haszno Score: **73**/100
 
 ## Nya Blixtens Pizzeria Handelsbolag (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [Körning](https://haszno.com/hu/allasok/kulso/541187) – Södertälje · **57**
+- [Körning](https://haszno.com/hu/allasok/kulso/541187) – Södertälje · **55**
 
 ## Nya Tag i Göteborg AB (1)
 

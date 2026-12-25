@@ -1185,7 +1185,7 @@
 - [Upratovačka výrobných priestorov](https://haszno.com/hu/allasok/kulso/567043) – MINIT SLOVAKIA, spol. s r. o. – Kostolné Kračany · **74**
 - [Montážny pracovník/Montážna pracovníčka - aj pre absolventov!](https://haszno.com/hu/allasok/kulso/581841) – Schindler Dunajská Streda a. s. – Kostolné Kračany · **69**
 - [Operátor/ka práškovej lakovne](https://haszno.com/hu/allasok/kulso/581831) – Schindler Dunajská Streda a. s. – Kostolné Kračany · **69**
-- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Schindler Dunajská Streda a. s. – Kostolné Kračany · **65**
+- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Schindler Dunajská Streda a. s. – Kostolné Kračany · **60**
 
 ## Kováčová (2)
 

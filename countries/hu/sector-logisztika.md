@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-371 open jobs · 234 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+371 open jobs · 234 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
@@ -15,9 +15,6 @@
 - [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Festo Am Kft. – Budapest · **83** · 🆕
 - [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Starjobs Magyarország Kft. – Budapest · **81** · 🆕
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
-- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **78** · 🆕
-- [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Novotransz Kft. – Vecsés · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -140,9 +137,9 @@ Haszno Score: **79**/100
 
 ## Bio-Rad Laboratories, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/462759) – Hungary · **73**
+- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/462759) – Hungary · **68**
 
 ## Biofilter Zrt. (1)
 
@@ -246,7 +243,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Nagytarcsa · **78** · 🆕
+- [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Nagytarcsa · **78**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (3)
 
@@ -784,7 +781,7 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **80**
-- [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **75** · 🆕
+- [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **75**
 
 ## Kpmg (1)
 
@@ -819,9 +816,9 @@ Haszno Score: **61**/100
 
 ## Leier Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/515949) – Kiskunlachaza · **78**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/515949) – Kiskunlachaza · **76**
 
 ## Lidl (5)
 
@@ -1076,7 +1073,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78**
 
 ## Off Highway Hungary Kft. (1)
 
@@ -1242,9 +1239,9 @@ Haszno Score: **72**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **84**
+- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **82**
 
 ## Sezako Hungary Kft. (1)
 

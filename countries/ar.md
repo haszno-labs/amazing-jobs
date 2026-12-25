@@ -1,17 +1,15 @@
 # Argentina – Argentína
 
-56 open jobs · 35 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+56 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Caylent – Argentina · remote · **78** · 🆕
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Halter – Argentina · remote · **76** · 🆕
-- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Softtek – Argentina · **75** · 🆕
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Spyrosoft Ltd – Argentina · **88** · 🆕
 
 ## Anyone AI (1)
 
@@ -181,7 +179,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **75** · 🆕
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **75**
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **75**
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **75**
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **75**
@@ -196,7 +194,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **88**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **88** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **88**
 
 ## Superside (1)
 

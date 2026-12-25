@@ -94,9 +94,9 @@ Haszno Score: **78**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **84**
+- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **82**
 
 ## Schaeffler Savaria Kft. (2)
 

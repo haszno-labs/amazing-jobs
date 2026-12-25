@@ -4138,9 +4138,9 @@ Haszno Score: **66**/100
 
 ## Ivan Pikulík (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **60**
+- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **55**
 
 ## IVAR SK, spol. s r.o. (1)
 
@@ -5379,9 +5379,9 @@ Haszno Score: **79**/100
 
 ## KOPEMI s. r. o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **54**
+- [Tesár/tesárka](https://haszno.com/hu/allasok/kulso/596048) – Slovakia · **49**
 
 ## KOPEX TRANS s.r.o. (1)
 

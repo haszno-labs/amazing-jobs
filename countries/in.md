@@ -1,10 +1,10 @@
 # India
 
-266 open jobs · 184 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+266 open jobs · 184 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Persistent Systems – Pune Division, Maharashtra, India · **71** · 🆕
 - [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – Pixibo – India · **70** · 🆕
@@ -29,10 +29,6 @@
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671022) – Momentum Financial Services Group – India · **70** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/671057) – Matrix Global – India · **77** · 🆕
 - [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – Parexel – India · **80** · 🆕
-- [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – LINC Education – India · **73** · 🆕
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Solvative – Ahmedabad, Gujarat, India · remote · **73** · 🆕
-- [OB/GYNs &amp; Neurologists - Clinical AI Evaluation \| Global Remote](https://haszno.com/hu/allasok/kulso/666401) – Volga Partners – India · **77** · 🆕
-- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – Oportun – India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -627,7 +623,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – India · **73** · 🆕
+- [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – India · **73**
 
 ## Lingaro (3)
 
@@ -789,7 +785,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – India · **75** · 🆕
+- [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – India · **75**
 
 ## Optum India (1)
 
@@ -1009,7 +1005,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **73** · 🆕
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **73**
 
 ## Solytics Partners (1)
 
@@ -1163,7 +1159,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [OB/GYNs &amp; Neurologists - Clinical AI Evaluation \| Global Remote](https://haszno.com/hu/allasok/kulso/666401) – India · **77** · 🆕
+- [OB/GYNs &amp; Neurologists - Clinical AI Evaluation \| Global Remote](https://haszno.com/hu/allasok/kulso/666401) – India · **77**
 
 ## Wadhwani AI (2)
 

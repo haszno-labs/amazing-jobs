@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-364 open jobs · 208 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+364 open jobs · 208 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – WSP in Canada – Vancouver, British Columbia, Canada · remote · **74** · 🆕
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – WSP in Canada – Calgary, Alberta, Canada · remote · **74** · 🆕
@@ -29,8 +29,6 @@
 - [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Harris Global Business Services Inc. – Canada · **83** · 🆕
 - [Software Engineer, Infrastructure &amp; Tooling](https://haszno.com/hu/allasok/kulso/671051) – Tailscale – Canada · **77** · 🆕
 - [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Coconut Software – Canada · **70** · 🆕
-- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Altra – Canada · **70** · 🆕
-- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Tiger Analytics – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -94,7 +92,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **70** · 🆕
+- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **70**
 
 ## AmerisourceBergen (3)
 
@@ -1249,7 +1247,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Canada · **70** · 🆕
+- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Canada · **70**
 
 ## Torc Robotics (1)
 

@@ -1,18 +1,14 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 58 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+65 open jobs · 57 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (2)
 
 Haszno Score: **77**/100
 
-- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **78** · 🆕
+- [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **78**
 - [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **76**
 
 ## ABBYY (2)
@@ -284,12 +280,6 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
-
-## SEON (1)
-
-Haszno Score: **79**/100
-
-- [Compliance &amp; Risk Specialist](https://haszno.com/hu/allasok/kulso/44066) – Budapest · remote · **79**
 
 ## Swiss Automotive Group AG (1)
 

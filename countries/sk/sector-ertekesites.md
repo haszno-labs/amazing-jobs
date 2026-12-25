@@ -1,8 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-463 open jobs · 241 companies · Haszno Score 74/100
+463 open jobs · 241 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/681910) – UNIQA – Mäsiarska 432/12, Košice · **78** · 🆕
 
 ## 1.day s.r.o. (3)
 
@@ -94,9 +98,9 @@ Haszno Score: **80**/100
 
 ## ANJ Nutrition Group s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **67**
+- [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **62**
 
 ## Arch Telecom (1)
 
@@ -1572,9 +1576,9 @@ Haszno Score: **77**/100
 
 ## UNIQA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/585252) – Mäsiarska 432/12, Košice · **73**
+- [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/681910) – Mäsiarska 432/12, Košice · **78** · 🆕
 
 ## UNITED BRANDS SLOVAKIA, s.r.o. (1)
 

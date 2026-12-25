@@ -104,9 +104,9 @@ Haszno Score: **75**/100
 
 ## Ivan Pikulík (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **60**
+- [Kuriér Slovenská Pošta](https://haszno.com/hu/allasok/kulso/596045) – Galanta · **55**
 
 ## KL Logistic Service spol. s r.o. (1)
 

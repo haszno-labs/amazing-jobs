@@ -5,7 +5,55 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T22:11:34.345Z</updated>
+  <updated>2026-12-25T23:11:35.181Z</updated>
+  <entry>
+    <title>Machine Learning Engineer – Crowe</title>
+    <id>https://haszno.com/hu/allasok/kulso/682465</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682465"/>
+    <published>2026-12-25T22:40:53.070Z</published>
+    <updated>2026-12-25T22:40:53.070Z</updated>
+    <summary>Chicago, IL · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Machine Learning Engineer – Evlo AI</title>
+    <id>https://haszno.com/hu/allasok/kulso/682464</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682464"/>
+    <published>2026-12-25T22:40:53.069Z</published>
+    <updated>2026-12-25T22:40:53.069Z</updated>
+    <summary>Boston, MA · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Tartószerkezet tervező, statikus tervező – MOL Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/682447</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682447"/>
+    <published>2026-12-25T22:22:20.149Z</published>
+    <updated>2026-12-25T22:22:20.149Z</updated>
+    <summary>Budapest · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Graduate Recruitment Analyst – Canonical</title>
+    <id>https://haszno.com/hu/allasok/kulso/682446</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682446"/>
+    <published>2026-12-25T22:22:20.145Z</published>
+    <updated>2026-12-25T22:22:20.145Z</updated>
+    <summary>Budapest · remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Delprojektledare – Integration och verifiering (I&amp;V) – NDP IT AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/681913</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681913"/>
+    <published>2026-12-25T22:18:36.618Z</published>
+    <updated>2026-12-25T22:18:36.618Z</updated>
+    <summary>Göteborg · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Lärare i svenska – Amerikanska Gymnasiet i Sverige AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/681912</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681912"/>
+    <published>2026-12-25T22:18:36.595Z</published>
+    <updated>2026-12-25T22:18:36.595Z</updated>
+    <summary>Stockholm · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>AI Software Engineer – Hitachi Energy</title>
     <id>https://haszno.com/hu/allasok/kulso/681799</id>
@@ -31,6 +79,46 @@
     <summary>Madrid, Community of Madrid, Spain · Haszno Score 75/100</summary>
   </entry>
   <entry>
+    <title>Säljare &amp; affärsutvecklare – TRUE OT Backup för industrin – Empir Industry AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/681914</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681914"/>
+    <published>2026-12-25T21:39:52.000Z</published>
+    <updated>2026-12-25T21:39:52.000Z</updated>
+    <summary>Göteborg · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js – Interactivated Solutions</title>
+    <id>https://haszno.com/hu/allasok/kulso/682232</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682232"/>
+    <published>2026-12-25T21:37:29.000Z</published>
+    <updated>2026-12-25T21:37:29.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI-Native Full-Stack Developer - Python + React – Interactivated Solutions</title>
+    <id>https://haszno.com/hu/allasok/kulso/682234</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682234"/>
+    <published>2026-12-25T21:34:19.000Z</published>
+    <updated>2026-12-25T21:34:19.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>CE Chaufförer sökes till Jönköping – Focus lots &amp; Transport i Jönköping Kommanditbolag</title>
+    <id>https://haszno.com/hu/allasok/kulso/681915</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681915"/>
+    <published>2026-12-25T21:31:55.000Z</published>
+    <updated>2026-12-25T21:31:55.000Z</updated>
+    <summary>Jönköping · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI-Native Full-Stack Developer - .NET (C#) + React – Interactivated Solutions</title>
+    <id>https://haszno.com/hu/allasok/kulso/682233</id>
+    <link href="https://haszno.com/hu/allasok/kulso/682233"/>
+    <published>2026-12-25T21:30:09.000Z</published>
+    <updated>2026-12-25T21:30:09.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
     <title>Megbízhatósági mérnök gyakornok – MOL Group</title>
     <id>https://haszno.com/hu/allasok/kulso/681790</id>
     <link href="https://haszno.com/hu/allasok/kulso/681790"/>
@@ -53,6 +141,62 @@
     <published>2026-12-25T21:24:55.741Z</published>
     <updated>2026-12-25T21:24:55.741Z</updated>
     <summary>Budapest · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Taxi förare söks omgånde, Bra lön / Tim lön/ hel / del tid – Aluh taxi AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/681916</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681916"/>
+    <published>2026-12-25T21:23:50.000Z</published>
+    <updated>2026-12-25T21:23:50.000Z</updated>
+    <summary>Uppsala · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d) – SPAR Österreich</title>
+    <id>https://haszno.com/hu/allasok/kulso/681917</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681917"/>
+    <published>2026-12-25T21:00:09.000Z</published>
+    <updated>2026-12-25T21:00:09.000Z</updated>
+    <summary>Austria · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Manager, People applications – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/681918</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681918"/>
+    <published>2026-12-25T20:57:15.000Z</published>
+    <updated>2026-12-25T20:57:15.000Z</updated>
+    <summary>București · remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Associate Account Executive, Velocity Inside Sales ( French… – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/681919</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681919"/>
+    <published>2026-12-25T20:57:03.000Z</published>
+    <updated>2026-12-25T20:57:03.000Z</updated>
+    <summary>București · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Team Leader, Sales Development, UK&amp;I – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/681920</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681920"/>
+    <published>2026-12-25T20:56:33.000Z</published>
+    <updated>2026-12-25T20:56:33.000Z</updated>
+    <summary>București · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Account Executive, Commercial Inside Sales ( UK&amp;I) – Veeam</title>
+    <id>https://haszno.com/hu/allasok/kulso/681921</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681921"/>
+    <published>2026-12-25T20:55:50.000Z</published>
+    <updated>2026-12-25T20:55:50.000Z</updated>
+    <summary>București · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Mechanical Application Engineer – Schaeffler</title>
+    <id>https://haszno.com/hu/allasok/kulso/681922</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681922"/>
+    <published>2026-12-25T20:50:27.000Z</published>
+    <updated>2026-12-25T20:50:27.000Z</updated>
+    <summary>Brașov · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>AI Engineer, R&amp;D – Church &amp; Dwight Co., Inc.</title>
@@ -87,6 +231,70 @@
     <summary>Calgary, Alberta, Canada · remote · Haszno Score 74/100</summary>
   </entry>
   <entry>
+    <title>.NET Software Engineer – Celestica</title>
+    <id>https://haszno.com/hu/allasok/kulso/681923</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681923"/>
+    <published>2026-12-25T20:21:17.000Z</published>
+    <updated>2026-12-25T20:21:17.000Z</updated>
+    <summary>Oradea · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Invoice Resolution Analyst - Indirect Procurement – Celestica</title>
+    <id>https://haszno.com/hu/allasok/kulso/681924</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681924"/>
+    <published>2026-12-25T20:20:49.000Z</published>
+    <updated>2026-12-25T20:20:49.000Z</updated>
+    <summary>Oradea · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Invoice Resolution Analyst - Indirect Procurement – Celestica</title>
+    <id>https://haszno.com/hu/allasok/kulso/681925</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681925"/>
+    <published>2026-12-25T20:20:37.000Z</published>
+    <updated>2026-12-25T20:20:37.000Z</updated>
+    <summary>Oradea · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Montator subansamble - Celule – Airbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/681926</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681926"/>
+    <published>2026-12-25T20:18:48.000Z</published>
+    <updated>2026-12-25T20:18:48.000Z</updated>
+    <summary>Brașov · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>ERP S4HANA BASIS Expert (On-Premise - Cloud) – Airbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/681928</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681928"/>
+    <published>2026-12-25T20:18:01.000Z</published>
+    <updated>2026-12-25T20:18:01.000Z</updated>
+    <summary>Brașov · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Business Data Analyst – Alstom</title>
+    <id>https://haszno.com/hu/allasok/kulso/681929</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681929"/>
+    <published>2026-12-25T20:17:46.000Z</published>
+    <updated>2026-12-25T20:17:46.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Junior Production Planner – Airbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/681930</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681930"/>
+    <published>2026-12-25T20:17:34.000Z</published>
+    <updated>2026-12-25T20:17:34.000Z</updated>
+    <summary>Brașov · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Operator Montaj FW A350 – Airbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/681931</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681931"/>
+    <published>2026-12-25T20:16:34.000Z</published>
+    <updated>2026-12-25T20:16:34.000Z</updated>
+    <summary>Brașov · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
     <title>Regulatory Affairs Officer – MAx Reg Consult AB</title>
     <id>https://haszno.com/hu/allasok/kulso/680699</id>
     <link href="https://haszno.com/hu/allasok/kulso/680699"/>
@@ -101,6 +309,22 @@
     <published>2026-12-25T20:16:26.887Z</published>
     <updated>2026-12-25T20:16:26.887Z</updated>
     <summary>Gävle · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Data Engineer – Atos</title>
+    <id>https://haszno.com/hu/allasok/kulso/681932</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681932"/>
+    <published>2026-12-25T20:16:18.000Z</published>
+    <updated>2026-12-25T20:16:18.000Z</updated>
+    <summary>Timișoara · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Conditioner-finisor – Airbus</title>
+    <id>https://haszno.com/hu/allasok/kulso/681933</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681933"/>
+    <published>2026-12-25T20:16:02.000Z</published>
+    <updated>2026-12-25T20:16:02.000Z</updated>
+    <summary>Brașov · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Operator la masini unelte semiautomate si automate - Frezor – Airbus</title>
@@ -181,229 +405,5 @@
     <published>2026-12-25T19:32:10.000Z</published>
     <updated>2026-12-25T19:32:10.000Z</updated>
     <summary>Luxemburg · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR… – Ferrero International S.A.</title>
-    <id>https://haszno.com/hu/allasok/kulso/680709</id>
-    <link href="https://haszno.com/hu/allasok/kulso/680709"/>
-    <published>2026-12-25T19:30:14.000Z</published>
-    <updated>2026-12-25T19:30:14.000Z</updated>
-    <summary>Luxemburg · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Director, Talent Acquistion – Protos Security</title>
-    <id>https://haszno.com/hu/allasok/kulso/679976</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679976"/>
-    <published>2026-12-25T19:04:32.000Z</published>
-    <updated>2026-12-25T19:04:32.000Z</updated>
-    <summary>United States · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Lead Generator – PRIME PENSIONS INC</title>
-    <id>https://haszno.com/hu/allasok/kulso/679977</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679977"/>
-    <published>2026-12-25T19:04:14.000Z</published>
-    <updated>2026-12-25T19:04:14.000Z</updated>
-    <summary>United States · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Executive Assistant &amp; Program Coordinator – ResMed</title>
-    <id>https://haszno.com/hu/allasok/kulso/679978</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679978"/>
-    <published>2026-12-25T18:59:05.000Z</published>
-    <updated>2026-12-25T18:59:05.000Z</updated>
-    <summary>United States · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Independent Test/Automation Engineer II--PAMS – Dine Development Corporation</title>
-    <id>https://haszno.com/hu/allasok/kulso/679979</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679979"/>
-    <published>2026-12-25T18:57:55.000Z</published>
-    <updated>2026-12-25T18:57:55.000Z</updated>
-    <summary>United States · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Revenue Cycle Optimization Program Manager – Stanford Health Care</title>
-    <id>https://haszno.com/hu/allasok/kulso/679980</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679980"/>
-    <published>2026-12-25T18:56:22.000Z</published>
-    <updated>2026-12-25T18:56:22.000Z</updated>
-    <summary>United States · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Leader of ERP Solutions – Hargrove</title>
-    <id>https://haszno.com/hu/allasok/kulso/679981</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679981"/>
-    <published>2026-12-25T18:56:10.000Z</published>
-    <updated>2026-12-25T18:56:10.000Z</updated>
-    <summary>United States · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Sales Digitalization &amp; Commercial Operations Senior Manager – U9</title>
-    <id>https://haszno.com/hu/allasok/kulso/679982</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679982"/>
-    <published>2026-12-25T18:54:31.000Z</published>
-    <updated>2026-12-25T18:54:31.000Z</updated>
-    <summary>Myanmar · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Herrfrisör – Rafaelas Salong AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/679744</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679744"/>
-    <published>2026-12-25T18:51:43.136Z</published>
-    <updated>2026-12-25T18:51:43.136Z</updated>
-    <summary>Östersund · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Nursing Clinics Coordinator - 18-Month Contract – AmerisourceBergen</title>
-    <id>https://haszno.com/hu/allasok/kulso/679983</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679983"/>
-    <published>2026-12-25T18:50:14.000Z</published>
-    <updated>2026-12-25T18:50:14.000Z</updated>
-    <summary>Canada · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Remote Travel Agent – Palm Tree Travelers</title>
-    <id>https://haszno.com/hu/allasok/kulso/679984</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679984"/>
-    <published>2026-12-25T18:49:19.000Z</published>
-    <updated>2026-12-25T18:49:19.000Z</updated>
-    <summary>Australia, Mexico, United States · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Sales Engineer - Enterprise UK&amp;I – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679986</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679986"/>
-    <published>2026-12-25T18:47:05.000Z</published>
-    <updated>2026-12-25T18:47:05.000Z</updated>
-    <summary>United Kingdom · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Customer Success Manager – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679985</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679985"/>
-    <published>2026-12-25T18:47:05.000Z</published>
-    <updated>2026-12-25T18:47:05.000Z</updated>
-    <summary>Mexico · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Principal Program Manager - Migrations – Snowflake</title>
-    <id>https://haszno.com/hu/allasok/kulso/679987</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679987"/>
-    <published>2026-12-25T18:44:06.000Z</published>
-    <updated>2026-12-25T18:44:06.000Z</updated>
-    <summary>Canada · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Software Developer – Magnolia River</title>
-    <id>https://haszno.com/hu/allasok/kulso/679988</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679988"/>
-    <published>2026-12-25T18:41:32.000Z</published>
-    <updated>2026-12-25T18:41:32.000Z</updated>
-    <summary>United States · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra – Premedic Sjuktransport AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/679745</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679745"/>
-    <published>2026-12-25T18:39:31.000Z</published>
-    <updated>2026-12-25T18:39:31.000Z</updated>
-    <summary>Haninge · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Presales Consultant - RFH – Regnology</title>
-    <id>https://haszno.com/hu/allasok/kulso/679989</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679989"/>
-    <published>2026-12-25T18:35:57.000Z</published>
-    <updated>2026-12-25T18:35:57.000Z</updated>
-    <summary>Belgium · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Warranty Senior Product Manager – Porch Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/679990</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679990"/>
-    <published>2026-12-25T18:34:29.000Z</published>
-    <updated>2026-12-25T18:34:29.000Z</updated>
-    <summary>United States · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Remote travel advisor – Palm Tree Travelers</title>
-    <id>https://haszno.com/hu/allasok/kulso/679991</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679991"/>
-    <published>2026-12-25T18:33:55.000Z</published>
-    <updated>2026-12-25T18:33:55.000Z</updated>
-    <summary>United States · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Enterprise Account Executive – Blackline Systems Inc</title>
-    <id>https://haszno.com/hu/allasok/kulso/679992</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679992"/>
-    <published>2026-12-25T18:33:31.000Z</published>
-    <updated>2026-12-25T18:33:31.000Z</updated>
-    <summary>Ireland · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Project Manager – Plan Left</title>
-    <id>https://haszno.com/hu/allasok/kulso/679993</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679993"/>
-    <published>2026-12-25T18:27:15.000Z</published>
-    <updated>2026-12-25T18:27:15.000Z</updated>
-    <summary>Philippines · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Enterprise Core Sales Engineer - France – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679995</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679995"/>
-    <published>2026-12-25T18:27:08.000Z</published>
-    <updated>2026-12-25T18:27:08.000Z</updated>
-    <summary>France · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Sales Engineer - UK – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679994</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679994"/>
-    <published>2026-12-25T18:27:08.000Z</published>
-    <updated>2026-12-25T18:27:08.000Z</updated>
-    <summary>United Kingdom · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Customer Success Account Manager, Digital - German – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679998</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679998"/>
-    <published>2026-12-25T18:27:07.000Z</published>
-    <updated>2026-12-25T18:27:07.000Z</updated>
-    <summary>Germany · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Customer Success Account Manager, Mid-Market - German – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679997</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679997"/>
-    <published>2026-12-25T18:27:07.000Z</published>
-    <updated>2026-12-25T18:27:07.000Z</updated>
-    <summary>Germany · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Enterprise Core Sales Engineer - DACH – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679996</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679996"/>
-    <published>2026-12-25T18:27:07.000Z</published>
-    <updated>2026-12-25T18:27:07.000Z</updated>
-    <summary>Austria, Germany, Switzerland · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Restaurant Assistant – Omami, Gothenburg Central Station – Omami Central AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/679746</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679746"/>
-    <published>2026-12-25T18:26:50.000Z</published>
-    <updated>2026-12-25T18:26:50.000Z</updated>
-    <summary>Göteborg · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Corporate Talent Acquisition Specialist - Internship Program – TaskUs</title>
-    <id>https://haszno.com/hu/allasok/kulso/679999</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679999"/>
-    <published>2026-12-25T18:26:29.000Z</published>
-    <updated>2026-12-25T18:26:29.000Z</updated>
-    <summary>Colombia · Haszno Score 70/100</summary>
   </entry>
 </feed>

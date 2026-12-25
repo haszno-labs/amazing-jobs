@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-4,065 open jobs · 1,985 companies · Haszno Score 73/100 · 🆕 445 new in 24 h
+4,067 open jobs · 1,986 companies · Haszno Score 73/100 · 🆕 385 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## PeopleReady (1)
-
-Haszno Score: **65**/100
-
-- [Sales Development Specialist](https://haszno.com/hu/allasok/kulso/525685) – United States · **65**
 
 ## PeopleScout (3)
 
@@ -108,7 +102,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Senior Customer Marketing Manager](https://haszno.com/hu/allasok/kulso/666398) – United States · **75** · 🆕
+- [Senior Customer Marketing Manager](https://haszno.com/hu/allasok/kulso/666398) – United States · **75**
 
 ## Ping Identity (5)
 
@@ -313,7 +307,7 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Principal Product Manager, Collaboration &amp; Productivity](https://haszno.com/hu/allasok/kulso/671103) – United States · **73** · 🆕
-- [Product Marketing Manager, Customer &amp; Lifecycle](https://haszno.com/hu/allasok/kulso/666438) – United States · **73** · 🆕
+- [Product Marketing Manager, Customer &amp; Lifecycle](https://haszno.com/hu/allasok/kulso/666438) – United States · **73**
 
 ## Prilenia (1)
 
@@ -380,7 +374,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Senior Director, Customer Success](https://haszno.com/hu/allasok/kulso/666399) – United States · **75** · 🆕
+- [Senior Director, Customer Success](https://haszno.com/hu/allasok/kulso/666399) – United States · **75**
 
 ## Procurement Sciences (3)
 
@@ -404,7 +398,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Delivery Consultant](https://haszno.com/hu/allasok/kulso/666363) – United States · **70** · 🆕
+- [Delivery Consultant](https://haszno.com/hu/allasok/kulso/666363) – United States · **70**
 
 ## ProfHire, Inc. (1)
 
@@ -433,7 +427,7 @@ Haszno Score: **70**/100
 - [Autodesk Fusion CAM Expert](https://haszno.com/hu/allasok/kulso/675571) – United States · **75** · 🆕
 - [Full Stack Developer](https://haszno.com/hu/allasok/kulso/670986) – United States · **75** · 🆕
 - [Math Programmer (Lean 4)](https://haszno.com/hu/allasok/kulso/670963) – United States · **75** · 🆕
-- [Funds Attorney](https://haszno.com/hu/allasok/kulso/666365) – United States · **75** · 🆕
+- [Funds Attorney](https://haszno.com/hu/allasok/kulso/666365) – United States · **75**
 - [Senior Software Developer](https://haszno.com/hu/allasok/kulso/662149) – United States · **75**
 - [CAM Programmer (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/631271) – United States · **75**
 - [5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/626876) – United States · **75**
@@ -591,7 +585,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [AI Solutions Analyst](https://haszno.com/hu/allasok/kulso/666409) – United States · **73** · 🆕
+- [AI Solutions Analyst](https://haszno.com/hu/allasok/kulso/666409) – United States · **73**
 - [Supervisor, Healthcare Compliance Investigation](https://haszno.com/hu/allasok/kulso/662063) – United States · **73**
 
 ## Public Partnerships LLC (1)
@@ -1107,7 +1101,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Director, Epidemiology](https://haszno.com/hu/allasok/kulso/666441) – United States · **73** · 🆕
+- [Director, Epidemiology](https://haszno.com/hu/allasok/kulso/666441) – United States · **73**
 
 ## REW Technology (1)
 
@@ -1196,7 +1190,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Mission Executive, VA](https://haszno.com/hu/allasok/kulso/666390) – United States · **70** · 🆕
+- [Mission Executive, VA](https://haszno.com/hu/allasok/kulso/666390) – United States · **70**
 
 ## Rithum (1)
 
@@ -1575,7 +1569,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Claims Examiner WC \| Jurisdiction\: SE States\| Licensing\: Required](https://haszno.com/hu/allasok/kulso/666393) – United States · **77** · 🆕
+- [Claims Examiner WC \| Jurisdiction\: SE States\| Licensing\: Required](https://haszno.com/hu/allasok/kulso/666393) – United States · **77**
 - [Strategic Project Manager](https://haszno.com/hu/allasok/kulso/631273) – United States · **77**
 - [Claims Examiner - Remote](https://haszno.com/hu/allasok/kulso/626891) – United States · **77**
 
@@ -1601,7 +1595,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior HECM Claims Specialist](https://haszno.com/hu/allasok/kulso/666432) – United States · **78** · 🆕
+- [Senior HECM Claims Specialist](https://haszno.com/hu/allasok/kulso/666432) – United States · **78**
 
 ## Serve Robotics (1)
 
@@ -2194,7 +2188,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **75** · 🆕
+- [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **75**
 - [Sales Operations &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/609551) – United States · **75**
 
 ## Stantec (7)
@@ -2484,7 +2478,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Events Marketing Manager](https://haszno.com/hu/allasok/kulso/666391) – United States · **75** · 🆕
+- [Senior Events Marketing Manager](https://haszno.com/hu/allasok/kulso/666391) – United States · **75**
 
 ## SynMax (1)
 
@@ -2553,7 +2547,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Sr Software Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/680102) – United States · **75** · 🆕
-- [Sr Software Engineer I](https://haszno.com/hu/allasok/kulso/666410) – United States · **75** · 🆕
+- [Sr Software Engineer I](https://haszno.com/hu/allasok/kulso/666410) – United States · **75**
 - [Sr Backend Software Engineer I](https://haszno.com/hu/allasok/kulso/473144) – United States · **68**
 
 ## Tandym (1)
@@ -3672,7 +3666,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Senior Clinical Documentation Specialist (RN required; CCDS or CDIP cert highly](https://haszno.com/hu/allasok/kulso/666424) – United States · **70** · 🆕
+- [Senior Clinical Documentation Specialist (RN required; CCDS or CDIP cert highly](https://haszno.com/hu/allasok/kulso/666424) – United States · **70**
 
 ## Vanilla Technologies (1)
 
@@ -3806,7 +3800,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **85**/100
 
-- [Marketing Data Segmentation Manager](https://haszno.com/hu/allasok/kulso/666476) – United States · **85** · 🆕
+- [Marketing Data Segmentation Manager](https://haszno.com/hu/allasok/kulso/666476) – United States · **85**
 
 ## Verve Group (1)
 
@@ -3840,7 +3834,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Enterprise Account Executive, Owners Vertical](https://haszno.com/hu/allasok/kulso/666427) – United States · **85** · 🆕
+- [Enterprise Account Executive, Owners Vertical](https://haszno.com/hu/allasok/kulso/666427) – United States · **85**
 - [Senior VDC Engineer, Electrical](https://haszno.com/hu/allasok/kulso/662111) – United States · **85**
 - [VDC Manager](https://haszno.com/hu/allasok/kulso/662000) – United States · **85**
 - [Project Coordinator, Electrical](https://haszno.com/hu/allasok/kulso/661992) – United States · **85**
@@ -3859,7 +3853,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Access Center Navigator - Per Diem](https://haszno.com/hu/allasok/kulso/666378) – United States · **70** · 🆕
+- [Access Center Navigator - Per Diem](https://haszno.com/hu/allasok/kulso/666378) – United States · **70**
 
 ## Virtual Task Buddie (1)
 
@@ -4034,7 +4028,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Full Stack Developer - Remote](https://haszno.com/hu/allasok/kulso/666354) – United States · **73** · 🆕
+- [Full Stack Developer - Remote](https://haszno.com/hu/allasok/kulso/666354) – United States · **73**
 - [DevOps Engineer - Contract, Remote](https://haszno.com/hu/allasok/kulso/662072) – United States · **73**
 
 ## Ware Malcomb (2)
@@ -4082,7 +4076,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Sr Content Manager](https://haszno.com/hu/allasok/kulso/666358) – United States · **73** · 🆕
+- [Sr Content Manager](https://haszno.com/hu/allasok/kulso/666358) – United States · **73**
 - [Director, New Client Development](https://haszno.com/hu/allasok/kulso/622445) – United States · **73**
 
 ## webAI (5)
@@ -4111,7 +4105,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/666361) – United States · **75** · 🆕
+- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/666361) – United States · **75**
 
 ## Wellhub (2)
 
@@ -4168,7 +4162,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Application Developer Lead](https://haszno.com/hu/allasok/kulso/666445) – United States · **83** · 🆕
+- [Application Developer Lead](https://haszno.com/hu/allasok/kulso/666445) – United States · **83**
 - [Mid-level Application Support Engineer](https://haszno.com/hu/allasok/kulso/481330) – United States · **76**
 
 ## Williams-Sonoma (2)
@@ -4520,7 +4514,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Principal Machine Learning Engineer, Agentic AI](https://haszno.com/hu/allasok/kulso/666435) – United States · **75** · 🆕
+- [Principal Machine Learning Engineer, Agentic AI](https://haszno.com/hu/allasok/kulso/666435) – United States · **75**
 - [HR Process Analyst](https://haszno.com/hu/allasok/kulso/638025) – United States · **75**
 - [Software Development Engineer, Full Stack](https://haszno.com/hu/allasok/kulso/637984) – United States · **75**
 - [Software Engineering, Full Stack](https://haszno.com/hu/allasok/kulso/622398) – United States · **75**
@@ -4575,7 +4569,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Head of Product and Technology Finance](https://haszno.com/hu/allasok/kulso/666383) – United States · **70** · 🆕
+- [Head of Product and Technology Finance](https://haszno.com/hu/allasok/kulso/666383) – United States · **70**
 
 ## Zuora (2)
 

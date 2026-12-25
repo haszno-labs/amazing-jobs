@@ -394,9 +394,9 @@ Haszno Score: **73**/100
 
 ## Nestle Enterprises SA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **65**
+- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **63**
 
 ## Nestlé USA (1)
 
@@ -561,6 +561,6 @@ Haszno Score: **80**/100
 
 ## Wolt (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Associate, DashOS](https://haszno.com/hu/allasok/kulso/462745) – Hungary · **61**
+- [Associate, DashOS](https://haszno.com/hu/allasok/kulso/462745) – Hungary · **56**

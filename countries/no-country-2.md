@@ -1,16 +1,10 @@
 # Country not given – Ország nincs megadva
 
-3,432 open jobs · 1,819 companies · Haszno Score 71/100 · 🆕 99 new in 24 h
+3,432 open jobs · 1,819 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
-
-## Section (1)
-
-Haszno Score: **63**/100
-
-- [Strategic Accounts Sales Lead](https://haszno.com/hu/allasok/kulso/509276) – United States · **63**
 
 ## secupay AG (2)
 
@@ -27,9 +21,9 @@ Haszno Score: **63**/100
 
 ## Sedgwick (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Intermediate Property Adjuster](https://haszno.com/hu/allasok/kulso/513177) – Canada · **72**
+- [Intermediate Property Adjuster](https://haszno.com/hu/allasok/kulso/513177) – Canada · **70**
 - [Claims Representative, Auto \| Property Damage](https://haszno.com/hu/allasok/kulso/509274) – United States · **70**
 - [RN Consultant Sr - Professional Liability](https://haszno.com/hu/allasok/kulso/500864) – United States · **70**
 - [Claims Examiner Workers Compensation I Remote](https://haszno.com/hu/allasok/kulso/500823) – United States · **70**
@@ -88,9 +82,9 @@ Haszno Score: **68**/100
 
 ## Sephora (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Engineer, Android](https://haszno.com/hu/allasok/kulso/513215) – United States · **65**
+- [Senior Engineer, Android](https://haszno.com/hu/allasok/kulso/513215) – United States · **63**
 
 ## sera Werke Heimtierbedarf J. Ravnak GmbH &amp; Co.KG (2)
 
@@ -352,9 +346,9 @@ Haszno Score: **81**/100
 
 ## Sleek (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Australian Accounting Manager - Business Services &amp; Tax (Offshore/Remote)](https://haszno.com/hu/allasok/kulso/513195) – India, Philippines · **65**
+- [Senior Australian Accounting Manager - Business Services &amp; Tax (Offshore/Remote)](https://haszno.com/hu/allasok/kulso/513195) – India, Philippines · **63**
 
 ## Smart Battery Solutions GmbH (1)
 
@@ -425,9 +419,9 @@ Haszno Score: **77**/100
 
 ## SoftDesign (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Software Engineer Mobile (React Native)](https://haszno.com/hu/allasok/kulso/513217) – Brazil · **65**
+- [Software Engineer Mobile (React Native)](https://haszno.com/hu/allasok/kulso/513217) – Brazil · **63**
 
 ## Softgic (1)
 
@@ -745,10 +739,10 @@ Haszno Score: **60**/100
 
 ## Stellus Rx (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Population Health Pharmacist - Spanish Speaking](https://haszno.com/hu/allasok/kulso/517101) – United States · **68**
-- [Population Health Pharmacy Technician I - Spanish Speaking](https://haszno.com/hu/allasok/kulso/513231) – United States · **68**
+- [Population Health Pharmacy Technician I - Spanish Speaking](https://haszno.com/hu/allasok/kulso/513231) – United States · **66**
 
 ## Stephan Schmidt Gruppe (1)
 
@@ -897,11 +891,11 @@ Haszno Score: **75**/100
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/671072) – Saint Lucia · **75** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671036) – Honduras · **75** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/670980) – Honduras · **75** · 🆕
-- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/666434) – Costa Rica · **75** · 🆕
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666413) – Saint Kitts and Nevis · **75** · 🆕
-- [Escape Planner](https://haszno.com/hu/allasok/kulso/666412) – Saint Lucia · **75** · 🆕
-- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/666406) – Bermuda · **75** · 🆕
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/666351) – Bermuda · **75** · 🆕
+- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/666434) – Costa Rica · **75**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666413) – Saint Kitts and Nevis · **75**
+- [Escape Planner](https://haszno.com/hu/allasok/kulso/666412) – Saint Lucia · **75**
+- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/666406) – Bermuda · **75**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/666351) – Bermuda · **75**
 - [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/662083) – Bahamas · **75**
 
 ## SwingDev (1)
@@ -970,7 +964,7 @@ Haszno Score: **82**/100
 - [Ervaren CRA Nederland (FSP-model)](https://haszno.com/hu/allasok/kulso/517092) – Netherlands · **83**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/513279) – India · **81**
 - [Sponsor Dedicated CRA II - Home Based ITA](https://haszno.com/hu/allasok/kulso/513238) – Italy · **81**
-- [Site Contracts Lead, FSP APAC](https://haszno.com/hu/allasok/kulso/513182) – China, Malaysia · **83**
+- [Site Contracts Lead, FSP APAC](https://haszno.com/hu/allasok/kulso/513182) – China, Malaysia · **81**
 - [Site Identification Specialist](https://haszno.com/hu/allasok/kulso/509095) – Australia, New Zealand · **81**
 - [Contracts Coordinator](https://haszno.com/hu/allasok/kulso/504985) – Greece · **81**
 - [SSU &amp; Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or](https://haszno.com/hu/allasok/kulso/500737) – Serbia · **81**
@@ -992,7 +986,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Talent Acquisition Sales Sourcer (2-month contract / freelancer)](https://haszno.com/hu/allasok/kulso/666385) – Costa Rica · **77** · 🆕
+- [Talent Acquisition Sales Sourcer (2-month contract / freelancer)](https://haszno.com/hu/allasok/kulso/666385) – Costa Rica · **77**
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609512) – Serbia, Spain · **77**
 
 ## T.HH GmbH (1)
@@ -1042,9 +1036,9 @@ Haszno Score: **62**/100
 
 ## Tantalus Floors (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Remote Project Coordinator](https://haszno.com/hu/allasok/kulso/513214) – Philippines · **65**
+- [Remote Project Coordinator](https://haszno.com/hu/allasok/kulso/513214) – Philippines · **63**
 
 ## Target (1)
 
@@ -1189,9 +1183,9 @@ Haszno Score: **70**/100
 
 ## TELEKOM HELLENIC BUSINESS SOLUTIONS SA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Cloud Platform Security Specialist](https://haszno.com/hu/allasok/kulso/513196) – Greece · **73**
+- [Senior Cloud Platform Security Specialist](https://haszno.com/hu/allasok/kulso/513196) – Greece · **71**
 
 ## TeleMate Health Inc. (1)
 
@@ -1334,11 +1328,11 @@ Haszno Score: **71**/100
 
 ## Tether Operations Limited (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **83**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **83**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/513176) – United Kingdom · **83**
+- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/513176) – United Kingdom · **81**
 
 ## Texas Health Resources (1)
 
@@ -1643,7 +1637,7 @@ Haszno Score: **70**/100
 - [Client Experience Consultant](https://haszno.com/hu/allasok/kulso/517262) – United States · **70**
 - [Client Services Partner – Remote](https://haszno.com/hu/allasok/kulso/517145) – United States · **70**
 - [Client Experience Concierge](https://haszno.com/hu/allasok/kulso/517133) – United States · **70**
-- [Client Services Partner – Remote (Independent)](https://haszno.com/hu/allasok/kulso/513184) – United States · **70**
+- [Client Services Partner – Remote (Independent)](https://haszno.com/hu/allasok/kulso/513184) – United States · **68**
 
 ## Treatspace, Inc. (1)
 
@@ -1984,9 +1978,9 @@ Haszno Score: **65**/100
 
 ## V4C.ai (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Data Scientist - Onshore (B)](https://haszno.com/hu/allasok/kulso/513205) – United States · **70**
+- [Data Scientist - Onshore (B)](https://haszno.com/hu/allasok/kulso/513205) – United States · **68**
 - [Associate Data Engineer - Mexico](https://haszno.com/hu/allasok/kulso/509207) – Mexico · **68**
 
 ## væridion (13)
@@ -2021,11 +2015,11 @@ Haszno Score: **72**/100
 
 ## Valsoft Corporation (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Service Operations Lead](https://haszno.com/hu/allasok/kulso/517266) – Canada · **75**
-- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/513203) – United States · **75**
-- [Senior Tax Manager](https://haszno.com/hu/allasok/kulso/513199) – Ireland · **75**
+- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/513203) – United States · **73**
+- [Senior Tax Manager](https://haszno.com/hu/allasok/kulso/513199) – Ireland · **73**
 
 ## Vanguard (3)
 
@@ -2265,9 +2259,9 @@ Haszno Score: **65**/100
 
 ## VivSoft Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [SAP S/4HANA Technical Data and Integration SME](https://haszno.com/hu/allasok/kulso/513230) – United States · **68**
+- [SAP S/4HANA Technical Data and Integration SME](https://haszno.com/hu/allasok/kulso/513230) – United States · **66**
 
 ## Vogel (1)
 
@@ -2400,7 +2394,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [French Creative UI and Marketing Linguist (US-based)](https://haszno.com/hu/allasok/kulso/666475) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **80** · 🆕
+- [French Creative UI and Marketing Linguist (US-based)](https://haszno.com/hu/allasok/kulso/666475) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **80**
 - [English into Korean - Patent Translator](https://haszno.com/hu/allasok/kulso/647851) – Canada, China, Japan, South Korea · **80**
 - [Bulgarian Localization QA Tester / Proofreader](https://haszno.com/hu/allasok/kulso/622517) – France, Greece, Italy, Romania, Spain · **80**
 
@@ -2469,9 +2463,9 @@ Haszno Score: **65**/100
 
 ## WilsonHCG EMEA Ltd (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Recruitment Consultant - Canada, US \| Fixed-Term](https://haszno.com/hu/allasok/kulso/513228) – Canada, United States · **73**
+- [Recruitment Consultant - Canada, US \| Fixed-Term](https://haszno.com/hu/allasok/kulso/513228) – Canada, United States · **71**
 
 ## Wipfli (6)
 
@@ -2536,9 +2530,9 @@ Haszno Score: **68**/100
 
 ## Worksoft (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director Integrated Marketing](https://haszno.com/hu/allasok/kulso/513178) – Canada, United States · **65**
+- [Director Integrated Marketing](https://haszno.com/hu/allasok/kulso/513178) – Canada, United States · **63**
 
 ## WorkStaff360 (1)
 
@@ -2595,9 +2589,9 @@ Haszno Score: **70**/100
 
 ## Xideral (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Consultores de Desarrollo Oracle BRM 2751](https://haszno.com/hu/allasok/kulso/513173) – Mexico · **65**
+- [Consultores de Desarrollo Oracle BRM 2751](https://haszno.com/hu/allasok/kulso/513173) – Mexico · **63**
 
 ## XiFin, Inc. (1)
 
