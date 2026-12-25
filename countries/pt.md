@@ -14,9 +14,9 @@
 
 ## Accenture (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **80**
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **75**
 
 ## Adentis Portugal (1)
 

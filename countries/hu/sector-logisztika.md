@@ -176,13 +176,12 @@ Haszno Score: **87**/100
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **95**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **93**
 
-## Bosch Group (3)
+## Bosch Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/603513) – Budapest, , Hungary · **71**
 - [Vám- és logisztikai specialista \| Customs and logistics specialist](https://haszno.com/hu/allasok/kulso/546197) – Hungary · **72**
-- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/452802) – Hatvan, , Hungary · **59**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
@@ -762,10 +761,11 @@ Haszno Score: **72**/100
 
 - [Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/516071) – Hungary · **72**
 
-## Kozbeszerzesi és Ellatasi Foigazgatosag (1)
+## Kozbeszerzesi és Ellatasi Foigazgatosag (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **77**
 - [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **75** · 🆕
 
 ## Kpmg (1)
@@ -1396,9 +1396,9 @@ Haszno Score: **75**/100
 
 ## UPS (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **76**
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **71**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **70**
 
 ## Vajda Papír Kft. (1)
@@ -1512,9 +1512,9 @@ Haszno Score: **78**/100
 
 ## Wolt (1)
 
-Haszno Score: **90**/100
+Haszno Score: **86**/100
 
-- [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **90**
+- [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
 
 ## YIZUMI (1)
 

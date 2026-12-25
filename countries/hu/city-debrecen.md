@@ -147,10 +147,10 @@ Haszno Score: **78**/100
 
 ## DP World (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **84**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **79**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -161,9 +161,9 @@ Haszno Score: **79**/100
 
 ## Dr Laurik Laszlo Miklos Vegrehajtoi Irodaja (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Végrehajtó Irodai asszisztens](https://haszno.com/hu/allasok/kulso/400902) – Debrecen · **70**
+- [Végrehajtó Irodai asszisztens](https://haszno.com/hu/allasok/kulso/400902) – Debrecen · **67**
 
 ## Dtg Cement Kft. (1)
 

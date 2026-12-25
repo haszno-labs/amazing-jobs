@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 454 new in 24 h
+3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 446 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (454)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (446)
 
 - [Teams Voice Consultant](https://haszno.com/hu/allasok/kulso/670946) – Planet Technologies – United States · **70** · 🆕
 - [Manager, Prospect Research &amp; Development Coordination](https://haszno.com/hu/allasok/kulso/670947) – Points of Light – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [US-Inpatient Coding Quality Associate](https://haszno.com/hu/allasok/kulso/671015) – R1 RCM – United States · **73** · 🆕
 - [Event Planner, Internal Meetings &amp; Engagements](https://haszno.com/hu/allasok/kulso/671017) – SANS Institute – United States · **70** · 🆕
 - [Project Manager, High Power Busway](https://haszno.com/hu/allasok/kulso/671018) – Legrand – United States · **70** · 🆕
-- … 414 more, marked 🆕 in the company list (all parts)
+- … 406 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -3699,7 +3699,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **76**/100
 
-- [Patient Experience Coordinator](https://haszno.com/hu/allasok/kulso/656859) – United States · remote · **80** · 🆕
+- [Patient Experience Coordinator](https://haszno.com/hu/allasok/kulso/656859) – United States · remote · **80**
 - [Supervising Physician for California](https://haszno.com/hu/allasok/kulso/520877) – United States · remote · **75**
 - [Nurse Practitioner](https://haszno.com/hu/allasok/kulso/500327) – United States · remote · **73**
 
@@ -4856,7 +4856,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)](https://haszno.com/hu/allasok/kulso/656854) – United States · remote · **81** · 🆕
+- [Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)](https://haszno.com/hu/allasok/kulso/656854) – United States · remote · **81**
 
 ## Freshpaint (4)
 
@@ -6648,9 +6648,9 @@ Haszno Score: **77**/100
 
 ## Lattice (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Head of Revenue Marketing](https://haszno.com/hu/allasok/kulso/662023) – United States · **70** · 🆕
+- [Head of Revenue Marketing](https://haszno.com/hu/allasok/kulso/662023) – United States · **73** · 🆕
 
 ## Launch Potato (7)
 
@@ -6914,9 +6914,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Account Executive (AI Specialist)](https://haszno.com/hu/allasok/kulso/656860) – United States · remote · **82** · 🆕
-- [Associate Technical Architect (AI Agents)](https://haszno.com/hu/allasok/kulso/656855) – United States · remote · **78** · 🆕
-- [Director of Engineering (Law Firm Software)](https://haszno.com/hu/allasok/kulso/656853) – United States · remote · **80** · 🆕
+- [Account Executive (AI Specialist)](https://haszno.com/hu/allasok/kulso/656860) – United States · remote · **82**
+- [Associate Technical Architect (AI Agents)](https://haszno.com/hu/allasok/kulso/656855) – United States · remote · **78**
+- [Director of Engineering (Law Firm Software)](https://haszno.com/hu/allasok/kulso/656853) – United States · remote · **80**
 - [Enterprise Program Manager (ELM)](https://haszno.com/hu/allasok/kulso/656852) – United States · remote · **76** · 🆕
 
 ## LivaNova (1)

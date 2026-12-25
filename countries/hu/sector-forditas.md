@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-36 open jobs · 19 companies · Haszno Score 76/100
+35 open jobs · 19 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@ Haszno Score: **70**/100
 
 - [Strategic Sourcing Specialist (Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/267577) – Hungary · remote · **70**
 
-## Delivery Hero (8)
+## Delivery Hero (7)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
 - [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/610274) – Budapest · **97**
 - [Vendor Operations Coordinator - Hungarian Speaker](https://haszno.com/hu/allasok/kulso/610259) – Budapest · **97**
@@ -21,7 +21,6 @@ Haszno Score: **82**/100
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/563858) – Budapest · **95**
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/517790) – Budapest, , Hungary · **64**
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/517789) – Budapest, , Hungary · **64**
-- [Service Operations Coordinator - English speaker](https://haszno.com/hu/allasok/kulso/452803) – Budapest, , Hungary · **59**
 
 ## Ecopro Bm Hungary Zrt. (1)
 

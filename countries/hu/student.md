@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-561 open jobs · 128 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
+562 open jobs · 129 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -520,6 +520,12 @@ Haszno Score: **86**/100
 
 - [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
 - [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **83**
+
+## Kozbeszerzesi és Ellatasi Foigazgatosag (1)
+
+Haszno Score: **77**/100
+
+- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **77**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (2)
 

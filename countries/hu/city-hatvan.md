@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-28 open jobs · 10 companies · Haszno Score 82/100
+27 open jobs · 10 companies · Haszno Score 83/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,14 +31,13 @@ Haszno Score: **89**/100
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
 
-## Bosch Group (4)
+## Bosch Group (3)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **64**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **64**
 - [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/501431) – Hatvan, , Hungary · **64**
-- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/452802) – Hatvan, , Hungary · **59**
 
 ## Delogist Kft. (1)
 

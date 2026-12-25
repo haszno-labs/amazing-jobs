@@ -5558,7 +5558,7 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Predavač/ka Bratislava Nivy](https://haszno.com/hu/allasok/kulso/576753) – Bratislava · **67**
-- [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **67**
+- [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **62**
 - [Vedúci/a predajne Bratislava Polus](https://haszno.com/hu/allasok/kulso/574659) – Bratislava · **70**
 - [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **70**
 - [Brigádnik/čka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/566456) – Sereď · **63**

@@ -146,11 +146,11 @@ Haszno Score: **72**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
+- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **83**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **74**
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **75**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**

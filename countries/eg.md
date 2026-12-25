@@ -1,13 +1,21 @@
 # Egypt – Egyiptom
 
-9 open jobs · 8 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+11 open jobs · 9 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Deloitte – Cairo, Egypt · **80** · 🆕
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – webook.com – Egypt · **70** · 🆕
 - [IT Hardware Purchaser](https://haszno.com/hu/allasok/kulso/662150) – Rebootmonkey – Egypt · **75** · 🆕
+
+## Deloitte (2)
+
+Haszno Score: **79**/100
+
+- [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80** · 🆕
+- [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **78**
 
 ## Dentsply Sirona (1)
 

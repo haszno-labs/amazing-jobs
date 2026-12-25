@@ -62,10 +62,10 @@ Haszno Score: **72**/100
 
 ## Alan (2)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **74**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **74**
+- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **69**
+- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **69**
 
 ## Arsys (1)
 
@@ -132,9 +132,9 @@ Haszno Score: **76**/100
 
 ## Domingo Alonso Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **67**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **62**
 
 ## DriiveMe (1)
 

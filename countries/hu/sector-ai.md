@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-45 open jobs · 35 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+44 open jobs · 35 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,12 +38,11 @@ Haszno Score: **86**/100
 - [Senior Software Developer – Agentic Coder (Java)](https://haszno.com/hu/allasok/kulso/599210) – Budapest · **84**
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/599166) – Budapest · **93**
 
-## Bosch Group (2)
+## Bosch Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **64**
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/452801) – Budapest, , Hungary · **59**
 
 ## Cast AI (1)
 
@@ -90,9 +89,9 @@ Haszno Score: **80**/100
 
 ## EWOR (1)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
-- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **89**
+- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **87**
 
 ## Hawk-Eye Innovations (1)
 

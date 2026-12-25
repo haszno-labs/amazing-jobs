@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-14 open jobs · 13 companies · Haszno Score 72/100
+14 open jobs · 13 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Deloitte (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **74**
+- [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **69**
 
 ## MASCOT® WORKWEAR (1)
 

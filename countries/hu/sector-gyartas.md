@@ -216,11 +216,11 @@ Haszno Score: **70**/100
 
 ## CEVA SANTE ANIMALE (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **82**
 - [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **84**
-- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **84**
+- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **79**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 
@@ -1207,7 +1207,7 @@ Haszno Score: **74**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **77**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Hungary · **69**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/532520) – Komlo · **72**
-- [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **72**
+- [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **70**
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **70**
 - [SMT Technológus](https://haszno.com/hu/allasok/kulso/490922) – Felsotarkany · **70**

@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-349 open jobs · 242 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+349 open jobs · 242 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
 - [SME Account Referent](https://haszno.com/hu/allasok/kulso/660605) – Leaseplan Hungaria Zrt. – Budapest · **78** · 🆕
@@ -12,8 +12,6 @@
 - [HR Toborzási Gyakornok](https://haszno.com/hu/allasok/kulso/660620) – ArrivaBus Kft. – Budapest · **78** · 🆕
 - [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Inovance Technology Hungary Kft. – Székesfehérvár · **78** · 🆕
 - [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Focus Consulting Kft. – Hungary · **70** · 🆕
-- [Jövedelem és TB elszámolási munkatárs](https://haszno.com/hu/allasok/kulso/660630) – Optesz Opus Zrt. – Hajdúszoboszló · **81** · 🆕
-- [Senior Employee Relations &amp; HR Operations Expert](https://haszno.com/hu/allasok/kulso/660631) – Mol Nyrt. – Budapest · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -180,10 +178,10 @@ Haszno Score: **78**/100
 
 ## Bosch (3)
 
-Haszno Score: **96**/100
+Haszno Score: **95**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599239) – Vecsés · **97**
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599185) – Budapest · **95**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/599185) – Budapest · **92**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/599164) – Vecsés · **95**
 
 ## Bosch Group (4)
@@ -340,9 +338,9 @@ Haszno Score: **78**/100
 
 ## Dr Laurik Laszlo Miklos Vegrehajtoi Irodaja (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Végrehajtó Irodai asszisztens](https://haszno.com/hu/allasok/kulso/400902) – Debrecen · **70**
+- [Végrehajtó Irodai asszisztens](https://haszno.com/hu/allasok/kulso/400902) – Debrecen · **67**
 
 ## Dr Racz Zoltan Ugyvedi Iroda (1)
 
@@ -994,7 +992,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **88**/100
 
-- [Senior Employee Relations &amp; HR Operations Expert](https://haszno.com/hu/allasok/kulso/660631) – Budapest · **88** · 🆕
+- [Senior Employee Relations &amp; HR Operations Expert](https://haszno.com/hu/allasok/kulso/660631) – Budapest · **88**
 
 ## MŰISZ Iskolaszövetkezet (10)
 
@@ -1071,7 +1069,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Jövedelem és TB elszámolási munkatárs](https://haszno.com/hu/allasok/kulso/660630) – Hajdúszoboszló · **81** · 🆕
+- [Jövedelem és TB elszámolási munkatárs](https://haszno.com/hu/allasok/kulso/660630) – Hajdúszoboszló · **81**
 
 ## Orszagos Idegenrendeszeti Foigazgatosag (1)
 

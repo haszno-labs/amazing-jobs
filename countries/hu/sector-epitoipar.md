@@ -1027,9 +1027,9 @@ Haszno Score: **73**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **78**
+- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **73**
 
 ## Rapko Door Kft. (6)
 

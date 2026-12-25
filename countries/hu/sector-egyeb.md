@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-127 open jobs · 78 companies · Haszno Score 75/100
+128 open jobs · 78 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -186,10 +186,10 @@ Haszno Score: **68**/100
 
 ## DP World (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **84**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **79**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
@@ -374,10 +374,11 @@ Haszno Score: **68**/100
 
 - [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **68**
 
-## NTU International A/S (1)
+## NTU International A/S (2)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
+- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **74**
 - [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **67**
 
 ## Nyíregyházi Tankerületi Központ (1)
@@ -473,10 +474,10 @@ Haszno Score: **78**/100
 
 ## TRIDELTA CAMPUS HERMSDORF (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **70**
-- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **70**
+- [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **65**
 
 ## TRIGO (1)
 

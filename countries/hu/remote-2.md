@@ -1,22 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,673 open jobs · 1,303 companies · Haszno Score 74/100 · 🆕 78 new in 24 h
+3,668 open jobs · 1,302 companies · Haszno Score 74/100 · 🆕 66 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Strada (5)
-
-Haszno Score: **79**/100
-
-- [Workday Director - EMEA Professional Services Leader](https://haszno.com/hu/allasok/kulso/484454) – remote · **79**
-- [SAP Payroll Implementation Manager - DACH](https://haszno.com/hu/allasok/kulso/416144) – remote · **81**
-- [Workday Presales Solution Architect, EMEA, Work from Home](https://haszno.com/hu/allasok/kulso/368705) – remote · **76**
-- [Benefits Administration Delivery Analyst German Speaker](https://haszno.com/hu/allasok/kulso/243454) – remote · **80**
-- [Client HR Tech Lead](https://haszno.com/hu/allasok/kulso/243387) – remote · **80**
 
 ## Strattmont (1)
 
@@ -32,9 +22,9 @@ Haszno Score: **68**/100
 
 ## Stripe (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Staff Product Manager, Mobile](https://haszno.com/hu/allasok/kulso/388689) – remote · **75**
+- [Staff Product Manager, Mobile](https://haszno.com/hu/allasok/kulso/388689) – remote · **72**
 
 ## Summa Linguae Technologies (2)
 
@@ -132,12 +122,11 @@ Haszno Score: **73**/100
 
 - [Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany](https://haszno.com/hu/allasok/kulso/654141) – Europe · remote · **73**
 
-## Syneos Health India Private Limited (11)
+## Syneos Health India Private Limited (10)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
 - [Senior or Principal Medical Writer - Entire EU - Strong submissions experience](https://haszno.com/hu/allasok/kulso/571411) – remote · **91**
-- [Senior Medical Editor - Copy Editing + QC - Regulatory (EMEA Home Based)](https://haszno.com/hu/allasok/kulso/442939) – remote · **82**
 - [Principal Statistician Oncology with Submission Experience](https://haszno.com/hu/allasok/kulso/442745) – remote · **82**
 - [Principal Biostatistician/ Sr Biostatistician (R/Rshiny - EMEA BASED) - Pipeline](https://haszno.com/hu/allasok/kulso/425789) – remote · **89**
 - [Principal Biostatistician - Phase II/III Oncology studies - Sponsor dedicated -](https://haszno.com/hu/allasok/kulso/416160) – remote · **89**
@@ -283,7 +272,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **77** · 🆕
+- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **77**
 
 ## Talogy (2)
 
@@ -303,7 +292,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **76** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **76**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **78**
 - [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
@@ -1173,12 +1162,6 @@ Haszno Score: **67**/100
 
 - [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
 
-## vialytics (1)
-
-Haszno Score: **62**/100
-
-- [Chief of Staff to the CEO (m/f/d)](https://haszno.com/hu/allasok/kulso/1607) – remote · **62**
-
 ## Viatris (2)
 
 Haszno Score: **77**/100
@@ -1418,9 +1401,9 @@ Haszno Score: **78**/100
 
 ## Welocalize (1)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [Swedish AI Data Rater](https://haszno.com/hu/allasok/kulso/511095) – remote · **87**
+- [Swedish AI Data Rater](https://haszno.com/hu/allasok/kulso/511095) – remote · **85**
 
 ## Welyk (1)
 

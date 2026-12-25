@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 454 new in 24 h
+3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 446 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -233,9 +233,9 @@ Haszno Score: **76**/100
 
 ## Rillet (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Head of Security](https://haszno.com/hu/allasok/kulso/504374) – United States · remote · **71**
+- [Head of Security](https://haszno.com/hu/allasok/kulso/504374) – United States · remote · **69**
 - [Manager, Deployment Team - Accounting Solutions](https://haszno.com/hu/allasok/kulso/485021) – United States · remote · **71**
 
 ## Rimini Street, Inc (1)
@@ -1143,7 +1143,7 @@ Haszno Score: **75**/100
 - [Director, Revenue Operations](https://haszno.com/hu/allasok/kulso/537578) – United States · remote · **78**
 - [Enterprise Account Director, Fintech](https://haszno.com/hu/allasok/kulso/537571) – United States · remote · **78**
 - [Enterprise Account Executive, Travel](https://haszno.com/hu/allasok/kulso/537565) – United States · remote · **76**
-- [Account Manager, PNW](https://haszno.com/hu/allasok/kulso/504376) – United States · remote · **73**
+- [Account Manager, PNW](https://haszno.com/hu/allasok/kulso/504376) – United States · remote · **71**
 - [Account Executive - New York](https://haszno.com/hu/allasok/kulso/472549) – United States · remote · **75**
 - [Account Executive - Southwest](https://haszno.com/hu/allasok/kulso/472545) – United States · remote · **75**
 - [Director, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/468475) – United States · remote · **69**
@@ -1260,9 +1260,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Account Executive - USA (California)](https://haszno.com/hu/allasok/kulso/656858) – United States · remote · **83** · 🆕
-- [Account Executive - USA (Chicago)](https://haszno.com/hu/allasok/kulso/656857) – United States · remote · **83** · 🆕
-- [Senior Global Partner Specialist - USA](https://haszno.com/hu/allasok/kulso/656856) – United States · remote · **81** · 🆕
+- [Account Executive - USA (California)](https://haszno.com/hu/allasok/kulso/656858) – United States · remote · **83**
+- [Account Executive - USA (Chicago)](https://haszno.com/hu/allasok/kulso/656857) – United States · remote · **83**
+- [Senior Global Partner Specialist - USA](https://haszno.com/hu/allasok/kulso/656856) – United States · remote · **81**
 - [Enterprise Account Executive - California](https://haszno.com/hu/allasok/kulso/525167) – United States · remote · **76**
 - [Developer Relations Engineer - USA](https://haszno.com/hu/allasok/kulso/512776) – United States · remote · **76**
 
@@ -1668,10 +1668,10 @@ Haszno Score: **73**/100
 
 ## Tendo (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Clinical Documentation Specialist (CDS)](https://haszno.com/hu/allasok/kulso/504372) – United States · remote · **75**
-- [Principal Data Analyst](https://haszno.com/hu/allasok/kulso/504368) – United States · remote · **73**
+- [Clinical Documentation Specialist (CDS)](https://haszno.com/hu/allasok/kulso/504372) – United States · remote · **73**
+- [Principal Data Analyst](https://haszno.com/hu/allasok/kulso/504368) – United States · remote · **71**
 - [CDI Nurse](https://haszno.com/hu/allasok/kulso/455786) – United States · remote · **73**
 
 ## Tenstorrent (1)
@@ -2527,9 +2527,9 @@ Haszno Score: **70**/100
 
 ## Vanilla Technologies (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/504371) – United States · remote · **70**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/504371) – United States · remote · **68**
 
 ## VAST Data (3)
 
@@ -2633,9 +2633,9 @@ Haszno Score: **65**/100
 
 ## Verse (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/504375) – United States · remote · **70**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/504375) – United States · remote · **68**
 
 ## Vertex Inc. (1)
 
@@ -3345,13 +3345,13 @@ Haszno Score: **78**/100
 
 ## Zocks (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/656897) – United States · remote · **85**
 - [Principal Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/642880) – United States · remote · **83**
 - [Solution Consultant](https://haszno.com/hu/allasok/kulso/642866) – United States · remote · **85**
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/504373) – United States · remote · **80**
-- [Principal Content Marketer](https://haszno.com/hu/allasok/kulso/504369) – United States · remote · **78**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/504373) – United States · remote · **78**
+- [Principal Content Marketer](https://haszno.com/hu/allasok/kulso/504369) – United States · remote · **76**
 
 ## Zoetis (1)
 

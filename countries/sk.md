@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,167 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+10,166 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,444)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,440)
 
 ## By city – Települések szerint
 
@@ -33,7 +33,7 @@
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 92 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 88 |  |
 | [Senec](sk/city-senec.md) | 82 |  |
-| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 79 | 1 |
+| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 78 | 1 |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 74 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 72 |  |
@@ -116,7 +116,7 @@
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 |  |
 | [IT](sk/sector-it.md) | 516 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 460 | 2 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 457 | 1 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 136 |  |

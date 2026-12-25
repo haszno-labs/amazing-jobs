@@ -334,9 +334,9 @@ Haszno Score: **65**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **83**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
 
 ## Vodafone (1)
 

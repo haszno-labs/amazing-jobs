@@ -3419,9 +3419,9 @@ Haszno Score: **72**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
+- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **83**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **74**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)

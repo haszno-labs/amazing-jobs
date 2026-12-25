@@ -3056,9 +3056,9 @@ Haszno Score: **63**/100
 
 ## Sportserve (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **71**
+- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **66**
 
 ## St Trinity Property Group (3)
 

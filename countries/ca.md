@@ -1027,7 +1027,7 @@ Haszno Score: **75**/100
 - [Lead, Strategic Operations &amp; Emerging Channels](https://haszno.com/hu/allasok/kulso/642894) – Canada · remote · **76**
 - [Lead, Technical Program Manager](https://haszno.com/hu/allasok/kulso/642892) – Canada · remote · **78**
 - [Quality Engineer](https://haszno.com/hu/allasok/kulso/533459) – Canada · remote · **73**
-- [Account Manager, Quebec](https://haszno.com/hu/allasok/kulso/504370) – Canada · remote · **73**
+- [Account Manager, Quebec](https://haszno.com/hu/allasok/kulso/504370) – Canada · remote · **71**
 
 ## Stantec (2)
 

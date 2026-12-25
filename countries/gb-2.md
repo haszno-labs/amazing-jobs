@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,519 open jobs · 1,048 companies · Haszno Score 77/100 · 🆕 55 new in 24 h
+4,550 open jobs · 1,051 companies · Haszno Score 77/100 · 🆕 86 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -759,10 +759,10 @@ Haszno Score: **75**/100
 
 ## SGS (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [External Quality Auditor](https://haszno.com/hu/allasok/kulso/553523) – Buxton · remote · **78**
-- [Technical Assistant - Food Advisory](https://haszno.com/hu/allasok/kulso/386568) – UK Only · remote · **70**
+- [Technical Assistant - Food Advisory](https://haszno.com/hu/allasok/kulso/386568) – UK Only · remote · **65**
 
 ## Sharp Consultancy (1)
 
@@ -1370,11 +1370,11 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **91**
-- [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **81**
+- [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **76**
 
 ## Thames Water Utilities Limited (21)
 
@@ -2066,9 +2066,9 @@ Haszno Score: **73**/100
 
 ## Veriforce (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Solution Data Architect](https://haszno.com/hu/allasok/kulso/369407) – UK Only · remote · **67**
+- [Solution Data Architect](https://haszno.com/hu/allasok/kulso/369407) – UK Only · remote · **62**
 
 ## Verisure (1)
 
@@ -2450,6 +2450,12 @@ Haszno Score: **75**/100
 - [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **76**
 - [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **74**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **76**
+
+## WNS Global Services (1)
+
+Haszno Score: **74**/100
+
+- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **74**
 
 ## Wolseley (3)
 

@@ -479,9 +479,9 @@ Haszno Score: **76**/100
 
 ## AUTO ITALIA IMPEX SRL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Consilier vanzari auto iCaur -Pipera](https://haszno.com/hu/allasok/kulso/613996) – București · **75**
+- [Consilier vanzari auto iCaur -Pipera](https://haszno.com/hu/allasok/kulso/613996) – București · **72**
 
 ## AUTOITALIA IMPEX (6)
 
@@ -725,9 +725,9 @@ Haszno Score: **69**/100
 
 ## CARTOFISSERIE SA (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [LUCRATOR COMERCIAL / AJUTOR BUCATAR FAST FOOD](https://haszno.com/hu/allasok/kulso/613997) – București · **68**
+- [LUCRATOR COMERCIAL / AJUTOR BUCATAR FAST FOOD](https://haszno.com/hu/allasok/kulso/613997) – București · **65**
 
 ## CASA NOASTRA S.R.L. (1)
 
@@ -894,7 +894,7 @@ Haszno Score: **58**/100
 - [Responsabil ambalare comenzi online](https://haszno.com/hu/allasok/kulso/616234) – București · **59**
 - [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **66**
 - [Instructor de Inot &amp; Salvamar – 40% din fiecare abonament](https://haszno.com/hu/allasok/kulso/616072) – București · **47**
-- [Director Vanzari](https://haszno.com/hu/allasok/kulso/613998) – Craiova · **62**
+- [Director Vanzari](https://haszno.com/hu/allasok/kulso/613998) – Craiova · **59**
 - [ASISTENT MANAGER](https://haszno.com/hu/allasok/kulso/613265) – Oradea · **50**
 - [CONSILIER JURIDIC DEFINITIV](https://haszno.com/hu/allasok/kulso/612953) – Oradea · **52**
 - [Sudor in Sibiu](https://haszno.com/hu/allasok/kulso/556801) – Sibiu · **58**
@@ -1707,10 +1707,10 @@ Haszno Score: **62**/100
 
 ## FOUNDEVER ROMANIA S.R.L. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Disputes Investigator with Spanish and English \| Remote](https://haszno.com/hu/allasok/kulso/613994) – Romania · remote · **70**
-- [Disputes Investigator with Italian and English \| Remote](https://haszno.com/hu/allasok/kulso/613992) – Romania · remote · **72**
+- [Disputes Investigator with Spanish and English \| Remote](https://haszno.com/hu/allasok/kulso/613994) – Romania · remote · **67**
+- [Disputes Investigator with Italian and English \| Remote](https://haszno.com/hu/allasok/kulso/613992) – Romania · remote · **69**
 
 ## FOX MANAGEMENT CONSULTANTS SRL (5)
 
@@ -2539,7 +2539,7 @@ Haszno Score: **72**/100
 
 ## MANPOWER ROMANIA SRL (9)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sef de schimb Mentenanta-Clucereasa](https://haszno.com/hu/allasok/kulso/618848) – Mioveni · **79**
 - [Specialist Suport Clienți cu Limba Germană – București \| Program Hibrid](https://haszno.com/hu/allasok/kulso/618549) – București · **77**
@@ -2549,7 +2549,7 @@ Haszno Score: **76**/100
 - [Tehnician Control Calitate Produs si Proces](https://haszno.com/hu/allasok/kulso/617290) – Timișoara · **75**
 - [Strungar](https://haszno.com/hu/allasok/kulso/617205) – Pitești · **73**
 - [Mecanic auto-Ploiesti](https://haszno.com/hu/allasok/kulso/614074) – Ploiești · **73**
-- [Mecanic auto service Iveco - Ploiesti](https://haszno.com/hu/allasok/kulso/613990) – Ploiești · **78**
+- [Mecanic auto service Iveco - Ploiesti](https://haszno.com/hu/allasok/kulso/613990) – Ploiești · **75**
 
 ## ManpowerGroup Romania (5)
 
@@ -2563,9 +2563,9 @@ Haszno Score: **69**/100
 
 ## Marathon Distribution Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Agent Vanzari HoReCa - Suceava](https://haszno.com/hu/allasok/kulso/613995) – Suceava · **65**
+- [Agent Vanzari HoReCa - Suceava](https://haszno.com/hu/allasok/kulso/613995) – Suceava · **62**
 
 ## MARIANS TRADING SRL (1)
 
@@ -3467,9 +3467,9 @@ Haszno Score: **75**/100
 
 ## S.C. Autoklass Center S.R.L. - Sucursala Pipera (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Car Checker – Recepție Service - Autoklass Pipera](https://haszno.com/hu/allasok/kulso/613991) – București · **69**
+- [Car Checker – Recepție Service - Autoklass Pipera](https://haszno.com/hu/allasok/kulso/613991) – București · **66**
 - [Coordonator Vanzari Auto Second Hand – Autoklass Ploiesti](https://haszno.com/hu/allasok/kulso/613983) – Ploiești · **67**
 
 ## S.C. IKEA Romania S.A. (1)

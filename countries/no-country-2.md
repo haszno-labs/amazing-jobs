@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,307 open jobs · 2,268 companies · Haszno Score 71/100 · 🆕 123 new in 24 h
+4,314 open jobs · 2,268 companies · Haszno Score 71/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1023,13 +1023,13 @@ Haszno Score: **71**/100
 
 ## prettyTELCO GmbH (5)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [AI &amp; Software Developer (m / w / d)](https://haszno.com/hu/allasok/kulso/504643) – Bonn · **79**
-- [Senior IT-Administrator in der Workplace-Verwaltung (m/w/d)](https://haszno.com/hu/allasok/kulso/504642) – Ehingen · **79**
-- [Key Account Manager (m/w/d) - Ausrichtung Vertrieb](https://haszno.com/hu/allasok/kulso/504641) – Cologne · **79**
-- [Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen](https://haszno.com/hu/allasok/kulso/504640) – Reken · **81**
-- [Senior Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen](https://haszno.com/hu/allasok/kulso/504639) – Reken · **81**
+- [AI &amp; Software Developer (m / w / d)](https://haszno.com/hu/allasok/kulso/504643) – Bonn · **77**
+- [Senior IT-Administrator in der Workplace-Verwaltung (m/w/d)](https://haszno.com/hu/allasok/kulso/504642) – Ehingen · **77**
+- [Key Account Manager (m/w/d) - Ausrichtung Vertrieb](https://haszno.com/hu/allasok/kulso/504641) – Cologne · **77**
+- [Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen](https://haszno.com/hu/allasok/kulso/504640) – Reken · **79**
+- [Senior Personalberater (m/w/d) - Vermittlung von Talenten und Unternehmen](https://haszno.com/hu/allasok/kulso/504639) – Reken · **79**
 
 ## PriceLabs (1)
 
@@ -4255,10 +4255,10 @@ Haszno Score: **68**/100
 
 ## trafficdesign GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Online Marketing Projektmanager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504636) – Hamburg · **77**
-- [(Senior) Social Media Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504634) – Cologne · **77**
+- [Online Marketing Projektmanager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504636) – Hamburg · **75**
+- [(Senior) Social Media Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504634) – Cologne · **75**
 
 ## Translate By Humans (1)
 
@@ -5715,6 +5715,6 @@ Haszno Score: **74**/100
 
 ## ZSI technology GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [I02 Entwicklungsingenieur](https://haszno.com/hu/allasok/kulso/504637) – Altdorf bei Nürnberg · **72**
+- [I02 Entwicklungsingenieur](https://haszno.com/hu/allasok/kulso/504637) – Altdorf bei Nürnberg · **70**

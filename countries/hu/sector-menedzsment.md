@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-532 open jobs · 335 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+534 open jobs · 336 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -237,9 +237,9 @@ Haszno Score: **73**/100
 
 ## BlackRock (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Transactions Operations and Client Relationship Specialist, Analyst](https://haszno.com/hu/allasok/kulso/576387) – Budapest · remote · **76**
+- [Transactions Operations and Client Relationship Specialist, Analyst](https://haszno.com/hu/allasok/kulso/576387) – Budapest · remote · **71**
 - [Know Your Client &amp; Client Onboarding - Analyst](https://haszno.com/hu/allasok/kulso/551265) – Hungary · remote · **69**
 
 ## Blackrock Hungary Kft. (1)
@@ -574,10 +574,11 @@ Haszno Score: **72**/100
 - [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/426082) – Albertirsa · **79**
 - [Operatív régióvezető](https://haszno.com/hu/allasok/kulso/87519) – Hungary · **64**
 
-## Ebury (2)
+## Ebury (3)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
+- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/672363) – Budapest · **78**
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/667053) – Budapest · **91**
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **82**
 
@@ -712,9 +713,9 @@ Haszno Score: **83**/100
 
 ## Flowserve Corporation (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Cash and Bank Supervisor](https://haszno.com/hu/allasok/kulso/620212) – Budapest · **77**
+- [Cash and Bank Supervisor](https://haszno.com/hu/allasok/kulso/620212) – Budapest · **80**
 
 ## foodora (1)
 
@@ -1721,6 +1722,12 @@ Haszno Score: **72**/100
 - [Plant Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/558376) – Várpalota · **73**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **67**
 
+## Rheinmetall 4iG Digital Services (R4) (1)
+
+Haszno Score: **75**/100
+
+- [Head of Foundation Services](https://haszno.com/hu/allasok/kulso/672365) – Budapest · **75**
+
 ## Rossmann Magyarország Kft. (2)
 
 Haszno Score: **87**/100
@@ -1877,9 +1884,9 @@ Haszno Score: **78**/100
 
 ## Sportserve (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **71**
+- [Senior Operations Manager - Payments](https://haszno.com/hu/allasok/kulso/558371) – Hungary · remote · **66**
 
 ## St Trinity Property Group (1)
 
