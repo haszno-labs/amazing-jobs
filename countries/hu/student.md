@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-562 open jobs · 129 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
+562 open jobs · 129 companies · Haszno Score 78/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Gyorséttermi diákmunka a KFC-ben - Allee](https://haszno.com/hu/allasok/kulso/669339) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -21,7 +21,6 @@
 - [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Gws Szolgáltató Iskolaszövetkezet – Tiszaug · **83** · 🆕
 - [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Gws Szolgáltató Iskolaszövetkezet – Debrecen · **83** · 🆕
 - [Diákmunka - Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/669337) – MŰISZ Iskolaszövetkezet – Gyál · **85** · 🆕
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Job Force Iskolaszövetkezet – Kaposvár · **81** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -458,7 +457,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **81** · 🆕
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **81**
 - [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **81**
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **81**
 - [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **68**

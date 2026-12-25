@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,314 open jobs · 2,268 companies · Haszno Score 71/100 · 🆕 117 new in 24 h
+4,313 open jobs · 2,268 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -699,7 +699,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **77**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/657196) – Berlin \| Global Team · **78** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/657196) – Berlin \| Global Team · **78**
 - [Sales Consultant France](https://haszno.com/hu/allasok/kulso/622183) – Berlin \| France Team · **76**
 - [Content Marketing Intern France](https://haszno.com/hu/allasok/kulso/622182) – Berlin \| France Team · **76**
 
@@ -1535,12 +1535,12 @@ Haszno Score: **65**/100
 
 ## raisin (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [People Analytics Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504612) – Berlin, Berlin · **75**
-- [Senior Affiliates Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504611) – Berlin, Berlin · **69**
-- [(Senior) Credit Risk Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504610) – Berlin, Berlin · **71**
-- [Senior Partnership Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504609) – Berlin, Berlin · **69**
+- [People Analytics Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504612) – Berlin, Berlin · **73**
+- [Senior Affiliates Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504611) – Berlin, Berlin · **67**
+- [(Senior) Credit Risk Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504610) – Berlin, Berlin · **69**
+- [Senior Partnership Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/504609) – Berlin, Berlin · **67**
 
 ## Ralph (10)
 
@@ -1940,24 +1940,24 @@ Haszno Score: **69**/100
 
 ## Rivianvw.tech (7)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Software Engineering Intern – Connected Vehicle Platform (April - September 2027)](https://haszno.com/hu/allasok/kulso/504627) – Berlin · **75**
-- [Software Engineering Intern – Infotainment HMI Systems (April - September 2027)](https://haszno.com/hu/allasok/kulso/504626) – Berlin · **75**
-- [DevXP Intern (April - September 2027)](https://haszno.com/hu/allasok/kulso/504625) – Berlin · **75**
-- [Factory Software Integration Engineering Intern (April - September 2027)](https://haszno.com/hu/allasok/kulso/504624) – Berlin · **73**
-- [Staff Product Manager, Infotainment Software](https://haszno.com/hu/allasok/kulso/504623) – Berlin · **75**
-- [Software Integration Engineering Intern (April 2027 - September 2027)](https://haszno.com/hu/allasok/kulso/504622) – Berlin · **75**
-- [Software Engineering Intern – Build &amp; Developer Infrastructure (April - September 2027)](https://haszno.com/hu/allasok/kulso/504621) – Berlin · **75**
+- [Software Engineering Intern – Connected Vehicle Platform (April - September 2027)](https://haszno.com/hu/allasok/kulso/504627) – Berlin · **73**
+- [Software Engineering Intern – Infotainment HMI Systems (April - September 2027)](https://haszno.com/hu/allasok/kulso/504626) – Berlin · **73**
+- [DevXP Intern (April - September 2027)](https://haszno.com/hu/allasok/kulso/504625) – Berlin · **73**
+- [Factory Software Integration Engineering Intern (April - September 2027)](https://haszno.com/hu/allasok/kulso/504624) – Berlin · **71**
+- [Staff Product Manager, Infotainment Software](https://haszno.com/hu/allasok/kulso/504623) – Berlin · **73**
+- [Software Integration Engineering Intern (April 2027 - September 2027)](https://haszno.com/hu/allasok/kulso/504622) – Berlin · **73**
+- [Software Engineering Intern – Build &amp; Developer Infrastructure (April - September 2027)](https://haszno.com/hu/allasok/kulso/504621) – Berlin · **73**
 
 ## Roadsurfer (12)
 
 Haszno Score: **75**/100
 
-- [ERFURT - Station Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/657188) – Erfurt · **78** · 🆕
-- [ERFURT - Standortleitung Campervermietung (m/w/d)](https://haszno.com/hu/allasok/kulso/657187) – Erfurt · **78** · 🆕
-- [FREIBURG - Quereinstieg in die Tourismusbranche (m/w/d)](https://haszno.com/hu/allasok/kulso/657186) – Freiburg-Basel · **78** · 🆕
-- [FREIBURG - Quereinstieg in der Tourismusbranche (m/w/d)](https://haszno.com/hu/allasok/kulso/657185) – Freiburg-Basel · **78** · 🆕
+- [ERFURT - Station Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/657188) – Erfurt · **78**
+- [ERFURT - Standortleitung Campervermietung (m/w/d)](https://haszno.com/hu/allasok/kulso/657187) – Erfurt · **78**
+- [FREIBURG - Quereinstieg in die Tourismusbranche (m/w/d)](https://haszno.com/hu/allasok/kulso/657186) – Freiburg-Basel · **78**
+- [FREIBURG - Quereinstieg in der Tourismusbranche (m/w/d)](https://haszno.com/hu/allasok/kulso/657185) – Freiburg-Basel · **78**
 - [KÖLN-BONN - Mechanical Assistant (m/w/d)](https://haszno.com/hu/allasok/kulso/516896) – Köln-Bonn · **73**
 - [Damage Detection and Repair Expert (m/w/d)](https://haszno.com/hu/allasok/kulso/516895) – Köln-Bonn · **73**
 - [Fahrzeugservice &amp; Pflege in der Camperbranche (m/w/d)](https://haszno.com/hu/allasok/kulso/516894) – Köln-Bonn · **73**
@@ -3005,6 +3005,12 @@ Haszno Score: **65**/100
 
 - [Senior Shopify Engineer](https://haszno.com/hu/allasok/kulso/509145) – Mexico · **65**
 
+## SpaceX (1)
+
+Haszno Score: **80**/100
+
+- [Sr. Software Engineer, C++ (Simulations)](https://haszno.com/hu/allasok/kulso/672945) – Hawthorne, CA · **80** · 🆕
+
 ## SpaceX\_Global (1)
 
 Haszno Score: **79**/100
@@ -3242,9 +3248,9 @@ Haszno Score: **68**/100
 
 ## Stephan Schmidt Gruppe (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Personalreferent\:in (m/w/d) in Vollzeit](https://haszno.com/hu/allasok/kulso/504633) – Dornburg · **64**
+- [Personalreferent\:in (m/w/d) in Vollzeit](https://haszno.com/hu/allasok/kulso/504633) – Dornburg · **62**
 
 ## Sterlington, PLLC (6)
 
@@ -3311,9 +3317,9 @@ Haszno Score: **65**/100
 
 ## stroya GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Operations Manager Abrechnung &amp; Kundenbetreuung (M/W/D)](https://haszno.com/hu/allasok/kulso/504601) – Hamburg · **76**
+- [Operations Manager Abrechnung &amp; Kundenbetreuung (M/W/D)](https://haszno.com/hu/allasok/kulso/504601) – Hamburg · **74**
 
 ## Stryker (3)
 
@@ -4293,12 +4299,11 @@ Haszno Score: **63**/100
 
 - [Program Success Associate](https://haszno.com/hu/allasok/kulso/492443) – Costa Rica · **63**
 
-## TRG Research and Development (2)
+## TRG Research and Development (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/671052) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **75** · 🆕
-- [Sales Director (B2G, Law Enforcement - APAC)](https://haszno.com/hu/allasok/kulso/643393) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **75**
+- [Sales Director (B2G, Law Enforcement - APAC)](https://haszno.com/hu/allasok/kulso/643393) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **77**
 
 ## Tribe Wellness Sales, Inc. (1)
 
@@ -4461,9 +4466,9 @@ Haszno Score: **73**/100
 
 ## typeform (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Senior IT Engineer](https://haszno.com/hu/allasok/kulso/504606) · **58**
+- [Senior IT Engineer](https://haszno.com/hu/allasok/kulso/504606) · **56**
 
 ## TYTAN Technologies GmbH (5)
 
@@ -4676,12 +4681,12 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Aerodynamics Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657211) – Munich HQ · **84** · 🆕
-- [Senior Aircraft Performance Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657210) – Munich HQ · **82** · 🆕
-- [EMI, HIRF, Lightning Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657209) – Munich HQ · **78** · 🆕
-- [Senior Mass Properties Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657208) – Munich HQ · **78** · 🆕
-- [Senior Requirements Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657207) – Munich HQ · **78** · 🆕
-- [Senior Test Engineer – Mechanical Flight Control System (all genders)](https://haszno.com/hu/allasok/kulso/657206) – EDMO Manufacturing &amp; Testing Facility · **80** · 🆕
+- [Aerodynamics Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657211) – Munich HQ · **84**
+- [Senior Aircraft Performance Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657210) – Munich HQ · **82**
+- [EMI, HIRF, Lightning Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657209) – Munich HQ · **78**
+- [Senior Mass Properties Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657208) – Munich HQ · **78**
+- [Senior Requirements Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657207) – Munich HQ · **78**
+- [Senior Test Engineer – Mechanical Flight Control System (all genders)](https://haszno.com/hu/allasok/kulso/657206) – EDMO Manufacturing &amp; Testing Facility · **80**
 - [Team Lead Fuselage, Doors &amp; Windows (all genders)](https://haszno.com/hu/allasok/kulso/568925) – Munich HQ · **80**
 - [(Senior) Project Manager – Grant Projects (all genders)](https://haszno.com/hu/allasok/kulso/516925) – Munich HQ · **75**
 - [Senior Structures Design Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516924) – Munich HQ · **71**

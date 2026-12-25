@@ -25,9 +25,9 @@ Haszno Score: **73**/100
 
 ## Adval Tech Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **75**
 
 ## AetherCore (5)
 
@@ -100,9 +100,9 @@ Haszno Score: **86**/100
 
 ## Castrol (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Senior Customer Service Representative Romanian Speaking](https://haszno.com/hu/allasok/kulso/603525) – Hungary - Budapest · **82**
+- [Senior Customer Service Representative Romanian Speaking](https://haszno.com/hu/allasok/kulso/603525) – Hungary - Budapest · **78**
 - [Senior Customer Service Representative - Italian (Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/603524) – Hungary - Budapest · **87**
 - [Customer Service Representative (Regional Key Account Management) - German speaking - Fixed Term](https://haszno.com/hu/allasok/kulso/603519) – Hungary - Budapest · **80**
 

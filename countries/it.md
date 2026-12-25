@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,166 open jobs · 1,086 companies · Haszno Score 66/100 · 🆕 8 new in 24 h
+4,167 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1946,6 +1946,12 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Commercial Account Executive SMB](https://haszno.com/hu/allasok/kulso/484799) – Italy · remote · **75**
+
+## Datacolor (1)
+
+Haszno Score: **80**/100
+
+- [SDET/SQA Automation Engineer](https://haszno.com/hu/allasok/kulso/672939) – Reggio nell'Emilia, Emilia-Romagna, Italy · remote · **80**
 
 ## Datadog (2)
 

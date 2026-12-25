@@ -1095,7 +1095,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **70** · 🆕
+- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **70**
 
 ## Foodnet Zrt. (1)
 
@@ -1688,9 +1688,9 @@ Haszno Score: **62**/100
 
 ## Keller Executive Search (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **76**
+- [Executive Recruitment Partner](https://haszno.com/hu/allasok/kulso/461134) – Hungary · remote · **73**
 
 ## Keller Melyepito Kft. (2)
 
@@ -2139,7 +2139,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **70** · 🆕
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **70**
 
 ## Mertcontrol Metric Kft. (1)
 

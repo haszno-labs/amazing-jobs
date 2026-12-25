@@ -75,7 +75,7 @@ Haszno Score: **81**/100
 - [Senior Cash Collector - Bucharest (Hybrid)](https://haszno.com/hu/allasok/kulso/618621) – București · **83**
 - [Reprezentant vanzari industria Pharma](https://haszno.com/hu/allasok/kulso/617289) – Cluj-Napoca · **77**
 - [Customer Support Service Assistant - Dutch](https://haszno.com/hu/allasok/kulso/616239) – București · **79**
-- [Data entry specialist](https://haszno.com/hu/allasok/kulso/613981) – București · **80**
+- [Data entry specialist](https://haszno.com/hu/allasok/kulso/613981) – București · **77**
 - [Operator alocare plăți](https://haszno.com/hu/allasok/kulso/613974) – București · **80**
 - [Tehnician electromecanic](https://haszno.com/hu/allasok/kulso/613912) – Brașov · **80**
 - [Accounts Payable Senior Clerk](https://haszno.com/hu/allasok/kulso/612551) – București · **82**
@@ -1921,13 +1921,13 @@ Haszno Score: **72**/100
 
 ## GOOD WINDS MARINE SERVICES SRL (5)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Electrician for AIDA Cruises](https://haszno.com/hu/allasok/kulso/613989) – Brașov · **78**
-- [Plumber for AIDA](https://haszno.com/hu/allasok/kulso/613988) – Brașov · **86**
-- [Second Engineer AIDA](https://haszno.com/hu/allasok/kulso/613987) – Brașov · **82**
-- [First Engineers for AIDA](https://haszno.com/hu/allasok/kulso/613985) – Brașov · **82**
-- [HVAC Engineer for Passenger vessels - AIDA Cruises](https://haszno.com/hu/allasok/kulso/613984) – Brașov · **86**
+- [Electrician for AIDA Cruises](https://haszno.com/hu/allasok/kulso/613989) – Brașov · **75**
+- [Plumber for AIDA](https://haszno.com/hu/allasok/kulso/613988) – Brașov · **83**
+- [Second Engineer AIDA](https://haszno.com/hu/allasok/kulso/613987) – Brașov · **79**
+- [First Engineers for AIDA](https://haszno.com/hu/allasok/kulso/613985) – Brașov · **79**
+- [HVAC Engineer for Passenger vessels - AIDA Cruises](https://haszno.com/hu/allasok/kulso/613984) – Brașov · **83**
 
 ## GOODYEAR OPERATIONS ROMANIA S.R.L. (1)
 
@@ -3453,10 +3453,10 @@ Haszno Score: **64**/100
 
 ## S 800 CUSTOMER SERVICE PROVIDER SRL (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Customer Support - SPANISH - REMOTE](https://haszno.com/hu/allasok/kulso/618550) – Romania · remote · **79**
-- [Content Moderator - French - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/613982) – Brașov · **82**
+- [Content Moderator - French - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/613982) – Brașov · **79**
 - [Content Moderator - Spanish - ON SITE BRASOV](https://haszno.com/hu/allasok/kulso/613975) – Brașov · **82**
 
 ## S.C OLLVI TRADE SRL BACAU (1)
@@ -3467,10 +3467,10 @@ Haszno Score: **75**/100
 
 ## S.C. Autoklass Center S.R.L. - Sucursala Pipera (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Car Checker – Recepție Service - Autoklass Pipera](https://haszno.com/hu/allasok/kulso/613991) – București · **66**
-- [Coordonator Vanzari Auto Second Hand – Autoklass Ploiesti](https://haszno.com/hu/allasok/kulso/613983) – Ploiești · **67**
+- [Coordonator Vanzari Auto Second Hand – Autoklass Ploiesti](https://haszno.com/hu/allasok/kulso/613983) – Ploiești · **64**
 
 ## S.C. IKEA Romania S.A. (1)
 
@@ -4155,7 +4155,7 @@ Haszno Score: **78**/100
 - [Decorator panouri publicitare](https://haszno.com/hu/allasok/kulso/617199) – București · **77**
 - [Operator Procesare Cereale – Pantelimon](https://haszno.com/hu/allasok/kulso/617198) – București · **79**
 - [Export Sales Manager – EMEA](https://haszno.com/hu/allasok/kulso/616389) – București · **77**
-- [Project Manager - Energy](https://haszno.com/hu/allasok/kulso/613986) – București · **84**
+- [Project Manager - Energy](https://haszno.com/hu/allasok/kulso/613986) – București · **81**
 - [Inginer ofertare piese schimb](https://haszno.com/hu/allasok/kulso/613908) – Cluj-Napoca · **80**
 - [Mecanic Întreținere Utilaje Industriale](https://haszno.com/hu/allasok/kulso/548060) – București · **80**
 

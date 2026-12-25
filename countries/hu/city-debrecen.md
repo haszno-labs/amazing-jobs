@@ -1,10 +1,10 @@
 # Debrecen · Hungary – Magyarország
 
-109 open jobs · 71 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Trenkwalder – Debrecen · **77** · 🆕
 - [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Auchan Mh Magyarország Kft. – Debrecen · **83** · 🆕
@@ -12,7 +12,6 @@
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Melon Hr Technology Kft. – Debrecen · **88** · 🆕
 - [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Gws Szolgáltató Iskolaszövetkezet – Debrecen · **83** · 🆕
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
 
 ## ALDI (1)
 
@@ -207,6 +206,12 @@ Haszno Score: **76**/100
 - [Kazángépész](https://haszno.com/hu/allasok/kulso/341133) – Debrecen · **73**
 - [Villamos Alállomás-kezelő](https://haszno.com/hu/allasok/kulso/341132) – Debrecen · **73**
 
+## Flowserve Corporation (1)
+
+Haszno Score: **80**/100
+
+- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
+
 ## Furge Diak Iskolaszövetkezet (1)
 
 Haszno Score: **85**/100
@@ -392,7 +397,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82** · 🆕
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82**
 
 ## Schaeffler Debrecen Kft. (2)
 

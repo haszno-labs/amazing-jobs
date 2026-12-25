@@ -8447,9 +8447,9 @@ Haszno Score: **61**/100
 
 ## Foxy.cz (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Meta Ads – medior](https://haszno.com/hu/allasok/kulso/543799) – Brno · **67**
+- [Meta Ads – medior](https://haszno.com/hu/allasok/kulso/543799) – Brno · **64**
 
 ## FPO s.r.o. (1)
 

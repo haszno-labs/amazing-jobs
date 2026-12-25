@@ -690,9 +690,9 @@ Haszno Score: **70**/100
 
 ## LocalEyes (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **70**
+- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **72**
 
 ## Long View Systems (3)
 

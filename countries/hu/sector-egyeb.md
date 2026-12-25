@@ -1,8 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-128 open jobs · 78 companies · Haszno Score 75/100
+129 open jobs · 79 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Schmitt + Meissner GmbH – Dömös · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -429,6 +433,12 @@ Haszno Score: **84**/100
 Haszno Score: **75**/100
 
 - [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **75**
+
+## Schmitt + Meissner GmbH (1)
+
+Haszno Score: **77**/100
+
+- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **77** · 🆕
 
 ## Semmelweis University (1)
 

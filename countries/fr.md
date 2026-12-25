@@ -210,7 +210,7 @@ Haszno Score: **82**/100
 - [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **72**
 - [IT Ops](https://haszno.com/hu/allasok/kulso/162188) – Paris · **81**
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/162187) – Paris · **76**
-- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **79**
+- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **74**
 
 ## Eduneo (1)
 

@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-366 open jobs · 215 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+367 open jobs · 215 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Energetikai auditor / energetikai szakértő kolléga](https://haszno.com/hu/allasok/kulso/669369) – Planet Energy Magyarország Mernoki Tanacsado és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Pénzügyi főelőadó csoportvezető](https://haszno.com/hu/allasok/kulso/669317) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
@@ -26,9 +26,6 @@
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/660624) – Pgc Group Zrt. – Budapest · **81** · 🆕
 - [Pénzügyi-számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/660505) – Budapest Fovaros Xxi Kerulet Csepeli Polgarmesteri Hivatal – Budapest · **83** · 🆕
 - [Junior német bérszámfejtési munkatárs](https://haszno.com/hu/allasok/kulso/660626) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **85** · 🆕
-- [Senior bérszámfejtő és TB ügyintéző](https://haszno.com/hu/allasok/kulso/660629) – Prizma Fm Services Kft. – Budapest · **78** · 🆕
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
-- [Financial Analyst](https://haszno.com/hu/allasok/kulso/660523) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **85** · 🆕
 
 ## ABBYY (15)
 
@@ -478,10 +475,11 @@ Haszno Score: **67**/100
 
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/292337) – Hungary · **67**
 
-## Flowserve Corporation (1)
+## Flowserve Corporation (2)
 
 Haszno Score: **80**/100
 
+- [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672360) – Budapest · **80**
 
 ## Ford Motor Company (1)
@@ -1111,7 +1109,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Senior bérszámfejtő és TB ügyintéző](https://haszno.com/hu/allasok/kulso/660629) – Budapest · **78** · 🆕
+- [Senior bérszámfejtő és TB ügyintéző](https://haszno.com/hu/allasok/kulso/660629) – Budapest · **78**
 
 ## Profession Services (2)
 
@@ -1195,7 +1193,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82** · 🆕
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82**
 
 ## SGS (2)
 
@@ -1245,7 +1243,7 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [Junior német bérszámfejtési munkatárs](https://haszno.com/hu/allasok/kulso/660626) – Rabahidveg · **85** · 🆕
-- [Financial Analyst](https://haszno.com/hu/allasok/kulso/660523) – Rabahidveg · **85** · 🆕
+- [Financial Analyst](https://haszno.com/hu/allasok/kulso/660523) – Rabahidveg · **85**
 - [Business Unit Controller](https://haszno.com/hu/allasok/kulso/254488) – Rabahidveg · **80**
 - [Finance Continuous Improvement Specialist](https://haszno.com/hu/allasok/kulso/254486) – Rabahidveg · **70**
 
@@ -1440,10 +1438,10 @@ Haszno Score: **72**/100
 
 ## Wolt (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/550185) – Hungary · **64**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Bratislava, Slovakia; Budapest, Hungary · **91**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Bratislava, Slovakia; Budapest, Hungary · **86**
 
 ## Work Vox B V (1)
 

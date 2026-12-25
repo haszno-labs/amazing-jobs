@@ -27,7 +27,7 @@ Haszno Score: **86**/100
 - [Szállodai londiner](https://haszno.com/hu/allasok/kulso/577472) – Budapest · **84**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577471) – Budapest · **82**
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577470) – Budapest · **84**
-- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/577469) – Budapest · **86**
+- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/577469) – Budapest · **81**
 - [Szakács](https://haszno.com/hu/allasok/kulso/577468) – Budapest · **86**
 - [Mosogató (megváltozott munkaképességű)](https://haszno.com/hu/allasok/kulso/577467) – Budapest · **90**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**

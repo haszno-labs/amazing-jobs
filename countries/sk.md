@@ -5,7 +5,7 @@
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,440)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,442)
 
 ## By city – Települések szerint
 
@@ -133,7 +133,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Welo Global – Slovakia · **75** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
 - [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **74** · 🆕
 - [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – BENU / PHOENIX – Poprad · **76** · 🆕
 - [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/670539) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **82** · 🆕

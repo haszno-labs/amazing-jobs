@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 446 new in 24 h
+3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 437 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1031,12 +1031,12 @@ Haszno Score: **77**/100
 
 ## SpaceX (4)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Strategic Account Executive, Retail, Hospitality and Entertainment](https://haszno.com/hu/allasok/kulso/662164) – United States · **73** · 🆕
-- [AI Tutor, Maltese - Temporary](https://haszno.com/hu/allasok/kulso/529723) – United States · **48**
-- [AI Tutor, Irish - Temporary](https://haszno.com/hu/allasok/kulso/529720) – United States · **48**
-- [AI Tutor, Icelandic - Temporary](https://haszno.com/hu/allasok/kulso/529612) – United States · **48**
+- [Strategic Account Executive, Retail, Hospitality and Entertainment](https://haszno.com/hu/allasok/kulso/662164) – United States · **75** · 🆕
+- [AI Tutor, Maltese - Temporary](https://haszno.com/hu/allasok/kulso/529723) – United States · **50**
+- [AI Tutor, Irish - Temporary](https://haszno.com/hu/allasok/kulso/529720) – United States · **50**
+- [AI Tutor, Icelandic - Temporary](https://haszno.com/hu/allasok/kulso/529612) – United States · **50**
 
 ## Spar &amp; Bernstein (1)
 
@@ -1810,7 +1810,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Product Manager I](https://haszno.com/hu/allasok/kulso/661520) – United States · remote · **73** · 🆕
+- [Product Manager I](https://haszno.com/hu/allasok/kulso/661520) – United States · remote · **73**
 
 ## The Ohio State University (2)
 

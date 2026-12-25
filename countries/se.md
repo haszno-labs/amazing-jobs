@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,938 open jobs · 2,433 companies · Haszno Score 76/100 · 🆕 98 new in 24 h
+10,939 open jobs · 2,434 companies · Haszno Score 76/100 · 🆕 95 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (98)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
 
 - [Elektriker - Jönköping](https://haszno.com/hu/allasok/kulso/671816) – Nordic Energy Partner AB – Jönköping · **82** · 🆕
 - [Elektriker - Fagersta](https://haszno.com/hu/allasok/kulso/671815) – Nordic Energy Partner AB – Fagersta · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Kock till restaurang på norra Öland](https://haszno.com/hu/allasok/kulso/662708) – sandvikfood handelsbolag – Borgholm · **74** · 🆕
 - [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – CAPPA i Stockholm AB – Stockholm · **73** · 🆕
 - [Pizzabagare till Norra Öland](https://haszno.com/hu/allasok/kulso/662710) – sandvikfood handelsbolag – Borgholm · **67** · 🆕
-- … 58 more, marked 🆕 in the company list (all parts)
+- … 55 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2234,7 +2234,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Marknadskommunikatör / Content Creator](https://haszno.com/hu/allasok/kulso/654847) – Jönköping · **77** · 🆕
+- [Marknadskommunikatör / Content Creator](https://haszno.com/hu/allasok/kulso/654847) – Jönköping · **77**
 
 ## BAE Systems Bofors AB (7)
 
@@ -3777,6 +3777,12 @@ Haszno Score: **84**/100
 Haszno Score: **77**/100
 
 - [Lagbas – arbetsledare till Rimforsa församling](https://haszno.com/hu/allasok/kulso/577810) – Kinda · **77**
+
+## Coloreel (1)
+
+Haszno Score: **69**/100
+
+- [Software Application Developer](https://haszno.com/hu/allasok/kulso/672940) – Jönköping, Jönköping County, Sweden · **69**
 
 ## Colosseum Smile AB (2)
 
@@ -5329,7 +5335,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Biträdande förvaltningschef till Strömsunds kommun](https://haszno.com/hu/allasok/kulso/654849) – Strömsund · **82** · 🆕
+- [Biträdande förvaltningschef till Strömsunds kommun](https://haszno.com/hu/allasok/kulso/654849) – Strömsund · **82**
 - [Quality Team leader \| Nedschroef Fasteners AB \| Billdal](https://haszno.com/hu/allasok/kulso/640495) – Göteborg · **82**
 - [Quality Team leader \| Nedschroef Fasteners AB \| Södertälje](https://haszno.com/hu/allasok/kulso/640485) – Södertälje · **82**
 - [Systemteknisk förvaltare \| Hedemora Energi \| Norra Nätdrift](https://haszno.com/hu/allasok/kulso/636418) – Hedemora · **82**

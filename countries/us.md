@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 446 new in 24 h
+3,693 open jobs · 1,833 companies · Haszno Score 73/100 · 🆕 437 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (446)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (437)
 
 - [Teams Voice Consultant](https://haszno.com/hu/allasok/kulso/670946) – Planet Technologies – United States · **70** · 🆕
 - [Manager, Prospect Research &amp; Development Coordination](https://haszno.com/hu/allasok/kulso/670947) – Points of Light – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [US-Inpatient Coding Quality Associate](https://haszno.com/hu/allasok/kulso/671015) – R1 RCM – United States · **73** · 🆕
 - [Event Planner, Internal Meetings &amp; Engagements](https://haszno.com/hu/allasok/kulso/671017) – SANS Institute – United States · **70** · 🆕
 - [Project Manager, High Power Busway](https://haszno.com/hu/allasok/kulso/671018) – Legrand – United States · **70** · 🆕
-- … 406 more, marked 🆕 in the company list (all parts)
+- … 397 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1044,9 +1044,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Data Center Commissioning Engineer](https://haszno.com/hu/allasok/kulso/661522) – United States · remote · **82** · 🆕
-- [Senior Legal Counsel - Commercial](https://haszno.com/hu/allasok/kulso/661519) – United States · remote · **78** · 🆕
-- [Senior Mechanical Design Engineer – Liquid Cooling Systems](https://haszno.com/hu/allasok/kulso/661517) – United States · remote · **82** · 🆕
+- [Senior Data Center Commissioning Engineer](https://haszno.com/hu/allasok/kulso/661522) – United States · remote · **82**
+- [Senior Legal Counsel - Commercial](https://haszno.com/hu/allasok/kulso/661519) – United States · remote · **78**
+- [Senior Mechanical Design Engineer – Liquid Cooling Systems](https://haszno.com/hu/allasok/kulso/661517) – United States · remote · **82**
 - [Account Executive, AI Factory](https://haszno.com/hu/allasok/kulso/460097) – United States · remote · **71**
 - [Field CTO, AI Factory](https://haszno.com/hu/allasok/kulso/460086) – United States · remote · **71**
 - [Mechanical / BIM Designer](https://haszno.com/hu/allasok/kulso/460079) – United States · remote · **73**
@@ -6917,7 +6917,7 @@ Haszno Score: **79**/100
 - [Account Executive (AI Specialist)](https://haszno.com/hu/allasok/kulso/656860) – United States · remote · **82**
 - [Associate Technical Architect (AI Agents)](https://haszno.com/hu/allasok/kulso/656855) – United States · remote · **78**
 - [Director of Engineering (Law Firm Software)](https://haszno.com/hu/allasok/kulso/656853) – United States · remote · **80**
-- [Enterprise Program Manager (ELM)](https://haszno.com/hu/allasok/kulso/656852) – United States · remote · **76** · 🆕
+- [Enterprise Program Manager (ELM)](https://haszno.com/hu/allasok/kulso/656852) – United States · remote · **76**
 
 ## LivaNova (1)
 
@@ -7906,7 +7906,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Strategic Tech Alliance Manager](https://haszno.com/hu/allasok/kulso/656851) – United States · remote · **78** · 🆕
+- [Strategic Tech Alliance Manager](https://haszno.com/hu/allasok/kulso/656851) – United States · remote · **78**
 - [Director, Total Rewards](https://haszno.com/hu/allasok/kulso/573009) – United States · remote · **78**
 - [Senior Frontend Engineer, Foundations](https://haszno.com/hu/allasok/kulso/572999) – United States · remote · **78**
 
@@ -8874,9 +8874,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Director of Product, Wallets &amp; Treasury](https://haszno.com/hu/allasok/kulso/661521) – United States · remote · **74** · 🆕
-- [BSA/AML Officer](https://haszno.com/hu/allasok/kulso/661518) – United States · remote · **76** · 🆕
-- [Forward Deployed Engineer, Payments](https://haszno.com/hu/allasok/kulso/661516) – United States · remote · **74** · 🆕
+- [Director of Product, Wallets &amp; Treasury](https://haszno.com/hu/allasok/kulso/661521) – United States · remote · **74**
+- [BSA/AML Officer](https://haszno.com/hu/allasok/kulso/661518) – United States · remote · **76**
+- [Forward Deployed Engineer, Payments](https://haszno.com/hu/allasok/kulso/661516) – United States · remote · **74**
 
 ## Popl Co (4)
 

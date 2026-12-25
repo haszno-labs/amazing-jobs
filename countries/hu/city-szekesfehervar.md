@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-74 open jobs · 52 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+76 open jobs · 52 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,10 +222,12 @@ Haszno Score: **73**/100
 
 - [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **73**
 
-## Pannonjob Kft. (10)
+## Pannonjob Kft. (12)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **92**
+- [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **92**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **85**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **85**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **80**
@@ -314,9 +316,9 @@ Haszno Score: **76**/100
 
 ## Videoton Eas Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **70**
+- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **66**
 
 ## Vm Car Mobility Kft. (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,550 open jobs · 1,051 companies · Haszno Score 77/100 · 🆕 86 new in 24 h
+4,544 open jobs · 1,048 companies · Haszno Score 77/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -757,12 +757,11 @@ Haszno Score: **75**/100
 - [Regional Energy Strategy Manager](https://haszno.com/hu/allasok/kulso/633406) – London · **76**
 - [Procure-to-Pay (P2P) Analyst](https://haszno.com/hu/allasok/kulso/557675) – Glasgow · **74**
 
-## SGS (2)
+## SGS (1)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
 - [External Quality Auditor](https://haszno.com/hu/allasok/kulso/553523) – Buxton · remote · **78**
-- [Technical Assistant - Food Advisory](https://haszno.com/hu/allasok/kulso/386568) – UK Only · remote · **65**
 
 ## Sharp Consultancy (1)
 
@@ -1368,13 +1367,12 @@ Haszno Score: **81**/100
 
 - [Facilities Engineer](https://haszno.com/hu/allasok/kulso/617656) – Pulborough · **81**
 
-## Tether Operations Limited (3)
+## Tether Operations Limited (2)
 
-Haszno Score: **86**/100
+Haszno Score: **91**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **91**
-- [AI Research Engineer (Multi-Modal Agents)](https://haszno.com/hu/allasok/kulso/386567) – UK Only · remote · **76**
 
 ## Thames Water Utilities Limited (21)
 
@@ -2063,12 +2061,6 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Fire &amp; Security Installation Engineer](https://haszno.com/hu/allasok/kulso/617567) – Cardiff · **73**
-
-## Veriforce (1)
-
-Haszno Score: **62**/100
-
-- [Solution Data Architect](https://haszno.com/hu/allasok/kulso/369407) – UK Only · remote · **62**
 
 ## Verisure (1)
 

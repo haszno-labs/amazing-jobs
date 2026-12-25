@@ -1608,9 +1608,9 @@ Haszno Score: **67**/100
 
 ## Welo Global (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Slovakia · **75** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
 - [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**

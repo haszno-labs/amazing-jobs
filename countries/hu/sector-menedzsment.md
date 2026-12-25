@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-534 open jobs · 336 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+536 open jobs · 337 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Gazdasági igazgató (gazdasági vezető)](https://haszno.com/hu/allasok/kulso/669423) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
 - [Költségellenőrzési szakértő](https://haszno.com/hu/allasok/kulso/669409) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
@@ -34,8 +34,6 @@
 - [Projektvezető gyakornok – nemzetközi vezetői utánpótlásprogram](https://haszno.com/hu/allasok/kulso/660522) – Oms Retail Kft. – Hungary · **73** · 🆕
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/655427) – Canonical – Budapest · remote · **77** · 🆕
 - [Data Management Risk Lead](https://haszno.com/hu/allasok/kulso/655421) – VOIS – Budapest · remote · **78** · 🆕
-- [Senior Research Grant Manager](https://haszno.com/hu/allasok/kulso/660627) – Budapesti Corvinus Egyetem – Budapest · **78** · 🆕
-- [IP Portfolio Manager](https://haszno.com/hu/allasok/kulso/654665) – Semmelweis Technology Transfer Center – Budapest · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -334,7 +332,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Senior Research Grant Manager](https://haszno.com/hu/allasok/kulso/660627) – Budapest · **78** · 🆕
+- [Senior Research Grant Manager](https://haszno.com/hu/allasok/kulso/660627) – Budapest · **78**
 
 ## Bunge Zrt. (1)
 
@@ -1542,10 +1540,11 @@ Haszno Score: **85**/100
 - [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **86**
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **78**
 
-## Pannonjob Kft. (1)
+## Pannonjob Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **89**/100
 
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **92**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **85**
 
 ## Pannonpharma Kft. (2)
@@ -1710,9 +1709,9 @@ Haszno Score: **83**/100
 
 ## Regens Wagner Kozhasznu Alapítvány (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Intézményvezető-helyettes](https://haszno.com/hu/allasok/kulso/392404) – Balatonmariafurdo · **78**
+- [Intézményvezető-helyettes](https://haszno.com/hu/allasok/kulso/392404) – Balatonmariafurdo · **75**
 
 ## Rheinmetall (3)
 
@@ -1727,6 +1726,12 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Head of Foundation Services](https://haszno.com/hu/allasok/kulso/672365) – Budapest · **75**
+
+## Romaversitas Alapítvány (1)
+
+Haszno Score: **83**/100
+
+- [Forrásteremtési vezető](https://haszno.com/hu/allasok/kulso/672931) – Budapest · **83**
 
 ## Rossmann Magyarország Kft. (2)
 
@@ -1809,7 +1814,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **75**/100
 
-- [IP Portfolio Manager](https://haszno.com/hu/allasok/kulso/654665) – Budapest · **75** · 🆕
+- [IP Portfolio Manager](https://haszno.com/hu/allasok/kulso/654665) – Budapest · **75**
 
 ## Sensirion AG (1)
 

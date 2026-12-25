@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,550 open jobs · 1,051 companies · Haszno Score 77/100 · 🆕 86 new in 24 h
+4,544 open jobs · 1,048 companies · Haszno Score 77/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
 
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – Samsara – United Kingdom · **77** · 🆕
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – Sweetcarolinatravels – United Kingdom · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Business Development Manager – Packaging](https://haszno.com/hu/allasok/kulso/671824) – FindCore – Nantwich · **80** · 🆕
 - [Key Account Manager – Logistics](https://haszno.com/hu/allasok/kulso/671825) – FindCore – Tamworth · **78** · 🆕
 - [Business Development Manager (Field Sales)](https://haszno.com/hu/allasok/kulso/671826) – FindCore – Derry · **80** · 🆕
-- … 46 more, marked 🆕 in the company list (all parts)
+- … 45 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -1546,7 +1546,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Exeter, England, UK · **77** · 🆕
+- [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Exeter, England, UK · **77**
 
 ## Career Legal (1)
 
@@ -2813,12 +2813,6 @@ Haszno Score: **73**/100
 Haszno Score: **79**/100
 
 - [Plumber](https://haszno.com/hu/allasok/kulso/616261) – London · **79**
-
-## Everpure (1)
-
-Haszno Score: **63**/100
-
-- [System Engineering Manager, Strategics - FSI - UK](https://haszno.com/hu/allasok/kulso/369408) – UK Only · remote · **63**
 
 ## Everywhen, part of the Ardonagh Group (8)
 
@@ -4845,12 +4839,6 @@ Haszno Score: **76**/100
 - [Executive Officer Regulatory Reporting](https://haszno.com/hu/allasok/kulso/613308) – London · **76**
 - [Delivery Lead - Discovery / Research and Innovation](https://haszno.com/hu/allasok/kulso/555511) – London · **76**
 
-## Loadsmart (1)
-
-Haszno Score: **59**/100
-
-- [Marketing Demand Generation Manager, UK/Poland](https://haszno.com/hu/allasok/kulso/369409) – UK Only · remote · **59**
-
 ## Lord Search and Selection (2)
 
 Haszno Score: **76**/100
@@ -5708,14 +5696,13 @@ Haszno Score: **69**/100
 
 - [Agentic Harness Engineer](https://haszno.com/hu/allasok/kulso/638681) – London Area, United Kingdom · **69**
 
-## NECSWS (4)
+## NECSWS (3)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
 - [Support Consultant- Health](https://haszno.com/hu/allasok/kulso/602933) – United Kingdom · **75**
 - [Head of Product Management - GIS and Spatial Solutions](https://haszno.com/hu/allasok/kulso/525659) – United Kingdom · **70**
 - [Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/525634) – United Kingdom · **70**
-- [Mid Lever User Researcher - 12 week contract](https://haszno.com/hu/allasok/kulso/386566) – UK Only · remote · **61**
 
 ## Nelson Dish and Glasswashing Machines Ltd (1)
 

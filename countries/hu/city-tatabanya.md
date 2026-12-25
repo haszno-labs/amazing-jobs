@@ -1,13 +1,12 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – KEYENCE CORPORATION – Tatabánya · **78** · 🆕
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Lipoti Sutoipari Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -61,7 +60,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **78** · 🆕
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **78**
 
 ## Magyar Allamkincstar (1)
 

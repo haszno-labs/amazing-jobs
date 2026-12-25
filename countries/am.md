@@ -6,9 +6,9 @@
 
 ## Aether (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [React Native Engineer](https://haszno.com/hu/allasok/kulso/456329) – Armenia · **70**
+- [React Native Engineer](https://haszno.com/hu/allasok/kulso/456329) – Armenia · **68**
 
 ## Codeex (1)
 

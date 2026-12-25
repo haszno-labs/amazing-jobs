@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-185 open jobs · 79 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+185 open jobs · 79 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -15,7 +15,6 @@
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
 - [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Grupo NS – Spain · **73** · 🆕
-- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Veeam Software – Spain · remote · **80** · 🆕
 
 ## 1NCE (1)
 
@@ -558,7 +557,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Spain · remote · **80** · 🆕
+- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Spain · remote · **80**
 
 ## Verint (1)
 

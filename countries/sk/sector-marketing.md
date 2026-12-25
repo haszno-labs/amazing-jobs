@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Welo Global – Slovakia · **75** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -3203,9 +3203,9 @@ Haszno Score: **79**/100
 
 ## Welo Global (1)
 
-Haszno Score: **75**/100
+Haszno Score: **83**/100
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/670949) – Slovakia · **75** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
 
 ## WHC Slovakia s.r.o. (4)
 

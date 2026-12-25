@@ -279,9 +279,9 @@ Haszno Score: **77**/100
 
 ## Datacolor (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **73**
+- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **76**
 
 ## Datavail (1)
 

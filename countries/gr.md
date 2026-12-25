@@ -1,13 +1,12 @@
 # Greece – Görögország
 
-12 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+13 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – iKnowHow S.A. – Greece · **70** · 🆕
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Netcompany – Thessaloniki, Central Macedonia, Greece · **78** · 🆕
 
 ## 3Y Health (1)
 
@@ -42,11 +41,12 @@ Haszno Score: **72**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **72**
 
-## Netcompany (1)
+## Netcompany (2)
 
 Haszno Score: **78**/100
 
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **78** · 🆕
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **78**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **78**
 
 ## Vimachem (1)
 

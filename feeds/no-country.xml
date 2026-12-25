@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T09:11:29.164Z</updated>
+  <updated>2026-12-25T10:11:45.402Z</updated>
+  <entry>
+    <title>Data Services Manager – Carex Consulting Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/672946</id>
+    <link href="https://haszno.com/hu/allasok/kulso/672946"/>
+    <published>2026-12-25T09:43:01.437Z</published>
+    <updated>2026-12-25T09:43:01.437Z</updated>
+    <summary>Appleton, WI · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Sr. Software Engineer, C++ (Simulations) – SpaceX</title>
+    <id>https://haszno.com/hu/allasok/kulso/672945</id>
+    <link href="https://haszno.com/hu/allasok/kulso/672945"/>
+    <published>2026-12-25T09:43:01.427Z</published>
+    <updated>2026-12-25T09:43:01.427Z</updated>
+    <summary>Hawthorne, CA · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Agentic Delivery Software Engineer III – Deloitte</title>
     <id>https://haszno.com/hu/allasok/kulso/672399</id>
@@ -53,14 +69,6 @@
     <published>2026-12-25T06:50:31.000Z</published>
     <updated>2026-12-25T06:50:31.000Z</updated>
     <summary>Brazil, Portugal · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Ad Accounts Team Lead | Partner Company – Boosta</title>
-    <id>https://haszno.com/hu/allasok/kulso/670973</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670973"/>
-    <published>2026-12-25T06:47:36.000Z</published>
-    <updated>2026-12-25T06:47:36.000Z</updated>
-    <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Remote Travel Specialist – Sweetcarolinatravels</title>
@@ -119,14 +127,6 @@
     <summary>Ireland, United Kingdom · Haszno Score 70/100</summary>
   </entry>
   <entry>
-    <title>Principal Data Engineer – TRG Research and Development</title>
-    <id>https://haszno.com/hu/allasok/kulso/671052</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671052"/>
-    <published>2026-12-25T06:09:20.000Z</published>
-    <updated>2026-12-25T06:09:20.000Z</updated>
-    <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
     <title>Committee Support Specialist, Affiliations Committee (Contract) – Wikimedia Foundation</title>
     <id>https://haszno.com/hu/allasok/kulso/671062</id>
     <link href="https://haszno.com/hu/allasok/kulso/671062"/>
@@ -141,14 +141,6 @@
     <published>2026-12-25T06:03:58.000Z</published>
     <updated>2026-12-25T06:03:58.000Z</updated>
     <summary>Costa Rica · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Manager, Regulatory Affairs – Aixial Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/671063</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671063"/>
-    <published>2026-12-25T06:03:58.000Z</published>
-    <updated>2026-12-25T06:03:58.000Z</updated>
-    <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Senior Sales Manager – Onto Innovation</title>
@@ -405,5 +397,13 @@
     <published>2026-12-24T21:52:14.000Z</published>
     <updated>2026-12-24T21:52:14.000Z</updated>
     <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Account Executive (Closer) – Signa</title>
+    <id>https://haszno.com/hu/allasok/kulso/666539</id>
+    <link href="https://haszno.com/hu/allasok/kulso/666539"/>
+    <published>2026-12-24T21:51:56.000Z</published>
+    <updated>2026-12-24T21:51:56.000Z</updated>
+    <summary>Colombia, Mexico · Haszno Score 70/100</summary>
   </entry>
 </feed>

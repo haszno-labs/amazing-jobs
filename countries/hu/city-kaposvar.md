@@ -1,12 +1,8 @@
 # Kaposvár · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+20 open jobs · 17 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Job Force Iskolaszövetkezet – Kaposvár · **81** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -37,7 +33,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **81** · 🆕
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **81**
 
 ## K H Bank Zrt. (1)
 

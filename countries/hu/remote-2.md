@@ -1,12 +1,22 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,668 open jobs · 1,302 companies · Haszno Score 74/100 · 🆕 66 new in 24 h
+3,670 open jobs · 1,302 companies · Haszno Score 74/100 · 🆕 66 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Strada (5)
+
+Haszno Score: **79**/100
+
+- [Workday Director - EMEA Professional Services Leader](https://haszno.com/hu/allasok/kulso/484454) – remote · **79**
+- [SAP Payroll Implementation Manager - DACH](https://haszno.com/hu/allasok/kulso/416144) – remote · **81**
+- [Workday Presales Solution Architect, EMEA, Work from Home](https://haszno.com/hu/allasok/kulso/368705) – remote · **76**
+- [Benefits Administration Delivery Analyst German Speaker](https://haszno.com/hu/allasok/kulso/243454) – remote · **80**
+- [Client HR Tech Lead](https://haszno.com/hu/allasok/kulso/243387) – remote · **80**
 
 ## Strattmont (1)
 
@@ -692,12 +702,13 @@ Haszno Score: **78**/100
 
 - [SDR Manager International](https://haszno.com/hu/allasok/kulso/499926) – remote · **78**
 
-## TRG Research and Development (2)
+## TRG Research and Development (3)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **69**
-- [VP of R&amp;D](https://haszno.com/hu/allasok/kulso/228316) – remote · **71**
+- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **80** · 🆕
+- [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **71**
+- [VP of R&amp;D](https://haszno.com/hu/allasok/kulso/228316) – remote · **73**
 
 ## Tricentis (1)
 

@@ -1993,9 +1993,9 @@ Haszno Score: **56**/100
 
 ## Kentico Software (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Cloud Security Engineer.](https://haszno.com/hu/allasok/kulso/544872) – Praha · **71**
+- [Cloud Security Engineer.](https://haszno.com/hu/allasok/kulso/544872) – Praha · **67**
 - [Senior Software Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544137) – Brno · **67**
 - [Senior DevOps Engineer – Platform Engineering team.](https://haszno.com/hu/allasok/kulso/544136) – Brno · **67**
 

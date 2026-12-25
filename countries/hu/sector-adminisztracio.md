@@ -1,17 +1,16 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-349 open jobs · 242 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+349 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
 - [SME Account Referent](https://haszno.com/hu/allasok/kulso/660605) – Leaseplan Hungaria Zrt. – Budapest · **78** · 🆕
 - [Titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/660562) – Orszagos Mentoszolgalat – Budapest · **70** · 🆕
 - [HR Toborzási Gyakornok](https://haszno.com/hu/allasok/kulso/660620) – ArrivaBus Kft. – Budapest · **78** · 🆕
 - [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Inovance Technology Hungary Kft. – Székesfehérvár · **78** · 🆕
-- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Focus Consulting Kft. – Hungary · **70** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -476,7 +475,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **70** · 🆕
+- [HR manager](https://haszno.com/hu/allasok/kulso/660628) – Hungary · **70**
 
 ## Ford Magyarország (1)
 

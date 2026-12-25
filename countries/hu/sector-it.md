@@ -730,9 +730,9 @@ Haszno Score: **78**/100
 
 ## KPMG Global Services Hungary (1)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Data Analyst Trainee (4 months project)](https://haszno.com/hu/allasok/kulso/535625) – Budapest, Hungary · **91**
+- [Data Analyst Trainee (4 months project)](https://haszno.com/hu/allasok/kulso/535625) – Budapest, Hungary · **89**
 
 ## Kraken (1)
 
@@ -1203,9 +1203,9 @@ Haszno Score: **77**/100
 
 ## SnapSoft (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [AWS Presales Solution Architect- AIML focus](https://haszno.com/hu/allasok/kulso/313901) – Budapest, Budapest, Hungary · **86**
+- [AWS Presales Solution Architect- AIML focus](https://haszno.com/hu/allasok/kulso/313901) – Budapest, Budapest, Hungary · **81**
 - [AWS Cloud Architect](https://haszno.com/hu/allasok/kulso/44102) – Budapest, Budapest, Hungary · **79**
 - [AI/ML Solutions Architect](https://haszno.com/hu/allasok/kulso/44100) – Budapest, Budapest, Hungary · **79**
 
