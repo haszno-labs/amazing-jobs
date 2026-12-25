@@ -1,6 +1,6 @@
 # Horná Streda · Slovakia – Szlovákia
 
-24 open jobs · 6 companies · Haszno Score 75/100
+24 open jobs · 6 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **80**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **78**
 
 ## Porsche Werkzeugbau s. r. o. (18)
 
@@ -32,7 +32,7 @@ Haszno Score: **73**/100
 - [Technik/čka špecialista/ka automatizovanej výrobnej linky bez vyhlášky 21](https://haszno.com/hu/allasok/kulso/578926) – Horná Streda · **71**
 - [Technik/čka kvality 2-zmenná prevádzka](https://haszno.com/hu/allasok/kulso/576634) – Horná Streda · **71**
 - [Projektovo/operatívny nákupca](https://haszno.com/hu/allasok/kulso/576599) – Horná Streda · **69**
-- [Praktikant/ka - Digitalizácia a automatizácia procesov (Microsoft 365 &amp; AI)](https://haszno.com/hu/allasok/kulso/575243) – Horná Streda · **74**
+- [Praktikant/ka - Digitalizácia a automatizácia procesov (Microsoft 365 &amp; AI)](https://haszno.com/hu/allasok/kulso/575243) – Horná Streda · **71**
 - [Operátor/ka sériovej výroby - elektromotory, prevodovky a hliníkové profily](https://haszno.com/hu/allasok/kulso/567184) – Horná Streda · **74**
 - [Inštruktor/ka - Koordinátor/ka duálneho vzdelávania (Mechatronika)](https://haszno.com/hu/allasok/kulso/566302) – Horná Streda · **74**
 - [Simulačný/á špecialista/ka](https://haszno.com/hu/allasok/kulso/566252) – Horná Streda · **72**
@@ -41,19 +41,19 @@ Haszno Score: **73**/100
 
 ## SAFIRS, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Profesionálny hasič/ka - záchranár/ka v závodnom hasičskom útvare - Porsche](https://haszno.com/hu/allasok/kulso/594696) – Horná Streda · **77**
+- [Profesionálny hasič/ka - záchranár/ka v závodnom hasičskom útvare - Porsche](https://haszno.com/hu/allasok/kulso/594696) – Horná Streda · **73**
 
 ## Segula Slovensko s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **84**
+- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **82**
 
 ## VACUUMSCHMELZE, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Špecialista HR reportingu a analýz (m/ž)](https://haszno.com/hu/allasok/kulso/594749) – Horná Streda · **77**
+- [Špecialista HR reportingu a analýz (m/ž)](https://haszno.com/hu/allasok/kulso/594749) – Horná Streda · **73**
 - [Technik/technička BOZP a PO](https://haszno.com/hu/allasok/kulso/579005) – Horná Streda · **77**

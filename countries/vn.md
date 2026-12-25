@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-6 open jobs · 6 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+6 open jobs · 6 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,9 +34,9 @@ Haszno Score: **75**/100
 
 ## Sava Meta (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **64**
+- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **62**
 
 ## Wego Pte Ltd (1)
 

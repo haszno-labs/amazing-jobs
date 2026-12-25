@@ -267,9 +267,9 @@ Haszno Score: **67**/100
 
 ## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **75**
+- [Gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/575326) – Komló · **73**
 
 ## Haema Plasma Kft. (1)
 
@@ -401,9 +401,9 @@ Haszno Score: **71**/100
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **77**
+- [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **75**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -488,9 +488,9 @@ Haszno Score: **78**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **75**
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **73**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -562,10 +562,10 @@ Haszno Score: **78**/100
 
 ## Semmelweis University (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **84**
-- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **84**
+- [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **82**
 
 ## Skin + Me (1)
 
@@ -697,6 +697,6 @@ Haszno Score: **67**/100
 
 Haszno Score: **68**/100
 
-- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/538696) – Hungary · remote · **66**
+- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/538696) – Hungary · remote · **64**
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
 - [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **67**

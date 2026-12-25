@@ -158,9 +158,9 @@ Haszno Score: **83**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **80**
+- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **78**
 
 ## Stettin Hungaria Kft. (1)
 

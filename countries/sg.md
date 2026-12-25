@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-59 open jobs · 43 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+59 open jobs · 43 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **70** · 🆕
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
@@ -12,7 +12,6 @@
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – TikTok – Singapore · **68** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Sea – Singapore · **66** · 🆕
-- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Vertis Digital – Singapore · **73** · 🆕
 
 ## Airalo (1)
 
@@ -124,9 +123,9 @@ Haszno Score: **73**/100
 
 ## H2O.ai (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **69**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **67**
 
 ## Higgsfield (1)
 
@@ -273,7 +272,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73** · 🆕
+- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73**
 
 ## Volga Partners (2)
 

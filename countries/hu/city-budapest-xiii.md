@@ -1,10 +1,10 @@
 # Budapest XIII. · Hungary – Magyarország
 
-17 open jobs · 1 companies · Haszno Score 78/100
+16 open jobs · 1 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Mind-Diák Iskolaszövetkezet (17)
+## Mind-Diák Iskolaszövetkezet (16)
 
 Haszno Score: **78**/100
 
@@ -19,9 +19,8 @@ Haszno Score: **78**/100
 - [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Budapest XIII. · **72**
 - [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Budapest XIII. · **79**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Budapest XIII. · **79**
-- [Szerződésmenedzsment gyakornok](https://haszno.com/hu/allasok/kulso/562060) – Budapest XIII. · **75**
-- [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/562058) – Budapest XIII. · **78**
+- [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/562058) – Budapest XIII. · **75**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/562055) – Budapest XIII. · **82**
 - [Adatrögzítő](https://haszno.com/hu/allasok/kulso/562054) – Budapest XIII. · **75**
 - [Sales Excellence Intern - Italian Speaker](https://haszno.com/hu/allasok/kulso/559959) – Budapest XIII. · **80**
-- [Sales Operations Logistics Specialist Intern](https://haszno.com/hu/allasok/kulso/559943) – Budapest XIII. · **80**
+- [Sales Operations Logistics Specialist Intern](https://haszno.com/hu/allasok/kulso/559943) – Budapest XIII. · **78**

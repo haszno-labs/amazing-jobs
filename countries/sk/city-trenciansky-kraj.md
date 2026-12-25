@@ -6,10 +6,10 @@
 
 ## 3zone s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Výplaty možné každý týždeň! Operátor/ka do elektrovýroby – 2 smeny,mzda do 1850 € + príspevok na stravu,dopravu, možný nástup ihneď alebo po 1.1.2027](https://haszno.com/hu/allasok/kulso/566358) – Trenčiansky kraj · **72**
-- [Personalista/personalistka – koordinátor/koordinátorka (aj bez praxe)](https://haszno.com/hu/allasok/kulso/552413) – Trenčiansky kraj · **76**
+- [Personalista/personalistka – koordinátor/koordinátorka (aj bez praxe)](https://haszno.com/hu/allasok/kulso/552413) – Trenčiansky kraj · **74**
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -19,9 +19,9 @@ Haszno Score: **79**/100
 
 ## ANTES GM, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Servisný technik/ servisná technička protipožiarnych, bezpečnostných a komunikačných systémov z Trenčianskeho kraja](https://haszno.com/hu/allasok/kulso/548099) – Trenčiansky kraj · **69**
+- [Servisný technik/ servisná technička protipožiarnych, bezpečnostných a komunikačných systémov z Trenčianskeho kraja](https://haszno.com/hu/allasok/kulso/548099) – Trenčiansky kraj · **67**
 
 ## AspenStaff s.r.o. (1)
 
@@ -116,15 +116,15 @@ Haszno Score: **77**/100
 
 ## Greg Hamm, s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Sales Promotér/ Hostesska \| Baví ťa šoférovanie a komunikácia s ľudmi? (Región Trenčín - Prievidza a okolie)](https://haszno.com/hu/allasok/kulso/548096) – Trenčiansky kraj · **76**
+- [Sales Promotér/ Hostesska \| Baví ťa šoférovanie a komunikácia s ľudmi? (Región Trenčín - Prievidza a okolie)](https://haszno.com/hu/allasok/kulso/548096) – Trenčiansky kraj · **74**
 
 ## KM BETA, spol. s r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Hľadáme obchodného zástupcu/-kyňu](https://haszno.com/hu/allasok/kulso/575371) – Žilinský kraj, Trenčiansky kraj · **71**
+- [Hľadáme obchodného zástupcu/-kyňu](https://haszno.com/hu/allasok/kulso/575371) – Žilinský kraj, Trenčiansky kraj · **68**
 
 ## KUK COILS Slovakia s. r. o. (1)
 
@@ -140,7 +140,7 @@ Haszno Score: **82**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (37)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Manažér / manažérka prevádzky](https://haszno.com/hu/allasok/kulso/587063) – Trenčiansky kraj · **74**
 - [Manažér/Manažérka kvality](https://haszno.com/hu/allasok/kulso/587062) – Trenčiansky kraj · **78**
@@ -148,9 +148,9 @@ Haszno Score: **70**/100
 - [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544410) – Trenčiansky kraj · **65**
 - [Vedúci/ Vedúca oddelenia kvality](https://haszno.com/hu/allasok/kulso/544406) – Trenčiansky kraj · **65**
 - [Recruiter / Recruiterka](https://haszno.com/hu/allasok/kulso/544402) – Trenčiansky kraj · **65**
-- [Vedúci/ vedúca zmeny](https://haszno.com/hu/allasok/kulso/544397) – Trenčiansky kraj · **69**
-- [HR &amp; Payroll špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/544193) – Trenčiansky kraj · **69**
-- [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **69**
+- [Vedúci/ vedúca zmeny](https://haszno.com/hu/allasok/kulso/544397) – Trenčiansky kraj · **65**
+- [HR &amp; Payroll špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/544193) – Trenčiansky kraj · **65**
+- [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **65**
 - [Projektový Manager/ Managerka](https://haszno.com/hu/allasok/kulso/544186) – Trenčiansky kraj · **69**
 - [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **69**
 - [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **69**
@@ -164,12 +164,12 @@ Haszno Score: **70**/100
 - [Elektromechanik / Elektromechanička](https://haszno.com/hu/allasok/kulso/543731) – Trenčiansky kraj · **67**
 - [Senior/Seniorka konštrukcie](https://haszno.com/hu/allasok/kulso/543543) – Trenčiansky kraj · **69**
 - [Personálny špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/543537) – Trenčiansky kraj · **71**
-- [Vedúci údržby / Vedúca údržby](https://haszno.com/hu/allasok/kulso/543317) – Trenčiansky kraj · **70**
-- [Obchodný manažér/obchodná manažérka](https://haszno.com/hu/allasok/kulso/543315) – Bratislavský kraj, Trnavský kraj, Trenčiansky kraj · **70**
-- [Inžinier/ka testovacích zariadení](https://haszno.com/hu/allasok/kulso/543311) – Trenčiansky kraj · **72**
-- [Inžinier/ka vývoja a dizajnu elektroniky](https://haszno.com/hu/allasok/kulso/543310) – Trenčiansky kraj · **72**
-- [Vedúci/vedúca technických oddelení a projektového riadenia](https://haszno.com/hu/allasok/kulso/543308) – Trenčiansky kraj · **70**
-- [Špecialista/ Špecialistka pre testovanie](https://haszno.com/hu/allasok/kulso/543307) – Trenčiansky kraj · **72**
+- [Vedúci údržby / Vedúca údržby](https://haszno.com/hu/allasok/kulso/543317) – Trenčiansky kraj · **67**
+- [Obchodný manažér/obchodná manažérka](https://haszno.com/hu/allasok/kulso/543315) – Bratislavský kraj, Trnavský kraj, Trenčiansky kraj · **67**
+- [Inžinier/ka testovacích zariadení](https://haszno.com/hu/allasok/kulso/543311) – Trenčiansky kraj · **69**
+- [Inžinier/ka vývoja a dizajnu elektroniky](https://haszno.com/hu/allasok/kulso/543310) – Trenčiansky kraj · **69**
+- [Vedúci/vedúca technických oddelení a projektového riadenia](https://haszno.com/hu/allasok/kulso/543308) – Trenčiansky kraj · **67**
+- [Špecialista/ Špecialistka pre testovanie](https://haszno.com/hu/allasok/kulso/543307) – Trenčiansky kraj · **69**
 - [Elektro-Technológ/Technologička](https://haszno.com/hu/allasok/kulso/543301) – Trenčiansky kraj · **72**
 - [Procesný/á inžinier/ka](https://haszno.com/hu/allasok/kulso/543296) – Trenčiansky kraj · **74**
 - [Výrobný plánovač/výrobná plánovačka](https://haszno.com/hu/allasok/kulso/543295) – Trenčiansky kraj · **72**
@@ -178,7 +178,7 @@ Haszno Score: **70**/100
 - [Plant Quality Manager / Manažérka kvality závodu / Manažér kvality závodu](https://haszno.com/hu/allasok/kulso/542901) – Trenčiansky kraj · **74**
 - [Špecialista/špecialistka automatizácie](https://haszno.com/hu/allasok/kulso/542890) – Trenčiansky kraj · **72**
 - [Špecialista/ Špecialistka kvality](https://haszno.com/hu/allasok/kulso/542886) – Trenčiansky kraj · **72**
-- [Elektrokonštruktér/ Elektrokonštruktérka](https://haszno.com/hu/allasok/kulso/541454) – Trenčiansky kraj · **74**
+- [Elektrokonštruktér/ Elektrokonštruktérka](https://haszno.com/hu/allasok/kulso/541454) – Trenčiansky kraj · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -299,9 +299,9 @@ Haszno Score: **64**/100
 
 ## TEXCON s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **74**
+- [Projektový manažér – montážne projekty](https://haszno.com/hu/allasok/kulso/594693) – Trenčiansky kraj · **70**
 
 ## TOPA STAV s. r. o. (1)
 

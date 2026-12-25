@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-183 open jobs · 77 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+183 open jobs · 77 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
@@ -15,8 +15,6 @@
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – ICON – Spain · **75** · 🆕
 - [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Rentokil Initial – Spain · **73** · 🆕
-- [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/659341) – Palma Management S.L. – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76** · 🆕
-- [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/658162) – Palma Management S.L. – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76** · 🆕
 
 ## 1NCE (1)
 
@@ -63,10 +61,10 @@ Haszno Score: **77**/100
 
 ## Alan (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **76**
-- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **76**
+- [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **74**
+- [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **74**
 
 ## Arsys (1)
 
@@ -127,9 +125,9 @@ Haszno Score: **76**/100
 
 ## Domingo Alonso Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **69**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **67**
 
 ## DriiveMe (1)
 
@@ -241,9 +239,9 @@ Haszno Score: **76**/100
 
 ## IBER - CARGO, spol. s r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575368) – Španielsko, Portugalsko · **63**
+- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575368) – Španielsko, Portugalsko · **60**
 
 ## ICON (1)
 
@@ -375,8 +373,8 @@ Haszno Score: **86**/100
 
 Haszno Score: **76**/100
 
-- [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/659341) – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76** · 🆕
-- [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/658162) – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76** · 🆕
+- [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/659341) – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76**
+- [Waiters and Waitresses \| Palma de Mallorca (Seasonal)](https://haszno.com/hu/allasok/kulso/658162) – MEGA PARK II, Carretera Arenal, 52, Palma, Spain · **76**
 
 ## Parsec Automation Corp. (1)
 

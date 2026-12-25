@@ -1,12 +1,8 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-176 open jobs · 124 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+176 open jobs · 124 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – SUPER ZOO – Banská Bystrica · **68** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -22,10 +18,10 @@ Haszno Score: **69**/100
 
 ## AGEL SK a.s. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Ponúkame pozíciu pre lekára/lekárku so špecializáciou v rádiológii - AGEL Mammacentrum sv.Agáty Banská Bystrica](https://haszno.com/hu/allasok/kulso/585751) – AGEL Mammacentrum Sv. Agáty, Tibora Andrašovana, Banská Bystrica · **79**
-- [Sestra/Sestra so špecializáciou (m/ž) - Onkologická ambulancia - AGEL Mammacentrum sv. Agáty](https://haszno.com/hu/allasok/kulso/575117) – AGEL Mammacentrum sv. Agáty, Tibora Andrašovana, Banská Bystrica · **80**
+- [Sestra/Sestra so špecializáciou (m/ž) - Onkologická ambulancia - AGEL Mammacentrum sv. Agáty](https://haszno.com/hu/allasok/kulso/575117) – AGEL Mammacentrum sv. Agáty, Tibora Andrašovana, Banská Bystrica · **77**
 
 ## Akustik plus, s.r.o. (1)
 
@@ -35,9 +31,9 @@ Haszno Score: **74**/100
 
 ## Amberg Engineering Slovakia, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Projektant/projektantka cestných stavieb](https://haszno.com/hu/allasok/kulso/547899) – Banská Bystrica · **82**
+- [Projektant/projektantka cestných stavieb](https://haszno.com/hu/allasok/kulso/547899) – Banská Bystrica · **80**
 
 ## ATENA (3)
 
@@ -79,14 +75,14 @@ Haszno Score: **74**/100
 
 ## Banskobystrický samosprávny kraj (8)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Riaditeľ/ka odboru cestnej infraštruktúry](https://haszno.com/hu/allasok/kulso/587126) – Banská Bystrica · **69**
 - [Odborný/á referent/ka pre investície – pozemné stavby](https://haszno.com/hu/allasok/kulso/581842) – Banská Bystrica · **69**
 - [Odborný/á referent/ka pre investície - cyklodoprava](https://haszno.com/hu/allasok/kulso/581828) – Banská Bystrica · **69**
-- [Odborný/á referent/ka Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574698) – Banská Bystrica · **76**
-- [Analytik / analytička Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574696) – Banská Bystrica · **76**
-- [Odborný/á referent/ka pre komunikáciu Kancelária predsedu BBSK](https://haszno.com/hu/allasok/kulso/574695) – Banská Bystrica · **72**
+- [Odborný/á referent/ka Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574698) – Banská Bystrica · **73**
+- [Analytik / analytička Kancelárie predsedu BBSK](https://haszno.com/hu/allasok/kulso/574696) – Banská Bystrica · **73**
+- [Odborný/á referent/ka pre komunikáciu Kancelária predsedu BBSK](https://haszno.com/hu/allasok/kulso/574695) – Banská Bystrica · **69**
 - [Manažér / manažérka digitálnej transformácie – senior](https://haszno.com/hu/allasok/kulso/557277) – Banská Bystrica · **72**
 - [Odborný/á referent/ka oddelenia majetkovo-právneho usporiadania](https://haszno.com/hu/allasok/kulso/555484) – Banská Bystrica · **69**
 
@@ -105,9 +101,9 @@ Haszno Score: **74**/100
 
 ## Bystrický lokál s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Kuchár / Kuchárka do tímu Davaj Het (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/594573) – Námestie SNP 2, Banská Bystrica · **74**
+- [Kuchár / Kuchárka do tímu Davaj Het (Banská Bystrica)](https://haszno.com/hu/allasok/kulso/594573) – Námestie SNP 2, Banská Bystrica · **70**
 
 ## CARIER s.r.o. (1)
 
@@ -282,19 +278,19 @@ Haszno Score: **79**/100
 - [Obchodný zástupca pre poľnohospodárske produkty](https://haszno.com/hu/allasok/kulso/588218) – Banská Bystrica · **77**
 - [Špecialista/Špecialistka podpory zákazníkov](https://haszno.com/hu/allasok/kulso/585616) – Banská Bystrica · **79**
 - [Osobný bankár/ka](https://haszno.com/hu/allasok/kulso/579083) – Banská Bystrica · **77**
-- [Pracovník zákazníckej podpory](https://haszno.com/hu/allasok/kulso/546363) – Banská Bystrica · **84**
+- [Pracovník zákazníckej podpory](https://haszno.com/hu/allasok/kulso/546363) – Banská Bystrica · **82**
 
 ## HEADSCOUT s.r.o. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Plant Manager](https://haszno.com/hu/allasok/kulso/548935) – Banská Bystrica · **86**
+- [Plant Manager](https://haszno.com/hu/allasok/kulso/548935) – Banská Bystrica · **84**
 
 ## Helena Žitňanová - CATUS Slovakia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Skladník pre airsoft e-shop aj absolvent](https://haszno.com/hu/allasok/kulso/546933) – Zvolenská cesta 46, Banská Bystrica · **71**
+- [Skladník pre airsoft e-shop aj absolvent](https://haszno.com/hu/allasok/kulso/546933) – Zvolenská cesta 46, Banská Bystrica · **69**
 
 ## imagine bb s.r.o. (1)
 
@@ -304,10 +300,10 @@ Haszno Score: **72**/100
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Prevádzkový elektrikár, aj bez praxe, iba ranná smena po-pia, veľa benefitov](https://haszno.com/hu/allasok/kulso/594528) – Banská Bystrica · **79**
-- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **79**
+- [Prevádzkový elektrikár, aj bez praxe, iba ranná smena po-pia, veľa benefitov](https://haszno.com/hu/allasok/kulso/594528) – Banská Bystrica · **75**
+- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **75**
 
 ## Inšpektorát práce Banská Bystrica (1)
 
@@ -329,11 +325,11 @@ Haszno Score: **70**/100
 
 ## JobWave s. r. o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Pracovník na obrábanie kovov – Banská Bystrica](https://haszno.com/hu/allasok/kulso/575194) – Banská Bystrica · **74**
-- [Pracovná ponuka\: Operátor CNC frézovacích strojov - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575145) – Banská Bystrica · **74**
-- [Kontrolór kvality - kovovýroba a zváranie](https://haszno.com/hu/allasok/kulso/575143) – Banská Bystrica · **72**
+- [Pracovník na obrábanie kovov – Banská Bystrica](https://haszno.com/hu/allasok/kulso/575194) – Banská Bystrica · **71**
+- [Pracovná ponuka\: Operátor CNC frézovacích strojov - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575145) – Banská Bystrica · **71**
+- [Kontrolór kvality - kovovýroba a zváranie](https://haszno.com/hu/allasok/kulso/575143) – Banská Bystrica · **69**
 
 ## Lekáreň ( JOKAS, s.r.o.) (1)
 
@@ -368,7 +364,7 @@ Haszno Score: **72**/100
 - [Technológ/technologička - vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/543739) – Banská Bystrica · **69**
 - [Servisný/-ná technik/technička – záložné zdroje energie](https://haszno.com/hu/allasok/kulso/543729) – Banská Bystrica · **71**
 - [Obchodný zástupca/Obchodná zástupkyňa Zvolen, Banská Bystrica](https://haszno.com/hu/allasok/kulso/542892) – Banská Bystrica · **72**
-- [Vedúci /a oddelenia kvality](https://haszno.com/hu/allasok/kulso/541451) – Banská Bystrica · **74**
+- [Vedúci /a oddelenia kvality](https://haszno.com/hu/allasok/kulso/541451) – Banská Bystrica · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -409,9 +405,9 @@ Haszno Score: **64**/100
 
 ## MERKURY SHOP s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Predajca/Predajkyňa - Merkury Market Banská Bystrica](https://haszno.com/hu/allasok/kulso/576419) – Banská Bystrica · **80**
+- [Predajca/Predajkyňa - Merkury Market Banská Bystrica](https://haszno.com/hu/allasok/kulso/576419) – Banská Bystrica · **77**
 
 ## Mesto Banská Bystrica (3)
 
@@ -435,10 +431,10 @@ Haszno Score: **77**/100
 
 ## Mueller Drogérie Slovensko s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Vedúci/Vedúca predajne (m/ž) Banská Bystrica - Müller Drogérie Slovensko s.r.o](https://haszno.com/hu/allasok/kulso/591009) – Europa Shopping Center, Na Troskách, Banská Bystrica · **69**
-- [Müller Drogérie - Vedúci/Vedúca oddelenia Drogéria/Parfüméria/Hračky a Papiernictvo](https://haszno.com/hu/allasok/kulso/547517) – Europa Shopping Center, Na Troskách, Banská Bystrica · **74**
+- [Müller Drogérie - Vedúci/Vedúca oddelenia Drogéria/Parfüméria/Hračky a Papiernictvo](https://haszno.com/hu/allasok/kulso/547517) – Europa Shopping Center, Na Troskách, Banská Bystrica · **72**
 
 ## NB Consult s.r.o. (1)
 
@@ -491,9 +487,9 @@ Haszno Score: **67**/100
 
 ## Orange Slovensko, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Regionálny Business Developer (m/ž) pre ICT &amp; Cyber Security služby](https://haszno.com/hu/allasok/kulso/545973) – Banská Bystrica · **72**
+- [Regionálny Business Developer (m/ž) pre ICT &amp; Cyber Security služby](https://haszno.com/hu/allasok/kulso/545973) – Banská Bystrica · **70**
 
 ## Orech Group s.r.o. (1)
 
@@ -518,9 +514,9 @@ Haszno Score: **73**/100
 
 ## Penta Bank, a. s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Prémium bankár/ka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/566372) – Banská Bystrica · **80**
+- [Prémium bankár/ka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/566372) – Banská Bystrica · **77**
 
 ## POWER BATTERY, s.r.o. (1)
 
@@ -548,9 +544,9 @@ Haszno Score: **64**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Osobný bankár - Banská Bystrica (M/Ž)](https://haszno.com/hu/allasok/kulso/576332) – Banská Bystrica · **82**
+- [Osobný bankár - Banská Bystrica (M/Ž)](https://haszno.com/hu/allasok/kulso/576332) – Banská Bystrica · **79**
 
 ## ROCO - SLOVAKIA, spol. s r.o. (1)
 
@@ -560,9 +556,9 @@ Haszno Score: **69**/100
 
 ## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Projektová/ý manažér/ka pre samosprávy](https://haszno.com/hu/allasok/kulso/548087) – ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n.o., Námestie SNP, Banská Bystrica, Slove · **76**
+- [Projektová/ý manažér/ka pre samosprávy](https://haszno.com/hu/allasok/kulso/548087) – ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n.o., Námestie SNP, Banská Bystrica, Slove · **74**
 
 ## Senior centrum BB, n. o. (1)
 
@@ -596,9 +592,9 @@ Haszno Score: **71**/100
 
 ## Slovenská Humanitná Rada (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Terénny/a sociálny/a pracovník/čka](https://haszno.com/hu/allasok/kulso/575239) – Mestský úrad, Československej armády, Banská Bystrica · **72**
+- [Terénny/a sociálny/a pracovník/čka](https://haszno.com/hu/allasok/kulso/575239) – Mestský úrad, Československej armády, Banská Bystrica · **69**
 
 ## Slovenská inšpekcia životného prostredia (2)
 
@@ -634,9 +630,9 @@ Haszno Score: **74**/100
 
 ## STAVIVO IBV, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/547130) – Zvolenská cesta 279/1, Banská Bystrica · **79**
+- [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/547130) – Zvolenská cesta 279/1, Banská Bystrica · **77**
 
 ## Stredoslovenská distribučná, a.s. (1)
 
@@ -660,7 +656,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **68**/100
 
-- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **68** · 🆕
+- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – Banská Bystrica · **68**
 
 ## Tatra banka, a.s. (2)
 
@@ -679,10 +675,10 @@ Haszno Score: **68**/100
 
 ## TERNO real estate s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Zástupca vedúceho predajne (M/Ž) Terno Banská Bystrica](https://haszno.com/hu/allasok/kulso/555319) – Banská Bystrica · **79**
-- [Vedúci predajne (M/Ž) TERNO - Banská Bystrica](https://haszno.com/hu/allasok/kulso/548090) – Banská Bystrica · **84**
+- [Vedúci predajne (M/Ž) TERNO - Banská Bystrica](https://haszno.com/hu/allasok/kulso/548090) – Banská Bystrica · **82**
 
 ## TESEC, s.r.o. (1)
 
@@ -768,9 +764,9 @@ Haszno Score: **73**/100
 
 ## WOODCOTE GROUP a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Odborný predajca v stavebnom centre - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575098) – Kremnička 7, Banská Bystrica · **80**
+- [Odborný predajca v stavebnom centre - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575098) – Kremnička 7, Banská Bystrica · **77**
 
 ## XLSK nábytok, s.r.o (1)
 
@@ -794,9 +790,9 @@ Haszno Score: **60**/100
 
 ## Železnice Slovenskej republiky (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Návestný majster / Návestná majsterka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575264) – Banská Bystrica · **74**
+- [Návestný majster / Návestná majsterka - Banská Bystrica](https://haszno.com/hu/allasok/kulso/575264) – Banská Bystrica · **71**
 
 ## Zeppelin SK s.r.o. (1)
 

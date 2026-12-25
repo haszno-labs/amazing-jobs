@@ -6,13 +6,13 @@
 
 ## British International School Bratislava (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **73**
 - [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **73**
 - [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **75**
-- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
-- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
+- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **78**
+- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **76**
 
 ## CITY GASTRO a. s. (1)
 
@@ -34,9 +34,9 @@ Haszno Score: **65**/100
 
 ## Domov pri kríži (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Opatrovateľ/ka v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/547322) – Pri kríži, Dúbravka · **74**
+- [Opatrovateľ/ka v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/547322) – Pri kríži, Dúbravka · **72**
 
 ## Domov seniorov GERION (4)
 
@@ -81,9 +81,9 @@ Haszno Score: **79**/100
 
 ## Miestny úrad mestská časť Bratislava-Dúbravka (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Riaditeľ/riaditeľka materskej školy Damborského 3, Bratislava-Dúbravka](https://haszno.com/hu/allasok/kulso/575420) – Damborského, Dúbravka · **69**
+- [Riaditeľ/riaditeľka materskej školy Damborského 3, Bratislava-Dúbravka](https://haszno.com/hu/allasok/kulso/575420) – Damborského, Dúbravka · **66**
 
 ## Miroslav Kaluža - MIKA (1)
 
@@ -105,6 +105,6 @@ Haszno Score: **65**/100
 
 ## Todos Bratislava s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Plánovač/ka servisných služieb (Ž/M)](https://haszno.com/hu/allasok/kulso/545991) – M. Schneidera-Trnavského, Dúbravka · **79**
+- [Plánovač/ka servisných služieb (Ž/M)](https://haszno.com/hu/allasok/kulso/545991) – M. Schneidera-Trnavského, Dúbravka · **77**

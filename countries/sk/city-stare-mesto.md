@@ -54,9 +54,9 @@ Haszno Score: **66**/100
 
 ## Danube Hotel Operations s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Čašník/Čašníčka &amp; Barista/Baristka v reštaurácii Bocca Buona v Starom Meste BA](https://haszno.com/hu/allasok/kulso/547321) – Bocca Buona Reštaurácia, Rybné námestie, Staré Mesto · **72**
+- [Čašník/Čašníčka &amp; Barista/Baristka v reštaurácii Bocca Buona v Starom Meste BA](https://haszno.com/hu/allasok/kulso/547321) – Bocca Buona Reštaurácia, Rybné námestie, Staré Mesto · **70**
 
 ## DENROL s.r.o. (1)
 
@@ -127,18 +127,18 @@ Haszno Score: **67**/100
 
 ## NELIRENT, s. r. o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Sales manager](https://haszno.com/hu/allasok/kulso/591817) – Staré Mesto · **69**
 - [Údržbár(technik)](https://haszno.com/hu/allasok/kulso/591802) – Staré Mesto · **69**
-- [Účtovník/ka](https://haszno.com/hu/allasok/kulso/576317) – Staré Mesto · **74**
+- [Účtovník/ka](https://haszno.com/hu/allasok/kulso/576317) – Staré Mesto · **71**
 
 ## Panta Rhei, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Brigádnik/brigádnička do Café Dias Aupark v Košiciach – Buď srdcom našej kaviarne a prinášaj radosť z kávy](https://haszno.com/hu/allasok/kulso/581783) – Aupark Košice \| nákupno-zábavné centrum, Námestie osloboditeľov, Staré Mesto · **79**
-- [Vedúci/Vedúca Café Dias v OC Aupark v Košiciach - Buď srdcom našej kaviarne a prinášaj radosť z kávy!](https://haszno.com/hu/allasok/kulso/549529) – Aupark Košice \| nákupno-zábavné centrum, Námestie osloboditeľov, Staré Mesto · **82**
+- [Vedúci/Vedúca Café Dias v OC Aupark v Košiciach - Buď srdcom našej kaviarne a prinášaj radosť z kávy!](https://haszno.com/hu/allasok/kulso/549529) – Aupark Košice \| nákupno-zábavné centrum, Námestie osloboditeľov, Staré Mesto · **80**
 
 ## Precise Group s.r.o. (1)
 

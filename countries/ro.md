@@ -2090,10 +2090,10 @@ Haszno Score: **77**/100
 
 ## ICON plc (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **75**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **81**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **79**
 
 ## IKEA (1)
 

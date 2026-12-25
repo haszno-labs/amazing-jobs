@@ -1,14 +1,14 @@
 # Petržalka · Slovakia – Szlovákia
 
-126 open jobs · 81 companies · Haszno Score 73/100
+126 open jobs · 81 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## A-MED Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Sestra, zdravotnícky asistent do detskej ambulancie](https://haszno.com/hu/allasok/kulso/549530) – Bratislava Petržalka, Petržalka · **69**
+- [Sestra, zdravotnícky asistent do detskej ambulancie](https://haszno.com/hu/allasok/kulso/549530) – Bratislava Petržalka, Petržalka · **67**
 
 ## Adviterra s. r. o. (1)
 
@@ -38,9 +38,9 @@ Haszno Score: **70**/100
 
 ## ATRON s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Zasobovanie balikomatov pre GLS slovakia](https://haszno.com/hu/allasok/kulso/594697) – Gogoľova 18, Petržalka · **74**
+- [Zasobovanie balikomatov pre GLS slovakia](https://haszno.com/hu/allasok/kulso/594697) – Gogoľova 18, Petržalka · **70**
 
 ## AUTO-KLIMA Bratislava s.r.o. (1)
 
@@ -50,11 +50,11 @@ Haszno Score: **72**/100
 
 ## AUTOPOLIS, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Predajca / predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/587213) – Panónska cesta, Petržalka · **77**
-- [Servisný poradca/Garančný technik v autorizovanom servise Ford a Hyundai](https://haszno.com/hu/allasok/kulso/575125) – Panónska cesta, Petržalka · **80**
-- [Automechanik zn. Ford, Hyundai](https://haszno.com/hu/allasok/kulso/575124) – Petržalka · **80**
+- [Servisný poradca/Garančný technik v autorizovanom servise Ford a Hyundai](https://haszno.com/hu/allasok/kulso/575125) – Panónska cesta, Petržalka · **77**
+- [Automechanik zn. Ford, Hyundai](https://haszno.com/hu/allasok/kulso/575124) – Petržalka · **77**
 
 ## B. Braun Medical s.r.o. (1)
 
@@ -100,9 +100,9 @@ Haszno Score: **66**/100
 
 ## Bytový podnik Petržalka s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Ekonóm/ka - Ekonomický správca objektov](https://haszno.com/hu/allasok/kulso/574706) – Švabinského, Petržalka · **77**
+- [Ekonóm/ka - Ekonomický správca objektov](https://haszno.com/hu/allasok/kulso/574706) – Švabinského, Petržalka · **74**
 
 ## Car Route, s. r. o. (2)
 
@@ -160,10 +160,10 @@ Haszno Score: **74**/100
 
 ## EU Poultry s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Špecialista/Špecialistka pre dovoz a licencie (Import &amp; Licenses Špecialista/ka)](https://haszno.com/hu/allasok/kulso/608869) – Digital Park II, Einsteinova, Petržalka · **80**
-- [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **77**
+- [Asistent/ka Oddelenia Predaja](https://haszno.com/hu/allasok/kulso/594688) – Digital Park I, Petržalka · **73**
 - [Sales Manager / Obchodný manažér / Key Account Manager](https://haszno.com/hu/allasok/kulso/582033) – Digital Park II, Einsteinova, Petržalka · **75**
 
 ## FYZIOterapia EB s.r.o. (1)
@@ -334,9 +334,9 @@ Haszno Score: **67**/100
 
 ## NEW VELO s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Servisný technik bicyklov vo Velocity](https://haszno.com/hu/allasok/kulso/545985) – Medveďovej 1A, Petržalka · **72**
+- [Servisný technik bicyklov vo Velocity](https://haszno.com/hu/allasok/kulso/545985) – Medveďovej 1A, Petržalka · **70**
 
 ## OASIS lounge s.r.o. (1)
 
@@ -358,9 +358,9 @@ Haszno Score: **74**/100
 
 ## Panta Rhei, s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Kníhkupec - predavač (m/ž) pre OC Aupark Bratislava - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/546932) – Aupark, Einsteinova, Petržalka · **84**
+- [Kníhkupec - predavač (m/ž) pre OC Aupark Bratislava - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/546932) – Aupark, Einsteinova, Petržalka · **82**
 
 ## Parfumerie Douglas Slovensko, s.r.o. (1)
 
@@ -370,9 +370,9 @@ Haszno Score: **75**/100
 
 ## Penta Real Estate, a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/548774) – Digital Park II, Einsteinova, Petržalka · **72**
+- [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/548774) – Digital Park II, Einsteinova, Petržalka · **70**
 
 ## ProPrios, s.r.o. (1)
 
@@ -453,9 +453,9 @@ Haszno Score: **75**/100
 
 ## SPŠE Hálova 16 (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **66**
+- [Školník/školníčka - údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/594481) – Stredná priemyselná škola elektrotechnická, Hálova 16, Petržalka · **62**
 
 ## Stonadent spol. s r. o. (1)
 
@@ -490,9 +490,9 @@ Haszno Score: **74**/100
 
 ## UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Referent odberateľských reklamácií](https://haszno.com/hu/allasok/kulso/575208) – Budatínska 18, Petržalka · **72**
+- [Referent odberateľských reklamácií](https://haszno.com/hu/allasok/kulso/575208) – Budatínska 18, Petržalka · **69**
 
 ## UNIQA (3)
 
@@ -504,11 +504,11 @@ Haszno Score: **72**/100
 
 ## Veolia Energia Slovensko, a. s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **74**
+- [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **71**
 - [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **74**
-- [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **76**
+- [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **74**
 
 ## VERMONT Services Slovakia s. r. o. (2)
 

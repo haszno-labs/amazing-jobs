@@ -1,6 +1,6 @@
 # Stará Turá · Slovakia – Szlovákia
 
-23 open jobs · 9 companies · Haszno Score 73/100
+23 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,10 +13,10 @@ Haszno Score: **70**/100
 
 ## BILLA s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Špecialista oddelenia (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/576567) – Stará Turá · **77**
-- [Obchodný pracovník (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/575182) – Stará Turá · **80**
+- [Obchodný pracovník (ž/m) - Stará Turá](https://haszno.com/hu/allasok/kulso/575182) – Stará Turá · **77**
 
 ## BizLink Industry Slovakia spol. s r. o. (2)
 
@@ -61,13 +61,13 @@ Haszno Score: **72**/100
 - [Nastavovač vstrekolisov / Technik ISC](https://haszno.com/hu/allasok/kulso/592565) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Manipulačný pracovník/čka](https://haszno.com/hu/allasok/kulso/592561) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
 - [Senior Supervízor Výroby](https://haszno.com/hu/allasok/kulso/579070) – Nám. Dr. A. Schweitzera, Stará Turá · **71**
-- [Stážista/ka - podpora pre logistiku](https://haszno.com/hu/allasok/kulso/576306) – Nám. Dr. A. Schweitzera, Stará Turá · **74**
-- [Stážista/ka - podpora pre účtovníctvo a controlling](https://haszno.com/hu/allasok/kulso/576303) – Nám. Dr. A. Schweitzera, Stará Turá · **74**
+- [Stážista/ka - podpora pre logistiku](https://haszno.com/hu/allasok/kulso/576306) – Nám. Dr. A. Schweitzera, Stará Turá · **71**
+- [Stážista/ka - podpora pre účtovníctvo a controlling](https://haszno.com/hu/allasok/kulso/576303) – Nám. Dr. A. Schweitzera, Stará Turá · **71**
 - [Manažér prevádzkovej excelentnosti a neustáleho zlepšovania (HMX leader)](https://haszno.com/hu/allasok/kulso/574702) – Nám. Dr. A. Schweitzera, Stará Turá · **72**
-- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **80**
+- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **78**
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Finance controller (m/f)](https://haszno.com/hu/allasok/kulso/545060) – Stará Turá · **74**
+- [Finance controller (m/f)](https://haszno.com/hu/allasok/kulso/545060) – Stará Turá · **71**

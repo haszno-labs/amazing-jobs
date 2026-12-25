@@ -28,7 +28,7 @@ Haszno Score: **79**/100
 - [Hľadáme praktickú sestru – asistenta (m/ž) do Domu ošetrovateľskej starostlivosti – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588342) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Špecialista/tka marketingu a komunikácie v nemocnici Levice - zástup počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/585090) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Hľadáme Sestru (m/ž) pri lôžku – Oddelenie vnútorného lekárstva (OVL), Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/582077) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Fyzioterapeut (m/ž) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/576432) – Nemocnica AGEL Levice, SNP, Levice · **80**
+- [Fyzioterapeut (m/ž) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/576432) – Nemocnica AGEL Levice, SNP, Levice · **77**
 - [Hľadáme Sestru (m/ž) na rehabilitačné oddelenie – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/556035) – Nemocnica AGEL Levice, SNP, Levice · **82**
 
 ## Albéa Slovakia, s.r.o. (1)
@@ -73,12 +73,12 @@ Haszno Score: **67**/100
 
 ## Constellium Extrusions Levice s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Manipulant / Manipulantka](https://haszno.com/hu/allasok/kulso/596092) – Levice · **73**
 - [Robotník / Robotníčka hutnej druhovýroby](https://haszno.com/hu/allasok/kulso/587780) – Géňa, Levice · **75**
-- [Mechanik/Mechanička údržby - elektro a MaR](https://haszno.com/hu/allasok/kulso/576352) – Levice · **80**
-- [Technológ obrábania / Technologička obrábania](https://haszno.com/hu/allasok/kulso/575227) – Levice · **80**
+- [Mechanik/Mechanička údržby - elektro a MaR](https://haszno.com/hu/allasok/kulso/576352) – Levice · **77**
+- [Technológ obrábania / Technologička obrábania](https://haszno.com/hu/allasok/kulso/575227) – Levice · **77**
 
 ## EC Pharmacies s. r. o. (1)
 
@@ -119,13 +119,13 @@ Haszno Score: **64**/100
 
 ## Haleon (5)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
 - [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **61**
 - [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **64**
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **66**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
 
 ## INDEX NOSLUŠ s.r.o. (2)
 
@@ -158,8 +158,8 @@ Haszno Score: **81**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
 - [Equipment &amp; Packages Engineering Manager](https://haszno.com/hu/allasok/kulso/623066) – Levice · **84**
-- [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **81**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **81**
+- [BIM Coordinator](https://haszno.com/hu/allasok/kulso/594512) – Levice · **77**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/594493) – Levice · **77**
 - [HR Assistant](https://haszno.com/hu/allasok/kulso/593882) – Levice · **81**
 - [Logistics &amp; Transport Specialist](https://haszno.com/hu/allasok/kulso/590462) – Levice · **79**
 - [UX/UI Designer &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/590445) – Levice · **81**
@@ -197,9 +197,9 @@ Haszno Score: **67**/100
 
 ## MERKURY SHOP s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Predajca/Predajkyňa - Merkury Market Levice](https://haszno.com/hu/allasok/kulso/552263) – Levice · **82**
+- [Predajca/Predajkyňa - Merkury Market Levice](https://haszno.com/hu/allasok/kulso/552263) – Levice · **80**
 
 ## MIKONA TRADE, j.s.a. (1)
 
@@ -235,9 +235,9 @@ Haszno Score: **72**/100
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Staňte sa súčasťou nášho tímu na kontrole kvality - Levice - 9 eur/hod.](https://haszno.com/hu/allasok/kulso/594735) – Levice · **77**
+- [Staňte sa súčasťou nášho tímu na kontrole kvality - Levice - 9 eur/hod.](https://haszno.com/hu/allasok/kulso/594735) – Levice · **73**
 
 ## Viale s.r.o. (1)
 

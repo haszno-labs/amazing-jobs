@@ -31,15 +31,15 @@ Haszno Score: **64**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Farmaceut / Farmaceutka - Senec](https://haszno.com/hu/allasok/kulso/548414) – Senec · **76**
+- [Farmaceut / Farmaceutka - Senec](https://haszno.com/hu/allasok/kulso/548414) – Senec · **74**
 
 ## Carcoustics Slovakia Senec, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Personalista](https://haszno.com/hu/allasok/kulso/591901) – Diaľničná cesta, Senec · **77**
+- [Personalista](https://haszno.com/hu/allasok/kulso/591901) – Diaľničná cesta, Senec · **73**
 - [Údržbár - elektromechanik](https://haszno.com/hu/allasok/kulso/591816) – Senec · **75**
 - [Kvality inžinier](https://haszno.com/hu/allasok/kulso/574757) – Diaľničná, Senec · **77**
 
@@ -76,10 +76,10 @@ Haszno Score: **75**/100
 
 ## DHL Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – Senec · **76**
-- [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **76**
+- [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **74**
 
 ## Dokument Logistik, s.r.o. (1)
 
@@ -218,10 +218,10 @@ Haszno Score: **69**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Senior manager / Vedúci skladu / hutnícky materiál / (P1095)](https://haszno.com/hu/allasok/kulso/633540) – Senec · **80**
-- [Pracuj ako picker v Senci (p915)](https://haszno.com/hu/allasok/kulso/588283) – Senec · **79**
+- [Pracuj ako picker v Senci (p915)](https://haszno.com/hu/allasok/kulso/588283) – Senec · **75**
 
 ## Mea Stoma s.r.o. (1)
 

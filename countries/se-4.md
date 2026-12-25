@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 114 new in 24 h
+10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -170,9 +170,9 @@ Haszno Score: **83**/100
 
 ## Swedbank AS (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Software Security Engineer](https://haszno.com/hu/allasok/kulso/592455) – Sweden · remote · **70**
+- [Software Security Engineer](https://haszno.com/hu/allasok/kulso/592455) – Sweden · remote · **67**
 - [Senior Risk Officer – Operational Resilience](https://haszno.com/hu/allasok/kulso/590331) – Sweden · remote · **72**
 
 ## Swede Ship Marine Aktiebolag (2)
@@ -728,17 +728,17 @@ Haszno Score: **82**/100
 
 Haszno Score: **82**/100
 
-- [Psykolog med psykologiskt ledningsansvar (PLA) till INM Lund](https://haszno.com/hu/allasok/kulso/650943) – Lund · **82** · 🆕
-- [Psykolog till Modigo klinisk kvalitet och moderna arbetssätt](https://haszno.com/hu/allasok/kulso/650942) – Göteborg · **82** · 🆕
-- [Psykologer till Cereb i Nyköping/Eskilstuna](https://haszno.com/hu/allasok/kulso/650939) – Eskilstuna · **82** · 🆕
-- [Psykologer till Cereb i Stockholm](https://haszno.com/hu/allasok/kulso/650938) – Stockholm · **82** · 🆕
-- [Psykologer till Modigo i Lund och Karlshamn](https://haszno.com/hu/allasok/kulso/650937) – Lund · **82** · 🆕
-- [Marknadsassistent (Vikariat) med inriktning innehåll](https://haszno.com/hu/allasok/kulso/650936) – Jönköping · **82** · 🆕
-- [Skadetekniker till Sandströms Center i Spånga](https://haszno.com/hu/allasok/kulso/650935) – Stockholm · **82** · 🆕
-- [Erfaren OVK-tekniker till trevligt företag!](https://haszno.com/hu/allasok/kulso/650934) – Västerås · **82** · 🆕
-- [Kapacitetsplanerare till Teracom](https://haszno.com/hu/allasok/kulso/650932) – Stockholm · **82** · 🆕
-- [Teknikintresserad besiktningsingenjör - Göteborg](https://haszno.com/hu/allasok/kulso/650931) – Göteborg · **82** · 🆕
-- [VINAB söker mekaniker till Kiruna](https://haszno.com/hu/allasok/kulso/650929) – Kiruna · **82** · 🆕
+- [Psykolog med psykologiskt ledningsansvar (PLA) till INM Lund](https://haszno.com/hu/allasok/kulso/650943) – Lund · **82**
+- [Psykolog till Modigo klinisk kvalitet och moderna arbetssätt](https://haszno.com/hu/allasok/kulso/650942) – Göteborg · **82**
+- [Psykologer till Cereb i Nyköping/Eskilstuna](https://haszno.com/hu/allasok/kulso/650939) – Eskilstuna · **82**
+- [Psykologer till Cereb i Stockholm](https://haszno.com/hu/allasok/kulso/650938) – Stockholm · **82**
+- [Psykologer till Modigo i Lund och Karlshamn](https://haszno.com/hu/allasok/kulso/650937) – Lund · **82**
+- [Marknadsassistent (Vikariat) med inriktning innehåll](https://haszno.com/hu/allasok/kulso/650936) – Jönköping · **82**
+- [Skadetekniker till Sandströms Center i Spånga](https://haszno.com/hu/allasok/kulso/650935) – Stockholm · **82**
+- [Erfaren OVK-tekniker till trevligt företag!](https://haszno.com/hu/allasok/kulso/650934) – Västerås · **82**
+- [Kapacitetsplanerare till Teracom](https://haszno.com/hu/allasok/kulso/650932) – Stockholm · **82**
+- [Teknikintresserad besiktningsingenjör - Göteborg](https://haszno.com/hu/allasok/kulso/650931) – Göteborg · **82**
+- [VINAB söker mekaniker till Kiruna](https://haszno.com/hu/allasok/kulso/650929) – Kiruna · **82**
 - [Sakkunnig forskning till Barncancerfonden](https://haszno.com/hu/allasok/kulso/641967) – Stockholm · **82**
 - [KIP senior kalkyl- och inköpsspecialist till Clausen &amp; Lovén](https://haszno.com/hu/allasok/kulso/641965) – Hässleholm · **82**
 - [Besiktningstekniker till Borlänge!](https://haszno.com/hu/allasok/kulso/641962) – Borlänge · **82**
@@ -1680,7 +1680,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [Universitetslektor i utbildningssociologi](https://haszno.com/hu/allasok/kulso/650913) – Uppsala · **74** · 🆕
+- [Universitetslektor i utbildningssociologi](https://haszno.com/hu/allasok/kulso/650913) – Uppsala · **74**
 - [Amanuens till forskningsprojekt inom barn- och ungdomspsykiatri](https://haszno.com/hu/allasok/kulso/633120) – Uppsala · **74**
 - [Receptionist med inriktning mot mötesservice, Campus Gotland](https://haszno.com/hu/allasok/kulso/610670) – Gotland · **74**
 - [Doktorand i kemi med inriktning mot polymerbaserade fastfasbatterier](https://haszno.com/hu/allasok/kulso/610452) – Uppsala · **74**
@@ -1751,7 +1751,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Sommarjobb Lärarstudent / Kolloledare](https://haszno.com/hu/allasok/kulso/650917) – Stockholm · **72** · 🆕
+- [Sommarjobb Lärarstudent / Kolloledare](https://haszno.com/hu/allasok/kulso/650917) – Stockholm · **72**
 - [Sommarjobb elevassistent / kolloledare](https://haszno.com/hu/allasok/kulso/574454) – Stockholm · **72**
 
 ## UU Brand &amp; Recruit AB (1)
@@ -2129,7 +2129,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Enhetschef Medicinska Informationssystem inom Medicinsk Teknik och Fysik](https://haszno.com/hu/allasok/kulso/650911) – Göteborg · **74** · 🆕
+- [Enhetschef Medicinska Informationssystem inom Medicinsk Teknik och Fysik](https://haszno.com/hu/allasok/kulso/650911) – Göteborg · **74**
 - [Dietist till Dietistmottagningen](https://haszno.com/hu/allasok/kulso/640491) – Trollhättan · **74**
 - [Legitimerad hälso- och sjukvårdskurator (UPH), Närhälsan Sylte vårdcentral](https://haszno.com/hu/allasok/kulso/638892) – Trollhättan · **74**
 - [Naturbruksskolan Sötåsen söker fritidsledare till internatet](https://haszno.com/hu/allasok/kulso/636342) – Töreboda · **74**
@@ -3014,7 +3014,7 @@ Haszno Score: **69**/100
 
 - [Montörer sökes med start v.1](https://haszno.com/hu/allasok/kulso/542122) – Växjö · **69**
 
-## Wikan Personal AB (33)
+## Wikan Personal AB (31)
 
 Haszno Score: **82**/100
 
@@ -3048,8 +3048,6 @@ Haszno Score: **82**/100
 - [Erfaren svetsare](https://haszno.com/hu/allasok/kulso/577499) – Kalmar · **82**
 - [Svetsare sökes!](https://haszno.com/hu/allasok/kulso/542560) – Bollnäs · **82**
 - [Svetsare Mig/Mag](https://haszno.com/hu/allasok/kulso/542550) – Bollnäs · **82**
-- [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/542541) – Växjö · **80**
-- [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/542523) – Växjö · **82**
 - [CNC-Operatör](https://haszno.com/hu/allasok/kulso/542330) – Bollnäs · **82**
 
 ## Willhem AB (publ) (1)

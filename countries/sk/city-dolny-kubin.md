@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-39 open jobs · 23 companies · Haszno Score 74/100
+39 open jobs · 23 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,10 +47,10 @@ Haszno Score: **62**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
-- [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **74**
+- [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **72**
 
 ## FONTANA, a.s. (2)
 
@@ -82,10 +82,10 @@ Haszno Score: **79**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Technológ montáže (plastové komponenty)](https://haszno.com/hu/allasok/kulso/543743) – Dolný Kubín · **69**
-- [Technik/technička kvality – lakovňa](https://haszno.com/hu/allasok/kulso/541452) – Dolný Kubín · **70**
+- [Technik/technička kvality – lakovňa](https://haszno.com/hu/allasok/kulso/541452) – Dolný Kubín · **68**
 
 ## MAHLE Powertrain and Charging Slovakia s. r. o. (1)
 
@@ -115,16 +115,16 @@ Haszno Score: **67**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Osobný bankár - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/576375) – Dolný Kubín · **82**
+- [Osobný bankár - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/576375) – Dolný Kubín · **79**
 
 ## SEZ DK a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Product Marketing Manager (m/ž)](https://haszno.com/hu/allasok/kulso/608794) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **80**
-- [Nákupca / Nákupkyňa](https://haszno.com/hu/allasok/kulso/575418) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **82**
+- [Nákupca / Nákupkyňa](https://haszno.com/hu/allasok/kulso/575418) – SEZ DK a.s., M. R. Štefánika, Dolný Kubín · **79**
 
 ## Štátny veterinárny a potravinový ústav (1)
 

@@ -82,9 +82,9 @@ Haszno Score: **72**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Osobný bankár - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/550042) – Humenné · **84**
+- [Osobný bankár - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/550042) – Humenné · **82**
 
 ## Reinter s.r.o. (1)
 
@@ -106,6 +106,6 @@ Haszno Score: **69**/100
 
 ## WAGON SLOVAKIA Košice, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Čistička/čistič vozňov špeciálnej stavby v žst. Humenné](https://haszno.com/hu/allasok/kulso/594557) – Humenné · **77**
+- [Čistička/čistič vozňov špeciálnej stavby v žst. Humenné](https://haszno.com/hu/allasok/kulso/594557) – Humenné · **73**

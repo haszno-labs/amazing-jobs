@@ -27,11 +27,11 @@ Haszno Score: **69**/100
 
 ## Alzheimercentrum Piešťany, n.o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/576395) – Piešťany · **67**
-- [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **72**
-- [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **72**
+- [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **69**
+- [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **69**
 
 ## ARRIVA (4)
 
@@ -52,10 +52,10 @@ Haszno Score: **74**/100
 
 ## Bytový podnik Piešťany, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Energetik / energetička – tepelné hospodárstvo](https://haszno.com/hu/allasok/kulso/633489) – Piešťany · **82**
-- [Hlavný účtovník / ekonóm (m/ž)](https://haszno.com/hu/allasok/kulso/575175) – Školská 19, Piešťany · **78**
+- [Hlavný účtovník / ekonóm (m/ž)](https://haszno.com/hu/allasok/kulso/575175) – Školská 19, Piešťany · **75**
 - [Dispečer-kurič, údržbár](https://haszno.com/hu/allasok/kulso/565889) – Školská 19, Piešťany · **80**
 
 ## DIPLOMAT DENTAL s.r.o. (6)
@@ -83,9 +83,9 @@ Haszno Score: **74**/100
 
 ## EMPIRIA Maráček s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Skladník s VZV, práca na zakladači - Piešťany - jedna zmena](https://haszno.com/hu/allasok/kulso/546920) – Priemyselná 12, Piešťany · **74**
+- [Skladník s VZV, práca na zakladači - Piešťany - jedna zmena](https://haszno.com/hu/allasok/kulso/546920) – Priemyselná 12, Piešťany · **72**
 
 ## goat s.r.o. (1)
 
@@ -126,9 +126,9 @@ Haszno Score: **69**/100
 
 ## KLIMATECH s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Projektant TZB (vzduchotechnika a klimatizácia)](https://haszno.com/hu/allasok/kulso/548084) – Vajanského, Piešťany · **74**
+- [Projektant TZB (vzduchotechnika a klimatizácia)](https://haszno.com/hu/allasok/kulso/548084) – Vajanského, Piešťany · **72**
 
 ## Lekárne Dr.Max (1)
 
@@ -138,11 +138,11 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Priemyselný/á geodet/-ka](https://haszno.com/hu/allasok/kulso/544187) – Piešťany · **69**
 - [Technik/technička zváracích robotov](https://haszno.com/hu/allasok/kulso/543723) – Piešťany · **65**
-- [Špecialista/špecialistka CNC obrábania – programovanie a obsluha strojov](https://haszno.com/hu/allasok/kulso/543316) – Piešťany · **70**
+- [Špecialista/špecialistka CNC obrábania – programovanie a obsluha strojov](https://haszno.com/hu/allasok/kulso/543316) – Piešťany · **67**
 
 ## M.A. TRADE SK, s. r. o. (1)
 
@@ -152,9 +152,9 @@ Haszno Score: **67**/100
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Práca v sklade s VZV – Piešťany – bonusy + doprava zdarma (p565)](https://haszno.com/hu/allasok/kulso/594508) – Piešťany · **77**
+- [Práca v sklade s VZV – Piešťany – bonusy + doprava zdarma (p565)](https://haszno.com/hu/allasok/kulso/594508) – Piešťany · **73**
 
 ## MICHELL, s.r.o. (1)
 
@@ -290,9 +290,9 @@ Haszno Score: **69**/100
 
 ## TOP GAME GROUP, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Krupiér/krupiérka - čašník/čašníčka - CÉZAR Piešťany](https://haszno.com/hu/allasok/kulso/552262) – Piešťany · **77**
+- [Krupiér/krupiérka - čašník/čašníčka - CÉZAR Piešťany](https://haszno.com/hu/allasok/kulso/552262) – Piešťany · **75**
 
 ## TRANSFER \| Personálna agentúra (11)
 
@@ -308,4 +308,4 @@ Haszno Score: **69**/100
 - [Poď pracovať do skladu v PN na dve zmeny, VZV výhodou, doprava z okolia zabezpečená ! !](https://haszno.com/hu/allasok/kulso/581903) – Piešťany · **69**
 - [Práca, kde ťa odmenia v Piešťanoch! 1 350 € + bonusy + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/576677) – Piešťany · **69**
 - [Hľadáme precíznych operátorov/operátorky! Bonusy, 13. a 14. plat a strava za 0,50 €](https://haszno.com/hu/allasok/kulso/556919) – Piešťany · **72**
-- [Práca v elektro výrobe v okolí Piešťan, zabezpečená doprava z okolia + iné benefity\|1350 eur](https://haszno.com/hu/allasok/kulso/545979) – Piešťany · **74**
+- [Práca v elektro výrobe v okolí Piešťan, zabezpečená doprava z okolia + iné benefity\|1350 eur](https://haszno.com/hu/allasok/kulso/545979) – Piešťany · **72**

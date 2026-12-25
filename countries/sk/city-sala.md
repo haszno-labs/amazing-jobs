@@ -70,9 +70,9 @@ Haszno Score: **67**/100
 
 ## JY, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **67**
+- [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **65**
 
 ## JYSK s.r.o. (1)
 

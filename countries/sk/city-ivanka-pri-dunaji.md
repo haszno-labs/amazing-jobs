@@ -6,9 +6,9 @@
 
 ## Košík.cz s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Poďte s nami rozbehnúť úplne nový sklad!](https://haszno.com/hu/allasok/kulso/579268) – Ivanka pri Dunaji 1208/, Ivanka pri Dunaji · **77**
+- [Poďte s nami rozbehnúť úplne nový sklad!](https://haszno.com/hu/allasok/kulso/579268) – Ivanka pri Dunaji 1208/, Ivanka pri Dunaji · **73**
 
 ## METRO Cash &amp; Carry SR s. r. o. (6)
 
@@ -71,9 +71,9 @@ Haszno Score: **79**/100
 
 ## Todos Panónska s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Autolakovník/prípravár (Ž/M) - nové karosárske a lakovnícke centrum Todos Ivanka pri Dunaji](https://haszno.com/hu/allasok/kulso/576328) – Ivanka pri Dunaji · **72**
+- [Autolakovník/prípravár (Ž/M) - nové karosárske a lakovnícke centrum Todos Ivanka pri Dunaji](https://haszno.com/hu/allasok/kulso/576328) – Ivanka pri Dunaji · **69**
 - [Rozširujeme tím o pozíciu skladník, predajca náhradných dielov a príslušenstva pre motorové vozidlá (M/Ž)](https://haszno.com/hu/allasok/kulso/566021) – Todos Ivanka - karosárske a lakovnícke centrum, Nádražná, Ivanka pri Dunaji · **72**
 
 ## United Industries a.s. (1)

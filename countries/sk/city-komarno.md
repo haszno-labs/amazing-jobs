@@ -1,6 +1,6 @@
 # Komárno · Slovakia – Szlovákia
 
-41 open jobs · 30 companies · Haszno Score 75/100
+41 open jobs · 30 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,9 +49,9 @@ Haszno Score: **78**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **72**
+- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **69**
 - [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **74**
 
 ## Duna Electronics, s.r.o. (2)
@@ -63,10 +63,10 @@ Haszno Score: **79**/100
 
 ## EC Pharmacies s. r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **71**
-- [Farmaceutický laborant/laborantka do novej lekárne v Komárne](https://haszno.com/hu/allasok/kulso/554936) – Komárno · **74**
+- [Farmaceutický laborant/laborantka do novej lekárne v Komárne](https://haszno.com/hu/allasok/kulso/554936) – Komárno · **71**
 
 ## FEAG Slovakia s.r.o. (1)
 
@@ -101,10 +101,10 @@ Haszno Score: **72**/100
 
 ## MERKURY SHOP s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Pokladník/Pokladníčka - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/581997) – Komárno · **79**
-- [Predajca/Predajkyňa - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/576417) – Komárno · **80**
+- [Predajca/Predajkyňa - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/576417) – Komárno · **77**
 - [Hlavný sklad - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/567118) – Komárno · **80**
 
 ## PLANT B, s.r.o. (1)
@@ -115,9 +115,9 @@ Haszno Score: **72**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Osobný bankár - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/576348) – Komárno · **82**
+- [Osobný bankár - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/576348) – Komárno · **79**
 
 ## REAL - K, s.r.o. (1)
 

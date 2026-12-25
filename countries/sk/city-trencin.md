@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-148 open jobs · 99 companies · Haszno Score 73/100
+148 open jobs · 99 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,7 +117,7 @@ Haszno Score: **69**/100
 - [Lekár – Algeziológ / Algeziologička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587913) – Trenčín · **69**
 - [Lekár – Ortopéd / Ortopedička - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587912) – Trenčín · **69**
 - [Zdravotná Sestra ambulantná - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/585348) – Trenčín · **69**
-- [Zdravotná sestra do gastroenterologického centra - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/576361) – Trenčín · **72**
+- [Zdravotná sestra do gastroenterologického centra - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/576361) – Trenčín · **69**
 
 ## FINES, a.s. (1)
 
@@ -170,15 +170,15 @@ Haszno Score: **69**/100
 
 ## Green Renewable Energy Company j.s.a. (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Kurič/kurička- Pomocný dispečer/ka tepelných zariadení](https://haszno.com/hu/allasok/kulso/651139) – Trenčín · **76**
 - [Elektrotechnik/elektrotechnička pre návrh zapojení MaR](https://haszno.com/hu/allasok/kulso/592446) – Trenčín · **71**
 - [Správca/správkyňa bytových domov-Služby pre bývanie,s.r.o.](https://haszno.com/hu/allasok/kulso/592444) – Trenčín · **71**
-- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/546551) – Trenčín · **74**
-- [Pracovník nákupu/pracovníčka nákupu](https://haszno.com/hu/allasok/kulso/546548) – Trenčín · **74**
-- [Projektový manažér/manažérka](https://haszno.com/hu/allasok/kulso/546544) – Trenčín · **76**
-- [Projektant/projektantka TZB](https://haszno.com/hu/allasok/kulso/546542) – Trenčín · **76**
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/546551) – Trenčín · **72**
+- [Pracovník nákupu/pracovníčka nákupu](https://haszno.com/hu/allasok/kulso/546548) – Trenčín · **72**
+- [Projektový manažér/manažérka](https://haszno.com/hu/allasok/kulso/546544) – Trenčín · **74**
+- [Projektant/projektantka TZB](https://haszno.com/hu/allasok/kulso/546542) – Trenčín · **74**
 
 ## HELI COMPANY s.r.o. (1)
 
@@ -212,9 +212,9 @@ Haszno Score: **74**/100
 
 ## Intersnack Slovensko, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Pridajte sa k nášmu tímu ako účtovník na čiastočný úväzok](https://haszno.com/hu/allasok/kulso/546911) – Bratislavská 852, Záblatie, Trenčín · **79**
+- [Pridajte sa k nášmu tímu ako účtovník na čiastočný úväzok](https://haszno.com/hu/allasok/kulso/546911) – Bratislavská 852, Záblatie, Trenčín · **77**
 
 ## iStyle s.r.o. (1)
 
@@ -242,9 +242,9 @@ Haszno Score: **73**/100
 
 ## Krannich Solar s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Obchodní zástupce (m/ž)](https://haszno.com/hu/allasok/kulso/594553) – Trenčín · **72**
+- [Obchodní zástupce (m/ž)](https://haszno.com/hu/allasok/kulso/594553) – Trenčín · **68**
 
 ## Lekárne Dr.Max (1)
 
@@ -273,17 +273,17 @@ Haszno Score: **73**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Technológ/ Technologička – strojárska výroba](https://haszno.com/hu/allasok/kulso/544191) – Trenčín · **67**
+- [Technológ/ Technologička – strojárska výroba](https://haszno.com/hu/allasok/kulso/544191) – Trenčín · **63**
 - [Vývojár/Vývojárka softvéru (C++ Programátor/Programátorka)](https://haszno.com/hu/allasok/kulso/544172) – Trenčín · **69**
 - [Personálny konzultant Trenčín](https://haszno.com/hu/allasok/kulso/542899) – Trenčín · **74**
 
 ## M&amp;M Personal s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Hľadáme spoľahlivého pracovníka na triedenie a kontrolu dielov m/ž](https://haszno.com/hu/allasok/kulso/547686) – Trenčín · **74**
+- [Hľadáme spoľahlivého pracovníka na triedenie a kontrolu dielov m/ž](https://haszno.com/hu/allasok/kulso/547686) – Trenčín · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -346,9 +346,9 @@ Haszno Score: **79**/100
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Müller - Hlavný pokladník/čka asistent/ka predaja - oddelenie Drogérie](https://haszno.com/hu/allasok/kulso/547522) – Trenčín · **74**
+- [Müller - Hlavný pokladník/čka asistent/ka predaja - oddelenie Drogérie](https://haszno.com/hu/allasok/kulso/547522) – Trenčín · **72**
 
 ## neuspremium s.r.o. (1)
 
@@ -364,9 +364,9 @@ Haszno Score: **67**/100
 
 ## OK AMBULANCIA, a. s. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Zdravotná sestra (6 hod/deň; Trenčín)](https://haszno.com/hu/allasok/kulso/585697) – Jesenského 7371, Trenčín · **69**
+- [Zdravotná sestra (6 hod/deň; Trenčín)](https://haszno.com/hu/allasok/kulso/585697) – Jesenského 7371, Trenčín · **65**
 - [Všeobecný praktický lekár pre dospelých / lekár v príprave - 6hod/deň; Trenčín](https://haszno.com/hu/allasok/kulso/579095) – Jesenského, Trenčín · **71**
 
 ## Opačitý &amp; Hurtoň s.r.o. (1)
@@ -396,9 +396,9 @@ Haszno Score: **59**/100
 
 ## Penta Bank, a. s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Prémium bankár/ka - Trenčín](https://haszno.com/hu/allasok/kulso/566375) – Trenčín · **80**
+- [Prémium bankár/ka - Trenčín](https://haszno.com/hu/allasok/kulso/566375) – Trenčín · **77**
 
 ## Personal service, s.r.o. (1)
 
@@ -414,9 +414,9 @@ Haszno Score: **64**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Inventúry v predajniach oblečenia v Trenčíne a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575163) – Trenčín · **72**
+- [Inventúry v predajniach oblečenia v Trenčíne a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575163) – Trenčín · **69**
 
 ## Ptáček - veľkoobchod, a. s. (1)
 
@@ -451,9 +451,9 @@ Haszno Score: **71**/100
 
 ## Slovenské elektrárne, a.s. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/575199) – Trenčín · **82**
+- [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/575199) – Trenčín · **79**
 - [Projektant (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/554356) – Trenčín · **80**
 - [Inžinier projektov (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/554347) – Trenčín · **80**
 
@@ -483,9 +483,9 @@ Haszno Score: **74**/100
 
 ## STELIT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Obsluha CNC Laserového stroja/ohraňovacieho lisu](https://haszno.com/hu/allasok/kulso/552261) – Trenčín · **79**
+- [Obsluha CNC Laserového stroja/ohraňovacieho lisu](https://haszno.com/hu/allasok/kulso/552261) – Trenčín · **77**
 
 ## SYNERGIE (2)
 
@@ -503,12 +503,12 @@ Haszno Score: **81**/100
 
 ## TERNO real estate s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/578975) – Trenčín · **79**
 - [Predavač Pokladník (M/Ž) Terno - Trenčín](https://haszno.com/hu/allasok/kulso/576681) – Trenčín · **79**
 - [KRAJ potravín Predavač Pokladník (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/576679) – Trenčín · **79**
-- [Zástupca vedúceho predajne (M/Ž) TERNO - Trenčín](https://haszno.com/hu/allasok/kulso/555069) – Trenčín · **82**
+- [Zástupca vedúceho predajne (M/Ž) TERNO - Trenčín](https://haszno.com/hu/allasok/kulso/555069) – Trenčín · **79**
 
 ## TESCO STORES SR, a.s. (1)
 
@@ -568,9 +568,9 @@ Haszno Score: **76**/100
 
 ## Vaillant Industrial Slovakia s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **82**
+- [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **80**
 - [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **77**
 - [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **80**
 

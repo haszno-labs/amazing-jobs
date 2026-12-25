@@ -16,9 +16,9 @@
 
 ## ALDI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **82**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/575356) – Debrecen · **80**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -312,12 +312,12 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (6)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **85** · 🆕
 - [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **80**
 - [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **87**
-- [Kérdőívezés telefonon](https://haszno.com/hu/allasok/kulso/371032) – Debrecen · **74**
+- [Kérdőívezés telefonon](https://haszno.com/hu/allasok/kulso/371032) – Debrecen · **69**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
 - [Customer Service Representative – On-Site Customer Support](https://haszno.com/hu/allasok/kulso/362435) – Debrecen · **83**
 

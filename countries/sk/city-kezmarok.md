@@ -25,24 +25,24 @@ Haszno Score: **66**/100
 
 ## Hengstler, s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **86**
 - [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **73**
 - [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **73**
-- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **84**
+- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **81**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548250) – Kežmarok · **80**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548250) – Kežmarok · **78**
 
 ## KARLOFF s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/546739) – Pradiareň, Kežmarok · **69**
+- [Upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/546739) – Pradiareň, Kežmarok · **67**
 
 ## Lepšia Práca (1)
 

@@ -1,6 +1,6 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-27 open jobs · 14 companies · Haszno Score 75/100
+27 open jobs · 14 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,11 +18,11 @@ Haszno Score: **73**/100
 
 ## DUNEA, a.s. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Upratovač / Upratovačka – pomoc v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/576467) – Veľký Meder · **75**
-- [Upratovač – pomocné práce v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/575233) – Veľký Meder · **78**
-- [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **82**
+- [Upratovač – pomocné práce v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/575233) – Veľký Meder · **75**
+- [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **80**
 
 ## Edscha Velky Meder, s.r.o. (4)
 
@@ -31,7 +31,7 @@ Haszno Score: **75**/100
 - [PLC programátor/ka](https://haszno.com/hu/allasok/kulso/595066) – Veľký Meder · **73**
 - [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/595064) – Veľký Meder · **71**
 - [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/592732) – Mostová 41, Veľký Meder · **77**
-- [Výrobný zmenový kontrolór / Výrobná zmenová kontrolórka](https://haszno.com/hu/allasok/kulso/576341) – Veľký Meder · **80**
+- [Výrobný zmenový kontrolór / Výrobná zmenová kontrolórka](https://haszno.com/hu/allasok/kulso/576341) – Veľký Meder · **77**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -54,9 +54,9 @@ Haszno Score: **76**/100
 
 ## Michal Varga - VILA LEXUS (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Recepčný/recepčná - administratíva](https://haszno.com/hu/allasok/kulso/575444) – Veľký Meder · **65**
+- [Recepčný/recepčná - administratíva](https://haszno.com/hu/allasok/kulso/575444) – Veľký Meder · **62**
 
 ## MOTOKOM SLOVAKIA s. r. o. (7)
 
@@ -68,13 +68,13 @@ Haszno Score: **74**/100
 - [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/582527) – Okočská, Veľký Meder · **71**
 - [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **69**
 - [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **74**
-- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **74**
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **72**
 
 ## NonStop Consulting Ltd (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/575073) – Veľký Meder · **84**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/575073) – Veľký Meder · **81**
 
 ## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
 
@@ -90,9 +90,9 @@ Haszno Score: **72**/100
 
 ## SUPER ZOO (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **68**
+- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **66**
 
 ## Webasto Convertibles Slovakia s.r.o. (2)
 

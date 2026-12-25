@@ -1,12 +1,8 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-136 open jobs · 99 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+136 open jobs · 99 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Lenovo (Slovakia) s.r.o. – Bratislava · **84** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -121,9 +117,9 @@ Haszno Score: **81**/100
 
 ## DATALOGIC SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Global planner](https://haszno.com/hu/allasok/kulso/549854) – DATALOGIC SLOVAKIA, s.r.o., Zavar · **82**
+- [Global planner](https://haszno.com/hu/allasok/kulso/549854) – DATALOGIC SLOVAKIA, s.r.o., Zavar · **80**
 
 ## DEICHMANN-OBUV SK s.r.o. (1)
 
@@ -139,9 +135,9 @@ Haszno Score: **72**/100
 
 ## DHL Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **76**
+- [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **74**
 
 ## Di Pietro Trans Slovakia, s.r.o. (1)
 
@@ -226,9 +222,9 @@ Haszno Score: **84**/100
 
 ## GoodWill Recruitment, s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [From Production to Customer. We look for a talented Logistics Specialist – Customer &amp; Outbound Logistics](https://haszno.com/hu/allasok/kulso/591610) – Košice region · **83**
+- [From Production to Customer. We look for a talented Logistics Specialist – Customer &amp; Outbound Logistics](https://haszno.com/hu/allasok/kulso/591610) – Košice region · **79**
 - [Customs &amp; Logistic Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/587782) – Košický kraj, Košice region · **81**
 - [Warehouse &amp; Logistics Manager](https://haszno.com/hu/allasok/kulso/587142) – Považská Bystrica · **81**
 - [Purchasing System buyer](https://haszno.com/hu/allasok/kulso/585620) – Košice · **81**
@@ -260,22 +256,22 @@ Haszno Score: **77**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **84**
+- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **81**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Purchaser for Contract manufacturing and Trading goods (m/f)](https://haszno.com/hu/allasok/kulso/549727) – Bratislava · **78**
-- [GBS+ Supply Chain &amp; Operations Digital Analyst - 1 Year (m/f)](https://haszno.com/hu/allasok/kulso/549706) – Bratislava · **78**
+- [Senior Purchaser for Contract manufacturing and Trading goods (m/f)](https://haszno.com/hu/allasok/kulso/549727) – Bratislava · **76**
+- [GBS+ Supply Chain &amp; Operations Digital Analyst - 1 Year (m/f)](https://haszno.com/hu/allasok/kulso/549706) – Bratislava · **76**
 
 ## Honeywell Technologies (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **80**
+- [Intern (m/f/d) - Support for Procurement team (Bachelors)](https://haszno.com/hu/allasok/kulso/574525) – Stará Turá · **78**
 
 ## HOPI SK s.r.o. (1)
 
@@ -319,9 +315,9 @@ Haszno Score: **79**/100
 
 ## KONE Business Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Logistics Specialist – Order management with German/French/Italian/Spanish (Kone Business Services) F/M](https://haszno.com/hu/allasok/kulso/594630) – Tomášikova 64, Bratislava · **73**
+- [Logistics Specialist – Order management with German/French/Italian/Spanish (Kone Business Services) F/M](https://haszno.com/hu/allasok/kulso/594630) – Tomášikova 64, Bratislava · **69**
 
 ## KraussMaffei Technologies, spol. s r.o. (1)
 
@@ -339,7 +335,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Bratislava · **84** · 🆕
+- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Bratislava · **84**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/633558) – Bratislava · **82**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (1)
@@ -365,11 +361,11 @@ Haszno Score: **68**/100
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/579444) – Rožňava · **77**
-- [Pracovník/čka logistického centra so mzdou až 1660€ brutto.](https://haszno.com/hu/allasok/kulso/552403) – Sereď · **82**
-- [Warehouse Manager](https://haszno.com/hu/allasok/kulso/546746) – Trnavský kraj · **82**
+- [Pracovník/čka logistického centra so mzdou až 1660€ brutto.](https://haszno.com/hu/allasok/kulso/552403) – Sereď · **80**
+- [Warehouse Manager](https://haszno.com/hu/allasok/kulso/546746) – Trnavský kraj · **80**
 
 ## MATADOR Automotive Vráble, a.s. (1)
 
@@ -427,9 +423,9 @@ Haszno Score: **75**/100
 
 ## Peek &amp; Cloppenburg (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **70**
+- [Junior Manager Cash Desk &amp; Instore Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/594576) – Bratislava · **66**
 
 ## PERSONALITY, s.r.o. (1)
 
@@ -493,11 +489,11 @@ Haszno Score: **73**/100
 
 ## Segula Slovensko s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **77**
 - [Material Flow &amp; Industrial Logistics Engineer](https://haszno.com/hu/allasok/kulso/584524) – Bratislava · **79**
-- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **84**
+- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **82**
 
 ## Siemens Slovensko (1)
 

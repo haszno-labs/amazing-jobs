@@ -27,9 +27,9 @@ Haszno Score: **75**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Klientsky pracovník pre Poštovú banku - Vráble (M/Ž)](https://haszno.com/hu/allasok/kulso/575197) – Vráble · **74**
+- [Klientsky pracovník pre Poštovú banku - Vráble (M/Ž)](https://haszno.com/hu/allasok/kulso/575197) – Vráble · **71**
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 
@@ -57,9 +57,9 @@ Haszno Score: **71**/100
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **80**
+- [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **77**
 - [Operátor VZV a zásobovania výroby vo Vrábľoch](https://haszno.com/hu/allasok/kulso/575039) – Vráble · **76**
 - [Operátor výroby / Lisár (Vráble) – Stabilná práca bez praxe, zaškolíme vás!](https://haszno.com/hu/allasok/kulso/575038) – Vráble · **78**
 
@@ -83,13 +83,13 @@ Haszno Score: **74**/100
 
 ## MATADOR Automotive Vráble, a.s. (16)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **75**
 - [Expedient/ka](https://haszno.com/hu/allasok/kulso/595179) – Vráble · **75**
 - [Tlmočník(čka)/Koordinátor(ka) nových pracovníkov - práca v nepretržitej prevádzke 2x denná 2 x nočná a 4 dni voľno !](https://haszno.com/hu/allasok/kulso/595178) – Vráble · **75**
-- [Zoraďovač lisov](https://haszno.com/hu/allasok/kulso/594619) – Vráble · **79**
-- [Zoraďovač - automatizácia (zváracie a bodovacie automaty)](https://haszno.com/hu/allasok/kulso/594613) – Vráble · **79**
+- [Zoraďovač lisov](https://haszno.com/hu/allasok/kulso/594619) – Vráble · **75**
+- [Zoraďovač - automatizácia (zváracie a bodovacie automaty)](https://haszno.com/hu/allasok/kulso/594613) – Vráble · **75**
 - [Nástrojár/ka - práca na 2 zmeny !](https://haszno.com/hu/allasok/kulso/587810) – Vráble · **79**
 - [Technológ / Technologička lisovania](https://haszno.com/hu/allasok/kulso/587809) – Vráble · **79**
 - [Výrobný skladník - vodič VZV](https://haszno.com/hu/allasok/kulso/587808) – Vráble · **79**
@@ -98,9 +98,9 @@ Haszno Score: **79**/100
 - [Finančný kontrolér / Dátový analytik (FI/CO &amp; Power BI)](https://haszno.com/hu/allasok/kulso/582353) – Vráble · **79**
 - [Operátor/ka zoraďovania](https://haszno.com/hu/allasok/kulso/582350) – Vráble · **77**
 - [Operátor/ka výroby v strojárskom priemysle](https://haszno.com/hu/allasok/kulso/580634) – Vráble · **77**
-- [Technik(čka) kvality - deštrukčné skúšky](https://haszno.com/hu/allasok/kulso/575201) – Vráble · **82**
+- [Technik(čka) kvality - deštrukčné skúšky](https://haszno.com/hu/allasok/kulso/575201) – Vráble · **79**
 - [Resident Buyer - Interný nákupca(m/ž)](https://haszno.com/hu/allasok/kulso/566354) – Vráble · **82**
-- [Tímlíder(ka) dodávateľského a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/545994) – Vráble · **84**
+- [Tímlíder(ka) dodávateľského a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/545994) – Vráble · **82**
 
 ## NordiQ Slovakia s.r.o. (1)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 335 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 326 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (335)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (326)
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/661971) – Points North – United States · **70** · 🆕
 - [Director of Maintenance (Mgr Programs 2) - 31619 (McLean, VA, Remote, United Sta](https://haszno.com/hu/allasok/kulso/661972) – HII – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [VP, Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/662061) – H1 Insights – United States · **70** · 🆕
 - [Dari Medical Interpreter](https://haszno.com/hu/allasok/kulso/662062) – GLS – United States · **75** · 🆕
 - [Supervisor, Healthcare Compliance Investigation](https://haszno.com/hu/allasok/kulso/662063) – Public Consulting Group – United States · **70** · 🆕
-- … 295 more, marked 🆕 in the company list (all parts)
+- … 286 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -812,7 +812,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **83**/100
 
-- [Outbound Account Executive, US](https://haszno.com/hu/allasok/kulso/652087) – United States · remote · **83** · 🆕
+- [Outbound Account Executive, US](https://haszno.com/hu/allasok/kulso/652087) – United States · remote · **83**
 
 ## Amplify (2)
 
@@ -4372,8 +4372,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Senior Security Architect (FedRAMP)](https://haszno.com/hu/allasok/kulso/652084) – United States · remote · **80** · 🆕
-- [Staff Technical Recruiter/TA Partner](https://haszno.com/hu/allasok/kulso/652080) – United States · remote · **80** · 🆕
+- [Senior Security Architect (FedRAMP)](https://haszno.com/hu/allasok/kulso/652084) – United States · remote · **80**
+- [Staff Technical Recruiter/TA Partner](https://haszno.com/hu/allasok/kulso/652080) – United States · remote · **80**
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/642886) – United States · remote · **78**
 - [Senior Program Manager, Network Infrastructure](https://haszno.com/hu/allasok/kulso/642871) – United States · remote · **80**
 
@@ -7060,8 +7060,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Senior Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652086) – United States · remote · **76** · 🆕
-- [Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652081) – United States · remote · **78** · 🆕
+- [Senior Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652086) – United States · remote · **76**
+- [Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652081) – United States · remote · **78**
 
 ## MANSCAPED (1)
 

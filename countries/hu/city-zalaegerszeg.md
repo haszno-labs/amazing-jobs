@@ -18,9 +18,9 @@ Haszno Score: **73**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **77**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **75**
 
 ## Integrity Maganklinika Kft. (4)
 
@@ -63,9 +63,9 @@ Haszno Score: **71**/100
 
 ## Praktiker (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **78**
+- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **76**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 

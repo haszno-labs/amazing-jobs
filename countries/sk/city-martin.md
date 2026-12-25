@@ -24,12 +24,12 @@ Haszno Score: **71**/100
 
 ## BILLA s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Obchodný pracovník (ž/m) - Martin, Jilemnického](https://haszno.com/hu/allasok/kulso/587794) – Martin · **77**
 - [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **77**
-- [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **80**
-- [Koordinátor administratívy a procesov (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/575120) – Martin · **80**
+- [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **77**
+- [Koordinátor administratívy a procesov (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/575120) – Martin · **77**
 
 ## BP AUTO s.r.o. (1)
 
@@ -157,9 +157,9 @@ Haszno Score: **72**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/541448) – Martin · **76**
+- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/541448) – Martin · **74**
 
 ## M-TEC, s.r.o. (1)
 
@@ -188,9 +188,9 @@ Haszno Score: **69**/100
 
 ## Motorr Žilina, s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Predajca/Predajkyňa vozidiel](https://haszno.com/hu/allasok/kulso/576373) – Francúzskych partizánov 5831, Záturčie, Martin · **70**
+- [Predajca/Predajkyňa vozidiel](https://haszno.com/hu/allasok/kulso/576373) – Francúzskych partizánov 5831, Záturčie, Martin · **67**
 
 ## Mountfield SK, s.r.o. (1)
 
@@ -238,9 +238,9 @@ Haszno Score: **77**/100
 
 ## STAFF AG, a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Operátor/ka vo výrobe obalov - Martin](https://haszno.com/hu/allasok/kulso/548944) – Martin · **78**
+- [Operátor/ka vo výrobe obalov - Martin](https://haszno.com/hu/allasok/kulso/548944) – Martin · **75**
 
 ## Trend Technologies Slovakia, s. r. o. (1)
 
@@ -250,15 +250,15 @@ Haszno Score: **66**/100
 
 ## Turčianske kultúrne stredisko v Martine (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **71**
+- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **69**
 
 ## UNIKOB Martin s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **72**
+- [Podlahár/podlahárka](https://haszno.com/hu/allasok/kulso/594614) – Kollárova 65, Martin · **68**
 
 ## Univerzitná nemocnica Martin (1)
 
@@ -286,9 +286,9 @@ Haszno Score: **71**/100
 
 ## Via sano, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Detský psychológ/psychologička](https://haszno.com/hu/allasok/kulso/575161) – Martin · **69**
+- [Detský psychológ/psychologička](https://haszno.com/hu/allasok/kulso/575161) – Martin · **66**
 
 ## VOLZ Filters SK s. r. o. (2)
 
@@ -299,10 +299,10 @@ Haszno Score: **67**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Poradca/Poradkyňa klienta Martin - OC Tulip](https://haszno.com/hu/allasok/kulso/633560) – Martin · **78**
-- [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
+- [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **76**
 
 ## WASABI MT s. r. o. (1)
 

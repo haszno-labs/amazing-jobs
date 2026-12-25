@@ -42,17 +42,17 @@ Haszno Score: **82**/100
 
 ## Posten Bring AS (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **77**
+- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **75**
 
 ## Universal Consulting s.r.o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **71**
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **67**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/588167) – Norway · **71**
-- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **71**
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **67**
 - [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/548576) – Norway · **71**
 
 ## Welo Global (1)

@@ -1,15 +1,15 @@
 # Rožňava · Slovakia – Szlovákia
 
-24 open jobs · 20 companies · Haszno Score 73/100
+24 open jobs · 20 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## BILLA s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Obchodný pracovník (ž/m) - Rožňava](https://haszno.com/hu/allasok/kulso/575225) – Rožňava · **80**
-- [Brigádnik (m/ž) - Rožňava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/575224) – Rožňava · **80**
+- [Obchodný pracovník (ž/m) - Rožňava](https://haszno.com/hu/allasok/kulso/575225) – Rožňava · **77**
+- [Brigádnik (m/ž) - Rožňava - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/575224) – Rožňava · **77**
 
 ## ČOP-MED s.r.o. (1)
 
@@ -19,9 +19,9 @@ Haszno Score: **70**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/546914) – Rožňava · **74**
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/546914) – Rožňava · **72**
 
 ## DarKA Medic s.r.o. (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **79**/100
 
 ## Greg Hamm, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Poď pracovať k nám ako IQOS Sales Expert/ka (Rožňava)](https://haszno.com/hu/allasok/kulso/548945) – Rožňava · **74**
+- [Poď pracovať k nám ako IQOS Sales Expert/ka (Rožňava)](https://haszno.com/hu/allasok/kulso/548945) – Rožňava · **71**
 
 ## JYSK s.r.o. (1)
 
@@ -61,21 +61,21 @@ Haszno Score: **79**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Farmaceut/ka - Rožňava](https://haszno.com/hu/allasok/kulso/576448) – Rožňava · **74**
+- [Farmaceut/ka - Rožňava](https://haszno.com/hu/allasok/kulso/576448) – Rožňava · **71**
 
 ## Lepšia Práca (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Stavebný pracovník (ESIN, s. r. o.)](https://haszno.com/hu/allasok/kulso/594592) – Rožňava · **65**
+- [Stavebný pracovník (ESIN, s. r. o.)](https://haszno.com/hu/allasok/kulso/594592) – Rožňava · **61**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Technológ / Technologička v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/544399) – Rožňava · **71**
+- [Technológ / Technologička v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/544399) – Rožňava · **67**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -94,9 +94,9 @@ Haszno Score: **68**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Osobný bankár - Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/549873) – Rožňava · **84**
+- [Osobný bankár - Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/549873) – Rožňava · **82**
 
 ## Regionálny úrad verejného zdravotníctva so sídlom v Rožňave (1)
 
@@ -112,9 +112,9 @@ Haszno Score: **69**/100
 
 ## Záložňa Breva (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **74**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **72**
 
 ## Zariadenie pre seniorov FOR REGION, n.o. (1)
 

@@ -26,25 +26,25 @@ Haszno Score: **76**/100
 
 ## ELSPOL - SK, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Prípravar/rozpočtár](https://haszno.com/hu/allasok/kulso/594623) – Námestovo · **71**
+- [Prípravar/rozpočtár](https://haszno.com/hu/allasok/kulso/594623) – Námestovo · **67**
 
 ## Fokus Studio spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Social Media Manager / Content Lead](https://haszno.com/hu/allasok/kulso/594639) – Námestovo · **64**
+- [Social Media Manager / Content Lead](https://haszno.com/hu/allasok/kulso/594639) – Námestovo · **60**
 
 ## HERN s.r.o. (6)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Key Account Manager (m/ž)](https://haszno.com/hu/allasok/kulso/557645) – Kliňanská cesta, Námestovo · **79**
-- [Špecialista údržby - elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/552391) – Kliňanská cesta 564, Námestovo · **84**
-- [Operátor CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/550036) – Námestovo · **84**
-- [Operátor na zváracom robote (m/ž)](https://haszno.com/hu/allasok/kulso/550035) – Kliňanská cesta 564, Námestovo · **84**
-- [Operátor CNC stroja v nástrojárni - nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/550032) – Kliňanská cesta 564, Námestovo · **84**
+- [Špecialista údržby - elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/552391) – Kliňanská cesta 564, Námestovo · **82**
+- [Operátor CNC stroja (m/ž)](https://haszno.com/hu/allasok/kulso/550036) – Námestovo · **82**
+- [Operátor na zváracom robote (m/ž)](https://haszno.com/hu/allasok/kulso/550035) – Kliňanská cesta 564, Námestovo · **82**
+- [Operátor CNC stroja v nástrojárni - nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/550032) – Kliňanská cesta 564, Námestovo · **82**
 - [Majster údržby (m/ž) – veďte svoj tím s platom od 1 750 €](https://haszno.com/hu/allasok/kulso/548586) – Námestovo · **82**
 
 ## Kaufland Slovenská republika v.o.s. (2)

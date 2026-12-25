@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-55 open jobs · 46 companies · Haszno Score 74/100
+55 open jobs · 46 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **81**/100
 
 ## Brose Prievidza, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Testovací technik pre automotive vývoj](https://haszno.com/hu/allasok/kulso/575774) – Prievidza · **69**
+- [Testovací technik pre automotive vývoj](https://haszno.com/hu/allasok/kulso/575774) – Prievidza · **66**
 
 ## Daffer spol. s r.o. (1)
 
@@ -42,9 +42,9 @@ Haszno Score: **72**/100
 
 ## DAK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/548942) – Prievidza · **77**
+- [Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/548942) – Prievidza · **74**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -72,9 +72,9 @@ Haszno Score: **80**/100
 
 ## ECO PRODUKT s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Referent/ka legalizačného tímu – fakturácia a dotácie](https://haszno.com/hu/allasok/kulso/548105) – Priemyselná 2, Priemyselný obvod, Prievidza · **76**
+- [Referent/ka legalizačného tímu – fakturácia a dotácie](https://haszno.com/hu/allasok/kulso/548105) – Priemyselná 2, Priemyselný obvod, Prievidza · **74**
 
 ## EnergoInvest s.r.o. (2)
 
@@ -184,9 +184,9 @@ Haszno Score: **77**/100
 
 ## Penta Bank, a. s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Prémium bankár/ka - Prievidza](https://haszno.com/hu/allasok/kulso/566376) – Prievidza · **80**
+- [Prémium bankár/ka - Prievidza](https://haszno.com/hu/allasok/kulso/566376) – Prievidza · **77**
 
 ## Persona Grata HR s.r.o. (1)
 
@@ -210,9 +210,9 @@ Haszno Score: **71**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Inventúry v predajniach oblečenia v Prievidzi \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575170) – Prievidza · **72**
+- [Inventúry v predajniach oblečenia v Prievidzi \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575170) – Prievidza · **69**
 
 ## REMAX Techreality (1)
 
@@ -228,11 +228,11 @@ Haszno Score: **66**/100
 
 ## Scheuch s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **77**
 - [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **78**
-- [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **82**
+- [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **80**
 
 ## Strojárne Prievidza s.r.o. (1)
 
@@ -242,9 +242,9 @@ Haszno Score: **75**/100
 
 ## UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Magento vývojár/ka (PHP / Hyvä)](https://haszno.com/hu/allasok/kulso/575414) – Prievidza · **72**
+- [Magento vývojár/ka (PHP / Hyvä)](https://haszno.com/hu/allasok/kulso/575414) – Prievidza · **69**
 
 ## URBIS - predaj a servis, s. r. o. (1)
 
@@ -254,15 +254,15 @@ Haszno Score: **64**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Osobný poradca/poradkyňa klienta Prievidza-Bojnická](https://haszno.com/hu/allasok/kulso/575771) – Prievidza · **78**
+- [Osobný poradca/poradkyňa klienta Prievidza-Bojnická](https://haszno.com/hu/allasok/kulso/575771) – Prievidza · **75**
 
 ## WELL IN s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Prievidza](https://haszno.com/hu/allasok/kulso/594464) – NUTRIADAPT - Prievidza, Matice slovenskej, Prievidza · **79**
+- [Dietológ, dietologička / Výživový poradca pre Nutriadapt Prievidza](https://haszno.com/hu/allasok/kulso/594464) – NUTRIADAPT - Prievidza, Matice slovenskej, Prievidza · **75**
 
 ## Work care agency s.r.o. (1)
 
@@ -278,9 +278,9 @@ Haszno Score: **69**/100
 
 ## Záložňa Breva (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **74**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **72**
 
 ## ZDRAVÝ ŽIVOT, s.r.o. (2)
 

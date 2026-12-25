@@ -13,9 +13,9 @@ Haszno Score: **80**/100
 
 ## FOURMIS, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Operátor/Operátorka elektronických zariadení](https://haszno.com/hu/allasok/kulso/574710) – Gbeľany · **75**
+- [Operátor/Operátorka elektronických zariadení](https://haszno.com/hu/allasok/kulso/574710) – Gbeľany · **72**
 
 ## Mobis Slovakia s.r.o. (13)
 
@@ -33,7 +33,7 @@ Haszno Score: **81**/100
 - [Machinery Administration Specialist - senior](https://haszno.com/hu/allasok/kulso/580637) – Mobis Slovakia s.r.o., Gbeľany · **83**
 - [Project coordinator junior](https://haszno.com/hu/allasok/kulso/579331) – Mobis Slovakia s.r.o., Gbeľany · **83**
 - [Zákaznícky/a Špecialista/ka kvality](https://haszno.com/hu/allasok/kulso/579316) – Mobis Slovakia s.r.o., Gbeľany · **79**
-- [SMT/SMD operátor/-ka (operátor elektronických zariadení) Žilina / Gbeľany](https://haszno.com/hu/allasok/kulso/575421) – Gbeľany · **80**
+- [SMT/SMD operátor/-ka (operátor elektronických zariadení) Žilina / Gbeľany](https://haszno.com/hu/allasok/kulso/575421) – Gbeľany · **77**
 
 ## PROPLUSCO spol. s r. o. (2)
 
@@ -44,6 +44,6 @@ Haszno Score: **70**/100
 
 ## STAFF AG, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Operátor/ka výroby MOBIS - nástup 4.1.2027](https://haszno.com/hu/allasok/kulso/546368) – Gbeľany · **82**
+- [Operátor/ka výroby MOBIS - nástup 4.1.2027](https://haszno.com/hu/allasok/kulso/546368) – Gbeľany · **80**

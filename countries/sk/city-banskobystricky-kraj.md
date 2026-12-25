@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-74 open jobs · 45 companies · Haszno Score 74/100
+74 open jobs · 45 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,10 +104,10 @@ Haszno Score: **75**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Farmaceut/ka (Lietač/ka) - Rimavská Sobota, Lučenec, Fiľakovo](https://haszno.com/hu/allasok/kulso/584479) – Banskobystrický kraj · **71**
-- [Farmaceut/ka (Lietač/ka) - Žiar nad Hronom a okolie (Žarnovica, Nová Baňa, Kremnica, Handlová)](https://haszno.com/hu/allasok/kulso/552412) – Banskobystrický kraj · **76**
+- [Farmaceut/ka (Lietač/ka) - Žiar nad Hronom a okolie (Žarnovica, Nová Baňa, Kremnica, Handlová)](https://haszno.com/hu/allasok/kulso/552412) – Banskobystrický kraj · **74**
 
 ## Lenka Janeková - LARA BAGS (1)
 
@@ -117,10 +117,10 @@ Haszno Score: **70**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (12)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/544595) – Banskobystrický kraj · **71**
-- [Vedúci/-a prevádzky](https://haszno.com/hu/allasok/kulso/544419) – Banskobystrický kraj · **72**
+- [Vedúci/-a prevádzky](https://haszno.com/hu/allasok/kulso/544419) – Banskobystrický kraj · **69**
 - [Strategický nákupca / strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/544180) – Banskobystrický kraj · **69**
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/544177) – Banskobystrický kraj · **71**
 - [Koordinátor/Koordinátorka údržby](https://haszno.com/hu/allasok/kulso/543942) – Banskobystrický kraj · **69**
@@ -134,11 +134,11 @@ Haszno Score: **71**/100
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Vedúci údržby výrobných zariadení \| Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/585553) – Banskobystrický kraj · **79**
 - [CNC zoraďovač/zoraďovačka - sústruhy a frézy](https://haszno.com/hu/allasok/kulso/585547) – Banskobystrický kraj · **77**
-- [Vedúci/Vedúca laboratória \| Príležitosť pre skúseného lídra/líderku v oblasti analytickej chémie](https://haszno.com/hu/allasok/kulso/549345) – Banskobystrický kraj · **79**
+- [Vedúci/Vedúca laboratória \| Príležitosť pre skúseného lídra/líderku v oblasti analytickej chémie](https://haszno.com/hu/allasok/kulso/549345) – Banskobystrický kraj · **75**
 
 ## MOVYS, a.s. (1)
 

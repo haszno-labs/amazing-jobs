@@ -25,9 +25,9 @@ Haszno Score: **76**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **74**
+- [Farmaceut / farmaceutka - Hlohovec](https://haszno.com/hu/allasok/kulso/575140) – Hlohovec · **71**
 
 ## EKOPLAST RA s.r.o. (1)
 
@@ -97,7 +97,7 @@ Haszno Score: **75**/100
 - [Inžinier/ka vývoja vstrekovacích foriem a nástrojov (m/ž)](https://haszno.com/hu/allasok/kulso/557758) – Hlohovec · **69**
 - [Production Operator (m/f)](https://haszno.com/hu/allasok/kulso/556024) – Hlohovec · **76**
 - [Оператор производства (м/ж)](https://haszno.com/hu/allasok/kulso/555721) – Hlohovec · **76**
-- [Technik/Technička automatizovanej lakovacej linky](https://haszno.com/hu/allasok/kulso/545992) – Hlohovec · **76**
+- [Technik/Technička automatizovanej lakovacej linky](https://haszno.com/hu/allasok/kulso/545992) – Hlohovec · **74**
 
 ## Panonia Winery, s.r.o. (1)
 

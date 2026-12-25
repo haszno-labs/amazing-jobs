@@ -79,10 +79,10 @@ Haszno Score: **70**/100
 
 ## Eurofins (2)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Technický pracovník/ pracovníčka – laborant/ka na prípravu vzoriek pre LC a GC analýzy](https://haszno.com/hu/allasok/kulso/594763) – Komjatická, Nové Zámky · **69**
-- [Technický pracovník-pracovníčka na homogenizáciu vzoriek](https://haszno.com/hu/allasok/kulso/594611) – Komjatická, Nové Zámky · **67**
+- [Technický pracovník/ pracovníčka – laborant/ka na prípravu vzoriek pre LC a GC analýzy](https://haszno.com/hu/allasok/kulso/594763) – Komjatická, Nové Zámky · **65**
+- [Technický pracovník-pracovníčka na homogenizáciu vzoriek](https://haszno.com/hu/allasok/kulso/594611) – Komjatická, Nové Zámky · **63**
 
 ## Fakultná nemocnica s poliklinikou Nové Zámky (1)
 
@@ -92,17 +92,17 @@ Haszno Score: **66**/100
 
 ## GASTRO - HAAL, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **77**
 - [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **77**
-- [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **78**
+- [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **75**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Riaditeľ/ka Firemného centra Nové Zámky](https://haszno.com/hu/allasok/kulso/575133) – Nové Zámky · **62**
+- [Riaditeľ/ka Firemného centra Nové Zámky](https://haszno.com/hu/allasok/kulso/575133) – Nové Zámky · **59**
 
 ## Hanak Contract, s.r.o. (1)
 
@@ -154,10 +154,10 @@ Haszno Score: **64**/100
 
 ## MERKURY SHOP s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **77**
-- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **82**
+- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **80**
 
 ## Mgr. Katarína Muchová (1)
 
@@ -167,10 +167,10 @@ Haszno Score: **66**/100
 
 ## Motory International, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Inžinier/ka oddelenia navíjania motorov](https://haszno.com/hu/allasok/kulso/565778) – Nové Zámky · **78**
-- [Fakturant/ka, Asistent/ka](https://haszno.com/hu/allasok/kulso/546738) – Nové Zámky · **80**
+- [Fakturant/ka, Asistent/ka](https://haszno.com/hu/allasok/kulso/546738) – Nové Zámky · **78**
 
 ## Národná transfúzna služba SR (1)
 
@@ -186,9 +186,9 @@ Haszno Score: **71**/100
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **80**
+- [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **78**
 
 ## NEWMAN Group, s.r.o. (1)
 

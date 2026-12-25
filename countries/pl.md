@@ -713,9 +713,9 @@ Haszno Score: **71**/100
 
 ## ORLEN S.A. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Agents Expert (k/m)](https://haszno.com/hu/allasok/kulso/552207) – Warsaw, Mazowieckie, Poland · **69**
+- [AI Agents Expert (k/m)](https://haszno.com/hu/allasok/kulso/552207) – Warsaw, Mazowieckie, Poland · **67**
 
 ## OSW Group (1)
 

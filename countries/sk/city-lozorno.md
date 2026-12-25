@@ -6,9 +6,9 @@
 
 ## Confidential Company (1)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **54**
 
 ## DACHSER Slovakia a. s. (2)
 
@@ -87,10 +87,10 @@ Haszno Score: **73**/100
 
 ## PERSONALITY, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/582165) – Lozorno · **77**
-- [Špecialista životného prostredia / Environmental Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/545995) – Lozorno · **82**
+- [Špecialista životného prostredia / Environmental Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/545995) – Lozorno · **80**
 
 ## Potraviny Zlatica Murániová (1)
 

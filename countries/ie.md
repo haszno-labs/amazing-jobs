@@ -65,9 +65,9 @@ Haszno Score: **78**/100
 
 ## Codec (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545075) – Ireland · **63**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545075) – Ireland · **61**
 
 ## CoderPad (1)
 

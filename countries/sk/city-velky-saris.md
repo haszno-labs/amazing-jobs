@@ -1,17 +1,17 @@
 # Veľký Šariš · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 72/100
+15 open jobs · 9 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## GOHR, s.r.o. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Zámočník](https://haszno.com/hu/allasok/kulso/594648) – Železničná 9, Veľký Šariš · **77**
-- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/594646) – Železničná 9, Veľký Šariš · **75**
-- [Zámočník](https://haszno.com/hu/allasok/kulso/549176) – Železničná 9, Veľký Šariš · **77**
-- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **75**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/594648) – Železničná 9, Veľký Šariš · **73**
+- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/594646) – Železničná 9, Veľký Šariš · **71**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/549176) – Železničná 9, Veľký Šariš · **73**
+- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **71**
 
 ## KODA Slowakei, s.r.o. (1)
 
@@ -21,9 +21,9 @@ Haszno Score: **70**/100
 
 ## Mestský úrad Veľký Šariš (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **69**
+- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **67**
 
 ## Občianske združenie Barlička (2)
 

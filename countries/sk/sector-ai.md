@@ -77,7 +77,7 @@ Haszno Score: **79**/100
 - [AI Product Manager – Intelligent Learning Experiences- BA](https://haszno.com/hu/allasok/kulso/544832) – Bratislava · **82**
 - [AI Product Manager – Intelligent Learning Experiences- KE](https://haszno.com/hu/allasok/kulso/544831) – Košice · **82**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
-- [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **65**
+- [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **63**
 
 ## Enitech s. r. o. (1)
 
@@ -87,11 +87,11 @@ Haszno Score: **74**/100
 
 ## ESET, spol. s r.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [AI Researcher for AI Stack Security (m/f/n)](https://haszno.com/hu/allasok/kulso/591803) – Bratislava · **59**
 - [Machine Learning Researcher/Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/557625) – Bratislava · **62**
-- [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **64**
+- [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **62**
 
 ## Fores Technology Group (1)
 
@@ -132,10 +132,10 @@ Haszno Score: **81**/100
 
 ## Orange Slovensko, a.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior AI Engineer (ž/m)](https://haszno.com/hu/allasok/kulso/549537) – Bratislava · **72**
-- [AI Architect (ž/m)](https://haszno.com/hu/allasok/kulso/545795) – Bratislava · **72**
+- [Senior AI Engineer (ž/m)](https://haszno.com/hu/allasok/kulso/549537) – Bratislava · **70**
+- [AI Architect (ž/m)](https://haszno.com/hu/allasok/kulso/545795) – Bratislava · **70**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
@@ -145,9 +145,9 @@ Haszno Score: **62**/100
 
 ## Pro HR (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **75**
+- [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **71**
 - [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **71**
 - [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **71**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **71**

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 335 new in 24 h
+3,658 open jobs · 1,804 companies · Haszno Score 73/100 · 🆕 326 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -939,7 +939,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **69**/100
 
-- [Clearstory – VP of Customer Success](https://haszno.com/hu/allasok/kulso/652085) – United States · remote · **69** · 🆕
+- [Clearstory – VP of Customer Success](https://haszno.com/hu/allasok/kulso/652085) – United States · remote · **69**
 
 ## South College (1)
 
@@ -1271,7 +1271,7 @@ Haszno Score: **81**/100
 
 - [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/661496) – United States · remote · **82** · 🆕
 - [PreSales Solutions Engineer](https://haszno.com/hu/allasok/kulso/661490) – United States · remote · **80** · 🆕
-- [Enterprise Account Executive III](https://haszno.com/hu/allasok/kulso/652082) – United States · remote · **82** · 🆕
+- [Enterprise Account Executive III](https://haszno.com/hu/allasok/kulso/652082) – United States · remote · **82**
 
 ## Sunflower Sober (1)
 
@@ -2984,7 +2984,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **83**/100
 
-- [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **85** · 🆕
+- [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **85**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573040) – United States · remote · **85**
 - [Account Executive - SMB Sales](https://haszno.com/hu/allasok/kulso/520863) – United States · remote · **80**
 
@@ -3004,7 +3004,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [In-House Clinical Research Associate I](https://haszno.com/hu/allasok/kulso/647832) – United States · **77** · 🆕
+- [In-House Clinical Research Associate I](https://haszno.com/hu/allasok/kulso/647832) – United States · **77**
 - [Senior Clinical Research Associate - Metabolic / Endocrinology](https://haszno.com/hu/allasok/kulso/533949) – United States · **72**
 - [Senior Clinical Research Associate - Cardiology - East](https://haszno.com/hu/allasok/kulso/533943) – United States · **72**
 - [Organizational Development &amp; Training Manager](https://haszno.com/hu/allasok/kulso/468975) – United States · **70**

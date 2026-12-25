@@ -1,12 +1,21 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,484 open jobs · 1,264 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+3,487 open jobs · 1,265 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## The Emmes Company, LLC (4)
+
+Haszno Score: **86**/100
+
+- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **86**
+- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **86**
+- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **86**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **86**
 
 ## The Flex (2)
 
@@ -84,6 +93,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Sales Director (ITS Sector)](https://haszno.com/hu/allasok/kulso/392012) – remote · **73**
+
+## Tilt Collective (1)
+
+Haszno Score: **73**/100
+
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **73** · 🆕
 
 ## Timeleft (2)
 
@@ -705,10 +720,11 @@ Haszno Score: **69**/100
 
 - [Corporate Development – M&amp;A Origination and Founder Relationships](https://haszno.com/hu/allasok/kulso/1727) – remote · **69**
 
-## Volga Partners (11)
+## Volga Partners (12)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Slovenian L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/664629) – remote · **84** · 🆕
 - [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **82**
 - [AI Language Specialist \| Spanish L2 Expertise](https://haszno.com/hu/allasok/kulso/369434) – remote · **79**
 - [Professional &amp; Technical SME \| AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/286929) – remote · **75**

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 114 new in 24 h
+10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3154,8 +3154,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Chef till planeringssektionen för anstalt och häkte](https://haszno.com/hu/allasok/kulso/650909) – Norrköping · **74** · 🆕
-- [Beslutsstöd till Frivården Södra Norrland](https://haszno.com/hu/allasok/kulso/650908) – Östersund · **74** · 🆕
+- [Chef till planeringssektionen för anstalt och häkte](https://haszno.com/hu/allasok/kulso/650909) – Norrköping · **74**
+- [Beslutsstöd till Frivården Södra Norrland](https://haszno.com/hu/allasok/kulso/650908) – Östersund · **74**
 - [Chef (kriminalvårdsinspektör) till frivården Eskilstuna](https://haszno.com/hu/allasok/kulso/640524) – Eskilstuna · **74**
 - [Programledare till anstalterna Svartsjö och Färingsö, Ekerö](https://haszno.com/hu/allasok/kulso/636559) – Ekerö · **74**
 - [Kock till Anstalten Fosie (timanställning)](https://haszno.com/hu/allasok/kulso/636327) – Malmö · **74**
@@ -6023,7 +6023,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Tandsköterska](https://haszno.com/hu/allasok/kulso/650930) – Göteborg · **77** · 🆕
+- [Tandsköterska](https://haszno.com/hu/allasok/kulso/650930) – Göteborg · **77**
 
 ## Nisa Hoang 90 AB (1)
 

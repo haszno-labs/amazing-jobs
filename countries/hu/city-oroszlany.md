@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## BorgWarner (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **75**
+- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **73**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -46,8 +46,8 @@ Haszno Score: **94**/100
 
 ## Veolia Water Hungary Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **86**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **83**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **73**
 - [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **73**

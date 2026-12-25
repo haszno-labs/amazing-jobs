@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-52 open jobs · 39 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+52 open jobs · 39 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,9 +80,9 @@ Haszno Score: **77**/100
 
 ## Dél-Pesti Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **77**
+- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **75**
 
 ## Elmu Halozati Eloszto Kft. (1)
 
@@ -233,9 +233,9 @@ Haszno Score: **68**/100
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **60**
+- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **58**
 
 ## The St Regis Budapest Hotel (2)
 

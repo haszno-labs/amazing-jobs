@@ -420,9 +420,9 @@ Haszno Score: **75**/100
 
 ## EPTA GROUP (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Hűtéstechnikai szerelőket keresünk - Jelentkezz adatbázisunkba!](https://haszno.com/hu/allasok/kulso/558373) – Budapest · **72**
+- [Hűtéstechnikai szerelőket keresünk - Jelentkezz adatbázisunkba!](https://haszno.com/hu/allasok/kulso/558373) – Budapest · **70**
 
 ## Ericsson (1)
 
@@ -572,9 +572,9 @@ Haszno Score: **76**/100
 
 ## Groupama (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **80**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **78**
 
 ## Groupama Biztosito Zrt. (1)
 
@@ -716,18 +716,18 @@ Haszno Score: **77**/100
 
 ## Kostal Global Business Services Center Kft. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/581797) – Budapest · remote · **76**
+- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/581797) – Budapest · remote · **74**
 - [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/515890) – Hungary · **72**
 - [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/515888) – Hungary · **72**
 - [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/484072) – Hungary · **70**
 
 ## KOSTAL Group (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/583507) – Budapest · remote · **80**
+- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/583507) – Budapest · remote · **78**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
 
 ## KPMG Global Services Hungary (1)
@@ -738,9 +738,9 @@ Haszno Score: **91**/100
 
 ## Kraken (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **65**
+- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **63**
 
 ## KTKsoft Informatikai és Tanácsadó Kft. (1)
 
@@ -758,9 +758,9 @@ Haszno Score: **92**/100
 
 ## Larkin Lane Films, LLC (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [IT Lead](https://haszno.com/hu/allasok/kulso/540335) – Hungary · **70**
+- [IT Lead](https://haszno.com/hu/allasok/kulso/540335) – Hungary · **68**
 
 ## Libri Bookline Zrt. (1)
 
@@ -837,10 +837,10 @@ Haszno Score: **72**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **84**
-- [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **92**
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **82**
+- [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **90**
 
 ## Mav Szolgáltató Központ Zrt. (5)
 
@@ -1119,9 +1119,9 @@ Haszno Score: **65**/100
 
 ## SaaS (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/551269) – Budapest · **75**
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/551269) – Budapest · **73**
 
 ## SAP (1)
 
@@ -1276,9 +1276,9 @@ Haszno Score: **70**/100
 
 ## TAKKT Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [IT Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/524045) – Hungary · **67**
+- [IT Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/524045) – Hungary · **65**
 
 ## Tech People Hungary Kft. (2)
 
@@ -1313,9 +1313,9 @@ Haszno Score: **70**/100
 
 ## Tether Operations Limited (2)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
-- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **86**
+- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **84**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **91**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (1)
@@ -1367,9 +1367,9 @@ Haszno Score: **73**/100
 
 ## Tuxera (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Junior File System &amp; Flash Translation Layer Developer](https://haszno.com/hu/allasok/kulso/558372) – Budapest · **66**
+- [Junior File System &amp; Flash Translation Layer Developer](https://haszno.com/hu/allasok/kulso/558372) – Budapest · **64**
 
 ## Uniqa Insurance Group AG Magyarországi Fióktelepe (1)
 

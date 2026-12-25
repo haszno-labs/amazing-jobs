@@ -138,9 +138,9 @@ Haszno Score: **78**/100
 
 ## Ketoil BT (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Töltőállomás kezelő, shop eladó](https://haszno.com/hu/allasok/kulso/522978) – Miskolc · **79**
+- [Töltőállomás kezelő, shop eladó](https://haszno.com/hu/allasok/kulso/522978) – Miskolc · **77**
 
 ## Magyar Allamkincstar (1)
 

@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-25 open jobs · 16 companies · Haszno Score 73/100
+25 open jobs · 16 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,13 +25,13 @@ Haszno Score: **80**/100
 
 ## CBG MR, spol. s r.o. (7)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Krupiér / krupiérka v kasíne - živá hra](https://haszno.com/hu/allasok/kulso/576760) – Šamorín · **69**
-- [Čašníčka / Čašník](https://haszno.com/hu/allasok/kulso/575169) – Šamorín · **72**
-- [Kuchár / kuchárka](https://haszno.com/hu/allasok/kulso/575159) – Šamorín · **72**
-- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/575150) – Šamorín · **72**
-- [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/575144) – Šamorín · **70**
+- [Čašníčka / Čašník](https://haszno.com/hu/allasok/kulso/575169) – Šamorín · **69**
+- [Kuchár / kuchárka](https://haszno.com/hu/allasok/kulso/575159) – Šamorín · **69**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/575150) – Šamorín · **69**
+- [Upratovač / Upratovačka](https://haszno.com/hu/allasok/kulso/575144) – Šamorín · **67**
 - [Recepčná/recepčný v kasíne Admiral](https://haszno.com/hu/allasok/kulso/574719) – Šamorín · **71**
 - [Krupiér/krupierka v kasíne - krupiérsky kurz](https://haszno.com/hu/allasok/kulso/566237) – Šamorín · **72**
 

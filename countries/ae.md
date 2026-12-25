@@ -25,9 +25,9 @@ Haszno Score: **65**/100
 
 ## Al-Futtaim (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **60**
+- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **58**
 
 ## Armada (1)
 
@@ -104,9 +104,9 @@ Haszno Score: **57**/100
 
 ## Etihad (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **66**
+- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **64**
 
 ## EverAI (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **75**/100
 
 ## Help AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **70**
+- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **68**
 
 ## Lloyds Ventures (1)
 

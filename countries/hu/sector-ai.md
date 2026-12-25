@@ -163,9 +163,9 @@ Haszno Score: **77**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **84**
+- [LEAD AI SCIENTIST](https://haszno.com/hu/allasok/kulso/585813) – Budapest · **82**
 
 ## Rogue Credit Union (1)
 
@@ -205,9 +205,9 @@ Haszno Score: **72**/100
 
 ## Sogelink Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **71**
+- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **69**
 
 ## Ujhaz (1)
 

@@ -33,9 +33,9 @@ Haszno Score: **72**/100
 
 ## AVA Trade, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Barista/baristka a čašník/čašníčka do novej kaviarne v Malackách](https://haszno.com/hu/allasok/kulso/575214) – Malacky · **69**
+- [Barista/baristka a čašník/čašníčka do novej kaviarne v Malackách](https://haszno.com/hu/allasok/kulso/575214) – Malacky · **66**
 
 ## BAU PROJEKT, s.r.o. (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **76**/100
 
 ## CASINO RESPECT s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Malacky](https://haszno.com/hu/allasok/kulso/549861) – Casino Respect Malacky, Pezinská 11, Malacky · **80**
+- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Malacky](https://haszno.com/hu/allasok/kulso/549861) – Casino Respect Malacky, Pezinská 11, Malacky · **78**
 
 ## ČSOB Finančná skupina (1)
 
@@ -81,16 +81,16 @@ Haszno Score: **71**/100
 
 ## ESKULAPIUS, s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **67**
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **67**
+- [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **63**
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/592814) – Malacky · **63**
 
 ## FirstFarms Agra M s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **62**
+- [Brigádnik v administratíve - pôdny fond](https://haszno.com/hu/allasok/kulso/594638) – Vinohrádok, Malacky · **58**
 
 ## Forbo Siegling s.r.o. (2)
 
@@ -101,9 +101,9 @@ Haszno Score: **76**/100
 
 ## FYTOPHARMA, a. s. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **64**
+- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/594654) – Duklianskych hrdinov 47/651, Malacky · **60**
 
 ## HÍLEK a spol. a.s. Senica (3)
 
@@ -162,17 +162,17 @@ Haszno Score: **67**/100
 
 ## Maplan s. r. o. (9)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [CNC frézar/ka - pridaj sa do nášho tímu a vyskúšaj si frézovanie na 3.oskách, 4.oskách aj 5.oskách](https://haszno.com/hu/allasok/kulso/576411) – Priemyselná, Malacky · **74**
-- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/576394) – Priemyselná, Malacky · **74**
-- [Operátor/ka rovinnej brúsky](https://haszno.com/hu/allasok/kulso/576363) – Priemyselná 6000, Malacky · **74**
-- [Vedúci/a zmeny](https://haszno.com/hu/allasok/kulso/576312) – Priemyselná 6000, Malacky · **74**
-- [Operátor hĺbkovej vŕtačky](https://haszno.com/hu/allasok/kulso/576311) – Priemyselná 6000, Malacky · **74**
-- [Sústružník/sústružníčka – CNC](https://haszno.com/hu/allasok/kulso/576310) – Priemyselná 6000, Malacky · **74**
-- [Montážny pracovník/čka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/576309) – Priemyselná 6000, Malacky · **74**
-- [Konštruktér/ka a dizajnér/ka vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/575384) – Malacky · **74**
-- [CNC frézar/ka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/566483) – Priemyselná 6000, Malacky · **74**
+- [CNC frézar/ka - pridaj sa do nášho tímu a vyskúšaj si frézovanie na 3.oskách, 4.oskách aj 5.oskách](https://haszno.com/hu/allasok/kulso/576411) – Priemyselná, Malacky · **71**
+- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/576394) – Priemyselná, Malacky · **71**
+- [Operátor/ka rovinnej brúsky](https://haszno.com/hu/allasok/kulso/576363) – Priemyselná 6000, Malacky · **71**
+- [Vedúci/a zmeny](https://haszno.com/hu/allasok/kulso/576312) – Priemyselná 6000, Malacky · **71**
+- [Operátor hĺbkovej vŕtačky](https://haszno.com/hu/allasok/kulso/576311) – Priemyselná 6000, Malacky · **71**
+- [Sústružník/sústružníčka – CNC](https://haszno.com/hu/allasok/kulso/576310) – Priemyselná 6000, Malacky · **71**
+- [Montážny pracovník/čka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/576309) – Priemyselná 6000, Malacky · **71**
+- [Konštruktér/ka a dizajnér/ka vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/575384) – Malacky · **71**
+- [CNC frézar/ka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/566483) – Priemyselná 6000, Malacky · **71**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
@@ -201,10 +201,10 @@ Haszno Score: **77**/100
 
 ## NEMOCNICA MALACKY (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Rádiologický asistent/technik, Rádiologická asistentka/technička](https://haszno.com/hu/allasok/kulso/582577) – Malacky · **69**
-- [HR špecialista/ka, ZAR Services, s.r.o. s miestom výkonu práce Nemocnica Malacky](https://haszno.com/hu/allasok/kulso/575165) – Malacky · **72**
+- [HR špecialista/ka, ZAR Services, s.r.o. s miestom výkonu práce Nemocnica Malacky](https://haszno.com/hu/allasok/kulso/575165) – Malacky · **69**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -271,6 +271,6 @@ Haszno Score: **80**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Poradca/Poradkyňa klienta Malacky](https://haszno.com/hu/allasok/kulso/549707) – Malacky · **78**
+- [Poradca/Poradkyňa klienta Malacky](https://haszno.com/hu/allasok/kulso/549707) – Malacky · **76**

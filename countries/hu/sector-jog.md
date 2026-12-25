@@ -108,15 +108,15 @@ Haszno Score: **80**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **88**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **86**
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **73**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **71**
 
 ## Elektronika Kft. (1)
 
@@ -254,9 +254,9 @@ Haszno Score: **86**/100
 
 ## Nestlé USA (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **73**
+- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **71**
 
 ## Pannonjob Kft. (2)
 
@@ -273,9 +273,9 @@ Haszno Score: **75**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **69**
+- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **67**
 
 ## Rendszerinformatika Zrt. (1)
 

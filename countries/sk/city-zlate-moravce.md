@@ -1,6 +1,6 @@
 # Zlaté Moravce · Slovakia – Szlovákia
 
-25 open jobs · 19 companies · Haszno Score 75/100
+25 open jobs · 19 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **74**/100
 
 ## AUTO EXTRA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Prijímací technik v autorizovanom servise](https://haszno.com/hu/allasok/kulso/547328) – Továrenská, Zlaté Moravce · **71**
+- [Prijímací technik v autorizovanom servise](https://haszno.com/hu/allasok/kulso/547328) – Továrenská, Zlaté Moravce · **69**
 
 ## B. Braun Medical s.r.o. (1)
 
@@ -36,10 +36,10 @@ Haszno Score: **68**/100
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Lisiar/ka](https://haszno.com/hu/allasok/kulso/578928) – Továrenská 54, Zlaté Moravce · **73**
-- [Nástrojár senior/ka](https://haszno.com/hu/allasok/kulso/578925) – Továrenská 54, Zlaté Moravce · **75**
+- [Nástrojár senior/ka](https://haszno.com/hu/allasok/kulso/578925) – Továrenská 54, Zlaté Moravce · **71**
 
 ## ELYTS Services s. r. o. (1)
 
@@ -49,10 +49,10 @@ Haszno Score: **72**/100
 
 ## Estamp Slovakia s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Procesný inžinier/Procesná inžinierka](https://haszno.com/hu/allasok/kulso/590359) – Zlaté Moravce · **77**
-- [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **82**
+- [Operátor/ka transferového lisu](https://haszno.com/hu/allasok/kulso/547903) – Zlaté Moravce · **80**
 
 ## Exact Forestall s.r.o. (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **71**/100
 
 ## M+M s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Predavač/ka M+ M TABAK Kaufland Zlaté Moravce](https://haszno.com/hu/allasok/kulso/546754) – Továrenská, Zlaté Moravce · **82**
+- [Predavač/ka M+ M TABAK Kaufland Zlaté Moravce](https://haszno.com/hu/allasok/kulso/546754) – Továrenská, Zlaté Moravce · **80**
 
 ## MAS express s.r.o. (2)
 

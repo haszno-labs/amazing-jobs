@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-54 open jobs · 40 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+54 open jobs · 40 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,9 +14,9 @@
 
 ## Accenture (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **82**
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **80**
 
 ## Adentis Portugal (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **65**/100
 
 ## Connexall (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **75**
+- [Senior Web Developer](https://haszno.com/hu/allasok/kulso/589024) – Lagoa, Ilha de São Miguel, Portugal · remote · **73**
 
 ## Critical Software (2)
 

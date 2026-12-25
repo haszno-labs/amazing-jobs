@@ -623,9 +623,9 @@ Haszno Score: **70**/100
 
 ## Mercado Livre Brasil (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Especialista de Automação e Inteligência Artificial - Mercado Envios](https://haszno.com/hu/allasok/kulso/522973) – Osasco, São Paulo, Brazil · **69**
+- [Especialista de Automação e Inteligência Artificial - Mercado Envios](https://haszno.com/hu/allasok/kulso/522973) – Osasco, São Paulo, Brazil · **67**
 
 ## Mindrift (2)
 

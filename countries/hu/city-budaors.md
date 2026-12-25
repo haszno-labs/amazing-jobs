@@ -23,9 +23,9 @@ Haszno Score: **78**/100
 
 ## Auchan Retail Magyarország (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **77**
+- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **75**
 
 ## Bbox Solutions Kft. (1)
 
@@ -177,16 +177,16 @@ Haszno Score: **79**/100
 
 ## Tesco Magyarország (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **78**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **78**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **76**
 
 ## UPS (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **78**
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **76**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **70**
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **68**
 

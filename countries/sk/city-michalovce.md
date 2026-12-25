@@ -1,6 +1,6 @@
 # Michalovce · Slovakia – Szlovákia
 
-38 open jobs · 28 companies · Haszno Score 74/100
+38 open jobs · 28 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,9 +55,9 @@ Haszno Score: **77**/100
 
 ## LEKOS - Internet a televízia (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Informatik/informatička - IT servisný technik/technička](https://haszno.com/hu/allasok/kulso/575065) – Michalovce · **67**
+- [Informatik/informatička - IT servisný technik/technička](https://haszno.com/hu/allasok/kulso/575065) – Michalovce · **64**
 
 ## Lepal Technik Michalovce, spol. s r.o. (1)
 
@@ -79,11 +79,11 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Michalovce \: Pracuj ako operátor/ka výroby zdravotníckych pomôcok - možná mzda až 1250 eur mesačne brutto (4790\*5.003)](https://haszno.com/hu/allasok/kulso/585443) – Michalovce · **71**
 - [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Michalovce, okres Michalovce · **76**
-- [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **72**
+- [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **69**
 
 ## ORION TRANS EUROPE s.r.o. (1)
 
@@ -153,10 +153,10 @@ Haszno Score: **74**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **78**
-- [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **78**
+- [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **76**
 
 ## WESTech, spol. s r.o. (1)
 
@@ -172,9 +172,9 @@ Haszno Score: **82**/100
 
 ## Zberné suroviny Žilina a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Vodič/ka nákladného motorového vozidla Michalovce](https://haszno.com/hu/allasok/kulso/587858) – Michalovce · **75**
+- [Vodič/ka nákladného motorového vozidla Michalovce](https://haszno.com/hu/allasok/kulso/587858) – Michalovce · **71**
 
 ## Železiarstvo Puškáš, s.r.o. (1)
 

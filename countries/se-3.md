@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,912 open jobs · 2,425 companies · Haszno Score 77/100 · 🆕 114 new in 24 h
+10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -336,7 +336,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Servis- och butikspersonal till Garveriet Visby](https://haszno.com/hu/allasok/kulso/650933) – Gotland · **77** · 🆕
+- [Servis- och butikspersonal till Garveriet Visby](https://haszno.com/hu/allasok/kulso/650933) – Gotland · **77**
 
 ## Öhrlings PricewaterhouseCoopers AB (1)
 
@@ -612,10 +612,10 @@ Haszno Score: **80**/100
 
 ## PALMER, s. r. o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575198) – Švédsko · **63**
-- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/547682) – Švédsko · **63**
+- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575198) – Švédsko · **60**
+- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/547682) – Švédsko · **60**
 
 ## Paradiskompaniet AB (4)
 
@@ -1937,9 +1937,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Samordnare Fårösund](https://haszno.com/hu/allasok/kulso/650916) – Gotland · **74** · 🆕
-- [Samordnare](https://haszno.com/hu/allasok/kulso/650915) – Gotland · **74** · 🆕
-- [Undersköterska/boendeassistent](https://haszno.com/hu/allasok/kulso/650914) – Gotland · **74** · 🆕
+- [Samordnare Fårösund](https://haszno.com/hu/allasok/kulso/650916) – Gotland · **74**
+- [Samordnare](https://haszno.com/hu/allasok/kulso/650915) – Gotland · **74**
+- [Undersköterska/boendeassistent](https://haszno.com/hu/allasok/kulso/650914) – Gotland · **74**
 - [Elingenjör](https://haszno.com/hu/allasok/kulso/633157) – Gotland · **74**
 - [VA-utvecklare](https://haszno.com/hu/allasok/kulso/633156) – Gotland · **74**
 - [Systemförvaltare, styr- och övervakningssystem](https://haszno.com/hu/allasok/kulso/633155) – Gotland · **74**
@@ -2198,7 +2198,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Vårdadministratör på urologiska kliniken](https://haszno.com/hu/allasok/kulso/650910) – Linköping · **74** · 🆕
+- [Vårdadministratör på urologiska kliniken](https://haszno.com/hu/allasok/kulso/650910) – Linköping · **74**
 - [Legitimerad sjuksköterska/distriktsköterska till Vårdcentralen Vadstena](https://haszno.com/hu/allasok/kulso/640540) – Vadstena · **74**
 - [Distriktsköterska, BVC till Vårdcentralen Vadstena](https://haszno.com/hu/allasok/kulso/640490) – Vadstena · **74**
 - [Legitimerad sjuksköterska/distriktsköterska till Vårdcentralen Marieberg](https://haszno.com/hu/allasok/kulso/640449) – Motala · **74**
@@ -3358,17 +3358,11 @@ Haszno Score: **77**/100
 
 - [Personlig assistent sökes till glad 17 årig kille](https://haszno.com/hu/allasok/kulso/587010) – Norrköping · **77**
 
-## SaaS Recman AB (1)
-
-Haszno Score: **81**/100
-
-- [Copy - Copy - Copy - Copy - Manager](https://haszno.com/hu/allasok/kulso/640363) – Karlstad · **81**
-
 ## Safemind (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/579980) – Stockholm, Stockholm County, Sweden · **69**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/579980) – Stockholm, Stockholm County, Sweden · **67**
 
 ## Saferoad Traffic AB (1)
 
@@ -4091,7 +4085,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Webbansvarig till Kommunikation](https://haszno.com/hu/allasok/kulso/650928) – Norrköping · **74** · 🆕
+- [Webbansvarig till Kommunikation](https://haszno.com/hu/allasok/kulso/650928) – Norrköping · **74**
 - [Lotsområdeschef till Luleå](https://haszno.com/hu/allasok/kulso/650903) – Luleå · **74** · 🆕
 - [Sektionschef Anläggningsförvaltning](https://haszno.com/hu/allasok/kulso/650898) – Norrköping · **74** · 🆕
 - [Verksjurist](https://haszno.com/hu/allasok/kulso/632962) – Norrköping · **74**
@@ -5240,7 +5234,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [Maskinoperatör med produktionserfarenhet](https://haszno.com/hu/allasok/kulso/650927) – Kungälv · **80** · 🆕
+- [Maskinoperatör med produktionserfarenhet](https://haszno.com/hu/allasok/kulso/650927) – Kungälv · **80**
 - [Sales &amp; Customer Service Specialist](https://haszno.com/hu/allasok/kulso/607548) – Kungälv · **84**
 
 ## Stiven Bilverkstad AB (1)

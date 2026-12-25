@@ -12,9 +12,9 @@ Haszno Score: **77**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/552245) – Senica · **74**
+- [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/552245) – Senica · **72**
 
 ## BILLA s.r.o. (1)
 
@@ -74,9 +74,9 @@ Haszno Score: **80**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Farmaceut/ka - Senica](https://haszno.com/hu/allasok/kulso/576440) – Obchodná 3, Senica · **72**
+- [Farmaceut/ka - Senica](https://haszno.com/hu/allasok/kulso/576440) – Obchodná 3, Senica · **69**
 
 ## Lepšia Práca (1)
 
@@ -93,8 +93,8 @@ Haszno Score: **73**/100
 - [Údržbár vstrekovacích foriem (toolshop operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/582476) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **71**
 - [Údržbár vstrekovacích foriem (toolshop operátor Senior) - (m/ž)](https://haszno.com/hu/allasok/kulso/582475) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **71**
 - [Supplier Quality Engineer Plant (m/f) - Fixed-Term Maternity Cover](https://haszno.com/hu/allasok/kulso/582474) – Čáčovská cesta 1447/1, Senica · **73**
-- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - /m/ž/](https://haszno.com/hu/allasok/kulso/576316) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **74**
-- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/576314) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
+- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - /m/ž/](https://haszno.com/hu/allasok/kulso/576316) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **71**
+- [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) - (m/ž)](https://haszno.com/hu/allasok/kulso/576314) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **71**
 - [IMM Nastavovač senior - (m/ž)](https://haszno.com/hu/allasok/kulso/556323) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
 - [IMM Nastavovač - (m/ž)](https://haszno.com/hu/allasok/kulso/556186) – MAHLE Thermal and Fluid Systems Senica s.r.o., Čáčovská cesta, Senica · **74**
 - [Pracovník údržby IT, Elektro / Pracovník údržby nástrojov (Tool Shop Operátor) Senior - m/ž](https://haszno.com/hu/allasok/kulso/555719) – Mahle Behr Senica s.r.o., Čáčovská cesta, Senica · **74**
@@ -152,7 +152,7 @@ Haszno Score: **81**/100
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **88**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **74**
-- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **79**
+- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **75**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **83**
 

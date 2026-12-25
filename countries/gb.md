@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,501 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+4,500 open jobs · 1,043 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1485,9 +1485,9 @@ Haszno Score: **83**/100
 
 ## Candour (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/525340) – United Kingdom · remote · **66**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/525340) – United Kingdom · remote · **64**
 
 ## Canonical (4)
 
@@ -1911,9 +1911,9 @@ Haszno Score: **67**/100
 
 ## Codec (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545076) – United Kingdom · **63**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545076) – United Kingdom · **61**
 
 ## Colibri Digital (1)
 
@@ -4440,9 +4440,9 @@ Haszno Score: **84**/100
 
 ## KDR Talent Solutions (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/522968) – London Area, United Kingdom · **77**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/522968) – London Area, United Kingdom · **75**
 
 ## Kennedy Pearce Consulting (1)
 
@@ -4788,12 +4788,6 @@ Haszno Score: **76**/100
 Haszno Score: **64**/100
 
 - [Marketing Demand Generation Manager, UK/Poland](https://haszno.com/hu/allasok/kulso/369409) – UK Only · remote · **64**
-
-## Loomer Medical Ltd (1)
-
-Haszno Score: **81**/100
-
-- [Care Coordinator](https://haszno.com/hu/allasok/kulso/557443) – Newcastle-under-Lyme · **81**
 
 ## Lord Search and Selection (2)
 
@@ -6039,9 +6033,9 @@ Haszno Score: **74**/100
 
 ## PA Consulting (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555820) – Belfast, Northern Ireland, UK · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/555820) – Belfast, Northern Ireland, UK · **66**
 
 ## Page Group (3)
 
@@ -7416,3 +7410,9 @@ Haszno Score: **73**/100
 
 - [Lecturer in Electrical Engineering](https://haszno.com/hu/allasok/kulso/610878) – London · **72**
 - [Lecturer in Computing Science](https://haszno.com/hu/allasok/kulso/610877) – London · **74**
+
+## Reinforced Recruitment (1)
+
+Haszno Score: **69**/100
+
+- [Quantity Surveyor](https://haszno.com/hu/allasok/kulso/565330) – London · **69**

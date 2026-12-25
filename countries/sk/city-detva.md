@@ -6,9 +6,9 @@
 
 ## AGROSEV, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Dojič/dojička](https://haszno.com/hu/allasok/kulso/575231) – Detva · **66**
+- [Dojič/dojička](https://haszno.com/hu/allasok/kulso/575231) – Detva · **63**
 
 ## CELPO a.s. (3)
 
@@ -49,10 +49,10 @@ Haszno Score: **67**/100
 
 ## NAJKRAJŠIE IHRISKÁ s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Stolár / Tesár](https://haszno.com/hu/allasok/kulso/594779) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva · **67**
-- [Účtovník, personalista](https://haszno.com/hu/allasok/kulso/582061) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva, Očová · **77**
+- [Stolár / Tesár](https://haszno.com/hu/allasok/kulso/594779) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva · **63**
+- [Účtovník, personalista](https://haszno.com/hu/allasok/kulso/582061) – NAJKRAJŠIE IHRISKÁ s.r.o., Areál PPS, Detva, Očová · **73**
 
 ## PPS Group a.s. (3)
 
@@ -71,10 +71,10 @@ Haszno Score: **60**/100
 
 ## Slovenská produkcia a priemysel s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Konštrukter strojov / Technológ výroby](https://haszno.com/hu/allasok/kulso/594540) – Štúrova 1278/84, Detva · **67**
-- [Mechanik opravár pracovných strojov / Pracovník servisu](https://haszno.com/hu/allasok/kulso/594534) – Detva · **67**
+- [Konštrukter strojov / Technológ výroby](https://haszno.com/hu/allasok/kulso/594540) – Štúrova 1278/84, Detva · **63**
+- [Mechanik opravár pracovných strojov / Pracovník servisu](https://haszno.com/hu/allasok/kulso/594534) – Detva · **63**
 
 ## TEDi Betriebs s.r.o. (1)
 

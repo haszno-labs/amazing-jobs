@@ -24,10 +24,10 @@ Haszno Score: **60**/100
 
 ## Four Seasons (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/551264) – Budapest · **74**
-- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **61**
+- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/551264) – Budapest · **72**
+- [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **59**
 
 ## Ihi Magyarország Zrt. (1)
 

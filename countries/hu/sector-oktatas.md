@@ -257,9 +257,9 @@ Haszno Score: **73**/100
 
 ## Magyar Képzőművészeti Egyetem (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **83**
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **81**
 
 ## Mohácsi Tankerületi Központ (1)
 
@@ -356,9 +356,9 @@ Haszno Score: **73**/100
 
 ## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **67**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **65**
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 

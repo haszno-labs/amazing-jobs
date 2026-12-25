@@ -1,18 +1,10 @@
 # Country not given – Ország nincs megadva
 
-4,325 open jobs · 2,290 companies · Haszno Score 71/100 · 🆕 116 new in 24 h
+4,324 open jobs · 2,289 companies · Haszno Score 71/100 · 🆕 114 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
-
-## Nucleus Financial (3)
-
-Haszno Score: **68**/100
-
-- [Senior Manager of AI Engineering](https://haszno.com/hu/allasok/kulso/521352) – United Kingdom · **68**
-- [Senior Manager - Incident Management](https://haszno.com/hu/allasok/kulso/521341) – United Kingdom · **68**
-- [AI Developer](https://haszno.com/hu/allasok/kulso/517109) – United Kingdom · **68**
 
 ## Nuitée (7)
 
@@ -284,9 +276,9 @@ Haszno Score: **69**/100
 
 ## Optum (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/507593) – Eden Prairie, MN · **70**
+- [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/507593) – Eden Prairie, MN · **68**
 
 ## OPUS ONE Recruitment GmbH (1)
 
@@ -814,9 +806,9 @@ Haszno Score: **73**/100
 
 ## PHASTAR (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Principal Statistician](https://haszno.com/hu/allasok/kulso/496449) – France, Germany, Spain, United Kingdom, United States · **68**
+- [Principal Statistician](https://haszno.com/hu/allasok/kulso/496449) – France, Germany, Spain, United Kingdom, United States · **66**
 
 ## Phished (1)
 
@@ -1538,9 +1530,9 @@ Haszno Score: **68**/100
 
 ## Quince (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior HRBP](https://haszno.com/hu/allasok/kulso/496463) – United States · **72**
+- [Senior HRBP](https://haszno.com/hu/allasok/kulso/496463) – United States · **70**
 - [Senior Category Manager, Home EU](https://haszno.com/hu/allasok/kulso/496223) · **65**
 
 ## Quoris, LLC (1)
@@ -1824,9 +1816,9 @@ Haszno Score: **65**/100
 
 ## REPAY (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/496454) – United States · **65**
+- [Sales Engineer](https://haszno.com/hu/allasok/kulso/496454) – United States · **63**
 
 ## Repligen Corporation (1)
 
@@ -2023,11 +2015,11 @@ Haszno Score: **75**/100
 
 ## Robots &amp; Pencils (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Staff Cloud Application Architect](https://haszno.com/hu/allasok/kulso/513334) – United States · **68**
 - [Principal AI Architect](https://haszno.com/hu/allasok/kulso/500783) – United States · **68**
-- [Principal AI Architect - L5 - CCC - CAN](https://haszno.com/hu/allasok/kulso/496460) – Canada · **68**
+- [Principal AI Architect - L5 - CCC - CAN](https://haszno.com/hu/allasok/kulso/496460) – Canada · **66**
 
 ## Rohlik (2)
 
@@ -2367,11 +2359,11 @@ Haszno Score: **75**/100
 
 ## SAP (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/637764) – Palo Alto, CA · **78**
-- [Senior AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/526274) – Greater São Paulo Area · **78**
-- [AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/509788) – Greater São Paulo Area · **78**
+- [Senior AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/526274) – Greater São Paulo Area · **76**
+- [AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/509788) – Greater São Paulo Area · **76**
 - [Senior AI Application Engineering](https://haszno.com/hu/allasok/kulso/506573) · **61**
 - [Working Student (f/m/d) or Intern (f/m/d)\: Talent Discovery Solutions &amp; Innovati](https://haszno.com/hu/allasok/kulso/485612) – Germany · **70**
 
@@ -2416,9 +2408,9 @@ Haszno Score: **65**/100
 
 ## Scalian (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Responsable Architecture &amp; Coordination Workato (F/H)](https://haszno.com/hu/allasok/kulso/496443) – France · **65**
+- [Responsable Architecture &amp; Coordination Workato (F/H)](https://haszno.com/hu/allasok/kulso/496443) – France · **63**
 
 ## Scentbird (1)
 
@@ -3240,9 +3232,9 @@ Haszno Score: **70**/100
 
 ## Staffing for Doctors (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Bilingual Dental Front Desk/ Insurance Specialist](https://haszno.com/hu/allasok/kulso/496456) – Nicaragua · **72**
+- [Bilingual Dental Front Desk/ Insurance Specialist](https://haszno.com/hu/allasok/kulso/496456) – Nicaragua · **70**
 
 ## Stanford Health Care (1)
 
@@ -4138,9 +4130,9 @@ Haszno Score: **70**/100
 
 ## The Nielsen Company (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Vulnerability Management Security Engineer](https://haszno.com/hu/allasok/kulso/496464) – Mexico · **68**
+- [Senior Vulnerability Management Security Engineer](https://haszno.com/hu/allasok/kulso/496464) – Mexico · **66**
 
 ## The RealReal (1)
 
@@ -4283,9 +4275,9 @@ Haszno Score: **78**/100
 
 ## Titan Wealth Holdings Limited (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Financial Planner](https://haszno.com/hu/allasok/kulso/496453) – United Kingdom · **76**
+- [Financial Planner](https://haszno.com/hu/allasok/kulso/496453) – United Kingdom · **74**
 
 ## Tive (1)
 
@@ -4464,9 +4456,9 @@ Haszno Score: **63**/100
 
 ## TRUSTCORP SAC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Atención al cliente para Clínica de Salud Chile / Remoto con PC de empresa / Ban](https://haszno.com/hu/allasok/kulso/496447) – Peru · **73**
+- [Atención al cliente para Clínica de Salud Chile / Remoto con PC de empresa / Ban](https://haszno.com/hu/allasok/kulso/496447) – Peru · **71**
 
 ## TSMG (4)
 
@@ -5654,10 +5646,10 @@ Haszno Score: **68**/100
 
 ## Yubico (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/513335) – United States · **72**
-- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/496448) – Canada · **72**
+- [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/496448) – Canada · **70**
 
 ## Yum! Restaurants International Limited &amp; Co. KG (1)
 

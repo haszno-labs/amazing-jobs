@@ -30,10 +30,10 @@ Haszno Score: **79**/100
 
 ## Faerch Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **76**
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **80**
+- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **74**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **78**
 
 ## Faerch Hungary Kft. (1)
 

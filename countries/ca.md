@@ -276,10 +276,10 @@ Haszno Score: **80**/100
 
 ## Deloitte (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/662690) – Calgary, Alberta, Canada · **80**
-- [Senior Applied AI Engineer, Innovation Studio](https://haszno.com/hu/allasok/kulso/582134) – Toronto, Ontario, Canada · **82**
+- [Senior Applied AI Engineer, Innovation Studio](https://haszno.com/hu/allasok/kulso/582134) – Toronto, Ontario, Canada · **80**
 - [Senior Editor, AI and Technology, Deloitte Global Insights](https://haszno.com/hu/allasok/kulso/485051) – Canada · remote · **75**
 
 ## Disability Management Institute (2)
@@ -443,9 +443,9 @@ Haszno Score: **75**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Software Engineer – AI and Automation](https://haszno.com/hu/allasok/kulso/522976) – Canada · remote · **75**
+- [Software Engineer – AI and Automation](https://haszno.com/hu/allasok/kulso/522976) – Canada · remote · **73**
 
 ## Global Payments (1)
 
@@ -524,9 +524,9 @@ Haszno Score: **65**/100
 
 ## IG Wealth Management (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Spécialiste principal ou principale, Développement de l'IA et de l'automatisation](https://haszno.com/hu/allasok/kulso/586388) – Quebec, Canada · **71**
+- [Spécialiste principal ou principale, Développement de l'IA et de l'automatisation](https://haszno.com/hu/allasok/kulso/586388) – Quebec, Canada · **69**
 
 ## IMAX (1)
 
@@ -656,9 +656,9 @@ Haszno Score: **75**/100
 
 ## LG2 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Développeur·euse IA appliquée](https://haszno.com/hu/allasok/kulso/527320) – Montreal, Quebec, Canada · **64**
+- [Développeur·euse IA appliquée](https://haszno.com/hu/allasok/kulso/527320) – Montreal, Quebec, Canada · **62**
 
 ## Lightspeed Commerce (12)
 
@@ -838,9 +838,9 @@ Haszno Score: **74**/100
 
 ## Newfold Digital (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **76**
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **74**
 
 ## Newfoundland Capital Corporation Limited (1)
 
@@ -1075,9 +1075,9 @@ Haszno Score: **75**/100
 
 ## Tata Consultancy Services (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **58**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **56**
 
 ## Tekion (1)
 

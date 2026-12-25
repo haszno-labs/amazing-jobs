@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-227 open jobs · 152 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+226 open jobs · 152 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -133,9 +133,9 @@ Haszno Score: **59**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **80**
+- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **78**
 
 ## CEVA SANTE ANIMALE (1)
 
@@ -289,7 +289,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **80**/100
 
-- [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **77**
+- [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **75**
 - [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **83**
 - [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **81**
 
@@ -386,9 +386,9 @@ Haszno Score: **68**/100
 
 ## HumanField Executive and Specialist Search (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **65**
+- [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **63**
 
 ## Humanfield Kft. (2)
 
@@ -586,7 +586,7 @@ Haszno Score: **78**/100
 
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Budapest · **78**
 
-## MŰISZ Iskolaszövetkezet (6)
+## MŰISZ Iskolaszövetkezet (5)
 
 Haszno Score: **85**/100
 
@@ -594,7 +594,6 @@ Haszno Score: **85**/100
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **80**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
-- [Projektmenedzsment épületvillamossági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/362436) – Budapest 11. ker. · **87**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
 
 ## Mvm Emasz Aramhalozati Kft. (1)
@@ -686,9 +685,9 @@ Haszno Score: **70**/100
 
 ## Qualysoft (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Endpoint Engineer](https://haszno.com/hu/allasok/kulso/538693) – Hungary · **65**
+- [Endpoint Engineer](https://haszno.com/hu/allasok/kulso/538693) – Hungary · **63**
 
 ## Quantum Machines (2)
 
@@ -724,10 +723,10 @@ Haszno Score: **69**/100
 
 ## Sanofi (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [R&amp;D Business Process Specialist](https://haszno.com/hu/allasok/kulso/551283) – Hungary · **70**
-- [Domain Engineer](https://haszno.com/hu/allasok/kulso/537762) – Hungary · **72**
+- [R&amp;D Business Process Specialist](https://haszno.com/hu/allasok/kulso/551283) – Hungary · **67**
+- [Domain Engineer](https://haszno.com/hu/allasok/kulso/537762) – Hungary · **70**
 
 ## Savaria Dent Kft. (1)
 
@@ -800,9 +799,9 @@ Haszno Score: **75**/100
 
 ## STÍN KOVO s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Zaměřovací technik a montér stínicí techniky pro maďarský trh (m/ž)](https://haszno.com/hu/allasok/kulso/552567) – Budapešť, Maďarsko · **77**
+- [Zaměřovací technik a montér stínicí techniky pro maďarský trh (m/ž)](https://haszno.com/hu/allasok/kulso/552567) – Budapešť, Maďarsko · **75**
 
 ## Strama-MPS (1)
 

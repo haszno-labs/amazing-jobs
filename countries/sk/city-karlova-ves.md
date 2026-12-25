@@ -66,9 +66,9 @@ Haszno Score: **68**/100
 
 ## KAISAR, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Recepčná/Recepčný v novom hoteli](https://haszno.com/hu/allasok/kulso/594699) – Staré Grunty, Karlova Ves · **75**
+- [Recepčná/Recepčný v novom hoteli](https://haszno.com/hu/allasok/kulso/594699) – Staré Grunty, Karlova Ves · **71**
 - [Čašník / čašníčka v novom hoteli \*\*\*\*](https://haszno.com/hu/allasok/kulso/579320) – Hotel Alibaba, Staré Grunty, Karlova Ves · **77**
 
 ## Medicínske zariadenie Mlynská dolina s r.o. (1)
@@ -110,10 +110,10 @@ Haszno Score: **67**/100
 
 ## Slovenská televízia a rozhlas (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Ekonóm/Ekonómka – investície](https://haszno.com/hu/allasok/kulso/585416) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **67**
-- [Technik/technička servisu STV – televízne a broadcast technológie](https://haszno.com/hu/allasok/kulso/575153) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **70**
+- [Technik/technička servisu STV – televízne a broadcast technológie](https://haszno.com/hu/allasok/kulso/575153) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **67**
 
 ## SPIRIT s.r.o. (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **62**/100
 
 ## ŠVPS SR (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Referent/referentka pre verejné obstarávanie – oddelenie správy majetku štátu a investícií ŠVPS SR.](https://haszno.com/hu/allasok/kulso/575440) – Štátna veterinárna a potravinová správa, Botanická, Karlova Ves · **69**
+- [Referent/referentka pre verejné obstarávanie – oddelenie správy majetku štátu a investícií ŠVPS SR.](https://haszno.com/hu/allasok/kulso/575440) – Štátna veterinárna a potravinová správa, Botanická, Karlova Ves · **66**
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 

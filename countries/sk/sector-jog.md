@@ -93,9 +93,9 @@ Haszno Score: **71**/100
 
 ## MATHISON legal s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **71**
+- [Paralegal pre technologickú advokátsku kanceláriu](https://haszno.com/hu/allasok/kulso/594617) – Bratislava · **67**
 
 ## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
 
@@ -131,9 +131,9 @@ Haszno Score: **68**/100
 
 ## TramaTM s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/575114) – Remote work · **74**
+- [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/575114) – Remote work · **71**
 
 ## UNIQA (1)
 

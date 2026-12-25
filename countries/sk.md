@@ -1,23 +1,23 @@
 # Slovakia – Szlovákia
 
-10,163 open jobs · 3,531 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+10,163 open jobs · 3,531 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,484)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,487)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,386 | 9 |
-| [Košice](sk/city-kosice.md) | 511 | 4 |
+| [Bratislava](sk/city-bratislava.md) | 2,386 | 7 |
+| [Košice](sk/city-kosice.md) | 511 | 1 |
 | [Nitra](sk/city-nitra.md) | 350 |  |
 | [Trnava](sk/city-trnava.md) | 270 |  |
 | [Žilina](sk/city-zilina.md) | 254 | 1 |
 | [Prešov](sk/city-presov.md) | 182 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 176 | 1 |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 176 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 138 |  |
@@ -101,7 +101,7 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,660 | 1 |
+| [Other places – Többi település](sk/city-other.md) | 1,660 |  |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 2 |
 
 ## By sector – Szakterület szerint
@@ -109,17 +109,17 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 354 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,490 | 2 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,490 | 1 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,043 | 4 |
 | [Marketing](sk/sector-marketing.md) | 837 | 2 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 | 2 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 |  |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 |  |
-| [IT](sk/sector-it.md) | 517 | 2 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 460 | 3 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 | 1 |
+| [IT](sk/sector-it.md) | 517 | 1 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 460 | 2 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 136 | 1 |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 136 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
@@ -131,7 +131,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
@@ -144,10 +144,3 @@
 - [Content Marketing, Team Manager](https://haszno.com/hu/allasok/kulso/653357) – CloudTalk – Bratislava · remote · **77** · 🆕
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Canonical – Bratislava · remote · **77** · 🆕
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – ESET, spol. s r.o. – Bratislava · **76** · 🆕
-- [Operátor výroby](https://haszno.com/hu/allasok/kulso/662705) – FACH centrum Košice, s.r.o. – Rastislavova, Košice · **75** · 🆕
-- [Statik / konstruktér - junior i teamleader](https://haszno.com/hu/allasok/kulso/662704) – STENG Brno s.r.o. – Ječná 1321, Brno-Řečkovice a Mokrá Hora · **77** · 🆕
-- [Demand &amp; Supply Planner](https://haszno.com/hu/allasok/kulso/658163) – Lenovo (Slovakia) s.r.o. – Bratislava · **84** · 🆕
-- [Predajca ( m/ž) v predajni Super zoo- Banská Bystrica SC-zástup za RD](https://haszno.com/hu/allasok/kulso/656021) – SUPER ZOO – Banská Bystrica · **68** · 🆕
-- [Microsoft Fabric Data Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/656020) – VSE – Košice · **74** · 🆕
-- [Expert pre verejné obstarávanie (m/ž) Košice](https://haszno.com/hu/allasok/kulso/656019) – VSE – Košice · **74** · 🆕
-- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – ČSOB Finančná skupina – Bratislava · **74** · 🆕

@@ -99,9 +99,9 @@ Haszno Score: **73**/100
 
 ## Pearl (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **66**
+- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **64**
 
 ## Sigma Software (1)
 

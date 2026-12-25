@@ -37,9 +37,9 @@
 
 ## 30 Sundays (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Software Engineer- Applied AI](https://haszno.com/hu/allasok/kulso/558382) – Gurugram, Haryana, India · **68**
+- [Software Engineer- Applied AI](https://haszno.com/hu/allasok/kulso/558382) – Gurugram, Haryana, India · **66**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -118,10 +118,10 @@ Haszno Score: **65**/100
 
 ## Archer (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **76**
-- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **71**
+- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **69**
 
 ## Arcturus Consulting Services (1)
 
@@ -240,9 +240,9 @@ Haszno Score: **70**/100
 
 ## CodeX Lancers (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Sr. Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/524052) – India · **62**
+- [Sr. Full Stack .NET Developer](https://haszno.com/hu/allasok/kulso/524052) – India · **60**
 
 ## Cognisol (1)
 
@@ -264,9 +264,9 @@ Haszno Score: **73**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **58**
+- [LLM Developer](https://haszno.com/hu/allasok/kulso/555815) – Bengaluru, Karnataka, India · **56**
 
 ## Cornerstone OnDemand (1)
 
@@ -344,7 +344,7 @@ Haszno Score: **77**/100
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/663269) – Bengaluru East, Karnataka, India · **76**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **80**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **76**
-- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **76**
+- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **74**
 
 ## Ergomed (1)
 
@@ -379,10 +379,10 @@ Haszno Score: **72**/100
 
 ## EY (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552210) – Kochi, Kerala, India · **73**
-- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **78**
+- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552210) – Kochi, Kerala, India · **71**
+- [DE-NCLC-Senior Co-pilot Developer-GDSN02](https://haszno.com/hu/allasok/kulso/552206) – Chennai, Tamil Nadu, India · **76**
 
 ## First Advantage (1)
 
@@ -537,9 +537,9 @@ Haszno Score: **73**/100
 
 ## Info Origin Inc. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Gen. AI Developer (Python+AI)](https://haszno.com/hu/allasok/kulso/509789) – India · **68**
+- [Gen. AI Developer (Python+AI)](https://haszno.com/hu/allasok/kulso/509789) – India · **66**
 
 ## Infopro Learning (1)
 
@@ -679,12 +679,12 @@ Haszno Score: **56**/100
 
 ## MSD (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Sr. Specialist, AI Engineering](https://haszno.com/hu/allasok/kulso/661757) – Hyderabad, Telangana, India · **76** · 🆕
 - [Associate Specialist, - AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/551257) – India · **63**
 - [Associate Specialist - AI Engineer, Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525342) – India · **63**
-- [Associate Specialist, AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525337) – India · **65**
+- [Associate Specialist, AI Engineer Agentic Products-FDE](https://haszno.com/hu/allasok/kulso/525337) – India · **63**
 
 ## NTT DATA North America (1)
 
@@ -861,9 +861,9 @@ Haszno Score: **75**/100
 
 ## Saaki Argus and Averil Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/582135) – Bangalore Urban, Karnataka, India · **65**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/582135) – Bangalore Urban, Karnataka, India · **63**
 
 ## Sage (1)
 
@@ -879,9 +879,9 @@ Haszno Score: **76**/100
 
 ## SCIKIQ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **73**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **71**
 
 ## Selector (1)
 
@@ -891,9 +891,9 @@ Haszno Score: **70**/100
 
 ## Shuru (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558386) – Greater Bengaluru Area · **75**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558386) – Greater Bengaluru Area · **73**
 
 ## Simform (1)
 

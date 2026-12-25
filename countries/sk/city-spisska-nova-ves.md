@@ -48,9 +48,9 @@ Haszno Score: **67**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **80**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **78**
 
 ## KiK textil a Non-Food spol. s r. o. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **65**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Farmaceut/ka - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/576434) – Spišská Nová Ves · **74**
+- [Farmaceut/ka - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/576434) – Spišská Nová Ves · **71**
 
 ## MARKMONT, s.r.o. (1)
 

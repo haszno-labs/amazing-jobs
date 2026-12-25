@@ -31,10 +31,10 @@ Haszno Score: **75**/100
 
 ## AMEOS (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **72**
-- [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **72**
+- [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **70**
+- [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **70**
 
 ## Andritz Group (17)
 
@@ -182,9 +182,9 @@ Haszno Score: **71**/100
 
 ## JuiceFactory - JuiceBars GmbH (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **70**
+- [Juicer/Barista](https://haszno.com/hu/allasok/kulso/594766) – Flughafen Wien - Vienna International Airport, Schwechat, Rakúsko · **66**
 
 ## LAPINTRANS, s.r.o. (1)
 
@@ -282,10 +282,10 @@ Haszno Score: **68**/100
 
 ## pi-jobs GmbH (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Obsluha CNC strojov - sústružník](https://haszno.com/hu/allasok/kulso/594773) – Grieskirchen, Rakúsko · **77**
-- [Automechanik/mechanik poľnohospodárskych strojov](https://haszno.com/hu/allasok/kulso/594772) – Grieskichen, Rakúsko · **75**
+- [Obsluha CNC strojov - sústružník](https://haszno.com/hu/allasok/kulso/594773) – Grieskirchen, Rakúsko · **73**
+- [Automechanik/mechanik poľnohospodárskych strojov](https://haszno.com/hu/allasok/kulso/594772) – Grieskichen, Rakúsko · **71**
 - [Pomocný pracovník do výroby](https://haszno.com/hu/allasok/kulso/565416) – Oberösterreich, Rakúsko · **78**
 - [Pracovník v drevovýrobe](https://haszno.com/hu/allasok/kulso/565286) – Landeck, Tirol, Landeck, Rakúsko · **80**
 - [Montážny pracovník - pokladanie podláh](https://haszno.com/hu/allasok/kulso/565171) – Grieskirchen, Rakúsko · **78**
@@ -301,11 +301,11 @@ Haszno Score: **69**/100
 
 ## Pytloun Hotels Management s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Operations Manager – nově otevřený Wellness hotel v Rakousku (m/ž)](https://haszno.com/hu/allasok/kulso/591667) – Baden, Österreich · **77**
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **77**
-- [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **75**
+- [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **71**
 
 ## Red Bull GmbH (21)
 
@@ -461,8 +461,8 @@ Haszno Score: **74**/100
 - [Koch (m/w/d), 40 Std./Woche, IM48G](https://haszno.com/hu/allasok/kulso/546465) – Austria · **74**
 - [Berufspraktikant Employer Branding (m/w/d)](https://haszno.com/hu/allasok/kulso/546464) – Austria · **72**
 - [Mitarbeiter Lager (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546463) – Austria · **74**
-- [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **74**
-- [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **76**
+- [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **72**
+- [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **74**
 
 ## Sport &amp; Mode-Treff GmbH (1)
 
@@ -499,9 +499,9 @@ Haszno Score: **73**/100
 
 ## Vienna Insurance Group AG (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **67**
+- [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **65**
 
 ## VM Recruitment s.r.o. (2)
 
@@ -544,9 +544,9 @@ Haszno Score: **70**/100
 
 ## Wesconi s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Site Manager / Senior Site Manager / Austria or Germany](https://haszno.com/hu/allasok/kulso/594702) – Graz, Austria · **81**
+- [Site Manager / Senior Site Manager / Austria or Germany](https://haszno.com/hu/allasok/kulso/594702) – Graz, Austria · **77**
 
 ## Wire (1)
 

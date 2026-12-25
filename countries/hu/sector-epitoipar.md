@@ -316,9 +316,9 @@ Haszno Score: **73**/100
 
 ## Duna Aszfalt Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **80**
+- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **78**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Paks · **79**
 
 ## E On Del Dunantuli Aramhalozati Zrt. (1)
@@ -391,9 +391,9 @@ Haszno Score: **73**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **77**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **75**
 
 ## Fabian Kft. (1)
 
@@ -734,9 +734,9 @@ Haszno Score: **76**/100
 
 ## Leier (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/540337) – Hungary · **69**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/540337) – Hungary · **67**
 
 ## Libri (1)
 
@@ -1002,9 +1002,9 @@ Haszno Score: **73**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **80**
+- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **78**
 
 ## Rapko Door Kft. (6)
 

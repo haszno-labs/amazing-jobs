@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-92 open jobs · 75 companies · Haszno Score 72/100
+92 open jobs · 75 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,10 +13,10 @@ Haszno Score: **80**/100
 
 ## ATOPS Development Services s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **63**
-- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **69**
+- [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **65**
 
 ## AUTO - IMPEX spol. s r.o. (1)
 
@@ -89,9 +89,9 @@ Haszno Score: **77**/100
 
 ## CAVALLO FOOD &amp; WINE, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Predajca / predajkyňa v gastro stánku s talianskym občerstvením](https://haszno.com/hu/allasok/kulso/575216) – Eurovea Bratislava, Pribinova, Ružinov · **67**
+- [Predajca / predajkyňa v gastro stánku s talianskym občerstvením](https://haszno.com/hu/allasok/kulso/575216) – Eurovea Bratislava, Pribinova, Ružinov · **64**
 
 ## CED inžinierske staviteľstvo a.s. (1)
 
@@ -101,9 +101,9 @@ Haszno Score: **73**/100
 
 ## CLEVER CONSULTING s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **72**
+- [Samostatný účtovník / Hlavný účtovník (Podvojné účtovníctvo, mzdy, POHODA)](https://haszno.com/hu/allasok/kulso/594637) – Jarabinková 2c, Ružinov · **68**
 
 ## CONAN, s.r.o. (1)
 
@@ -155,9 +155,9 @@ Haszno Score: **70**/100
 
 ## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **64**
+- [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592819) – Karadžičova 14, Ružinov · **60**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 
@@ -181,9 +181,9 @@ Haszno Score: **69**/100
 
 ## JGW s.r.o. - kozmetický salón (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Kozmetička](https://haszno.com/hu/allasok/kulso/575423) – Drieňová 40, Ružinov · **78**
+- [Kozmetička](https://haszno.com/hu/allasok/kulso/575423) – Drieňová 40, Ružinov · **75**
 
 ## JUDr. Martina Košťáliková, notárka (1)
 
@@ -236,9 +236,9 @@ Haszno Score: **72**/100
 
 ## LMT Group s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **72**
+- [Autolakovník/prípravár (M/Ž) v LMT AutoMoto na Rožňavskej 24 v Bratislave](https://haszno.com/hu/allasok/kulso/594572) – LMT AutoMoto, Rožňavská, Ružinov · **68**
 
 ## M Concept s. r. o. (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **71**/100
 
 ## MARTINA MK s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/549714) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **74**
+- [Odborný Predajca – VOŇAVÝ DOMOV](https://haszno.com/hu/allasok/kulso/549714) – Nivy Nákupné centrum Autobusová Stanica, Páričkova, Ružinov · **72**
 
 ## Mestský súd Bratislava IV (2)
 
@@ -387,22 +387,22 @@ Haszno Score: **74**/100
 
 ## Stredná priemyselná škola dopravná (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Školský psychológ](https://haszno.com/hu/allasok/kulso/547896) – Stredná priemyselná škola dopravná, Kvačalova, Ružinov · **71**
+- [Školský psychológ](https://haszno.com/hu/allasok/kulso/547896) – Stredná priemyselná škola dopravná, Kvačalova, Ružinov · **69**
 
 ## Stredná zdravotnícka škola, Záhradnícka 44, Bratislava (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Mzdový účtovník/ mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/575087) – Záhradnícka 44, Ružinov · **70**
-- [Informátor, referent študijného oddelenia](https://haszno.com/hu/allasok/kulso/547110) – Záhradnícka 44, Ružinov · **72**
+- [Mzdový účtovník/ mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/575087) – Záhradnícka 44, Ružinov · **67**
+- [Informátor, referent študijného oddelenia](https://haszno.com/hu/allasok/kulso/547110) – Záhradnícka 44, Ružinov · **70**
 
 ## Toolshed Slovakia, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/555591) – Ružinov · **64**
+- [Účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/555591) – Ružinov · **60**
 
 ## TSS Group a. s. (1)
 
@@ -412,9 +412,9 @@ Haszno Score: **76**/100
 
 ## Turbo 3000 s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Hľadáme Pizzéra/Pizzérku do Oggi](https://haszno.com/hu/allasok/kulso/545996) – Bazová 9, Ružinov · **71**
+- [Hľadáme Pizzéra/Pizzérku do Oggi](https://haszno.com/hu/allasok/kulso/545996) – Bazová 9, Ružinov · **69**
 
 ## ÚJV Řež, a. s. (1)
 
@@ -460,10 +460,10 @@ Haszno Score: **74**/100
 
 ## Základná škola, Medzilaborecká 11, Bratislava (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Školník/školníčka](https://haszno.com/hu/allasok/kulso/576552) – Základná škola, Medzilaborecká, Ružinov · **67**
-- [Pomocný kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/575156) – Ružinov · **68**
+- [Pomocný kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/575156) – Ružinov · **65**
 
 ## ZAR, a.s. (1)
 

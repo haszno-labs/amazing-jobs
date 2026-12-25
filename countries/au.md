@@ -85,9 +85,9 @@ Haszno Score: **70**/100
 
 ## Chrysos Corporation (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **58**
+- [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **56**
 
 ## ClickUp (1)
 

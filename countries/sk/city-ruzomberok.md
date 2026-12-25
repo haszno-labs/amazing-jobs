@@ -36,9 +36,9 @@ Haszno Score: **77**/100
 
 ## CIPI, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Kontrolór / kontrolórka kvality](https://haszno.com/hu/allasok/kulso/575092) – Ružomberok · **77**
+- [Kontrolór / kontrolórka kvality](https://haszno.com/hu/allasok/kulso/575092) – Ružomberok · **74**
 
 ## COOP Jednota (2)
 
@@ -203,9 +203,9 @@ Haszno Score: **67**/100
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Konzultant/ Konzultantka Ružomberok](https://haszno.com/hu/allasok/kulso/575206) – Ružomberok · **70**
+- [Konzultant/ Konzultantka Ružomberok](https://haszno.com/hu/allasok/kulso/575206) – Ružomberok · **67**
 
 ## STAVMAT STAVEBNINY, s r.o. (1)
 

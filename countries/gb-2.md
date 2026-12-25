@@ -1,16 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,501 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+4,500 open jobs · 1,043 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
-
-## Reinforced Recruitment (1)
-
-Haszno Score: **69**/100
-
-- [Quantity Surveyor](https://haszno.com/hu/allasok/kulso/565330) – London · **69**
 
 ## Rekroot (2)
 
@@ -1661,9 +1655,9 @@ Haszno Score: **73**/100
 
 ## UnderwriteMe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **70**
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **68**
 
 ## Unisys (1)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-203 open jobs · 91 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+202 open jobs · 91 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Accent Hotel Solutions Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **85**
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **83**
 
 ## Accor (8)
 
@@ -177,11 +177,11 @@ Haszno Score: **76**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Budapest · **76** · 🆕
-- [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **76**
-- [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **76**
+- [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **74**
+- [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **74**
 - [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **61**
 
 ## Four Seasons Hotel (1)
@@ -280,9 +280,9 @@ Haszno Score: **76**/100
 
 ## ISS International Hungary Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **88**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **86**
 
 ## Jetwing Hungary Kft. (1)
 
@@ -394,10 +394,10 @@ Haszno Score: **69**/100
 
 ## Mákvirág Étterem (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **76**
-- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **74**
+- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **74**
+- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **72**
 
 ## Marriott International (1)
 
@@ -428,9 +428,9 @@ Haszno Score: **80**/100
 
 ## MEININGER Hotels (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **77**
+- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **75**
 
 ## Menton Jobs Kft. (1)
 
@@ -448,7 +448,7 @@ Haszno Score: **76**/100
 - [Pultos](https://haszno.com/hu/allasok/kulso/565132) – Malom Központ · **73**
 - [Recepciós és iroda koordinátor](https://haszno.com/hu/allasok/kulso/564985) – Budapest XI. · **79**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **80**
-- [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Budapest VI. · **80**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Budapest VI. · **78**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **72**
 
 ## Mol Nyrt. (1)
@@ -475,11 +475,10 @@ Haszno Score: **71**/100
 
 - [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/490983) – Zalakaros · **71**
 
-## MŰISZ Iskolaszövetkezet (2)
+## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Recepciós (december 3., 8., és az ünnepek között)](https://haszno.com/hu/allasok/kulso/362437) – Budapest XI. kerület · **81**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – Budapest X. kerület · **85**
 
 ## Népjóléti Szolgálat (1)
@@ -650,9 +649,9 @@ Haszno Score: **74**/100
 
 ## UNIONE Sárvár Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – Sárvár · **83**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575317) – Sárvár · **81**
 
 ## Vakok Allami Intezete (1)
 

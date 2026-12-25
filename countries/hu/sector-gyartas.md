@@ -130,15 +130,15 @@ Haszno Score: **82**/100
 
 ## Bluebird International Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Alkalmazás üzemeltető állás](https://haszno.com/hu/allasok/kulso/585222) – Budapest · **83**
+- [Alkalmazás üzemeltető állás](https://haszno.com/hu/allasok/kulso/585222) – Budapest · **81**
 
 ## BorgWarner (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **75**
+- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **73**
 
 ## Bosch (5)
 
@@ -428,16 +428,16 @@ Haszno Score: **76**/100
 
 ## Faerch Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **80**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **78**
 
 ## Festo (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **80** · 🆕
-- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **67**
+- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **65**
 
 ## Festo Am Kft. (1)
 
@@ -483,10 +483,10 @@ Haszno Score: **69**/100
 
 ## FrieslandCampina (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **80**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **80**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **78**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 
@@ -496,9 +496,9 @@ Haszno Score: **88**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Termeléstervező](https://haszno.com/hu/allasok/kulso/523527) – Hungary · **69**
+- [Termeléstervező](https://haszno.com/hu/allasok/kulso/523527) – Hungary · **67**
 
 ## Ge Vernova Hungary Kft. (1)
 
@@ -557,10 +557,10 @@ Haszno Score: **73**/100
 
 ## HAJDU Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **86**
-- [ÜZEMELTETŐ](https://haszno.com/hu/allasok/kulso/492142) – Hungary · **73**
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **84**
+- [ÜZEMELTETŐ](https://haszno.com/hu/allasok/kulso/492142) – Hungary · **70**
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -930,10 +930,10 @@ Haszno Score: **80**/100
 
 ## Opus Cégcsoport (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **75**
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **67**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/552214) – Berettyóújfalu · **73**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **65**
 
 ## Opus Titasz Zrt. (4)
 
@@ -1031,9 +1031,9 @@ Haszno Score: **70**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Forrasztó](https://haszno.com/hu/allasok/kulso/524046) – Hungary · **67**
+- [Forrasztó](https://haszno.com/hu/allasok/kulso/524046) – Hungary · **65**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
@@ -1286,9 +1286,9 @@ Haszno Score: **89**/100
 
 ## Veolia Water Hungary Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **86**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **83**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **73**
 
 ## Videoton Eas Kft. (1)

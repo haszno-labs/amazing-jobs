@@ -10,9 +10,9 @@
 
 ## ALEX PETERSON s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Aplikačný technik/lektor so znalosťami v strojárstve (m/ž)](https://haszno.com/hu/allasok/kulso/548949) – Žilina · **84**
+- [Aplikačný technik/lektor so znalosťami v strojárstve (m/ž)](https://haszno.com/hu/allasok/kulso/548949) – Žilina · **81**
 
 ## Animateam Slovensko s. r. o. (1)
 
@@ -40,9 +40,9 @@ Haszno Score: **66**/100
 
 ## Inštitút bankového vzdelávania NBS, n. o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Manažér/ka lektorských aktivít finančného vzdelávania programu 5PEŇAZÍ Národnej banky Slovenska](https://haszno.com/hu/allasok/kulso/547333) – Bratislava · **77**
+- [Manažér/ka lektorských aktivít finančného vzdelávania programu 5PEŇAZÍ Národnej banky Slovenska](https://haszno.com/hu/allasok/kulso/547333) – Bratislava · **75**
 
 ## International House Bratislava, s.r.o. (1)
 
