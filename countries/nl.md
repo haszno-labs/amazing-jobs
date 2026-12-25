@@ -62,10 +62,10 @@ Haszno Score: **73**/100
 
 ## Axon (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **80**
-- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **80**
+- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **78**
+- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **78**
 
 ## Bjak (2)
 
@@ -204,9 +204,9 @@ Haszno Score: **72**/100
 
 ## ING Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **66**
+- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **64**
 
 ## International Comprehensive Care Association (1)
 

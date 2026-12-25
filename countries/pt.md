@@ -1,16 +1,15 @@
 # Portugal – Portugália
 
-53 open jobs · 39 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+53 open jobs · 39 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Adentis Portugal – Lisbon, Portugal · remote · **75** · 🆕
 - [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Guesty – Portugal · **73** · 🆕
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Flosum – Portugal · **77** · 🆕
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Gopuff – Portugal · remote · **74** · 🆕
-- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – ICON – Portugal · **75** · 🆕
 
 ## Accenture (1)
 
@@ -63,9 +62,9 @@ Haszno Score: **72**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **76**
+- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **74**
 
 ## Coalition (1)
 
@@ -183,7 +182,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **75** · 🆕
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **75**
 
 ## Inetum (1)
 

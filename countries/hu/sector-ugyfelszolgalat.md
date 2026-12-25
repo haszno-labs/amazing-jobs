@@ -747,9 +747,9 @@ Haszno Score: **75**/100
 
 ## Vodafone (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **78**
+- [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **75**
 
 ## Wise (1)
 

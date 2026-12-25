@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-331 open jobs · 186 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
+331 open jobs · 186 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Altra – Canada · **70** · 🆕
 - [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Tiger Analytics – Canada · **70** · 🆕
@@ -32,7 +32,6 @@
 - [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – D2L – Canada · remote · **80** · 🆕
 - [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Dropbox – Canada · **77** · 🆕
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Miratech – Canada · **77** · 🆕
-- [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – MaintainX – Canada · remote · **80** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -641,9 +640,9 @@ Haszno Score: **70**/100
 
 ## League (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Director, Growth Marketing](https://haszno.com/hu/allasok/kulso/500366) – Canada · remote · **70**
+- [Director, Growth Marketing](https://haszno.com/hu/allasok/kulso/500366) – Canada · remote · **68**
 
 ## Leap Event Technology (1)
 
@@ -722,7 +721,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – Canada · remote · **80** · 🆕
+- [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – Canada · remote · **80**
 - [Product Design Manager](https://haszno.com/hu/allasok/kulso/455871) – Canada · remote · **71**
 - [Senior Product Designer, AI](https://haszno.com/hu/allasok/kulso/455850) – Canada · remote · **73**
 
@@ -1104,9 +1103,9 @@ Haszno Score: **73**/100
 
 ## Think Academy US (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Math Content Teacher - Mandarin Speaking Required](https://haszno.com/hu/allasok/kulso/500352) – Canada · remote · **73**
+- [Math Content Teacher - Mandarin Speaking Required](https://haszno.com/hu/allasok/kulso/500352) – Canada · remote · **71**
 
 ## Thomson Reuters (6)
 
@@ -1231,9 +1230,9 @@ Haszno Score: **72**/100
 
 ## Wellhub (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Canada - Client Sales Account Director](https://haszno.com/hu/allasok/kulso/500318) – Canada · remote · **75**
+- [Canada - Client Sales Account Director](https://haszno.com/hu/allasok/kulso/500318) – Canada · remote · **73**
 
 ## Who Gives A Crap (1)
 
@@ -1283,9 +1282,9 @@ Haszno Score: **71**/100
 
 ## Zip (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Enterprise Architect (Pre-Sales)](https://haszno.com/hu/allasok/kulso/500323) – Canada · remote · **79**
+- [Enterprise Architect (Pre-Sales)](https://haszno.com/hu/allasok/kulso/500323) – Canada · remote · **77**
 
 ## Zscaler (3)
 

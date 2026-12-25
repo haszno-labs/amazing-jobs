@@ -11,9 +11,9 @@
 
 ## 3Y Health (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **76**
+- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **74**
 
 ## EverAI (2)
 

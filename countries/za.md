@@ -1,13 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – Job Mobz – South Africa · **73** · 🆕
-- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – Exclusively Remote – South Africa · **73** · 🆕
 
 ## 1Nebula (1)
 
@@ -49,7 +48,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **73** · 🆕
+- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **73**
 
 ## Flight Centre Travel Group (1)
 

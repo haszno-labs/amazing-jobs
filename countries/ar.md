@@ -223,10 +223,10 @@ Haszno Score: **68**/100
 
 ## Welo Global (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **80**
-- [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **76**
+- [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **74**
 - [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **74**
 
 ## Welocalize (1)

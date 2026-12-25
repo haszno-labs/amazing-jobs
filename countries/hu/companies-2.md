@@ -1710,9 +1710,9 @@ Haszno Score: **65**/100
 
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/475796) – Hungary · **65**
 
-## SEON (10)
+## SEON (9)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
@@ -1723,7 +1723,6 @@ Haszno Score: **86**/100
 - [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **85**
 - [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **81**
 - [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **81**
-- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **74**
 
 ## Seon Technologies Kft. (2)
 
@@ -3845,10 +3844,10 @@ Haszno Score: **78**/100
 
 ## Vodafone (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **63**
-- [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **78**
+- [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **75**
 
 ## VOIS (4)
 

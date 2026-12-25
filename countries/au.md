@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-70 open jobs · 54 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+70 open jobs · 54 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Spill – Australia · **70** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Dropbox – Australia · remote · **80** · 🆕
@@ -15,7 +15,6 @@
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Pont3 Pty Ltd – Australia · **78** · 🆕
-- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Anteris Technologies – Australia · remote · **76** · 🆕
 
 ## Actian (1)
 
@@ -45,7 +44,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **76** · 🆕
+- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **76**
 
 ## Anton Paar USA (1)
 

@@ -328,14 +328,14 @@ Haszno Score: **73**/100
 - [Business Manager (f/m/d), HR Operations - Limited to 24…](https://haszno.com/hu/allasok/kulso/617703) – Germania · **71**
 - [Praktikant - Anerkennungsjahr für den Betriebswirt für EVM…](https://haszno.com/hu/allasok/kulso/614157) – Germania · **69**
 - [Senior Claims Specialist](https://haszno.com/hu/allasok/kulso/614150) – Germania · **71**
-- [Consultant (m/f/d) - Allianz Consulting - Cybersecurity](https://haszno.com/hu/allasok/kulso/614145) – Germania · **74**
-- [Intern (m/f/d) Private Markets - Direct Debt Valuation](https://haszno.com/hu/allasok/kulso/614142) – Germania · **76**
-- [Senior Consultant (m/f/d) - Allianz Consulting - Cloud…](https://haszno.com/hu/allasok/kulso/614140) – Germania · **74**
-- [Werkstudent im CHRO-Vorstandsbüro (m/w/d)](https://haszno.com/hu/allasok/kulso/614139) – Germania · **72**
-- [Werkstudent im Supervisor Customer Service (m/w/d)](https://haszno.com/hu/allasok/kulso/614137) – Germania · **72**
-- [Pricing Actuary (m/f/d)](https://haszno.com/hu/allasok/kulso/614136) – Germania · **74**
-- [Dual Master in in Strategic Initiatives and Stakeholder…](https://haszno.com/hu/allasok/kulso/614135) – Germania · **74**
-- [Working Student - Revenue &amp; Expenses (f/m/d)](https://haszno.com/hu/allasok/kulso/614133) – Germania · **72**
+- [Consultant (m/f/d) - Allianz Consulting - Cybersecurity](https://haszno.com/hu/allasok/kulso/614145) – Germania · **71**
+- [Intern (m/f/d) Private Markets - Direct Debt Valuation](https://haszno.com/hu/allasok/kulso/614142) – Germania · **73**
+- [Senior Consultant (m/f/d) - Allianz Consulting - Cloud…](https://haszno.com/hu/allasok/kulso/614140) – Germania · **71**
+- [Werkstudent im CHRO-Vorstandsbüro (m/w/d)](https://haszno.com/hu/allasok/kulso/614139) – Germania · **69**
+- [Werkstudent im Supervisor Customer Service (m/w/d)](https://haszno.com/hu/allasok/kulso/614137) – Germania · **69**
+- [Pricing Actuary (m/f/d)](https://haszno.com/hu/allasok/kulso/614136) – Germania · **71**
+- [Dual Master in in Strategic Initiatives and Stakeholder…](https://haszno.com/hu/allasok/kulso/614135) – Germania · **71**
+- [Working Student - Revenue &amp; Expenses (f/m/d)](https://haszno.com/hu/allasok/kulso/614133) – Germania · **69**
 - [Intern - Allianz Consulting - Productivity Excellence -…](https://haszno.com/hu/allasok/kulso/611163) – Germania · **76**
 - [Praktikant Marketing &amp; Social Media Maklervertrieb Leben…](https://haszno.com/hu/allasok/kulso/611059) – Germania · **74**
 - [Werkstudent KI im Kfz-Schadenmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/608779) – Germania · **74**
@@ -789,10 +789,10 @@ Haszno Score: **73**/100
 - [Pharmareferent Dermatologie - Region Mainz / Siegen /…](https://haszno.com/hu/allasok/kulso/557339) – Germania · **67**
 - [Financial Accountant - Czech Republic (all genders)](https://haszno.com/hu/allasok/kulso/557335) – Germania · **76**
 - [Pharmazeut im Praktikum für Wirksamkeitstests von…](https://haszno.com/hu/allasok/kulso/549288) – Germania · **72**
-- [Detailed Scheduler (w/m/d)](https://haszno.com/hu/allasok/kulso/545473) – Germania · **76**
-- [Intern Global Employer Branding, Early Careers &amp; DE&amp;I (all…](https://haszno.com/hu/allasok/kulso/545471) – Germania · **76**
-- [Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/545469) – Germania · **74**
-- [Ausbildung Elektroniker für Betriebstechnik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/545467) – Germania · **74**
+- [Detailed Scheduler (w/m/d)](https://haszno.com/hu/allasok/kulso/545473) – Germania · **74**
+- [Intern Global Employer Branding, Early Careers &amp; DE&amp;I (all…](https://haszno.com/hu/allasok/kulso/545471) – Germania · **74**
+- [Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/545469) – Germania · **72**
+- [Ausbildung Elektroniker für Betriebstechnik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/545467) – Germania · **72**
 - [Werkstudent Human Resources \| HR Services (w/m/d)](https://haszno.com/hu/allasok/kulso/544983) – Germania · **74**
 - [Pharmazeut im Praktikum Produktentwicklung Dermo Cosmetics…](https://haszno.com/hu/allasok/kulso/544982) – Germania · **74**
 
@@ -1774,11 +1774,11 @@ Haszno Score: **73**/100
 - [Ausbildung zum Mechatroniker als Servicetechniker (m/w/d)…](https://haszno.com/hu/allasok/kulso/557715) – Germania · **72**
 - [Projektleiter Montage / Obermonteur Medizintechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/557714) – Germania · **72**
 - [Servicetechniker medizinischer Anlagenbau / Gebäudetechnik…](https://haszno.com/hu/allasok/kulso/549284) – Germania · **72**
-- [Anlagenmechaniker / Installateur für Medizintechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/545472) – Germania · **74**
-- [Lagerist (m/w/d) im Bereich Produktionsversorgung MLZ…](https://haszno.com/hu/allasok/kulso/545465) – Germania · **76**
-- [Projektkoordinator Arbeitssicherheit / Sicherheitstechnik…](https://haszno.com/hu/allasok/kulso/545303) – Germania · **74**
-- [Jurist / Legal Counsel (m/w/d)](https://haszno.com/hu/allasok/kulso/545302) – Germania · **74**
-- [Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik…](https://haszno.com/hu/allasok/kulso/545301) – Germania · **74**
+- [Anlagenmechaniker / Installateur für Medizintechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/545472) – Germania · **72**
+- [Lagerist (m/w/d) im Bereich Produktionsversorgung MLZ…](https://haszno.com/hu/allasok/kulso/545465) – Germania · **74**
+- [Projektkoordinator Arbeitssicherheit / Sicherheitstechnik…](https://haszno.com/hu/allasok/kulso/545303) – Germania · **72**
+- [Jurist / Legal Counsel (m/w/d)](https://haszno.com/hu/allasok/kulso/545302) – Germania · **72**
+- [Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik…](https://haszno.com/hu/allasok/kulso/545301) – Germania · **72**
 
 ## Dremo Personaldienstleistung GmbH (15)
 
@@ -3245,8 +3245,8 @@ Haszno Score: **71**/100
 - [Technical Drawer (m/w/d) - Befristet für 24 Monate](https://haszno.com/hu/allasok/kulso/549292) – Germania · **74**
 - [Senior Manager Global HR Development (m/w/d)](https://haszno.com/hu/allasok/kulso/549290) – Germania · **72**
 - [Guest Services Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/545891) – Germania · **72**
-- [Implementation Expert / Inbetriebnahmetechniker (m/w/d)…](https://haszno.com/hu/allasok/kulso/545478) – Germania · **74**
-- [Koordinator (m/w/d) Änderungsmanagement / Engineering…](https://haszno.com/hu/allasok/kulso/545470) – Germania · **74**
+- [Implementation Expert / Inbetriebnahmetechniker (m/w/d)…](https://haszno.com/hu/allasok/kulso/545478) – Germania · **72**
+- [Koordinator (m/w/d) Änderungsmanagement / Engineering…](https://haszno.com/hu/allasok/kulso/545470) – Germania · **72**
 - [Area Manager After Sales Flurförderzeuge (m/w/d) - Region…](https://haszno.com/hu/allasok/kulso/544010) – Germania · **74**
 - [Regionaler Verkaufsleiter (m/w/d) \| Technischer…](https://haszno.com/hu/allasok/kulso/543571) – Germania · **74**
 
@@ -6337,11 +6337,11 @@ Haszno Score: **73**/100
 - [Disponent in der Betriebssteuerung (w/m/d)](https://haszno.com/hu/allasok/kulso/555048) – Germania · **74**
 - [Triebfahrzeugführer\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/552613) – Germania · **74**
 - [Kundenberater (m/w/d) mit Springerfunktion in Vollzeit](https://haszno.com/hu/allasok/kulso/549291) – Germania · **74**
-- [Gruppenleiter Werkstatt Dorsten (m/w/d)](https://haszno.com/hu/allasok/kulso/545479) – Germania · **76**
-- [Lokführer (w/m/d)](https://haszno.com/hu/allasok/kulso/545477) – Germania · **76**
-- [Triebfahrzeugführer (w/m/d)](https://haszno.com/hu/allasok/kulso/545476) – Germania · **76**
-- [Kaufmännischer Mitarbeiter (m/w/d) in Vollzeit](https://haszno.com/hu/allasok/kulso/545475) – Germania · **78**
-- [Kundenberater (m/w/d) in Köln in Vollzeit](https://haszno.com/hu/allasok/kulso/545474) – Germania · **76**
+- [Gruppenleiter Werkstatt Dorsten (m/w/d)](https://haszno.com/hu/allasok/kulso/545479) – Germania · **74**
+- [Lokführer (w/m/d)](https://haszno.com/hu/allasok/kulso/545477) – Germania · **74**
+- [Triebfahrzeugführer (w/m/d)](https://haszno.com/hu/allasok/kulso/545476) – Germania · **74**
+- [Kaufmännischer Mitarbeiter (m/w/d) in Vollzeit](https://haszno.com/hu/allasok/kulso/545475) – Germania · **76**
+- [Kundenberater (m/w/d) in Köln in Vollzeit](https://haszno.com/hu/allasok/kulso/545474) – Germania · **74**
 - [Teamassistenz (w/m/d)](https://haszno.com/hu/allasok/kulso/543999) – Germania · **76**
 
 ## TransPerfect (2)

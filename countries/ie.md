@@ -72,9 +72,9 @@ Haszno Score: **61**/100
 
 ## CoderPad (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **69**
+- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **67**
 
 ## Dr.Shane Cadden (2)
 

@@ -252,9 +252,9 @@ Haszno Score: **75**/100
 
 ## EverAI (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **78**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **76**
 - [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **75**
 
 ## EY (1)
@@ -332,7 +332,7 @@ Haszno Score: **74**/100
 - [Robotnik gospodarczo-transportowy - umowa na 1/2 etatu](https://haszno.com/hu/allasok/kulso/548912) – Polonia · **74**
 - [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **74**
 - [Elektromechanik pod ziemią](https://haszno.com/hu/allasok/kulso/548910) – Polonia · **74**
-- [Kierowca autobusu](https://haszno.com/hu/allasok/kulso/544985) – Polonia · **76**
+- [Kierowca autobusu](https://haszno.com/hu/allasok/kulso/544985) – Polonia · **74**
 - [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **76**
 - [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **74**
 - [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **76**
@@ -781,12 +781,12 @@ Haszno Score: **81**/100
 - [Doradczyni/Doradca klientów indywidualnych - umowa na…](https://haszno.com/hu/allasok/kulso/548917) – Polonia · **82**
 - [Specjalistka/Specjalista ds. marketingu lokalnego](https://haszno.com/hu/allasok/kulso/548915) – Polonia · **80**
 - [Ekspertka/Ekspert ds. rozwoju produktu](https://haszno.com/hu/allasok/kulso/548708) – Polonia · **82**
-- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/545283) – Polonia · **84**
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/545281) – Polonia · **84**
-- [Specjalistka/Specjalista ds. projektowania i wdrożeń…](https://haszno.com/hu/allasok/kulso/544993) – Polonia · **82**
-- [Programistka/ Programista Fullstack](https://haszno.com/hu/allasok/kulso/544992) – Polonia · **84**
-- [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/544989) – Polonia · **84**
-- [Doradczyni/Doradca firm](https://haszno.com/hu/allasok/kulso/544987) – Polonia · **84**
+- [Doradczyni/Doradca bankowości hipotecznej](https://haszno.com/hu/allasok/kulso/545283) – Polonia · **82**
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/545281) – Polonia · **82**
+- [Specjalistka/Specjalista ds. projektowania i wdrożeń…](https://haszno.com/hu/allasok/kulso/544993) – Polonia · **80**
+- [Programistka/ Programista Fullstack](https://haszno.com/hu/allasok/kulso/544992) – Polonia · **82**
+- [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/544989) – Polonia · **82**
+- [Doradczyni/Doradca firm](https://haszno.com/hu/allasok/kulso/544987) – Polonia · **82**
 - [Ekspertka/Ekspert ds. jakości sprzedaży](https://haszno.com/hu/allasok/kulso/544008) – Polonia · **84**
 - [Specjalistka/Specjalista ds. klientów indywidualnych w…](https://haszno.com/hu/allasok/kulso/544003) – Polonia · **84**
 
@@ -935,9 +935,9 @@ Haszno Score: **73**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/500073) – Poland · remote · **80**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/500073) – Poland · remote · **78**
 
 ## Vonage (2)
 

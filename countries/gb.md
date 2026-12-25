@@ -908,10 +908,10 @@ Haszno Score: **71**/100
 
 ## Axon (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/508429) – United Kingdom · remote · **78**
-- [Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/500076) – United Kingdom · remote · **78**
+- [Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/500076) – United Kingdom · remote · **76**
 
 ## Axon Moore Group Ltd (3)
 
@@ -3263,7 +3263,7 @@ Haszno Score: **79**/100
 - [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/647840) – United Kingdom · **80**
 - [Staff Backend Engineer (Go), Application Lifecycle](https://haszno.com/hu/allasok/kulso/620912) – United Kingdom · remote · **83**
 - [Backend Engineer (Ruby), AI Engineering\: AI Catalog](https://haszno.com/hu/allasok/kulso/572736) – United Kingdom · remote · **83**
-- [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/518300) – UK Only · remote · **83**
+- [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/518300) – UK Only · remote · **81**
 - [Associate Backend Engineer](https://haszno.com/hu/allasok/kulso/504136) – United Kingdom · remote · **81**
 - [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/504134) – United Kingdom · remote · **83**
 - [Senior Product Manager, Authentication](https://haszno.com/hu/allasok/kulso/504131) – United Kingdom · remote · **83**
@@ -4712,9 +4712,9 @@ Haszno Score: **77**/100
 
 ## Life360 (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Director, Integrated Marketing - Germany](https://haszno.com/hu/allasok/kulso/500066) – United Kingdom · remote · **80**
+- [Director, Integrated Marketing - Germany](https://haszno.com/hu/allasok/kulso/500066) – United Kingdom · remote · **78**
 
 ## Lifeways Group (1)
 
@@ -5439,8 +5439,8 @@ Haszno Score: **77**/100
 - [Principal, Business Borrowing &amp; Underwriting](https://haszno.com/hu/allasok/kulso/593022) – United Kingdom · **77**
 - [Credit Analyst](https://haszno.com/hu/allasok/kulso/582834) – United Kingdom · **77**
 - [Senior Manager, Supplier Performance, FinCrime, Fraud &amp; Disputes](https://haszno.com/hu/allasok/kulso/582809) – United Kingdom · **77**
-- [Engineering Director, EU](https://haszno.com/hu/allasok/kulso/500086) – United Kingdom · remote · **80**
-- [Director of Product Design](https://haszno.com/hu/allasok/kulso/500085) – United Kingdom · remote · **80**
+- [Engineering Director, EU](https://haszno.com/hu/allasok/kulso/500086) – United Kingdom · remote · **78**
+- [Director of Product Design](https://haszno.com/hu/allasok/kulso/500085) – United Kingdom · remote · **78**
 - [Associate Lead Fincrime Analyst](https://haszno.com/hu/allasok/kulso/491749) – United Kingdom · remote · **78**
 - [Compliance Advisory Manager - Payments and Digital Assets](https://haszno.com/hu/allasok/kulso/491743) – United Kingdom · remote · **80**
 - [People Governance and Accountability Senior Manager](https://haszno.com/hu/allasok/kulso/491741) – United Kingdom · remote · **78**
@@ -6825,10 +6825,10 @@ Haszno Score: **69**/100
 
 ## Quantum Metric (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior / Strategic Account Executive](https://haszno.com/hu/allasok/kulso/500080) – United Kingdom · remote · **80**
-- [Senior / Staff Solutions Engineer - UK](https://haszno.com/hu/allasok/kulso/500074) – United Kingdom · remote · **80**
+- [Senior / Strategic Account Executive](https://haszno.com/hu/allasok/kulso/500080) – United Kingdom · remote · **78**
+- [Senior / Staff Solutions Engineer - UK](https://haszno.com/hu/allasok/kulso/500074) – United Kingdom · remote · **78**
 
 ## Quantum Scholars (3)
 

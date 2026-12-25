@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
@@ -21,7 +21,6 @@
 - [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Evernest – Mexico · **75** · 🆕
 - [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Evernest – Mexico · **75** · 🆕
 - [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Virtual Construction Assistants – Mexico · **70** · 🆕
-- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – ICON – Mexico · **75** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -230,7 +229,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **75** · 🆕
+- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **75**
 
 ## Illumina (1)
 
@@ -503,12 +502,12 @@ Haszno Score: **73**/100
 
 ## Welo Global (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **81**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **80**
-- [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **76**
-- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/500314) – Mexico · remote · **78**
+- [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **74**
+- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/500314) – Mexico · remote · **76**
 - [Associate Quality Analyst - Generative AI Data Quality](https://haszno.com/hu/allasok/kulso/491980) – Mexico · remote · **76**
 
 ## Workera AI (1)

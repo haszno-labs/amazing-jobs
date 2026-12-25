@@ -426,7 +426,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **76**/100
 
-- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **80**
+- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **78**
 - [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **76**
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/393212) – United Kingdom · remote · **73**
 

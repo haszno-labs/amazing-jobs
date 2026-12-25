@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-381 open jobs · 221 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+380 open jobs · 221 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1139,9 +1139,9 @@ Haszno Score: **65**/100
 
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/475796) – Hungary · **65**
 
-## SEON (7)
+## SEON (6)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
@@ -1149,7 +1149,6 @@ Haszno Score: **86**/100
 - [Engineering Manager, Performance Engineering](https://haszno.com/hu/allasok/kulso/138659) – Budapest · remote · **87**
 - [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **81**
 - [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **81**
-- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **74**
 
 ## Seon Technologies Kft. (2)
 

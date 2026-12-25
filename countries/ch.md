@@ -29,9 +29,9 @@ Haszno Score: **76**/100
 - [Vertriebsinnendienst-Spezialist (m/w/d) (80 – 100%)](https://haszno.com/hu/allasok/kulso/549286) – Elvetia · **76**
 - [Trade Compliance Manager (m/f/d) (80-100%)](https://haszno.com/hu/allasok/kulso/549285) – Elvetia · **78**
 - [Senior Electrical Engineer (80-100%)](https://haszno.com/hu/allasok/kulso/549282) – Elvetia · **78**
-- [(Associate) Project Manager for MV Drives Field Service (80…](https://haszno.com/hu/allasok/kulso/545464) – Elvetia · **80**
-- [Field Service Technician w/m/d (80-100%)](https://haszno.com/hu/allasok/kulso/545463) – Elvetia · **76**
-- [Spezialist\:in Auftragsabwicklung 60 % m/f/d (auch…](https://haszno.com/hu/allasok/kulso/545461) – Elvetia · **76**
+- [(Associate) Project Manager for MV Drives Field Service (80…](https://haszno.com/hu/allasok/kulso/545464) – Elvetia · **78**
+- [Field Service Technician w/m/d (80-100%)](https://haszno.com/hu/allasok/kulso/545463) – Elvetia · **74**
+- [Spezialist\:in Auftragsabwicklung 60 % m/f/d (auch…](https://haszno.com/hu/allasok/kulso/545461) – Elvetia · **74**
 
 ## Additional Resources Ltd (1)
 
@@ -149,8 +149,8 @@ Haszno Score: **72**/100
 - [Regulatory and Scientific Affairs Senior Manager](https://haszno.com/hu/allasok/kulso/549085) – Elvetia · **72**
 - [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **76**
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **72**
-- [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
-- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
+- [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **74**
+- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **74**
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **69**
 
 ## Neural Concept (1)
@@ -221,13 +221,13 @@ Haszno Score: **72**/100
 - [DNA-Encoded Library Associate / Senior Associate Chemist…](https://haszno.com/hu/allasok/kulso/549092) – Elvetia · **74**
 - [People &amp; Culture Business Partner for Group Functions](https://haszno.com/hu/allasok/kulso/549091) – Elvetia · **72**
 - [Duales Studium Bachelor of Engineering Maschinenbau,…](https://haszno.com/hu/allasok/kulso/546075) – Elvetia · **72**
-- [Internship in BGE Sensor Development (Rotkreuz, 6-12 months)](https://haszno.com/hu/allasok/kulso/545298) – Elvetia · **76**
-- [Intern in AAV Production &amp; Characterization (Basel, 9–12…](https://haszno.com/hu/allasok/kulso/545297) – Elvetia · **74**
-- [GMP &amp; Qualification Manager](https://haszno.com/hu/allasok/kulso/545296) – Elvetia · **76**
-- [Praktikum für StudentInnen in Mikrobiologie, Pharmatechnik…](https://haszno.com/hu/allasok/kulso/545292) – Elvetia · **74**
-- [Accelerated Rotational/Trainee Program - Strategy Portfolio…](https://haszno.com/hu/allasok/kulso/545291) – Elvetia · **76**
-- [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
-- [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **74**
+- [Internship in BGE Sensor Development (Rotkreuz, 6-12 months)](https://haszno.com/hu/allasok/kulso/545298) – Elvetia · **74**
+- [Intern in AAV Production &amp; Characterization (Basel, 9–12…](https://haszno.com/hu/allasok/kulso/545297) – Elvetia · **72**
+- [GMP &amp; Qualification Manager](https://haszno.com/hu/allasok/kulso/545296) – Elvetia · **74**
+- [Praktikum für StudentInnen in Mikrobiologie, Pharmatechnik…](https://haszno.com/hu/allasok/kulso/545292) – Elvetia · **72**
+- [Accelerated Rotational/Trainee Program - Strategy Portfolio…](https://haszno.com/hu/allasok/kulso/545291) – Elvetia · **74**
+- [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **72**
+- [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **72**
 
 ## SBB CFF FFS (50)
 
@@ -277,12 +277,12 @@ Haszno Score: **71**/100
 - [Responsable de mandats entretien voie ferrée](https://haszno.com/hu/allasok/kulso/555050) – Elvetia · **72**
 - [Fachspezialist\:in Schaden](https://haszno.com/hu/allasok/kulso/549278) – Elvetia · **70**
 - [Assistant·e clientèle en charge du contrôle des titres de…](https://haszno.com/hu/allasok/kulso/549100) – Elvetia · **67**
-- [Kundenassistent\:in](https://haszno.com/hu/allasok/kulso/545300) – Elvetia · **76**
-- [Mitarbeiter\:in 3D-Geodaten &amp; Lichtraumprofil](https://haszno.com/hu/allasok/kulso/545295) – Elvetia · **72**
-- [Planificateur·trice des ressources en temps réel au Traffic…](https://haszno.com/hu/allasok/kulso/545293) – Elvetia · **74**
-- [Sachbearbeiter\:in Frontdesk Finanzen](https://haszno.com/hu/allasok/kulso/545288) – Elvetia · **74**
-- [Responsable de mandats, conducteur·trice de travaux…](https://haszno.com/hu/allasok/kulso/545287) – Elvetia · **74**
-- [Senior Finance Business Partner Bahnproduktion (m/w/d)](https://haszno.com/hu/allasok/kulso/545286) – Elvetia · **74**
+- [Kundenassistent\:in](https://haszno.com/hu/allasok/kulso/545300) – Elvetia · **74**
+- [Mitarbeiter\:in 3D-Geodaten &amp; Lichtraumprofil](https://haszno.com/hu/allasok/kulso/545295) – Elvetia · **70**
+- [Planificateur·trice des ressources en temps réel au Traffic…](https://haszno.com/hu/allasok/kulso/545293) – Elvetia · **72**
+- [Sachbearbeiter\:in Frontdesk Finanzen](https://haszno.com/hu/allasok/kulso/545288) – Elvetia · **72**
+- [Responsable de mandats, conducteur·trice de travaux…](https://haszno.com/hu/allasok/kulso/545287) – Elvetia · **72**
+- [Senior Finance Business Partner Bahnproduktion (m/w/d)](https://haszno.com/hu/allasok/kulso/545286) – Elvetia · **72**
 
 ## Sereact (1)
 
@@ -354,7 +354,7 @@ Haszno Score: **73**/100
 - [Senior Corporate Client Advisor Life Sciences](https://haszno.com/hu/allasok/kulso/549082) – Elvetia · **72**
 - [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **74**
 - [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **76**
-- [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **76**
+- [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **74**
 - [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74**
 - [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74**
 - [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – Elvetia · **74**

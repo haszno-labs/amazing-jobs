@@ -6,9 +6,9 @@
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Croatia)](https://haszno.com/hu/allasok/kulso/500078) – Croatia · remote · **78**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Croatia)](https://haszno.com/hu/allasok/kulso/500078) – Croatia · remote · **76**
 
 ## Global App Testing (1)
 

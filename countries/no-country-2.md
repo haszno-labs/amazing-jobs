@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,305 open jobs · 2,275 companies · Haszno Score 71/100 · 🆕 132 new in 24 h
+4,305 open jobs · 2,275 companies · Haszno Score 71/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2016,7 +2016,7 @@ Haszno Score: **62**/100
 - [Dienstenmanager CSOC (Dutch speaking)](https://haszno.com/hu/allasok/kulso/618016) · **61**
 - [AI Translator](https://haszno.com/hu/allasok/kulso/616088) · **61**
 - [Commercieel Productmanager Quality &amp; Zero Ops](https://haszno.com/hu/allasok/kulso/556145) · **64**
-- [Meewerkstage 5G &amp; mobiele netwerken](https://haszno.com/hu/allasok/kulso/545299) · **66**
+- [Meewerkstage 5G &amp; mobiele netwerken](https://haszno.com/hu/allasok/kulso/545299) · **64**
 
 ## Royal Philips (27)
 
@@ -4897,9 +4897,9 @@ Haszno Score: **68**/100
 
 ## Vestiairecollective (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior Mobile Engineer (iOS) - Marketing &amp; Merchandising Team - Berlin](https://haszno.com/hu/allasok/kulso/500544) – Berlin · **64**
+- [Senior Mobile Engineer (iOS) - Marketing &amp; Merchandising Team - Berlin](https://haszno.com/hu/allasok/kulso/500544) – Berlin · **62**
 
 ## VExpenses (2)
 

@@ -1,13 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-15 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+15 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
-- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Comply365 – Hong Kong · **70** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -42,7 +41,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Hong Kong · **70** · 🆕
+- [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Hong Kong · **70**
 
 ## Madison Pearl (1)
 

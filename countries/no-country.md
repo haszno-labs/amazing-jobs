@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-4,305 open jobs · 2,275 companies · Haszno Score 71/100 · 🆕 132 new in 24 h
+4,305 open jobs · 2,275 companies · Haszno Score 71/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (132)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
 
 - [Principal Software Engineer (Strategy)](https://haszno.com/hu/allasok/kulso/666347) – CloudPay – Spain, United Kingdom · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/666351) – Sweetcarolinatravels – Bermuda · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Project Manager – Field Operations](https://haszno.com/hu/allasok/kulso/662043) – AZURREO – Syrian Arab Republic · **73** · 🆕
 - [Senior Clinical Trial Project Manager](https://haszno.com/hu/allasok/kulso/662050) – Evestia Clinical – France, Germany, Italy, Spain · **70** · 🆕
 - [Business Development Engineer - Packaging Innovation - Europe](https://haszno.com/hu/allasok/kulso/662055) – tesa – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **73** · 🆕
-- … 92 more, marked 🆕 in the company list (all parts)
+- … 91 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -419,7 +419,7 @@ Haszno Score: **70**/100
 
 ## Ahold Delhaize (18)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **66**
 - [Stage Content specialist](https://haszno.com/hu/allasok/kulso/621323) · **61**
@@ -434,10 +434,10 @@ Haszno Score: **65**/100
 - [Category Assistent](https://haszno.com/hu/allasok/kulso/549283) · **64**
 - [Stage Inkoop Maaltijdtoevoegingen](https://haszno.com/hu/allasok/kulso/549281) · **64**
 - [Stage Mediarelaties](https://haszno.com/hu/allasok/kulso/545895) · **64**
-- [Stage Campus Recruitment](https://haszno.com/hu/allasok/kulso/545466) · **66**
-- [Data Analist Sourcing](https://haszno.com/hu/allasok/kulso/545462) · **66**
-- [Director Sales Retail Media Services](https://haszno.com/hu/allasok/kulso/545460) · **66**
-- [Stage Data Analist Sourcing Intelligence](https://haszno.com/hu/allasok/kulso/545455) · **66**
+- [Stage Campus Recruitment](https://haszno.com/hu/allasok/kulso/545466) · **64**
+- [Data Analist Sourcing](https://haszno.com/hu/allasok/kulso/545462) · **64**
+- [Director Sales Retail Media Services](https://haszno.com/hu/allasok/kulso/545460) · **64**
+- [Stage Data Analist Sourcing Intelligence](https://haszno.com/hu/allasok/kulso/545455) · **64**
 - [Total Rewards Consultant](https://haszno.com/hu/allasok/kulso/544005) · **68**
 
 ## AI Robotic (2)
@@ -1443,11 +1443,11 @@ Haszno Score: **65**/100
 
 ## Autodesk (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Sr. Manager Sales Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/538010) – India, Singapore · **72**
-- [Executive Recruiter](https://haszno.com/hu/allasok/kulso/496572) – Canada, United States · **70**
-- [Product Operations Analyst - Canada](https://haszno.com/hu/allasok/kulso/481383) – Canada · **70**
+- [Sr. Manager Sales Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/538010) – India, Singapore · **70**
+- [Executive Recruiter](https://haszno.com/hu/allasok/kulso/496572) – Canada, United States · **68**
+- [Product Operations Analyst - Canada](https://haszno.com/hu/allasok/kulso/481383) – Canada · **68**
 
 ## Automation Anywhere (1)
 
@@ -3919,7 +3919,7 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Lead Designer](https://haszno.com/hu/allasok/kulso/652724) – Argentina, Brazil, Colombia, Portugal, Spain · **77**
-- [Associate Director of Creative Strategy (German Fluency)](https://haszno.com/hu/allasok/kulso/652704) – Argentina, Brazil, Colombia, Portugal, Spain · **77** · 🆕
+- [Associate Director of Creative Strategy (German Fluency)](https://haszno.com/hu/allasok/kulso/652704) – Argentina, Brazil, Colombia, Portugal, Spain · **77**
 - [Senior Paid Search Specialist](https://haszno.com/hu/allasok/kulso/452278) – Argentina, Brazil, Portugal, Spain · **70**
 
 ## Darktrace (1)
@@ -6441,7 +6441,7 @@ Haszno Score: **62**/100
 
 - [Internship - AI &amp; BI Change &amp; Communications](https://haszno.com/hu/allasok/kulso/618020) · **61**
 - [Internship - European CS&amp;L Excellence &amp; Productivity](https://haszno.com/hu/allasok/kulso/549280) · **62**
-- [Internship - HEINEKEN Business Services](https://haszno.com/hu/allasok/kulso/545459) · **64**
+- [Internship - HEINEKEN Business Services](https://haszno.com/hu/allasok/kulso/545459) · **62**
 
 ## Heinsohn Business Technology (1)
 
@@ -6996,9 +6996,9 @@ Haszno Score: **66**/100
 - [Meewerkstage Structured Acquisition Finance Small and…](https://haszno.com/hu/allasok/kulso/608976) · **66**
 - [Internship - Mechanical Engineering - AI-Ready Data Centre…](https://haszno.com/hu/allasok/kulso/608975) · **72**
 - [Head of FCC Advisory &amp; Control and Escalations](https://haszno.com/hu/allasok/kulso/554894) · **64**
-- [Internship\: AI adoption consultant](https://haszno.com/hu/allasok/kulso/545458) · **68**
-- [Product Owner – Operational Excellence \| Collections](https://haszno.com/hu/allasok/kulso/545456) · **66**
-- [Product Owner for Savings](https://haszno.com/hu/allasok/kulso/545304) · **66**
+- [Internship\: AI adoption consultant](https://haszno.com/hu/allasok/kulso/545458) · **66**
+- [Product Owner – Operational Excellence \| Collections](https://haszno.com/hu/allasok/kulso/545456) · **64**
+- [Product Owner for Savings](https://haszno.com/hu/allasok/kulso/545304) · **64**
 - [Meewerkstage Marketing ING Private Banking](https://haszno.com/hu/allasok/kulso/543776) · **66**
 
 ## Ingenieurbüro Fokus Versorgung GmbH (2)
@@ -7418,14 +7418,14 @@ Haszno Score: **73**/100
 
 ## Jobgether (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [(Senior) Consultant (m/f/d) SAP IBP](https://haszno.com/hu/allasok/kulso/500543) – Germany · **79**
-- [(Senior) Sales Manager Service (m/w/d)](https://haszno.com/hu/allasok/kulso/500542) – Germany · **75**
-- [Account Executive](https://haszno.com/hu/allasok/kulso/500541) – Germany · **73**
-- [Account Executive Law Firms DACH](https://haszno.com/hu/allasok/kulso/500540) – Germany · **75**
-- [Account Executive Midmarket DACH](https://haszno.com/hu/allasok/kulso/500539) – Germany · **75**
-- [Adoption Specialist - Infrastructure &amp; Agentic](https://haszno.com/hu/allasok/kulso/500538) – Germany · **75**
+- [(Senior) Consultant (m/f/d) SAP IBP](https://haszno.com/hu/allasok/kulso/500543) – Germany · **77**
+- [(Senior) Sales Manager Service (m/w/d)](https://haszno.com/hu/allasok/kulso/500542) – Germany · **73**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/500541) – Germany · **71**
+- [Account Executive Law Firms DACH](https://haszno.com/hu/allasok/kulso/500540) – Germany · **73**
+- [Account Executive Midmarket DACH](https://haszno.com/hu/allasok/kulso/500539) – Germany · **73**
+- [Adoption Specialist - Infrastructure &amp; Agentic](https://haszno.com/hu/allasok/kulso/500538) – Germany · **73**
 
 ## JobRad® Loop (1)
 

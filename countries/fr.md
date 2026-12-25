@@ -325,10 +325,10 @@ Haszno Score: **75**/100
 
 ## Inato (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **76**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **74**
 
 ## Integrity360 (1)
 
@@ -814,8 +814,8 @@ Haszno Score: **72**/100
 - [Pilote de flux](https://haszno.com/hu/allasok/kulso/614159) – Franta · **69**
 - [Analyste SOC (H/F)](https://haszno.com/hu/allasok/kulso/614156) – Franta · **69**
 - [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/614151) – Franta · **69**
-- [Stage - Conception d'un agent IA pour les discussions de…](https://haszno.com/hu/allasok/kulso/614147) – Franta · **72**
-- [Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/614138) – Franta · **72**
+- [Stage - Conception d'un agent IA pour les discussions de…](https://haszno.com/hu/allasok/kulso/614147) – Franta · **69**
+- [Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/614138) – Franta · **69**
 - [Stage de Recherche en Réseaux et Télécommunications F/H](https://haszno.com/hu/allasok/kulso/612932) – Franta · **74**
 - [Stage - Ingénieur développeur – contrôleurs réseaux IP et…](https://haszno.com/hu/allasok/kulso/611153) – Franta · **74**
 - [Stage Data Scientist F/H -Traces synthétiques de mobilité…](https://haszno.com/hu/allasok/kulso/611145) – Franta · **74**

@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,443 open jobs · 660 companies · Haszno Score 79/100 · 🆕 59 new in 24 h
+1,442 open jobs · 660 companies · Haszno Score 79/100 · 🆕 59 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3972,9 +3972,9 @@ Haszno Score: **84**/100
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **84**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **82**
 
-## SEON (10)
+## SEON (9)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
@@ -3985,7 +3985,6 @@ Haszno Score: **86**/100
 - [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **85**
 - [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **81**
 - [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **81**
-- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **74**
 
 ## SGS (6)
 

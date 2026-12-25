@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-182 open jobs · 76 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+182 open jobs · 76 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
@@ -13,7 +13,6 @@
 - [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/661247) – Veeam Software – Spain · remote · **80** · 🆕
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – ICON – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -240,7 +239,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **75**/100
 
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – Spain · **75** · 🆕
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – Spain · **75**
 
 ## Inetum (1)
 

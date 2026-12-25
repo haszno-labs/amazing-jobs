@@ -3648,10 +3648,10 @@ Haszno Score: **68**/100
 
 ## Vodafone (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **63**
-- [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **78**
+- [Német nyelvű ügyfélszolgálati munkatárs/ Internationaler Kundenberater 1](https://haszno.com/hu/allasok/kulso/385553) – Hungary · remote · **75**
 
 ## VOIS (1)
 

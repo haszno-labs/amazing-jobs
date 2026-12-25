@@ -201,7 +201,7 @@ Haszno Score: **73**/100
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **72**
 - [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/545673) – Belgia · **72**
 - [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **74**
-- [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **74**
+- [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **72**
 
 ## Keystone Solutions (1)
 

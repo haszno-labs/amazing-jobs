@@ -129,9 +129,9 @@ Haszno Score: **79**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Austria)](https://haszno.com/hu/allasok/kulso/500079) – Austria · remote · **78**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Austria)](https://haszno.com/hu/allasok/kulso/500079) – Austria · remote · **76**
 
 ## FixDistribution s. r. o. (1)
 
