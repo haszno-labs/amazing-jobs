@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-458 open jobs · 269 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+456 open jobs · 269 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -554,13 +554,11 @@ Haszno Score: **78**/100
 - [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **77**
 - [CNC servisný inžinier](https://haszno.com/hu/allasok/kulso/565542) – Bratislava · **80**
 
-## Haleon (3)
+## Haleon (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **58**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **58**
 
 ## Hanjoo Light Metal s. r. o. (2)
 

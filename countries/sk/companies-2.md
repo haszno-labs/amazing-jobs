@@ -2489,17 +2489,15 @@ Haszno Score: **71**/100
 
 - [Príprava vlasov na predlžovanie \| Hair Lines](https://haszno.com/hu/allasok/kulso/578325) – Mánesovo námestie 6, Petržalka · **71**
 
-## Haleon (7)
+## Haleon (5)
 
-Haszno Score: **61**/100
+Haszno Score: **62**/100
 
 - [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
 - [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **61**
 - [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **64**
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
 - [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **58**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **58**
 
 ## HALO reality s. r. o. (3)
 
@@ -3598,7 +3596,7 @@ Haszno Score: **64**/100
 Haszno Score: **82**/100
 
 - [Expert Global AME](https://haszno.com/hu/allasok/kulso/576831) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **81**
-- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **85**
+- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **80**
 - [CAD Engineer](https://haszno.com/hu/allasok/kulso/576487) – Trnava · **81**
 - [Sr Specialist Project Quality Maturity Assurance](https://haszno.com/hu/allasok/kulso/574778) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **79**
 - [Engineer Validation Customer Engineering - CAE](https://haszno.com/hu/allasok/kulso/574777) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **81**
@@ -4712,17 +4710,15 @@ Haszno Score: **75**/100
 - [Módny konzultant/ka TATUUM Bratislava](https://haszno.com/hu/allasok/kulso/579201) – Bratislava · **75**
 - [Zástupca vedúceho predajne TATUUM Bratislava](https://haszno.com/hu/allasok/kulso/579200) – Einsteinova 3541/18, Petržalka · **75**
 
-## Kanadevia Inova (7)
+## Kanadevia Inova (5)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
 - [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
 - [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **82**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **62**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **64**
 
 ## Kanadevia Inova Slovensko s.r.o. (30)
 

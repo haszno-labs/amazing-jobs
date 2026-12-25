@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,011 open jobs
+1,013 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -268,7 +268,7 @@
 - [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Fressnapf International Business Services – Budapest Metropolitan Area · **75**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **77**
 - [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **80**
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **74**
+- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **69**
 
 ## Budapest V. (2)
 
@@ -1785,9 +1785,10 @@
 
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/409291) – Interfa Butoripari Kft. – Szany · **73**
 
-## Százhalombatta (9)
+## Százhalombatta (10)
 
 - [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Rekord Nyilaszaro Centrum Kft. – Százhalombatta · **78**
+- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – MOL Group – Százhalombatta · **82**
 - [Műszerész](https://haszno.com/hu/allasok/kulso/629756) – Edvin Electric Kft. – Százhalombatta · **78**
 - [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **80**
 - [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80**
@@ -1937,8 +1938,9 @@
 
 - [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Gws Szolgáltató Iskolaszövetkezet – Tiszaug · **83**
 
-## Tiszaújváros (9)
+## Tiszaújváros (10)
 
+- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78** · 🆕
 - [Teszt folyamattechnikus I](https://haszno.com/hu/allasok/kulso/629875) – Jabil Circuit Hungary Contract Manufacturing Services Ltd. – Tiszaújváros · **78**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Adecco Kft. – Tiszaújváros · **85**
 - [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Adecco Kft. – Tiszaújváros · **85**

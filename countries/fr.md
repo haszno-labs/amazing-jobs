@@ -563,11 +563,11 @@ Haszno Score: **70**/100
 
 ## Mirakl (3)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **74**
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **69**
 - [AI Engineer, Agentic Software Development](https://haszno.com/hu/allasok/kulso/558385) – Bordeaux, Nouvelle-Aquitaine, France · **65**
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **74**
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **69**
 
 ## Morgan McKinley (1)
 

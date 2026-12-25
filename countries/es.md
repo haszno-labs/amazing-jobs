@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-204 open jobs · 86 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+205 open jobs · 87 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -556,6 +557,12 @@ Haszno Score: **75**/100
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **78**
 - [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **73**
 - [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **73**
+
+## TomTom (1)
+
+Haszno Score: **75**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75** · 🆕
 
 ## Tremendous (1)
 

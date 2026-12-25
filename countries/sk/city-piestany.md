@@ -27,9 +27,9 @@ Haszno Score: **69**/100
 
 ## Alzheimercentrum Piešťany, n.o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/576395) – Piešťany · **67**
+- [Opatrovateľ / Opatrovateľka](https://haszno.com/hu/allasok/kulso/576395) – Piešťany · **62**
 - [Zdravotná sestra / Zdravotný brat](https://haszno.com/hu/allasok/kulso/576383) – Piešťany · **69**
 - [Praktická sestra](https://haszno.com/hu/allasok/kulso/576382) – Piešťany · **69**
 

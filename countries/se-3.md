@@ -71,11 +71,11 @@ Haszno Score: **69**/100
 
 ## Omsorg Assistans 1 AB (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Glad tjej söker flera personliga assistenter! Dag/kväll-helg](https://haszno.com/hu/allasok/kulso/552229) – Katrineholm · **75**
 - [Glad tjej söker flera personliga assistenter- vaken natt](https://haszno.com/hu/allasok/kulso/552228) – Katrineholm · **75**
-- [Kvinnligt Personlig assistent som älskar att resa sökes.](https://haszno.com/hu/allasok/kulso/541190) – Sundbyberg · **75**
+- [Kvinnligt Personlig assistent som älskar att resa sökes.](https://haszno.com/hu/allasok/kulso/541190) – Sundbyberg · **73**
 
 ## Omsorgsgruppen IN AB (2)
 
@@ -3163,9 +3163,9 @@ Haszno Score: **82**/100
 
 ## Riyyan AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Taxiförare för heltidsanställning i Stockholm](https://haszno.com/hu/allasok/kulso/541189) – Nacka · **68**
+- [Taxiförare för heltidsanställning i Stockholm](https://haszno.com/hu/allasok/kulso/541189) – Nacka · **66**
 
 ## RL Future Management AB (1)
 
@@ -3785,9 +3785,9 @@ Haszno Score: **68**/100
 
 ## SBL Data AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser](https://haszno.com/hu/allasok/kulso/558380) – Stockholm, Stockholm County, Sweden · **77**
+- [AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser](https://haszno.com/hu/allasok/kulso/558380) – Stockholm, Stockholm County, Sweden · **72**
 
 ## SCA Forest Products Aktiebolag (4)
 

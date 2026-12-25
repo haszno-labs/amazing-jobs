@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-75 open jobs · 60 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+75 open jobs · 60 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
@@ -19,7 +19,6 @@
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Halter – Australia · remote · **76** · 🆕
 - [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Ajax Systems – Australia · remote · **82** · 🆕
 - [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Zone &amp;\#038; Co – Australia · remote · **74** · 🆕
-- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Spill – Australia · **70** · 🆕
 
 ## Actian (1)
 
@@ -325,7 +324,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **70** · 🆕
+- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **70**
 
 ## St Trinity \| Liviti (2)
 

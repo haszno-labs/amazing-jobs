@@ -710,9 +710,9 @@ Haszno Score: **65**/100
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **85**
+- [Global ERP Team lead &amp; Architect](https://haszno.com/hu/allasok/kulso/576768) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **80**
 
 ## Indra Avitech, s. r. o. (3)
 

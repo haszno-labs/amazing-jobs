@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-322 open jobs · 49 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+322 open jobs · 49 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
@@ -12,11 +12,6 @@
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Bjak – Austria · remote · **74** · 🆕
 - [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – hello again GmbH – Austria · **81** · 🆕
 - [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – ÖBB – Austria · **74** · 🆕
-- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – SPAR Österreich – Austria · **76** · 🆕
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – SPAR Österreich – Austria · **76** · 🆕
-- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – SPAR Österreich – Austria · **76** · 🆕
-- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – SPAR Österreich – Austria · **74** · 🆕
-- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – SPAR Österreich – Austria · **74** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -374,11 +369,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74** · 🆕
-- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74** · 🆕
-- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **76** · 🆕
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – Austria · **76** · 🆕
-- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **76** · 🆕
+- [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74**
+- [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74**
+- [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – Austria · **76**
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – Austria · **76**
+- [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – Austria · **76**
 - [Verkäufer Obst und Gemüse (m/w/d) 25-30 Std./Wo](https://haszno.com/hu/allasok/kulso/645411) – Austria · **76**
 - [Verkäufer Allrounder (m/w/d) 25 Std./Wo](https://haszno.com/hu/allasok/kulso/645410) – Austria · **76**
 - [Doppellehre Einzelhandel mit Schwerpunkt Lebensmittel und…](https://haszno.com/hu/allasok/kulso/645409) – Austria · **74**

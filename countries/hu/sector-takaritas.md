@@ -81,9 +81,9 @@ Haszno Score: **77**/100
 
 ## Dél-Pesti Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **75**
+- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **70**
 
 ## Dome Facility Services Kft. (1)
 

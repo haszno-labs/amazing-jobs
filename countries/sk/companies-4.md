@@ -1067,7 +1067,7 @@ Haszno Score: **77**/100
 
 - [Chcete zarábať až 1600 EUR? Pridajte sa k nám ako operátor výroby v Sládkovičove s ubytovaním a dopravou zdarma!](https://haszno.com/hu/allasok/kulso/546367) – Sládkovičovo · **77**
 
-## SLOVNAFT, a.s. (21)
+## SLOVNAFT, a.s. (20)
 
 Haszno Score: **71**/100
 
@@ -1091,7 +1091,6 @@ Haszno Score: **71**/100
 - [Group Optimization Analyst](https://haszno.com/hu/allasok/kulso/549719) – Bratislava · **70**
 - [Credit Management – Global Process Owner](https://haszno.com/hu/allasok/kulso/547707) – Bratislava · **70**
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **58**
 
 ## SLOVNORMAL, s.r.o. (4)
 
@@ -1331,12 +1330,6 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [Všeobecný lekár v súkromnom centre](https://haszno.com/hu/allasok/kulso/585655) – Bratislava · **66**
-
-## Solenis (1)
-
-Haszno Score: **52**/100
-
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **52**
 
 ## SOLID LIGAS s.r.o. (3)
 

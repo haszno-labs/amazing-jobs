@@ -1,11 +1,13 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-369 open jobs · 234 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+371 open jobs · 234 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Pannon Work Iskolaszövetkezet – Székesfehérvár · **85** · 🆕
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -998,10 +1000,12 @@ Haszno Score: **72**/100
 
 - [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **72**
 
-## MOL Group (2)
+## MOL Group (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80** · 🆕
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **80** · 🆕
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **78**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **80**
 

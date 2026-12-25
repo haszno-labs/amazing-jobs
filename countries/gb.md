@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,580 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 49 new in 24 h
+4,580 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
 
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – Samsara – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – Samsara – United Kingdom · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – Synthesia – United Kingdom · remote · **76** · 🆕
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – Runware – United Kingdom · **75** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – Anaconda – United Kingdom · **78** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 6 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -2687,11 +2687,11 @@ Haszno Score: **75**/100
 
 ## Elevenlabs (7)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **86**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/518875) – United Kingdom · remote · **93**
-- [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **90**
+- [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **85**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **93**
 - [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://haszno.com/hu/allasok/kulso/470065) – UK Only · remote · **75**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/470064) – UK Only · remote · **75**
@@ -2817,8 +2817,8 @@ Haszno Score: **84**/100
 
 Haszno Score: **78**/100
 
-- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Bristol, England, UK · remote · **78** · 🆕
-- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663831) – Belfast, Northern Ireland, UK · remote · **78** · 🆕
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Bristol, England, UK · remote · **78**
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663831) – Belfast, Northern Ireland, UK · remote · **78**
 
 ## Essential Employment (1)
 
@@ -5648,7 +5648,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – United Kingdom · **75** · 🆕
+- [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – United Kingdom · **75**
 
 ## MTrec Recruitment (4)
 

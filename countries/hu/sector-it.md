@@ -249,9 +249,9 @@ Haszno Score: **70**/100
 
 ## Camunda (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **74**
+- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **69**
 
 ## Canonical (1)
 
@@ -438,9 +438,9 @@ Haszno Score: **70**/100
 
 ## Ericsson (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Budapest · **72**
+- [UDM Support Solution Architect](https://haszno.com/hu/allasok/kulso/595372) – Budapest · **67**
 
 ## Ernst Young Kft. (1)
 
@@ -857,8 +857,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [IT HD technikus](https://haszno.com/hu/allasok/kulso/516037) – Budapest · **85**
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **77**
+- [IT HD technikus](https://haszno.com/hu/allasok/kulso/516037) – Budapest · **83**
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **75**
 - [IT Szakértő](https://haszno.com/hu/allasok/kulso/366754) – Budapest · **80**
 - [IT biztonsági szakértő](https://haszno.com/hu/allasok/kulso/307834) – Budapest · **80**
 - [IT biztonsági szakértő](https://haszno.com/hu/allasok/kulso/307832) – Budapest · **80**
@@ -1163,15 +1163,15 @@ Haszno Score: **65**/100
 
 ## SEON (7)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – Budapest · **79** · 🆕
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
 - [Senior Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448562) – Budapest · remote · **92**
 - [Engineering Manager, Performance Engineering](https://haszno.com/hu/allasok/kulso/138659) – Budapest · remote · **87**
-- [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **81**
-- [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **81**
+- [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **76**
+- [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **76**
 
 ## Services It Kft. (1)
 

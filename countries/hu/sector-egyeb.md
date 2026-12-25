@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-135 open jobs · 84 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+136 open jobs · 84 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -367,10 +367,11 @@ Haszno Score: **79**/100
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **80**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **88**
 
-## MOL Group (1)
+## MOL Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Group Job Architecture &amp; Design Expert](https://haszno.com/hu/allasok/kulso/681787) – Budapest · **80**
 - [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **78**
 
 ## Monori Polgármesteri Hivatal (1)

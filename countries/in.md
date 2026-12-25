@@ -1,10 +1,10 @@
 # India
 
-266 open jobs · 184 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+266 open jobs · 184 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Persistent Systems – Pune Division, Maharashtra, India · **71** · 🆕
 - [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – Pixibo – India · **70** · 🆕
@@ -33,8 +33,6 @@
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Solvative – Ahmedabad, Gujarat, India · remote · **73** · 🆕
 - [OB/GYNs &amp; Neurologists - Clinical AI Evaluation \| Global Remote](https://haszno.com/hu/allasok/kulso/666401) – Volga Partners – India · **77** · 🆕
 - [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – Oportun – India · **75** · 🆕
-- [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – Mondelēz International – India · **77** · 🆕
-- [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – Lingaro – India · **77** · 🆕
 
 ## 30 Sundays (1)
 
@@ -635,7 +633,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – India · **77** · 🆕
+- [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – India · **77**
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **77**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **72**
 
@@ -707,7 +705,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **77** · 🆕
+- [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **77**
 - [Operations Lead, PLCS, Pay, North America](https://haszno.com/hu/allasok/kulso/481439) – India · **70**
 
 ## MoneyGram (1)

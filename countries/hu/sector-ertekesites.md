@@ -1025,9 +1025,9 @@ Haszno Score: **78**/100
 
 ## Mandi Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Dohánybolti eladó / Lottóterminál-kezelő](https://haszno.com/hu/allasok/kulso/516036) – Budapest · **73**
+- [Dohánybolti eladó / Lottóterminál-kezelő](https://haszno.com/hu/allasok/kulso/516036) – Budapest · **71**
 
 ## Marex Composites Kft. (1)
 

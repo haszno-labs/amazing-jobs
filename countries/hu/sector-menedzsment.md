@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-539 open jobs · 341 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+540 open jobs · 341 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **77** · 🆕
 - [Fenntartható Fejlődés Üzleti elemző](https://haszno.com/hu/allasok/kulso/678517) – Fgsz Foldgazszallito Zrt. – Budapest · **78** · 🆕
@@ -25,7 +25,6 @@
 - [Költségellenőrzési szakértő](https://haszno.com/hu/allasok/kulso/669409) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
 - [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – ABBYY – Budapest · remote · **81** · 🆕
 - [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/664471) – ABBYY – Budapest · remote · **79** · 🆕
-- [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – TIENS Europe Region – Budapest · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -263,9 +262,9 @@ Haszno Score: **68**/100
 
 ## Borsodi Sorgyar Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Communications &amp; Corporate Affairs Manager](https://haszno.com/hu/allasok/kulso/595366) – Budapest · **77**
+- [Communications &amp; Corporate Affairs Manager](https://haszno.com/hu/allasok/kulso/595366) – Budapest · **72**
 - [Recruitment Consultant (part-time, fixed term)](https://haszno.com/hu/allasok/kulso/507788) – Hungary · **68**
 
 ## Bosch (12)
@@ -1355,10 +1354,11 @@ Haszno Score: **76**/100
 
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **76**
 
-## MOL Group (5)
+## MOL Group (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **80**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **76** · 🆕
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **80** · 🆕
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **84**
@@ -1933,9 +1933,9 @@ Haszno Score: **78**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **76**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **74**
 
 ## Svajci Allamszovetseg Nagykovetsege (1)
 
@@ -2032,7 +2032,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – Budapest · **75** · 🆕
+- [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – Budapest · **75**
 
 ## TR, part of the Trifast plc group (1)
 
@@ -2228,9 +2228,9 @@ Haszno Score: **76**/100
 
 ## Wizz Air (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Ancillary Pricing Manager](https://haszno.com/hu/allasok/kulso/595365) – Budapest · **76**
+- [Ancillary Pricing Manager](https://haszno.com/hu/allasok/kulso/595365) – Budapest · **71**
 - [Contracts Oversight Manager](https://haszno.com/hu/allasok/kulso/587240) – Budapest · **78**
 
 ## Wk Hu Kft. (1)

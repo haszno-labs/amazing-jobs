@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-363 open jobs · 207 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
+364 open jobs · 208 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – WSP in Canada – Vancouver, British Columbia, Canada · remote · **74** · 🆕
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – WSP in Canada – Calgary, Alberta, Canada · remote · **74** · 🆕
@@ -31,9 +31,6 @@
 - [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Coconut Software – Canada · **70** · 🆕
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Altra – Canada · **70** · 🆕
 - [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Tiger Analytics – Canada · **70** · 🆕
-- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Draganfly Innovations, Inc. – Canada · **78** · 🆕
-- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Revolution Medicines – Canada · **73** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Thomson Reuters – Toronto, Ontario, Canada · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -59,6 +56,12 @@ Haszno Score: **72**/100
 
 - [Software Engineer II](https://haszno.com/hu/allasok/kulso/573543) – Canada · **72**
 - [Solutions Architect II](https://haszno.com/hu/allasok/kulso/573542) – Canada · **72**
+
+## ALFACONSEIL.CA (1)
+
+Haszno Score: **71**/100
+
+- [AI Developer / Développeur.euse IA senior](https://haszno.com/hu/allasok/kulso/681792) – Montreal, Quebec, Canada · **71**
 
 ## AlgoSec (1)
 
@@ -365,7 +368,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Canada · **78** · 🆕
+- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Canada · **78**
 
 ## Dropbox (3)
 
@@ -886,9 +889,9 @@ Haszno Score: **78**/100
 
 ## National Bank of Canada (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **77**
+- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **72**
 
 ## National General Management Corp (1)
 
@@ -1064,7 +1067,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **73** · 🆕
+- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **73**
 - [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Canada · **68**
 
 ## Roofr (1)
@@ -1229,7 +1232,7 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **78**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **78** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **78**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **80**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **82**

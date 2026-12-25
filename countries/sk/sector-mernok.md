@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-713 open jobs · 364 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+708 open jobs · 363 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1044,14 +1044,12 @@ Haszno Score: **71**/100
 
 - [Technik/čka údržby](https://haszno.com/hu/allasok/kulso/585786) – Nitra · **71**
 
-## Kanadevia Inova (4)
+## Kanadevia Inova (2)
 
-Haszno Score: **73**/100
+Haszno Score: **82**/100
 
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
 - [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **62**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **64**
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 
@@ -1842,12 +1840,11 @@ Haszno Score: **67**/100
 - [Bavia ťa stroje a technika? Pridaj sa k nám ako technik-nastavovač-zoraďovač \| Sterilná výroba - výroba injekcií (ž/m) - voľné víkendy](https://haszno.com/hu/allasok/kulso/588098) – Hlohovec · **67**
 - [Technik/technička výrobných liniek – nastavovanie, údržba a riešenie porúch \| Farmaceutická výroba - 3 zmeny](https://haszno.com/hu/allasok/kulso/582339) – Hlohovec · **69**
 
-## Schaeffler (2)
+## Schaeffler (1)
 
-Haszno Score: **67**/100
+Haszno Score: **74**/100
 
 - [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/547516) – Kysucké Nové Mesto · **74**
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **60**
 
 ## Schindler Dunajská Streda a. s. (1)
 
@@ -2007,14 +2004,13 @@ Haszno Score: **80**/100
 - [Technik/ Technička pre obhliadky motorových vozidiel Čadca](https://haszno.com/hu/allasok/kulso/566471) – Čadca · **80**
 - [Technik/ Technička pre obhliadky motorových vozidiel Žilina](https://haszno.com/hu/allasok/kulso/557624) – Žilina · **80**
 
-## SLOVNAFT, a.s. (4)
+## SLOVNAFT, a.s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72**
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/566314) – Bratislava · **70**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **58**
 
 ## SLUŽBA NITRA, s.r.o. (1)
 
@@ -2034,12 +2030,6 @@ Haszno Score: **67**/100
 
 - [Quality Engineer - Quality Assurance Team](https://haszno.com/hu/allasok/kulso/595187) – Banská Bystrica · **67**
 - [Quality Engineer - Quality Assurance Team](https://haszno.com/hu/allasok/kulso/595185) – Bratislava · **67**
-
-## Solenis (1)
-
-Haszno Score: **52**/100
-
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **52**
 
 ## SOLID SECURITY SLOVENSKO, s.r.o. (1)
 

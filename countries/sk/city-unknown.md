@@ -630,13 +630,6 @@ Haszno Score: **64**/100
 
 - [Customer Care Agent s bulharským jazykom](https://haszno.com/hu/allasok/kulso/536657) – Slovakia · **64**
 
-## Haleon (2)
-
-Haszno Score: **58**/100
-
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **58**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **58**
-
 ## HALO reality s. r. o. (2)
 
 Haszno Score: **67**/100
@@ -735,13 +728,6 @@ Haszno Score: **66**/100
 Haszno Score: **58**/100
 
 - [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **58**
-
-## Kanadevia Inova (2)
-
-Haszno Score: **63**/100
-
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **62**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **64**
 
 ## Kinstellar (2)
 
@@ -1285,12 +1271,6 @@ Haszno Score: **65**/100
 
 - [Country Sales Manager](https://haszno.com/hu/allasok/kulso/557626) – Slovakia · **65**
 
-## Schaeffler (1)
-
-Haszno Score: **60**/100
-
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **60**
-
 ## Seasons s.r.o. (1)
 
 Haszno Score: **60**/100
@@ -1350,12 +1330,11 @@ Haszno Score: **54**/100
 
 - [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **54**
 
-## SLOVNAFT, a.s. (2)
+## SLOVNAFT, a.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **58**
 
 ## SOAR sk, a.s. (1)
 
@@ -1368,12 +1347,6 @@ Haszno Score: **69**/100
 Haszno Score: **61**/100
 
 - [Hľadáme spoľahlivých vodičov pre taxislužbu – staňte sa súčasťou nášho tímu!](https://haszno.com/hu/allasok/kulso/565294) – Slovakia · **61**
-
-## Solenis (1)
-
-Haszno Score: **52**/100
-
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **52**
 
 ## SOR SLOVAKIA, s.r.o. (1)
 

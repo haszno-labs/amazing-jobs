@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-4,065 open jobs · 1,985 companies · Haszno Score 73/100 · 🆕 491 new in 24 h
+4,065 open jobs · 1,985 companies · Haszno Score 73/100 · 🆕 445 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Pentera (1)
-
-Haszno Score: **73**/100
-
-- [Sales Leader, West](https://haszno.com/hu/allasok/kulso/647882) – United States · **73**
-
-## Peony (1)
-
-Haszno Score: **68**/100
-
-- [Founding Product Lead](https://haszno.com/hu/allasok/kulso/481391) – United States · **68**
 
 ## PeopleReady (1)
 
@@ -825,7 +813,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [FDA - Platform Engineer](https://haszno.com/hu/allasok/kulso/666527) – United States · **73** · 🆕
+- [FDA - Platform Engineer](https://haszno.com/hu/allasok/kulso/666527) – United States · **73**
 - [Clinical Applications Trainer — Federal Health IT](https://haszno.com/hu/allasok/kulso/573006) – United States · remote · **80**
 - [Business Development Representative — DoD / U.S. Air Force](https://haszno.com/hu/allasok/kulso/533432) – United States · remote · **69**
 
@@ -1631,7 +1619,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [System Administrator](https://haszno.com/hu/allasok/kulso/666529) – United States · **70** · 🆕
+- [System Administrator](https://haszno.com/hu/allasok/kulso/666529) – United States · **70**
 
 ## Sevita (1)
 
@@ -1676,7 +1664,7 @@ Haszno Score: **65**/100
 Haszno Score: **83**/100
 
 - [Principal Evangelist - AI &amp; Data Center](https://haszno.com/hu/allasok/kulso/675695) – United States · **83** · 🆕
-- [Sales Coach](https://haszno.com/hu/allasok/kulso/666485) – United States · **83** · 🆕
+- [Sales Coach](https://haszno.com/hu/allasok/kulso/666485) – United States · **83**
 - [Sr. Solutions Marketing Manager - Cybersecurity](https://haszno.com/hu/allasok/kulso/626879) – United States · **83**
 - [Presales Solutions Engineer - Endpoint](https://haszno.com/hu/allasok/kulso/598583) – United States · **83**
 
@@ -2702,7 +2690,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Expert Coach II CDCES](https://haszno.com/hu/allasok/kulso/666480) – United States · **73** · 🆕
+- [Expert Coach II CDCES](https://haszno.com/hu/allasok/kulso/666480) – United States · **73**
 - [Staff Physician, Primary Care](https://haszno.com/hu/allasok/kulso/647857) – United States · **73**
 
 ## teleperformance.com (2)
@@ -2876,7 +2864,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/666515) – United States · **70** · 🆕
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/666515) – United States · **70**
 
 ## The iQ Business Group (1)
 
@@ -3097,7 +3085,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Community Marketing Associate](https://haszno.com/hu/allasok/kulso/666528) – United States · **70** · 🆕
+- [Community Marketing Associate](https://haszno.com/hu/allasok/kulso/666528) – United States · **70**
 
 ## TNAA &amp;amp; TotalMed (1)
 
@@ -3128,7 +3116,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Technical Client Partner](https://haszno.com/hu/allasok/kulso/666493) – United States · **70** · 🆕
+- [Technical Client Partner](https://haszno.com/hu/allasok/kulso/666493) – United States · **70**
 
 ## Tokio Marine HCC (1)
 
@@ -3518,7 +3506,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Expert Data Engineer](https://haszno.com/hu/allasok/kulso/666500) – United States · **70** · 🆕
+- [Expert Data Engineer](https://haszno.com/hu/allasok/kulso/666500) – United States · **70**
 
 ## Unstructured Technologies Inc. (2)
 
@@ -3737,7 +3725,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/666502) – United States · **80** · 🆕
+- [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/666502) – United States · **80**
 
 ## Velera (2)
 
@@ -3916,7 +3904,7 @@ Haszno Score: **81**/100
 
 - [National Sales Director, Technology - East Coast](https://haszno.com/hu/allasok/kulso/675757) – United States · **81** · 🆕
 - [Vice President, Region Lead - ICM - East Coast](https://haszno.com/hu/allasok/kulso/675615) – United States · **81** · 🆕
-- [Senior Consultant - Pharmacy Business Manager](https://haszno.com/hu/allasok/kulso/666514) – United States · **81** · 🆕
+- [Senior Consultant - Pharmacy Business Manager](https://haszno.com/hu/allasok/kulso/666514) – United States · **81**
 
 ## Vocate Education Solutions (1)
 
@@ -4194,7 +4182,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Identity and Access Management Engineer](https://haszno.com/hu/allasok/kulso/666479) – United States · **70** · 🆕
+- [Identity and Access Management Engineer](https://haszno.com/hu/allasok/kulso/666479) – United States · **70**
 
 ## WIN Home Inspection (2)
 
@@ -4321,7 +4309,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Web Developer](https://haszno.com/hu/allasok/kulso/666531) – United States · **70** · 🆕
+- [Web Developer](https://haszno.com/hu/allasok/kulso/666531) – United States · **70**
 
 ## Worldwide Clinical Trials (4)
 
@@ -4407,7 +4395,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Join the BEST, be the BEST\: Junior Technical Consultant for AI-driven data captu](https://haszno.com/hu/allasok/kulso/666522) – United States · **78** · 🆕
+- [Join the BEST, be the BEST\: Junior Technical Consultant for AI-driven data captu](https://haszno.com/hu/allasok/kulso/666522) – United States · **78**
 
 ## Yakima Valley Farm Workers Clinic (1)
 
@@ -4489,7 +4477,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Social Media &amp; Community Intern](https://haszno.com/hu/allasok/kulso/666518) – United States · **70** · 🆕
+- [Social Media &amp; Community Intern](https://haszno.com/hu/allasok/kulso/666518) – United States · **70**
 
 ## Zepz (1)
 

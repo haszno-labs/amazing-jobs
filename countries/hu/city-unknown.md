@@ -2055,9 +2055,9 @@ Haszno Score: **79**/100
 
 ## Mav Szolgáltató Központ Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **77**
+- [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **75**
 
 ## Maxwell Biosystems AG (1)
 
@@ -3089,9 +3089,9 @@ Haszno Score: **75**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **76**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **74**
 
 ## Sun Palace Fitness Kft. (2)
 

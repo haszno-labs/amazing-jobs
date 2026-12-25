@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-295 open jobs · 208 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+296 open jobs · 208 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -448,9 +448,9 @@ Haszno Score: **81**/100
 
 ## Fressnapf Deutschland (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Budapest · **80**
+- [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Budapest · **75**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 
@@ -814,10 +814,11 @@ Haszno Score: **78**/100
 
 - [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **78**
 
-## MOL Group (1)
+## MOL Group (2)
 
 Haszno Score: **82**/100
 
+- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **82**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82**
 
 ## Molnar (1)

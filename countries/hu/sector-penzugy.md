@@ -482,10 +482,10 @@ Haszno Score: **83**/100
 
 ## EY (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **82** · 🆕
-- [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **84**
+- [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **79**
 
 ## Feintool System Parts Tokod Kft. (1)
 
@@ -1463,10 +1463,10 @@ Haszno Score: **77**/100
 
 ## wherewework Jobs (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **78**
-- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/595364) – Budapest · remote · **82**
+- [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/595364) – Budapest · remote · **77**
 - [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **65**
 
 ## Wipro (1)

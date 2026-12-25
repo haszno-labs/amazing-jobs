@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,479 open jobs · 1,830 companies · Haszno Score 76/100 · 🆕 141 new in 24 h
+4,488 open jobs · 1,830 companies · Haszno Score 76/100 · 🆕 140 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,476 | 64 |
+| [Budapest](hu/city-budapest.md) | 1,483 | 62 |
 | [Debrecen](hu/city-debrecen.md) | 110 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 78 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 70 | 4 |
@@ -39,38 +39,41 @@
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Üllő](hu/city-ullo.md) | 16 | 1 |
 | [Érd](hu/city-erd.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 1,011 | 23 |
+| [Other places – Többi település](hu/city-other.md) | 1,013 | 24 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,049 | 22 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 569 | 8 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 539 | 20 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 569 | 7 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 540 | 19 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 471 | 5 |
 | [IT](hu/sector-it.md) | 381 | 15 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 380 | 22 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 369 | 10 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 371 | 12 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 350 | 6 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 13 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 295 | 9 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 217 | 2 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 | 5 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 296 | 9 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 221 | 3 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 | 4 |
 | [Marketing](hu/sector-marketing.md) | 191 | 3 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 175 | 6 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 161 | 7 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 135 | 2 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 136 | 2 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 82 | 8 |
-| [Legal – Jog](hu/sector-jog.md) | 66 | 2 |
+| [Legal – Jog](hu/sector-jog.md) | 66 | 1 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 51 | 2 |
-| [AI – MI](hu/sector-ai.md) | 48 | 3 |
+| [AI – MI](hu/sector-ai.md) | 48 | 2 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 35 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (141)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (140)
 
+- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78** · 🆕
+- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/680013) – Esko – Belgium, Czechia, Hungary, Poland, Romania, United Kingdom · **77** · 🆕
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Mind-Diák Iskolaszövetkezet – Kisber · **85** · 🆕
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
@@ -108,7 +111,4 @@
 - [Lakossági banki tanácsadó, pénzkezelő (XIX. kerület, KÖKI Bevásárlóközpont)](https://haszno.com/hu/allasok/kulso/678539) – Cib Bank Zrt. – Budapest · **85** · 🆕
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Canonical – Budapest · remote · **79** · 🆕
 - [Biztosítási tanácsadó - távmunka](https://haszno.com/hu/allasok/kulso/678542) – Gr Ka Financial Kft. – Hungary · **75** · 🆕
-- [Biztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/678544) – Gr Ka Financial Kft. – Hungary · **75** · 🆕
-- [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Erste Bank Hungary Zrt. – Hungary · **77** · 🆕
-- [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Adecco Kft. – Hungary · **77** · 🆕
-- … 101 more, marked 🆕 in [the company list](hu/companies.md)
+- … 100 more, marked 🆕 in [the company list](hu/companies.md)

@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-60 open jobs · 43 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+60 open jobs · 43 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
@@ -14,7 +14,6 @@
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Siigo – Colombia · **73** · 🆕
-- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Twilio – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -277,7 +276,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Colombia · **77** · 🆕
+- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Colombia · **77**
 
 ## Ualá (1)
 

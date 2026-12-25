@@ -1,6 +1,6 @@
 # China – Kína
 
-54 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+55 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,11 +200,12 @@ Haszno Score: **88**/100
 
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88**
 
-## TCL.Online Services Incorporated (1)
+## TCL.Online Services Incorporated (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – Wuhan, Hubei, China · **69**
+- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/681793) – Wuhan, Hubei, China · **72**
+- [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – Wuhan, Hubei, China · **72**
 
 ## TransPerfect (1)
 

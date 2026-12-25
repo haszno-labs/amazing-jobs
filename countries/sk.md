@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,197 open jobs · 3,538 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+10,190 open jobs · 3,537 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,664 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 379 | 3 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 372 | 3 |
 
 ## By sector – Szakterület szerint
 
@@ -112,11 +112,11 @@
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,499 | 5 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,046 | 2 |
 | [Marketing](sk/sector-marketing.md) | 843 | 5 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 713 | 4 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 | 4 |
 | [IT](sk/sector-it.md) | 520 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 520 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 463 |  |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 2 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 | 2 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 138 |  |

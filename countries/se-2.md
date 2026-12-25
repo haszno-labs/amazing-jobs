@@ -1423,9 +1423,9 @@ Haszno Score: **72**/100
 
 ## Ideella fören Skyddsvärnet-anno 1910 med firma S (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Sommarvikarier sökes](https://haszno.com/hu/allasok/kulso/541188) – Lund · **64**
+- [Sommarvikarier sökes](https://haszno.com/hu/allasok/kulso/541188) – Lund · **62**
 
 ## Idrottens Bingo i Göteborg AB (1)
 
