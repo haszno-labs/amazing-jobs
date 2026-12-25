@@ -3394,11 +3394,11 @@ Haszno Score: **73**/100
 
 ## GitLab (9)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/632437) – Europe · remote · **79**
 - [Community &amp; Belonging Partner](https://haszno.com/hu/allasok/kulso/531883) – remote · **83**
-- [Senior Backend Engineer (Python), AI Platform\: AI Model Services](https://haszno.com/hu/allasok/kulso/518299) – EMEA · remote · **81**
+- [Senior Backend Engineer (Python), AI Platform\: AI Model Services](https://haszno.com/hu/allasok/kulso/518299) – EMEA · remote · **79**
 - [Strategic Account Executive, France](https://haszno.com/hu/allasok/kulso/501936) – Europe · remote · **81**
 - [Regional Sales Director](https://haszno.com/hu/allasok/kulso/498915) – remote · **81**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/479975) – remote · **81**

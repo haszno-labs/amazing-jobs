@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,715 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 421 new in 24 h
+3,715 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 419 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2511,7 +2511,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Social Worker](https://haszno.com/hu/allasok/kulso/652700) – United States · **73** · 🆕
+- [Social Worker](https://haszno.com/hu/allasok/kulso/652700) – United States · **73**
 - [Quality Assurance Manager-URM](https://haszno.com/hu/allasok/kulso/533842) – United States · **68**
 
 ## US Rowing Association (1)

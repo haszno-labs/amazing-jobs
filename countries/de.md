@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,250 open jobs · 932 companies · Haszno Score 75/100 · 🆕 130 new in 24 h
+2,250 open jobs · 932 companies · Haszno Score 75/100 · 🆕 129 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (129)
 
 - [Marketing Manager (EMEA) - 6 Month Contract](https://haszno.com/hu/allasok/kulso/666389) – AIRS Medical – Germany · **75** · 🆕
 - [Techniker (m/w/d) als 2nd Level &amp; Remote Support Automation &amp; Software (Markt Sc](https://haszno.com/hu/allasok/kulso/666397) – Körber – Germany · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661763) – Resonance – Berlin · **78** · 🆕
 - [Business Travel Consultant (Germany-Remote)](https://haszno.com/hu/allasok/kulso/661242) – TripActions – Germany · remote · **78** · 🆕
 - [Immobilienverwalter (m/w/d) – Quereinstieg in die Softwareberatung &amp; den Vertrie](https://haszno.com/hu/allasok/kulso/657371) – etg24 GmbH – Germany · **83** · 🆕
-- … 90 more, marked 🆕 in the company list (all parts)
+- … 89 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (7)
 
@@ -2295,7 +2295,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Test Automation Engineer with DevOps Skills (m/f/d)](https://haszno.com/hu/allasok/kulso/652460) – Germany, Remote · **73** · 🆕
+- [Test Automation Engineer with DevOps Skills (m/f/d)](https://haszno.com/hu/allasok/kulso/652460) – Germany, Remote · **73**
 
 ## Firemetrics GmbH (1)
 

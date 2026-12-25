@@ -93,7 +93,7 @@ Haszno Score: **73**/100
 - [Serviceberater\:in in Ausbildung Josefiau - Start April 2027](https://haszno.com/hu/allasok/kulso/620040) – Austria · **69**
 - [Betreuer\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619004) – Austria · **69**
 - [Teamleiter\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619003) – Austria · **69**
-- [Summer Analyst 2027 Risk Management - Operational &amp;…](https://haszno.com/hu/allasok/kulso/614131) – Austria · **72**
+- [Summer Analyst 2027 Risk Management - Operational &amp;…](https://haszno.com/hu/allasok/kulso/614131) – Austria · **69**
 - [Summer Analyst 2027 - Communications &amp; Digital Marketing…](https://haszno.com/hu/allasok/kulso/614129) – Austria · **72**
 - [Spezialist\:in ICT Security Operations](https://haszno.com/hu/allasok/kulso/614128) – Austria · **72**
 - [Spezialist\:in Operatives Accounting &amp; Jahresabschluss](https://haszno.com/hu/allasok/kulso/612355) – Austria · **74**

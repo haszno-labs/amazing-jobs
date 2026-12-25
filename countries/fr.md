@@ -816,7 +816,7 @@ Haszno Score: **72**/100
 - [Médecin du Travail F/H](https://haszno.com/hu/allasok/kulso/614151) – Franta · **69**
 - [Stage - Conception d'un agent IA pour les discussions de…](https://haszno.com/hu/allasok/kulso/614147) – Franta · **69**
 - [Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/614138) – Franta · **69**
-- [Stage de Recherche en Réseaux et Télécommunications F/H](https://haszno.com/hu/allasok/kulso/612932) – Franta · **74**
+- [Stage de Recherche en Réseaux et Télécommunications F/H](https://haszno.com/hu/allasok/kulso/612932) – Franta · **72**
 - [Stage - Ingénieur développeur – contrôleurs réseaux IP et…](https://haszno.com/hu/allasok/kulso/611153) – Franta · **74**
 - [Stage Data Scientist F/H -Traces synthétiques de mobilité…](https://haszno.com/hu/allasok/kulso/611145) – Franta · **74**
 - [Architecte IT IA Services Digitaux Grand Public F/H](https://haszno.com/hu/allasok/kulso/608859) – Franta · **74**

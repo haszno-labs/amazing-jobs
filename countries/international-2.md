@@ -692,8 +692,8 @@ Haszno Score: **74**/100
 - [Legal Expert (Litigation &amp; Disputes)](https://haszno.com/hu/allasok/kulso/390679) – remote · **74**
 - [Legal Expert (Entertainment Law)](https://haszno.com/hu/allasok/kulso/390590) – remote · **79**
 - [Video Data Collector (Insta360 X5 or X6 series)](https://haszno.com/hu/allasok/kulso/388190) – remote · **79**
-- [Cybersecurity Expert](https://haszno.com/hu/allasok/kulso/385552) – remote · **81**
-- [Media Programmer (Audio, Video, Graphics &amp; 3D)](https://haszno.com/hu/allasok/kulso/385551) – remote · **81**
+- [Cybersecurity Expert](https://haszno.com/hu/allasok/kulso/385552) – remote · **78**
+- [Media Programmer (Audio, Video, Graphics &amp; 3D)](https://haszno.com/hu/allasok/kulso/385551) – remote · **78**
 - [Puzzle Solver (Coding)](https://haszno.com/hu/allasok/kulso/384390) – remote · **78**
 - [Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/377044) – remote · **76**
 - [Pediatric Hospitalist](https://haszno.com/hu/allasok/kulso/368734) – remote · **71**
@@ -771,13 +771,13 @@ Haszno Score: **74**/100
 - [Parking Compliance and Citation Review Specialist](https://haszno.com/hu/allasok/kulso/241895) – remote · **76**
 - [Domain Researcher, Finance](https://haszno.com/hu/allasok/kulso/230310) – remote · **78**
 - [Technical 3D Artist, Simulation-Ready Assets &amp; Digital Twins](https://haszno.com/hu/allasok/kulso/228911) – remote · **61**
-- [Internal Medicine Physician](https://haszno.com/hu/allasok/kulso/225195) – remote · **61**
-- [Oncologist](https://haszno.com/hu/allasok/kulso/225194) – remote · **61**
+- [Internal Medicine Physician](https://haszno.com/hu/allasok/kulso/225195) – remote · **56**
+- [Oncologist](https://haszno.com/hu/allasok/kulso/225194) – remote · **56**
 - [Junior Transactional Attorney](https://haszno.com/hu/allasok/kulso/225193) – remote · **78**
 - [Funds Attorney](https://haszno.com/hu/allasok/kulso/225192) – remote · **78**
 - [M&amp;A Attorney](https://haszno.com/hu/allasok/kulso/225191) – remote · **78**
 - [CAM Programmer (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/224272) – remote · **76**
-- [Obstetrics and Gynecology (OB/GYN) Physician](https://haszno.com/hu/allasok/kulso/222440) – remote · **71**
+- [Obstetrics and Gynecology (OB/GYN) Physician](https://haszno.com/hu/allasok/kulso/222440) – remote · **66**
 - [Infectious Disease Physician](https://haszno.com/hu/allasok/kulso/222439) – remote · **76**
 - [Simulation Engineer, Physics Calibration &amp; Sim-to-Real Validation](https://haszno.com/hu/allasok/kulso/215203) – remote · **61**
 - [Physician Expert Panel](https://haszno.com/hu/allasok/kulso/206128) – remote · **76**
