@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,459 open jobs · 1,691 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
+5,457 open jobs · 1,690 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,8 +9,8 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664509) – H2O.ai – Colombo, Western Province, Sri Lanka · remote · **74** · 🆕
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – Tilt Collective – remote · **73** · 🆕
-- [Account Manager, Nordics &amp; Eastern Europe (English and Swedish)](https://haszno.com/hu/allasok/kulso/664628) – One Click LCA – remote · **74** · 🆕
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – Tilt Collective – remote · **76** · 🆕
+- [Account Manager, Nordics &amp; Eastern Europe (English and Swedish)](https://haszno.com/hu/allasok/kulso/664628) – One Click LCA – remote · **76** · 🆕
 - [Regulatory Affairs Associate / Specialist](https://haszno.com/hu/allasok/kulso/664527) – Aixial Group – remote · **80** · 🆕
 - [AI Content Creator](https://haszno.com/hu/allasok/kulso/664530) – Yestonite LTD – remote · **80** · 🆕
 - [Creative Producer](https://haszno.com/hu/allasok/kulso/664529) – Yestonite LTD – remote · **82** · 🆕
@@ -423,9 +423,9 @@ Haszno Score: **77**/100
 
 ## AIRS Medical (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [EMEA - Marketing Manager](https://haszno.com/hu/allasok/kulso/228322) – remote · **70**
+- [EMEA - Marketing Manager](https://haszno.com/hu/allasok/kulso/228322) – remote · **73**
 
 ## Airtm (3)
 
@@ -766,9 +766,9 @@ Haszno Score: **69**/100
 
 ## Anaconda (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Senior Pre-Sales Solutions Engineer](https://haszno.com/hu/allasok/kulso/2119) – remote · **69**
+- [Senior Pre-Sales Solutions Engineer](https://haszno.com/hu/allasok/kulso/2119) – remote · **72**
 
 ## Analogue Insight (1)
 
@@ -1907,7 +1907,7 @@ Haszno Score: **75**/100
 - [Enterprise Customer Success Manager (French speaker)](https://haszno.com/hu/allasok/kulso/516589) – remote · **77**
 - [Lead Golang Software Engineer, Commercial Systems](https://haszno.com/hu/allasok/kulso/497079) – remote · **72**
 - [Accountant](https://haszno.com/hu/allasok/kulso/497078) – remote · **76**
-- [Ubuntu Software Engineer](https://haszno.com/hu/allasok/kulso/497077) – remote · **79**
+- [Ubuntu Software Engineer](https://haszno.com/hu/allasok/kulso/497077) – remote · **77**
 - [Design Manager (Visual)](https://haszno.com/hu/allasok/kulso/492771) – remote · **79**
 - [Kernel Build Automation Engineer - Ubuntu Linux](https://haszno.com/hu/allasok/kulso/486847) – remote · **81**
 - [Dedicated Linux Desktop &amp; Devices Support Engineer, Singapore](https://haszno.com/hu/allasok/kulso/485056) – remote · **74**
@@ -2984,7 +2984,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **74**/100
 
-- [Senior Director, Platform Engineering](https://haszno.com/hu/allasok/kulso/385554) – remote · **78**
+- [Senior Director, Platform Engineering](https://haszno.com/hu/allasok/kulso/385554) – remote · **75**
 - [Senior Director, Enterprise Infrastructure &amp; Operations Business Office](https://haszno.com/hu/allasok/kulso/385544) – remote · **76**
 - [Senior Manager, Business Development, Clinical Solutions - EMEA](https://haszno.com/hu/allasok/kulso/243340) – remote · **73**
 - [Technical Assistance Center Specialist Europe, m/f/d](https://haszno.com/hu/allasok/kulso/166641) – remote · **73**
@@ -4055,12 +4055,6 @@ Haszno Score: **67**/100
 - [Medical Information Specialist US Hours - (Spanish &amp; English Speaking)](https://haszno.com/hu/allasok/kulso/256431) – remote · **80**
 - [Consultant, Global Market Access &amp; Pricing - Germany](https://haszno.com/hu/allasok/kulso/94240) – remote · **32**
 - [Medical Information Specialist - US Hours](https://haszno.com/hu/allasok/kulso/2613) – remote · **76**
-
-## Everyday Dose Inc. (1)
-
-Haszno Score: **71**/100
-
-- [Senior Performance Creative Editor (Contract)](https://haszno.com/hu/allasok/kulso/264897) – remote · **71**
 
 ## Evolve Digital GmbH (2)
 
@@ -6475,10 +6469,10 @@ Haszno Score: **68**/100
 
 ## Keywords Studios Plc (2)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Customer Success Manager - Video Games - Remote](https://haszno.com/hu/allasok/kulso/660309) – remote · **90** · 🆕
-- [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/385555) – remote · **84**
+- [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/385555) – remote · **81**
 
 ## Kimberly-Clark (1)
 
@@ -6913,7 +6907,7 @@ Haszno Score: **71**/100
 
 - [BILINGUAL ENGLISH /SWEDISH COPYWRITER](https://haszno.com/hu/allasok/kulso/654635) – remote · **65**
 - [BILINGUAL ENGLISH /NORWEGIAN COPYWRITER](https://haszno.com/hu/allasok/kulso/654634) – remote · **70**
-- [BILINGUAL FRENCH/ENGLISH COPYWRITER](https://haszno.com/hu/allasok/kulso/510790) – remote · **70**
+- [BILINGUAL FRENCH/ENGLISH COPYWRITER](https://haszno.com/hu/allasok/kulso/510790) – remote · **68**
 - [Post-Editors with Japanese (Remote for Freelancers)](https://haszno.com/hu/allasok/kulso/510789) – remote · **73**
 - [Translator with Danish (fixed-term remote)](https://haszno.com/hu/allasok/kulso/510782) – remote · **75**
 - [UX COPYWRITER WITH ENGLISH (US/UK)](https://haszno.com/hu/allasok/kulso/510779) – remote · **70**
@@ -7228,11 +7222,11 @@ Haszno Score: **75**/100
 
 ## McGaw (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/313401) – remote · **77**
-- [Account Director, Client Solutions (EMEA)](https://haszno.com/hu/allasok/kulso/243438) – remote · **77**
-- [Managing Consultant, MarTech (EMEA)](https://haszno.com/hu/allasok/kulso/243187) – remote · **77**
+- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/313401) – remote · **75**
+- [Account Director, Client Solutions (EMEA)](https://haszno.com/hu/allasok/kulso/243438) – remote · **75**
+- [Managing Consultant, MarTech (EMEA)](https://haszno.com/hu/allasok/kulso/243187) – remote · **75**
 
 ## mDoc (7)
 

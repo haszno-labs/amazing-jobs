@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-517 open jobs · 235 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+516 open jobs · 234 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -369,12 +369,6 @@ Haszno Score: **80**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
-
-## Deutsche Telekom IT Solutions Slovakia (1)
-
-Haszno Score: **65**/100
-
-- [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **65**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
 

@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-69 open jobs · 53 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+70 open jobs · 54 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Spill – Australia · **70** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Dropbox – Australia · remote · **80** · 🆕
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
@@ -291,6 +292,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **71**
+
+## Spill (1)
+
+Haszno Score: **70**/100
+
+- [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **70** · 🆕
 
 ## St Trinity \| Liviti (2)
 

@@ -5859,12 +5859,11 @@ Haszno Score: **70**/100
 - [Pedagogický asistent/pedagogická asistentka](https://haszno.com/hu/allasok/kulso/567191) – Bárdošova 33, Bratislava · **72**
 - [Hortmitarbeiter/in](https://haszno.com/hu/allasok/kulso/567185) – Bárdošova 33, Bratislava · **72**
 
-## Deutsche Telekom IT Solutions Slovakia (2)
+## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
 - [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80**
-- [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **65**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (29)
 

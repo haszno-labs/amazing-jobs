@@ -1,10 +1,14 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 66/100
+7,602 open jobs · 4,438 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Czechia · **85** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -135,6 +139,12 @@ Haszno Score: **54**/100
 Haszno Score: **54**/100
 
 - [Pomocný/á kuchařka](https://haszno.com/hu/allasok/kulso/560481) – Plzeň · **54**
+
+## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
+
+Haszno Score: **85**/100
+
+- [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – Czechia · **85** · 🆕
 
 ## A - Z papír, spol. s r.o. (1)
 
@@ -10681,15 +10691,3 @@ Haszno Score: **76**/100
 
 - [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559092) – Olomouc · **76**
 - [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559091) – Olomouc · **76**
-
-## iLikeToMoveit s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Stěhováci – manipulační pracovníci](https://haszno.com/hu/allasok/kulso/564076) – Praha · **64**
-
-## ILOVSKA - COMPANY s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [\* Pomocní pracovníci ve výrobě](https://haszno.com/hu/allasok/kulso/561929) – Děčín · **68**

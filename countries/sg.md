@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-59 open jobs · 43 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+58 open jobs · 43 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -177,9 +177,9 @@ Haszno Score: **73**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **77**
+- [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **72**
 
 ## OKX (1)
 
@@ -205,12 +205,11 @@ Haszno Score: **70**/100
 
 - [Language Lead - Chinese (Simplified - Singapore)](https://haszno.com/hu/allasok/kulso/468987) – Singapore · **70**
 
-## Ping Identity (2)
+## Ping Identity (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Senior Principal Value Advisor](https://haszno.com/hu/allasok/kulso/504378) – Singapore · remote · **77**
-- [Regional Alliance Manager](https://haszno.com/hu/allasok/kulso/447921) – Singapore · **70**
 
 ## Quadmark (1)
 

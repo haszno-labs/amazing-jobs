@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-54 open jobs · 40 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+53 open jobs · 39 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,12 +110,6 @@ Haszno Score: **70**/100
 
 - [Nearshore Sector \| Whoz Business Analyst and Administrator](https://haszno.com/hu/allasok/kulso/464628) – Portugal · **70**
 
-## Dremio (1)
-
-Haszno Score: **65**/100
-
-- [Staff Software Engineer - Query Planner &amp; Reflections](https://haszno.com/hu/allasok/kulso/447870) – Portugal · **65**
-
 ## EDP (1)
 
 Haszno Score: **73**/100
@@ -199,9 +193,9 @@ Haszno Score: **77**/100
 
 ## Körber (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **73**
+- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **75**
 
 ## Mindrift (1)
 

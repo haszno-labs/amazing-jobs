@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 74 new in 24 h
+10,903 open jobs · 2,423 companies · Haszno Score 77/100 · 🆕 69 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1958,7 +1958,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [Undersköterska till Socialförvaltningen på Korttiden](https://haszno.com/hu/allasok/kulso/650900) – Varberg · **74** · 🆕
+- [Undersköterska till Socialförvaltningen på Korttiden](https://haszno.com/hu/allasok/kulso/650900) – Varberg · **74**
 - [Barnskötare till vikariepool på Vidhöge förskola och Ramstorps förskola](https://haszno.com/hu/allasok/kulso/633085) – Varberg · **74**
 - [Registrator till Förskole- och grundskoleförvaltningen](https://haszno.com/hu/allasok/kulso/633083) – Varberg · **74**
 - [Slöjdlärare åk 3-9 till Almers skola](https://haszno.com/hu/allasok/kulso/633082) – Varberg · **74**

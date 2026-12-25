@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 74 new in 24 h
+10,903 open jobs · 2,423 companies · Haszno Score 77/100 · 🆕 69 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3057,7 +3057,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Enhetschef till särskilt boende inom äldreomsorgen](https://haszno.com/hu/allasok/kulso/650902) – Köping · **72** · 🆕
+- [Enhetschef till särskilt boende inom äldreomsorgen](https://haszno.com/hu/allasok/kulso/650902) – Köping · **72**
 - [Fastighetscontroller till Fastighetsavdelningen, Köpings kommun](https://haszno.com/hu/allasok/kulso/586493) – Köping · **72**
 - [Specialistundersköterska till Sorbygården](https://haszno.com/hu/allasok/kulso/542771) – Köping · **67**
 
@@ -3609,7 +3609,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **74**/100
 
-- [Hållbarhetsutvecklare och energi- och klimatrådgivare](https://haszno.com/hu/allasok/kulso/650901) – Landskrona · **74** · 🆕
+- [Hållbarhetsutvecklare och energi- och klimatrådgivare](https://haszno.com/hu/allasok/kulso/650901) – Landskrona · **74**
 - [Nämndsekreterare](https://haszno.com/hu/allasok/kulso/639015) – Landskrona · **74**
 - [Hälso och aktivitetssamordnare](https://haszno.com/hu/allasok/kulso/634442) – Landskrona · **74**
 - [Arbetsterapeut Landskrona – med flextid och stark teamkänsla.](https://haszno.com/hu/allasok/kulso/615897) – Landskrona · **74**

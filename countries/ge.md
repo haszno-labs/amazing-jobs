@@ -22,9 +22,9 @@ Haszno Score: **70**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/569274) – Georgia · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/569274) – Georgia · **72**
 
 ## Pavebank (2)
 

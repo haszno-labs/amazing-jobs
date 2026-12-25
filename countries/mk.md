@@ -1,6 +1,6 @@
 # North Macedonia – Észak-Macedónia
 
-7 open jobs · 6 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+6 open jobs · 6 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,12 +14,11 @@ Haszno Score: **80**/100
 
 - [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – North Macedonia · **80**
 
-## Init Norway (2)
+## Init Norway (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Senior Cloud &amp; AI First Engineer](https://haszno.com/hu/allasok/kulso/657502) – North Macedonia · **75** · 🆕
-- [Junior Next-Gen Platform Engineer](https://haszno.com/hu/allasok/kulso/447868) – North Macedonia · **68**
 
 ## IT Labs (1)
 
@@ -35,9 +34,9 @@ Haszno Score: **70**/100
 
 ## Valtech (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Flutter Engineer](https://haszno.com/hu/allasok/kulso/569183) – North Macedonia · **73**
+- [Senior Flutter Engineer](https://haszno.com/hu/allasok/kulso/569183) – North Macedonia · **68**
 
 ## Verint (1)
 

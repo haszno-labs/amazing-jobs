@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,439 open jobs · 660 companies · Haszno Score 79/100 · 🆕 59 new in 24 h
+1,443 open jobs · 660 companies · Haszno Score 79/100 · 🆕 59 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -768,10 +768,10 @@ Haszno Score: **73**/100
 
 ## Byborg Enterprises (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Junior Account Manager](https://haszno.com/hu/allasok/kulso/569865) – Budapest · **66**
-- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **77**
+- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **72**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/569863) – Budapest · **66**
 
 ## Cafe Communications Kft. (1)
@@ -931,9 +931,9 @@ Haszno Score: **83**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Poharas - Budapest Park](https://haszno.com/hu/allasok/kulso/499381) – Budapest · **72**
+- [Poharas - Budapest Park](https://haszno.com/hu/allasok/kulso/499381) – Budapest · **70**
 
 ## Conductus Kft. (1)
 
@@ -1314,14 +1314,18 @@ Haszno Score: **70**/100
 - [Service Sales Support Representative (German Speaker)](https://haszno.com/hu/allasok/kulso/358165) – Budapest · **67**
 - [Customer Support Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/268364) – Budapest · **72**
 
-## Ebury (4)
+## Ebury (8)
 
-Haszno Score: **82**/100
+Haszno Score: **87**/100
 
-- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **82**
-- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **84**
-- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **80**
-- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **80**
+- [Senior FX Sales Specialist](https://haszno.com/hu/allasok/kulso/667056) – Budapest · **89**
+- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/667055) – Budapest · **91**
+- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/667054) – Budapest · **91**
+- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/667053) – Budapest · **91**
+- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **84**
+- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **86**
+- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **82**
+- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **82**
 
 ## Eco Energy Group Kft. (1)
 
@@ -2057,16 +2061,16 @@ Haszno Score: **81**/100
 
 ## Hiflylabs (11)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Senior Data Scientist with AI product mindset](https://haszno.com/hu/allasok/kulso/569881) – Budapest · **89**
 - [Expression of Interest - Mobile Development Consultant](https://haszno.com/hu/allasok/kulso/569880) – Budapest · **93**
-- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **80**
+- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **75**
 - [Lead Consultant - Data &amp; AI](https://haszno.com/hu/allasok/kulso/569878) – Budapest · **90**
 - [Data Pipeline Migration Team Lead](https://haszno.com/hu/allasok/kulso/569877) – Budapest · **89**
-- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **86**
+- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **81**
 - [Senior UI Designer](https://haszno.com/hu/allasok/kulso/569875) – Budapest · **89**
-- [Senior Data Engineer (Contract)](https://haszno.com/hu/allasok/kulso/569874) – Budapest · **86**
+- [Senior Data Engineer (Contract)](https://haszno.com/hu/allasok/kulso/569874) – Budapest · **81**
 - [Internal Reporting &amp; AI Operations Coordinator](https://haszno.com/hu/allasok/kulso/569873) – Budapest · **89**
 - [Databricks Center of Excellence Lead](https://haszno.com/hu/allasok/kulso/569872) – Budapest · **85**
 - [Junior Data Pipeline Analyst - Snowflake Migration](https://haszno.com/hu/allasok/kulso/569871) – Budapest · **85**
@@ -3654,10 +3658,10 @@ Haszno Score: **70**/100
 
 ## Primark (4)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89**
-- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **89**
+- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **84**
 - [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **84**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
@@ -3970,7 +3974,7 @@ Haszno Score: **84**/100
 
 ## SEON (10)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
@@ -3981,7 +3985,7 @@ Haszno Score: **87**/100
 - [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **85**
 - [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **81**
 - [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **81**
-- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **79**
+- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **74**
 
 ## SGS (6)
 
@@ -4168,12 +4172,12 @@ Haszno Score: **80**/100
 
 ## Supercharge (4)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **80**
-- [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **80**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **84**
-- [Customer Support Associate](https://haszno.com/hu/allasok/kulso/141327) – Budapest, Hungary · **76**
+- [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **83**
+- [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **83**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **87**
+- [Customer Support Associate](https://haszno.com/hu/allasok/kulso/141327) – Budapest, Hungary · **79**
 
 ## Superz Perfume Kft. (1)
 

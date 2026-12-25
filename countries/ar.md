@@ -1,16 +1,17 @@
 # Argentina – Argentína
 
-54 open jobs · 36 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Softtek – Argentina · **75** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Spyrosoft Ltd – Argentina · **88** · 🆕
 - [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Superside – Argentina · remote · **81** · 🆕
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – R/GA Careers Page – Argentina · **70** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **75** · 🆕
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – R/GA – Argentina · remote · **76** · 🆕
 
 ## Anyone AI (1)
 
@@ -81,9 +82,9 @@ Haszno Score: **70**/100
 
 ## Halker Consulting (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **73**
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **68**
 
 ## Halter (4)
 
@@ -99,13 +100,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73**
-
-## Humand (2)
-
-Haszno Score: **70**/100
-
-- [Sr. Talent Acquisition](https://haszno.com/hu/allasok/kulso/447998) – Argentina · **70**
-- [Partners Success Manager](https://haszno.com/hu/allasok/kulso/447945) – Argentina · **70**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -165,7 +159,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **76**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76** · 🆕
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **76**
 
 ## R/GA Careers Page (1)
@@ -181,10 +175,11 @@ Haszno Score: **74**/100
 - [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **73**
 - [Stardex - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/443383) – Argentina · remote · **75**
 
-## Softtek (3)
+## Softtek (4)
 
 Haszno Score: **75**/100
 
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **75** · 🆕
 - [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **75**
 - [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **75**
 - [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **75**
@@ -194,6 +189,12 @@ Haszno Score: **75**/100
 Haszno Score: **63**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
+
+## Spyrosoft Ltd (1)
+
+Haszno Score: **88**/100
+
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **88** · 🆕
 
 ## Superside (1)
 
@@ -210,21 +211,15 @@ Haszno Score: **75**/100
 
 ## The Ward Law Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **73**
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **68**
 
 ## Trafilea (1)
 
 Haszno Score: **68**/100
 
 - [Marketing Program Manager](https://haszno.com/hu/allasok/kulso/460628) – Argentina · **68**
-
-## WallStreetQuants (1)
-
-Haszno Score: **65**/100
-
-- [Executive Assistant - Part Time - Remote](https://haszno.com/hu/allasok/kulso/448001) – Argentina · **65**
 
 ## Welo Global (3)
 

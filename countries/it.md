@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,162 open jobs · 1,085 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,163 open jobs · 1,085 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – LeTueLezioni – Italy · **77** · 🆕
 - [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Dedalus – Italy · **73** · 🆕
 - [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – It's Prodigy – Italy · **60** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – ShopFully – Italy · remote · **76** · 🆕
@@ -4439,9 +4440,9 @@ Haszno Score: **60**/100
 
 ## knowmad mood (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **77**
+- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **72**
 
 ## La Risorsa Umana (1)
 
@@ -4555,12 +4556,13 @@ Haszno Score: **50**/100
 
 - [OSS CLINICA BRA](https://haszno.com/hu/allasok/kulso/557268) – Bra,in Provincia di Cuneo · **50**
 
-## LeTueLezioni (4)
+## LeTueLezioni (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **77** · 🆕
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **77**
-- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **77**
+- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **72**
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **72**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **72**
 

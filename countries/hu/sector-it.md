@@ -582,9 +582,9 @@ Haszno Score: **78**/100
 
 ## Hiflylabs (2)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Senior Data Engineer (Contract)](https://haszno.com/hu/allasok/kulso/569874) – Budapest · **86**
+- [Senior Data Engineer (Contract)](https://haszno.com/hu/allasok/kulso/569874) – Budapest · **81**
 - [Databricks Center of Excellence Lead](https://haszno.com/hu/allasok/kulso/569872) – Budapest · **85**
 
 ## Hiya (1)
@@ -1141,7 +1141,7 @@ Haszno Score: **65**/100
 
 ## SEON (7)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
@@ -1149,7 +1149,7 @@ Haszno Score: **87**/100
 - [Engineering Manager, Performance Engineering](https://haszno.com/hu/allasok/kulso/138659) – Budapest · remote · **87**
 - [Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44062) – Budapest · remote · **81**
 - [Senior Software Engineer (AML Team)](https://haszno.com/hu/allasok/kulso/44061) – Budapest · remote · **81**
-- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **79**
+- [Staff Software Architect](https://haszno.com/hu/allasok/kulso/44060) – Budapest · remote · **74**
 
 ## Seon Technologies Kft. (2)
 
@@ -1238,11 +1238,11 @@ Haszno Score: **81**/100
 
 ## Supercharge (3)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **80**
-- [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **80**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **84**
+- [Senior Data Engineer \[Freelance/Contract\] - Databricks](https://haszno.com/hu/allasok/kulso/395612) – Budapest, Hungary · **83**
+- [Senior Data Engineer \[Freelance/Contract\] - Dagster/GCP](https://haszno.com/hu/allasok/kulso/395611) – Budapest, Hungary · **83**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/395610) – Budapest, Hungary · **87**
 
 ## Swiss Medical Services Kft. (3)
 

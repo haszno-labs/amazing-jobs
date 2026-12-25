@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,459 open jobs · 1,691 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
+5,457 open jobs · 1,690 companies · Haszno Score 73/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,7 +26,7 @@ Haszno Score: **66**/100
 - [Financial Compliance Specialist - AML](https://haszno.com/hu/allasok/kulso/513816) – remote · **78**
 - [Financial Analyst - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/513815) – remote · **68**
 - [AI Safety Expert - Adversarial ML](https://haszno.com/hu/allasok/kulso/513814) – remote · **83**
-- [Accounting Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510791) – remote · **68**
+- [Accounting Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510791) – remote · **66**
 - [Investment Finance Expert - Valuation](https://haszno.com/hu/allasok/kulso/510787) – remote · **78**
 - [Competitive Intelligence Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510770) – remote · **63**
 - [3D Artist - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/510766) – remote · **66**
@@ -1044,9 +1044,9 @@ Haszno Score: **77**/100
 
 ## Model N (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/660645) – remote · **73** · 🆕
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/660645) – remote · **76** · 🆕
 
 ## Modena Allergy &amp; Asthma (1)
 
@@ -1696,12 +1696,12 @@ Haszno Score: **75**/100
 
 ## One Click LCA (4)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Account Manager, Nordics &amp; Eastern Europe (English and Swedish)](https://haszno.com/hu/allasok/kulso/664628) – remote · **74** · 🆕
-- [Head of Growth Marketing for Sustainability SaaS](https://haszno.com/hu/allasok/kulso/535831) – remote · **74**
-- [Account Manager, DACH (English and German)](https://haszno.com/hu/allasok/kulso/535062) – remote · **74**
-- [Account Manager, Benelux (English and Dutch)](https://haszno.com/hu/allasok/kulso/535061) – remote · **76**
+- [Account Manager, Nordics &amp; Eastern Europe (English and Swedish)](https://haszno.com/hu/allasok/kulso/664628) – remote · **76** · 🆕
+- [Head of Growth Marketing for Sustainability SaaS](https://haszno.com/hu/allasok/kulso/535831) – remote · **76**
+- [Account Manager, DACH (English and German)](https://haszno.com/hu/allasok/kulso/535062) – remote · **76**
+- [Account Manager, Benelux (English and Dutch)](https://haszno.com/hu/allasok/kulso/535061) – remote · **78**
 
 ## OneBullEx (1)
 
@@ -2188,9 +2188,9 @@ Haszno Score: **70**/100
 
 ## Pindrop (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/319224) – remote · **70**
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/319224) – remote · **73**
 
 ## Ping Identity (1)
 
@@ -4036,9 +4036,9 @@ Haszno Score: **73**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Regular/Senior Salesforce Developer – Agentforce (EMEA)](https://haszno.com/hu/allasok/kulso/2653) – remote · **78**
+- [Regular/Senior Salesforce Developer – Agentforce (EMEA)](https://haszno.com/hu/allasok/kulso/2653) – remote · **80**
 
 ## SSI (1)
 
@@ -4966,15 +4966,14 @@ Haszno Score: **73**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **73** · 🆕
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76** · 🆕
 
-## Timeleft (2)
+## Timeleft (1)
 
 Haszno Score: **74**/100
 
-- [Senior Mobile Engineer (React Native)](https://haszno.com/hu/allasok/kulso/283350) – remote · **73**
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/99843) – remote · **74**
 
 ## TIREX, spol. s r.o. (1)

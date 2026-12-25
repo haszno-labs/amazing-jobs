@@ -34,8 +34,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **80**
-- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **80**
+- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **78**
+- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **78**
 - [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/450656) – Kisvarda · **78**
 - [Rezidens](https://haszno.com/hu/allasok/kulso/450654) – Kisvarda · **78**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/450652) – Kisvarda · **78**

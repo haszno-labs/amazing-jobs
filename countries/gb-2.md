@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,507 open jobs · 1,043 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+4,505 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -590,6 +590,12 @@ Haszno Score: **76**/100
 Haszno Score: **66**/100
 
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/386561) – UK Only · remote · **66**
+
+## Runware (1)
+
+Haszno Score: **75**/100
+
+- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **75** · 🆕
 
 ## Rutherford Briant (3)
 

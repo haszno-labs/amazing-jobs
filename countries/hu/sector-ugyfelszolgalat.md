@@ -649,9 +649,9 @@ Haszno Score: **70**/100
 
 ## Supercharge (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Customer Support Associate](https://haszno.com/hu/allasok/kulso/141327) – Budapest, Hungary · **76**
+- [Customer Support Associate](https://haszno.com/hu/allasok/kulso/141327) – Budapest, Hungary · **79**
 
 ## Suvoda (1)
 

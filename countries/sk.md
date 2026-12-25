@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,163 open jobs · 3,531 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+10,162 open jobs · 3,531 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,448)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,446)
 
 ## By city – Települések szerint
 
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,660 |  |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 2 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 377 | 2 |
 
 ## By sector – Szakterület szerint
 
@@ -114,7 +114,7 @@
 | [Marketing](sk/sector-marketing.md) | 837 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 |  |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 |  |
-| [IT](sk/sector-it.md) | 517 | 1 |
+| [IT](sk/sector-it.md) | 516 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 460 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 456 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |

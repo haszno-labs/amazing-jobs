@@ -373,7 +373,7 @@
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601381) – Trenkwalder – Cegléd · **77**
 - [munkaügyi ügyintéző, előadó](https://haszno.com/hu/allasok/kulso/632453) – Ceglédi Kistérségi Szociális Szolgáltató és Gyermekjóléti Központ – Cegléd · **77**
 - [Ügyvezető](https://haszno.com/hu/allasok/kulso/589104) – Cegled Varos Onkormanyzata – Cegléd · **78**
-- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegledi Toldy Ferenc Kórház és Rendelointezet – Cegléd · **76**
+- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegledi Toldy Ferenc Kórház és Rendelointezet – Cegléd · **74**
 - [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegledi Toldy Ferenc Kórház és Rendelointezet – Cegléd · **74**
 - [Gyorséttermi munkatárs - Cegléd DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467488) – Mads Marton Aron Iskolaszövetkezet – Cegléd · **78**
 - [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **73**
@@ -581,7 +581,7 @@
 
 ## Erzsebet (3)
 
-- [Ruhatáros belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/499380) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **80**
+- [Ruhatáros belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/499380) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **78**
 - [Backstage host / hostess belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/499352) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **78**
 - [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/499353) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **78**
 
@@ -978,8 +978,8 @@
 ## Kazincbarcika (8)
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcikai Tankerületi Központ – Kazincbarcika · **80**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcikai Kórház – Kazincbarcika · **76**
-- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcikai Kórház – Kazincbarcika · **76**
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcikai Kórház – Kazincbarcika · **74**
+- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcikai Kórház – Kazincbarcika · **74**
 - [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcikai Kórház – Kazincbarcika · **74**
 - [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcikai Kórház – Kazincbarcika · **74**
 - [Eladó](https://haszno.com/hu/allasok/kulso/536684) – Deichmann – Kazincbarcika · **74**
@@ -1373,7 +1373,7 @@
 
 - [HR Generalista (Nyírbátor)](https://haszno.com/hu/allasok/kulso/659301) – Diehl Gruppe – Nyírbátor · **78**
 - [IT helpdesk munkatárs](https://haszno.com/hu/allasok/kulso/589086) – Msk Hungary Bt. – Nyirbator · **78**
-- [Műszaki Csoportvezető (Nyírbátor)](https://haszno.com/hu/allasok/kulso/499297) – Diehl Aviation Hungary Kft. – Nyirbator · **78**
+- [Műszaki Csoportvezető (Nyírbátor)](https://haszno.com/hu/allasok/kulso/499297) – Diehl Aviation Hungary Kft. – Nyirbator · **76**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/459167) – Rosenberger Magyarország Kft. – Nyirbator · **78**
 - [Ellenőr](https://haszno.com/hu/allasok/kulso/459168) – Rosenberger Magyarország Kft. – Nyirbator · **78**
 - [Szenior Gyártástervező (Nyírbátor)](https://haszno.com/hu/allasok/kulso/450675) – Diehl Aviation Hungary Kft. – Nyirbator · **76**
@@ -1697,7 +1697,7 @@
 - [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospataki Tankerületi Központ – Sárospatak · **77**
 - [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – K H Bank Zrt. – Sarospatak · **83**
 - [Villanyszerelő elektrotechnikus](https://haszno.com/hu/allasok/kulso/516028) – Boss Hungaria Kft. – Sarospatak · **73**
-- [Tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/499256) – Mixi Log Szolgáltató Kft. – Sarospatak · **76**
+- [Tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/499256) – Mixi Log Szolgáltató Kft. – Sarospatak · **74**
 - [Gépjárművezető](https://haszno.com/hu/allasok/kulso/499257) – Mixi Log Szolgáltató Kft. – Sarospatak · **74**
 
 ## Sárvár (4)
@@ -1724,7 +1724,7 @@
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **81**
 - [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **81**
 - [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Plazs Nyar Kft. – Siófok · **81**
-- [Diszponens](https://haszno.com/hu/allasok/kulso/499255) – Incon Logistic Nemzetkozi Logisztikai Tanacsado és Szolgáltató Kft. – Siófok · **73**
+- [Diszponens](https://haszno.com/hu/allasok/kulso/499255) – Incon Logistic Nemzetkozi Logisztikai Tanacsado és Szolgáltató Kft. – Siófok · **71**
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/490984) – Auto Doktor Horvath Kft. – Siófok · **71**
 - [Prémium banki tanácsadó (Siófok)](https://haszno.com/hu/allasok/kulso/475720) – Cib Bank Zrt. – Siófok · **78**
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/442415) – Master Group Kft. – Siófok · **73**

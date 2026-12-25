@@ -641,12 +641,12 @@ Haszno Score: **67**/100
 Haszno Score: **70**/100
 
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/499399) – Hungary · **70**
-- [Konyhai mosogató a város felett](https://haszno.com/hu/allasok/kulso/499379) – Hungary · **72**
+- [Konyhai mosogató a város felett](https://haszno.com/hu/allasok/kulso/499379) – Hungary · **70**
 - [Éttermi Host / Hostess](https://haszno.com/hu/allasok/kulso/499354) – Hungary · **70**
 - [Hostess / Host](https://haszno.com/hu/allasok/kulso/499349) – Hungary · **70**
 - [Címkéző - diák (Csepel)](https://haszno.com/hu/allasok/kulso/499298) – Hungary · **78**
 - [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/499229) – Hungary · **70**
-- [Kasszás, előkészítő - gyorsétterem](https://haszno.com/hu/allasok/kulso/383804) – Hungary · **70**
+- [Kasszás, előkészítő - gyorsétterem](https://haszno.com/hu/allasok/kulso/383804) – Hungary · **67**
 - [Éttermi kisegítő diákmunka a Király Utcában](https://haszno.com/hu/allasok/kulso/349679) – Hungary · **67**
 - [Diszpécser diákmunka Újpesten](https://haszno.com/hu/allasok/kulso/349666) – Hungary · **75**
 - [Konyhai kisegítő - Food Truck](https://haszno.com/hu/allasok/kulso/349648) – Hungary · **67**

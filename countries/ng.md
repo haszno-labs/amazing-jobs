@@ -1,16 +1,15 @@
 # Nigeria – Nigéria
 
-7 open jobs · 5 companies · Haszno Score 68/100
+6 open jobs · 5 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Cvunlocked (3)
+## Cvunlocked (2)
 
 Haszno Score: **68**/100
 
 - [IT &amp; Systems Intern](https://haszno.com/hu/allasok/kulso/456364) – Nigeria · **68**
 - [Business Operations Intern](https://haszno.com/hu/allasok/kulso/456300) – Nigeria · **68**
-- [Accounting Intern](https://haszno.com/hu/allasok/kulso/448003) – Nigeria · **68**
 
 ## Moniepoint (1)
 

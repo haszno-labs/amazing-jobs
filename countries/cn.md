@@ -1,11 +1,12 @@
 # China – Kína
 
-44 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+45 open jobs · 36 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – GE HealthCare – China · **80** · 🆕
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Airbnb – Beijing, China · **74** · 🆕
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – Syneos Health India Private Limited – China · **88** · 🆕
 
@@ -116,6 +117,12 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **80**
+
+## GE HealthCare (1)
+
+Haszno Score: **80**/100
+
+- [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **80** · 🆕
 
 ## GE Vernova (2)
 

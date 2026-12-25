@@ -31,11 +31,11 @@ Haszno Score: **75**/100
 - [Business Optimization Specialist, EU STEP Inbound and…](https://haszno.com/hu/allasok/kulso/549462) – Luxemburg · **74**
 - [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/549456) – Luxemburg · **74**
 - [Program Manager, ICON Global Logistics Operations](https://haszno.com/hu/allasok/kulso/549454) – Luxemburg · **76**
-- [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/545884) – Luxemburg · **76**
-- [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/545883) – Luxemburg · **76**
-- [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **74**
-- [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/545880) – Luxemburg · **76**
-- [Sr. Vendor Manager Kindle (French speaker) - Fixed Term…](https://haszno.com/hu/allasok/kulso/545685) – Luxemburg · **76**
+- [Sr. Supply Chain Program Manager, Global Procurement Launch…](https://haszno.com/hu/allasok/kulso/545884) – Luxemburg · **74**
+- [Senior Financial Analyst, EU Real Estate and Capex…](https://haszno.com/hu/allasok/kulso/545883) – Luxemburg · **74**
+- [Manager, Inside Sales, Amazon Leo, EU Enterprise Direct](https://haszno.com/hu/allasok/kulso/545882) – Luxemburg · **72**
+- [Procurement Specialist Intern, Early Career - 2027](https://haszno.com/hu/allasok/kulso/545880) – Luxemburg · **74**
+- [Sr. Vendor Manager Kindle (French speaker) - Fixed Term…](https://haszno.com/hu/allasok/kulso/545685) – Luxemburg · **74**
 
 ## ArcelorMittal (3)
 
@@ -151,13 +151,13 @@ Haszno Score: **70**/100
 
 ## Post Luxembourg (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/622088) – Luxemburg · **69**
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Luxemburg · **74**
 - [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **72**
-- [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **74**
-- [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **74**
+- [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **72**
+- [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **72**
 
 ## R3 Robotics (1)
 

@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-183 open jobs · 77 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+182 open jobs · 76 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@
 
 ## 1NCE (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – Spain · **70**
+- [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – Spain · **65**
 
 ## 011h (1)
 
@@ -134,12 +134,6 @@ Haszno Score: **70**/100
 
 - [Conductor autónomo en Valladolid](https://haszno.com/hu/allasok/kulso/460667) – Spain · **70**
 
-## Drive Revel, S.L (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/447973) – Spain · **65**
-
 ## ENGIE (2)
 
 Haszno Score: **68**/100
@@ -181,9 +175,9 @@ Haszno Score: **74**/100
 
 ## Fistrek (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **75**
+- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **70**
 - [Desarrollador/a Backend – Java](https://haszno.com/hu/allasok/kulso/468972) – Spain · **68**
 
 ## Fusion Consulting (4)
@@ -317,11 +311,11 @@ Haszno Score: **70**/100
 
 ## Mindrift (4)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **72**
 
 ## Moniepoint (1)

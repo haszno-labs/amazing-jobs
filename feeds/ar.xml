@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T01:11:35.397Z</updated>
+  <updated>2026-12-25T02:11:35.644Z</updated>
+  <entry>
+    <title>Desarrollador Java/Quarkus Junior – Softtek</title>
+    <id>https://haszno.com/hu/allasok/kulso/666349</id>
+    <link href="https://haszno.com/hu/allasok/kulso/666349"/>
+    <published>2026-12-24T22:59:21.000Z</published>
+    <updated>2026-12-24T22:59:21.000Z</updated>
+    <summary>Argentina · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>DevOps Engineer – Spyrosoft Ltd</title>
+    <id>https://haszno.com/hu/allasok/kulso/666356</id>
+    <link href="https://haszno.com/hu/allasok/kulso/666356"/>
+    <published>2026-12-24T22:55:11.000Z</published>
+    <updated>2026-12-24T22:55:11.000Z</updated>
+    <summary>Argentina · Haszno Score 88/100</summary>
+  </entry>
   <entry>
     <title>Creative Director / Associate Creative Director – Superside</title>
     <id>https://haszno.com/hu/allasok/kulso/665896</id>
@@ -187,16 +203,16 @@
     <id>https://haszno.com/hu/allasok/kulso/569143</id>
     <link href="https://haszno.com/hu/allasok/kulso/569143"/>
     <published>2026-12-20T22:39:32.000Z</published>
-    <updated>2026-12-23T11:11:58.666Z</updated>
-    <summary>Argentina · Haszno Score 73/100</summary>
+    <updated>2026-12-25T02:11:35.644Z</updated>
+    <summary>Argentina · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Mechanical Engineer – Halker Consulting</title>
     <id>https://haszno.com/hu/allasok/kulso/569148</id>
     <link href="https://haszno.com/hu/allasok/kulso/569148"/>
     <published>2026-12-20T22:35:04.000Z</published>
-    <updated>2026-12-23T11:11:58.666Z</updated>
-    <summary>Argentina · Haszno Score 73/100</summary>
+    <updated>2026-12-25T02:11:35.644Z</updated>
+    <summary>Argentina · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Graba videos POV desde casa - Freelance remoto – Mindrift</title>
@@ -359,30 +375,6 @@
     <summary>remote · Haszno Score 73/100</summary>
   </entry>
   <entry>
-    <title>Partners Success Manager – Humand</title>
-    <id>https://haszno.com/hu/allasok/kulso/447945</id>
-    <link href="https://haszno.com/hu/allasok/kulso/447945"/>
-    <published>2026-12-14T22:02:42.000Z</published>
-    <updated>2026-12-14T22:02:42.000Z</updated>
-    <summary>Argentina · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Sr. Talent Acquisition – Humand</title>
-    <id>https://haszno.com/hu/allasok/kulso/447998</id>
-    <link href="https://haszno.com/hu/allasok/kulso/447998"/>
-    <published>2026-12-14T21:15:21.000Z</published>
-    <updated>2026-12-14T21:15:21.000Z</updated>
-    <summary>Argentina · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Executive Assistant - Part Time - Remote – WallStreetQuants</title>
-    <id>https://haszno.com/hu/allasok/kulso/448001</id>
-    <link href="https://haszno.com/hu/allasok/kulso/448001"/>
-    <published>2026-12-14T21:13:48.000Z</published>
-    <updated>2026-12-14T21:13:48.000Z</updated>
-    <summary>Argentina · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
     <title>Senior Product Manager, Ad Tech – Newsweek</title>
     <id>https://haszno.com/hu/allasok/kulso/443374</id>
     <link href="https://haszno.com/hu/allasok/kulso/443374"/>
@@ -405,5 +397,13 @@
     <published>2026-12-14T12:12:06.000Z</published>
     <updated>2026-12-21T16:26:16.064Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Stardex - Full Stack Engineer – Silver.dev</title>
+    <id>https://haszno.com/hu/allasok/kulso/443383</id>
+    <link href="https://haszno.com/hu/allasok/kulso/443383"/>
+    <published>2026-12-14T12:11:57.000Z</published>
+    <updated>2026-12-14T12:11:57.000Z</updated>
+    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

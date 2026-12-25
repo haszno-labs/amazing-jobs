@@ -1,6 +1,6 @@
 # Armenia – Örményország
 
-7 open jobs · 5 companies · Haszno Score 74/100
+7 open jobs · 5 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,8 +30,8 @@ Haszno Score: **70**/100
 
 ## Mindrift (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582812) – Armenia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573536) – Armenia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569305) – Armenia · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569305) – Armenia · **72**

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-360 open jobs · 211 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+361 open jobs · 211 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -370,11 +370,12 @@ Haszno Score: **81**/100
 
 - [Élelmiszerbiztonsági auditor](https://haszno.com/hu/allasok/kulso/332695) – Albertirsa · **81**
 
-## Ebury (1)
+## Ebury (2)
 
-Haszno Score: **84**/100
+Haszno Score: **89**/100
 
-- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **84**
+- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/667055) – Budapest · **91**
+- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **86**
 
 ## EF (1)
 

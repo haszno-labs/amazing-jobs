@@ -1,14 +1,8 @@
 # Finland – Finnország
 
-5 open jobs · 4 companies · Haszno Score 72/100
+4 open jobs · 3 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## A-lehdet Oy (1)
-
-Haszno Score: **73**/100
-
-- [Myyntineuvottelija](https://haszno.com/hu/allasok/kulso/448048) – Finland · **73**
 
 ## Mozilla (2)
 

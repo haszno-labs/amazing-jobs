@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-13 open jobs · 10 companies · Haszno Score 72/100
+12 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **76**
-
-## BYD North America (1)
-
-Haszno Score: **68**/100
-
-- [Marketing Manager - Norway](https://haszno.com/hu/allasok/kulso/447993) – Norway · **68**
 
 ## Cognite (1)
 

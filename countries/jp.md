@@ -69,9 +69,9 @@ Haszno Score: **72**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – Japan · **77**
+- [Senior Project Delivery Manager - NVIS](https://haszno.com/hu/allasok/kulso/569190) – Japan · **72**
 
 ## One World Global Services (1)
 

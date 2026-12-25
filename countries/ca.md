@@ -1,11 +1,15 @@
 # Canada – Kanada
 
-329 open jobs · 185 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+331 open jobs · 186 companies · Haszno Score 74/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Altra – Canada · **70** · 🆕
+- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Tiger Analytics – Canada · **70** · 🆕
+- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Draganfly Innovations, Inc. – Canada · **78** · 🆕
+- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Revolution Medicines – Canada · **73** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Thomson Reuters – Toronto, Ontario, Canada · **78** · 🆕
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Thomson Reuters – Toronto, Ontario, Canada · **80** · 🆕
 - [Senior Applied AI Engineer - Artificial Intelligence](https://haszno.com/hu/allasok/kulso/662695) – Bloomberg – Toronto, Ontario, Canada · **71** · 🆕
@@ -29,7 +33,6 @@
 - [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Dropbox – Canada · **77** · 🆕
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Miratech – Canada · **77** · 🆕
 - [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – MaintainX – Canada · remote · **80** · 🆕
-- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Workleap – Canada · remote · **80** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -84,11 +87,11 @@ Haszno Score: **79**/100
 
 - [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **79**
 
-## AmerisourceBergen (1)
+## Altra (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Nurse Care Manager](https://haszno.com/hu/allasok/kulso/447961) – Canada · **68**
+- [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **70** · 🆕
 
 ## Anthropic (2)
 
@@ -116,12 +119,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **75**
-
-## Autodesk (1)
-
-Haszno Score: **70**/100
-
-- [Senior Manager, Learning Development &amp; Solutions](https://haszno.com/hu/allasok/kulso/448036) – Canada · **70**
 
 ## AVIDA (1)
 
@@ -312,6 +309,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **75**
+
+## Draganfly Innovations, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Canada · **78** · 🆕
 
 ## Dropbox (2)
 
@@ -697,9 +700,9 @@ Haszno Score: **70**/100
 
 ## LocalEyes (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **75**
+- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **70**
 
 ## Long View Systems (3)
 
@@ -949,10 +952,11 @@ Haszno Score: **65**/100
 
 - [ResponsiveAds Ad Format &amp; Template Product Management Lead](https://haszno.com/hu/allasok/kulso/464616) – Canada · **65**
 
-## Revolution Medicines (1)
+## Revolution Medicines (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **73** · 🆕
 - [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Canada · **68**
 
 ## Roofr (1)
@@ -982,9 +986,9 @@ Haszno Score: **71**/100
 
 ## Samsara (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **77**
+- [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **72**
 - [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **72**
 - [Staff Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/468985) – Canada · **70**
 
@@ -1062,9 +1066,9 @@ Haszno Score: **71**/100
 
 ## Syneos Health India Private Limited (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Spécialiste en recrutement de patients Sr. - poste à distance - Contrat de 12 mo](https://haszno.com/hu/allasok/kulso/569116) – Canada · **88**
+- [Spécialiste en recrutement de patients Sr. - poste à distance - Contrat de 12 mo](https://haszno.com/hu/allasok/kulso/569116) – Canada · **83**
 
 ## Tailscale (2)
 
@@ -1120,6 +1124,12 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [Lead Pro Success Specialist, Pro Tools](https://haszno.com/hu/allasok/kulso/621209) – Canada · remote · **76**
+
+## Tiger Analytics (1)
+
+Haszno Score: **70**/100
+
+- [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Canada · **70** · 🆕
 
 ## Torc Robotics (1)
 
@@ -1241,7 +1251,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80** · 🆕
+- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80**
 - [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **72**

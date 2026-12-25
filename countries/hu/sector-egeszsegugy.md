@@ -124,10 +124,10 @@ Haszno Score: **62**/100
 
 ## Cegledi Toldy Ferenc Kórház és Rendelointezet (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **74**
-- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **76**
+- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **74**
 
 ## Civil Ertek Egyesulet (1)
 
@@ -337,12 +337,12 @@ Haszno Score: **65**/100
 
 ## Kazincbarcikai Kórház (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcika · **74**
 - [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcika · **74**
-- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcika · **76**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcika · **76**
+- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcika · **74**
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcika · **74**
 
 ## Kodano Kft. (1)
 
@@ -600,8 +600,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **80**
-- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **80**
+- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **78**
+- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **78**
 - [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/450656) – Kisvarda · **78**
 - [Rezidens](https://haszno.com/hu/allasok/kulso/450654) – Kisvarda · **78**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/450652) – Kisvarda · **78**

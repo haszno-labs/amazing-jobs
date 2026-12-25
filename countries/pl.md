@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-584 open jobs · 75 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+580 open jobs · 73 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – myPOS – Poland · **70** · 🆕
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – LPP – Polonia · **74** · 🆕
 - [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – tesa – Poland · **73** · 🆕
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
@@ -124,13 +125,12 @@ Haszno Score: **73**/100
 - [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Poland · **73**
 - [Delivery Owner (Senior Project Manager)](https://haszno.com/hu/allasok/kulso/622411) – Poland · **73**
 
-## Avenga (3)
+## Avenga (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **72**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **72**
-- [Senior AI Engineer (AI Agents &amp; Consulting)](https://haszno.com/hu/allasok/kulso/447992) – Poland · **70**
 
 ## Bjak (1)
 
@@ -146,26 +146,26 @@ Haszno Score: **83**/100
 
 ## CD PROJEKT RED (20)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior Narrative Designer](https://haszno.com/hu/allasok/kulso/611047) – Polonia · **80**
-- [Cinematic Designer (contract)](https://haszno.com/hu/allasok/kulso/545881) – Polonia · **80**
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/545879) – Polonia · **78**
-- [Senior Technical QA Analyst (Publishing)](https://haszno.com/hu/allasok/kulso/545878) – Polonia · **80**
-- [Tech QA Lead](https://haszno.com/hu/allasok/kulso/545877) – Polonia · **78**
-- [Art QA Lead](https://haszno.com/hu/allasok/kulso/545876) – Polonia · **78**
-- [Audio QA Lead](https://haszno.com/hu/allasok/kulso/545875) – Polonia · **82**
-- [Shared Tech QA Lead](https://haszno.com/hu/allasok/kulso/545874) – Polonia · **80**
-- [Localization QA Lead](https://haszno.com/hu/allasok/kulso/545873) – Polonia · **80**
-- [Senior Engagement/Internal Events Coordinator](https://haszno.com/hu/allasok/kulso/545696) – Polonia · **78**
-- [Senior Power BI Developer](https://haszno.com/hu/allasok/kulso/545695) – Polonia · **78**
-- [Senior Tech QA Analyst](https://haszno.com/hu/allasok/kulso/545694) – Polonia · **78**
-- [Independent Accountant – Accounts Payable (AP)](https://haszno.com/hu/allasok/kulso/545693) – Polonia · **80**
-- [Senior 3D Motion Designer](https://haszno.com/hu/allasok/kulso/545691) – Polonia · **78**
-- [Brand Creative Expert](https://haszno.com/hu/allasok/kulso/545689) – Polonia · **78**
-- [Senior 2D Motion Designer](https://haszno.com/hu/allasok/kulso/545688) – Polonia · **82**
-- [Brand Art Director](https://haszno.com/hu/allasok/kulso/545687) – Polonia · **78**
-- [Senior Marketing Partnerships Manager](https://haszno.com/hu/allasok/kulso/545686) – Polonia · **78**
+- [Cinematic Designer (contract)](https://haszno.com/hu/allasok/kulso/545881) – Polonia · **78**
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/545879) – Polonia · **76**
+- [Senior Technical QA Analyst (Publishing)](https://haszno.com/hu/allasok/kulso/545878) – Polonia · **78**
+- [Tech QA Lead](https://haszno.com/hu/allasok/kulso/545877) – Polonia · **76**
+- [Art QA Lead](https://haszno.com/hu/allasok/kulso/545876) – Polonia · **76**
+- [Audio QA Lead](https://haszno.com/hu/allasok/kulso/545875) – Polonia · **80**
+- [Shared Tech QA Lead](https://haszno.com/hu/allasok/kulso/545874) – Polonia · **78**
+- [Localization QA Lead](https://haszno.com/hu/allasok/kulso/545873) – Polonia · **78**
+- [Senior Engagement/Internal Events Coordinator](https://haszno.com/hu/allasok/kulso/545696) – Polonia · **76**
+- [Senior Power BI Developer](https://haszno.com/hu/allasok/kulso/545695) – Polonia · **76**
+- [Senior Tech QA Analyst](https://haszno.com/hu/allasok/kulso/545694) – Polonia · **76**
+- [Independent Accountant – Accounts Payable (AP)](https://haszno.com/hu/allasok/kulso/545693) – Polonia · **78**
+- [Senior 3D Motion Designer](https://haszno.com/hu/allasok/kulso/545691) – Polonia · **76**
+- [Brand Creative Expert](https://haszno.com/hu/allasok/kulso/545689) – Polonia · **76**
+- [Senior 2D Motion Designer](https://haszno.com/hu/allasok/kulso/545688) – Polonia · **80**
+- [Brand Art Director](https://haszno.com/hu/allasok/kulso/545687) – Polonia · **76**
+- [Senior Marketing Partnerships Manager](https://haszno.com/hu/allasok/kulso/545686) – Polonia · **76**
 - [Build Engineer, DevOps](https://haszno.com/hu/allasok/kulso/543015) – Polonia · **78**
 - [Senior Tech QA Analyst - Audio](https://haszno.com/hu/allasok/kulso/543014) – Polonia · **78**
 
@@ -257,31 +257,11 @@ Haszno Score: **77**/100
 - [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **78**
 - [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **75**
 
-## Evotym (3)
-
-Haszno Score: **70**/100
-
-- [Senior Talent Sourcer (Fintech)](https://haszno.com/hu/allasok/kulso/448054) – Poland · **70**
-- [Sales Manager (Acquiring)](https://haszno.com/hu/allasok/kulso/448000) – Poland · **70**
-- [Middle Recruiter AI oriented](https://haszno.com/hu/allasok/kulso/447981) – Poland · **70**
-
-## Exerizon (1)
-
-Haszno Score: **65**/100
-
-- [Senior Mobile Engineer (Swift and/or Kotlin)](https://haszno.com/hu/allasok/kulso/447967) – Poland · **65**
-
 ## EY (1)
 
 Haszno Score: **75**/100
 
 - [Senior\_ka w zespole Tax Advisory Support EY Advantage (Łódź, PL, 92-332)](https://haszno.com/hu/allasok/kulso/602923) – Poland · **75**
-
-## Fool's Theory (1)
-
-Haszno Score: **68**/100
-
-- [Lighting Artist (Regular/Senior, Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/447979) – Poland · **68**
 
 ## Fusion Consulting (2)
 
@@ -325,9 +305,9 @@ Haszno Score: **71**/100
 
 ## Intuition Machines (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **70**
+- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **65**
 
 ## Jamf (1)
 
@@ -673,6 +653,12 @@ Haszno Score: **73**/100
 
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582835) – Poland · **73**
 
+## myPOS (1)
+
+Haszno Score: **70**/100
+
+- [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – Poland · **70** · 🆕
+
 ## n8n (1)
 
 Haszno Score: **80**/100
@@ -722,12 +708,6 @@ Haszno Score: **67**/100
 Haszno Score: **68**/100
 
 - [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **68**
-
-## Panda Drum (1)
-
-Haszno Score: **68**/100
-
-- [Talent and UGC Coordinator](https://haszno.com/hu/allasok/kulso/447952) – Poland · **68**
 
 ## Parexel (1)
 
@@ -901,6 +881,13 @@ Haszno Score: **74**/100
 
 - [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **77**
 - [\[ISO\] Senior Software Engineer with AI experience (.NET+ React)](https://haszno.com/hu/allasok/kulso/456212) – Poland · **70**
+
+## Spacelift (2)
+
+Haszno Score: **88**/100
+
+- [Product Manager (Remote, European Union)](https://haszno.com/hu/allasok/kulso/667136) – Warsaw, Poland · remote · **86**
+- [Senior/Staff Security Engineer (Remote, European Union)](https://haszno.com/hu/allasok/kulso/667135) – Warsaw, Poland · remote · **89**
 
 ## Sphera (1)
 

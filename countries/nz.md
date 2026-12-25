@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-16 open jobs · 8 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+14 open jobs · 7 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,12 +8,6 @@
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – HighlightTA – New Zealand · remote · **73** · 🆕
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – Everlab – New Zealand · **75** · 🆕
-
-## Cluey Learning (1)
-
-Haszno Score: **65**/100
-
-- [Online Secondary Tutor](https://haszno.com/hu/allasok/kulso/448018) – New Zealand · **65**
 
 ## Datacom (5)
 
@@ -31,12 +25,11 @@ Haszno Score: **65**/100
 
 - [Consulting Nurse](https://haszno.com/hu/allasok/kulso/452098) – New Zealand · **65**
 
-## Everlab (2)
+## Everlab (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **75** · 🆕
-- [NZ Registered Doctor - Preventive healthcare - Remote](https://haszno.com/hu/allasok/kulso/448037) – New Zealand · **68**
 
 ## Halter (4)
 

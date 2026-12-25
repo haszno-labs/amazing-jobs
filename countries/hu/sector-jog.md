@@ -84,9 +84,9 @@ Haszno Score: **75**/100
 
 ## Byborg Enterprises (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **77**
+- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **72**
 
 ## Chargeblast (1)
 

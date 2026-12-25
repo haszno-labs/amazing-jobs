@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-19 open jobs · 9 companies · Haszno Score 76/100
+18 open jobs · 8 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **75**
-
-## Evotym (1)
-
-Haszno Score: **70**/100
-
-- [Sales Manager (В2В)](https://haszno.com/hu/allasok/kulso/448056) – Cyprus · **70**
 
 ## HyperHug (7)
 

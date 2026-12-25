@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-20 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,12 +39,6 @@ Haszno Score: **73**/100
 
 - [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/469008) – South Africa · **73**
 
-## DeARX (1)
-
-Haszno Score: **65**/100
-
-- [Senior Full Stack Engineer .NET, Angular, Cloud Architecture (12-Month Contract](https://haszno.com/hu/allasok/kulso/447872) – South Africa · **65**
-
 ## DotActiv (1)
 
 Haszno Score: **65**/100
@@ -59,9 +53,9 @@ Haszno Score: **73**/100
 
 ## Flight Centre Travel Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **73**
+- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **78**
 
 ## INFUSE (1)
 
@@ -96,9 +90,9 @@ Haszno Score: **72**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Solutions Architect - AI Factory, South Africa](https://haszno.com/hu/allasok/kulso/569195) – South Africa · **77**
+- [Solutions Architect - AI Factory, South Africa](https://haszno.com/hu/allasok/kulso/569195) – South Africa · **72**
 
 ## Productive Playhouse (2)
 
@@ -109,9 +103,9 @@ Haszno Score: **75**/100
 
 ## QuickTeam (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **70**
+- [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **65**
 
 ## TMA Proactive Partners (1)
 

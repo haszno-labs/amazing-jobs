@@ -1,13 +1,14 @@
 # Belgium
 
-215 open jobs · 36 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+214 open jobs · 34 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Altia – Belgium · **73** · 🆕
 - [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Plasmidsaurus – Belgium · remote · **76** · 🆕
-- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Altia – Belgium · **70** · 🆕
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Altia – Belgium · **73** · 🆕
 - [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – EMW, Inc. – Belgium · **78** · 🆕
 
 ## AB InBev (11)
@@ -33,23 +34,18 @@ Haszno Score: **69**/100
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **69**
 
-## Altia (1)
+## Altia (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **70** · 🆕
+- [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **73** · 🆕
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **73** · 🆕
 
 ## ATENA (1)
 
 Haszno Score: **74**/100
 
 - [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **74**
-
-## Bekaert (1)
-
-Haszno Score: **70**/100
-
-- [Business Development Manager - Offshore Operations (Hamme, BE)](https://haszno.com/hu/allasok/kulso/447900) – Belgium · **70**
 
 ## CapsLock (1)
 
@@ -101,8 +97,8 @@ Haszno Score: **72**/100
 - [Business Developer Franchising Flandre](https://haszno.com/hu/allasok/kulso/549460) – Belgia · **72**
 - [Patissier](https://haszno.com/hu/allasok/kulso/549457) – Belgia · **72**
 - [Technicien bâtiment](https://haszno.com/hu/allasok/kulso/549455) – Belgia · **72**
-- [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **76**
-- [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **74**
+- [Account Manager Symeta Hybrid](https://haszno.com/hu/allasok/kulso/545692) – Belgia · **74**
+- [Collaborateur de magasin Cru Overijse](https://haszno.com/hu/allasok/kulso/545690) – Belgia · **72**
 
 ## DECRAN-SK s. r. o. (1)
 
@@ -145,12 +141,6 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **77**
-
-## Fortil (1)
-
-Haszno Score: **68**/100
-
-- [Ingénieur calculs mécaniques (H/F)](https://haszno.com/hu/allasok/kulso/447956) – Belgium · **68**
 
 ## Fusion Consulting (1)
 
@@ -204,13 +194,13 @@ Haszno Score: **73**/100
 - [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/549298) – Belgia · **74**
 - [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **67**
 - [Senior Manager Clinical Operations](https://haszno.com/hu/allasok/kulso/549287) – Belgia · **72**
-- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **76**
-- [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/545680) – Belgia · **76**
-- [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/545679) – Belgia · **74**
-- [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **76**
-- [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **74**
-- [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/545673) – Belgia · **74**
-- [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **76**
+- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **74**
+- [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/545680) – Belgia · **74**
+- [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/545679) – Belgia · **72**
+- [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **74**
+- [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **72**
+- [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/545673) – Belgia · **72**
+- [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **74**
 - [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **74**
 
 ## Keystone Solutions (1)

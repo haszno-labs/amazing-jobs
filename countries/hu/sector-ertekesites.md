@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-470 open jobs · 281 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+472 open jobs · 281 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -460,12 +460,14 @@ Haszno Score: **67**/100
 
 - [Service Sales Support Representative (German Speaker)](https://haszno.com/hu/allasok/kulso/358165) – Budapest · **67**
 
-## Ebury (2)
+## Ebury (4)
 
-Haszno Score: **81**/100
+Haszno Score: **87**/100
 
-- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **82**
-- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **80**
+- [Senior FX Sales Specialist](https://haszno.com/hu/allasok/kulso/667056) – Budapest · **89**
+- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/667054) – Budapest · **91**
+- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **84**
+- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **82**
 
 ## Ecofamily (1)
 
@@ -1388,10 +1390,10 @@ Haszno Score: **70**/100
 
 ## Primark (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89**
-- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **89**
+- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **84**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
 ## PRO Business Solutions s.r.o. (1)

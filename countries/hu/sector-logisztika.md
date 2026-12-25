@@ -655,9 +655,9 @@ Haszno Score: **73**/100
 
 ## Incon Logistic Nemzetkozi Logisztikai Tanacsado és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Diszponens](https://haszno.com/hu/allasok/kulso/499255) – Siófok · **73**
+- [Diszponens](https://haszno.com/hu/allasok/kulso/499255) – Siófok · **71**
 
 ## Inter Cars Hungaria Kft. (2)
 
@@ -960,10 +960,10 @@ Haszno Score: **76**/100
 
 ## Mixi Log Szolgáltató Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Gépjárművezető](https://haszno.com/hu/allasok/kulso/499257) – Sarospatak · **74**
-- [Tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/499256) – Sarospatak · **76**
+- [Tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/499256) – Sarospatak · **74**
 
 ## Mixpakk Kft (1)
 

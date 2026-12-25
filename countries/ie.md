@@ -168,9 +168,9 @@ Haszno Score: **72**/100
 
 ## ProcessUnity (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Senior Technical Product Specialist - Ireland](https://haszno.com/hu/allasok/kulso/472991) – Ireland · **65**
+- [Senior Technical Product Specialist - Ireland](https://haszno.com/hu/allasok/kulso/472991) – Ireland · **68**
 
 ## Rise Technical Recruitment Limited (1)
 

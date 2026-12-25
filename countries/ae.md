@@ -146,9 +146,9 @@ Haszno Score: **76**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **77**
+- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **72**
 
 ## Reap HR Consultancy (1)
 

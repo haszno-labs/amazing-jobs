@@ -232,9 +232,9 @@ Haszno Score: **69**/100
 
 ## MYFLEXBOX Austria GmbH (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **81**
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **76**
 
 ## Navy Federal Credit Union (1)
 

@@ -1,8 +1,12 @@
 # Thailand – Thaiföld
 
-16 open jobs · 12 companies · Haszno Score 73/100
+17 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Tilt Collective – Thailand · **73** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -73,6 +77,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **78**
+
+## Tilt Collective (1)
+
+Haszno Score: **73**/100
+
+- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **73** · 🆕
 
 ## Welo Global (1)
 

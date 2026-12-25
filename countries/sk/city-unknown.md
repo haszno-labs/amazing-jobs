@@ -377,12 +377,11 @@ Haszno Score: **80**/100
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **80**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **80**
 
-## Deutsche Telekom IT Solutions Slovakia (2)
+## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
 - [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80**
-- [DevOps Engineer Professional for Industrial AI Cloud + 5 000 € Sign On Bonus (NV](https://haszno.com/hu/allasok/kulso/447893) – Slovakia · **65**
 
 ## DHL Express (1)
 

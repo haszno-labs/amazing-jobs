@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-131 open jobs · 77 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Sweetcarolinatravels – Mexico · **75** · 🆕
 - [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Guesty – Mexico · **73** · 🆕
@@ -27,12 +28,6 @@
 Haszno Score: **78**/100
 
 - [M365 Platform Engineer](https://haszno.com/hu/allasok/kulso/609468) – Mexico · **78**
-
-## Aether (1)
-
-Haszno Score: **70**/100
-
-- [3D CAD Designer](https://haszno.com/hu/allasok/kulso/447877) – Mexico · **70**
 
 ## AlertMedia (3)
 
@@ -111,7 +106,7 @@ Haszno Score: **68**/100
 
 - [Training Solutions Specialist](https://haszno.com/hu/allasok/kulso/464689) – Mexico · **68**
 
-## Capgemini Technology Services (15)
+## Capgemini Technology Services (11)
 
 Haszno Score: **70**/100
 
@@ -126,10 +121,6 @@ Haszno Score: **70**/100
 - [Jr Embedded Engineer (AUTOSAR) - Remote (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452143) – Mexico · **70**
 - [UiPath Developer (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452111) – Mexico · **70**
 - [Data Engineer - Databricks (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/452094) – Mexico · **70**
-- [GCP &amp; Data Ingestion Lead - Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/448051) – Mexico · **70**
-- [Post Silicon Validation Engineer (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/447966) – Mexico · **70**
-- [Senior ASPICE Process Engineer - Embedded Software (Remote, México) (Guadalajara](https://haszno.com/hu/allasok/kulso/447873) – Mexico · **70**
-- [Design &amp; Release Engineer - Hydraulic Seals for Transmissions (Remote, México)](https://haszno.com/hu/allasok/kulso/447858) – Mexico · **70**
 
 ## Caylent (3)
 
@@ -315,12 +306,6 @@ Haszno Score: **73**/100
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **75**
 - [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **73**
 
-## Multiplica (1)
-
-Haszno Score: **68**/100
-
-- [Data 360 Consultant](https://haszno.com/hu/allasok/kulso/447980) – Mexico · **68**
-
 ## Nextiva (1)
 
 Haszno Score: **69**/100
@@ -347,9 +332,9 @@ Haszno Score: **68**/100
 
 ## Orb Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **70**
+- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **65**
 
 ## Össur (1)
 
@@ -444,9 +429,9 @@ Haszno Score: **75**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **77**
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **72**
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **72**
 
 ## Sweetcarolinatravels (1)
@@ -502,6 +487,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **70** · 🆕
+
+## Volga Partners (1)
+
+Haszno Score: **77**/100
+
+- [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Mexico · **77** · 🆕
 
 ## We Clone You (2)
 

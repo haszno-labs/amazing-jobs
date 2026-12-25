@@ -1,11 +1,15 @@
 # Colombia – Kolumbia
 
-51 open jobs · 38 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+54 open jobs · 38 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Sweetcarolinatravels – Colombia · **75** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Sweetcarolinatravels – Colombia · **75** · 🆕
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Siigo – Colombia · **73** · 🆕
+- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Twilio – Colombia · **77** · 🆕
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – TeamTalent – Colombia · **60** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – The Ward Law Group – Colombia · **73** · 🆕
@@ -50,9 +54,9 @@ Haszno Score: **65**/100
 
 ## Equisoft (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **70**
+- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **65**
 
 ## ESM Prep (1)
 
@@ -137,10 +141,10 @@ Haszno Score: **69**/100
 
 ## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **72**
 
 ## NetPartners International (1)
@@ -169,11 +173,12 @@ Haszno Score: **75**/100
 - [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **75**
 - [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **75**
 
-## Siigo (1)
+## Siigo (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **65**
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **73** · 🆕
+- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
 
 ## Softtek (1)
 
@@ -187,10 +192,12 @@ Haszno Score: **77**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77**
 
-## Sweetcarolinatravels (1)
+## Sweetcarolinatravels (3)
 
 Haszno Score: **75**/100
 
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **75** · 🆕
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75** · 🆕
 
 ## TeamTalent (1)
@@ -229,17 +236,17 @@ Haszno Score: **73**/100
 
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **73** · 🆕
 
-## Trakii (1)
-
-Haszno Score: **65**/100
-
-- [Fractional CTO](https://haszno.com/hu/allasok/kulso/447983) – Colombia · **65**
-
 ## TripleTen (1)
 
 Haszno Score: **75**/100
 
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75**
+
+## Twilio (1)
+
+Haszno Score: **77**/100
+
+- [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Colombia · **77** · 🆕
 
 ## Ualá (1)
 

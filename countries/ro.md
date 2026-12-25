@@ -23,9 +23,9 @@ Haszno Score: **77**/100
 
 ## Accenture (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Romania · **77**
+- [Remote Services Engineer (L1.5 German)](https://haszno.com/hu/allasok/kulso/569127) – Romania · **72**
 
 ## ACCENTURE SERVICES SRL (1)
 
@@ -2723,10 +2723,10 @@ Haszno Score: **73**/100
 
 ## Mindrift (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **72**
 
 ## MIRA INSURANCE BROKERAJ SRL (2)
 
@@ -2961,14 +2961,14 @@ Haszno Score: **75**/100
 
 ## OMV Petrom (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Expert Business&amp;Country Accounting](https://haszno.com/hu/allasok/kulso/557593) – București · **74**
 - [Senior Expert Insights &amp; Analytics](https://haszno.com/hu/allasok/kulso/557586) – București · **74**
-- [Sr Expert FSC Subsidiaries OMV](https://haszno.com/hu/allasok/kulso/545682) – București · **78**
-- [Expert Reporting Analyst Reporting Hub](https://haszno.com/hu/allasok/kulso/545677) – București · **76**
-- [Expert Controlling Support](https://haszno.com/hu/allasok/kulso/545676) – București · **76**
-- [Specialist Administration Support](https://haszno.com/hu/allasok/kulso/545675) – Constanța · **74**
+- [Sr Expert FSC Subsidiaries OMV](https://haszno.com/hu/allasok/kulso/545682) – București · **76**
+- [Expert Reporting Analyst Reporting Hub](https://haszno.com/hu/allasok/kulso/545677) – București · **74**
+- [Expert Controlling Support](https://haszno.com/hu/allasok/kulso/545676) – București · **74**
+- [Specialist Administration Support](https://haszno.com/hu/allasok/kulso/545675) – Constanța · **72**
 
 ## OneOcean (1)
 

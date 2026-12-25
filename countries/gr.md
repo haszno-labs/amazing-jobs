@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-13 open jobs · 10 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+12 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,18 +29,12 @@ Haszno Score: **75**/100
 - [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **80**
 - [Experienced Clinical Research Associate - Multi-Sponsored Model](https://haszno.com/hu/allasok/kulso/456348) – Greece · **70**
 
-## JUST ONE \| Recruitment &amp; Executive Search agency (1)
-
-Haszno Score: **65**/100
-
-- [Marketing Assistant](https://haszno.com/hu/allasok/kulso/447886) – Greece · **65**
-
 ## Mindrift (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **72**
 
 ## Netcompany (1)
 

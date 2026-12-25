@@ -1,11 +1,12 @@
 # Pakistan – Pakisztán
 
-18 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+19 open jobs · 13 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Mohsyn – Pakistan · **70** · 🆕
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Mashreq – Pakistan · **77** · 🆕
 
 ## AceCPAs (1)
@@ -59,6 +60,12 @@ Haszno Score: **73**/100
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77** · 🆕
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **72**
 - [AVP - NeoCorp Cash Technical (OBDX).MGN Pak - CIBG Technology.MIT - PAKCOE](https://haszno.com/hu/allasok/kulso/464732) – Pakistan · **70**
+
+## Mohsyn (1)
+
+Haszno Score: **70**/100
+
+- [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **70** · 🆕
 
 ## Motive (3)
 

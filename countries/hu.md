@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,466 open jobs · 1,844 companies · Haszno Score 77/100 · 🆕 118 new in 24 h
+4,470 open jobs · 1,844 companies · Haszno Score 77/100 · 🆕 118 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,677)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,675)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,439 | 59 |
+| [Budapest](hu/city-budapest.md) | 1,443 | 59 |
 | [Debrecen](hu/city-debrecen.md) | 108 | 5 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 74 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 68 | 1 |
@@ -49,11 +49,11 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 556 | 8 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 530 | 27 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 470 | 12 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 531 | 27 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 472 | 12 |
 | [IT](hu/sector-it.md) | 381 | 7 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 369 | 8 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 360 | 15 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 361 | 15 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 358 | 7 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 5 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 300 | 6 |

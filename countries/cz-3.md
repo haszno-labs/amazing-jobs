@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 66/100
+7,602 open jobs · 4,438 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Regatta build s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/562858) – Kuřim · **65**
+- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/561649) – Kuřim · **65**
 
 ## RegioJet a.s. (2)
 

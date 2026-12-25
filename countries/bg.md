@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,249 open jobs · 449 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,247 open jobs · 448 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -185,13 +185,6 @@ Haszno Score: **61**/100
 Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **75**
-
-## Evotym (2)
-
-Haszno Score: **70**/100
-
-- [Junior / Middle Recruiter (Agency Recruitment)](https://haszno.com/hu/allasok/kulso/448034) – Bulgaria · **70**
-- [Fraud Prevention Specialist (Chargebacks &amp; Disputes)](https://haszno.com/hu/allasok/kulso/448002) – Bulgaria · **70**
 
 ## felmo Operations GmbH &amp; Co. KG (1)
 

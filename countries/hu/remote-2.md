@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,677 open jobs · 1,301 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
+3,675 open jobs · 1,300 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -584,15 +584,14 @@ Haszno Score: **73**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **73** · 🆕
+- [Associate, Grants](https://haszno.com/hu/allasok/kulso/664627) – remote · **76** · 🆕
 
-## Timeleft (2)
+## Timeleft (1)
 
 Haszno Score: **74**/100
 
-- [Senior Mobile Engineer (React Native)](https://haszno.com/hu/allasok/kulso/283350) – remote · **73**
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/99843) – remote · **74**
 
 ## Together Light Inc (2)

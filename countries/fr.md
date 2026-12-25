@@ -1,6 +1,6 @@
 # France – Franciaország
 
-648 open jobs · 77 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
+645 open jobs · 75 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -195,14 +195,13 @@ Haszno Score: **61**/100
 
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **61**
 
-## Dougs (4)
+## Dougs (3)
 
 Haszno Score: **74**/100
 
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **77**
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **77**
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **72**
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **72**
-- [Comptable Conseil H/F](https://haszno.com/hu/allasok/kulso/448016) – France · **70**
 
 ## DriiveMe (4)
 
@@ -249,12 +248,6 @@ Haszno Score: **75**/100
 Haszno Score: **62**/100
 
 - [Ingénieure / Ingénieur IA](https://haszno.com/hu/allasok/kulso/567321) – Villeurbanne, Auvergne-Rhône-Alpes, France · **62**
-
-## Eureka Education (1)
-
-Haszno Score: **65**/100
-
-- [Formateur(trice) Indépendant(e) en FOAD – Responsable d'Établissement Touristiqu](https://haszno.com/hu/allasok/kulso/448046) – France · **65**
 
 ## EverAI (3)
 
@@ -363,21 +356,15 @@ Haszno Score: **79**/100
 
 ## L'atelier des Chefs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – France · **70**
+- [UK Business Developer - CDI - Paris &amp; Full Remote (H/F)](https://haszno.com/hu/allasok/kulso/569167) – France · **65**
 
 ## Les Bijoux de Paloma (1)
 
 Haszno Score: **70**/100
 
 - [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **70** · 🆕
-
-## Les Sens Automobiles (1)
-
-Haszno Score: **65**/100
-
-- [Téléprospecteur automobile (H/F) - Freelance - 100% Télétravail](https://haszno.com/hu/allasok/kulso/448029) – France · **65**
 
 ## Liberkeys par Crédit Mutuel Arkéa (2)
 
@@ -629,10 +616,10 @@ Haszno Score: **85**/100
 
 ## NVIDIA (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **77**
-- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **77**
+- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **72**
+- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **72**
 
 ## Orange S.A. France (245)
 
@@ -996,9 +983,9 @@ Haszno Score: **74**/100
 
 ## Septeo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **70**
+- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **65**
 
 ## Skillbourg (11)
 

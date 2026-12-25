@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 66/100
+7,602 open jobs · 4,438 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## iLikeToMoveit s.r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Stěhováci – manipulační pracovníci](https://haszno.com/hu/allasok/kulso/564076) – Praha · **64**
+
+## ILOVSKA - COMPANY s.r.o. (1)
+
+Haszno Score: **68**/100
+
+- [\* Pomocní pracovníci ve výrobě](https://haszno.com/hu/allasok/kulso/561929) – Děčín · **68**
 
 ## IMAL PRAHA s.r.o. (2)
 
@@ -1099,9 +1111,9 @@ Haszno Score: **67**/100
 
 ## Jimmy Technologies (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **77**
+- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **72**
 
 ## Jindřich Rejthar velkoobchod s.r.o. (3)
 
@@ -6071,12 +6083,6 @@ Haszno Score: **61**/100
 
 - [montážní dělník při stavbě dětských hřišť](https://haszno.com/hu/allasok/kulso/563629) – Turnov · **61**
 
-## Mirantis (1)
-
-Haszno Score: **73**/100
-
-- [Senior Kubernetes Software Engineer](https://haszno.com/hu/allasok/kulso/447986) – Czechia · **73**
-
 ## MIREA denní stacionář, o.p.s. (1)
 
 Haszno Score: **58**/100
@@ -10387,10 +10393,3 @@ Haszno Score: **65**/100
 
 - [Kuchaři (kromě šéfkuchařů), pomocní kuchaři](https://haszno.com/hu/allasok/kulso/563139) – Praha · **65**
 - [Provozní manažer / Operations Manager – VIP Catering &amp; Kitchen Management - úvazek 0,5](https://haszno.com/hu/allasok/kulso/563138) – Praha · **65**
-
-## Regatta build s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/562858) – Kuřim · **65**
-- [Obsluha strojů na balení, plnění a etiketování (m/ž)](https://haszno.com/hu/allasok/kulso/561649) – Kuřim · **65**
