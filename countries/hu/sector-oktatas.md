@@ -18,12 +18,12 @@ Haszno Score: **75**/100
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **85**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **85**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **80**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **76**
 
 ## Bone Teaching Kft. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **78**/100
 
 ## British International School (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Mathematics Teacher](https://haszno.com/hu/allasok/kulso/499364) – Alapitvany · **65**
+- [Mathematics Teacher](https://haszno.com/hu/allasok/kulso/499364) – Alapitvany · **63**
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 

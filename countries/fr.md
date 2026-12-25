@@ -1,14 +1,15 @@
 # France – Franciaország
 
-647 open jobs · 77 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
+648 open jobs · 77 companies · Haszno Score 74/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
 
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
+- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – Mozilla – France · remote · **78** · 🆕
 - [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – Les Bijoux de Paloma – France · **70** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/653396) – Harmattan AI – Paris, Île-de-France, France · **76** · 🆕
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651055) – Orange S.A. France – Franta · **74** · 🆕
@@ -45,8 +46,7 @@
 - [Pilote de Flux](https://haszno.com/hu/allasok/kulso/651179) – Orange S.A. France – Franta · **74** · 🆕
 - [Stage Recherche – Implémentation d'extensions d'un outil de…](https://haszno.com/hu/allasok/kulso/651180) – Orange S.A. France – Franta · **74** · 🆕
 - [Resp. coordination &amp; Performance Engins Sous-Marins F/H](https://haszno.com/hu/allasok/kulso/651181) – Orange S.A. France – Franta · **74** · 🆕
-- [Technicien d'Intervention Boucle Locale F/H](https://haszno.com/hu/allasok/kulso/651182) – Orange S.A. France – Franta · **74** · 🆕
-- … 52 more, marked 🆕 in the company list (all parts)
+- … 53 more, marked 🆕 in the company list (all parts)
 
 ## 360Learning (1)
 
@@ -607,10 +607,11 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (3)
+## Mozilla (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78** · 🆕
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **78**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **73**
 - [Field Marketing Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/405806) – France · remote · **71**
@@ -873,7 +874,7 @@ Haszno Score: **72**/100
 - [Stage Chargé de missions RH F/H](https://haszno.com/hu/allasok/kulso/548509) – Franta · **72**
 - [Gestionnaire ADV – Contrôleur de gestion - F/H](https://haszno.com/hu/allasok/kulso/548504) – Franta · **72**
 - [CDD - Responsable de mission RH F/H](https://haszno.com/hu/allasok/kulso/548501) – Franta · **72**
-- [Stagiaire en Deep Learning pour la détection…](https://haszno.com/hu/allasok/kulso/545897) – Franta · **74**
+- [Stagiaire en Deep Learning pour la détection…](https://haszno.com/hu/allasok/kulso/545897) – Franta · **72**
 - [Etude optique de cohabitation de signaux QKD &amp; Télécom sur…](https://haszno.com/hu/allasok/kulso/544741) – Franta · **74**
 - [CDD Contrôleur de Gestion Senior F/H](https://haszno.com/hu/allasok/kulso/544738) – Franta · **74**
 - [Stage - Chargé de recrutement et de projets RH F/H](https://haszno.com/hu/allasok/kulso/544733) – Franta · **76**

@@ -444,7 +444,7 @@ Haszno Score: **65**/100
 
 ## Zscaler (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **83**
-- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **83**
+- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **78**

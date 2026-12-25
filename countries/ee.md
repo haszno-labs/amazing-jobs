@@ -629,9 +629,9 @@ Haszno Score: **59**/100
 
 ## EverAI (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Affiliate Manager (Remote - Estonia)](https://haszno.com/hu/allasok/kulso/476541) – Estonia · remote · **80**
+- [Affiliate Manager (Remote - Estonia)](https://haszno.com/hu/allasok/kulso/476541) – Estonia · remote · **75**
 
 ## EY Estonia (6)
 

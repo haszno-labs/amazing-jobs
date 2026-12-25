@@ -1,8 +1,12 @@
 # Bulgaria – Bulgária
 
-1,248 open jobs · 449 companies · Haszno Score 58/100
+1,249 open jobs · 449 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – GoDaddy – Bulgaria · remote · **80** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -201,10 +205,11 @@ Haszno Score: **59**/100
 
 - [Supplier Sourcing Manager (remote/hybrid)](https://haszno.com/hu/allasok/kulso/547941) – София · **59**
 
-## GoDaddy (1)
+## GoDaddy (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – Bulgaria · remote · **80** · 🆕
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **78**
 
 ## GOLDEN FIRST LINE LLC (1)

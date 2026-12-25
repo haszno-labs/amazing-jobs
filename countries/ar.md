@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+54 open jobs · 36 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Superside – Argentina · remote · **81** · 🆕
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – R/GA Careers Page – Argentina · **70** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **75** · 🆕
@@ -56,9 +57,9 @@ Haszno Score: **65**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **82**
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **77**
 
 ## EMCD (1)
 
@@ -193,6 +194,12 @@ Haszno Score: **75**/100
 Haszno Score: **63**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
+
+## Superside (1)
+
+Haszno Score: **81**/100
+
+- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **81** · 🆕
 
 ## Sweetcarolinatravels (2)
 

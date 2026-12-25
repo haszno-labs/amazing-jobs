@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-300 open jobs · 212 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+300 open jobs · 212 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82** · 🆕
 - [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/660485) – Mercarius Kft. – Budapest · **85** · 🆕
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Trenkwalder – Hungary · **69** · 🆕
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Trenkwalder – Hungary · **69** · 🆕
-- [Sportszervező,gokartkarbantartó](https://haszno.com/hu/allasok/kulso/650735) – Rabocsiring Logisztika Zrt. – Mariapocs · **81** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -992,7 +991,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Sportszervező,gokartkarbantartó](https://haszno.com/hu/allasok/kulso/650735) – Mariapocs · **81** · 🆕
+- [Sportszervező,gokartkarbantartó](https://haszno.com/hu/allasok/kulso/650735) – Mariapocs · **81**
 
 ## Rack Auto Kft. (1)
 

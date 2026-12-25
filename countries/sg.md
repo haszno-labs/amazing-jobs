@@ -135,9 +135,9 @@ Haszno Score: **69**/100
 
 ## HubSpot (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **77**
+- [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **72**
 
 ## Illumina (1)
 

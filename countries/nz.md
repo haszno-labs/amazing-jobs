@@ -1,11 +1,12 @@
 # New Zealand – Új-Zéland
 
-15 open jobs · 7 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+16 open jobs · 8 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – HighlightTA – New Zealand · remote · **73** · 🆕
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – Everlab – New Zealand · **75** · 🆕
 
 ## Cluey Learning (1)
@@ -45,6 +46,12 @@ Haszno Score: **72**/100
 - [Territory Manager (Manawatu-Whanganui)](https://haszno.com/hu/allasok/kulso/439182) – New Zealand · remote · **69**
 - [Territory Manager (Matamata-Taupō)](https://haszno.com/hu/allasok/kulso/439175) – New Zealand · remote · **69**
 - [Business Development Executive (Coastal Taranaki)](https://haszno.com/hu/allasok/kulso/435413) – New Zealand · remote · **75**
+
+## HighlightTA (1)
+
+Haszno Score: **73**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **73** · 🆕
 
 ## Livestock Improvement Corporation (LIC) (1)
 

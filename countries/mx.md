@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-130 open jobs · 77 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+131 open jobs · 77 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Sweetcarolinatravels – Mexico · **75** · 🆕
 - [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Guesty – Mexico · **73** · 🆕
 - [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – GSB Solutions – Mexico · **75** · 🆕
@@ -35,10 +36,10 @@ Haszno Score: **70**/100
 
 ## AlertMedia (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **80**
-- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **82**
+- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **77**
 - [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **73**
 
 ## ALTEN (2)
@@ -56,10 +57,10 @@ Haszno Score: **72**/100
 
 ## Axion (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI Solutions Director - Mexico](https://haszno.com/hu/allasok/kulso/525147) – Mexico · remote · **78**
-- [AI Deployment Strategist - Mexico](https://haszno.com/hu/allasok/kulso/525141) – Mexico · remote · **76**
+- [AI Solutions Director - Mexico](https://haszno.com/hu/allasok/kulso/525147) – Mexico · remote · **73**
+- [AI Deployment Strategist - Mexico](https://haszno.com/hu/allasok/kulso/525141) – Mexico · remote · **71**
 
 ## Baufest (1)
 
@@ -166,9 +167,9 @@ Haszno Score: **73**/100
 
 ## Dropbox (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **80**
+- [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **75**
 
 ## Duolingo (1)
 
@@ -184,9 +185,9 @@ Haszno Score: **70**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Mexico · remote · **82**
+- [Forward Deployed Engineer - Software Engineer - Mexico](https://haszno.com/hu/allasok/kulso/533457) – Mexico · remote · **77**
 
 ## Evernest (5)
 
@@ -356,11 +357,12 @@ Haszno Score: **68**/100
 
 - [International Sales Manager LATAM](https://haszno.com/hu/allasok/kulso/456374) – Mexico · **68**
 
-## Palmstreet (1)
+## Palmstreet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **78**
+- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **82** · 🆕
+- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **75**
 
 ## Peek (1)
 

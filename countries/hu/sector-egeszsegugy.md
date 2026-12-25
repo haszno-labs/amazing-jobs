@@ -1,14 +1,13 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-166 open jobs · 105 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+166 open jobs · 105 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 - [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Szep és Ep Fog Fogaszati Kft. – Hungary · **73** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -125,9 +124,9 @@ Haszno Score: **62**/100
 
 ## Cegledi Toldy Ferenc Kórház és Rendelointezet (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **76**
+- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **74**
 - [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **76**
 
 ## Civil Ertek Egyesulet (1)
@@ -338,10 +337,10 @@ Haszno Score: **65**/100
 
 ## Kazincbarcikai Kórház (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcika · **76**
-- [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcika · **76**
+- [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcika · **74**
+- [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcika · **74**
 - [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcika · **76**
 - [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcika · **76**
 
@@ -622,7 +621,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Hungary · **73** · 🆕
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/650747) – Hungary · **73**
 
 ## Tech People Hungary Kft. (1)
 

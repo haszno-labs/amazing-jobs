@@ -150,9 +150,9 @@ Haszno Score: **54**/100
 
 ## Palmstreet (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **71**
+- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **73**
 
 ## PeopleScope (Asia) (1)
 

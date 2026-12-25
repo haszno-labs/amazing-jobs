@@ -2771,6 +2771,6 @@ Haszno Score: **69**/100
 
 ## Zscaler (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/484781) – Italy · remote · **83**
+- [Senior Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/484781) – Italy · remote · **78**

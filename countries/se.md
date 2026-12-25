@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 74 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (74)
 
 - [A la carte kock](https://haszno.com/hu/allasok/kulso/662707) – Pelles Burgare i Sverige AB – Sweden · **65** · 🆕
 - [Taxi driver](https://haszno.com/hu/allasok/kulso/662706) – New Transport AB – Nacka · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Lagerchef till verksamhet i Linköping](https://haszno.com/hu/allasok/kulso/656002) – Nordiska Bemanningsgruppen AB – Linköping · **82** · 🆕
 - [Drifttekniker - Inom Rakel till LFV / Bromma](https://haszno.com/hu/allasok/kulso/656001) – Poolia AB – Stockholm · **82** · 🆕
 - [Systemingenjör inom kritisk infrastruktur till LFV](https://haszno.com/hu/allasok/kulso/656000) – Poolia AB – Stockholm · **82** · 🆕
-- … 38 more, marked 🆕 in the company list (all parts)
+- … 34 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -6686,9 +6686,9 @@ Haszno Score: **78**/100
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/654840) – Stockholm · **78** · 🆕
 - [Jobba Som Fältsäljare](https://haszno.com/hu/allasok/kulso/654836) – Stockholm · **78** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/650907) – Örebro · **78**
-- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/650906) – Malmö · **78** · 🆕
-- [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/650905) – Malmö · **78** · 🆕
-- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/650904) – Stockholm · **78** · 🆕
+- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/650906) – Malmö · **78**
+- [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/650905) – Malmö · **78**
+- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/650904) – Stockholm · **78**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/541327) – Uppsala · **78**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/541266) – Malmö · **78**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/541237) – Malmö · **78**

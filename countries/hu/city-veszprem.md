@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-35 open jobs · 31 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+35 open jobs · 31 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Finance Sales Hungary Kft. – Veszprém · **83** · 🆕
-- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Commit Smart Kft. – Veszprém · **78** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -37,7 +36,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **78** · 🆕
+- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **78**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -138,9 +137,9 @@ Haszno Score: **78**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **80**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **78**
 
 ## Szerencsejatek Zrt. (1)
 

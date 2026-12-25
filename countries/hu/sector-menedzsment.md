@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-530 open jobs · 332 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
+530 open jobs · 332 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – ABBYY – Budapest · remote · **78** · 🆕
 - [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/664474) – ABBYY – Budapest · remote · **78** · 🆕
@@ -33,12 +33,6 @@
 - [Senior Research Grant Manager](https://haszno.com/hu/allasok/kulso/660627) – Budapesti Corvinus Egyetem – Budapest · **78** · 🆕
 - [IP Portfolio Manager](https://haszno.com/hu/allasok/kulso/654665) – Semmelweis Technology Transfer Center – Budapest · **75** · 🆕
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – K H Bank Zrt. – Kapuvar · **88** · 🆕
-- [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Cushman Wakefield Kft. – Hungary · **77** · 🆕
-- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/650719) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
-- [KYC Operations Associate Analyst - Business](https://haszno.com/hu/allasok/kulso/650859) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
-- [Head of KYC Operations - EMEA](https://haszno.com/hu/allasok/kulso/650720) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
-- [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. – Érd · **83** · 🆕
-- [Analyst](https://haszno.com/hu/allasok/kulso/650722) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -450,7 +444,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **77** · 🆕
+- [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **77**
 - [AP/AR Analyst (Junior to Senior) - (1 day per week in the office)](https://haszno.com/hu/allasok/kulso/575346) – Budapest · **80**
 - [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **72**
 - [Transaction Management Analyst](https://haszno.com/hu/allasok/kulso/450769) – Hungary · **70**
@@ -649,7 +643,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **83** · 🆕
+- [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **83**
 
 ## EUROAPI (1)
 
@@ -1281,7 +1275,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **72**/100
 
-- [Analyst](https://haszno.com/hu/allasok/kulso/650722) – Hungary · **75** · 🆕
+- [Analyst](https://haszno.com/hu/allasok/kulso/650722) – Hungary · **75**
 - [Transformation Project Manager](https://haszno.com/hu/allasok/kulso/400886) – Hungary · **68**
 
 ## Medi Radiopharma Kft. (1)
@@ -2179,9 +2173,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [KYC Operations Associate Analyst - Business](https://haszno.com/hu/allasok/kulso/650859) – Hungary · **77** · 🆕
-- [Head of KYC Operations - EMEA](https://haszno.com/hu/allasok/kulso/650720) – Hungary · **77** · 🆕
-- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/650719) – Hungary · **77** · 🆕
+- [KYC Operations Associate Analyst - Business](https://haszno.com/hu/allasok/kulso/650859) – Hungary · **77**
+- [Head of KYC Operations - EMEA](https://haszno.com/hu/allasok/kulso/650720) – Hungary · **77**
+- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/650719) – Hungary · **77**
 - [Privacy Operations Specialist](https://haszno.com/hu/allasok/kulso/532466) – Hungary · **77**
 - [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/484097) – Hungary · **75**
 

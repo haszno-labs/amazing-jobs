@@ -1,19 +1,16 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-303 open jobs · 202 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+303 open jobs · 202 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Omterra – Budapest · **80** · 🆕
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Trenkwalder – Debrecen · **77** · 🆕
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/660447) – Trenkwalder – Hungary · **69** · 🆕
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Mind-Diák Iskolaszövetkezet – Szeged · **85** · 🆕
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Festo – Budapest · **80** · 🆕
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Eszo Kft. – Ercsi · **78** · 🆕
-- [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
-- [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Civis Mould Szerszamgyarto Kft. – Debrecen · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -224,8 +221,8 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Debrecen · **81** · 🆕
-- [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Debrecen · **81** · 🆕
+- [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Debrecen · **81**
+- [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Debrecen · **81**
 
 ## Cloud Network Technology Kft. (2)
 
@@ -242,12 +239,12 @@ Haszno Score: **78**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Pakoló – Diákmunka (Biatorbágy)](https://haszno.com/hu/allasok/kulso/499382) – Biatorbágy · **80**
+- [Pakoló – Diákmunka (Biatorbágy)](https://haszno.com/hu/allasok/kulso/499382) – Biatorbágy · **78**
 - [Poharas - Budapest Park](https://haszno.com/hu/allasok/kulso/499381) – Budapest · **72**
 - [Ruhatáros belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/499380) – Erzsebet · **80**
-- [Címkéző - diák (Csepel)](https://haszno.com/hu/allasok/kulso/499298) – Hungary · **80**
+- [Címkéző - diák (Csepel)](https://haszno.com/hu/allasok/kulso/499298) – Hungary · **78**
 - [Karszalagos - Lupa Strand](https://haszno.com/hu/allasok/kulso/349644) – Hungary · **67**
 - [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **75**
 
@@ -418,7 +415,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Ercsi · **78** · 🆕
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/650849) – Ercsi · **78**
 
 ## Express Luck Europe Electric Kft. (1)
 

@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,324 open jobs · 2,289 companies · Haszno Score 71/100 · 🆕 114 new in 24 h
+4,324 open jobs · 2,289 companies · Haszno Score 71/100 · 🆕 110 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -652,10 +652,10 @@ Haszno Score: **70**/100
 
 ## Peec AI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/500552) – Berlin · **71**
-- [Sales Manager - Enterprise](https://haszno.com/hu/allasok/kulso/500551) – Berlin · **73**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/500552) – Berlin · **69**
+- [Sales Manager - Enterprise](https://haszno.com/hu/allasok/kulso/500551) – Berlin · **71**
 
 ## Penn Mutual (1)
 
@@ -4231,9 +4231,9 @@ Haszno Score: **75**/100
 
 ## tide (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [SEO Manager](https://haszno.com/hu/allasok/kulso/500547) – Berlin · **66**
+- [SEO Manager](https://haszno.com/hu/allasok/kulso/500547) – Berlin · **64**
 
 ## Tiffinger &amp; Thiel GmbH (1)
 
@@ -4697,10 +4697,10 @@ Haszno Score: **79**/100
 
 ## Upstart (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Software Engineer II, Delivery](https://haszno.com/hu/allasok/kulso/477282) – Canada, United States · **68**
-- [Software Engineer II, Developer Platform](https://haszno.com/hu/allasok/kulso/477276) – Canada, United States · **68**
+- [Software Engineer II, Delivery](https://haszno.com/hu/allasok/kulso/477282) – Canada, United States · **70**
+- [Software Engineer II, Developer Platform](https://haszno.com/hu/allasok/kulso/477276) – Canada, United States · **70**
 
 ## Upsun (formerly Platform.sh) (1)
 
@@ -4716,9 +4716,9 @@ Haszno Score: **65**/100
 
 ## Upvest (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Site Reliability Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/500553) – Berlin · **73**
+- [Senior Site Reliability Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/500553) – Berlin · **71**
 
 ## Urban Sports Club (1)
 

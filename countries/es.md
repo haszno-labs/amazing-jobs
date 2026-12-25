@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-183 open jobs · 77 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+183 open jobs · 77 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
@@ -14,7 +14,6 @@
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Boston Scientific – Madrid, Community of Madrid, Spain · remote · **78** · 🆕
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Fusion Consulting – Spain · **77** · 🆕
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – ICON – Spain · **75** · 🆕
-- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Rentokil Initial – Spain · **73** · 🆕
 
 ## 1NCE (1)
 
@@ -169,11 +168,11 @@ Haszno Score: **73**/100
 
 ## Fever (8)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **82**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **82**
-- [Staff Product Design Engineer — Data](https://haszno.com/hu/allasok/kulso/484788) – Spain · remote · **76**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **77**
+- [Staff Product Design Engineer — Data](https://haszno.com/hu/allasok/kulso/484788) – Spain · remote · **71**
 - [Senior Analytics Engineer (Data Modeling &amp; BI)](https://haszno.com/hu/allasok/kulso/435188) – Spain · remote · **73**
 - [Senior PHP/Wordpress Developer](https://haszno.com/hu/allasok/kulso/435186) – Spain · remote · **75**
 - [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/435180) – Spain · remote · **73**
@@ -218,10 +217,10 @@ Haszno Score: **69**/100
 
 ## Grafana Labs (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78**
-- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **76**
+- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **71**
 - [Product Marketing Operations Manager \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405822) – Spain · remote · **73**
 - [Senior Product Manager, App o11y \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405814) – Spain · remote · **73**
 
@@ -421,7 +420,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **73** · 🆕
+- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **73**
 
 ## Santander (1)
 

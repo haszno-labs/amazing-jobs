@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-360 open jobs · 211 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+360 open jobs · 211 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [VP, Corporate Controller](https://haszno.com/hu/allasok/kulso/664473) – ABBYY – Budapest · remote · **76** · 🆕
 - [Sr. Manager, Treasury](https://haszno.com/hu/allasok/kulso/660402) – ABBYY – Budapest · remote · **80** · 🆕
@@ -21,8 +21,6 @@
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Schaeffler – Debrecen · **82** · 🆕
 - [Financial Analyst](https://haszno.com/hu/allasok/kulso/660523) – Sps Germany GmbH Magyarországi Fióktelepe – Rabahidveg · **85** · 🆕
 - [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Bunge Zrt. – Budapest · **75** · 🆕
-- [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Envision Pharma Kft. – Hungary · **70** · 🆕
-- [Planning Specialist (Korean Speaking)](https://haszno.com/hu/allasok/kulso/650860) – Lg Electronics Magyar Kft. – Hungary · **70** · 🆕
 
 ## ABBYY (15)
 
@@ -171,7 +169,7 @@ Haszno Score: **73**/100
 
 - [Analyst, Sustainable Investing Research and Analytics, BlackRock Investment Institute](https://haszno.com/hu/allasok/kulso/601397) – Hungary · **75**
 - [Associate, Market Data Services](https://haszno.com/hu/allasok/kulso/601395) – Hungary · **75**
-- [Payroll Operations Associate](https://haszno.com/hu/allasok/kulso/499307) – Hungary · **70**
+- [Payroll Operations Associate](https://haszno.com/hu/allasok/kulso/499307) – Hungary · **68**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
@@ -400,7 +398,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Hungary · **70** · 🆕
+- [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Hungary · **70**
 
 ## Erste Bank Hungary Zrt. (5)
 
@@ -787,7 +785,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Planning Specialist (Korean Speaking)](https://haszno.com/hu/allasok/kulso/650860) – Hungary · **70** · 🆕
+- [Planning Specialist (Korean Speaking)](https://haszno.com/hu/allasok/kulso/650860) – Hungary · **70**
 
 ## Lifelancer (2)
 
@@ -1303,13 +1301,13 @@ Haszno Score: **67**/100
 
 ## Tulip Interfaces (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/595961) – Budapest, Hungary · **98**
 - [AP Accountant](https://haszno.com/hu/allasok/kulso/595960) – Budapest, Hungary · **98**
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/523509) – Hungary · **72**
-- [AR Accountant](https://haszno.com/hu/allasok/kulso/499389) – Hungary · **68**
-- [AP Accountant](https://haszno.com/hu/allasok/kulso/499388) – Hungary · **68**
+- [AR Accountant](https://haszno.com/hu/allasok/kulso/499389) – Hungary · **66**
+- [AP Accountant](https://haszno.com/hu/allasok/kulso/499388) – Hungary · **66**
 
 ## Unicredit Bank Zrt. (2)
 

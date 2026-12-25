@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 74 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -233,11 +233,11 @@ Haszno Score: **77**/100
 
 ## Grafana Labs (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Stockholm, Stockholm County, Sweden · remote · **78** · 🆕
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/591141) – Sweden · remote · **78**
-- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/491731) – Sweden · remote · **76**
+- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/491731) – Sweden · remote · **71**
 - [Product Marketing Operations Manager \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/405821) – Sweden · remote · **73**
 - [Senior Product Manager, App o11y \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/405816) – Sweden · remote · **73**
 

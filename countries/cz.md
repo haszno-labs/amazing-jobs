@@ -2941,9 +2941,9 @@ Haszno Score: **64**/100
 
 ## Bloomreach (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Senior Solutions Consultant](https://haszno.com/hu/allasok/kulso/484800) – Czechia · remote · **78**
+- [Senior Solutions Consultant](https://haszno.com/hu/allasok/kulso/484800) – Czechia · remote · **73**
 - [Senior Data Scientist - Personalization &amp; Predictions](https://haszno.com/hu/allasok/kulso/422659) – Czechia · remote · **69**
 
 ## Bludspeed s.r.o. (1)

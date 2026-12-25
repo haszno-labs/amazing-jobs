@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-48 open jobs · 33 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+49 open jobs · 34 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Trolley – Ireland · remote · **74** · 🆕
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Action1 – Ireland · **78** · 🆕
 
 ## 8 West Consulting (1)
@@ -109,11 +110,11 @@ Haszno Score: **93**/100
 
 ## Grafana Labs (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **80**
-- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **76**
+- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
 - [Product Marketing Operations Manager \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405823) – Ireland · remote · **73**
 - [Senior Product Manager, App o11y \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405818) – Ireland · remote · **73**
 
@@ -200,6 +201,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76**
+
+## Trolley (1)
+
+Haszno Score: **74**/100
+
+- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74** · 🆕
 
 ## Twilio (3)
 

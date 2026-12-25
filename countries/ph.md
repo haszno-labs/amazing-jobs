@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-140 open jobs · 87 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+140 open jobs · 87 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Staff Outsource Solutions – Philippines · **78** · 🆕
 - [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – XTRM – Philippines · **70** · 🆕
@@ -18,7 +18,6 @@
 - [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Evernest – Philippines · **75** · 🆕
 - [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Satellite Office – Philippines · **75** · 🆕
 - [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Satellite Office – Philippines · **75** · 🆕
-- [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – RecruitNest Consulting – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -210,12 +209,12 @@ Haszno Score: **80**/100
 
 ## Foundry for Good (7)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **80**
-- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **76**
-- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **80**
-- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **80**
+- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **75**
+- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **71**
+- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **75**
+- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **75**
 - [Client Success Specialist](https://haszno.com/hu/allasok/kulso/491944) – Philippines · remote · **71**
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/491942) – Philippines · remote · **73**
 - [Website Developer and Designer](https://haszno.com/hu/allasok/kulso/491941) – Philippines · remote · **73**
@@ -286,13 +285,13 @@ Haszno Score: **65**/100
 
 ## LevelUp (5)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **80**
 - [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **82**
 - [Senior Salesforce (Sales Cloud) Administrator \[2651-385317\]](https://haszno.com/hu/allasok/kulso/533877) – Philippines · **70**
-- [Video Editor](https://haszno.com/hu/allasok/kulso/533453) – Philippines · remote · **82**
-- [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/533448) – Philippines · remote · **82**
+- [Video Editor](https://haszno.com/hu/allasok/kulso/533453) – Philippines · remote · **77**
+- [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/533448) – Philippines · remote · **77**
 
 ## Lightspeed Commerce (2)
 
@@ -429,7 +428,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – Philippines · **70** · 🆕
+- [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – Philippines · **70**
 
 ## Remote Workmate (1)
 

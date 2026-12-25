@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-68 open jobs · 52 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+69 open jobs · 53 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Dropbox – Australia · remote · **80** · 🆕
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
 - [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Anton Paar USA – Australia · **70** · 🆕
@@ -13,7 +14,7 @@
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – TeraRecon, Inc. – Australia · **78** · 🆕
 - [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Permhunt – Australia · **70** · 🆕
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Pont3 Pty Ltd – Australia · **78** · 🆕
-- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Anteris Technologies – Australia · remote · **81** · 🆕
+- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Anteris Technologies – Australia · remote · **76** · 🆕
 
 ## Actian (1)
 
@@ -41,9 +42,9 @@ Haszno Score: **83**/100
 
 ## Anteris Technologies (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **81** · 🆕
+- [Clinical Specialist - TAVR - AU](https://haszno.com/hu/allasok/kulso/652056) – Australia · remote · **76** · 🆕
 
 ## Anton Paar USA (1)
 
@@ -134,6 +135,12 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **74**
+
+## Dropbox (1)
+
+Haszno Score: **80**/100
+
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **80** · 🆕
 
 ## Elevenlabs (1)
 
@@ -308,9 +315,9 @@ Haszno Score: **78**/100
 
 ## Temporal Technologies (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **82**
+- [Staff Solutions Architect, Australia](https://haszno.com/hu/allasok/kulso/525139) – Australia · remote · **77**
 
 ## TeraRecon, Inc. (1)
 

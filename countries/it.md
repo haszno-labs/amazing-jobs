@@ -1938,9 +1938,9 @@ Haszno Score: **74**/100
 
 ## Dandy (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Commercial Account Executive SMB](https://haszno.com/hu/allasok/kulso/484799) – Italy · remote · **80**
+- [Commercial Account Executive SMB](https://haszno.com/hu/allasok/kulso/484799) – Italy · remote · **75**
 - [Account Executive (ENT) - Italy](https://haszno.com/hu/allasok/kulso/388951) – Italy · remote · **75**
 
 ## Datadog (2)

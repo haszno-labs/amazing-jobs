@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,908 open jobs · 503 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+1,908 open jobs · 503 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Talent-Acquisition-Specialist-II](https://haszno.com/hu/allasok/kulso/663961) – Plexus – Oradea · **76** · 🆕
 - [Quality Technician I](https://haszno.com/hu/allasok/kulso/663962) – Plexus – Oradea · **78** · 🆕
@@ -14,7 +14,6 @@
 - [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – SAP Fioneer – Romania · **73** · 🆕
 - [Curier livrare mâncare – scuter și telefon asigurate](https://haszno.com/hu/allasok/kulso/654916) – QUICK BITE EXPRESS S.R.L. – Cluj-Napoca · **65** · 🆕
 - [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
-- [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Bosch Group – Romania · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -624,7 +623,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Romania · **77** · 🆕
+- [SAP Intralogistics to Demand (I2D) Functional Consultant](https://haszno.com/hu/allasok/kulso/652726) – Romania · **77**
 
 ## BRANDIS S.R.L. (1)
 
@@ -2619,9 +2618,9 @@ Haszno Score: **73**/100
 
 ## Masabi (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **76**
+- [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **71**
 
 ## MATECO S.R.L. (1)
 

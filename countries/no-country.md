@@ -1,12 +1,12 @@
 # Country not given – Ország nincs megadva
 
-4,324 open jobs · 2,289 companies · Haszno Score 71/100 · 🆕 114 new in 24 h
+4,324 open jobs · 2,289 companies · Haszno Score 71/100 · 🆕 110 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (110)
 
 - [Platform and AI Engineer](https://haszno.com/hu/allasok/kulso/664511) – Booz Allen Hamilton – Honolulu, HI · remote · **74** · 🆕
 - [Service Delivery Center-AI Developer-Senior](https://haszno.com/hu/allasok/kulso/663275) – EY – Tampa, FL · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/659874) – Deloitte – Tampa, FL · **78** · 🆕
 - [AI/ML Platform &amp; Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/659234) – Peraton – Chantilly, VA · **80** · 🆕
 - [Creative Strategist im E-Commerce (m/w/d)](https://haszno.com/hu/allasok/kulso/657373) – MATOLUX GMBH – Austria, Germany · **81** · 🆕
-- … 74 more, marked 🆕 in the company list (all parts)
+- … 70 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -433,7 +433,7 @@ Haszno Score: **65**/100
 - [Stage Commercie Etos](https://haszno.com/hu/allasok/kulso/608981) · **66**
 - [Category Assistent](https://haszno.com/hu/allasok/kulso/549283) · **64**
 - [Stage Inkoop Maaltijdtoevoegingen](https://haszno.com/hu/allasok/kulso/549281) · **64**
-- [Stage Mediarelaties](https://haszno.com/hu/allasok/kulso/545895) · **66**
+- [Stage Mediarelaties](https://haszno.com/hu/allasok/kulso/545895) · **64**
 - [Stage Campus Recruitment](https://haszno.com/hu/allasok/kulso/545466) · **66**
 - [Data Analist Sourcing](https://haszno.com/hu/allasok/kulso/545462) · **66**
 - [Director Sales Retail Media Services](https://haszno.com/hu/allasok/kulso/545460) · **66**
@@ -532,7 +532,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **65**/100
 
-- [Maintenance Supervisor](https://haszno.com/hu/allasok/kulso/546077) · **64**
+- [Maintenance Supervisor](https://haszno.com/hu/allasok/kulso/546077) · **62**
 - [Masterdata Specialist](https://haszno.com/hu/allasok/kulso/544740) · **68**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/543026) · **64**
 
@@ -1044,9 +1044,9 @@ Haszno Score: **70**/100
 
 ## AppXite (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Microsoft Consultant](https://haszno.com/hu/allasok/kulso/496614) – Latvia · **66**
+- [Senior Microsoft Consultant](https://haszno.com/hu/allasok/kulso/496614) – Latvia · **68**
 
 ## aPriori Technologies Inc (1)
 
@@ -1462,8 +1462,8 @@ Haszno Score: **67**/100
 
 - [Engineering Manager, Business Technology (m/f/d)](https://haszno.com/hu/allasok/kulso/529384) · **72**
 - [Principal Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/529383) · **74**
-- [Senior AI Engineer – Agentic AI &amp; Business Automation (m/f/d)](https://haszno.com/hu/allasok/kulso/500546) · **67**
-- [Senior Software Engineer, AI Platform Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/500545) · **65**
+- [Senior AI Engineer – Agentic AI &amp; Business Automation (m/f/d)](https://haszno.com/hu/allasok/kulso/500546) · **65**
+- [Senior Software Engineer, AI Platform Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/500545) · **63**
 - [Engineering Manager - Data Platform (m/f/d)](https://haszno.com/hu/allasok/kulso/468639) · **63**
 - [Senior Creative Strategist – Paid Social / Online Video (m/f/d)](https://haszno.com/hu/allasok/kulso/468638) · **63**
 
@@ -3943,7 +3943,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Lead Designer](https://haszno.com/hu/allasok/kulso/652724) – Argentina, Brazil, Colombia, Portugal, Spain · **77** · 🆕
+- [Lead Designer](https://haszno.com/hu/allasok/kulso/652724) – Argentina, Brazil, Colombia, Portugal, Spain · **77**
 - [Associate Director of Creative Strategy (German Fluency)](https://haszno.com/hu/allasok/kulso/652704) – Argentina, Brazil, Colombia, Portugal, Spain · **77** · 🆕
 - [Senior Paid Search Specialist](https://haszno.com/hu/allasok/kulso/452278) – Argentina, Brazil, Portugal, Spain · **70**
 
@@ -3958,7 +3958,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Device Engineer](https://haszno.com/hu/allasok/kulso/647839) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **73**
-- [Design Verification Engineer](https://haszno.com/hu/allasok/kulso/647826) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **73** · 🆕
+- [Design Verification Engineer](https://haszno.com/hu/allasok/kulso/647826) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **73**
 - [Semiconductor Process Engineer](https://haszno.com/hu/allasok/kulso/631236) – Australia, Canada, Ireland, New Zealand, United Kingdom, United States · **73**
 
 ## Databricks (3)
@@ -6265,9 +6265,9 @@ Haszno Score: **70**/100
 
 ## Gusti Leder GmbH (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/500557) – Bamberg, Bayern, Deutschland · **81**
+- [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/500557) – Bamberg, Bayern, Deutschland · **79**
 
 ## GXO Logistics (6)
 
@@ -7696,9 +7696,9 @@ Haszno Score: **63**/100
 
 ## Kemin (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Technical Service Manager Ruminants](https://haszno.com/hu/allasok/kulso/504909) – Portugal, Spain · **68**
+- [Technical Service Manager Ruminants](https://haszno.com/hu/allasok/kulso/504909) – Portugal, Spain · **70**
 
 ## Kemira (1)
 
@@ -7865,9 +7865,9 @@ Haszno Score: **64**/100
 
 ## knowbe4 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Director of Sales (ENT) (DACH, Eastern Europe)](https://haszno.com/hu/allasok/kulso/500548) – Berlin · **73**
+- [Director of Sales (ENT) (DACH, Eastern Europe)](https://haszno.com/hu/allasok/kulso/500548) – Berlin · **71**
 
 ## knowmad mood (5)
 
@@ -8049,10 +8049,10 @@ Haszno Score: **77**/100
 
 ## Kuro Technology (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Founding Key Account Manager](https://haszno.com/hu/allasok/kulso/500555) – Berlin · **69**
-- [GTM Manager](https://haszno.com/hu/allasok/kulso/500554) – Berlin · **71**
+- [Founding Key Account Manager](https://haszno.com/hu/allasok/kulso/500555) – Berlin · **67**
+- [GTM Manager](https://haszno.com/hu/allasok/kulso/500554) – Berlin · **69**
 
 ## Kyra (1)
 
@@ -8287,10 +8287,10 @@ Haszno Score: **64**/100
 
 ## Life360 (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Director, Integrated Marketing - Germany](https://haszno.com/hu/allasok/kulso/492398) – United Kingdom · **68**
-- [Senior Platform Operations Coordinator, Ads Marketplace](https://haszno.com/hu/allasok/kulso/492356) – United States · **68**
+- [Director, Integrated Marketing - Germany](https://haszno.com/hu/allasok/kulso/492398) – United Kingdom · **70**
+- [Senior Platform Operations Coordinator, Ads Marketplace](https://haszno.com/hu/allasok/kulso/492356) – United States · **70**
 
 ## Lifepoint Health (1)
 
@@ -8400,9 +8400,9 @@ Haszno Score: **73**/100
 
 ## Litify (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Salesforce Trainer](https://haszno.com/hu/allasok/kulso/496444) – United States · **70**
+- [Salesforce Trainer](https://haszno.com/hu/allasok/kulso/496444) – United States · **68**
 
 ## Litmus (1)
 
@@ -8559,8 +8559,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Forward Deployed Engagement Lead (Germany)](https://haszno.com/hu/allasok/kulso/652471) – DACH · **76** · 🆕
-- [Forward Deployed Solution Strategist (Germany)](https://haszno.com/hu/allasok/kulso/652470) – DACH · **74** · 🆕
+- [Forward Deployed Engagement Lead (Germany)](https://haszno.com/hu/allasok/kulso/652471) – DACH · **76**
+- [Forward Deployed Solution Strategist (Germany)](https://haszno.com/hu/allasok/kulso/652470) – DACH · **74**
 - [Senior Technical Sourcer](https://haszno.com/hu/allasok/kulso/473033) – United States · **73**
 
 ## M-KOPA (1)
@@ -9849,10 +9849,10 @@ Haszno Score: **65**/100
 
 ## Ninjaone (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Enterprise Solutions Engineer, Channel - French](https://haszno.com/hu/allasok/kulso/500550) – Berlin · **73**
-- [Senior Communications Manager](https://haszno.com/hu/allasok/kulso/500549) – Berlin · **71**
+- [Enterprise Solutions Engineer, Channel - French](https://haszno.com/hu/allasok/kulso/500550) – Berlin · **71**
+- [Senior Communications Manager](https://haszno.com/hu/allasok/kulso/500549) – Berlin · **69**
 - [Enterprise Solutions Engineer, Channel - French](https://haszno.com/hu/allasok/kulso/468657) · **63**
 
 ## Nintex (1)

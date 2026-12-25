@@ -1,11 +1,12 @@
 # Belgium
 
-214 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+215 open jobs · 36 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Plasmidsaurus – Belgium · remote · **76** · 🆕
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Altia – Belgium · **70** · 🆕
 - [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – EMW, Inc. – Belgium · **78** · 🆕
 
@@ -249,6 +250,12 @@ Haszno Score: **68**/100
 
 - [Social Media &amp; Editorial Specialist (Afternoon Shift)](https://haszno.com/hu/allasok/kulso/464631) – Belgium · **68**
 
+## Plasmidsaurus (1)
+
+Haszno Score: **76**/100
+
+- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **76** · 🆕
+
 ## Proximus (3)
 
 Haszno Score: **67**/100
@@ -368,8 +375,8 @@ Haszno Score: **72**/100
 - [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
 - [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **74**
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **72**
-- [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**
-- [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **74**
+- [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **72**
+- [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **72**
 - [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**
 - [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **74**
 - [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **74**

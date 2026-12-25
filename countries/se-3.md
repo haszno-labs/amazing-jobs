@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 78 new in 24 h
+10,904 open jobs · 2,424 companies · Haszno Score 77/100 · 🆕 74 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4086,7 +4086,7 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Webbansvarig till Kommunikation](https://haszno.com/hu/allasok/kulso/650928) – Norrköping · **74**
-- [Lotsområdeschef till Luleå](https://haszno.com/hu/allasok/kulso/650903) – Luleå · **74** · 🆕
+- [Lotsområdeschef till Luleå](https://haszno.com/hu/allasok/kulso/650903) – Luleå · **74**
 - [Sektionschef Anläggningsförvaltning](https://haszno.com/hu/allasok/kulso/650898) – Norrköping · **74** · 🆕
 - [Verksjurist](https://haszno.com/hu/allasok/kulso/632962) – Norrköping · **74**
 - [Kommunikatör](https://haszno.com/hu/allasok/kulso/632812) – Norrköping · **74**

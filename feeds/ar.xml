@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-24T20:11:41.258Z</updated>
+  <updated>2026-12-25T01:11:35.397Z</updated>
+  <entry>
+    <title>Creative Director / Associate Creative Director – Superside</title>
+    <id>https://haszno.com/hu/allasok/kulso/665896</id>
+    <link href="https://haszno.com/hu/allasok/kulso/665896"/>
+    <published>2026-12-24T19:11:46.000Z</published>
+    <updated>2026-12-24T19:11:46.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>Escape Planner – Sweetcarolinatravels</title>
     <id>https://haszno.com/hu/allasok/kulso/662003</id>
@@ -251,8 +259,8 @@
     <id>https://haszno.com/hu/allasok/kulso/533458</id>
     <link href="https://haszno.com/hu/allasok/kulso/533458"/>
     <published>2026-12-20T02:46:55.000Z</published>
-    <updated>2026-12-20T02:46:55.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
+    <updated>2026-12-25T01:11:35.397Z</updated>
+    <summary>remote · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Visual Designer - (Freelance) – DHNN</title>
@@ -397,13 +405,5 @@
     <published>2026-12-14T12:12:06.000Z</published>
     <updated>2026-12-21T16:26:16.064Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Stardex - Full Stack Engineer – Silver.dev</title>
-    <id>https://haszno.com/hu/allasok/kulso/443383</id>
-    <link href="https://haszno.com/hu/allasok/kulso/443383"/>
-    <published>2026-12-14T12:11:57.000Z</published>
-    <updated>2026-12-21T16:26:16.064Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

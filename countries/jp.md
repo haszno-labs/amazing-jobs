@@ -1,8 +1,12 @@
 # Japan – Japán
 
-34 open jobs · 20 companies · Haszno Score 76/100
+35 open jobs · 21 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Vercel – Japan · remote · **76** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -77,9 +81,9 @@ Haszno Score: **77**/100
 
 ## Precision Medicine Group (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **83**
+- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **78**
 
 ## Rimini Street, Inc (1)
 
@@ -119,6 +123,12 @@ Haszno Score: **75**/100
 - [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
 - [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
 - [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**
+
+## Vercel (1)
+
+Haszno Score: **76**/100
+
+- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **76** · 🆕
 
 ## WASABIT株式会社 (1)
 
