@@ -160,13 +160,13 @@ Haszno Score: **80**/100
 
 ## Tesco Global Zrt. (6)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **85**
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **85**
-- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **78**
-- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **78**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
+- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **75**
+- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **75**
 - [Szakmai gyakorlat- Ingatlangazdálkodás](https://haszno.com/hu/allasok/kulso/383822) – Budaörs · **75**
 
 ## Tesco Magyarország (2)

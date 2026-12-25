@@ -1045,10 +1045,10 @@ Haszno Score: **78**/100
 
 ## Medirex Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Lekár bez špecializácie - oddelenie klinickej biochémie, Košice (m/ž) - zástup za MD/RD](https://haszno.com/hu/allasok/kulso/594487) – Košice · **67**
-- [Samostatný účtovník, Košice](https://haszno.com/hu/allasok/kulso/587146) – Košice · **71**
+- [Samostatný účtovník, Košice](https://haszno.com/hu/allasok/kulso/587146) – Košice · **66**
 
 ## MERKURY SHOP s.r.o. (3)
 

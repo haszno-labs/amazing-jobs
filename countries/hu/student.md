@@ -1,14 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-569 open jobs · 133 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+569 open jobs · 133 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Gyorséttermi diákmunka a KFC-ben - Allee](https://haszno.com/hu/allasok/kulso/669339) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -815,7 +813,7 @@ Haszno Score: **78**/100
 - [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **78**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **80**
 - [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **80**
-- [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **72**
+- [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **70**
 - [HR Advisor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507790) – Hungary · **70**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507785) – Hungary · **70**
@@ -880,8 +878,8 @@ Haszno Score: **83**/100
 - [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **85**
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **85**
 - [Diákmunka - Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/660555) – Budapest · **85**
-- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **85** · 🆕
-- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **85** · 🆕
+- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **85**
+- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **85**
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **85**
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **85**

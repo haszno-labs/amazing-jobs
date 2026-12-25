@@ -686,9 +686,9 @@ Haszno Score: **78**/100
 
 ## Federation Internationale De Football Association (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Fifa · **65**
+- [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Fifa · **63**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -1968,9 +1968,9 @@ Haszno Score: **66**/100
 
 ## Tesco Global Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **85**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
 
 ## Tesco Magyarország (1)
 

@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-358 open jobs · 204 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+358 open jobs · 204 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,9 +81,9 @@ Haszno Score: **65**/100
 
 ## AltaGas Ltd. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **79**
+- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **74**
 
 ## Altra (1)
 
@@ -1053,9 +1053,9 @@ Haszno Score: **71**/100
 
 ## Roofr (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/512775) – Canada · remote · **59**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/512775) – Canada · remote · **57**
 
 ## RTINGS.com (1)
 

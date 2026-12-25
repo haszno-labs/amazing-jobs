@@ -1,6 +1,6 @@
 # Belgium
 
-233 open jobs · 36 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+234 open jobs · 36 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,10 +51,11 @@ Haszno Score: **79**/100
 - [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **80**
 - [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **82**
 
-## Alan (2)
+## Alan (3)
 
 Haszno Score: **69**/100
 
+- [Security Software Engineer (x/f/m) - Tech Foundations](https://haszno.com/hu/allasok/kulso/677994) – Belgium · **68**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/523521) – Belgium · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/523516) – Belgium · remote · **69**
 

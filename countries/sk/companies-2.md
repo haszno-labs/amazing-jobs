@@ -2647,9 +2647,9 @@ Haszno Score: **68**/100
 
 ## Hedin Automotive Slovakia s. r. o. (7)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **69**
+- [STAR asistent/ka showroomu Mercedes-Benz](https://haszno.com/hu/allasok/kulso/587792) – Bratislava · **64**
 - [Predajca / predajkyňa vozidiel KIA](https://haszno.com/hu/allasok/kulso/575412) – Bratislava · **71**
 - [Údržbár/ka v umývacom centre Mercedes-Benz](https://haszno.com/hu/allasok/kulso/575399) – Bratislava · **71**
 - [Produktový expert/ka Mercedes-Benz](https://haszno.com/hu/allasok/kulso/575171) – Bratislava · **71**
@@ -4719,7 +4719,7 @@ Haszno Score: **78**/100
 
 ## Kanadevia Inova Slovensko s.r.o. (30)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623068) – Bratislava · **86**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/623067) – Levice · **86**
@@ -4739,7 +4739,7 @@ Haszno Score: **81**/100
 - [Spare Parts Coordinator](https://haszno.com/hu/allasok/kulso/588225) – Levice · **81**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588013) – Bratislava · **81**
 - [Quality Manager - Continuous Quality Improvement](https://haszno.com/hu/allasok/kulso/588009) – Levice · **81**
-- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **81**
+- [HR Assistant (Supporting the Swiss Entity)](https://haszno.com/hu/allasok/kulso/587803) – Bratislava · **76**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582186) – Bratislava · **81**
 - [Manager Project Controlling](https://haszno.com/hu/allasok/kulso/582183) – Levice · **81**
 - [Layout &amp; Piping Engineering Manager](https://haszno.com/hu/allasok/kulso/582037) – Bratislava · **77**

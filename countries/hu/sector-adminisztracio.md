@@ -23,9 +23,9 @@ Haszno Score: **78**/100
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [HR kontroller](https://haszno.com/hu/allasok/kulso/507783) – Budapest · **83**
+- [HR kontroller](https://haszno.com/hu/allasok/kulso/507783) – Budapest · **81**
 
 ## Agromnia Holding Szövetkezet (1)
 
@@ -41,9 +41,9 @@ Haszno Score: **75**/100
 
 ## Alphaset Ker Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/507709) – Budapest · **78**
+- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/507709) – Budapest · **76**
 
 ## Antikvárium.hu Kft. (1)
 
@@ -53,10 +53,10 @@ Haszno Score: **79**/100
 
 ## ArrivaBus Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [HR Toborzási Gyakornok](https://haszno.com/hu/allasok/kulso/660620) – Budapest · **78**
-- [Adminisztrátor Gyakornok](https://haszno.com/hu/allasok/kulso/522446) – Budapest · **81**
+- [Adminisztrátor Gyakornok](https://haszno.com/hu/allasok/kulso/522446) – Budapest · **76**
 
 ## Artisjus Magyar Szerzoi Jogvedo Iroda Egyesulet (1)
 
@@ -743,9 +743,9 @@ Haszno Score: **78**/100
 
 ## Kifli Hu Shop Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/157156) – Budapest · **73**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/157156) – Budapest · **69**
 
 ## Kozbeszerzesi és Ellatasi Foigazgatosag (1)
 
@@ -1314,10 +1314,10 @@ Haszno Score: **73**/100
 
 ## Szerencsejatek Zrt. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **88**
-- [Asszisztens](https://haszno.com/hu/allasok/kulso/540861) – Budapest · **86**
+- [Asszisztens](https://haszno.com/hu/allasok/kulso/540861) – Budapest · **81**
 - [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **76**
 
 ## Szido Kft. (1)
@@ -1352,9 +1352,9 @@ Haszno Score: **73**/100
 
 ## Tesco Global Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **78**
+- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **75**
 
 ## Tesco Magyarország (1)
 

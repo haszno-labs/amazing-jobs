@@ -1,18 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+174 open jobs · 120 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
-
 ## Abm Trade Europe Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Recepciós/Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/515956) – Budapest · **73**
+- [Recepciós/Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/515956) – Budapest · **71**
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -433,7 +429,7 @@ Haszno Score: **76**/100
 - [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564016) – Budapest XXII. · **77**
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Országos · **70**
 - [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **78**
-- [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **72**
+- [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 
 ## MOL Group (2)
 
@@ -476,7 +472,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **85** · 🆕
+- [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – Budapest · **85**
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
 - [Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/371029) – Budapest 2. ker. · **87**
 - [Customer Service Representative – On-Site Customer Support](https://haszno.com/hu/allasok/kulso/362435) – Debrecen · **83**

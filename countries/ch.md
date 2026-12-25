@@ -91,9 +91,9 @@ Haszno Score: **65**/100
 
 ## Expleo Technology (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/507695) – Switzerland · **65**
+- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/507695) – Switzerland · **63**
 
 ## FOXJOBS AG (1)
 

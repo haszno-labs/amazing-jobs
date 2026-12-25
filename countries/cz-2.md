@@ -1798,9 +1798,9 @@ Haszno Score: **78**/100
 
 ## KARDI AI Technologies s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/544639) – Praha · **74**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/544639) – Praha · **70**
 
 ## Karel Chládek (1)
 

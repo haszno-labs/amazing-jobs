@@ -6704,11 +6704,12 @@ Haszno Score: **72**/100
 
 - [Údržbár strojov a zariadení / elektrikár](https://haszno.com/hu/allasok/kulso/574756) – Ulica Vicenzy, Šamorín · **72**
 
-## Easy Check, s.r.o. (1)
+## Easy Check, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Zákaznícky servis / Obsluha prevádzky](https://haszno.com/hu/allasok/kulso/633386) – EASY CHECK STK - KO -TACHOGRAFY TRNAVA, Technická, Trnava · **79**
+- [Kontrolný technik / technička STK, EK, KO a tachografov](https://haszno.com/hu/allasok/kulso/677952) – STK Trnava Global Partner Service, Technická, Trnava · **82** · 🆕
+- [Zákaznícky servis / Obsluha prevádzky](https://haszno.com/hu/allasok/kulso/633386) – EASY CHECK STK - KO -TACHOGRAFY TRNAVA, Technická, Trnava · **82**
 
 ## EasyCash, s.r.o. (1)
 

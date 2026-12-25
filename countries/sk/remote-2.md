@@ -1,12 +1,18 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,447 open jobs · 1,265 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+3,449 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## TrackMan (1)
+
+Haszno Score: **80**/100
+
+- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **80**
 
 ## Translated Srl (2)
 
@@ -206,9 +212,9 @@ Haszno Score: **74**/100
 
 ## Ucademy (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Profesor/a Economía \| Selectividad](https://haszno.com/hu/allasok/kulso/392003) – remote · **69**
+- [Profesor/a Economía \| Selectividad](https://haszno.com/hu/allasok/kulso/392003) – remote · **66**
 
 ## Udacity (3)
 
@@ -359,7 +365,7 @@ Haszno Score: **80**/100
 
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/662285) – remote · **85** · 🆕
 - [Consultant - Clinical Operations (Remote - Europe)](https://haszno.com/hu/allasok/kulso/654624) – remote · **80**
-- [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **83**
+- [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **80**
 - [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **80**
 - [Consultant - Marketing Software](https://haszno.com/hu/allasok/kulso/351683) – remote · **80**
 - [Manager Data Extraction - OpenData EMEA](https://haszno.com/hu/allasok/kulso/351679) – remote · **82**
@@ -430,10 +436,10 @@ Haszno Score: **76**/100
 
 ## VendueTech (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Founding Head of Sales - Remote, Europe](https://haszno.com/hu/allasok/kulso/334895) – remote · **76**
-- [Growth Marketer - Europe, Part Time](https://haszno.com/hu/allasok/kulso/170535) – remote · **74**
+- [Growth Marketer - Europe, Part Time](https://haszno.com/hu/allasok/kulso/170535) – remote · **70**
 - [Lead Data Analyst - Remote, Europe, Part Time](https://haszno.com/hu/allasok/kulso/2385) – remote · **70**
 
 ## Verbio (2)
@@ -526,9 +532,9 @@ Haszno Score: **67**/100
 
 ## Viatris (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Director – Identity and Access Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/394056) – remote · **81**
+- [Director – Identity and Access Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/394056) – remote · **78**
 - [Senior Director – HR COEs, Global Talent Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/1940) – remote · **72**
 
 ## Victoria Metrics Inc (6)
@@ -640,9 +646,9 @@ Haszno Score: **69**/100
 
 ## Vurke Inc (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Performance Marketer - 50,000 - 100,000 \| Europe/Remote](https://haszno.com/hu/allasok/kulso/392014) – remote · **81**
+- [Performance Marketer - 50,000 - 100,000 \| Europe/Remote](https://haszno.com/hu/allasok/kulso/392014) – remote · **78**
 
 ## Wabtec (1)
 
@@ -711,9 +717,9 @@ Haszno Score: **72**/100
 
 ## WeCookIT (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Partner Investor / Sales Director (management buy-in, joint ventures)](https://haszno.com/hu/allasok/kulso/392000) – remote · **75**
+- [Partner Investor / Sales Director (management buy-in, joint ventures)](https://haszno.com/hu/allasok/kulso/392000) – remote · **72**
 
 ## Weflow (1)
 
@@ -866,12 +872,11 @@ Haszno Score: **75**/100
 
 - [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **75**
 
-## Wolters Kluwer (3)
+## Wolters Kluwer (2)
 
 Haszno Score: **73**/100
 
 - [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **76**
-- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/6720) – remote · **74**
 - [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **70**
 
 ## WorkMotion (1)
@@ -1005,10 +1010,11 @@ Haszno Score: **68**/100
 
 - [Partnership Manager](https://haszno.com/hu/allasok/kulso/1684) – remote · **68**
 
-## Yadimen Consulting Limited (4)
+## Yadimen Consulting Limited (5)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
+- [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **89** · 🆕
 - [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **89**
 - [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **84**
 - [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **86**
@@ -1076,10 +1082,10 @@ Haszno Score: **84**/100
 
 ## Zact (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Project Manager - Software Development (Fintech)](https://haszno.com/hu/allasok/kulso/444513) – remote · **69**
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/170534) – remote · **73**
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/170534) – remote · **69**
 
 ## ZAVA (1)
 

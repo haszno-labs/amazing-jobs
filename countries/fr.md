@@ -1,10 +1,10 @@
 # France – Franciaország
 
-665 open jobs · 82 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+665 open jobs · 82 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
@@ -21,7 +21,6 @@
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
-- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – Mozilla – France · remote · **78** · 🆕
 
 ## 360Learning (1)
 
@@ -88,10 +87,10 @@ Haszno Score: **68**/100
 
 ## Alan (5)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **78**
-- [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **76**
+- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **73**
+- [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **71**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **69**
 - [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **71**
@@ -590,7 +589,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78** · 🆕
+- [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **78**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477265) – France · **70**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477264) – France · **70**

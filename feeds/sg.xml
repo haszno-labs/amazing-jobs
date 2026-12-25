@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T14:11:34.708Z</updated>
+  <updated>2026-12-25T17:11:32.379Z</updated>
+  <entry>
+    <title>Senior/ Software Engineer, AI Programme – GovTech Singapore</title>
+    <id>https://haszno.com/hu/allasok/kulso/677988</id>
+    <link href="https://haszno.com/hu/allasok/kulso/677988"/>
+    <published>2026-12-25T16:50:40.076Z</published>
+    <updated>2026-12-25T16:50:40.076Z</updated>
+    <summary>Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Staff ML Inference Engineer – Cloudera</title>
+    <id>https://haszno.com/hu/allasok/kulso/677987</id>
+    <link href="https://haszno.com/hu/allasok/kulso/677987"/>
+    <published>2026-12-25T16:50:40.075Z</published>
+    <updated>2026-12-25T16:50:40.075Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Strategic Advisory Services Senior Consultant (Remote, SGP) – Crowdstrike</title>
     <id>https://haszno.com/hu/allasok/kulso/675574</id>
@@ -84,6 +100,14 @@
     <link href="https://haszno.com/hu/allasok/kulso/655974"/>
     <published>2026-12-24T11:45:11.159Z</published>
     <updated>2026-12-24T11:45:11.159Z</updated>
+    <summary>Haszno Score 66/100</summary>
+  </entry>
+  <entry>
+    <title>Staff / Senior / Software Engineer, Ministry of Education – GovTech Singapore</title>
+    <id>https://haszno.com/hu/allasok/kulso/677993</id>
+    <link href="https://haszno.com/hu/allasok/kulso/677993"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
     <summary>Haszno Score 66/100</summary>
   </entry>
   <entry>
@@ -197,6 +221,14 @@
     <published>2026-12-22T02:37:23.000Z</published>
     <updated>2026-12-22T02:37:23.000Z</updated>
     <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Associate Platform Engineer – Skill Quality Engine – SAP</title>
+    <id>https://haszno.com/hu/allasok/kulso/677996</id>
+    <link href="https://haszno.com/hu/allasok/kulso/677996"/>
+    <published>2026-12-22T00:00:00.000Z</published>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Sr. AI Developer – Illumina</title>
@@ -373,37 +405,5 @@
     <published>2026-12-19T02:48:33.000Z</published>
     <updated>2026-12-24T07:11:32.319Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Demand Creation Regional Campaign Marketing Manager – Twilio</title>
-    <id>https://haszno.com/hu/allasok/kulso/512768</id>
-    <link href="https://haszno.com/hu/allasok/kulso/512768"/>
-    <published>2026-12-18T17:41:44.000Z</published>
-    <updated>2026-12-24T02:54:58.489Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Principal Value Advisor – Ping Identity</title>
-    <id>https://haszno.com/hu/allasok/kulso/504378</id>
-    <link href="https://haszno.com/hu/allasok/kulso/504378"/>
-    <published>2026-12-18T08:02:50.000Z</published>
-    <updated>2026-12-25T08:11:32.345Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Software Engineering Internship, Remote Vehicle Assistance (RVA) – Motional</title>
-    <id>https://haszno.com/hu/allasok/kulso/504384</id>
-    <link href="https://haszno.com/hu/allasok/kulso/504384"/>
-    <published>2026-12-18T08:01:06.000Z</published>
-    <updated>2026-12-25T11:02:09.156Z</updated>
-    <summary>remote · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer – H2O.ai</title>
-    <id>https://haszno.com/hu/allasok/kulso/510823</id>
-    <link href="https://haszno.com/hu/allasok/kulso/510823"/>
-    <published>2026-12-18T00:00:00.000Z</published>
-    <updated>2026-12-25T00:11:33.562Z</updated>
-    <summary>remote · Haszno Score 67/100</summary>
   </entry>
 </feed>

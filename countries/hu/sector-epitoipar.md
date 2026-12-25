@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-306 open jobs · 215 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+306 open jobs · 215 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -14,8 +14,6 @@
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/669395) – Ampernet Mernoki Szolgáltató és Kereskedelmi Kft. – Detk · **83** · 🆕
 - [Épületgépész tervezőt](https://haszno.com/hu/allasok/kulso/669358) – Hano Plan Mernoki és Tanacsado Kft. – Hungary · **73** · 🆕
 - [Építőipari értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/669359) – Belotti General Kft. – Hungary · **73** · 🆕
-- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82** · 🆕
-- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -819,9 +817,9 @@ Haszno Score: **79**/100
 
 ## Mediso Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Mechanikai szerelő](https://haszno.com/hu/allasok/kulso/507626) – Budapest · **78**
+- [Mechanikai szerelő](https://haszno.com/hu/allasok/kulso/507626) – Budapest · **76**
 
 ## Mega Logistic Zrt. (1)
 
@@ -864,7 +862,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82** · 🆕
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82**
 
 ## Molnar (1)
 
@@ -888,7 +886,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **85** · 🆕
+- [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **85**
 - [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **78**
 - [Diákmunka - Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/507699) – Budapest · **78**
 - [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **78**

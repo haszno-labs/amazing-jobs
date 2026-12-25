@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-15 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+16 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,6 +14,12 @@
 Haszno Score: **76**/100
 
 - [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **76**
+
+## Accenture Greece (1)
+
+Haszno Score: **73**/100
+
+- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **73**
 
 ## AI2CYBER (1)
 

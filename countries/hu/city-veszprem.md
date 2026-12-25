@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-37 open jobs · 33 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+37 open jobs · 33 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Bps Tanulok Egyesulete – Veszprém · **83** · 🆕
-- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Bakonykarszt Zrt. – Veszprém · **78** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -19,7 +18,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **78** · 🆕
+- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **78**
 
 ## Balluff Elektronika Kft. (1)
 

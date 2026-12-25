@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,414 open jobs · 972 companies · Haszno Score 75/100 · 🆕 95 new in 24 h
+2,415 open jobs · 973 companies · Haszno Score 75/100 · 🆕 94 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (94)
 
 - [Senior Mobile Engineer iOS &amp; Android (m/f/d)](https://haszno.com/hu/allasok/kulso/675616) – Aktiia SA – Germany · **83** · 🆕
 - [Senior SAP Project Manager EWM / MM / WM, S/4HANA (m/f/d)](https://haszno.com/hu/allasok/kulso/675624) – Career Factory – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [(Junior) UX/UI Designer (m/w/d)](https://haszno.com/hu/allasok/kulso/670754) – ABRIO GmbH – Frankfurt, Hessen, Deutschland · **80** · 🆕
 - [Werkstudent UX/UI Design (m/w/d)](https://haszno.com/hu/allasok/kulso/670753) – ABRIO GmbH – Frankfurt, Hessen, Deutschland · **80** · 🆕
 - [Werkstudent (m/w/d)](https://haszno.com/hu/allasok/kulso/670755) – WerraEnergie GmbH – Bad Salzungen, Thüringen, Deutschland · **72** · 🆕
-- … 55 more, marked 🆕 in the company list (all parts)
+- … 54 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -1660,11 +1660,11 @@ Haszno Score: **73**/100
 
 ## Deloitte (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Consultant AI Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/618211) – Berlin, Germany · remote · **78**
 - [Consultant AI Engineering (m/w/d) in Frankfurt (Main)](https://haszno.com/hu/allasok/kulso/618209) – Frankfurt, Hesse, Germany · remote · **78**
-- [Consultant AI Engineering (m/w/d) in Hamburg](https://haszno.com/hu/allasok/kulso/588153) – Hamburg, Germany · remote · **78**
+- [Consultant AI Engineering (m/w/d) in Hamburg](https://haszno.com/hu/allasok/kulso/588153) – Hamburg, Germany · remote · **73**
 - [Consultant AI Engineering (m/w/d) in Hannover](https://haszno.com/hu/allasok/kulso/576620) – Hannover, Lower Saxony, Germany · remote · **73**
 
 ## Dental21.de (1)
@@ -4464,7 +4464,7 @@ Haszno Score: **81**/100
 - [Head of Field &amp; Partner Marketing (Remote Europe)](https://haszno.com/hu/allasok/kulso/518860) – Germany · remote · **84**
 - [Digital Programs and Webinar Manager](https://haszno.com/hu/allasok/kulso/518859) – Germany · remote · **86**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/518858) – Germany · remote · **86**
-- [Strategic Account Executive DACH](https://haszno.com/hu/allasok/kulso/518857) – Germany · remote · **84**
+- [Strategic Account Executive DACH](https://haszno.com/hu/allasok/kulso/518857) – Germany · remote · **80**
 - [Senior Customer Success Manager - German Speaking (Remote)](https://haszno.com/hu/allasok/kulso/518856) – Germany · remote · **82**
 - [Enterprise Account Executive DACH (Remote DACH)](https://haszno.com/hu/allasok/kulso/518855) – Germany · remote · **80**
 - [Manager, Deployment Strategists - EMEA](https://haszno.com/hu/allasok/kulso/518854) – Germany · remote · **84**
@@ -5754,6 +5754,12 @@ Haszno Score: **73**/100
 
 - [Technical Support Engineer - Cloud Solution - Remote - F/H](https://haszno.com/hu/allasok/kulso/592879) – Berlin, Remote · **74**
 - [Technical Account Manager - Cloud Solutions - Remote - F/H](https://haszno.com/hu/allasok/kulso/592878) – Berlin, Remote · **72**
+
+## schlafgut I Adam Matheis Gmbh &amp; Co. KG (1)
+
+Haszno Score: **81**/100
+
+- [Junior Forward Deployed Engineer (m/w/d) eCommerce &amp; KI](https://haszno.com/hu/allasok/kulso/677984) – Munich, Bavaria, Germany · **81**
 
 ## Se3 (3)
 
@@ -7315,7 +7321,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Sales Engineer - Germany](https://haszno.com/hu/allasok/kulso/665664) – Germany · remote · **83** · 🆕
+- [Sales Engineer - Germany](https://haszno.com/hu/allasok/kulso/665664) – Germany · remote · **83**
 - [Commercial Account Executive - Berlin](https://haszno.com/hu/allasok/kulso/630527) – Germany · remote · **83**
 - [Account Executive, Majors](https://haszno.com/hu/allasok/kulso/516735) – Germany · remote · **83**
 - [Account Executive - Enterprise](https://haszno.com/hu/allasok/kulso/512521) – Germany · remote · **85**

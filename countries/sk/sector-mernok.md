@@ -1,13 +1,14 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-712 open jobs · 363 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+713 open jobs · 364 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
+- [Kontrolný technik / technička STK, EK, KO a tachografov](https://haszno.com/hu/allasok/kulso/677952) – Easy Check, s.r.o. – STK Trnava Global Partner Service, Technická, Trnava · **82** · 🆕
 - [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/670539) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **82** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
@@ -537,6 +538,12 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Prijímací technik / prijímacia technička – motoservis](https://haszno.com/hu/allasok/kulso/578873) – Dlhá 393/1, Šamorín · **79**
+
+## Easy Check, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Kontrolný technik / technička STK, EK, KO a tachografov](https://haszno.com/hu/allasok/kulso/677952) – STK Trnava Global Partner Service, Technická, Trnava · **82** · 🆕
 
 ## EHOSS s. r. o. (1)
 

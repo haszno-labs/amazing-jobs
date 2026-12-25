@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-14 open jobs · 10 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+15 open jobs · 11 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,6 +20,12 @@ Haszno Score: **72**/100
 - [Senior C++ Developer - Remote](https://haszno.com/hu/allasok/kulso/573546) – Israel · **72**
 - [Senior Product Manager – Cloud Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573453) – Israel · **72**
 - [Senior Product Manager – Micro-Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573447) – Israel · **72**
+
+## Helfy (1)
+
+Haszno Score: **73**/100
+
+- [Junior AI Full Stack Developer](https://haszno.com/hu/allasok/kulso/677990) – Herzliya, Tel Aviv District, Israel · **73**
 
 ## Instacart (1)
 

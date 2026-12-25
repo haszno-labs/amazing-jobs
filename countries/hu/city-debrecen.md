@@ -1,12 +1,8 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+110 open jobs · 72 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Trenkwalder – Debrecen · **77** · 🆕
 
 ## ALDI (1)
 
@@ -456,7 +452,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **77** · 🆕
+- [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **77**
 
 ## University of Debrecen (1)
 

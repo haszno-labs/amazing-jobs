@@ -17,9 +17,9 @@
 
 ## ABB (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **80**
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **75**
 
 ## Abbott (2)
 

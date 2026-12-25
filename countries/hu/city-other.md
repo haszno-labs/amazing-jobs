@@ -654,7 +654,7 @@
 
 ## Fifa (1)
 
-- [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Federation Internationale De Football Association – Fifa · **65**
+- [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Federation Internationale De Football Association – Fifa · **63**
 
 ## Fonyod (1)
 
@@ -861,7 +861,7 @@
 ## Hungary - Remote (2)
 
 - [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – HSP Group – Hungary - Remote · **90**
-- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – HSP Group – Hungary - Remote · **82**
+- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – HSP Group – Hungary - Remote · **78**
 
 ## Hungary; Ireland; Italy; Poland; Portugal; United Kingdom (1)
 
@@ -1465,7 +1465,7 @@
 
 ## Ózd (3)
 
-- [KKV Akvizítor - Kazincbarcika és Ózd](https://haszno.com/hu/allasok/kulso/660564) – K H Bank Zrt. – Ózd · **85** · 🆕
+- [KKV Akvizítor - Kazincbarcika és Ózd](https://haszno.com/hu/allasok/kulso/660564) – K H Bank Zrt. – Ózd · **85**
 - [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ii Janos Pal Katolikus Altalanos Iskola és Ovoda – Ózd · **78**
 - [IMPORT FUVARSZERVEZŐ / FREIGHT FORWARDER - LOGISTICS COORDINATOR (LV)](https://haszno.com/hu/allasok/kulso/475727) – Tech People Hungary Kft. – Ózd · **86**
 
@@ -1739,7 +1739,7 @@
 
 ## Siófok (13)
 
-- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82** · 🆕
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **81**
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **76**
 - [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **76**

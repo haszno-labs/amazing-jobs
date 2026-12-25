@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-279 open jobs · 180 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
+279 open jobs · 180 companies · Haszno Score 72/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Hand Talk – Brazil · **70** · 🆕
 - [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Enterprise Software Solutions – Brazil · **70** · 🆕
@@ -42,10 +42,6 @@
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/662139) – Sweetcarolinatravels – Brazil · **75** · 🆕
 - [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – VTEX – Brazil · remote · **80** · 🆕
 - [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – VTEX – Brazil · remote · **76** · 🆕
-- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – VTEX – Brazil · remote · **80** · 🆕
-- [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – VTEX – Brazil · remote · **80** · 🆕
-- [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Harvey – Brazil · remote · **78** · 🆕
-- [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – Adobe – California, Pará, Brazil · **78** · 🆕
 
 ## 3Y Health (1)
 
@@ -71,7 +67,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – California, Pará, Brazil · **78** · 🆕
+- [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – California, Pará, Brazil · **78**
 
 ## AE Studio (2)
 
@@ -625,7 +621,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Brazil · remote · **78** · 🆕
+- [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Brazil · remote · **78**
 
 ## Hopper (1)
 
@@ -1188,8 +1184,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – Brazil · remote · **80** · 🆕
-- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **80** · 🆕
+- [Senior Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665912) – Brazil · remote · **80**
+- [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **80**
 - [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **76** · 🆕
 - [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **80** · 🆕
 - [Analytics Engineer - Campaign Intelligence](https://haszno.com/hu/allasok/kulso/602370) – Brazil · remote · **78**

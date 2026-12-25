@@ -1109,9 +1109,9 @@ Haszno Score: **70**/100
 
 ## Rithum (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Content Marketing Manager](https://haszno.com/hu/allasok/kulso/512774) – United States · remote · **73**
+- [Content Marketing Manager](https://haszno.com/hu/allasok/kulso/512774) – United States · remote · **71**
 
 ## RIVA Solutions, Inc. (1)
 
@@ -2208,13 +2208,13 @@ Haszno Score: **65**/100
 
 ## Storyblok (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Account Executive - USA (California)](https://haszno.com/hu/allasok/kulso/656858) – United States · remote · **83**
 - [Account Executive - USA (Chicago)](https://haszno.com/hu/allasok/kulso/656857) – United States · remote · **83**
 - [Senior Global Partner Specialist - USA](https://haszno.com/hu/allasok/kulso/656856) – United States · remote · **81**
 - [Enterprise Account Executive - California](https://haszno.com/hu/allasok/kulso/525167) – United States · remote · **76**
-- [Developer Relations Engineer - USA](https://haszno.com/hu/allasok/kulso/512776) – United States · remote · **76**
+- [Developer Relations Engineer - USA](https://haszno.com/hu/allasok/kulso/512776) – United States · remote · **74**
 
 ## Strategic Education, Inc. (1)
 
@@ -3168,9 +3168,9 @@ Haszno Score: **73**/100
 
 ## Tremendous (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sales Development Representative - Outbound (Higher Education)](https://haszno.com/hu/allasok/kulso/512778) – United States · remote · **73**
+- [Sales Development Representative - Outbound (Higher Education)](https://haszno.com/hu/allasok/kulso/512778) – United States · remote · **71**
 
 ## Trillium Health Resources (1)
 

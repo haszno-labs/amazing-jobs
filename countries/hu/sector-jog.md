@@ -142,9 +142,9 @@ Haszno Score: **72**/100
 
 ## HSP Group (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **82**
+- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **78**
 
 ## Indotek Group (1)
 

@@ -256,9 +256,9 @@ Haszno Score: **73**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **81**
+- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **79**
 
 ## Ik Hotels Kft. (1)
 

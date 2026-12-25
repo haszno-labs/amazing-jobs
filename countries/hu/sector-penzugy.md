@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-370 open jobs · 216 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+370 open jobs · 216 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – EY – Budapest · **82** · 🆕
 - [Energetikai auditor / energetikai szakértő kolléga](https://haszno.com/hu/allasok/kulso/669369) – Planet Energy Magyarország Mernoki Tanacsado és Szolgáltató Kft. – Hungary · **70** · 🆕
@@ -17,7 +17,6 @@
 - [VP, Corporate Controller](https://haszno.com/hu/allasok/kulso/664473) – ABBYY – Budapest · remote · **76** · 🆕
 - [Sr. Manager, Treasury](https://haszno.com/hu/allasok/kulso/660402) – ABBYY – Budapest · remote · **80** · 🆕
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
-- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Bakonykarszt Zrt. – Veszprém · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -140,7 +139,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **78** · 🆕
+- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **78**
 
 ## Bank J Safra Sarasin AG (3)
 
@@ -356,9 +355,9 @@ Haszno Score: **70**/100
 
 ## DS Smith (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **71**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **66**
 
 ## Duna Aszfalt Zrt. (2)
 
@@ -704,9 +703,9 @@ Haszno Score: **82**/100
 
 ## Karrier Hungária (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Experienced GL Accountant](https://haszno.com/hu/allasok/kulso/587235) – Budapest · **74**
+- [Experienced GL Accountant](https://haszno.com/hu/allasok/kulso/587235) – Budapest · **69**
 
 ## Kolmar Group AG (1)
 
@@ -716,9 +715,9 @@ Haszno Score: **70**/100
 
 ## Kostal Global Business Services Center Kft. (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/538698) – Budapest · remote · **76**
+- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/538698) – Budapest · remote · **71**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/515960) – Hungary · **72**
 - [Intercompany Accountant](https://haszno.com/hu/allasok/kulso/515958) – Hungary · **72**
 - [Finance Trainee (Accounts Receivable)](https://haszno.com/hu/allasok/kulso/484077) – Hungary · **70**

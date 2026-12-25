@@ -1,11 +1,13 @@
 # Singapore – Szingapúr
 
-65 open jobs · 43 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+69 open jobs · 46 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
+- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Crowdstrike – Singapore · **77** · 🆕
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Crowdstrike – Singapore · **77** · 🆕
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Bjak – Singapore · remote · **76** · 🆕
@@ -67,6 +69,12 @@ Haszno Score: **65**/100
 
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **65**
 
+## Cloudera (1)
+
+Haszno Score: **76**/100
+
+- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **76** · 🆕
+
 ## Crowdstrike (4)
 
 Haszno Score: **77**/100
@@ -114,6 +122,13 @@ Haszno Score: **81**/100
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **83**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **83**
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **76**
+
+## GovTech Singapore (2)
+
+Haszno Score: **67**/100
+
+- [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **66**
+- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **68** · 🆕
 
 ## Grafana Labs (2)
 
@@ -235,6 +250,12 @@ Haszno Score: **84**/100
 Haszno Score: **70**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
+
+## SAP (1)
+
+Haszno Score: **68**/100
+
+- [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **68**
 
 ## Sea (3)
 

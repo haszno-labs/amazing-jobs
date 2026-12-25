@@ -1,14 +1,14 @@
 # Albania – Albánia
 
-3 open jobs · 3 companies · Haszno Score 76/100
+3 open jobs · 3 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Deloitte (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Senior Application Developer](https://haszno.com/hu/allasok/kulso/588154) – Tirana, Albania · **84**
+- [Senior Application Developer](https://haszno.com/hu/allasok/kulso/588154) – Tirana, Albania · **79**
 
 ## Mindrift (1)
 

@@ -1,8 +1,12 @@
 # South Korea – Dél-Korea
 
-23 open jobs · 13 companies · Haszno Score 75/100
+24 open jobs · 14 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Hyundai Motor Company – Seongnam, Gyeonggi, South Korea · **77** · 🆕
 
 ## Bjak (6)
 
@@ -51,6 +55,12 @@ Haszno Score: **83**/100
 Haszno Score: **58**/100
 
 - [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **58**
+
+## Hyundai Motor Company (1)
+
+Haszno Score: **77**/100
+
+- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **77** · 🆕
 
 ## Karrot (1)
 

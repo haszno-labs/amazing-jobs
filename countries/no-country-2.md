@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-3,441 open jobs · 1,830 companies · Haszno Score 71/100 · 🆕 113 new in 24 h
+3,446 open jobs · 1,830 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -138,9 +138,9 @@ Haszno Score: **69**/100
 
 ## Second Sight Systems (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/509104) – United States · **65**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/509104) – United States · **63**
 
 ## Sectigo (1)
 
@@ -163,9 +163,9 @@ Haszno Score: **81**/100
 
 ## SecureW2 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Field Marketing Manager](https://haszno.com/hu/allasok/kulso/509117) – United States · **65**
+- [Senior Field Marketing Manager](https://haszno.com/hu/allasok/kulso/509117) – United States · **63**
 
 ## Sedgwick (4)
 
@@ -262,7 +262,7 @@ Haszno Score: **75**/100
 - [Integration Engineer](https://haszno.com/hu/allasok/kulso/517248) – United States · **76**
 - [Microsoft Dynamics Developer](https://haszno.com/hu/allasok/kulso/509211) – United States · **74**
 - [Trainer/Support Specialist](https://haszno.com/hu/allasok/kulso/509202) – United States · **74**
-- [Senior Application Developer](https://haszno.com/hu/allasok/kulso/509091) – United States · **76**
+- [Senior Application Developer](https://haszno.com/hu/allasok/kulso/509091) – United States · **74**
 
 ## Servus Credit Union (1)
 
@@ -303,10 +303,10 @@ Haszno Score: **74**/100
 
 ## SHI International Corp. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Support Specialist - Cisco](https://haszno.com/hu/allasok/kulso/509093) – United States · **78**
-- [Cloud Marketplace Specialist](https://haszno.com/hu/allasok/kulso/509085) – United States · **78**
+- [Support Specialist - Cisco](https://haszno.com/hu/allasok/kulso/509093) – United States · **76**
+- [Cloud Marketplace Specialist](https://haszno.com/hu/allasok/kulso/509085) – United States · **76**
 
 ## Shift4 (1)
 
@@ -320,11 +320,12 @@ Haszno Score: **70**/100
 
 - [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/521274) – Australia · **70**
 
-## ShopFully (1)
+## ShopFully (2)
 
-Haszno Score: **63**/100
+Haszno Score: **71**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/582656) · **63**
+- [Join our Talent Community](https://haszno.com/hu/allasok/kulso/677992) – Greater São Paulo Area · **76**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/582656) · **66**
 
 ## Sigma Software (2)
 
@@ -571,10 +572,10 @@ Haszno Score: **65**/100
 
 ## SOFTSWISS (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Deputy Head of Finance ERP Infrastructure/Architect 1C](https://haszno.com/hu/allasok/kulso/647990) – Bulgaria, Georgia, Lithuania, Poland, Serbia · **75**
-- [Business Account Manager Assistant - Junior](https://haszno.com/hu/allasok/kulso/509128) – Poland · **70**
+- [Business Account Manager Assistant - Junior](https://haszno.com/hu/allasok/kulso/509128) – Poland · **68**
 - [Partnership Manager - Junior](https://haszno.com/hu/allasok/kulso/477211) – Georgia, Serbia · **68**
 
 ## Software Mind (5)
@@ -626,9 +627,9 @@ Haszno Score: **72**/100
 
 ## SOSi (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Licensing &amp; Contract Administrator](https://haszno.com/hu/allasok/kulso/509123) – United States · **65**
+- [Licensing &amp; Contract Administrator](https://haszno.com/hu/allasok/kulso/509123) – United States · **63**
 
 ## Sourcefit (1)
 
@@ -1111,7 +1112,7 @@ Haszno Score: **83**/100
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/513279) – India · **83**
 - [Sponsor Dedicated CRA II - Home Based ITA](https://haszno.com/hu/allasok/kulso/513238) – Italy · **83**
 - [Site Contracts Lead, FSP APAC](https://haszno.com/hu/allasok/kulso/513182) – China, Malaysia · **83**
-- [Site Identification Specialist](https://haszno.com/hu/allasok/kulso/509095) – Australia, New Zealand · **83**
+- [Site Identification Specialist](https://haszno.com/hu/allasok/kulso/509095) – Australia, New Zealand · **81**
 - [Contracts Coordinator](https://haszno.com/hu/allasok/kulso/504985) – Greece · **81**
 - [SSU &amp; Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or](https://haszno.com/hu/allasok/kulso/500737) – Serbia · **81**
 - [Sr CRA Romania (home based)](https://haszno.com/hu/allasok/kulso/500736) – Romania · **81**
@@ -1346,9 +1347,9 @@ Haszno Score: **65**/100
 
 ## teleperformance.com (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Interpreter - Bilingual - nacicwh](https://haszno.com/hu/allasok/kulso/509110) – Colombia · **68**
+- [Interpreter - Bilingual - nacicwh](https://haszno.com/hu/allasok/kulso/509110) – Colombia · **66**
 
 ## Telephone and Data Systems (1)
 
@@ -1640,10 +1641,10 @@ Haszno Score: **70**/100
 
 ## Thrive (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Systems Engineer](https://haszno.com/hu/allasok/kulso/517158) – United States · **68**
-- [Systems Administrator](https://haszno.com/hu/allasok/kulso/509097) – United States · **68**
+- [Systems Administrator](https://haszno.com/hu/allasok/kulso/509097) – United States · **66**
 
 ## ThriveCart (1)
 
@@ -1714,10 +1715,10 @@ Haszno Score: **63**/100
 
 ## TJX (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Engineer - Enterprise Engineering Governance](https://haszno.com/hu/allasok/kulso/517194) – India · **72**
-- [Product Management Manager, GBT Buying &amp; Buying Operations](https://haszno.com/hu/allasok/kulso/509112) – Canada · **72**
+- [Product Management Manager, GBT Buying &amp; Buying Operations](https://haszno.com/hu/allasok/kulso/509112) – Canada · **70**
 
 ## TMA SYSTEMS (1)
 
@@ -1933,7 +1934,7 @@ Haszno Score: **72**/100
 
 - [Presales Engineer (German speaker)](https://haszno.com/hu/allasok/kulso/622496) – Ireland, Spain, United Kingdom · **77**
 - [Presales Architect](https://haszno.com/hu/allasok/kulso/513267) – Singapore · **72**
-- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/509107) – Spain · **72**
+- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/509107) – Spain · **70**
 - [Sr Architect, Machine Learning – Identity, Fraud &amp; Risk](https://haszno.com/hu/allasok/kulso/500754) – United States · **70**
 - [Strategic Account Executive 3 - ISV](https://haszno.com/hu/allasok/kulso/492392) – United States · **70**
 
@@ -2003,9 +2004,9 @@ Haszno Score: **63**/100
 
 ## UniSoma (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Estágio Data Science](https://haszno.com/hu/allasok/kulso/509129) – Brazil · **65**
+- [Estágio Data Science](https://haszno.com/hu/allasok/kulso/509129) – Brazil · **63**
 
 ## UnitedLex (1)
 
@@ -2446,7 +2447,7 @@ Haszno Score: **71**/100
 
 - [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **72**
 - [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
-- [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **72**
+- [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **70**
 
 ## Voy (1)
 
@@ -2634,9 +2635,9 @@ Haszno Score: **75**/100
 
 ## Wolters Kluwer (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/509114) – United Kingdom · **73**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/509114) – United Kingdom · **71**
 
 ## Wolverine Worldwide (1)
 
@@ -2652,10 +2653,10 @@ Haszno Score: **65**/100
 
 ## Workiva (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Lead Technical Program Manager](https://haszno.com/hu/allasok/kulso/521397) – United States · **72**
-- [Director of Product Design](https://haszno.com/hu/allasok/kulso/509099) – United States · **72**
+- [Director of Product Design](https://haszno.com/hu/allasok/kulso/509099) – United States · **70**
 
 ## Workleap (2)
 

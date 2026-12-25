@@ -2083,7 +2083,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Staff Software Engineer, Android](https://haszno.com/hu/allasok/kulso/512777) – United States · remote · **81**
+- [Staff Software Engineer, Android](https://haszno.com/hu/allasok/kulso/512777) – United States · remote · **79**
 - [Associate Client Success Manager - West (Remote with travel)](https://haszno.com/hu/allasok/kulso/460096) – United States · remote · **81**
 - [Clinical Application Specialist - East](https://haszno.com/hu/allasok/kulso/460085) – United States · remote · **79**
 
@@ -2676,11 +2676,11 @@ Haszno Score: **68**/100
 
 ## Chomps (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Learner, Media](https://haszno.com/hu/allasok/kulso/661484) – United States · remote · **74**
 - [Senior Manager, AR Accounting](https://haszno.com/hu/allasok/kulso/661481) – United States · remote · **74**
-- [Manager, Customs Compliance &amp; Trade](https://haszno.com/hu/allasok/kulso/512773) – United States · remote · **71**
+- [Manager, Customs Compliance &amp; Trade](https://haszno.com/hu/allasok/kulso/512773) – United States · remote · **69**
 
 ## Cincinnati Children's (1)
 
@@ -3761,13 +3761,13 @@ Haszno Score: **70**/100
 
 ## Deloitte (5)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **80**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **80**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **80**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **78**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **78**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **73**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **73**
 
 ## Deluxe Corporation (1)
 
@@ -6956,10 +6956,10 @@ Haszno Score: **80**/100
 
 ## Keebo (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/512779) – United States · remote · **71**
-- [Senior Marketing Manager](https://haszno.com/hu/allasok/kulso/512771) – United States · remote · **69**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/512779) – United States · remote · **69**
+- [Senior Marketing Manager](https://haszno.com/hu/allasok/kulso/512771) – United States · remote · **67**
 
 ## Keenfinity (1)
 
@@ -8828,9 +8828,9 @@ Haszno Score: **71**/100
 
 ## Nuitée (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [VP, Agentic AI](https://haszno.com/hu/allasok/kulso/604695) – Europe / US (remote) · **87**
+- [VP, Agentic AI](https://haszno.com/hu/allasok/kulso/604695) – Europe / US (remote) · **84**
 
 ## Nuvant Consulting Group (2)
 
