@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-16 open jobs · 8 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+16 open jobs · 8 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,21 +16,21 @@ Haszno Score: **78**/100
 
 ## Cloud Network Technology Kft. (7)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **78**
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **78**
-- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **83**
-- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
-- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **75**
-- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **80**
-- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **71**
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **81**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
+- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **86**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **86**
+- [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **78**
+- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
+- [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **74**
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **68**
+- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **70**
 
 ## Kfc (1)
 

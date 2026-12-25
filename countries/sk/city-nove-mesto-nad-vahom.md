@@ -1,8 +1,12 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-98 open jobs · 38 companies · Haszno Score 74/100
+99 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Práca bez nočných zmien\: Skladník s VZV v Novom Meste nad Váhom – voľné víkendy](https://haszno.com/hu/allasok/kulso/673025) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **80** · 🆕
 
 ## AGRO TEAM, s.r.o. (2)
 
@@ -65,10 +69,11 @@ Haszno Score: **78**/100
 - [Projektový nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/585775) – Greatech Mechatronics s.r.o., Rybárska, Nové Mesto nad Váhom · **75**
 - [Montážny mechanik/mechanička s praxou](https://haszno.com/hu/allasok/kulso/552253) – Rybárska 4, Nové Mesto nad Váhom · **80**
 
-## INDEX NOSLUŠ s.r.o. (2)
+## INDEX NOSLUŠ s.r.o. (3)
 
 Haszno Score: **80**/100
 
+- [Práca bez nočných zmien\: Skladník s VZV v Novom Meste nad Váhom – voľné víkendy](https://haszno.com/hu/allasok/kulso/673025) – Nové Mesto nad Váhom · **80** · 🆕
 - [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/576511) – Nové Mesto nad Váhom · **81**
 - [Skladník s VZV v Novom Meste nad Váhom – len ranná zmena.](https://haszno.com/hu/allasok/kulso/546381) – Nové Mesto nad Váhom · **78**
 
@@ -230,10 +235,10 @@ Haszno Score: **72**/100
 
 ## Vertiv (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **76**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **76**
+- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **74**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **74**
 
 ## Vertiv Slovakia, a. s. (28)
 

@@ -473,9 +473,9 @@ Haszno Score: **50**/100
 
 ## Reģ. Nr. 40900026399 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Mehatroniķis](https://haszno.com/hu/allasok/kulso/589455) – Liepāja · **60**
+- [Mehatroniķis](https://haszno.com/hu/allasok/kulso/589455) – Liepāja · **57**
 
 ## Reģ. Nr. 40900027430 (1)
 
@@ -1379,9 +1379,9 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 90000069830 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Intervētājs](https://haszno.com/hu/allasok/kulso/614945) – Ogre · **62**
+- [Intervētājs](https://haszno.com/hu/allasok/kulso/614945) – Ogre · **59**
 
 ## Reģ. Nr. 90000072027 (2)
 

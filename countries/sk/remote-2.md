@@ -1,33 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,442 open jobs · 1,265 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
+3,435 open jobs · 1,261 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TransPerfect (4)
-
-Haszno Score: **76**/100
-
-- [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
-- [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
-- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **76**
-- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **76**
-
-## Travel Diaries (1)
-
-Haszno Score: **64**/100
-
-- [New Business Developer\: B2B expansion](https://haszno.com/hu/allasok/kulso/654632) – remote · **64**
-
-## Trax (1)
-
-Haszno Score: **70**/100
-
-- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **70**
 
 ## Trax Technologies (3)
 
@@ -157,9 +136,9 @@ Haszno Score: **68**/100
 
 ## Tufin (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **74**
+- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **76**
 
 ## Tulip Interfaces (2)
 
@@ -310,7 +289,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **85** · 🆕
+- [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **85**
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **74**
 - [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/2372) – remote · **72**
 - [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/2322) – remote · **72**
@@ -649,10 +628,10 @@ Haszno Score: **83**/100
 
 ## Wavelength Network (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Freelance Media &amp; Sports Lawyer](https://haszno.com/hu/allasok/kulso/436249) – remote · **74**
-- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **76**
+- [Freelance Media &amp; Sports Lawyer](https://haszno.com/hu/allasok/kulso/436249) – remote · **71**
+- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **73**
 
 ## Wayflyer (4)
 
@@ -1075,9 +1054,9 @@ Haszno Score: **73**/100
 
 ## ZBD (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Director of Business Development, Global Payouts](https://haszno.com/hu/allasok/kulso/510737) – remote · **73**
+- [Director of Business Development, Global Payouts](https://haszno.com/hu/allasok/kulso/510737) – remote · **71**
 
 ## Zencoder (1)
 

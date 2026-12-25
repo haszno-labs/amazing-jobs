@@ -50,9 +50,9 @@ Haszno Score: **70**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **81**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **85**
+- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **81**
 
 ## Lime Software Logics (1)
 

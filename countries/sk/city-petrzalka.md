@@ -504,10 +504,10 @@ Haszno Score: **72**/100
 
 ## Veolia Energia Slovensko, a. s. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **71**
-- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **74**
+- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **69**
 - [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **74**
 
 ## VERMONT Services Slovakia s. r. o. (2)

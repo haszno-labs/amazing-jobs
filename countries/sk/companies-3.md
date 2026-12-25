@@ -2107,11 +2107,11 @@ Haszno Score: **69**/100
 
 ## MUZIKER a.s. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Hľadáme retrakára/ku do Muziker skladu v Lozorne - priemerný zárobok až do 1 700 €](https://haszno.com/hu/allasok/kulso/582224) – Lozorno · **77**
 - [Stáž v marketingu\: produkcia (Media Room)](https://haszno.com/hu/allasok/kulso/567243) – Drieňová, Bratislava · **80**
-- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/555605) – Drieňová, Bratislava · **82**
+- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/555605) – Drieňová, Bratislava · **77**
 
 ## MWS Casting s.r.o. (1)
 
@@ -3879,7 +3879,7 @@ Haszno Score: **77**/100
 - [Špecialista/tka platobných kariet](https://haszno.com/hu/allasok/kulso/566367) – Bratislava · **79**
 - [Špecialista/tka Back Office depozitné produkty](https://haszno.com/hu/allasok/kulso/566366) – Bratislava · **79**
 - [Špecialista Treasury – Customer desk](https://haszno.com/hu/allasok/kulso/562243) – Bratislava · **73**
-- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **77**
+- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **72**
 - [Senior Risk Data &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/557764) – Bratislava · **77**
 
 ## Penta Hospitals SK, a. s. (50)
@@ -5164,9 +5164,9 @@ Haszno Score: **71**/100
 - [VIANOČNÁ BRIGÁDA – NOČNÉ DOKLADANIE TOVARU \| 20. a 22. 12. 2026](https://haszno.com/hu/allasok/kulso/566248) – Bratislava · **70**
 - [Dvojdňová výpomoc v známom obchode s oblečením a doplnkami \| 17. – 18. 12. 2026 \| Piešťany](https://haszno.com/hu/allasok/kulso/557841) – Piešťany · **67**
 - [Výpomoc v obchode s oblečením Pezinok. 17. - 18. 12. 2026](https://haszno.com/hu/allasok/kulso/557770) – Pezinok · **67**
-- [Balenie a príprava objednávok \| Flexibilné zmeny a týždenná výplata.](https://haszno.com/hu/allasok/kulso/557757) – Bratislava · **69**
+- [Balenie a príprava objednávok \| Flexibilné zmeny a týždenná výplata.](https://haszno.com/hu/allasok/kulso/557757) – Bratislava · **64**
 - [Operátor/ka výroby v Gbeľanoch, plat aj 1580 EUR brutto a nástup od februára 2027](https://haszno.com/hu/allasok/kulso/557751) – Gbeľany · **71**
-- [Inventúry oblečenia a potravín \| Bratislava a okolie \| Január 2027 \| Povinné školenie](https://haszno.com/hu/allasok/kulso/557061) – Bratislava · **72**
+- [Inventúry oblečenia a potravín \| Bratislava a okolie \| Január 2027 \| Povinné školenie](https://haszno.com/hu/allasok/kulso/557061) – Bratislava · **67**
 - [Pridaj sa k nám do tímu \| Obsluha pokladne a výdaj stravy](https://haszno.com/hu/allasok/kulso/556929) – Bratislava · **72**
 - [Hľadáme šikovných ľudí na výpomoc do kuchyne \| Nástup ihneď](https://haszno.com/hu/allasok/kulso/554654) – Bratislava · **72**
 - [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **72**
@@ -5494,9 +5494,9 @@ Haszno Score: **66**/100
 
 ## Quest Software (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **68**
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **70**
 
 ## QUICK TRANS s.r.o. (1)
 

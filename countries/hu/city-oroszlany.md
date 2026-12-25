@@ -25,9 +25,9 @@ Haszno Score: **84**/100
 
 ## Tabak Team Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **76**
+- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **78**
 
 ## Veolia (10)
 

@@ -86,9 +86,9 @@ Haszno Score: **73**/100
 
 ## Bmw AG (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **66**
+- [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **69**
 
 ## Bosch (3)
 
@@ -126,10 +126,10 @@ Haszno Score: **62**/100
 
 ## Cegledi Toldy Ferenc Kórház és Rendelointezet (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **74**
-- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **74**
+- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **76**
+- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **76**
 
 ## Civil Ertek Egyesulet (1)
 
@@ -292,9 +292,9 @@ Haszno Score: **81**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **70**
+- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **67**
 
 ## Indero (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **78**/100
 
 ## Jozsefvarosi Szent Kozma Egeszsegugyi (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **68**
+- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **65**
 
 ## Katholische Kirche in Oberösterreich (1)
 
@@ -342,12 +342,12 @@ Haszno Score: **65**/100
 
 ## Kazincbarcikai Kórház (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcika · **74**
-- [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcika · **74**
-- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcika · **74**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcika · **74**
+- [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcika · **76**
+- [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcika · **76**
+- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcika · **76**
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcika · **76**
 
 ## Kodano Kft. (1)
 
@@ -417,20 +417,20 @@ Haszno Score: **74**/100
 
 ## Medicare Zrt. (12)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **85**
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Budapest · **85**
-- [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Budapest · **85**
-- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **85**
-- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **85**
-- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **83**
-- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **83**
-- [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Gödöllő · **83**
-- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **83**
-- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Paks · **75**
-- [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Paks · **75**
-- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **67**
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **88**
+- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/619647) – Budapest · **88**
+- [Gyógyszerész](https://haszno.com/hu/allasok/kulso/619646) – Budapest · **88**
+- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **88**
+- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **88**
+- [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **86**
+- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
+- [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Gödöllő · **86**
+- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **86**
+- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Paks · **78**
+- [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Paks · **78**
+- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **70**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -498,15 +498,15 @@ Haszno Score: **62**/100
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Logopédus](https://haszno.com/hu/allasok/kulso/490962) – Nogradsipek · **71**
+- [Logopédus](https://haszno.com/hu/allasok/kulso/490962) – Nogradsipek · **73**
 
 ## Pernix Pharma Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **71**
+- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **73**
 
 ## Precision for Medicine (4)
 
@@ -549,9 +549,9 @@ Haszno Score: **77**/100
 
 ## Santen (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **58**
+- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **60**
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 
@@ -598,12 +598,12 @@ Haszno Score: **78**/100
 
 ## Szent Damjan Gorogkatolikus Kórház (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **78**
-- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **78**
-- [Rezidens](https://haszno.com/hu/allasok/kulso/450654) – Kisvarda · **78**
-- [Szakorvos jelölt, rezidens](https://haszno.com/hu/allasok/kulso/450646) – Kisvarda · **78**
+- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **76**
+- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **76**
+- [Rezidens](https://haszno.com/hu/allasok/kulso/450654) – Kisvarda · **76**
+- [Szakorvos jelölt, rezidens](https://haszno.com/hu/allasok/kulso/450646) – Kisvarda · **76**
 
 ## Szent Lorinc Patika Bt. (1)
 

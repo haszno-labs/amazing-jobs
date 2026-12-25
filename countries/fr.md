@@ -1,6 +1,6 @@
 # France – Franciaország
 
-655 open jobs · 76 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+664 open jobs · 81 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,7 +16,7 @@
 - [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Orange S.A. France – Franta · **76** · 🆕
 - [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Orange S.A. France – Franta · **74** · 🆕
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – Semperis – France · remote · **78** · 🆕
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – Semperis – France · remote · **76** · 🆕
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
@@ -172,11 +172,11 @@ Haszno Score: **61**/100
 
 ## Dougs (3)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **77**
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **72**
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **72**
+- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **73**
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **68**
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **68**
 
 ## DriiveMe (4)
 
@@ -273,9 +273,9 @@ Haszno Score: **75**/100
 
 ## Golden Hire (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **75**
+- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **70**
 
 ## Grafana Labs (3)
 
@@ -305,10 +305,10 @@ Haszno Score: **75**/100
 
 ## Inato (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **76**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **74**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
 
 ## Integrity360 (1)
 
@@ -542,6 +542,12 @@ Haszno Score: **67**/100
 
 - [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **67**
 
+## Max Piccinini (1)
+
+Haszno Score: **68**/100
+
+- [Chief Financial Officer - H/F](https://haszno.com/hu/allasok/kulso/477372) – France · **68**
+
 ## MEDvidi (1)
 
 Haszno Score: **75**/100
@@ -574,12 +580,14 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (4)
+## Mozilla (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78** · 🆕
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **78**
+- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477265) – France · **70**
+- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477264) – France · **70**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **73**
 - [Field Marketing Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/405806) – France · remote · **71**
 
@@ -867,6 +875,12 @@ Haszno Score: **75**/100
 - [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **75**
 - [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **75**
 
+## Parexel (1)
+
+Haszno Score: **73**/100
+
+- [Site Care Partner (Lead CRA) - Paris Region, France (Home-based) - FSP](https://haszno.com/hu/allasok/kulso/477304) – France · **73**
+
 ## Pentera (1)
 
 Haszno Score: **73**/100
@@ -966,10 +980,10 @@ Haszno Score: **74**/100
 
 ## Semperis (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **78** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **74**
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **76** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **72**
 
 ## Septeo (1)
 
@@ -1027,11 +1041,31 @@ Haszno Score: **75**/100
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **75**
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **75**
 
+## Volga Partners (1)
+
+Haszno Score: **70**/100
+
+- [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/481273) – France · **70**
+
+## VosCours (3)
+
+Haszno Score: **70**/100
+
+- [Télétravail - Soutien Scolaire et Aide Aux Devoirs Remise à Niveau](https://haszno.com/hu/allasok/kulso/485538) – France · **70**
+- [Professeur de Français - Enseignant cours particuliers FLE - Emploi en espèces](https://haszno.com/hu/allasok/kulso/481296) – France · **70**
+- [Soutien Scolaire Primaire](https://haszno.com/hu/allasok/kulso/477220) – France · **70**
+
 ## Waat (1)
 
 Haszno Score: **70**/100
 
 - [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **70**
+
+## Wakam (1)
+
+Haszno Score: **65**/100
+
+- [Pricing Actuary (Motor)](https://haszno.com/hu/allasok/kulso/477356) – France · **65**
 
 ## Welo Global (2)
 

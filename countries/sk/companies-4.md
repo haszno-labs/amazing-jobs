@@ -903,9 +903,9 @@ Haszno Score: **70**/100
 
 ## SLOVENSKÉ CUKROVARY, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **77**
+- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **72**
 - [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **78**
 
 ## Slovenské elektrárne, a.s. (55)
@@ -2180,10 +2180,10 @@ Haszno Score: **62**/100
 
 ## Stredná odborná škola vinársko - ovocinárska (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Modra · **65**
-- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Modra · **65**
+- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Modra · **60**
 
 ## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (3)
 
@@ -4288,7 +4288,7 @@ Haszno Score: **68**/100
 
 ## Unilabs Slovensko, s. r. o. (10)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Laboratórny diagnostik - klinická biochémia a hematológia CL Stropkov](https://haszno.com/hu/allasok/kulso/608456) – Stropkov · **74**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **71**
@@ -4298,7 +4298,7 @@ Haszno Score: **69**/100
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (biochémia,hematológia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/587861) – Bratislava-Dúbravka 1187/, Bratislava · **67**
 - [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **69**
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/556573) – Bratislava · **72**
-- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **69**
+- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **64**
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **56**
 
 ## UNIPAS, spol. s r.o. (1)
@@ -4754,13 +4754,13 @@ Haszno Score: **69**/100
 
 ## Veolia Energia Slovensko, a. s. (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Špecialist(k)a marketingu a komunikácie](https://haszno.com/hu/allasok/kulso/608798) – Bratislava, Einsteinova, Petržalka · **71**
 - [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76**
 - [Strojník/čka tepelno-energetických zariadení](https://haszno.com/hu/allasok/kulso/576345) – Lenardova 6, Petržalka · **71**
 - [Údržbár(ka) – strojní(č)k(a)](https://haszno.com/hu/allasok/kulso/574856) – Lučenec · **71**
-- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **74**
+- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **69**
 - [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/547891) – Einsteinova, Petržalka · **74**
 
 ## VEPRO AG (1)
@@ -4804,10 +4804,10 @@ Haszno Score: **72**/100
 
 ## Vertiv (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **76**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **76**
+- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **74**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **74**
 
 ## Vertiv Slovakia, a. s. (33)
 
@@ -5498,11 +5498,11 @@ Haszno Score: **66**/100
 
 ## WaterRows s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Junior Účtovník / Junior Účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582372) – Voderady 406, Voderady · **77**
 - [Hlavný účtovník / Hlavná účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582371) – Voderady 406, Voderady · **77**
-- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **75**
+- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **70**
 
 ## Webasto Convertibles Slovakia s.r.o. (3)
 

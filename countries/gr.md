@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-13 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,21 @@
 
 ## 3Y Health (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **74**
+- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **76**
+
+## AI2CYBER (1)
+
+Haszno Score: **68**/100
+
+- [Cyber Threat Intelligence (CTI) Analyst](https://haszno.com/hu/allasok/kulso/481342) – Greece · **68**
+
+## EUROPEAN DYNAMICS (1)
+
+Haszno Score: **73**/100
+
+- [Senior Backend Engineer (Python)](https://haszno.com/hu/allasok/kulso/481414) – Greece · **73**
 
 ## EverAI (2)
 

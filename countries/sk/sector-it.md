@@ -1136,10 +1136,10 @@ Haszno Score: **55**/100
 
 ## Penta Bank, a. s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [BI Developer/ka](https://haszno.com/hu/allasok/kulso/566428) – Bratislava · **77**
-- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **77**
+- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **72**
 - [Senior Risk Data &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/557764) – Bratislava · **77**
 
 ## Persona Grata HR s.r.o. (1)

@@ -97,6 +97,6 @@ Haszno Score: **85**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **78**
+- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **80**

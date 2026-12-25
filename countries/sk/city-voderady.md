@@ -81,8 +81,8 @@ Haszno Score: **75**/100
 
 ## WaterRows s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Junior Účtovník / Junior Účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582372) – Voderady 406, Voderady · **77**
 - [Hlavný účtovník / Hlavná účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582371) – Voderady 406, Voderady · **77**
-- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **75**
+- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **70**

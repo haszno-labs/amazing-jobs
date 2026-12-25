@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-76 open jobs · 52 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+76 open jobs · 52 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **75**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **76**
+- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **78**
 
 ## Beck And Partners Kft. (1)
 
@@ -99,9 +99,9 @@ Haszno Score: **75**/100
 
 ## Hanon Systems Hungary Kft. Szekesfehervar (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **66**
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **69**
 
 ## Harman Becker Kft. (2)
 
@@ -118,17 +118,17 @@ Haszno Score: **74**/100
 
 ## Howmet Kofem Kft. Shared Services (3)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **69**
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **69**
-- [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **69**
+- [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **72**
+- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **72**
+- [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **72**
 
 ## Hydro Extrusion Hungary Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **79**
+- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
 
 ## Inovance Technology Hungary Kft. (1)
 
@@ -144,9 +144,9 @@ Haszno Score: **81**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **88**
+- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **85**
 
 ## Kfc (1)
 
@@ -192,10 +192,10 @@ Haszno Score: **80**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
-- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **85**
-- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **83**
+- [Helyettesítő Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/619644) – Székesfehérvár · **88**
+- [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
 
 ## METRO Magyarország (1)
 
@@ -297,9 +297,9 @@ Haszno Score: **86**/100
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **79**
+- [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **81**
 
 ## Trimetrik Kft. (2)
 
@@ -334,9 +334,9 @@ Haszno Score: **78**/100
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **61**
+- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **63**
 
 ## Wk Hu Kft. (2)
 

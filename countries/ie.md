@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-49 open jobs · 34 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+50 open jobs · 35 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -145,6 +145,12 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/460607) – Ireland · **73**
+
+## Keeper Security, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Event Marketing Specialist, EMEA](https://haszno.com/hu/allasok/kulso/473088) – Ireland · **78**
 
 ## Montu UK (2)
 

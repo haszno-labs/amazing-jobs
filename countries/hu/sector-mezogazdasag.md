@@ -29,9 +29,9 @@ Haszno Score: **73**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **71**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **73**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
@@ -151,12 +151,12 @@ Haszno Score: **67**/100
 
 ## Top-Estate Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **88**
+- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **90**
 
 ## Tranzit Ker Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **86**

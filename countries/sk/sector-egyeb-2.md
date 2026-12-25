@@ -1,10 +1,28 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,493 open jobs · 2,081 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,495 open jobs · 2,081 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## MESTO ZVOLEN (1)
+
+Haszno Score: **69**/100
+
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/592233) – Zvolen · **69**
+
+## Mestská časť Bratislava - Karlova Ves (1)
+
+Haszno Score: **64**/100
+
+- [Vedúci/ a stavebného úradu](https://haszno.com/hu/allasok/kulso/582157) – Miestny úrad Karlova Ves, Námestie sv. Františka, Bratislava · **64**
+
+## Mestská časť Bratislava-Nové Mesto (1)
+
+Haszno Score: **67**/100
+
+- [Vedúca/Vedúci kancelárie starostu](https://haszno.com/hu/allasok/kulso/574594) – Vajnorská 98, Nové Mesto · **67**
 
 ## Mestská časť Bratislava-Petržalka (5)
 
@@ -2177,7 +2195,7 @@ Haszno Score: **72**/100
 
 ## PROPLUSCO spol. s r. o. (25)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Stavbyvedúci pre realizáciu priemyselných a pozemných stavieb.](https://haszno.com/hu/allasok/kulso/636622) – Slovakia · **68**
 - [Technická obsluha výrobných zariadení v Nitre. Mzda aj 2000 EUR a ďalšie benefity.](https://haszno.com/hu/allasok/kulso/636621) – Nitra · **76**
@@ -2199,7 +2217,7 @@ Haszno Score: **71**/100
 - [VIANOČNÁ BRIGÁDA – NOČNÉ DOKLADANIE TOVARU \| 20. a 22. 12. 2026](https://haszno.com/hu/allasok/kulso/566248) – Bratislava · **70**
 - [Dvojdňová výpomoc v známom obchode s oblečením a doplnkami \| 17. – 18. 12. 2026 \| Piešťany](https://haszno.com/hu/allasok/kulso/557841) – Piešťany · **67**
 - [Výpomoc v obchode s oblečením Pezinok. 17. - 18. 12. 2026](https://haszno.com/hu/allasok/kulso/557770) – Pezinok · **67**
-- [Inventúry oblečenia a potravín \| Bratislava a okolie \| Január 2027 \| Povinné školenie](https://haszno.com/hu/allasok/kulso/557061) – Bratislava · **72**
+- [Inventúry oblečenia a potravín \| Bratislava a okolie \| Január 2027 \| Povinné školenie](https://haszno.com/hu/allasok/kulso/557061) – Bratislava · **67**
 - [Pridaj sa k nám do tímu \| Obsluha pokladne a výdaj stravy](https://haszno.com/hu/allasok/kulso/556929) – Bratislava · **72**
 - [Hľadáme šikovných ľudí na výpomoc do kuchyne \| Nástup ihneď](https://haszno.com/hu/allasok/kulso/554654) – Bratislava · **72**
 - [Vodič retraku s platným VZV preukazom na jednu zmenu v Bratislave!](https://haszno.com/hu/allasok/kulso/553908) – Bratislava II, Bratislava · **74**
@@ -3539,9 +3557,9 @@ Haszno Score: **70**/100
 
 ## SLOVENSKÉ CUKROVARY, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **77**
+- [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **72**
 
 ## Slovenské elektrárne, a.s. (21)
 
@@ -4211,10 +4229,10 @@ Haszno Score: **62**/100
 
 ## Stredná odborná škola vinársko - ovocinárska (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Pomocný vychovávateľ/pomocná vychovávateľka](https://haszno.com/hu/allasok/kulso/584241) – Modra · **65**
-- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Modra · **65**
+- [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Modra · **60**
 
 ## Stredná priemyselná škola , Obrancov mieru 343/1, Dubnica nad Váhom (1)
 
@@ -5296,13 +5314,13 @@ Haszno Score: **68**/100
 
 ## Unilabs Slovensko, s. r. o. (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Laboratórny diagnostik - klinická biochémia a hematológia CL Stropkov](https://haszno.com/hu/allasok/kulso/608456) – Stropkov · **74**
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/592647) – Bratislava · **69**
 - [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **69**
 - [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **69**
-- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **69**
+- [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **64**
 
 ## UNIPAS, spol. s r.o. (1)
 
@@ -5508,10 +5526,10 @@ Haszno Score: **72**/100
 
 ## Veolia Energia Slovensko, a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Údržbár(ka) – strojní(č)k(a)](https://haszno.com/hu/allasok/kulso/574856) – Lučenec · **71**
-- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **74**
+- [Recepčná/ý](https://haszno.com/hu/allasok/kulso/557385) – Einsteinova, Petržalka · **69**
 
 ## Vereš Roman - ROVER (2)
 
@@ -5948,11 +5966,11 @@ Haszno Score: **66**/100
 
 ## WaterRows s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Junior Účtovník / Junior Účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582372) – Voderady 406, Voderady · **77**
 - [Hlavný účtovník / Hlavná účtovníčka (výroba, OMEGA)](https://haszno.com/hu/allasok/kulso/582371) – Voderady 406, Voderady · **77**
-- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **75**
+- [Skladník](https://haszno.com/hu/allasok/kulso/560018) – 9191 42, Voderady 406, Voderady · **70**
 
 ## WELL IN s.r.o. (3)
 

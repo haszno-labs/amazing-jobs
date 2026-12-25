@@ -1510,12 +1510,12 @@ Haszno Score: **77**/100
 
 ## Inditex Slovakia, s. r. o. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Deputy Manager/Zástup vedúceho predajne \| BERSHKA \| Bratislava - Nivy](https://haszno.com/hu/allasok/kulso/607505) – Bratislava · **76**
 - [General Manager \| INDITEX \| Nitra](https://haszno.com/hu/allasok/kulso/588314) – Nitra · **71**
 - [Junior Manager \| OYSHO \| Bratislava, Nivy](https://haszno.com/hu/allasok/kulso/584394) – Bratislava · **76**
-- [General Manager \| BERSHKA \| Bratislava Avion](https://haszno.com/hu/allasok/kulso/553420) – Bratislava · **74**
+- [General Manager \| BERSHKA \| Bratislava Avion](https://haszno.com/hu/allasok/kulso/553420) – Bratislava · **69**
 
 ## Industrytech s. r. o. (1)
 

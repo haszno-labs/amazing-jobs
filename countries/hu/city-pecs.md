@@ -1,14 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Lpp Hungary Kft. – Pécs · **85** · 🆕
 - [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Raiffeisen Bank Zrt. – Pécs · **88** · 🆕
-- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Multi Alarm Zrt. – Pécs · **78** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -73,9 +72,9 @@ Haszno Score: **73**/100
 
 ## Harman (1)
 
-Haszno Score: **56**/100
+Haszno Score: **66**/100
 
-- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **56**
+- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **66**
 
 ## Harman Becker Kft. (1)
 
@@ -98,9 +97,9 @@ Haszno Score: **76**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **78**
+- [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **75**
 
 ## Korber Group (1)
 
@@ -131,7 +130,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78** · 🆕
+- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78**
 
 ## Novochem Agro Kft. (1)
 
@@ -141,9 +140,9 @@ Haszno Score: **75**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **78**
+- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **75**
 
 ## Padthaiwokbar Kft. (2)
 

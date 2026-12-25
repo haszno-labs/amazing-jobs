@@ -1645,9 +1645,9 @@ Haszno Score: **80**/100
 
 ## AppBlock (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Support Officer pro AppBlock (part-time) – Uživatelé. Reálný dopad. 🚀](https://haszno.com/hu/allasok/kulso/540877) – Hradec Králové · **69**
+- [Support Officer pro AppBlock (part-time) – Uživatelé. Reálný dopad. 🚀](https://haszno.com/hu/allasok/kulso/540877) – Hradec Králové · **67**
 
 ## AppleFix s.r.o. (1)
 

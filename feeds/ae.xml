@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ae.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T08:11:32.345Z</updated>
+  <updated>2026-12-25T11:02:09.156Z</updated>
   <entry>
     <title>AI Engineer – Dalil Information Technology | UAE</title>
     <id>https://haszno.com/hu/allasok/kulso/664510</id>
@@ -51,8 +51,8 @@
     <id>https://haszno.com/hu/allasok/kulso/626883</id>
     <link href="https://haszno.com/hu/allasok/kulso/626883"/>
     <published>2026-12-23T00:28:06.000Z</published>
-    <updated>2026-12-23T00:28:06.000Z</updated>
-    <summary>United Arab Emirates · Haszno Score 73/100</summary>
+    <updated>2026-12-25T11:02:09.156Z</updated>
+    <summary>United Arab Emirates · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>AI Engineer – techcarrot</title>
@@ -157,6 +157,30 @@
     <published>2026-12-17T10:16:37.000Z</published>
     <updated>2026-12-24T10:53:22.670Z</updated>
     <summary>remote · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Compliance Specialist (Regulatory Compliance) – Tether Operations Limited</title>
+    <id>https://haszno.com/hu/allasok/kulso/485516</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485516"/>
+    <published>2026-12-17T04:15:51.000Z</published>
+    <updated>2026-12-17T04:15:51.000Z</updated>
+    <summary>United Arab Emirates · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>SECURITY ENGINEER - CLOUD NATIVE (RUN &amp; MAINTAIN) – Duncan &amp; Ross</title>
+    <id>https://haszno.com/hu/allasok/kulso/485606</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485606"/>
+    <published>2026-12-17T03:42:35.000Z</published>
+    <updated>2026-12-17T03:42:35.000Z</updated>
+    <summary>United Arab Emirates · Haszno Score 58/100</summary>
+  </entry>
+  <entry>
+    <title>SECURITY ARCHITECT - CLOUD NATIVE (CILIUM/ISOVALENT) – Duncan &amp; Ross</title>
+    <id>https://haszno.com/hu/allasok/kulso/481336</id>
+    <link href="https://haszno.com/hu/allasok/kulso/481336"/>
+    <published>2026-12-16T22:39:15.000Z</published>
+    <updated>2026-12-16T22:39:15.000Z</updated>
+    <summary>United Arab Emirates · Haszno Score 58/100</summary>
   </entry>
   <entry>
     <title>Affiliate Manager (Remote - UAE) – EverAI</title>

@@ -2744,10 +2744,10 @@ Haszno Score: **64**/100
 
 ## IKEA Bratislava, s.r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
 - [IT Technik - 20 hodín/týždenne](https://haszno.com/hu/allasok/kulso/580660) – Bratislava · **65**
-- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **68**
+- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **63**
 
 ## ILUMINATA EXIM LTD s. r. o. (1)
 
@@ -2783,7 +2783,7 @@ Haszno Score: **79**/100
 
 ## Inditex Slovakia, s. r. o. (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Deputy Manager/Zástup vedúceho predajne \| BERSHKA \| Bratislava - Nivy](https://haszno.com/hu/allasok/kulso/607505) – Bratislava · **76**
 - [Responsible \| PULL&amp;BEAR \| Bratislava](https://haszno.com/hu/allasok/kulso/592613) – Bratislava · **71**
@@ -2793,7 +2793,7 @@ Haszno Score: **73**/100
 - [Visual Commercial/Visual Merchandiser - ZARA, detské oddelenie, Bratislava](https://haszno.com/hu/allasok/kulso/588320) – Bratislava · **69**
 - [Junior Manager \| OYSHO \| Bratislava, Nivy](https://haszno.com/hu/allasok/kulso/584394) – Bratislava · **76**
 - [Visual Merchandising Expert \| OYSHO \| Nivy \| plný úväzok](https://haszno.com/hu/allasok/kulso/562259) – Bratislava · **74**
-- [General Manager \| BERSHKA \| Bratislava Avion](https://haszno.com/hu/allasok/kulso/553420) – Bratislava · **74**
+- [General Manager \| BERSHKA \| Bratislava Avion](https://haszno.com/hu/allasok/kulso/553420) – Bratislava · **69**
 
 ## Indra Avitech, s. r. o. (3)
 
@@ -4052,10 +4052,10 @@ Haszno Score: **70**/100
 
 ## MUZIKER a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Stáž v marketingu\: produkcia (Media Room)](https://haszno.com/hu/allasok/kulso/567243) – Drieňová, Bratislava · **80**
-- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/555605) – Drieňová, Bratislava · **82**
+- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/555605) – Drieňová, Bratislava · **77**
 
 ## Mystical, a.s. (1)
 
@@ -4596,7 +4596,7 @@ Haszno Score: **77**/100
 - [Špecialista/tka platobných kariet](https://haszno.com/hu/allasok/kulso/566367) – Bratislava · **79**
 - [Špecialista/tka Back Office depozitné produkty](https://haszno.com/hu/allasok/kulso/566366) – Bratislava · **79**
 - [Špecialista Treasury – Customer desk](https://haszno.com/hu/allasok/kulso/562243) – Bratislava · **73**
-- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **77**
+- [Risk Data Analyst Junior](https://haszno.com/hu/allasok/kulso/560020) – Bratislava · **72**
 - [Senior Risk Data &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/557764) – Bratislava · **77**
 
 ## Penta Hospitals SK, a. s. (17)
@@ -4933,7 +4933,7 @@ Haszno Score: **71**/100
 
 ## PROPLUSCO spol. s r. o. (18)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/636618) – Bratislava · **74**
 - [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **74**
@@ -4948,8 +4948,8 @@ Haszno Score: **71**/100
 - [Koordinátor/ka projektov a tímu v logistickej spoločnosti](https://haszno.com/hu/allasok/kulso/576636) – Bratislava · **73**
 - [Máš VZV preukaz? Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/575099) – Bratislava · **67**
 - [VIANOČNÁ BRIGÁDA – NOČNÉ DOKLADANIE TOVARU \| 20. a 22. 12. 2026](https://haszno.com/hu/allasok/kulso/566248) – Bratislava · **70**
-- [Balenie a príprava objednávok \| Flexibilné zmeny a týždenná výplata.](https://haszno.com/hu/allasok/kulso/557757) – Bratislava · **69**
-- [Inventúry oblečenia a potravín \| Bratislava a okolie \| Január 2027 \| Povinné školenie](https://haszno.com/hu/allasok/kulso/557061) – Bratislava · **72**
+- [Balenie a príprava objednávok \| Flexibilné zmeny a týždenná výplata.](https://haszno.com/hu/allasok/kulso/557757) – Bratislava · **64**
+- [Inventúry oblečenia a potravín \| Bratislava a okolie \| Január 2027 \| Povinné školenie](https://haszno.com/hu/allasok/kulso/557061) – Bratislava · **67**
 - [Pridaj sa k nám do tímu \| Obsluha pokladne a výdaj stravy](https://haszno.com/hu/allasok/kulso/556929) – Bratislava · **72**
 - [Hľadáme šikovných ľudí na výpomoc do kuchyne \| Nástup ihneď](https://haszno.com/hu/allasok/kulso/554654) – Bratislava · **72**
 - [Vodič retraku s platným VZV preukazom na jednu zmenu v Bratislave!](https://haszno.com/hu/allasok/kulso/553908) – Bratislava II, Bratislava · **74**

@@ -66,9 +66,9 @@ Haszno Score: **73**/100
 
 ## Bmw AG (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **66**
+- [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **69**
 
 ## CATL Debrecen (2)
 
@@ -140,9 +140,9 @@ Haszno Score: **73**/100
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **78**
+- [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **81**
 
 ## DP World (2)
 
@@ -250,11 +250,11 @@ Haszno Score: **65**/100
 
 ## K H Bank Zrt. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **88**
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **81**
-- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **81**
+- [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **85**
+- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **78**
+- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **78**
 
 ## Keri Pharma Hungary Kft. (1)
 
@@ -288,11 +288,11 @@ Haszno Score: **75**/100
 
 ## Medicare Zrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Fogászati asszisztens (Debrecen)](https://haszno.com/hu/allasok/kulso/546188) – Debrecen · **80**
-- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **83**
-- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **67**
+- [Fogászati asszisztens (Debrecen)](https://haszno.com/hu/allasok/kulso/546188) – Debrecen · **83**
+- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **86**
+- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **70**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -346,9 +346,9 @@ Haszno Score: **78**/100
 
 ## Opus Titasz Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **81**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490910) – Debrecen · **83**
 
 ## Pappas Auto Magyarország Kft. (1)
 
@@ -389,9 +389,9 @@ Haszno Score: **74**/100
 
 ## Saubermacher Kristaly Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **73**/100
 
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **79**
+- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **73**
 
 ## Schaeffler (1)
 
@@ -432,10 +432,10 @@ Haszno Score: **75**/100
 
 ## Szigno Team Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Nemzetközi fuvarszervező](https://haszno.com/hu/allasok/kulso/499259) – Debrecen · **74**
-- [Nemzetközi tehergépjármű vezető](https://haszno.com/hu/allasok/kulso/499258) – Debrecen · **74**
+- [Nemzetközi fuvarszervező](https://haszno.com/hu/allasok/kulso/499259) – Debrecen · **76**
+- [Nemzetközi tehergépjármű vezető](https://haszno.com/hu/allasok/kulso/499258) – Debrecen · **76**
 
 ## Szmore Burger Kft. (2)
 
@@ -452,10 +452,10 @@ Haszno Score: **69**/100
 
 ## Tranzit Ker Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **83**
-- [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **73**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **86**
+- [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **76**
 
 ## Trenkwalder (1)
 

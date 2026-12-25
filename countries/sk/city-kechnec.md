@@ -1,8 +1,12 @@
 # Kechnec · Slovakia – Szlovákia
 
-45 open jobs · 15 companies · Haszno Score 73/100
+46 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕
 
 ## Clean space s. r. o. (3)
 
@@ -42,10 +46,11 @@ Haszno Score: **71**/100
 
 - [Staň sa Zmenovým majstrom v Handtmann Kechnec (m / ž)](https://haszno.com/hu/allasok/kulso/608801) – Kechnec · **71**
 
-## INDEX NOSLUŠ s.r.o. (3)
+## INDEX NOSLUŠ s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – Kechnec · **82** · 🆕
 - [Máš preukaz na VZV? Pridaj sa k nám! Stabilná práca v Kechneci priamo do kmeňa! (m,ž)](https://haszno.com/hu/allasok/kulso/581786) – Kechnec · **79**
 - [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **79**
 - [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **80**

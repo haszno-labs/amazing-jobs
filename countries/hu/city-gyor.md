@@ -113,9 +113,9 @@ Haszno Score: **78**/100
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/490897) – Győr · **63**
+- [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/490897) – Győr · **65**
 
 ## Gyori Szakkepzesi Centrum (3)
 
@@ -207,15 +207,15 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **88**
+- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **90**
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **85**
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **75**
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **85**
+- [Helyettesítő Gyógyszerész (Győr)](https://haszno.com/hu/allasok/kulso/619643) – Győr · **88**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (1)
 
@@ -294,9 +294,9 @@ Haszno Score: **91**/100
 
 ## Teya Hungary Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **79**
+- [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **81**
 
 ## Tk Accelis Materials Hungary Zrt. (1)
 
@@ -306,6 +306,6 @@ Haszno Score: **70**/100
 
 ## Unix Auto Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **85**
+- [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **88**

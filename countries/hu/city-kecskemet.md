@@ -67,9 +67,9 @@ Haszno Score: **78**/100
 
 ## Enloyd Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **73**
+- [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **76**
 
 ## Euronics Vorosko Kft. (2)
 
@@ -208,11 +208,11 @@ Haszno Score: **76**/100
 
 ## VÖRÖSKŐ Kft. (3)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **86**
-- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **86**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **86**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **88**
+- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **88**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **88**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

@@ -5555,7 +5555,7 @@ Haszno Score: **72**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (10)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Predavač/ka Bratislava Nivy](https://haszno.com/hu/allasok/kulso/576753) – Bratislava · **67**
 - [Predavač/ka Bratislava STOP SHOP Rača](https://haszno.com/hu/allasok/kulso/576717) – Bratislava · **62**
@@ -5564,7 +5564,7 @@ Haszno Score: **67**/100
 - [Brigádnik/čka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/566456) – Sereď · **63**
 - [Asistent/ka predaja pre Bratislavu a okolie](https://haszno.com/hu/allasok/kulso/566113) – Bratislavský kraj · **70**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **70**
-- [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **67**
+- [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **62**
 - [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **62**
 - [Predavač/ka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/557767) – Sereď · **67**
 
@@ -5867,9 +5867,9 @@ Haszno Score: **70**/100
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80**
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **76**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (29)
 

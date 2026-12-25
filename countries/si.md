@@ -519,12 +519,12 @@ Haszno Score: **60**/100
 
 ## JKPS d.o.o. (4)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Peskanje in barvanje avto delov - Domžale (m/ž)](https://haszno.com/hu/allasok/kulso/607607) – Domžale, Kamnik, Trzin · **64**
-- [Tehnolog kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/578294) – Savinjska · **64**
-- [Samostojni knjigovodja (m/ž)](https://haszno.com/hu/allasok/kulso/543717) – Ljubljana, Celje · **62**
-- [Elektro monter na terenu - Osrednja Slovenija (m/ž)](https://haszno.com/hu/allasok/kulso/543252) – Osrednjeslovenska · **62**
+- [Peskanje in barvanje avto delov - Domžale (m/ž)](https://haszno.com/hu/allasok/kulso/607607) – Domžale, Kamnik, Trzin · **62**
+- [Tehnolog kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/578294) – Savinjska · **62**
+- [Samostojni knjigovodja (m/ž)](https://haszno.com/hu/allasok/kulso/543717) – Ljubljana, Celje · **60**
+- [Elektro monter na terenu - Osrednja Slovenija (m/ž)](https://haszno.com/hu/allasok/kulso/543252) – Osrednjeslovenska · **60**
 
 ## Juteks d.o.o. (1)
 
@@ -715,7 +715,7 @@ Haszno Score: **57**/100
 
 ## KRKA, d.d., Novo mesto (21)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [STROKOVNI SODELAVEC ZA INFORMATIKO v Razvoju in raziskavah učinkovin (m/ž)](https://haszno.com/hu/allasok/kulso/656017) – Novo mesto · **64**
 - [STROKOVNI SODELAVEC v Tehnični nabavi (m/ž)](https://haszno.com/hu/allasok/kulso/656016) – Novo mesto · **64**
@@ -729,8 +729,8 @@ Haszno Score: **62**/100
 - [TEHNIK VZDRŽEVANJA v Tehnični službi v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/633303) – Novo mesto · **64**
 - [LABORANT PROCESNIČAR v Laboratorijski kontroli, Upravljanje kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/607600) – Novo mesto · **64**
 - [VODJA ODDELKA v Obratu Pakiranje, Proizvodnja zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/584373) – Novo mesto · **64**
-- [UPRAVLJALEC STROJEV v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554186) – Novo mesto · **55**
-- [FARMACEVTSKI DELAVEC v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554185) – Novo mesto · **55**
+- [UPRAVLJALEC STROJEV v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554186) – Novo mesto · **50**
+- [FARMACEVTSKI DELAVEC v Proizvodnji zdravil (m/ž)](https://haszno.com/hu/allasok/kulso/554185) – Novo mesto · **50**
 - [PROCESNIČAR v Proizvodnji učinkovin (m/ž)](https://haszno.com/hu/allasok/kulso/554015) – Novo mesto, Krško · **55**
 - [NATAKAR - TOČAJ v Družbeni prehrani (m/ž)](https://haszno.com/hu/allasok/kulso/553392) – Novo mesto · **59**
 - [SAMOSTOJNI STROKOVNI SODELAVEC v Kakovosti v obratu Ljutomer, Upravljanje kakovosti (m/ž)](https://haszno.com/hu/allasok/kulso/552726) – Ljutomer · **59**
@@ -1311,11 +1311,11 @@ Haszno Score: **57**/100
 
 ## TERME KRKA, d.o.o., Novo mesto (3)
 
-Haszno Score: **58**/100
+Haszno Score: **57**/100
 
 - [MEDICINSKA SESTRA / ZDRAVSTVENI TEHNIK v Šmarjeških Toplicah (m/ž)](https://haszno.com/hu/allasok/kulso/639247) – Šmarješke Toplice · **62**
 - [FIZIOTERAPEVT v Dolenjskih Toplicah (m/ž)](https://haszno.com/hu/allasok/kulso/575464) – Dolenjske Toplice · **60**
-- [ZDRAVNIK SPECIALIST INTERNE MEDICINE v Šmarjeških Toplicah (m/ž)](https://haszno.com/hu/allasok/kulso/554187) – Šmarješke Toplice · **53**
+- [ZDRAVNIK SPECIALIST INTERNE MEDICINE v Šmarjeških Toplicah (m/ž)](https://haszno.com/hu/allasok/kulso/554187) – Šmarješke Toplice · **48**
 
 ## Terme Snovik - Kamnik d.o.o. (3)
 

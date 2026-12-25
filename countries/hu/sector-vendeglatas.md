@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 89 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+199 open jobs · 89 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,9 +97,9 @@ Haszno Score: **78**/100
 
 ## Cloud Network Technology Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **78**
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **81**
 
 ## Computacenter Services Kft. (1)
 
@@ -155,9 +155,9 @@ Haszno Score: **82**/100
 
 ## Elite Aesthetic Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Recepciós – Pácienskoordinátor](https://haszno.com/hu/allasok/kulso/499421) – Budapest · **76**
+- [Recepciós – Pácienskoordinátor](https://haszno.com/hu/allasok/kulso/499421) – Budapest · **78**
 
 ## First Facility Kft. (1)
 
@@ -173,9 +173,9 @@ Haszno Score: **75**/100
 
 ## Forguest Oktogon Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Éjszakás recepciós](https://haszno.com/hu/allasok/kulso/499419) – Budapest · **76**
+- [Éjszakás recepciós](https://haszno.com/hu/allasok/kulso/499419) – Budapest · **78**
 
 ## Four Seasons (4)
 
@@ -258,9 +258,9 @@ Haszno Score: **73**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **78**
+- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **81**
 
 ## Ik Hotels Kft. (1)
 
@@ -276,15 +276,15 @@ Haszno Score: **76**/100
 
 ## ISS International Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **81**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/522983) – Budapest III. kerület · **83**
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **78**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **75**
 
 ## JLL (2)
 
@@ -339,9 +339,9 @@ Haszno Score: **74**/100
 
 ## Lospiti Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **71**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
 
 ## Mads Marton Aron Iskolaszövetkezet (32)
 
@@ -409,9 +409,9 @@ Haszno Score: **63**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **83**
+- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **86**
 
 ## Mega Logistic Zrt. (2)
 
@@ -465,9 +465,9 @@ Haszno Score: **70**/100
 
 ## Munka Mindenkinek Szocialis Szövetkezet (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/490983) – Zalakaros · **71**
+- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/490983) – Zalakaros · **73**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -590,9 +590,9 @@ Haszno Score: **79**/100
 
 ## Rmc Medical Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Ellátásszervezési (recepciós) munkatárs](https://haszno.com/hu/allasok/kulso/499409) – Budapest · **76**
+- [Ellátásszervezési (recepciós) munkatárs](https://haszno.com/hu/allasok/kulso/499409) – Budapest · **78**
 
 ## Sapex Duett Kft. (1)
 
@@ -642,9 +642,9 @@ Haszno Score: **76**/100
 
 ## Tumlare Corporation Hungary Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Long Distance Coach Coordinator](https://haszno.com/hu/allasok/kulso/499420) – Budapest · **74**
+- [Long Distance Coach Coordinator](https://haszno.com/hu/allasok/kulso/499420) – Budapest · **76**
 
 ## UNIONE Sárvár Kft. (1)
 

@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-7 open jobs · 7 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+10 open jobs · 8 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,14 @@
 
 - [Business Development Manager - After Market](https://haszno.com/hu/allasok/kulso/671123) – Hach – Vietnam · **75** · 🆕
 - [Delivery Manager (Datacenter Field Services) - Vietnam](https://haszno.com/hu/allasok/kulso/662160) – Rebootmonkey – Vietnam · **75** · 🆕
+
+## Bjak (3)
+
+Haszno Score: **73**/100
+
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/485613) – Vietnam · **73**
+- [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485505) – Vietnam · **73**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485487) – Vietnam · **73**
 
 ## Cosmox (1)
 

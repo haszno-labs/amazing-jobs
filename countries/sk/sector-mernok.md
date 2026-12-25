@@ -1144,9 +1144,9 @@ Haszno Score: **72**/100
 
 ## localhost s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **79**
+- [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **75**
 
 ## Lucron Group, a. s. (2)
 
@@ -2326,10 +2326,10 @@ Haszno Score: **74**/100
 
 ## Vertiv (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **76**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **76**
+- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **74**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **74**
 
 ## Vertiv Slovakia, a. s. (8)
 

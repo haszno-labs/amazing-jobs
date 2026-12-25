@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-12 open jobs · 9 companies · Haszno Score 72/100
+14 open jobs · 11 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,6 +22,12 @@ Haszno Score: **71**/100
 
 - [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **71**
 
+## dell (1)
+
+Haszno Score: **70**/100
+
+- [AI Networking Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/473074) – Norway · **70**
+
 ## Genius Sports (1)
 
 Haszno Score: **71**/100
@@ -36,9 +42,15 @@ Haszno Score: **82**/100
 
 ## Posten Bring AS (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **75**
+- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **70**
+
+## TSMG (1)
+
+Haszno Score: **73**/100
+
+- [Norwegian Voice Recording Participant – Remote Opportunity](https://haszno.com/hu/allasok/kulso/481323) – Norway · **73**
 
 ## Universal Consulting s.r.o. (4)
 

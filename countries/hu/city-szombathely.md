@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 77/100
+21 open jobs · 18 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,22 +18,22 @@ Haszno Score: **75**/100
 
 ## Domofire Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gyártás technikus](https://haszno.com/hu/allasok/kulso/491028) – Szombathely · **71**
+- [Gyártás technikus](https://haszno.com/hu/allasok/kulso/491028) – Szombathely · **73**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **79**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
 
 ## Faerch Group (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **69**
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **73**
+- [HR Coordinator](https://haszno.com/hu/allasok/kulso/575315) – Szombathely · **71**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/536687) – Szombathely · **75**
 
 ## Faerch Hungary Kft. (1)
 
@@ -67,9 +67,9 @@ Haszno Score: **78**/100
 
 ## Meh Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **81**
+- [Raktáros-térmester](https://haszno.com/hu/allasok/kulso/641901) – Szombathely · **83**
 
 ## Pepco Hungary Kft. (1)
 
@@ -98,10 +98,10 @@ Haszno Score: **76**/100
 
 ## Tdk Hungary Components Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **81**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **74**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **83**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **76**
 
 ## Vitra Factory Kft. (1)
 

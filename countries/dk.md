@@ -6,9 +6,9 @@
 
 ## Columbus (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **61**
+- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **56**
 
 ## Danaher (1)
 

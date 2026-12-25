@@ -1,13 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 29 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+51 open jobs · 29 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
-- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -43,9 +42,9 @@ Haszno Score: **76**/100
 
 ## Envirotis Holding Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **81**
+- [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **83**
 
 ## Extor Energy Zrt. (1)
 
@@ -76,7 +75,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **77** · 🆕
+- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **77**
 
 ## Lagermax Autotranszport Kft. (1)
 

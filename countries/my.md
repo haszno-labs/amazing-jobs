@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-18 open jobs · 14 companies · Haszno Score 73/100
+20 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,6 +30,12 @@ Haszno Score: **66**/100
 
 - [Senior Sales Associate, API (L3)](https://haszno.com/hu/allasok/kulso/439147) – Malaysia · remote · **66**
 
+## Lever (1)
+
+Haszno Score: **65**/100
+
+- [Food Sustainability Sales Program Manager (Malaysia)](https://haszno.com/hu/allasok/kulso/473075) – Malaysia · **65**
+
 ## Nexperia (1)
 
 Haszno Score: **65**/100
@@ -44,9 +50,9 @@ Haszno Score: **65**/100
 
 ## Oppstar Berhad (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **73**
+- [FDE - AI Engineer](https://haszno.com/hu/allasok/kulso/579191) – Penang, Malaysia · **68**
 
 ## Parexel (1)
 
@@ -59,6 +65,12 @@ Haszno Score: **80**/100
 Haszno Score: **81**/100
 
 - [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **81**
+
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/473021) – Malaysia · **70**
 
 ## Productive Playhouse (2)
 

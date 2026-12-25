@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-54 open jobs · 37 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+59 open jobs · 41 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,6 +23,12 @@ Haszno Score: **85**/100
 
 - [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **85** · 🆕
 
+## AffiniPay (1)
+
+Haszno Score: **65**/100
+
+- [Financial Analyst, FP&amp;A](https://haszno.com/hu/allasok/kulso/481251) – Colombia · **65**
+
 ## Applaudo (1)
 
 Haszno Score: **75**/100
@@ -43,9 +49,9 @@ Haszno Score: **71**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **75**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **77**
 
 ## Conexwest (1)
 
@@ -122,6 +128,12 @@ Haszno Score: **65**/100
 
 - [Agente de Call Center Bilingüe (English B2+/C1) Healthcare Call Center Represent](https://haszno.com/hu/allasok/kulso/472977) – Colombia · **65**
 
+## Keyrus (1)
+
+Haszno Score: **68**/100
+
+- [Business Developer (Data, AI &amp; Consulting)](https://haszno.com/hu/allasok/kulso/473045) – Colombia · **68**
+
 ## Localpayment (1)
 
 Haszno Score: **73**/100
@@ -160,6 +172,13 @@ Haszno Score: **65**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **65**
 
+## PERCEPTIO S.A.S (2)
+
+Haszno Score: **76**/100
+
+- [CONSULTOR SAP SD BILINGÜE](https://haszno.com/hu/allasok/kulso/481288) – Colombia · **76**
+- [CONSULTOR DESARROLLADOR FIORI](https://haszno.com/hu/allasok/kulso/477192) – Colombia · **76**
+
 ## Publicis Groupe (9)
 
 Haszno Score: **75**/100
@@ -192,6 +211,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77**
+
+## SupportYourApp (1)
+
+Haszno Score: **70**/100
+
+- [(English C1) Customer Support Consultant, Board &amp; Tabletop Games](https://haszno.com/hu/allasok/kulso/481260) – Colombia · **70**
 
 ## Sweetcarolinatravels (3)
 

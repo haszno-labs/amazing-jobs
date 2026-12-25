@@ -39,9 +39,9 @@ Haszno Score: **82**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **67**
+- [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **62**
 
 ## Desma Slovakia s.r.o. (1)
 

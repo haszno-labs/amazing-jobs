@@ -54,9 +54,9 @@ Haszno Score: **80**/100
 
 ## IKEA Bratislava, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **68**
+- [Unit(s) Facility Management Manager - AVION, IKEA](https://haszno.com/hu/allasok/kulso/566006) – Bratislava · **63**
 
 ## JOB FARM s.r.o. (1)
 

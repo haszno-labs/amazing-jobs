@@ -1,12 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-19 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+23 open jobs · 21 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – Job Mobz – South Africa · **73** · 🆕
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – Job Mobz – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
 
@@ -44,11 +44,17 @@ Haszno Score: **65**/100
 
 - [C++ Software Developer](https://haszno.com/hu/allasok/kulso/464703) – South Africa · **65**
 
+## ELVTR (1)
+
+Haszno Score: **68**/100
+
+- [Retention Specialist](https://haszno.com/hu/allasok/kulso/477302) – South Africa · **68**
+
 ## Exclusively Remote (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **73**
+- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **75**
 
 ## Flight Centre Travel Group (1)
 
@@ -64,15 +70,15 @@ Haszno Score: **75**/100
 
 ## Job Mobz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **73** · 🆕
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **75** · 🆕
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **81**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **85**
+- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **81**
 
 ## Mindrift (2)
 
@@ -93,6 +99,18 @@ Haszno Score: **72**/100
 
 - [Solutions Architect - AI Factory, South Africa](https://haszno.com/hu/allasok/kulso/569195) – South Africa · **72**
 
+## Optimal Growth Technologies (1)
+
+Haszno Score: **65**/100
+
+- [Senior Cloud &amp; Infrastructure Architect](https://haszno.com/hu/allasok/kulso/473064) – South Africa · **65**
+
+## peopleworth (1)
+
+Haszno Score: **65**/100
+
+- [Student Success Manager](https://haszno.com/hu/allasok/kulso/477367) – South Africa · **65**
+
 ## Productive Playhouse (2)
 
 Haszno Score: **75**/100
@@ -105,6 +123,12 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **65**
+
+## The Global Talent Co. (1)
+
+Haszno Score: **68**/100
+
+- [Field Sales Coordinator, AI (Johannesburg)](https://haszno.com/hu/allasok/kulso/485618) – South Africa · **68**
 
 ## TMA Proactive Partners (1)
 

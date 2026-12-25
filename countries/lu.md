@@ -52,10 +52,10 @@ Haszno Score: **70**/100
 
 ## Artec Europe SARL (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Research Engineer (3D scanning and calibration algorithms)](https://haszno.com/hu/allasok/kulso/613977) – Luxemburg · **78**
-- [Machine Learning Scientist](https://haszno.com/hu/allasok/kulso/613976) – Luxemburg · **78**
+- [Research Engineer (3D scanning and calibration algorithms)](https://haszno.com/hu/allasok/kulso/613977) – Luxemburg · **75**
+- [Machine Learning Scientist](https://haszno.com/hu/allasok/kulso/613976) – Luxemburg · **75**
 
 ## CACEIS Bank (8)
 

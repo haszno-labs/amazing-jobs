@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-71 open jobs · 56 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+75 open jobs · 59 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,11 +126,12 @@ Haszno Score: **73**/100
 
 - [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/468995) – Australia · **73**
 
-## Deccan AI (1)
+## Deccan AI (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **74**
+- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/489122) – Australia · **70**
 
 ## Dropbox (1)
 
@@ -161,6 +162,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Senior Service Delivery Coordinator](https://haszno.com/hu/allasok/kulso/476836) – Australia · remote · **77**
+
+## Framestore (1)
+
+Haszno Score: **65**/100
+
+- [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **65**
 
 ## GAMURS Group (1)
 
@@ -228,9 +235,9 @@ Haszno Score: **76**/100
 
 ## Kasada (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **67**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **69**
 
 ## Kinsta (2)
 
@@ -289,6 +296,12 @@ Haszno Score: **68**/100
 
 - [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **68**
 - [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **68**
+
+## Sensiba LLP (1)
+
+Haszno Score: **68**/100
+
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/481346) – Australia · **68**
 
 ## Shura (1)
 
@@ -352,6 +365,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
+
+## Work With Us - UP Education (1)
+
+Haszno Score: **65**/100
+
+- [Health &amp; Safety Wellbeing Advisor](https://haszno.com/hu/allasok/kulso/481359) – Australia · **65**
 
 ## WorkWave (1)
 

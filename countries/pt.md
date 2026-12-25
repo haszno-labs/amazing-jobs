@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-54 open jobs · 39 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+58 open jobs · 42 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,11 +135,12 @@ Haszno Score: **73**/100
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
 
-## FARFETCH (1)
+## FARFETCH (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
+- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/477262) – Portugal · **65**
 
 ## Five9 (1)
 
@@ -182,15 +183,21 @@ Haszno Score: **68**/100
 
 ## ICON (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **75**
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **77**
 
 ## Inetum (1)
 
 Haszno Score: **77**/100
 
 - [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **77**
+
+## Jumpseller (1)
+
+Haszno Score: **65**/100
+
+- [International Business Development Manager](https://haszno.com/hu/allasok/kulso/485576) – Portugal · **65**
 
 ## Körber (1)
 
@@ -203,6 +210,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **77**
+
+## Mira (1)
+
+Haszno Score: **65**/100
+
+- [Senior Growth Product Manager](https://haszno.com/hu/allasok/kulso/485571) – Portugal · **65**
 
 ## Nimber (1)
 
@@ -260,3 +273,9 @@ Haszno Score: **88**/100
 Haszno Score: **70**/100
 
 - [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **70**
+
+## UBQ Group (1)
+
+Haszno Score: **71**/100
+
+- [Python Finance Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/485518) – Portugal · **71**

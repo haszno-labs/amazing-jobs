@@ -1,16 +1,15 @@
 # AI – MI · Hungary – Magyarország
 
-44 open jobs · 35 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+44 open jobs · 35 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – SAP – Budapest · **76** · 🆕
 - [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – McKinsey &amp; Company – Budapest · remote · **75** · 🆕
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Esko – Budapest · remote · **80** · 🆕
 - [Group AI Lead](https://haszno.com/hu/allasok/kulso/660519) – Idak Food Group AG – Hungary · **70** · 🆕
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – WorldQuant – Budapest · **80** · 🆕
 
 ## Axelera AI (1)
 
@@ -110,9 +109,9 @@ Haszno Score: **85**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **78**
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **75**
 
 ## ICF Tech Hungary Kft. (1)
 
@@ -203,9 +202,9 @@ Haszno Score: **72**/100
 
 ## Sogelink Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **69**
+- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **64**
 
 ## Ujhaz (1)
 
@@ -229,4 +228,4 @@ Haszno Score: **81**/100
 
 Haszno Score: **80**/100
 
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **80** · 🆕
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **80**

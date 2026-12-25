@@ -379,9 +379,9 @@ Haszno Score: **82**/100
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **80**
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **76**
 
 ## DHL Express (1)
 
@@ -1192,9 +1192,9 @@ Haszno Score: **70**/100
 
 ## Quest Software (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **68**
+- [Front-End Engineer](https://haszno.com/hu/allasok/kulso/502578) – Slovakia · remote · **70**
 
 ## R4U s.r.o. (1)
 

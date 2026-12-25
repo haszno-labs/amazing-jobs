@@ -39,9 +39,9 @@ Haszno Score: **76**/100
 
 ## Inter Cars Hungaria Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **79**
+- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **81**
 
 ## Jobcapital Kft. (1)
 
@@ -63,9 +63,9 @@ Haszno Score: **88**/100
 
 ## Pernix Pharma Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **71**
+- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **73**
 
 ## Praktiker (1)
 
@@ -75,9 +75,9 @@ Haszno Score: **71**/100
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **74**
+- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **76**
 
 ## Rheinmetall (9)
 
@@ -101,9 +101,9 @@ Haszno Score: **81**/100
 
 ## Trend Phone Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **71**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **73**
 
 ## Trenkwalder (3)
 

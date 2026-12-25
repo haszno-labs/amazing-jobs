@@ -31,9 +31,9 @@ Haszno Score: **66**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **69**
+- [Deputy Spa Manager](https://haszno.com/hu/allasok/kulso/143188) – Budapest · **72**
 
 ## Kempinski Hotels (1)
 

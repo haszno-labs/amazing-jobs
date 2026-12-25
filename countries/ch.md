@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-229 open jobs · 29 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+232 open jobs · 32 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,11 +58,17 @@ Haszno Score: **79**/100
 - [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
 
+## BucherInvest GmbH (1)
+
+Haszno Score: **76**/100
+
+- [Führungskraft / Quereinsteiger](https://haszno.com/hu/allasok/kulso/473131) – Switzerland · **76**
+
 ## Bundesamt für Bauten und Logistik BBL (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/456306) – Switzerland · **68**
+- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/456306) – Switzerland · **65**
 
 ## Cloudflare (1)
 
@@ -82,6 +88,12 @@ Haszno Score: **75**/100
 
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/576857) – Schweiz · **75**
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **75**
+
+## Eth (1)
+
+Haszno Score: **65**/100
+
+- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Zurich · **65**
 
 ## Expleo Technology (1)
 
@@ -106,6 +118,12 @@ Haszno Score: **80**/100
 Haszno Score: **82**/100
 
 - [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Switzerland · remote · **82**
+
+## Karat (1)
+
+Haszno Score: **65**/100
+
+- [Interview Engineer (Switzerland)](https://haszno.com/hu/allasok/kulso/477201) – Switzerland · **65**
 
 ## Keyrock (1)
 

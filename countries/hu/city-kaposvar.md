@@ -1,14 +1,14 @@
 # Kaposvár · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 78/100
+20 open jobs · 17 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adokontroll Bt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **76**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
@@ -25,9 +25,9 @@ Haszno Score: **81**/100
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **78**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **75**
 
 ## Job Force Iskolaszövetkezet (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **81**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **81**
+- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **78**
 
 ## Kaposvári Tankerületi Központ (2)
 
@@ -105,6 +105,6 @@ Haszno Score: **73**/100
 
 ## Vem Metal Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **71**
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **73**

@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-129 open jobs · 79 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+130 open jobs · 80 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -132,9 +132,9 @@ Haszno Score: **78**/100
 
 ## CEVA SANTE ANIMALE (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **62**
+- [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **64**
 
 ## Commsignia (1)
 
@@ -184,9 +184,9 @@ Haszno Score: **69**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **68**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **70**
 
 ## DP World (2)
 
@@ -203,15 +203,21 @@ Haszno Score: **50**/100
 
 ## Envirotis Holding Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **73**
+- [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **75**
 
 ## Farkasgyepűi Tüdőgyógyintézet (1)
 
 Haszno Score: **77**/100
 
 - [főnővér](https://haszno.com/hu/allasok/kulso/655439) – Farkasgyepü · **77**
+
+## FrieslandCampina (1)
+
+Haszno Score: **80**/100
+
+- [Internal Control Specialist](https://haszno.com/hu/allasok/kulso/673586) – Budapest · **80**
 
 ## Generali (1)
 
@@ -227,10 +233,10 @@ Haszno Score: **75**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **76**
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **78**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **78**
+- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **80**
 
 ## Groupama (1)
 
@@ -503,15 +509,15 @@ Haszno Score: **85**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **86**
+- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **88**
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **61**
+- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **63**
 
 ## wherewework Jobs (2)
 

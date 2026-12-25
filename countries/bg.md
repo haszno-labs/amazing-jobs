@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,246 open jobs · 448 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,247 open jobs · 449 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,6 +30,12 @@ Haszno Score: **62**/100
 - [Автомонтьори на Товарни автомобили / Германия](https://haszno.com/hu/allasok/kulso/556053) – Bulgaria · **62**
 - [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
 - [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
+
+## Avenga (1)
+
+Haszno Score: **70**/100
+
+- [Senior Full Stack Developer (.NET &amp; React)](https://haszno.com/hu/allasok/kulso/485575) – Bulgaria · **70**
 
 ## Ay-Packing GmbH (1)
 
@@ -301,9 +307,9 @@ Haszno Score: **57**/100
 
 ## Manpower Bulgaria Ltd (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Ръководител екип Администриране на персонала и трудово право](https://haszno.com/hu/allasok/kulso/548127) – Пловдив · **65**
+- [Ръководител екип Администриране на персонала и трудово право](https://haszno.com/hu/allasok/kulso/548127) – Пловдив · **62**
 
 ## MAX STREICHER GmbH &amp; Co. KG auf Aktien (1)
 
@@ -313,9 +319,9 @@ Haszno Score: **57**/100
 
 ## Medtronic (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **77**
+- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **75**
 
 ## MV Reinigungsservice GmbH (1)
 
@@ -2159,12 +2165,12 @@ Haszno Score: **50**/100
 
 ## Магимекс ООД (4)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Служител за ръчно източване на кори](https://haszno.com/hu/allasok/kulso/555021) – София · **59**
-- [Служител в цех за тестени изделия](https://haszno.com/hu/allasok/kulso/555020) – София · **59**
-- [Майстор производство на тесто](https://haszno.com/hu/allasok/kulso/554268) – София · **59**
-- [Служител за производство на тесто](https://haszno.com/hu/allasok/kulso/554267) – София · **59**
+- [Служител за ръчно източване на кори](https://haszno.com/hu/allasok/kulso/555021) – София · **57**
+- [Служител в цех за тестени изделия](https://haszno.com/hu/allasok/kulso/555020) – София · **57**
+- [Майстор производство на тесто](https://haszno.com/hu/allasok/kulso/554268) – София · **57**
+- [Служител за производство на тесто](https://haszno.com/hu/allasok/kulso/554267) – София · **57**
 
 ## МАГНЕТИК ХЕД ТЕКНОЛОДЖИС БЪЛГАРИЯ АД (1)
 
@@ -2403,10 +2409,10 @@ Haszno Score: **62**/100
 
 ## НелиВанес ЕООД (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [Продавач-консултант – мобилни аксесоари \| Park Center Sofia](https://haszno.com/hu/allasok/kulso/590116) – София · **62**
-- [Продавач-консултант за магазин за вино и био храни – пазар „Младост 1“](https://haszno.com/hu/allasok/kulso/555767) – София · **57**
+- [Продавач-консултант за магазин за вино и био храни – пазар „Младост 1“](https://haszno.com/hu/allasok/kulso/555767) – София · **52**
 - [Продавач-консултант – мобилни аксесоари - Пазар Димитър Петков](https://haszno.com/hu/allasok/kulso/553978) – София · **57**
 
 ## НЕС-Нови Енергийни Системи ООД (3)
@@ -2443,9 +2449,9 @@ Haszno Score: **54**/100
 
 ## НИРВАНА РИЪЛ ЕСТЕЙТ ООД (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Продавач- консултант на недвижими имоти](https://haszno.com/hu/allasok/kulso/555615) – Пловдив · **57**
+- [Продавач- консултант на недвижими имоти](https://haszno.com/hu/allasok/kulso/555615) – Пловдив · **54**
 
 ## Нова 7М ЕООД (3)
 
@@ -3114,9 +3120,9 @@ Haszno Score: **57**/100
 
 ## ТАНАКА ООД (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Опаковчик](https://haszno.com/hu/allasok/kulso/555183) – Труд · **60**
+- [Опаковчик](https://haszno.com/hu/allasok/kulso/555183) – Труд · **57**
 
 ## Тананд ЕООД (1)
 
@@ -3446,11 +3452,11 @@ Haszno Score: **54**/100
 
 ## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (3)
 
-Haszno Score: **60**/100
+Haszno Score: **56**/100
 
 - [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **62**
-- [Помощник-възпитател - непедагогически персонал](https://haszno.com/hu/allasok/kulso/554587) – София · **60**
-- [Работник поддръжка](https://haszno.com/hu/allasok/kulso/553479) – София · **57**
+- [Помощник-възпитател - непедагогически персонал](https://haszno.com/hu/allasok/kulso/554587) – София · **55**
+- [Работник поддръжка](https://haszno.com/hu/allasok/kulso/553479) – София · **52**
 
 ## ЦСМП Бургас (5)
 

@@ -1,6 +1,6 @@
 # China – Kína
 
-44 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+48 open jobs · 37 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,6 +54,14 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
+## Bjak (3)
+
+Haszno Score: **73**/100
+
+- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485547) – China · **73**
+- [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **73**
+- [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **73**
+
 ## Chainlink Labs (1)
 
 Haszno Score: **77**/100
@@ -87,6 +95,12 @@ Haszno Score: **75**/100
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **77**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **77**
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **72**
+
+## DavionLabs (1)
+
+Haszno Score: **65**/100
+
+- [市场运营经理](https://haszno.com/hu/allasok/kulso/473108) – China · **65**
 
 ## Deloitte (1)
 
@@ -139,9 +153,9 @@ Haszno Score: **58**/100
 
 ## Hudl (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/491946) – China · remote · **69**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/491946) – China · remote · **71**
 
 ## Orange Connex (1)
 

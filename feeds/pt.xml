@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T09:11:29.164Z</updated>
+  <updated>2026-12-25T11:02:09.156Z</updated>
   <entry>
     <title>TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY… – TAP Air Portugal</title>
     <id>https://haszno.com/hu/allasok/kulso/670602</id>
@@ -51,8 +51,8 @@
     <id>https://haszno.com/hu/allasok/kulso/652710</id>
     <link href="https://haszno.com/hu/allasok/kulso/652710"/>
     <published>2026-12-24T02:31:55.000Z</published>
-    <updated>2026-12-24T02:31:55.000Z</updated>
-    <summary>Portugal · Haszno Score 75/100</summary>
+    <updated>2026-12-25T11:02:09.156Z</updated>
+    <summary>Portugal · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Electrical Distribution Network Engineer – EDP S.A.</title>
@@ -271,12 +271,44 @@
     <summary>Lisbon, Portugal · Haszno Score 75/100</summary>
   </entry>
   <entry>
+    <title>Python Finance Developer (100% Remote) – UBQ Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/485518</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485518"/>
+    <published>2026-12-17T04:15:39.000Z</published>
+    <updated>2026-12-17T04:15:39.000Z</updated>
+    <summary>Portugal · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Growth Product Manager – Mira</title>
+    <id>https://haszno.com/hu/allasok/kulso/485571</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485571"/>
+    <published>2026-12-17T03:54:20.000Z</published>
+    <updated>2026-12-17T03:54:20.000Z</updated>
+    <summary>Portugal · Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>International Business Development Manager – Jumpseller</title>
+    <id>https://haszno.com/hu/allasok/kulso/485576</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485576"/>
+    <published>2026-12-17T03:52:08.000Z</published>
+    <updated>2026-12-17T03:52:08.000Z</updated>
+    <summary>Portugal · Haszno Score 65/100</summary>
+  </entry>
+  <entry>
     <title>AI Senior Developer – BNP Paribas CIB</title>
     <id>https://haszno.com/hu/allasok/kulso/509781</id>
     <link href="https://haszno.com/hu/allasok/kulso/509781"/>
     <published>2026-12-17T00:00:00.000Z</published>
     <updated>2026-12-24T02:54:58.489Z</updated>
     <summary>remote · Haszno Score 64/100</summary>
+  </entry>
+  <entry>
+    <title>Freelance Product Matching Technician – FARFETCH</title>
+    <id>https://haszno.com/hu/allasok/kulso/477262</id>
+    <link href="https://haszno.com/hu/allasok/kulso/477262"/>
+    <published>2026-12-16T16:28:43.000Z</published>
+    <updated>2026-12-16T16:28:43.000Z</updated>
+    <summary>Portugal · Haszno Score 65/100</summary>
   </entry>
   <entry>
     <title>Senior Accountant – Nutrium</title>
@@ -373,37 +405,5 @@
     <published>2026-12-15T03:01:26.000Z</published>
     <updated>2026-12-25T07:11:52.785Z</updated>
     <summary>Portugalia · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Land Management Specialist – EDP S.A.</title>
-    <id>https://haszno.com/hu/allasok/kulso/557720</id>
-    <link href="https://haszno.com/hu/allasok/kulso/557720"/>
-    <published>2026-12-13T03:35:52.000Z</published>
-    <updated>2026-12-22T15:11:36.223Z</updated>
-    <summary>Portugalia · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Sr Clinical Research Associate (Portugal) – Alimentiv</title>
-    <id>https://haszno.com/hu/allasok/kulso/422674</id>
-    <link href="https://haszno.com/hu/allasok/kulso/422674"/>
-    <published>2026-12-13T03:28:22.000Z</published>
-    <updated>2026-12-13T03:28:22.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Information Security Engineer – Five9</title>
-    <id>https://haszno.com/hu/allasok/kulso/422676</id>
-    <link href="https://haszno.com/hu/allasok/kulso/422676"/>
-    <published>2026-12-13T03:28:05.000Z</published>
-    <updated>2026-12-22T19:11:37.766Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Mid/Senior Talent Acquisition Specialist (Remote - Portugal) – EverAI</title>
-    <id>https://haszno.com/hu/allasok/kulso/405803</id>
-    <link href="https://haszno.com/hu/allasok/kulso/405803"/>
-    <published>2026-12-12T03:47:56.000Z</published>
-    <updated>2026-12-12T03:47:56.000Z</updated>
-    <summary>remote · Haszno Score 71/100</summary>
   </entry>
 </feed>

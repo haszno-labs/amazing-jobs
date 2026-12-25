@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-16 open jobs · 8 companies · Haszno Score 77/100
+17 open jobs · 8 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,11 +48,12 @@ Haszno Score: **82**/100
 - [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **82**
 - [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **82**
 
-## Sumsub (1)
+## Sumsub (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/529779) – Cyprus · **73**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/477336) – Cyprus · **71**
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 

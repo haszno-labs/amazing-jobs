@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-54 open jobs · 34 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+55 open jobs · 34 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,13 +110,14 @@ Haszno Score: **68**/100
 
 - [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **68**
 
-## Mindrift (3)
+## Mindrift (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473094) – Argentina · **70**
 
 ## Mitto (1)
 

@@ -1,6 +1,6 @@
 # Belgium
 
-230 open jobs · 35 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+232 open jobs · 35 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -229,7 +229,7 @@ Haszno Score: **74**/100
 - [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/610969) – Belgia · **76**
 - [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **74**
 - [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **74**
-- [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **72**
+- [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **67**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **76**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **72**
 - [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **74**
@@ -266,12 +266,14 @@ Haszno Score: **74**/100
 
 - [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **74**
 
-## Mozilla (2)
+## Mozilla (4)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
+- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477273) – Belgium · **70**
+- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477260) – Belgium · **70**
 
 ## Netcompany (1)
 

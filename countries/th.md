@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-17 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+20 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,18 +14,21 @@ Haszno Score: **70**/100
 
 - [Sales Account Manager](https://haszno.com/hu/allasok/kulso/472982) – Thailand · **70**
 
-## Bjak (1)
-
-Haszno Score: **74**/100
-
-- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **74**
-
-## Cartrack (2)
+## Bjak (4)
 
 Haszno Score: **73**/100
 
-- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **73**
-- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **73**
+- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **74**
+- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485605) – Thailand · **73**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/485601) – Thailand · **73**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485595) – Thailand · **73**
+
+## Cartrack (2)
+
+Haszno Score: **75**/100
+
+- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **75**
+- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **75**
 
 ## Cloudbeds (3)
 

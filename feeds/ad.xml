@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Amazing Jobs – Andorra</title>
+  <id>https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ad.xml</id>
+  <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ad.xml"/>
+  <link href="https://github.com/haszno-labs/amazing-jobs"/>
+  <author><name>Haszno</name><uri>https://haszno.com</uri></author>
+  <updated>2026-12-25T11:02:09.156Z</updated>
+  <entry>
+    <title>Senior B2B Sales Closer (Inbound) – Media Removal</title>
+    <id>https://haszno.com/hu/allasok/kulso/485436</id>
+    <link href="https://haszno.com/hu/allasok/kulso/485436"/>
+    <published>2026-12-17T04:55:41.000Z</published>
+    <updated>2026-12-17T04:55:41.000Z</updated>
+    <summary>Andorra · Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>B2B Sales Closer (Inbound) – Media Removal</title>
+    <id>https://haszno.com/hu/allasok/kulso/481318</id>
+    <link href="https://haszno.com/hu/allasok/kulso/481318"/>
+    <published>2026-12-16T22:45:36.000Z</published>
+    <updated>2026-12-16T22:45:36.000Z</updated>
+    <summary>Andorra · Haszno Score 68/100</summary>
+  </entry>
+</feed>

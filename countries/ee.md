@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,156 open jobs · 385 companies · Haszno Score 56/100 · 🆕 8 new in 24 h
+1,157 open jobs · 386 companies · Haszno Score 56/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,9 +29,9 @@ Haszno Score: **57**/100
 
 ## ABB AS (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Production planner](https://haszno.com/hu/allasok/kulso/592032) – Jüri · **68**
+- [Production planner](https://haszno.com/hu/allasok/kulso/592032) – Jüri · **65**
 
 ## Adven Eesti AS (1)
 
@@ -64,6 +64,12 @@ Haszno Score: **59**/100
 
 - [Õpetaja](https://haszno.com/hu/allasok/kulso/590375) – Harku vald · **59**
 
+## Aleph (1)
+
+Haszno Score: **68**/100
+
+- [Client Partner - ChatGPT Ads byAleph](https://haszno.com/hu/allasok/kulso/481376) – Estonia · **68**
+
 ## Alliance for Recruitment (2)
 
 Haszno Score: **57**/100
@@ -92,9 +98,9 @@ Haszno Score: **46**/100
 
 ## Anija Vallavalitsus (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Haridus- ja sotsiaalteenistuse abivallavanem](https://haszno.com/hu/allasok/kulso/592506) – Estonia · remote · **57**
+- [Haridus- ja sotsiaalteenistuse abivallavanem](https://haszno.com/hu/allasok/kulso/592506) – Estonia · remote · **54**
 
 ## Antalis OÜ (1)
 
@@ -1418,9 +1424,9 @@ Haszno Score: **59**/100
 
 ## Metrosert AS (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Biorafineerimise valdkonna juhtivteadur](https://haszno.com/hu/allasok/kulso/591682) – Estonia · **57**
+- [Biorafineerimise valdkonna juhtivteadur](https://haszno.com/hu/allasok/kulso/591682) – Estonia · **54**
 
 ## Metsaserv OÜ (1)
 
@@ -1977,9 +1983,9 @@ Haszno Score: **51**/100
 
 ## Saku Gümnaasium (1)
 
-Haszno Score: **54**/100
+Haszno Score: **51**/100
 
-- [Eripedagoog](https://haszno.com/hu/allasok/kulso/611028) – Estonia · **54**
+- [Eripedagoog](https://haszno.com/hu/allasok/kulso/611028) – Estonia · **51**
 
 ## Saku Õlletehase AS (2)
 

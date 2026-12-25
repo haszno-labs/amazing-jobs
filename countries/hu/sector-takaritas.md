@@ -178,9 +178,9 @@ Haszno Score: **80**/100
 
 ## Nke Campus Xxi Nonprofit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **76**
+- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **73**
 
 ## Nyergesújfalu Város Önkormányzata (1)
 

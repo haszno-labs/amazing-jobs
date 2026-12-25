@@ -487,11 +487,11 @@ Haszno Score: **69**/100
 
 ## Lekárne Dr.Max (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Farmaceut/ka - Trnava](https://haszno.com/hu/allasok/kulso/582086) – Trnava · **71**
 - [Zodpovedný/á farmaceut/ka - Trnava](https://haszno.com/hu/allasok/kulso/582049) – Trnava · **71**
-- [Farmaceutický/á laborant/ka - Trnava](https://haszno.com/hu/allasok/kulso/552564) – Trnava · **74**
+- [Farmaceutický/á laborant/ka - Trnava](https://haszno.com/hu/allasok/kulso/552564) – Trnava · **69**
 
 ## Lindström, s.r.o. (3)
 

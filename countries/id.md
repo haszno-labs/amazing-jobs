@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-17 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+18 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,13 @@ Haszno Score: **65**/100
 
 - [Indonesia marketing executive/junior media buyer](https://haszno.com/hu/allasok/kulso/464687) – Indonesia · **65**
 
-## Bjak (2)
+## Bjak (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **80**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **80**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/485472) – Indonesia · **73**
 
 ## Codekeeper (1)
 
@@ -42,9 +43,9 @@ Haszno Score: **70**/100
 
 ## Game5Mobile (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **68**
+- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **70**
 
 ## Lifted (an Upwork Company) (1)
 

@@ -1,12 +1,12 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+29 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/660566) – OTP Bank – Szolnok · **88** · 🆕
+- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/660566) – OTP Bank – Szolnok · **85** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -28,10 +28,10 @@ Haszno Score: **78**/100
 
 ## Daniella Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/523530) – Szolnok · **79**
-- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **79**
+- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/523530) – Szolnok · **81**
+- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **81**
 
 ## Fressnapf Hungaria Kft. (1)
 
@@ -59,9 +59,9 @@ Haszno Score: **73**/100
 
 ## Lospiti Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **71**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
 
 ## Lpp Hungary Kft. (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **77**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/660566) – Szolnok · **88** · 🆕
+- [Mobil értékesítési szakértő - lakossági (Szolnok)](https://haszno.com/hu/allasok/kulso/660566) – Szolnok · **85** · 🆕
 
 ## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
 

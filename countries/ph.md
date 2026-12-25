@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-138 open jobs · 87 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+142 open jobs · 90 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,6 +54,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – Philippines · **70**
+
+## Aux (1)
+
+Haszno Score: **65**/100
+
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/477296) – Philippines · **65**
 
 ## Avrek Law (1)
 
@@ -138,9 +144,9 @@ Haszno Score: **65**/100
 
 ## CrossCountry Consulting (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **78**
+- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **73**
 
 ## Cube Care (1)
 
@@ -188,12 +194,13 @@ Haszno Score: **72**/100
 - [Lead Assistant Manager \| Sapphire \| Financial Analyst \| Shared Services](https://haszno.com/hu/allasok/kulso/538175) – Philippines · **72**
 - [AssistantManager](https://haszno.com/hu/allasok/kulso/538160) – Philippines · **72**
 
-## Expedock (2)
+## Expedock (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Air Freight Documentation Specialist](https://haszno.com/hu/allasok/kulso/657530) – Philippines · **75** · 🆕
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/647967) – Philippines · **75**
+- [AP/AR Specialist (Freight)](https://haszno.com/hu/allasok/kulso/477353) – Philippines · **68**
 
 ## Forcepoint (1)
 
@@ -209,15 +216,15 @@ Haszno Score: **80**/100
 
 ## Foundry for Good (7)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **75**
-- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **71**
-- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **75**
-- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **75**
-- [Client Success Specialist](https://haszno.com/hu/allasok/kulso/491944) – Philippines · remote · **71**
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/491942) – Philippines · remote · **73**
-- [Website Developer and Designer](https://haszno.com/hu/allasok/kulso/491941) – Philippines · remote · **73**
+- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **77**
+- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **73**
+- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **77**
+- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **77**
+- [Client Success Specialist](https://haszno.com/hu/allasok/kulso/491944) – Philippines · remote · **73**
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/491942) – Philippines · remote · **75**
+- [Website Developer and Designer](https://haszno.com/hu/allasok/kulso/491941) – Philippines · remote · **75**
 
 ## Fresh Prints (5)
 
@@ -234,6 +241,18 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **70**
+
+## Fyfe (1)
+
+Haszno Score: **65**/100
+
+- [Senior Electrical Engineer](https://haszno.com/hu/allasok/kulso/481308) – Philippines · **65**
+
+## GE Vernova (1)
+
+Haszno Score: **70**/100
+
+- [Senior Digital Project Manager (Grid Software)](https://haszno.com/hu/allasok/kulso/473114) – Philippines · **70**
 
 ## Gloss (1)
 
@@ -449,13 +468,13 @@ Haszno Score: **47**/100
 
 ## Satellite Office (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **75**
-- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **75**
-- [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **75**
-- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **70**
-- [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **70**
+- [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **77**
+- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **77**
+- [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **77**
+- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **72**
+- [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **72**
 
 ## Sharesource Australia BPO Corporation (1)
 
@@ -471,9 +490,9 @@ Haszno Score: **70**/100
 
 ## Snapscale (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Service Representative (Spanish Bilingual) - Remote](https://haszno.com/hu/allasok/kulso/647888) – Philippines · **75**
+- [Customer Service Representative (Spanish Bilingual) - Remote](https://haszno.com/hu/allasok/kulso/647888) – Philippines · **70**
 
 ## Sonic Electronix (1)
 
@@ -547,9 +566,9 @@ Haszno Score: **70**/100
 
 ## Thumbtack (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **80**
+- [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **82**
 
 ## UpGuard (1)
 

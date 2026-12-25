@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-120 open jobs · 74 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+126 open jobs · 77 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,10 +34,10 @@ Haszno Score: **77**/100
 
 ## ALTEN (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **73**
-- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **73**
+- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **75**
+- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **75**
 
 ## Amgen (1)
 
@@ -101,10 +101,11 @@ Haszno Score: **68**/100
 
 - [Training Solutions Specialist](https://haszno.com/hu/allasok/kulso/464689) – Mexico · **68**
 
-## Capgemini Technology Services (4)
+## Capgemini Technology Services (5)
 
 Haszno Score: **70**/100
 
+- [Senior Full Stack Mobile Developer, Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/485567) – Mexico · **70**
 - [Junior Supplier Quality Engineer (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456379) – Mexico · **70**
 - [Stress Engineer DTA - Remote (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456367) – Mexico · **70**
 - [AWS Security Engineer - Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456334) – Mexico · **70**
@@ -125,11 +126,12 @@ Haszno Score: **73**/100
 - [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Mexico · **73**
 - [QA Analyst](https://haszno.com/hu/allasok/kulso/626829) – Mexico · **73**
 
-## DaCodes (1)
+## DaCodes (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **75**
+- [Senior Salesforce Developer - Intermediate English (Mexico Only, No LATAM)](https://haszno.com/hu/allasok/kulso/481396) – Mexico · **68**
 
 ## Dandy (3)
 
@@ -209,11 +211,17 @@ Haszno Score: **80**/100
 
 - [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **80**
 
+## Humand (1)
+
+Haszno Score: **65**/100
+
+- [Research Analyst \| Mexico](https://haszno.com/hu/allasok/kulso/485561) – Mexico · **65**
+
 ## ICON (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **75**
+- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **77**
 
 ## Illumina (1)
 
@@ -239,6 +247,12 @@ Haszno Score: **77**/100
 
 - [CX Insights Analyst](https://haszno.com/hu/allasok/kulso/491943) – Mexico · remote · **76**
 - [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/460067) – Mexico · remote · **78**
+
+## Intagono (1)
+
+Haszno Score: **65**/100
+
+- [Diseñador motion para publicidad digital](https://haszno.com/hu/allasok/kulso/485570) – Mexico · **65**
 
 ## JumpCloud (1)
 
@@ -272,14 +286,21 @@ Haszno Score: **76**/100
 - [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **78**
 - [Registered Nurse (Mexico)](https://haszno.com/hu/allasok/kulso/464743) – Mexico · **73**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473042) – Mexico · **70**
+
+## Moaddel Law Firm, A.P.C. (1)
+
+Haszno Score: **68**/100
+
+- [Senior Paralegal (Immigration)](https://haszno.com/hu/allasok/kulso/473153) – Mexico · **68**
 
 ## Motive (3)
 
@@ -425,9 +446,9 @@ Haszno Score: **65**/100
 
 ## The Nielsen Company (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **73**
+- [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **75**
 
 ## Trend Micro (1)
 

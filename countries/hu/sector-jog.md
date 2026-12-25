@@ -1,11 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 58 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+67 open jobs · 59 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – MOL Group – Budapest · **82** · 🆕
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – ABBYY – Budapest · remote · **80** · 🆕
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
@@ -125,9 +126,9 @@ Haszno Score: **73**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **79**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **81**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 
@@ -137,9 +138,9 @@ Haszno Score: **83**/100
 
 ## Howmet Kofem Kft. Shared Services (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **69**
+- [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **72**
 
 ## HSP Group (1)
 
@@ -161,9 +162,9 @@ Haszno Score: **70**/100
 
 ## Kav Nonprofit Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **66**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/150046) – Budapest · **69**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
@@ -173,9 +174,9 @@ Haszno Score: **81**/100
 
 ## L'Oréal (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **60**
+- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **62**
 
 ## Lgt Capital Partners AG (1)
 
@@ -238,6 +239,12 @@ Haszno Score: **78**/100
 
 - [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
 
+## MOL Group (1)
+
+Haszno Score: **82**/100
+
+- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **82** · 🆕
+
 ## Mol Nyrt. (1)
 
 Haszno Score: **81**/100
@@ -278,9 +285,9 @@ Haszno Score: **67**/100
 
 ## Rendszerinformatika Zrt. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **66**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/150040) – Budapest · **69**
 
 ## Rheinmetall (1)
 
@@ -296,9 +303,9 @@ Haszno Score: **84**/100
 
 ## Swiss Automotive Group AG (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **63**
+- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **65**
 
 ## Tmf Magyarország Kft. (2)
 

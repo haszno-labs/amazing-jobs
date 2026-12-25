@@ -1,6 +1,6 @@
 # Armenia – Örményország
 
-6 open jobs · 4 companies · Haszno Score 73/100
+8 open jobs · 6 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,12 @@ Haszno Score: **75**/100
 
 - [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **75**
 
+## CommIT (1)
+
+Haszno Score: **70**/100
+
+- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/485544) – Armenia · **70**
+
 ## ContactLink Solutions (1)
 
 Haszno Score: **72**/100
@@ -29,3 +35,9 @@ Haszno Score: **74**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582812) – Armenia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573536) – Armenia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569305) – Armenia · **72**
+
+## Zexter (1)
+
+Haszno Score: **65**/100
+
+- [Lead Backend (Node.js/ Nest.js)](https://haszno.com/hu/allasok/kulso/481438) – Armenia · **65**

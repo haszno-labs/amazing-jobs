@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,166 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+10,170 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,442)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,435)
 
 ## By city – Települések szerint
 
@@ -24,11 +24,11 @@
 | [Petržalka](sk/city-petrzalka.md) | 126 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 113 |  |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 99 | 1 |
 | [Poprad](sk/city-poprad.md) | 99 | 1 |
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 98 |  |
 | [Piešťany](sk/city-piestany.md) | 96 |  |
-| [Levice](sk/city-levice.md) | 92 |  |
+| [Levice](sk/city-levice.md) | 94 | 2 |
 | [Ružinov](sk/city-ruzinov.md) | 92 |  |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 92 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 88 |  |
@@ -47,7 +47,7 @@
 | [Šaca](sk/city-saca.md) | 54 |  |
 | [Galanta](sk/city-galanta.md) | 47 |  |
 | [Pezinok](sk/city-pezinok.md) | 47 |  |
-| [Kechnec](sk/city-kechnec.md) | 45 |  |
+| [Kechnec](sk/city-kechnec.md) | 46 | 1 |
 | [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 45 |  |
 | [Ružomberok](sk/city-ruzomberok.md) | 44 |  |
 | [Senica](sk/city-senica.md) | 43 |  |
@@ -109,9 +109,9 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 354 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,493 | 2 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,495 | 4 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,043 | 1 |
-| [Marketing](sk/sector-marketing.md) | 838 | 1 |
+| [Marketing](sk/sector-marketing.md) | 840 | 3 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 |  |
 | [IT](sk/sector-it.md) | 516 | 1 |
@@ -131,9 +131,13 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
+- [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕
+- [Si technický typ? Poď pracovať ako Zoraďovač/ka do závodu v Leviciach!](https://haszno.com/hu/allasok/kulso/673027) – INDEX NOSLUŠ s.r.o. – Levice - priemyselný park, Levice · **82** · 🆕
+- [Začni nový rok s novou prácou \: Poď pracovať ako Linkový operátor v Leviciach!](https://haszno.com/hu/allasok/kulso/673026) – INDEX NOSLUŠ s.r.o. – Levice · **82** · 🆕
+- [Práca bez nočných zmien\: Skladník s VZV v Novom Meste nad Váhom – voľné víkendy](https://haszno.com/hu/allasok/kulso/673025) – INDEX NOSLUŠ s.r.o. – Nové Mesto nad Váhom · **80** · 🆕
 - [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **74** · 🆕
 - [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – BENU / PHOENIX – Poprad · **76** · 🆕
 - [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/670539) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **82** · 🆕

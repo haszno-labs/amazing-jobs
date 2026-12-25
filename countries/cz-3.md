@@ -4985,10 +4985,10 @@ Haszno Score: **58**/100
 
 ## Trezor (2)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [IT Security Engineer](https://haszno.com/hu/allasok/kulso/544871) – Praha · **69**
-- [IT Security Lead](https://haszno.com/hu/allasok/kulso/544870) – Praha · **67**
+- [IT Security Engineer](https://haszno.com/hu/allasok/kulso/544871) – Praha · **65**
+- [IT Security Lead](https://haszno.com/hu/allasok/kulso/544870) – Praha · **63**
 
 ## Triangle Recruitment CZ s.r.o. (2)
 
