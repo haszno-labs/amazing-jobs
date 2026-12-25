@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-19 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+18 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,10 +25,10 @@ Haszno Score: **73**/100
 
 ## Cartrack (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **75**
-- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **75**
+- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **70**
+- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **70**
 
 ## Cloudbeds (2)
 
@@ -64,15 +64,9 @@ Haszno Score: **70**/100
 
 ## Rippling (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **65**
-
-## RWS Group (1)
-
-Haszno Score: **70**/100
-
-- [AI Data Specialist - Thai](https://haszno.com/hu/allasok/kulso/460592) – Thailand · **70**
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **68**
 
 ## Strada Inc. (1)
 

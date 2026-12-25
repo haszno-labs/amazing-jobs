@@ -1,6 +1,6 @@
 # Rožňava · Slovakia – Szlovákia
 
-24 open jobs · 20 companies · Haszno Score 72/100
+25 open jobs · 20 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,11 +35,12 @@ Haszno Score: **82**/100
 
 - [Predajca (Rožňava)](https://haszno.com/hu/allasok/kulso/541436) – Rožňava · **82**
 
-## Essity (1)
+## Essity (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **73**
+- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **74**
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **76**
 
 ## FMC - dialyzačné služby, s.r.o. (1)
 

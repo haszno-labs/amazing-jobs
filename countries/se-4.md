@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 98 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -511,11 +511,11 @@ Haszno Score: **68**/100
 
 ## Täby kommun (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Lärare musik åk 1-4](https://haszno.com/hu/allasok/kulso/615702) – Täby · **72**
 - [Täby kommun söker kvalitetsutvecklare till enheten Kvalitet och Uvteckling](https://haszno.com/hu/allasok/kulso/580222) – Täby · **67**
-- [Enhetschef till familjeenheten i Täby kommun](https://haszno.com/hu/allasok/kulso/541204) – Täby · **67**
+- [Enhetschef till familjeenheten i Täby kommun](https://haszno.com/hu/allasok/kulso/541204) – Täby · **65**
 
 ## Tacting AB (4)
 

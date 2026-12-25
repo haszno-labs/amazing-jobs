@@ -57,7 +57,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76** · 🆕
+- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76**
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/650494) – Hungary · remote · **76**
 
 ## Advocate Business Consulting Informatikai Kft. (2)
@@ -499,7 +499,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **81** · 🆕
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **81**
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **85**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **81**
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **79**
@@ -752,10 +752,10 @@ Haszno Score: **71**/100
 
 ## Devop.One (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Remote Senior Candidate Recruiter Hungary](https://haszno.com/hu/allasok/kulso/402765) – Hungary · remote · **78**
-- [Remote Full Cycle Recruiter/ Sr Key Account Manager/ Partner Hungary](https://haszno.com/hu/allasok/kulso/402724) – Hungary · remote · **80**
+- [Remote Senior Candidate Recruiter Hungary](https://haszno.com/hu/allasok/kulso/402765) – Hungary · remote · **75**
+- [Remote Full Cycle Recruiter/ Sr Key Account Manager/ Partner Hungary](https://haszno.com/hu/allasok/kulso/402724) – Hungary · remote · **77**
 
 ## Dhl Express Hungary Forwarding And Services LLC (1)
 
@@ -944,6 +944,12 @@ Haszno Score: **62**/100
 Haszno Score: **64**/100
 
 - [Bejövő hívást fogadó értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/497716) – Hungary · **64**
+
+## Esko (1)
+
+Haszno Score: **77**/100
+
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/680013) – Belgium, Czechia, Hungary, Poland, Romania, United Kingdom · **77** · 🆕
 
 ## Észak-Pesti Tankerületi Központ (1)
 
@@ -1380,7 +1386,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73** · 🆕
+- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73**
 
 ## Homewell Kft. (1)
 

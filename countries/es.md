@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+204 open jobs · 86 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -138,12 +138,6 @@ Haszno Score: **62**/100
 
 - [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **62**
 
-## DriiveMe (1)
-
-Haszno Score: **70**/100
-
-- [Conductor autónomo en Valladolid](https://haszno.com/hu/allasok/kulso/460667) – Spain · **70**
-
 ## Ethikos (2)
 
 Haszno Score: **68**/100
@@ -194,18 +188,12 @@ Haszno Score: **69**/100
 
 ## Fusion Consulting (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **77**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **77**
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **77**
-
-## Getaway Travel Agency (1)
-
-Haszno Score: **70**/100
-
-- [Travel customer representative](https://haszno.com/hu/allasok/kulso/460692) – Spain · **70**
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **72**
 
 ## GitLab (3)
 
@@ -345,18 +333,18 @@ Haszno Score: **70**/100
 
 ## Mindrift (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **72**
 
 ## Moniepoint (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **73**
+- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **68**
 
 ## Mozilla (4)
 
@@ -478,9 +466,9 @@ Haszno Score: **76**/100
 
 ## Sika AG (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Spain · **83**
+- [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Spain · **78**
 
 ## Skillbourg (48)
 
@@ -563,10 +551,10 @@ Haszno Score: **75**/100
 
 ## TECDATA ENGINEERING (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **78**
-- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **78**
+- [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **73**
 - [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **73**
 
 ## Tremendous (1)

@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,606 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Recoset Technology s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Úředníci/Úřednice ve skladech](https://haszno.com/hu/allasok/kulso/562088) – Ostrava · **65**
+- [Ostatní pomocní manipulační pracovníci (kromě výroby)](https://haszno.com/hu/allasok/kulso/561397) – Brno · **65**
 
 ## Recovera Využití zdrojů a.s. (1)
 

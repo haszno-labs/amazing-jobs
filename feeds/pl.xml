@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T14:11:34.708Z</updated>
+  <updated>2026-12-25T20:11:31.329Z</updated>
+  <entry>
+    <title>Software Quality Engineering Manager – Sphera</title>
+    <id>https://haszno.com/hu/allasok/kulso/680104</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680104"/>
+    <published>2026-12-25T15:36:03.000Z</published>
+    <updated>2026-12-25T15:36:03.000Z</updated>
+    <summary>Poland · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Global Talent Acquisition Lead – AutoStore</title>
+    <id>https://haszno.com/hu/allasok/kulso/680127</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680127"/>
+    <published>2026-12-25T15:05:19.000Z</published>
+    <updated>2026-12-25T15:05:19.000Z</updated>
+    <summary>Poland · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Manager, DevOps – Sphera</title>
+    <id>https://haszno.com/hu/allasok/kulso/680128</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680128"/>
+    <published>2026-12-25T15:04:12.000Z</published>
+    <updated>2026-12-25T15:04:12.000Z</updated>
+    <summary>Poland · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Design Engineer (m/f/d) – Booksy</title>
     <id>https://haszno.com/hu/allasok/kulso/675612</id>
@@ -381,29 +405,5 @@
     <published>2026-12-23T16:15:05.000Z</published>
     <updated>2026-12-23T16:15:05.000Z</updated>
     <summary>Poland · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>iOS Developer (Senior) – Digital Forms</title>
-    <id>https://haszno.com/hu/allasok/kulso/643353</id>
-    <link href="https://haszno.com/hu/allasok/kulso/643353"/>
-    <published>2026-12-23T14:55:18.000Z</published>
-    <updated>2026-12-23T14:55:18.000Z</updated>
-    <summary>Poland · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Backend Developer (Senior) – Digital Forms</title>
-    <id>https://haszno.com/hu/allasok/kulso/643379</id>
-    <link href="https://haszno.com/hu/allasok/kulso/643379"/>
-    <published>2026-12-23T13:36:11.000Z</published>
-    <updated>2026-12-23T13:36:11.000Z</updated>
-    <summary>Poland · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>React Native Developer (Mid) – Digital Forms</title>
-    <id>https://haszno.com/hu/allasok/kulso/643390</id>
-    <link href="https://haszno.com/hu/allasok/kulso/643390"/>
-    <published>2026-12-23T13:17:15.000Z</published>
-    <updated>2026-12-23T13:17:15.000Z</updated>
-    <summary>Poland · Haszno Score 77/100</summary>
   </entry>
 </feed>

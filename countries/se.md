@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 98 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (109)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (98)
 
 - [Herrfrisör](https://haszno.com/hu/allasok/kulso/679744) – Rafaelas Salong AB – Östersund · **75** · 🆕
 - [Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra](https://haszno.com/hu/allasok/kulso/679745) – Premedic Sjuktransport AB – Haninge · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Vivbon AB – Stockholm · **79** · 🆕
 - [Sales Account Executive, Public Sector](https://haszno.com/hu/allasok/kulso/679335) – Zscaler – Sweden · remote · **85** · 🆕
 - [C++ Software Developer Sensor Signal Processing for Automa - Automotive](https://haszno.com/hu/allasok/kulso/673045) – Hykmann Global Business Solutions AB – Stockholm · **84** · 🆕
-- … 69 more, marked 🆕 in the company list (all parts)
+- … 58 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1532,9 +1532,9 @@ Haszno Score: **70**/100
 
 ## Anns hemstädning AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Medarbetare sökes till städföretag i Åkersberga](https://haszno.com/hu/allasok/kulso/541202) – Österåker · **70**
+- [Medarbetare sökes till städföretag i Åkersberga](https://haszno.com/hu/allasok/kulso/541202) – Österåker · **68**
 
 ## Annsam AB (7)
 
@@ -3471,7 +3471,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – Stockholm · **73** · 🆕
+- [Snickare för köksmontage sökes- Cappa i Stockholm AB/ Sörmlandskök](https://haszno.com/hu/allasok/kulso/662709) – Stockholm · **73**
 
 ## Capus AB (3)
 

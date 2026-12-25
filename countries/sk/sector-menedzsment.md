@@ -1,13 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,045 open jobs · 526 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+1,046 open jobs · 527 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Grow2FIT – Slovakia · remote · **72** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
-- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **82** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -1026,9 +1026,9 @@ Haszno Score: **81**/100
 
 ## Essity (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **73**
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **76**
 
 ## Essity Slovakia, s.r.o. (1)
 
@@ -1088,7 +1088,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **82** · 🆕
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **82**
 
 ## EY – Ernst &amp; Young (1)
 
@@ -1332,6 +1332,12 @@ Haszno Score: **74**/100
 
 - [Projektový manažér/manažérka](https://haszno.com/hu/allasok/kulso/546544) – Trenčín · **74**
 - [Projektant/projektantka TZB](https://haszno.com/hu/allasok/kulso/546542) – Trenčín · **74**
+
+## Grow2FIT (1)
+
+Haszno Score: **72**/100
+
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72** · 🆕
 
 ## GUMEX SK, spol. s r.o. (1)
 
@@ -2658,14 +2664,14 @@ Haszno Score: **74**/100
 
 ## PwC Slovakia (6)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **76**
 - [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **82**
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **78**
-- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **78**
-- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **82**
-- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **80**
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **73**
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **73**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **77**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **75**
 
 ## radixal s.r.o. (1)
 

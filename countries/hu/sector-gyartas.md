@@ -149,9 +149,9 @@ Haszno Score: **76**/100
 
 ## BorgWarner (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **73**
+- [Beszállítói minőségbiztosítási mérnök (SQA) - DMS](https://haszno.com/hu/allasok/kulso/585231) – Oroszlány · **68**
 
 ## Bosch (5)
 

@@ -1,11 +1,12 @@
 # France – Franciaország
 
-666 open jobs · 82 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+663 open jobs · 81 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – Samsara – France · **77** · 🆕
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – Welo Global – France · remote · **81** · 🆕
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
@@ -174,15 +175,6 @@ Haszno Score: **70**/100
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **73**
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **68**
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **68**
-
-## DriiveMe (4)
-
-Haszno Score: **70**/100
-
-- [Chauffeur / Convoyeur indépendant à Angoulême](https://haszno.com/hu/allasok/kulso/460686) – France · **70**
-- [Chauffeur / Convoyeur indépendant à Bagneux](https://haszno.com/hu/allasok/kulso/460684) – France · **70**
-- [Chauffeur / Convoyeur indépendant à Châlons-en-Champagne](https://haszno.com/hu/allasok/kulso/460661) – France · **70**
-- [Chauffeur / Convoyeur indépendant à Vannes](https://haszno.com/hu/allasok/kulso/460654) – France · **70**
 
 ## DSM (1)
 
@@ -886,9 +878,9 @@ Haszno Score: **73**/100
 
 ## Pentera (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **73**
+- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **68**
 
 ## Pigment (1)
 
@@ -974,10 +966,11 @@ Haszno Score: **78**/100
 
 - [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **78**
 
-## Samsara (2)
+## Samsara (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **76**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**
 

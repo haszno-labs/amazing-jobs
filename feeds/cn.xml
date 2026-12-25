@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T19:11:38.646Z</updated>
+  <updated>2026-12-25T20:11:31.329Z</updated>
+  <entry>
+    <title>Technical Consultant, Retail Planning – CENTRIC SOFTWARE INC</title>
+    <id>https://haszno.com/hu/allasok/kulso/680043</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680043"/>
+    <published>2026-12-25T17:02:08.000Z</published>
+    <updated>2026-12-25T17:02:08.000Z</updated>
+    <summary>China · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Remote Chinese to English Game Localization Specialist – TransPerfect</title>
+    <id>https://haszno.com/hu/allasok/kulso/680103</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680103"/>
+    <published>2026-12-25T15:36:14.000Z</published>
+    <updated>2026-12-25T15:36:14.000Z</updated>
+    <summary>China · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Machine Learning Engineer, Assistance Engineering – Airbnb</title>
     <id>https://haszno.com/hu/allasok/kulso/675343</id>
@@ -389,21 +405,5 @@
     <published>2026-12-17T02:41:12.000Z</published>
     <updated>2026-12-25T01:11:35.397Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Product Manager – Orange Connex</title>
-    <id>https://haszno.com/hu/allasok/kulso/524056</id>
-    <link href="https://haszno.com/hu/allasok/kulso/524056"/>
-    <published>2026-12-17T00:00:00.000Z</published>
-    <updated>2026-12-24T02:54:58.489Z</updated>
-    <summary>Haszno Score 54/100</summary>
-  </entry>
-  <entry>
-    <title>市场运营经理 – DavionLabs</title>
-    <id>https://haszno.com/hu/allasok/kulso/473108</id>
-    <link href="https://haszno.com/hu/allasok/kulso/473108"/>
-    <published>2026-12-16T11:32:34.000Z</published>
-    <updated>2026-12-16T11:32:34.000Z</updated>
-    <summary>China · Haszno Score 65/100</summary>
   </entry>
 </feed>

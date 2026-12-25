@@ -150,11 +150,12 @@ Haszno Score: **77**/100
 - [Obchodný zástupca/Obchodná zástupkyňa pre Prešovský kraj](https://haszno.com/hu/allasok/kulso/588061) – Prešovský kraj · **77**
 - [Vodič/ka dodávky pre východné Slovensko](https://haszno.com/hu/allasok/kulso/575119) – Košický kraj · **77**
 
-## Essity (1)
+## Essity (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **73**
+- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **74**
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **76**
 
 ## Essity Slovakia, s.r.o. (3)
 
@@ -521,7 +522,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **79**/100
 
-- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **82** · 🆕
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **82**
 - [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **75**
 
 ## EY – Ernst &amp; Young (13)
@@ -2304,6 +2305,12 @@ Haszno Score: **74**/100
 Haszno Score: **63**/100
 
 - [Rozvoz potravinárskych výrobkov pre Západoslovenský kraj (Nové Zámky, Dunajská Streda a okolie)](https://haszno.com/hu/allasok/kulso/557150) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **63**
+
+## Grow2FIT (1)
+
+Haszno Score: **72**/100
+
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72** · 🆕
 
 ## GrowMind, a.s. (1)
 
@@ -6062,7 +6069,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **69**/100
 
-- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76** · 🆕
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **63**
 - [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **59**

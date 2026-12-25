@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 98 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -235,7 +235,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Stockholm, Stockholm County, Sweden · remote · **78** · 🆕
+- [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Stockholm, Stockholm County, Sweden · remote · **78**
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/591141) – Sweden · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/491731) – Sweden · remote · **71**
 - [Product Marketing Operations Manager \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/405821) – Sweden · remote · **73**
@@ -4907,9 +4907,9 @@ Haszno Score: **70**/100
 
 ## Mama Ry Asia AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/541203) – Norrköping · **70**
+- [Operations Manager](https://haszno.com/hu/allasok/kulso/541203) – Norrköping · **68**
 
 ## MANNTO AB (1)
 
@@ -5855,12 +5855,12 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **82** · 🆕
-- [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **82** · 🆕
-- [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **82** · 🆕
-- [Elkonstruktör – Fordonsintegration och kraftsystem](https://haszno.com/hu/allasok/kulso/662714) – Halmstad · **82** · 🆕
-- [Senior Elektronikingenjör – Industriella styrsystem och avancerad produktio](https://haszno.com/hu/allasok/kulso/662713) – Stockholm · **82** · 🆕
-- [Projektledare / Utbildningskoordinator](https://haszno.com/hu/allasok/kulso/662712) – Karlskrona · **82** · 🆕
+- [Fullstack mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/662717) – Stockholm · **82**
+- [Systemintegratör](https://haszno.com/hu/allasok/kulso/662716) – Stockholm · **82**
+- [Systemingenjör inom marina kommunikationssystem](https://haszno.com/hu/allasok/kulso/662715) – Lund · **82**
+- [Elkonstruktör – Fordonsintegration och kraftsystem](https://haszno.com/hu/allasok/kulso/662714) – Halmstad · **82**
+- [Senior Elektronikingenjör – Industriella styrsystem och avancerad produktio](https://haszno.com/hu/allasok/kulso/662713) – Stockholm · **82**
+- [Projektledare / Utbildningskoordinator](https://haszno.com/hu/allasok/kulso/662712) – Karlskrona · **82**
 - [2 st Kvalitetsingenjörer 1-3 års erfarenhet till BAE Systems Bofors i Karls](https://haszno.com/hu/allasok/kulso/541938) – Karlskoga · **75**
 - [Security Manager \| Try &amp; Hire](https://haszno.com/hu/allasok/kulso/541891) – Stockholm · **77**
 - [Operativ inköpare](https://haszno.com/hu/allasok/kulso/541888) – Karlskrona · **75**
@@ -6880,3 +6880,9 @@ Haszno Score: **81**/100
 - [Senior och självständig redovisningsekonom för omgående start](https://haszno.com/hu/allasok/kulso/574190) – Stockholm · **77**
 - [Erfaren och självgående financial controller för årslångt uppdrag](https://haszno.com/hu/allasok/kulso/574187) – Stockholm · **77**
 - [Business Consultant till bolag inom fordonsindustrin!](https://haszno.com/hu/allasok/kulso/540982) – Göteborg · **77**
+
+## OK-Q8 AB (1)
+
+Haszno Score: **72**/100
+
+- [Butikssäljare till OKQ8 Gävle Skogmursvägen, behovsanställning](https://haszno.com/hu/allasok/kulso/590165) – Gävle · **72**

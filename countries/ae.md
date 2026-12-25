@@ -1,13 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-29 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+30 open jobs · 26 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – GE Vernova – United Arab Emirates · **77** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dalil Information Technology \| UAE – Dubai, United Arab Emirates · **71** · 🆕
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Bain &amp; Company – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
 
 ## 115 Ventures (2)
 
@@ -32,7 +32,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74**
 
 ## Binance (2)
 
@@ -120,6 +120,12 @@ Haszno Score: **75**/100
 
 - [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **75**
 
+## GE Vernova (1)
+
+Haszno Score: **77**/100
+
+- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **77** · 🆕
+
 ## Help AG (1)
 
 Haszno Score: **68**/100
@@ -128,9 +134,9 @@ Haszno Score: **68**/100
 
 ## Lloyds Ventures (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **65**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **60**
 
 ## myAlfred (1)
 

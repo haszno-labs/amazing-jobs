@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-538 open jobs · 341 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+538 open jobs · 341 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **77** · 🆕
 - [Fenntartható Fejlődés Üzleti elemző](https://haszno.com/hu/allasok/kulso/678517) – Fgsz Foldgazszallito Zrt. – Budapest · **78** · 🆕
@@ -29,7 +29,6 @@
 - [Regional Education &amp; Training Director - (m/w/d)](https://haszno.com/hu/allasok/kulso/663805) – TIENS Europe Region – Budapest · **75** · 🆕
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – ABBYY – Budapest · remote · **80** · 🆕
 - [Sr. Manager, IFRS and Reporting](https://haszno.com/hu/allasok/kulso/663237) – ABBYY – Budapest · remote · **80** · 🆕
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hireload – Hungary · remote · **73** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -885,7 +884,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73** · 🆕
+- [Head of Programmatic](https://haszno.com/hu/allasok/kulso/677176) – Hungary · remote · **73**
 
 ## Hiya (1)
 

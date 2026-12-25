@@ -1,11 +1,14 @@
 # Greece – Görögország
 
-16 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+19 open jobs · 14 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Keyvoto – Greece · **73** · 🆕
+- [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Keyvoto – Greece · **73** · 🆕
+- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Brazino777 – Greece · **70** · 🆕
 - [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – iKnowHow S.A. – Greece · **73** · 🆕
 - [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – iKnowHow S.A. – Greece · **73** · 🆕
 
@@ -26,6 +29,12 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Cyber Threat Intelligence (CTI) Analyst](https://haszno.com/hu/allasok/kulso/481342) – Greece · **68**
+
+## Brazino777 (1)
+
+Haszno Score: **70**/100
+
+- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **70** · 🆕
 
 ## EUROPEAN DYNAMICS (1)
 
@@ -52,6 +61,13 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **75**
+
+## Keyvoto (2)
+
+Haszno Score: **73**/100
+
+- [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **73** · 🆕
+- [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **73** · 🆕
 
 ## Mindrift (2)
 

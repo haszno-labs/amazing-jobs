@@ -278,9 +278,9 @@ Haszno Score: **76**/100
 
 ## Magyar Képzőművészeti Egyetem (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **81**
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **76**
 
 ## Mohácsi Tankerületi Központ (1)
 

@@ -2794,9 +2794,9 @@ Haszno Score: **78**/100
 
 ## Magyar Képzőművészeti Egyetem (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **81**
+- [EGYETEMI TANÁR](https://haszno.com/hu/allasok/kulso/585226) – Budapest · **76**
 - [Főmérnök / ügyvivő szakértő](https://haszno.com/hu/allasok/kulso/507654) – Budapest · **71**
 
 ## Magyar Kereskedelmi és Iparkamara (1)
@@ -2952,11 +2952,11 @@ Haszno Score: **82**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (6)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **92**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92**
-- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **92**
+- [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **87**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **85**
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/548155) – Budapest · **83**
 - [IT HD technikus](https://haszno.com/hu/allasok/kulso/526284) – Budapest · **85**
@@ -3735,9 +3735,9 @@ Haszno Score: **73**/100
 
 ## PULLMAN (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **77**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **72**
 
 ## Purpoint Kft. (1)
 

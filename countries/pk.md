@@ -51,9 +51,9 @@ Haszno Score: **70**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **81**
+- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **76**
 
 ## Lux Decor Collection (1)
 

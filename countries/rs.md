@@ -1426,9 +1426,9 @@ Haszno Score: **62**/100
 
 ## CloudLinux (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – Serbia · **70**
+- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – Serbia · **65**
 
 ## CMM Investment Consulting Group Montenegro (1)
 
@@ -4284,10 +4284,10 @@ Haszno Score: **59**/100
 
 ## Mindrift (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **72**
 
 ## Minox d.o.o. (1)
 

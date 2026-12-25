@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-165 open jobs · 55 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+165 open jobs · 55 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Futurewhiz – Netherlands · **70** · 🆕
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Zscaler – Netherlands · remote · **85** · 🆕
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Zscaler – Netherlands · remote · **81** · 🆕
 
@@ -151,6 +152,12 @@ Haszno Score: **77**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **77**
 
+## Futurewhiz (1)
+
+Haszno Score: **70**/100
+
+- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **70** · 🆕
+
 ## GitLab (6)
 
 Haszno Score: **80**/100
@@ -164,10 +171,10 @@ Haszno Score: **80**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78**
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **77**
+- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **72**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **80**
 
 ## Heineken (1)
@@ -266,7 +273,7 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77**
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **77**
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **72**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **72**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477277) – Netherlands · **70**
@@ -346,12 +353,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **75**
-
-## Spikeup AI (1)
-
-Haszno Score: **65**/100
-
-- [Volunteer Marketing Lead (Part-time)](https://haszno.com/hu/allasok/kulso/460516) – Netherlands · **65**
 
 ## T.W.S Tig Welding Support B.V. (2)
 

@@ -320,9 +320,9 @@ Haszno Score: **86**/100
 
 ## Devop.One (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Remote Senior Candidate Recruiter Hungary](https://haszno.com/hu/allasok/kulso/402765) – Hungary · remote · **78**
+- [Remote Senior Candidate Recruiter Hungary](https://haszno.com/hu/allasok/kulso/402765) – Hungary · remote · **75**
 
 ## Dfds Logistics Hungary Kft. (1)
 

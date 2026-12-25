@@ -1,11 +1,12 @@
 # Indonesia – Indonézia
 
-19 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+20 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Shiji Group – Indonesia · **70** · 🆕
 - [Designer](https://haszno.com/hu/allasok/kulso/666428) – Maker Lab – Indonesia · **75** · 🆕
 
 ## Alpha Iota BPO (1)
@@ -76,6 +77,12 @@ Haszno Score: **75**/100
 
 - [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75**
 
+## Shiji Group (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **70** · 🆕
+
 ## Shippit (2)
 
 Haszno Score: **73**/100
@@ -91,9 +98,9 @@ Haszno Score: **88**/100
 
 ## Travelodge Hotels - Asia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **70**
+- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **65**
 
 ## Wego Pte Ltd (1)
 

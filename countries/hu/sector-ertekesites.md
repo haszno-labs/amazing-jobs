@@ -1,17 +1,16 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-469 open jobs · 273 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+469 open jobs · 273 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Raiffeisen Bank Zrt. – Szekszárd · **88** · 🆕
 - [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Lpp Hungary Kft. – Budapest · **85** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Shell Hungary Kereskedelmi Zrt. – Nagykoros · **85** · 🆕
-- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Adverteyes – Hungary · remote · **76** · 🆕
 
 ## ABB (2)
 
@@ -36,7 +35,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **76**/100
 
-- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76** · 🆕
+- [Client Partner](https://haszno.com/hu/allasok/kulso/679146) – Hungary · remote · **76**
 
 ## AetherCore (1)
 
@@ -358,11 +357,11 @@ Haszno Score: **81**/100
 
 ## Deichmann (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/659251) – Budapest · **76**
 - [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76**
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **72**
+- [Üzletvezető](https://haszno.com/hu/allasok/kulso/575328) – Balassagyarmat · **67**
 - [Eladó](https://haszno.com/hu/allasok/kulso/536684) – Kazincbarcika · **69**
 
 ## DEKRA (1)
@@ -391,9 +390,9 @@ Haszno Score: **83**/100
 
 ## Devop.One (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Remote Full Cycle Recruiter/ Sr Key Account Manager/ Partner Hungary](https://haszno.com/hu/allasok/kulso/402724) – Hungary · remote · **80**
+- [Remote Full Cycle Recruiter/ Sr Key Account Manager/ Partner Hungary](https://haszno.com/hu/allasok/kulso/402724) – Hungary · remote · **77**
 
 ## DHL Supply Chain (1)
 
@@ -1790,10 +1789,10 @@ Haszno Score: **70**/100
 
 ## VÖRÖSKŐ Kft. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **83**
-- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **88**
+- [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **83**
 - [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **80**
 
 ## Wast Bet Trans Kft. (1)

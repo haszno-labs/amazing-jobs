@@ -1,13 +1,15 @@
 # Singapore – Szingapúr
 
-69 open jobs · 46 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+69 open jobs · 47 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Forcepoint – Singapore · **73** · 🆕
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Quantum Machines – Singapore · **76** · 🆕
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Crowdstrike – Singapore · **77** · 🆕
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Crowdstrike – Singapore · **77** · 🆕
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Bjak – Singapore · remote · **76** · 🆕
@@ -49,18 +51,11 @@ Haszno Score: **65**/100
 
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **65**
 
-## CenturyLink (1)
+## Chainguard (1)
 
-Haszno Score: **70**/100
-
-- [Sr IT Engineer (HOME, SG)](https://haszno.com/hu/allasok/kulso/460554) – Singapore · **70**
-
-## Chainguard (2)
-
-Haszno Score: **76**/100
+Haszno Score: **82**/100
 
 - [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82**
-- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/460680) – Singapore · **70**
 
 ## Changi Airport Group (1)
 
@@ -76,12 +71,12 @@ Haszno Score: **76**/100
 
 ## Crowdstrike (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **77** · 🆕
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **77** · 🆕
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
-- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **77**
+- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **72**
 
 ## D2L (1)
 
@@ -106,6 +101,12 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **75**
+
+## Forcepoint (1)
+
+Haszno Score: **73**/100
+
+- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **73** · 🆕
 
 ## FPT Asia Pacific Pte Ltd (2)
 
@@ -210,9 +211,9 @@ Haszno Score: **73**/100
 
 ## Orca-AI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **70**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **65**
 
 ## PayPal (1)
 
@@ -237,6 +238,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **73**
+
+## Quantum Machines (1)
+
+Haszno Score: **76**/100
+
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **76** · 🆕
 
 ## Reddit (1)
 

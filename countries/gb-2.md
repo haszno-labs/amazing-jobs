@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,579 open jobs · 1,069 companies · Haszno Score 77/100 · 🆕 77 new in 24 h
+4,579 open jobs · 1,069 companies · Haszno Score 77/100 · 🆕 72 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -347,6 +347,12 @@ Haszno Score: **79**/100
 
 - [Assistant Store Manager, Fashion Penzance](https://haszno.com/hu/allasok/kulso/613508) – Penzance · **79**
 
+## Return on Investment Ltd (1)
+
+Haszno Score: **78**/100
+
+- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **78** · 🆕
+
 ## RGB Recruitment (3)
 
 Haszno Score: **71**/100
@@ -632,9 +638,9 @@ Haszno Score: **71**/100
 
 ## SailPoint (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **75**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **70**
 
 ## Salt Search (4)
 
@@ -645,10 +651,13 @@ Haszno Score: **77**/100
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/612394) – London · **76**
 - [Principal Architect (Salesforce) - Enterprise level](https://haszno.com/hu/allasok/kulso/611996) – London · **76**
 
-## Samsara (12)
+## Samsara (15)
 
 Haszno Score: **76**/100
 
+- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77** · 🆕
+- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77** · 🆕
+- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77** · 🆕
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77** · 🆕
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77**
@@ -700,6 +709,12 @@ Haszno Score: **74**/100
 - [Lift Engineers - Join Our Talent Pool in Buckinghamshire](https://haszno.com/hu/allasok/kulso/541694) – Buckinghamshire · **74**
 - [Lift Engineers - Join Our Talent Pool in Scotland](https://haszno.com/hu/allasok/kulso/541693) – Edinburgh · **74**
 
+## SchoolGrid (1)
+
+Haszno Score: **70**/100
+
+- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **70** · 🆕
+
 ## Searcys London (5)
 
 Haszno Score: **79**/100
@@ -719,9 +734,9 @@ Haszno Score: **80**/100
 
 ## Sectigo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573394) – United Kingdom · **73**
+- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573394) – United Kingdom · **68**
 
 ## Sellick Partnership (3)
 
@@ -1179,12 +1194,6 @@ Haszno Score: **82**/100
 
 - [Developer Relations Engineer (London, UK)](https://haszno.com/hu/allasok/kulso/533178) – United Kingdom · remote · **82**
 
-## Support Revolution (1)
-
-Haszno Score: **65**/100
-
-- [Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/460515) – United Kingdom · **65**
-
 ## Surecall Recruitment (1)
 
 Haszno Score: **69**/100
@@ -1443,10 +1452,10 @@ Haszno Score: **65**/100
 
 ## The Ardonagh Group (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **75**
-- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **75**
+- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **70**
 - [Placement Support Executive -Remote](https://haszno.com/hu/allasok/kulso/481316) – United Kingdom · **68**
 
 ## The Automobile Association (3)
@@ -2610,9 +2619,9 @@ Haszno Score: **79**/100
 
 ## Yell Ltd (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Client Success Manager \| £27,500 Basic + Up to £7,500 Annual Bonus](https://haszno.com/hu/allasok/kulso/582802) – United Kingdom · **63**
+- [Client Success Manager \| £27,500 Basic + Up to £7,500 Annual Bonus](https://haszno.com/hu/allasok/kulso/582802) – United Kingdom · **58**
 
 ## Yolk Recruitment Ltd (18)
 

@@ -6,11 +6,11 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Blackline Systems Inc – Ireland · **78** · 🆕
 - [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **76** · 🆕
 - [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **82** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Action1 – Ireland · **78** · 🆕
 - [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Reddit – Ireland · remote · **82** · 🆕
-- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Trolley – Ireland · remote · **74** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -60,6 +60,12 @@ Haszno Score: **78**/100
 Haszno Score: **74**/100
 
 - [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **74**
+
+## Blackline Systems Inc (1)
+
+Haszno Score: **78**/100
+
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **78** · 🆕
 
 ## ClickUp (3)
 
@@ -143,12 +149,6 @@ Haszno Score: **76**/100
 
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544049) – Northern Ireland · **76**
 
-## Juice Exchange, LLC (1)
-
-Haszno Score: **73**/100
-
-- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/460607) – Ireland · **73**
-
 ## Keeper Security, Inc. (1)
 
 Haszno Score: **78**/100
@@ -228,7 +228,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74** · 🆕
+- [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74**
 
 ## Twilio (3)
 

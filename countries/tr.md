@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-13 open jobs · 9 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+13 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,9 +16,9 @@ Haszno Score: **73**/100
 
 ## Concentrix (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Cloud Solution Architect (.Net)](https://haszno.com/hu/allasok/kulso/573404) – Turkey · **77**
+- [Cloud Solution Architect (.Net)](https://haszno.com/hu/allasok/kulso/573404) – Turkey · **72**
 
 ## Conduent (1)
 
@@ -47,18 +47,18 @@ Haszno Score: **74**/100
 
 ## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **72**
 
 ## Simplyright GmbH (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **83**
-- [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **78**
+- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **85**
+- [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **80**
 
 ## Welo Global (1)
 

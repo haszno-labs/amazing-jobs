@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,606 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **77** · 🆕
 - [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Journi – Czechia · **70** · 🆕
 - [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Kinsta – Czechia · remote · **80** · 🆕
 - [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Zone &amp;\#038; Co – Czechia · remote · **76** · 🆕

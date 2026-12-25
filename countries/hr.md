@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 72/100
+11 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,9 +31,9 @@ Haszno Score: **70**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **72**
 
 ## Newfire Global Partners (1)
 

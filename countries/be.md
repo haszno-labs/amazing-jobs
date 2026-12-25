@@ -1,11 +1,13 @@
 # Belgium
 
-234 open jobs · 36 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+236 open jobs · 38 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Regnology – Belgium · **75** · 🆕
+- [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Parexel – Belgium · **80** · 🆕
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Flosum – Belgium · **77** · 🆕
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Altia – Belgium · **73** · 🆕
 - [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – UZ Leuven – Belgia · **74** · 🆕
@@ -32,7 +34,6 @@
 - [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Janssen Pharmaceutica – Belgia · **76** · 🆕
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Colruyt Group – Belgia · **74** · 🆕
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Altia – Belgium · **73** · 🆕
-- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Plasmidsaurus – Belgium · remote · **76** · 🆕
 
 ## AB InBev (11)
 
@@ -287,11 +288,17 @@ Haszno Score: **68**/100
 
 - [Social Media &amp; Editorial Specialist (Afternoon Shift)](https://haszno.com/hu/allasok/kulso/464631) – Belgium · **68**
 
+## Parexel (1)
+
+Haszno Score: **80**/100
+
+- [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Belgium · **80** · 🆕
+
 ## Plasmidsaurus (1)
 
 Haszno Score: **76**/100
 
-- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **76** · 🆕
+- [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **76**
 
 ## Proximus (3)
 
@@ -300,6 +307,12 @@ Haszno Score: **67**/100
 - [B2B Account Executive - EUI/NATO](https://haszno.com/hu/allasok/kulso/618025) – Belgia · **67**
 - [Sales Advisor Proximus Shop (Aalst)](https://haszno.com/hu/allasok/kulso/618024) – Belgia · **67**
 - [Sales Advisor Proximus Shop (Kuurne)](https://haszno.com/hu/allasok/kulso/617540) – Belgia · **67**
+
+## Regnology (1)
+
+Haszno Score: **75**/100
+
+- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **75** · 🆕
 
 ## RMT Labs (13)
 

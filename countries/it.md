@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,180 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 9 new in 24 h
+4,176 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2018,14 +2018,6 @@ Haszno Score: **65**/100
 - [ADDETTA/O MENSA RELIGIOSA](https://haszno.com/hu/allasok/kulso/549404) – Orta San Giulio (NO) · **60**
 - [Digital Marketing Assistant](https://haszno.com/hu/allasok/kulso/548045) – Genova (GE) · **72**
 
-## DriiveMe (3)
-
-Haszno Score: **70**/100
-
-- [Conducente professionale con partita iva Guidonia](https://haszno.com/hu/allasok/kulso/460688) – Italy · **70**
-- [Conducente professionale con partita iva Ferrara](https://haszno.com/hu/allasok/kulso/460683) – Italy · **70**
-- [Conducente professionale con partita iva Matera](https://haszno.com/hu/allasok/kulso/460676) – Italy · **70**
-
 ## During S.p.A. Filiale di Alba (33)
 
 Haszno Score: **66**/100
@@ -2886,9 +2878,9 @@ Haszno Score: **76**/100
 
 ## Fortive (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **80**
+- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **75**
 
 ## GE Vernova (1)
 
@@ -4214,12 +4206,6 @@ Haszno Score: **69**/100
 - [Meccanico/Manutentore in strada - Verona](https://haszno.com/hu/allasok/kulso/547413) – provincia di Verona · **72**
 - [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/544516) – Sant'Angelo Le Fratte (PZ) · **72**
 - [GUARDIA GIURATA - LECCO](https://haszno.com/hu/allasok/kulso/544095) – provincia di Lecco · **64**
-
-## Insider One (1)
-
-Haszno Score: **68**/100
-
-- [Enterprise Account Executive ( MarTech SaaS) - Italy](https://haszno.com/hu/allasok/kulso/460638) – Italy · **68**
 
 ## Intuitive (1)
 
@@ -5785,9 +5771,9 @@ Haszno Score: **67**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **72**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (12)
 

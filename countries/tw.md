@@ -1,11 +1,12 @@
 # Taiwan – Tajvan
 
-8 open jobs · 6 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+9 open jobs · 7 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Lyte – Taiwan · **70** · 🆕
 - [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Houzz – Taiwan · **63** · 🆕
 - [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Fiserv – Taiwan · **73** · 🆕
 
@@ -28,6 +29,12 @@ Haszno Score: **63**/100
 
 - [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **63** · 🆕
 
+## Lyte (1)
+
+Haszno Score: **70**/100
+
+- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Taiwan · **70** · 🆕
+
 ## Molex (2)
 
 Haszno Score: **74**/100
@@ -37,9 +44,9 @@ Haszno Score: **74**/100
 
 ## Motive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Manufacture Quality Engineer](https://haszno.com/hu/allasok/kulso/423399) – Taiwan · **75**
+- [Manufacture Quality Engineer](https://haszno.com/hu/allasok/kulso/423399) – Taiwan · **70**
 
 ## Salesforce (1)
 

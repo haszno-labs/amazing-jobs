@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-457 open jobs · 268 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+458 open jobs · 269 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -364,6 +364,12 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [CNC programátor/ka plechových dielov](https://haszno.com/hu/allasok/kulso/588097) – Nymburk · **65**
+
+## Essity (1)
+
+Haszno Score: **74**/100
+
+- [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **74**
 
 ## Essity Slovakia, s.r.o. (1)
 

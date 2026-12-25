@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,003 open jobs · 2,458 companies · Haszno Score 74/100 · 🆕 98 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
-
-## OK-Q8 AB (1)
-
-Haszno Score: **72**/100
-
-- [Butikssäljare till OKQ8 Gävle Skogmursvägen, behovsanställning](https://haszno.com/hu/allasok/kulso/590165) – Gävle · **72**
 
 ## Olinsgymnasiet i Skara AB (1)
 
@@ -720,7 +714,7 @@ Haszno Score: **73**/100
 - [Frukostpersonal till gastrobaren Nomad, Luleå](https://haszno.com/hu/allasok/kulso/541208) – Luleå · **73**
 - [Restaurangbiträde med barerfarenhet till gastrobaren Nomad, Luleå](https://haszno.com/hu/allasok/kulso/541207) – Luleå · **73**
 - [Kreativ kvällskock till gastrobaren Nomad, Luleå](https://haszno.com/hu/allasok/kulso/541206) – Luleå · **73**
-- [Restaurangbiträde till Nomad Gastrobar](https://haszno.com/hu/allasok/kulso/541205) – Luleå · **73**
+- [Restaurangbiträde till Nomad Gastrobar](https://haszno.com/hu/allasok/kulso/541205) – Luleå · **71**
 
 ## Paradox Interactive AB (publ) (1)
 
@@ -3712,9 +3706,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Servitris/Servitör till Sandviks Kvarn](https://haszno.com/hu/allasok/kulso/662711) – Borgholm · **67** · 🆕
-- [Pizzabagare till Norra Öland](https://haszno.com/hu/allasok/kulso/662710) – Borgholm · **67** · 🆕
-- [Kock till restaurang på norra Öland](https://haszno.com/hu/allasok/kulso/662708) – Borgholm · **74** · 🆕
+- [Servitris/Servitör till Sandviks Kvarn](https://haszno.com/hu/allasok/kulso/662711) – Borgholm · **67**
+- [Pizzabagare till Norra Öland](https://haszno.com/hu/allasok/kulso/662710) – Borgholm · **67**
+- [Kock till restaurang på norra Öland](https://haszno.com/hu/allasok/kulso/662708) – Borgholm · **74**
 
 ## Sapori fristadstorget AB (1)
 
@@ -4892,12 +4886,12 @@ Haszno Score: **70**/100
 
 ## Spendrups Bryggeriaktiebolag (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Sommarjobb Produktion &amp; Logistik Hällefors](https://haszno.com/hu/allasok/kulso/640371) – Hällefors · **72**
 - [Säsongsmedarbetare till vår produktion](https://haszno.com/hu/allasok/kulso/593815) – Ludvika · **72**
 - [Operatör till beredningen](https://haszno.com/hu/allasok/kulso/593814) – Ludvika · **72**
-- [Spendrups söker säsongsmedarbetare till kundorderplock!](https://haszno.com/hu/allasok/kulso/541201) – Ludvika · **67**
+- [Spendrups söker säsongsmedarbetare till kundorderplock!](https://haszno.com/hu/allasok/kulso/541201) – Ludvika · **65**
 
 ## Spolargruppen Sverige AB (3)
 

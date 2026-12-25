@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-62 open jobs · 44 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+60 open jobs · 43 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Abbott – Colombia · **77** · 🆕
@@ -105,13 +106,6 @@ Haszno Score: **75**/100
 
 - [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **75**
 
-## Getaway Travel Agency (2)
-
-Haszno Score: **70**/100
-
-- [Representante de Atención al Cliente en Viajes (Remoto)](https://haszno.com/hu/allasok/kulso/460657) – Colombia · **70**
-- [Representante Agente de Viajes](https://haszno.com/hu/allasok/kulso/460651) – Colombia · **70**
-
 ## GoGlobal (1)
 
 Haszno Score: **70**/100
@@ -170,9 +164,9 @@ Haszno Score: **70**/100
 
 ## Mindrift (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **72**
 
@@ -242,17 +236,17 @@ Haszno Score: **75**/100
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75**
 
+## TaskUs (1)
+
+Haszno Score: **70**/100
+
+- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **70** · 🆕
+
 ## TeamTalent (1)
 
 Haszno Score: **60**/100
 
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **60**
-
-## Teamwork Corporate (1)
-
-Haszno Score: **65**/100
-
-- [SAP MM Senior Consultant – AMS L2/L3 (Remote, Colombia)](https://haszno.com/hu/allasok/kulso/460602) – Colombia · **65**
 
 ## The Auctus Group (1)
 

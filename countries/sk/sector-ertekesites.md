@@ -62,10 +62,10 @@ Haszno Score: **81**/100
 
 ## Alfa Laval (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **59**
 
 ## AlfaPro spol. s r.o. (1)
 

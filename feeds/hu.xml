@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T17:55:39.325Z</updated>
+  <updated>2026-12-25T20:11:31.329Z</updated>
+  <entry>
+    <title>Senior Software Engineer – Agentic AI &amp; Python – Esko</title>
+    <id>https://haszno.com/hu/allasok/kulso/680013</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680013"/>
+    <published>2026-12-25T17:57:25.000Z</published>
+    <updated>2026-12-25T17:57:25.000Z</updated>
+    <summary>Belgium, Czechia, Hungary, Poland, Romania, United Kingdom · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Pénzügyi adminisztátor - diákmunka – Mind-Diák Iskolaszövetkezet</title>
     <id>https://haszno.com/hu/allasok/kulso/678524</id>
@@ -397,13 +405,5 @@
     <published>2026-12-25T12:15:12.000Z</published>
     <updated>2026-12-25T12:15:12.000Z</updated>
     <summary>Budapest · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Szenior könyvelő – Adecco Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/678693</id>
-    <link href="https://haszno.com/hu/allasok/kulso/678693"/>
-    <published>2026-12-25T12:15:11.000Z</published>
-    <updated>2026-12-25T12:15:11.000Z</updated>
-    <summary>Budapest · Haszno Score 85/100</summary>
   </entry>
 </feed>

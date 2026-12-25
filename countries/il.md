@@ -72,9 +72,9 @@ Haszno Score: **80**/100
 
 ## TSMG (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Hebrew Voice Recording Participant (Native Hebrew Speaker)](https://haszno.com/hu/allasok/kulso/582882) – Israel · **80**
+- [Hebrew Voice Recording Participant (Native Hebrew Speaker)](https://haszno.com/hu/allasok/kulso/582882) – Israel · **75**
 
 ## Welo Global (1)
 

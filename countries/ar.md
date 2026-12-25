@@ -6,12 +6,12 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Caylent – Argentina · remote · **78** · 🆕
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Halter – Argentina · remote · **76** · 🆕
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Softtek – Argentina · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Spyrosoft Ltd – Argentina · **88** · 🆕
-- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Superside – Argentina · remote · **81** · 🆕
 
 ## Anyone AI (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **78**/100
 
 ## Grow UP HR (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **70**
+- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
 
 ## Halker Consulting (1)
 
@@ -116,9 +116,9 @@ Haszno Score: **68**/100
 
 ## Mindrift (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473094) – Argentina · **70**
@@ -202,7 +202,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **81**/100
 
-- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **81** · 🆕
+- [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Argentina · remote · **81**
 
 ## Sweetcarolinatravels (3)
 
@@ -218,11 +218,11 @@ Haszno Score: **70**/100
 
 - [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **70**
 
-## Trafilea (1)
+## Tort Experts (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Marketing Program Manager](https://haszno.com/hu/allasok/kulso/460628) – Argentina · **68**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **70** · 🆕
 
 ## Welo Global (3)
 

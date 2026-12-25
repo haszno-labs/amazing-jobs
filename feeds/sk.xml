@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T19:11:38.646Z</updated>
+  <updated>2026-12-25T20:11:31.329Z</updated>
   <entry>
     <title>Senior SAP S/4HANA Logistics Consultant / Lead – DXC Technology</title>
     <id>https://haszno.com/hu/allasok/kulso/677433</id>
@@ -45,6 +45,14 @@
     <published>2026-12-25T15:24:31.115Z</published>
     <updated>2026-12-25T15:24:31.115Z</updated>
     <summary>Bratislava · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Jira / Confluence Cloud Administrator – Grow2FIT</title>
+    <id>https://haszno.com/hu/allasok/kulso/680277</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680277"/>
+    <published>2026-12-25T14:49:27.000Z</published>
+    <updated>2026-12-25T14:49:27.000Z</updated>
+    <summary>remote · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV – HORNBACH BAUMARKT CS</title>
@@ -255,6 +263,22 @@
     <summary>Bratislava · Haszno Score 76/100</summary>
   </entry>
   <entry>
+    <title>Senior SAP ETD Consultant – DXC Technology</title>
+    <id>https://haszno.com/hu/allasok/kulso/680680</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680680"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Banská Bystrica · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Operátor/ka - Mechanik Operátor/ka – Essity</title>
+    <id>https://haszno.com/hu/allasok/kulso/680679</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680679"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Rožňava · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
     <title>Procurement Program Manager PowerSkid – Vertiv</title>
     <id>https://haszno.com/hu/allasok/kulso/677426</id>
     <link href="https://haszno.com/hu/allasok/kulso/677426"/>
@@ -381,29 +405,5 @@
     <published>2026-12-23T19:23:10.135Z</published>
     <updated>2026-12-23T19:23:10.135Z</updated>
     <summary>Bratislava · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Plant Assistant – Adient</title>
-    <id>https://haszno.com/hu/allasok/kulso/635851</id>
-    <link href="https://haszno.com/hu/allasok/kulso/635851"/>
-    <published>2026-12-23T11:23:54.113Z</published>
-    <updated>2026-12-23T11:23:54.113Z</updated>
-    <summary>Bratislava · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Service Specialist - Programmer – Danfoss</title>
-    <id>https://haszno.com/hu/allasok/kulso/635850</id>
-    <link href="https://haszno.com/hu/allasok/kulso/635850"/>
-    <published>2026-12-23T11:23:54.113Z</published>
-    <updated>2026-12-23T11:23:54.113Z</updated>
-    <summary>Vrbové · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Project Manager – SCM Deployment – DXC Technology</title>
-    <id>https://haszno.com/hu/allasok/kulso/677427</id>
-    <link href="https://haszno.com/hu/allasok/kulso/677427"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Banská Bystrica · Haszno Score 80/100</summary>
   </entry>
 </feed>

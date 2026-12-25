@@ -1,6 +1,6 @@
 # Peru
 
-74 open jobs · 16 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+73 open jobs · 15 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,12 +54,6 @@ Haszno Score: **74**/100
 - [Remoto/ Recepcionista de llamadas Postpago Chile/ Asesor Comercial Claro - Call](https://haszno.com/hu/allasok/kulso/473096) – Peru · **70**
 - [¡Gana desde Casa! Asesor Comercial / Sin Experiencia - Gana más de S/1800 / Bono](https://haszno.com/hu/allasok/kulso/464643) – Peru · **70**
 - [¡Trabajo R.E.M.O.T.O! Asesores Telefonicos C/SIN Exp Atención al cliente - Lima](https://haszno.com/hu/allasok/kulso/464618) – Peru · **70**
-
-## Getaway Travel Agency (1)
-
-Haszno Score: **70**/100
-
-- [Representante de Atención al Cliente en Viajes (Remoto)](https://haszno.com/hu/allasok/kulso/460655) – Peru · **70**
 
 ## Konecta Brasil (5)
 

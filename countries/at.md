@@ -9,7 +9,7 @@
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Nachhilfeunterricht – Austria · **75** · 🆕
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Bjak – Austria · remote · **74** · 🆕
-- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – hello again GmbH – Austria · **78** · 🆕
+- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – hello again GmbH – Austria · **81** · 🆕
 - [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – SPAR Österreich – Austria · **76** · 🆕
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – SPAR Österreich – Austria · **76** · 🆕
@@ -184,9 +184,9 @@ Haszno Score: **74**/100
 
 ## hello again GmbH (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **78** · 🆕
+- [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – Austria · **81** · 🆕
 
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 
@@ -558,9 +558,9 @@ Haszno Score: **72**/100
 
 ## Welo Global (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **80**
+- [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **75**
 - [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **59**
 
 ## Wesconi s.r.o. (1)

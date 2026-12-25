@@ -1,12 +1,14 @@
 # Australia – Ausztrália
 
-74 open jobs · 60 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+75 open jobs · 60 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
+- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
+- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **77** · 🆕
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Zscaler – Australia · remote · **85** · 🆕
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Harris – Australia · **77** · 🆕
 - [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Welo Global – Australia · remote · **81** · 🆕
@@ -18,7 +20,6 @@
 - [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Ajax Systems – Australia · remote · **82** · 🆕
 - [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Zone &amp;\#038; Co – Australia · remote · **74** · 🆕
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Spill – Australia · **70** · 🆕
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Dropbox – Australia · remote · **80** · 🆕
 
 ## Actian (1)
 
@@ -137,7 +138,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **80** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **80**
 
 ## Elevenlabs (1)
 
@@ -159,9 +160,9 @@ Haszno Score: **77**/100
 
 ## FICO (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **75** · 🆕
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **77** · 🆕
 
 ## Framestore (1)
 
@@ -174,12 +175,6 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Hefty (WoW Forever) – Content Creator](https://haszno.com/hu/allasok/kulso/464659) – Australia · **65**
-
-## Getaway Travel Agency (1)
-
-Haszno Score: **70**/100
-
-- [Travel Coordinator Work From Anywhere](https://haszno.com/hu/allasok/kulso/460642) – Australia · **70**
 
 ## GitLab (2)
 
@@ -201,10 +196,11 @@ Haszno Score: **76**/100
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76** · 🆕
 - [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **76** · 🆕
 
-## Harris (1)
+## Harris (2)
 
 Haszno Score: **77**/100
 
+- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **77** · 🆕
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **77** · 🆕
 
 ## Humanforce (1)
@@ -281,6 +277,12 @@ Haszno Score: **77**/100
 
 - [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77**
 
+## Parexel (1)
+
+Haszno Score: **80**/100
+
+- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **80** · 🆕
+
 ## Permhunt (2)
 
 Haszno Score: **73**/100
@@ -327,10 +329,10 @@ Haszno Score: **70**/100
 
 ## St Trinity \| Liviti (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **73**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **73**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **68**
 
 ## StackAdapt (1)
 

@@ -1,11 +1,16 @@
 # Philippines – Fülöp-szigetek
 
-137 open jobs · 87 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+138 open jobs · 87 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
+- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **83** · 🆕
+- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – CatalyzeX – Philippines · **70** · 🆕
+- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – American Avenue – Philippines · **73** · 🆕
+- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – One Click LCA – Philippines · **75** · 🆕
 - [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Deluxe – Philippines · **70** · 🆕
 - [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Quality Home Care\: Michigan Private Duty Aides – Philippines · **70** · 🆕
 - [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – ESC Corporation – Philippines · **73** · 🆕
@@ -39,11 +44,11 @@ Haszno Score: **78**/100
 
 - [Insurance Trust Accountant (AO-14326)](https://haszno.com/hu/allasok/kulso/622432) – Philippines · **78**
 
-## Aprio (1)
+## American Avenue (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Aprio PH - Senior Associate, Information Assurance Services (SOC)](https://haszno.com/hu/allasok/kulso/460601) – Philippines · **65**
+- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – Philippines · **73** · 🆕
 
 ## ASG Company (1)
 
@@ -56,12 +61,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/477296) – Philippines · **65**
-
-## Avrek Law (1)
-
-Haszno Score: **65**/100
-
-- [Virtual Personal Injury Demand Writer](https://haszno.com/hu/allasok/kulso/460540) – Philippines · **65**
 
 ## BEL USA (1)
 
@@ -92,9 +91,15 @@ Haszno Score: **70**/100
 
 ## C9 Staff (1)
 
+Haszno Score: **65**/100
+
+- [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **65**
+
+## CatalyzeX (1)
+
 Haszno Score: **70**/100
 
-- [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **70**
+- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – Philippines · **70** · 🆕
 
 ## Circle of Greatness (1)
 
@@ -182,9 +187,9 @@ Haszno Score: **73**/100
 
 ## Forcepoint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **70**
+- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **73**
 
 ## Fortive (1)
 
@@ -335,11 +340,12 @@ Haszno Score: **75**/100
 
 - [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Philippines · **75**
 
-## Offshore 247 Pty Ltd (1)
+## Offshore 247 Pty Ltd (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
-- [Sales Advisor / Course Enrolment Closer](https://haszno.com/hu/allasok/kulso/468901) – Philippines · **73**
+- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **83** · 🆕
+- [Sales Advisor / Course Enrolment Closer](https://haszno.com/hu/allasok/kulso/468901) – Philippines · **76**
 
 ## Okta (1)
 
@@ -353,6 +359,12 @@ Haszno Score: **70**/100
 
 - [Bookkeeper • Virtual Assistant](https://haszno.com/hu/allasok/kulso/622407) – Philippines · **70**
 
+## One Click LCA (1)
+
+Haszno Score: **75**/100
+
+- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **75** · 🆕
+
 ## Outsource Access (1)
 
 Haszno Score: **73**/100
@@ -364,12 +376,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **70**
-
-## Parexel (1)
-
-Haszno Score: **73**/100
-
-- [Sales Operations Associate](https://haszno.com/hu/allasok/kulso/460582) – Philippines · **73**
 
 ## Peoplegig (1)
 
@@ -391,17 +397,17 @@ Haszno Score: **72**/100
 - [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – Philippines · **70**
 - [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – Philippines · **70**
 
+## Plan Left (1)
+
+Haszno Score: **70**/100
+
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **70** · 🆕
+
 ## Pontoon Solutions (1)
 
 Haszno Score: **70**/100
 
 - [Engagement Coordinator - US Hours (MSP Operations)](https://haszno.com/hu/allasok/kulso/305249) – Philippines · **70**
-
-## PriceLabs (1)
-
-Haszno Score: **70**/100
-
-- [Graduate Programme - Philippines](https://haszno.com/hu/allasok/kulso/460557) – Philippines · **70**
 
 ## Pubity Group Ltd (1)
 
@@ -461,9 +467,9 @@ Haszno Score: **75**/100
 
 ## Sharesource Australia BPO Corporation (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Philippines · **70**
+- [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Philippines · **65**
 
 ## Simplex Health (1)
 
@@ -485,9 +491,9 @@ Haszno Score: **70**/100
 
 ## St Trinity Property Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **80**
+- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **75**
 - [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **75**
 
 ## Staff Outsource Solutions (1)

@@ -1,18 +1,24 @@
 # Japan – Japán
 
-32 open jobs · 21 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+32 open jobs · 21 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Vercel – Japan · remote · **76** · 🆕
+- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Agora – Japan · **70** · 🆕
 
 ## Acquia, Inc. (1)
 
 Haszno Score: **81**/100
 
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81**
+
+## Agora (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **70** · 🆕
 
 ## Akamai Technologies (9)
 
@@ -91,17 +97,11 @@ Haszno Score: **78**/100
 
 - [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **78**
 
-## Rimini Street, Inc (1)
-
-Haszno Score: **76**/100
-
-- [Sr. Solutions Architect](https://haszno.com/hu/allasok/kulso/460591) – Japan · **76**
-
 ## SAP (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **77**
+- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **72**
 
 ## Sonatus (1)
 
@@ -125,7 +125,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **76** · 🆕
+- [Solutions Architect Lead, Japan](https://haszno.com/hu/allasok/kulso/665891) – Japan · remote · **76**
 
 ## WASABIT株式会社 (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **65**/100
 
 ## Welo Global (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **80**
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **75**
 
 ## Whistle (1)
 

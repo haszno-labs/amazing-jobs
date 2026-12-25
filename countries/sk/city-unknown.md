@@ -92,9 +92,9 @@ Haszno Score: **71**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **59**
 
 ## All Right (1)
 
@@ -618,6 +618,12 @@ Haszno Score: **66**/100
 
 - [Brigáda Sales Promotér/ Hostesska - máš auto a voľné dni v týždni?](https://haszno.com/hu/allasok/kulso/548094) – Slovakia · **66**
 
+## Grow2FIT (1)
+
+Haszno Score: **72**/100
+
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72** · 🆕
+
 ## GymBeam s.r.o. (1)
 
 Haszno Score: **64**/100
@@ -1097,12 +1103,6 @@ Haszno Score: **69**/100
 Haszno Score: **56**/100
 
 - [HR predajca a Biznis Konzultant pre majiteľov firiem (B2B)](https://haszno.com/hu/allasok/kulso/567020) – Slovakia · **56**
-
-## Perle (1)
-
-Haszno Score: **65**/100
-
-- [Expert Audio Transcriber, Slovak](https://haszno.com/hu/allasok/kulso/460495) – Slovakia · **65**
 
 ## Persona Grata HR s.r.o. (4)
 

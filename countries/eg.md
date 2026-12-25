@@ -1,13 +1,20 @@
 # Egypt – Egyiptom
 
-13 open jobs · 11 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+14 open jobs · 12 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Dawam Business Solutions – Egypt · **70** · 🆕
 - [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – RE Partners – Egypt · **70** · 🆕
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Deloitte – Cairo, Egypt · **80** · 🆕
+
+## Dawam Business Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **70** · 🆕
 
 ## Deloitte (2)
 

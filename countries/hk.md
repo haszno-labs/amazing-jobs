@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-16 open jobs · 10 companies · Haszno Score 74/100
+14 open jobs · 9 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,13 +15,6 @@ Haszno Score: **67**/100
 Haszno Score: **76**/100
 
 - [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **76**
-
-## Apex CRO (2)
-
-Haszno Score: **68**/100
-
-- [UX/UI Designer (Web &amp; Landing Pages)](https://haszno.com/hu/allasok/kulso/456239) – Hong Kong · **68**
-- [Conversion Rate Optimization (CRO) Specialist](https://haszno.com/hu/allasok/kulso/447884) – Hong Kong · **68**
 
 ## Binance (5)
 

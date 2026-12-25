@@ -1,8 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-23 open jobs · 21 companies · Haszno Score 72/100
+24 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – Parexel – South Africa · **80** · 🆕
 
 ## 1Nebula (1)
 
@@ -72,16 +76,16 @@ Haszno Score: **75**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **81**
+- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **76**
 
 ## Mindrift (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **72**
 
 ## NTT DATA (1)
 
@@ -100,6 +104,12 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Senior Cloud &amp; Infrastructure Architect](https://haszno.com/hu/allasok/kulso/473064) – South Africa · **65**
+
+## Parexel (1)
+
+Haszno Score: **80**/100
+
+- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **80** · 🆕
 
 ## peopleworth (1)
 

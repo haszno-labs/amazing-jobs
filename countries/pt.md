@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-58 open jobs · 42 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+57 open jobs · 41 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,12 +69,6 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **74**
-
-## Coalition (1)
-
-Haszno Score: **68**/100
-
-- [Senior Threat Intelligence Engineer](https://haszno.com/hu/allasok/kulso/460552) – Portugal · **68**
 
 ## Codit (1)
 
@@ -210,9 +204,9 @@ Haszno Score: **75**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **72**
 
 ## Mira (1)
 
@@ -267,9 +261,9 @@ Haszno Score: **88**/100
 
 ## TLG Global (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **70**
+- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **65**
 
 ## UBQ Group (1)
 

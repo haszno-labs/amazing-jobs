@@ -1,6 +1,6 @@
 # Chile
 
-20 open jobs · 14 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,12 +40,6 @@ Haszno Score: **77**/100
 
 - [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **77** · 🆕
 
-## Getaway Travel Agency (1)
-
-Haszno Score: **70**/100
-
-- [Representante Agente de Viajes](https://haszno.com/hu/allasok/kulso/460659) – Chile · **70**
-
 ## Imagemaker (3)
 
 Haszno Score: **73**/100
@@ -62,10 +56,10 @@ Haszno Score: **75**/100
 
 ## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **72**
 
 ## Perform (1)

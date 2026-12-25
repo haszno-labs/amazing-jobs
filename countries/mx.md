@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-129 open jobs · 83 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+127 open jobs · 80 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Samsara – Mexico · **77** · 🆕
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – CEO Lawyer Personal Injury Law Firm – Mexico · **70** · 🆕
 - [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Hyre – Mexico · **73** · 🆕
 - [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Elekta – Mexico · **73** · 🆕
@@ -18,7 +19,6 @@
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
-- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -65,12 +65,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Medical Representative (Remote, CMX, MX)](https://haszno.com/hu/allasok/kulso/602901) – Mexico · **75**
-
-## BayRock Labs (1)
-
-Haszno Score: **68**/100
-
-- [Sailpoint Engineer](https://haszno.com/hu/allasok/kulso/460587) – Mexico · **68**
 
 ## Berlitz (2)
 
@@ -197,12 +191,6 @@ Haszno Score: **75**/100
 
 - [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **75**
 
-## Getaway Travel Agency (1)
-
-Haszno Score: **70**/100
-
-- [Representante de Atención al Cliente en Viajes (Remoto)](https://haszno.com/hu/allasok/kulso/460647) – Mexico · **70**
-
 ## GSB Solutions (1)
 
 Haszno Score: **75**/100
@@ -276,12 +264,6 @@ Haszno Score: **65**/100
 
 - [Diseñador motion para publicidad digital](https://haszno.com/hu/allasok/kulso/485570) – Mexico · **65**
 
-## JumpCloud (1)
-
-Haszno Score: **70**/100
-
-- [Chief of Staff, Office of the CTO - Mexico](https://haszno.com/hu/allasok/kulso/460690) – Mexico · **70**
-
 ## Kenny Habetz Injury Law (1)
 
 Haszno Score: **68**/100
@@ -310,12 +292,12 @@ Haszno Score: **76**/100
 
 ## Mindrift (5)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473042) – Mexico · **70**
 
 ## Moaddel Law Firm, A.P.C. (1)
@@ -360,7 +342,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **82** · 🆕
+- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **82**
 - [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **75**
 
 ## Peek (1)
@@ -410,10 +392,11 @@ Haszno Score: **80**/100
 
 - [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **80**
 
-## Samsara (5)
+## Samsara (6)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77** · 🆕
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **77**
 - [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/491945) – Mexico · remote · **69**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/443381) – Mexico · remote · **73**
@@ -481,9 +464,9 @@ Haszno Score: **75**/100
 
 ## Trend Micro (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **70**
+- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **73**
 
 ## Truelogic (1)
 

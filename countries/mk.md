@@ -1,6 +1,6 @@
 # North Macedonia – Észak-Macedónia
 
-6 open jobs · 6 companies · Haszno Score 73/100
+5 open jobs · 5 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Data Architect – Databricks &amp; Healthcare](https://haszno.com/hu/allasok/kulso/631288) – North Macedonia · **73**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Expert Audio Transcriber, Macedonian](https://haszno.com/hu/allasok/kulso/460494) – North Macedonia · **70**
 
 ## Valtech (1)
 

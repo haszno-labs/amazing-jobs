@@ -1431,10 +1431,10 @@ Haszno Score: **69**/100
 
 ## Mindrift (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **72**
 
 ## Morek IT OÜ (1)

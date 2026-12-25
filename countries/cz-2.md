@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,606 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1135,10 +1135,11 @@ Haszno Score: **67**/100
 - [Hajný / Lesní technik](https://haszno.com/hu/allasok/kulso/563329) – Vyšší Brod · **65**
 - [Hajný / Lesní technik (m/ž)](https://haszno.com/hu/allasok/kulso/563327) – Nové Hrady · **68**
 
-## Jimmy Technologies (1)
+## Jimmy Technologies (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **77** · 🆕
 - [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **72**
 
 ## Jindřich Rejthar velkoobchod s.r.o. (3)
@@ -6045,9 +6046,9 @@ Haszno Score: **66**/100
 
 ## Mindrift (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **72**
 
 ## Mindwell (1)
 
@@ -10387,10 +10388,3 @@ Haszno Score: **66**/100
 Haszno Score: **62**/100
 
 - [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562018) – Praha · **62**
-
-## Recoset Technology s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Úředníci/Úřednice ve skladech](https://haszno.com/hu/allasok/kulso/562088) – Ostrava · **65**
-- [Ostatní pomocní manipulační pracovníci (kromě výroby)](https://haszno.com/hu/allasok/kulso/561397) – Brno · **65**

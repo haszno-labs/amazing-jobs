@@ -1,17 +1,16 @@
 # Luxembourg – Luxemburg
 
-160 open jobs · 15 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+160 open jobs · 15 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Cactus – Luxemburg · **74** · 🆕
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Post Luxembourg – Luxemburg · **74** · 🆕
 - [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – SES Satellites – Luxemburg · **74** · 🆕
 - [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – SES Satellites – Luxemburg · **74** · 🆕
 - [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – R3 Robotics – Luxemburg · **74** · 🆕
-- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 
 ## Amazon (22)
 
@@ -99,7 +98,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
-- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **76** · 🆕
+- [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **76**
 - [Packaging Ice Cream Division Manager](https://haszno.com/hu/allasok/kulso/622131) – Luxemburg · **73**
 - [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622036) – Luxemburg · **73**
 - [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/622035) – Luxemburg · **73**

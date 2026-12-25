@@ -1,12 +1,8 @@
 # New Zealand – Új-Zéland
 
-12 open jobs · 8 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+12 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – HighlightTA – New Zealand · remote · **73** · 🆕
 
 ## Crowdstrike (1)
 
@@ -40,7 +36,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **73** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **73**
 
 ## Livestock Improvement Corporation (LIC) (1)
 

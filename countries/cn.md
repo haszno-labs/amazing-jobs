@@ -1,11 +1,13 @@
 # China – Kína
 
-55 open jobs · 37 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+54 open jobs · 37 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
+- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – TransPerfect – China · **80** · 🆕
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Airbnb – Beijing, China · **74** · 🆕
 - [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – Bjak – China · remote · **78** · 🆕
 - [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – Bjak – China · remote · **76** · 🆕
@@ -74,6 +76,12 @@ Haszno Score: **76**/100
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **73**
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **73**
 
+## CENTRIC SOFTWARE INC (1)
+
+Haszno Score: **83**/100
+
+- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **83** · 🆕
+
 ## Chainlink Labs (1)
 
 Haszno Score: **77**/100
@@ -120,12 +128,6 @@ Haszno Score: **78**/100
 
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **78**
 
-## Dentsply Sirona (1)
-
-Haszno Score: **68**/100
-
-- [销售代表 (China Home Office, CN, NA)](https://haszno.com/hu/allasok/kulso/460551) – China · **68**
-
 ## Ergomed (1)
 
 Haszno Score: **80**/100
@@ -143,13 +145,6 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [County One sales](https://haszno.com/hu/allasok/kulso/666388) – China · **80** · 🆕
-
-## GE Vernova (2)
-
-Haszno Score: **70**/100
-
-- [Lead Supplier Quality Engineer – Generator](https://haszno.com/hu/allasok/kulso/460503) – China · **70**
-- [Asia Pacific Regional Logistics Leader](https://haszno.com/hu/allasok/kulso/456244) – China · **70**
 
 ## Gilead Sciences (1)
 
@@ -210,6 +205,12 @@ Haszno Score: **88**/100
 Haszno Score: **69**/100
 
 - [AI初级开发工程师](https://haszno.com/hu/allasok/kulso/638682) – Wuhan, Hubei, China · **69**
+
+## TransPerfect (1)
+
+Haszno Score: **80**/100
+
+- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **80** · 🆕
 
 ## Traveloka (1)
 

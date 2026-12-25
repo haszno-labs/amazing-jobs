@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T17:11:32.379Z</updated>
+  <updated>2026-12-25T20:11:31.329Z</updated>
+  <entry>
+    <title>Field Sales Account Manager – Forcepoint</title>
+    <id>https://haszno.com/hu/allasok/kulso/680027</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680027"/>
+    <published>2026-12-25T17:27:08.000Z</published>
+    <updated>2026-12-25T17:27:08.000Z</updated>
+    <summary>Singapore · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Senior/ Software Engineer, AI Programme – GovTech Singapore</title>
     <id>https://haszno.com/hu/allasok/kulso/677988</id>
@@ -21,6 +29,14 @@
     <published>2026-12-25T16:50:40.075Z</published>
     <updated>2026-12-25T16:50:40.075Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Product Solution Physicist - Remote – Quantum Machines</title>
+    <id>https://haszno.com/hu/allasok/kulso/680090</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680090"/>
+    <published>2026-12-25T15:54:10.000Z</published>
+    <updated>2026-12-25T15:54:10.000Z</updated>
+    <summary>Singapore · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Strategic Advisory Services Senior Consultant (Remote, SGP) – Crowdstrike</title>
@@ -291,16 +307,16 @@
     <id>https://haszno.com/hu/allasok/kulso/582813</id>
     <link href="https://haszno.com/hu/allasok/kulso/582813"/>
     <published>2026-12-21T12:17:45.000Z</published>
-    <updated>2026-12-21T12:17:45.000Z</updated>
-    <summary>Singapore · Haszno Score 70/100</summary>
+    <updated>2026-12-25T20:11:31.329Z</updated>
+    <summary>Singapore · Haszno Score 65/100</summary>
   </entry>
   <entry>
     <title>Sr. Manager, Incident Response – Crowdstrike</title>
     <id>https://haszno.com/hu/allasok/kulso/573393</id>
     <link href="https://haszno.com/hu/allasok/kulso/573393"/>
     <published>2026-12-21T06:27:54.000Z</published>
-    <updated>2026-12-21T06:27:54.000Z</updated>
-    <summary>Singapore · Haszno Score 77/100</summary>
+    <updated>2026-12-25T20:11:31.329Z</updated>
+    <summary>Singapore · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>Senior Solution Architect, AI Compute Engineer - NVIS – NVIDIA</title>
@@ -389,21 +405,5 @@
     <published>2026-12-19T12:18:22.000Z</published>
     <updated>2026-12-25T01:11:35.397Z</updated>
     <summary>remote · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Developer Success Engineer, APJ – Temporal Technologies</title>
-    <id>https://haszno.com/hu/allasok/kulso/520857</id>
-    <link href="https://haszno.com/hu/allasok/kulso/520857"/>
-    <published>2026-12-19T02:49:52.000Z</published>
-    <updated>2026-12-24T07:11:32.319Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Partnerships Sales Director - APAC – Airalo</title>
-    <id>https://haszno.com/hu/allasok/kulso/520880</id>
-    <link href="https://haszno.com/hu/allasok/kulso/520880"/>
-    <published>2026-12-19T02:48:33.000Z</published>
-    <updated>2026-12-24T07:11:32.319Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
   </entry>
 </feed>

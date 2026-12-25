@@ -1,6 +1,6 @@
 # Ecuador
 
-6 open jobs · 5 companies · Haszno Score 77/100
+6 open jobs · 5 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,10 +24,10 @@ Haszno Score: **73**/100
 
 ## Mindrift (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582891) – Ecuador · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582838) – Ecuador · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582891) – Ecuador · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582838) – Ecuador · **72**
 
 ## Rebootmonkey (1)
 
