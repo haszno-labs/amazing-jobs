@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-469 open jobs · 273 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+471 open jobs · 274 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,17 +19,24 @@ Haszno Score: **69**/100
 - [Szerviz értékesítő mérnök - Robotika (fixed-term)](https://haszno.com/hu/allasok/kulso/524252) – Hungary · **69**
 - [Értékesítés támogató mérnök (középfeszültségű energiaelosztási termékek)](https://haszno.com/hu/allasok/kulso/462762) – Hungary · **69**
 
-## ABBYY (1)
+## ABBYY (2)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/253246) – Budapest, Hungary (Hybrid) · **88**
+- [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/681222) – Budapest · remote · **79**
+- [Sr. Manager, Revenue Integrity](https://haszno.com/hu/allasok/kulso/253246) – Budapest, Hungary (Hybrid) · **91**
 
 ## ABT Hungária Tanácsadó Kft. (1)
 
 Haszno Score: **85**/100
 
 - [Területi értékesítési képviselő (Kelet-Magyarország)](https://haszno.com/hu/allasok/kulso/645364) – Budapest · **85**
+
+## ADAMA Ltd. (1)
+
+Haszno Score: **82**/100
+
+- [Sales Manager - Demand Creation (Crop Protection)](https://haszno.com/hu/allasok/kulso/681225) – Budapest · **82**
 
 ## Adverteyes (1)
 

@@ -16,7 +16,7 @@ Haszno Score: **79**/100
 - [Rádiologický technik/čka](https://haszno.com/hu/allasok/kulso/576842) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
 - [Sestra na Ortopedickom oddelení (M/Ž)](https://haszno.com/hu/allasok/kulso/576396) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova 7, Skalica · **77**
 - [Sestra na Centrálne operačné sály (M/Ž)](https://haszno.com/hu/allasok/kulso/576300) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **77**
-- [Zdravotnícky záchranár m/ž - záchranná zdravotná služba](https://haszno.com/hu/allasok/kulso/574875) – Fakultná nemocnica AGEL Skalica, Koreszkova, Skalica · **78**
+- [Zdravotnícky záchranár m/ž - záchranná zdravotná služba](https://haszno.com/hu/allasok/kulso/574875) – Fakultná nemocnica AGEL Skalica, Koreszkova, Skalica · **73**
 - [Rádiológ/rádiologička - so záujmomo o mamodiagnostiku](https://haszno.com/hu/allasok/kulso/574548) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**
 - [Lekár/lekárka absolvent so záujmom o rádiológiu](https://haszno.com/hu/allasok/kulso/574547) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**
 - [Lekár/lekárka absolvent so záujmom o ortopédiu M/Ž](https://haszno.com/hu/allasok/kulso/574546) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**

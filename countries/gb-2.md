@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,579 open jobs · 1,069 companies · Haszno Score 77/100 · 🆕 72 new in 24 h
+4,580 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1202,9 +1202,9 @@ Haszno Score: **69**/100
 
 ## Surrey County Council (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Programme Support Officer](https://haszno.com/hu/allasok/kulso/544672) – Woking · **73**
+- [Programme Support Officer](https://haszno.com/hu/allasok/kulso/544672) – Woking · **68**
 
 ## Surrey Police (1)
 
@@ -2598,6 +2598,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Field Services Engineer - Print - Leicester](https://haszno.com/hu/allasok/kulso/557026) – Leicester · **75**
+
+## Xapien (1)
+
+Haszno Score: **69**/100
+
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/681257) – London Area, United Kingdom · **69**
 
 ## XBOW (1)
 

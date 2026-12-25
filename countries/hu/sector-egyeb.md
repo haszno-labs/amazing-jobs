@@ -321,9 +321,9 @@ Haszno Score: **77**/100
 
 ## KUMA - Kunstacademie Maldegem (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **69**
+- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **64**
 
 ## Lidl (2)
 
@@ -516,9 +516,9 @@ Haszno Score: **78**/100
 
 ## TRIDELTA CAMPUS HERMSDORF (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **70**
+- [Lagerist/Mitarbeiter Materialwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/594499) – Und · **65**
 - [Berufskraftfahrer/Mitarbeiter Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/576390) – Und · **65**
 
 ## TRIGO (1)

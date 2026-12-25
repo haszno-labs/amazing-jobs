@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,475 open jobs · 1,829 companies · Haszno Score 76/100 · 🆕 147 new in 24 h
+4,479 open jobs · 1,830 companies · Haszno Score 76/100 · 🆕 141 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,689)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,690)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,473 | 69 |
+| [Budapest](hu/city-budapest.md) | 1,476 | 64 |
 | [Debrecen](hu/city-debrecen.md) | 110 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 78 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 70 | 4 |
@@ -39,18 +39,18 @@
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Üllő](hu/city-ullo.md) | 16 | 1 |
 | [Érd](hu/city-erd.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 1,011 | 24 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,048 | 22 |
+| [Other places – Többi település](hu/city-other.md) | 1,011 | 23 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,049 | 22 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 569 | 8 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 538 | 23 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 469 | 5 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 539 | 20 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 471 | 5 |
+| [IT](hu/sector-it.md) | 381 | 15 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 380 | 22 |
-| [IT](hu/sector-it.md) | 380 | 15 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 369 | 10 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 350 | 6 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 13 |
@@ -63,13 +63,13 @@
 | [Other – Egyéb](hu/sector-egyeb.md) | 135 | 2 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 82 | 8 |
 | [Legal – Jog](hu/sector-jog.md) | 66 | 2 |
-| [Cleaning – Takarítás](hu/sector-takaritas.md) | 51 | 3 |
-| [AI – MI](hu/sector-ai.md) | 48 | 4 |
+| [Cleaning – Takarítás](hu/sector-takaritas.md) | 51 | 2 |
+| [AI – MI](hu/sector-ai.md) | 48 | 3 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 35 |  |
-| [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 | 2 |
+| [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (147)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (141)
 
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/680013) – Esko – Belgium, Czechia, Hungary, Poland, Romania, United Kingdom · **77** · 🆕
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Mind-Diák Iskolaszövetkezet – Kisber · **85** · 🆕
@@ -111,4 +111,4 @@
 - [Biztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/678544) – Gr Ka Financial Kft. – Hungary · **75** · 🆕
 - [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Erste Bank Hungary Zrt. – Hungary · **77** · 🆕
 - [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Adecco Kft. – Hungary · **77** · 🆕
-- … 107 more, marked 🆕 in [the company list](hu/companies.md)
+- … 101 more, marked 🆕 in [the company list](hu/companies.md)

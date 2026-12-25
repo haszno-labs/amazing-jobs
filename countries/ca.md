@@ -1,11 +1,13 @@
 # Canada – Kanada
 
-361 open jobs · 206 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+363 open jobs · 207 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – WSP in Canada – Vancouver, British Columbia, Canada · remote · **74** · 🆕
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – WSP in Canada – Calgary, Alberta, Canada · remote · **74** · 🆕
 - [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – AmerisourceBergen – Canada · **77** · 🆕
 - [Principal Program Manager - Migrations](https://haszno.com/hu/allasok/kulso/679987) – Snowflake – Canada · **73** · 🆕
 - [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – AmerisourceBergen – Canada · **77** · 🆕
@@ -1387,6 +1389,13 @@ Haszno Score: **72**/100
 
 - [Creative Designer (experience with US graphic design is required)](https://haszno.com/hu/allasok/kulso/602916) – Canada · **75**
 - [Executive Assistant &amp; Project Coordinator (experience in music, entertainment, o](https://haszno.com/hu/allasok/kulso/481326) – Canada · **68**
+
+## WSP in Canada (2)
+
+Haszno Score: **74**/100
+
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **74** · 🆕
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **74** · 🆕
 
 ## Yaqeen Institute (1)
 

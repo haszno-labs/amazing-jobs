@@ -503,9 +503,9 @@ Haszno Score: **77**/100
 
 ## Foxelli Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **71**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 

@@ -332,7 +332,7 @@ Haszno Score: **79**/100
 - [Nutričný terapeut/terapeutka](https://haszno.com/hu/allasok/kulso/575409) – Univerzitná nemocnica s poliklinikou AGEL Milosrdní bratia, Námestie SNP, Bratislava · **77**
 - [Po dlhom čase robíme nábor Opatrovateľov/ Pomocných pracovníkov (m/ž) na OAMIS - Nemocnica AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/575378) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **79**
 - [Pracujte ako Sanitár (m/ž) na odd OAMIS v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/575377) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **77**
-- [Zdravotnícky záchranár m/ž - záchranná zdravotná služba](https://haszno.com/hu/allasok/kulso/574875) – Fakultná nemocnica AGEL Skalica, Koreszkova, Skalica · **78**
+- [Zdravotnícky záchranár m/ž - záchranná zdravotná služba](https://haszno.com/hu/allasok/kulso/574875) – Fakultná nemocnica AGEL Skalica, Koreszkova, Skalica · **73**
 - [Hľadáme Internistu (m/ž), Geriatra (m/ž) ale aj lekára absolventa (m/ž) do Nemocnice AGEL Banská Štiavnica](https://haszno.com/hu/allasok/kulso/574871) – Nemocnica AGEL Banská Štiavnica, Bratská, Banská Štiavnica · **80**
 - [Sanitár/sanitárka na operačnej sále](https://haszno.com/hu/allasok/kulso/574848) – Gynpor, s.r.o. – Galád Ján MUDr., Slovenského národného povstania, Sliač-Rybáre - stred · **80**
 - [Rádiológ/rádiologička - so záujmomo o mamodiagnostiku](https://haszno.com/hu/allasok/kulso/574548) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **82**
@@ -1471,9 +1471,9 @@ Haszno Score: **79**/100
 
 ## BDO, spol. s r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Advokátsky koncipient (vhodné pre absolventov aj koncipientov s praxou)](https://haszno.com/hu/allasok/kulso/575152) – Bratislava · **65**
+- [Advokátsky koncipient (vhodné pre absolventov aj koncipientov s praxou)](https://haszno.com/hu/allasok/kulso/575152) – Bratislava · **60**
 
 ## BE-SOFT a.s. (1)
 
@@ -2328,7 +2328,7 @@ Haszno Score: **61**/100
 - [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
 - [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **54**
 - [Obsluha predaja čerpacej stanice OMV Košťany nad Turcom pridaj sa k nášmu tímu](https://haszno.com/hu/allasok/kulso/574917) – Košťany nad Turcom · **62**
-- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **62**
+- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **57**
 - [Obsuhla čerpacej stanice OMV Novozámocka 4 Nitra](https://haszno.com/hu/allasok/kulso/556930) – Nitra · **62**
 - [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/553429) – Zamarovce · **62**
 
@@ -4399,9 +4399,9 @@ Haszno Score: **70**/100
 
 ## FINAL - CD Bratislava, spol. s r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Vodič/ka / interné zásobovanie medzi prevádzkami skupiny FINAL-CD (ponuka pre dôchodcov)](https://haszno.com/hu/allasok/kulso/547323) – Bratislava · **67**
+- [Vodič/ka / interné zásobovanie medzi prevádzkami skupiny FINAL-CD (ponuka pre dôchodcov)](https://haszno.com/hu/allasok/kulso/547323) – Bratislava · **62**
 
 ## Finančné riaditeľstvo SR (3)
 
@@ -4739,10 +4739,10 @@ Haszno Score: **77**/100
 
 ## GASTRO - HAAL, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **77**
-- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **77**
+- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **72**
 
 ## GASTRO DOM NZ, s.r.o. (1)
 
@@ -5833,7 +5833,7 @@ Haszno Score: **77**/100
 - [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **75**
 - [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **77**
 - [Vodič VZV do moderného skladu (Chocholná - Velčice)\: Zárobok až 1 350 €, voľné víkendy a firemný autobus](https://haszno.com/hu/allasok/kulso/575432) – Chocholná - Velčice · **77**
-- [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **73**
+- [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **68**
 - [Senior B2B Obchodný zástupca m/ž - predaj služieb – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/575207) – Bratislava · **79**
 - [Hľadáme detailistov \| Kontrola kvality Košice \| Mzda 6,30€/hod. (m,ž)](https://haszno.com/hu/allasok/kulso/575081) – Košice · **73**
 - [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **75**
@@ -5950,11 +5950,11 @@ Haszno Score: **74**/100
 
 ## Inter Cars Slovenská republika s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Hľadáme predajcu pre predaj náhradných dielov pre nákladné vozidlá pre oblasť západného Slovenska.](https://haszno.com/hu/allasok/kulso/650960) – Dunajská Streda · **84**
 - [Hľadáme skúseného obchodného zástupcu pre dynamický tím na predaj LKW dielov.](https://haszno.com/hu/allasok/kulso/633488) – Poprad · **74**
-- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Dolný Hričov · **80**
+- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Dolný Hričov · **75**
 
 ## Intercable Automotive Solutions Slovakia s. r. o. (1)
 
@@ -7503,7 +7503,7 @@ Haszno Score: **70**/100
 - [Vedúci/ Vedúca údržby](https://haszno.com/hu/allasok/kulso/544417) – Žarnovica · **72**
 - [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **63**
 - [Junior Nákupca / Nákupkyňa pre výrobu](https://haszno.com/hu/allasok/kulso/544412) – Liptovský Mikuláš · **67**
-- [Obchodný/á zástupca/kyňa s ukrajinským jazykom](https://haszno.com/hu/allasok/kulso/544409) – Košice · **69**
+- [Obchodný/á zástupca/kyňa s ukrajinským jazykom](https://haszno.com/hu/allasok/kulso/544409) – Košice · **64**
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/544408) – Nitra · **63**
 - [Stavbyvedúci/a elektroinštalácií](https://haszno.com/hu/allasok/kulso/544407) – Nitriansky kraj · **65**
 - [Vedúci/ Vedúca oddelenia kvality](https://haszno.com/hu/allasok/kulso/544406) – Trenčiansky kraj · **65**
@@ -7513,7 +7513,7 @@ Haszno Score: **70**/100
 - [Vedúci/ vedúca zmeny](https://haszno.com/hu/allasok/kulso/544397) – Trenčiansky kraj · **65**
 - [Obchodný zástupca pre priemysel – Senior](https://haszno.com/hu/allasok/kulso/544396) – Bratislavský kraj · **67**
 - [Technológ/ Technologička – strojárska výroba](https://haszno.com/hu/allasok/kulso/544191) – Trenčín · **63**
-- [Manažér/ka kľúčových zákazníkov](https://haszno.com/hu/allasok/kulso/544190) – Bratislava · **69**
+- [Manažér/ka kľúčových zákazníkov](https://haszno.com/hu/allasok/kulso/544190) – Bratislava · **64**
 - [Priemyselný/á geodet/-ka](https://haszno.com/hu/allasok/kulso/544187) – Piešťany · **69**
 - [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/544183) – Topolčany · **71**
 - [Mechanik/-čka stavebných strojov (Junior/Senior) \| BA, ZA](https://haszno.com/hu/allasok/kulso/544179) – Bratislavský kraj · **71**
@@ -7905,7 +7905,7 @@ Haszno Score: **70**/100
 - [Zamestnaj sa ako balič/ka v Malackách so zabezpečenou dopravou zo smerov Skalica, Holíč!Plat do 1200 eur!](https://haszno.com/hu/allasok/kulso/576350) – Bratislavský kraj · **67**
 - [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/546512) – Čadca · **59**
 - [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/545786) – Hlohovec · **71**
-- [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Krompachy, Košický kraj · **67**
+- [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Krompachy, Košický kraj · **62**
 - [Údržbár/ka výrobných strojov - Elektrikár/ka](https://haszno.com/hu/allasok/kulso/545775) – Partizánske · **62**
 - [Obchodný manažér (m/ž) - logistika/doprava](https://haszno.com/hu/allasok/kulso/545621) – Trnavský kraj, Bratislavský kraj · **65**
 - [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/545401) – Čadca · **59**

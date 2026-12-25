@@ -92,10 +92,10 @@ Haszno Score: **66**/100
 
 ## GASTRO - HAAL, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Montážny pracovník/Montážna pracovníčka](https://haszno.com/hu/allasok/kulso/588505) – Nové Zámky · **77**
-- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **77**
+- [Upratovačka/Upratovač](https://haszno.com/hu/allasok/kulso/575740) – Považská, Pri Bani, Nové Zámky · **72**
 - [Marketingový manažér/ Marketingová manažérka \| B2B &amp; Content marketing](https://haszno.com/hu/allasok/kulso/575007) – Považská, Pri Bani, Nové Zámky · **75**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)

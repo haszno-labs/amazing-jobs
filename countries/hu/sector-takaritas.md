@@ -1,14 +1,13 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-51 open jobs · 38 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+51 open jobs · 38 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – B N Magyarország Kft. – Hungary · **75** · 🆕
 - [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Dome Facility Services Kft. – Budapest · **78** · 🆕
-- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Festo – Budapest · **78** · 🆕
 
 ## Accor (1)
 
@@ -102,7 +101,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **78** · 🆕
+- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **78**
 
 ## Flex (1)
 

@@ -31,10 +31,10 @@ Haszno Score: **77**/100
 
 ## BairesDev (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **78**
-- [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **78**
+- [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **80**
+- [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **80**
 
 ## Blacksmith Agency (1)
 

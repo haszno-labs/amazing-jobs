@@ -2463,9 +2463,9 @@ Haszno Score: **57**/100
 
 ## Fontana - Onore - kafe restoran (2)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Šanker/ica](https://haszno.com/hu/allasok/kulso/546067) – Subotica · **60**
+- [Šanker/ica](https://haszno.com/hu/allasok/kulso/546067) – Subotica · **55**
 - [Pizza majstor](https://haszno.com/hu/allasok/kulso/544344) – Subotica · **60**
 
 ## Food &amp; Fun (2)
@@ -2560,9 +2560,9 @@ Haszno Score: **61**/100
 
 ## Frikom d.o.o. (3)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Električar](https://haszno.com/hu/allasok/kulso/549005) – Beograd · **60**
+- [Električar](https://haszno.com/hu/allasok/kulso/549005) – Beograd · **55**
 - [Merchandiser](https://haszno.com/hu/allasok/kulso/548222) – Beograd · **60**
 - [Prodajni predstavnik](https://haszno.com/hu/allasok/kulso/547990) – Beograd · **60**
 
@@ -5186,7 +5186,7 @@ Haszno Score: **63**/100
 - [Medicinska sestra/tehničar u državnom...](https://haszno.com/hu/allasok/kulso/607122) – Serbia · remote · **64**
 - [Monter kuhinja](https://haszno.com/hu/allasok/kulso/553661) – Serbia · remote · **59**
 - [Viša medicinska sestra UKC Ljubljana](https://haszno.com/hu/allasok/kulso/552461) – Serbia · remote · **59**
-- [Građevinski poslovođa delovanja -...](https://haszno.com/hu/allasok/kulso/549756) – Serbia · remote · **62**
+- [Građevinski poslovođa delovanja -...](https://haszno.com/hu/allasok/kulso/549756) – Serbia · remote · **57**
 - [Farbara/Lakirer - profesionalni farbar...](https://haszno.com/hu/allasok/kulso/549593) – Serbia · remote · **62**
 - [Radnik u proizvodnji - Češka](https://haszno.com/hu/allasok/kulso/548442) – Serbia · remote · **62**
 - [KV stolar - okolina Zagreba](https://haszno.com/hu/allasok/kulso/547996) – Serbia · remote · **62**
@@ -5503,9 +5503,9 @@ Haszno Score: **54**/100
 
 ## Pollard Digital Solutions (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Game Artist - Game Studio](https://haszno.com/hu/allasok/kulso/547791) – Beograd · **57**
+- [Game Artist - Game Studio](https://haszno.com/hu/allasok/kulso/547791) – Beograd · **52**
 
 ## Porsche Inter Auto S d.o.o. (2)
 

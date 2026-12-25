@@ -938,7 +938,7 @@ Haszno Score: **79**/100
 - [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| Trenčín](https://haszno.com/hu/allasok/kulso/575199) – Trenčín · **79**
 - [Elektrikár - údržba \| motory, generátory a servopohony (m/ž)](https://haszno.com/hu/allasok/kulso/574744) – Jaslovské Bohunice · **77**
 - [Elektrikár - údržba \| rozvodne NN, VN, VVN (m/ž)](https://haszno.com/hu/allasok/kulso/574631) – Jaslovské Bohunice · **80**
-- [Mechanik technických prostriedkov fyzickej ochrany (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/574609) – Kalná nad Hronom · **82**
+- [Mechanik technických prostriedkov fyzickej ochrany (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/574609) – Kalná nad Hronom · **77**
 - [Technik údržby \| elektro zariadenia (m/ž)](https://haszno.com/hu/allasok/kulso/574607) – Jaslovské Bohunice · **82**
 - [Mechanik SKR \| Prevádzka (m/ž)](https://haszno.com/hu/allasok/kulso/567287) – Kalná nad Hronom · **82**
 - [Mechanik SKR \| prevádzka - vhodné pre absolventa (m/ž)](https://haszno.com/hu/allasok/kulso/567282) – Kalná nad Hronom · **82**
@@ -1091,7 +1091,7 @@ Haszno Score: **71**/100
 - [Group Optimization Analyst](https://haszno.com/hu/allasok/kulso/549719) – Bratislava · **70**
 - [Credit Management – Global Process Owner](https://haszno.com/hu/allasok/kulso/547707) – Bratislava · **70**
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **63**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **58**
 
 ## SLOVNORMAL, s.r.o. (4)
 
@@ -1334,9 +1334,9 @@ Haszno Score: **66**/100
 
 ## Solenis (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **52**
 
 ## SOLID LIGAS s.r.o. (3)
 
@@ -3442,9 +3442,9 @@ Haszno Score: **73**/100
 
 ## THYZONA s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **72**
+- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **67**
 
 ## Tiger Stores Slovakia s.r.o. (1)
 

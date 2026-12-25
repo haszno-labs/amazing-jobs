@@ -921,9 +921,9 @@ Haszno Score: **71**/100
 
 ## THYZONA s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **72**
+- [Softvérový inžnier/ka vývoja elektronických zariadení (R&amp;D)](https://haszno.com/hu/allasok/kulso/595051) – Dolné Rudiny, Žilina · **67**
 
 ## TME Slovakia, s. r. o. (1)
 

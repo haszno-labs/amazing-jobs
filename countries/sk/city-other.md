@@ -538,8 +538,8 @@
 
 - [Riadiaci/riadiaca letovej prevádzky - ATCO (stanovište TWR Žilina)](https://haszno.com/hu/allasok/kulso/608717) – Letové prevádzkové služby Slovenskej republiky, štátny podnik – Letisko Žilina, Dolný Hričov, Dolný Hričov · **74**
 - [Inšpektor/ka kvality - pre ľudí z okolia Hričova - bez dopravy!](https://haszno.com/hu/allasok/kulso/574870) – EDYMAX Job Management a.s. – Bratislavská, Dolný Hričov · **80**
-- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **80**
-- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **80**
+- [Rozvoz náhradných dielov - Žilina okolie](https://haszno.com/hu/allasok/kulso/574605) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **75**
+- [Skladník - práca len cez deň](https://haszno.com/hu/allasok/kulso/574602) – Inter Cars Slovenská republika s.r.o. – Dolný Hričov · **75**
 - [Vodič/vodička sk. C ( možnosť zárobku do 2 200€ )](https://haszno.com/hu/allasok/kulso/582298) – LIBEX, s.r.o. – Dolný Hričov · **75**
 - [Skladník/Skladníčka Dolný Hričov](https://haszno.com/hu/allasok/kulso/590343) – Raben Logistics Slovakia s. r. o. – Dolný Hričov · **54**
 
@@ -1283,7 +1283,7 @@
 - [Sestra na novorodeneckom oddelení (m/ž) pripojte sa k nám s lákavým náborovým príspevkom!](https://haszno.com/hu/allasok/kulso/565161) – AGEL SK a.s. – Nemocnica AGEL Krompachy, Banícka štvrť, Krompachy · **82**
 - [Technička/technik predaja a logistiky](https://haszno.com/hu/allasok/kulso/582464) – Gindre Komponenty, s.r.o. – GINDRE KOMPONENTY s.r.o., 29. augusta, Krompachy · **74**
 - [Práca skladníka/čky s VZV v dynamickej firme – priateľský kolektív a istota zamestnania](https://haszno.com/hu/allasok/kulso/595289) – UMAKOV Group, a. s. – Hornádska, Krompachy · **62**
-- [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Manuvia, a. s. – Krompachy, Košický kraj · **67**
+- [Pomocný pracovník (m,ž) -Krompachy mesačná brutto mzda od 1500 EUR](https://haszno.com/hu/allasok/kulso/545779) – Manuvia, a. s. – Krompachy, Košický kraj · **62**
 
 ## Krškany (1)
 

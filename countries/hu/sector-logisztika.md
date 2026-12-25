@@ -31,9 +31,9 @@ Haszno Score: **75**/100
 
 ## ABBYY (1)
 
-Haszno Score: **92**/100
+Haszno Score: **95**/100
 
-- [Manager, Procurement](https://haszno.com/hu/allasok/kulso/253235) – Budapest, Hungary (Hybrid) · **92**
+- [Manager, Procurement](https://haszno.com/hu/allasok/kulso/253235) – Budapest, Hungary (Hybrid) · **95**
 
 ## Acps Automotive Kft. (1)
 

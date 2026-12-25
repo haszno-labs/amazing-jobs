@@ -344,10 +344,10 @@ Haszno Score: **66**/100
 
 ## LUTO Group SK, s.r.o. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Operátor v strojárskej výrobe (muž/žena) - aj bez praxe!](https://haszno.com/hu/allasok/kulso/578347) – Prešov · **84**
-- [Operátor v strojárskej výrobe (muž/ žena) - aj bez praxe !](https://haszno.com/hu/allasok/kulso/574788) – Prešov · **82**
+- [Operátor v strojárskej výrobe (muž/ žena) - aj bez praxe !](https://haszno.com/hu/allasok/kulso/574788) – Prešov · **77**
 
 ## MAFRESTAV, s. r. o. (1)
 
@@ -454,9 +454,9 @@ Haszno Score: **80**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574585) – Prešov · **70**
+- [Hľadáme mladých a ambicióznych obchodníkov do nášho tímu!](https://haszno.com/hu/allasok/kulso/574585) – Prešov · **65**
 
 ## Občianske združenie Barlička (2)
 

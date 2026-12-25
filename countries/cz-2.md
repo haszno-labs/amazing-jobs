@@ -4417,10 +4417,10 @@ Haszno Score: **78**/100
 - [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/545134) – Kraj Vysočina · **70**
 - [Mechanik/ servisní technik výrobních linek, Praha](https://haszno.com/hu/allasok/kulso/545037) – Praha · **70**
 - [Operátor výroby \| Seřizovač strojů](https://haszno.com/hu/allasok/kulso/545036) – Ústecký kraj · **70**
-- [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545034) – Blatnice pod Svatým Antonínkem · **75**
-- [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545033) – Blatnice pod Svatým Antonínkem · **75**
-- [Stavbyvedoucí pozemních staveb \| Zlínsko](https://haszno.com/hu/allasok/kulso/545032) – Zlínský kraj · **75**
-- [Výpomoc ve skladu - 190 Kč/hod.](https://haszno.com/hu/allasok/kulso/545031) – Středočeský kraj · **71**
+- [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545034) – Blatnice pod Svatým Antonínkem · **70**
+- [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545033) – Blatnice pod Svatým Antonínkem · **70**
+- [Stavbyvedoucí pozemních staveb \| Zlínsko](https://haszno.com/hu/allasok/kulso/545032) – Zlínský kraj · **70**
+- [Výpomoc ve skladu - 190 Kč/hod.](https://haszno.com/hu/allasok/kulso/545031) – Středočeský kraj · **66**
 - [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **73**
 - [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **75**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **73**

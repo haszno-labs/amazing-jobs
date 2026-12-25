@@ -616,10 +616,10 @@ Haszno Score: **65**/100
 
 ## ROUVY (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – Praha · **74**
-- [⚡ROUVY Creative Director](https://haszno.com/hu/allasok/kulso/543798) – Praha · **71**
+- [⚡ROUVY Creative Director](https://haszno.com/hu/allasok/kulso/543798) – Praha · **66**
 - [🔐 Infrastructure Security Engineer 🚴](https://haszno.com/hu/allasok/kulso/543498) – Praha · **71**
 - [Social Media Specialist](https://haszno.com/hu/allasok/kulso/542151) – Praha · **72**
 
@@ -1843,9 +1843,9 @@ Haszno Score: **58**/100
 
 ## SJ REAL s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Technický pracovník remeselného pivovaru](https://haszno.com/hu/allasok/kulso/548980) – Žilinský kraj · **74**
+- [Technický pracovník remeselného pivovaru](https://haszno.com/hu/allasok/kulso/548980) – Žilinský kraj · **69**
 
 ## SJOT s.r.o. (3)
 

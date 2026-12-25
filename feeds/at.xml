@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T20:11:31.329Z</updated>
+  <updated>2026-12-25T21:11:31.825Z</updated>
+  <entry>
+    <title>Ferialpraktikum ANDRITZ AG Raaba (m/f/d) – Andritz Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/680706</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680706"/>
+    <published>2026-12-25T19:35:33.000Z</published>
+    <updated>2026-12-25T19:35:33.000Z</updated>
+    <summary>Austria · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Software Engineer (m/w/d) – ENGEL Österreich - Wir sind ENGEL</title>
     <id>https://haszno.com/hu/allasok/kulso/677986</id>
@@ -37,6 +45,14 @@
     <published>2026-12-25T06:01:31.000Z</published>
     <updated>2026-12-25T20:11:31.329Z</updated>
     <summary>Austria · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Pflichtpraktikant:in Engineering im IT-Bereich (1 Monat) – ÖBB</title>
+    <id>https://haszno.com/hu/allasok/kulso/680713</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680713"/>
+    <published>2026-12-25T01:10:26.000Z</published>
+    <updated>2026-12-25T01:10:26.000Z</updated>
+    <summary>Austria · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung… – SPAR Österreich</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T22:06:13.000Z</published>
     <updated>2026-12-22T22:06:13.000Z</updated>
     <summary>Austria · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Lehrling Einzelhandel mit Schwerpunkt Fleisch und… – SPAR Österreich</title>
-    <id>https://haszno.com/hu/allasok/kulso/624460</id>
-    <link href="https://haszno.com/hu/allasok/kulso/624460"/>
-    <published>2026-12-22T22:06:00.000Z</published>
-    <updated>2026-12-22T22:06:00.000Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Koch/Hilfskoch (m/w/d) für Betriebskantine in Dornbirn – SPAR Österreich</title>
-    <id>https://haszno.com/hu/allasok/kulso/624462</id>
-    <link href="https://haszno.com/hu/allasok/kulso/624462"/>
-    <published>2026-12-22T22:04:55.000Z</published>
-    <updated>2026-12-22T22:04:55.000Z</updated>
-    <summary>Austria · Haszno Score 76/100</summary>
   </entry>
 </feed>

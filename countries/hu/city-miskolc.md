@@ -79,9 +79,9 @@ Haszno Score: **83**/100
 
 ## Dauch (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **77**
+- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **72**
 
 ## Deichmann (1)
 

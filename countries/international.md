@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,408 open jobs · 1,675 companies · Haszno Score 73/100 · 🆕 114 new in 24 h
+5,410 open jobs · 1,677 companies · Haszno Score 73/100 · 🆕 113 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (114)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (113)
 
 - [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/680276) – Natuvion – remote · **83** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/680176) – MailerLite – remote · **83** · 🆕
@@ -48,7 +48,7 @@
 - [EMEA Account Executive](https://haszno.com/hu/allasok/kulso/674775) – Deepgram – remote · **78** · 🆕
 - [Founding Customer Success Manager - APAC](https://haszno.com/hu/allasok/kulso/675114) – Ashby – remote · **78** · 🆕
 - [Channel Account Manager - DACH](https://haszno.com/hu/allasok/kulso/674877) – Doppel – Austria, Germany, Switzerland · remote · **78** · 🆕
-- … 74 more, marked 🆕 in the company list (all parts)
+- … 73 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -887,12 +887,12 @@ Haszno Score: **78**/100
 
 ## argus-Riskmanagement GmbH (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Berater/in Risiko- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/662962) – remote · **82**
-- [Prozessanalyst/in (m/w/d)](https://haszno.com/hu/allasok/kulso/662960) – remote · **82**
-- [Berater/in Risiko- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/508931) – Berlin, Remote · **75**
-- [Prozessanalyst/in (m/w/d)](https://haszno.com/hu/allasok/kulso/508927) – Berlin, Remote · **75**
+- [Berater/in Risiko- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/662962) – remote · **84**
+- [Prozessanalyst/in (m/w/d)](https://haszno.com/hu/allasok/kulso/662960) – remote · **84**
+- [Berater/in Risiko- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/508931) – Berlin, Remote · **77**
+- [Prozessanalyst/in (m/w/d)](https://haszno.com/hu/allasok/kulso/508927) – Berlin, Remote · **77**
 
 ## Argyle (2)
 
@@ -1278,10 +1278,10 @@ Haszno Score: **73**/100
 
 ## BairesDev (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior AI Full-Stack Engineer - Remote Work \| REF\#301377](https://haszno.com/hu/allasok/kulso/677995) – Honduras · remote · **78**
-- [Senior Agentic AI Engineer - Remote Work \| REF\#313055](https://haszno.com/hu/allasok/kulso/637762) – Greater Curitiba · remote · **78**
+- [Senior AI Full-Stack Engineer - Remote Work \| REF\#301377](https://haszno.com/hu/allasok/kulso/677995) – Honduras · remote · **80**
+- [Senior Agentic AI Engineer - Remote Work \| REF\#313055](https://haszno.com/hu/allasok/kulso/637762) – Greater Curitiba · remote · **80**
 
 ## Banco Plata, S.A., Institución de Banca Múltiple (15)
 
@@ -2497,11 +2497,11 @@ Haszno Score: **79**/100
 
 ## CoinsPaid (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [QA Principal](https://haszno.com/hu/allasok/kulso/677177) – remote · **80**
 - [Director of Technology Operations](https://haszno.com/hu/allasok/kulso/368710) – remote · **66**
-- [Senior Legal Counsel (Technology &amp; AI)](https://haszno.com/hu/allasok/kulso/159995) – remote · **73**
+- [Senior Legal Counsel (Technology &amp; AI)](https://haszno.com/hu/allasok/kulso/159995) – remote · **69**
 
 ## CoinTracker (1)
 
@@ -2577,6 +2577,12 @@ Haszno Score: **74**/100
 
 - [Technical Support Specialist (all genders)](https://haszno.com/hu/allasok/kulso/327567) – remote · **73**
 - [Technical Support Specialist - Nightshift (all genders)](https://haszno.com/hu/allasok/kulso/324458) – remote · **75**
+
+## Contipro a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodník pro zahraniční trhy \| Geloren nebo farmaceutické suroviny](https://haszno.com/hu/allasok/kulso/680697) – Česká Republika, Poland, pl. Targ Rybny, Olsztyn, Polsko · **77** · 🆕
 
 ## Conveo.ai (2)
 
@@ -3159,11 +3165,11 @@ Haszno Score: **74**/100
 
 ## Digistore (7)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Sales Manager - 100% Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/663009) – remote · **76**
-- [Growth Key Account Manager - 100% Remote (m/f/d)](https://haszno.com/hu/allasok/kulso/604377) – remote · **74**
-- [Client Success Manager - 100% Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/604375) – remote · **74**
+- [Growth Key Account Manager - 100% Remote (m/f/d)](https://haszno.com/hu/allasok/kulso/604377) – remote · **78**
+- [Client Success Manager - 100% Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/604375) – remote · **78**
 - [Partner Manager - 100% Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/535945) – remote · **78**
 - [Partner Manager - 100% Remote (m/f/d)](https://haszno.com/hu/allasok/kulso/493195) – remote · **76**
 - [Account Executive - 100% Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/453818) – remote · **76**
@@ -3177,9 +3183,9 @@ Haszno Score: **67**/100
 
 ## Digital Harbor Foundation (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Engineering Lead](https://haszno.com/hu/allasok/kulso/159994) – remote · **72**
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/159994) – remote · **68**
 
 ## Digitalagentur1 GmbH (3)
 
@@ -4596,7 +4602,7 @@ Haszno Score: **80**/100
 - [Global Curriculum Designer, Digital Learning Solutions (12-month Fixed-term/Remo](https://haszno.com/hu/allasok/kulso/656025) – remote · **80**
 - [Global Marketing Operations Specialist (1-year Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/525766) – remote · **80**
 - [Global HR Services Lead (12 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511948) – remote · **82**
-- [Global Recruitment Specialist (6 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511947) – remote · **80**
+- [Global Recruitment Specialist (6 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511947) – remote · **78**
 - [Global Digital Marketing Manager (Full-time/Remote)](https://haszno.com/hu/allasok/kulso/505002) – remote · **78**
 
 ## GenScript (1)
@@ -5020,6 +5026,12 @@ Haszno Score: **86**/100
 - [EMEA Commercial Account Executive - Germany](https://haszno.com/hu/allasok/kulso/571405) – remote · **86**
 - [EMEA Commercial Account Executive - Spain](https://haszno.com/hu/allasok/kulso/567845) – remote · **86**
 - [EMEA Commercial Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/535060) – remote · **86**
+
+## Hexagon AB (1)
+
+Haszno Score: **84**/100
+
+- [Aftermarket Support Manager (f/m/d) (Álava, VI, ES, 1015)](https://haszno.com/hu/allasok/kulso/680992) – remote · **84** · 🆕
 
 ## Hexens (1)
 
@@ -6437,7 +6449,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Senior Account Executive (m/f/d) in Berlin or Remote EU](https://haszno.com/hu/allasok/kulso/663539) – remote · **81** · 🆕
+- [Senior Account Executive (m/f/d) in Berlin or Remote EU](https://haszno.com/hu/allasok/kulso/663539) – remote · **81**
 
 ## KoBold Metals (2)
 

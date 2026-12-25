@@ -81,9 +81,9 @@ Haszno Score: **75**/100
 
 ## CALZEDONIA SLOVAK s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [TEZENIS \| Asistent/ka predaja - Nivy Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/575431) – Nivy, Ružinov · **79**
+- [TEZENIS \| Asistent/ka predaja - Nivy Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/575431) – Nivy, Ružinov · **74**
 
 ## CAPEXUS SK s.r.o. (1)
 

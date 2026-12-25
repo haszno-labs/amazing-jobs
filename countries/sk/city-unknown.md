@@ -173,10 +173,10 @@ Haszno Score: **66**/100
 
 ## BairesDev (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **71**
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **71**
+- [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **73**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **73**
 
 ## Bardusch Slovakia s. r. o. (1)
 
@@ -545,9 +545,9 @@ Haszno Score: **67**/100
 
 ## Foxelli Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **71**
 
 ## Fpt Slovakia s.r.o. (1)
 
@@ -632,10 +632,10 @@ Haszno Score: **64**/100
 
 ## Haleon (2)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **63**
-- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **63**
+- [Line Fitter](https://haszno.com/hu/allasok/kulso/461703) – Slovakia · **58**
+- [Maintenance Operator](https://haszno.com/hu/allasok/kulso/461701) – Slovakia · **58**
 
 ## HALO reality s. r. o. (2)
 
@@ -738,10 +738,10 @@ Haszno Score: **58**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **67**
-- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **69**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/461708) – Slovakia · **62**
+- [Hardware Designer of Control System](https://haszno.com/hu/allasok/kulso/461702) – Slovakia · **64**
 
 ## Kinstellar (2)
 
@@ -1287,9 +1287,9 @@ Haszno Score: **65**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **65**
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/461709) – Slovakia · **60**
 
 ## Seasons s.r.o. (1)
 
@@ -1352,10 +1352,10 @@ Haszno Score: **54**/100
 
 ## SLOVNAFT, a.s. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
-- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **63**
+- [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/461707) – Slovakia · **58**
 
 ## SOAR sk, a.s. (1)
 
@@ -1371,9 +1371,9 @@ Haszno Score: **61**/100
 
 ## Solenis (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **57**
+- [Service technician](https://haszno.com/hu/allasok/kulso/461705) – Slovakia · **52**
 
 ## SOR SLOVAKIA, s.r.o. (1)
 

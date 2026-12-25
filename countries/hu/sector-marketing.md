@@ -370,9 +370,9 @@ Haszno Score: **75**/100
 
 ## Kraken (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **74**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **69**
 
 ## Larkin Lane Films Budapest Kft. (1)
 
@@ -780,9 +780,9 @@ Haszno Score: **75**/100
 
 ## Xeropan (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [App Store Optimization (ASO) Manager — Organic Growth](https://haszno.com/hu/allasok/kulso/396629) – Hungary · remote · **69**
+- [App Store Optimization (ASO) Manager — Organic Growth](https://haszno.com/hu/allasok/kulso/396629) – Hungary · remote · **66**
 
 ## Yadimen Consulting Limited (1)
 

@@ -1,15 +1,17 @@
 # Austria – Ausztria
 
-320 open jobs · 49 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+322 open jobs · 49 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Nachhilfeunterricht – Austria · **75** · 🆕
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Bjak – Austria · remote · **74** · 🆕
 - [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – hello again GmbH – Austria · **81** · 🆕
+- [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – ÖBB – Austria · **74** · 🆕
 - [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – SPAR Österreich – Austria · **76** · 🆕
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – SPAR Österreich – Austria · **76** · 🆕
@@ -38,10 +40,11 @@ Haszno Score: **70**/100
 - [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **70**
 - [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **70**
 
-## Andritz Group (17)
+## Andritz Group (18)
 
 Haszno Score: **72**/100
 
+- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **74** · 🆕
 - [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/622019) – Austria · **69**
 - [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/622014) – Austria · **69**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **69**
@@ -190,10 +193,10 @@ Haszno Score: **81**/100
 
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/585311) – Rakúsko · **66**
-- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **71**
+- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **66**
 
 ## JuiceFactory - JuiceBars GmbH (1)
 
@@ -263,10 +266,11 @@ Haszno Score: **73**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
 
-## ÖBB (27)
+## ÖBB (28)
 
 Haszno Score: **71**/100
 
+- [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – Austria · **74** · 🆕
 - [Servicefacharbeiter\:innen Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/622124) – Austria · **69**
 - [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/622095) – Austria · **69**
 - [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **69**

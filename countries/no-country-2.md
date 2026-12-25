@@ -1,29 +1,10 @@
 # Country not given – Ország nincs megadva
 
-3,429 open jobs · 1,817 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
+3,430 open jobs · 1,817 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
-
-## Sectigo (1)
-
-Haszno Score: **68**/100
-
-- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573390) – Canada, United States · **68**
-
-## Section (1)
-
-Haszno Score: **63**/100
-
-- [Strategic Accounts Sales Lead](https://haszno.com/hu/allasok/kulso/509276) – United States · **63**
-
-## secupay AG (2)
-
-Haszno Score: **81**/100
-
-- [Mitarbeiter im Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/637790) – Pulsnitz · **82**
-- [Werkstudent Identifizierung (w/m/d)](https://haszno.com/hu/allasok/kulso/637784) – Pulsnitz · **80**
 
 ## SecureW2 (1)
 
@@ -187,10 +168,10 @@ Haszno Score: **69**/100
 
 ## Sigma Software (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Scala Developer (Online Shopping Platform)](https://haszno.com/hu/allasok/kulso/521368) – Romania · **70**
-- [Forward Deployed Engineer (Data &amp; AI)](https://haszno.com/hu/allasok/kulso/504787) – Ukraine · **68**
+- [Senior Scala Developer (Online Shopping Platform)](https://haszno.com/hu/allasok/kulso/521368) – Romania · **72**
+- [Forward Deployed Engineer (Data &amp; AI)](https://haszno.com/hu/allasok/kulso/504787) – Ukraine · **70**
 
 ## Signa (1)
 
@@ -1744,9 +1725,9 @@ Haszno Score: **73**/100
 
 ## TubeScience (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Marketing Lead/ Head of B2B Marketing](https://haszno.com/hu/allasok/kulso/595354) – International Remote · **73**
+- [Marketing Lead/ Head of B2B Marketing](https://haszno.com/hu/allasok/kulso/595354) – International Remote · **68**
 - [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/595353) – International Remote · **91**
 
 ## Tufin (2)

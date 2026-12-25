@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T20:11:31.329Z</updated>
+  <updated>2026-12-25T21:11:31.825Z</updated>
+  <entry>
+    <title>AI Engineer, R&amp;D – Church &amp; Dwight Co., Inc.</title>
+    <id>https://haszno.com/hu/allasok/kulso/681266</id>
+    <link href="https://haszno.com/hu/allasok/kulso/681266"/>
+    <published>2026-12-25T20:44:58.489Z</published>
+    <updated>2026-12-25T20:44:58.489Z</updated>
+    <summary>Princeton, NJ · remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Safety Consultant Environment – KLM Royal Dutch Airlines</title>
+    <id>https://haszno.com/hu/allasok/kulso/680704</id>
+    <link href="https://haszno.com/hu/allasok/kulso/680704"/>
+    <published>2026-12-25T19:50:14.000Z</published>
+    <updated>2026-12-25T19:50:14.000Z</updated>
+    <summary>Haszno Score 66/100</summary>
+  </entry>
   <entry>
     <title>Sales Digitalization &amp; Commercial Operations Senior Manager – U9</title>
     <id>https://haszno.com/hu/allasok/kulso/679982</id>
@@ -389,21 +405,5 @@
     <published>2026-12-25T10:13:48.000Z</published>
     <updated>2026-12-25T10:13:48.000Z</updated>
     <summary>Poland, Ukraine · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Data Services Manager – Carex Consulting Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/672946</id>
-    <link href="https://haszno.com/hu/allasok/kulso/672946"/>
-    <published>2026-12-25T09:43:01.437Z</published>
-    <updated>2026-12-25T09:43:01.437Z</updated>
-    <summary>Appleton, WI · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Sr. Software Engineer, C++ (Simulations) – SpaceX</title>
-    <id>https://haszno.com/hu/allasok/kulso/672945</id>
-    <link href="https://haszno.com/hu/allasok/kulso/672945"/>
-    <published>2026-12-25T09:43:01.427Z</published>
-    <updated>2026-12-25T09:43:01.427Z</updated>
-    <summary>Hawthorne, CA · Haszno Score 80/100</summary>
   </entry>
 </feed>

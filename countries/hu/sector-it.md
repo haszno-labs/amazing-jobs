@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 222 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+381 open jobs · 223 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -119,9 +119,9 @@ Haszno Score: **70**/100
 
 ## BairesDev (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/523511) – Hungary · remote · **71**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/523511) – Hungary · remote · **73**
 
 ## Beck And Partners Kft. (5)
 
@@ -1477,6 +1477,12 @@ Haszno Score: **77**/100
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/650808) – Hungary · **77**
 - [Fullstack Engineer - Scam Prevention](https://haszno.com/hu/allasok/kulso/650805) – Hungary · **77**
 - [Senior Fullstack Developer - Scam Prevention](https://haszno.com/hu/allasok/kulso/650799) – Hungary · **77**
+
+## World of Books (1)
+
+Haszno Score: **69**/100
+
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **69**
 
 ## WorldQuant (2)
 

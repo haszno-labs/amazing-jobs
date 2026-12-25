@@ -55,9 +55,9 @@ Haszno Score: **69**/100
 
 ## Čerpacie stanice OMV Slovensko (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **62**
+- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **57**
 
 ## ČSOB Finančná skupina (2)
 

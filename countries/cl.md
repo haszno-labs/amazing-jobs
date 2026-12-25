@@ -10,9 +10,9 @@
 
 ## BairesDev (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **78**
+- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/586393) – Chile · remote · **80**
 
 ## BCI (1)
 

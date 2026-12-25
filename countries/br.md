@@ -167,9 +167,9 @@ Haszno Score: **70**/100
 
 ## BairesDev (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Cuiabá, Mato Grosso, Brazil · remote · **78**
+- [NLP Engineer - Remote Work \| REF\#310145](https://haszno.com/hu/allasok/kulso/509786) – Cuiabá, Mato Grosso, Brazil · remote · **80**
 
 ## Banco Mercantil (1)
 

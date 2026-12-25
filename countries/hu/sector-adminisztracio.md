@@ -734,9 +734,9 @@ Haszno Score: **83**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **76**
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **71**
 
 ## Kazincbarcikai Tankerületi Központ (1)
 

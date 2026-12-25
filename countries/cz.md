@@ -6621,9 +6621,9 @@ Haszno Score: **64**/100
 
 ## Dype s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [IT Developer Python, Docker, AI](https://haszno.com/hu/allasok/kulso/548579) – Czechia · remote · **74**
+- [IT Developer Python, Docker, AI](https://haszno.com/hu/allasok/kulso/548579) – Czechia · remote · **69**
 
 ## DŽV Rychnov nad Kněžnou a.s. (1)
 
@@ -7284,9 +7284,9 @@ Haszno Score: **55**/100
 
 ## Ententee s.r.o (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Full-stack .NET + React Developer \| Remote, 1× měsíčně v Praze](https://haszno.com/hu/allasok/kulso/544373) – Praha · **72**
+- [Senior Full-stack .NET + React Developer \| Remote, 1× měsíčně v Praze](https://haszno.com/hu/allasok/kulso/544373) – Praha · **67**
 
 ## ENVIRMINE-ENERGO, a.s. (1)
 
@@ -9695,9 +9695,9 @@ Haszno Score: **66**/100
 
 ## Hedepy, online therapy (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Senior B2B Sales Consultant 🇨🇿🤝](https://haszno.com/hu/allasok/kulso/544638) – Czechia · remote · **64**
+- [Senior B2B Sales Consultant 🇨🇿🤝](https://haszno.com/hu/allasok/kulso/544638) – Czechia · remote · **60**
 
 ## HEDERA ZIMA, spol. s r.o. (2)
 
@@ -9883,16 +9883,16 @@ Haszno Score: **79**/100
 - [Vedoucí elektroúdržby - 1 směna, 13. plat](https://haszno.com/hu/allasok/kulso/547107) – Jihlava · **79**
 - [Hlavní účetní (m/ž) - měsíční bonusy, půlroční odměny](https://haszno.com/hu/allasok/kulso/547106) – Jihlava · **79**
 - [Zkušební technik / COP technik (m/ž)](https://haszno.com/hu/allasok/kulso/547104) – Brandýs nad Labem-Stará Boleslav · **75**
-- [Finanční Controller/ka ve výrobní společnosti](https://haszno.com/hu/allasok/kulso/547102) – Rakovník · **77**
-- [Servisní technik elektro](https://haszno.com/hu/allasok/kulso/547101) – Praha - východ · **75**
-- [Švadlena (m/ž) \| pouze ranní směna!](https://haszno.com/hu/allasok/kulso/547100) – Znojmo · **75**
-- [Mechatronik/údržbář 40 000 - 50 000 Kč fix + ranní směny po-pá](https://haszno.com/hu/allasok/kulso/547099) – Rakovník · **75**
-- [SERVISNÍ TECHNIK (m/ž) \| MĚŘIDLA A OŽIVOVÁNÍ ️ \| AŽ 60 000 Kč](https://haszno.com/hu/allasok/kulso/547098) – Frýdek-Místek, Okres Frýdek - Místek · **75**
-- [️ELEKTROMONTÉR (m/ž) \| PRÁCE V TERÉNU \| VHODNÉ I PRO ABSOLVENTY](https://haszno.com/hu/allasok/kulso/547097) – Ostrava, Okres Frýdek - Místek · **75**
-- [Obsluha CNC - frézař (ž/m)](https://haszno.com/hu/allasok/kulso/547096) – Okres Znojmo · **73**
-- [Projektant potrubních systémů (M/Ž)](https://haszno.com/hu/allasok/kulso/547095) – Hradec Králové, Královéhradecký kraj · **75**
-- [Skladník - Řidič VZV (M/Ž)](https://haszno.com/hu/allasok/kulso/547094) – Mladá Boleslav · **73**
-- [Obchodní manažer / Manažer klíčových zákazníků (m/ž)](https://haszno.com/hu/allasok/kulso/547093) – Česká Lípa · **75**
+- [Finanční Controller/ka ve výrobní společnosti](https://haszno.com/hu/allasok/kulso/547102) – Rakovník · **72**
+- [Servisní technik elektro](https://haszno.com/hu/allasok/kulso/547101) – Praha - východ · **70**
+- [Švadlena (m/ž) \| pouze ranní směna!](https://haszno.com/hu/allasok/kulso/547100) – Znojmo · **70**
+- [Mechatronik/údržbář 40 000 - 50 000 Kč fix + ranní směny po-pá](https://haszno.com/hu/allasok/kulso/547099) – Rakovník · **70**
+- [SERVISNÍ TECHNIK (m/ž) \| MĚŘIDLA A OŽIVOVÁNÍ ️ \| AŽ 60 000 Kč](https://haszno.com/hu/allasok/kulso/547098) – Frýdek-Místek, Okres Frýdek - Místek · **70**
+- [️ELEKTROMONTÉR (m/ž) \| PRÁCE V TERÉNU \| VHODNÉ I PRO ABSOLVENTY](https://haszno.com/hu/allasok/kulso/547097) – Ostrava, Okres Frýdek - Místek · **70**
+- [Obsluha CNC - frézař (ž/m)](https://haszno.com/hu/allasok/kulso/547096) – Okres Znojmo · **68**
+- [Projektant potrubních systémů (M/Ž)](https://haszno.com/hu/allasok/kulso/547095) – Hradec Králové, Královéhradecký kraj · **70**
+- [Skladník - Řidič VZV (M/Ž)](https://haszno.com/hu/allasok/kulso/547094) – Mladá Boleslav · **68**
+- [Obchodní manažer / Manažer klíčových zákazníků (m/ž)](https://haszno.com/hu/allasok/kulso/547093) – Česká Lípa · **70**
 - [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **73**
 - [Stavbyvedoucí (M/Ž) - až 120 000 Kč, bonusy za dokončenou stavbu](https://haszno.com/hu/allasok/kulso/547091) – Jihomoravský kraj · **75**
 - [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **75**

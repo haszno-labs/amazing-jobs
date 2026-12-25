@@ -1,10 +1,10 @@
 # India
 
-265 open jobs · 183 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+266 open jobs · 184 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Persistent Systems – Pune Division, Maharashtra, India · **71** · 🆕
 - [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – Pixibo – India · **70** · 🆕
@@ -35,7 +35,6 @@
 - [Senior Staff Software Engineer (R14418)](https://haszno.com/hu/allasok/kulso/666402) – Oportun – India · **75** · 🆕
 - [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – Mondelēz International – India · **77** · 🆕
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – Lingaro – India · **77** · 🆕
-- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Accenture in India – Hyderabad, Telangana, India · **76** · 🆕
 
 ## 30 Sundays (1)
 
@@ -56,11 +55,17 @@ Haszno Score: **77**/100
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – India · **77**
 - [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **77**
 
+## Accelon Consulting (1)
+
+Haszno Score: **71**/100
+
+- [Python AI Engineer](https://haszno.com/hu/allasok/kulso/681258) – Bengaluru, Karnataka, India · **71**
+
 ## Accenture in India (2)
 
 Haszno Score: **76**/100
 
-- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Hyderabad, Telangana, India · **76** · 🆕
+- [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Hyderabad, Telangana, India · **76**
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Bengaluru, Karnataka, India · **76**
 
 ## Adobe (1)
@@ -110,9 +115,9 @@ Haszno Score: **65**/100
 
 ## Archer (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **76**
+- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **71**
 - [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **69**
 
 ## Arista Networks (2)
@@ -1041,10 +1046,10 @@ Haszno Score: **73**/100
 
 ## SS&amp;C Technologies (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Lead Software Engineer – Generative AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/680689) – Hyderabad, Telangana, India · **78**
-- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **72**
+- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **67**
 
 ## Stanley Black &amp; Decker (1)
 

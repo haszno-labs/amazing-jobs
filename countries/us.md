@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-4,064 open jobs · 1,984 companies · Haszno Score 73/100 · 🆕 501 new in 24 h
+4,065 open jobs · 1,985 companies · Haszno Score 73/100 · 🆕 491 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (501)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (491)
 
+- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/681265) – Capital One – New York, NY · **80** · 🆕
 - [Director, Talent Acquistion](https://haszno.com/hu/allasok/kulso/679976) – Protos Security – United States · **73** · 🆕
 - [Lead Generator](https://haszno.com/hu/allasok/kulso/679977) – PRIME PENSIONS INC – United States · **78** · 🆕
 - [Executive Assistant &amp; Program Coordinator](https://haszno.com/hu/allasok/kulso/679978) – ResMed – United States · **75** · 🆕
@@ -47,8 +48,7 @@
 - [Enterprise Partner Success Manager](https://haszno.com/hu/allasok/kulso/680063) – Futuri – United States · **70** · 🆕
 - [Revenue Marketing Manager](https://haszno.com/hu/allasok/kulso/680065) – QAD, Inc. – United States · **83** · 🆕
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/680067) – Soluna – United States · **73** · 🆕
-- [Specialist, Project Controls](https://haszno.com/hu/allasok/kulso/680069) – Trinzic – United States · **73** · 🆕
-- … 461 more, marked 🆕 in the company list (all parts)
+- … 451 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -452,7 +452,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [llinois \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/665882) – United States · remote · **80** · 🆕
+- [llinois \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/665882) – United States · remote · **80**
 - [Alaska \| Full Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656908) – United States · remote · **82**
 - [Alaska \| Part Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656903) – United States · remote · **80**
 - [Arizona \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/656882) – United States · remote · **80**
@@ -2183,6 +2183,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Tester/QA Lead](https://haszno.com/hu/allasok/kulso/538026) – United States · **65**
+
+## Capital One (1)
+
+Haszno Score: **80**/100
+
+- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/681265) – New York, NY · **80** · 🆕
 
 ## Capital Technology Group (1)
 
@@ -8697,7 +8703,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Director of Engineering](https://haszno.com/hu/allasok/kulso/665884) – United States · remote · **80** · 🆕
+- [Director of Engineering](https://haszno.com/hu/allasok/kulso/665884) – United States · remote · **80**
 
 ## NewtekOne (1)
 
@@ -9423,15 +9429,3 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Senior Consultant](https://haszno.com/hu/allasok/kulso/489148) – United States · **65**
-
-## Pentera (1)
-
-Haszno Score: **73**/100
-
-- [Sales Leader, West](https://haszno.com/hu/allasok/kulso/647882) – United States · **73**
-
-## Peony (1)
-
-Haszno Score: **68**/100
-
-- [Founding Product Lead](https://haszno.com/hu/allasok/kulso/481391) – United States · **68**

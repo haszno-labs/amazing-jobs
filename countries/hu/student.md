@@ -23,9 +23,9 @@ Haszno Score: **70**/100
 
 ## Accent Hotel Solutions Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **83**
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/595192) – Budapest · **78**
 
 ## adm Group (1)
 

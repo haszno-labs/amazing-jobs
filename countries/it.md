@@ -646,7 +646,7 @@ Haszno Score: **72**/100
 - [Addetto/a servizio mensa](https://haszno.com/hu/allasok/kulso/549038) – provincia di Brescia · **70**
 - [Magazziniere Mulettista - Villa Carcina](https://haszno.com/hu/allasok/kulso/549037) – provincia di Brescia · **72**
 - [Addetto/a alle pulizie](https://haszno.com/hu/allasok/kulso/549036) – provincia di Siena · **70**
-- [Addetto/a al confezionamento](https://haszno.com/hu/allasok/kulso/549035) – provincia di Piacenza · **74**
+- [Addetto/a al confezionamento](https://haszno.com/hu/allasok/kulso/549035) – provincia di Piacenza · **69**
 - [Chef de rang\_Bologna](https://haszno.com/hu/allasok/kulso/549034) – provincia di Bologna · **72**
 - [In Store Specialist Perugia](https://haszno.com/hu/allasok/kulso/549031) – provincia di Ancona · **74**
 - [Manutentore](https://haszno.com/hu/allasok/kulso/548883) – provincia di Treviso · **74**
@@ -659,7 +659,7 @@ Haszno Score: **72**/100
 - [addetto allo stampaggio LH](https://haszno.com/hu/allasok/kulso/548474) – provincia di Bergamo · **72**
 - [Meccanico/a Junior – Revisioni Auto e Cambio Gomme](https://haszno.com/hu/allasok/kulso/548472) – provincia di Torino · **72**
 - [OSS - Clinica Polispecialistica - Gardone Riviera (BS)](https://haszno.com/hu/allasok/kulso/548471) – provincia di Brescia · **74**
-- [Operaio/a addetto/a alla bonifica industriale con trasferte](https://haszno.com/hu/allasok/kulso/548262) – provincia di Pavia · **74**
+- [Operaio/a addetto/a alla bonifica industriale con trasferte](https://haszno.com/hu/allasok/kulso/548262) – provincia di Pavia · **69**
 - [ASA/OSS - Segrate (MI)](https://haszno.com/hu/allasok/kulso/548261) – provincia di Milano · **70**
 - [Sales Promoter Abbiategrasso](https://haszno.com/hu/allasok/kulso/548054) – provincia di Milano · **74**
 - [Sales Promoter Lodi](https://haszno.com/hu/allasok/kulso/548053) – provincia di Lodi · **74**
@@ -697,7 +697,7 @@ Haszno Score: **72**/100
 - [Addetto al controllo qualità](https://haszno.com/hu/allasok/kulso/545628) – provincia di Mantova · **72**
 - [Operaio/a settore stampaggio plastico](https://haszno.com/hu/allasok/kulso/545627) – provincia di Como · **72**
 - [Medico - Cure Palliative \| Firenze e Massa](https://haszno.com/hu/allasok/kulso/545157) – provincia di Firenze · **72**
-- [Operaio/a Generico/a di Fonderia – Categorie Protette](https://haszno.com/hu/allasok/kulso/545156) – provincia di Udine · **72**
+- [Operaio/a Generico/a di Fonderia – Categorie Protette](https://haszno.com/hu/allasok/kulso/545156) – provincia di Udine · **67**
 - [Operaio/ia Grafico](https://haszno.com/hu/allasok/kulso/545155) – provincia di Bergamo · **70**
 - [Infermiere/a Clinica Ospedaliera - Verona](https://haszno.com/hu/allasok/kulso/544941) – provincia di Verona · **72**
 - [Fisioterapista - Servizi Domiciliari - Sondrio e Provincia](https://haszno.com/hu/allasok/kulso/544940) – provincia di Sondrio · **72**
@@ -2468,9 +2468,9 @@ Haszno Score: **57**/100
 
 ## Etjca SpA Crema (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [ADDETTO/A AL CONFEZIONAMENTO FULL-TIME TURNI DIURNI](https://haszno.com/hu/allasok/kulso/547611) – Crema (CR) · **57**
+- [ADDETTO/A AL CONFEZIONAMENTO FULL-TIME TURNI DIURNI](https://haszno.com/hu/allasok/kulso/547611) – Crema (CR) · **52**
 
 ## Etjca SpA Faenza (4)
 
@@ -3134,9 +3134,9 @@ Haszno Score: **69**/100
 
 ## Gi Group SpA Filiale di Gravellona Toce (VB) (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [ISTRUTTORE TECNICO](https://haszno.com/hu/allasok/kulso/549043) – provincia di Verbano-Cusio-Ossola · **57**
+- [ISTRUTTORE TECNICO](https://haszno.com/hu/allasok/kulso/549043) – provincia di Verbano-Cusio-Ossola · **52**
 
 ## Gi Group SpA Filiale di Imola (3)
 
@@ -6589,7 +6589,7 @@ Haszno Score: **61**/100
 
 ## Orienta Filiale di Pescara (12)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [OPERATORI/TRICI MULTISERVIZI – PULIZIE INDUSTRIALI E SANIFICAZIONE](https://haszno.com/hu/allasok/kulso/616102) – Fara San Martino (CH) · **64**
 - [ADDETTO/A PULZIE PERIODICHE](https://haszno.com/hu/allasok/kulso/613928) – Novara (NO) · **64**
@@ -6599,7 +6599,7 @@ Haszno Score: **66**/100
 - [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/565508) – Verona (VR) · **62**
 - [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/563151) – Negrar (VR) · **62**
 - [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/554044) – Vigevano (PV) · **58**
-- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/549988) – Pescara Provincia · **58**
+- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/549988) – Pescara Provincia · **53**
 - [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **62**
 - [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **72**
 - [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **72**
